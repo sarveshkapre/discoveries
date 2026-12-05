@@ -126,6 +126,7 @@ Dates follow the public contribution records. Pull-request opening and merge dat
 - [A limitation of within-cube Rolle inequalities](<records/three-trinomial-cubes-within-cube-test.md>) · Public argument and exact arithmetic replay
 - [A limitation of mixed Rolle tests on one binomial pair](<records/three-trinomial-cubes-single-pair-test.md>) · Public argument and exact arithmetic replay
 - [Largest mixed chordal multi-rings at diameters congruent to two modulo four](<records/mixed-chordal-multiring-order.md>) · Formal theorem in a merged proof file
+- [A factorial limit for Hanna’s logarithmic recurrence](<records/oeis-a396846-limit.md>) · Lean kernel replay and independent coefficient check
 
 ## 2026-11-28
 
