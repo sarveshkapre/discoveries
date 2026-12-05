@@ -25,6 +25,10 @@ A reader should be able to identify the exact question, find the proof and tell 
 
 Use “original” only with a source-specific priority review. Keep known results, replications, formalizations, partial bounds, withdrawn attempts and literature corrections visible under their own descriptions. A stronger theorem, revised paper or another proof can enrich one claim without increasing the number of solved problems.
 
+## Lean evidence
+
+For a new Lean source, record the stable claim ID, public source revision, file path and Git blob ID. Reuse an existing byte-identical copy where possible. Put evidence for an open or closed pull request under its recorded review state. Preserve the license and notices that apply at the source revision, or link the artifact upstream when its reuse terms are unclear. The [Lean index](catalog/lean.md) covers both archived and upstream-only sources.
+
 ## Reuse
 
 Preserve the upstream notices included with code. Paper licenses follow the cited editions. Independently authored third-party papers, dependencies and community infrastructure remain at their original sources unless redistribution terms have been established. Link a public source when rights or provenance are unclear.

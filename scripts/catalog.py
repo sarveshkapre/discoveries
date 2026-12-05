@@ -26,6 +26,72 @@ def bullet_links(items):
     return " · ".join(link(item["label"], item["url"]) for item in items)
 
 
+def lean_index(records, sources, packages):
+    by_url = {item["source_url"]: item for item in sources}
+    mirrored = sum(item["status"] == "archived" for item in sources)
+    lines = ["# Lean source index",
+             f"The public catalog cites {len(sources)} Lean source URLs. {mirrored} have byte-matched copies in this archive. The remaining {len(sources) - mirrored} link upstream with the reason recorded in the manifest.",
+             "The [featured packages](../solves/) contain pinned projects and replay instructions. The [community archive](../community/) preserves sources from merged submissions. This index also covers Lean artifacts cited by preliminary findings, formalizations and closed attempts.",
+             " · ".join(link(p["title"], "../solves/" + p["slug"] + "/") for p in packages),
+             link("Source manifest and provenance", "../evidence/lean/manifest.json") + " · " + link("Lean in unmerged submissions", "unmerged-lean.md")]
+    groups = defaultdict(list)
+    for row in records:
+        artifacts = [item for item in row["links"] if item["url"] in by_url]
+        if artifacts:
+            groups[row["domain"]].append((row, artifacts))
+    for domain, entries in sorted(groups.items()):
+        lines.append("## " + domain)
+        table = ["| Contribution | Review status | Lean source |", "| --- | --- | --- |"]
+        for row, artifacts in sorted(entries, key=lambda entry: entry[0]["title"].casefold()):
+            links = []
+            for artifact in artifacts:
+                source = by_url[artifact["url"]]
+                if source["status"] == "archived":
+                    local = link(artifact["label"], "../" + source["local_path"])
+                    upstream = link("upstream", source["source_url"])
+                    links.append(f"{local} ({upstream})")
+                else:
+                    links.append(link(artifact["label"] + " (upstream)", source["source_url"]))
+            title = link(row["title"], "records/" + row["id"] + ".md")
+            table.append("| " + " | ".join([title, row["status"], " · ".join(links)]).replace("\n", " ") + " |")
+        lines.append("\n".join(table))
+    return "\n\n".join(lines)
+
+
+def unmerged_index(submissions, lean_sources, records):
+    by_url = {item["source_url"]: item for item in lean_sources}
+    by_blob = {item["blob"]: item for item in lean_sources if item.get("blob") and item.get("local_path")}
+    titles = {row["id"]: row["title"] for row in records}
+    nfiles = sum(len(pr["files"]) for pr in submissions)
+    lines = ["# Lean in unmerged submissions",
+             f"{nfiles} changed Lean file entries across {len(submissions)} open or closed-unmerged pull requests. Review status refers to the PR. Copies and upstream links point to individual source files.",
+             "Changed Lean files at the recorded pull-request heads. Each link identifies the source revision that was inspected. A proposal can have other evidence, such as a manuscript, even when its diff contains no Lean file."]
+    for state, heading in [("open", "Open submissions"), ("closed", "Closed without merge")]:
+        rows = [item for item in submissions if item["state"] == state]
+        lines.append(f"## {heading}")
+        table = ["| Pull request | Contribution | Changed Lean files |", "| --- | --- | --- |"]
+        for row in sorted(rows, key=lambda item: (item["repository"], -item["number"])):
+            sources = []
+            for file in row["files"]:
+                url = file["source_url"]
+                label = Path(file["upstream_path"]).name
+                existing = by_url.get(file.get("catalog_source_url", url)) or by_blob.get(file.get("blob")) or {}
+                local_path = file.get("local_path") or existing.get("local_path")
+                if local_path:
+                    sources.append(link(label, "../" + local_path) + " (" + link("upstream", url) + ")")
+                else:
+                    sources.append(link(label + " (upstream)", url))
+            pr = link(row["repository"].split("/")[1] + " #" + str(row["number"]), row["pr_url"])
+            claims = " · ".join(link(titles[key], "records/" + key + ".md") for key in row["claims"])
+            files = " · ".join(sources) or ("Unconfirmed" if row.get("coverage_note") else "None")
+            for note in ("scope_note", "coverage_note"):
+                if row.get(note):
+                    files += " · " + row[note]
+            table.append(f"| {pr} | {claims} | {files} |")
+        lines.append("\n".join(table))
+    return "\n\n".join(lines)
+
+
 def render():
     records = read("data/records.json")
     submissions = read("data/submissions.json")
@@ -96,7 +162,7 @@ def render():
         outputs[f"catalog/{domain.lower()}.md"] = "\n\n".join(parts)
     index = ["# Contribution catalog", f"{len(records)} deduplicated records from the public research portfolio. One problem can have several submissions and several distinct results. A status applies to the claim described in its record.",
         " · ".join(link(f"{domain} ({len(domains[domain])})",domain.lower()+".md") for domain in sorted(domains)),
-        link("Chronological index","timeline.md")+" · "+link("Community submissions","submissions.md")+" · "+link("Machine-readable records","../data/records.json"),
+        link("Lean source index","lean.md")+" · "+link("Chronological index","timeline.md")+" · "+link("Community submissions","submissions.md")+" · "+link("Machine-readable records","../data/records.json"),
         "| Contribution type | Records |\n| --- | ---: |\n"+"\n".join(f"| {k} | {n} |" for k,n in Counter(x["kind"] for x in records).most_common()),
         "Source and attribution details appear on each record. A proof merged by a community project can still be awaiting comparison with the original conjecture. A registration verifies the named formal statement. Journal review and historical priority require separate evidence."]
     outputs["catalog/README.md"] = "\n\n".join(index)
@@ -118,6 +184,10 @@ def render():
             table.append(f"| {link('#'+str(n),'https://github.com/'+repo+'/pull/'+str(n))} {title} | {pr['state']} | "+" · ".join(links).replace(" | "," \\| ")+" |")
         lines.append("\n".join(table))
     outputs["catalog/submissions.md"]="\n\n".join(lines)
+    lean_sources = read("evidence/lean/manifest.json")["sources"]
+    outputs["catalog/lean.md"] = lean_index(records, lean_sources, packages)
+    unmerged_sources = read("evidence/submissions/manifest.json")["submissions"]
+    outputs["catalog/unmerged-lean.md"] = unmerged_index(unmerged_sources, lean_sources, records)
     return {name: text.rstrip()+"\n" for name,text in outputs.items()}
 
 

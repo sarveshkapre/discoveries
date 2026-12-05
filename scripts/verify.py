@@ -5,7 +5,7 @@ from pathlib import Path
 import re
 import subprocess
 import sys
-from urllib.parse import unquote
+from urllib.parse import unquote, urlsplit
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -20,10 +20,80 @@ def git_blob(path):
     return hashlib.sha1(b"blob " + str(len(data)).encode() + b"\0" + data).hexdigest()
 
 
+def verify_lean_sources(submissions):
+    records = json.loads((ROOT/"data/records.json").read_text())
+    expected = {}
+    for row in records:
+        for item in row["links"]:
+            if urlsplit(item["url"]).path.endswith(".lean"):
+                expected.setdefault(item["url"], set()).add(row["id"])
+    manifest = json.loads((ROOT/"evidence/lean/manifest.json").read_text())
+    require(manifest["schema_version"] == 1, "Unsupported Lean source manifest")
+    seen = set()
+    mirrored = set()
+
+    def check_blob(path, blob):
+        target = ROOT/path
+        require(target.is_file() and not target.is_symlink() and target.resolve().is_relative_to(ROOT), f"Invalid archived path: {path}")
+        require(git_blob(target) == blob, f"Lean source or notice differs from upstream: {path}")
+        mirrored.add(target)
+
+    for item in manifest["sources"]:
+        url = item["source_url"]
+        require(url not in seen and url in expected, f"Unexpected Lean source: {url}")
+        seen.add(url)
+        require(set(item["claims"]) == expected[url], f"Claim mismatch for {url}")
+        if item["status"] == "archived":
+            check_blob(item["local_path"], item["blob"])
+        else:
+            require(item["status"] == "linked" and item.get("reason"), f"Missing coverage note for {url}")
+        for notice in item.get("notices", []):
+            if notice.get("local_path"):
+                check_blob(notice["local_path"], notice["blob"])
+
+    require(set(expected) == seen, "A catalog Lean source is missing from the index")
+    direct_by_url = {item["source_url"]: item for item in manifest["sources"]}
+    pr_manifest = json.loads((ROOT/"evidence/submissions/manifest.json").read_text())
+    require(pr_manifest["schema_version"] == 1, "Unsupported PR source manifest")
+    expected_prs = {(repo, pr["number"]): pr["state"] for repo, prs in submissions.items() for pr in prs if pr["state"] != "merged"}
+    actual_prs = {}
+    for pr in pr_manifest["submissions"]:
+        key = (pr["repository"], pr["number"])
+        require(key not in actual_prs and re.fullmatch(r"[0-9a-f]{40}", pr["commit"]), f"Unexpected PR revision: {key}")
+        require(re.fullmatch(r"[0-9a-f]{40}", pr["base_commit"]), f"Unpinned PR base: {key}")
+        actual_prs[key] = pr["state"]
+        paths = [file["upstream_path"] for file in pr["files"]]
+        require(len(paths) == len(set(paths)), f"Duplicate PR file: {key}")
+        require(pr["pr_url"] == f"https://github.com/{key[0]}/pull/{key[1]}", f"Incorrect PR URL: {key}")
+        expected_claims = {r["id"] for r in records if f"{key[0]}#{key[1]}" in r["prs"]}
+        require(set(pr["claims"]) == expected_claims, f"Incorrect PR claim mapping: {key}")
+        for file in pr["files"]:
+            require(file["upstream_path"].endswith(".lean") and re.fullmatch(r"[0-9a-f]{40}", file["blob"]), f"Invalid Lean file in {key}")
+            require(file["source_url"].startswith("https://github.com/") and ("/blob/" + pr["commit"] + "/") in file["source_url"], f"Unpinned file URL in {key}")
+            if file["status"] == "archived":
+                check_blob(file["local_path"], file["blob"])
+            elif file["status"] == "catalog":
+                catalog_url = file.get("catalog_source_url", file["source_url"])
+                source = direct_by_url.get(catalog_url)
+                require(source and source.get("blob") == file["blob"], f"Catalog reference has a different blob: {key}")
+            else:
+                require(file["status"] == "linked" and file.get("reason"), f"Missing PR file status: {key}")
+            for notice in file.get("notices", []):
+                if notice.get("local_path"):
+                    check_blob(notice["local_path"], notice["blob"])
+    require(actual_prs == expected_prs, "PR source index differs from unmerged submission records")
+    for directory in [ROOT/"evidence/lean", ROOT/"evidence/submissions"]:
+        files = {p for p in directory.rglob("*") if p.is_file() and p != directory/"manifest.json"}
+        checked = {p for p in mirrored if p.is_relative_to(directory)}
+        require(files == checked, f"Unlisted or missing file in {directory.name}")
+    return len(seen)
+
+
 def verify():
     subprocess.run([sys.executable, "-I", "-B", str(ROOT/"scripts/catalog.py")], check=True)
     archive = json.loads((ROOT/"data/community-files.json").read_text())
     submissions = json.loads((ROOT/"data/submissions.json").read_text())
+    lean_sources = verify_lean_sources(submissions)
     merged = {f"{repo}#{r['number']}" for repo, rows in submissions.items() for r in rows if r["state"] == "merged"}
     require(archive.keys() == merged, "Merged-PR manifest differs from submission data")
     for key, record in archive.items():
@@ -58,7 +128,7 @@ def verify():
                 continue
             path = (doc.parent/unquote(target.split("#")[0])).resolve()
             require(path.is_relative_to(ROOT) and path.exists(),f"Unresolved link in {doc.name}: {target}")
-    print(f"Verified {len(archive)} merged submissions, {len(paths)} evidence files and local links in {len(docs)} documents.")
+    print(f"Verified {len(archive)} merged submissions, {lean_sources} indexed Lean sources, {len(paths)} package and community files and local links in {len(docs)} documents.")
 
 
 if __name__ == "__main__":

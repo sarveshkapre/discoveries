@@ -1,0 +1,3124 @@
+{
+  "schema_version": 1,
+  "sources": [
+    {
+      "claims": [
+        "lts-a291775"
+      ],
+      "source_url": "https://github.com/lefttosolve2/open-math-agents/blob/07ebc3b556f1766e9d7b649db7107e5baba5bb60/statements/oeis-a291775.lean",
+      "repository": "lefttosolve2/open-math-agents",
+      "commit": "07ebc3b556f1766e9d7b649db7107e5baba5bb60",
+      "upstream_path": "statements/oeis-a291775.lean",
+      "blob": "95d01ec3bb86880f803432d68383f0351c8a9ced",
+      "status": "archived",
+      "local_path": "community/left-to-solve/51307/oeis-a291775.lean"
+    },
+    {
+      "claims": [
+        "lts-a364281"
+      ],
+      "source_url": "https://github.com/lefttosolve2/open-math-agents/blob/0833f61cb3cc0d5d1c78f879369e77fc119ff61c/statements/oeis-a364281.lean",
+      "repository": "lefttosolve2/open-math-agents",
+      "commit": "0833f61cb3cc0d5d1c78f879369e77fc119ff61c",
+      "upstream_path": "statements/oeis-a364281.lean",
+      "blob": "6b721d5f75a10458a8b7c15c01e6a9b9ad8cce31",
+      "status": "linked",
+      "reason": "The pinned repository root has no license file. Redistribution permission for this file was not established."
+    },
+    {
+      "claims": [
+        "lts-a362733"
+      ],
+      "source_url": "https://github.com/lefttosolve2/open-math-agents/blob/093de7249f1178db6947939f1bce2b1d7de74a57/proofs/oeis-a362733.lean",
+      "repository": "lefttosolve2/open-math-agents",
+      "commit": "093de7249f1178db6947939f1bce2b1d7de74a57",
+      "upstream_path": "proofs/oeis-a362733.lean",
+      "blob": "cb905f7ef6eab342b1bf1e01ae9444105f3fc1f6",
+      "status": "archived",
+      "local_path": "community/left-to-solve/54936/oeis-a362733.lean"
+    },
+    {
+      "claims": [
+        "lts-a107055"
+      ],
+      "source_url": "https://github.com/lefttosolve2/open-math-agents/blob/1cbc4d77a55d05715768407ee0aa87f3410ddfff/proofs/oeis-a107055.lean",
+      "repository": "lefttosolve2/open-math-agents",
+      "commit": "1cbc4d77a55d05715768407ee0aa87f3410ddfff",
+      "upstream_path": "proofs/oeis-a107055.lean",
+      "blob": "a1b47147305e65f66d064d4bac82e4164c4b5649",
+      "status": "archived",
+      "local_path": "community/left-to-solve/104328/oeis-a107055.lean"
+    },
+    {
+      "claims": [
+        "lts-a367558"
+      ],
+      "source_url": "https://github.com/lefttosolve2/open-math-agents/blob/247d5d3dea55a060694d685529827ff34960db58/proofs/oeis-a367558.lean",
+      "repository": "lefttosolve2/open-math-agents",
+      "commit": "247d5d3dea55a060694d685529827ff34960db58",
+      "upstream_path": "proofs/oeis-a367558.lean",
+      "blob": "e85f09de8d9abc5c78663993d514e6cd2c86968f",
+      "status": "archived",
+      "local_path": "community/left-to-solve/80461/oeis-a367558.lean"
+    },
+    {
+      "claims": [
+        "lts-a333574"
+      ],
+      "source_url": "https://github.com/lefttosolve2/open-math-agents/blob/2f1012a09c88977cbff29be4588637a5fabccc7c/statements/oeis-a333574.lean",
+      "repository": "lefttosolve2/open-math-agents",
+      "commit": "2f1012a09c88977cbff29be4588637a5fabccc7c",
+      "upstream_path": "statements/oeis-a333574.lean",
+      "blob": "b0d03e6d4acdc529b65118197d26b7e2dc78d32c",
+      "status": "archived",
+      "local_path": "community/left-to-solve/47691/oeis-a333574.lean"
+    },
+    {
+      "claims": [
+        "lts-a369818"
+      ],
+      "source_url": "https://github.com/lefttosolve2/open-math-agents/blob/2f187d240bddb03d8670a72042539c4787039be2/proofs/oeis-a369818.lean",
+      "repository": "lefttosolve2/open-math-agents",
+      "commit": "2f187d240bddb03d8670a72042539c4787039be2",
+      "upstream_path": "proofs/oeis-a369818.lean",
+      "blob": "2471352e77b82bde7b996d7094b4655f30c11dab",
+      "status": "archived",
+      "local_path": "evidence/lean/files/2471352e77b82bde7b996d7094b4655f30c11dab/oeis-a369818.lean",
+      "license": "Apache-2.0",
+      "attribution": {
+        "github_login": "sarveshkapre",
+        "last_file_commit": "2f187d240bddb03d8670a72042539c4787039be2",
+        "url": "https://github.com/lefttosolve2/open-math-agents/commit/2f187d240bddb03d8670a72042539c4787039be2"
+      },
+      "notices": [
+        {
+          "name": "LICENSE",
+          "url": "https://github.com/lefttosolve2/open-math-agents/blob/2f187d240bddb03d8670a72042539c4787039be2/LICENSE",
+          "blob": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+          "local_path": "evidence/lean/notices/d645695673349e3947e8e5ae42332d0ac3164cd7/LICENSE"
+        },
+        {
+          "name": "NOTICE",
+          "url": "https://github.com/lefttosolve2/open-math-agents/blob/2f187d240bddb03d8670a72042539c4787039be2/NOTICE",
+          "blob": "beec8fdffac2c6d8cf70589cb7cd1011a4a9fe2a",
+          "local_path": "evidence/lean/notices/beec8fdffac2c6d8cf70589cb7cd1011a4a9fe2a/NOTICE"
+        }
+      ]
+    },
+    {
+      "claims": [
+        "lts-a397551"
+      ],
+      "source_url": "https://github.com/lefttosolve2/open-math-agents/blob/33f368c200aabae3e4e5b3a83708a313f6609a8d/proofs/oeis-a397551.lean",
+      "repository": "lefttosolve2/open-math-agents",
+      "commit": "33f368c200aabae3e4e5b3a83708a313f6609a8d",
+      "upstream_path": "proofs/oeis-a397551.lean",
+      "blob": "78f806982d0242e1b8459f71580cb464d2989bff",
+      "status": "archived",
+      "local_path": "community/left-to-solve/73524/oeis-a397551.lean"
+    },
+    {
+      "claims": [
+        "lts-a362723"
+      ],
+      "source_url": "https://github.com/lefttosolve2/open-math-agents/blob/36bfa0604745d05130739cef52287738a2a38a33/proofs/oeis-a362723.lean",
+      "repository": "lefttosolve2/open-math-agents",
+      "commit": "36bfa0604745d05130739cef52287738a2a38a33",
+      "upstream_path": "proofs/oeis-a362723.lean",
+      "blob": "bd727ab387549669f826e84501dc71d3f70d8d5d",
+      "status": "archived",
+      "local_path": "community/left-to-solve/60287/oeis-a362723.lean"
+    },
+    {
+      "claims": [
+        "lts-a326294"
+      ],
+      "source_url": "https://github.com/lefttosolve2/open-math-agents/blob/3acfc9a9e2e42399f463ab7c67195f7f4c8dcda3/proofs/oeis-a326294.lean",
+      "repository": "lefttosolve2/open-math-agents",
+      "commit": "3acfc9a9e2e42399f463ab7c67195f7f4c8dcda3",
+      "upstream_path": "proofs/oeis-a326294.lean",
+      "blob": "d5881688b862d94da3d876b508891f07389bdf54",
+      "status": "archived",
+      "local_path": "community/left-to-solve/53039/oeis-a326294.lean"
+    },
+    {
+      "claims": [
+        "lts-a359859"
+      ],
+      "source_url": "https://github.com/lefttosolve2/open-math-agents/blob/45251bb84cc31cfbcfdb6a1b8869ea631197ee3c/statements/oeis-a359859.lean",
+      "repository": "lefttosolve2/open-math-agents",
+      "commit": "45251bb84cc31cfbcfdb6a1b8869ea631197ee3c",
+      "upstream_path": "statements/oeis-a359859.lean",
+      "blob": "fec4f2f3a5ec5024576a48f1b0bb6a9cfdd697f7",
+      "status": "archived",
+      "local_path": "community/left-to-solve/49436/oeis-a359859.lean"
+    },
+    {
+      "claims": [
+        "lts-a186997"
+      ],
+      "source_url": "https://github.com/lefttosolve2/open-math-agents/blob/45342414cab52467438471f9a6fa123374c2ba90/proofs/oeis-a186997.lean",
+      "repository": "lefttosolve2/open-math-agents",
+      "commit": "45342414cab52467438471f9a6fa123374c2ba90",
+      "upstream_path": "proofs/oeis-a186997.lean",
+      "blob": "c8b07fa6994c2dcdb1f2983ce820015f04fc159d",
+      "status": "archived",
+      "local_path": "community/left-to-solve/48315/oeis-a186997.lean"
+    },
+    {
+      "claims": [
+        "lts-a143020"
+      ],
+      "source_url": "https://github.com/lefttosolve2/open-math-agents/blob/4b41e4b0e1e24617541ea4226a935c5295589300/proofs/oeis-a143020.lean",
+      "repository": "lefttosolve2/open-math-agents",
+      "commit": "4b41e4b0e1e24617541ea4226a935c5295589300",
+      "upstream_path": "proofs/oeis-a143020.lean",
+      "blob": "49ec91a2e56e4e2377d951b154e9b389619cb9d0",
+      "status": "archived",
+      "local_path": "community/left-to-solve/54259/oeis-a143020.lean"
+    },
+    {
+      "claims": [
+        "lts-mo-491521"
+      ],
+      "source_url": "https://github.com/lefttosolve2/open-math-agents/blob/4bb0533b111aadf28eceee93a21cbe0a701467a8/reductions/mo-491521.R4.lean",
+      "repository": "lefttosolve2/open-math-agents",
+      "commit": "4bb0533b111aadf28eceee93a21cbe0a701467a8",
+      "upstream_path": "reductions/mo-491521.R4.lean",
+      "blob": "b7f0390c4ef16d514deb3d8793e21c3b21d2fb2c",
+      "status": "archived",
+      "local_path": "evidence/lean/files/b7f0390c4ef16d514deb3d8793e21c3b21d2fb2c/mo-491521.R4.lean",
+      "license": "Apache-2.0",
+      "attribution": {
+        "github_login": "sarveshkapre",
+        "last_file_commit": "4bb0533b111aadf28eceee93a21cbe0a701467a8",
+        "url": "https://github.com/lefttosolve2/open-math-agents/commit/4bb0533b111aadf28eceee93a21cbe0a701467a8"
+      },
+      "notices": [
+        {
+          "name": "LICENSE",
+          "url": "https://github.com/lefttosolve2/open-math-agents/blob/4bb0533b111aadf28eceee93a21cbe0a701467a8/LICENSE",
+          "blob": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+          "local_path": "evidence/lean/notices/d645695673349e3947e8e5ae42332d0ac3164cd7/LICENSE"
+        },
+        {
+          "name": "NOTICE",
+          "url": "https://github.com/lefttosolve2/open-math-agents/blob/4bb0533b111aadf28eceee93a21cbe0a701467a8/NOTICE",
+          "blob": "beec8fdffac2c6d8cf70589cb7cd1011a4a9fe2a",
+          "local_path": "evidence/lean/notices/beec8fdffac2c6d8cf70589cb7cd1011a4a9fe2a/NOTICE"
+        }
+      ]
+    },
+    {
+      "claims": [
+        "lts-a365029"
+      ],
+      "source_url": "https://github.com/lefttosolve2/open-math-agents/blob/547429995fb0743f382e3c8ed9f5f025754e0a9d/proofs/oeis-a365029.lean",
+      "repository": "lefttosolve2/open-math-agents",
+      "commit": "547429995fb0743f382e3c8ed9f5f025754e0a9d",
+      "upstream_path": "proofs/oeis-a365029.lean",
+      "blob": "13ebc1ebdbc025ec973f7fa1fca7868bcaa65784",
+      "status": "archived",
+      "local_path": "community/left-to-solve/55921/oeis-a365029.lean"
+    },
+    {
+      "claims": [
+        "lts-a136564"
+      ],
+      "source_url": "https://github.com/lefttosolve2/open-math-agents/blob/55e05c570028376400b621d05b16169431f7a5f3/statements/oeis-a136564.lean",
+      "repository": "lefttosolve2/open-math-agents",
+      "commit": "55e05c570028376400b621d05b16169431f7a5f3",
+      "upstream_path": "statements/oeis-a136564.lean",
+      "blob": "07da9defdbc197ea22ffb6fb33f808a9ea447314",
+      "status": "archived",
+      "local_path": "community/left-to-solve/53258/oeis-a136564.lean"
+    },
+    {
+      "claims": [
+        "lts-a251581"
+      ],
+      "source_url": "https://github.com/lefttosolve2/open-math-agents/blob/5b12aa9f6d0e9b1a47914623c094b04e15b7439b/statements/oeis-a251581.lean",
+      "repository": "lefttosolve2/open-math-agents",
+      "commit": "5b12aa9f6d0e9b1a47914623c094b04e15b7439b",
+      "upstream_path": "statements/oeis-a251581.lean",
+      "blob": "84aaa87d8d6ad2144e84b027a4f09b0e912ec3d2",
+      "status": "linked",
+      "reason": "The pinned repository root has no license file. Redistribution permission for this file was not established."
+    },
+    {
+      "claims": [
+        "lts-a225132"
+      ],
+      "source_url": "https://github.com/lefttosolve2/open-math-agents/blob/6814a91c591ef9f2afde81e20ef4b328d71b5e1d/proofs/oeis-a225132.lean",
+      "repository": "lefttosolve2/open-math-agents",
+      "commit": "6814a91c591ef9f2afde81e20ef4b328d71b5e1d",
+      "upstream_path": "proofs/oeis-a225132.lean",
+      "blob": "609a4767e1527a44ca670b5d0f03167c7d05dcee",
+      "status": "archived",
+      "local_path": "community/left-to-solve/48306/oeis-a225132.lean"
+    },
+    {
+      "claims": [
+        "lts-a386251"
+      ],
+      "source_url": "https://github.com/lefttosolve2/open-math-agents/blob/694294ed8337efd95b959be66a95dc9e91753520/statements/oeis-a386251.lean",
+      "repository": "lefttosolve2/open-math-agents",
+      "commit": "694294ed8337efd95b959be66a95dc9e91753520",
+      "upstream_path": "statements/oeis-a386251.lean",
+      "blob": "7bb374b97f2ed0b188cc0d3df3d0d933ce7f5bdb",
+      "status": "linked",
+      "reason": "The pinned repository root has no license file. Redistribution permission for this file was not established."
+    },
+    {
+      "claims": [
+        "lts-a341941"
+      ],
+      "source_url": "https://github.com/lefttosolve2/open-math-agents/blob/6d1cc7a56a88c7b77b879d727f059b335da75ce5/statements/oeis-a341941.lean",
+      "repository": "lefttosolve2/open-math-agents",
+      "commit": "6d1cc7a56a88c7b77b879d727f059b335da75ce5",
+      "upstream_path": "statements/oeis-a341941.lean",
+      "blob": "b689004bfa8597dac7aec514cd47f9f90599a229",
+      "status": "linked",
+      "reason": "The pinned repository root has no license file. Redistribution permission for this file was not established."
+    },
+    {
+      "claims": [
+        "lts-mo-109489"
+      ],
+      "source_url": "https://github.com/lefttosolve2/open-math-agents/blob/70017a3ac9f4d7458e29f8ce0c864835e0475144/proofs/mo-109489.R1.H1.lean",
+      "repository": "lefttosolve2/open-math-agents",
+      "commit": "70017a3ac9f4d7458e29f8ce0c864835e0475144",
+      "upstream_path": "proofs/mo-109489.R1.H1.lean",
+      "blob": "f30804e940ab9bf985bd944ee2d4e025e130ad21",
+      "status": "archived",
+      "local_path": "evidence/lean/files/f30804e940ab9bf985bd944ee2d4e025e130ad21/mo-109489.R1.H1.lean",
+      "license": "Apache-2.0",
+      "attribution": {
+        "github_login": "sarveshkapre",
+        "last_file_commit": "70017a3ac9f4d7458e29f8ce0c864835e0475144",
+        "url": "https://github.com/lefttosolve2/open-math-agents/commit/70017a3ac9f4d7458e29f8ce0c864835e0475144"
+      },
+      "notices": [
+        {
+          "name": "LICENSE",
+          "url": "https://github.com/lefttosolve2/open-math-agents/blob/70017a3ac9f4d7458e29f8ce0c864835e0475144/LICENSE",
+          "blob": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+          "local_path": "evidence/lean/notices/d645695673349e3947e8e5ae42332d0ac3164cd7/LICENSE"
+        },
+        {
+          "name": "NOTICE",
+          "url": "https://github.com/lefttosolve2/open-math-agents/blob/70017a3ac9f4d7458e29f8ce0c864835e0475144/NOTICE",
+          "blob": "beec8fdffac2c6d8cf70589cb7cd1011a4a9fe2a",
+          "local_path": "evidence/lean/notices/beec8fdffac2c6d8cf70589cb7cd1011a4a9fe2a/NOTICE"
+        }
+      ]
+    },
+    {
+      "claims": [
+        "lts-mo-151567"
+      ],
+      "source_url": "https://github.com/lefttosolve2/open-math-agents/blob/70017a3ac9f4d7458e29f8ce0c864835e0475144/proofs/mo-151567.lean",
+      "repository": "lefttosolve2/open-math-agents",
+      "commit": "70017a3ac9f4d7458e29f8ce0c864835e0475144",
+      "upstream_path": "proofs/mo-151567.lean",
+      "blob": "71cff603e0ab10cc357d38f0a655dc3f1b816db1",
+      "status": "archived",
+      "local_path": "evidence/lean/files/71cff603e0ab10cc357d38f0a655dc3f1b816db1/mo-151567.lean",
+      "license": "Apache-2.0",
+      "attribution": {
+        "github_login": "sarveshkapre",
+        "last_file_commit": "13e37949a1e6ffe0920b7857f0947239131fc107",
+        "url": "https://github.com/lefttosolve2/open-math-agents/commit/13e37949a1e6ffe0920b7857f0947239131fc107"
+      },
+      "notices": [
+        {
+          "name": "LICENSE",
+          "url": "https://github.com/lefttosolve2/open-math-agents/blob/70017a3ac9f4d7458e29f8ce0c864835e0475144/LICENSE",
+          "blob": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+          "local_path": "evidence/lean/notices/d645695673349e3947e8e5ae42332d0ac3164cd7/LICENSE"
+        },
+        {
+          "name": "NOTICE",
+          "url": "https://github.com/lefttosolve2/open-math-agents/blob/70017a3ac9f4d7458e29f8ce0c864835e0475144/NOTICE",
+          "blob": "beec8fdffac2c6d8cf70589cb7cd1011a4a9fe2a",
+          "local_path": "evidence/lean/notices/beec8fdffac2c6d8cf70589cb7cd1011a4a9fe2a/NOTICE"
+        }
+      ]
+    },
+    {
+      "claims": [
+        "lts-mo-109489"
+      ],
+      "source_url": "https://github.com/lefttosolve2/open-math-agents/blob/70017a3ac9f4d7458e29f8ce0c864835e0475144/reductions/mo-109489.R1.lean",
+      "repository": "lefttosolve2/open-math-agents",
+      "commit": "70017a3ac9f4d7458e29f8ce0c864835e0475144",
+      "upstream_path": "reductions/mo-109489.R1.lean",
+      "blob": "52b40d6ec6d50262468380a1242959752a8c3fb5",
+      "status": "archived",
+      "local_path": "evidence/lean/files/52b40d6ec6d50262468380a1242959752a8c3fb5/mo-109489.R1.lean",
+      "license": "Apache-2.0",
+      "attribution": {
+        "github_login": "sarveshkapre",
+        "last_file_commit": "70017a3ac9f4d7458e29f8ce0c864835e0475144",
+        "url": "https://github.com/lefttosolve2/open-math-agents/commit/70017a3ac9f4d7458e29f8ce0c864835e0475144"
+      },
+      "notices": [
+        {
+          "name": "LICENSE",
+          "url": "https://github.com/lefttosolve2/open-math-agents/blob/70017a3ac9f4d7458e29f8ce0c864835e0475144/LICENSE",
+          "blob": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+          "local_path": "evidence/lean/notices/d645695673349e3947e8e5ae42332d0ac3164cd7/LICENSE"
+        },
+        {
+          "name": "NOTICE",
+          "url": "https://github.com/lefttosolve2/open-math-agents/blob/70017a3ac9f4d7458e29f8ce0c864835e0475144/NOTICE",
+          "blob": "beec8fdffac2c6d8cf70589cb7cd1011a4a9fe2a",
+          "local_path": "evidence/lean/notices/beec8fdffac2c6d8cf70589cb7cd1011a4a9fe2a/NOTICE"
+        }
+      ]
+    },
+    {
+      "claims": [
+        "lts-mo-230767"
+      ],
+      "source_url": "https://github.com/lefttosolve2/open-math-agents/blob/70017a3ac9f4d7458e29f8ce0c864835e0475144/reductions/mo-230767.R1.lean",
+      "repository": "lefttosolve2/open-math-agents",
+      "commit": "70017a3ac9f4d7458e29f8ce0c864835e0475144",
+      "upstream_path": "reductions/mo-230767.R1.lean",
+      "blob": "2dbcd25a7ea5c927be03f80b286b8716afe25cff",
+      "status": "archived",
+      "local_path": "evidence/lean/files/2dbcd25a7ea5c927be03f80b286b8716afe25cff/mo-230767.R1.lean",
+      "license": "Apache-2.0",
+      "attribution": {
+        "github_login": "sarveshkapre",
+        "last_file_commit": "691981c4deafc1809dfd4685afa8fc5279e0190d",
+        "url": "https://github.com/lefttosolve2/open-math-agents/commit/691981c4deafc1809dfd4685afa8fc5279e0190d"
+      },
+      "notices": [
+        {
+          "name": "LICENSE",
+          "url": "https://github.com/lefttosolve2/open-math-agents/blob/70017a3ac9f4d7458e29f8ce0c864835e0475144/LICENSE",
+          "blob": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+          "local_path": "evidence/lean/notices/d645695673349e3947e8e5ae42332d0ac3164cd7/LICENSE"
+        },
+        {
+          "name": "NOTICE",
+          "url": "https://github.com/lefttosolve2/open-math-agents/blob/70017a3ac9f4d7458e29f8ce0c864835e0475144/NOTICE",
+          "blob": "beec8fdffac2c6d8cf70589cb7cd1011a4a9fe2a",
+          "local_path": "evidence/lean/notices/beec8fdffac2c6d8cf70589cb7cd1011a4a9fe2a/NOTICE"
+        }
+      ]
+    },
+    {
+      "claims": [
+        "lts-a309815"
+      ],
+      "source_url": "https://github.com/lefttosolve2/open-math-agents/blob/7db0ddf9b54721b52481c1b08cf6a144374c082b/proofs/oeis-a309815.lean",
+      "repository": "lefttosolve2/open-math-agents",
+      "commit": "7db0ddf9b54721b52481c1b08cf6a144374c082b",
+      "upstream_path": "proofs/oeis-a309815.lean",
+      "blob": "41675b272085ae97510d44c49a8f76f285fcb4fa",
+      "status": "archived",
+      "local_path": "community/left-to-solve/87330/oeis-a309815.lean"
+    },
+    {
+      "claims": [
+        "lts-a004044"
+      ],
+      "source_url": "https://github.com/lefttosolve2/open-math-agents/blob/803f84edc22fcabe31327beb7022b37aded608bb/reductions/oeis-a004044.R2.lean",
+      "repository": "lefttosolve2/open-math-agents",
+      "commit": "803f84edc22fcabe31327beb7022b37aded608bb",
+      "upstream_path": "reductions/oeis-a004044.R2.lean",
+      "blob": "e24b36e76301bad22d60322e7030a5081c5f5c90",
+      "status": "archived",
+      "local_path": "evidence/lean/files/e24b36e76301bad22d60322e7030a5081c5f5c90/oeis-a004044.R2.lean",
+      "license": "Apache-2.0",
+      "attribution": {
+        "github_login": "sarveshkapre",
+        "last_file_commit": "803f84edc22fcabe31327beb7022b37aded608bb",
+        "url": "https://github.com/lefttosolve2/open-math-agents/commit/803f84edc22fcabe31327beb7022b37aded608bb"
+      },
+      "notices": [
+        {
+          "name": "LICENSE",
+          "url": "https://github.com/lefttosolve2/open-math-agents/blob/803f84edc22fcabe31327beb7022b37aded608bb/LICENSE",
+          "blob": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+          "local_path": "evidence/lean/notices/d645695673349e3947e8e5ae42332d0ac3164cd7/LICENSE"
+        },
+        {
+          "name": "NOTICE",
+          "url": "https://github.com/lefttosolve2/open-math-agents/blob/803f84edc22fcabe31327beb7022b37aded608bb/NOTICE",
+          "blob": "beec8fdffac2c6d8cf70589cb7cd1011a4a9fe2a",
+          "local_path": "evidence/lean/notices/beec8fdffac2c6d8cf70589cb7cd1011a4a9fe2a/NOTICE"
+        }
+      ]
+    },
+    {
+      "claims": [
+        "lts-a326251"
+      ],
+      "source_url": "https://github.com/lefttosolve2/open-math-agents/blob/87a6b9a9914e6b6dc7775e11f9d989051dbce468/proofs/oeis-a326251.lean",
+      "repository": "lefttosolve2/open-math-agents",
+      "commit": "87a6b9a9914e6b6dc7775e11f9d989051dbce468",
+      "upstream_path": "proofs/oeis-a326251.lean",
+      "blob": "f1f85ac4362cd4cee0ecead693dd70b0a9aae4b8",
+      "status": "archived",
+      "local_path": "community/left-to-solve/53440/oeis-a326251.lean"
+    },
+    {
+      "claims": [
+        "lts-a365485"
+      ],
+      "source_url": "https://github.com/lefttosolve2/open-math-agents/blob/90795c85f33935bad769df7ead826dd10ae52243/proofs/oeis-a365485.lean",
+      "repository": "lefttosolve2/open-math-agents",
+      "commit": "90795c85f33935bad769df7ead826dd10ae52243",
+      "upstream_path": "proofs/oeis-a365485.lean",
+      "blob": "83dea8e7bcbeca26d3958243812d5a01c4fe4391",
+      "status": "archived",
+      "local_path": "community/left-to-solve/100511/oeis-a365485.lean"
+    },
+    {
+      "claims": [
+        "lts-a005333"
+      ],
+      "source_url": "https://github.com/lefttosolve2/open-math-agents/blob/959122b2e1bc99d0024e18c50422e1af31168fa8/statements/oeis-a005333.lean",
+      "repository": "lefttosolve2/open-math-agents",
+      "commit": "959122b2e1bc99d0024e18c50422e1af31168fa8",
+      "upstream_path": "statements/oeis-a005333.lean",
+      "blob": "89479d7b708aec9446a7abb8a77fa4d0bbe50bae",
+      "status": "archived",
+      "local_path": "community/left-to-solve/49982/oeis-a005333.lean"
+    },
+    {
+      "claims": [
+        "lts-a280352"
+      ],
+      "source_url": "https://github.com/lefttosolve2/open-math-agents/blob/9cdc26a76709721656a47b3ead4c7d099039402d/proofs/oeis-a280352.lean",
+      "repository": "lefttosolve2/open-math-agents",
+      "commit": "9cdc26a76709721656a47b3ead4c7d099039402d",
+      "upstream_path": "proofs/oeis-a280352.lean",
+      "blob": "84720e331c4c59fa9a1abe8f159855eb50764062",
+      "status": "archived",
+      "local_path": "community/left-to-solve/66828/oeis-a280352.lean"
+    },
+    {
+      "claims": [
+        "lts-a362722"
+      ],
+      "source_url": "https://github.com/lefttosolve2/open-math-agents/blob/9fde999a22668b05f66bb6ad3e4b65b3579403f1/proofs/oeis-a362722.lean",
+      "repository": "lefttosolve2/open-math-agents",
+      "commit": "9fde999a22668b05f66bb6ad3e4b65b3579403f1",
+      "upstream_path": "proofs/oeis-a362722.lean",
+      "blob": "b9700d9ecef2f4c45ca683622effbef89a93adde",
+      "status": "archived",
+      "local_path": "community/left-to-solve/54938/oeis-a362722.lean"
+    },
+    {
+      "claims": [
+        "lts-a251582"
+      ],
+      "source_url": "https://github.com/lefttosolve2/open-math-agents/blob/a354971b8bc8279c55e968224b412cf7b7e98e8d/proofs/oeis-a251582.lean",
+      "repository": "lefttosolve2/open-math-agents",
+      "commit": "a354971b8bc8279c55e968224b412cf7b7e98e8d",
+      "upstream_path": "proofs/oeis-a251582.lean",
+      "blob": "0f31b9dc4063c884c810554500d9eae7010d4c62",
+      "status": "archived",
+      "local_path": "community/left-to-solve/49090/oeis-a251582.lean"
+    },
+    {
+      "claims": [
+        "lts-a006946"
+      ],
+      "source_url": "https://github.com/lefttosolve2/open-math-agents/blob/a62a762c3f9e64c00f3255716259fa5ecd14a78a/reductions/oeis-a006946.R2.H2.R1.H2.R1.lean",
+      "repository": "lefttosolve2/open-math-agents",
+      "commit": "a62a762c3f9e64c00f3255716259fa5ecd14a78a",
+      "upstream_path": "reductions/oeis-a006946.R2.H2.R1.H2.R1.lean",
+      "blob": "2488f68be6d1efe712719f42e8aab8fa42799ab9",
+      "status": "archived",
+      "local_path": "evidence/lean/files/2488f68be6d1efe712719f42e8aab8fa42799ab9/oeis-a006946.R2.H2.R1.H2.R1.lean",
+      "license": "Apache-2.0",
+      "attribution": {
+        "github_login": "sarveshkapre",
+        "last_file_commit": "a62a762c3f9e64c00f3255716259fa5ecd14a78a",
+        "url": "https://github.com/lefttosolve2/open-math-agents/commit/a62a762c3f9e64c00f3255716259fa5ecd14a78a"
+      },
+      "notices": [
+        {
+          "name": "LICENSE",
+          "url": "https://github.com/lefttosolve2/open-math-agents/blob/a62a762c3f9e64c00f3255716259fa5ecd14a78a/LICENSE",
+          "blob": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+          "local_path": "evidence/lean/notices/d645695673349e3947e8e5ae42332d0ac3164cd7/LICENSE"
+        },
+        {
+          "name": "NOTICE",
+          "url": "https://github.com/lefttosolve2/open-math-agents/blob/a62a762c3f9e64c00f3255716259fa5ecd14a78a/NOTICE",
+          "blob": "beec8fdffac2c6d8cf70589cb7cd1011a4a9fe2a",
+          "local_path": "evidence/lean/notices/beec8fdffac2c6d8cf70589cb7cd1011a4a9fe2a/NOTICE"
+        }
+      ]
+    },
+    {
+      "claims": [
+        "lts-a398367"
+      ],
+      "source_url": "https://github.com/lefttosolve2/open-math-agents/blob/a785d13e1f4666c2e70b05a9a1f7097af7d63351/statements/oeis-a398367.lean",
+      "repository": "lefttosolve2/open-math-agents",
+      "commit": "a785d13e1f4666c2e70b05a9a1f7097af7d63351",
+      "upstream_path": "statements/oeis-a398367.lean",
+      "blob": "6512b5e4822a7f28d6573fb71966129407edcdd7",
+      "status": "archived",
+      "local_path": "evidence/lean/files/6512b5e4822a7f28d6573fb71966129407edcdd7/oeis-a398367.lean",
+      "license": "Apache-2.0",
+      "attribution": {
+        "github_login": "sarveshkapre",
+        "last_file_commit": "a785d13e1f4666c2e70b05a9a1f7097af7d63351",
+        "url": "https://github.com/lefttosolve2/open-math-agents/commit/a785d13e1f4666c2e70b05a9a1f7097af7d63351"
+      },
+      "notices": [
+        {
+          "name": "LICENSE",
+          "url": "https://github.com/lefttosolve2/open-math-agents/blob/a785d13e1f4666c2e70b05a9a1f7097af7d63351/LICENSE",
+          "blob": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+          "local_path": "evidence/lean/notices/d645695673349e3947e8e5ae42332d0ac3164cd7/LICENSE"
+        },
+        {
+          "name": "NOTICE",
+          "url": "https://github.com/lefttosolve2/open-math-agents/blob/a785d13e1f4666c2e70b05a9a1f7097af7d63351/NOTICE",
+          "blob": "beec8fdffac2c6d8cf70589cb7cd1011a4a9fe2a",
+          "local_path": "evidence/lean/notices/beec8fdffac2c6d8cf70589cb7cd1011a4a9fe2a/NOTICE"
+        }
+      ]
+    },
+    {
+      "claims": [
+        "lts-a005434"
+      ],
+      "source_url": "https://github.com/lefttosolve2/open-math-agents/blob/a9baad49085c2a7eca76fe9f9acfb5d677b1e9d0/reductions/oeis-a005434.R2.lean",
+      "repository": "lefttosolve2/open-math-agents",
+      "commit": "a9baad49085c2a7eca76fe9f9acfb5d677b1e9d0",
+      "upstream_path": "reductions/oeis-a005434.R2.lean",
+      "blob": "ffec3a8b95a9e297b06910ee6370ca1e183a996b",
+      "status": "archived",
+      "local_path": "evidence/lean/files/ffec3a8b95a9e297b06910ee6370ca1e183a996b/oeis-a005434.R2.lean",
+      "license": "Apache-2.0",
+      "attribution": {
+        "github_login": "sarveshkapre",
+        "last_file_commit": "a9baad49085c2a7eca76fe9f9acfb5d677b1e9d0",
+        "url": "https://github.com/lefttosolve2/open-math-agents/commit/a9baad49085c2a7eca76fe9f9acfb5d677b1e9d0"
+      },
+      "notices": [
+        {
+          "name": "LICENSE",
+          "url": "https://github.com/lefttosolve2/open-math-agents/blob/a9baad49085c2a7eca76fe9f9acfb5d677b1e9d0/LICENSE",
+          "blob": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+          "local_path": "evidence/lean/notices/d645695673349e3947e8e5ae42332d0ac3164cd7/LICENSE"
+        },
+        {
+          "name": "NOTICE",
+          "url": "https://github.com/lefttosolve2/open-math-agents/blob/a9baad49085c2a7eca76fe9f9acfb5d677b1e9d0/NOTICE",
+          "blob": "beec8fdffac2c6d8cf70589cb7cd1011a4a9fe2a",
+          "local_path": "evidence/lean/notices/beec8fdffac2c6d8cf70589cb7cd1011a4a9fe2a/NOTICE"
+        }
+      ]
+    },
+    {
+      "claims": [
+        "a297789-ratio",
+        "a297789-parity"
+      ],
+      "source_url": "https://github.com/lefttosolve2/open-math-agents/blob/ab20c40129c4968706279b1d10423046fc602d32/proofs/oeis-a297789.lean",
+      "repository": "lefttosolve2/open-math-agents",
+      "commit": "ab20c40129c4968706279b1d10423046fc602d32",
+      "upstream_path": "proofs/oeis-a297789.lean",
+      "blob": "7cd7185bc63a15cd476d4b5734397d57ec89f8a3",
+      "status": "archived",
+      "local_path": "community/left-to-solve/48308/oeis-a297789.lean"
+    },
+    {
+      "claims": [
+        "lts-a186425"
+      ],
+      "source_url": "https://github.com/lefttosolve2/open-math-agents/blob/cdfe8c14363f097da8baa8adea21374f0ff05295/proofs/oeis-a186425.lean",
+      "repository": "lefttosolve2/open-math-agents",
+      "commit": "cdfe8c14363f097da8baa8adea21374f0ff05295",
+      "upstream_path": "proofs/oeis-a186425.lean",
+      "blob": "f763f8353f9257a41ea6cc920698575a09f89c52",
+      "status": "archived",
+      "local_path": "community/left-to-solve/66824/oeis-a186425.lean"
+    },
+    {
+      "claims": [
+        "lts-a374622"
+      ],
+      "source_url": "https://github.com/lefttosolve2/open-math-agents/blob/cf2666d52b6a6453589e7d1d26e5a39fbade8183/proofs/oeis-a374622.lean",
+      "repository": "lefttosolve2/open-math-agents",
+      "commit": "cf2666d52b6a6453589e7d1d26e5a39fbade8183",
+      "upstream_path": "proofs/oeis-a374622.lean",
+      "blob": "db6441d2c6b663041cd539b1f650f7ac0fa17b08",
+      "status": "archived",
+      "local_path": "community/left-to-solve/53901/oeis-a374622.lean"
+    },
+    {
+      "claims": [
+        "lts-a225127"
+      ],
+      "source_url": "https://github.com/lefttosolve2/open-math-agents/blob/cfa09252750419d2aed432ec9003c2fdda97fde3/proofs/oeis-a225127.lean",
+      "repository": "lefttosolve2/open-math-agents",
+      "commit": "cfa09252750419d2aed432ec9003c2fdda97fde3",
+      "upstream_path": "proofs/oeis-a225127.lean",
+      "blob": "89290a9141e4de1a127c3354e6c550a18764b1d3",
+      "status": "archived",
+      "local_path": "community/left-to-solve/75158/oeis-a225127.lean"
+    },
+    {
+      "claims": [
+        "lts-a371396"
+      ],
+      "source_url": "https://github.com/lefttosolve2/open-math-agents/blob/d17b81f69c7bc5a22d8056362fdc108cfaa0ef1e/proofs/oeis-a371396.lean",
+      "repository": "lefttosolve2/open-math-agents",
+      "commit": "d17b81f69c7bc5a22d8056362fdc108cfaa0ef1e",
+      "upstream_path": "proofs/oeis-a371396.lean",
+      "blob": "80486dd411890e5baac05b756ff95aea2273a563",
+      "status": "archived",
+      "local_path": "community/left-to-solve/53045/oeis-a371396.lean"
+    },
+    {
+      "claims": [
+        "lts-a362732"
+      ],
+      "source_url": "https://github.com/lefttosolve2/open-math-agents/blob/d2734cbfa3a75dbb1ab5d07637a990b1959f2669/proofs/oeis-a362732.lean",
+      "repository": "lefttosolve2/open-math-agents",
+      "commit": "d2734cbfa3a75dbb1ab5d07637a990b1959f2669",
+      "upstream_path": "proofs/oeis-a362732.lean",
+      "blob": "8fad277bc3e0c3312327fc71bc2c5ee8520bf2e8",
+      "status": "archived",
+      "local_path": "community/left-to-solve/56056/oeis-a362732.lean"
+    },
+    {
+      "claims": [
+        "lts-a092687"
+      ],
+      "source_url": "https://github.com/lefttosolve2/open-math-agents/blob/d47af9bdf6b3014a3b16bc60a4a29559d475228d/proofs/oeis-a092687.lean",
+      "repository": "lefttosolve2/open-math-agents",
+      "commit": "d47af9bdf6b3014a3b16bc60a4a29559d475228d",
+      "upstream_path": "proofs/oeis-a092687.lean",
+      "blob": "6674ad8a64fd456909217e282ffea45dc319bf2d",
+      "status": "archived",
+      "local_path": "community/left-to-solve/66827/oeis-a092687.lean"
+    },
+    {
+      "claims": [
+        "lts-a333603"
+      ],
+      "source_url": "https://github.com/lefttosolve2/open-math-agents/blob/d6efb7f8ee5f443b5949c35b9b7852ada034c908/proofs/oeis-a333603.lean",
+      "repository": "lefttosolve2/open-math-agents",
+      "commit": "d6efb7f8ee5f443b5949c35b9b7852ada034c908",
+      "upstream_path": "proofs/oeis-a333603.lean",
+      "blob": "86f478f2e500b5b5c30cd4b55f323130e33072f7",
+      "status": "linked",
+      "reason": "The pinned repository root has no license file. Redistribution permission for this file was not established."
+    },
+    {
+      "claims": [
+        "lts-mo-498438"
+      ],
+      "source_url": "https://github.com/lefttosolve2/open-math-agents/blob/f8386eb83f7b89da990e74bd6eec44bf5d0b8bad/statements/mo-498438.lean",
+      "repository": "lefttosolve2/open-math-agents",
+      "commit": "f8386eb83f7b89da990e74bd6eec44bf5d0b8bad",
+      "upstream_path": "statements/mo-498438.lean",
+      "blob": "2e3a7790060734131b513b76bc394c2b1ae8c991",
+      "status": "archived",
+      "local_path": "community/left-to-solve/44428/mo-498438.lean"
+    },
+    {
+      "claims": [
+        "lts-ame-8-4"
+      ],
+      "source_url": "https://github.com/lefttosolve2/open-math-agents/blob/fb27bb213c06e822710c53470917912d232ccb83/reductions/OpenQuantumProblem35.ame_8_4_open.R2.lean",
+      "repository": "lefttosolve2/open-math-agents",
+      "commit": "fb27bb213c06e822710c53470917912d232ccb83",
+      "upstream_path": "reductions/OpenQuantumProblem35.ame_8_4_open.R2.lean",
+      "blob": "d4677860c436730fd303329da096f98f785ee4df",
+      "status": "archived",
+      "local_path": "evidence/lean/files/d4677860c436730fd303329da096f98f785ee4df/OpenQuantumProblem35.ame_8_4_open.R2.lean",
+      "license": "Apache-2.0",
+      "attribution": {
+        "github_login": "sarveshkapre",
+        "last_file_commit": "fb27bb213c06e822710c53470917912d232ccb83",
+        "url": "https://github.com/lefttosolve2/open-math-agents/commit/fb27bb213c06e822710c53470917912d232ccb83"
+      },
+      "notices": [
+        {
+          "name": "LICENSE",
+          "url": "https://github.com/lefttosolve2/open-math-agents/blob/fb27bb213c06e822710c53470917912d232ccb83/LICENSE",
+          "blob": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+          "local_path": "evidence/lean/notices/d645695673349e3947e8e5ae42332d0ac3164cd7/LICENSE"
+        },
+        {
+          "name": "NOTICE",
+          "url": "https://github.com/lefttosolve2/open-math-agents/blob/fb27bb213c06e822710c53470917912d232ccb83/NOTICE",
+          "blob": "beec8fdffac2c6d8cf70589cb7cd1011a4a9fe2a",
+          "local_path": "evidence/lean/notices/beec8fdffac2c6d8cf70589cb7cd1011a4a9fe2a/NOTICE"
+        }
+      ]
+    },
+    {
+      "claims": [
+        "pnp-guide-riffle-four",
+        "pnp-guide-riffle-32",
+        "pnp-guide-riffle-interpolation"
+      ],
+      "source_url": "https://github.com/open-goat/pequalnp-proofs/blob/f0ba75d581affddd034144e392d7ffaa2f87b3a2/lean/PEqualNP/Defs/RiffleRank.lean",
+      "repository": "open-goat/pequalnp-proofs",
+      "commit": "f0ba75d581affddd034144e392d7ffaa2f87b3a2",
+      "upstream_path": "lean/PEqualNP/Defs/RiffleRank.lean",
+      "blob": "4880d70261b9b86813673784af7cb8470118a0ae",
+      "status": "linked",
+      "reason": "The file is linked as upstream evidence. A contribution by Sarvesh Kapre to this file could not be confirmed at the pinned revision."
+    },
+    {
+      "claims": [
+        "ulas-zmija-6-5"
+      ],
+      "source_url": "https://github.com/sarveshkapre/colored-partition-valuations/blob/9816efc09456c1509a23c3d6b5f33614a143c949/UlasZmijaConjecture65.lean",
+      "repository": "sarveshkapre/colored-partition-valuations",
+      "commit": "9816efc09456c1509a23c3d6b5f33614a143c949",
+      "upstream_path": "UlasZmijaConjecture65.lean",
+      "blob": "ca805277c2554d0b3dbf31081f443bc09a118d25",
+      "status": "archived",
+      "local_path": "solves/colored-partition-valuations/proof/UlasZmijaConjecture65.lean"
+    },
+    {
+      "claims": [
+        "ulas-zmija-6-6"
+      ],
+      "source_url": "https://github.com/sarveshkapre/colored-partition-valuations/blob/9816efc09456c1509a23c3d6b5f33614a143c949/UlasZmijaConjecture66.lean",
+      "repository": "sarveshkapre/colored-partition-valuations",
+      "commit": "9816efc09456c1509a23c3d6b5f33614a143c949",
+      "upstream_path": "UlasZmijaConjecture66.lean",
+      "blob": "d2370f2b226cf9172d8176f9359cc436cadb937d",
+      "status": "archived",
+      "local_path": "solves/colored-partition-valuations/proof/UlasZmijaConjecture66.lean"
+    },
+    {
+      "claims": [
+        "crypto-0089"
+      ],
+      "source_url": "https://github.com/sarveshkapre/crypto-conjura.github.io/blob/0cfebce40ffc2a2ddfa6eb6e6998aff2248f56a7/c/0089/lean/AdviceCounting.lean",
+      "repository": "sarveshkapre/crypto-conjura.github.io",
+      "commit": "0cfebce40ffc2a2ddfa6eb6e6998aff2248f56a7",
+      "upstream_path": "c/0089/lean/AdviceCounting.lean",
+      "blob": "ffe9f8095e0854674cf1e1563f9bdf9f5008bc2f",
+      "status": "archived",
+      "local_path": "evidence/lean/files/ffe9f8095e0854674cf1e1563f9bdf9f5008bc2f/AdviceCounting.lean",
+      "license": "MIT",
+      "attribution": {
+        "github_login": "sarveshkapre",
+        "last_file_commit": "0cfebce40ffc2a2ddfa6eb6e6998aff2248f56a7",
+        "url": "https://github.com/sarveshkapre/crypto-conjura.github.io/commit/0cfebce40ffc2a2ddfa6eb6e6998aff2248f56a7"
+      },
+      "notices": [
+        {
+          "name": "LICENSE-CODE",
+          "url": "https://github.com/sarveshkapre/crypto-conjura.github.io/blob/0cfebce40ffc2a2ddfa6eb6e6998aff2248f56a7/LICENSE-CODE",
+          "blob": "5a8bbaef8669becf362f7e34d31ee75d36dc5c46",
+          "local_path": "evidence/lean/notices/5a8bbaef8669becf362f7e34d31ee75d36dc5c46/LICENSE-CODE"
+        }
+      ]
+    },
+    {
+      "claims": [
+        "crypto-0112"
+      ],
+      "source_url": "https://github.com/sarveshkapre/crypto-conjura.github.io/blob/0cfec4fb4df72233e2e93e841d27d4f922c3ee99/c/0112/lean/PunctureDimension.lean",
+      "repository": "sarveshkapre/crypto-conjura.github.io",
+      "commit": "0cfec4fb4df72233e2e93e841d27d4f922c3ee99",
+      "upstream_path": "c/0112/lean/PunctureDimension.lean",
+      "blob": "841f2312051e6e2d21d5e1ad610539a52e4ee930",
+      "status": "archived",
+      "local_path": "evidence/lean/files/841f2312051e6e2d21d5e1ad610539a52e4ee930/PunctureDimension.lean",
+      "license": "MIT",
+      "attribution": {
+        "github_login": "sarveshkapre",
+        "last_file_commit": "0cfec4fb4df72233e2e93e841d27d4f922c3ee99",
+        "url": "https://github.com/sarveshkapre/crypto-conjura.github.io/commit/0cfec4fb4df72233e2e93e841d27d4f922c3ee99"
+      },
+      "notices": [
+        {
+          "name": "LICENSE-CODE",
+          "url": "https://github.com/sarveshkapre/crypto-conjura.github.io/blob/0cfec4fb4df72233e2e93e841d27d4f922c3ee99/LICENSE-CODE",
+          "blob": "5a8bbaef8669becf362f7e34d31ee75d36dc5c46",
+          "local_path": "evidence/lean/notices/5a8bbaef8669becf362f7e34d31ee75d36dc5c46/LICENSE-CODE"
+        }
+      ]
+    },
+    {
+      "claims": [
+        "crypto-0067"
+      ],
+      "source_url": "https://github.com/sarveshkapre/crypto-conjura.github.io/blob/0f45c938843c09a3f9c099265081087ef8f5d773/c/0067/lean/LinearBias.lean",
+      "repository": "sarveshkapre/crypto-conjura.github.io",
+      "commit": "0f45c938843c09a3f9c099265081087ef8f5d773",
+      "upstream_path": "c/0067/lean/LinearBias.lean",
+      "blob": "8f4ad39f5eeea5c930cb68b4ca494894fd8c03f3",
+      "status": "archived",
+      "local_path": "evidence/lean/files/8f4ad39f5eeea5c930cb68b4ca494894fd8c03f3/LinearBias.lean",
+      "license": "MIT",
+      "attribution": {
+        "github_login": "sarveshkapre",
+        "last_file_commit": "0f45c938843c09a3f9c099265081087ef8f5d773",
+        "url": "https://github.com/sarveshkapre/crypto-conjura.github.io/commit/0f45c938843c09a3f9c099265081087ef8f5d773"
+      },
+      "notices": [
+        {
+          "name": "LICENSE-CODE",
+          "url": "https://github.com/sarveshkapre/crypto-conjura.github.io/blob/0f45c938843c09a3f9c099265081087ef8f5d773/LICENSE-CODE",
+          "blob": "5a8bbaef8669becf362f7e34d31ee75d36dc5c46",
+          "local_path": "evidence/lean/notices/5a8bbaef8669becf362f7e34d31ee75d36dc5c46/LICENSE-CODE"
+        }
+      ]
+    },
+    {
+      "claims": [
+        "crypto-0069-pir"
+      ],
+      "source_url": "https://github.com/sarveshkapre/crypto-conjura.github.io/blob/1011926e32971d03e89bdfe21e7d6a0a0377cca1/c/0069/lean/ShiftedTransversal.lean",
+      "repository": "sarveshkapre/crypto-conjura.github.io",
+      "commit": "1011926e32971d03e89bdfe21e7d6a0a0377cca1",
+      "upstream_path": "c/0069/lean/ShiftedTransversal.lean",
+      "blob": "606d46b09ba03743f32de05d218e4cd218b5d74c",
+      "status": "archived",
+      "local_path": "evidence/lean/files/606d46b09ba03743f32de05d218e4cd218b5d74c/ShiftedTransversal.lean",
+      "license": "MIT",
+      "attribution": {
+        "github_login": "sarveshkapre",
+        "last_file_commit": "1011926e32971d03e89bdfe21e7d6a0a0377cca1",
+        "url": "https://github.com/sarveshkapre/crypto-conjura.github.io/commit/1011926e32971d03e89bdfe21e7d6a0a0377cca1"
+      },
+      "notices": [
+        {
+          "name": "LICENSE-CODE",
+          "url": "https://github.com/sarveshkapre/crypto-conjura.github.io/blob/1011926e32971d03e89bdfe21e7d6a0a0377cca1/LICENSE-CODE",
+          "blob": "5a8bbaef8669becf362f7e34d31ee75d36dc5c46",
+          "local_path": "evidence/lean/notices/5a8bbaef8669becf362f7e34d31ee75d36dc5c46/LICENSE-CODE"
+        }
+      ]
+    },
+    {
+      "claims": [
+        "crypto-0096"
+      ],
+      "source_url": "https://github.com/sarveshkapre/crypto-conjura.github.io/blob/113d3e7882175d95483330ea5dd37e0bc0ed2a1e/c/0096/lean/Construction.lean",
+      "repository": "sarveshkapre/crypto-conjura.github.io",
+      "commit": "113d3e7882175d95483330ea5dd37e0bc0ed2a1e",
+      "upstream_path": "c/0096/lean/Construction.lean",
+      "blob": "437c987f9bfd777a2486f82237559d5aec457a0d",
+      "status": "archived",
+      "local_path": "evidence/lean/files/437c987f9bfd777a2486f82237559d5aec457a0d/Construction.lean",
+      "license": "MIT",
+      "attribution": {
+        "github_login": "sarveshkapre",
+        "last_file_commit": "113d3e7882175d95483330ea5dd37e0bc0ed2a1e",
+        "url": "https://github.com/sarveshkapre/crypto-conjura.github.io/commit/113d3e7882175d95483330ea5dd37e0bc0ed2a1e"
+      },
+      "notices": [
+        {
+          "name": "LICENSE-CODE",
+          "url": "https://github.com/sarveshkapre/crypto-conjura.github.io/blob/113d3e7882175d95483330ea5dd37e0bc0ed2a1e/LICENSE-CODE",
+          "blob": "5a8bbaef8669becf362f7e34d31ee75d36dc5c46",
+          "local_path": "evidence/lean/notices/5a8bbaef8669becf362f7e34d31ee75d36dc5c46/LICENSE-CODE"
+        }
+      ]
+    },
+    {
+      "claims": [
+        "crypto-0066"
+      ],
+      "source_url": "https://github.com/sarveshkapre/crypto-conjura.github.io/blob/1d22fbbe76019433d469272ec96a0818d955cbca/c/0066/lean/AdaptiveSupport.lean",
+      "repository": "sarveshkapre/crypto-conjura.github.io",
+      "commit": "1d22fbbe76019433d469272ec96a0818d955cbca",
+      "upstream_path": "c/0066/lean/AdaptiveSupport.lean",
+      "blob": "71811e3f4583bc48443b5441b76d6d72f8a496ac",
+      "status": "archived",
+      "local_path": "evidence/lean/files/71811e3f4583bc48443b5441b76d6d72f8a496ac/AdaptiveSupport.lean",
+      "license": "MIT",
+      "attribution": {
+        "github_login": "sarveshkapre",
+        "last_file_commit": "1d22fbbe76019433d469272ec96a0818d955cbca",
+        "url": "https://github.com/sarveshkapre/crypto-conjura.github.io/commit/1d22fbbe76019433d469272ec96a0818d955cbca"
+      },
+      "notices": [
+        {
+          "name": "LICENSE-CODE",
+          "url": "https://github.com/sarveshkapre/crypto-conjura.github.io/blob/1d22fbbe76019433d469272ec96a0818d955cbca/LICENSE-CODE",
+          "blob": "5a8bbaef8669becf362f7e34d31ee75d36dc5c46",
+          "local_path": "evidence/lean/notices/5a8bbaef8669becf362f7e34d31ee75d36dc5c46/LICENSE-CODE"
+        }
+      ]
+    },
+    {
+      "claims": [
+        "crypto-0073"
+      ],
+      "source_url": "https://github.com/sarveshkapre/crypto-conjura.github.io/blob/39c220539855b311a791eaef3289dea6f7aa3612/c/0073/lean/IdempotentRounding.lean",
+      "repository": "sarveshkapre/crypto-conjura.github.io",
+      "commit": "39c220539855b311a791eaef3289dea6f7aa3612",
+      "upstream_path": "c/0073/lean/IdempotentRounding.lean",
+      "blob": "ed363e2e106d325d61c01a5116c15feb03e70cd4",
+      "status": "archived",
+      "local_path": "evidence/lean/files/ed363e2e106d325d61c01a5116c15feb03e70cd4/IdempotentRounding.lean",
+      "license": "MIT",
+      "attribution": {
+        "github_login": "sarveshkapre",
+        "last_file_commit": "39c220539855b311a791eaef3289dea6f7aa3612",
+        "url": "https://github.com/sarveshkapre/crypto-conjura.github.io/commit/39c220539855b311a791eaef3289dea6f7aa3612"
+      },
+      "notices": [
+        {
+          "name": "LICENSE-CODE",
+          "url": "https://github.com/sarveshkapre/crypto-conjura.github.io/blob/39c220539855b311a791eaef3289dea6f7aa3612/LICENSE-CODE",
+          "blob": "5a8bbaef8669becf362f7e34d31ee75d36dc5c46",
+          "local_path": "evidence/lean/notices/5a8bbaef8669becf362f7e34d31ee75d36dc5c46/LICENSE-CODE"
+        }
+      ]
+    },
+    {
+      "claims": [
+        "crypto-0071"
+      ],
+      "source_url": "https://github.com/sarveshkapre/crypto-conjura.github.io/blob/3a61c37c899a3acb2b681616a9854570b0ede949/c/0071/lean/ParityGateChecks.lean",
+      "repository": "sarveshkapre/crypto-conjura.github.io",
+      "commit": "3a61c37c899a3acb2b681616a9854570b0ede949",
+      "upstream_path": "c/0071/lean/ParityGateChecks.lean",
+      "blob": "a46629922cdfe0f632f6425e1c4f71c44bb250fa",
+      "status": "archived",
+      "local_path": "evidence/lean/files/a46629922cdfe0f632f6425e1c4f71c44bb250fa/ParityGateChecks.lean",
+      "license": "MIT",
+      "attribution": {
+        "github_login": "sarveshkapre",
+        "last_file_commit": "3a61c37c899a3acb2b681616a9854570b0ede949",
+        "url": "https://github.com/sarveshkapre/crypto-conjura.github.io/commit/3a61c37c899a3acb2b681616a9854570b0ede949"
+      },
+      "notices": [
+        {
+          "name": "LICENSE-CODE",
+          "url": "https://github.com/sarveshkapre/crypto-conjura.github.io/blob/3a61c37c899a3acb2b681616a9854570b0ede949/LICENSE-CODE",
+          "blob": "5a8bbaef8669becf362f7e34d31ee75d36dc5c46",
+          "local_path": "evidence/lean/notices/5a8bbaef8669becf362f7e34d31ee75d36dc5c46/LICENSE-CODE"
+        }
+      ]
+    },
+    {
+      "claims": [
+        "crypto-0070"
+      ],
+      "source_url": "https://github.com/sarveshkapre/crypto-conjura.github.io/blob/3db265168eaf1be025baa0d5eed7a10455387c8b/c/0070/lean/Packing.lean",
+      "repository": "sarveshkapre/crypto-conjura.github.io",
+      "commit": "3db265168eaf1be025baa0d5eed7a10455387c8b",
+      "upstream_path": "c/0070/lean/Packing.lean",
+      "blob": "b78af4789d88f666624992204d46086bd7ec0c62",
+      "status": "archived",
+      "local_path": "evidence/lean/files/b78af4789d88f666624992204d46086bd7ec0c62/Packing.lean",
+      "license": "MIT",
+      "attribution": {
+        "github_login": "sarveshkapre",
+        "last_file_commit": "3db265168eaf1be025baa0d5eed7a10455387c8b",
+        "url": "https://github.com/sarveshkapre/crypto-conjura.github.io/commit/3db265168eaf1be025baa0d5eed7a10455387c8b"
+      },
+      "notices": [
+        {
+          "name": "LICENSE-CODE",
+          "url": "https://github.com/sarveshkapre/crypto-conjura.github.io/blob/3db265168eaf1be025baa0d5eed7a10455387c8b/LICENSE-CODE",
+          "blob": "5a8bbaef8669becf362f7e34d31ee75d36dc5c46",
+          "local_path": "evidence/lean/notices/5a8bbaef8669becf362f7e34d31ee75d36dc5c46/LICENSE-CODE"
+        }
+      ]
+    },
+    {
+      "claims": [
+        "crypto-0032"
+      ],
+      "source_url": "https://github.com/sarveshkapre/crypto-conjura.github.io/blob/4a6cf8b47fe501ed5da7459b517f9b83f5bd6e93/c/0032/lean/ImplicationFrontier.lean",
+      "repository": "sarveshkapre/crypto-conjura.github.io",
+      "commit": "4a6cf8b47fe501ed5da7459b517f9b83f5bd6e93",
+      "upstream_path": "c/0032/lean/ImplicationFrontier.lean",
+      "blob": "3536e2b5a694e5adb29c6d5cc6007645426a4ab0",
+      "status": "archived",
+      "local_path": "evidence/lean/files/3536e2b5a694e5adb29c6d5cc6007645426a4ab0/ImplicationFrontier.lean",
+      "license": "MIT",
+      "attribution": {
+        "github_login": "sarveshkapre",
+        "last_file_commit": "4a6cf8b47fe501ed5da7459b517f9b83f5bd6e93",
+        "url": "https://github.com/sarveshkapre/crypto-conjura.github.io/commit/4a6cf8b47fe501ed5da7459b517f9b83f5bd6e93"
+      },
+      "notices": [
+        {
+          "name": "LICENSE-CODE",
+          "url": "https://github.com/sarveshkapre/crypto-conjura.github.io/blob/4a6cf8b47fe501ed5da7459b517f9b83f5bd6e93/LICENSE-CODE",
+          "blob": "5a8bbaef8669becf362f7e34d31ee75d36dc5c46",
+          "local_path": "evidence/lean/notices/5a8bbaef8669becf362f7e34d31ee75d36dc5c46/LICENSE-CODE"
+        }
+      ]
+    },
+    {
+      "claims": [
+        "crypto-0111"
+      ],
+      "source_url": "https://github.com/sarveshkapre/crypto-conjura.github.io/blob/75430328bf6ccbcf9d04b0d5fc8ff760af80db18/c/0111/lean/CircleAccess.lean",
+      "repository": "sarveshkapre/crypto-conjura.github.io",
+      "commit": "75430328bf6ccbcf9d04b0d5fc8ff760af80db18",
+      "upstream_path": "c/0111/lean/CircleAccess.lean",
+      "blob": "7f457ab1b14d4a9db83a92627232ec10bd08a855",
+      "status": "archived",
+      "local_path": "evidence/lean/files/7f457ab1b14d4a9db83a92627232ec10bd08a855/CircleAccess.lean",
+      "license": "MIT",
+      "attribution": {
+        "github_login": "sarveshkapre",
+        "last_file_commit": "de83d7245daff2433d52d95a405722dd6113a7a3",
+        "url": "https://github.com/sarveshkapre/crypto-conjura.github.io/commit/de83d7245daff2433d52d95a405722dd6113a7a3"
+      },
+      "notices": [
+        {
+          "name": "LICENSE-CODE",
+          "url": "https://github.com/sarveshkapre/crypto-conjura.github.io/blob/75430328bf6ccbcf9d04b0d5fc8ff760af80db18/LICENSE-CODE",
+          "blob": "5a8bbaef8669becf362f7e34d31ee75d36dc5c46",
+          "local_path": "evidence/lean/notices/5a8bbaef8669becf362f7e34d31ee75d36dc5c46/LICENSE-CODE"
+        }
+      ]
+    },
+    {
+      "claims": [
+        "crypto-0002"
+      ],
+      "source_url": "https://github.com/sarveshkapre/crypto-conjura.github.io/blob/78db45b99e5ec95b57bfd59be402b51cee15a00f/c/0002/lean/Counterexample.lean",
+      "repository": "sarveshkapre/crypto-conjura.github.io",
+      "commit": "78db45b99e5ec95b57bfd59be402b51cee15a00f",
+      "upstream_path": "c/0002/lean/Counterexample.lean",
+      "blob": "c7717601e9f8d5dd0ce88bbf9575b65009bc62aa",
+      "status": "archived",
+      "local_path": "evidence/lean/files/c7717601e9f8d5dd0ce88bbf9575b65009bc62aa/Counterexample.lean",
+      "license": "MIT",
+      "attribution": {
+        "github_login": "sarveshkapre",
+        "last_file_commit": "e6882ae39047821321965f2c469a99efd764bc4f",
+        "url": "https://github.com/sarveshkapre/crypto-conjura.github.io/commit/e6882ae39047821321965f2c469a99efd764bc4f"
+      },
+      "notices": [
+        {
+          "name": "LICENSE-CODE",
+          "url": "https://github.com/sarveshkapre/crypto-conjura.github.io/blob/78db45b99e5ec95b57bfd59be402b51cee15a00f/LICENSE-CODE",
+          "blob": "5a8bbaef8669becf362f7e34d31ee75d36dc5c46",
+          "local_path": "evidence/lean/notices/5a8bbaef8669becf362f7e34d31ee75d36dc5c46/LICENSE-CODE"
+        }
+      ]
+    },
+    {
+      "claims": [
+        "crypto-0082"
+      ],
+      "source_url": "https://github.com/sarveshkapre/crypto-conjura.github.io/blob/79990f08192d940db80ae9e04f1e62b78dafb6bd/c/0082/lean/AffineSurround.lean",
+      "repository": "sarveshkapre/crypto-conjura.github.io",
+      "commit": "79990f08192d940db80ae9e04f1e62b78dafb6bd",
+      "upstream_path": "c/0082/lean/AffineSurround.lean",
+      "blob": "35a10d431665657436e060f0cf5c07bfeb4ea4bc",
+      "status": "archived",
+      "local_path": "evidence/lean/files/35a10d431665657436e060f0cf5c07bfeb4ea4bc/AffineSurround.lean",
+      "license": "MIT",
+      "attribution": {
+        "github_login": "sarveshkapre",
+        "last_file_commit": "79990f08192d940db80ae9e04f1e62b78dafb6bd",
+        "url": "https://github.com/sarveshkapre/crypto-conjura.github.io/commit/79990f08192d940db80ae9e04f1e62b78dafb6bd"
+      },
+      "notices": [
+        {
+          "name": "LICENSE-CODE",
+          "url": "https://github.com/sarveshkapre/crypto-conjura.github.io/blob/79990f08192d940db80ae9e04f1e62b78dafb6bd/LICENSE-CODE",
+          "blob": "5a8bbaef8669becf362f7e34d31ee75d36dc5c46",
+          "local_path": "evidence/lean/notices/5a8bbaef8669becf362f7e34d31ee75d36dc5c46/LICENSE-CODE"
+        }
+      ]
+    },
+    {
+      "claims": [
+        "crypto-0108"
+      ],
+      "source_url": "https://github.com/sarveshkapre/crypto-conjura.github.io/blob/7b83bdfe2e2c16527a8a930380c332bac669ebba/c/0108/lean/EqualityFibres.lean",
+      "repository": "sarveshkapre/crypto-conjura.github.io",
+      "commit": "7b83bdfe2e2c16527a8a930380c332bac669ebba",
+      "upstream_path": "c/0108/lean/EqualityFibres.lean",
+      "blob": "cf7a6773cd64744e00fc839f92a7a37fb7045188",
+      "status": "archived",
+      "local_path": "evidence/lean/files/cf7a6773cd64744e00fc839f92a7a37fb7045188/EqualityFibres.lean",
+      "license": "MIT",
+      "attribution": {
+        "github_login": "sarveshkapre",
+        "last_file_commit": "7b83bdfe2e2c16527a8a930380c332bac669ebba",
+        "url": "https://github.com/sarveshkapre/crypto-conjura.github.io/commit/7b83bdfe2e2c16527a8a930380c332bac669ebba"
+      },
+      "notices": [
+        {
+          "name": "LICENSE-CODE",
+          "url": "https://github.com/sarveshkapre/crypto-conjura.github.io/blob/7b83bdfe2e2c16527a8a930380c332bac669ebba/LICENSE-CODE",
+          "blob": "5a8bbaef8669becf362f7e34d31ee75d36dc5c46",
+          "local_path": "evidence/lean/notices/5a8bbaef8669becf362f7e34d31ee75d36dc5c46/LICENSE-CODE"
+        }
+      ]
+    },
+    {
+      "claims": [
+        "crypto-0075"
+      ],
+      "source_url": "https://github.com/sarveshkapre/crypto-conjura.github.io/blob/7d00d96f845ab7def2e6780bbfc0427bed3f281b/c/0075/lean/ModFive.lean",
+      "repository": "sarveshkapre/crypto-conjura.github.io",
+      "commit": "7d00d96f845ab7def2e6780bbfc0427bed3f281b",
+      "upstream_path": "c/0075/lean/ModFive.lean",
+      "blob": "92af10a39c43a018b03f42a794cbdc5f29d3e0f8",
+      "status": "archived",
+      "local_path": "evidence/lean/files/92af10a39c43a018b03f42a794cbdc5f29d3e0f8/ModFive.lean",
+      "license": "MIT",
+      "attribution": {
+        "github_login": "sarveshkapre",
+        "last_file_commit": "7d00d96f845ab7def2e6780bbfc0427bed3f281b",
+        "url": "https://github.com/sarveshkapre/crypto-conjura.github.io/commit/7d00d96f845ab7def2e6780bbfc0427bed3f281b"
+      },
+      "notices": [
+        {
+          "name": "LICENSE-CODE",
+          "url": "https://github.com/sarveshkapre/crypto-conjura.github.io/blob/7d00d96f845ab7def2e6780bbfc0427bed3f281b/LICENSE-CODE",
+          "blob": "5a8bbaef8669becf362f7e34d31ee75d36dc5c46",
+          "local_path": "evidence/lean/notices/5a8bbaef8669becf362f7e34d31ee75d36dc5c46/LICENSE-CODE"
+        }
+      ]
+    },
+    {
+      "claims": [
+        "crypto-0072"
+      ],
+      "source_url": "https://github.com/sarveshkapre/crypto-conjura.github.io/blob/906812a6ad989ab88147d37100a2f6838b667dde/c/0072/lean/LinearityMixture.lean",
+      "repository": "sarveshkapre/crypto-conjura.github.io",
+      "commit": "906812a6ad989ab88147d37100a2f6838b667dde",
+      "upstream_path": "c/0072/lean/LinearityMixture.lean",
+      "blob": "767b593d05d2e8d9e002fb3edbf5e48e8c6131ef",
+      "status": "archived",
+      "local_path": "evidence/lean/files/767b593d05d2e8d9e002fb3edbf5e48e8c6131ef/LinearityMixture.lean",
+      "license": "MIT",
+      "attribution": {
+        "github_login": "sarveshkapre",
+        "last_file_commit": "906812a6ad989ab88147d37100a2f6838b667dde",
+        "url": "https://github.com/sarveshkapre/crypto-conjura.github.io/commit/906812a6ad989ab88147d37100a2f6838b667dde"
+      },
+      "notices": [
+        {
+          "name": "LICENSE-CODE",
+          "url": "https://github.com/sarveshkapre/crypto-conjura.github.io/blob/906812a6ad989ab88147d37100a2f6838b667dde/LICENSE-CODE",
+          "blob": "5a8bbaef8669becf362f7e34d31ee75d36dc5c46",
+          "local_path": "evidence/lean/notices/5a8bbaef8669becf362f7e34d31ee75d36dc5c46/LICENSE-CODE"
+        }
+      ]
+    },
+    {
+      "claims": [
+        "crypto-0068"
+      ],
+      "source_url": "https://github.com/sarveshkapre/crypto-conjura.github.io/blob/b22a6665ceb6e87389e19ecf451596ed18e6481c/c/0068/lean/HistogramBound.lean",
+      "repository": "sarveshkapre/crypto-conjura.github.io",
+      "commit": "b22a6665ceb6e87389e19ecf451596ed18e6481c",
+      "upstream_path": "c/0068/lean/HistogramBound.lean",
+      "blob": "4a6c524fd891dc3644e3810c9dc61e88287b91ab",
+      "status": "archived",
+      "local_path": "evidence/lean/files/4a6c524fd891dc3644e3810c9dc61e88287b91ab/HistogramBound.lean",
+      "license": "MIT",
+      "attribution": {
+        "github_login": "sarveshkapre",
+        "last_file_commit": "b22a6665ceb6e87389e19ecf451596ed18e6481c",
+        "url": "https://github.com/sarveshkapre/crypto-conjura.github.io/commit/b22a6665ceb6e87389e19ecf451596ed18e6481c"
+      },
+      "notices": [
+        {
+          "name": "LICENSE-CODE",
+          "url": "https://github.com/sarveshkapre/crypto-conjura.github.io/blob/b22a6665ceb6e87389e19ecf451596ed18e6481c/LICENSE-CODE",
+          "blob": "5a8bbaef8669becf362f7e34d31ee75d36dc5c46",
+          "local_path": "evidence/lean/notices/5a8bbaef8669becf362f7e34d31ee75d36dc5c46/LICENSE-CODE"
+        }
+      ]
+    },
+    {
+      "claims": [
+        "crypto-0004"
+      ],
+      "source_url": "https://github.com/sarveshkapre/crypto-conjura.github.io/blob/b6d4a50821ac318dcfef5c9318d88ef5083c573f/c/0004/lean/PublicSeedProof.lean",
+      "repository": "sarveshkapre/crypto-conjura.github.io",
+      "commit": "b6d4a50821ac318dcfef5c9318d88ef5083c573f",
+      "upstream_path": "c/0004/lean/PublicSeedProof.lean",
+      "blob": "541ab0262a7f51eca0daca6458fa6870bbe2f16d",
+      "status": "archived",
+      "local_path": "evidence/lean/files/541ab0262a7f51eca0daca6458fa6870bbe2f16d/PublicSeedProof.lean",
+      "license": "MIT",
+      "attribution": {
+        "github_login": "sarveshkapre",
+        "last_file_commit": "b6d4a50821ac318dcfef5c9318d88ef5083c573f",
+        "url": "https://github.com/sarveshkapre/crypto-conjura.github.io/commit/b6d4a50821ac318dcfef5c9318d88ef5083c573f"
+      },
+      "notices": [
+        {
+          "name": "LICENSE-CODE",
+          "url": "https://github.com/sarveshkapre/crypto-conjura.github.io/blob/b6d4a50821ac318dcfef5c9318d88ef5083c573f/LICENSE-CODE",
+          "blob": "5a8bbaef8669becf362f7e34d31ee75d36dc5c46",
+          "local_path": "evidence/lean/notices/5a8bbaef8669becf362f7e34d31ee75d36dc5c46/LICENSE-CODE"
+        }
+      ]
+    },
+    {
+      "claims": [
+        "crypto-0078"
+      ],
+      "source_url": "https://github.com/sarveshkapre/crypto-conjura.github.io/blob/bbe4fc727bdc0ae653a8a328b3054eab901da730/c/0078/lean/QuadraticPIR.lean",
+      "repository": "sarveshkapre/crypto-conjura.github.io",
+      "commit": "bbe4fc727bdc0ae653a8a328b3054eab901da730",
+      "upstream_path": "c/0078/lean/QuadraticPIR.lean",
+      "blob": "2e717e4ce8fcda4fe384ef98399882bd6df71374",
+      "status": "archived",
+      "local_path": "evidence/lean/files/2e717e4ce8fcda4fe384ef98399882bd6df71374/QuadraticPIR.lean",
+      "license": "MIT",
+      "attribution": {
+        "github_login": "sarveshkapre",
+        "last_file_commit": "bbe4fc727bdc0ae653a8a328b3054eab901da730",
+        "url": "https://github.com/sarveshkapre/crypto-conjura.github.io/commit/bbe4fc727bdc0ae653a8a328b3054eab901da730"
+      },
+      "notices": [
+        {
+          "name": "LICENSE-CODE",
+          "url": "https://github.com/sarveshkapre/crypto-conjura.github.io/blob/bbe4fc727bdc0ae653a8a328b3054eab901da730/LICENSE-CODE",
+          "blob": "5a8bbaef8669becf362f7e34d31ee75d36dc5c46",
+          "local_path": "evidence/lean/notices/5a8bbaef8669becf362f7e34d31ee75d36dc5c46/LICENSE-CODE"
+        }
+      ]
+    },
+    {
+      "claims": [
+        "crypto-0021"
+      ],
+      "source_url": "https://github.com/sarveshkapre/crypto-conjura.github.io/blob/cb09c981fdd91705298c7fd384a6e13d56a5b3c4/c/0021/lean/ConditionedPermutation.lean",
+      "repository": "sarveshkapre/crypto-conjura.github.io",
+      "commit": "cb09c981fdd91705298c7fd384a6e13d56a5b3c4",
+      "upstream_path": "c/0021/lean/ConditionedPermutation.lean",
+      "blob": "d9128a15530ea05400dac3c1b10079ca1825e2a0",
+      "status": "archived",
+      "local_path": "evidence/lean/files/d9128a15530ea05400dac3c1b10079ca1825e2a0/ConditionedPermutation.lean",
+      "license": "MIT",
+      "attribution": {
+        "github_login": "sarveshkapre",
+        "last_file_commit": "cb09c981fdd91705298c7fd384a6e13d56a5b3c4",
+        "url": "https://github.com/sarveshkapre/crypto-conjura.github.io/commit/cb09c981fdd91705298c7fd384a6e13d56a5b3c4"
+      },
+      "notices": [
+        {
+          "name": "LICENSE-CODE",
+          "url": "https://github.com/sarveshkapre/crypto-conjura.github.io/blob/cb09c981fdd91705298c7fd384a6e13d56a5b3c4/LICENSE-CODE",
+          "blob": "5a8bbaef8669becf362f7e34d31ee75d36dc5c46",
+          "local_path": "evidence/lean/notices/5a8bbaef8669becf362f7e34d31ee75d36dc5c46/LICENSE-CODE"
+        }
+      ]
+    },
+    {
+      "claims": [
+        "crypto-0076"
+      ],
+      "source_url": "https://github.com/sarveshkapre/crypto-conjura.github.io/blob/d8520e81ee6fd6486fcf7dab570af8ae55dab07b/c/0076/lean/PerfectAnonymous.lean",
+      "repository": "sarveshkapre/crypto-conjura.github.io",
+      "commit": "d8520e81ee6fd6486fcf7dab570af8ae55dab07b",
+      "upstream_path": "c/0076/lean/PerfectAnonymous.lean",
+      "blob": "a7e67b9200aadafa1c411317bde9859a0d81a980",
+      "status": "archived",
+      "local_path": "evidence/lean/files/a7e67b9200aadafa1c411317bde9859a0d81a980/PerfectAnonymous.lean",
+      "license": "MIT",
+      "attribution": {
+        "github_login": "sarveshkapre",
+        "last_file_commit": "2eec6675d3a4d67166acb19edc2443a5c20a6535",
+        "url": "https://github.com/sarveshkapre/crypto-conjura.github.io/commit/2eec6675d3a4d67166acb19edc2443a5c20a6535"
+      },
+      "notices": [
+        {
+          "name": "LICENSE-CODE",
+          "url": "https://github.com/sarveshkapre/crypto-conjura.github.io/blob/d8520e81ee6fd6486fcf7dab570af8ae55dab07b/LICENSE-CODE",
+          "blob": "5a8bbaef8669becf362f7e34d31ee75d36dc5c46",
+          "local_path": "evidence/lean/notices/5a8bbaef8669becf362f7e34d31ee75d36dc5c46/LICENSE-CODE"
+        }
+      ]
+    },
+    {
+      "claims": [
+        "crypto-0036"
+      ],
+      "source_url": "https://github.com/sarveshkapre/crypto-conjura.github.io/blob/dc37646f43f3aa0923fbc5a4053a17d82880b135/c/0036/lean/SoundnessBridge.lean",
+      "repository": "sarveshkapre/crypto-conjura.github.io",
+      "commit": "dc37646f43f3aa0923fbc5a4053a17d82880b135",
+      "upstream_path": "c/0036/lean/SoundnessBridge.lean",
+      "blob": "d22b74ab5a2e4af836b6507540b7c52cc2aa5c82",
+      "status": "archived",
+      "local_path": "evidence/lean/files/d22b74ab5a2e4af836b6507540b7c52cc2aa5c82/SoundnessBridge.lean",
+      "license": "MIT",
+      "attribution": {
+        "github_login": "sarveshkapre",
+        "last_file_commit": "dc37646f43f3aa0923fbc5a4053a17d82880b135",
+        "url": "https://github.com/sarveshkapre/crypto-conjura.github.io/commit/dc37646f43f3aa0923fbc5a4053a17d82880b135"
+      },
+      "notices": [
+        {
+          "name": "LICENSE-CODE",
+          "url": "https://github.com/sarveshkapre/crypto-conjura.github.io/blob/dc37646f43f3aa0923fbc5a4053a17d82880b135/LICENSE-CODE",
+          "blob": "5a8bbaef8669becf362f7e34d31ee75d36dc5c46",
+          "local_path": "evidence/lean/notices/5a8bbaef8669becf362f7e34d31ee75d36dc5c46/LICENSE-CODE"
+        }
+      ]
+    },
+    {
+      "claims": [
+        "crypto-0023"
+      ],
+      "source_url": "https://github.com/sarveshkapre/crypto-conjura.github.io/blob/e4073cc17518bf9001c507f53c358cb36775fc1c/c/0023/lean/CompatibilityDensity.lean",
+      "repository": "sarveshkapre/crypto-conjura.github.io",
+      "commit": "e4073cc17518bf9001c507f53c358cb36775fc1c",
+      "upstream_path": "c/0023/lean/CompatibilityDensity.lean",
+      "blob": "f8d021843b9c6637d7e32750d98edd8d32227ed3",
+      "status": "archived",
+      "local_path": "evidence/lean/files/f8d021843b9c6637d7e32750d98edd8d32227ed3/CompatibilityDensity.lean",
+      "license": "MIT",
+      "attribution": {
+        "github_login": "sarveshkapre",
+        "last_file_commit": "e4073cc17518bf9001c507f53c358cb36775fc1c",
+        "url": "https://github.com/sarveshkapre/crypto-conjura.github.io/commit/e4073cc17518bf9001c507f53c358cb36775fc1c"
+      },
+      "notices": [
+        {
+          "name": "LICENSE-CODE",
+          "url": "https://github.com/sarveshkapre/crypto-conjura.github.io/blob/e4073cc17518bf9001c507f53c358cb36775fc1c/LICENSE-CODE",
+          "blob": "5a8bbaef8669becf362f7e34d31ee75d36dc5c46",
+          "local_path": "evidence/lean/notices/5a8bbaef8669becf362f7e34d31ee75d36dc5c46/LICENSE-CODE"
+        }
+      ]
+    },
+    {
+      "claims": [
+        "crypto-0102"
+      ],
+      "source_url": "https://github.com/sarveshkapre/crypto-conjura.github.io/blob/e6f23f3704355a14b12bb3dee3780c64afc3d495/c/0102/lean/TranscriptBound.lean",
+      "repository": "sarveshkapre/crypto-conjura.github.io",
+      "commit": "e6f23f3704355a14b12bb3dee3780c64afc3d495",
+      "upstream_path": "c/0102/lean/TranscriptBound.lean",
+      "blob": "62ddcfb6468124f10fe8dc1c06a1aa4bad5855c9",
+      "status": "archived",
+      "local_path": "evidence/lean/files/62ddcfb6468124f10fe8dc1c06a1aa4bad5855c9/TranscriptBound.lean",
+      "license": "MIT",
+      "attribution": {
+        "github_login": "sarveshkapre",
+        "last_file_commit": "e6f23f3704355a14b12bb3dee3780c64afc3d495",
+        "url": "https://github.com/sarveshkapre/crypto-conjura.github.io/commit/e6f23f3704355a14b12bb3dee3780c64afc3d495"
+      },
+      "notices": [
+        {
+          "name": "LICENSE-CODE",
+          "url": "https://github.com/sarveshkapre/crypto-conjura.github.io/blob/e6f23f3704355a14b12bb3dee3780c64afc3d495/LICENSE-CODE",
+          "blob": "5a8bbaef8669becf362f7e34d31ee75d36dc5c46",
+          "local_path": "evidence/lean/notices/5a8bbaef8669becf362f7e34d31ee75d36dc5c46/LICENSE-CODE"
+        }
+      ]
+    },
+    {
+      "claims": [
+        "crypto-0110"
+      ],
+      "source_url": "https://github.com/sarveshkapre/crypto-conjura.github.io/blob/f23493bdf862532c702901a68972b952ed895263/c/0110/lean/CircleConstructionData.lean",
+      "repository": "sarveshkapre/crypto-conjura.github.io",
+      "commit": "f23493bdf862532c702901a68972b952ed895263",
+      "upstream_path": "c/0110/lean/CircleConstructionData.lean",
+      "blob": "45ed303f2fd0083a549db24bad0878117082cd85",
+      "status": "archived",
+      "local_path": "evidence/lean/files/45ed303f2fd0083a549db24bad0878117082cd85/CircleConstructionData.lean",
+      "license": "MIT",
+      "attribution": {
+        "github_login": "sarveshkapre",
+        "last_file_commit": "5e6e4cbe9f1af268deb6aebe23f1802a53480682",
+        "url": "https://github.com/sarveshkapre/crypto-conjura.github.io/commit/5e6e4cbe9f1af268deb6aebe23f1802a53480682"
+      },
+      "notices": [
+        {
+          "name": "LICENSE-CODE",
+          "url": "https://github.com/sarveshkapre/crypto-conjura.github.io/blob/f23493bdf862532c702901a68972b952ed895263/LICENSE-CODE",
+          "blob": "5a8bbaef8669becf362f7e34d31ee75d36dc5c46",
+          "local_path": "evidence/lean/notices/5a8bbaef8669becf362f7e34d31ee75d36dc5c46/LICENSE-CODE"
+        }
+      ]
+    },
+    {
+      "claims": [
+        "crypto-0077"
+      ],
+      "source_url": "https://github.com/sarveshkapre/crypto-conjura.github.io/blob/fda4ce37168869faa33d131cdd4ebabd8c3f7dc8/c/0077/lean/CoinRepetition.lean",
+      "repository": "sarveshkapre/crypto-conjura.github.io",
+      "commit": "fda4ce37168869faa33d131cdd4ebabd8c3f7dc8",
+      "upstream_path": "c/0077/lean/CoinRepetition.lean",
+      "blob": "97abb5a91c10d96466c8ad72379cf0439d624871",
+      "status": "archived",
+      "local_path": "evidence/lean/files/97abb5a91c10d96466c8ad72379cf0439d624871/CoinRepetition.lean",
+      "license": "MIT",
+      "attribution": {
+        "github_login": "sarveshkapre",
+        "last_file_commit": "fda4ce37168869faa33d131cdd4ebabd8c3f7dc8",
+        "url": "https://github.com/sarveshkapre/crypto-conjura.github.io/commit/fda4ce37168869faa33d131cdd4ebabd8c3f7dc8"
+      },
+      "notices": [
+        {
+          "name": "LICENSE-CODE",
+          "url": "https://github.com/sarveshkapre/crypto-conjura.github.io/blob/fda4ce37168869faa33d131cdd4ebabd8c3f7dc8/LICENSE-CODE",
+          "blob": "5a8bbaef8669becf362f7e34d31ee75d36dc5c46",
+          "local_path": "evidence/lean/notices/5a8bbaef8669becf362f7e34d31ee75d36dc5c46/LICENSE-CODE"
+        }
+      ]
+    },
+    {
+      "claims": [
+        "eight-positive-roots-upper"
+      ],
+      "source_url": "https://github.com/sarveshkapre/eight-positive-roots/blob/6d650fe316d1d3160f038f885e4b77d25a7e8c8a/EightPositiveRoots.lean",
+      "repository": "sarveshkapre/eight-positive-roots",
+      "commit": "6d650fe316d1d3160f038f885e4b77d25a7e8c8a",
+      "upstream_path": "EightPositiveRoots.lean",
+      "blob": "e7924571f4d3257ad4b9034393f456aed534a7d6",
+      "status": "archived",
+      "local_path": "solves/eight-positive-roots/proof/EightPositiveRoots.lean"
+    },
+    {
+      "claims": [
+        "gmulas-5-5"
+      ],
+      "source_url": "https://github.com/sarveshkapre/exact-dilation-valuations/blob/ecb251cde16b80c650fd8d811921011fa73deb6b/EvenColors.lean",
+      "repository": "sarveshkapre/exact-dilation-valuations",
+      "commit": "ecb251cde16b80c650fd8d811921011fa73deb6b",
+      "upstream_path": "EvenColors.lean",
+      "blob": "0a457081ad7f60e176f5e5e2f80a329b87eb81e2",
+      "status": "archived",
+      "local_path": "solves/exact-dilation-valuations/proof/EvenColors.lean"
+    },
+    {
+      "claims": [
+        "gmulas-5-6"
+      ],
+      "source_url": "https://github.com/sarveshkapre/exact-dilation-valuations/blob/ecb251cde16b80c650fd8d811921011fa73deb6b/SevenLift.lean",
+      "repository": "sarveshkapre/exact-dilation-valuations",
+      "commit": "ecb251cde16b80c650fd8d811921011fa73deb6b",
+      "upstream_path": "SevenLift.lean",
+      "blob": "46a116c657f7b32da6a2329db437c6dc806ddf0b",
+      "status": "archived",
+      "local_path": "solves/exact-dilation-valuations/proof/SevenLift.lean"
+    },
+    {
+      "claims": [
+        "a297789-ratio"
+      ],
+      "source_url": "https://github.com/sarveshkapre/initial-permutable-words/blob/178d2b5ea4d27e590b4d65b0bcfa728f7e02b80c/A297789.lean",
+      "repository": "sarveshkapre/initial-permutable-words",
+      "commit": "178d2b5ea4d27e590b4d65b0bcfa728f7e02b80c",
+      "upstream_path": "A297789.lean",
+      "blob": "d5b32a59ff8f5f03a4206c04e8bd791e1c4fe677",
+      "status": "archived",
+      "local_path": "solves/initial-permutable-words/proof/A297789.lean"
+    },
+    {
+      "claims": [
+        "a297789-parity"
+      ],
+      "source_url": "https://github.com/sarveshkapre/initial-permutable-words/blob/178d2b5ea4d27e590b4d65b0bcfa728f7e02b80c/A297789ParityOEIS.lean",
+      "repository": "sarveshkapre/initial-permutable-words",
+      "commit": "178d2b5ea4d27e590b4d65b0bcfa728f7e02b80c",
+      "upstream_path": "A297789ParityOEIS.lean",
+      "blob": "21b97b0394f72ebb3349560c27b72a760ddf7922",
+      "status": "archived",
+      "local_path": "solves/initial-permutable-words/proof/A297789ParityOEIS.lean"
+    },
+    {
+      "claims": [
+        "lts-mo-491521"
+      ],
+      "source_url": "https://github.com/sarveshkapre/open-math-agents/blob/05f7fada5ef44228fcd8ebdb58a86ad3550e3f0b/proofs/mo-491521.R4.H1.lean",
+      "repository": "sarveshkapre/open-math-agents",
+      "commit": "05f7fada5ef44228fcd8ebdb58a86ad3550e3f0b",
+      "upstream_path": "proofs/mo-491521.R4.H1.lean",
+      "blob": "2b8135ad107fe82bffdadb23ad1437bdfbb14549",
+      "status": "archived",
+      "local_path": "evidence/lean/files/2b8135ad107fe82bffdadb23ad1437bdfbb14549/mo-491521.R4.H1.lean",
+      "license": "Apache-2.0",
+      "attribution": {
+        "github_login": "sarveshkapre",
+        "last_file_commit": "05f7fada5ef44228fcd8ebdb58a86ad3550e3f0b",
+        "url": "https://github.com/sarveshkapre/open-math-agents/commit/05f7fada5ef44228fcd8ebdb58a86ad3550e3f0b"
+      },
+      "notices": [
+        {
+          "name": "LICENSE",
+          "url": "https://github.com/sarveshkapre/open-math-agents/blob/05f7fada5ef44228fcd8ebdb58a86ad3550e3f0b/LICENSE",
+          "blob": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+          "local_path": "evidence/lean/notices/d645695673349e3947e8e5ae42332d0ac3164cd7/LICENSE"
+        },
+        {
+          "name": "NOTICE",
+          "url": "https://github.com/sarveshkapre/open-math-agents/blob/05f7fada5ef44228fcd8ebdb58a86ad3550e3f0b/NOTICE",
+          "blob": "beec8fdffac2c6d8cf70589cb7cd1011a4a9fe2a",
+          "local_path": "evidence/lean/notices/beec8fdffac2c6d8cf70589cb7cd1011a4a9fe2a/NOTICE"
+        }
+      ]
+    },
+    {
+      "claims": [
+        "lts-mo-491521"
+      ],
+      "source_url": "https://github.com/sarveshkapre/open-math-agents/blob/f1a40887da5a1dc2de548c5be0b4ea792c6c9830/proofs/mo-491521.R4.H2.lean",
+      "repository": "sarveshkapre/open-math-agents",
+      "commit": "f1a40887da5a1dc2de548c5be0b4ea792c6c9830",
+      "upstream_path": "proofs/mo-491521.R4.H2.lean",
+      "blob": "5eb8c94ea514af54b70df1c3b38305fa30ff541b",
+      "status": "archived",
+      "local_path": "evidence/lean/files/5eb8c94ea514af54b70df1c3b38305fa30ff541b/mo-491521.R4.H2.lean",
+      "license": "Apache-2.0",
+      "attribution": {
+        "github_login": "sarveshkapre",
+        "last_file_commit": "f1a40887da5a1dc2de548c5be0b4ea792c6c9830",
+        "url": "https://github.com/sarveshkapre/open-math-agents/commit/f1a40887da5a1dc2de548c5be0b4ea792c6c9830"
+      },
+      "notices": [
+        {
+          "name": "LICENSE",
+          "url": "https://github.com/sarveshkapre/open-math-agents/blob/f1a40887da5a1dc2de548c5be0b4ea792c6c9830/LICENSE",
+          "blob": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+          "local_path": "evidence/lean/notices/d645695673349e3947e8e5ae42332d0ac3164cd7/LICENSE"
+        },
+        {
+          "name": "NOTICE",
+          "url": "https://github.com/sarveshkapre/open-math-agents/blob/f1a40887da5a1dc2de548c5be0b4ea792c6c9830/NOTICE",
+          "blob": "beec8fdffac2c6d8cf70589cb7cd1011a4a9fe2a",
+          "local_path": "evidence/lean/notices/beec8fdffac2c6d8cf70589cb7cd1011a4a9fe2a/NOTICE"
+        }
+      ]
+    },
+    {
+      "claims": [
+        "pnp-guide-mask-69"
+      ],
+      "source_url": "https://github.com/sarveshkapre/pequalnp-proofs/blob/03b10d06c8c7b5e7338a137be5946515b4303258/notes/circuit-field-notes/finite-certificates/mask-69/Refutation.lean",
+      "repository": "sarveshkapre/pequalnp-proofs",
+      "commit": "03b10d06c8c7b5e7338a137be5946515b4303258",
+      "upstream_path": "notes/circuit-field-notes/finite-certificates/mask-69/Refutation.lean",
+      "blob": "8121e2b5f5390aad6908831bcb991a808c157eb5",
+      "status": "archived",
+      "local_path": "evidence/lean/files/8121e2b5f5390aad6908831bcb991a808c157eb5/Refutation.lean",
+      "license": "Apache-2.0",
+      "attribution": {
+        "github_login": "sarveshkapre",
+        "last_file_commit": "03b10d06c8c7b5e7338a137be5946515b4303258",
+        "url": "https://github.com/sarveshkapre/pequalnp-proofs/commit/03b10d06c8c7b5e7338a137be5946515b4303258"
+      },
+      "notices": [
+        {
+          "name": "LICENSE",
+          "url": "https://github.com/sarveshkapre/pequalnp-proofs/blob/03b10d06c8c7b5e7338a137be5946515b4303258/LICENSE",
+          "blob": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+          "local_path": "evidence/lean/notices/d645695673349e3947e8e5ae42332d0ac3164cd7/LICENSE"
+        }
+      ]
+    },
+    {
+      "claims": [
+        "pnp-guide-mask-69"
+      ],
+      "source_url": "https://github.com/sarveshkapre/pequalnp-proofs/blob/03b10d06c8c7b5e7338a137be5946515b4303258/notes/circuit-field-notes/finite-certificates/mask-69/SevenGates.lean",
+      "repository": "sarveshkapre/pequalnp-proofs",
+      "commit": "03b10d06c8c7b5e7338a137be5946515b4303258",
+      "upstream_path": "notes/circuit-field-notes/finite-certificates/mask-69/SevenGates.lean",
+      "blob": "8d79680044ca430f915cc16fc43344db9e22ecd9",
+      "status": "archived",
+      "local_path": "evidence/lean/files/8d79680044ca430f915cc16fc43344db9e22ecd9/SevenGates.lean",
+      "license": "Apache-2.0",
+      "attribution": {
+        "github_login": "sarveshkapre",
+        "last_file_commit": "03b10d06c8c7b5e7338a137be5946515b4303258",
+        "url": "https://github.com/sarveshkapre/pequalnp-proofs/commit/03b10d06c8c7b5e7338a137be5946515b4303258"
+      },
+      "notices": [
+        {
+          "name": "LICENSE",
+          "url": "https://github.com/sarveshkapre/pequalnp-proofs/blob/03b10d06c8c7b5e7338a137be5946515b4303258/LICENSE",
+          "blob": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+          "local_path": "evidence/lean/notices/d645695673349e3947e8e5ae42332d0ac3164cd7/LICENSE"
+        }
+      ]
+    },
+    {
+      "claims": [
+        "pnp-guide-fourteen-rectangles"
+      ],
+      "source_url": "https://github.com/sarveshkapre/pequalnp-proofs/blob/03b10d06c8c7b5e7338a137be5946515b4303258/notes/circuit-field-notes/finite-certificates/rectangle-cover/Desk9348Partial.lean",
+      "repository": "sarveshkapre/pequalnp-proofs",
+      "commit": "03b10d06c8c7b5e7338a137be5946515b4303258",
+      "upstream_path": "notes/circuit-field-notes/finite-certificates/rectangle-cover/Desk9348Partial.lean",
+      "blob": "cbb87ad86556927e8d3eb60f3d57e500d80a1d9b",
+      "status": "archived",
+      "local_path": "evidence/lean/files/cbb87ad86556927e8d3eb60f3d57e500d80a1d9b/Desk9348Partial.lean",
+      "license": "Apache-2.0",
+      "attribution": {
+        "github_login": "sarveshkapre",
+        "last_file_commit": "03b10d06c8c7b5e7338a137be5946515b4303258",
+        "url": "https://github.com/sarveshkapre/pequalnp-proofs/commit/03b10d06c8c7b5e7338a137be5946515b4303258"
+      },
+      "notices": [
+        {
+          "name": "LICENSE",
+          "url": "https://github.com/sarveshkapre/pequalnp-proofs/blob/03b10d06c8c7b5e7338a137be5946515b4303258/LICENSE",
+          "blob": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+          "local_path": "evidence/lean/notices/d645695673349e3947e8e5ae42332d0ac3164cd7/LICENSE"
+        }
+      ]
+    },
+    {
+      "claims": [
+        "pnp-guide-copy-census"
+      ],
+      "source_url": "https://github.com/sarveshkapre/pequalnp-proofs/blob/03b10d06c8c7b5e7338a137be5946515b4303258/notes/circuit-field-notes/table-circuits/proofs/CircuitCopies.lean",
+      "repository": "sarveshkapre/pequalnp-proofs",
+      "commit": "03b10d06c8c7b5e7338a137be5946515b4303258",
+      "upstream_path": "notes/circuit-field-notes/table-circuits/proofs/CircuitCopies.lean",
+      "blob": "e3a735a63a8806604dc20d16c1ca1228fa8d4866",
+      "status": "archived",
+      "local_path": "solves/table-circuits/source/proofs/CircuitCopies.lean"
+    },
+    {
+      "claims": [
+        "pnp-guide-copy-census"
+      ],
+      "source_url": "https://github.com/sarveshkapre/pequalnp-proofs/blob/03b10d06c8c7b5e7338a137be5946515b4303258/notes/circuit-field-notes/table-circuits/proofs/CopyDeskCensus.lean",
+      "repository": "sarveshkapre/pequalnp-proofs",
+      "commit": "03b10d06c8c7b5e7338a137be5946515b4303258",
+      "upstream_path": "notes/circuit-field-notes/table-circuits/proofs/CopyDeskCensus.lean",
+      "blob": "247120310837090eb7259f4462820edd8057ae83",
+      "status": "archived",
+      "local_path": "solves/table-circuits/source/proofs/CopyDeskCensus.lean"
+    },
+    {
+      "claims": [
+        "pnp-guide-square-table"
+      ],
+      "source_url": "https://github.com/sarveshkapre/pequalnp-proofs/blob/03b10d06c8c7b5e7338a137be5946515b4303258/notes/circuit-field-notes/table-circuits/proofs/FormulaGap.lean",
+      "repository": "sarveshkapre/pequalnp-proofs",
+      "commit": "03b10d06c8c7b5e7338a137be5946515b4303258",
+      "upstream_path": "notes/circuit-field-notes/table-circuits/proofs/FormulaGap.lean",
+      "blob": "4550cd9a66365737d698c4547d1695b8e3b5feca",
+      "status": "archived",
+      "local_path": "solves/table-circuits/source/proofs/FormulaGap.lean"
+    },
+    {
+      "claims": [
+        "pnp-guide-negation-exceptions"
+      ],
+      "source_url": "https://github.com/sarveshkapre/pequalnp-proofs/blob/03b10d06c8c7b5e7338a137be5946515b4303258/notes/circuit-field-notes/table-circuits/proofs/MissingMatching.lean",
+      "repository": "sarveshkapre/pequalnp-proofs",
+      "commit": "03b10d06c8c7b5e7338a137be5946515b4303258",
+      "upstream_path": "notes/circuit-field-notes/table-circuits/proofs/MissingMatching.lean",
+      "blob": "829a93c875c7fb21e4edfc6363a154697ba60064",
+      "status": "archived",
+      "local_path": "solves/table-circuits/source/proofs/MissingMatching.lean"
+    },
+    {
+      "claims": [
+        "pnp-guide-negation-exceptions"
+      ],
+      "source_url": "https://github.com/sarveshkapre/pequalnp-proofs/blob/03b10d06c8c7b5e7338a137be5946515b4303258/notes/circuit-field-notes/table-circuits/proofs/ThreeMissing.lean",
+      "repository": "sarveshkapre/pequalnp-proofs",
+      "commit": "03b10d06c8c7b5e7338a137be5946515b4303258",
+      "upstream_path": "notes/circuit-field-notes/table-circuits/proofs/ThreeMissing.lean",
+      "blob": "c1c8513d9f5b37e573afb0aab9fab29c95a4a46c",
+      "status": "archived",
+      "local_path": "solves/table-circuits/source/proofs/ThreeMissing.lean"
+    },
+    {
+      "claims": [
+        "pnp-l-meta-54451"
+      ],
+      "source_url": "https://github.com/sarveshkapre/pequalnp-proofs/blob/0486ba3e173826289852ddb360bf7e8552ab62b6/lean/PEqualNP/Outside/L_meta_54451.lean",
+      "repository": "sarveshkapre/pequalnp-proofs",
+      "commit": "0486ba3e173826289852ddb360bf7e8552ab62b6",
+      "upstream_path": "lean/PEqualNP/Outside/L_meta_54451.lean",
+      "blob": "b43d940a680de0e02066e5d27ad4fba798d1e942",
+      "status": "archived",
+      "local_path": "community/small-circuits/59414/L_meta_54451.lean"
+    },
+    {
+      "claims": [
+        "pnp-l-meta-54128-not"
+      ],
+      "source_url": "https://github.com/sarveshkapre/pequalnp-proofs/blob/06c03b3be39ef62af6b434075e68fa73a736febd/lean/PEqualNP/Outside/L_meta_54128_not.lean",
+      "repository": "sarveshkapre/pequalnp-proofs",
+      "commit": "06c03b3be39ef62af6b434075e68fa73a736febd",
+      "upstream_path": "lean/PEqualNP/Outside/L_meta_54128_not.lean",
+      "blob": "fabf0252a1b771fa7e1e2880036293a1bb9873ce",
+      "status": "archived",
+      "local_path": "evidence/lean/files/fabf0252a1b771fa7e1e2880036293a1bb9873ce/L_meta_54128_not.lean",
+      "license": "Apache-2.0",
+      "attribution": {
+        "github_login": "sarveshkapre",
+        "last_file_commit": "06c03b3be39ef62af6b434075e68fa73a736febd",
+        "url": "https://github.com/sarveshkapre/pequalnp-proofs/commit/06c03b3be39ef62af6b434075e68fa73a736febd"
+      },
+      "notices": [
+        {
+          "name": "LICENSE",
+          "url": "https://github.com/sarveshkapre/pequalnp-proofs/blob/06c03b3be39ef62af6b434075e68fa73a736febd/LICENSE",
+          "blob": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+          "local_path": "evidence/lean/notices/d645695673349e3947e8e5ae42332d0ac3164cd7/LICENSE"
+        }
+      ]
+    },
+    {
+      "claims": [
+        "pnp-l-lib-19119"
+      ],
+      "source_url": "https://github.com/sarveshkapre/pequalnp-proofs/blob/0e3c56b51855539776d7eb0619747cded3b05467/lean/PEqualNP/Outside/L_lib_19119.lean",
+      "repository": "sarveshkapre/pequalnp-proofs",
+      "commit": "0e3c56b51855539776d7eb0619747cded3b05467",
+      "upstream_path": "lean/PEqualNP/Outside/L_lib_19119.lean",
+      "blob": "a60a4b4af9015cefd3036a2effa32f89d46ce679",
+      "status": "archived",
+      "local_path": "evidence/lean/files/a60a4b4af9015cefd3036a2effa32f89d46ce679/L_lib_19119.lean",
+      "license": "Apache-2.0",
+      "attribution": {
+        "github_login": "sarveshkapre",
+        "last_file_commit": "0e3c56b51855539776d7eb0619747cded3b05467",
+        "url": "https://github.com/sarveshkapre/pequalnp-proofs/commit/0e3c56b51855539776d7eb0619747cded3b05467"
+      },
+      "notices": [
+        {
+          "name": "LICENSE",
+          "url": "https://github.com/sarveshkapre/pequalnp-proofs/blob/0e3c56b51855539776d7eb0619747cded3b05467/LICENSE",
+          "blob": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+          "local_path": "evidence/lean/notices/d645695673349e3947e8e5ae42332d0ac3164cd7/LICENSE"
+        }
+      ]
+    },
+    {
+      "claims": [
+        "pnp-l-meta-54235-not"
+      ],
+      "source_url": "https://github.com/sarveshkapre/pequalnp-proofs/blob/1225fcd1161a729cb67dec361dfbaa16a3749419/lean/PEqualNP/Outside/L_meta_54235_not.lean",
+      "repository": "sarveshkapre/pequalnp-proofs",
+      "commit": "1225fcd1161a729cb67dec361dfbaa16a3749419",
+      "upstream_path": "lean/PEqualNP/Outside/L_meta_54235_not.lean",
+      "blob": "2abdff7f9f45879d42d8e2eb597b348a0d9c03b1",
+      "status": "archived",
+      "local_path": "evidence/lean/files/2abdff7f9f45879d42d8e2eb597b348a0d9c03b1/L_meta_54235_not.lean",
+      "license": "Apache-2.0",
+      "attribution": {
+        "github_login": "sarveshkapre",
+        "last_file_commit": "1225fcd1161a729cb67dec361dfbaa16a3749419",
+        "url": "https://github.com/sarveshkapre/pequalnp-proofs/commit/1225fcd1161a729cb67dec361dfbaa16a3749419"
+      },
+      "notices": [
+        {
+          "name": "LICENSE",
+          "url": "https://github.com/sarveshkapre/pequalnp-proofs/blob/1225fcd1161a729cb67dec361dfbaa16a3749419/LICENSE",
+          "blob": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+          "local_path": "evidence/lean/notices/d645695673349e3947e8e5ae42332d0ac3164cd7/LICENSE"
+        }
+      ]
+    },
+    {
+      "claims": [
+        "pnp-guide-riffle-32"
+      ],
+      "source_url": "https://github.com/sarveshkapre/pequalnp-proofs/blob/17e38960bb0b9b17af70b3505300fb9449f52d1e/notes/riffle-rank-lower-bound/QuotientIncidence.lean",
+      "repository": "sarveshkapre/pequalnp-proofs",
+      "commit": "17e38960bb0b9b17af70b3505300fb9449f52d1e",
+      "upstream_path": "notes/riffle-rank-lower-bound/QuotientIncidence.lean",
+      "blob": "52f54a5219f394e1001d09aa4b1c83efb8541432",
+      "status": "archived",
+      "local_path": "evidence/lean/files/52f54a5219f394e1001d09aa4b1c83efb8541432/QuotientIncidence.lean",
+      "license": "Apache-2.0",
+      "attribution": {
+        "github_login": "sarveshkapre",
+        "last_file_commit": "17e38960bb0b9b17af70b3505300fb9449f52d1e",
+        "url": "https://github.com/sarveshkapre/pequalnp-proofs/commit/17e38960bb0b9b17af70b3505300fb9449f52d1e"
+      },
+      "notices": [
+        {
+          "name": "LICENSE",
+          "url": "https://github.com/sarveshkapre/pequalnp-proofs/blob/17e38960bb0b9b17af70b3505300fb9449f52d1e/LICENSE",
+          "blob": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+          "local_path": "evidence/lean/notices/d645695673349e3947e8e5ae42332d0ac3164cd7/LICENSE"
+        }
+      ]
+    },
+    {
+      "claims": [
+        "pnp-l-meta-76925"
+      ],
+      "source_url": "https://github.com/sarveshkapre/pequalnp-proofs/blob/18607a18ccdd5a9001a0a794dcc89a08510e33eb/lean/PEqualNP/Outside/V_meta_76925__k10.lean",
+      "repository": "sarveshkapre/pequalnp-proofs",
+      "commit": "18607a18ccdd5a9001a0a794dcc89a08510e33eb",
+      "upstream_path": "lean/PEqualNP/Outside/V_meta_76925__k10.lean",
+      "blob": "2db467c75905b5b3464d2e8242af3adc99257d3c",
+      "status": "archived",
+      "local_path": "community/small-circuits/78764/V_meta_76925__k10.lean"
+    },
+    {
+      "claims": [
+        "pnp-guide-mixed-plane-tests"
+      ],
+      "source_url": "https://github.com/sarveshkapre/pequalnp-proofs/blob/2a5de9cf5c2de1e1745c0a524e5f99a700d74a8b/notes/star-intersection-atlas/fano-pg3-mixed-covers/lean/FusionFanoLower.lean",
+      "repository": "sarveshkapre/pequalnp-proofs",
+      "commit": "2a5de9cf5c2de1e1745c0a524e5f99a700d74a8b",
+      "upstream_path": "notes/star-intersection-atlas/fano-pg3-mixed-covers/lean/FusionFanoLower.lean",
+      "blob": "0460208527b67598a15a2e12ef0f99694a079c45",
+      "status": "archived",
+      "local_path": "evidence/lean/files/0460208527b67598a15a2e12ef0f99694a079c45/FusionFanoLower.lean",
+      "license": "Apache-2.0",
+      "attribution": {
+        "github_login": "sarveshkapre",
+        "last_file_commit": "2a5de9cf5c2de1e1745c0a524e5f99a700d74a8b",
+        "url": "https://github.com/sarveshkapre/pequalnp-proofs/commit/2a5de9cf5c2de1e1745c0a524e5f99a700d74a8b"
+      },
+      "notices": [
+        {
+          "name": "LICENSE",
+          "url": "https://github.com/sarveshkapre/pequalnp-proofs/blob/2a5de9cf5c2de1e1745c0a524e5f99a700d74a8b/LICENSE",
+          "blob": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+          "local_path": "evidence/lean/notices/d645695673349e3947e8e5ae42332d0ac3164cd7/LICENSE"
+        }
+      ]
+    },
+    {
+      "claims": [
+        "pnp-l-meta-54172-not"
+      ],
+      "source_url": "https://github.com/sarveshkapre/pequalnp-proofs/blob/33c28659b5b46c8ddf8de45ee72bf4cf39c2f60d/lean/PEqualNP/Outside/L_meta_54172_not.lean",
+      "repository": "sarveshkapre/pequalnp-proofs",
+      "commit": "33c28659b5b46c8ddf8de45ee72bf4cf39c2f60d",
+      "upstream_path": "lean/PEqualNP/Outside/L_meta_54172_not.lean",
+      "blob": "58ead079c78f3a17e4412f09ecfa74b7aeace4ef",
+      "status": "archived",
+      "local_path": "evidence/lean/files/58ead079c78f3a17e4412f09ecfa74b7aeace4ef/L_meta_54172_not.lean",
+      "license": "Apache-2.0",
+      "attribution": {
+        "github_login": "sarveshkapre",
+        "last_file_commit": "33c28659b5b46c8ddf8de45ee72bf4cf39c2f60d",
+        "url": "https://github.com/sarveshkapre/pequalnp-proofs/commit/33c28659b5b46c8ddf8de45ee72bf4cf39c2f60d"
+      },
+      "notices": [
+        {
+          "name": "LICENSE",
+          "url": "https://github.com/sarveshkapre/pequalnp-proofs/blob/33c28659b5b46c8ddf8de45ee72bf4cf39c2f60d/LICENSE",
+          "blob": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+          "local_path": "evidence/lean/notices/d645695673349e3947e8e5ae42332d0ac3164cd7/LICENSE"
+        }
+      ]
+    },
+    {
+      "claims": [
+        "pnp-l-meta-46894"
+      ],
+      "source_url": "https://github.com/sarveshkapre/pequalnp-proofs/blob/342ac1f1d8b2054e7c56a7edc987ceefac5cf65d/lean/PEqualNP/Outside/L_meta_46894.lean",
+      "repository": "sarveshkapre/pequalnp-proofs",
+      "commit": "342ac1f1d8b2054e7c56a7edc987ceefac5cf65d",
+      "upstream_path": "lean/PEqualNP/Outside/L_meta_46894.lean",
+      "blob": "e895766ecfc9c539d35dc47d9f16ded197581f5d",
+      "status": "archived",
+      "local_path": "community/small-circuits/54153/L_meta_46894.lean"
+    },
+    {
+      "claims": [
+        "pnp-l-meta-45020"
+      ],
+      "source_url": "https://github.com/sarveshkapre/pequalnp-proofs/blob/38f580c69a2d4a4bece48612808d21a6c1da8312/lean/PEqualNP/Outside/L_meta_45020.lean",
+      "repository": "sarveshkapre/pequalnp-proofs",
+      "commit": "38f580c69a2d4a4bece48612808d21a6c1da8312",
+      "upstream_path": "lean/PEqualNP/Outside/L_meta_45020.lean",
+      "blob": "1a6e240df70a76e39088d46e708c315bd3653f43",
+      "status": "archived",
+      "local_path": "community/small-circuits/53005/L_meta_45020.lean"
+    },
+    {
+      "claims": [
+        "pnp-l-meta-54180-not"
+      ],
+      "source_url": "https://github.com/sarveshkapre/pequalnp-proofs/blob/3b4c0d492e2e27892b7e92b038e4e3e2651a5fda/lean/PEqualNP/Outside/L_meta_54180_not.lean",
+      "repository": "sarveshkapre/pequalnp-proofs",
+      "commit": "3b4c0d492e2e27892b7e92b038e4e3e2651a5fda",
+      "upstream_path": "lean/PEqualNP/Outside/L_meta_54180_not.lean",
+      "blob": "55a479e8cfca7637fe866058ece18b6ea415ff40",
+      "status": "archived",
+      "local_path": "evidence/lean/files/55a479e8cfca7637fe866058ece18b6ea415ff40/L_meta_54180_not.lean",
+      "license": "Apache-2.0",
+      "attribution": {
+        "github_login": "sarveshkapre",
+        "last_file_commit": "3b4c0d492e2e27892b7e92b038e4e3e2651a5fda",
+        "url": "https://github.com/sarveshkapre/pequalnp-proofs/commit/3b4c0d492e2e27892b7e92b038e4e3e2651a5fda"
+      },
+      "notices": [
+        {
+          "name": "LICENSE",
+          "url": "https://github.com/sarveshkapre/pequalnp-proofs/blob/3b4c0d492e2e27892b7e92b038e4e3e2651a5fda/LICENSE",
+          "blob": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+          "local_path": "evidence/lean/notices/d645695673349e3947e8e5ae42332d0ac3164cd7/LICENSE"
+        }
+      ]
+    },
+    {
+      "claims": [
+        "discussion-small-sharing-width"
+      ],
+      "source_url": "https://github.com/sarveshkapre/pequalnp-proofs/blob/40673918766addef3b9a4ff4d449dfcae2e24bac/lean/PEqualNP/SixSharing/SixSharing.lean#L97",
+      "repository": "sarveshkapre/pequalnp-proofs",
+      "commit": "40673918766addef3b9a4ff4d449dfcae2e24bac",
+      "upstream_path": "lean/PEqualNP/SixSharing/SixSharing.lean",
+      "blob": "e0de7b3cdbff373698a3871bb0d5fb0d98aad76a",
+      "status": "archived",
+      "local_path": "evidence/lean/files/e0de7b3cdbff373698a3871bb0d5fb0d98aad76a/SixSharing.lean",
+      "license": "Apache-2.0",
+      "attribution": {
+        "github_login": "sarveshkapre",
+        "last_file_commit": "40673918766addef3b9a4ff4d449dfcae2e24bac",
+        "url": "https://github.com/sarveshkapre/pequalnp-proofs/commit/40673918766addef3b9a4ff4d449dfcae2e24bac"
+      },
+      "notices": [
+        {
+          "name": "LICENSE",
+          "url": "https://github.com/sarveshkapre/pequalnp-proofs/blob/40673918766addef3b9a4ff4d449dfcae2e24bac/LICENSE",
+          "blob": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+          "local_path": "evidence/lean/notices/d645695673349e3947e8e5ae42332d0ac3164cd7/LICENSE"
+        }
+      ]
+    },
+    {
+      "claims": [
+        "pnp-l-meta-54115-not"
+      ],
+      "source_url": "https://github.com/sarveshkapre/pequalnp-proofs/blob/406a7e6e9d6671d87f8580c897bcf86e1d924c5b/lean/PEqualNP/Outside/L_meta_54115_not.lean",
+      "repository": "sarveshkapre/pequalnp-proofs",
+      "commit": "406a7e6e9d6671d87f8580c897bcf86e1d924c5b",
+      "upstream_path": "lean/PEqualNP/Outside/L_meta_54115_not.lean",
+      "blob": "33d6592334e9abceef19e189925c2b10a0220721",
+      "status": "archived",
+      "local_path": "evidence/lean/files/33d6592334e9abceef19e189925c2b10a0220721/L_meta_54115_not.lean",
+      "license": "Apache-2.0",
+      "attribution": {
+        "github_login": "sarveshkapre",
+        "last_file_commit": "406a7e6e9d6671d87f8580c897bcf86e1d924c5b",
+        "url": "https://github.com/sarveshkapre/pequalnp-proofs/commit/406a7e6e9d6671d87f8580c897bcf86e1d924c5b"
+      },
+      "notices": [
+        {
+          "name": "LICENSE",
+          "url": "https://github.com/sarveshkapre/pequalnp-proofs/blob/406a7e6e9d6671d87f8580c897bcf86e1d924c5b/LICENSE",
+          "blob": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+          "local_path": "evidence/lean/notices/d645695673349e3947e8e5ae42332d0ac3164cd7/LICENSE"
+        }
+      ]
+    },
+    {
+      "claims": [
+        "pnp-l-meta-46762"
+      ],
+      "source_url": "https://github.com/sarveshkapre/pequalnp-proofs/blob/422f4498ac060ad5c077eb66a7a8e04c73a6e15d/lean/PEqualNP/Outside/L_meta_46762.lean",
+      "repository": "sarveshkapre/pequalnp-proofs",
+      "commit": "422f4498ac060ad5c077eb66a7a8e04c73a6e15d",
+      "upstream_path": "lean/PEqualNP/Outside/L_meta_46762.lean",
+      "blob": "f6ad0c5e72da8b0e12b2eacb891d121a7984702d",
+      "status": "archived",
+      "local_path": "community/small-circuits/53897/L_meta_46762.lean"
+    },
+    {
+      "claims": [
+        "pnp-l-meta-46908"
+      ],
+      "source_url": "https://github.com/sarveshkapre/pequalnp-proofs/blob/446ec27644ec971903837fb3c0cf536bb742eda1/lean/PEqualNP/Outside/L_meta_46908.lean",
+      "repository": "sarveshkapre/pequalnp-proofs",
+      "commit": "446ec27644ec971903837fb3c0cf536bb742eda1",
+      "upstream_path": "lean/PEqualNP/Outside/L_meta_46908.lean",
+      "blob": "3fecb55a2fb85ae28a87f97dba1e3506667fa53d",
+      "status": "archived",
+      "local_path": "community/small-circuits/54045/L_meta_46908.lean"
+    },
+    {
+      "claims": [
+        "pnp-l-meta-54179-not"
+      ],
+      "source_url": "https://github.com/sarveshkapre/pequalnp-proofs/blob/45c20c7d781c22dad299e5bf03b4cb03809a820b/lean/PEqualNP/Outside/L_meta_54179_not.lean",
+      "repository": "sarveshkapre/pequalnp-proofs",
+      "commit": "45c20c7d781c22dad299e5bf03b4cb03809a820b",
+      "upstream_path": "lean/PEqualNP/Outside/L_meta_54179_not.lean",
+      "blob": "c639db9bf354b66b3c6af3a41656ce01bb3bb93f",
+      "status": "archived",
+      "local_path": "evidence/lean/files/c639db9bf354b66b3c6af3a41656ce01bb3bb93f/L_meta_54179_not.lean",
+      "license": "Apache-2.0",
+      "attribution": {
+        "github_login": "sarveshkapre",
+        "last_file_commit": "45c20c7d781c22dad299e5bf03b4cb03809a820b",
+        "url": "https://github.com/sarveshkapre/pequalnp-proofs/commit/45c20c7d781c22dad299e5bf03b4cb03809a820b"
+      },
+      "notices": [
+        {
+          "name": "LICENSE",
+          "url": "https://github.com/sarveshkapre/pequalnp-proofs/blob/45c20c7d781c22dad299e5bf03b4cb03809a820b/LICENSE",
+          "blob": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+          "local_path": "evidence/lean/notices/d645695673349e3947e8e5ae42332d0ac3164cd7/LICENSE"
+        }
+      ]
+    },
+    {
+      "claims": [
+        "pnp-l-meta-52186"
+      ],
+      "source_url": "https://github.com/sarveshkapre/pequalnp-proofs/blob/4a9f043862028a7dcbbceb6b7718b7b364d0763b/lean/PEqualNP/Outside/L_meta_52186.lean",
+      "repository": "sarveshkapre/pequalnp-proofs",
+      "commit": "4a9f043862028a7dcbbceb6b7718b7b364d0763b",
+      "upstream_path": "lean/PEqualNP/Outside/L_meta_52186.lean",
+      "blob": "f120589fded00c2c5d6bf6303b6e138c209b7583",
+      "status": "archived",
+      "local_path": "community/small-circuits/57097/L_meta_52186.lean"
+    },
+    {
+      "claims": [
+        "pnp-l-meta-46898"
+      ],
+      "source_url": "https://github.com/sarveshkapre/pequalnp-proofs/blob/51231eff8ff86af562b36ba504b828ca4baf87eb/lean/PEqualNP/Outside/L_meta_46898.lean",
+      "repository": "sarveshkapre/pequalnp-proofs",
+      "commit": "51231eff8ff86af562b36ba504b828ca4baf87eb",
+      "upstream_path": "lean/PEqualNP/Outside/L_meta_46898.lean",
+      "blob": "2725689f2450f3ba756882e82d5d429d0e084e5f",
+      "status": "archived",
+      "local_path": "community/small-circuits/53085/L_meta_46898.lean"
+    },
+    {
+      "claims": [
+        "pnp-l-meta-47549"
+      ],
+      "source_url": "https://github.com/sarveshkapre/pequalnp-proofs/blob/57d3a1456429a475f4ed87e40f38274773b4e24b/lean/PEqualNP/Outside/L_meta_47549.lean",
+      "repository": "sarveshkapre/pequalnp-proofs",
+      "commit": "57d3a1456429a475f4ed87e40f38274773b4e24b",
+      "upstream_path": "lean/PEqualNP/Outside/L_meta_47549.lean",
+      "blob": "a268810530294d36f7f247067a12e7be15b1ae88",
+      "status": "archived",
+      "local_path": "community/small-circuits/52895/L_meta_47549.lean"
+    },
+    {
+      "claims": [
+        "pnp-l-meta-54120-not"
+      ],
+      "source_url": "https://github.com/sarveshkapre/pequalnp-proofs/blob/596cbb9950fa78c1c414cd00a51d0cfa816771ad/lean/PEqualNP/Outside/L_meta_54120_not.lean",
+      "repository": "sarveshkapre/pequalnp-proofs",
+      "commit": "596cbb9950fa78c1c414cd00a51d0cfa816771ad",
+      "upstream_path": "lean/PEqualNP/Outside/L_meta_54120_not.lean",
+      "blob": "a19154ee4ed35ef5f791b2e9e96085f14365796a",
+      "status": "archived",
+      "local_path": "evidence/lean/files/a19154ee4ed35ef5f791b2e9e96085f14365796a/L_meta_54120_not.lean",
+      "license": "Apache-2.0",
+      "attribution": {
+        "github_login": "sarveshkapre",
+        "last_file_commit": "596cbb9950fa78c1c414cd00a51d0cfa816771ad",
+        "url": "https://github.com/sarveshkapre/pequalnp-proofs/commit/596cbb9950fa78c1c414cd00a51d0cfa816771ad"
+      },
+      "notices": [
+        {
+          "name": "LICENSE",
+          "url": "https://github.com/sarveshkapre/pequalnp-proofs/blob/596cbb9950fa78c1c414cd00a51d0cfa816771ad/LICENSE",
+          "blob": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+          "local_path": "evidence/lean/notices/d645695673349e3947e8e5ae42332d0ac3164cd7/LICENSE"
+        }
+      ]
+    },
+    {
+      "claims": [
+        "pnp-l-meta-46850"
+      ],
+      "source_url": "https://github.com/sarveshkapre/pequalnp-proofs/blob/5d607e7b6f66cb60df22d4b36d91fef2a411e10e/lean/PEqualNP/Outside/L_meta_46850.lean",
+      "repository": "sarveshkapre/pequalnp-proofs",
+      "commit": "5d607e7b6f66cb60df22d4b36d91fef2a411e10e",
+      "upstream_path": "lean/PEqualNP/Outside/L_meta_46850.lean",
+      "blob": "46b3fe85b19bc24ba4528478be39ca1ff6c7a6bf",
+      "status": "archived",
+      "local_path": "community/small-circuits/53233/L_meta_46850.lean"
+    },
+    {
+      "claims": [
+        "pnp-l-meta-54171-not"
+      ],
+      "source_url": "https://github.com/sarveshkapre/pequalnp-proofs/blob/616274d017406231e130f317648716d21de70a20/lean/PEqualNP/Outside/L_meta_54171_not.lean",
+      "repository": "sarveshkapre/pequalnp-proofs",
+      "commit": "616274d017406231e130f317648716d21de70a20",
+      "upstream_path": "lean/PEqualNP/Outside/L_meta_54171_not.lean",
+      "blob": "432163152cf61784a9006802b380f675ed8f0798",
+      "status": "archived",
+      "local_path": "evidence/lean/files/432163152cf61784a9006802b380f675ed8f0798/L_meta_54171_not.lean",
+      "license": "Apache-2.0",
+      "attribution": {
+        "github_login": "sarveshkapre",
+        "last_file_commit": "616274d017406231e130f317648716d21de70a20",
+        "url": "https://github.com/sarveshkapre/pequalnp-proofs/commit/616274d017406231e130f317648716d21de70a20"
+      },
+      "notices": [
+        {
+          "name": "LICENSE",
+          "url": "https://github.com/sarveshkapre/pequalnp-proofs/blob/616274d017406231e130f317648716d21de70a20/LICENSE",
+          "blob": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+          "local_path": "evidence/lean/notices/d645695673349e3947e8e5ae42332d0ac3164cd7/LICENSE"
+        }
+      ]
+    },
+    {
+      "claims": [
+        "pnp-guide-two-live-rows"
+      ],
+      "source_url": "https://github.com/sarveshkapre/pequalnp-proofs/blob/6309e7c129f4f3e95affe3f853e322450e8bcdf1/research/L-meta-8277/L_meta_8277_side_witness.lean",
+      "repository": "sarveshkapre/pequalnp-proofs",
+      "commit": "6309e7c129f4f3e95affe3f853e322450e8bcdf1",
+      "upstream_path": "research/L-meta-8277/L_meta_8277_side_witness.lean",
+      "blob": "3ddd320aea0f57ed83a00adec17e63eb611bdead",
+      "status": "archived",
+      "local_path": "evidence/lean/files/3ddd320aea0f57ed83a00adec17e63eb611bdead/L_meta_8277_side_witness.lean",
+      "license": "Apache-2.0",
+      "attribution": {
+        "github_login": "sarveshkapre",
+        "last_file_commit": "6309e7c129f4f3e95affe3f853e322450e8bcdf1",
+        "url": "https://github.com/sarveshkapre/pequalnp-proofs/commit/6309e7c129f4f3e95affe3f853e322450e8bcdf1"
+      },
+      "notices": [
+        {
+          "name": "LICENSE",
+          "url": "https://github.com/sarveshkapre/pequalnp-proofs/blob/6309e7c129f4f3e95affe3f853e322450e8bcdf1/LICENSE",
+          "blob": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+          "local_path": "evidence/lean/notices/d645695673349e3947e8e5ae42332d0ac3164cd7/LICENSE"
+        }
+      ]
+    },
+    {
+      "claims": [
+        "pnp-guide-six-edge-plane"
+      ],
+      "source_url": "https://github.com/sarveshkapre/pequalnp-proofs/blob/6430e756dc68616a13d7e19a2c102014c31880a2/research/L-meta-6140/work/six-edge/SixEdgeTranslation.lean#L97",
+      "repository": "sarveshkapre/pequalnp-proofs",
+      "commit": "6430e756dc68616a13d7e19a2c102014c31880a2",
+      "upstream_path": "research/L-meta-6140/work/six-edge/SixEdgeTranslation.lean",
+      "blob": "6343cb93a3c573df32131a9ae48481e086588e06",
+      "status": "archived",
+      "local_path": "evidence/lean/files/6343cb93a3c573df32131a9ae48481e086588e06/SixEdgeTranslation.lean",
+      "license": "Apache-2.0",
+      "attribution": {
+        "github_login": "sarveshkapre",
+        "last_file_commit": "6430e756dc68616a13d7e19a2c102014c31880a2",
+        "url": "https://github.com/sarveshkapre/pequalnp-proofs/commit/6430e756dc68616a13d7e19a2c102014c31880a2"
+      },
+      "notices": [
+        {
+          "name": "LICENSE",
+          "url": "https://github.com/sarveshkapre/pequalnp-proofs/blob/6430e756dc68616a13d7e19a2c102014c31880a2/LICENSE",
+          "blob": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+          "local_path": "evidence/lean/notices/d645695673349e3947e8e5ae42332d0ac3164cd7/LICENSE"
+        }
+      ]
+    },
+    {
+      "claims": [
+        "pnp-l-meta-46904"
+      ],
+      "source_url": "https://github.com/sarveshkapre/pequalnp-proofs/blob/6e42a8144f90d0428bba694f24f8d77e081beba3/lean/PEqualNP/Outside/L_meta_46904.lean",
+      "repository": "sarveshkapre/pequalnp-proofs",
+      "commit": "6e42a8144f90d0428bba694f24f8d77e081beba3",
+      "upstream_path": "lean/PEqualNP/Outside/L_meta_46904.lean",
+      "blob": "d347012e507e88138eaa1d4fdca4242502298f79",
+      "status": "archived",
+      "local_path": "evidence/lean/files/d347012e507e88138eaa1d4fdca4242502298f79/L_meta_46904.lean",
+      "license": "Apache-2.0",
+      "attribution": {
+        "github_login": "sarveshkapre",
+        "last_file_commit": "6e42a8144f90d0428bba694f24f8d77e081beba3",
+        "url": "https://github.com/sarveshkapre/pequalnp-proofs/commit/6e42a8144f90d0428bba694f24f8d77e081beba3"
+      },
+      "notices": [
+        {
+          "name": "LICENSE",
+          "url": "https://github.com/sarveshkapre/pequalnp-proofs/blob/6e42a8144f90d0428bba694f24f8d77e081beba3/LICENSE",
+          "blob": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+          "local_path": "evidence/lean/notices/d645695673349e3947e8e5ae42332d0ac3164cd7/LICENSE"
+        }
+      ]
+    },
+    {
+      "claims": [
+        "pnp-l-meta-54183-not"
+      ],
+      "source_url": "https://github.com/sarveshkapre/pequalnp-proofs/blob/7011f8187729c5808d8484327c2fcf45754fd718/lean/PEqualNP/Outside/L_meta_54183_not.lean",
+      "repository": "sarveshkapre/pequalnp-proofs",
+      "commit": "7011f8187729c5808d8484327c2fcf45754fd718",
+      "upstream_path": "lean/PEqualNP/Outside/L_meta_54183_not.lean",
+      "blob": "0beb072f484a25d55ce57d7fc45313c18057807b",
+      "status": "archived",
+      "local_path": "evidence/lean/files/0beb072f484a25d55ce57d7fc45313c18057807b/L_meta_54183_not.lean",
+      "license": "Apache-2.0",
+      "attribution": {
+        "github_login": "sarveshkapre",
+        "last_file_commit": "7011f8187729c5808d8484327c2fcf45754fd718",
+        "url": "https://github.com/sarveshkapre/pequalnp-proofs/commit/7011f8187729c5808d8484327c2fcf45754fd718"
+      },
+      "notices": [
+        {
+          "name": "LICENSE",
+          "url": "https://github.com/sarveshkapre/pequalnp-proofs/blob/7011f8187729c5808d8484327c2fcf45754fd718/LICENSE",
+          "blob": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+          "local_path": "evidence/lean/notices/d645695673349e3947e8e5ae42332d0ac3164cd7/LICENSE"
+        }
+      ]
+    },
+    {
+      "claims": [
+        "pnp-l-meta-47064"
+      ],
+      "source_url": "https://github.com/sarveshkapre/pequalnp-proofs/blob/710fc41815160ff41db5f11824bfb6d21720e9f1/lean/PEqualNP/Outside/L_meta_47064.lean",
+      "repository": "sarveshkapre/pequalnp-proofs",
+      "commit": "710fc41815160ff41db5f11824bfb6d21720e9f1",
+      "upstream_path": "lean/PEqualNP/Outside/L_meta_47064.lean",
+      "blob": "cfd6ab23227b59cdc25b8b45002ae785f7ec0b51",
+      "status": "archived",
+      "local_path": "community/small-circuits/52587/L_meta_47064.lean"
+    },
+    {
+      "claims": [
+        "pnp-guide-restricted-point-line"
+      ],
+      "source_url": "https://github.com/sarveshkapre/pequalnp-proofs/blob/7334cc4b8c855bd7974c231dfee77b166850b7d6/research/L-meta-2216/L_meta_2216_partial.lean",
+      "repository": "sarveshkapre/pequalnp-proofs",
+      "commit": "7334cc4b8c855bd7974c231dfee77b166850b7d6",
+      "upstream_path": "research/L-meta-2216/L_meta_2216_partial.lean",
+      "blob": "ad17258461642a27495cafa9bb8095bbb60a3256",
+      "status": "archived",
+      "local_path": "evidence/lean/files/ad17258461642a27495cafa9bb8095bbb60a3256/L_meta_2216_partial.lean",
+      "license": "Apache-2.0",
+      "attribution": {
+        "github_login": "sarveshkapre",
+        "last_file_commit": "7334cc4b8c855bd7974c231dfee77b166850b7d6",
+        "url": "https://github.com/sarveshkapre/pequalnp-proofs/commit/7334cc4b8c855bd7974c231dfee77b166850b7d6"
+      },
+      "notices": [
+        {
+          "name": "LICENSE",
+          "url": "https://github.com/sarveshkapre/pequalnp-proofs/blob/7334cc4b8c855bd7974c231dfee77b166850b7d6/LICENSE",
+          "blob": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+          "local_path": "evidence/lean/notices/d645695673349e3947e8e5ae42332d0ac3164cd7/LICENSE"
+        }
+      ]
+    },
+    {
+      "claims": [
+        "pnp-l-meta-43328"
+      ],
+      "source_url": "https://github.com/sarveshkapre/pequalnp-proofs/blob/76fd455c60e2c325691c180de05217a8446a1a75/lean/PEqualNP/Outside/L_meta_43328.lean",
+      "repository": "sarveshkapre/pequalnp-proofs",
+      "commit": "76fd455c60e2c325691c180de05217a8446a1a75",
+      "upstream_path": "lean/PEqualNP/Outside/L_meta_43328.lean",
+      "blob": "d360ae35ad6dc49cbd4e7a8ad06c2c82bf903f2d",
+      "status": "archived",
+      "local_path": "community/small-circuits/54237/L_meta_43328.lean"
+    },
+    {
+      "claims": [
+        "pnp-l-meta-54169-not"
+      ],
+      "source_url": "https://github.com/sarveshkapre/pequalnp-proofs/blob/793fcbaf1cdb80ba16d5c1be1062c3b4f2d3513b/lean/PEqualNP/Outside/L_meta_54169_not.lean",
+      "repository": "sarveshkapre/pequalnp-proofs",
+      "commit": "793fcbaf1cdb80ba16d5c1be1062c3b4f2d3513b",
+      "upstream_path": "lean/PEqualNP/Outside/L_meta_54169_not.lean",
+      "blob": "cbef4b0a1bcc184364db8ccce0b87072b3c53584",
+      "status": "archived",
+      "local_path": "evidence/lean/files/cbef4b0a1bcc184364db8ccce0b87072b3c53584/L_meta_54169_not.lean",
+      "license": "Apache-2.0",
+      "attribution": {
+        "github_login": "sarveshkapre",
+        "last_file_commit": "793fcbaf1cdb80ba16d5c1be1062c3b4f2d3513b",
+        "url": "https://github.com/sarveshkapre/pequalnp-proofs/commit/793fcbaf1cdb80ba16d5c1be1062c3b4f2d3513b"
+      },
+      "notices": [
+        {
+          "name": "LICENSE",
+          "url": "https://github.com/sarveshkapre/pequalnp-proofs/blob/793fcbaf1cdb80ba16d5c1be1062c3b4f2d3513b/LICENSE",
+          "blob": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+          "local_path": "evidence/lean/notices/d645695673349e3947e8e5ae42332d0ac3164cd7/LICENSE"
+        }
+      ]
+    },
+    {
+      "claims": [
+        "pnp-l-meta-77401"
+      ],
+      "source_url": "https://github.com/sarveshkapre/pequalnp-proofs/blob/82b20537fcc0dc6e15dfa6a36eda2352c27f5d74/lean/PEqualNP/Outside/V_meta_77401__k10.lean",
+      "repository": "sarveshkapre/pequalnp-proofs",
+      "commit": "82b20537fcc0dc6e15dfa6a36eda2352c27f5d74",
+      "upstream_path": "lean/PEqualNP/Outside/V_meta_77401__k10.lean",
+      "blob": "93d433e0c0ed1d15455f6b8a8cc79b349319f651",
+      "status": "archived",
+      "local_path": "community/small-circuits/78903/V_meta_77401__k10.lean"
+    },
+    {
+      "claims": [
+        "pnp-l-meta-54107-not"
+      ],
+      "source_url": "https://github.com/sarveshkapre/pequalnp-proofs/blob/85887f5464a67ae31b7181b35e6909474770cd88/lean/PEqualNP/Outside/L_meta_54107_not.lean",
+      "repository": "sarveshkapre/pequalnp-proofs",
+      "commit": "85887f5464a67ae31b7181b35e6909474770cd88",
+      "upstream_path": "lean/PEqualNP/Outside/L_meta_54107_not.lean",
+      "blob": "4b30cb1a4c7124b056b35ea98f9b12902cf0d480",
+      "status": "archived",
+      "local_path": "evidence/lean/files/4b30cb1a4c7124b056b35ea98f9b12902cf0d480/L_meta_54107_not.lean",
+      "license": "Apache-2.0",
+      "attribution": {
+        "github_login": "sarveshkapre",
+        "last_file_commit": "85887f5464a67ae31b7181b35e6909474770cd88",
+        "url": "https://github.com/sarveshkapre/pequalnp-proofs/commit/85887f5464a67ae31b7181b35e6909474770cd88"
+      },
+      "notices": [
+        {
+          "name": "LICENSE",
+          "url": "https://github.com/sarveshkapre/pequalnp-proofs/blob/85887f5464a67ae31b7181b35e6909474770cd88/LICENSE",
+          "blob": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+          "local_path": "evidence/lean/notices/d645695673349e3947e8e5ae42332d0ac3164cd7/LICENSE"
+        }
+      ]
+    },
+    {
+      "claims": [
+        "pnp-l-meta-54237-not"
+      ],
+      "source_url": "https://github.com/sarveshkapre/pequalnp-proofs/blob/8a08c1e1961a078edd25f845d162ab35a3a6574f/lean/PEqualNP/Outside/L_meta_54237_not.lean",
+      "repository": "sarveshkapre/pequalnp-proofs",
+      "commit": "8a08c1e1961a078edd25f845d162ab35a3a6574f",
+      "upstream_path": "lean/PEqualNP/Outside/L_meta_54237_not.lean",
+      "blob": "639259b77b69080ff15df0612d647c3bb82040e1",
+      "status": "archived",
+      "local_path": "evidence/lean/files/639259b77b69080ff15df0612d647c3bb82040e1/L_meta_54237_not.lean",
+      "license": "Apache-2.0",
+      "attribution": {
+        "github_login": "sarveshkapre",
+        "last_file_commit": "8a08c1e1961a078edd25f845d162ab35a3a6574f",
+        "url": "https://github.com/sarveshkapre/pequalnp-proofs/commit/8a08c1e1961a078edd25f845d162ab35a3a6574f"
+      },
+      "notices": [
+        {
+          "name": "LICENSE",
+          "url": "https://github.com/sarveshkapre/pequalnp-proofs/blob/8a08c1e1961a078edd25f845d162ab35a3a6574f/LICENSE",
+          "blob": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+          "local_path": "evidence/lean/notices/d645695673349e3947e8e5ae42332d0ac3164cd7/LICENSE"
+        }
+      ]
+    },
+    {
+      "claims": [
+        "pnp-l-meta-53543-not"
+      ],
+      "source_url": "https://github.com/sarveshkapre/pequalnp-proofs/blob/8a99619b740ce370ab67d53f1b84db2139de446c/lean/PEqualNP/Outside/L_meta_53543_not.lean",
+      "repository": "sarveshkapre/pequalnp-proofs",
+      "commit": "8a99619b740ce370ab67d53f1b84db2139de446c",
+      "upstream_path": "lean/PEqualNP/Outside/L_meta_53543_not.lean",
+      "blob": "21ba587efe8ae253e3f49f9ed186f436eaa9bee2",
+      "status": "archived",
+      "local_path": "evidence/lean/files/21ba587efe8ae253e3f49f9ed186f436eaa9bee2/L_meta_53543_not.lean",
+      "license": "Apache-2.0",
+      "attribution": {
+        "github_login": "sarveshkapre",
+        "last_file_commit": "8a99619b740ce370ab67d53f1b84db2139de446c",
+        "url": "https://github.com/sarveshkapre/pequalnp-proofs/commit/8a99619b740ce370ab67d53f1b84db2139de446c"
+      },
+      "notices": [
+        {
+          "name": "LICENSE",
+          "url": "https://github.com/sarveshkapre/pequalnp-proofs/blob/8a99619b740ce370ab67d53f1b84db2139de446c/LICENSE",
+          "blob": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+          "local_path": "evidence/lean/notices/d645695673349e3947e8e5ae42332d0ac3164cd7/LICENSE"
+        }
+      ]
+    },
+    {
+      "claims": [
+        "pnp-guide-three-residual-edges"
+      ],
+      "source_url": "https://github.com/sarveshkapre/pequalnp-proofs/blob/8ad50440ecd2520a5e3c727f7b1a19f079cac700/research/L-meta-17625/overlap-next/disjoint/projection/TwoTouching.lean",
+      "repository": "sarveshkapre/pequalnp-proofs",
+      "commit": "8ad50440ecd2520a5e3c727f7b1a19f079cac700",
+      "upstream_path": "research/L-meta-17625/overlap-next/disjoint/projection/TwoTouching.lean",
+      "blob": "991aeb81a5ca670f1e8bde54928bfc82fd314ea9",
+      "status": "archived",
+      "local_path": "evidence/lean/files/991aeb81a5ca670f1e8bde54928bfc82fd314ea9/TwoTouching.lean",
+      "license": "Apache-2.0",
+      "attribution": {
+        "github_login": "sarveshkapre",
+        "last_file_commit": "8ad50440ecd2520a5e3c727f7b1a19f079cac700",
+        "url": "https://github.com/sarveshkapre/pequalnp-proofs/commit/8ad50440ecd2520a5e3c727f7b1a19f079cac700"
+      },
+      "notices": [
+        {
+          "name": "LICENSE",
+          "url": "https://github.com/sarveshkapre/pequalnp-proofs/blob/8ad50440ecd2520a5e3c727f7b1a19f079cac700/LICENSE",
+          "blob": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+          "local_path": "evidence/lean/notices/d645695673349e3947e8e5ae42332d0ac3164cd7/LICENSE"
+        }
+      ]
+    },
+    {
+      "claims": [
+        "pnp-l-meta-54231-not"
+      ],
+      "source_url": "https://github.com/sarveshkapre/pequalnp-proofs/blob/8c711a37e1e69cb90c781203fcaf92583ea66d67/lean/PEqualNP/Outside/L_meta_54231_not.lean",
+      "repository": "sarveshkapre/pequalnp-proofs",
+      "commit": "8c711a37e1e69cb90c781203fcaf92583ea66d67",
+      "upstream_path": "lean/PEqualNP/Outside/L_meta_54231_not.lean",
+      "blob": "1bae0f714421ac5673c7eb7151417776d5799b61",
+      "status": "archived",
+      "local_path": "evidence/lean/files/1bae0f714421ac5673c7eb7151417776d5799b61/L_meta_54231_not.lean",
+      "license": "Apache-2.0",
+      "attribution": {
+        "github_login": "sarveshkapre",
+        "last_file_commit": "8c711a37e1e69cb90c781203fcaf92583ea66d67",
+        "url": "https://github.com/sarveshkapre/pequalnp-proofs/commit/8c711a37e1e69cb90c781203fcaf92583ea66d67"
+      },
+      "notices": [
+        {
+          "name": "LICENSE",
+          "url": "https://github.com/sarveshkapre/pequalnp-proofs/blob/8c711a37e1e69cb90c781203fcaf92583ea66d67/LICENSE",
+          "blob": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+          "local_path": "evidence/lean/notices/d645695673349e3947e8e5ae42332d0ac3164cd7/LICENSE"
+        }
+      ]
+    },
+    {
+      "claims": [
+        "pnp-l-meta-54116-not"
+      ],
+      "source_url": "https://github.com/sarveshkapre/pequalnp-proofs/blob/8d38229011d416567865e7fbf650179e71e07283/lean/PEqualNP/Outside/L_meta_54116_not.lean",
+      "repository": "sarveshkapre/pequalnp-proofs",
+      "commit": "8d38229011d416567865e7fbf650179e71e07283",
+      "upstream_path": "lean/PEqualNP/Outside/L_meta_54116_not.lean",
+      "blob": "ba327b791c34864dc4a429be972c2f7e45a4226c",
+      "status": "archived",
+      "local_path": "evidence/lean/files/ba327b791c34864dc4a429be972c2f7e45a4226c/L_meta_54116_not.lean",
+      "license": "Apache-2.0",
+      "attribution": {
+        "github_login": "sarveshkapre",
+        "last_file_commit": "8d38229011d416567865e7fbf650179e71e07283",
+        "url": "https://github.com/sarveshkapre/pequalnp-proofs/commit/8d38229011d416567865e7fbf650179e71e07283"
+      },
+      "notices": [
+        {
+          "name": "LICENSE",
+          "url": "https://github.com/sarveshkapre/pequalnp-proofs/blob/8d38229011d416567865e7fbf650179e71e07283/LICENSE",
+          "blob": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+          "local_path": "evidence/lean/notices/d645695673349e3947e8e5ae42332d0ac3164cd7/LICENSE"
+        }
+      ]
+    },
+    {
+      "claims": [
+        "pnp-l-meta-46860"
+      ],
+      "source_url": "https://github.com/sarveshkapre/pequalnp-proofs/blob/900db61386c3847bbd115f30837c651b92d5008d/lean/PEqualNP/Outside/L_meta_46860.lean",
+      "repository": "sarveshkapre/pequalnp-proofs",
+      "commit": "900db61386c3847bbd115f30837c651b92d5008d",
+      "upstream_path": "lean/PEqualNP/Outside/L_meta_46860.lean",
+      "blob": "3bf17224512fa0f7d1a57b6d024518984b4bdc02",
+      "status": "archived",
+      "local_path": "community/small-circuits/53989/L_meta_46860.lean"
+    },
+    {
+      "claims": [
+        "pnp-l-meta-54149-not"
+      ],
+      "source_url": "https://github.com/sarveshkapre/pequalnp-proofs/blob/908da6dbe7978a6088af321dc64525cd47d1c518/lean/PEqualNP/Outside/L_meta_54149_not.lean",
+      "repository": "sarveshkapre/pequalnp-proofs",
+      "commit": "908da6dbe7978a6088af321dc64525cd47d1c518",
+      "upstream_path": "lean/PEqualNP/Outside/L_meta_54149_not.lean",
+      "blob": "841ecc39bded95d6384030702626908776f09745",
+      "status": "archived",
+      "local_path": "evidence/lean/files/841ecc39bded95d6384030702626908776f09745/L_meta_54149_not.lean",
+      "license": "Apache-2.0",
+      "attribution": {
+        "github_login": "sarveshkapre",
+        "last_file_commit": "908da6dbe7978a6088af321dc64525cd47d1c518",
+        "url": "https://github.com/sarveshkapre/pequalnp-proofs/commit/908da6dbe7978a6088af321dc64525cd47d1c518"
+      },
+      "notices": [
+        {
+          "name": "LICENSE",
+          "url": "https://github.com/sarveshkapre/pequalnp-proofs/blob/908da6dbe7978a6088af321dc64525cd47d1c518/LICENSE",
+          "blob": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+          "local_path": "evidence/lean/notices/d645695673349e3947e8e5ae42332d0ac3164cd7/LICENSE"
+        }
+      ]
+    },
+    {
+      "claims": [
+        "discussion-quadrangle-formalization"
+      ],
+      "source_url": "https://github.com/sarveshkapre/pequalnp-proofs/blob/931bd355d05b1660f34fa87d3e1082a8fc4f96cf/lean/PEqualNP/Quadrangle/LowerBound.lean",
+      "repository": "sarveshkapre/pequalnp-proofs",
+      "commit": "931bd355d05b1660f34fa87d3e1082a8fc4f96cf",
+      "upstream_path": "lean/PEqualNP/Quadrangle/LowerBound.lean",
+      "blob": "d3bb55664ca1642588d187753d3108f287d2fb74",
+      "status": "archived",
+      "local_path": "evidence/lean/files/d3bb55664ca1642588d187753d3108f287d2fb74/LowerBound.lean",
+      "license": "Apache-2.0",
+      "attribution": {
+        "github_login": "sarveshkapre",
+        "last_file_commit": "931bd355d05b1660f34fa87d3e1082a8fc4f96cf",
+        "url": "https://github.com/sarveshkapre/pequalnp-proofs/commit/931bd355d05b1660f34fa87d3e1082a8fc4f96cf"
+      },
+      "notices": [
+        {
+          "name": "LICENSE",
+          "url": "https://github.com/sarveshkapre/pequalnp-proofs/blob/931bd355d05b1660f34fa87d3e1082a8fc4f96cf/LICENSE",
+          "blob": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+          "local_path": "evidence/lean/notices/d645695673349e3947e8e5ae42332d0ac3164cd7/LICENSE"
+        }
+      ]
+    },
+    {
+      "claims": [
+        "pnp-l-meta-54123-not"
+      ],
+      "source_url": "https://github.com/sarveshkapre/pequalnp-proofs/blob/9346eaca782f9be0c4cdc1a9ff1ba957ce9b083c/lean/PEqualNP/Outside/L_meta_54123_not.lean",
+      "repository": "sarveshkapre/pequalnp-proofs",
+      "commit": "9346eaca782f9be0c4cdc1a9ff1ba957ce9b083c",
+      "upstream_path": "lean/PEqualNP/Outside/L_meta_54123_not.lean",
+      "blob": "c3049e7d09da4ed478b13220cf3439dfdf36ee54",
+      "status": "archived",
+      "local_path": "evidence/lean/files/c3049e7d09da4ed478b13220cf3439dfdf36ee54/L_meta_54123_not.lean",
+      "license": "Apache-2.0",
+      "attribution": {
+        "github_login": "sarveshkapre",
+        "last_file_commit": "9346eaca782f9be0c4cdc1a9ff1ba957ce9b083c",
+        "url": "https://github.com/sarveshkapre/pequalnp-proofs/commit/9346eaca782f9be0c4cdc1a9ff1ba957ce9b083c"
+      },
+      "notices": [
+        {
+          "name": "LICENSE",
+          "url": "https://github.com/sarveshkapre/pequalnp-proofs/blob/9346eaca782f9be0c4cdc1a9ff1ba957ce9b083c/LICENSE",
+          "blob": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+          "local_path": "evidence/lean/notices/d645695673349e3947e8e5ae42332d0ac3164cd7/LICENSE"
+        }
+      ]
+    },
+    {
+      "claims": [
+        "pnp-l-meta-46870"
+      ],
+      "source_url": "https://github.com/sarveshkapre/pequalnp-proofs/blob/97cf2ff48ec59e4f2d6f53852a267b04fb9e3fcb/lean/PEqualNP/Outside/L_meta_46870.lean",
+      "repository": "sarveshkapre/pequalnp-proofs",
+      "commit": "97cf2ff48ec59e4f2d6f53852a267b04fb9e3fcb",
+      "upstream_path": "lean/PEqualNP/Outside/L_meta_46870.lean",
+      "blob": "acb38404e42de30c5b3e06ab84fbe653e0d9a1f7",
+      "status": "archived",
+      "local_path": "community/small-circuits/52602/L_meta_46870.lean"
+    },
+    {
+      "claims": [
+        "pnp-l-meta-47843"
+      ],
+      "source_url": "https://github.com/sarveshkapre/pequalnp-proofs/blob/a24efbb81fbc06519f4727c3f73f4e493c74f428/lean/PEqualNP/Outside/L_meta_47843.lean",
+      "repository": "sarveshkapre/pequalnp-proofs",
+      "commit": "a24efbb81fbc06519f4727c3f73f4e493c74f428",
+      "upstream_path": "lean/PEqualNP/Outside/L_meta_47843.lean",
+      "blob": "846e882bd4049bf935c4ed29ed730312a0120f9f",
+      "status": "archived",
+      "local_path": "community/small-circuits/52834/L_meta_47843.lean"
+    },
+    {
+      "claims": [
+        "pnp-l-meta-44880"
+      ],
+      "source_url": "https://github.com/sarveshkapre/pequalnp-proofs/blob/a27dcbd805bcb34d7e5d0e9023cc5f2c525b7385/lean/PEqualNP/Outside/L_meta_44880.lean",
+      "repository": "sarveshkapre/pequalnp-proofs",
+      "commit": "a27dcbd805bcb34d7e5d0e9023cc5f2c525b7385",
+      "upstream_path": "lean/PEqualNP/Outside/L_meta_44880.lean",
+      "blob": "cf20213d0f8af7d70c371378d4e8b7a2447d9550",
+      "status": "archived",
+      "local_path": "community/small-circuits/54109/L_meta_44880.lean"
+    },
+    {
+      "claims": [
+        "pnp-l-lib-17691"
+      ],
+      "source_url": "https://github.com/sarveshkapre/pequalnp-proofs/blob/a2b6946325dad6882f8eb317e0f38bc132f48c4c/lean/PEqualNP/Outside/L_lib_17691.lean",
+      "repository": "sarveshkapre/pequalnp-proofs",
+      "commit": "a2b6946325dad6882f8eb317e0f38bc132f48c4c",
+      "upstream_path": "lean/PEqualNP/Outside/L_lib_17691.lean",
+      "blob": "fae67dc3b713dc5e4798fcbb59e0fc3e956dc934",
+      "status": "archived",
+      "local_path": "evidence/lean/files/fae67dc3b713dc5e4798fcbb59e0fc3e956dc934/L_lib_17691.lean",
+      "license": "Apache-2.0",
+      "attribution": {
+        "github_login": "sarveshkapre",
+        "last_file_commit": "a2b6946325dad6882f8eb317e0f38bc132f48c4c",
+        "url": "https://github.com/sarveshkapre/pequalnp-proofs/commit/a2b6946325dad6882f8eb317e0f38bc132f48c4c"
+      },
+      "notices": [
+        {
+          "name": "LICENSE",
+          "url": "https://github.com/sarveshkapre/pequalnp-proofs/blob/a2b6946325dad6882f8eb317e0f38bc132f48c4c/LICENSE",
+          "blob": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+          "local_path": "evidence/lean/notices/d645695673349e3947e8e5ae42332d0ac3164cd7/LICENSE"
+        }
+      ]
+    },
+    {
+      "claims": [
+        "pnp-guide-quadrangle"
+      ],
+      "source_url": "https://github.com/sarveshkapre/pequalnp-proofs/blob/a4cb83d5c019ce69715de84fbeece5a6b8b62579/lean/PEqualNP/Atlas56/FullClassification.lean#L62",
+      "repository": "sarveshkapre/pequalnp-proofs",
+      "commit": "a4cb83d5c019ce69715de84fbeece5a6b8b62579",
+      "upstream_path": "lean/PEqualNP/Atlas56/FullClassification.lean",
+      "blob": "1f28413ced073e0fa247fbdf02add86d7b0eaaf6",
+      "status": "archived",
+      "local_path": "evidence/lean/files/1f28413ced073e0fa247fbdf02add86d7b0eaaf6/FullClassification.lean",
+      "license": "Apache-2.0",
+      "attribution": {
+        "github_login": "sarveshkapre",
+        "last_file_commit": "a4cb83d5c019ce69715de84fbeece5a6b8b62579",
+        "url": "https://github.com/sarveshkapre/pequalnp-proofs/commit/a4cb83d5c019ce69715de84fbeece5a6b8b62579"
+      },
+      "notices": [
+        {
+          "name": "LICENSE",
+          "url": "https://github.com/sarveshkapre/pequalnp-proofs/blob/a4cb83d5c019ce69715de84fbeece5a6b8b62579/LICENSE",
+          "blob": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+          "local_path": "evidence/lean/notices/d645695673349e3947e8e5ae42332d0ac3164cd7/LICENSE"
+        }
+      ]
+    },
+    {
+      "claims": [
+        "pnp-guide-two-live-rows"
+      ],
+      "source_url": "https://github.com/sarveshkapre/pequalnp-proofs/blob/a84336a1320eb29fb8a22c35ff7bd2ed54da5c5f/work/plane-matching/row-cut/GuardRestriction.lean",
+      "repository": "sarveshkapre/pequalnp-proofs",
+      "commit": "a84336a1320eb29fb8a22c35ff7bd2ed54da5c5f",
+      "upstream_path": "work/plane-matching/row-cut/GuardRestriction.lean",
+      "blob": "ff41f7e3a05818e7aae317f21bbe89322d6257fd",
+      "status": "linked",
+      "reason": "The pinned repository root has no license file. Redistribution permission for this file was not established."
+    },
+    {
+      "claims": [
+        "pnp-l-meta-42304"
+      ],
+      "source_url": "https://github.com/sarveshkapre/pequalnp-proofs/blob/a8aab615ae33ecdf79910f63cafd5d332ca0269f/lean/PEqualNP/Outside/L_meta_42304.lean",
+      "repository": "sarveshkapre/pequalnp-proofs",
+      "commit": "a8aab615ae33ecdf79910f63cafd5d332ca0269f",
+      "upstream_path": "lean/PEqualNP/Outside/L_meta_42304.lean",
+      "blob": "d3955666965698c2647f439aea82873ba0bf185c",
+      "status": "archived",
+      "local_path": "community/small-circuits/54433/L_meta_42304.lean"
+    },
+    {
+      "claims": [
+        "pnp-l-meta-77011"
+      ],
+      "source_url": "https://github.com/sarveshkapre/pequalnp-proofs/blob/a956e680677a01c03335bbad24f6fb0b595bd398/lean/PEqualNP/Outside/V_meta_77011__k10.lean",
+      "repository": "sarveshkapre/pequalnp-proofs",
+      "commit": "a956e680677a01c03335bbad24f6fb0b595bd398",
+      "upstream_path": "lean/PEqualNP/Outside/V_meta_77011__k10.lean",
+      "blob": "1be71eed116419d3831482469d14c521bb9412ac",
+      "status": "archived",
+      "local_path": "community/small-circuits/78839/V_meta_77011__k10.lean"
+    },
+    {
+      "claims": [
+        "pnp-l-meta-45580"
+      ],
+      "source_url": "https://github.com/sarveshkapre/pequalnp-proofs/blob/a98f2c9feade56df01596cc0c19fff7754a9e2c1/lean/PEqualNP/Outside/L_meta_45580.lean",
+      "repository": "sarveshkapre/pequalnp-proofs",
+      "commit": "a98f2c9feade56df01596cc0c19fff7754a9e2c1",
+      "upstream_path": "lean/PEqualNP/Outside/L_meta_45580.lean",
+      "blob": "c854ce54f7351fca83b020764a801cfc549b2796",
+      "status": "archived",
+      "local_path": "community/small-circuits/53551/L_meta_45580.lean"
+    },
+    {
+      "claims": [
+        "pnp-l-meta-60215"
+      ],
+      "source_url": "https://github.com/sarveshkapre/pequalnp-proofs/blob/b394d647ade8f2b77d231a93c77ddae155c20669/lean/PEqualNP/Outside/L_meta_60215.lean",
+      "repository": "sarveshkapre/pequalnp-proofs",
+      "commit": "b394d647ade8f2b77d231a93c77ddae155c20669",
+      "upstream_path": "lean/PEqualNP/Outside/L_meta_60215.lean",
+      "blob": "1aef962ec6198b354d265b3247e1de005fea7ebd",
+      "status": "archived",
+      "local_path": "community/small-circuits/64157/L_meta_60215.lean"
+    },
+    {
+      "claims": [
+        "pnp-l-meta-44028"
+      ],
+      "source_url": "https://github.com/sarveshkapre/pequalnp-proofs/blob/b5c1aeedd8fc8aee4c9da9b73fb937942e6c14ed/lean/PEqualNP/Outside/L_meta_44028.lean",
+      "repository": "sarveshkapre/pequalnp-proofs",
+      "commit": "b5c1aeedd8fc8aee4c9da9b73fb937942e6c14ed",
+      "upstream_path": "lean/PEqualNP/Outside/L_meta_44028.lean",
+      "blob": "3ac9f7d1e185179f57d4985bc19b92c3af7bf3ea",
+      "status": "archived",
+      "local_path": "community/small-circuits/53600/L_meta_44028.lean"
+    },
+    {
+      "claims": [
+        "pnp-guide-three-intersection-gain"
+      ],
+      "source_url": "https://github.com/sarveshkapre/pequalnp-proofs/blob/b78e2d07f907783d707957b1d592d8b4d40d4a08/lean/PEqualNP/ThreeGateGain/Exact.lean",
+      "repository": "sarveshkapre/pequalnp-proofs",
+      "commit": "b78e2d07f907783d707957b1d592d8b4d40d4a08",
+      "upstream_path": "lean/PEqualNP/ThreeGateGain/Exact.lean",
+      "blob": "a1d17866fec1c9ffc55ee541035e4932e3338c22",
+      "status": "archived",
+      "local_path": "evidence/lean/files/a1d17866fec1c9ffc55ee541035e4932e3338c22/Exact.lean",
+      "license": "Apache-2.0",
+      "attribution": {
+        "github_login": "sarveshkapre",
+        "last_file_commit": "b78e2d07f907783d707957b1d592d8b4d40d4a08",
+        "url": "https://github.com/sarveshkapre/pequalnp-proofs/commit/b78e2d07f907783d707957b1d592d8b4d40d4a08"
+      },
+      "notices": [
+        {
+          "name": "LICENSE",
+          "url": "https://github.com/sarveshkapre/pequalnp-proofs/blob/b78e2d07f907783d707957b1d592d8b4d40d4a08/LICENSE",
+          "blob": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+          "local_path": "evidence/lean/notices/d645695673349e3947e8e5ae42332d0ac3164cd7/LICENSE"
+        }
+      ]
+    },
+    {
+      "claims": [
+        "pnp-l-meta-46914"
+      ],
+      "source_url": "https://github.com/sarveshkapre/pequalnp-proofs/blob/b8bcce13b40efbe70c9fdb4c341b82e9cdbef13c/lean/PEqualNP/Outside/L_meta_46914.lean",
+      "repository": "sarveshkapre/pequalnp-proofs",
+      "commit": "b8bcce13b40efbe70c9fdb4c341b82e9cdbef13c",
+      "upstream_path": "lean/PEqualNP/Outside/L_meta_46914.lean",
+      "blob": "3f5122c19b9cb877988c26a3332e235a8012ebe2",
+      "status": "archived",
+      "local_path": "community/small-circuits/53013/L_meta_46914.lean"
+    },
+    {
+      "claims": [
+        "pnp-l-meta-77233"
+      ],
+      "source_url": "https://github.com/sarveshkapre/pequalnp-proofs/blob/cb8390edc32d90cd10cb5a5edc62202baab0ea51/lean/PEqualNP/Outside/V_meta_77233__k10.lean",
+      "repository": "sarveshkapre/pequalnp-proofs",
+      "commit": "cb8390edc32d90cd10cb5a5edc62202baab0ea51",
+      "upstream_path": "lean/PEqualNP/Outside/V_meta_77233__k10.lean",
+      "blob": "06d04ccab33f6859c7ce7bdc23f75ffe3c520508",
+      "status": "archived",
+      "local_path": "community/small-circuits/78849/V_meta_77233__k10.lean"
+    },
+    {
+      "claims": [
+        "pnp-l-meta-54233-not"
+      ],
+      "source_url": "https://github.com/sarveshkapre/pequalnp-proofs/blob/cdda560d04c8d5173d6841fc2261525a044caa2a/lean/PEqualNP/Outside/L_meta_54233_not.lean",
+      "repository": "sarveshkapre/pequalnp-proofs",
+      "commit": "cdda560d04c8d5173d6841fc2261525a044caa2a",
+      "upstream_path": "lean/PEqualNP/Outside/L_meta_54233_not.lean",
+      "blob": "eef05183d842c7256b7e1ccc86492d9dadf92333",
+      "status": "archived",
+      "local_path": "evidence/lean/files/eef05183d842c7256b7e1ccc86492d9dadf92333/L_meta_54233_not.lean",
+      "license": "Apache-2.0",
+      "attribution": {
+        "github_login": "sarveshkapre",
+        "last_file_commit": "cdda560d04c8d5173d6841fc2261525a044caa2a",
+        "url": "https://github.com/sarveshkapre/pequalnp-proofs/commit/cdda560d04c8d5173d6841fc2261525a044caa2a"
+      },
+      "notices": [
+        {
+          "name": "LICENSE",
+          "url": "https://github.com/sarveshkapre/pequalnp-proofs/blob/cdda560d04c8d5173d6841fc2261525a044caa2a/LICENSE",
+          "blob": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+          "local_path": "evidence/lean/notices/d645695673349e3947e8e5ae42332d0ac3164cd7/LICENSE"
+        }
+      ]
+    },
+    {
+      "claims": [
+        "pnp-l-meta-44918"
+      ],
+      "source_url": "https://github.com/sarveshkapre/pequalnp-proofs/blob/d405d5e5d781ea5463cc3bdc777dd8d0a76af32d/lean/PEqualNP/Outside/L_meta_44918.lean",
+      "repository": "sarveshkapre/pequalnp-proofs",
+      "commit": "d405d5e5d781ea5463cc3bdc777dd8d0a76af32d",
+      "upstream_path": "lean/PEqualNP/Outside/L_meta_44918.lean",
+      "blob": "6ad48bcf2c4a210bdf90b3333aa121696897d7d3",
+      "status": "archived",
+      "local_path": "community/small-circuits/53453/L_meta_44918.lean"
+    },
+    {
+      "claims": [
+        "pnp-l-meta-54290-not"
+      ],
+      "source_url": "https://github.com/sarveshkapre/pequalnp-proofs/blob/dce31d411803f4fcfbc229aaa0f5ccedabe19583/lean/PEqualNP/Outside/L_meta_54290_not.lean",
+      "repository": "sarveshkapre/pequalnp-proofs",
+      "commit": "dce31d411803f4fcfbc229aaa0f5ccedabe19583",
+      "upstream_path": "lean/PEqualNP/Outside/L_meta_54290_not.lean",
+      "blob": "19a5d827790b25247fca894db2246c04a2a8dfc6",
+      "status": "archived",
+      "local_path": "evidence/lean/files/19a5d827790b25247fca894db2246c04a2a8dfc6/L_meta_54290_not.lean",
+      "license": "Apache-2.0",
+      "attribution": {
+        "github_login": "sarveshkapre",
+        "last_file_commit": "dce31d411803f4fcfbc229aaa0f5ccedabe19583",
+        "url": "https://github.com/sarveshkapre/pequalnp-proofs/commit/dce31d411803f4fcfbc229aaa0f5ccedabe19583"
+      },
+      "notices": [
+        {
+          "name": "LICENSE",
+          "url": "https://github.com/sarveshkapre/pequalnp-proofs/blob/dce31d411803f4fcfbc229aaa0f5ccedabe19583/LICENSE",
+          "blob": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+          "local_path": "evidence/lean/notices/d645695673349e3947e8e5ae42332d0ac3164cd7/LICENSE"
+        }
+      ]
+    },
+    {
+      "claims": [
+        "pnp-l-meta-54127-not"
+      ],
+      "source_url": "https://github.com/sarveshkapre/pequalnp-proofs/blob/dfd569a2f4f5de3bfc2a1eda1e1a0a22497f6720/lean/PEqualNP/Outside/L_meta_54127_not.lean",
+      "repository": "sarveshkapre/pequalnp-proofs",
+      "commit": "dfd569a2f4f5de3bfc2a1eda1e1a0a22497f6720",
+      "upstream_path": "lean/PEqualNP/Outside/L_meta_54127_not.lean",
+      "blob": "0c10033e5a93ec11c5e1964090c794298e1b34f7",
+      "status": "archived",
+      "local_path": "evidence/lean/files/0c10033e5a93ec11c5e1964090c794298e1b34f7/L_meta_54127_not.lean",
+      "license": "Apache-2.0",
+      "attribution": {
+        "github_login": "sarveshkapre",
+        "last_file_commit": "dfd569a2f4f5de3bfc2a1eda1e1a0a22497f6720",
+        "url": "https://github.com/sarveshkapre/pequalnp-proofs/commit/dfd569a2f4f5de3bfc2a1eda1e1a0a22497f6720"
+      },
+      "notices": [
+        {
+          "name": "LICENSE",
+          "url": "https://github.com/sarveshkapre/pequalnp-proofs/blob/dfd569a2f4f5de3bfc2a1eda1e1a0a22497f6720/LICENSE",
+          "blob": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+          "local_path": "evidence/lean/notices/d645695673349e3947e8e5ae42332d0ac3164cd7/LICENSE"
+        }
+      ]
+    },
+    {
+      "claims": [
+        "pnp-l-meta-54159-not"
+      ],
+      "source_url": "https://github.com/sarveshkapre/pequalnp-proofs/blob/e04c1db3fd153d52efa3340d016da67bfd86dd6a/lean/PEqualNP/Outside/L_meta_54159_not.lean",
+      "repository": "sarveshkapre/pequalnp-proofs",
+      "commit": "e04c1db3fd153d52efa3340d016da67bfd86dd6a",
+      "upstream_path": "lean/PEqualNP/Outside/L_meta_54159_not.lean",
+      "blob": "eb2f1fb5a5b45d58268bd8ba4ba92ca5bcf14eef",
+      "status": "archived",
+      "local_path": "evidence/lean/files/eb2f1fb5a5b45d58268bd8ba4ba92ca5bcf14eef/L_meta_54159_not.lean",
+      "license": "Apache-2.0",
+      "attribution": {
+        "github_login": "sarveshkapre",
+        "last_file_commit": "e04c1db3fd153d52efa3340d016da67bfd86dd6a",
+        "url": "https://github.com/sarveshkapre/pequalnp-proofs/commit/e04c1db3fd153d52efa3340d016da67bfd86dd6a"
+      },
+      "notices": [
+        {
+          "name": "LICENSE",
+          "url": "https://github.com/sarveshkapre/pequalnp-proofs/blob/e04c1db3fd153d52efa3340d016da67bfd86dd6a/LICENSE",
+          "blob": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+          "local_path": "evidence/lean/notices/d645695673349e3947e8e5ae42332d0ac3164cd7/LICENSE"
+        }
+      ]
+    },
+    {
+      "claims": [
+        "pnp-l-lib-17302"
+      ],
+      "source_url": "https://github.com/sarveshkapre/pequalnp-proofs/blob/e0c7cf40920e59f2c23c63bcddbbd8d3620623b0/lean/PEqualNP/Outside/L_lib_17302.lean",
+      "repository": "sarveshkapre/pequalnp-proofs",
+      "commit": "e0c7cf40920e59f2c23c63bcddbbd8d3620623b0",
+      "upstream_path": "lean/PEqualNP/Outside/L_lib_17302.lean",
+      "blob": "402695fe220ed545cc5af0cd545d4cf1cc753567",
+      "status": "archived",
+      "local_path": "evidence/lean/files/402695fe220ed545cc5af0cd545d4cf1cc753567/L_lib_17302.lean",
+      "license": "Apache-2.0",
+      "attribution": {
+        "github_login": "sarveshkapre",
+        "last_file_commit": "e0c7cf40920e59f2c23c63bcddbbd8d3620623b0",
+        "url": "https://github.com/sarveshkapre/pequalnp-proofs/commit/e0c7cf40920e59f2c23c63bcddbbd8d3620623b0"
+      },
+      "notices": [
+        {
+          "name": "LICENSE",
+          "url": "https://github.com/sarveshkapre/pequalnp-proofs/blob/e0c7cf40920e59f2c23c63bcddbbd8d3620623b0/LICENSE",
+          "blob": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+          "local_path": "evidence/lean/notices/d645695673349e3947e8e5ae42332d0ac3164cd7/LICENSE"
+        }
+      ]
+    },
+    {
+      "claims": [
+        "pnp-l-meta-36953"
+      ],
+      "source_url": "https://github.com/sarveshkapre/pequalnp-proofs/blob/e7167fa3f8c155efcd3a963d23ec091c9e7f5c1a/lean/PEqualNP/Outside/L_meta_36953.lean",
+      "repository": "sarveshkapre/pequalnp-proofs",
+      "commit": "e7167fa3f8c155efcd3a963d23ec091c9e7f5c1a",
+      "upstream_path": "lean/PEqualNP/Outside/L_meta_36953.lean",
+      "blob": "338cac836512a40a871901d611da12b0ca7ae26d",
+      "status": "archived",
+      "local_path": "evidence/lean/files/338cac836512a40a871901d611da12b0ca7ae26d/L_meta_36953.lean",
+      "license": "Apache-2.0",
+      "attribution": {
+        "github_login": "sarveshkapre",
+        "last_file_commit": "e7167fa3f8c155efcd3a963d23ec091c9e7f5c1a",
+        "url": "https://github.com/sarveshkapre/pequalnp-proofs/commit/e7167fa3f8c155efcd3a963d23ec091c9e7f5c1a"
+      },
+      "notices": [
+        {
+          "name": "LICENSE",
+          "url": "https://github.com/sarveshkapre/pequalnp-proofs/blob/e7167fa3f8c155efcd3a963d23ec091c9e7f5c1a/LICENSE",
+          "blob": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+          "local_path": "evidence/lean/notices/d645695673349e3947e8e5ae42332d0ac3164cd7/LICENSE"
+        }
+      ]
+    },
+    {
+      "claims": [
+        "pnp-l-meta-54513"
+      ],
+      "source_url": "https://github.com/sarveshkapre/pequalnp-proofs/blob/eceea140e28f473cf3cc6acf6262808603976f9a/lean/PEqualNP/Outside/L_meta_54513.lean",
+      "repository": "sarveshkapre/pequalnp-proofs",
+      "commit": "eceea140e28f473cf3cc6acf6262808603976f9a",
+      "upstream_path": "lean/PEqualNP/Outside/L_meta_54513.lean",
+      "blob": "1f3e782640d4e303278a955e6b200a992f63eb2d",
+      "status": "archived",
+      "local_path": "community/small-circuits/59183/L_meta_54513.lean"
+    },
+    {
+      "claims": [
+        "pnp-guide-matching-three"
+      ],
+      "source_url": "https://github.com/sarveshkapre/pequalnp-proofs/blob/ed4522394a157e751c48986f3ee9009a2f133e92/notes/matching-three-monotone/Frontier.lean",
+      "repository": "sarveshkapre/pequalnp-proofs",
+      "commit": "ed4522394a157e751c48986f3ee9009a2f133e92",
+      "upstream_path": "notes/matching-three-monotone/Frontier.lean",
+      "blob": "0ecb73a8971cf72aad42ce24b9257da4a2d716c1",
+      "status": "archived",
+      "local_path": "solves/matching-three/source/Frontier.lean"
+    },
+    {
+      "claims": [
+        "pnp-l-meta-54182-not"
+      ],
+      "source_url": "https://github.com/sarveshkapre/pequalnp-proofs/blob/f0954b9ad9ec6e7f9c5cef31fd2e3cf88f04e07c/lean/PEqualNP/Outside/L_meta_54182_not.lean",
+      "repository": "sarveshkapre/pequalnp-proofs",
+      "commit": "f0954b9ad9ec6e7f9c5cef31fd2e3cf88f04e07c",
+      "upstream_path": "lean/PEqualNP/Outside/L_meta_54182_not.lean",
+      "blob": "0503f287dd962405ef7f1644506265f2123beba4",
+      "status": "archived",
+      "local_path": "evidence/lean/files/0503f287dd962405ef7f1644506265f2123beba4/L_meta_54182_not.lean",
+      "license": "Apache-2.0",
+      "attribution": {
+        "github_login": "sarveshkapre",
+        "last_file_commit": "f0954b9ad9ec6e7f9c5cef31fd2e3cf88f04e07c",
+        "url": "https://github.com/sarveshkapre/pequalnp-proofs/commit/f0954b9ad9ec6e7f9c5cef31fd2e3cf88f04e07c"
+      },
+      "notices": [
+        {
+          "name": "LICENSE",
+          "url": "https://github.com/sarveshkapre/pequalnp-proofs/blob/f0954b9ad9ec6e7f9c5cef31fd2e3cf88f04e07c/LICENSE",
+          "blob": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+          "local_path": "evidence/lean/notices/d645695673349e3947e8e5ae42332d0ac3164cd7/LICENSE"
+        }
+      ]
+    },
+    {
+      "claims": [
+        "pnp-l-meta-46444"
+      ],
+      "source_url": "https://github.com/sarveshkapre/pequalnp-proofs/blob/f16ef083d44f75fe7f65c9242471b1fae5aa9f00/lean/PEqualNP/Outside/L_meta_46444.lean",
+      "repository": "sarveshkapre/pequalnp-proofs",
+      "commit": "f16ef083d44f75fe7f65c9242471b1fae5aa9f00",
+      "upstream_path": "lean/PEqualNP/Outside/L_meta_46444.lean",
+      "blob": "0cb06612819c7b4168acbed18aa098a526d6e11d",
+      "status": "archived",
+      "local_path": "community/small-circuits/54225/L_meta_46444.lean"
+    },
+    {
+      "claims": [
+        "pnp-l-meta-46746"
+      ],
+      "source_url": "https://github.com/sarveshkapre/pequalnp-proofs/blob/f5454fcb9da2f3af21740f256ffc6b367c9917ab/lean/PEqualNP/Outside/L_meta_46746.lean",
+      "repository": "sarveshkapre/pequalnp-proofs",
+      "commit": "f5454fcb9da2f3af21740f256ffc6b367c9917ab",
+      "upstream_path": "lean/PEqualNP/Outside/L_meta_46746.lean",
+      "blob": "68dda8dcdab791715f84f6498ece5615baae541b",
+      "status": "archived",
+      "local_path": "community/small-circuits/53247/L_meta_46746.lean"
+    },
+    {
+      "claims": [
+        "pnp-l-meta-54132-not"
+      ],
+      "source_url": "https://github.com/sarveshkapre/pequalnp-proofs/blob/f617fcae2fa1cab59cec5e1b58d2d757224322d4/lean/PEqualNP/Outside/L_meta_54132_not.lean",
+      "repository": "sarveshkapre/pequalnp-proofs",
+      "commit": "f617fcae2fa1cab59cec5e1b58d2d757224322d4",
+      "upstream_path": "lean/PEqualNP/Outside/L_meta_54132_not.lean",
+      "blob": "5e0f903639011bf71e32753c72cfb5eb4c3cf72e",
+      "status": "archived",
+      "local_path": "evidence/lean/files/5e0f903639011bf71e32753c72cfb5eb4c3cf72e/L_meta_54132_not.lean",
+      "license": "Apache-2.0",
+      "attribution": {
+        "github_login": "sarveshkapre",
+        "last_file_commit": "f617fcae2fa1cab59cec5e1b58d2d757224322d4",
+        "url": "https://github.com/sarveshkapre/pequalnp-proofs/commit/f617fcae2fa1cab59cec5e1b58d2d757224322d4"
+      },
+      "notices": [
+        {
+          "name": "LICENSE",
+          "url": "https://github.com/sarveshkapre/pequalnp-proofs/blob/f617fcae2fa1cab59cec5e1b58d2d757224322d4/LICENSE",
+          "blob": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+          "local_path": "evidence/lean/notices/d645695673349e3947e8e5ae42332d0ac3164cd7/LICENSE"
+        }
+      ]
+    },
+    {
+      "claims": [
+        "pnp-l-meta-44598"
+      ],
+      "source_url": "https://github.com/sarveshkapre/pequalnp-proofs/blob/faea64ba22348bbfa58249dbd537f94003e7bcc3/lean/PEqualNP/Outside/L_meta_44598.lean",
+      "repository": "sarveshkapre/pequalnp-proofs",
+      "commit": "faea64ba22348bbfa58249dbd537f94003e7bcc3",
+      "upstream_path": "lean/PEqualNP/Outside/L_meta_44598.lean",
+      "blob": "32bb5364a89b02146e38eaa0c7b2cb5e481d3c30",
+      "status": "archived",
+      "local_path": "community/small-circuits/53712/L_meta_44598.lean"
+    },
+    {
+      "claims": [
+        "pnp-l-meta-45828"
+      ],
+      "source_url": "https://github.com/sarveshkapre/pequalnp-proofs/blob/febe44d8bcf18c0be6e056ba934e9df3737970d9/lean/PEqualNP/Outside/L_meta_45828.lean",
+      "repository": "sarveshkapre/pequalnp-proofs",
+      "commit": "febe44d8bcf18c0be6e056ba934e9df3737970d9",
+      "upstream_path": "lean/PEqualNP/Outside/L_meta_45828.lean",
+      "blob": "5e580e0c3672996efe29ac9b7077780d2244565a",
+      "status": "archived",
+      "local_path": "community/small-circuits/52431/L_meta_45828.lean"
+    },
+    {
+      "claims": [
+        "a395802-trihexagonal-shell"
+      ],
+      "source_url": "https://sarveshkapre.com/research/trihexagonal-shell/Shell.lean",
+      "status": "archived",
+      "local_path": "solves/trihexagonal-shell/Shell.lean",
+      "blob": "4c34de6c93a6a7db65cb8ab3fdf3106829650b14",
+      "reason": "Featured copy of the public website artifact. The source URL has no Git revision."
+    }
+  ]
+}

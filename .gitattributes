@@ -1,5 +1,7 @@
 * text=auto eol=lf
 solves/** -text
 community/** -text
+evidence/*/files/** -text -whitespace
+evidence/*/notices/** -text
 *.pdf binary
 *.png binary
