@@ -4,7 +4,7 @@
 
 [Complexity (94)](<complexity.md>) · [Cryptography (39)](<cryptography.md>) · [Engineering (9)](<engineering.md>) · [Mathematics (81)](<mathematics.md>)
 
-[Lean source index](<lean.md>) · [Chronological index](<timeline.md>) · [Community submissions](<submissions.md>) · [Machine-readable records](<../data/records.json>)
+[Lean source index](<lean.md>) · [Chronological index](<timeline.md>) · [Community submissions](<submissions.md>) · [Software contribution history](<software-history.md>) · [Machine-readable records](<../data/records.json>)
 
 | Contribution type | Records |
 | --- | ---: |
