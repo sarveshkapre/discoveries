@@ -17,5 +17,9 @@
   "targets": [
     "InverseNonprimes.ratio_limit",
     "InverseThueMorse.ratio_limit"
-  ]
+  ],
+  "paper": {
+    "version": "v1.0.0",
+    "sha256": "3ed12d0349fb03489430e3689b00c7e54bc1021fc35db085467b5c4e93aded39"
+  }
 }

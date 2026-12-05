@@ -9,6 +9,8 @@ Clark Kimberling asked whether successive terms in two integer sequences have a 
 
 The two upstream formal proofs were merged in [PR 75158](https://github.com/lefttosolve2/open-math-agents/pull/75158) and [PR 48306](https://github.com/lefttosolve2/open-math-agents/pull/48306). The nonprime claim's [review record](https://lefttosolve.com/p/oeis-a225127) distinguishes the checked Lean statement from verification against the source problem. For Thue–Morse, [joaquimmj's earlier computer-assisted argument](https://github.com/joaquimmj/oeis-conjectures/blob/65be9d39647dfae237642e24d2d2b479f9aa4331/conjectures/A225132/proof.md) uses the argument principle to isolate the dominant pole. This formalization derives the ratio through a real-variable estimate shared by the two series. Sarvesh Kapre directed the research, with Codex assistance on the proofs, implementation and exposition.
 
+[Research paper](paper.pdf) · [TeX source](paper.tex) · [Verification results](verification.txt)
+
 ## Reproduce the results
 
 Use the pinned Lean toolchain and run these commands in this directory. The checker uses standard-library Python 3.10 or newer.
