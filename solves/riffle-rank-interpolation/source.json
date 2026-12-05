@@ -1,0 +1,43 @@
+{
+  "slug": "riffle-rank-interpolation",
+  "title": "The two-block riffle-rank exponent in characteristic zero",
+  "records": [
+    "pnp-guide-riffle-interpolation"
+  ],
+  "category": "Algebraic complexity",
+  "source": "https://github.com/sarveshkapre/pequalnp-proofs/tree/5321257113e55e1eeb7e022df967e53d3d17b5d0/notes/riffle-rank-characteristic-zero",
+  "revision": "5321257113e55e1eeb7e022df967e53d3d17b5d0",
+  "lean": "4.36.0",
+  "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "public_files": {
+    "proof/PackedRiffle.lean": {
+      "path": "notes/riffle-rank-characteristic-zero/PackedRiffle.lean",
+      "git_blob": "0ebb3856d9edaed53695847102b1b445672e3035"
+    },
+    "proof/PairBound.lean": {
+      "path": "notes/riffle-rank-characteristic-zero/PairBound.lean",
+      "git_blob": "e8a3c8a8f878b599987bfa3dabace12d8d3b96a6"
+    },
+    "proof/Sphere.lean": {
+      "path": "notes/riffle-rank-characteristic-zero/Sphere.lean",
+      "git_blob": "3ce0241c7932ef155d313e2d2e98ddf0616b2804"
+    },
+    "check_sphere.py": {
+      "path": "notes/riffle-rank-characteristic-zero/check_sphere.py",
+      "git_blob": "c19446711bfe13c7ce721bbaee9a8a3835c1a36f"
+    },
+    "proof/PEqualNP/Defs/RiffleRank.lean": {
+      "path": "lean/PEqualNP/Defs/RiffleRank.lean",
+      "git_blob": "4880d70261b9b86813673784af7cb8470118a0ae"
+    },
+    "LICENSE": {
+      "path": "LICENSE",
+      "git_blob": "d645695673349e3947e8e5ae42332d0ac3164cd7"
+    },
+    "lean-toolchain": {
+      "path": "lean/lean-toolchain",
+      "git_blob": "00f848359b1cdaf7c12cd6b7acc5b4364752e154"
+    }
+  },
+  "verification": "The complete exponent upper bound is formalized in PairBound.lean. The sphere construction has a written proof and a formal collision lemma."
+}

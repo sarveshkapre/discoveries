@@ -97,7 +97,7 @@
 - [Two fixed rows force 29 gates](<records/pnp-guide-two-live-rows.md>) · Documented · 2026-11-26
 - [Wire reuse with three residual edges](<records/pnp-guide-three-residual-edges.md>) · Documented · 2026-11-26
 - [Six residual edges on the thirteen-line plane](<records/pnp-guide-six-edge-plane.md>) · Documented · 2026-11-26
-- [An interpolation upper bound for rational riffle rank](<records/pnp-guide-riffle-interpolation.md>) · Documented · 2026-11-26
+- [An interpolation upper bound for rational riffle rank](<records/pnp-guide-riffle-interpolation.md>) · Lean-verified upper bound · 2026-11-26
 - [A 90-term rational riffle-rank lower bound](<records/pnp-guide-riffle-32.md>) · Documented · 2026-11-26
 - [Fourteen rectangles cover 334 of 336 nonincidences](<records/pnp-guide-fourteen-rectangles.md>) · Documented · 2026-11-26
 - [Intersection costs for projective planes](<records/discussion-plane-costs.md>) · Documented · 2026-11-26
