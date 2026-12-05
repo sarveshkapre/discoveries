@@ -10,6 +10,8 @@ Algebraic complexity · 2026-11-26 · Research result
 
 **AI assistance.** The catalog has no result-specific disclosure.
 
+**In this archive.** [All-field lower bounds for two-block riffle rank](<../../solves/riffle-rank-lower-bound/>)
+
 ## Sources
 
 - [Research guide](<https://sarveshkapre.com/projects/p-vs-np/the-cost-of-equality/>)

@@ -7147,7 +7147,7 @@
     "problem": "Can 89 rational terms realize the two-block identity on 32 symbols?",
     "field": "Algebraic complexity",
     "domain": "Complexity",
-    "result": "Shows that at least 90 terms are necessary, using consistency constraints across quotient dictionaries, Lean lemmas and a finite exact check. Attainment remains open.",
+    "result": "The rational quotient argument excludes 89 terms. A subsequent proof using products of linear codes excludes widths through 92 over every field. Attainment at 93 remains open.",
     "kind": "Partial result",
     "status": "Documented",
     "date": "2026-11-26",
@@ -7156,6 +7156,10 @@
       {
         "label": "Research guide",
         "url": "https://sarveshkapre.com/projects/p-vs-np/the-cost-of-equality/"
+      },
+      {
+        "label": "Subsequent all-field bound of 93",
+        "url": "https://github.com/sarveshkapre/pequalnp-proofs/tree/09f14ae39e894fbee892775dd9399b19c12df1f5/notes/riffle-rank-lower-bound/BLOCKS.md"
       },
       {
         "label": "The 90-term rational lower bound",
@@ -8056,6 +8060,121 @@
       {
         "label": "Reference coefficient table",
         "url": "https://oeis.org/A396846/b396846.txt"
+      }
+    ],
+    "prs": []
+  },
+  {
+    "id": "riffle-32-all-fields-93",
+    "title": "At least 93 terms for two-block riffle rank on 32 symbols",
+    "domain": "Complexity",
+    "field": "Algebraic complexity",
+    "kind": "Computer-assisted lower bound",
+    "date": "2026-11-26",
+    "problem": "How few shared first factors can represent the two-block equality tensor, allowing target-dependent overlapping decoders?",
+    "result": "Every field requires at least 93 terms for 32 symbols. Four rectangular exclusions yield at least 78 terms for 17 targets, followed by fifteen shortening steps. Attainment at 93 is open.",
+    "method": "Apply the Mirandola–Zémor code-product theorem and bound block sizes after contraction. Independent integer partition maxima were 55, 57, 59 and 61, all below 64.",
+    "status": "Public fork argument and reproduced exact checks. Seven modules passed kernel replay. The product-code reduction is written and the end-to-end statement is not formalized.",
+    "links": [
+      {
+        "label": "Pinned fork proof",
+        "url": "https://github.com/sarveshkapre/pequalnp-proofs/tree/09f14ae39e894fbee892775dd9399b19c12df1f5/notes/riffle-rank-lower-bound"
+      },
+      {
+        "label": "Mirandola and Zémor",
+        "url": "https://arxiv.org/abs/1501.06419"
+      }
+    ],
+    "prs": []
+  },
+  {
+    "id": "riffle-two-block-log-deficit",
+    "title": "A logarithmic deficit in the general two-block lower bound",
+    "domain": "Complexity",
+    "field": "Algebraic complexity",
+    "kind": "Formal proof",
+    "date": "2026-11-26",
+    "problem": "How large must the two-block riffle rank be as the alphabet grows?",
+    "result": "Over every field and for every n ≥ 1 the exact rank is at least 3n − ⌊log₂ n⌋ − 2. This gives 89 at n = 32 and 184 at n = 64.",
+    "method": "Repeat a target quotient and combine it with one-column shortening. Apply the result to the original two-block identity definition.",
+    "status": "Public fork. RiffleLower.pair_log_lower compiled and replayed against the hash-pinned upstream definition.",
+    "links": [
+      {
+        "label": "Pinned fork proof",
+        "url": "https://github.com/sarveshkapre/pequalnp-proofs/tree/09f14ae39e894fbee892775dd9399b19c12df1f5/notes/riffle-rank-lower-bound"
+      },
+      {
+        "label": "Mirandola and Zémor",
+        "url": "https://arxiv.org/abs/1501.06419"
+      }
+    ],
+    "prs": []
+  },
+  {
+    "id": "riffle-two-block-shortening",
+    "title": "The free-parameter all-field riffle lower bound",
+    "domain": "Complexity",
+    "field": "Algebraic complexity",
+    "kind": "Formal proof",
+    "date": "2026-11-26",
+    "problem": "What lower bound follows from packing and shortening the shared columns?",
+    "result": "For every field and 1 ≤ m ≤ n, the width is at least n − m + ⌈2nm/(m+1)⌉. Optimizing gives at least 3n − O(√n), including 81 at n = 32.",
+    "method": "Use a rank bound for two-variable restrictions and specialize the field-extension argument to the original tensor.",
+    "status": "Public fork. The general lower bound and square-root specialization passed Lean kernel replay. Later arguments sharpen the asymptotic deficit.",
+    "links": [
+      {
+        "label": "Pinned fork proof",
+        "url": "https://github.com/sarveshkapre/pequalnp-proofs/tree/09f14ae39e894fbee892775dd9399b19c12df1f5/notes/riffle-rank-lower-bound"
+      },
+      {
+        "label": "Mirandola and Zémor",
+        "url": "https://arxiv.org/abs/1501.06419"
+      }
+    ],
+    "prs": []
+  },
+  {
+    "id": "riffle-rectangular-dyadic",
+    "title": "Exact rectangular dictionary widths on a dyadic family",
+    "domain": "Complexity",
+    "field": "Algebraic complexity",
+    "kind": "Formal proof",
+    "date": "2026-11-26",
+    "problem": "When does the all-field lower bound with k independent targets attain equality?",
+    "result": "For k,t ≥ 1 and output identity size n = t·2^(k−1), the minimum width with k independent targets is exactly t(2^k−1).",
+    "method": "Match the quotient lower bound with repeated dictionaries of the nonempty subset indicators and signed differences.",
+    "status": "Public fork. RiffleLower.simplex_optimal compiled and passed kernel replay.",
+    "links": [
+      {
+        "label": "Pinned fork proof",
+        "url": "https://github.com/sarveshkapre/pequalnp-proofs/tree/09f14ae39e894fbee892775dd9399b19c12df1f5/notes/riffle-rank-lower-bound"
+      },
+      {
+        "label": "Mirandola and Zémor",
+        "url": "https://arxiv.org/abs/1501.06419"
+      }
+    ],
+    "prs": []
+  },
+  {
+    "id": "riffle-six-target-translated-cube",
+    "title": "An irredundant rational 64-column dictionary for six targets",
+    "domain": "Complexity",
+    "field": "Algebraic complexity",
+    "kind": "Construction",
+    "date": "2026-11-26",
+    "problem": "Can an extra column in a six-target dictionary give genuinely different geometry from 63 columns?",
+    "result": "Over the rationals a translated six-dimensional sign cube gives six decoders for the 32-dimensional identity with 64 columns. No column lies on a target line, all 41,664 triples are independent, and every one-column deletion fails the 63-column target-line bound.",
+    "method": "Pair signs differing in each coordinate to construct the six decoders. Check all triples by exact Gram determinants and apply the known necessary condition at width 63.",
+    "status": "Public fork example and independent local replay of all pairs and triples. The implication about deletions uses the written target-line argument.",
+    "links": [
+      {
+        "label": "Pinned fork proof",
+        "url": "https://github.com/sarveshkapre/pequalnp-proofs/tree/09f14ae39e894fbee892775dd9399b19c12df1f5/notes/riffle-rank-lower-bound"
+      },
+      {
+        "label": "Mirandola and Zémor",
+        "url": "https://arxiv.org/abs/1501.06419"
       }
     ],
     "prs": []

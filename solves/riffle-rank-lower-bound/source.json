@@ -1,0 +1,52 @@
+{
+  "slug": "riffle-rank-lower-bound",
+  "title": "All-field lower bounds for two-block riffle rank",
+  "records": [
+    "riffle-32-all-fields-93",
+    "riffle-two-block-log-deficit",
+    "riffle-two-block-shortening",
+    "riffle-rectangular-dyadic",
+    "riffle-six-target-translated-cube",
+    "pnp-guide-riffle-four",
+    "pnp-guide-riffle-32"
+  ],
+  "source": "https://github.com/sarveshkapre/pequalnp-proofs/tree/09f14ae39e894fbee892775dd9399b19c12df1f5/notes/riffle-rank-lower-bound",
+  "category": "Formal and computational proofs",
+  "verification": "The accompanying README lists the exact checks and scope.",
+  "revision": "09f14ae39e894fbee892775dd9399b19c12df1f5",
+  "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "lean": "4.36.0",
+  "public_files": {
+    "BLOCKS.md": "17118cafa148330baea2dce8e3e88aa0162654cd",
+    "DYADIC.md": "82d1f8de8457b1902034b7dbc4dee28f9b890d5d",
+    "FOUR-SYMBOLS.md": "e92733a2dfd33bf2cb9479d72e837b505b66180e",
+    "FourSymbols.lean": "9a89270745fc4f02048f4877d2e8da47d11e63d7",
+    "NINETY.md": "270ddbceec3373a540ee809c8e97c097d1f5fdaf",
+    "PencilRank.lean": "21a96a2e0159a3a4a3edc341698e0ecc4251dcac",
+    "QuotientIncidence.lean": "52f54a5219f394e1001d09aa4b1c83efb8541432",
+    "README.md": "d2eb750db2bbcf17599c52e557cd5a087ef6436f",
+    "SchurBlockCaps.lean": "41cf2b06b31bdbf846b00893a7f1e54f423bbf40",
+    "SimplexOptimal.lean": "b892e7e4de08d6ae39d24b0112a7849ab85a3523",
+    "ThreeLinear.lean": "d3412c467103c88f01a305428b1b476a37b3c602",
+    "binary-four-replay.txt": "cca43b6df7e9d7cfe22a6b180e5001cad19b7aed",
+    "block-check.txt": "7bcf375753182b669dbd6a40ab7ca6ab0307b39b",
+    "block-lean-replay.txt": "3203b5ad39d6d213c6ccdfce023515112c5992f7",
+    "check-89-replay.txt": "cf50e9a96f943eeb50d1a303a4588be179bf4a32",
+    "check_89.py": "dd2d1822956e799ee6990c7dd77848631f3c6d0a",
+    "check_90.py": "2f5c81c6b2db0be93dde22d8a4fe599e75d3865d",
+    "check_binary_four.py": "ccab73621e068fd53bb801953b8928f8a1904640",
+    "dyadic-replay.txt": "12c45d810959b65dc4fc479e645d0411ce656be0",
+    "ninety-lean-replay.txt": "ab20ef96f657a141f7557104a73bf46992d6fbdb",
+    "replay.py": "e39be5b44049c859954a7921ddc39709fd5626c0",
+    "three-linear-replay.txt": "48cf55c791ce243060e61931f63852d81d942613"
+  },
+  "author": "Sarvesh Kapre",
+  "paper": {
+    "version": "v1.0.0",
+    "sha256": "877a5cf7fb94f54078f430fa00d35bd7599bcd3e2860d159975be601fc7f6dee"
+  },
+  "definition": {
+    "path": "lean/PEqualNP/Defs/RiffleRank.lean",
+    "git_blob": "4880d70261b9b86813673784af7cb8470118a0ae"
+  }
+}

@@ -1,0 +1,86 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=1.02in]{geometry}
+\usepackage{amsmath,amssymb,booktabs,microtype}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={An all-field lower bound for two-block riffle rank on 32 symbols},pdfauthor={Sarvesh Kapre}}
+\newcommand{\diag}{\operatorname{diag}}
+\newcommand{\St}{\operatorname{St}}
+\title{An all-field lower bound for two-block\\ riffle rank on 32 symbols}
+\author{Sarvesh Kapre}
+\date{December 5, 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+An exact two-block riffle dictionary for equality on 32 symbols requires at least 93 terms over every field. The decoders for distinct targets may overlap arbitrarily. In a decoder of minimal support, the stabilizer of a product of two linear codes partitions the active columns into blocks. Shortening the dictionary bounds the contribution of each block. Four finite inequalities exclude widths 65, 69, 73 and 77 at 8, 11, 14 and 17 independent targets. The last exclusion gives the stated lower bound by shortening. Whether width 93 is attainable remains open.
+\end{abstract}
+
+\section{Rectangular dictionaries}
+Fix a field $F$. Write $D(k,n)$ for the least width $r$ of a list of columns $v_i\in F^k$ with the following property. Each basis vector $b$ of $F^k$ has matrices $L_b\in F^{n\times r}$ and $B_b\in F^{r\times n}$ such that every linear functional $x$ on $F^k$ satisfies
+\begin{equation}
+L_b\diag(x(v_1),\ldots,x(v_r))B_b=x(b)I_n.                 \label{eq:model}
+\end{equation}
+Take $D(0,n)=0$. Equating coefficients in \eqref{eq:model} recovers the two-block factorization of the identity when $k=n$ in Rossman's model \cite{rossman,archive}. The columns span $F^k$, since a functional vanishing on all columns must vanish on each basis vector.
+
+\paragraph{Shortening.}
+Suppose $m$ positions lie in a $t$-dimensional span of columns. Quotient by that span, discard the $m$ positions and select a basis of $k-t$ images of original targets. Their equations descend to the quotient by restricting the functionals in \eqref{eq:model}. Changing basis gives
+\begin{equation}
+D(k-t,n)\le r-m,\qquad D(k+1,n)\ge D(k,n)+1.             \label{eq:short}
+\end{equation}
+For the second inequality take a single nonzero column in a dictionary with $k+1$ targets.
+
+\paragraph{An initial bound.}
+One target costs $n$ by matrix rank and the identity decomposition. For $k\ge2$ fix one target $b$, and let $h$ be the number of columns outside $Fb$. Over an infinite field a functional that vanishes on $b$ can be chosen nonzero on all $h$ columns, since finitely many proper subspaces cannot cover the annihilator of $b$. The diagonal factor then has rank $h$ and the product in \eqref{eq:model} vanishes. Both outer matrices have rank $n$, since another functional decodes $I_n$. The product rank inequality gives $2n+h\le 2r$. Quotienting by $Fb$ gives $D(k-1,n)\le h$. Starting from one target and rounding yields
+\[
+D(k,n)\ \ge\ 2n-\left\lfloor n/2^{k-1}\right\rfloor .
+\]
+This numerical bound holds over finite fields as well. A representation extends to the infinite field $F(T)$ because its coordinate identities are linear in $x$. At $n=32$, the bound through six targets and one more application of \eqref{eq:short} give $32,48,56,60,62,63,64$ at one through seven targets.
+
+\section{A block inequality for one decoder}
+Set $n=32$ and abbreviate $D(k,32)$ to $D(k)$. Let $A:F^r\to F^k$ send the coordinate vectors to the dictionary columns. For one target $b$, choose a smallest set of $a$ positions supporting an exact decoder. Write $A_S$ for the restriction to those positions. Let $C,E\subset F^a$ be the row space of its left matrix and the column space of its right matrix. Both have dimension 32. Let $P$ be the span of the coordinatewise products of a vector from $C$ and one from $E$. For a pair consisting of row $u$ and column $v$, equation \eqref{eq:model} gives $A_S(u*v)=b$ on a diagonal entry and zero elsewhere. Thus $A_S(P)\subset Fb$. Since $\ker A_S$ embeds in $\ker A$, we have $\dim P\le r-k+1$.
+
+Let $\St(P)=\{z\in F^a:z*P\subset P\}$. The code-product theorem of Mirandola and Z\'emor \cite[Theorem 3.3]{mz} gives
+\[
+64\ \le\ \dim P+\dim\St(P).
+\]
+This stabilizer is a unital algebra under coordinatewise multiplication. Group two coordinates together when every stabilizer element takes equal values on them. The indicator of each class belongs to the algebra. Indeed, for each other class, normalize a separating element to take value one on the chosen class and zero on the other. The product of these elements is the indicator. Thus the number $q$ of classes equals $\dim\St(P)$, and $P$ splits as the direct sum of its restrictions $P_i$ to the classes.
+
+For each class $A_S(P_i)=Fb$. Otherwise every row--column product would have zero contribution on that class, and removing all its positions would preserve the decoder, contradicting minimality. If class $i$ contains $m_i$ positions of column rank $t_i$, rank-nullity gives $\dim P_i\le m_i-t_i+1$. Consequently
+\begin{equation}
+q\ge64-(r-k+1),\qquad 64\le\sum_i(m_i-t_i+2),\qquad \sum_i m_i=a\le r.    \label{eq:block}
+\end{equation}
+
+\section{Four exclusions}
+In the following table $r$ is a proposed width for $k$ targets, $q_0$ is the minimum number of blocks, and $M$ is the maximum possible size of one block. The final column bounds $(m-t+2)/m$ for a block of size $m\ge3$.
+\begin{center}
+\begin{tabular}{rrrrc}\toprule
+$k$ & $r$ & $q_0$ & $M$ & $N/B$\\\midrule
+8 & 65 & 6 & 51 & $9/10$\\
+11 & 69 & 5 & 58 & $7/8$\\
+14 & 73 & 4 & 65 & $5/6$\\
+17 & 77 & 3 & 72 & $4/5$\\\bottomrule
+\end{tabular}
+\end{center}
+Treat the rows in increasing order. At each row $D(k-3)\ge r-3$ by the initial bounds or an earlier exclusion followed by shortening. If four columns were dependent, their span could be extended to rank three using dictionary columns. The quotient would erase at least four positions, contradicting \eqref{eq:short}. Hence $t_i\ge\min(4,m_i)$. Two distinct blocks each span $b$, so their union is dependent. Their sizes must add up to at least five. At most one block has size at most two. Any $\ell\ge2$ blocks therefore occupy at least $3\ell-1$ positions. If one is a singleton, every other block occupies at least four. Applying this estimate to the other $q-1$ blocks gives $M=r-3(q_0-1)+1$.
+
+For completeness, the integer bounds $H(j)\le D(j)$ used in order, beginning at $j=0$, are
+\[
+0,32,48,56,60,62,63,64,66,67,68,70,71,72,74,75,76 .
+\]
+Each row uses only earlier indices. New entries come from excluding $r$ and then using \eqref{eq:short}. For integers $3\le m\le M$ and $\min(4,m)\le t\le\min(k,m)$, discard pairs with $H(k-t)+m>r$ by \eqref{eq:short}. On the remaining pairs, the exact maxima of $(m-t+2)/m$ are respectively $15/17$, $49/58$, $53/65$, and $19/24$. The code accompanying the original proof \cite{archive} enumerates these pairs with integer arithmetic. The table rounds the bounds upward.
+
+A block of size one or two has $t=m$ and contributes exactly two. Summing the table bounds and allowing for this one exception gives
+\[
+B\sum_i(m_i-t_i+2)\ \le\ Nr+(2B-N)\ <\ 64B
+\]
+in every row, contradicting \eqref{eq:block}. A smaller dictionary could have been padded to width $r$ with zeros. The last row therefore gives $D(17)\ge78$. Fifteen applications of \eqref{eq:short} give $D(32)\ge93$, as claimed.
+
+\paragraph{Verification and credit.}
+The archived Lean development checks shortening and rectangular bounds, the decoder-product identity, the per-block integer inequalities and their summation. The reduction through the published code-product theorem is a written proof. An independent computation on admissible block sizes gives maximum sums $55,57,59,61$ in the four rows. Rossman introduced riffle rank. Tomatotomata discussed recovery-code constructions for upper bounds \cite{discussion}. This manuscript presents the author's previously posted lower-bound argument in \cite{archive}. OpenAI Codex assisted in preparing this edition and replaying the accompanying checks.
+
+\begin{thebibliography}{9}
+\bibitem{rossman} B. Rossman, \href{https://users.cs.duke.edu/~br148/riffle-rank.pdf}{\emph{Riffle rank}}, problem note.
+\bibitem{mz} D. Mirandola and G. Z\'emor, \href{https://arxiv.org/abs/1501.06419}{\emph{Critical pairs for the Product Singleton Bound}}, Theorem 3.3.
+\bibitem{archive} S. Kapre, \href{https://github.com/sarveshkapre/pequalnp-proofs/tree/09f14ae39e894fbee892775dd9399b19c12df1f5/notes/riffle-rank-lower-bound}{\emph{At least 93 terms for the two-block identity on 32 symbols}}, public proof, Lean files and checkers, November 2026.
+\bibitem{discussion} Tomatotomata, \href{https://github.com/open-goat/pequalnp-proofs/discussions/26249}{discussion of recovery codes and riffle rank}, November 2026.
+\end{thebibliography}
+\end{document}

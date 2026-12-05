@@ -1,8 +1,8 @@
 # Contribution catalog
 
-238 deduplicated records from the public research portfolio. One problem can have several submissions and several distinct results. A status applies to the claim described in its record.
+243 deduplicated records from the public research portfolio. One problem can have several submissions and several distinct results. A status applies to the claim described in its record.
 
-[Complexity (94)](<complexity.md>) · [Cryptography (41)](<cryptography.md>) · [Engineering (14)](<engineering.md>) · [Mathematics (89)](<mathematics.md>)
+[Complexity (99)](<complexity.md>) · [Cryptography (41)](<cryptography.md>) · [Engineering (14)](<engineering.md>) · [Mathematics (89)](<mathematics.md>)
 
 [Lean source index](<lean.md>) · [Chronological index](<timeline.md>) · [Community submissions](<submissions.md>) · [Software contribution history](<software-history.md>) · [Machine-readable records](<../data/records.json>)
 
@@ -18,6 +18,7 @@
 | Literature correction | 8 |
 | Computational result | 7 |
 | Counterexample | 4 |
+| Formal proof | 3 |
 | Replication | 2 |
 | Published engineering study | 1 |
 | Counterexample to a local inference | 1 |
@@ -25,5 +26,7 @@
 | Physical experiment | 1 |
 | Software contribution | 1 |
 | Research manuscript | 1 |
+| Computer-assisted lower bound | 1 |
+| Construction | 1 |
 
 Source and attribution details appear on each record. A proof merged by a community project can still be awaiting comparison with the original conjecture. A registration verifies the named formal statement. Journal review and historical priority require separate evidence.
