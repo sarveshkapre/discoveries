@@ -4,13 +4,13 @@ Discrete geometry · 2026-11-28 · Research result
 
 **Question.** Can a connected 23-tile shell on the trihexagonal tiling enclose at most 29 tiles?
 
-**Result.** A connected shell of 23 tiles encloses 31. A Lean certificate checks the tile counts and connectivity of the shell, hole and exterior. The optimum remains undetermined.
+**Result.** A connected shell of 23 tiles encloses 31. More generally a shell of size 12r + 11 encloses 9r² + 15r + 7 tiles for every integer r ≥ 1. This family also rules out the proposed asymptotic constant. The exact optimum remains open in this study.
 
-**Verification.** Documented.
+**Verification.** Lean checks the size-23 witness and its infinite exterior. The radius family and the asymptotic bound have written proofs..
 
 **Recorded outcome.** Disproved.
 
-**AI assistance.** The catalog has no result-specific disclosure.
+**Method and credit.** OpenAI Codex assisted with the construction, formalization, computations and manuscript.
 
 **In this archive.** [A 23-tile shell enclosing 31 tiles](<../../solves/trihexagonal-shell/>)
 
