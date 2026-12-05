@@ -2,6 +2,8 @@
 
 Sarvesh Kapre · 5 December 2026
 
+Submitted to [Designs, Codes and Cryptography](https://link.springer.com/journal/10623) on December 5, 2026. The technical check was in progress that day.
+
 Csirmaz’s Conjecture 1 asks whether the optimal information ratio of a perfect secret-sharing access structure equals that of its dual. The [paper](paper.pdf) constructs a connected access structure on 175 participants. Its infimum is 1, and the infimum for its dual is at least 1926/1925. Both use exact privacy and exact reconstruction. The argument leaves open whether the first infimum is attained and the exact value of the second infimum. Conjecture 2 on ideality remains open.
 
 [Original conjecture, §2.6](https://arxiv.org/abs/1909.13663) · [Prior statistical separation](https://eprint.iacr.org/2025/368) · [Editable manuscript](paper.tex) · [Edition and toolchain pins](source.json)

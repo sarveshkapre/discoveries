@@ -8,7 +8,13 @@
   "category": "Secret sharing",
   "paper": {
     "edition": "2026-12-05",
-    "sha256": "71f9cb78527d8d5a1f384f1c505dd4181a631da47b4cd24b21fea41afe4d392b"
+    "sha256": "71f9cb78527d8d5a1f384f1c505dd4181a631da47b4cd24b21fea41afe4d392b",
+    "submission": {
+      "journal": "Designs, Codes and Cryptography",
+      "submitted": "2026-12-05",
+      "status": "Technical check in progress",
+      "status_as_of": "2026-12-05"
+    }
   },
   "formal": {
     "lean": "4.33.1",
