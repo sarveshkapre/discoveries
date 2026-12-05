@@ -1,0 +1,14 @@
+{
+  "slug": "two-pole-boundary",
+  "title": "Colors at the boundary of a cubic graph fragment",
+  "source": "https://github.com/sarveshkapre/math-frontier/blob/42e00fe53cf3fe913a68736a12aa50dd92101227/problems/luzar-sotak-conjecture/theory/two_pole_reduction.md",
+  "category": "Graph reductions and finite witnesses",
+  "records": [
+    "luzar-sotak-two-port",
+    "cubic-boundary-leaf-recoloring",
+    "cubic-boundary-six-color-local",
+    "cubic-fragment-fifth-color"
+  ],
+  "revision": "42e00fe53cf3fe913a68736a12aa50dd92101227",
+  "verification": "Written proof, two upstream checkers and a separate enumeration of all fixed-boundary extensions in the named palettes."
+}

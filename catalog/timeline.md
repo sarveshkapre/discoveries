@@ -209,7 +209,7 @@ Dates follow the public contribution records. Pull-request opening and merge dat
 - [Three-by-three matching needs 14 monotone gates](<records/pnp-guide-matching-three.md>) · Documented
 - [A copy theorem for 104 circuit budgets](<records/pnp-guide-copy-census.md>) · Documented
 - [Two-homogeneous colorings of generalized Petersen graphs](<records/gp-n-2-coloring.md>) · Documented
-- [A two-port reduction for cubic graph colorings](<records/luzar-sotak-two-port.md>) · Documented
+- [A two-port reduction for cubic graph colorings](<records/luzar-sotak-two-port.md>) · Written replacement proof and replayed finite checks
 - [A bounded census for the Lužar–Soták conjecture](<records/luzar-sotak-census.md>) · Documented
 - [The four-intersection quadrangle in Lean](<records/discussion-quadrangle-formalization.md>) · Documented
 - [Feedback reduces the quadrangle’s intersection count](<records/discussion-quadrangle-cycle.md>) · Documented
@@ -241,6 +241,9 @@ Dates follow the public contribution records. Pull-request opening and merge dat
 - [Four-symbol riffle rank over two fields](<records/pnp-guide-riffle-four.md>) · Documented
 - [A 90-term rational riffle-rank lower bound](<records/pnp-guide-riffle-32.md>) · Documented
 - [An interpolation upper bound for rational riffle rank](<records/pnp-guide-riffle-interpolation.md>) · Documented
+- [Recoloring the leaves of a cubic fragment](<records/cubic-boundary-leaf-recoloring.md>) · Written proof and exhaustive local checks
+- [A six-color obstruction to fixed-neighborhood recoloring](<records/cubic-boundary-six-color-local.md>) · Explicit local configuration and exact replay
+- [When the ten-vertex fragment requires a fifth color](<records/cubic-fragment-fifth-color.md>) · Written proof and independently enumerated extension counts
 
 ## 2026-11-25
 
@@ -260,3 +263,4 @@ Dates follow the public contribution records. Pull-request opening and merge dat
 ## 2014-11-05
 
 - [Advanced Security Guard with PIR Sensor for Commercial and Residential Use](<records/sensor-security-2014.md>) · Published
+- [Advanced Security Guard with PIR Sensor for Commercial and Residential use](<records/pir-gsm-security-2014.md>) · Journal article, byline and later citations verified against the published documents

@@ -1,6 +1,6 @@
 # Mathematics
 
-81 public records. Each title opens the statement, evidence and review history.
+84 public records. Each title opens the statement, evidence and review history.
 
 ## Closed attempt
 
@@ -19,6 +19,14 @@
 
 - [A limitation of within-cube Rolle inequalities](<records/three-trinomial-cubes-within-cube-test.md>) · Public argument and exact arithmetic replay · 2026-11-29
 - [A limitation of mixed Rolle tests on one binomial pair](<records/three-trinomial-cubes-single-pair-test.md>) · Public argument and exact arithmetic replay · 2026-11-29
+
+## Counterexample to a local inference
+
+- [A six-color obstruction to fixed-neighborhood recoloring](<records/cubic-boundary-six-color-local.md>) · Explicit local configuration and exact replay · 2026-11-26
+
+## Finite classification
+
+- [When the ten-vertex fragment requires a fifth color](<records/cubic-fragment-fifth-color.md>) · Written proof and independently enumerated extension counts · 2026-11-26
 
 ## Formalization
 
@@ -50,8 +58,9 @@
 - [Certifying small-set expansion at near-linear density](<records/crypto-0043.md>) · Under review · 2026-11-29
 - [Explicit constants for jumps in Boolean-terminal martingales](<records/crypto-0030.md>) · Under review · 2026-11-29
 - [Prime-power cases of Ulas–Żmija Problem 6.7](<records/ulas-zmija-6-7-partial.md>) · Documented · 2026-11-28
-- [A two-port reduction for cubic graph colorings](<records/luzar-sotak-two-port.md>) · Documented · 2026-11-26
+- [A two-port reduction for cubic graph colorings](<records/luzar-sotak-two-port.md>) · Written replacement proof and replayed finite checks · 2026-11-26
 - [Two-homogeneous colorings of generalized Petersen graphs](<records/gp-n-2-coloring.md>) · Documented · 2026-11-26
+- [Recoloring the leaves of a cubic fragment](<records/cubic-boundary-leaf-recoloring.md>) · Written proof and exhaustive local checks · 2026-11-26
 
 ## Problem statement
 
