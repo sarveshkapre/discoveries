@@ -7699,5 +7699,97 @@
       }
     ],
     "prs": []
+  },
+  {
+    "id": "lightfold-phone-prefix",
+    "title": "How much of a file survived one phone photograph?",
+    "problem": "How many of the 249,991 source bytes could the receiver recover from the first physical capture?",
+    "field": "Optical data transmission",
+    "domain": "Engineering",
+    "result": "A receiver developed on the same phone photograph recovered the first 163,486 bytes exactly. The color channel left 86,505 bytes unresolved. The digital target yielded all 249,991 bytes.",
+    "kind": "Physical experiment",
+    "status": "Published experiment",
+    "date": "2026-11-25",
+    "method": "Kapre’s Lightfold experiment used one photograph for receiver development and evaluation. A fresh offline replay of the archived receiver reproduced both outputs. Every byte from the photograph matched the prefix obtained from the digital target.",
+    "links": [
+      {
+        "label": "Lightfold article",
+        "url": "https://sarveshkapre.com/blogs/lightfold/"
+      },
+      {
+        "label": "Published trial data",
+        "url": "https://sarveshkapre.com/media/lightfold/trial-results.csv"
+      }
+    ],
+    "prs": []
+  },
+  {
+    "id": "lightfold-simulated-megabyte",
+    "title": "A million bytes in one simulated optical capture",
+    "problem": "How much incompressible data did the tested high-resolution format transmit through the simulated capture?",
+    "field": "Optical data transmission",
+    "domain": "Engineering",
+    "result": "At a target width of 5,800 pixels, two distinct random files of 1,007,053 bytes each decoded in full. Both recovered files matched their source hashes.",
+    "kind": "Computational experiment",
+    "status": "Published experiment",
+    "date": "2026-11-25",
+    "method": "Kapre reports two trials with separate payload seeds. The measurements apply to this synthetic imaging model. Physical throughput and a general optical capacity limit remain open.",
+    "links": [
+      {
+        "label": "Lightfold article",
+        "url": "https://sarveshkapre.com/blogs/lightfold/"
+      },
+      {
+        "label": "Published trial data",
+        "url": "https://sarveshkapre.com/media/lightfold/trial-results.csv"
+      }
+    ],
+    "prs": []
+  },
+  {
+    "id": "lightfold-five-display-frames",
+    "title": "Five changing frames on a display with limited resolution",
+    "problem": "At the same display area and exposure count, how did spreading a file across five frames compare with repeating one dense frame?",
+    "field": "Optical data transmission",
+    "domain": "Engineering",
+    "result": "With a 1,964-by-1,964 display raster and five simulated exposures, the five-frame sequence delivered the full 1,007,053 bytes in all three paired trials. Five views of the dense still yielded zero complete files.",
+    "kind": "Computational experiment",
+    "status": "Published experiment",
+    "date": "2026-11-25",
+    "method": "Kapre compared the same three random payloads in both conditions. The experiment held the display area and exposure count fixed. A physical frame rate was outside the experiment.",
+    "links": [
+      {
+        "label": "Lightfold article",
+        "url": "https://sarveshkapre.com/blogs/lightfold/"
+      },
+      {
+        "label": "Published trial data",
+        "url": "https://sarveshkapre.com/media/lightfold/trial-results.csv"
+      }
+    ],
+    "prs": []
+  },
+  {
+    "id": "lightfold-two-view-occlusion",
+    "title": "Combining two partially covered optical images",
+    "problem": "Can complementary simulated views recover an archive that neither view decodes on its own?",
+    "field": "Optical data transmission",
+    "domain": "Engineering",
+    "result": "Covering a different fifth of the pattern in each of two simulated views made both individual decodes fail. Combining the two views recovered the entire 207,370-byte file.",
+    "kind": "Computational experiment",
+    "status": "Published experiment",
+    "date": "2026-11-25",
+    "method": "Kapre’s Lightfold archive records one paired trial at this payload size. Its result establishes recovery for these two occlusions and this decoder.",
+    "links": [
+      {
+        "label": "Lightfold article",
+        "url": "https://sarveshkapre.com/blogs/lightfold/"
+      },
+      {
+        "label": "Published trial data",
+        "url": "https://sarveshkapre.com/media/lightfold/trial-results.csv"
+      }
+    ],
+    "prs": []
   }
 ]

@@ -248,6 +248,10 @@ Dates follow the public contribution records. Pull-request opening and merge dat
 ## 2026-11-25
 
 - [A restricted 62-gate minimum for point–line incidence](<records/pnp-guide-restricted-point-line.md>) · Documented
+- [How much of a file survived one phone photograph?](<records/lightfold-phone-prefix.md>) · Published experiment
+- [A million bytes in one simulated optical capture](<records/lightfold-simulated-megabyte.md>) · Published experiment
+- [Five changing frames on a display with limited resolution](<records/lightfold-five-display-frames.md>) · Published experiment
+- [Combining two partially covered optical images](<records/lightfold-two-view-occlusion.md>) · Published experiment
 
 ## 2026-11-22
 
