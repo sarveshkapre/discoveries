@@ -4,23 +4,23 @@ Paper · Palomar registration
 
 ## Gawron–Miska–Ulas Conjecture 5.5
 
-**Question.** How divisible by two are the differences between colored binary partition counts at dyadically related indices?
+**Question.** For $2^m$ colors with $m\ge1$ and scale $k\ge m+2$, is the difference between the counts at indices $2^{k+1}n$ and $2^{k-1}n$ divisible by $2^k$ for every $n\ge0$?
 
-**Result.** Proved the published divisibility prediction for positive even color counts. Exact adjacent and two-step valuation formulas give the first scale where each formula holds uniformly.
+**Result.** The paper proves the printed congruence at every admissible scale. At positive indices the exact exponent of two is k + ν₂(n). It also gives sharp thresholds and valuation formulas for every positive even color count.
 
 [Original problem](<https://doi.org/10.1007/s00605-017-1041-2>) · [Claim record](../../catalog/records/gmulas-5-5.md)
 
 ## Gawron–Miska–Ulas Conjecture 5.6
 
-**Question.** Does the proposed lower bound on divisibility hold for every odd number of colors?
+**Question.** For $2^m-1$ colors with $m\ge1$ and scale $k\ge m+2$, is the difference between the counts at indices $2^{k+1}n$ and $2^{k-1}n$ divisible by $2^{4\lfloor(k+1)/2\rfloor-2}$ for every $n\ge0$?
 
-**Result.** Seven colors give counterexamples. An exact formula holds for all positive arguments from scale five onward. Every positive odd argument violates the predicted bound at scales 5, 6, 7 and 9.
+**Result.** The classical one-color formula already contradicts the printed conjecture. For seven colors, Kapre’s paper determines the exact valuation at every positive index from scale five onward. At odd indices the predicted bound fails exactly at scales 5, 6, 7 and 9.
 
 [Original problem](<https://doi.org/10.1007/s00605-017-1041-2>) · [Claim record](../../catalog/records/gmulas-5-6.md)
 
 ## Attribution and scope
 
-Gawron, Miska and Ulas posed both conjectures. The positive result concerns even color counts. The seven-color calculation supplies a counterexample to a different conjecture in the same paper.
+Gawron, Miska and Ulas posed Conjecture 5.5 for powers of two and Conjecture 5.6 for one less than a power of two. Their Lemma 4.4 already gives the first modulus in Conjecture 5.5. Churchhouse conjectured the exact one-color congruence, Rødseth first proved it, and Gupta gave further proofs. At scale 3 and index 1 the difference is 36 − 4 = 32, while the printed conjecture requires divisibility by 64. The seven-color theorem gives the valuation at every scale from five onward as well as the four failures at odd indices. [Rødseth and Sellers, equation (1)](https://www.d.umn.edu/~jsellers/p20.pdf)
 
 Kapre directed the research and comparison with the published conjectures. Codex and GPT-6.2 Sol generated the arguments, certificates and Lean proofs and helped draft and audit the paper.
 

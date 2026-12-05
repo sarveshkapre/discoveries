@@ -21,3 +21,4 @@ Number theory · 2026-11-29 · Research result
 - [Lean proof](<https://github.com/sarveshkapre/colored-partition-valuations/blob/9816efc09456c1509a23c3d6b5f33614a143c949/UlasZmijaConjecture65.lean>)
 - [Palomar](<https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-29-000012&version=1>)
 - [Paper page](<https://sarveshkapre.com/papers/colored-partition-valuations/>)
+- [Open Math Agents catalog proposal](<https://github.com/lefttosolve2/open-math-agents/issues/38945>)
