@@ -1,6 +1,6 @@
 # Mathematics
 
-78 public records. Each title opens the statement, evidence and review history.
+81 public records. Each title opens the statement, evidence and review history.
 
 ## Closed attempt
 
@@ -15,6 +15,11 @@
 - [Root multiplicities in sums of three binomial cubes](<records/three-binomial-cubes-span-64.md>) · Documented · 2026-11-27
 - [A bounded census for the Lužar–Soták conjecture](<records/luzar-sotak-census.md>) · Documented · 2026-11-26
 
+## Counterexample
+
+- [A limitation of within-cube Rolle inequalities](<records/three-trinomial-cubes-within-cube-test.md>) · Public argument and exact arithmetic replay · 2026-11-29
+- [A limitation of mixed Rolle tests on one binomial pair](<records/three-trinomial-cubes-single-pair-test.md>) · Public argument and exact arithmetic replay · 2026-11-29
+
 ## Formalization
 
 - [The crossing–nesting statement for ordered digraphs](<records/lts-a326251.md>) · Merged proof · 2026-11-28
@@ -28,6 +33,7 @@
 
 ## Partial result
 
+- [Three exponent orderings with at most 27 positive roots](<records/three-trinomial-cubes-three-strict-orders.md>) · Public argument and exact arithmetic replay · 2026-12-05
 - [Hamming-ball volumes with bounded changes](<records/lts-mo-491521.md>) · Under review · 2026-12-04
 - [Universally splitting finite-field subspaces](<records/lts-mo-230767.md>) · Under review · 2026-12-04
 - [Well-covered extensions of channel graphs](<records/lts-mo-109489.md>) · Under review · 2026-12-04

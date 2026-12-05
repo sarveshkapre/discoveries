@@ -10,6 +10,8 @@ Real algebraic geometry · 2026-11-29 · Partial result
 
 **AI assistance.** The catalog has no result-specific disclosure.
 
+**In this archive.** [Positive roots of sums of three trinomial cubes](<../../solves/three-trinomial-cubes/>)
+
 ## Sources
 
 - [Original questions](<https://github.com/NathanNT/pequalnp-proofs/blob/7899eeecc840bc735de49f344f83a2da5fad36dd/notes/note-sparse-root-bounds/paper/sparse-root-bounds.tex>)

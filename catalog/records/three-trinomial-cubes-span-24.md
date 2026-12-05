@@ -8,9 +8,10 @@ Real algebraic geometry · 2026-11-29 · Computational result
 
 **Verification.** Documented.
 
-**AI assistance.** The catalog has no result-specific disclosure.
+**Method and credit.** Kapre supplied the finite enumeration and exact certificates. NathanNT subsequently reproduced all 110,904 signed patterns with separate C++ and Python programs, testing all 512 sign choices directly. The count applies to normalized span at most 24.
 
 ## Sources
 
 - [Original questions](<https://github.com/NathanNT/pequalnp-proofs/blob/7899eeecc840bc735de49f344f83a2da5fad36dd/notes/note-sparse-root-bounds/paper/sparse-root-bounds.tex>)
 - [Public computation](<https://github.com/open-goat/pequalnp-proofs/discussions/27603#discussioncomment-20005460>)
+- [NathanNT’s independent reproduction](<https://github.com/open-goat/pequalnp-proofs/discussions/27603#discussioncomment-20008107>)

@@ -10,6 +10,7 @@ Dates follow the public contribution records. Pull-request opening and merge dat
 - [Binary realizations of every proper endpoint projection](<records/circle-proper-projections.md>) · Public argument under review
 - [Representability of minors of the symmetric endpoint matroid](<records/circle-entropy-matroid-minors.md>) · Public argument under review
 - [Asymptotic cost under degree and rank restrictions](<records/circle-polynomial-encoders.md>) · Public argument under review
+- [Three exponent orderings with at most 27 positive roots](<records/three-trinomial-cubes-three-strict-orders.md>) · Public argument and exact arithmetic replay
 
 ## 2026-12-04
 
@@ -116,6 +117,8 @@ Dates follow the public contribution records. Pull-request opening and merge dat
 - [A ten-gate minimum for L-meta-77233](<records/pnp-l-meta-77233.md>) · Merged proof
 - [A ten-gate minimum for L-meta-77011](<records/pnp-l-meta-77011.md>) · Merged proof
 - [A ten-gate minimum for L-meta-76925](<records/pnp-l-meta-76925.md>) · Merged proof
+- [A limitation of within-cube Rolle inequalities](<records/three-trinomial-cubes-within-cube-test.md>) · Public argument and exact arithmetic replay
+- [A limitation of mixed Rolle tests on one binomial pair](<records/three-trinomial-cubes-single-pair-test.md>) · Public argument and exact arithmetic replay
 
 ## 2026-11-28
 

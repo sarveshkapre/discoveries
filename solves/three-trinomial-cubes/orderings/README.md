@@ -1,0 +1,29 @@
+# Question 3 · Three strict exponent orderings
+
+Each proof covers every choice of input exponents preserving the strict order of the 30 labeled expanded powers in its representative. The bound is 27 positive roots counted with multiplicity for a nonzero sum of three cubed real trinomials.
+
+| Representative input supports | Proof |
+|---|---|
+| (0,1,15), (2,3,22), (4,16,17) | [First proof](first-order-proof.md) |
+| (0,19,20), (5,6,18), (7,21,22) | [Second proof](second-order-proof.md) |
+| (0,21,22), (3,18,19), (6,15,16) | [Third proof](third-order-proof.md) |
+
+From the directory containing the extracted files, run the three exact checkers with Python 3.9 or later. They require only the standard library.
+
+~~~sh
+python3 -I verify_first_order.py
+python3 -I verify_second_order.py
+python3 -I verify_third_order.py
+~~~
+
+For a second calculation of the polynomial coefficients, use PARI/GP.
+
+~~~sh
+gp -fq -s 256M verify_first_order.gp
+gp -fq -s 256M verify_second_order.gp
+gp -fq -s 256M verify_third_order.gp
+~~~
+
+The Python checks find zero negative coefficients in every required positivity comparison. The first two checks report 799 and 3,014, then 1,419 and 5,324 positive coefficients. The third reports 455 in each internal comparison and 8,545 in each external comparison.
+
+The unrestricted 28-root question remains open.

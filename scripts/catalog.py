@@ -27,12 +27,13 @@ def bullet_links(items):
 
 
 def lean_index(records, sources, packages):
+    proof_packages = [p for p in packages if any((ROOT / "solves" / p["slug"]).rglob("*.lean"))]
     by_url = {item["source_url"]: item for item in sources}
     mirrored = sum(item["status"] == "archived" for item in sources)
     lines = ["# Lean source index",
              f"The public catalog cites {len(sources)} Lean source URLs. {mirrored} have byte-matched copies in this archive. The remaining {len(sources) - mirrored} link upstream with the reason recorded in the manifest.",
              "The [featured packages](../solves/) contain pinned projects and replay instructions. The [community archive](../community/) preserves sources from merged submissions. This index also covers Lean artifacts cited by preliminary findings, formalizations and closed attempts.",
-             " · ".join(link(p["title"], "../solves/" + p["slug"] + "/") for p in packages),
+             " · ".join(link(p["title"], "../solves/" + p["slug"] + "/") for p in proof_packages),
              link("Source manifest and provenance", "../evidence/lean/manifest.json") + " · " + link("Lean in unmerged submissions", "unmerged-lean.md")]
     groups = defaultdict(list)
     for row in records:
