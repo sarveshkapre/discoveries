@@ -1,6 +1,6 @@
 # Mathematics
 
-84 public records. Each title opens the statement, evidence and review history.
+85 public records. Each title opens the statement, evidence and review history.
 
 ## Closed attempt
 
@@ -99,6 +99,7 @@
 - [Divisor counts along nondecreasing subsequences](<records/lts-a365485.md>) · Merged proof · 2026-11-30
 - [Ulas–Żmija Conjecture 6.6](<records/ulas-zmija-6-6.md>) · Registered proof · 2026-11-29
 - [Ulas–Żmija Conjecture 6.5](<records/ulas-zmija-6-5.md>) · Registered proof · 2026-11-29
+- [Largest mixed chordal multi-rings at diameters congruent to two modulo four](<records/mixed-chordal-multiring-order.md>) · Formal theorem in a merged proof file · 2026-11-29
 - [Growth of Manhattan-decreasing knight paths](<records/lts-a367558.md>) · Merged proof · 2026-11-29
 - [Continued fractions at distance records](<records/lts-a309815.md>) · Merged proof · 2026-11-29
 - [Compositions with a triangular number of parts](<records/lts-a280352.md>) · Merged proof · 2026-11-29
