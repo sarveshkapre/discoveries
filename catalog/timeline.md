@@ -2,6 +2,15 @@
 
 Dates follow the public contribution records. Pull-request opening and merge dates are available in the [submission index](submissions.md).
 
+## 2026-12-05
+
+- [Rigidity of the binary dealer distribution](<records/circle-binary-dealer.md>) · Public argument under review
+- [A conditional rank bound for the seven-seat circle](<records/circle-conditional-rank.md>) · Public argument under review
+- [A finite-alphabet correction to the 50/33 bound](<records/circle-finite-alphabet-penalty.md>) · Public argument under review
+- [Binary realizations of every proper endpoint projection](<records/circle-proper-projections.md>) · Public argument under review
+- [Representability of minors of the symmetric endpoint matroid](<records/circle-entropy-matroid-minors.md>) · Public argument under review
+- [Asymptotic cost under degree and rank restrictions](<records/circle-polynomial-encoders.md>) · Public argument under review
+
 ## 2026-12-04
 
 - [Hamming-ball volumes with bounded changes](<records/lts-mo-491521.md>) · Under review
@@ -233,6 +242,17 @@ Dates follow the public contribution records. Pull-request opening and merge dat
 ## 2026-11-25
 
 - [A restricted 62-gate minimum for point–line incidence](<records/pnp-guide-restricted-point-line.md>) · Documented
+
+## 2026-11-22
+
+- [Answer formatting and next-token scores](<records/atlas-answer-boundary.md>) · Published experiment
+- [Paired name scores and freely generated answers](<records/atlas-candidate-vs-free.md>) · Published experiment
+- [Quantization error, exact zeros and embedding neighbors](<records/atlas-gemma-row-quantization.md>) · Published experiment
+- [Initialization replay on unused DeepSeek input rows](<records/atlas-deepseek-input-rows.md>) · Published experiment
+- [Quantization replay on unused DeepSeek output rows](<records/atlas-deepseek-output-rows.md>) · Published experiment
+- [Lag preferences in four-position Qwen filters](<records/atlas-qwen-four-position-filters.md>) · Published experiment
+- [Single-channel matrix and activation ablations](<records/atlas-deepseek-channel-gain.md>) · Published experiment
+- [DeepSeek channel ablation across held-out passages](<records/atlas-deepseek-held-out-passages.md>) · Published experiment
 
 ## 2014-11-05
 
