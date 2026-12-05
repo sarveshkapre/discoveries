@@ -1,0 +1,16 @@
+name = "convolution_ratios"
+version = "1.0.0"
+defaultTargets = ["Proofs"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "0df444a360eaa60ab8c11dca51a86af692955474"
+
+[[lean_lib]]
+name = "Proofs"
+roots = [
+  "A225127", "A225127Certificate", "A225127Root", "A225127Series",
+  "A225132", "A225132Bound", "A225132Certificate", "A225132Convolution",
+  "A225132Root", "A225132Series",
+]

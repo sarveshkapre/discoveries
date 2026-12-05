@@ -1,0 +1,21 @@
+{
+  "slug": "convolution-ratio-limits",
+  "title": "Ratio limits for the convolution inverses of the nonprimes and Thue–Morse sequence",
+  "records": [
+    "lts-a225127",
+    "lts-a225132"
+  ],
+  "author": "Sarvesh Kapre",
+  "source": "https://oeis.org/A225127",
+  "sources": [
+    "https://oeis.org/A225127",
+    "https://oeis.org/A225132"
+  ],
+  "category": "Formal proof",
+  "verification": "Lean 4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "targets": [
+    "InverseNonprimes.ratio_limit",
+    "InverseThueMorse.ratio_limit"
+  ]
+}
