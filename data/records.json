@@ -8036,5 +8036,28 @@
       }
     ],
     "prs": []
+  },
+  {
+    "id": "oeis-a396846-limit",
+    "title": "A factorial limit for Hanna’s logarithmic recurrence",
+    "problem": "Do the terms of OEIS A396846 approach a finite, positive limit after division by 4ⁿ n! (n+1)!?",
+    "domain": "Mathematics",
+    "field": "Combinatorics and number theory",
+    "result": "The normalized coefficients converge to a strictly positive real number. The proof starts from the defining logarithmic generating series and bounds the accumulated changes in its coefficients.",
+    "kind": "Research result",
+    "status": "Lean kernel replay and independent coefficient check",
+    "date": "2026-11-29",
+    "method": "Sarvesh Kapre directed the investigation using OpenAI Codex for proof development, formalization and computation. Paul D. Hanna introduced the sequence and asked about its limiting behavior.",
+    "links": [
+      {
+        "label": "Hanna’s original sequence",
+        "url": "https://oeis.org/A396846"
+      },
+      {
+        "label": "Reference coefficient table",
+        "url": "https://oeis.org/A396846/b396846.txt"
+      }
+    ],
+    "prs": []
   }
 ]
