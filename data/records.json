@@ -7940,5 +7940,32 @@
       }
     ],
     "prs": []
+  },
+  {
+    "id": "factorization-poset-sign",
+    "title": "A counterexample to Mirzavaziri and Yaqubi’s Conjecture 8",
+    "problem": "Does their predicted sign rule hold on the factorization poset?",
+    "domain": "Mathematics",
+    "field": "Combinatorics and number theory",
+    "result": "At n = 2⁷ · 3⁶ = 93,312 the Möbius value is −57, contradicting the nonnegative prediction. A certificate checks all 1,752 states, the merge relation and Möbius inversion. This leaves the general growth bound open.",
+    "kind": "Counterexample",
+    "status": "Checked with Lean and an independent integer calculation",
+    "date": "2026-12-05",
+    "method": "Mirzavaziri and Yaqubi proposed the sign rule. Kapre directed an AI-assisted search and formal verification. Independent bottom-up enumeration reproduces −57. Sam Hopkins earlier proved the separate prime-power vanishing clause. Historical priority for the sign counterexample is unresolved.",
+    "links": [
+      {
+        "label": "Conjecture 8 in the original version",
+        "url": "https://arxiv.org/html/2611.18194v1#S4"
+      },
+      {
+        "label": "Hopkins on prime powers",
+        "url": "https://mathoverflow.net/a/463198"
+      },
+      {
+        "label": "Question on growth",
+        "url": "https://mathoverflow.net/q/463087"
+      }
+    ],
+    "prs": []
   }
 ]

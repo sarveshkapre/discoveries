@@ -1,0 +1,11 @@
+December 5, 2026
+Lean 4.33.1 and Mathlib 0df444a360eaa60ab8c11dca51a86af692955474
+All 18 proof modules built from source in a new directory. The dependency packages used prebuilt artifacts at their pinned Git revisions.
+lake build: exit 0
+info: MobiusResult.lean:83:0: 'FactorPoset.mobius_93312' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MobiusResult.lean:84:0: 'FactorPoset.factorization_count_93312' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MobiusResult.lean:85:0: 'FactorPoset.mirzavaziri_yaqubi_conjecture8_false' depends on axioms: [propext, Classical.choice, Quot.sound]
+lake env leanchecker -v MobiusResult: exit 0
+replaying MobiusResult
+python3 -I -B check_value.py: exit 0
+n = 93312, factorizations = 1752, interval Möbius value = -57
