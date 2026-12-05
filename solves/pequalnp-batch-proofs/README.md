@@ -19,3 +19,5 @@ These three submitted files compile with Lean 4.36.0, and each compiled module p
 - [L_lib_17302.lean](../../evidence/lean/files/402695fe220ed545cc5af0cd545d4cf1cc753567/L_lib_17302.lean)
 - [L_lib_17691.lean](../../evidence/lean/files/fae67dc3b713dc5e4798fcbb59e0fc3e956dc934/L_lib_17691.lean)
 - [L_lib_19119.lean](../../evidence/lean/files/a60a4b4af9015cefd3036a2effa32f89d46ce679/L_lib_19119.lean)
+
+[Two-page reproducibility note](paper.pdf) · [Manuscript source](paper.tex)
