@@ -1,0 +1,210 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1.02in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs}
+\usepackage[hidelinks]{hyperref}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newcommand{\G}{\Gamma}
+\newcommand{\dual}{\Gamma^{\perp}}
+\newcommand{\cost}{\sigma}
+\newcommand{\rank}{r}
+\newcommand{\HH}{H}
+\newcommand{\bits}{\log_2}
+\newcommand{\code}[1]{\texttt{\small #1}}
+\setlength{\emergencystretch}{2em}
+\raggedbottom
+\title{\bfseries Duality can increase the complexity\\of perfect secret sharing}
+\author{Sarvesh Kapre\\[-2pt]\normalsize Independent Researcher}
+\date{\small Preprint manuscript \enspace$\cdot$\enspace 5 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+We give an explicit connected access structure on 175 participants with optimal information ratio \(1\) whose dual has optimal information ratio at least \(1926/1925\). This disproves Conjecture~1 of Csirmaz for perfect secret sharing. The participants are the elements of the rank-89 matroid obtained from Csirmaz's five-variable polymatroid. A coalition qualifies exactly when it spans. We use type classes and Tverberg's theorem to turn approximations to the rank into finite schemes with exact privacy and reconstruction. On the dual side, a stability estimate transfers a unit violation of a five-variable information inequality into a lower bound on every perfect scheme. A Lean~4 formalization accompanies the proof.
+\end{abstract}
+
+\section{The question}
+Let \(P\) be a finite participant set. An access structure \(\G\) is an increasing family of subsets of \(P\), with \(\varnothing\notin\G\) and \(P\in\G\). Its dual is
+\[
+  \dual=\{A\subseteq P:P\setminus A\notin\G\}.
+\]
+A perfect scheme has a discrete secret \(S\) with \(0<H(S)<\infty\) and shares \(X_i\) of finite entropy. Write \(X_A=(X_i)_{i\in A}\). The reconstruction and privacy requirements are respectively
+\[
+ H(S\mid X_A)=0\quad(A\in\G),\qquad
+ H(S\mid X_U)=H(S)\quad(U\notin\G).
+\]
+Csirmaz's complexity is \(\sigma(\G)=\inf \max_{i\in P}H(X_i)/H(S)\), over all such schemes. A participant is \emph{important} if adding it to some unqualified coalition makes the coalition qualified. An access structure is \emph{connected} if every participant is important.
+
+\begin{theorem}\label{thm:main}
+There is a connected access structure \(\G\) on 175 participants with connected dual for which
+\[
+               \sigma(\G)=1,\qquad \sigma(\dual)\ge 1+\frac1{1925}.
+\]
+Finite perfect schemes approach the primal infimum. The dual bound holds for discrete shares of finite entropy.
+\end{theorem}
+
+\newpage
+\section{The 175-participant access structure}
+Martí-Farré and Padró identified duality of the optimal rates as open \cite{mp}. Csirmaz formulated the question in entropy terms as \(\sigma(\G)=\sigma(\dual)\) \cite[Conjecture~1]{csirmaz}. His Theorem~21 separates almost-ideal structures under duality. That construction makes one element of a 175-element matroid the secret, leaving 174 participants. An almost-entropic witness permits normalized recovery and privacy defects to tend to zero. Beimel, Farràs and Moya subsequently proved a separation for statistical secret sharing and explicitly identified the perfect case as open \cite[Theorem~7.1]{bfm}. The schemes witnessing the primal side of Theorem~\ref{thm:main} satisfy both entropy identities exactly at every stage. The high-slice bounds of \cite{high} concern constructions and black-box dualization. Kaced's failure of closure under polymatroid duality \cite{kaced} supplies the obstruction underlying Csirmaz's example.
+
+Let \(K=\{a,b,c,d,e\}\), and let \(p\) be the tightened column of Csirmaz's Table~2 \cite{csirmaz}. Concatenation denotes a set of labels. The following table gives all 32 entries.
+\begin{center}
+\begin{tabular}{@{}lr@{\hspace{3.0em}}lr@{}}
+\toprule
+\(J\) & \(p(J)\) & \(J\) & \(p(J)\)\\
+\midrule
+\(\varnothing\) & 0 & \(de\) & 72\\
+\(a\) & 37 & \(abc\) & 89\\
+\(b,c\) & 31 & \(abd,abe,acd,ace\) & 77\\
+\(d,e\) & 38 & \(ade,bde,cde\) & 81\\
+\(ab,ac\) & 65 & \(bcd,bce\) & 73\\
+\(ad,ae\) & 63 & all four-element sets & 89\\
+\(bc\) & 57 & \(abcde\) & 89\\
+\(bd,be,cd,ce\) & 56 & &\\
+\bottomrule
+\end{tabular}
+\end{center}
+Partition \(P\) into labeled blocks \(G_i\) of sizes \(p(\{i\})\). Thus \(|P|=37+31+31+38+38=175\). Write \(G_J=\bigcup_{i\in J}G_i\). Define
+\begin{equation}\label{eq:rank}
+  r(A)=\min_{J\subseteq K}\bigl(p(J)+|A\setminus G_J|\bigr),
+  \qquad \G=\{A\subseteq P:r(A)=89\}.
+\end{equation}
+This specifies the access test using only block counts. For instance \(G_{abc}\) qualifies, \(G_{abd}\) has rank 77, and \(G_{bce}\) has rank 73.
+
+The function \(r\) is the free expansion of \(p\). The integer polymatroid \(p\) is almost entropic by Csirmaz's Claim~22 and Table~2. Splitting its atoms to unit weights gives a loopless almost-entropic matroid \cite[Lemma~10 and Theorem~12]{csirmaz}. To see the formula, split an atom of weight \(v+w\). Selecting only the piece of weight \(v\) gives the smaller of the old rank with the atom and the old rank without it plus \(v\). Iterating yields \eqref{eq:rank}. Moreover \(r(G_J)=p(J)\): for any \(L\subseteq K\), monotonicity and submodularity give \(p(J)\le p(L)+\sum_{i\in J\setminus L}p(\{i\})\), and \(L=J\) gives equality. In particular \(r(P)=89\). Every element lies in a basis \(B\) and is pivotal for \(B\setminus\{i\}\). Complementing that pivotal pair gives a pivotal pair for the same participant in \(\dual\).
+
+\newpage
+\section{Perfect schemes from almost-entropic ranks}
+The construction uses every element as a participant. The dealer chooses a fresh secret label after selecting the possible share tuples. The choice of label makes it possible to impose the privacy equations exactly.
+
+\begin{lemma}\label{lem:labels}
+Let \(C\) be a nonempty finite set of tuples on \(P\), with injective projection onto each qualified coalition. Let \(\mathcal U\) be the maximal unqualified coalitions, \(\pi_U\) the coordinate projection, and \(d=\sum_{U\in\mathcal U}|\pi_U C|\). There is a perfect sharing of a uniform \(k\)-valued label whenever \(2\le k\le 1+\lfloor(|C|-1)/(d+1)\rfloor\), using only tuples of \(C\).
+\end{lemma}
+\begin{proof}
+For each tuple \(x\), form the vector \(v(x)\in\mathbb R^d\) with coordinates \(1_{\pi_U(x)=y}\) for \(U\in\mathcal U,\ y\in\pi_U C\). By affine Tverberg \cite{tverberg}, at least \((k-1)(d+1)+1\) indexed vectors contain \(k\) disjoint nonempty classes whose convex hulls intersect. Express a common point as a convex combination in each class. Given secret \(s\), draw a tuple using the weights of class \(s\). Each coordinate of the common point is a probability of an observation by \(U\). Thus the distribution observed by each \(U\), and by every subset of \(U\), is independent of \(s\). Every qualified coalition identifies the tuple and hence its class. The convex-combination and matching equations define a nonempty rational polytope, so the weights can be chosen rational. The Lean construction uses real weights.
+\end{proof}
+
+\begin{theorem}\label{thm:primal}
+If \(M\) is a finite, loopless, almost-entropic matroid of rank \(R>0\), the access structure of its spanning sets has perfect-scheme complexity \(1\).
+\end{theorem}
+\begin{proof}
+Write \(r\) for its rank and use base-two logarithms. Fix \(0<\epsilon<1/4\). Almost-entropicity supplies a finite joint law \(Z=(Z_i)\) and a common scale \(\lambda>0\) such that
+\[
+  |H(Z_A)-\lambda r(A)|<\epsilon\lambda\qquad(A\subseteq P).
+\]
+For discrete witnesses of finite entropy one obtains finite alphabets by retaining an increasing finite set of symbols in each coordinate and merging the rest into one symbol. The entropy of each joint view increases to its original entropy under these refining partitions. Since there are finitely many coalitions, one truncation suffices for all views, with the approximation initially chosen at a smaller tolerance. For fixed \(Z,\lambda\), take joint types of length \(L\) converging to the law of \(Z\). Let \(T\) be the joint type class and \(T_A\) the corresponding marginal type class. Coordinate permutations are transitive on \(T_A\), so the projection \(T\to T_A\) is onto with all fibers of size \(|T|/|T_A|\). The multinomial formula and Stirling's estimate give \(\bits|T_A|=LH(Z_A)+o(L)\), uniformly over the finitely many \(A\).
+
+Let \(\mathcal B\) be the set of bases. Repeatedly choose one row and delete all remaining rows matching it on any basis. The selected set \(C\) projects injectively on each basis, hence on each spanning set. At most \(\sum_{B\in\mathcal B}|T|/|T_B|\) rows disappear at each choice. Consequently
+\[
+ |C|\ \ge\ \left(\sum_{B\in\mathcal B}|T_B|^{-1}\right)^{-1}
+       \ \ge\ \min_{B\in\mathcal B}|T_B|/|\mathcal B|.
+\]
+Every basis has rank \(R\); every unqualified coalition has rank at most \(R-1\). For the dimension \(d\) in Lemma~\ref{lem:labels}, these two facts give
+\begin{align*}
+ \bits|C|&\ge L\lambda(R-\epsilon)-o(L),\\
+ \bits(d+1)&\le L\lambda(R-1+\epsilon)+o(L).
+\end{align*}
+Choose \(k=\lceil |C|/(d+1)\rceil\), the largest value allowed by the lemma. For large \(L\) it is at least two. The secret has entropy \(\bits k\ge L\lambda(1-2\epsilon)-o(L)\). Each share satisfies \(H(X_i)\le\bits|\pi_i C|\le L\lambda(1+\epsilon)+o(L)\) since every singleton has rank one. The limiting upper bound on the cost is \((1+\epsilon)/(1-2\epsilon)\). Letting \(\epsilon\) decrease to zero gives the upper bound 1.
+
+For the lower bound, take any basis \(B\), participant \(i\in B\), and \(U=B\setminus\{i\}\). Exact privacy and recovery give \(H(S)=I(S;X_i\mid X_U)\le H(X_i)\). This holds in every perfect scheme.
+\end{proof}
+
+\section{A uniform cost bound for the dual}
+Let a perfect scheme for \(\dual\) have largest share-to-secret entropy ratio \(1+\delta\). Connectivity gives \(\delta\ge0\) by the pivotal argument above. Let \(s\) denote the secret coordinate, \(E=P\cup\{s\}\), and \(h\) the joint entropy profile divided by \(H(S)\). For a set function \(f\), write \(f(i\mid A)=f(A\cup\{i\})-f(A)\). Define the dual polymatroid
+\[
+       g(T)=h(E\setminus T)+\sum_{j\in T}h(\{j\})-h(E).
+\]
+It is normalized and submodular. Its one-element increments are nonnegative since \(h(i\mid A)\le h(\{i\})\), and \(g(\{i\})\le1+\delta\) for participants. Also \(g(\{s\})=1\), since \(P\) recovers \(s\). The identity
+\[
+       g(s\mid A)=1-h(s\mid P\setminus A)
+\]
+gives \(g(s\mid A)=0\) on spanning sets and \(1\) on nonspanning sets.
+
+\begin{lemma}\label{lem:stability}
+For every \(A\subseteq P\), with \(n=|P|\),
+\[
+                       0\le g(A)-r(A)\le n\delta.
+\]
+\end{lemma}
+\begin{proof}
+For a nonspanning \(U\) and a spanning \(U\cup\{i\}\), the chain rule gives
+\[
+  g(i\mid U)-g(i\mid U\cup\{s\})=g(s\mid U)-g(s\mid U\cup\{i\})=1.
+\]
+Thus the first increment is at least one and the second at most \(\delta\). If \(B\) is a basis, diminishing returns at \(B\setminus\{i\}\) gives \(R\le g(B)\le R(1+\delta)\). For \(x\notin B\), looplessness and basis exchange give \(b\in B\) such that \((B\setminus\{b\})\cup\{x\}\) is a basis. The pivotal bound gives \(g(x\mid B\cup\{s\})\le\delta\). Since \(g(s\mid B)=g(s\mid B\cup\{x\})=0\), it follows that \(g(x\mid B)\le\delta\). Summing these increments gives \(g(P)\le R+n\delta\).
+
+Choose a basis \(I\) of \(A\) and extend it to a basis \(I\cup J\) of \(P\). Put \(t=r(A)\), so \(|J|=R-t\). Each increment along \(I\) is at least one, by diminishing returns in the full basis, hence \(g(A)\ge t\). Since \(A\) is in the closure of \(I\), each \(j\in J\) is pivotal over \(A\cup(J\setminus\{j\})\). Adding the elements of \(J\) in any order gives \(g(A)+R-t\le g(P)\), proving the upper bound.
+\end{proof}
+
+\subsection*{The five-variable obstruction}
+For \(J\subseteq K\), let \(k(J)=h(G_J\cup\{s\})-h(\{s\})\). This is the normalized conditional entropy of the corresponding block variables given the secret. For a set function \(f\), use
+\[
+ I_f(a;b\mid c)=f(ac)+f(bc)-f(abc)-f(c),
+ \qquad I_f(a;b)=f(a)+f(b)-f(ab)-f(\varnothing).
+\]
+In the next display all terms use \(f\). The Makarychev--Makarychev--Romashchenko--Vereshchagin inequality \cite{mmrv} is \(\mathcal L(f)\ge0\) for entropy profiles, with
+\begin{align*}
+ \mathcal L(f)={}& I(a;b\mid c)+I(b;c\mid a)+I(c;a\mid b)\\
+ &+I(b;c\mid d)+I(b;c\mid e)+I(d;e)-I(b;c).
+\end{align*}
+In particular \(\mathcal L(k)\ge0\). For finite laws this follows by conditioning on each secret value and averaging. For discrete laws of finite entropy, finite truncations converge on the finitely many entropy coordinates in this linear inequality. Only the inequality is passed to the limit; the privacy and recovery identities used above are those of the original scheme.
+
+Substituting the definition of \(g\) gives
+\begin{equation}\label{eq:conditioned}
+  k(J)=g(P\setminus G_J)-g(P)+\sum_{i\in G_J}h(\{i\}).
+\end{equation}
+Write \(\alpha_J\) for the coefficient of \(f(J)\) in \(\mathcal L(f)\). The constant and single-block additive terms in \eqref{eq:conditioned} vanish because \(\sum_J\alpha_J=0\) and \(\sum_{J\ni i}\alpha_J=0\) for each block index \(i\). The coefficients of positive sign are \(2,2,3,1,1,1,1\) at \(ab,ac,bc,bd,cd,be,ce\), respectively. Their sum is 11.
+
+For a check of the numerical obstruction, put \(q(J)=p(K\setminus J)=r(P\setminus G_J)\). The seven information terms in display order, before the last subtraction, have values \(1,1,1,2,2,0,8\) at \(q\). Thus \(\mathcal L(q)=-1\). Lemma~\ref{lem:stability} bounds every \(g(P\setminus G_J)-q(J)\) between zero and \(175\delta\). Only positive coefficients can increase the sum. Hence
+\[
+  0\ \le\ \mathcal L(k)
+    =\sum_{J\subseteq K}\alpha_J g(P\setminus G_J)
+    \ \le\ -1+11\cdot175\,\delta .
+\]
+Every perfect dual scheme therefore costs at least \(1+1/1925\).
+
+For completeness the dual cost set is nonempty. For each minimal qualified set of the dual, give its members an additive sharing of the same fair bit over \(\mathbb F_2\), with independent randomness across sets conditional on the bit. A qualified coalition completes at least one sharing. An unqualified coalition sees a proper subset of each sharing, with joint law independent of the bit. This finite construction, the dual bound, and Theorem~\ref{thm:primal} applied to \eqref{eq:rank} prove Theorem~\ref{thm:main}.
+
+\section{The theorem checked in Lean}
+Let \(V(\Gamma)\) be the set of actual maximum ratios of operationally perfect discrete schemes for \(\Gamma\). The source file \code{RefereeBridge.lean} defines \(V\) as \code{actualCosts}. Membership requires a distribution of positive secret entropy, finite coordinate entropies, a decoder on every positive-mass outcome for each qualified set, and independence for every forbidden view. The maximum ranges over the participants. In the namespace \code{CsirmazAudit.Referee}, the file \code{RefereeDual.lean} proves
+\[
+  \inf V(\Gamma)=1,\qquad \frac{1926}{1925}\le\inf V(\Gamma^\perp)
+\]
+as \code{csirmaz\_exact\_infima}. The hypothesis-free declaration \code{csirmaz\_connected\_strict\_separation} also includes the participant count, the two access-structure conventions at the empty and full sets, monotonicity, the complement rule, and pivotality of every participant on both sides.
+
+\begin{center}\small
+\begin{tabular}{@{}p{0.48\linewidth}p{0.45\linewidth}@{}}
+\toprule
+Claim & Lean declaration\\
+\midrule
+Entropy approximation for the explicit rank & \code{rank\_entropy}\\
+Finite perfect schemes for every slack \(\eta>0\) & \code{primal\_certificate}\\
+Operational perfect schemes satisfy the entropy constraints & \code{perfect\_discrete\_cost}\\
+Each feasible dual cost satisfies the lower bound & \code{discrete\_dual\_lower}\\
+Finite operational dual scheme of positive secret entropy & \code{dual\_witness}\\
+The infima in Theorem~\ref{thm:main} & \code{csirmaz\_exact\_infima}\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+The first four declarations belong to \code{CsirmazAudit.Counterexample175}; the last two belong to \code{CsirmazAudit.Referee}. The entropy lower bound applies to any feasible upper bound on the shares. Instantiating it at a scheme's actual maximum gives the bound on \(V(\Gamma^\perp)\). The dual witness uses one independent bit mask for each forbidden coalition. Every participant gets the masked secret and the masks indexed by coalitions that omit that participant. Qualified coalitions recover every mask. Changing the mask indexed by a given forbidden coalition offsets a change of secret and preserves that coalition's view. This proves nonemptiness before taking the real infimum.
+
+The formal primal construction allows extra slack at finite block length. It can use all forbidden views and targets a secret rate proportional to \(1-3\epsilon\); the argument in \S3 uses maximal forbidden views and obtains \(1-2\epsilon\) in its limiting lower bound. Both yield a finite perfect scheme of cost at most \(1+\eta\) for every \(\eta>0\).
+
+The proof distribution contains the 64 local Lean modules, their checksums, the replay script, and the ATLAS license for the convex-geometry sources. They were compiled and kernel-checked with Lean 4.33.1 and pinned Mathlib. The closing declarations use \code{propext}, \code{Classical.choice} and \code{Quot.sound}.
+
+\paragraph{Scope.}
+The construction disproves the equality of the two infima. Whether an ideal scheme attains the primal value \(1\) remains open for this example. The separate dual-ideality question in Csirmaz's Conjecture~2 is therefore unresolved here. The lower bound also leaves the exact dual optimum undetermined.
+
+\paragraph{Research process and disclosure.}
+Sarvesh Kapre directed the investigation and requested that the argument be tested against Csirmaz's original definitions. ChatGPT and OpenAI Codex contributed to the construction, the mathematical argument, the Lean formalization, computational checks and manuscript drafting. A separate AI-assisted check compared the operational theorem with the conjecture. The manuscript has not undergone independent specialist peer review. Kapre is employed by OpenAI and conducted this work in a personal capacity.
+
+\begin{thebibliography}{9}\small
+\bibitem{csirmaz} L. Csirmaz. Secret sharing and duality. \emph{Journal of Mathematical Cryptology} 15 (2021), 157--173. \href{https://doi.org/10.1515/jmc-2019-0045}{doi:10.1515/jmc-2019-0045}.
+\bibitem{bfm} A. Beimel, O. Farràs and A. Moya. Polynomial secret sharing schemes and algebraic matroids. \emph{TCC 2025}. \href{https://eprint.iacr.org/2025/368}{IACR ePrint 2025/368}.
+\bibitem{high} A. Beimel, O. Farràs, O. Lasri and O. Nir. Secret-sharing schemes for high slices. \emph{CRYPTO 2024}. \href{https://eprint.iacr.org/2024/602}{IACR ePrint 2024/602}.
+\bibitem{kaced} T. Kaced. Information inequalities are not closed under polymatroid duality. \emph{IEEE Transactions on Information Theory} 64 (2018). \href{https://doi.org/10.1109/TIT.2018.2823328}{doi:10.1109/TIT.2018.2823328}.
+\bibitem{mmrv} K. Makarychev, Y. Makarychev, A. Romashchenko and N. Vereshchagin. A new class of non-Shannon-type inequalities for entropies. \emph{Communications in Information and Systems} 2 (2002), 147--166. \href{https://doi.org/10.4310/CIS.2002.v2.n2.a3}{doi:10.4310/CIS.2002.v2.n2.a3}.
+\bibitem{tverberg} H. Tverberg. A generalization of Radon's theorem. \emph{Journal of the London Mathematical Society} 41 (1966), 123--128. \href{https://doi.org/10.1112/jlms/s1-41.1.123}{doi:10.1112/jlms/s1-41.1.123}.
+\bibitem{mp} J. Martí-Farré and C. Padró. On secret sharing schemes, matroids and polymatroids. \emph{TCC 2007}, 273--290. \href{https://doi.org/10.1007/978-3-540-70936-7_15}{doi:10.1007/978-3-540-70936-7\_15}.
+\end{thebibliography}
+\end{document}

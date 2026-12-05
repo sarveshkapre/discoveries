@@ -1,6 +1,6 @@
 # Cryptography
 
-40 public records. Each title opens the statement, evidence and review history.
+41 public records. Each title opens the statement, evidence and review history.
 
 ## Formalization
 
@@ -56,3 +56,7 @@
 ## Research manuscript
 
 - [Exact worst-case repetition thresholds for any finite number of rounds](<records/crypto-0077-general-threshold.md>) · Public working draft with a written proof · 2026-12-03
+
+## Research result
+
+- [Csirmaz’s conjecture on perfect secret-sharing duality](<records/csirmaz-connected-perfect.md>) · Lean checked · 2026-12-05

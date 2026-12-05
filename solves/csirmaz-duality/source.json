@@ -1,0 +1,24 @@
+{
+  "slug": "csirmaz-duality",
+  "title": "Duality can increase the complexity of perfect secret sharing",
+  "records": [
+    "csirmaz-connected-perfect"
+  ],
+  "source": "https://arxiv.org/abs/1909.13663",
+  "category": "Secret sharing",
+  "paper": {
+    "edition": "2026-12-05",
+    "sha256": "71f9cb78527d8d5a1f384f1c505dd4181a631da47b4cd24b21fea41afe4d392b"
+  },
+  "formal": {
+    "lean": "4.33.1",
+    "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+    "source_manifest_sha256": "17c076f332c630f6f653213ed145e69f6b100e225f091331c4c6c67c7427b72c",
+    "theorems": [
+      "CsirmazAudit.Referee.csirmaz_exact_infima",
+      "CsirmazAudit.Referee.csirmaz_connected_strict_separation"
+    ],
+    "geometry": "https://github.com/Deicyde/atlas-lean/tree/035e1808ca0c8983682b74153a02628d616d77ce"
+  },
+  "verification": "64 local modules rebuilt and kernel-replayed using prebuilt, pinned dependencies. Independent specialist review pending."
+}

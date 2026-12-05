@@ -1,5 +1,42 @@
 [
   {
+    "id": "csirmaz-connected-perfect",
+    "title": "Csirmaz’s conjecture on perfect secret-sharing duality",
+    "problem": "Does duality preserve the optimal largest share-to-secret entropy ratio in perfect secret sharing?",
+    "field": "Secret sharing",
+    "domain": "Cryptography",
+    "result": "A connected access structure on 175 participants has infimum 1. Its connected dual has infimum at least 1926/1925. This disproves Conjecture 1. Attainment of the primal infimum and the exact dual optimum remain open.",
+    "kind": "Research result",
+    "status": "Lean checked",
+    "date": "2026-12-05",
+    "method": "Csirmaz supplied the original rank data and the almost-perfect example. The 175-participant construction uses a separate secret and exact schemes. ChatGPT and Codex contributed to the construction, argument, formalization and writing.",
+    "reviewNote": "Local reconstruction and kernel replay of all 64 modules. Independent human peer review and historical priority remain unconfirmed.",
+    "links": [
+      {
+        "label": "Original conjecture",
+        "url": "https://arxiv.org/abs/1909.13663"
+      },
+      {
+        "label": "Paper",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/main/solves/csirmaz-duality/paper.pdf"
+      },
+      {
+        "label": "Lean sources",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/main/solves/csirmaz-duality/formal/src"
+      },
+      {
+        "label": "Replay",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/main/solves/csirmaz-duality/formal/replay.log"
+      },
+      {
+        "label": "Prior statistical separation",
+        "url": "https://eprint.iacr.org/2025/368"
+      }
+    ],
+    "prs": [],
+    "outcome": "Counterexample to Conjecture 1"
+  },
+  {
     "id": "ulas-zmija-6-6",
     "title": "Ulas–Żmija Conjecture 6.6",
     "problem": "Which positive color counts make the valuations of four-ary partition counts unbounded?",

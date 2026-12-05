@@ -1,0 +1,23 @@
+# Csirmaz’s conjecture on perfect secret-sharing duality
+
+Secret sharing · 2026-12-05 · Research result
+
+**Question.** Does duality preserve the optimal largest share-to-secret entropy ratio in perfect secret sharing?
+
+**Result.** A connected access structure on 175 participants has infimum 1. Its connected dual has infimum at least 1926/1925. This disproves Conjecture 1. Attainment of the primal infimum and the exact dual optimum remain open.
+
+**Verification.** Lean checked. Local reconstruction and kernel replay of all 64 modules. Independent human peer review and historical priority remain unconfirmed.
+
+**Recorded outcome.** Counterexample to Conjecture 1.
+
+**Method and credit.** Csirmaz supplied the original rank data and the almost-perfect example. The 175-participant construction uses a separate secret and exact schemes. ChatGPT and Codex contributed to the construction, argument, formalization and writing.
+
+**In this archive.** [Duality can increase the complexity of perfect secret sharing](<../../solves/csirmaz-duality/>)
+
+## Sources
+
+- [Original conjecture](<https://arxiv.org/abs/1909.13663>)
+- [Paper](<https://github.com/sarveshkapre/discoveries/blob/main/solves/csirmaz-duality/paper.pdf>)
+- [Lean sources](<https://github.com/sarveshkapre/discoveries/tree/main/solves/csirmaz-duality/formal/src>)
+- [Replay](<https://github.com/sarveshkapre/discoveries/blob/main/solves/csirmaz-duality/formal/replay.log>)
+- [Prior statistical separation](<https://eprint.iacr.org/2025/368>)

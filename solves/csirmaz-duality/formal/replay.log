@@ -1,0 +1,388 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Mathlib 0df444a360eaa60ab8c11dca51a86af692955474
+Verified 64 source hashes. Rebuilding 64 Lean modules.
+Compiled BasisPacking
+'CsirmazAudit.pack_bases' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiled DualGap
+'CsirmazAudit.complement_violation' depends on axioms: [propext]
+'CsirmazAudit.dual_table_violation' depends on axioms: [propext]
+'CsirmazAudit.factor_identity' depends on axioms: [propext]
+'CsirmazAudit.quantitative_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiled MathlibExt.Geometry.Convex.ColorfulCaratheodory
+Compiled PrivateLabels
+'CsirmazAudit.private_dealers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CsirmazAudit.label_recovery' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiled RankStability
+'CsirmazAudit.rank_stability' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CsirmazAudit.rank_stability_of_rank_axioms' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiled TypeClass
+'CsirmazAudit.TypeClass.project_surjective' depends on axioms: [Quot.sound]
+'CsirmazAudit.TypeClass.card_project_fibre' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiled DealerViews
+'CsirmazAudit.Dealer.privacy_pushforward' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CsirmazAudit.Dealer.recover' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiled FreeExpansion
+'CsirmazAudit.expansionRank_submodular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CsirmazAudit.expansionRank_singleton' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CsirmazAudit.expansionRank_dr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CsirmazAudit.rank_basis_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CsirmazAudit.expansionRank_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiled MathlibExt.Geometry.Convex.Tverberg
+Compiled Review
+'CsirmazAudit.dual_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiled TypeClassCounts
+TypeClassCounts.lean:32:47: warning: Variable name `e` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _e
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+TypeClassCounts.lean:32:49: warning: Variable name `s` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _s
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+TypeClassCounts.lean:44:6: warning: Unused tactic linter: `change (seed ∘ ⇑p = seed) ↔ (TypeClass.project i seed ((idOrbitEquiv n) p) = v)` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'CsirmazAudit.typeclass_multinomial_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiled FinitePrimal
+'CsirmazAudit.finite_primal' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiled TypeClassRate
+TypeClassRate.lean:36:4: warning: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+'CsirmazAudit.multinomial_log_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CsirmazAudit.repeated_typeclass_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiled PackedPrimal
+PackedPrimal.lean:56:2: warning: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+'CsirmazAudit.pack_dependent_views' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CsirmazAudit.from_packed_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiled TypePacking
+'CsirmazAudit.typeclass_pack' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiled TypeClassPrimal
+'CsirmazAudit.typeclass_primal' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiled RateThreshold
+'CsirmazAudit.choose_secret_alphabet' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiled EmpiricalPrimal
+'CsirmazAudit.empirical_primal' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiled RankPrimal
+'CsirmazAudit.rank_primal' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiled FiniteEntropy
+'CsirmazAudit.marginal_entropy_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CsirmazAudit.roundedMass_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiled EmpiricalApprox
+'CsirmazAudit.rank_approximation_of_laws' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiled Csirmaz175
+'CsirmazAudit.Counterexample175.rank_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CsirmazAudit.Counterexample175.block_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CsirmazAudit.Counterexample175.dual_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiled SchemeEntropy
+'CsirmazAudit.entropy_le_log_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CsirmazAudit.Dealer.joint_view_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CsirmazAudit.Dealer.independence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CsirmazAudit.Dealer.joint_secret_entropy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CsirmazAudit.Dealer.joint_share_entropy' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiled CollisionEntropy
+'CsirmazAudit.entropy_ge_neg_log_collision' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiled EntropySupport
+EntropySupport.lean:23:29: warning: This simp argument is unused:
+  Function.comp_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Finset.sum_map, atom]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'CsirmazAudit.entropy_margin_embedding' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CsirmazAudit.entropy_margin_le_log_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiled PerfectScheme
+'CsirmazAudit.perfect_rank_scheme' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiled ObservationLaw
+'CsirmazAudit.margin_comp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CsirmazAudit.observation_jointLaw' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiled SimultaneousHash
+'CsirmazAudit.choose_hash' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiled EntropyProduct
+'CsirmazAudit.ObservationLaw.profile_prod' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiled HashFamily
+'CsirmazAudit.expected_hash_collision' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiled HashExpectation
+HashExpectation.lean:25:17: warning: This simp argument is unused:
+  Prod.mk.injEq
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [eq, matchCoord, and_self, if_true, Finset.sum_const, Finset.card_univ, nsmul_eq_mul, mul_one]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+HashExpectation.lean:25:48: warning: This simp argument is unused:
+  and_self
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Prod.mk.injEq, eq, matchCoord, if_true, Finset.sum_const, Finset.card_univ, nsmul_eq_mul, mul_one]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'CsirmazAudit.expected_extension_collision' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiled UniformTypes
+'CsirmazAudit.uniform_typeclass_projection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CsirmazAudit.typeclass_collisionPairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiled EmpiricalEntropyLaws
+'CsirmazAudit.empiricalEntropy_embedding' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CsirmazAudit.word_approximates_jointLaw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CsirmazAudit.empiricalEntropy_with_coordinate' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiled UniformCollision
+'CsirmazAudit.entropy_from_uniform_collisions' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiled HashTypeClass
+'CsirmazAudit.typeclass_hash_entropy' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiled HashRateAlgebra
+'CsirmazAudit.collision_log_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiled Primal
+'CsirmazAudit.typeclass_hash_entropy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CsirmazAudit.empirical_primal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CsirmazAudit.rank_primal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CsirmazAudit.perfect_rank_scheme' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CsirmazAudit.rank_approximation_of_laws' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CsirmazAudit.Counterexample175.rank_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CsirmazAudit.Counterexample175.primal_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CsirmazAudit.Counterexample175.dual_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CsirmazAudit.Dealer.independence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CsirmazAudit.Dealer.joint_share_entropy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MathlibExt.Geometry.Convex.ColorfulCaratheodoryWanted.colorful_caratheodory_finrank' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MathlibExt.Geometry.Convex.TverbergWanted.tverberg' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiled PrincipalFinite
+'CsirmazAudit.hash_entropy_band' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiled PrincipalLimit
+'CsirmazAudit.binCount_log_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CsirmazAudit.principal_typeclass_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiled PrincipalWords
+'CsirmazAudit.principal_word_profile' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiled EntropyCone
+'CsirmazAudit.EntropyApproximable.add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CsirmazAudit.EntropyApproximable.principal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CsirmazAudit.EntropyApproximable.finite_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiled EntropyCoverage
+'CsirmazAudit.entropyApproximable_coverage' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiled EntropyReindex
+'CsirmazAudit.ObservationLaw.profile_reindex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CsirmazAudit.EntropyApproximable.reindex' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiled TableDistribution
+'CsirmazAudit.Counterexample175.tableEntropy' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiled ConditionalEntropy
+'CsirmazAudit.entropy_chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CsirmazAudit.EntropyApproximable.conditional' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiled FreeExpansionEntropy
+FreeExpansionEntropy.lean:16:8: warning: automatically included section variable(s) unused in theorem `_private.FreeExpansionEntropy.0.CsirmazAudit.anchored_le`:
+  [Fintype G]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype G] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+FreeExpansionEntropy.lean:22:8: warning: automatically included section variable(s) unused in theorem `_private.FreeExpansionEntropy.0.CsirmazAudit.anchored_attains`:
+  [Fintype G]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype G] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+FreeExpansionEntropy.lean:30:8: warning: automatically included section variable(s) unused in theorem `_private.FreeExpansionEntropy.0.CsirmazAudit.outside_insert_new`:
+  [Fintype G]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype G] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+FreeExpansionEntropy.lean:94:8: warning: automatically included section variable(s) unused in theorem `_private.FreeExpansionEntropy.0.CsirmazAudit.replace_new`:
+  [Fintype G]
+  [Fintype P]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype G] [Fintype P] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+FreeExpansionEntropy.lean:178:6: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+FreeExpansionEntropy.lean:179:6: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+FreeExpansionEntropy.lean:180:6: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+'CsirmazAudit.EntropyApproximable.free_expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiled TableLogBounds
+'CsirmazAudit.Counterexample175.table_log_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiled ShannonFinite
+ShannonFinite.lean:161:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+'CsirmazAudit.ObservationLaw.profile_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CsirmazAudit.ObservationLaw.profile_submod' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiled TableCorrections
+'CsirmazAudit.Counterexample175.rawRank_entropy' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiled Tightening
+'CsirmazAudit.EntropyApproximable.tighten' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiled ConditionalGluing
+ConditionalGluing.lean:35:17: warning: This simp argument is unused:
+  Prod.mk.injEq
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [if_true]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ConditionalGluing.lean:59:17: warning: This simp argument is unused:
+  Prod.mk.injEq
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [if_true]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'CsirmazAudit.glue_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CsirmazAudit.glue_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CsirmazAudit.entropy_glue' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiled DiscreteEntropy
+'CsirmazAudit.DiscreteObservations.truncate_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiled PolymatroidDual
+'CsirmazAudit.dualProfile_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CsirmazAudit.dualProfile_submod' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiled PrimalCertificate
+'CsirmazAudit.Counterexample175.rank_entropy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CsirmazAudit.Counterexample175.primal_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiled SchemeProfiles
+SchemeProfiles.lean:116:6: warning: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+'CsirmazAudit.FiniteScheme.observation_access' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CsirmazAudit.ObservationLaw.profile_group' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiled DiscreteAccessLaws
+'CsirmazAudit.DiscreteObservations.finiteEntropy_of_coordinates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Compiled MMRVFinite
+'CsirmazAudit.Counterexample175.mmrv_profile' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiled DualEntropyBridge
+'CsirmazAudit.Counterexample175.normalized_dual_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiled DiscreteScheme
+DiscreteScheme.lean:114:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+DiscreteScheme.lean:121:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+'CsirmazAudit.DiscreteObservations.profile_access' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiled FiniteCounterexample
+'CsirmazAudit.Counterexample175.finite_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiled DiscreteCounterexample
+'CsirmazAudit.Counterexample175.counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CsirmazAudit.Counterexample175.complexity_differs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CsirmazAudit.Counterexample175.perfect_discrete_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiled ConnectedCounterexample
+'CsirmazAudit.Counterexample175.connected_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiled RefereeBridge
+'CsirmazAudit.Referee.actual_primal_glb' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CsirmazAudit.Referee.every_actual_dual_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CsirmazAudit.Referee.exact_infima_given_dual_scheme' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiled RefereeDual
+'CsirmazAudit.Referee.dual_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CsirmazAudit.Referee.csirmaz_exact_infima' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CsirmazAudit.Referee.csirmaz_connected_strict_separation' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying BasisPacking
+replaying CollisionEntropy
+replaying ConditionalEntropy
+replaying ConditionalGluing
+replaying ConnectedCounterexample
+replaying Csirmaz175
+replaying DealerViews
+replaying DiscreteAccessLaws
+replaying DiscreteCounterexample
+replaying DiscreteEntropy
+replaying DiscreteScheme
+replaying DualEntropyBridge
+replaying DualGap
+replaying EmpiricalApprox
+replaying EmpiricalEntropyLaws
+replaying EmpiricalPrimal
+replaying EntropyCone
+replaying EntropyCoverage
+replaying EntropyProduct
+replaying EntropyReindex
+replaying EntropySupport
+replaying FiniteCounterexample
+replaying FiniteEntropy
+replaying FinitePrimal
+replaying FreeExpansion
+replaying FreeExpansionEntropy
+replaying HashExpectation
+replaying HashFamily
+replaying HashRateAlgebra
+replaying HashTypeClass
+replaying MMRVFinite
+replaying MathlibExt.Geometry.Convex.ColorfulCaratheodory
+replaying MathlibExt.Geometry.Convex.Tverberg
+replaying ObservationLaw
+replaying PackedPrimal
+replaying PerfectScheme
+replaying PolymatroidDual
+replaying Primal
+replaying PrimalCertificate
+replaying PrincipalFinite
+replaying PrincipalLimit
+replaying PrincipalWords
+replaying PrivateLabels
+replaying RankPrimal
+replaying RankStability
+replaying RateThreshold
+replaying RefereeBridge
+replaying RefereeDual
+replaying Review
+replaying SchemeEntropy
+replaying SchemeProfiles
+replaying ShannonFinite
+replaying SimultaneousHash
+replaying TableCorrections
+replaying TableDistribution
+replaying TableLogBounds
+replaying Tightening
+replaying TypeClass
+replaying TypeClassCounts
+replaying TypeClassPrimal
+replaying TypeClassRate
+replaying TypePacking
+replaying UniformCollision
+replaying UniformTypes
+Rebuilt and kernel-replayed all 64 local modules, including ConnectedCounterexample and RefereeDual.
