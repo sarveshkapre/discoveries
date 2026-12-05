@@ -1,5 +1,33 @@
 [
   {
+    "id": "oeis-a060941-iteration",
+    "title": "Failure at seven of the iterated Duchon supercongruence",
+    "problem": "Does the supercongruence proposed for the iterates of the Duchon path numbers hold at every prime at least seven?",
+    "domain": "Mathematics",
+    "field": "Enumerative combinatorics",
+    "result": "The second sequence has values 2 at index 1 and 4,425,312,797/20 at index 7. Their difference is 2 modulo 7, contradicting the predicted equality modulo 343.",
+    "kind": "Counterexample",
+    "status": "Checked with Lean and exact rational arithmetic",
+    "date": "2026-12-05",
+    "method": "Peter Bala proposed the iteration in OEIS A060941. Roberto Blanco Gómez established the preceding supercongruences and identified the Duchon iterates as open. Sarvesh Kapre directed the AI-assisted investigation. The Lean package credits the upstream path definitions and the residue-block lemmas.",
+    "reviewNote": "The iterated counterexample is formalized. The general positive theorem in the manuscript is credited prior work. Independent specialist review and historical priority for the counterexample are unconfirmed.",
+    "links": [
+      {
+        "label": "Original conjecture",
+        "url": "https://oeis.org/A060941"
+      },
+      {
+        "label": "Earlier positive theorem",
+        "url": "https://doi.org/10.5281/zenodo.23433600"
+      },
+      {
+        "label": "Left to Solve record of the prime-level result",
+        "url": "https://lefttosolve.com/p/oeis-a060941"
+      }
+    ],
+    "prs": []
+  },
+  {
     "id": "csirmaz-connected-perfect",
     "title": "Csirmaz’s conjecture on perfect secret-sharing duality",
     "problem": "Does duality preserve the optimal largest share-to-secret entropy ratio in perfect secret sharing?",

@@ -1,0 +1,106 @@
+\documentclass[11pt]{article}
+\usepackage{amsmath,amssymb}
+\usepackage[margin=1in]{geometry}
+\usepackage[hidelinks]{hyperref}
+\title{A Counterexample to Iterated Duchon Supercongruences}
+\author{\href{https://orcid.org/0009-0002-9326-9895}{Sarvesh Kapre}\\
+\small Independent Researcher}
+\date{}
+\begin{document}
+\maketitle
+\begin{abstract}
+Peter Bala conjectured that repeated exponential transforms of the Duchon path numbers satisfy a family of congruences. At the second sequence, the values at indices one and seven differ by a rational number with residue two modulo seven. This refutes the prediction at its first admissible prime.
+\end{abstract}
+
+Peter Bala proposed the iteration in the October 24, 2024 formula on
+\href{https://oeis.org/A060941}{OEIS A060941}. Roberto Blanco G\'omez established the cubic supercongruences for the original
+Duchon generating function and left the iteration conjecture open.
+We give the counterexample in Section~4. Sections~1--3 record a
+proof of the earlier positive result using carries at
+each digit. \href{https://doi.org/10.5281/zenodo.23433600}{Blanco G\'omez (2026).}
+Let \(A_{a,b}(x)\) count paths of slope \(b/a\) weakly below the line, indexed by \((aj,bj)\), for relatively prime positive integers \(a,b\). Set \(d=a+b\). For an integer \(c\), a positive integer \(s\), and \(N>0\), put
+\[
+u_{c,s}(N)=[x^{sN}]A_{a,b}(x)^{cN}.
+\]
+For every prime \(p\ge5\) with \(p\nmid abd\), every \(r\ge1\), and every \(n\ge1\),
+\[
+u_{c,s}(np^r)\equiv u_{c,s}(np^{r-1})\pmod{p^{3r}}.
+\]
+In particular \(a=3,b=2\) gives the prime-level and arbitrary-\(c,s\) results on \href{https://oeis.org/A060941}{OEIS A060941}.
+
+\section{Logarithmic coefficients}
+
+Bizley's formula for rational Dyck paths gives
+\[
+A_{a,b}(x)=\exp L(x),\qquad L(x)=\sum_{j\ge1}\frac{B_j}{dj}x^j,\qquad B_j=\binom{dj}{aj}.
+\]
+See Theorem 2.1 of \href{https://arxiv.org/abs/1606.08412}{Banderier and Wallner}. The relative form of the Jacobsthal binomial congruence gives, whenever \(t=\nu_p(j)>0\),
+\[
+\frac{B_j}{B_{j/p}}\equiv 1\pmod {p^{3t}}.
+\]
+Indeed the three factors in the additional Jacobsthal exponent are \(dj/p\), \(aj/p\), and \(bj/p\), each of valuation \(t-1\). This uses the classical congruence in the form cited by \href{https://www.cecm.sfu.ca/organics/papers/granville/paper/binomial/html/binomial.html}{Granville}.
+
+Work in the \(p\)-local rationals and set \(N=np^r\), \(\lambda=cN\). The required difference is the coefficient at \(x^{sN}\) in
+\[
+\exp(\lambda L(x))-\exp((\lambda/p)L(x^p)).
+\]
+The case \(c=0\) is immediate.
+
+\section{Terms at multiples of the largest prime power}
+
+Separate each of the two logarithms into terms with degree divisible by \(p^r\) and terms with degree indivisible by \(p^r\). Each high-degree-support part contains
+\[
+cnL(x^{p^r}).
+\]
+After subtracting this common series the coefficients have positive \(p\)-adic valuation. At \(j\) of valuation \(t\ge r\) the remaining coefficients are
+\[
+\frac{\lambda}{dj}(B_j-B_{j/p^r}),\qquad
+\frac{\lambda}{dj}(B_{j/p}-B_{j/p^r}).
+\]
+Telescoping adjacent Jacobsthal congruences bounds their valuations below by
+\(r-t+3(t-r+1)=2(t-r)+3\), with the zero case interpreted as infinite. The two coefficients differ by an element of \(p^{3r}\mathbb Z_{(p)}\) since \(r-t+3t\ge3r\). Their exponentials therefore have \(p\)-integral coefficients and agree coefficientwise modulo \(p^{3r}\). In fact each term in the exponential of a series with coefficients divisible by \(p^h\) and constant coefficient zero has valuation at least \(hm-\nu_p(m!)\) in exponential degree \(m\). This is at least \(h\) for \(m\ge1,h\ge1\). The original common factor \(A_{a,b}(x^{p^r})^{cn}\) has integral coefficients because \(A_{a,b}(0)=1\), even for \(cn<0\). Thus the two exponentials of the high-support logarithms are congruent, integral and supported on multiples of \(p^r\).
+
+\section{A carry at each active digit}
+
+The remaining logarithms have at \(t=\nu_p(j)<r\) the coefficients
+\[
+\alpha_j=\frac{\lambda B_j}{dj},\qquad
+\beta_j=\begin{cases}0 & t=0,\\ \lambda B_{j/p}/(dj)&t>0.\end{cases}
+\]
+At a degree \(D\) divisible by \(p^r\), index the exponential sums by multiplicities \(m_j\) with \(\sum_j jm_j=D\). The empty term agrees. For a nonempty term write \(t_0=\min_{m_j>0}\nu_p(j)\) and \(M=\sum_jm_j\).
+
+For each \(\ell=t_0+1,\ldots,r\), the number \(M_\ell\) of parts of the multiset indivisible by \(p^\ell\) is at least two. One such part could not sum to zero modulo \(p^\ell\) together with the divisible parts. Each active part contributes one to the denominator-adjusted factor \(p^{r-\nu_p(j)}\) at this level. With at least three active parts these factors suffice. If there are exactly two, say \(i,j\), then \(i+j\equiv0\pmod {p^\ell}\), and both \(a i,b i\) have nonzero residues, as does \(di\). The residues for \(a j,b j\) complement those for \(a i,b i\) in both coordinates. One of the two sums of least residues exceeds \(p^\ell\), giving one carry in \(ai+bi\) or \(aj+bj\) at digit \(\ell\). By the factorial valuation formula this contributes one additional factor of \(p\) from \(B_i B_j\). The argument uses the contribution at the individual digit, so distinct levels add.
+
+It follows that \(\prod_j\alpha_j^{m_j}\) has valuation at least
+\[
+3(r-t_0)+\max(M-3,0).
+\]
+The slack at \(\ell=r\) absorbs the denominator \(\prod_j m_j!\). When \(M<p\) the denominator is prime to \(p\). When \(M\ge p\) it has valuation at most \(\nu_p(M!)\le M/(p-1)\le M-3\). The resulting term has valuation at least \(3(r-t_0)\).
+
+If \(t_0=0\), the \(\beta\)-term is zero and the \(\alpha\)-term is already zero modulo \(p^{3r}\). If \(t_0>0\), then each \(B_{j/p}/B_j\) is a unit congruent to one modulo \(p^{3t_0}\). The products for the two terms differ by the \(\alpha\)-term times a factor divisible by \(p^{3t_0}\). Thus the difference is again divisible by \(p^{3r}\). The sums are finite in each degree. Multiplying by the high-support factors from the preceding section only uses these same degrees divisible by \(p^r\), finishing the proof.
+
+\section{Counterexample to the iteration}
+
+Write \(a_1(j)=[x^j]A_{3,2}\). The published second sequence is
+\[
+a_2(n)=[x^n]\exp\!\left(n\sum_{j\ge1}\frac{a_1(j)}j x^j\right).
+\]
+Its value at one is \(2\). The last-step recurrence in the triangular region \(3u\le2e\) gives the first seven positive-index path counts
+\[
+2,\quad23,\quad377,\quad7229,\quad151491,\quad3361598,\quad77635093.
+\]
+If \(f(x)\) is the exponential in the preceding display, then
+\[
+f_0=1,\qquad k f_k=n\sum_{j=1}^k a_1(j) f_{k-j}.
+\]
+At \(n=k=7\) this gives \(a_2(7)=4425312797/20\). Its difference from \(a_2(1)\) is \(4425312757/20\), with residue \(2\) modulo \(7\). The denominator is prime to \(7\). This disproves even the first power of the claimed congruence at its first admissible prime.
+
+The earlier \href{https://github.com/rbajaj5/a183068-supercongruence/blob/main/RESULT_INDEX.md#exp-cartier--exponential-coefficient-cartier-defect}{exponential-coefficient reduction} reduces the problem to a Cartier defect and records a failure at the excluded prime \(5\). The argument above uses the explicit binomial coefficients of the original logarithm and counts carries separately at each digit. The iteration uses the path counts themselves in the logarithm and has the explicit in-range failure above.
+\paragraph{Proof files and checks.}
+The \href{https://github.com/sarveshkapre/discoveries/tree/9f47205e37329d2eff1e03baebe9ff8fda187f29/solves/iterated-duchon-transform}{versioned Lean sources and exact-arithmetic checker} accompany this paper.
+The formal proof derives the path counts from the lattice-path definition and proves the counterexample of Section~4. A second target formalizes the positive prime-level statement for the original Duchon sequence. Sections~1--3 give the written argument in greater generality.
+The path definitions follow \href{https://github.com/lefttosolve2/open-math-agents/blob/973c49c2abf5de4a536630db442dc8499274564d/statements/oeis-a060941.lean}{Dugongue's Lean statement}. The residue-block lemmas in the positive proof adapt work by Alexandre Linhares.
+
+\paragraph{Research process.}
+Sarvesh Kapre directed the investigation in a personal capacity. OpenAI Codex and ChatGPT assisted with the mathematical work, Lean proofs, computational checks, and manuscript preparation. Kapre is employed by OpenAI.
+\end{document}
