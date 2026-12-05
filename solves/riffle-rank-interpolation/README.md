@@ -4,6 +4,8 @@ Let an alphabet have \(n\) symbols. In Benjamin Rossman’s two-block model, one
 
 For every field of characteristic zero and every fixed \(\varepsilon>0\), an exact decomposition exists with \(O_\varepsilon(n^{1+\varepsilon})\) terms. Fixing \(a=b\) gives an ordinary identity matrix on the remaining pair, so at least \(n\) terms are needed. The growth exponent is therefore one. A bound \(Cn\) with a single constant is still open in this work. [Rossman’s Question C.1](https://users.cs.duke.edu/~br148/riffle-rank.pdf) · [Kapre’s November 26 public note](https://github.com/sarveshkapre/pequalnp-proofs/blob/5321257113e55e1eeb7e022df967e53d3d17b5d0/notes/riffle-rank-characteristic-zero/README.md)
 
+[Read the two-page paper](paper.pdf) · [LaTeX source](paper.tex)
+
 ## Reproduce the result
 
 Run these commands from this directory with Lean’s elan toolchain manager, a C toolchain and Python 3.

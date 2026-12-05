@@ -39,5 +39,10 @@
       "git_blob": "00f848359b1cdaf7c12cd6b7acc5b4364752e154"
     }
   },
-  "verification": "The complete exponent upper bound is formalized in PairBound.lean. The sphere construction has a written proof and a formal collision lemma."
+  "verification": "The complete exponent upper bound is formalized in PairBound.lean. The sphere construction has a written proof and a formal collision lemma.",
+  "author": "Sarvesh Kapre",
+  "paper": {
+    "version": "v1.0.0",
+    "sha256": "7c98f7001915bf5c968b6836994e9e70c97602245dba599e21ffb6b7158ba3ef"
+  }
 }

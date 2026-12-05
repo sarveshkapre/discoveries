@@ -1,0 +1,56 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,margin=0.91in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb}
+\usepackage[colorlinks=true,urlcolor=blue]{hyperref}
+\hypersetup{pdftitle={The two-block riffle-rank exponent in characteristic zero},pdfauthor={Sarvesh Kapre}}
+\usepackage{microtype}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt}
+\newcommand{\RR}{R_F(n)}
+\newcommand{\ind}{\mathbf{1}}
+\title{The two-block riffle-rank exponent in characteristic zero}
+\author{Sarvesh Kapre}
+\date{December 5, 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+For the two-block identity on an alphabet of size \(n\), an exact riffle decomposition over any characteristic-zero field uses at most \(C_\varepsilon n^{1+\varepsilon}\) terms for every fixed \(\varepsilon>0\). A matrix slice gives the lower bound \(n\), determining the growth exponent. We give a direct construction by multivariate interpolation on a grid. A separate digit-interpolation construction has a complete Lean proof. This edition presents the result first posted on November 26, 2026.
+\end{abstract}
+
+\section*{The shared-factor constraint}
+In \href{https://users.cs.duke.edu/~br148/riffle-rank.pdf}{Question C.1 of \emph{Riffle Rank}}, Benjamin Rossman asks for the minimum number \(\RR\) of terms in an identity
+\[
+  \ind_{a=b}\ind_{c=d}=\sum_{j=1}^{r} A_j(a)\,C_j(b,c)\,D_j(b,d)
+  \qquad (a,b,c,d\in[n])
+\]
+with factors valued in a field \(F\). The same functions \(A_j\) must work for all \(b,c,d\). For any fixed \(a=b\), the left side is the \(n\times n\) identity matrix in \(c,d\). On this slice each summand has matrix rank at most one, so \(\RR\ge n\).
+
+\textbf{Theorem.} For every field \(F\) of characteristic zero and every \(\varepsilon>0\) there exists \(C_\varepsilon\) such that \(\RR\le C_\varepsilon n^{1+\varepsilon}\) for all \(n\ge2\). Consequently \(\log \RR/\log n\to1\).
+
+\section*{Separating the desired coefficient}
+Choose integers \(h\ge3\) and \(s\ge2\), and let \(B=\{0,\ldots,s-1\}^h\). The squared norm takes at most \(H=h(s-1)^2+1\) values on \(B\). Provided \(s^h\ge nH\), one sphere contains \(n\) distinct vectors. Denote this alphabet by \(S\). The use of a common norm follows \href{https://doi.org/10.1073/pnas.32.12.331}{Behrend's lattice-sphere construction}.
+
+For each \(b\in S\), the integer \(b\cdot t\), for \(t\in B\), takes at most \(H\) values. On a layer of constant \(b\cdot t\) choose an injection \(t_b:S\to B\). The layer can depend on \(b\). If \(a+t_b(c)=b+t_b(d)\), taking the dot product with \(b\) gives \(a\cdot b=\|b\|^2\). The common norm implies \(\|a-b\|^2=0\), so \(a=b\). Injectivity gives \(c=d\). Conversely, the two equalities produce exactly that exponent sum.
+
+\newpage
+\section*{An exact grid decomposition}
+Write \(X^v=\prod_{i=1}^h X_i^{v_i}\). The separation argument identifies \(\ind_{a=b}\ind_{c=d}\) with the coefficient of \(X^{b+t_b(d)}\) in \(X^a X^{t_b(c)}\). Each individual degree of this product is at most \(2s-2\). Take the rational grid \(U=\{0,\ldots,2s-2\}^h\), and let \(L_u(X)\) be its product Lagrange basis polynomial at \(u\). Multivariate interpolation gives the coefficient as
+\[
+  \sum_{u\in U}
+      \underbrace{u^a}_{A_u(a)}
+      \underbrace{u^{t_b(c)}}_{C_u(b,c)}
+      \underbrace{[X^{b+t_b(d)}]L_u(X)}_{D_u(b,d)} .
+\]
+All three factors have the required inputs. The grid contributes \((2s-1)^h\) terms. Every coefficient is rational, hence the identity extends through the canonical embedding \(\mathbb{Q}\hookrightarrow F\).
+
+Set \(s=\lceil((h+1)n)^{1/(h-2)}\rceil\). Since \(H\le(h+1)s^2\), this choice gives \(s^h\ge nH\). Thus \(\RR=O_h(n^{h/(h-2)})\). Choosing \(h\) with \(2/(h-2)\le\varepsilon\) gives the upper bound. The slice bound on page 1 gives the lower exponent. The construction leaves open whether \(\RR\le Cn\) over the rationals for an absolute \(C\).
+
+\section*{Formalization and finite checks}
+The companion Lean development proves the upper bound by a second interpolation argument. For \(n\le s^t\) and \(s\ge2\), it gives width at most \((t(s-1)+1)(2s-1)^t\). The declaration \texttt{PackedRiffle.}\allowbreak\texttt{pair\_exponent\_one} gives, for each integer \(d>0\), a constant \(K\) and exact widths satisfying \(r^d\le K n^{d+1}\) for all \(n\ge2\). This yields the stated bound by taking \(1/d\le\varepsilon\). The use of interpolation to extract exact identities from parameterized constructions is related to \href{https://doi.org/10.1007/BF02575865}{Bini's work on bilinear algorithms}.
+
+For the sphere proof on pages 1--2, Lean separately verifies the collision lemma. An exact rational checker evaluates all \(n^4\) tensor entries in three examples, including every off-diagonal zero. For \((s,h,n)=(2,3,3),(2,4,6),(3,2,2)\), the widths are respectively 27, 81 and 25. Together these examples test 1,393 entries.
+
+\small
+\textbf{Provenance.} The \href{https://github.com/sarveshkapre/pequalnp-proofs/tree/5321257113e55e1eeb7e022df967e53d3d17b5d0/notes/riffle-rank-characteristic-zero}{November 26 note and proof files} record the original edition. The \href{https://github.com/open-goat/pequalnp-proofs/discussions/26249}{research discussion} also credits tomatotomata's recovery-code proposal in positive characteristic. OpenAI Codex assisted in developing the proofs, writing the Lean formalization and preparing this edition. The \href{https://github.com/sarveshkapre/discoveries/tree/baa77569840927b8f4a55a1a88148efe08bc2d6e/solves/riffle-rank-interpolation}{versioned archive} includes the exact sources, checker and replay instructions.
+\end{document}
