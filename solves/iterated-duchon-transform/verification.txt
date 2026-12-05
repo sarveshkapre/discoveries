@@ -1,0 +1,30 @@
+December 5, 2026. Lean 4.33.1; Mathlib 0df444a360eaa60ab8c11dca51a86af692955474.
+
+All ten project modules were built from source with pinned, prebuilt dependencies. After the attribution comment was added to DuchonStatement, the affected modules were rebuilt. All ten final modules then passed kernel replay in separate processes.
+
+Passed DuchonCarry
+Passed DuchonStatement
+Passed DuchonCounts
+Passed DuchonIteration
+Passed DuchonPrimeBlocks
+Passed DuchonJacobs
+Passed DuchonRotation
+Passed DuchonPieces
+Passed DuchonExponential
+Passed DuchonBizley
+
+DuchonRotation.lean:273:0: 'DuchonRotation.bridge_marked_equiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+DuchonCarry.lean:71:0: 'DuchonCarry.complementary_weight_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+DuchonPrimeBlocks.lean:560:0: 'DuchonPrimeBlocks.shift_multiple_prime_cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+DuchonCounts.lean:156:0: 'DuchonCounts.firstSeven' depends on axioms: [propext, Classical.choice, Quot.sound]
+DuchonJacobs.lean:119:0: 'DuchonJacobs.choose_mod_cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+DuchonIteration.lean:135:0: 'DuchonIteration.iteration_fails_mod_seven' depends on axioms: [propext, Classical.choice, Quot.sound]
+DuchonIteration.lean:136:0: 'DuchonIteration.iteration_conjecture_false' depends on axioms: [propext, Classical.choice, Quot.sound]
+DuchonPieces.lean:328:0: 'DuchonPieces.weighted_first_return' depends on axioms: [propext, Classical.choice, Quot.sound]
+DuchonExponential.lean:291:0: 'DuchonExponential.prime_coefficient_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+DuchonExponential.lean:292:0: 'DuchonExponential.prime_congruence_of_bizley' depends on axioms: [propext, Classical.choice, Quot.sound]
+DuchonBizley.lean:115:0: 'DuchonBizley.bizley_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+DuchonBizley.lean:116:0: 'DuchonBizley.duchon_prime_congruence' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checked the literal path counts, iterative witness, and 64 cubic congruences.
+Independent audit from the Bizley logarithm and direct integer-partition expansions: 15 partitions of 7; a2(1)=2, a2(7)=4425312797/20, difference=4425312757/20, residue modulo 7 = 2.
