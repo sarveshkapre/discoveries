@@ -1,6 +1,6 @@
 # Complexity
 
-94 public records. Each title opens the statement, evidence and review history.
+99 public records. Each title opens the statement, evidence and review history.
 
 ## Closed attempt
 
@@ -35,6 +35,20 @@
 - [Intersection sharing on a tree](<records/pnp-guide-tree-example.md>) · Documented · 2026-11-26
 - [Exact thresholds for two-sided mixed plane tests](<records/pnp-guide-mixed-plane-tests.md>) · Documented · 2026-11-26
 - [Deleting flags from the 13-point plane](<records/discussion-flag-deletions.md>) · Documented · 2026-11-26
+
+## Computer-assisted lower bound
+
+- [At least 93 terms for two-block riffle rank on 32 symbols](<records/riffle-32-all-fields-93.md>) · Public fork argument and reproduced exact checks. Seven modules passed kernel replay. The product-code reduction is written and the end-to-end statement is not formalized. · 2026-11-26
+
+## Construction
+
+- [An irredundant rational 64-column dictionary for six targets](<records/riffle-six-target-translated-cube.md>) · Public fork example and independent local replay of all pairs and triples. The implication about deletions uses the written target-line argument. · 2026-11-26
+
+## Formal proof
+
+- [The free-parameter all-field riffle lower bound](<records/riffle-two-block-shortening.md>) · Public fork. The general lower bound and square-root specialization passed Lean kernel replay. Later arguments sharpen the asymptotic deficit. · 2026-11-26
+- [A logarithmic deficit in the general two-block lower bound](<records/riffle-two-block-log-deficit.md>) · Public fork. RiffleLower.pair_log_lower compiled and replayed against the hash-pinned upstream definition. · 2026-11-26
+- [Exact rectangular dictionary widths on a dyadic family](<records/riffle-rectangular-dyadic.md>) · Public fork. RiffleLower.simplex_optimal compiled and passed kernel replay. · 2026-11-26
 
 ## Formalization
 

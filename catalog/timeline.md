@@ -252,6 +252,11 @@ Dates follow the public contribution records. Pull-request opening and merge dat
 - [Recoloring the leaves of a cubic fragment](<records/cubic-boundary-leaf-recoloring.md>) · Written proof and exhaustive local checks
 - [A six-color obstruction to fixed-neighborhood recoloring](<records/cubic-boundary-six-color-local.md>) · Explicit local configuration and exact replay
 - [When the ten-vertex fragment requires a fifth color](<records/cubic-fragment-fifth-color.md>) · Written proof and independently enumerated extension counts
+- [At least 93 terms for two-block riffle rank on 32 symbols](<records/riffle-32-all-fields-93.md>) · Public fork argument and reproduced exact checks. Seven modules passed kernel replay. The product-code reduction is written and the end-to-end statement is not formalized.
+- [A logarithmic deficit in the general two-block lower bound](<records/riffle-two-block-log-deficit.md>) · Public fork. RiffleLower.pair_log_lower compiled and replayed against the hash-pinned upstream definition.
+- [The free-parameter all-field riffle lower bound](<records/riffle-two-block-shortening.md>) · Public fork. The general lower bound and square-root specialization passed Lean kernel replay. Later arguments sharpen the asymptotic deficit.
+- [Exact rectangular dictionary widths on a dyadic family](<records/riffle-rectangular-dyadic.md>) · Public fork. RiffleLower.simplex_optimal compiled and passed kernel replay.
+- [An irredundant rational 64-column dictionary for six targets](<records/riffle-six-target-translated-cube.md>) · Public fork example and independent local replay of all pairs and triples. The implication about deletions uses the written target-line argument.
 
 ## 2026-11-25
 
