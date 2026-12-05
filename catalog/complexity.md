@@ -4,7 +4,6 @@
 
 ## Closed attempt
 
-- [A 12-gate circuit for a six-input truth table](<records/pnp-l-lib-17302.md>) · Closed without merge · 2026-12-04
 - [A nine-gate lower-bound certificate for mask 807935](<records/pnp-l-meta-54290-not.md>) · Closed without merge · 2026-11-28
 - [A nine-gate lower-bound certificate for mask 292587](<records/pnp-l-meta-54237-not.md>) · Closed without merge · 2026-11-28
 - [A nine-gate lower-bound certificate for mask 292463](<records/pnp-l-meta-54235-not.md>) · Closed without merge · 2026-11-28
@@ -39,6 +38,7 @@
 
 ## Formalization
 
+- [A 12-gate circuit for a six-input truth table](<records/pnp-l-lib-17302.md>) · Proof landed in upstream archive batch · 2026-12-04
 - [A ten-gate minimum for L-meta-77401](<records/pnp-l-meta-77401.md>) · Merged proof · 2026-11-29
 - [A ten-gate minimum for L-meta-77233](<records/pnp-l-meta-77233.md>) · Merged proof · 2026-11-29
 - [A ten-gate minimum for L-meta-77011](<records/pnp-l-meta-77011.md>) · Merged proof · 2026-11-29

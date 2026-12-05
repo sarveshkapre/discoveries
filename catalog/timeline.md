@@ -24,9 +24,9 @@ Dates follow the public contribution records. Pull-request opening and merge dat
 - [Well-covered extensions of channel graphs](<records/lts-mo-109489.md>) · Under review
 - [Independent sets in the length-20 de Bruijn graph](<records/lts-a006946.md>) · Under review
 - [Binary autocorrelations in two period classes](<records/lts-a005434.md>) · Under review
-- [Blue beads on a ten-bead ring](<records/pnp-l-lib-19119.md>) · Closed without merge
-- [Bethe–Hessian values on a 13-vertex graph](<records/pnp-l-lib-17691.md>) · Closed without merge
-- [A 12-gate circuit for a six-input truth table](<records/pnp-l-lib-17302.md>) · Closed without merge
+- [Blue beads on a ten-bead ring](<records/pnp-l-lib-19119.md>) · Proof landed in upstream archive batch
+- [Bethe–Hessian values on a 13-vertex graph](<records/pnp-l-lib-17691.md>) · Proof landed in upstream archive batch
+- [A 12-gate circuit for a six-input truth table](<records/pnp-l-lib-17302.md>) · Proof landed in upstream archive batch
 - [Default attributes on new triangulation edges](<records/blender-triangulate-edge-defaults.md>) · Published on the contributor’s fork
 
 ## 2026-12-03

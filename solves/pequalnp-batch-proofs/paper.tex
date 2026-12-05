@@ -1,0 +1,66 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,margin=1in]{geometry}
+\usepackage{amsmath,booktabs}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={Replaying three finite Lean proofs from the PEqualNP archive},pdfauthor={Sarvesh Kapre}}
+\newcommand{\archive}{https://github.com/open-goat/pequalnp-proofs}
+\newcommand{\entry}[2]{\href{https://pequalnp.com/desk/row?gap=L-lib-#1}{#2}}
+\begin{document}
+\begin{center}
+{\LARGE Replaying three finite Lean proofs\\[2pt]from the PEqualNP archive}\par\medskip
+{\large Sarvesh Kapre}\par\smallskip
+December 5, 2026
+\end{center}
+\begin{abstract}
+Three proofs submitted to the PEqualNP problem library concern a six-input Boolean circuit, a quadratic form on a graph, and a constrained coloring of a ring. Each proof was incorporated in an upstream archive commit after submission through a pull request. This note identifies the exact files and gives an independent arithmetic check of each statement. The circuit realizes its specified table with twelve gates. The graph gives two different exact energies and cuts. The ring has eleven admissible colorings.
+\end{abstract}
+\section*{A circuit witness}
+The \entry{17302}{six-input circuit question} encodes its target function by the integer
+$T=18442427394149301043$. Input $(b_0,\ldots,b_5)$ indexes bit
+$i=\sum_{j=0}^5 2^j b_j$ of $T$. The submitted circuit starts with these six wires and appends the following wires in order. Each instruction refers only to earlier wires.
+\begin{center}
+\begin{tabular}{lll}
+\toprule
+$6=0\land3$ & $10=6\lor9$ & $14=8\land13$\\
+$7=2\lor3$ & $11=1\lor5$ & $15=11\lor14$\\
+$8=4\land7$ & $12=10\land11$ & $16=\neg15$\\
+$9=5\land8$ & $13=\neg2$ & $17=12\lor16$\\
+\bottomrule
+\end{tabular}
+\end{center}
+Here numerals denote wire indices. Evaluating output wire 17 at each of the 64 assignments gives the corresponding bit of $T$ in every case. This supplies an upper bound of twelve gates. Whether a smaller circuit exists is a separate question.
+\section*{Two energies on one graph}
+For the \entry{17691}{graph question}, let $A$ be the adjacency matrix of the specified undirected graph, $D$ its degree matrix, and $x$ its specified integer vector. There are 13 vertices and 32 edges. The Bethe--Hessian matrix is
+$H(r)=(r^2-1)I+D-rA$. The input data give
+\[
+x^\mathsf{T}x=41,\qquad x^\mathsf{T}Dx=181,\qquad x^\mathsf{T}Ax=-8.
+\]
+Thus $x^\mathsf{T}H(r)x=41(r^2-1)+181+8r$, which gives 320 at $r=2$ and 828 at $r=4$. Independently counting edges with exactly one endpoint in the designated six-vertex sets gives cut sizes 18 for $\{2,4,5,6,7,10\}$ and 21 for $\{0,1,3,5,10,11\}$. The vector, both sets and the graph are fixed inputs to this comparison.
+
+\newpage
+\section*{Counting a ten-bead ring}
+In the \entry{19119}{coloring question}, bead positions are labeled $0$ through $9$. Write $0,1,2$ for the three colors, with 2 denoting blue. Each position admits one of the following pairs, listed clockwise from position 0:
+\[
+01,\quad02,\quad02,\quad12,\quad02,\quad01,\quad01,\quad12,\quad01,\quad02.
+\]
+Pin bead 0 to color 0 and require adjacent beads to differ, including beads 9 and 0. Enumerating the $2^{10}$ assignments over the pairs and filtering by these conditions gives
+\[
+\sum_{\text{admissible }c} t^{\#\{i:c_i=2\}}=t^2+4t^3+6t^4.
+\]
+The unique coloring with two blue beads is $(0,2,0,1,0,1,0,1,0,2)$. The Lean proof grows a list of states bead by bead, tracking the latest color and the blue count. The accompanying Python checker instead enumerates whole assignments and closes the ring explicitly. Their counts agree for every degree, including the zero counts.
+\section*{Source and reproduction}
+The PEqualNP desk supplied the three problem statements and their finite inputs. The linked submissions contain Kapre's proof files. Each file in the submitted head, its named archive commit and the checked December 5 upstream main revision has the same Git blob ID. The pull requests themselves closed individually. Each archive commit identifies the corresponding submission.
+\begin{center}\small
+\begin{tabular}{lll}
+\toprule
+Desk row & Submitted proof & Archive commit\\
+\midrule
+L-lib-17302 & \href{\archive/pull/172854}{PR 172854} & \href{\archive/commit/8f8ede0ad3de6ab90726cbbd66942184b988ecfa}{\texttt{8f8ede0ad}}\\
+L-lib-17691 & \href{\archive/pull/173612}{PR 173612} & \href{\archive/commit/edc9816c81795b50e9dbf755d3fac9db468f68bd}{\texttt{edc9816c8}}\\
+L-lib-19119 & \href{\archive/pull/175590}{PR 175590} & \href{\archive/commit/62f3e68272cf2d58663e65c28cc0acd6f8077789}{\texttt{62f3e6827}}\\
+\bottomrule
+\end{tabular}
+\end{center}
+The \href{https://github.com/sarveshkapre/discoveries/tree/4aff4755abe34d46cd86cafb1266129e8b1b04ef/solves/pequalnp-batch-proofs}{Discoveries companion} includes the replay program, the file comparisons and links to the mirrored Lean sources. From that directory, run \texttt{python3 -I -B check.py} in the full repository checkout. It checks the three Git blob identifiers and reproduces the results above with the Python standard library. The full set of 28 path comparisons is included to make the selection of the three records reproducible.
+\paragraph{Scope and assistance.} These results verify three fixed library instances. The PEqualNP project supplied the questions. Codex assisted in preparing the note, reconciling the archive history and replaying the calculations.
+\end{document}

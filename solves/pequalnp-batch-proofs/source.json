@@ -1,0 +1,20 @@
+{
+  "slug": "pequalnp-batch-proofs",
+  "title": "Three PEqualNP proofs included in archive batches",
+  "category": "Proof verification",
+  "records": [
+    "pnp-l-lib-17302",
+    "pnp-l-lib-17691",
+    "pnp-l-lib-19119"
+  ],
+  "source": "All 28 PR heads and public main at 51334438743c5da3bf1f8ef3c0e07b59bd32a9a6. The three batch commits and unchanged submitted files are named in comparison.json.",
+  "verification": "All three submitted Lean modules compiled, passed individual kernel replay and agreed with the independent Python computations.",
+  "author": "Sarvesh Kapre",
+  "lean": "4.36.0",
+  "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "replay_definitions": "https://github.com/open-goat/pequalnp-proofs/tree/7da7d81614b93ea808c11ac27f27136942fec385/lean",
+  "paper": {
+    "version": "v1.0.0",
+    "sha256": "6873d5e9aaef75d7b7c8f21d898fa755a6551cbb8bd3d53f896a2f9369301ccf"
+  }
+}

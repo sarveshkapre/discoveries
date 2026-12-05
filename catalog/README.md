@@ -10,8 +10,8 @@
 | --- | ---: |
 | Partial result | 52 |
 | Research result | 47 |
-| Formalization | 39 |
-| Closed attempt | 29 |
+| Formalization | 42 |
+| Closed attempt | 26 |
 | Proof submission | 23 |
 | Computational experiment | 11 |
 | Problem statement | 9 |

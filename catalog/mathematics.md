@@ -4,8 +4,6 @@
 
 ## Closed attempt
 
-- [Blue beads on a ten-bead ring](<records/pnp-l-lib-19119.md>) · Closed without merge · 2026-12-04
-- [Bethe–Hessian values on a 13-vertex graph](<records/pnp-l-lib-17691.md>) · Closed without merge · 2026-12-04
 - [Hohn’s shortest diagonal walks](<records/lts-a386251.md>) · Closed without merge · 2026-11-28
 
 ## Computational result
@@ -33,6 +31,8 @@
 ## Formalization
 
 - [The greedy digit stream of A081088](<records/oeis-a081088-growth.md>) · Formal proof of previously reported sequence properties · 2026-12-05
+- [Blue beads on a ten-bead ring](<records/pnp-l-lib-19119.md>) · Proof landed in upstream archive batch · 2026-12-04
+- [Bethe–Hessian values on a 13-vertex graph](<records/pnp-l-lib-17691.md>) · Proof landed in upstream archive batch · 2026-12-04
 - [The crossing–nesting statement for ordered digraphs](<records/lts-a326251.md>) · Merged proof · 2026-11-28
 - [Kimberling’s inverse Thue–Morse ratio](<records/lts-a225132.md>) · Merged proof · 2026-11-28
 - [Bala’s two Catalan valuation formulas](<records/lts-a186997.md>) · Merged proof · 2026-11-28
