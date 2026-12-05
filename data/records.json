@@ -802,8 +802,8 @@
     "field": "Enumerative combinatorics",
     "domain": "Mathematics",
     "result": "The submitted Lean count gives 11 proper colorings. One has two blue beads, four have three and six have four.",
-    "kind": "Closed attempt",
-    "status": "Closed without merge",
+    "kind": "Formalization",
+    "status": "Proof landed in upstream archive batch",
     "date": "2026-12-04",
     "method": null,
     "links": [
@@ -818,11 +818,16 @@
       {
         "label": "Lean statement and proof",
         "url": "https://github.com/sarveshkapre/pequalnp-proofs/blob/0e3c56b51855539776d7eb0619747cded3b05467/lean/PEqualNP/Outside/L_lib_19119.lean"
+      },
+      {
+        "label": "Upstream archive batch",
+        "url": "https://github.com/open-goat/pequalnp-proofs/commit/62f3e68272cf2d58663e65c28cc0acd6f8077789"
       }
     ],
     "prs": [
       "open-goat/pequalnp-proofs#175590"
-    ]
+    ],
+    "outcome": "Upstream closed the individual PR and included the identical submitted proof in an archive commit. The December 5 main-branch blob also matches"
   },
   {
     "id": "pnp-l-lib-17691",
@@ -831,8 +836,8 @@
     "field": "Graph theory",
     "domain": "Mathematics",
     "result": "The submission verifies quadratic-form values of 320 and 828 at parameters 2 and 4, and boundary sizes of 18 and 21.",
-    "kind": "Closed attempt",
-    "status": "Closed without merge",
+    "kind": "Formalization",
+    "status": "Proof landed in upstream archive batch",
     "date": "2026-12-04",
     "method": null,
     "links": [
@@ -847,11 +852,16 @@
       {
         "label": "Lean statement and proof",
         "url": "https://github.com/sarveshkapre/pequalnp-proofs/blob/a2b6946325dad6882f8eb317e0f38bc132f48c4c/lean/PEqualNP/Outside/L_lib_17691.lean"
+      },
+      {
+        "label": "Upstream archive batch",
+        "url": "https://github.com/open-goat/pequalnp-proofs/commit/edc9816c81795b50e9dbf755d3fac9db468f68bd"
       }
     ],
     "prs": [
       "open-goat/pequalnp-proofs#173612"
-    ]
+    ],
+    "outcome": "Upstream closed the individual PR and included the identical submitted proof in an archive commit. The December 5 main-branch blob also matches"
   },
   {
     "id": "pnp-l-lib-17302",
@@ -860,8 +870,8 @@
     "field": "Circuit complexity",
     "domain": "Complexity",
     "result": "Supplies a 12-gate witness and reports that the pinned Lean checker accepted the posted statement.",
-    "kind": "Closed attempt",
-    "status": "Closed without merge",
+    "kind": "Formalization",
+    "status": "Proof landed in upstream archive batch",
     "date": "2026-12-04",
     "method": null,
     "links": [
@@ -876,11 +886,16 @@
       {
         "label": "Lean statement and proof",
         "url": "https://github.com/sarveshkapre/pequalnp-proofs/blob/e0c7cf40920e59f2c23c63bcddbbd8d3620623b0/lean/PEqualNP/Outside/L_lib_17302.lean"
+      },
+      {
+        "label": "Upstream archive batch",
+        "url": "https://github.com/open-goat/pequalnp-proofs/commit/8f8ede0ad3de6ab90726cbbd66942184b988ecfa"
       }
     ],
     "prs": [
       "open-goat/pequalnp-proofs#172854"
-    ]
+    ],
+    "outcome": "Upstream closed the individual PR and included the identical submitted proof in an archive commit. The December 5 main-branch blob also matches"
   },
   {
     "id": "lts-ame-8-4",

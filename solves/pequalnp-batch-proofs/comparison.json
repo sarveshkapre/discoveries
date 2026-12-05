@@ -1,0 +1,289 @@
+{
+  "repository": "open-goat/pequalnp-proofs",
+  "main": "51334438743c5da3bf1f8ef3c0e07b59bd32a9a6",
+  "submissions": [
+    {
+      "number": 47038,
+      "claim": "pnp-l-meta-36953",
+      "head": "e7167fa3f8c155efcd3a963d23ec091c9e7f5c1a",
+      "file": "lean/PEqualNP/Outside/L_meta_36953.lean",
+      "submitted_blob": "338cac836512a40a871901d611da12b0ca7ae26d",
+      "main_blob": "a376dbda5a67301d3801a686e32bb77cd13eef94",
+      "pr_state": "closed",
+      "individual_merge": null
+    },
+    {
+      "number": 53036,
+      "claim": "pnp-l-meta-46904",
+      "head": "6e42a8144f90d0428bba694f24f8d77e081beba3",
+      "file": "lean/PEqualNP/Outside/L_meta_46904.lean",
+      "submitted_blob": "d347012e507e88138eaa1d4fdca4242502298f79",
+      "main_blob": "a919b061396a32e59e7878bce9b1ecb3b5a74554",
+      "pr_state": "closed",
+      "individual_merge": null
+    },
+    {
+      "number": 60335,
+      "claim": "pnp-l-meta-54169-not",
+      "head": "793fcbaf1cdb80ba16d5c1be1062c3b4f2d3513b",
+      "file": "lean/PEqualNP/Outside/L_meta_54169_not.lean",
+      "submitted_blob": "cbef4b0a1bcc184364db8ccce0b87072b3c53584",
+      "main_blob": null,
+      "pr_state": "closed",
+      "individual_merge": null
+    },
+    {
+      "number": 60394,
+      "claim": "pnp-l-meta-54115-not",
+      "head": "406a7e6e9d6671d87f8580c897bcf86e1d924c5b",
+      "file": "lean/PEqualNP/Outside/L_meta_54115_not.lean",
+      "submitted_blob": "33d6592334e9abceef19e189925c2b10a0220721",
+      "main_blob": null,
+      "pr_state": "closed",
+      "individual_merge": null
+    },
+    {
+      "number": 60453,
+      "claim": "pnp-l-meta-54127-not",
+      "head": "dfd569a2f4f5de3bfc2a1eda1e1a0a22497f6720",
+      "file": "lean/PEqualNP/Outside/L_meta_54127_not.lean",
+      "submitted_blob": "0c10033e5a93ec11c5e1964090c794298e1b34f7",
+      "main_blob": null,
+      "pr_state": "closed",
+      "individual_merge": null
+    },
+    {
+      "number": 60464,
+      "claim": "pnp-l-meta-54132-not",
+      "head": "f617fcae2fa1cab59cec5e1b58d2d757224322d4",
+      "file": "lean/PEqualNP/Outside/L_meta_54132_not.lean",
+      "submitted_blob": "5e0f903639011bf71e32753c72cfb5eb4c3cf72e",
+      "main_blob": null,
+      "pr_state": "closed",
+      "individual_merge": null
+    },
+    {
+      "number": 60468,
+      "claim": "pnp-l-meta-54290-not",
+      "head": "dce31d411803f4fcfbc229aaa0f5ccedabe19583",
+      "file": "lean/PEqualNP/Outside/L_meta_54290_not.lean",
+      "submitted_blob": "19a5d827790b25247fca894db2246c04a2a8dfc6",
+      "main_blob": null,
+      "pr_state": "closed",
+      "individual_merge": null
+    },
+    {
+      "number": 60495,
+      "claim": "pnp-l-meta-54149-not",
+      "head": "908da6dbe7978a6088af321dc64525cd47d1c518",
+      "file": "lean/PEqualNP/Outside/L_meta_54149_not.lean",
+      "submitted_blob": "841ecc39bded95d6384030702626908776f09745",
+      "main_blob": null,
+      "pr_state": "closed",
+      "individual_merge": null
+    },
+    {
+      "number": 60499,
+      "claim": "pnp-l-meta-54116-not",
+      "head": "8d38229011d416567865e7fbf650179e71e07283",
+      "file": "lean/PEqualNP/Outside/L_meta_54116_not.lean",
+      "submitted_blob": "ba327b791c34864dc4a429be972c2f7e45a4226c",
+      "main_blob": null,
+      "pr_state": "closed",
+      "individual_merge": null
+    },
+    {
+      "number": 60511,
+      "claim": "pnp-l-meta-54159-not",
+      "head": "e04c1db3fd153d52efa3340d016da67bfd86dd6a",
+      "file": "lean/PEqualNP/Outside/L_meta_54159_not.lean",
+      "submitted_blob": "eb2f1fb5a5b45d58268bd8ba4ba92ca5bcf14eef",
+      "main_blob": null,
+      "pr_state": "closed",
+      "individual_merge": null
+    },
+    {
+      "number": 60515,
+      "claim": "pnp-l-meta-54179-not",
+      "head": "45c20c7d781c22dad299e5bf03b4cb03809a820b",
+      "file": "lean/PEqualNP/Outside/L_meta_54179_not.lean",
+      "submitted_blob": "c639db9bf354b66b3c6af3a41656ce01bb3bb93f",
+      "main_blob": null,
+      "pr_state": "closed",
+      "individual_merge": null
+    },
+    {
+      "number": 60529,
+      "claim": "pnp-l-meta-54120-not",
+      "head": "596cbb9950fa78c1c414cd00a51d0cfa816771ad",
+      "file": "lean/PEqualNP/Outside/L_meta_54120_not.lean",
+      "submitted_blob": "a19154ee4ed35ef5f791b2e9e96085f14365796a",
+      "main_blob": null,
+      "pr_state": "closed",
+      "individual_merge": null
+    },
+    {
+      "number": 60532,
+      "claim": "pnp-l-meta-54123-not",
+      "head": "9346eaca782f9be0c4cdc1a9ff1ba957ce9b083c",
+      "file": "lean/PEqualNP/Outside/L_meta_54123_not.lean",
+      "submitted_blob": "c3049e7d09da4ed478b13220cf3439dfdf36ee54",
+      "main_blob": null,
+      "pr_state": "closed",
+      "individual_merge": null
+    },
+    {
+      "number": 60560,
+      "claim": "pnp-l-meta-54128-not",
+      "head": "06c03b3be39ef62af6b434075e68fa73a736febd",
+      "file": "lean/PEqualNP/Outside/L_meta_54128_not.lean",
+      "submitted_blob": "fabf0252a1b771fa7e1e2880036293a1bb9873ce",
+      "main_blob": null,
+      "pr_state": "closed",
+      "individual_merge": null
+    },
+    {
+      "number": 60563,
+      "claim": "pnp-l-meta-54182-not",
+      "head": "f0954b9ad9ec6e7f9c5cef31fd2e3cf88f04e07c",
+      "file": "lean/PEqualNP/Outside/L_meta_54182_not.lean",
+      "submitted_blob": "0503f287dd962405ef7f1644506265f2123beba4",
+      "main_blob": null,
+      "pr_state": "closed",
+      "individual_merge": null
+    },
+    {
+      "number": 60582,
+      "claim": "pnp-l-meta-53543-not",
+      "head": "8a99619b740ce370ab67d53f1b84db2139de446c",
+      "file": "lean/PEqualNP/Outside/L_meta_53543_not.lean",
+      "submitted_blob": "21ba587efe8ae253e3f49f9ed186f436eaa9bee2",
+      "main_blob": null,
+      "pr_state": "closed",
+      "individual_merge": null
+    },
+    {
+      "number": 60584,
+      "claim": "pnp-l-meta-54183-not",
+      "head": "7011f8187729c5808d8484327c2fcf45754fd718",
+      "file": "lean/PEqualNP/Outside/L_meta_54183_not.lean",
+      "submitted_blob": "0beb072f484a25d55ce57d7fc45313c18057807b",
+      "main_blob": null,
+      "pr_state": "closed",
+      "individual_merge": null
+    },
+    {
+      "number": 60589,
+      "claim": "pnp-l-meta-54231-not",
+      "head": "8c711a37e1e69cb90c781203fcaf92583ea66d67",
+      "file": "lean/PEqualNP/Outside/L_meta_54231_not.lean",
+      "submitted_blob": "1bae0f714421ac5673c7eb7151417776d5799b61",
+      "main_blob": null,
+      "pr_state": "closed",
+      "individual_merge": null
+    },
+    {
+      "number": 60595,
+      "claim": "pnp-l-meta-54233-not",
+      "head": "cdda560d04c8d5173d6841fc2261525a044caa2a",
+      "file": "lean/PEqualNP/Outside/L_meta_54233_not.lean",
+      "submitted_blob": "eef05183d842c7256b7e1ccc86492d9dadf92333",
+      "main_blob": null,
+      "pr_state": "closed",
+      "individual_merge": null
+    },
+    {
+      "number": 60597,
+      "claim": "pnp-l-meta-54235-not",
+      "head": "1225fcd1161a729cb67dec361dfbaa16a3749419",
+      "file": "lean/PEqualNP/Outside/L_meta_54235_not.lean",
+      "submitted_blob": "2abdff7f9f45879d42d8e2eb597b348a0d9c03b1",
+      "main_blob": null,
+      "pr_state": "closed",
+      "individual_merge": null
+    },
+    {
+      "number": 60602,
+      "claim": "pnp-l-meta-54237-not",
+      "head": "8a08c1e1961a078edd25f845d162ab35a3a6574f",
+      "file": "lean/PEqualNP/Outside/L_meta_54237_not.lean",
+      "submitted_blob": "639259b77b69080ff15df0612d647c3bb82040e1",
+      "main_blob": null,
+      "pr_state": "closed",
+      "individual_merge": null
+    },
+    {
+      "number": 60612,
+      "claim": "pnp-l-meta-54107-not",
+      "head": "85887f5464a67ae31b7181b35e6909474770cd88",
+      "file": "lean/PEqualNP/Outside/L_meta_54107_not.lean",
+      "submitted_blob": "4b30cb1a4c7124b056b35ea98f9b12902cf0d480",
+      "main_blob": null,
+      "pr_state": "closed",
+      "individual_merge": null
+    },
+    {
+      "number": 60616,
+      "claim": "pnp-l-meta-54171-not",
+      "head": "616274d017406231e130f317648716d21de70a20",
+      "file": "lean/PEqualNP/Outside/L_meta_54171_not.lean",
+      "submitted_blob": "432163152cf61784a9006802b380f675ed8f0798",
+      "main_blob": null,
+      "pr_state": "closed",
+      "individual_merge": null
+    },
+    {
+      "number": 60627,
+      "claim": "pnp-l-meta-54172-not",
+      "head": "33c28659b5b46c8ddf8de45ee72bf4cf39c2f60d",
+      "file": "lean/PEqualNP/Outside/L_meta_54172_not.lean",
+      "submitted_blob": "58ead079c78f3a17e4412f09ecfa74b7aeace4ef",
+      "main_blob": null,
+      "pr_state": "closed",
+      "individual_merge": null
+    },
+    {
+      "number": 60629,
+      "claim": "pnp-l-meta-54180-not",
+      "head": "3b4c0d492e2e27892b7e92b038e4e3e2651a5fda",
+      "file": "lean/PEqualNP/Outside/L_meta_54180_not.lean",
+      "submitted_blob": "55a479e8cfca7637fe866058ece18b6ea415ff40",
+      "main_blob": null,
+      "pr_state": "closed",
+      "individual_merge": null
+    },
+    {
+      "number": 172854,
+      "claim": "pnp-l-lib-17302",
+      "head": "e0c7cf40920e59f2c23c63bcddbbd8d3620623b0",
+      "file": "lean/PEqualNP/Outside/L_lib_17302.lean",
+      "submitted_blob": "402695fe220ed545cc5af0cd545d4cf1cc753567",
+      "main_blob": "402695fe220ed545cc5af0cd545d4cf1cc753567",
+      "pr_state": "closed",
+      "individual_merge": null,
+      "batch_commit": "8f8ede0ad3de6ab90726cbbd66942184b988ecfa"
+    },
+    {
+      "number": 173612,
+      "claim": "pnp-l-lib-17691",
+      "head": "a2b6946325dad6882f8eb317e0f38bc132f48c4c",
+      "file": "lean/PEqualNP/Outside/L_lib_17691.lean",
+      "submitted_blob": "fae67dc3b713dc5e4798fcbb59e0fc3e956dc934",
+      "main_blob": "fae67dc3b713dc5e4798fcbb59e0fc3e956dc934",
+      "pr_state": "closed",
+      "individual_merge": null,
+      "batch_commit": "edc9816c81795b50e9dbf755d3fac9db468f68bd"
+    },
+    {
+      "number": 175590,
+      "claim": "pnp-l-lib-19119",
+      "head": "0e3c56b51855539776d7eb0619747cded3b05467",
+      "file": "lean/PEqualNP/Outside/L_lib_19119.lean",
+      "submitted_blob": "a60a4b4af9015cefd3036a2effa32f89d46ce679",
+      "main_blob": "a60a4b4af9015cefd3036a2effa32f89d46ce679",
+      "pr_state": "closed",
+      "individual_merge": null,
+      "batch_commit": "62f3e68272cf2d58663e65c28cc0acd6f8077789"
+    }
+  ]
+}
