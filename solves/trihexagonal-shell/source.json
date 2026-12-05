@@ -1,0 +1,11 @@
+{
+  "slug": "trihexagonal-shell",
+  "title": "A 23-tile shell enclosing 31 tiles",
+  "records": [
+    "a395802-trihexagonal-shell"
+  ],
+  "author": "Sarvesh Kapre",
+  "source": "https://sarveshkapre.com/research/trihexagonal-shell/Shell.lean",
+  "verification": "Lean counterexample",
+  "category": "Counterexample"
+}

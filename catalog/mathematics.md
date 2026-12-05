@@ -1,0 +1,108 @@
+# Mathematics
+
+78 public records. Each title opens the statement, evidence and review history.
+
+## Closed attempt
+
+- [Blue beads on a ten-bead ring](<records/pnp-l-lib-19119.md>) · Closed without merge · 2026-12-04
+- [Bethe–Hessian values on a 13-vertex graph](<records/pnp-l-lib-17691.md>) · Closed without merge · 2026-12-04
+- [Hohn’s shortest diagonal walks](<records/lts-a386251.md>) · Closed without merge · 2026-11-28
+
+## Computational result
+
+- [Independent sets in the length-20 de Bruijn graph](<records/lts-a006946.md>) · Under review · 2026-12-04
+- [A 27-root bound through normalized exponent span 24](<records/three-trinomial-cubes-span-24.md>) · Documented · 2026-11-29
+- [Root multiplicities in sums of three binomial cubes](<records/three-binomial-cubes-span-64.md>) · Documented · 2026-11-27
+- [A bounded census for the Lužar–Soták conjecture](<records/luzar-sotak-census.md>) · Documented · 2026-11-26
+
+## Formalization
+
+- [The crossing–nesting statement for ordered digraphs](<records/lts-a326251.md>) · Merged proof · 2026-11-28
+- [Kimberling’s inverse Thue–Morse ratio](<records/lts-a225132.md>) · Merged proof · 2026-11-28
+- [Bala’s two Catalan valuation formulas](<records/lts-a186997.md>) · Merged proof · 2026-11-28
+
+## Literature correction
+
+- [A prior refutation of the Reed–Solomon proximity gap](<records/crypto-0081.md>) · Under review · 2026-11-29
+- [Circles determined by a two-row grid](<records/lts-a359859.md>) · Statement merged · 2026-11-28
+
+## Partial result
+
+- [Hamming-ball volumes with bounded changes](<records/lts-mo-491521.md>) · Under review · 2026-12-04
+- [Universally splitting finite-field subspaces](<records/lts-mo-230767.md>) · Under review · 2026-12-04
+- [Well-covered extensions of channel graphs](<records/lts-mo-109489.md>) · Under review · 2026-12-04
+- [Binary autocorrelations in two period classes](<records/lts-a005434.md>) · Under review · 2026-12-04
+- [Eight-party absolutely maximally entangled states](<records/lts-ame-8-4.md>) · Under review · 2026-12-03
+- [Affine-span reductions for ternary covering codes](<records/lts-a004044.md>) · Closed without merge · 2026-12-03
+- [Root obstructions for separated trinomial supports](<records/three-trinomial-cubes-separated.md>) · Documented · 2026-11-29
+- [A 28-root upper bound for three trinomial cubes](<records/three-trinomial-cubes-positive-roots.md>) · Documented · 2026-11-29
+- [Six to 26 roots for one fixed trinomial pattern](<records/three-trinomial-cubes-fixed-support.md>) · Documented · 2026-11-29
+- [A puncturing obstruction for a binary BCH code](<records/crypto-0112.md>) · Under review · 2026-11-29
+- [Polynomially many permuted codewords](<records/crypto-0108.md>) · Under review · 2026-11-29
+- [Linear-test bias in disjoint syndrome decoding](<records/crypto-0067.md>) · Under review · 2026-11-29
+- [Loop repair in locality-preserving hash walks](<records/crypto-0062.md>) · Under review · 2026-11-29
+- [Certifying small-set expansion at near-linear density](<records/crypto-0043.md>) · Under review · 2026-11-29
+- [Explicit constants for jumps in Boolean-terminal martingales](<records/crypto-0030.md>) · Under review · 2026-11-29
+- [Prime-power cases of Ulas–Żmija Problem 6.7](<records/ulas-zmija-6-7-partial.md>) · Documented · 2026-11-28
+- [A two-port reduction for cubic graph colorings](<records/luzar-sotak-two-port.md>) · Documented · 2026-11-26
+- [Two-homogeneous colorings of generalized Petersen graphs](<records/gp-n-2-coloring.md>) · Documented · 2026-11-26
+
+## Problem statement
+
+- [Two phase limits of the trampled carousel](<records/lts-a398367.md>) · Under review · 2026-11-29
+- [Orientations of regular bipartite graphs](<records/lts-mo-498438.md>) · Statement merged · 2026-11-28
+- [Kotešovec’s marked-cycle asymptotic](<records/lts-a364281.md>) · Under review · 2026-11-28
+- [Luschny’s signed even-graph identity](<records/lts-a341941.md>) · Under review · 2026-11-28
+- [Hurt’s ladder-path and partition comparison](<records/lts-a333574.md>) · Statement merged · 2026-11-28
+- [The domination number of a Sierpiński carpet graph](<records/lts-a291775.md>) · Statement merged · 2026-11-28
+- [A coefficient ratio at the binary fixed point](<records/lts-a251581.md>) · Under review · 2026-11-28
+- [Stabilization of directed multigraph counts](<records/lts-a136564.md>) · Statement merged · 2026-11-28
+- [Alternating connectivity in labeled digraphs](<records/lts-a005333.md>) · Statement merged · 2026-11-28
+
+## Proof submission
+
+- [Symmetry orders of binary Golay generators](<records/lts-mo-151567.md>) · Under review · 2026-12-04
+- [O’Bryant’s greedy Bₕ quartics](<records/lts-a369818.md>) · Under review · 2026-11-29
+- [Growing groups in systematic quasi-abelian codes](<records/crypto-0105.md>) · Under review · 2026-11-29
+- [Weak random erasure recovery for Reed–Muller codes](<records/crypto-0097.md>) · Under review · 2026-11-29
+- [Conflict-checkable codes beyond the half-Singleton bound](<records/crypto-0096.md>) · Under review · 2026-11-29
+- [An online threshold for hypergrid contraction](<records/crypto-0094.md>) · Under review · 2026-11-29
+- [Distance of expand–accumulate codes over finite rings](<records/crypto-0086.md>) · Under review · 2026-11-29
+- [Character-sum cancellation for planted subgraphs](<records/crypto-0084.md>) · Under review · 2026-11-29
+- [Integer-line fitting modulo a prime](<records/crypto-0074.md>) · Under review · 2026-11-29
+- [Comparing binary and larger-field dual-distance estimates](<records/crypto-0059.md>) · Under review · 2026-11-29
+- [Polynomial compatibility under low influence](<records/crypto-0023.md>) · Under review · 2026-11-29
+- [Mathar’s seven-row Hamiltonian path recurrence](<records/lts-a333603.md>) · Under review · 2026-11-28
+
+## Replication
+
+- [Huber’s repeated subset-sum identity](<records/lts-a397551.md>) · Merged proof · 2026-11-29
+
+## Research result
+
+- [Hanna’s inverse-power triangle ratio](<records/lts-a107055.md>) · Merged proof · 2026-12-01
+- [Divisor counts along nondecreasing subsequences](<records/lts-a365485.md>) · Merged proof · 2026-11-30
+- [Ulas–Żmija Conjecture 6.6](<records/ulas-zmija-6-6.md>) · Registered proof · 2026-11-29
+- [Ulas–Żmija Conjecture 6.5](<records/ulas-zmija-6-5.md>) · Registered proof · 2026-11-29
+- [Growth of Manhattan-decreasing knight paths](<records/lts-a367558.md>) · Merged proof · 2026-11-29
+- [Continued fractions at distance records](<records/lts-a309815.md>) · Merged proof · 2026-11-29
+- [Compositions with a triangular number of parts](<records/lts-a280352.md>) · Merged proof · 2026-11-29
+- [The inverse nonprime ratio](<records/lts-a225127.md>) · Merged proof · 2026-11-29
+- [Granvik’s antidiagonal-sum limit](<records/lts-a186425.md>) · Merged proof · 2026-11-29
+- [The exponential growth rate of A092687](<records/lts-a092687.md>) · Merged proof · 2026-11-29
+- [Gawron–Miska–Ulas Conjecture 5.6](<records/gmulas-5-6.md>) · Registered proof · 2026-11-29
+- [Gawron–Miska–Ulas Conjecture 5.5](<records/gmulas-5-5.md>) · Registered proof · 2026-11-29
+- [Eight positive roots for a shifted product of trinomials](<records/eight-positive-roots-upper.md>) · Registered proof · 2026-11-29
+- [Successive ratios of initial-permutable binary words](<records/a297789-ratio.md>) · Registered proof · 2026-11-29
+- [Oddness of the initial-permutable word count](<records/a297789-parity.md>) · Registered proof · 2026-11-29
+- [Maximum orders of mixed chordal rings](<records/lts-a374622.md>) · Merged proof · 2026-11-28
+- [Sharp order bounds for even-diameter chordal rings](<records/lts-a371396.md>) · Merged proof · 2026-11-28
+- [The cubic supercongruence tower for A365029](<records/lts-a365029.md>) · Merged proof · 2026-11-28
+- [The iterated Apéry congruence for A362733](<records/lts-a362733.md>) · Merged proof · 2026-11-28
+- [Bala’s cubic supercongruence for A362732](<records/lts-a362732.md>) · Merged proof · 2026-11-28
+- [Bala’s Apéry diagonal supercongruences](<records/lts-a362723.md>) · Merged proof · 2026-11-28
+- [Odd coefficients of an Apéry exponential transform](<records/lts-a362722.md>) · Merged proof · 2026-11-28
+- [Wiseman’s ordered graph identity](<records/lts-a326294.md>) · Merged proof · 2026-11-28
+- [A coefficient ratio for an iterated substitution](<records/lts-a251582.md>) · Merged proof · 2026-11-28
+- [Mathar’s recurrence for noncrossing graph distances](<records/lts-a143020.md>) · Merged proof · 2026-11-28
+- [Exley’s 23-cell trihexagonal boundary](<records/a395802-trihexagonal-shell.md>) · Documented · 2026-11-28

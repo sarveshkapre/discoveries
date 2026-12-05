@@ -1,0 +1,12 @@
+{
+  "slug": "matching-three",
+  "title": "The 14-gate minimum for three-by-three matching",
+  "records": [
+    "pnp-guide-matching-three"
+  ],
+  "author": "Sarvesh Kapre",
+  "source": "https://github.com/sarveshkapre/pequalnp-proofs/tree/ed4522394a157e751c48986f3ee9009a2f133e92/notes/matching-three-monotone",
+  "commit": "ed4522394a157e751c48986f3ee9009a2f133e92",
+  "verification": "Computer-assisted lower bound and Lean components",
+  "category": "Circuit complexity"
+}

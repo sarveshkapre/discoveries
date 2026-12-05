@@ -1,0 +1,14 @@
+{
+  "slug": "table-circuits",
+  "title": "Exact gate counts for table circuits",
+  "records": [
+    "pnp-guide-copy-census",
+    "pnp-guide-square-table",
+    "pnp-guide-negation-exceptions"
+  ],
+  "author": "Sarvesh Kapre",
+  "source": "https://github.com/sarveshkapre/pequalnp-proofs/tree/03b10d06c8c7b5e7338a137be5946515b4303258/notes/circuit-field-notes/table-circuits",
+  "commit": "03b10d06c8c7b5e7338a137be5946515b4303258",
+  "verification": "Lean proofs in the PEqualNP model",
+  "category": "Circuit complexity"
+}

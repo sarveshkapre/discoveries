@@ -1,0 +1,33 @@
+{
+  "slug": "colored-partition-valuations",
+  "title": "Odd parts of binary partitions and valuations of four-ary partitions",
+  "records": [
+    "ulas-zmija-6-6",
+    "ulas-zmija-6-5"
+  ],
+  "source": "https://github.com/sarveshkapre/colored-partition-valuations/tree/9816efc09456c1509a23c3d6b5f33614a143c949",
+  "author": "Sarvesh Kapre",
+  "commit": "9816efc09456c1509a23c3d6b5f33614a143c949",
+  "paper": {
+    "edition": "v1.0.1",
+    "date": "2026-11-28",
+    "sha256": "c277db1eb450464272f667e80e7d1a85cf75afb6fd65ef921708f72d24cc5b2a",
+    "url": "https://sarveshkapre.com/papers/colored-partition-valuations/",
+    "hexagon": "https://hexagonmath.org/2612.00392v1"
+  },
+  "registry": {
+    "url": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-29-000012&version=1",
+    "id": "PALOMAR-2026-11-29-000012",
+    "version": 1,
+    "statements": [
+      "OddPart.from_product",
+      "OddPart.exact_values_recur",
+      "Publication.finite_witnesses",
+      "BaseFour.S_from_Euler_product",
+      "BaseFour.four_dvd_iff",
+      "BaseFour.conjecture_6_6"
+    ]
+  },
+  "verification": "Palomar registration",
+  "category": "Paper"
+}

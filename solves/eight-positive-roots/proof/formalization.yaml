@@ -1,0 +1,49 @@
+version: v0.4
+project:
+  name: Eight positive roots for a shifted product of two trinomials
+  description: A nonzero polynomial 1 + f*g with real factors of at most three terms each has at most eight distinct positive real roots in every degree. Together with hedanbaomi’s eight-root construction, the upper bound determines the exact maximum.
+  authors: [Sarvesh Kapre]
+  responsible_maintainers: [Sarvesh Kapre]
+  license: Apache-2.0
+sources:
+  - title: Eight positive roots for a shifted product of two trinomials
+    id: https://github.com/sarveshkapre/pequalnp-proofs/tree/03b10d06c8c7b5e7338a137be5946515b4303258/notes/circuit-field-notes/sparse-roots
+    authors: [Sarvesh Kapre]
+    type: research note and formal proof
+    location: Upper bound for distinct positive roots
+    relationship: formalizes
+  - title: Research note on sparse root bounds
+    id: https://github.com/NathanNT/pequalnp-proofs/blob/7899eeecc840bc735de49f344f83a2da5fad36dd/notes/note-sparse-root-bounds/paper/sparse-root-bounds.tex
+    contributors:
+      - name: NathanNT
+        role: problem proposer
+    location: Open question 2
+    type: research note
+    relationship: background
+  - title: L-gct-261
+    id: https://github.com/open-goat/pequalnp-proofs/pull/13871
+    authors: [hedanbaomi]
+    type: construction and formal proof
+    location: Explicit example with eight distinct positive real roots
+    relationship: background
+classification:
+  arxiv: [math.CA]
+  msc2020: [26C10, 12D10]
+automation:
+  methods:
+    - method: agent
+      framework: OpenAI Codex
+      tool_setup: Lean, Mathlib, symbolic inequalities and kernel replay.
+  notes: Codex helped develop the upper-bound argument, implemented the formal proof and prepared the submission. Sarvesh Kapre directed the research and selected the result for registration. The historical model build and exact inference cost were not tracked here.
+status:
+  scope: One upper-bound theorem for ordinary real polynomials. The matching lower construction is credited separately.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: [propext, Classical.choice, Quot.sound]
+  main_results:
+    - {declaration: SparseRootBound.eight_positive_roots, file: Solution.lean, sorry_count: 0}
+fidelity:
+  divergences: The statement counts distinct positive roots and excludes the zero polynomial, as in Question 2. It has no degree cutoff. The Comparator target is the upper bound alone.
+review:
+  status: agent-reviewed
+  notes: Two AI-assisted local runs replayed the original formal proof. NathanNT confirmed in the public discussion that the statement answers the question and examined the outline. No independent human referee report or claim of historical priority accompanies this submission.

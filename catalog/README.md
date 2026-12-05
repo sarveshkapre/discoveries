@@ -1,0 +1,21 @@
+# Contribution catalog
+
+206 deduplicated records from the public research portfolio. One problem can have several submissions and several distinct results. A status applies to the claim described in its record.
+
+[Complexity (94)](<complexity.md>) · [Cryptography (33)](<cryptography.md>) · [Engineering (1)](<engineering.md>) · [Mathematics (78)](<mathematics.md>)
+
+[Chronological index](<timeline.md>) · [Community submissions](<submissions.md>) · [Machine-readable records](<../data/records.json>)
+
+| Contribution type | Records |
+| --- | ---: |
+| Research result | 46 |
+| Partial result | 44 |
+| Formalization | 38 |
+| Closed attempt | 29 |
+| Proof submission | 23 |
+| Problem statement | 9 |
+| Literature correction | 8 |
+| Computational result | 7 |
+| Replication | 2 |
+
+Source and attribution details appear on each record. A proof merged by a community project can still be awaiting comparison with the original conjecture. A registration verifies the named formal statement. Journal review and historical priority require separate evidence.

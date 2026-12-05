@@ -1,0 +1,23 @@
+# Ulas–Żmija Conjecture 6.6
+
+Number theory · 2026-11-29 · Research result
+
+**Question.** Which positive color counts make the valuations of four-ary partition counts unbounded?
+
+**Result.** Proved all six assertions for positive colors, with positive indices in part (5). The valuation is unbounded exactly when the color count is 6 modulo 8.
+
+**Verification.** Registered proof.
+
+**Recorded outcome.** Proved.
+
+**Method and credit.** Kapre directed the research and edited the paper. ChatGPT and Codex contributed substantially to the discoveries, proofs, formalization, calculations and writing. Lean and Nanoda checked the two main proofs.
+
+**In this archive.** [Odd parts of binary partitions and valuations of four-ary partitions](<../../solves/colored-partition-valuations/>)
+
+## Sources
+
+- [Original problem](<https://doi.org/10.1007/s11139-020-00256-z>)
+- [Preprint](<https://hexagonmath.org/2612.00392v1>)
+- [Lean proof](<https://github.com/sarveshkapre/colored-partition-valuations/blob/9816efc09456c1509a23c3d6b5f33614a143c949/UlasZmijaConjecture66.lean>)
+- [Palomar](<https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-29-000012&version=1>)
+- [Paper page](<https://sarveshkapre.com/papers/colored-partition-valuations/>)

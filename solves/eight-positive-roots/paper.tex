@@ -1,0 +1,445 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,hmargin=1in,vmargin=.85in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,amsthm,booktabs}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={Eight positive roots for a shifted product of two trinomials},pdfauthor={Sarvesh Kapre}}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newcommand{\R}{\mathbb R}
+\newcommand{\e}{\mathrm e}
+\newcommand{\Up}{\mathcal U}
+\newcommand{\Dn}{\mathcal D}
+\title{Eight positive roots for a shifted product of two trinomials}
+\author{\normalsize Sarvesh Kapre\\[-1pt]{\small Independent Researcher}\\[-1pt]{\small\href{https://orcid.org/0009-0002-9326-9895}{ORCID 0009-0002-9326-9895}}}
+\date{1 December 2026,  Preprint v1.0.0}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Let \(f\) and \(g\) be real univariate polynomials with at most three
+nonzero terms each. We prove that a nonzero \(1+fg\) has at most eight
+distinct positive real roots, with no degree restriction. An earlier
+construction by hedanbaomi attains eight. Descartes' rule of signs leaves
+room for nine. Repeated applications of Rolle's theorem and the product
+identities among the coefficients reduce that case to incompatible
+inequalities in the exponents. We verify the remaining polynomial
+inequalities by exact coefficient expansion and link a Lean formalization
+of the upper bound.
+\end{abstract}
+
+\section{The root-count problem}
+
+The real \(\tau\)-conjecture asks for polynomial bounds on the number of
+real roots of sums of products of sparse polynomials. Koiran, Portier, and
+Tavenas explicitly single out the number of real roots of \(1+fg\) for
+two \(t\)-sparse factors, crediting Arkadev Chattopadhyay for the question
+\cite{KPT}. Briquel and B\"urgisser obtain a bound for random coefficients
+in the broader setting \cite{BB}. Here we treat distinct positive roots
+with arbitrary coefficients and \(t=3\). NathanNT's research note asked
+whether nine could occur in this case \cite{Nathan}. The question is sharp
+because hedanbaomi gave a construction with eight \cite{Witness}.
+
+\begin{theorem}\label{thm:main}
+If \(f,g\in\R[x]\) each have at most three nonzero terms and
+\(1+fg\ne0\), then \(1+fg\) has at most eight distinct positive real
+roots. The maximum is eight.
+\end{theorem}
+
+The expansion has at most ten terms. If nine distinct positive roots
+exist, there are exactly ten nonzero terms and all signs alternate by
+Descartes' rule. In particular, the nine terms of the product have distinct
+exponents, all positive. The signs therefore start with the positive constant when the terms
+are read in increasing exponent order.
+
+\section{What nine roots would force}
+
+\paragraph{The order of the product terms.}
+Write the nine exponents as \(s+A_i+B_j\) with \(s>0\),
+\(A_0=B_0=0\), and both triples increasing. The exponents increase
+within each row and column of the \(3\times3\) table. The coefficient
+at \((i,j)\) is \(f_i g_j\), so the products on opposite corners of any
+rectangle agree. In particular, the sum of the four ranks of its cells is
+even because the signs alternate. There are 42 total orders compatible
+with increasing rows and columns. To enumerate them, append any cell
+whose predecessor above it and predecessor to its left, when present,
+have already been appended. Reject a completed order if a rectangle
+anchored at \((0,0)\) has an odd sum of ranks. The surviving orders are
+the three rows in succession and the transpose of that order. The
+accompanying replay enumerates all 42.
+
+After swapping factors if necessary, set
+\[
+ A=(0,a,a+b),\qquad B=(0,u,v),\qquad 0<u<v<\min(a,b).
+\]
+In this order, alternation gives the coefficient signs
+\[
+\begin{array}{c|ccc}
+ &0&u&v\\\hline
+ 0&-&+&-\\
+ a&+&-&+\\
+ a+b&-&+&-
+\end{array}
+\]
+for the product. After \(x=\e^t\), shifting \(t\) makes the magnitudes
+of the first and last coefficients of the narrow factor equal. For
+example, for magnitudes \(d_0,d_2>0\), shift \(t\) by
+\(v^{-1}\log(d_0/d_2)\). Absorb the other positive magnitudes into
+constants. The function takes the form
+\begin{equation}\label{eq:normal}
+ 1-M\e^{st}(1-h\e^{at}+hj\e^{(a+b)t})(1-k\e^{ut}+\e^{vt}),
+ \quad M,h,j,k>0.
+\end{equation}
+These operations preserve the number of distinct real zeros after the
+change of variable.
+
+\paragraph{Eliminating terms.}
+For an exponential sum, apply
+\(L_\lambda=D-\lambda=\e^{\lambda t}D\e^{-\lambda t}\), where
+\(D=d/dt\). This eliminates the term of exponent \(\lambda\) and
+multiplies a term of exponent \(e\) by \(e-\lambda\). Rolle's theorem
+costs at most one distinct zero per eliminated term. Thus from
+\(\sum c_i\e^{e_i t}\) with \(m-1\) distinct zeros, keeping any three
+terms gives at least two distinct zeros.
+
+\begin{lemma}\label{lem:rectangle}
+Let \(0<w<d\) and \(A,B,C,D_1>0\). If
+\(A-B\e^{wt}+C\e^{dt}-D_1\e^{(d+w)t}\)
+has three distinct real zeros, then
+\begin{equation}\label{eq:rectangle}
+   (d+w)^2 A D_1 < (d-w)^2 B C .
+\end{equation}
+\end{lemma}
+\begin{proof}
+In the general elimination above, let
+\(H_i=|c_i|\prod_{j\ne i}|e_i-e_j|\).
+Retain exponents \(e_i<e_j<e_k\) and write
+\(p=e_j-e_i\), \(q=e_k-e_j\). At two distinct zeros the outer
+coefficients have the same sign and the middle one has the opposite
+sign. Indeed, opposite outer signs give a strictly monotone function
+after division by the middle exponential, and three equal signs give
+no zero. At either zero,
+\[
+ qH_i\e^{-pt}+pH_k\e^{qt}=(p+q)H_j .
+\]
+Weighted AM--GM gives
+\((p+q)\log H_j\ge q\log H_i+p\log H_k\).
+Equality can occur at only one value of \(t\), hence the inequality is
+strict. For the four exponents \((0,w,d,d+w)\), apply this inequality
+to each interior exponent relative to the two endpoints and add. The
+two interior exponents sum to \(d+w\), so
+\(H_0H_3<H_1H_2\). The products of differences at the endpoints
+are \(wd(d+w)\) and at the interior points are \(wd(d-w)\).
+Cancelling proves \eqref{eq:rectangle}.
+\end{proof}
+
+\section{Two consecutive rows}
+
+Consider a six-term function
+\begin{equation}\label{eq:six}
+ G(t)=(p-k\e^{ut}+q\e^{vt})
+         -H\e^{dt}(r-k\e^{ut}+\eta\e^{vt}),
+ \qquad 0<u<v<d ,
+\end{equation}
+where all six magnitude parameters \(p,q,r,\eta,k,H\) are positive.
+If it has five distinct zeros, eliminate the terms in column \(0\)
+to leave the two inside columns, or eliminate column \(u\) to keep
+the two outside columns. Each resulting four-term sum, up to a
+nonzero factor, has the signs and exponents of Lemma~\ref{lem:rectangle}.
+Applying that lemma gives, respectively,
+\begin{align}
+ (d+v-u)^2(d-u)(d+v)\eta
+   &<(d+u-v)^2(d-v)(d+u)q,\label{eq:inner}\\
+ (d+v)^2(d+u)(d+v-u)p\eta
+   &<(d-v)^2(d+u-v)(d-u)qr.\label{eq:outer}
+\end{align}
+For example, eliminating \(0,d\) multiplies exponents \(u,v,d+u,d+v\)
+by \(e(e-d)\). Dividing by \(\e^{ut}\) then gives spacing \(v-u\),
+and \(k,u,H,v\) cancel in \eqref{eq:rectangle}. Eliminating \(u,d+u\)
+uses multiplier \((e-u)(e-d-u)\) and spacing \(v\), giving
+\eqref{eq:outer}.
+
+One further inequality will be needed. Write \(z=u/v\) and set
+\[
+ L=\prod_{j\in\{0,u,v\}}\frac{d-j}{d-j+u}
+                    \left(1+\frac{u}{d-j+v}\right).
+\]
+
+\begin{lemma}\label{lem:window}
+If \eqref{eq:six} has five distinct zeros, then
+\begin{equation}\label{eq:window}
+ d-u - (1-z)d\frac{p}{rL}-z(d-v)\frac q\eta<0 .
+\end{equation}
+\end{lemma}
+\begin{proof}
+Let \(m(e)=e(e-u)(e-v)\) and
+\(A=m(d)/m(d+u)\), \(B=m(d+v)/m(d+u)\). Eliminating \(0,u,v\)
+leaves two distinct solutions to
+\[
+ k=rA\e^{-ut}+\eta B\e^{(v-u)t}.
+\]
+Weighted AM--GM with weights \((1-z,z)\), strict at at least one
+of the two points, gives
+\[
+ k>\left(\frac{rA}{1-z}\right)^{1-z}
+     \left(\frac{\eta B}{z}\right)^{z}.
+\]
+Also \(L\le A B^{z/(1-z)}\). For each factor, use
+\((1+x)^h\ge 1+hx/(1+x)\), a consequence of
+\(\log(1+x)\ge x/(1+x)\) and \(\e^y\ge 1+y\).
+Here \(x=(v-u)/(d-j+u)\) and \(h=u/(v-u)\).
+
+Suppose the left side of \eqref{eq:window} is nonnegative. Put
+\(P=dp/(d-u)\), \(Q=(d-v)q/(d-u)\), and \(T=\eta/z\).
+Rearranging that supposition yields
+\(P\le rL(T-Q)/((1-z)T)\), so \(Q<T\). The bound on \(k\)
+now gives \(k>T(P/(T-Q))^{1-z}\).
+On the other hand, applying \(L_d\) to \(G\) and dividing by
+\(-(d-u)\) leaves at least four zeros of
+\[
+ U(t)+\frac{Hu}{d-u}\e^{dt}V(t),\qquad
+ U(t)=P-k\e^{ut}+Q\e^{vt},\qquad V(t)=-k\e^{ut}+T\e^{vt}.
+\]
+Set \(t_0=v^{-1}\log(P/(T-Q))\). We have
+\[
+ \e^{-vt}(U'V-UV')
+ = k\big[uP\e^{(u-v)t}+(v-u)(T-Q)\e^{ut}\big]-vPT>0 .
+\]
+To see the strict sign, the bracket is minimized at \(t_0\), by
+weighted AM--GM, with value \(v(T-Q)\e^{ut_0}\).
+The resulting inequality is exactly \(k>T\e^{(v-u)t_0}\).
+The function \(V\) has one real zero. The positive numerator
+ensures that \(U\) is nonzero there. On each side,
+\(U/V+Hu\e^{dt}/(d-u)\) is strictly increasing, so there are at most
+two zeros in all. This contradicts the four retained zeros.
+\end{proof}
+
+\section{Inequalities in the exponents}
+
+Eliminate the constant and the highest row in \eqref{eq:normal}.
+After dividing by a nonzero factor, the five surviving zeros have
+the form \eqref{eq:six} with \(d=a\), and
+\begin{align*}
+ W(e)&=(s+e)(a+b-e)(a+b+u-e)(a+b+v-e),\\
+ (p,q,r,\eta)&=\left(\frac{W(0)}{W(u)},\frac{W(v)}{W(u)},
+                    \frac{W(a)}{W(a+u)},\frac{W(a+v)}{W(a+u)}\right).
+\end{align*}
+Here \(H=hW(a+u)/W(u)\). For the top two rows, eliminate the constant
+and the lowest row. Replace \(W(e)\) by
+\(\widetilde W(e)=(s+a+e)(a+e)(a+e-u)(a+e-v)\), and use \(d=b\)
+and \(H=j\widetilde W(b+u)/\widetilde W(u)\).
+
+For readable factorization, put \(w=v-u\), \(c=a+b\), and
+\[
+ \Up_d(x)=(d+x)(d+x-u)(d+x-v),\quad
+ \Dn_d(x)=(d-x)(d+u-x)(d+v-x).
+\]
+Let \(A_d=(d+v)^2(d+u)(d+v-u)\) and
+\(B_d=(d-v)^2(d+u-v)(d-u)\). The two instances of \eqref{eq:outer}
+require \(O_H(s)<0\) and \(O_L(s)<0\), where
+\begin{align*}
+ O_H(s)&=(s+a)(s+c+v)A_b\Up_a(0)\Up_c(v)
+           -(s+a+v)(s+c)B_b\Up_a(v)\Up_c(0),\\
+ O_L(s)&=s(s+a+v)A_a\Dn_c(0)\Dn_b(v)
+           -(s+v)(s+a)B_a\Dn_c(v)\Dn_b(0).
+\end{align*}
+For \(x<y\), \(d>0\) and positive denominator,
+\[
+ \frac{(s+x)(s+y+d)}{(s+y)(s+x+d)}
+ = 1-\frac{d(y-x)}{(s+y)(s+x+d)}
+\]
+is increasing for \(s\ge0\) when \(x\ge0\).
+In particular, \(O_H(s)<0\) implies \(O_H(0)<0\).
+If \(b\le2a-v\), put \(v=u+w\), \(b=v+2x\) and \(a=v+x+y\)
+with \(x,y\ge0\). The first check in Appendix~\ref{app:cert}
+gives \(O_H(0)\ge0\), a contradiction. Hence \(b>2a-v\).
+Likewise, writing \(g=a-v\) and \(b=v+2g+r_0\) with \(r_0\ge0\),
+the offset check gives \(O_L(g/2)\ge0\). Monotonicity and
+\(O_L(s)<0\) yield \(s<g/2\).
+
+The lower-row instance of \eqref{eq:inner} gives \(I(s)<0\), where
+\[
+ I(s)=(s+u)(s+a+v)A-(s+v)(s+a+u)B
+\]
+and
+\begin{align*}
+ A&=(a+v)(a-u)(a+w)^2(c-u)(c+w)(b-v)(b-w),\\
+ B&=(a+u)(a-v)(a-w)^2(c-v)(c-w)(b-u)(b+w).
+\end{align*}
+These are the factors left after cancelling the positive common
+factor \(a^2bc\). The upper-row instance of \eqref{eq:inner},
+with the offset decreased to zero by the same ratio identity,
+gives \(J<0\), where
+\begin{align*}
+ J={}&(a+u)^2(a-w)(b-u)(b+w)(c+v)^2(c+w)(b+v)(b+w)\\
+     &-(a+v)^2(a+w)(b-v)(b-w)(c+u)^2(c-w)(b+u)(b-w).
+\end{align*}
+The common factor cancelled in the upper-row inequality at offset zero
+is \(acb^2\).
+
+Finally, \eqref{eq:window} in the lower pair gives \(K(s)<0\).
+The following form of \(K\) makes it a cubic in \(s\).
+Set \(N=(a+u+v)(a-u)(a-v)\) and \(E=a(a-w)(a+w)\).
+Define three signed coefficients \(C_i\) and triples \(P_i\) by
+\begin{align*}
+ C_1 &= v(a-u)N(c-u)(c+w)(b+u)(b+v)(b-v)(b-w), &P_1&=(u,a,a+v),\\
+ C_2 &= -waE(c+u)(c+v)(b-u)(b+w)(b-v)(b-w), &P_2&=(0,a+u,a+v),\\
+ C_3 &= -u(a-v)N(c-v)(c-w)(b-u)(b+w)(b+u)(b+v), &P_3&=(v,a+u,a).
+\end{align*}
+Then \(K(s)=\sum_{i=1}^3 C_i\prod_{p\in P_i}(s+p)\).
+Indeed \(L=N/E\) for \(d=a\). Substitution of the four ratios in
+\eqref{eq:window} and multiplication by the positive product
+\(vNW(u)^2W(a)W(a+v)\) gives a polynomial.
+It equals
+\((bc)^2(s+u)(c-u)(c+w)K(s)\), by expanding the six weights.
+All factors cancelled are positive.
+
+\section{Excluding the remaining exponents}
+
+After the substitutions in the appendix, every polynomial has
+nonnegative integer coefficients. The substitutions cover the
+entire exponent domain with no degree cutoff.
+
+\paragraph{Narrow the range.}
+With \(g=a-v\) and \(r_0=b-v-2g\), the two slope checks give
+\[
+ A-B\ge0,\qquad
+ 77 I(0)+[14g^2+11g(u+2v)](A-B)\ge0 .
+\]
+Use \(I(s)=I(0)+s(s+a+u+v)(A-B)\).
+When \(s\ge g/6\), both \(s(s+g)-2g^2/11\) and \(s-g/7\)
+are nonnegative, forcing \(I(s)\ge0\). Thus \(s<g/6\).
+If \(5u\ge g\), put \(x=g/5\) and \(u=x+y\) with \(y\ge0\).
+The small-\(u\) check yields \(I(0)\ge0\), so \(I(s)\ge0\)
+again. Thus \(u<g/5\).
+
+\paragraph{Finish by a cubic or a rectangle.}
+We use the closed ranges \(0\le 6s\le g\) and \(0\le5u\le g\).
+Let
+\[
+ B_k=\sum_{i=1}^3 C_i
+      \sum_{\substack{S\subseteq\{1,2,3\}\\|S|=k}}
+        \prod_{j=1}^3\big(6p_{ij}+g\,\delta_{j,S}\big).
+\]
+Here \(\delta_{j,S}\) is one for \(j\in S\) and zero otherwise. Writing \(X=g-6s\), \(Y=6s\), the identity
+\((6g)^3K(s)=\sum_{k=0}^3 B_k X^{3-k}Y^k\)
+follows by expanding \(6g(s+p)=6pX+(6p+g)Y\)
+in each triple. Hence all four \(B_k\ge0\) force \(K(s)\ge0\).
+
+If \(v\le g\), write \(v=u+w\), \(g=v+x\), and keep \(r_0\ge0\).
+The four low checks give the four required signs. Otherwise let
+\(Q_0=\sqrt{v/g}>1\). If \(r_0\le gQ_0\), put
+\(\ell=r_0/(5Q_0)\). Both \(u\) and \(\ell\) are in
+\([0,g/5]\). Use the two near substitutions of the appendix,
+according as \(u\le\ell\) or \(\ell\le u\). Both give \(J\ge0\).
+If \(r_0\ge gQ_0\), write \(g=5(u+y)\),
+\(Q_0=1+z_0\), and \(r_0=g(Q_0+t_0)\), with
+\(y,z_0,t_0\ge0\). The four far checks then give \(K(s)\ge0\).
+In every case, a necessary strict inequality is contradicted.
+This proves the upper bound.
+
+\section{Sharpness and verification}
+
+Hedanbaomi's construction \cite{Witness} gives the exponent and
+coefficient-numerator pairs below, with common denominator \(10^{12}\)
+in each factor.
+\[
+\begin{array}{r|r@{\qquad\qquad}r|r}
+\multicolumn{2}{c}{f}&\multicolumn{2}{c}{g}\\
+\text{exponent}&\text{numerator}&\text{exponent}&\text{numerator}\\\hline
+46227877 & 1000000000000 & 0 & -1000331817298\\
+448900690055 & -43365112862 & 454650486655 & -43584165131\\
+987294467927 & 1397048929 & 1454650486655 & 109442842
+\end{array}
+\]
+At the nine test points
+\[
+ x_i=\frac{19999999999997+6i}{20000000000000},\qquad 0\le i\le8,
+\]
+the signs of \(1+fg\) are \(+,-,+,-,+,-,+,-,+\). The accompanying
+replay verifies these signs by outward rounding on the integer grid
+of step \(10^{-65}\). Multiplication of positive interval endpoints
+is rounded down on the left and up on the right. Powers are computed
+by repeated squaring, and signed coefficient multiplication switches
+the interval endpoints when necessary. The sign changes give a root
+in each of eight disjoint open intervals. This completes
+Theorem~\ref{thm:main}.
+
+The formal proof of the upper bound is registered in Palomar as
+\texttt{PALOMAR-2026-11-29-000034} \cite{Palomar}. The comparison target
+\texttt{SparseRootBound.eight\_positive\_roots} is pinned to the Lean
+repository in \cite{Lean}. The formal proof uses the same Rolle
+reductions and integer coefficient certificates. It counts distinct
+positive roots and explicitly assumes that the polynomial is nonzero.
+The separate \href{https://sarveshkapre.com/papers/eight-positive-roots/check_certificates.py}{Python replay} recomputes the support-order check, the
+coefficient expansions used here, and the witness signs.
+
+\paragraph{Acknowledgments and disclosures.}
+NathanNT posed the sharpness question and discussed the proof outline.
+Hedanbaomi supplied the construction that attains eight. Sarvesh Kapre
+directed the research. OpenAI Codex helped develop the upper-bound
+argument, formalize and check it, and prepare this manuscript.
+Palomar records the formal check of the upper bound. A search of the literature for this exact family found the broader
+problem in \cite{KPT} and the three-term case in \cite{Nathan}.
+Historical priority for the exact bound remains open.
+
+\appendix
+\section{Exact coefficient checks}\label{app:cert}
+
+All free variables in the following substitutions are nonnegative.
+In the first block, \(r_0=b-v-2g\) and \(g=a-v\) whenever used.
+For each row, expand the indicated polynomial and combine equal
+monomials. The last column gives the number of positive coefficients
+after zero coefficients are dropped. Every expansion has zero
+negative coefficients. The accompanying \texttt{check\_certificates.py}
+uses integer addition and convolution on exponent tuples.
+
+\medskip
+\small
+\begin{tabular}{@{}p{.22\textwidth}p{.58\textwidth}r@{}}
+\toprule
+Polynomial & Substitution & Positive\\
+\midrule
+\(O_H(0)\) & \(v=u+w,\ a=v+x+y,\ b=v+2x\) & 411\\
+\(4O_L(g/2)\) & \(v=u+w,\ a=v+x,\ b=v+2x+y,\ g=x\) & 308\\
+\(A-B\) & \(v=u+w,\ a=v+g,\ b=v+2g+r_0\) & 100\\
+\(77I(0)+\) &
+ \(v=u+w,\ a=v+g,\ b=v+2g+r_0\) & 165\\[-2pt]
+\multicolumn{3}{@{}l}{\hspace{.04\textwidth}\( [14g^2+11g(u+2v)](A-B)\)}\\
+\(I(0)\) & \(u=x+y,\ v=u+w,\ a=v+5x,\ b=v+10x+r_0\) & 166\\
+\(B_0,\ldots,B_3\) & \(v=u+w,\ g=v+x,\ a=v+g,\ b=v+2g+r_0\) & 392 each\\
+\(J\) & \(u=x,\ g=5(x+y+z),\ Q_0=1+t,\ v=gQ_0^2,\ a=v+g,\ b=v+2g+5(x+y)Q_0\) & 1254\\
+\(J\) & \(u=x+y,\ g=5(x+y+z),\ Q_0=1+t,\ v=gQ_0^2,\ a=v+g,\ b=v+2g+5xQ_0\) & 1254\\
+\(B_0,\ldots,B_3\) & \(g=5(u+y),\ Q_0=1+z,\ v=gQ_0^2,\ a=v+g,\ b=v+2g+g(Q_0+t)\) & 1820 each\\
+\bottomrule
+\end{tabular}
+\normalsize
+\medskip
+
+For the first near row take \((x,y,z)=(u,\ell-u,g/5-\ell)\).
+For the second take \((x,y,z)=(\ell,u-\ell,g/5-u)\).
+These choices exhaust the near range because \(0\le u,\ell\le g/5\).
+
+\begin{thebibliography}{9}
+\bibitem{KPT} P. Koiran, N. Portier, and S. Tavenas,
+\emph{A Wronskian approach to the real \(\tau\)-conjecture},
+Journal of Symbolic Computation 68, part 2 (2015), 195--214.
+\href{https://arxiv.org/abs/1205.1015}{arXiv:1205.1015}.
+\bibitem{BB} I. Briquel and P. B\"urgisser,
+\emph{The real tau-conjecture is true on average},
+Random Structures \& Algorithms 57 (2020), 279--303.
+\href{https://arxiv.org/abs/1806.00417}{arXiv:1806.00417}.
+\bibitem{Nathan} NathanNT,
+\emph{Positive roots of sums of cubes of binomials},
+Question 2 of the linked manuscript, 26 November 2026.
+\href{https://github.com/open-goat/pequalnp-proofs/discussions/27603}{PEqualNP Discussion 27603}.
+\bibitem{Witness} hedanbaomi,
+\emph{L-gct-261}, explicit eight-root example and Lean certificate.
+\href{https://github.com/open-goat/pequalnp-proofs/pull/13871}{PEqualNP PR 13871}.
+\bibitem{Lean} S. Kapre, \emph{Eight positive roots for a shifted product
+of two trinomials}, formal proof.
+\href{https://github.com/sarveshkapre/eight-positive-roots/tree/6d650fe316d1d3160f038f885e4b77d25a7e8c8a}{Pinned Lean source and replay instructions}.
+\bibitem{Palomar} Palomar Registry,
+\href{https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-29-000034\&version=1}{\texttt{PALOMAR-2026-11-29-000034}}, version 1, 29 November 2026 (UTC).
+\end{thebibliography}
+\end{document}

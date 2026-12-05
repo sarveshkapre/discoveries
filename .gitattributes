@@ -1,0 +1,5 @@
+* text=auto eol=lf
+solves/** -text
+community/** -text
+*.pdf binary
+*.png binary

@@ -1,0 +1,26 @@
+{
+  "slug": "eight-positive-roots",
+  "title": "Eight positive roots for a shifted product of two trinomials",
+  "records": [
+    "eight-positive-roots-upper"
+  ],
+  "source": "https://github.com/sarveshkapre/eight-positive-roots/tree/6d650fe316d1d3160f038f885e4b77d25a7e8c8a",
+  "author": "Sarvesh Kapre",
+  "commit": "6d650fe316d1d3160f038f885e4b77d25a7e8c8a",
+  "paper": {
+    "edition": "v1.0.0",
+    "date": "2026-12-01",
+    "sha256": "89546d6a58c33c1613c476a7239d4a224bdb3d9c9021dbfedee5401dbc484a69",
+    "url": "https://sarveshkapre.com/papers/eight-positive-roots/"
+  },
+  "registry": {
+    "url": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-29-000034&version=1",
+    "id": "PALOMAR-2026-11-29-000034",
+    "version": 1,
+    "statements": [
+      "SparseRootBound.eight_positive_roots"
+    ]
+  },
+  "verification": "Palomar registration",
+  "category": "Paper"
+}

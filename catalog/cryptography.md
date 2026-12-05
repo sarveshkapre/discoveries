@@ -1,0 +1,48 @@
+# Cryptography
+
+33 public records. Each title opens the statement, evidence and review history.
+
+## Formalization
+
+- [Eight-for-five circle encoders over two fields](<records/crypto-0110.md>) · Under review · 2026-11-29
+- [An anonymous three-out-of-five scheme in Lean](<records/crypto-0076.md>) · Under review · 2026-11-29
+- [The public-seed leftover hash lemma in Lean](<records/crypto-0004.md>) · Under review · 2026-11-29
+
+## Literature correction
+
+- [Pairwise independence with independent AES round keys](<records/crypto-0090.md>) · Under review · 2026-11-29
+- [Attribution for the Envelope hash combiner](<records/crypto-0063.md>) · Under review · 2026-11-29
+- [Two-block Merkle–Damgård tradeoffs](<records/crypto-0053.md>) · Under review · 2026-11-29
+- [Attribution for constant-gap best separable state](<records/crypto-0049.md>) · Under review · 2026-11-29
+- [One-copy quantum time-lock puzzles](<records/crypto-0028.md>) · Under review · 2026-11-29
+
+## Partial result
+
+- [Finite nonattainment of the 50/33 circle bound](<records/crypto-0111.md>) · Under review · 2026-11-29
+- [A commutation obstruction for stabilizer tableaux](<records/crypto-0093.md>) · Under review · 2026-11-29
+- [Advice length with concentrated verifier queries](<records/crypto-0089.md>) · Under review · 2026-11-29
+- [Privacy of an affine matrix randomizer](<records/crypto-0088.md>) · Under review · 2026-11-29
+- [Randomness for perfectly private XOR](<records/crypto-0087.md>) · Under review · 2026-11-29
+- [Robust additive encodings for two parties](<records/crypto-0083.md>) · Under review · 2026-11-29
+- [Cube-root communication with quadratic PIR replies](<records/crypto-0078.md>) · Under review · 2026-11-29
+- [Perfect correctness in additive randomized encodings](<records/crypto-0073.md>) · Under review · 2026-11-29
+- [Proof length with a quadratic reference string](<records/crypto-0072.md>) · Under review · 2026-11-29
+- [Smaller fields for dot-product proofs](<records/crypto-0070.md>) · Under review · 2026-11-29
+- [Storage for explicit projection-list hints](<records/crypto-0069-storage.md>) · Under review · 2026-11-29
+- [Private retrieval with bounded distinct queries](<records/crypto-0069-pir.md>) · Under review · 2026-11-29
+- [A privacy limit for fixed-message shuffle retrieval](<records/crypto-0068.md>) · Under review · 2026-11-29
+- [Static word-probe locality for hashing](<records/crypto-0066.md>) · Under review · 2026-11-29
+- [The six separations in a quantum security table](<records/crypto-0032.md>) · Under review · 2026-11-29
+- [A forward-query product bound](<records/crypto-0021.md>) · Under review · 2026-11-29
+
+## Proof submission
+
+- [A counterexample to universal source overhead](<records/crypto-0102.md>) · Under review · 2026-11-29
+- [The eventual independence range of independently keyed AES](<records/crypto-0091.md>) · Under review · 2026-11-29
+- [Share size in public-information threshold sharing](<records/crypto-0085.md>) · Under review · 2026-11-29
+- [Sharp two-round repetition of public-coin proofs](<records/crypto-0077.md>) · Under review · 2026-11-29
+- [Weakly private threshold sharing with five symbols](<records/crypto-0075.md>) · Under review · 2026-11-29
+- [Classical presampling against quantum queries](<records/crypto-0056.md>) · Under review · 2026-11-29
+- [Unruh’s compressed permutation oracle](<records/crypto-0036.md>) · Under review · 2026-11-29
+- [Budget-independent split-source decomposition](<records/crypto-0010.md>) · Under review · 2026-11-29
+- [The missing offset condition in mirror theory](<records/crypto-0002.md>) · Under review · 2026-11-29

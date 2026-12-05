@@ -1,0 +1,239 @@
+# Research timeline
+
+Dates follow the public contribution records. Pull-request opening and merge dates are available in the [submission index](submissions.md).
+
+## 2026-12-04
+
+- [Hamming-ball volumes with bounded changes](<records/lts-mo-491521.md>) · Under review
+- [Universally splitting finite-field subspaces](<records/lts-mo-230767.md>) · Under review
+- [Symmetry orders of binary Golay generators](<records/lts-mo-151567.md>) · Under review
+- [Well-covered extensions of channel graphs](<records/lts-mo-109489.md>) · Under review
+- [Independent sets in the length-20 de Bruijn graph](<records/lts-a006946.md>) · Under review
+- [Binary autocorrelations in two period classes](<records/lts-a005434.md>) · Under review
+- [Blue beads on a ten-bead ring](<records/pnp-l-lib-19119.md>) · Closed without merge
+- [Bethe–Hessian values on a 13-vertex graph](<records/pnp-l-lib-17691.md>) · Closed without merge
+- [A 12-gate circuit for a six-input truth table](<records/pnp-l-lib-17302.md>) · Closed without merge
+
+## 2026-12-03
+
+- [Eight-party absolutely maximally entangled states](<records/lts-ame-8-4.md>) · Under review
+- [Affine-span reductions for ternary covering codes](<records/lts-a004044.md>) · Closed without merge
+
+## 2026-12-01
+
+- [Hanna’s inverse-power triangle ratio](<records/lts-a107055.md>) · Merged proof
+
+## 2026-11-30
+
+- [Divisor counts along nondecreasing subsequences](<records/lts-a365485.md>) · Merged proof
+
+## 2026-11-29
+
+- [Ulas–Żmija Conjecture 6.6](<records/ulas-zmija-6-6.md>) · Registered proof
+- [Huber’s repeated subset-sum identity](<records/lts-a397551.md>) · Merged proof
+- [Classical presampling against quantum queries](<records/crypto-0056.md>) · Under review
+- [Eight positive roots for a shifted product of trinomials](<records/eight-positive-roots-upper.md>) · Registered proof
+- [Gawron–Miska–Ulas Conjecture 5.5](<records/gmulas-5-5.md>) · Registered proof
+- [Successive ratios of initial-permutable binary words](<records/a297789-ratio.md>) · Registered proof
+- [Two-block Merkle–Damgård tradeoffs](<records/crypto-0053.md>) · Under review
+- [Oddness of the initial-permutable word count](<records/a297789-parity.md>) · Registered proof
+- [Gawron–Miska–Ulas Conjecture 5.6](<records/gmulas-5-6.md>) · Registered proof
+- [Ulas–Żmija Conjecture 6.5](<records/ulas-zmija-6-5.md>) · Registered proof
+- [A 28-root upper bound for three trinomial cubes](<records/three-trinomial-cubes-positive-roots.md>) · Documented
+- [A 27-root bound through normalized exponent span 24](<records/three-trinomial-cubes-span-24.md>) · Documented
+- [Root obstructions for separated trinomial supports](<records/three-trinomial-cubes-separated.md>) · Documented
+- [Six to 26 roots for one fixed trinomial pattern](<records/three-trinomial-cubes-fixed-support.md>) · Documented
+- [Two phase limits of the trampled carousel](<records/lts-a398367.md>) · Under review
+- [O’Bryant’s greedy Bₕ quartics](<records/lts-a369818.md>) · Under review
+- [Growth of Manhattan-decreasing knight paths](<records/lts-a367558.md>) · Merged proof
+- [Continued fractions at distance records](<records/lts-a309815.md>) · Merged proof
+- [Compositions with a triangular number of parts](<records/lts-a280352.md>) · Merged proof
+- [The inverse nonprime ratio](<records/lts-a225127.md>) · Merged proof
+- [Granvik’s antidiagonal-sum limit](<records/lts-a186425.md>) · Merged proof
+- [The exponential growth rate of A092687](<records/lts-a092687.md>) · Merged proof
+- [One-copy quantum time-lock puzzles](<records/crypto-0028.md>) · Under review
+- [A forward-query product bound](<records/crypto-0021.md>) · Under review
+- [The six separations in a quantum security table](<records/crypto-0032.md>) · Under review
+- [Proof length with a quadratic reference string](<records/crypto-0072.md>) · Under review
+- [Private retrieval with bounded distinct queries](<records/crypto-0069-pir.md>) · Under review
+- [Certifying small-set expansion at near-linear density](<records/crypto-0043.md>) · Under review
+- [Theorem 12 for planted orthogonal vectors](<records/crypto-0098.md>) · Under review
+- [Linear-test bias in disjoint syndrome decoding](<records/crypto-0067.md>) · Under review
+- [Polynomially many permuted codewords](<records/crypto-0108.md>) · Under review
+- [Unruh’s compressed permutation oracle](<records/crypto-0036.md>) · Under review
+- [A puncturing obstruction for a binary BCH code](<records/crypto-0112.md>) · Under review
+- [Boolean AMD overhead and the number of AND gates](<records/crypto-0082.md>) · Under review
+- [Advice length with concentrated verifier queries](<records/crypto-0089.md>) · Under review
+- [A privacy limit for fixed-message shuffle retrieval](<records/crypto-0068.md>) · Under review
+- [Exact correctness in parity simulation](<records/crypto-0071.md>) · Under review
+- [Sharp two-round repetition of public-coin proofs](<records/crypto-0077.md>) · Under review
+- [The missing offset condition in mirror theory](<records/crypto-0002.md>) · Under review
+- [Storage for explicit projection-list hints](<records/crypto-0069-storage.md>) · Under review
+- [A counterexample to universal source overhead](<records/crypto-0102.md>) · Under review
+- [A prior refutation of the Reed–Solomon proximity gap](<records/crypto-0081.md>) · Under review
+- [Loop repair in locality-preserving hash walks](<records/crypto-0062.md>) · Under review
+- [Privacy of an affine matrix randomizer](<records/crypto-0088.md>) · Under review
+- [Comparing binary and larger-field dual-distance estimates](<records/crypto-0059.md>) · Under review
+- [The eventual independence range of independently keyed AES](<records/crypto-0091.md>) · Under review
+- [Attribution for the Envelope hash combiner](<records/crypto-0063.md>) · Under review
+- [A commutation obstruction for stabilizer tableaux](<records/crypto-0093.md>) · Under review
+- [Pairwise independence with independent AES round keys](<records/crypto-0090.md>) · Under review
+- [Weak random erasure recovery for Reed–Muller codes](<records/crypto-0097.md>) · Under review
+- [Budget-independent split-source decomposition](<records/crypto-0010.md>) · Under review
+- [Share size in public-information threshold sharing](<records/crypto-0085.md>) · Under review
+- [Robust additive encodings for two parties](<records/crypto-0083.md>) · Under review
+- [Static word-probe locality for hashing](<records/crypto-0066.md>) · Under review
+- [Perfect correctness in additive randomized encodings](<records/crypto-0073.md>) · Under review
+- [Polynomial compatibility under low influence](<records/crypto-0023.md>) · Under review
+- [Attribution for constant-gap best separable state](<records/crypto-0049.md>) · Under review
+- [Cube-root communication with quadratic PIR replies](<records/crypto-0078.md>) · Under review
+- [Smaller fields for dot-product proofs](<records/crypto-0070.md>) · Under review
+- [Randomness for perfectly private XOR](<records/crypto-0087.md>) · Under review
+- [Character-sum cancellation for planted subgraphs](<records/crypto-0084.md>) · Under review
+- [Explicit constants for jumps in Boolean-terminal martingales](<records/crypto-0030.md>) · Under review
+- [An online threshold for hypergrid contraction](<records/crypto-0094.md>) · Under review
+- [Level-optimal trees beyond disjunctive search](<records/crypto-0016.md>) · Under review
+- [Integer-line fitting modulo a prime](<records/crypto-0074.md>) · Under review
+- [A linear gap for best-first search trees](<records/crypto-0015.md>) · Under review
+- [Distance of expand–accumulate codes over finite rings](<records/crypto-0086.md>) · Under review
+- [Growing groups in systematic quasi-abelian codes](<records/crypto-0105.md>) · Under review
+- [The public-seed leftover hash lemma in Lean](<records/crypto-0004.md>) · Under review
+- [Conflict-checkable codes beyond the half-Singleton bound](<records/crypto-0096.md>) · Under review
+- [An anonymous three-out-of-five scheme in Lean](<records/crypto-0076.md>) · Under review
+- [Finite nonattainment of the 50/33 circle bound](<records/crypto-0111.md>) · Under review
+- [Eight-for-five circle encoders over two fields](<records/crypto-0110.md>) · Under review
+- [Weakly private threshold sharing with five symbols](<records/crypto-0075.md>) · Under review
+- [A ten-gate minimum for L-meta-77401](<records/pnp-l-meta-77401.md>) · Merged proof
+- [A ten-gate minimum for L-meta-77233](<records/pnp-l-meta-77233.md>) · Merged proof
+- [A ten-gate minimum for L-meta-77011](<records/pnp-l-meta-77011.md>) · Merged proof
+- [A ten-gate minimum for L-meta-76925](<records/pnp-l-meta-76925.md>) · Merged proof
+
+## 2026-11-28
+
+- [Exley’s 23-cell trihexagonal boundary](<records/a395802-trihexagonal-shell.md>) · Documented
+- [Prime-power cases of Ulas–Żmija Problem 6.7](<records/ulas-zmija-6-7-partial.md>) · Documented
+- [Orientations of regular bipartite graphs](<records/lts-mo-498438.md>) · Statement merged
+- [Hohn’s shortest diagonal walks](<records/lts-a386251.md>) · Closed without merge
+- [Maximum orders of mixed chordal rings](<records/lts-a374622.md>) · Merged proof
+- [Sharp order bounds for even-diameter chordal rings](<records/lts-a371396.md>) · Merged proof
+- [The cubic supercongruence tower for A365029](<records/lts-a365029.md>) · Merged proof
+- [Kotešovec’s marked-cycle asymptotic](<records/lts-a364281.md>) · Under review
+- [The iterated Apéry congruence for A362733](<records/lts-a362733.md>) · Merged proof
+- [Bala’s cubic supercongruence for A362732](<records/lts-a362732.md>) · Merged proof
+- [Bala’s Apéry diagonal supercongruences](<records/lts-a362723.md>) · Merged proof
+- [Odd coefficients of an Apéry exponential transform](<records/lts-a362722.md>) · Merged proof
+- [Circles determined by a two-row grid](<records/lts-a359859.md>) · Statement merged
+- [Luschny’s signed even-graph identity](<records/lts-a341941.md>) · Under review
+- [Mathar’s seven-row Hamiltonian path recurrence](<records/lts-a333603.md>) · Under review
+- [Hurt’s ladder-path and partition comparison](<records/lts-a333574.md>) · Statement merged
+- [Wiseman’s ordered graph identity](<records/lts-a326294.md>) · Merged proof
+- [The crossing–nesting statement for ordered digraphs](<records/lts-a326251.md>) · Merged proof
+- [The domination number of a Sierpiński carpet graph](<records/lts-a291775.md>) · Statement merged
+- [A coefficient ratio for an iterated substitution](<records/lts-a251582.md>) · Merged proof
+- [A coefficient ratio at the binary fixed point](<records/lts-a251581.md>) · Under review
+- [Kimberling’s inverse Thue–Morse ratio](<records/lts-a225132.md>) · Merged proof
+- [Bala’s two Catalan valuation formulas](<records/lts-a186997.md>) · Merged proof
+- [Mathar’s recurrence for noncrossing graph distances](<records/lts-a143020.md>) · Merged proof
+- [Stabilization of directed multigraph counts](<records/lts-a136564.md>) · Statement merged
+- [Alternating connectivity in labeled digraphs](<records/lts-a005333.md>) · Statement merged
+- [A monotone circuit for the graph in L-meta-60215](<records/pnp-l-meta-60215.md>) · Merged proof
+- [A nine-gate lower-bound certificate for mask 275443](<records/pnp-l-meta-54180-not.md>) · Closed without merge
+- [A nine-gate lower-bound certificate for mask 274941](<records/pnp-l-meta-54172-not.md>) · Closed without merge
+- [A nine-gate lower-bound certificate for mask 274939](<records/pnp-l-meta-54171-not.md>) · Closed without merge
+- [A nine-gate lower-bound certificate for mask 1881319](<records/pnp-l-meta-54107-not.md>) · Closed without merge
+- [A nine-gate lower-bound certificate for mask 292587](<records/pnp-l-meta-54237-not.md>) · Closed without merge
+- [A nine-gate lower-bound certificate for mask 292463](<records/pnp-l-meta-54235-not.md>) · Closed without merge
+- [A nine-gate lower-bound certificate for mask 291833](<records/pnp-l-meta-54233-not.md>) · Closed without merge
+- [A nine-gate lower-bound certificate for mask 291827](<records/pnp-l-meta-54231-not.md>) · Closed without merge
+- [A nine-gate lower-bound certificate for mask 275453](<records/pnp-l-meta-54183-not.md>) · Closed without merge
+- [A nine-gate lower-bound certificate for mask 841063](<records/pnp-l-meta-53543-not.md>) · Closed without merge
+- [A nine-gate lower-bound certificate for mask 275447](<records/pnp-l-meta-54182-not.md>) · Closed without merge
+- [A nine-gate lower-bound certificate for mask 1965055](<records/pnp-l-meta-54128-not.md>) · Closed without merge
+- [A nine-gate lower-bound certificate for mask 1947647](<records/pnp-l-meta-54123-not.md>) · Closed without merge
+- [A nine-gate lower-bound certificate for mask 1939455](<records/pnp-l-meta-54120-not.md>) · Closed without merge
+- [A nine-gate lower-bound certificate for mask 275391](<records/pnp-l-meta-54179-not.md>) · Closed without merge
+- [A nine-gate lower-bound certificate for mask 271359](<records/pnp-l-meta-54159-not.md>) · Closed without merge
+- [A nine-gate lower-bound certificate for mask 1898495](<records/pnp-l-meta-54116-not.md>) · Closed without merge
+- [A nine-gate lower-bound certificate for mask 270847](<records/pnp-l-meta-54149-not.md>) · Closed without merge
+- [A nine-gate lower-bound certificate for mask 807935](<records/pnp-l-meta-54290-not.md>) · Closed without merge
+- [A nine-gate lower-bound certificate for mask 4028415](<records/pnp-l-meta-54132-not.md>) · Closed without merge
+- [A nine-gate lower-bound certificate for mask 1964015](<records/pnp-l-meta-54127-not.md>) · Closed without merge
+- [A nine-gate lower-bound certificate for mask 1897967](<records/pnp-l-meta-54115-not.md>) · Closed without merge
+- [A nine-gate lower-bound certificate for mask 274879](<records/pnp-l-meta-54169-not.md>) · Closed without merge
+- [A 12-gate circuit for mask 327102](<records/pnp-l-meta-54451.md>) · Merged proof
+- [A 12-gate circuit for mask 904188](<records/pnp-l-meta-54513.md>) · Merged proof
+- [A monotone circuit for the graph in L-meta-52186](<records/pnp-l-meta-52186.md>) · Merged proof
+- [A monotone replacement for L-meta-42304](<records/pnp-l-meta-42304.md>) · Merged proof
+- [A monotone replacement for L-meta-43328](<records/pnp-l-meta-43328.md>) · Merged proof
+- [A monotone replacement for L-meta-46444](<records/pnp-l-meta-46444.md>) · Merged proof
+- [A monotone replacement for L-meta-46894](<records/pnp-l-meta-46894.md>) · Merged proof
+- [A monotone replacement for L-meta-44880](<records/pnp-l-meta-44880.md>) · Merged proof
+- [A monotone replacement for L-meta-46908](<records/pnp-l-meta-46908.md>) · Merged proof
+- [A monotone replacement for L-meta-46860](<records/pnp-l-meta-46860.md>) · Merged proof
+- [A monotone replacement for L-meta-46762](<records/pnp-l-meta-46762.md>) · Merged proof
+- [A monotone replacement for L-meta-44598](<records/pnp-l-meta-44598.md>) · Merged proof
+- [A monotone replacement for L-meta-44028](<records/pnp-l-meta-44028.md>) · Merged proof
+- [A monotone replacement for L-meta-45580](<records/pnp-l-meta-45580.md>) · Merged proof
+- [A monotone replacement for L-meta-44918](<records/pnp-l-meta-44918.md>) · Merged proof
+- [A monotone replacement for L-meta-46746](<records/pnp-l-meta-46746.md>) · Merged proof
+- [A monotone replacement for L-meta-46850](<records/pnp-l-meta-46850.md>) · Merged proof
+- [A monotone replacement for L-meta-46898](<records/pnp-l-meta-46898.md>) · Merged proof
+- [A monotone replacement for L-meta-46904](<records/pnp-l-meta-46904.md>) · Closed without merge
+- [A monotone replacement for L-meta-46914](<records/pnp-l-meta-46914.md>) · Merged proof
+- [A monotone replacement for L-meta-45020](<records/pnp-l-meta-45020.md>) · Merged proof
+- [A monotone replacement for L-meta-47549](<records/pnp-l-meta-47549.md>) · Merged proof
+- [A monotone replacement for L-meta-47843](<records/pnp-l-meta-47843.md>) · Merged proof
+- [A monotone replacement for L-meta-46870](<records/pnp-l-meta-46870.md>) · Merged proof
+- [A monotone replacement for L-meta-47064](<records/pnp-l-meta-47064.md>) · Merged proof
+- [An eleven-gate minimum for L-meta-45828](<records/pnp-l-meta-45828.md>) · Merged proof
+- [A monotone replacement for L-meta-36953](<records/pnp-l-meta-36953.md>) · Closed without merge
+
+## 2026-11-27
+
+- [Root multiplicities in sums of three binomial cubes](<records/three-binomial-cubes-span-64.md>) · Documented
+
+## 2026-11-26
+
+- [Three-by-three matching needs 14 monotone gates](<records/pnp-guide-matching-three.md>) · Documented
+- [A copy theorem for 104 circuit budgets](<records/pnp-guide-copy-census.md>) · Documented
+- [Two-homogeneous colorings of generalized Petersen graphs](<records/gp-n-2-coloring.md>) · Documented
+- [A two-port reduction for cubic graph colorings](<records/luzar-sotak-two-port.md>) · Documented
+- [A bounded census for the Lužar–Soták conjecture](<records/luzar-sotak-census.md>) · Documented
+- [The four-intersection quadrangle in Lean](<records/discussion-quadrangle-formalization.md>) · Documented
+- [Feedback reduces the quadrangle’s intersection count](<records/discussion-quadrangle-cycle.md>) · Documented
+- [Intersection costs for projective planes](<records/discussion-plane-costs.md>) · Documented
+- [Flattening star-intersection circuits to one layer](<records/discussion-parallel-flattening.md>) · Documented
+- [Deleting flags from the 13-point plane](<records/discussion-flag-deletions.md>) · Documented
+- [Sharp zero-matrix rank thresholds for feedback and sharing](<records/discussion-sharing-rank.md>) · Documented
+- [The smallest square with a three-versus-four intersection gap](<records/discussion-small-sharing-width.md>) · Documented
+- [A seven-by-seven tree with a three-versus-four gate gap](<records/discussion-tree-witness.md>) · Documented
+- [Deleting an edge can increase intersection cost](<records/discussion-deleting-edge.md>) · Documented
+- [A chain family separating formula and circuit size](<records/discussion-chain-sharing.md>) · Documented
+- [Two fixed rows force 29 gates](<records/pnp-guide-two-live-rows.md>) · Documented
+- [Wire reuse with three residual edges](<records/pnp-guide-three-residual-edges.md>) · Documented
+- [An independent proof for three disjoint residual edges](<records/pnp-guide-three-disjoint-edges.md>) · Documented
+- [Six residual edges on the thirteen-line plane](<records/pnp-guide-six-edge-plane.md>) · Documented
+- [Seven gates for a five-input promise problem](<records/pnp-guide-mask-69.md>) · Documented
+- [Exact circuit and formula sizes on square tables](<records/pnp-guide-square-table.md>) · Documented
+- [A six-gate circuit with three missing cells](<records/pnp-guide-negation-exceptions.md>) · Documented
+- [A one-intersection saving at every budget from three onward](<records/pnp-guide-shared-intersection.md>) · Documented
+- [Classification of five-by-six star-intersection boards](<records/pnp-guide-quadrangle.md>) · Documented
+- [Intersection sharing on a tree](<records/pnp-guide-tree-example.md>) · Documented
+- [The relative saving from sharing on forests](<records/pnp-guide-forest-asymptotic.md>) · Documented
+- [An unbounded sharing advantage on field planes](<records/pnp-guide-field-planes.md>) · Documented
+- [Optimal two- and three-intersection scores on finite planes](<records/pnp-guide-three-intersection-gain.md>) · Documented
+- [Exact thresholds for two-sided mixed plane tests](<records/pnp-guide-mixed-plane-tests.md>) · Documented
+- [Circuit cost after erasing plane incidences](<records/pnp-guide-erased-incidence.md>) · Documented
+- [Dense coordinates for Hall planes](<records/pnp-guide-hall-plane.md>) · Documented
+- [Fourteen rectangles cover 334 of 336 nonincidences](<records/pnp-guide-fourteen-rectangles.md>) · Documented
+- [Four-symbol riffle rank over two fields](<records/pnp-guide-riffle-four.md>) · Documented
+- [A 90-term rational riffle-rank lower bound](<records/pnp-guide-riffle-32.md>) · Documented
+- [An interpolation upper bound for rational riffle rank](<records/pnp-guide-riffle-interpolation.md>) · Documented
+
+## 2026-11-25
+
+- [A restricted 62-gate minimum for point–line incidence](<records/pnp-guide-restricted-point-line.md>) · Documented
+
+## 2014-11-05
+
+- [Advanced Security Guard with PIR Sensor for Commercial and Residential Use](<records/sensor-security-2014.md>) · Published

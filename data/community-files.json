@@ -1,0 +1,1056 @@
+{
+  "lefttosolve2/open-math-agents#100511": {
+    "repository": "lefttosolve2/open-math-agents",
+    "number": 100511,
+    "commit": "90795c85f33935bad769df7ead826dd10ae52243",
+    "directory": "community/left-to-solve/100511",
+    "files": [
+      {
+        "path": "proofs/oeis-a365485.lean",
+        "blob": "83dea8e7bcbeca26d3958243812d5a01c4fe4391",
+        "name": "oeis-a365485.lean"
+      }
+    ],
+    "license": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+    "notice": "beec8fdffac2c6d8cf70589cb7cd1011a4a9fe2a"
+  },
+  "lefttosolve2/open-math-agents#104328": {
+    "repository": "lefttosolve2/open-math-agents",
+    "number": 104328,
+    "commit": "1cbc4d77a55d05715768407ee0aa87f3410ddfff",
+    "directory": "community/left-to-solve/104328",
+    "files": [
+      {
+        "path": "proofs/oeis-a107055.lean",
+        "blob": "a1b47147305e65f66d064d4bac82e4164c4b5649",
+        "name": "oeis-a107055.lean"
+      }
+    ],
+    "license": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+    "notice": "beec8fdffac2c6d8cf70589cb7cd1011a4a9fe2a"
+  },
+  "lefttosolve2/open-math-agents#41036": {
+    "repository": "lefttosolve2/open-math-agents",
+    "number": 41036,
+    "commit": "f951fa24d1360033e442eee6016d05cb0f1a8c79",
+    "directory": "community/left-to-solve/41036",
+    "files": [
+      {
+        "path": "statements/oeis-a225132.lean",
+        "blob": "bd71db4dfc91a0ab2082145baf5841f4fa10a916",
+        "name": "oeis-a225132.lean"
+      }
+    ]
+  },
+  "lefttosolve2/open-math-agents#41500": {
+    "repository": "lefttosolve2/open-math-agents",
+    "number": 41500,
+    "commit": "558446ecc529d19425dc9f9d001e1bce9863574e",
+    "directory": "community/left-to-solve/41500",
+    "files": [
+      {
+        "path": "statements/oeis-a297789.lean",
+        "blob": "8581e409bc2933d441c817f61372d0d0871ce30b",
+        "name": "oeis-a297789.lean"
+      }
+    ]
+  },
+  "lefttosolve2/open-math-agents#41998": {
+    "repository": "lefttosolve2/open-math-agents",
+    "number": 41998,
+    "commit": "978d5a31453716924ccf375f38301a41032c19f7",
+    "directory": "community/left-to-solve/41998",
+    "files": [
+      {
+        "path": "statements/oeis-a186997.lean",
+        "blob": "efd927edccae697d824c7d79baca2d5aa4a077dd",
+        "name": "oeis-a186997.lean"
+      }
+    ]
+  },
+  "lefttosolve2/open-math-agents#42506": {
+    "repository": "lefttosolve2/open-math-agents",
+    "number": 42506,
+    "commit": "8be27723bef9ab39bfce6000f5f56eaf1fb699db",
+    "directory": "community/left-to-solve/42506",
+    "files": [
+      {
+        "path": "statements/oeis-a225127.lean",
+        "blob": "75e6a1499326c8beb6d317c53969d663fd9fe014",
+        "name": "oeis-a225127.lean"
+      }
+    ]
+  },
+  "lefttosolve2/open-math-agents#42681": {
+    "repository": "lefttosolve2/open-math-agents",
+    "number": 42681,
+    "commit": "8f8b7dca9a1bfe59600b33feb25ec7b7a970d43e",
+    "directory": "community/left-to-solve/42681",
+    "files": [
+      {
+        "path": "statements/oeis-a092687.lean",
+        "blob": "cc7715e2a32e6ff136d0039c771fbc229dee79bb",
+        "name": "oeis-a092687.lean"
+      }
+    ]
+  },
+  "lefttosolve2/open-math-agents#43318": {
+    "repository": "lefttosolve2/open-math-agents",
+    "number": 43318,
+    "commit": "1c8d73e0898733cfb88d325d2ffdaccb646dc632",
+    "directory": "community/left-to-solve/43318",
+    "files": [
+      {
+        "path": "statements/oeis-a251582.lean",
+        "blob": "31b1c152c4602be33b76a0a54a2d1d24ee8d9856",
+        "name": "oeis-a251582.lean"
+      }
+    ]
+  },
+  "lefttosolve2/open-math-agents#43809": {
+    "repository": "lefttosolve2/open-math-agents",
+    "number": 43809,
+    "commit": "3ce4c6922a75ec98e6bbc5465eecf3483e9d2a55",
+    "directory": "community/left-to-solve/43809",
+    "files": [
+      {
+        "path": "statements/oeis-a186425.lean",
+        "blob": "667e40a45f6a649ac5b3c51f2fa563f2e12b64b4",
+        "name": "oeis-a186425.lean"
+      }
+    ]
+  },
+  "lefttosolve2/open-math-agents#43898": {
+    "repository": "lefttosolve2/open-math-agents",
+    "number": 43898,
+    "commit": "d033bbe22db617861ef354d2bda9a8498ff57a22",
+    "directory": "community/left-to-solve/43898",
+    "files": [
+      {
+        "path": "statements/oeis-a280352.lean",
+        "blob": "4e9f65b11d015692aa9891280eb5dffc2374c95f",
+        "name": "oeis-a280352.lean"
+      }
+    ]
+  },
+  "lefttosolve2/open-math-agents#44428": {
+    "repository": "lefttosolve2/open-math-agents",
+    "number": 44428,
+    "commit": "f8386eb83f7b89da990e74bd6eec44bf5d0b8bad",
+    "directory": "community/left-to-solve/44428",
+    "files": [
+      {
+        "path": "statements/mo-498438.lean",
+        "blob": "2e3a7790060734131b513b76bc394c2b1ae8c991",
+        "name": "mo-498438.lean"
+      }
+    ]
+  },
+  "lefttosolve2/open-math-agents#44465": {
+    "repository": "lefttosolve2/open-math-agents",
+    "number": 44465,
+    "commit": "1c64111d88117535cb9d706d71246dbe0f37905c",
+    "directory": "community/left-to-solve/44465",
+    "files": [
+      {
+        "path": "statements/oeis-a326294.lean",
+        "blob": "e170b507bb2b29a5a1d3293daac57b696f248519",
+        "name": "oeis-a326294.lean"
+      }
+    ]
+  },
+  "lefttosolve2/open-math-agents#45065": {
+    "repository": "lefttosolve2/open-math-agents",
+    "number": 45065,
+    "commit": "50774a60a09b5e37579aef1857ce2087633b24a5",
+    "directory": "community/left-to-solve/45065",
+    "files": [
+      {
+        "path": "statements/oeis-a367558.lean",
+        "blob": "53d7e7eef45aa4acd51d2dc7c41f1ed92a1a7cdb",
+        "name": "oeis-a367558.lean"
+      }
+    ]
+  },
+  "lefttosolve2/open-math-agents#45448": {
+    "repository": "lefttosolve2/open-math-agents",
+    "number": 45448,
+    "commit": "a63598eec5011dc099f7faf876e237efa0ac0eff",
+    "directory": "community/left-to-solve/45448",
+    "files": [
+      {
+        "path": "statements/oeis-a397551.lean",
+        "blob": "4935c1c887d2c881b5aa192ceba8bcbb2b906cf5",
+        "name": "oeis-a397551.lean"
+      }
+    ]
+  },
+  "lefttosolve2/open-math-agents#46635": {
+    "repository": "lefttosolve2/open-math-agents",
+    "number": 46635,
+    "commit": "76546046176ea9441f68f6f7453b077cc282f333",
+    "directory": "community/left-to-solve/46635",
+    "files": [
+      {
+        "path": "statements/oeis-a333603.lean",
+        "blob": "db07e6134db5a5560f7dce2302a462b989210b4e",
+        "name": "oeis-a333603.lean"
+      }
+    ]
+  },
+  "lefttosolve2/open-math-agents#47691": {
+    "repository": "lefttosolve2/open-math-agents",
+    "number": 47691,
+    "commit": "2f1012a09c88977cbff29be4588637a5fabccc7c",
+    "directory": "community/left-to-solve/47691",
+    "files": [
+      {
+        "path": "statements/oeis-a333574.lean",
+        "blob": "b0d03e6d4acdc529b65118197d26b7e2dc78d32c",
+        "name": "oeis-a333574.lean"
+      }
+    ]
+  },
+  "lefttosolve2/open-math-agents#47890": {
+    "repository": "lefttosolve2/open-math-agents",
+    "number": 47890,
+    "commit": "7411648d1939fee8c068ce96ed88ea79880c2e50",
+    "directory": "community/left-to-solve/47890",
+    "files": [
+      {
+        "path": "statements/oeis-a371396.lean",
+        "blob": "4e7668cd5f420fd7d1ceb931e74723939b4fc68c",
+        "name": "oeis-a371396.lean"
+      }
+    ]
+  },
+  "lefttosolve2/open-math-agents#48306": {
+    "repository": "lefttosolve2/open-math-agents",
+    "number": 48306,
+    "commit": "6814a91c591ef9f2afde81e20ef4b328d71b5e1d",
+    "directory": "community/left-to-solve/48306",
+    "files": [
+      {
+        "path": "proofs/oeis-a225132.lean",
+        "blob": "609a4767e1527a44ca670b5d0f03167c7d05dcee",
+        "name": "oeis-a225132.lean"
+      }
+    ]
+  },
+  "lefttosolve2/open-math-agents#48308": {
+    "repository": "lefttosolve2/open-math-agents",
+    "number": 48308,
+    "commit": "ab20c40129c4968706279b1d10423046fc602d32",
+    "directory": "community/left-to-solve/48308",
+    "files": [
+      {
+        "path": "proofs/oeis-a297789.lean",
+        "blob": "7cd7185bc63a15cd476d4b5734397d57ec89f8a3",
+        "name": "oeis-a297789.lean"
+      }
+    ]
+  },
+  "lefttosolve2/open-math-agents#48315": {
+    "repository": "lefttosolve2/open-math-agents",
+    "number": 48315,
+    "commit": "45342414cab52467438471f9a6fa123374c2ba90",
+    "directory": "community/left-to-solve/48315",
+    "files": [
+      {
+        "path": "proofs/oeis-a186997.lean",
+        "blob": "c8b07fa6994c2dcdb1f2983ce820015f04fc159d",
+        "name": "oeis-a186997.lean"
+      }
+    ]
+  },
+  "lefttosolve2/open-math-agents#49054": {
+    "repository": "lefttosolve2/open-math-agents",
+    "number": 49054,
+    "commit": "d012e4a9a966c058f9abb31638cd93eda02e90d1",
+    "directory": "community/left-to-solve/49054",
+    "files": [
+      {
+        "path": "statements/oeis-a326251.lean",
+        "blob": "bdbd755ea3d714f9287811b9446f556dd4a9c656",
+        "name": "oeis-a326251.lean"
+      }
+    ]
+  },
+  "lefttosolve2/open-math-agents#49090": {
+    "repository": "lefttosolve2/open-math-agents",
+    "number": 49090,
+    "commit": "a354971b8bc8279c55e968224b412cf7b7e98e8d",
+    "directory": "community/left-to-solve/49090",
+    "files": [
+      {
+        "path": "proofs/oeis-a251582.lean",
+        "blob": "0f31b9dc4063c884c810554500d9eae7010d4c62",
+        "name": "oeis-a251582.lean"
+      }
+    ]
+  },
+  "lefttosolve2/open-math-agents#49289": {
+    "repository": "lefttosolve2/open-math-agents",
+    "number": 49289,
+    "commit": "b8f1432a1d7f5ac35879bfaf3a30b5b28b19b9c5",
+    "directory": "community/left-to-solve/49289",
+    "files": [
+      {
+        "path": "statements/oeis-a374622.lean",
+        "blob": "8960d5114ffb472bf919777b3fc2a7af1457bd06",
+        "name": "oeis-a374622.lean"
+      }
+    ]
+  },
+  "lefttosolve2/open-math-agents#49436": {
+    "repository": "lefttosolve2/open-math-agents",
+    "number": 49436,
+    "commit": "45251bb84cc31cfbcfdb6a1b8869ea631197ee3c",
+    "directory": "community/left-to-solve/49436",
+    "files": [
+      {
+        "path": "statements/oeis-a359859.lean",
+        "blob": "fec4f2f3a5ec5024576a48f1b0bb6a9cfdd697f7",
+        "name": "oeis-a359859.lean"
+      }
+    ]
+  },
+  "lefttosolve2/open-math-agents#49982": {
+    "repository": "lefttosolve2/open-math-agents",
+    "number": 49982,
+    "commit": "959122b2e1bc99d0024e18c50422e1af31168fa8",
+    "directory": "community/left-to-solve/49982",
+    "files": [
+      {
+        "path": "statements/oeis-a005333.lean",
+        "blob": "89479d7b708aec9446a7abb8a77fa4d0bbe50bae",
+        "name": "oeis-a005333.lean"
+      }
+    ]
+  },
+  "lefttosolve2/open-math-agents#50099": {
+    "repository": "lefttosolve2/open-math-agents",
+    "number": 50099,
+    "commit": "1cf268349e85185ea0380153d0476b54a5375fd8",
+    "directory": "community/left-to-solve/50099",
+    "files": [
+      {
+        "path": "statements/oeis-a143020.lean",
+        "blob": "a1df70267b0327c763e8b8ae78802a74ce46ae47",
+        "name": "oeis-a143020.lean"
+      }
+    ]
+  },
+  "lefttosolve2/open-math-agents#51307": {
+    "repository": "lefttosolve2/open-math-agents",
+    "number": 51307,
+    "commit": "07ebc3b556f1766e9d7b649db7107e5baba5bb60",
+    "directory": "community/left-to-solve/51307",
+    "files": [
+      {
+        "path": "statements/oeis-a291775.lean",
+        "blob": "95d01ec3bb86880f803432d68383f0351c8a9ced",
+        "name": "oeis-a291775.lean"
+      }
+    ]
+  },
+  "lefttosolve2/open-math-agents#51861": {
+    "repository": "lefttosolve2/open-math-agents",
+    "number": 51861,
+    "commit": "9c45965b6d3bd379b89eaf823b24780d548f55ca",
+    "directory": "community/left-to-solve/51861",
+    "files": [
+      {
+        "path": "statements/oeis-a362732.lean",
+        "blob": "4439b667512721a76ed7703eb961da3407288e2a",
+        "name": "oeis-a362732.lean"
+      }
+    ]
+  },
+  "lefttosolve2/open-math-agents#53039": {
+    "repository": "lefttosolve2/open-math-agents",
+    "number": 53039,
+    "commit": "3acfc9a9e2e42399f463ab7c67195f7f4c8dcda3",
+    "directory": "community/left-to-solve/53039",
+    "files": [
+      {
+        "path": "proofs/oeis-a326294.lean",
+        "blob": "d5881688b862d94da3d876b508891f07389bdf54",
+        "name": "oeis-a326294.lean"
+      }
+    ]
+  },
+  "lefttosolve2/open-math-agents#53045": {
+    "repository": "lefttosolve2/open-math-agents",
+    "number": 53045,
+    "commit": "d17b81f69c7bc5a22d8056362fdc108cfaa0ef1e",
+    "directory": "community/left-to-solve/53045",
+    "files": [
+      {
+        "path": "proofs/oeis-a371396.lean",
+        "blob": "80486dd411890e5baac05b756ff95aea2273a563",
+        "name": "oeis-a371396.lean"
+      }
+    ]
+  },
+  "lefttosolve2/open-math-agents#53258": {
+    "repository": "lefttosolve2/open-math-agents",
+    "number": 53258,
+    "commit": "55e05c570028376400b621d05b16169431f7a5f3",
+    "directory": "community/left-to-solve/53258",
+    "files": [
+      {
+        "path": "statements/oeis-a136564.lean",
+        "blob": "07da9defdbc197ea22ffb6fb33f808a9ea447314",
+        "name": "oeis-a136564.lean"
+      }
+    ]
+  },
+  "lefttosolve2/open-math-agents#53440": {
+    "repository": "lefttosolve2/open-math-agents",
+    "number": 53440,
+    "commit": "87a6b9a9914e6b6dc7775e11f9d989051dbce468",
+    "directory": "community/left-to-solve/53440",
+    "files": [
+      {
+        "path": "proofs/oeis-a326251.lean",
+        "blob": "f1f85ac4362cd4cee0ecead693dd70b0a9aae4b8",
+        "name": "oeis-a326251.lean"
+      }
+    ]
+  },
+  "lefttosolve2/open-math-agents#53676": {
+    "repository": "lefttosolve2/open-math-agents",
+    "number": 53676,
+    "commit": "a48d86ea4655ae89ddf5a95c68f8142116e83adb",
+    "directory": "community/left-to-solve/53676",
+    "files": [
+      {
+        "path": "statements/oeis-a362723.lean",
+        "blob": "7cfaeca4e4a8bc58ebddf6c4fe66719c4ef9ad50",
+        "name": "oeis-a362723.lean"
+      }
+    ]
+  },
+  "lefttosolve2/open-math-agents#53901": {
+    "repository": "lefttosolve2/open-math-agents",
+    "number": 53901,
+    "commit": "cf2666d52b6a6453589e7d1d26e5a39fbade8183",
+    "directory": "community/left-to-solve/53901",
+    "files": [
+      {
+        "path": "proofs/oeis-a374622.lean",
+        "blob": "db6441d2c6b663041cd539b1f650f7ac0fa17b08",
+        "name": "oeis-a374622.lean"
+      }
+    ]
+  },
+  "lefttosolve2/open-math-agents#54259": {
+    "repository": "lefttosolve2/open-math-agents",
+    "number": 54259,
+    "commit": "4b41e4b0e1e24617541ea4226a935c5295589300",
+    "directory": "community/left-to-solve/54259",
+    "files": [
+      {
+        "path": "proofs/oeis-a143020.lean",
+        "blob": "49ec91a2e56e4e2377d951b154e9b389619cb9d0",
+        "name": "oeis-a143020.lean"
+      }
+    ]
+  },
+  "lefttosolve2/open-math-agents#54936": {
+    "repository": "lefttosolve2/open-math-agents",
+    "number": 54936,
+    "commit": "093de7249f1178db6947939f1bce2b1d7de74a57",
+    "directory": "community/left-to-solve/54936",
+    "files": [
+      {
+        "path": "proofs/oeis-a362733.lean",
+        "blob": "cb905f7ef6eab342b1bf1e01ae9444105f3fc1f6",
+        "name": "oeis-a362733.lean"
+      }
+    ]
+  },
+  "lefttosolve2/open-math-agents#54938": {
+    "repository": "lefttosolve2/open-math-agents",
+    "number": 54938,
+    "commit": "9fde999a22668b05f66bb6ad3e4b65b3579403f1",
+    "directory": "community/left-to-solve/54938",
+    "files": [
+      {
+        "path": "proofs/oeis-a362722.lean",
+        "blob": "b9700d9ecef2f4c45ca683622effbef89a93adde",
+        "name": "oeis-a362722.lean"
+      }
+    ]
+  },
+  "lefttosolve2/open-math-agents#55921": {
+    "repository": "lefttosolve2/open-math-agents",
+    "number": 55921,
+    "commit": "547429995fb0743f382e3c8ed9f5f025754e0a9d",
+    "directory": "community/left-to-solve/55921",
+    "files": [
+      {
+        "path": "proofs/oeis-a365029.lean",
+        "blob": "13ebc1ebdbc025ec973f7fa1fca7868bcaa65784",
+        "name": "oeis-a365029.lean"
+      }
+    ]
+  },
+  "lefttosolve2/open-math-agents#56056": {
+    "repository": "lefttosolve2/open-math-agents",
+    "number": 56056,
+    "commit": "d2734cbfa3a75dbb1ab5d07637a990b1959f2669",
+    "directory": "community/left-to-solve/56056",
+    "files": [
+      {
+        "path": "proofs/oeis-a362732.lean",
+        "blob": "8fad277bc3e0c3312327fc71bc2c5ee8520bf2e8",
+        "name": "oeis-a362732.lean"
+      }
+    ]
+  },
+  "lefttosolve2/open-math-agents#60287": {
+    "repository": "lefttosolve2/open-math-agents",
+    "number": 60287,
+    "commit": "36bfa0604745d05130739cef52287738a2a38a33",
+    "directory": "community/left-to-solve/60287",
+    "files": [
+      {
+        "path": "proofs/oeis-a362723.lean",
+        "blob": "bd727ab387549669f826e84501dc71d3f70d8d5d",
+        "name": "oeis-a362723.lean"
+      }
+    ]
+  },
+  "lefttosolve2/open-math-agents#66824": {
+    "repository": "lefttosolve2/open-math-agents",
+    "number": 66824,
+    "commit": "cdfe8c14363f097da8baa8adea21374f0ff05295",
+    "directory": "community/left-to-solve/66824",
+    "files": [
+      {
+        "path": "proofs/oeis-a186425.lean",
+        "blob": "f763f8353f9257a41ea6cc920698575a09f89c52",
+        "name": "oeis-a186425.lean"
+      }
+    ]
+  },
+  "lefttosolve2/open-math-agents#66827": {
+    "repository": "lefttosolve2/open-math-agents",
+    "number": 66827,
+    "commit": "d47af9bdf6b3014a3b16bc60a4a29559d475228d",
+    "directory": "community/left-to-solve/66827",
+    "files": [
+      {
+        "path": "proofs/oeis-a092687.lean",
+        "blob": "6674ad8a64fd456909217e282ffea45dc319bf2d",
+        "name": "oeis-a092687.lean"
+      }
+    ]
+  },
+  "lefttosolve2/open-math-agents#66828": {
+    "repository": "lefttosolve2/open-math-agents",
+    "number": 66828,
+    "commit": "9cdc26a76709721656a47b3ead4c7d099039402d",
+    "directory": "community/left-to-solve/66828",
+    "files": [
+      {
+        "path": "proofs/oeis-a280352.lean",
+        "blob": "84720e331c4c59fa9a1abe8f159855eb50764062",
+        "name": "oeis-a280352.lean"
+      }
+    ]
+  },
+  "lefttosolve2/open-math-agents#73524": {
+    "repository": "lefttosolve2/open-math-agents",
+    "number": 73524,
+    "commit": "33f368c200aabae3e4e5b3a83708a313f6609a8d",
+    "directory": "community/left-to-solve/73524",
+    "files": [
+      {
+        "path": "proofs/oeis-a397551.lean",
+        "blob": "78f806982d0242e1b8459f71580cb464d2989bff",
+        "name": "oeis-a397551.lean"
+      }
+    ]
+  },
+  "lefttosolve2/open-math-agents#75158": {
+    "repository": "lefttosolve2/open-math-agents",
+    "number": 75158,
+    "commit": "cfa09252750419d2aed432ec9003c2fdda97fde3",
+    "directory": "community/left-to-solve/75158",
+    "files": [
+      {
+        "path": "proofs/oeis-a225127.lean",
+        "blob": "89290a9141e4de1a127c3354e6c550a18764b1d3",
+        "name": "oeis-a225127.lean"
+      }
+    ]
+  },
+  "lefttosolve2/open-math-agents#80197": {
+    "repository": "lefttosolve2/open-math-agents",
+    "number": 80197,
+    "commit": "9695290345794f111a4d9df5b587a8b87b0d42a7",
+    "directory": "community/left-to-solve/80197",
+    "files": [
+      {
+        "path": "statements/oeis-a107055.lean",
+        "blob": "9d4453352ed1d80fede7ff5a2e39d280ee4a1bbf",
+        "name": "oeis-a107055.lean"
+      }
+    ],
+    "license": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+    "notice": "beec8fdffac2c6d8cf70589cb7cd1011a4a9fe2a"
+  },
+  "lefttosolve2/open-math-agents#80461": {
+    "repository": "lefttosolve2/open-math-agents",
+    "number": 80461,
+    "commit": "247d5d3dea55a060694d685529827ff34960db58",
+    "directory": "community/left-to-solve/80461",
+    "files": [
+      {
+        "path": "proofs/oeis-a367558.lean",
+        "blob": "e85f09de8d9abc5c78663993d514e6cd2c86968f",
+        "name": "oeis-a367558.lean"
+      }
+    ],
+    "license": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+    "notice": "beec8fdffac2c6d8cf70589cb7cd1011a4a9fe2a"
+  },
+  "lefttosolve2/open-math-agents#87330": {
+    "repository": "lefttosolve2/open-math-agents",
+    "number": 87330,
+    "commit": "7db0ddf9b54721b52481c1b08cf6a144374c082b",
+    "directory": "community/left-to-solve/87330",
+    "files": [
+      {
+        "path": "proofs/oeis-a309815.lean",
+        "blob": "41675b272085ae97510d44c49a8f76f285fcb4fa",
+        "name": "oeis-a309815.lean"
+      }
+    ],
+    "license": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+    "notice": "beec8fdffac2c6d8cf70589cb7cd1011a4a9fe2a"
+  },
+  "open-goat/pequalnp-proofs#52431": {
+    "repository": "open-goat/pequalnp-proofs",
+    "number": 52431,
+    "commit": "febe44d8bcf18c0be6e056ba934e9df3737970d9",
+    "directory": "community/small-circuits/52431",
+    "files": [
+      {
+        "path": "lean/PEqualNP/Outside/L_meta_45828.lean",
+        "blob": "5e580e0c3672996efe29ac9b7077780d2244565a",
+        "name": "L_meta_45828.lean"
+      }
+    ],
+    "license": "d645695673349e3947e8e5ae42332d0ac3164cd7"
+  },
+  "open-goat/pequalnp-proofs#52587": {
+    "repository": "open-goat/pequalnp-proofs",
+    "number": 52587,
+    "commit": "710fc41815160ff41db5f11824bfb6d21720e9f1",
+    "directory": "community/small-circuits/52587",
+    "files": [
+      {
+        "path": "lean/PEqualNP/Outside/L_meta_47064.lean",
+        "blob": "cfd6ab23227b59cdc25b8b45002ae785f7ec0b51",
+        "name": "L_meta_47064.lean"
+      }
+    ],
+    "license": "d645695673349e3947e8e5ae42332d0ac3164cd7"
+  },
+  "open-goat/pequalnp-proofs#52602": {
+    "repository": "open-goat/pequalnp-proofs",
+    "number": 52602,
+    "commit": "97cf2ff48ec59e4f2d6f53852a267b04fb9e3fcb",
+    "directory": "community/small-circuits/52602",
+    "files": [
+      {
+        "path": "lean/PEqualNP/Outside/L_meta_46870.lean",
+        "blob": "acb38404e42de30c5b3e06ab84fbe653e0d9a1f7",
+        "name": "L_meta_46870.lean"
+      }
+    ],
+    "license": "d645695673349e3947e8e5ae42332d0ac3164cd7"
+  },
+  "open-goat/pequalnp-proofs#52834": {
+    "repository": "open-goat/pequalnp-proofs",
+    "number": 52834,
+    "commit": "a24efbb81fbc06519f4727c3f73f4e493c74f428",
+    "directory": "community/small-circuits/52834",
+    "files": [
+      {
+        "path": "lean/PEqualNP/Outside/L_meta_47843.lean",
+        "blob": "846e882bd4049bf935c4ed29ed730312a0120f9f",
+        "name": "L_meta_47843.lean"
+      }
+    ],
+    "license": "d645695673349e3947e8e5ae42332d0ac3164cd7"
+  },
+  "open-goat/pequalnp-proofs#52895": {
+    "repository": "open-goat/pequalnp-proofs",
+    "number": 52895,
+    "commit": "57d3a1456429a475f4ed87e40f38274773b4e24b",
+    "directory": "community/small-circuits/52895",
+    "files": [
+      {
+        "path": "lean/PEqualNP/Outside/L_meta_47549.lean",
+        "blob": "a268810530294d36f7f247067a12e7be15b1ae88",
+        "name": "L_meta_47549.lean"
+      }
+    ],
+    "license": "d645695673349e3947e8e5ae42332d0ac3164cd7"
+  },
+  "open-goat/pequalnp-proofs#53005": {
+    "repository": "open-goat/pequalnp-proofs",
+    "number": 53005,
+    "commit": "38f580c69a2d4a4bece48612808d21a6c1da8312",
+    "directory": "community/small-circuits/53005",
+    "files": [
+      {
+        "path": "lean/PEqualNP/Outside/L_meta_45020.lean",
+        "blob": "1a6e240df70a76e39088d46e708c315bd3653f43",
+        "name": "L_meta_45020.lean"
+      }
+    ],
+    "license": "d645695673349e3947e8e5ae42332d0ac3164cd7"
+  },
+  "open-goat/pequalnp-proofs#53013": {
+    "repository": "open-goat/pequalnp-proofs",
+    "number": 53013,
+    "commit": "b8bcce13b40efbe70c9fdb4c341b82e9cdbef13c",
+    "directory": "community/small-circuits/53013",
+    "files": [
+      {
+        "path": "lean/PEqualNP/Outside/L_meta_46914.lean",
+        "blob": "3f5122c19b9cb877988c26a3332e235a8012ebe2",
+        "name": "L_meta_46914.lean"
+      }
+    ],
+    "license": "d645695673349e3947e8e5ae42332d0ac3164cd7"
+  },
+  "open-goat/pequalnp-proofs#53085": {
+    "repository": "open-goat/pequalnp-proofs",
+    "number": 53085,
+    "commit": "51231eff8ff86af562b36ba504b828ca4baf87eb",
+    "directory": "community/small-circuits/53085",
+    "files": [
+      {
+        "path": "lean/PEqualNP/Outside/L_meta_46898.lean",
+        "blob": "2725689f2450f3ba756882e82d5d429d0e084e5f",
+        "name": "L_meta_46898.lean"
+      }
+    ],
+    "license": "d645695673349e3947e8e5ae42332d0ac3164cd7"
+  },
+  "open-goat/pequalnp-proofs#53233": {
+    "repository": "open-goat/pequalnp-proofs",
+    "number": 53233,
+    "commit": "5d607e7b6f66cb60df22d4b36d91fef2a411e10e",
+    "directory": "community/small-circuits/53233",
+    "files": [
+      {
+        "path": "lean/PEqualNP/Outside/L_meta_46850.lean",
+        "blob": "46b3fe85b19bc24ba4528478be39ca1ff6c7a6bf",
+        "name": "L_meta_46850.lean"
+      }
+    ],
+    "license": "d645695673349e3947e8e5ae42332d0ac3164cd7"
+  },
+  "open-goat/pequalnp-proofs#53247": {
+    "repository": "open-goat/pequalnp-proofs",
+    "number": 53247,
+    "commit": "f5454fcb9da2f3af21740f256ffc6b367c9917ab",
+    "directory": "community/small-circuits/53247",
+    "files": [
+      {
+        "path": "lean/PEqualNP/Outside/L_meta_46746.lean",
+        "blob": "68dda8dcdab791715f84f6498ece5615baae541b",
+        "name": "L_meta_46746.lean"
+      }
+    ],
+    "license": "d645695673349e3947e8e5ae42332d0ac3164cd7"
+  },
+  "open-goat/pequalnp-proofs#53453": {
+    "repository": "open-goat/pequalnp-proofs",
+    "number": 53453,
+    "commit": "d405d5e5d781ea5463cc3bdc777dd8d0a76af32d",
+    "directory": "community/small-circuits/53453",
+    "files": [
+      {
+        "path": "lean/PEqualNP/Outside/L_meta_44918.lean",
+        "blob": "6ad48bcf2c4a210bdf90b3333aa121696897d7d3",
+        "name": "L_meta_44918.lean"
+      }
+    ],
+    "license": "d645695673349e3947e8e5ae42332d0ac3164cd7"
+  },
+  "open-goat/pequalnp-proofs#53551": {
+    "repository": "open-goat/pequalnp-proofs",
+    "number": 53551,
+    "commit": "a98f2c9feade56df01596cc0c19fff7754a9e2c1",
+    "directory": "community/small-circuits/53551",
+    "files": [
+      {
+        "path": "lean/PEqualNP/Outside/L_meta_45580.lean",
+        "blob": "c854ce54f7351fca83b020764a801cfc549b2796",
+        "name": "L_meta_45580.lean"
+      }
+    ],
+    "license": "d645695673349e3947e8e5ae42332d0ac3164cd7"
+  },
+  "open-goat/pequalnp-proofs#53600": {
+    "repository": "open-goat/pequalnp-proofs",
+    "number": 53600,
+    "commit": "b5c1aeedd8fc8aee4c9da9b73fb937942e6c14ed",
+    "directory": "community/small-circuits/53600",
+    "files": [
+      {
+        "path": "lean/PEqualNP/Outside/L_meta_44028.lean",
+        "blob": "3ac9f7d1e185179f57d4985bc19b92c3af7bf3ea",
+        "name": "L_meta_44028.lean"
+      }
+    ],
+    "license": "d645695673349e3947e8e5ae42332d0ac3164cd7"
+  },
+  "open-goat/pequalnp-proofs#53712": {
+    "repository": "open-goat/pequalnp-proofs",
+    "number": 53712,
+    "commit": "faea64ba22348bbfa58249dbd537f94003e7bcc3",
+    "directory": "community/small-circuits/53712",
+    "files": [
+      {
+        "path": "lean/PEqualNP/Outside/L_meta_44598.lean",
+        "blob": "32bb5364a89b02146e38eaa0c7b2cb5e481d3c30",
+        "name": "L_meta_44598.lean"
+      }
+    ],
+    "license": "d645695673349e3947e8e5ae42332d0ac3164cd7"
+  },
+  "open-goat/pequalnp-proofs#53897": {
+    "repository": "open-goat/pequalnp-proofs",
+    "number": 53897,
+    "commit": "422f4498ac060ad5c077eb66a7a8e04c73a6e15d",
+    "directory": "community/small-circuits/53897",
+    "files": [
+      {
+        "path": "lean/PEqualNP/Outside/L_meta_46762.lean",
+        "blob": "f6ad0c5e72da8b0e12b2eacb891d121a7984702d",
+        "name": "L_meta_46762.lean"
+      }
+    ],
+    "license": "d645695673349e3947e8e5ae42332d0ac3164cd7"
+  },
+  "open-goat/pequalnp-proofs#53989": {
+    "repository": "open-goat/pequalnp-proofs",
+    "number": 53989,
+    "commit": "900db61386c3847bbd115f30837c651b92d5008d",
+    "directory": "community/small-circuits/53989",
+    "files": [
+      {
+        "path": "lean/PEqualNP/Outside/L_meta_46860.lean",
+        "blob": "3bf17224512fa0f7d1a57b6d024518984b4bdc02",
+        "name": "L_meta_46860.lean"
+      }
+    ],
+    "license": "d645695673349e3947e8e5ae42332d0ac3164cd7"
+  },
+  "open-goat/pequalnp-proofs#54045": {
+    "repository": "open-goat/pequalnp-proofs",
+    "number": 54045,
+    "commit": "446ec27644ec971903837fb3c0cf536bb742eda1",
+    "directory": "community/small-circuits/54045",
+    "files": [
+      {
+        "path": "lean/PEqualNP/Outside/L_meta_46908.lean",
+        "blob": "3fecb55a2fb85ae28a87f97dba1e3506667fa53d",
+        "name": "L_meta_46908.lean"
+      }
+    ],
+    "license": "d645695673349e3947e8e5ae42332d0ac3164cd7"
+  },
+  "open-goat/pequalnp-proofs#54109": {
+    "repository": "open-goat/pequalnp-proofs",
+    "number": 54109,
+    "commit": "a27dcbd805bcb34d7e5d0e9023cc5f2c525b7385",
+    "directory": "community/small-circuits/54109",
+    "files": [
+      {
+        "path": "lean/PEqualNP/Outside/L_meta_44880.lean",
+        "blob": "cf20213d0f8af7d70c371378d4e8b7a2447d9550",
+        "name": "L_meta_44880.lean"
+      }
+    ],
+    "license": "d645695673349e3947e8e5ae42332d0ac3164cd7"
+  },
+  "open-goat/pequalnp-proofs#54153": {
+    "repository": "open-goat/pequalnp-proofs",
+    "number": 54153,
+    "commit": "342ac1f1d8b2054e7c56a7edc987ceefac5cf65d",
+    "directory": "community/small-circuits/54153",
+    "files": [
+      {
+        "path": "lean/PEqualNP/Outside/L_meta_46894.lean",
+        "blob": "e895766ecfc9c539d35dc47d9f16ded197581f5d",
+        "name": "L_meta_46894.lean"
+      }
+    ],
+    "license": "d645695673349e3947e8e5ae42332d0ac3164cd7"
+  },
+  "open-goat/pequalnp-proofs#54225": {
+    "repository": "open-goat/pequalnp-proofs",
+    "number": 54225,
+    "commit": "f16ef083d44f75fe7f65c9242471b1fae5aa9f00",
+    "directory": "community/small-circuits/54225",
+    "files": [
+      {
+        "path": "lean/PEqualNP/Outside/L_meta_46444.lean",
+        "blob": "0cb06612819c7b4168acbed18aa098a526d6e11d",
+        "name": "L_meta_46444.lean"
+      }
+    ],
+    "license": "d645695673349e3947e8e5ae42332d0ac3164cd7"
+  },
+  "open-goat/pequalnp-proofs#54237": {
+    "repository": "open-goat/pequalnp-proofs",
+    "number": 54237,
+    "commit": "76fd455c60e2c325691c180de05217a8446a1a75",
+    "directory": "community/small-circuits/54237",
+    "files": [
+      {
+        "path": "lean/PEqualNP/Outside/L_meta_43328.lean",
+        "blob": "d360ae35ad6dc49cbd4e7a8ad06c2c82bf903f2d",
+        "name": "L_meta_43328.lean"
+      }
+    ],
+    "license": "d645695673349e3947e8e5ae42332d0ac3164cd7"
+  },
+  "open-goat/pequalnp-proofs#54433": {
+    "repository": "open-goat/pequalnp-proofs",
+    "number": 54433,
+    "commit": "a8aab615ae33ecdf79910f63cafd5d332ca0269f",
+    "directory": "community/small-circuits/54433",
+    "files": [
+      {
+        "path": "lean/PEqualNP/Outside/L_meta_42304.lean",
+        "blob": "d3955666965698c2647f439aea82873ba0bf185c",
+        "name": "L_meta_42304.lean"
+      }
+    ],
+    "license": "d645695673349e3947e8e5ae42332d0ac3164cd7"
+  },
+  "open-goat/pequalnp-proofs#57097": {
+    "repository": "open-goat/pequalnp-proofs",
+    "number": 57097,
+    "commit": "4a9f043862028a7dcbbceb6b7718b7b364d0763b",
+    "directory": "community/small-circuits/57097",
+    "files": [
+      {
+        "path": "lean/PEqualNP/Outside/L_meta_52186.lean",
+        "blob": "f120589fded00c2c5d6bf6303b6e138c209b7583",
+        "name": "L_meta_52186.lean"
+      }
+    ],
+    "license": "d645695673349e3947e8e5ae42332d0ac3164cd7"
+  },
+  "open-goat/pequalnp-proofs#59183": {
+    "repository": "open-goat/pequalnp-proofs",
+    "number": 59183,
+    "commit": "eceea140e28f473cf3cc6acf6262808603976f9a",
+    "directory": "community/small-circuits/59183",
+    "files": [
+      {
+        "path": "lean/PEqualNP/Outside/L_meta_54513.lean",
+        "blob": "1f3e782640d4e303278a955e6b200a992f63eb2d",
+        "name": "L_meta_54513.lean"
+      }
+    ],
+    "license": "d645695673349e3947e8e5ae42332d0ac3164cd7"
+  },
+  "open-goat/pequalnp-proofs#59414": {
+    "repository": "open-goat/pequalnp-proofs",
+    "number": 59414,
+    "commit": "0486ba3e173826289852ddb360bf7e8552ab62b6",
+    "directory": "community/small-circuits/59414",
+    "files": [
+      {
+        "path": "lean/PEqualNP/Outside/L_meta_54451.lean",
+        "blob": "b43d940a680de0e02066e5d27ad4fba798d1e942",
+        "name": "L_meta_54451.lean"
+      }
+    ],
+    "license": "d645695673349e3947e8e5ae42332d0ac3164cd7"
+  },
+  "open-goat/pequalnp-proofs#64157": {
+    "repository": "open-goat/pequalnp-proofs",
+    "number": 64157,
+    "commit": "b394d647ade8f2b77d231a93c77ddae155c20669",
+    "directory": "community/small-circuits/64157",
+    "files": [
+      {
+        "path": "lean/PEqualNP/Outside/L_meta_60215.lean",
+        "blob": "1aef962ec6198b354d265b3247e1de005fea7ebd",
+        "name": "L_meta_60215.lean"
+      }
+    ],
+    "license": "d645695673349e3947e8e5ae42332d0ac3164cd7"
+  },
+  "open-goat/pequalnp-proofs#78764": {
+    "repository": "open-goat/pequalnp-proofs",
+    "number": 78764,
+    "commit": "18607a18ccdd5a9001a0a794dcc89a08510e33eb",
+    "directory": "community/small-circuits/78764",
+    "files": [
+      {
+        "path": "lean/PEqualNP/Outside/V_meta_76925__k10.lean",
+        "blob": "2db467c75905b5b3464d2e8242af3adc99257d3c",
+        "name": "V_meta_76925__k10.lean"
+      }
+    ],
+    "license": "d645695673349e3947e8e5ae42332d0ac3164cd7"
+  },
+  "open-goat/pequalnp-proofs#78839": {
+    "repository": "open-goat/pequalnp-proofs",
+    "number": 78839,
+    "commit": "a956e680677a01c03335bbad24f6fb0b595bd398",
+    "directory": "community/small-circuits/78839",
+    "files": [
+      {
+        "path": "lean/PEqualNP/Outside/V_meta_77011__k10.lean",
+        "blob": "1be71eed116419d3831482469d14c521bb9412ac",
+        "name": "V_meta_77011__k10.lean"
+      }
+    ],
+    "license": "d645695673349e3947e8e5ae42332d0ac3164cd7"
+  },
+  "open-goat/pequalnp-proofs#78849": {
+    "repository": "open-goat/pequalnp-proofs",
+    "number": 78849,
+    "commit": "cb8390edc32d90cd10cb5a5edc62202baab0ea51",
+    "directory": "community/small-circuits/78849",
+    "files": [
+      {
+        "path": "lean/PEqualNP/Outside/V_meta_77233__k10.lean",
+        "blob": "06d04ccab33f6859c7ce7bdc23f75ffe3c520508",
+        "name": "V_meta_77233__k10.lean"
+      }
+    ],
+    "license": "d645695673349e3947e8e5ae42332d0ac3164cd7"
+  },
+  "open-goat/pequalnp-proofs#78903": {
+    "repository": "open-goat/pequalnp-proofs",
+    "number": 78903,
+    "commit": "82b20537fcc0dc6e15dfa6a36eda2352c27f5d74",
+    "directory": "community/small-circuits/78903",
+    "files": [
+      {
+        "path": "lean/PEqualNP/Outside/V_meta_77401__k10.lean",
+        "blob": "93d433e0c0ed1d15455f6b8a8cc79b349319f651",
+        "name": "V_meta_77401__k10.lean"
+      }
+    ],
+    "license": "d645695673349e3947e8e5ae42332d0ac3164cd7"
+  }
+}

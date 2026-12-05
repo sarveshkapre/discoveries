@@ -1,0 +1,29 @@
+{
+  "slug": "initial-permutable-words",
+  "title": "Parity and successive ratios of initial-permutable binary words",
+  "records": [
+    "a297789-ratio",
+    "a297789-parity"
+  ],
+  "source": "https://github.com/sarveshkapre/initial-permutable-words/tree/178d2b5ea4d27e590b4d65b0bcfa728f7e02b80c",
+  "author": "Sarvesh Kapre",
+  "commit": "178d2b5ea4d27e590b4d65b0bcfa728f7e02b80c",
+  "paper": {
+    "edition": "v1.0.0",
+    "date": "2026-11-28",
+    "sha256": "76adab059de9e3398d56447089ca5aaf67cffdf3ab42b5014fdcc6ce6e7b3448",
+    "url": "https://sarveshkapre.com/papers/initial-permutable-words/"
+  },
+  "registry": {
+    "url": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-29-000003&version=1",
+    "id": "PALOMAR-2026-11-29-000003",
+    "version": 1,
+    "statements": [
+      "WordResults.nonconvergence",
+      "WordResults.parity",
+      "WordResults.upperBound"
+    ]
+  },
+  "verification": "Palomar registration",
+  "category": "Paper"
+}

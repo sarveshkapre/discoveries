@@ -1,0 +1,14 @@
+{
+  "as_of": "2026-12-04",
+  "portfolio": "https://sarveshkapre.com/contributions/",
+  "community_sources": [
+    "https://github.com/lefttosolve2/open-math-agents",
+    "https://github.com/open-goat/pequalnp-proofs",
+    "https://github.com/crypto-conjura/crypto-conjura.github.io"
+  ],
+  "record_data": "data/records.json",
+  "submission_data": "data/submissions.json",
+  "archived_community_sources": "data/community-files.json",
+  "artifact_hashes": "data/artifacts.sha256",
+  "package_metadata": "solves/*/source.json"
+}

@@ -1,0 +1,6 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": ["SparseRootBound.eight_positive_roots"],
+  "permitted_axioms": ["propext", "Classical.choice", "Quot.sound"]
+}

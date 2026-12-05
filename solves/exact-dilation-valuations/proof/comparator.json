@@ -1,0 +1,21 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "DilationChallenge.even",
+    "DilationChallenge.sharp",
+    "DilationChallenge.printed55",
+    "DilationChallenge.sevenResidues",
+    "DilationChallenge.printed56False",
+    "DilationChallenge.sevenAllScales"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "definition_names": [
+    "DilationChallenge.finiteProduct",
+    "DilationChallenge.count"
+  ]
+}
