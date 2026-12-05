@@ -1,6 +1,6 @@
 # Engineering
 
-14 public records. Each title opens the statement, evidence and review history.
+15 public records. Each title opens the statement, evidence and review history.
 
 ## Computational experiment
 
@@ -27,3 +27,7 @@
 ## Research result
 
 - [Advanced Security Guard with PIR Sensor for Commercial and Residential Use](<records/sensor-security-2014.md>) · Published · 2014-11-05
+
+## Software contribution
+
+- [Default attributes on new triangulation edges](<records/blender-triangulate-edge-defaults.md>) · Published on the contributor’s fork · 2026-12-04

@@ -23,6 +23,7 @@ Dates follow the public contribution records. Pull-request opening and merge dat
 - [Blue beads on a ten-bead ring](<records/pnp-l-lib-19119.md>) · Closed without merge
 - [Bethe–Hessian values on a 13-vertex graph](<records/pnp-l-lib-17691.md>) · Closed without merge
 - [A 12-gate circuit for a six-input truth table](<records/pnp-l-lib-17302.md>) · Closed without merge
+- [Default attributes on new triangulation edges](<records/blender-triangulate-edge-defaults.md>) · Published on the contributor’s fork
 
 ## 2026-12-03
 
