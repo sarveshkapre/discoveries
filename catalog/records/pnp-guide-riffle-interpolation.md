@@ -6,9 +6,11 @@ Algebraic complexity · 2026-11-26 · Partial result
 
 **Result.** Over every field of characteristic zero, interpolation gives O(n¹⁺ᵋ) terms for each fixed positive ε. The argument includes a Lean development. A uniform linear bound remains open.
 
-**Verification.** Documented.
+**Verification.** Lean-verified upper bound.
 
-**AI assistance.** The catalog has no result-specific disclosure.
+**Method and credit.** Sarvesh Kapre developed the argument with assistance from OpenAI Codex. The complete interpolation upper bound checks in Lean 4.36.0. A separate sphere proof has a formal collision lemma and an exact rational check on 1,393 entries.
+
+**In this archive.** [The two-block riffle-rank exponent in characteristic zero](<../../solves/riffle-rank-interpolation/>)
 
 ## Sources
 

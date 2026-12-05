@@ -249,7 +249,7 @@ Dates follow the public contribution records. Pull-request opening and merge dat
 - [Fourteen rectangles cover 334 of 336 nonincidences](<records/pnp-guide-fourteen-rectangles.md>) · Documented
 - [Four-symbol riffle rank over two fields](<records/pnp-guide-riffle-four.md>) · Documented
 - [A 90-term rational riffle-rank lower bound](<records/pnp-guide-riffle-32.md>) · Documented
-- [An interpolation upper bound for rational riffle rank](<records/pnp-guide-riffle-interpolation.md>) · Documented
+- [An interpolation upper bound for rational riffle rank](<records/pnp-guide-riffle-interpolation.md>) · Lean-verified upper bound
 - [Recoloring the leaves of a cubic fragment](<records/cubic-boundary-leaf-recoloring.md>) · Written proof and exhaustive local checks
 - [A six-color obstruction to fixed-neighborhood recoloring](<records/cubic-boundary-six-color-local.md>) · Explicit local configuration and exact replay
 - [When the ten-vertex fragment requires a fifth color](<records/cubic-fragment-fifth-color.md>) · Written proof and independently enumerated extension counts
