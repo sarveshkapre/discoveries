@@ -267,5 +267,4 @@ Dates follow the public contribution records. Pull-request opening and merge dat
 
 ## 2014-11-05
 
-- [Advanced Security Guard with PIR Sensor for Commercial and Residential Use](<records/sensor-security-2014.md>) · Published
-- [Advanced Security Guard with PIR Sensor for Commercial and Residential use](<records/pir-gsm-security-2014.md>) · Journal article, byline and later citations verified against the published documents
+- [Advanced Security Guard with PIR Sensor for Commercial and Residential Use](<records/sensor-security-2014.md>) · Journal article, byline and later citations verified against the published documents
