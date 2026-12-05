@@ -4,6 +4,8 @@ Mirzavaziri and Yaqubi’s Conjecture 8 predicts that the Möbius value from the
 
 For `n = 2^7 · 3^6 = 93,312`, the prediction is nonnegative since Ω(n) = 13. The interval has **1,752 elements**, and its Möbius value is **−57**. This contradicts the sign clause. The separate vanishing claim for prime powers of exponent at least three has an earlier proof by Sam Hopkins. The growth question for absolute Möbius values remains open in this investigation. [Original conjecture, §4](https://arxiv.org/html/2611.18194v1#S4) · [Hopkins’s argument](https://mathoverflow.net/a/463198) · [Growth question](https://mathoverflow.net/q/463087)
 
+[Read the manuscript](paper.pdf) · [LaTeX source](paper.tex)
+
 ## Mathematical checks
 
 The [Lean model](FactorPoset.lean) represents a factorization by a sorted list. One cover merges two factors, and the transitive closure gives all coarsenings. The proof calculates the Möbius value to the top by downward recursion. The [final declarations](MobiusResult.lean) verify that the table covers the interval, give its value and size, and disprove the conjunction stated in the paper. The declarations use `propext`, `Classical.choice`, and `Quot.sound`.
