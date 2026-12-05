@@ -129,7 +129,7 @@ Dates follow the public contribution records. Pull-request opening and merge dat
 
 ## 2026-11-28
 
-- [Exley’s 23-cell trihexagonal boundary](<records/a395802-trihexagonal-shell.md>) · Documented
+- [Exley’s 23-cell trihexagonal boundary](<records/a395802-trihexagonal-shell.md>) · Lean checks the size-23 witness and its infinite exterior. The radius family and the asymptotic bound have written proofs.
 - [Prime-power cases of Ulas–Żmija Problem 6.7](<records/ulas-zmija-6-7-partial.md>) · Documented
 - [Orientations of regular bipartite graphs](<records/lts-mo-498438.md>) · Statement merged
 - [Hohn’s shortest diagonal walks](<records/lts-a386251.md>) · Closed without merge

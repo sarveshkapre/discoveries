@@ -1,0 +1,43 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,graphicx}
+\usepackage[letterpaper,margin=0.92in]{geometry}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={Connected shells in the trihexagonal tiling},pdfauthor={Sarvesh Kapre}}
+\setlength{\emergencystretch}{1em}
+\title{Connected shells in the trihexagonal tiling}
+\author{Sarvesh Kapre\\[-1pt]{\small Independent Researcher}\\[-1pt]{\small\href{https://sarveshkapre.com}{sarveshkapre.com}\quad
+\href{https://orcid.org/0009-0002-9326-9895}{ORCID 0009-0002-9326-9895}}}
+\date{December 5, 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+A connected shell of 23 tiles can enclose a connected hole of 31 tiles in the trihexagonal tiling. The proposed maximum in OEIS A395802 is 29. We obtain the witness by putting seven hexagons and all their incident triangles in the hole. Enlarging this construction gives holes of size \(9r^2+15r+7\) with shells of size \(12r+11\) for every integer \(r\ge1\). Along these holes the shell size divided by the square root of the hole size tends to four. The 23-tile counterexample has a Lean proof, including connectivity of the infinite exterior.
+\end{abstract}
+\section{A shell made from a path}
+Every edge of the trihexagonal tiling separates a triangle from a hexagon. We call tiles adjacent when they share an edge. Peter Exley defines \(a(n)\) as the minimum size of a connected shell around a connected hole of \(n\) tiles \cite{exley}. The shell and hole must be disjoint, every neighbor of the hole outside it must belong to the shell, and their complement must be connected. Exley conjectured a maximum hole size of \(\lfloor(s^2+6)/18\rfloor\) for specified shell sizes \(s\), including 23.
+\begin{center}
+\includegraphics[width=.45\linewidth]{enclosure.png}\\[2pt]
+{\small Numbered tiles form the hole. Dotted tiles form the shell.}
+\end{center}
+The centers of the hexagons form a triangular lattice. Each triangular face of this lattice represents a triangle tile adjacent to the three hexagons at its vertices. Take a central hexagon and its six lattice neighbors. Together with the 24 triangle tiles incident to them, they form the 31-tile hole in the figure. Its outer neighbors are 12 hexagons. Joining consecutive ones around the ring with 11 exterior triangles gives a connected path with 23 tiles. The unused twelfth bridge faces the exterior. We verify exterior connectivity below. Since \(\lfloor535/18\rfloor=29\), this shell exceeds the proposed capacity. It gives \(a(31)\le23\).
+\newpage
+\section{A family of larger holes}
+Let \(B_r\) be the vertices within graph distance \(r\) of the origin in the triangular lattice. Write \(R=r+1\). Use the hexagons in \(B_r\) and all incident triangle tiles as the hole. The ring \(B_R\setminus B_r\) is a hexagonal circuit of \(6R\) lattice vertices. Use all its hexagons for the shell. For each edge of the circuit except one, add the triangle on its outward side.
+
+\paragraph{Counting the tiles.} The six sides of the ring at distance \(j\) each contribute \(j\) vertices when one endpoint is counted. Thus \(|B_r|=1+3r(r+1)\). The regular hexagon spanned by \(B_R\) splits into six equilateral triangles of side \(R\), each containing \(R^2\) unit faces. These are exactly the faces incident to \(B_r\). Indeed, a face incident to \(B_r\) has all three vertices in \(B_R\). Conversely, all edges joining two vertices of the outer ring are consecutive ring edges (along a side these are unit steps, and at a corner the two side directions make an interior angle of \(120^\circ\)). They form a circuit of length \(6R\) and contain no triangular face. Each of the \(6R^2\) faces therefore touches \(B_r\). We obtain
+\[
+ h_r=1+3r(r+1)+6(r+1)^2=9r^2+15r+7,\qquad s_r=6R+(6R-1)=12r+11 .
+\]
+
+\paragraph{Connectivity and separation.} The inner lattice ball is connected. Every inner lattice edge can be traversed between its hexagons through an incident triangle in the hole, and every triangle in the hole touches an inner hexagon. An edge leaving the hole must go from one of its triangle tiles to a ring hexagon. On the ring the chosen bridges form a path through all the shell hexagons.
+
+The remaining hexagons have centers at distances at least \(R+1\). Each such ring is a circuit, and successive rings have adjacent vertices, so their union is connected in the triangular lattice. An edge joining two remaining hexagons can be traversed through an incident triangle in the exterior. A triangle in the hole has no vertex outside \(B_R\), and a shell triangle has only one. Every remaining triangle has a vertex outside \(B_R\), since every unit face inside that hexagon belongs to the hole. This connects the full exterior in the tile graph.
+
+\paragraph{Consequences.} For \(r\ge1\), \(18h_r-s_r^2-6=18r^2+6r-1>0\). These are infinitely many counterexamples at admissible odd shell sizes. Since \(a(h_r)\le s_r\) and \(s_r/\sqrt{h_r}\to4\), we have \(\liminf_{n\to\infty}a(n)/\sqrt n\le4<\sqrt{18}\), which also rules out the proposed asymptotic constant. The construction gives upper bounds for minimum shell sizes. The optimum at \(n=31\) and the sharp asymptotic constant remain undetermined by this argument.
+
+\paragraph{Verification and assistance.} The \href{https://github.com/sarveshkapre/discoveries/blob/d4f201ea19a2dcbff882e4d0ed11b5dc38e9a276/solves/trihexagonal-shell/Shell.lean}{Lean certificate} proves the concrete 31-tile example. The arbitrary-radius result uses the argument above. The accompanying Python checker reproduces the coordinates at radius one and tests the construction through radius twelve. Sarvesh Kapre directed this work in a personal capacity. OpenAI Codex assisted with the construction, formalization, computations, and writing. Kapre is employed by OpenAI.
+\begin{thebibliography}{1}
+\bibitem{exley} P. Exley, Minimum number of cells in a connected enclosing shell of an \(n\)-cell connected hole on the trihexagonal tiling, \emph{OEIS} A395802 (2026), including the June 6 conjecture. \url{https://oeis.org/A395802}.
+\end{thebibliography}
+\end{document}

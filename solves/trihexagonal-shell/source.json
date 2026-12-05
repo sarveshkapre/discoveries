@@ -7,5 +7,19 @@
   "author": "Sarvesh Kapre",
   "source": "https://sarveshkapre.com/research/trihexagonal-shell/Shell.lean",
   "verification": "Lean counterexample",
-  "category": "Counterexample"
+  "category": "Counterexample",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "targets": [
+    "Shell"
+  ],
+  "paper": {
+    "title": "Connected shells in the trihexagonal tiling",
+    "version": "v1.0.0",
+    "sha256": "c7acbcfd22f50b1987b033ac0c8a78a921c63da94cb6e5996a9b5eeef9035c60"
+  },
+  "verification_scope": {
+    "lean": "The 23-tile shell and 31-tile hole, including the infinite exterior.",
+    "written": "The family at every integer radius r ≥ 1 and the resulting liminf bound.",
+    "coordinate_check": "The Lean witness at radius one and the radius construction through twelve."
+  }
 }

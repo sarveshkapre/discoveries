@@ -9,3 +9,5 @@ The archived `Shell.lean` and its local imports were compiled into a fresh outpu
 ```
 
 The listed declarations depend only on propositional extensionality, classical choice and quotient soundness.
+
+On December 5, 2026, a clean build with the pinned Lean and Mathlib versions reproduced the same axiom list. `lake env leanchecker Shell` independently replayed the compiled module. The standard-library coordinate checker matched the exact Lean hole and shell and returned (31, 23), (73, 35), and (133, 47) for radii one, two, and three (hole size first). It tested through radius twelve, with 1,483 enclosed tiles and 155 shell tiles. The paper proves exterior connectivity in the infinite tiling for every radius.

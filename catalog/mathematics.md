@@ -124,4 +124,4 @@
 - [Wiseman’s ordered graph identity](<records/lts-a326294.md>) · Merged proof · 2026-11-28
 - [A coefficient ratio for an iterated substitution](<records/lts-a251582.md>) · Merged proof · 2026-11-28
 - [Mathar’s recurrence for noncrossing graph distances](<records/lts-a143020.md>) · Merged proof · 2026-11-28
-- [Exley’s 23-cell trihexagonal boundary](<records/a395802-trihexagonal-shell.md>) · Documented · 2026-11-28
+- [Exley’s 23-cell trihexagonal boundary](<records/a395802-trihexagonal-shell.md>) · Lean checks the size-23 witness and its infinite exterior. The radius family and the asymptotic bound have written proofs. · 2026-11-28
