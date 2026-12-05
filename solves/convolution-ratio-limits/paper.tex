@@ -1,0 +1,92 @@
+\documentclass[11pt]{article}
+\usepackage[margin=0.95in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs}
+\usepackage[hidelinks]{hyperref}
+\theoremstyle{definition}\newtheorem{theorem}{Theorem}
+\newcommand{\coeff}[1]{[X^{#1}]}
+\title{Ratio limits for the convolution inverses of the nonprimes and Thue--Morse sequence}
+\author{\href{https://orcid.org/0009-0002-9326-9895}{Sarvesh Kapre}\\{\small Independent Researcher}}
+\date{}
+\begin{document}
+\maketitle
+\begin{abstract}
+Clark Kimberling proposed limiting ratios for the convolution inverses of the positive nonprimes and the shifted Thue--Morse sequence. We give a common real-variable proof. A weighted estimate on the coefficients of a factored series establishes convergence, and finite rational certificates locate the limits in intervals of widths $10^{-16}$ and $10^{-12}$. For the Thue--Morse case an earlier computer-assisted proof by joaquimmj isolates a dominant pole. The present argument and both certificates have been formalized in Lean.
+\end{abstract}
+
+\section{The two sequences}
+Let $D(X)=\sum_{j\ge 0}d_jX^j$ with $d_0=1$, and write
+$A(X)=1/D(X)=\sum_{j\ge0}a_jX^j$. Then $a_0=1$ and
+\[
+a_n=-\sum_{j=1}^n d_j a_{n-j}\qquad (n\ge1).
+\]
+For the first input, $d_j$ lists the positive nonprimes in increasing order, starting $1,4,6,8,9$. For the second, $d_j$ is the parity of the number of ones in the binary expansion of $j+1$, starting $1,1,0,1,0$. The inverse coefficients start $1,-4,10,-24,59$ and $1,-1,1,-2,3$, respectively. In both cases $a_n$ has index $n+1$ in Kimberling's entries \cite{nonprime,thue}. These initial terms also fix the indexing convention for the Thue--Morse input.
+
+\begin{theorem}
+For each input there is an $r>0$ with $D(-r)=0$ such that $(-r)^n a_n$ tends to a positive constant. Thus $a_n$ is eventually nonzero and $a_{n+1}/a_n$ tends to $-1/r$. The strict enclosures for this limit are
+\begin{align*}
+-2.4633754095588890 &< -1/r < -2.4633754095588889 &&\textnormal{(nonprimes)},\\
+-1.405177106053 &< -1/r < -1.405177106052 &&\textnormal{(Thue--Morse)}.
+\end{align*}
+\end{theorem}
+
+The two limits were proposed in 2013 \cite{nonprime,thue}. For Thue--Morse, joaquimmj \cite{prior} gave a computer-assisted argument based on the argument principle and a simple dominant pole. Below, the same coefficient estimate treats both cases, with different finite multipliers.
+
+\newpage
+\section{From a real zero to a ratio limit}
+Set $\rho=101/100$. At a positive $r$ satisfying $D(-r)=0$, put
+\[
+ G(X)=D(-rX),\qquad Q(X)=G(X)/(1-X),\qquad V(X)=(1-X)/G(X).
+\]
+These are formal series. For a polynomial $P$ with $P(0)=1$ and $P(1)>0$, put $H=PQ$. Suppose its nonconstant coefficients satisfy
+\begin{equation}\label{bound}
+ \theta=\sum_{n\ge1}\rho^n|\coeff{n}H|<1/2.
+\end{equation}
+Since $HV=P$ and $H(0)=1$, the coefficients of $V$ obey a triangular recurrence. Choose $B$ so that $\rho^n|\coeff{n}P|\le B/2$ for every $n$. Induction bounds $\rho^n|\coeff{n}V|$ by $B$, because the contribution from lower indices is at most $B\theta$. Hence $H,V$ are both absolutely summable at 1. We have $H(1)>1/2$ and $V(1)=P(1)/H(1)>0$. Finally, the coefficients of $1/G=V/(1-X)$ are partial sums of the coefficients of $V$. They also equal $(-r)^n a_n$. Their positive limit gives the two conclusions of the theorem.
+
+\section{The two rational certificates}
+In the following table $D(-r_-)>0>D(-r_+)$, and $\ell<r_-<r_+<u$. Write $P(X)=\sum_j p_j(rX)^j$.
+\[
+\begin{array}{lcc}
+\toprule
+ & \text{Nonprimes} & \text{Thue--Morse}\\
+\midrule
+(\ell,u) &(40594,40595)/10^5 &(71165,71166)/10^5\\
+r_- &10^{16}/24633754095588890 &10^{12}/1405177106053\\
+r_+ &10^{16}/24633754095588889 &10^{12}/1405177106052\\
+(p_0,\ldots,p_k)&(1,3/2)&(1,-2/5,-2/5,3/5)\\
+N &96&128\\
+\bottomrule
+\end{array}
+\]
+For the nonprimes, $d_j\le 2(j+2)\le 4(3/2)^j$, since the even numbers starting at 4 are all nonprime. For Thue--Morse, $d_j\le1$. Thus $d_j\le Cb^j$ with $(C,b)=(4,3/2)$ and $(1,1)$ respectively. The tail of $D(-x)$ after $N$ terms has magnitude at most $E(x)=C(bx)^N/(1-bx)$ for $0\le x\le u$. At $r_-$ the finite sum exceeds $E(r_-)$, and at $r_+$ it lies below $-E(r_+)$. These strict rational inequalities, reproduced by the companion checker, give the stated signs. Uniform convergence and the intermediate value theorem give a root $r$ in the open interval. The polynomial $P$ has positive value at 1 in both cases. In the second case $P(1)\ge1-2r/5-2r^2/5>1/5$.
+
+\newpage
+To verify \eqref{bound} throughout that root interval, write $f_j=(-1)^jd_j$ and $c_i=\sum_{j=0}^{\min(i,k)}p_j f_{i-j}$. The coefficient $\coeff{n}H$ is the partial sum $\sum_{i=0}^n c_ir^i$. For $1\le n\le15$, bound each term between $\min(c_i\ell^i,c_i u^i)$ and $\max(c_i\ell^i,c_i u^i)$, then add the intervals. Multiplying the larger absolute endpoint by $\rho^n$ and summing gives a bound below $1/4$ for the nonprimes and below $1/3$ for Thue--Morse. The checker calculates the input coefficients directly from primality or binary parity.
+
+The equation $D(-r)=0$ bounds each coefficient of $Q$ by the tail of the signed series:
+\[
+ |\coeff{m}Q|\le C(br)^{m+1}/(1-br).
+\]
+Multiplication by $P$ and summation of the resulting geometric bounds give
+\begin{align*}
+ \sum_{n\ge16}\rho^n|\coeff{n}H|
+ &\le \frac{12u(3u\rho/2)^{16}}{(1-3u/2)(1-3u\rho/2)}<1/8
+ &&\textnormal{(nonprimes)},\\
+ &\le \frac{\bigl(\sum_j|p_j|\bigr)u(u\rho)^{16}}{(1-u)(1-u\rho)}<1/9
+ &&\textnormal{(Thue--Morse)}.
+\end{align*}
+Together with the finite bounds this proves \eqref{bound}. Inserting $r_-<r<r_+$ gives the stated enclosures.
+
+\paragraph{Reproducibility.}
+The \href{https://github.com/sarveshkapre/discoveries/tree/5c72b4d3b592f5f0dba6432e8f2d1f5b1732f88a/solves/convolution-ratio-limits}{versioned proof package} contains the ten Lean modules, pinned toolchain and a standard-library Python checker for the numerical certificates. The final declarations are \texttt{InverseNonprimes.ratio\_limit} and \texttt{InverseThueMorse.ratio\_limit}. Both report only \texttt{propext}, \texttt{Classical.choice} and \texttt{Quot.sound}. The public upstream records \cite{formal} track the formal submissions.
+
+\paragraph{Disclosure.}
+Sarvesh Kapre directed this work in a personal capacity. OpenAI Codex assisted in developing and formalizing the arguments, checking the arithmetic and preparing the manuscript. Kapre is employed by OpenAI.
+
+\begin{thebibliography}{9}
+\bibitem{nonprime} C. Kimberling, Convolutory inverse of the nonprimes, OEIS A225127 (2013). \url{https://oeis.org/A225127}.
+\bibitem{thue} C. Kimberling, Convolutory inverse of the Thue Morse sequence, OEIS A225132 (2013). \url{https://oeis.org/A225132}.
+\bibitem{prior} joaquimmj, \href{https://github.com/joaquimmj/oeis-conjectures/blob/65be9d39647dfae237642e24d2d2b479f9aa4331/conjectures/A225132/proof.md}{A225132: computer-assisted proof using the argument principle}.
+\bibitem{formal} S. Kapre, Left to Solve formal submissions \href{https://github.com/lefttosolve2/open-math-agents/pull/75158}{75158} (positive nonprimes) and \href{https://github.com/lefttosolve2/open-math-agents/pull/48306}{48306} (Thue--Morse).
+\end{thebibliography}
+\end{document}
