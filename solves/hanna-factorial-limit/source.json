@@ -1,0 +1,15 @@
+{
+  "slug": "hanna-factorial-limit",
+  "title": "A factorial asymptotic for A396846",
+  "records": [
+    "oeis-a396846-limit"
+  ],
+  "author": "Sarvesh Kapre",
+  "source": "https://oeis.org/A396846",
+  "category": "Formal proof",
+  "verification": "Lean 4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "targets": [
+    "GeneratingSeries"
+  ]
+}
