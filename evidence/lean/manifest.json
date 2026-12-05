@@ -3120,6 +3120,18 @@
       "local_path": "solves/trihexagonal-shell/Shell.lean",
       "blob": "4c34de6c93a6a7db65cb8ab3fdf3106829650b14",
       "reason": "Featured copy of the public website artifact. The source URL has no Git revision."
+    },
+    {
+      "claims": [
+        "truncated-square-shell-replication"
+      ],
+      "source_url": "https://github.com/kolinhuang0427/open-math-results/blob/5697c5af6a422ea6ded896ee2808414308178443/lean/OpenMath/OeisA394511.lean",
+      "repository": "kolinhuang0427/open-math-results",
+      "commit": "5697c5af6a422ea6ded896ee2808414308178443",
+      "upstream_path": "lean/OpenMath/OeisA394511.lean",
+      "blob": "4cd6f57547613f9c80b5753dd4136dd7931b066e",
+      "status": "linked",
+      "reason": "The prior author’s general result is cited for provenance. The replication package contains Sarvesh Kapre’s separate proof."
     }
   ]
 }

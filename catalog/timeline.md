@@ -207,6 +207,7 @@ Dates follow the public contribution records. Pull-request opening and merge dat
 - [A monotone replacement for L-meta-47064](<records/pnp-l-meta-47064.md>) · Merged proof
 - [An eleven-gate minimum for L-meta-45828](<records/pnp-l-meta-45828.md>) · Merged proof
 - [A monotone replacement for L-meta-36953](<records/pnp-l-meta-36953.md>) · Closed without merge
+- [Formal replication of the 37-cell shell counterexample](<records/truncated-square-shell-replication.md>) · Separate Lean proof of the 37-cell witness and infinite-exterior connectivity. The exact minimum at 37 remains undetermined by the witness
 
 ## 2026-11-27
 

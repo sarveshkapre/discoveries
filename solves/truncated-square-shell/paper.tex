@@ -1,0 +1,63 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,microtype,tikz}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={A Lean replication of Huang's 37-cell shell},pdfauthor={Sarvesh Kapre}}
+\title{A Lean replication of Huang's 37-cell shell}
+\author{Sarvesh Kapre}
+\date{December 5, 2026}
+\definecolor{hole}{HTML}{B4D5CD}
+\definecolor{shell}{HTML}{CE875D}
+\newcommand{\tileoct}[3]{\begin{scope}[shift={(#1,#2)}]
+  \draw[fill=#3] (-.5,-.2071)--(-.2071,-.5)--(.2071,-.5)--(.5,-.2071)
+       --(.5,.2071)--(.2071,.5)--(-.2071,.5)--(-.5,.2071)--cycle;
+  \end{scope}}
+\newcommand{\tilesq}[3]{\begin{scope}[shift={({#1+.5},{#2+.5})}]
+  \draw[fill=#3] (-.2929,0)--(0,-.2929)--(.2929,0)--(0,.2929)--cycle;
+  \end{scope}}
+\begin{document}
+\maketitle
+\begin{abstract}
+Peter Exley's proposed minimum connected shell size for the truncated-square tiling gives 22 cells for a hole of size 37. Kolin Huang's rectangular construction supplies a shell of size 20. This replication builds the 37-cell instance directly in Lean and checks that the hole, its shell and the entire infinite exterior are connected. We describe the witness, the scope of the formal result and an independent finite check.
+\end{abstract}
+
+\section*{The 37-cell witness}
+In the truncated-square tiling, squares meet only octagons. Index the octagons by their centers on $\mathbb Z^2$. An octagon meets its four lattice neighbors and four squares. The square with lower-left index $(i,j)$ touches exactly the octagons at the four corners of $[i,i+1]\times[j,j+1]$.
+
+Take the sixteen octagons in $\{0,1,2,3\}^2$. Of their 25 incident squares, place in the hole the 21 touching at least two of those octagons. This leaves four corner squares. The exterior neighbors of the hole comprise those four squares and the sixteen octagons along the four sides. The corner squares join the sides into a cycle.
+
+\begin{center}
+\begin{tikzpicture}[scale=.70,draw=black!65,line width=.45pt]
+\foreach \x in {0,...,3}{\foreach \y in {0,...,3}{\tileoct{\x}{\y}{hole}}}
+\foreach \t in {0,...,3}{\tileoct{-1}{\t}{shell}\tileoct{4}{\t}{shell}
+  \tileoct{\t}{-1}{shell}\tileoct{\t}{4}{shell}}
+\foreach \x in {-1,...,3}{\foreach \y in {-1,...,3}{
+  \pgfmathtruncatemacro{\edgecase}{(\x==-1 || \x==3) && (\y==-1 || \y==3)}
+  \ifnum\edgecase=1 \tilesq{\x}{\y}{shell}\else\tilesq{\x}{\y}{hole}\fi}}
+\end{tikzpicture}
+
+\small The 37 interior cells are green. The connected corona of 20 cells is orange.
+\end{center}
+
+\newpage
+\section*{What the proof checks}
+The corona of a hole is the set of cells outside it that share an edge with it. Exley's definition requires a connected hole, a connected shell containing the corona, and a connected exterior after removing both sets.
+
+The Lean proof represents cells by a shape and two integer coordinates. It verifies the finite hole and shell by propagating reachability from one cell in each. For the infinite exterior, every octagon outside the bounding square $[-1,4]^2$ lies on a full exterior row or column. These rows and columns connect it to the anchor $(-2,-2)$. The four remaining exterior octagons at the corners of that square each step to an exterior column. Every exterior square has an exterior octagon neighbor. Concatenating these paths establishes connectivity for every pair of exterior cells.
+
+Let $\mathcal S(n)$ denote the shell sizes attainable with an $n$-cell hole. Our witness proves that $20\in\mathcal S(37)$. Exley's formula gives
+\[
+   2\left\lceil\frac{37+17}{5}\right\rceil=22 .
+\]
+Thus $22$ cannot be the least element of $\mathcal S(37)$. The declaration \texttt{Exley.disproof} uses this witness to refute the proposed universal formula. The exact minimum at 37 and the separate question about optimal shells equaling their coronas remain undetermined by this witness.
+
+\section*{Prior work and reproducibility}
+Huang's earlier public proof treats an $R\times C$ block for all $R,C\ge2$. Its hole and shell sizes are $2RC+R+C-3$ and $2R+2C+4$. Taking $R=C=4$ gives the witness above. Huang also supplied a Lean development and a smaller 35-cell example. The contribution recorded here is a separately developed formal check of the single 37-cell case.
+
+The \href{https://github.com/sarveshkapre/discoveries/tree/e513c159de5999ac87add72a26d04972e3d3ac49/solves/truncated-square-shell}{versioned proof and checker} accompany this note. The Lean file uses version 4.33.1. The Python checker recovers the corona from the adjacency rule, verifies both finite connected sets and checks exterior windows of radii 6, 12 and 24. The all-exterior statement comes from the Lean proof. OpenAI Codex assisted with the formal research and preparation of this replication note.
+
+\begin{thebibliography}{9}
+\bibitem{exley} P. Exley, \href{https://oeis.org/A394511}{\emph{Minimum number of cells in a connected enclosing shell}}, OEIS A394511 (2026).
+\bibitem{huang} K. Huang, \href{https://github.com/kolinhuang0427/open-math-results/blob/5697c5af6a422ea6ded896ee2808414308178443/targets/oeis-A394511/COUNTEREXAMPLE.md}{\emph{Counterexample refuting OEIS A394511}}, and \href{https://github.com/kolinhuang0427/open-math-results/blob/5697c5af6a422ea6ded896ee2808414308178443/lean/OpenMath/OeisA394511.lean}{accompanying Lean development} (2026).
+\end{thebibliography}
+\end{document}

@@ -1,0 +1,26 @@
+{
+  "slug": "truncated-square-shell",
+  "title": "A Lean replication of Huang’s 37-cell shell",
+  "author": "Sarvesh Kapre",
+  "records": [
+    "truncated-square-shell-replication"
+  ],
+  "category": "Formal replication",
+  "source": "https://oeis.org/A394511",
+  "sources": [
+    "https://oeis.org/A394511",
+    "https://github.com/kolinhuang0427/open-math-results/blob/5697c5af6a422ea6ded896ee2808414308178443/targets/oeis-A394511/COUNTEREXAMPLE.md",
+    "https://github.com/kolinhuang0427/open-math-results/blob/5697c5af6a422ea6ded896ee2808414308178443/lean/OpenMath/OeisA394511.lean"
+  ],
+  "verification": "Separate proof of a result previously proved and formalized by Kolin Huang. The independent coordinate checker verifies the finite witness. Lean proves connectivity of the entire exterior.",
+  "lean": "4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "targets": [
+    "Exley.counterexample",
+    "Exley.disproof"
+  ],
+  "paper": {
+    "version": "v1.0.0",
+    "sha256": "967a33dcb8510ebb0a3b6436c96470e3149c97113626815ae995bedfcc06a47d"
+  }
+}
