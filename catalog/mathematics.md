@@ -1,6 +1,6 @@
 # Mathematics
 
-87 public records. Each title opens the statement, evidence and review history.
+88 public records. Each title opens the statement, evidence and review history.
 
 ## Closed attempt
 
@@ -32,6 +32,7 @@
 
 ## Formalization
 
+- [The greedy digit stream of A081088](<records/oeis-a081088-growth.md>) · Formal proof of previously reported sequence properties · 2026-12-05
 - [The crossing–nesting statement for ordered digraphs](<records/lts-a326251.md>) · Merged proof · 2026-11-28
 - [Kimberling’s inverse Thue–Morse ratio](<records/lts-a225132.md>) · Merged proof · 2026-11-28
 - [Bala’s two Catalan valuation formulas](<records/lts-a186997.md>) · Merged proof · 2026-11-28
