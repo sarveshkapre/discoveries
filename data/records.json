@@ -3014,11 +3014,11 @@
     "problem": "Does reducing points modulo a random prime preserve their distance from integer lines?",
     "field": "Discrete mathematics",
     "domain": "Mathematics",
-    "result": "Gives a two-point counterexample for integer coefficients and a separate agreement theorem for rational coefficients at sufficiently large primes.",
+    "result": "Two points give agreement 1/2 for the best signed integer line and 1 modulo every odd prime. The worst gap for nonnegative coefficients is 1 − 1/(n+1) when all primes exceed n. Rational and modular optima agree for every prime p > n², including nonnegative weighted data.",
     "kind": "Proof submission",
-    "status": "Under review",
+    "status": "Lean-verified; community submission open",
     "date": "2026-11-29",
-    "method": "Sarvesh Kapre directed the work. OpenAI Codex developed the argument and checks.",
+    "method": "Sarvesh Kapre directed the study. OpenAI Codex developed the arguments, independent computations and Lean proofs. The community submission is open.",
     "links": [
       {
         "label": "Original question",
@@ -3035,6 +3035,10 @@
       {
         "label": "Research note",
         "url": "https://github.com/sarveshkapre/crypto-conjura.github.io/blob/c44bfa2a21c972ae9fae21854aed82b8cbd4687d/c/0074/pdf/proof.pdf"
+      },
+      {
+        "label": "Lean proofs and paper",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/main/solves/line-fitting-mod-prime"
       }
     ],
     "prs": [

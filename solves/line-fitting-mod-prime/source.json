@@ -1,0 +1,46 @@
+{
+  "slug": "line-fitting-mod-prime",
+  "title": "Integer and rational lines under reduction modulo a prime",
+  "records": [
+    "crypto-0074"
+  ],
+  "author": "Sarvesh Kapre",
+  "source": "https://github.com/sarveshkapre/crypto-conjura.github.io/tree/c44bfa2a21c972ae9fae21854aed82b8cbd4687d/c/0074",
+  "revision": "c44bfa2a21c972ae9fae21854aed82b8cbd4687d",
+  "source_date": "2026-11-29",
+  "category": "Discrete mathematics",
+  "verification": "Lean proofs for the two-point gap, the sharp nonnegative-coefficient bound and weighted rational agreement. The archived Python checker tests concrete examples.",
+  "lean": "4.36.0",
+  "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "targets": [
+    "LineFitting",
+    "GridIncidence",
+    "NonnegativeGap"
+  ],
+  "public_files": {
+    "paper.pdf": {
+      "path": "c/0074/pdf/proof.pdf",
+      "git_blob": "ebbf604de522cfa4c38b2c58d298dc07a08661ec"
+    },
+    "paper.tex": {
+      "path": "c/0074/latex/proof.tex",
+      "git_blob": "9a66eda2afcc7d460936f612d7954d920e5be18b"
+    },
+    "verify.py": {
+      "path": "c/0074/verify.py",
+      "git_blob": "b88c311d2a4ac1c4250642ea7177332f7e9108c8"
+    },
+    "LICENSE-CONTENT": {
+      "path": "LICENSE-CONTENT",
+      "git_blob": "e6d82a503b70cca4b9103c303d29b0215249cca4"
+    },
+    "LICENSE-CODE": {
+      "path": "LICENSE-CODE",
+      "git_blob": "5a8bbaef8669becf362f7e34d31ee75d36dc5c46"
+    }
+  },
+  "paper": {
+    "version": "v1.0.0",
+    "sha256": "95d3bad0c6197e47888fef7b521c231ab3aa13c2333a2c7befa98abfbecc761d"
+  }
+}

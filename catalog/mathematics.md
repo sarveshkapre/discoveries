@@ -87,7 +87,7 @@
 - [An online threshold for hypergrid contraction](<records/crypto-0094.md>) · Under review · 2026-11-29
 - [Distance of expand–accumulate codes over finite rings](<records/crypto-0086.md>) · Under review · 2026-11-29
 - [Character-sum cancellation for planted subgraphs](<records/crypto-0084.md>) · Under review · 2026-11-29
-- [Integer-line fitting modulo a prime](<records/crypto-0074.md>) · Under review · 2026-11-29
+- [Integer-line fitting modulo a prime](<records/crypto-0074.md>) · Lean-verified; community submission open · 2026-11-29
 - [Comparing binary and larger-field dual-distance estimates](<records/crypto-0059.md>) · Under review · 2026-11-29
 - [Polynomial compatibility under low influence](<records/crypto-0023.md>) · Under review · 2026-11-29
 - [Mathar’s seven-row Hamiltonian path recurrence](<records/lts-a333603.md>) · Under review · 2026-11-28
