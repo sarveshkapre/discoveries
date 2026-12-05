@@ -1,0 +1,117 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,microtype}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={Exact thresholds for round-by-round soundness under parallel repetition},pdfauthor={Sarvesh Kapre}}
+\newtheorem{theorem}{Theorem}
+\newtheorem{corollary}[theorem]{Corollary}
+\newcommand{\Bin}{\operatorname{Bin}}
+\newcommand{\Prob}{\mathbb P}
+\newcommand{\F}{\mathbb F}
+\setlength{\emergencystretch}{1.5em}
+\raggedbottom
+\begin{document}
+\begin{center}
+{\LARGE\bfseries Exact thresholds for round-by-round soundness\\[3pt] under parallel repetition\par}
+\vspace{9pt}
+{\large Sarvesh Kapre}\par
+\vspace{3pt}
+December 3, 2026 \quad$\cdot$\quad Research draft
+\end{center}
+
+\begin{abstract}
+Bitan et al.\ conjectured that \(rk\) independent repetitions of an \(r\)-round proof with round-by-round error \(p\) give error at most \(p^k\).
+For two rounds and \(p=1/8\), the worst six-copy error is \(389/131072\), above the proposed \(1/512\); seven copies suffice. A binomial recurrence gives the exact number of copies required in the worst case over finite public-coin transcript trees. We prove a criterion proposed by Aries Yuangga's group for when \(rk\) copies suffice, and give a proof of their observation that classical finite-field sum-check attains the recurrence.
+\end{abstract}
+
+\section{A two-round counterexample}
+Round-by-round soundness controls the risk at each prefix of a proof. In Definition~3 of Bitan et al.~\cite{bitan}, one chooses a set of \emph{doomed} prefixes. Every false input starts in that set, and every doomed terminal transcript rejects. From any doomed prefix, for every next prover message, the probability that the verifier's fresh challenge takes the transcript outside the set is at most \(p\). The optimal error is the smallest such \(p\). In parallel repetition the verifier draws the challenges independently across copies, and accepts exactly when every copy accepts. The prover may correlate its messages.
+
+Consider a proof with two rounds and a single possible prover message. A true input always accepts. On a false input, draw a fresh flag in each round, with success probability \(p=1/8\), and accept if either succeeds. The ordinary error is \(15/64<1/3\). Mark the prefixes with no success as doomed. They give round-by-round error \(p\); conversely, a first-round success has only accepting children and must lie outside every certificate of error less than one.
+
+Take six copies and aim for \(\delta=p^3=1/512\). If at least four first-round flags succeed, at most two successes are still needed. Conditional acceptance then has probability at least \(p^2>\delta\), so that prefix must lie outside any certificate of error \(\delta\). The probability of these forced escapes at the root is
+\[
+  \Prob[\Bin(6,1/8)\ge4]
+  =\frac{15\cdot7^2+6\cdot7+1}{8^6}
+  =\frac{778}{262144}>\frac1{512}.
+\]
+This contradicts Remark~3 of \cite{bitan} with \(r=2,k=3\). The next section shows that the displayed tail is the exact optimal error in this example.
+
+\newpage
+\section{The exact copy threshold}
+Let \(0<p_i<1\) bound the escape probability in round \(i\), and fix an error target \(0<\delta<1\). For an integer \(a\ge1\), define
+\[
+   H_i(a)=\min\{m\ge0:\Prob[\Bin(m,1-p_i)<a]\le\delta\}.
+\]
+This minimum exists since for fixed \(a\) the tail tends to zero with \(m\). It is nondecreasing in \(a\). Set \(u_r=1\) and \(u_{i-1}=H_i(u_i)\) for \(i=r,r-1,\ldots,1\). The index counts completed rounds, so \(u_0\) is the threshold at the root.
+
+\begin{theorem}\label{th:threshold}
+For any public-coin protocol with per-round bounds \(p_1,\ldots,p_r\), \(m\ge u_0\) independent copies have round-by-round error at most \(\delta\). When the probabilities \(p_i\) can be sampled exactly, the flag experiment attains this threshold.
+\end{theorem}
+\begin{proof}
+After \(i\) rounds mark a joint prefix doomed whenever at least \(u_i\) component prefixes are doomed in the base certificate. At the terminal stage one doomed copy suffices for rejection. At a marked prefix just before round \(i\), fix the whole next prover message. Conditional on this prefix and message, the \(d\) already doomed copies stay doomed independently with probabilities at least \(1-p_i\). Their count stochastically dominates \(\Bin(d,1-p_i)\), as seen by coupling each indicator to an independent uniform variable. Additional copies entering the doomed set only increase the count. If \(d\ge u_{i-1}\), the probability of falling below \(u_i\) is at most \(\delta\). The root qualifies when \(m\ge u_0\).
+
+For the reverse direction, let a copy accept on a false input if it sees a success in any round, using independent flags with probabilities \(p_i\). Call a copy unfinished until its first success. In every certificate of error \(\delta\), a prefix with fewer than \(u_i\) unfinished copies after round \(i\) must lie outside the doomed set. At \(i=r\) this says that an accepting leaf cannot be doomed. For the induction step, with \(d<u_{i-1}\) unfinished copies the next unfinished count has law \(\Bin(d,1-p_i)\). It falls below \(u_i\) with probability strictly greater than \(\delta\). All such children are already forced outside. The parent must therefore be outside as well. At the root this excludes \(m<u_0\).
+\end{proof}
+
+The sharpness statement concerns the round-by-round definition. The flag witness has ordinary false-acceptance probability \(1-\prod_i(1-p_i)\). If the class also requires ordinary soundness error at most \(1/3\), the same witness proves necessity whenever this expression is at most \(1/3\). Dyadic flags use a fixed number of fair bits. Rational flags can be sampled using a uniform finite challenge.
+
+For two equal rounds the optimal error of \(m\) copies is
+\[
+ \min_{1\le j\le m}\ \max\{p^j,\ \Prob[\Bin(m,p)\ge m-j+1]\}.
+\]
+Indeed \(j\) is the threshold of unfinished copies after the first round. With \(p=1/8\), \(m=6\) and \(j=3\), the first-page tail is attained. Smaller \(j\) costs at least \(p^2\), and larger \(j\) increases the tail. For \(m=7\), \(j=3\) gives a first-round tail of \(1079/8^7\) and final-round error \(1/512\). At any target below \(1/512\), four or more first-round successes must force an escape. They have total mass \(13084/8^7>1/512\). Thus the optimal seven-copy error is exactly \(1/512\). By Theorem~\ref{th:threshold}, six failing and seven succeeding establish the minimum copy count.
+
+\newpage
+\section{When do exactly \texorpdfstring{\(rk\)}{rk} copies suffice?}
+For constant \(p\), the threshold in Theorem~\ref{th:threshold} can be tested with one binomial tail when the copy budget is exactly the one proposed in Remark~3. Yuangga's group proposed the criterion and its proof in a public follow-up~\cite{followup}.
+
+\begin{corollary}\label{cor:criterion}
+For \(r\ge1\), \(k\ge2\) and rational \(0<p<1\), the universal round-by-round guarantee \(p^k\) for \(rk\) independent copies holds in the finite-challenge model of Theorem~\ref{th:threshold} exactly when
+\[
+                  \Prob[\Bin(rk,p)\ge k+1]\le p^k .
+\]
+\end{corollary}
+\begin{proof}
+Write \(H\) for the common map at \(\delta=p^k\). The last round needs \(H(1)=k\) copies, since the probability they all escape is \(p^m\). For \(a\ge2\) we have \(H(a)\ge a+k\). Indeed, with \(a+k-1\) copies the bad event is at least \(k\) escapes. It contains all outcomes on which the first \(k\) escape (probability \(p^k\)), and also positive-probability outcomes on which one of these stays and a later one escapes. Fewer copies only increase the probability of leaving fewer than \(a\) survivors.
+
+Suppose \(r\ge2\). Iterating gives \(u_1\ge(r-1)k\). From \(rk\) initial copies, \(k+1\) escapes in the first round leave fewer than \(u_1\). Thus the tail condition is necessary. For sufficiency, prescribe \(jk\) doomed copies with \(j\ge1\) rounds left, and one at the terminal stage. In the last round, all \(k\) copies escape with probability at most \(p^k\). In an earlier round, starting at the prescribed threshold, failure needs at least \(k+1\) escapes. Its probability is at most the displayed tail by binomial monotonicity in the number of trials. Starting with more doomed copies only increases the number of survivors under the same coupling. For \(r=1\) the tail is zero and the last-round argument suffices.
+\end{proof}
+
+\paragraph{Negligible base error.}
+The failure also occurs for probabilities tending rapidly to zero, as observed in~\cite{pr}. Set \(r=2,\ k=n,\ p=2^{-n}\) and \(n\ge6\). The ratio of the probability of exactly \(n+1\) escapes among \(2n\) copies to \(p^n\) is
+\[
+ \binom{2n}{n+1}p(1-p)^{n-1}
+ \ \ge\ \frac{2^{n-2}}{2n+1}>1 .
+\]
+The largest binomial coefficient is at least \(4^n/(2n+1)\), its neighbor is at least half as large, and \((1-2^{-n})^{n-1}\ge1-(n-1)2^{-n}\ge1/2\). Both ordinary and round-by-round base errors are negligible in \(n\). Related work of Athamnah, Ron-Zewi and Rothblum~\cite{arr} obtains exponential amplification under hypotheses on the sequence of round errors, using a threshold for the number of surviving copies. The finite-budget criterion here gives the exact error test under the stated per-round bounds.
+
+\newpage
+\section{Classical sum-check realizes the threshold}
+Consider classical sum-check for a sum over \(\{0,1\}^r\) in \(\F_q\), with fresh uniform field challenges, individual degree caps \(1\le d_i<q\), exact evaluations, and independent AND repetition. We use the verifier in~\cite[\S2.3]{bitan}. A failed consistency or degree check rejects that copy permanently.
+
+\begin{corollary}[Yuangga's group~\cite{followup}]\label{cor:sumcheck}
+The least number of copies achieving round-by-round error at most \(\delta\) in this protocol is \(u_0\) from Theorem~\ref{th:threshold} with \(p_i=d_i/q\).
+\end{corollary}
+\begin{proof}
+Mark a prefix doomed if it has rejected or its running claim differs from the true remaining sum. In round \(i\), let \(G\) be the true univariate partial-sum polynomial. A consistent polynomial \(h\) for an incorrect claim differs from \(G\). Since its discrepancy has degree at most \(d_i\), a uniform field challenge makes the next claim correct with probability at most \(d_i/q\). The final evaluation rejects an incorrect claim. This proves sufficiency.
+
+For sharpness, consider a false starting claim. At a consistent prefix with claim differing from the true sum by \(e\ne0\), choose \(d_i\) distinct field points forming a set \(R\) with \(0\in R,\ 1\notin R\). This is possible since \(1\le d_i<q\). The polynomial \(D(X)=\prod_{a\in R}(X-a)\) satisfies \(D(0)=0,\ D(1)\ne0\). The admissible degree-\(\le d_i\) polynomial
+\[
+                    h(X)=G(X)+e\,D(X)/D(1)
+\]
+satisfies \(h(0)+h(1)=G(0)+G(1)+e\) in every characteristic. Its new claim is correct at precisely the \(d_i\) challenges in \(R\). At a correct prefix the true polynomial keeps the claim correct. Consequently the transcript tree contains a choice of messages under which incorrect copies have exactly the unfinished-count transitions used in the necessity proof of Theorem~\ref{th:threshold}. Every doomed-set certificate must hold for those messages as well.
+\end{proof}
+
+In particular, exact two-round sum-check over \(\F_8\) with both degrees capped at one has optimal six-copy error \(389/131072\); seven copies are necessary and sufficient for error \(1/512\). This example lies in the ordinary bounded-error regime.
+
+\paragraph{Attribution and verification.}
+Sarvesh Kapre directed the investigation. OpenAI Codex developed the example, recurrence and checks in the November 29 submission~\cite{pr}. Aries Yuangga's group reported independently deriving the example and recurrence, and proposed Corollaries~\ref{cor:criterion} and~\ref{cor:sumcheck}, with AI assistance~\cite{followup}. Codex assisted with this exposition and the exact-arithmetic replay. Lean certificates check the finite numerical bounds for six~\cite{pr} and seven copies (companion file \emph{SevenCopies.lean}). The general results above have written proofs.
+
+{\small\begin{thebibliography}{4}\setlength{\itemsep}{0pt}
+\bibitem{bitan} D. Bitan, Z. DeStefano, S. Goldwasser, Y. Ishai, Y. T. Kalai and J. Thaler. \href{https://eprint.iacr.org/2025/2152}{\emph{Sum-check protocol for approximate computations}}. ePrint 2025/2152, Definition 3 and Remark 3.
+\bibitem{arr} N. Athamnah, N. Ron-Zewi and R. D. Rothblum. \href{https://eccc.weizmann.ac.il/report/2025/090/revision/2/}{\emph{Linear prover IOPs in log star rounds}}. ECCC TR25-090, rev.~2, Lemma B.2.
+\bibitem{pr} S. Kapre with OpenAI Codex. \href{https://github.com/crypto-conjura/crypto-conjura.github.io/pull/294}{AICR submission 294}, November 29, 2026.
+\bibitem{followup} A. Yuangga with OpenAI Codex. \href{https://github.com/crypto-conjura/crypto-conjura.github.io/pull/294\#issuecomment-7334105105}{Follow-up to AICR submission 294}, December 2, 2026 (UTC).
+\end{thebibliography}}
+\end{document}

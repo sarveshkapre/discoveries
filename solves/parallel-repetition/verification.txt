@@ -1,0 +1,16 @@
+Lean 4.33.1, Mathlib 0df444a360eaa60ab8c11dca51a86af692955474
+Fresh build and kernel replays passed for GeneralLowerBound, GeneralUpperBound and SevenCopies.
+
+'SevenCopies.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenCopies.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FlagRepetition.eight_symbol_threshold' depends on axioms: [propext, choice, Quot.sound]
+'FlagRepetition.uniformObservation' depends on axioms: [propext, choice, Quot.sound]
+'FlagRepetition.no_certificate_below_threshold' depends on axioms: [propext, choice, Quot.sound]
+'FlagRepetition.Parallel.eight_symbol_budget' depends on axioms: [propext, choice, Quot.sound]
+'FlagRepetition.Parallel.universal_budget_iff' depends on axioms: [propext, choice, Quot.sound]
+'FlagRepetition.Parallel.certificate_at_or_above_threshold' depends on axioms: [propext, choice, Quot.sound]
+'FlagRepetition.no_certificate_below_threshold' depends on axioms: [propext, choice, Quot.sound]
+
+Six-copy error 389/131072; seven-copy error 1/512.
+Exact-copy criterion: 294 agreements (52 pass, 242 fail).
+Finite-field discrepancy identities: 448 cases in F8.

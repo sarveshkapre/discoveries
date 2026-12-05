@@ -1,0 +1,27 @@
+{
+  "slug": "parallel-repetition",
+  "title": "Exact thresholds for round-by-round soundness under parallel repetition",
+  "records": [
+    "crypto-0077",
+    "crypto-0077-general-threshold"
+  ],
+  "author": "Sarvesh Kapre",
+  "source": "https://github.com/user-attachments/files/35855433/repetition.pdf",
+  "source_date": "2026-12-03",
+  "category": "Public working draft and formal proof companion",
+  "verification": "Lean 4.33.1 and exact rational computation",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "targets": [
+    "GeneralLowerBound",
+    "GeneralUpperBound",
+    "SevenCopies"
+  ],
+  "paper": {
+    "version": "v1.0.0",
+    "sha256": "609107d26088c51faa01b7de384d3edc0692d5805ea44a7d89219d1cfd44253e"
+  },
+  "written_only": [
+    "The exact rk criterion",
+    "The classical sum-check realization"
+  ]
+}
