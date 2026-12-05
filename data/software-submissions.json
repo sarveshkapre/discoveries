@@ -1,0 +1,493 @@
+{
+  "as_of": "2026-12-05",
+  "author": "sarveshkapre",
+  "projects": {
+    "linkedin/qark": {
+      "summary": "Kapre contributed static Android application checks for permission handling, WebView settings, external storage, logging and hardcoded credentials. His merged changes also revised certificate-validation and random-seed checks and documented test coverage. These records establish contributions to LinkedIn’s existing QARK project. The checks identify patterns for review. Their detection accuracy was not measured in this archive.",
+      "pull_requests": [
+        {
+          "number": 88,
+          "title": "Added 4 plugins, onReceivedSslError and SecureRandom check",
+          "state": "closed",
+          "created": "2017-06-27T20:15:58Z"
+        },
+        {
+          "number": 89,
+          "title": "Added new plugins and updated modules",
+          "state": "merged",
+          "created": "2017-06-27T21:46:42Z",
+          "merged": "2017-08-01T20:08:21Z",
+          "commit": "944c274fa86d73b8f0ea469a79765fea3c97372c"
+        },
+        {
+          "number": 91,
+          "title": "Access control plugin",
+          "state": "closed",
+          "created": "2017-07-27T21:09:51Z"
+        },
+        {
+          "number": 92,
+          "title": "Task affinity plugin",
+          "state": "merged",
+          "created": "2017-07-27T21:35:11Z",
+          "merged": "2017-08-14T19:01:48Z",
+          "commit": "bb071b21fe5931f6e08bef87dca51d199967e913"
+        },
+        {
+          "number": 93,
+          "title": "External storage plugin",
+          "state": "merged",
+          "created": "2017-07-27T21:43:04Z",
+          "merged": "2017-08-14T19:02:14Z",
+          "commit": "6410e4a85383b6e1234e4dca530130dd709a2780"
+        },
+        {
+          "number": 94,
+          "title": "Pending intent",
+          "state": "merged",
+          "created": "2017-07-27T21:48:53Z",
+          "merged": "2017-08-14T19:04:13Z",
+          "commit": "9d347e7a779324b7ebd7548ad88451d2f74e447a"
+        },
+        {
+          "number": 95,
+          "title": "Webview checks plugin",
+          "state": "merged",
+          "created": "2017-07-28T01:46:21Z",
+          "merged": "2017-08-14T19:04:35Z",
+          "commit": "36ff6a07f0615b7f4dd3e8dd9a38a53ff1d7246e"
+        },
+        {
+          "number": 96,
+          "title": "Insecure functions plugin",
+          "state": "merged",
+          "created": "2017-07-28T18:03:37Z",
+          "merged": "2017-08-14T19:04:48Z",
+          "commit": "78a5f1ae0029f256b7a972dd28aa08175cddbf32"
+        },
+        {
+          "number": 97,
+          "title": "Dynamically loading code",
+          "state": "closed",
+          "created": "2017-07-28T19:50:07Z"
+        },
+        {
+          "number": 98,
+          "title": "Access control plugin",
+          "state": "merged",
+          "created": "2017-08-01T20:33:57Z",
+          "merged": "2017-08-14T19:05:07Z",
+          "commit": "e096e9218fcd9d256babfc71c469e7e4f6c4514c"
+        },
+        {
+          "number": 99,
+          "title": "Plugin issues",
+          "state": "merged",
+          "created": "2017-08-02T01:18:52Z",
+          "merged": "2017-08-02T01:22:40Z",
+          "commit": "fb304e8eccef225e475a442eaed9c890b5841a9e"
+        },
+        {
+          "number": 101,
+          "title": "Logging plugin",
+          "state": "closed",
+          "created": "2017-08-04T22:00:49Z"
+        },
+        {
+          "number": 104,
+          "title": "Detect logs",
+          "state": "merged",
+          "created": "2017-08-11T18:39:47Z",
+          "merged": "2017-08-14T19:05:22Z",
+          "commit": "bbdbd28f26c99e16988f77540dcd35f530e6d0e3"
+        },
+        {
+          "number": 105,
+          "title": "Disabled verbose logging",
+          "state": "closed",
+          "created": "2017-08-14T23:09:29Z"
+        },
+        {
+          "number": 106,
+          "title": "Disable excess logging",
+          "state": "merged",
+          "created": "2017-08-14T23:41:50Z",
+          "merged": "2017-08-15T16:17:06Z",
+          "commit": "5f191067683bb53264c4a12857a52545696243ab"
+        },
+        {
+          "number": 107,
+          "title": "Tabs 2 spaces",
+          "state": "merged",
+          "created": "2017-08-15T00:06:35Z",
+          "merged": "2017-08-18T19:22:44Z",
+          "commit": "b3975cac5b7e514a0a735e852e87ef568eab230a"
+        },
+        {
+          "number": 109,
+          "title": "Hardcoded secrets",
+          "state": "merged",
+          "created": "2017-08-15T20:36:09Z",
+          "merged": "2017-10-26T17:58:34Z",
+          "commit": "da89196751aa75cbf521f398144643f00942fe20"
+        },
+        {
+          "number": 110,
+          "title": "Api plugin",
+          "state": "closed",
+          "created": "2017-08-16T19:10:23Z"
+        },
+        {
+          "number": 113,
+          "title": "Feature to stop Qark after decompilation",
+          "state": "merged",
+          "created": "2017-08-17T21:57:48Z",
+          "merged": "2017-10-26T18:21:34Z",
+          "commit": "dbe9a698f544b940f9d45619f0aac4fd04b8d1b4"
+        },
+        {
+          "number": 114,
+          "title": "Modified TESTING.md file",
+          "state": "merged",
+          "created": "2017-08-17T22:18:37Z",
+          "merged": "2017-08-18T22:49:10Z",
+          "commit": "71523e966a9cc1b4615279d629de78b135bcf63e"
+        },
+        {
+          "number": 115,
+          "title": "Support for JSON and XML output",
+          "state": "closed",
+          "created": "2017-08-18T14:41:35Z"
+        },
+        {
+          "number": 216,
+          "title": "Qark report",
+          "state": "closed",
+          "created": "2018-04-02T21:24:34Z"
+        },
+        {
+          "number": 217,
+          "title": "Qark report",
+          "state": "closed",
+          "created": "2018-04-02T21:30:39Z"
+        }
+      ]
+    },
+    "sarveshkapre/agent-swarm-control-panel": {
+      "summary": "Added dashboard and launchpad views. The separate persistence and regression-test proposal closed without merging.",
+      "pull_requests": [
+        {
+          "number": 1,
+          "title": "Fix persistence hydration + add regression tests",
+          "state": "closed",
+          "created": "2026-02-01T05:18:02Z"
+        },
+        {
+          "number": 2,
+          "title": "Add growth momentum dashboard and launchpad cards",
+          "state": "merged",
+          "created": "2026-02-02T21:05:05Z",
+          "merged": "2026-02-02T21:05:59Z",
+          "commit": "486d590dcf41eca9306489f989b4c640b17ac904"
+        }
+      ]
+    },
+    "sarveshkapre/ai-headshot-studio": {
+      "summary": "Merged offline interface behavior and image-orientation handling.",
+      "pull_requests": [
+        {
+          "number": 1,
+          "title": "feat: offline-first UX + EXIF orientation",
+          "state": "merged",
+          "created": "2026-02-01T05:17:30Z",
+          "merged": "2026-02-01T05:25:17Z",
+          "commit": "abf2b829c95b157f6cbdd0ccfeaaa065f576f938"
+        }
+      ]
+    },
+    "sarveshkapre/cli-tui-starter": {
+      "summary": "Merged a responsive terminal layout and adaptive help.",
+      "pull_requests": [
+        {
+          "number": 1,
+          "title": "feat: responsive TUI layout and adaptive help",
+          "state": "merged",
+          "created": "2026-02-01T05:19:38Z",
+          "merged": "2026-02-01T05:27:35Z",
+          "commit": "9f231761f50b0281178bf907079b7caa9bc796b8"
+        }
+      ]
+    },
+    "sarveshkapre/csp-doctor": {
+      "summary": "Added standard-input parsing of Content-Security-Policy headers and expanded policy diagnostics. The patch includes tests for header-line parsing and the warning for a missing frame-ancestors directive.",
+      "pull_requests": [
+        {
+          "number": 1,
+          "title": "feat: stdin input, richer analysis, and nicer CLI output",
+          "state": "merged",
+          "created": "2026-02-01T05:19:32Z",
+          "merged": "2026-02-01T05:22:31Z",
+          "commit": "5b385116c79fd5629b3ef1c7df217dc4520283af"
+        }
+      ]
+    },
+    "sarveshkapre/cve-risk-mcp": {
+      "summary": "Added optional FIRST Exploit Prediction Scoring System data, bounded caches and a ranked patch list. The tests cover priority changes and the patch-list interface. The records establish implementation and leave deployment effectiveness unmeasured.",
+      "pull_requests": [
+        {
+          "number": 1,
+          "title": "Add EPSS enrichment + patch-first recommendations",
+          "state": "merged",
+          "created": "2026-02-01T05:19:03Z",
+          "merged": "2026-02-01T05:20:40Z",
+          "commit": "8f53bbf89fbd7784644c601ee8fccb89c81bad8f"
+        }
+      ]
+    },
+    "sarveshkapre/devex-agent": {
+      "summary": "Added per-endpoint examples to the documentation.",
+      "pull_requests": [
+        {
+          "number": 1,
+          "title": "feat: add per-endpoint curl examples",
+          "state": "merged",
+          "created": "2026-02-01T05:19:00Z",
+          "merged": "2026-02-01T05:22:21Z",
+          "commit": "78d744f9824a135061cc6012ee16627aaf6fdbd2"
+        }
+      ]
+    },
+    "sarveshkapre/discoveries": {
+      "summary": "The first two catalog updates indexed public circle and Model Atlas results and archived the three exponent-order proofs and two tests for trinomial cubes.",
+      "pull_requests": [
+        {
+          "number": 1,
+          "title": "Index public seven-person circle results and Model Atlas measurements",
+          "state": "merged",
+          "created": "2026-12-05T09:20:56Z",
+          "merged": "2026-12-05T09:22:38Z",
+          "commit": "f796a4b3a852b83b8f33855d29b1933d27e82747"
+        },
+        {
+          "number": 2,
+          "title": "Record three exponent orderings and two counterexamples for trinomial cubes",
+          "state": "merged",
+          "created": "2026-12-05T09:51:20Z",
+          "merged": "2026-12-05T09:52:04Z",
+          "commit": "de510b9808b74c3daf307b46852f3094d6317138"
+        }
+      ]
+    },
+    "sarveshkapre/embeddb": {
+      "summary": "Added table inspection to the API and command-line interface.",
+      "pull_requests": [
+        {
+          "number": 1,
+          "title": "feat: add table introspection APIs and CLI",
+          "state": "merged",
+          "created": "2026-02-01T05:16:45Z",
+          "merged": "2026-02-01T05:26:45Z",
+          "commit": "50c7d78b8cd6d52e9b53353b07a6c5dfadf705c2"
+        }
+      ]
+    },
+    "sarveshkapre/google-workspace-synth": {
+      "summary": "Merged snapshot export and import and extended the enterprise workspace generation profiles.",
+      "pull_requests": [
+        {
+          "number": 1,
+          "title": "Add snapshot export/import",
+          "state": "merged",
+          "created": "2026-02-01T05:21:24Z",
+          "merged": "2026-02-01T05:26:48Z",
+          "commit": "666a47f5d75579f83a43f579030cbc3f23ffe124"
+        },
+        {
+          "number": 2,
+          "title": "Expand enterprise seeding profiles",
+          "state": "merged",
+          "created": "2026-02-02T21:04:36Z",
+          "merged": "2026-02-02T21:06:35Z",
+          "commit": "e6f5664fb120fdee5a1266960c52932463982ab8"
+        }
+      ]
+    },
+    "sarveshkapre/jwt-workbench": {
+      "summary": "Added a browser interface for working with tokens and key material and then revised its styling.",
+      "pull_requests": [
+        {
+          "number": 1,
+          "title": "Add jwt.io-style web UI and key-material helpers",
+          "state": "merged",
+          "created": "2026-02-01T03:25:14Z",
+          "merged": "2026-02-01T03:25:33Z",
+          "commit": "98658886e1e74c9375a0d3b1a38e38c1bc46c08d"
+        },
+        {
+          "number": 2,
+          "title": "Refresh JWT Workbench web UI styling",
+          "state": "merged",
+          "created": "2026-02-01T03:35:56Z",
+          "merged": "2026-02-01T03:36:08Z",
+          "commit": "d801bb5e9c7dd6717d0dac2c3d43e8bd482cdd8e"
+        }
+      ]
+    },
+    "sarveshkapre/notion-workspace-synth": {
+      "summary": "Merged workspace statistics and homepage changes, an enterprise synthetic workspace generator, and a CLI workflow connecting Notion and Entra.",
+      "pull_requests": [
+        {
+          "number": 1,
+          "title": "feat: add homepage, stats, and list totals",
+          "state": "merged",
+          "created": "2026-02-01T05:22:40Z",
+          "merged": "2026-02-01T05:32:11Z",
+          "commit": "f5f66eedc6abb38cf77eddf6d2bbd6ae10e0ead7"
+        },
+        {
+          "number": 2,
+          "title": "Add enterprise synthetic workspace generator CLI",
+          "state": "merged",
+          "created": "2026-02-02T21:04:40Z",
+          "merged": "2026-02-02T21:06:19Z",
+          "commit": "807381ee943fd5db047061c09f1bf545cc7edb4a"
+        },
+        {
+          "number": 3,
+          "title": "Add real Notion + Entra CLI workflow",
+          "state": "merged",
+          "created": "2026-02-03T05:39:02Z",
+          "merged": "2026-02-03T05:39:09Z",
+          "commit": "a47eb84f87e95a77e18f8f769b10affe2a61df4f"
+        }
+      ]
+    },
+    "sarveshkapre/pcap-inspector": {
+      "summary": "Added extraction of TLS server names and application-protocol negotiation metadata from saved packet captures. The change includes a regression test for server-name extraction.",
+      "pull_requests": [
+        {
+          "number": 1,
+          "title": "feat: extract TLS SNI/ALPN and support --out -",
+          "state": "merged",
+          "created": "2026-02-01T05:22:46Z",
+          "merged": "2026-02-01T05:24:54Z",
+          "commit": "f6239fadac184826b9829f87aeff62fb8eb31c93"
+        }
+      ]
+    },
+    "sarveshkapre/secretive-x": {
+      "summary": "A separate repository records safeguards for deletion and FIDO2 diagnostics. Its pull request has a different history from the nine changes to secretiveX.",
+      "pull_requests": [
+        {
+          "number": 1,
+          "title": "Safer delete + doctor FIDO2 support + Click pin",
+          "state": "merged",
+          "created": "2026-02-01T05:22:04Z",
+          "merged": "2026-02-01T05:27:19Z",
+          "commit": "25f62b9e99812deb213f985ef079a3d4c75d0614"
+        }
+      ]
+    },
+    "sarveshkapre/secretiveX": {
+      "summary": "The merged changes introduced configurable waits for signing and client responses, counters and reporting for timeouts, and JSON benchmark output. The change history supplies implementation evidence. It gives no independent throughput measurement.",
+      "pull_requests": [
+        {
+          "number": 1,
+          "title": "Add high-concurrency tuning guide",
+          "state": "merged",
+          "created": "2026-02-05T18:42:10Z",
+          "merged": "2026-02-05T18:42:16Z",
+          "commit": "52f23b5b9e26b947175b483e46bbb16e24efdc4e"
+        },
+        {
+          "number": 2,
+          "title": "Add sign timeout for overloaded queues",
+          "state": "merged",
+          "created": "2026-02-05T18:46:59Z",
+          "merged": "2026-02-05T18:47:07Z",
+          "commit": "b809b631fd01867d419a3b58367f9fe9bf62cad6"
+        },
+        {
+          "number": 3,
+          "title": "Add compact JSON output to bench",
+          "state": "merged",
+          "created": "2026-02-05T18:48:47Z",
+          "merged": "2026-02-05T18:48:53Z",
+          "commit": "d0f70cd4fd35609059516251819baf1a81efeb0e"
+        },
+        {
+          "number": 4,
+          "title": "Document sign timeout tuning",
+          "state": "merged",
+          "created": "2026-02-05T18:49:34Z",
+          "merged": "2026-02-05T18:49:41Z",
+          "commit": "3f022eb350997f4cc661aebf653d663f300aa46c"
+        },
+        {
+          "number": 5,
+          "title": "Add bench response timeouts",
+          "state": "merged",
+          "created": "2026-02-05T18:51:41Z",
+          "merged": "2026-02-05T18:51:49Z",
+          "commit": "dd3e42701374e2222a4fda57a09737f96c61dcee"
+        },
+        {
+          "number": 6,
+          "title": "Add response timeouts to client",
+          "state": "merged",
+          "created": "2026-02-05T18:54:20Z",
+          "merged": "2026-02-05T18:54:32Z",
+          "commit": "34886c93eff01df1c378bd846d36ac90c41a132b"
+        },
+        {
+          "number": 7,
+          "title": "Log periodic sign timeouts",
+          "state": "merged",
+          "created": "2026-02-05T18:55:36Z",
+          "merged": "2026-02-05T18:55:42Z",
+          "commit": "9fc2a142657039a578a23cff8f5684ee022a8c4e"
+        },
+        {
+          "number": 8,
+          "title": "Include response timeout in bench JSON",
+          "state": "merged",
+          "created": "2026-02-05T18:56:29Z",
+          "merged": "2026-02-05T18:56:38Z",
+          "commit": "a7892ef3ed66a4d3ea30c8c95691daa60c724e98"
+        },
+        {
+          "number": 9,
+          "title": "Make watch debounce configurable",
+          "state": "merged",
+          "created": "2026-02-05T18:58:26Z",
+          "merged": "2026-02-05T18:58:32Z",
+          "commit": "e482442f79190df67dfd989a64c7dcaa7b41bfe1"
+        }
+      ]
+    },
+    "sarveshkapre/slack-workspace-synth": {
+      "summary": "Extended synthetic workspaces to include direct and multiparty direct messages and channel membership.",
+      "pull_requests": [
+        {
+          "number": 1,
+          "title": "Add enterprise DM/MPDM generation and channel membership support",
+          "state": "merged",
+          "created": "2026-02-02T21:04:22Z",
+          "merged": "2026-02-02T21:06:56Z",
+          "commit": "740393d0c5135dd050bc3b8ac54da526e4a731c0"
+        }
+      ]
+    },
+    "sarveshkapre/subdomain-scout": {
+      "summary": "An open change proposed input and output improvements for a domain-inventory utility.",
+      "pull_requests": [
+        {
+          "number": 1,
+          "title": "Concurrent scans + stdout piping + filtering",
+          "state": "open",
+          "created": "2026-02-01T05:23:00Z"
+        }
+      ]
+    }
+  }
+}

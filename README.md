@@ -4,7 +4,7 @@ An open record of AI-assisted scientific discoveries, mathematical proofs, count
 
 Sarvesh Kapre’s research in mathematics, cryptography, computational complexity and language-model measurement. The [discoveries ledger](https://sarveshkapre.com/discoveries/) gives the exact mathematical claims and distinguishes established results, merged formal statements awaiting comparison with the original question, and preliminary findings. The [full catalog](catalog/) also records improvements, formalizations of existing results, replications and corrections.
 
-[Lean source index](catalog/lean.md) · [Unmerged Lean submissions](catalog/unmerged-lean.md) · [Research timeline](catalog/timeline.md) · [Verification standard](CONTRIBUTING.md)
+[Lean source index](catalog/lean.md) · [Unmerged Lean submissions](catalog/unmerged-lean.md) · [Research timeline](catalog/timeline.md) · [Software contribution history](catalog/software-history.md) · [Verification standard](CONTRIBUTING.md)
 
 ## Research by discipline
 

@@ -26,6 +26,54 @@ def bullet_links(items):
     return " · ".join(link(item["label"], item["url"]) for item in items)
 
 
+def software_index(snapshot, research_repos):
+    projects = snapshot["projects"]
+    as_of = date.fromisoformat(snapshot["as_of"])
+    author = snapshot["author"]
+    if set(projects).intersection(research_repos):
+        raise ValueError("Software and research submission histories overlap")
+    sections = []
+    totals = Counter()
+    for repository, project in projects.items():
+        if not re.fullmatch(r"[\w.-]+/[\w.-]+", repository):
+            raise ValueError(repository)
+        seen = set()
+        counts = Counter()
+        table = ["| Opened | Pull request | Outcome |", "| --- | --- | --- |"]
+        for row in project["pull_requests"]:
+            number, state = row["number"], row["state"]
+            if not isinstance(number, int) or number < 1 or number in seen or state not in {"merged", "open", "closed"}:
+                raise ValueError(f"Invalid submission in {repository}")
+            seen.add(number)
+            opened = date.fromisoformat(row["created"][:10])
+            if opened > as_of:
+                raise ValueError(f"{repository}#{number} postdates the snapshot")
+            base = "https://github.com/" + repository
+            outcome = {"merged": "Merged", "closed": "Closed without merge", "open": "Open"}[state]
+            if state == "merged":
+                merged = date.fromisoformat(row["merged"][:10])
+                if not opened <= merged <= as_of or not re.fullmatch(r"[a-f0-9]{40}", row["commit"]):
+                    raise ValueError(f"Invalid merge evidence for {repository}#{number}")
+                outcome += " " + link(merged.isoformat(), f"{base}/commit/{row['commit']}")
+            elif "commit" in row or "merged" in row:
+                raise ValueError(f"Unexpected merge evidence for {repository}#{number}")
+            pr = link(f"#{number} {row['title']}".replace("|", "\\|"), f"{base}/pull/{number}")
+            table.append(f"| {opened} | {pr} | {outcome} |")
+            counts[state] += 1
+        totals.update(counts)
+        sections.extend(["## " + repository, project["summary"], "\n".join(table)])
+    intro = (f"The public record through {as_of} includes {sum(totals.values())} pull requests by "
+             f"{author} in these {len(projects)} repositories. {totals['merged']} merged, "
+             f"{totals['closed']} closed without merge and {totals['open']} remained open. "
+             "Each merged row links the recorded merge commit.")
+    return "\n\n".join(["# Software contribution history", intro,
+                         "The [research catalog](README.md) counts scientific claims. The "
+                         "[research-community submission history](submissions.md) covers Left to Solve, "
+                         "Crypto Conjura and P=NP OpenGOAT. This register covers QARK and software in "
+                         f"{author}’s repositories through discoveries PR #2. [Source data](../data/software-submissions.json)",
+                         *sections])
+
+
 def lean_index(records, sources, packages):
     proof_packages = [p for p in packages if any((ROOT / "solves" / p["slug"]).rglob("*.lean"))]
     by_url = {item["source_url"]: item for item in sources}
@@ -163,7 +211,7 @@ def render():
         outputs[f"catalog/{domain.lower()}.md"] = "\n\n".join(parts)
     index = ["# Contribution catalog", f"{len(records)} deduplicated records from the public research portfolio. One problem can have several submissions and several distinct results. A status applies to the claim described in its record.",
         " · ".join(link(f"{domain} ({len(domains[domain])})",domain.lower()+".md") for domain in sorted(domains)),
-        link("Lean source index","lean.md")+" · "+link("Chronological index","timeline.md")+" · "+link("Community submissions","submissions.md")+" · "+link("Machine-readable records","../data/records.json"),
+        link("Lean source index","lean.md")+" · "+link("Chronological index","timeline.md")+" · "+link("Community submissions","submissions.md")+" · "+link("Software contribution history","software-history.md")+" · "+link("Machine-readable records","../data/records.json"),
         "| Contribution type | Records |\n| --- | ---: |\n"+"\n".join(f"| {k} | {n} |" for k,n in Counter(x["kind"] for x in records).most_common()),
         "Source and attribution details appear on each record. A proof merged by a community project can still be awaiting comparison with the original conjecture. A registration verifies the named formal statement. Journal review and historical priority require separate evidence."]
     outputs["catalog/README.md"] = "\n\n".join(index)
@@ -189,6 +237,7 @@ def render():
     outputs["catalog/lean.md"] = lean_index(records, lean_sources, packages)
     unmerged_sources = read("evidence/submissions/manifest.json")["submissions"]
     outputs["catalog/unmerged-lean.md"] = unmerged_index(unmerged_sources, lean_sources, records)
+    outputs["catalog/software-history.md"] = software_index(read("data/software-submissions.json"), submissions)
     return {name: text.rstrip()+"\n" for name,text in outputs.items()}
 
 
