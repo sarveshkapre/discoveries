@@ -1,6 +1,6 @@
 # Cryptography
 
-33 public records. Each title opens the statement, evidence and review history.
+39 public records. Each title opens the statement, evidence and review history.
 
 ## Formalization
 
@@ -18,6 +18,12 @@
 
 ## Partial result
 
+- [Binary realizations of every proper endpoint projection](<records/circle-proper-projections.md>) · Public argument under review · 2026-12-05
+- [Asymptotic cost under degree and rank restrictions](<records/circle-polynomial-encoders.md>) · Public argument under review · 2026-12-05
+- [A finite-alphabet correction to the 50/33 bound](<records/circle-finite-alphabet-penalty.md>) · Public argument under review · 2026-12-05
+- [Representability of minors of the symmetric endpoint matroid](<records/circle-entropy-matroid-minors.md>) · Public argument under review · 2026-12-05
+- [A conditional rank bound for the seven-seat circle](<records/circle-conditional-rank.md>) · Public argument under review · 2026-12-05
+- [Rigidity of the binary dealer distribution](<records/circle-binary-dealer.md>) · Public argument under review · 2026-12-05
 - [Finite nonattainment of the 50/33 circle bound](<records/crypto-0111.md>) · Under review · 2026-11-29
 - [A commutation obstruction for stabilizer tableaux](<records/crypto-0093.md>) · Under review · 2026-11-29
 - [Advice length with concentrated verifier queries](<records/crypto-0089.md>) · Under review · 2026-11-29

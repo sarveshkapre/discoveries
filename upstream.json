@@ -13,5 +13,6 @@
   "indexed_lean_sources": "evidence/lean/manifest.json",
   "unmerged_submission_sources": "evidence/submissions/manifest.json",
   "artifact_hashes": "data/artifacts.sha256",
-  "package_metadata": "solves/*/source.json"
+  "package_metadata": "solves/*/source.json",
+  "catalog_as_of": "2026-12-05"
 }

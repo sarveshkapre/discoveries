@@ -7127,5 +7127,375 @@
       }
     ],
     "prs": []
+  },
+  {
+    "id": "atlas-answer-boundary",
+    "title": "Answer formatting and next-token scores",
+    "problem": "How sensitive is a factual next-token score to the position where the model is asked to continue?",
+    "field": "Language model measurement",
+    "domain": "Engineering",
+    "result": "After a plain answer cue, Gemma 4 12B assigned 97.59% to a line break. A chat-formatted sentence starter put the Paris token first at 99.20%. On Qwen 3.8 27B, supplying the model’s preferred Markdown opening raised the next-token score for Paris from about 3% to above 99.99%. The Gemma comparison changes both template and cue.",
+    "kind": "Computational experiment",
+    "status": "Published experiment",
+    "date": "2026-11-22",
+    "method": "Sarvesh Kapre reports the checkpoint-specific measurements in Model Atlas. Generalization to other checkpoints or prompts requires further experiments.",
+    "links": [
+      {
+        "label": "Published experiment",
+        "url": "https://sarveshkapre.com/blogs/inside-local-models/"
+      },
+      {
+        "label": "Model Atlas",
+        "url": "https://model-atlas.sarvesh-kapre.chatgpt.site/"
+      }
+    ],
+    "prs": []
+  },
+  {
+    "id": "atlas-candidate-vs-free",
+    "title": "Paired name scores and freely generated answers",
+    "problem": "When do two-name comparisons agree with unconstrained answers?",
+    "field": "Language model measurement",
+    "domain": "Engineering",
+    "result": "Across five questions and seven local model variants, the correct name beat its specified foil in all 35 comparisons. Greedy free generation gave the correct main fact in 32. All three misses concerned element 74. The foil set excluded the highest-probability wrong answer in one measured Gemma example.",
+    "kind": "Computational experiment",
+    "status": "Published experiment",
+    "date": "2026-11-22",
+    "method": "Sarvesh Kapre reports the checkpoint-specific measurements in Model Atlas. Generalization to other checkpoints or prompts requires further experiments.",
+    "links": [
+      {
+        "label": "Published experiment",
+        "url": "https://sarveshkapre.com/blogs/inside-local-models/"
+      },
+      {
+        "label": "Model Atlas",
+        "url": "https://model-atlas.sarvesh-kapre.chatgpt.site/"
+      },
+      {
+        "label": "Measurement table",
+        "url": "https://sarveshkapre.com/media/inside-local-models/answer-scores.csv"
+      }
+    ],
+    "prs": []
+  },
+  {
+    "id": "atlas-gemma-row-quantization",
+    "title": "Quantization error, exact zeros and embedding neighbors",
+    "problem": "Does a higher exact-zero count imply larger rounding error in matched quantizations?",
+    "field": "Language model measurement",
+    "domain": "Engineering",
+    "result": "On 512 matched rows from 16 Gemma 3 weight matrices, the six-bit format gave more exact zeros in every matrix and roughly one quarter of the typical rounding error of the four-bit format. Among 4,096 sampled ordinary token embeddings, 4,032 retained their nearest neighbor after compression.",
+    "kind": "Computational experiment",
+    "status": "Published experiment",
+    "date": "2026-11-22",
+    "method": "Sarvesh Kapre reports the checkpoint-specific measurements in Model Atlas. Generalization to other checkpoints or prompts requires further experiments.",
+    "links": [
+      {
+        "label": "Published experiment",
+        "url": "https://sarveshkapre.com/blogs/inside-local-models/"
+      },
+      {
+        "label": "Model Atlas",
+        "url": "https://model-atlas.sarvesh-kapre.chatgpt.site/"
+      }
+    ],
+    "prs": []
+  },
+  {
+    "id": "atlas-deepseek-input-rows",
+    "title": "Initialization replay on unused DeepSeek input rows",
+    "problem": "Does an existing initialization recipe reproduce the unused embedding rows?",
+    "field": "Language model measurement",
+    "domain": "Engineering",
+    "result": "The Qwen3-8B recipe documented by Bojie Li reproduced 1,081,344 reference values across 264 unused input rows, including 52 held back. Quantization reproduced 232 of the local rows byte for byte. Several training histories are consistent with this observation.",
+    "kind": "Computational experiment",
+    "status": "Published experiment",
+    "date": "2026-11-22",
+    "method": "Sarvesh Kapre reports the checkpoint-specific measurements in Model Atlas. Generalization to other checkpoints or prompts requires further experiments.",
+    "links": [
+      {
+        "label": "Published experiment",
+        "url": "https://sarveshkapre.com/blogs/inside-local-models/"
+      },
+      {
+        "label": "Model Atlas",
+        "url": "https://model-atlas.sarvesh-kapre.chatgpt.site/"
+      },
+      {
+        "label": "Bojie Li’s initialization recipe",
+        "url": "https://github.com/bojieli/checkpoint-forensics/blob/cc35c89a32d6c7875f024a45cce865a37839ab13/results/unresolved/qwen2/cpu_Qwen3-8B.json"
+      }
+    ],
+    "prs": []
+  },
+  {
+    "id": "atlas-deepseek-output-rows",
+    "title": "Quantization replay on unused DeepSeek output rows",
+    "problem": "Where did the identical output rows in a quantized file arise?",
+    "field": "Language model measurement",
+    "domain": "Engineering",
+    "result": "The 265 unused output rows had eleven distinct patterns in the reference and three in the local quantized file. Replaying the quantization reproduced all 265 local rows byte for byte.",
+    "kind": "Computational experiment",
+    "status": "Published experiment",
+    "date": "2026-11-22",
+    "method": "Sarvesh Kapre reports the checkpoint-specific measurements in Model Atlas. Generalization to other checkpoints or prompts requires further experiments.",
+    "links": [
+      {
+        "label": "Published experiment",
+        "url": "https://sarveshkapre.com/blogs/inside-local-models/"
+      },
+      {
+        "label": "Model Atlas",
+        "url": "https://model-atlas.sarvesh-kapre.chatgpt.site/"
+      }
+    ],
+    "prs": []
+  },
+  {
+    "id": "atlas-qwen-four-position-filters",
+    "title": "Lag preferences in four-position Qwen filters",
+    "problem": "How is squared weight distributed across the four taps?",
+    "field": "Language model measurement",
+    "domain": "Engineering",
+    "result": "Across 491,520 filters in 48 layers of the inspected checkpoint, query filters placed about 85% of their normalized squared weight on the current position. Key and value filters placed about 59% and 62% on the preceding position. These are weight statistics.",
+    "kind": "Computational experiment",
+    "status": "Published experiment",
+    "date": "2026-11-22",
+    "method": "Sarvesh Kapre reports the checkpoint-specific measurements in Model Atlas. Generalization to other checkpoints or prompts requires further experiments.",
+    "links": [
+      {
+        "label": "Published experiment",
+        "url": "https://sarveshkapre.com/blogs/inside-local-models/"
+      },
+      {
+        "label": "Model Atlas",
+        "url": "https://model-atlas.sarvesh-kapre.chatgpt.site/"
+      }
+    ],
+    "prs": []
+  },
+  {
+    "id": "atlas-deepseek-channel-gain",
+    "title": "Single-channel matrix and activation ablations",
+    "problem": "Does the largest learned gain identify the channel with the largest effect?",
+    "field": "Language model measurement",
+    "domain": "Engineering",
+    "result": "In the inspected DeepSeek layer, zeroing channel 2276 reduced the largest response of the measured linear map by 3.98%, below the preregistered 30% prediction. Removing channel 3010 reduced it by 59.90%. All 420 single-position checks preserved the top next token.",
+    "kind": "Computational experiment",
+    "status": "Published experiment",
+    "date": "2026-11-22",
+    "method": "Sarvesh Kapre reports the checkpoint-specific measurements in Model Atlas. Generalization to other checkpoints or prompts requires further experiments.",
+    "links": [
+      {
+        "label": "Published experiment",
+        "url": "https://sarveshkapre.com/blogs/inside-local-models/"
+      },
+      {
+        "label": "Model Atlas",
+        "url": "https://model-atlas.sarvesh-kapre.chatgpt.site/"
+      }
+    ],
+    "prs": []
+  },
+  {
+    "id": "atlas-deepseek-held-out-passages",
+    "title": "DeepSeek channel ablation across held-out passages",
+    "problem": "Does removing a channel throughout a passage change predictive loss?",
+    "field": "Language model measurement",
+    "domain": "Engineering",
+    "result": "Across 16 held-out passages, removing channel 3010 gave the largest perplexity increase among the 21 channels compared. On eight Federal Register passages the increase was 7.47%. On eight AI-written stories it decreased by 0.35%. The interval for the pooled mean loss change includes zero.",
+    "kind": "Computational experiment",
+    "status": "Published experiment",
+    "date": "2026-11-22",
+    "method": "Sarvesh Kapre reports the checkpoint-specific measurements in Model Atlas. Generalization to other checkpoints or prompts requires further experiments.",
+    "links": [
+      {
+        "label": "Published experiment",
+        "url": "https://sarveshkapre.com/blogs/inside-local-models/"
+      },
+      {
+        "label": "Model Atlas",
+        "url": "https://model-atlas.sarvesh-kapre.chatgpt.site/"
+      },
+      {
+        "label": "Measurement table",
+        "url": "https://sarveshkapre.com/media/inside-local-models/passage-scores.csv"
+      }
+    ],
+    "prs": []
+  },
+  {
+    "id": "circle-binary-dealer",
+    "title": "Rigidity of the binary dealer distribution",
+    "problem": "Can a different full dealer law preserve perfect privacy for the submitted binary eight-for-five matrix?",
+    "result": "For this particular matrix the fourteen private-view kernels span the 43-dimensional dealer space, and each joint map with the secret is injective. The privacy identities force uniform mass on the dealer points. The addendum also gives a single-share marginal result for average-optimal linear encoders.",
+    "domain": "Cryptography",
+    "field": "Secret sharing",
+    "kind": "Partial result",
+    "status": "Public argument under review",
+    "date": "2026-12-05",
+    "method": "Kapre directed the investigation and Codex developed the argument. The record indexes a public addendum as of December 5. Herranz and Sáez posed the line–circle question. Julsgaard proved the earlier 50/33 lower bound and optimal linear ratio.",
+    "links": [
+      {
+        "label": "Original problem",
+        "url": "https://doi.org/10.1007/s10623-025-01651-7"
+      },
+      {
+        "label": "Julsgaard’s manuscript",
+        "url": "https://doi.org/10.6084/m9.figshare.35151964.v2"
+      },
+      {
+        "label": "dealer-law addendum",
+        "url": "https://github.com/sarveshkapre/crypto-conjura.github.io/blob/6207e7677d8dd4b9d4a3d3d01099deb0e2ed3671/c/0110/pdf/weights.pdf"
+      }
+    ],
+    "prs": [
+      "crypto-conjura/crypto-conjura.github.io#259"
+    ]
+  },
+  {
+    "id": "circle-conditional-rank",
+    "title": "A conditional rank bound for the seven-seat circle",
+    "problem": "Can restrictions on two conditional joint probability matrices improve the lower bound?",
+    "result": "The submission derives largest-share ratio at least 4001/2508 when the mean log rank of the two specified matrices is at most H(S)/132. Nonlinear schemes satisfying the assumption are included. The rank condition is essential to this argument.",
+    "domain": "Cryptography",
+    "field": "Secret sharing",
+    "kind": "Partial result",
+    "status": "Public argument under review",
+    "date": "2026-12-05",
+    "method": "Kapre directed the investigation and Codex developed the argument. The record indexes a public addendum as of December 5. Herranz and Sáez posed the line–circle question. Julsgaard proved the earlier 50/33 lower bound and optimal linear ratio.",
+    "links": [
+      {
+        "label": "Original problem",
+        "url": "https://doi.org/10.1007/s10623-025-01651-7"
+      },
+      {
+        "label": "Julsgaard’s manuscript",
+        "url": "https://doi.org/10.6084/m9.figshare.35151964.v2"
+      },
+      {
+        "label": "Conditional matrix proof",
+        "url": "https://github.com/sarveshkapre/crypto-conjura.github.io/blob/31b01a906be882b8df0d3bc6bbd650dbf6740642/c/0111/pdf/conditional-matrix.pdf"
+      }
+    ],
+    "prs": [
+      "crypto-conjura/crypto-conjura.github.io#260"
+    ]
+  },
+  {
+    "id": "circle-finite-alphabet-penalty",
+    "title": "A finite-alphabet correction to the 50/33 bound",
+    "problem": "How does the lower bound depend on the largest individual share alphabet?",
+    "result": "With h the secret entropy in nats, g equal to 33 times the mean share entropy minus 50h, and M the largest share alphabet, the addendum derives Mg ≥ 6Φ(max{0,(14h − 5g)/462}), where Φ(u) = (u − 1)eᵘ + 1. This gives an alphabet-dependent correction.",
+    "domain": "Cryptography",
+    "field": "Secret sharing",
+    "kind": "Partial result",
+    "status": "Public argument under review",
+    "date": "2026-12-05",
+    "method": "Kapre directed the investigation and Codex developed the argument. The record indexes a public addendum as of December 5. Herranz and Sáez posed the line–circle question. Julsgaard proved the earlier 50/33 lower bound and optimal linear ratio.",
+    "links": [
+      {
+        "label": "Original problem",
+        "url": "https://doi.org/10.1007/s10623-025-01651-7"
+      },
+      {
+        "label": "Julsgaard’s manuscript",
+        "url": "https://doi.org/10.6084/m9.figshare.35151964.v2"
+      },
+      {
+        "label": "Finite-alphabet proof",
+        "url": "https://github.com/sarveshkapre/crypto-conjura.github.io/blob/973f95aef060f149a0d70549306ab5e3c5e09854/c/0111/pdf/finite.pdf"
+      }
+    ],
+    "prs": [
+      "crypto-conjura/crypto-conjura.github.io#260"
+    ]
+  },
+  {
+    "id": "circle-proper-projections",
+    "title": "Binary realizations of every proper endpoint projection",
+    "problem": "Could a universal entropy inequality omitting one of the eight variables separate the symmetric endpoint profile?",
+    "result": "Every proper projection of the 50/33 symmetric profile has a binary linear realization at the indicated entropy scale, with 1,024 projected coordinates checked. An inequality separating this profile must involve all seven shares and the secret.",
+    "domain": "Cryptography",
+    "field": "Secret sharing",
+    "kind": "Partial result",
+    "status": "Public argument under review",
+    "date": "2026-12-05",
+    "method": "Kapre directed the investigation and Codex developed the argument. The record indexes a public addendum as of December 5. Herranz and Sáez posed the line–circle question. Julsgaard proved the earlier 50/33 lower bound and optimal linear ratio.",
+    "links": [
+      {
+        "label": "Original problem",
+        "url": "https://doi.org/10.1007/s10623-025-01651-7"
+      },
+      {
+        "label": "Julsgaard’s manuscript",
+        "url": "https://doi.org/10.6084/m9.figshare.35151964.v2"
+      },
+      {
+        "label": "Projection proof",
+        "url": "https://github.com/sarveshkapre/crypto-conjura.github.io/blob/ab8e9e29a992a897086f0cc13e2d76b85dd34636/c/0111/pdf/projections.pdf"
+      }
+    ],
+    "prs": [
+      "crypto-conjura/crypto-conjura.github.io#260"
+    ]
+  },
+  {
+    "id": "circle-entropy-matroid-minors",
+    "title": "Representability of minors of the symmetric endpoint matroid",
+    "problem": "How far does linear representability persist among minors of the endpoint matroid?",
+    "result": "For its m-fold scale, every minor of rank at most 34m + 2 is representable in characteristic two. An explicit rank-(110m + 1) minor violates DFZ inequality (3) by one, excluding representability in every characteristic. The DFZ obstruction applies to linear rank functions.",
+    "domain": "Cryptography",
+    "field": "Secret sharing",
+    "kind": "Partial result",
+    "status": "Public argument under review",
+    "date": "2026-12-05",
+    "method": "Kapre directed the investigation and Codex developed the argument. The record indexes a public addendum as of December 5. Herranz and Sáez posed the line–circle question. Julsgaard proved the earlier 50/33 lower bound and optimal linear ratio.",
+    "links": [
+      {
+        "label": "Original problem",
+        "url": "https://doi.org/10.1007/s10623-025-01651-7"
+      },
+      {
+        "label": "Julsgaard’s manuscript",
+        "url": "https://doi.org/10.6084/m9.figshare.35151964.v2"
+      },
+      {
+        "label": "Minor proof",
+        "url": "https://github.com/sarveshkapre/crypto-conjura.github.io/blob/a7491ba7e287e7e5d1fad26f16481692b77fe97b/c/0111/pdf/minor-ranks.pdf"
+      }
+    ],
+    "prs": [
+      "crypto-conjura/crypto-conjura.github.io#260"
+    ]
+  },
+  {
+    "id": "circle-polynomial-encoders",
+    "title": "Asymptotic cost under degree and rank restrictions",
+    "problem": "What happens for the bounded-degree, bounded-rank polynomial encoders in the addendum as field size grows?",
+    "result": "The submitted bound approaches 8/5 in the large-field regime under the polynomial encoder’s stated degree and rank bounds. It leaves the unrestricted infimum open.",
+    "domain": "Cryptography",
+    "field": "Secret sharing",
+    "kind": "Partial result",
+    "status": "Public argument under review",
+    "date": "2026-12-05",
+    "method": "Kapre directed the investigation and Codex developed the argument. The record indexes a public addendum as of December 5. Herranz and Sáez posed the line–circle question. Julsgaard proved the earlier 50/33 lower bound and optimal linear ratio.",
+    "links": [
+      {
+        "label": "Original problem",
+        "url": "https://doi.org/10.1007/s10623-025-01651-7"
+      },
+      {
+        "label": "Julsgaard’s manuscript",
+        "url": "https://doi.org/10.6084/m9.figshare.35151964.v2"
+      },
+      {
+        "label": "Polynomial encoders",
+        "url": "https://github.com/sarveshkapre/crypto-conjura.github.io/blob/f0439736181bde14127ba1beca315428a77dd7ae/c/0111/pdf/polynomial.pdf"
+      }
+    ],
+    "prs": [
+      "crypto-conjura/crypto-conjura.github.io#260"
+    ]
   }
 ]
