@@ -6,9 +6,11 @@ Proof systems · 2026-11-29 · Proof submission
 
 **Result.** For two rounds with base error 1/8, the worst six-copy error is 389/131072, above the proposed 1/512. Seven independent copies attain 1/512, and seven are necessary in the worst case.
 
-**Verification.** Under review.
+**Verification.** Under review. The formal companion also proves the exact seven-copy threshold for two eight-symbol rounds.
 
 **Method and credit.** Sarvesh Kapre directed the investigation. OpenAI Codex developed the example and checks for the November 29 submission. Aries Yuangga’s group reported independently finding the same example and backward recurrence.
+
+**In this archive.** [Exact thresholds for round-by-round soundness under parallel repetition](<../../solves/parallel-repetition/>)
 
 ## Sources
 

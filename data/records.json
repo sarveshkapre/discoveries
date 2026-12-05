@@ -2096,7 +2096,8 @@
     ],
     "prs": [
       "crypto-conjura/crypto-conjura.github.io#294"
-    ]
+    ],
+    "reviewNote": "The formal companion also proves the exact seven-copy threshold for two eight-symbol rounds."
   },
   {
     "id": "crypto-0002",
@@ -7991,7 +7992,8 @@
         "url": "https://github.com/crypto-conjura/crypto-conjura.github.io/pull/294#issuecomment-7405088259"
       }
     ],
-    "prs": []
+    "prs": [],
+    "reviewNote": "The formal companion proves the budget equivalence in the finite transcript model, including a matching flag experiment. The exact-copy criterion and the classical sum-check specialization have written proofs credited to Aries Yuangga’s group. The upstream submission is open."
   },
   {
     "id": "factorization-poset-sign",
