@@ -2,9 +2,9 @@
 
 Number theory · 2026-11-29 · Research result
 
-**Question.** How divisible by two are the differences between colored binary partition counts at dyadically related indices?
+**Question.** For $2^m$ colors with $m\ge1$ and scale $k\ge m+2$, is the difference between the counts at indices $2^{k+1}n$ and $2^{k-1}n$ divisible by $2^k$ for every $n\ge0$?
 
-**Result.** Proved the published divisibility prediction for positive even color counts. Exact adjacent and two-step valuation formulas give the first scale where each formula holds uniformly.
+**Result.** The paper proves the printed congruence at every admissible scale. At positive indices the exact exponent of two is k + ν₂(n). It also gives sharp thresholds and valuation formulas for every positive even color count.
 
 **Verification.** Registered proof.
 
@@ -21,3 +21,4 @@ Number theory · 2026-11-29 · Research result
 - [Lean proof](<https://github.com/sarveshkapre/exact-dilation-valuations/blob/ecb251cde16b80c650fd8d811921011fa73deb6b/EvenColors.lean>)
 - [Palomar](<https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-28-000084&version=2>)
 - [Paper page](<https://sarveshkapre.com/papers/exact-dilation-valuations/>)
+- [Open Math Agents catalog proposal](<https://github.com/lefttosolve2/open-math-agents/issues/39021>)

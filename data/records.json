@@ -30,6 +30,10 @@
       {
         "label": "Paper page",
         "url": "https://sarveshkapre.com/papers/colored-partition-valuations/"
+      },
+      {
+        "label": "Open Math Agents catalog proposal",
+        "url": "https://github.com/lefttosolve2/open-math-agents/issues/39197"
       }
     ],
     "prs": [],
@@ -204,10 +208,10 @@
   {
     "id": "gmulas-5-5",
     "title": "Gawron–Miska–Ulas Conjecture 5.5",
-    "problem": "How divisible by two are the differences between colored binary partition counts at dyadically related indices?",
+    "problem": "For $2^m$ colors with $m\\ge1$ and scale $k\\ge m+2$, is the difference between the counts at indices $2^{k+1}n$ and $2^{k-1}n$ divisible by $2^k$ for every $n\\ge0$?",
     "field": "Number theory",
     "domain": "Mathematics",
-    "result": "Proved the published divisibility prediction for positive even color counts. Exact adjacent and two-step valuation formulas give the first scale where each formula holds uniformly.",
+    "result": "The paper proves the printed congruence at every admissible scale. At positive indices the exact exponent of two is k + ν₂(n). It also gives sharp thresholds and valuation formulas for every positive even color count.",
     "kind": "Research result",
     "status": "Registered proof",
     "date": "2026-11-29",
@@ -232,6 +236,10 @@
       {
         "label": "Paper page",
         "url": "https://sarveshkapre.com/papers/exact-dilation-valuations/"
+      },
+      {
+        "label": "Open Math Agents catalog proposal",
+        "url": "https://github.com/lefttosolve2/open-math-agents/issues/39021"
       }
     ],
     "prs": [],
@@ -923,14 +931,14 @@
   {
     "id": "gmulas-5-6",
     "title": "Gawron–Miska–Ulas Conjecture 5.6",
-    "problem": "Does the proposed lower bound on divisibility hold for every odd number of colors?",
+    "problem": "For $2^m-1$ colors with $m\\ge1$ and scale $k\\ge m+2$, is the difference between the counts at indices $2^{k+1}n$ and $2^{k-1}n$ divisible by $2^{4\\lfloor(k+1)/2\\rfloor-2}$ for every $n\\ge0$?",
     "field": "Number theory",
     "domain": "Mathematics",
-    "result": "Seven colors give counterexamples. An exact formula holds for all positive arguments from scale five onward. Every positive odd argument violates the predicted bound at scales 5, 6, 7 and 9.",
+    "result": "The classical one-color formula already contradicts the printed conjecture. For seven colors, Kapre’s paper determines the exact valuation at every positive index from scale five onward. At odd indices the predicted bound fails exactly at scales 5, 6, 7 and 9.",
     "kind": "Research result",
     "status": "Registered proof",
     "date": "2026-11-29",
-    "method": "Kapre directed the research and comparison with the published conjectures. Codex and GPT-6.2 Sol generated the arguments, certificates and Lean proofs and helped draft and audit the paper.",
+    "method": "Churchhouse conjectured the exact one-color congruence, Rødseth first proved it, and Gupta gave further proofs. At scale 3 and index 1 the difference is 36 − 4 = 32, while the printed conjecture requires divisibility by 64. Kapre directed the research and comparison with the published conjectures. Codex and GPT-6.2 Sol generated the arguments, certificates and Lean proofs and helped draft and audit the paper.",
     "links": [
       {
         "label": "Original problem",
@@ -951,6 +959,14 @@
       {
         "label": "Paper page",
         "url": "https://sarveshkapre.com/papers/exact-dilation-valuations/"
+      },
+      {
+        "label": "Rødseth and Sellers, Binary Partitions Revisited, equation (1)",
+        "url": "https://www.d.umn.edu/~jsellers/p20.pdf"
+      },
+      {
+        "label": "Open Math Agents catalog proposal",
+        "url": "https://github.com/lefttosolve2/open-math-agents/issues/39647"
       }
     ],
     "prs": [],
@@ -988,6 +1004,10 @@
       {
         "label": "Paper page",
         "url": "https://sarveshkapre.com/papers/colored-partition-valuations/"
+      },
+      {
+        "label": "Open Math Agents catalog proposal",
+        "url": "https://github.com/lefttosolve2/open-math-agents/issues/38945"
       }
     ],
     "prs": [],
