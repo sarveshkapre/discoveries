@@ -1024,7 +1024,7 @@
     "kind": "Partial result",
     "status": "Documented",
     "date": "2026-11-29",
-    "method": null,
+    "method": "NathanNT’s Question 3 reports earlier examples with 15 positive roots. Kapre supplied the upper bound and a sign pattern for the expanded coefficients. His later AI-assisted coefficient search also gave an explicit example with eight distinct positive roots, certified by alternating signs at nine rational points. The earlier 15-root examples give the stronger lower bound.",
     "links": [
       {
         "label": "Original questions",
@@ -1037,6 +1037,10 @@
       {
         "label": "Submitted Lean files",
         "url": "https://github.com/user-attachments/files/35562213/nathannt-question-3-lean-proof.zip"
+      },
+      {
+        "label": "Coefficient-search witness and exact sign checks",
+        "url": "https://github.com/open-goat/pequalnp-proofs/discussions/27603#discussioncomment-19993175"
       }
     ],
     "prs": []
@@ -1051,7 +1055,7 @@
     "kind": "Computational result",
     "status": "Documented",
     "date": "2026-11-29",
-    "method": "Kapre supplied the finite enumeration and exact certificates. NathanNT subsequently reproduced all 110,904 signed patterns with separate C++ and Python programs, testing all 512 sign choices directly. The count applies to normalized span at most 24.",
+    "method": "Kapre first screened normalized spans through 21, covering 216,303,220 support triples. The later scan extended coverage to 24. NathanNT independently reproduced all 110,904 signed patterns in the span-24 scan with separate C++ and Python programs, testing all 512 sign choices directly.",
     "links": [
       {
         "label": "Original questions",
@@ -1064,6 +1068,10 @@
       {
         "label": "NathanNT’s independent reproduction",
         "url": "https://github.com/open-goat/pequalnp-proofs/discussions/27603#discussioncomment-20008107"
+      },
+      {
+        "label": "Earlier span-21 computation",
+        "url": "https://github.com/open-goat/pequalnp-proofs/discussions/27603#discussioncomment-19993175"
       }
     ],
     "prs": []
@@ -6344,7 +6352,7 @@
     "kind": "Partial result",
     "status": "Documented",
     "date": "2026-11-26",
-    "method": "The author identifies Codex as assisting with this public contribution. The linked sources describe the proof and its checks.",
+    "method": "Kapre used Codex to test a 28-gate layout against the grid proposed by Amritpal Nijjar. It rejected all 153 maximal negative inputs and missed three of the 24 required pairs. A 29-gate reference passed all 177 tests. Nijjar’s edit recovered two of the three pairs. The two-live-row lower bound concerns a class of possible repairs.",
     "links": [
       {
         "label": "Research guide",
@@ -6385,6 +6393,14 @@
       {
         "label": "Replay",
         "url": "https://github.com/sarveshkapre/pequalnp-proofs/blob/6309e7c129f4f3e95affe3f853e322450e8bcdf1/research/L-meta-8277/README.md#which-internal-gates-must-turn-on"
+      },
+      {
+        "label": "Original near miss and reference layout",
+        "url": "https://github.com/open-goat/pequalnp-proofs/discussions/21642#discussioncomment-19905957"
+      },
+      {
+        "label": "Grid circuits at the tested revision",
+        "url": "https://github.com/sarveshkapre/pequalnp-proofs/tree/57390b5251bba2f7382843c0d8d0fdb61f2f3e2c/research/L-meta-8277"
       }
     ],
     "prs": []
