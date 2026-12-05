@@ -1,6 +1,6 @@
 # Cryptography
 
-39 public records. Each title opens the statement, evidence and review history.
+40 public records. Each title opens the statement, evidence and review history.
 
 ## Formalization
 
@@ -52,3 +52,7 @@
 - [Unruh’s compressed permutation oracle](<records/crypto-0036.md>) · Under review · 2026-11-29
 - [Budget-independent split-source decomposition](<records/crypto-0010.md>) · Under review · 2026-11-29
 - [The missing offset condition in mirror theory](<records/crypto-0002.md>) · Under review · 2026-11-29
+
+## Research manuscript
+
+- [Exact worst-case repetition thresholds for any finite number of rounds](<records/crypto-0077-general-threshold.md>) · Public working draft with a written proof · 2026-12-03

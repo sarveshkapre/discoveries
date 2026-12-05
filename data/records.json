@@ -1970,11 +1970,11 @@
     "problem": "Does parallel repetition amplify round-by-round soundness at the proposed rate?",
     "field": "Proof systems",
     "domain": "Cryptography",
-    "result": "Submits a six-copy counterexample and a sharp replacement bound for two rounds. An independent team reports obtaining the same counterexample and backward recurrence.",
+    "result": "For two rounds with base error 1/8, the worst six-copy error is 389/131072, above the proposed 1/512. Seven independent copies attain 1/512, and seven are necessary in the worst case.",
     "kind": "Proof submission",
     "status": "Under review",
     "date": "2026-11-29",
-    "method": "Sarvesh Kapre directed the work. OpenAI Codex developed the refutation and checks.",
+    "method": "Sarvesh Kapre directed the investigation. OpenAI Codex developed the example and checks for the November 29 submission. Aries Yuangga’s group reported independently finding the same example and backward recurrence.",
     "links": [
       {
         "label": "Original question",
@@ -1999,6 +1999,10 @@
       {
         "label": "Independent check",
         "url": "https://github.com/crypto-conjura/crypto-conjura.github.io/pull/294#issuecomment-7334105105"
+      },
+      {
+        "label": "Four-page follow-up draft",
+        "url": "https://github.com/user-attachments/files/35855433/repetition.pdf"
       }
     ],
     "prs": [
@@ -7868,5 +7872,36 @@
       "lefttosolve2/open-math-agents#53901"
     ],
     "reviewNote": "The upstream PR merged on November 29, 2026. Its submitted target is the single-ring OEIS problem. The multi-ring theorem is a named declaration inside the same proof file. Separate specialist review of the correspondence to Conjecture 3 remains open. Historical priority of the proof remains unverified. A fresh Lean 4.33.1 build and kernel replay of the public proof succeeded with Mathlib 0df444a360eaa60ab8c11dca51a86af692955474. The maximum and its upper-bound theorem use propext, Classical.choice and Quot.sound."
+  },
+  {
+    "id": "crypto-0077-general-threshold",
+    "title": "Exact worst-case repetition thresholds for any finite number of rounds",
+    "problem": "How many independent copies of a finite public-coin proof guarantee a specified round-by-round soundness error under AND repetition?",
+    "domain": "Cryptography",
+    "field": "Proof systems",
+    "result": "For target error 0 < δ < 1 and per-round errors 0 ≤ pᵢ < 1, start with uᵣ = 1. Working backwards, uᵢ₋₁ is the least m with Pr[Bin(m, 1−pᵢ) < uᵢ] ≤ δ. A budget of u₀ copies suffices. A finite flag experiment attains the threshold when the probabilities can be sampled exactly.",
+    "kind": "Research manuscript",
+    "status": "Public working draft with a written proof",
+    "date": "2026-12-03",
+    "method": "Kapre and OpenAI Codex developed the recurrence for the original submission. Aries Yuangga’s group independently obtained it and gave a criterion for when exactly rk copies suffice and showed how classical finite-field sum-check attains the threshold. The draft develops those corollaries with that attribution. The public exchange contains an invitation to collaborate.",
+    "links": [
+      {
+        "label": "Bitan and coauthors, Remark 3",
+        "url": "https://eprint.iacr.org/2025/2152"
+      },
+      {
+        "label": "Public four-page draft",
+        "url": "https://github.com/user-attachments/files/35855433/repetition.pdf"
+      },
+      {
+        "label": "Independent derivation and two consequences",
+        "url": "https://github.com/crypto-conjura/crypto-conjura.github.io/pull/294#issuecomment-7334105105"
+      },
+      {
+        "label": "Author’s draft and invitation",
+        "url": "https://github.com/crypto-conjura/crypto-conjura.github.io/pull/294#issuecomment-7405088259"
+      }
+    ],
+    "prs": []
   }
 ]

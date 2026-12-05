@@ -29,6 +29,7 @@ Dates follow the public contribution records. Pull-request opening and merge dat
 
 - [Eight-party absolutely maximally entangled states](<records/lts-ame-8-4.md>) · Under review
 - [Affine-span reductions for ternary covering codes](<records/lts-a004044.md>) · Closed without merge
+- [Exact worst-case repetition thresholds for any finite number of rounds](<records/crypto-0077-general-threshold.md>) · Public working draft with a written proof
 
 ## 2026-12-01
 
