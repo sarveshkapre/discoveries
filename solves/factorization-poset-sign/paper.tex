@@ -1,0 +1,64 @@
+\documentclass[11pt]{article}
+\usepackage{amsmath,amsthm,amssymb}
+\usepackage[margin=1in]{geometry}
+\usepackage[hidelinks]{hyperref}
+\newtheorem{theorem}{Theorem}
+\title{A Möbius-sign counterexample in a factorization poset}
+\author{\href{https://orcid.org/0009-0002-9326-9895}{Sarvesh Kapre}\\
+\small Independent Researcher}
+\date{}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Mirzavaziri and Yaqubi conjecture that the bottom-to-top Möbius value of an integer factorization poset is zero or has sign \( (-1)^{\Omega(n)+1}\). For \(n=93312=2^7 3^6\), the value is \(-57\) and \(\Omega(n)=13\). This refutes the sign assertion.
+\end{abstract}
+
+The factorization poset \(\mathcal F(n)\) consists of unordered factorizations into integers greater than one, ordered from finer to coarser. The bottom is the list of prime factors, with multiplicity, and the top is the single factor \(n\). Mirzavaziri and Yaqubi prove a formula for all upper Möbius values when a prime divides \(n\) to the first power. Their Conjecture 8 asks whether \(\mu(\hat0,\hat1)\) is zero or has sign \( (-1)^{\Omega(n)+1}\) for all \(n\), and separately asks for vanishing on prime powers with exponent at least three \cite{source}.
+
+\begin{theorem}
+For \(n=2^7 3^6=93312\), the poset \(\mathcal F(n)\) has 1752 elements and
+\[
+\mu_{\mathcal F(n)}(\hat0,\hat1)=-57.
+\]
+\end{theorem}
+
+\begin{proof}
+Represent each factorization by the sorted list of its factors. To generate all immediate proper coarsenings, merge each pair of positions by multiplication and sort the result. Every grouping of factors can be realized as successive pair merges inside each group, so the reachable lists are exactly the coarsenings. Starting from seven copies of 2 and six copies of 3 generates the entire poset. Each move decreases the list length by one.
+
+Order the reachable lists \(x_0,\ldots,x_{1751}\) by increasing base-\(93313\) code, with the first factor as the least significant digit. Since each factor lies between 2 and 93312, this places shorter lists first. Let \(J_i\) be the indices of the one-merge coarsenings of \(x_i\). Let \(U_i\) be the set of indices of all coarsenings of \(x_i\), including \(i\). Then
+\[
+ U_i=\{i\}\cup\bigcup_{j\in J_i}U_j.
+\]
+Thus an induction on \(i\) computes each \(U_i\) by a finite union of earlier sets. Distinct ways of grouping factors can produce the same list, so the use of sets in this recurrence is essential.
+
+Write \(m_i=\mu(x_i,\hat1)\). The upward incidence identity gives \(m_0=1\) and
+\[
+ m_i=-\sum_{j\in U_i\setminus\{i\}}m_j\qquad(i>0).
+\]
+Applying these recurrences gives 1752 lists. In order of increasing list length, the numbers of lists are
+\[
+ 1,\ 27,\ 148,\ 327,\ 410,\ 354,\ 242,\ 136,\ 66,\ 27,\ 10,\ 3,\ 1.
+\]
+The sum of the values on the 1751 proper coarsenings of the bottom is \(57\), so \(m_{1751}=-57\).
+
+The accompanying certificate stores each list, its one-merge indices, its reachability set as a bit mask, and its Möbius value. The check recomputes every merge and verifies strict ordering of the list codes, the reachability unions, and the integer sums. A proof by induction shows that these tests imply the exact Möbius recurrence on the factorization poset.
+\end{proof}
+
+Here \(\Omega(93312)=7+6=13\), so the conjectured nonzero sign is positive. The prime-power clause follows from the unique atom of the prime-power factorization poset, as Sam Hopkins previously observed \cite{hopkins}.
+
+\paragraph{Reproducing the calculation.}
+The \href{https://github.com/sarveshkapre/discoveries/tree/e7a39960a6d5467e55b6b154b0030b26bfe8fc6d/solves/factorization-poset-sign}{versioned proof package} contains the Lean 4.33.1 certificate, verification instructions, and an independent Python checker. The checker enumerates factorizations by divisors and computes the recurrence from the bottom up. It obtains the same count and value without reading the certificate.
+
+\paragraph{Acknowledgment and disclosure.}
+Sarvesh Kapre directed this AI-assisted investigation in a personal capacity. OpenAI tools assisted with the counterexample search, formalization, and manuscript preparation. Kapre is employed by OpenAI.
+
+\begin{thebibliography}{9}
+\bibitem{source}
+M. Mirzavaziri and D. Yaqubi, \emph{The Möbius function of factorizations with a simple prime factor}, arXiv:2611.18194, 2026, Conjecture 8.
+\url{https://arxiv.org/abs/2611.18194}.
+\bibitem{hopkins}
+S. Hopkins, answer to MathOverflow question 463087, January 2024.
+\url{https://mathoverflow.net/a/463198}.
+\end{thebibliography}
+\end{document}

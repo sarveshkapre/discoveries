@@ -1,6 +1,6 @@
 # Mathematics
 
-85 public records. Each title opens the statement, evidence and review history.
+86 public records. Each title opens the statement, evidence and review history.
 
 ## Closed attempt
 
@@ -17,6 +17,7 @@
 
 ## Counterexample
 
+- [A counterexample to Mirzavaziri and Yaqubi’s Conjecture 8](<records/factorization-poset-sign.md>) · Checked with Lean and an independent integer calculation · 2026-12-05
 - [A limitation of within-cube Rolle inequalities](<records/three-trinomial-cubes-within-cube-test.md>) · Public argument and exact arithmetic replay · 2026-11-29
 - [A limitation of mixed Rolle tests on one binomial pair](<records/three-trinomial-cubes-single-pair-test.md>) · Public argument and exact arithmetic replay · 2026-11-29
 
