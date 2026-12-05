@@ -1,6 +1,6 @@
 # Mathematics
 
-89 public records. Each title opens the statement, evidence and review history.
+90 public records. Each title opens the statement, evidence and review history.
 
 ## Closed attempt
 
@@ -95,6 +95,7 @@
 ## Replication
 
 - [Huber’s repeated subset-sum identity](<records/lts-a397551.md>) · Merged proof · 2026-11-29
+- [Formal replication of the 37-cell shell counterexample](<records/truncated-square-shell-replication.md>) · Separate Lean proof of the 37-cell witness and infinite-exterior connectivity. The exact minimum at 37 remains undetermined by the witness · 2026-11-28
 
 ## Research result
 
