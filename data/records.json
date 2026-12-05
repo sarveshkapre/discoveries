@@ -7132,25 +7132,45 @@
   {
     "id": "sensor-security-2014",
     "title": "Advanced Security Guard with PIR Sensor for Commercial and Residential Use",
-    "problem": "Can an embedded device combine motion and gas detection with remote alerts for homes and shops?",
-    "field": "Embedded systems",
+    "problem": "How can one controller monitor motion, smoke, gas and mains-fuse failure and alert a user remotely?",
     "domain": "Engineering",
-    "result": "Kapre and four coauthors described an eight-bit microcontroller system that combines sensors with a GSM modem for remote alerts.",
-    "kind": "Research result",
-    "status": "Published",
+    "field": "Embedded systems",
+    "kind": "Published engineering study",
     "date": "2014-11-05",
-    "method": null,
+    "result": "The authors described a P89V51RD2 microcontroller system integrating passive infrared motion sensing, gas and smoke sensing, fuse-failure detection and GSM text alerts. The paper also describes remote switching of appliances. The article documents the design. Field reliability and comparative detection accuracy remain unverified.",
+    "status": "Journal article, byline and later citations verified against the published documents",
+    "reviewNote": "The six-page archival PDF has SHA-256 3828ddfa0afe0c2d8b2c61a13241c5fa20de6c83f8efd7cb2ecad2f7a4ee984c. Three later papers cite the article in the references linked below.",
+    "method": "The 2014 byline credits Sarvesh Suhas Kapre, Saurabh Sahebrao Salunkhe, Rohan Manoj Thakkar, Akshay Prakash Pawar and Omkar Ashok Malusare, in that order. The paper appeared in the International Journal for Advance Research in Engineering and Technology, volume 2, issue XI, pages 29–34. The six-page copy matches the checksum in the Zenodo deposit.",
     "links": [
+      {
+        "label": "Original journal article in its archival deposit",
+        "url": "https://doi.org/10.5281/zenodo.22922"
+      },
+      {
+        "label": "DOI metadata and author list",
+        "url": "https://api.datacite.org/dois/10.5281/zenodo.22922"
+      },
+      {
+        "label": "2016 IJRITCC article, reference 2",
+        "url": "https://ijritcc.org/index.php/ijritcc/article/download/1846/1846/1821#page=4"
+      },
+      {
+        "label": "2019 TELKOMNIKA article, reference 11",
+        "url": "https://www.telkomnika.uad.ac.id/index.php/TELKOMNIKA/article/viewFile/13142/7101#page=6"
+      },
+      {
+        "label": "2020 AJER article, reference 14",
+        "url": "https://www.ajer.org/papers/Vol-9-issue-11/T0911128132.pdf#page=5"
+      },
       {
         "label": "Journal article",
         "url": "https://fs.unm.edu/AdvancedSecurityGuard.pdf"
-      },
-      {
-        "label": "DOI record",
-        "url": "https://doi.org/10.5281/zenodo.22922"
       }
     ],
-    "prs": []
+    "prs": [],
+    "aliases": [
+      "pir-gsm-security-2014"
+    ]
   },
   {
     "id": "atlas-answer-boundary",
@@ -7680,42 +7700,6 @@
       {
         "label": "Attribution and research scope",
         "url": "https://github.com/sarveshkapre/math-frontier/blob/42e00fe53cf3fe913a68736a12aa50dd92101227/README.md"
-      }
-    ],
-    "prs": []
-  },
-  {
-    "id": "pir-gsm-security-2014",
-    "title": "Advanced Security Guard with PIR Sensor for Commercial and Residential use",
-    "problem": "How can one controller monitor motion, smoke, gas and mains-fuse failure and alert a user remotely?",
-    "domain": "Engineering",
-    "field": "Embedded systems",
-    "kind": "Published engineering study",
-    "date": "2014-11-05",
-    "result": "The authors described a P89V51RD2 microcontroller system integrating passive infrared motion sensing, gas and smoke sensing, fuse-failure detection and GSM text alerts. The paper also describes remote switching of appliances. The article documents the design. Field reliability and comparative detection accuracy remain unverified.",
-    "status": "Journal article, byline and later citations verified against the published documents",
-    "reviewNote": "The six-page archival PDF has SHA-256 3828ddfa0afe0c2d8b2c61a13241c5fa20de6c83f8efd7cb2ecad2f7a4ee984c. Three later papers cite the article in the references linked below.",
-    "method": "The 2014 byline credits Sarvesh Suhas Kapre, Saurabh Sahebrao Salunkhe, Rohan Manoj Thakkar, Akshay Prakash Pawar and Omkar Ashok Malusare, in that order. The paper appeared in the International Journal for Advance Research in Engineering and Technology, volume 2, issue XI, pages 29–34. The six-page copy matches the checksum in the Zenodo deposit.",
-    "links": [
-      {
-        "label": "Original journal article in its archival deposit",
-        "url": "https://doi.org/10.5281/zenodo.22922"
-      },
-      {
-        "label": "DOI metadata and author list",
-        "url": "https://api.datacite.org/dois/10.5281/zenodo.22922"
-      },
-      {
-        "label": "2016 IJRITCC article, reference 2",
-        "url": "https://ijritcc.org/index.php/ijritcc/article/download/1846/1846/1821#page=4"
-      },
-      {
-        "label": "2019 TELKOMNIKA article, reference 11",
-        "url": "https://www.telkomnika.uad.ac.id/index.php/TELKOMNIKA/article/viewFile/13142/7101#page=6"
-      },
-      {
-        "label": "2020 AJER article, reference 14",
-        "url": "https://www.ajer.org/papers/Vol-9-issue-11/T0911128132.pdf#page=5"
       }
     ],
     "prs": []

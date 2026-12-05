@@ -1,6 +1,6 @@
 # Engineering
 
-15 public records. Each title opens the statement, evidence and review history.
+14 public records. Each title opens the statement, evidence and review history.
 
 ## Computational experiment
 
@@ -22,11 +22,7 @@
 
 ## Published engineering study
 
-- [Advanced Security Guard with PIR Sensor for Commercial and Residential use](<records/pir-gsm-security-2014.md>) · Journal article, byline and later citations verified against the published documents · 2014-11-05
-
-## Research result
-
-- [Advanced Security Guard with PIR Sensor for Commercial and Residential Use](<records/sensor-security-2014.md>) · Published · 2014-11-05
+- [Advanced Security Guard with PIR Sensor for Commercial and Residential Use](<records/sensor-security-2014.md>) · Journal article, byline and later citations verified against the published documents · 2014-11-05
 
 ## Software contribution
 

@@ -149,6 +149,23 @@ def render():
     by_id = {x["id"]: x for x in records}
     if len(by_id) != len(records):
         raise ValueError("Duplicate contribution ID")
+    # Two claims in the same paper can share a DOI. Match the claim title as well.
+    publication_titles = {}
+    reserved_ids = set(by_id)
+    for row in records:
+        title = " ".join(row["title"].casefold().split())
+        for item in row["links"]:
+            url = urlsplit(item["url"])
+            if url.hostname not in {"doi.org", "dx.doi.org"}:
+                continue
+            key = (title, url.path.rstrip("/").casefold())
+            previous = publication_titles.setdefault(key, row["id"])
+            if previous != row["id"]:
+                raise ValueError(f"Same title and DOI in {previous} and {row['id']}")
+        for alias in row.get("aliases", []):
+            if not BRANCH_SLUG.fullmatch(alias) or alias in reserved_ids:
+                raise ValueError(f"Invalid or duplicate former record ID: {alias}")
+            reserved_ids.add(alias)
     packages_by_record = defaultdict(list)
     outputs = {}
     for p in packages:
@@ -198,6 +215,10 @@ def render():
                 parts.append(link("Archived Lean files for "+ref, "../../"+archive[ref]["directory"]+"/"))
         parts += ["## Sources", "\n".join("- "+link(item["label"],item["url"]) for item in row["links"])]
         outputs[f"catalog/records/{rid}.md"] = "\n\n".join(parts)
+        for alias in row.get("aliases", []):
+            canonical = link("Current record, evidence and attribution", rid + ".md")
+            outputs[f"catalog/records/{alias}.md"] = f"# {row['title']}\n\n{canonical}."
+
     if by_pr.keys() != prmap.keys():
         raise ValueError("A community submission has no linked record")
     domains = defaultdict(list)
