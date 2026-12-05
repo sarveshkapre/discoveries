@@ -1,0 +1,41 @@
+December 5, 2026
+Upstream revision 42e00fe53cf3fe913a68736a12aa50dd92101227
+
+verify_two_pole_reduction.py
+All seven legal boundary equality patterns accounted for.
+Verified 7 H extensions (6 with <=4 colors; final one with 5).
+Verified all 7 U extensions with <=4 colors.
+Verified leaf recoloring for all local cases: {3: 144, 4: 1296, 5: 6400}
+
+review_checks.py
+{
+  "gap_witnesses_verified": 7,
+  "universal_witnesses_verified": 7,
+  "local_cases_checked_by_palette": {
+    "3": 96,
+    "4": 972,
+    "5": 5120
+  },
+  "six_color_local_obstruction": {
+    "first_allowed": [
+      2,
+      3
+    ],
+    "second_allowed": [
+      4,
+      5
+    ]
+  },
+  "global_counterexample_found": false
+}
+
+Independent enumeration
+boundary  H(four colors)  U(four colors)
+    0011              40               2
+    0012              20               3
+    0110               8              18
+    0112               4               9
+    0120               4               9
+    0122               4               4
+    0123               0               5
+H completions of 0123 with a fixed five-color palette: 4

@@ -1,6 +1,6 @@
 # Engineering
 
-9 public records. Each title opens the statement, evidence and review history.
+10 public records. Each title opens the statement, evidence and review history.
 
 ## Computational experiment
 
@@ -12,6 +12,10 @@
 - [Single-channel matrix and activation ablations](<records/atlas-deepseek-channel-gain.md>) · Published experiment · 2026-11-22
 - [Paired name scores and freely generated answers](<records/atlas-candidate-vs-free.md>) · Published experiment · 2026-11-22
 - [Answer formatting and next-token scores](<records/atlas-answer-boundary.md>) · Published experiment · 2026-11-22
+
+## Published engineering study
+
+- [Advanced Security Guard with PIR Sensor for Commercial and Residential use](<records/pir-gsm-security-2014.md>) · Journal article, byline and later citations verified against the published documents · 2014-11-05
 
 ## Research result
 

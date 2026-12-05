@@ -5964,26 +5964,26 @@
     "problem": "Can a ten-vertex fragment that sometimes forces a fifth color furnish a counterexample to the Lužar–Soták conjecture?",
     "field": "Graph theory",
     "domain": "Mathematics",
-    "result": "A boundary recoloring lemma permits a smaller replacement under the stated attachment conditions. This rules out one route to a counterexample. Priority is unresolved.",
+    "result": "Replacing the specified ten-internal-vertex fragment by K₃,₃ minus an edge preserves both arbitrary-palette and four-color 2-homogeneous colorability. The graph must be connected, simple and cubic, and the exact fragment must attach by just two edges. The replacement has four fewer vertices, so the fragment cannot occur this way in a minimum-order counterexample.",
     "kind": "Partial result",
-    "status": "Documented",
+    "status": "Written replacement proof and replayed finite checks",
     "date": "2026-11-26",
-    "method": "The repository credits AI assistance with formulation, computation, proof drafting and checking. Written proofs and Python certificate checks are available; independent review and Lean verification are unreported.",
+    "method": "Lužar and Soták posed the cubic coloring question. The Math Frontier project discloses AI assistance in exploration, proof drafting and checking. Its separately implemented review script was replayed. Historical priority and independent specialist review remain unresolved.",
     "links": [
       {
-        "label": "Original problem",
-        "url": "https://arxiv.org/abs/2511.02892"
+        "label": "Lužar–Soták, Problem 5.1",
+        "url": "https://arxiv.org/html/2511.02892v1#S5"
       },
       {
-        "label": "Research record",
+        "label": "November 26 proof and definitions",
         "url": "https://github.com/sarveshkapre/math-frontier/blob/42e00fe53cf3fe913a68736a12aa50dd92101227/problems/luzar-sotak-conjecture/theory/two_pole_reduction.md"
       },
       {
-        "label": "Certificate checks",
-        "url": "https://github.com/sarveshkapre/math-frontier/blob/42e00fe53cf3fe913a68736a12aa50dd92101227/problems/luzar-sotak-conjecture/verify_theorems.py"
+        "label": "Archived mathematical review",
+        "url": "https://github.com/sarveshkapre/math-frontier/blob/42e00fe53cf3fe913a68736a12aa50dd92101227/problems/luzar-sotak-conjecture/literature_review/reviewer_report.txt"
       },
       {
-        "label": "AI disclosure",
+        "label": "Attribution and research scope",
         "url": "https://github.com/sarveshkapre/math-frontier/blob/42e00fe53cf3fe913a68736a12aa50dd92101227/README.md"
       }
     ],
@@ -7567,6 +7567,135 @@
       {
         "label": "Published proof and checker",
         "url": "https://github.com/open-goat/pequalnp-proofs/discussions/27603#discussioncomment-19994394"
+      }
+    ],
+    "prs": []
+  },
+  {
+    "id": "cubic-boundary-leaf-recoloring",
+    "title": "Recoloring the leaves of a cubic fragment",
+    "domain": "Mathematics",
+    "field": "Graph theory",
+    "problem": "Can the four boundary vertices be made to repeat a color while the internal coloring stays fixed?",
+    "result": "For palettes of size three, four or five, every valid 2-homogeneous coloring of a finite simple fragment with two external leaves and all other vertices cubic can be recolored on the leaves alone so that the boundary uses at most three colors. Each leaf must have an internal neighbor. The internal neighbors may coincide.",
+    "kind": "Partial result",
+    "status": "Written proof and exhaustive local checks",
+    "method": "Lužar and Soták posed the cubic coloring question. The Math Frontier project discloses AI assistance in exploration, proof drafting and checking. Its separately implemented review script was replayed. Historical priority and independent specialist review remain unresolved.",
+    "date": "2026-11-26",
+    "links": [
+      {
+        "label": "Lužar–Soták, Problem 5.1",
+        "url": "https://arxiv.org/html/2511.02892v1#S5"
+      },
+      {
+        "label": "November 26 proof and definitions",
+        "url": "https://github.com/sarveshkapre/math-frontier/blob/42e00fe53cf3fe913a68736a12aa50dd92101227/problems/luzar-sotak-conjecture/theory/two_pole_reduction.md"
+      },
+      {
+        "label": "Archived mathematical review",
+        "url": "https://github.com/sarveshkapre/math-frontier/blob/42e00fe53cf3fe913a68736a12aa50dd92101227/problems/luzar-sotak-conjecture/literature_review/reviewer_report.txt"
+      },
+      {
+        "label": "Attribution and research scope",
+        "url": "https://github.com/sarveshkapre/math-frontier/blob/42e00fe53cf3fe913a68736a12aa50dd92101227/README.md"
+      }
+    ],
+    "prs": []
+  },
+  {
+    "id": "cubic-boundary-six-color-local",
+    "title": "A six-color obstruction to fixed-neighborhood recoloring",
+    "domain": "Mathematics",
+    "field": "Graph theory",
+    "problem": "Does the leaf-recoloring argument still follow solely from the fixed local colors when six colors are available?",
+    "result": "There are fixed local colors for which the two leaves have allowed sets {2,3} and {4,5} and the attachments have colors 0 and 1. Every leaf choice then gives four different boundary colors. The example addresses the local inference. Whether these data force four boundary colors in a complete graph is a separate question.",
+    "kind": "Counterexample to a local inference",
+    "status": "Explicit local configuration and exact replay",
+    "method": "Lužar and Soták posed the cubic coloring question. The Math Frontier project discloses AI assistance in exploration, proof drafting and checking. Its separately implemented review script was replayed. Historical priority and independent specialist review remain unresolved.",
+    "date": "2026-11-26",
+    "links": [
+      {
+        "label": "Lužar–Soták, Problem 5.1",
+        "url": "https://arxiv.org/html/2511.02892v1#S5"
+      },
+      {
+        "label": "November 26 proof and definitions",
+        "url": "https://github.com/sarveshkapre/math-frontier/blob/42e00fe53cf3fe913a68736a12aa50dd92101227/problems/luzar-sotak-conjecture/theory/two_pole_reduction.md"
+      },
+      {
+        "label": "Archived mathematical review",
+        "url": "https://github.com/sarveshkapre/math-frontier/blob/42e00fe53cf3fe913a68736a12aa50dd92101227/problems/luzar-sotak-conjecture/literature_review/reviewer_report.txt"
+      },
+      {
+        "label": "Attribution and research scope",
+        "url": "https://github.com/sarveshkapre/math-frontier/blob/42e00fe53cf3fe913a68736a12aa50dd92101227/README.md"
+      }
+    ],
+    "prs": []
+  },
+  {
+    "id": "cubic-fragment-fifth-color",
+    "title": "When the ten-vertex fragment requires a fifth color",
+    "domain": "Mathematics",
+    "field": "Graph theory",
+    "problem": "For which boundary equality patterns can the specified ten-internal-vertex fragment be extended with a palette of four?",
+    "result": "The six patterns with a repeated boundary color all extend. The all-distinct pattern needs five colors. With the four boundary colors fixed and named, exhaustive enumeration gives zero completions for a four-color palette and four for a five-color palette.",
+    "kind": "Finite classification",
+    "status": "Written proof and independently enumerated extension counts",
+    "method": "Lužar and Soták posed the cubic coloring question. The Math Frontier project discloses AI assistance in exploration, proof drafting and checking. Its separately implemented review script was replayed. Historical priority and independent specialist review remain unresolved.",
+    "date": "2026-11-26",
+    "links": [
+      {
+        "label": "Lužar–Soták, Problem 5.1",
+        "url": "https://arxiv.org/html/2511.02892v1#S5"
+      },
+      {
+        "label": "November 26 proof and definitions",
+        "url": "https://github.com/sarveshkapre/math-frontier/blob/42e00fe53cf3fe913a68736a12aa50dd92101227/problems/luzar-sotak-conjecture/theory/two_pole_reduction.md"
+      },
+      {
+        "label": "Archived mathematical review",
+        "url": "https://github.com/sarveshkapre/math-frontier/blob/42e00fe53cf3fe913a68736a12aa50dd92101227/problems/luzar-sotak-conjecture/literature_review/reviewer_report.txt"
+      },
+      {
+        "label": "Attribution and research scope",
+        "url": "https://github.com/sarveshkapre/math-frontier/blob/42e00fe53cf3fe913a68736a12aa50dd92101227/README.md"
+      }
+    ],
+    "prs": []
+  },
+  {
+    "id": "pir-gsm-security-2014",
+    "title": "Advanced Security Guard with PIR Sensor for Commercial and Residential use",
+    "problem": "How can one controller monitor motion, smoke, gas and mains-fuse failure and alert a user remotely?",
+    "domain": "Engineering",
+    "field": "Embedded systems",
+    "kind": "Published engineering study",
+    "date": "2014-11-05",
+    "result": "The authors described a P89V51RD2 microcontroller system integrating passive infrared motion sensing, gas and smoke sensing, fuse-failure detection and GSM text alerts. The paper also describes remote switching of appliances. The article documents the design. Field reliability and comparative detection accuracy remain unverified.",
+    "status": "Journal article, byline and later citations verified against the published documents",
+    "reviewNote": "The six-page archival PDF has SHA-256 3828ddfa0afe0c2d8b2c61a13241c5fa20de6c83f8efd7cb2ecad2f7a4ee984c. Three later papers cite the article in the references linked below.",
+    "method": "The 2014 byline credits Sarvesh Suhas Kapre, Saurabh Sahebrao Salunkhe, Rohan Manoj Thakkar, Akshay Prakash Pawar and Omkar Ashok Malusare, in that order. The paper appeared in the International Journal for Advance Research in Engineering and Technology, volume 2, issue XI, pages 29–34. The six-page copy matches the checksum in the Zenodo deposit.",
+    "links": [
+      {
+        "label": "Original journal article in its archival deposit",
+        "url": "https://doi.org/10.5281/zenodo.22922"
+      },
+      {
+        "label": "DOI metadata and author list",
+        "url": "https://api.datacite.org/dois/10.5281/zenodo.22922"
+      },
+      {
+        "label": "2016 IJRITCC article, reference 2",
+        "url": "https://ijritcc.org/index.php/ijritcc/article/download/1846/1846/1821#page=4"
+      },
+      {
+        "label": "2019 TELKOMNIKA article, reference 11",
+        "url": "https://www.telkomnika.uad.ac.id/index.php/TELKOMNIKA/article/viewFile/13142/7101#page=6"
+      },
+      {
+        "label": "2020 AJER article, reference 14",
+        "url": "https://www.ajer.org/papers/Vol-9-issue-11/T0911128132.pdf#page=5"
       }
     ],
     "prs": []
