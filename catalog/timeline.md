@@ -4,6 +4,7 @@ Dates follow the public contribution records. Pull-request opening and merge dat
 
 ## 2026-12-05
 
+- [The greedy digit stream of A081088](<records/oeis-a081088-growth.md>) · Formal proof of previously reported sequence properties
 - [Failure at seven of the iterated Duchon supercongruence](<records/oeis-a060941-iteration.md>) · Checked with Lean and exact rational arithmetic
 - [Csirmaz’s conjecture on perfect secret-sharing duality](<records/csirmaz-connected-perfect.md>) · Lean checked
 - [Rigidity of the binary dealer distribution](<records/circle-binary-dealer.md>) · Public argument under review

@@ -1,5 +1,29 @@
 [
   {
+    "id": "oeis-a081088-growth",
+    "title": "The greedy digit stream of A081088",
+    "problem": "What determines the reversed digits and their logarithmic growth ratio?",
+    "domain": "Mathematics",
+    "field": "Combinatorics and number theory",
+    "result": "The least admissible stream exists uniquely. Each digit divides the next, and the ratio of their logarithms tends to 1 + √2. An exact reciprocal product describes the remaining sum after each prefix.",
+    "kind": "Formalization",
+    "status": "Formal proof of previously reported sequence properties",
+    "date": "2026-12-05",
+    "method": "Hans Havermann and Paul D. Hanna introduced the sequence and reported its product formula and logarithmic limit in 2003. Sarvesh Kapre directed the AI-assisted derivation and Lean formalization.",
+    "links": [
+      {
+        "label": "Original question",
+        "url": "https://oeis.org/A081088"
+      },
+      {
+        "label": "Related denominator sequence",
+        "url": "https://oeis.org/A081090"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "The OEIS entry already records the limiting constant. This contribution supplies a derivation from the least-sequence definition and formal proofs. Independent specialist review has not been recorded."
+  },
+  {
     "id": "oeis-a060941-iteration",
     "title": "Failure at seven of the iterated Duchon supercongruence",
     "problem": "Does the supercongruence proposed for the iterates of the Duchon path numbers hold at every prime at least seven?",

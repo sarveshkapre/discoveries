@@ -1,0 +1,9 @@
+Lean 4.33.1 and Mathlib 0df444a360eaa60ab8c11dca51a86af692955474
+info: Growth.lean:134:0: 'ReversedFractions.havermann_hanna' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Growth.lean:135:0: 'ReversedFractions.havermann_hanna_for_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Growth.lean:136:0: 'ReversedFractions.eighth_and_ninth_lengths' depends on axioms: [propext]
+
+Kernel replay passed, individually: Greedy, Growth.
+The eighth term has 83 decimal digits and the ninth has 199.
+Matched 8 published terms and verified 16 greedy digits.
+A separate calculation from the strict inequality for the next digit gave the same eight terms and lengths.
