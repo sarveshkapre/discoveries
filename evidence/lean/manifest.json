@@ -648,7 +648,8 @@
     },
     {
       "claims": [
-        "lts-a374622"
+        "lts-a374622",
+        "mixed-chordal-multiring-order"
       ],
       "source_url": "https://github.com/lefttosolve2/open-math-agents/blob/cf2666d52b6a6453589e7d1d26e5a39fbade8183/proofs/oeis-a374622.lean",
       "repository": "lefttosolve2/open-math-agents",
