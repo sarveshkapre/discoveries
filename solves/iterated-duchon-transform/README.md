@@ -4,6 +4,8 @@ Peter Bala proposed repeating an exponential transform on the Duchon lattice-pat
 
 [Roberto Blanco Gómez](https://doi.org/10.5281/zenodo.23433600) proved the preceding family of supercongruences and listed these iterates among the open questions. The manuscript also gives a written carry argument for the earlier result. The formal companion proves the prime-level positive statement for the original Duchon sequence. The [earlier upstream Lean proof](https://github.com/lefttosolve2/open-math-agents/blob/973c49c2abf5de4a536630db442dc8499274564d/proofs/oeis-a060941.lean) addresses that prime-level statement. The counterexample concerns the distinct iteration formula.
 
+[Manuscript (PDF)](paper.pdf) · [TeX source](paper.tex) · [Verification results](verification.txt)
+
 ## Reproduce the result
 
 With Lean 4.33.1 installed, run the following in this directory. The manifest pins Mathlib and its dependencies. The Python checker uses only the standard library.

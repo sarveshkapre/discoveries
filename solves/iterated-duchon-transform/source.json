@@ -13,5 +13,9 @@
     "DuchonIteration",
     "DuchonBizley"
   ],
-  "upstream_statement": "https://github.com/lefttosolve2/open-math-agents/blob/973c49c2abf5de4a536630db442dc8499274564d/statements/oeis-a060941.lean"
+  "upstream_statement": "https://github.com/lefttosolve2/open-math-agents/blob/973c49c2abf5de4a536630db442dc8499274564d/statements/oeis-a060941.lean",
+  "paper": {
+    "version": "v1.0.0",
+    "sha256": "992cef34967738ee8c54e8f263d5d4b45a411cad59ea952896a3941e6b595928"
+  }
 }
