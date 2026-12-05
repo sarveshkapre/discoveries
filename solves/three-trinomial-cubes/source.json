@@ -1,0 +1,23 @@
+{
+  "slug": "three-trinomial-cubes",
+  "title": "Positive roots of sums of three trinomial cubes",
+  "records": [
+    "three-trinomial-cubes-three-strict-orders",
+    "three-trinomial-cubes-within-cube-test",
+    "three-trinomial-cubes-single-pair-test",
+    "three-trinomial-cubes-separated"
+  ],
+  "author": "Sarvesh Kapre",
+  "source": "https://github.com/open-goat/pequalnp-proofs/discussions/27603#discussioncomment-20156881",
+  "category": "Written proofs and exact computation",
+  "original_question": "https://github.com/NathanNT/pequalnp-proofs/blob/7899eeecc840bc735de49f344f83a2da5fad36dd/notes/note-sparse-root-bounds/paper/sparse-root-bounds.tex",
+  "archive": {
+    "url": "https://github.com/user-attachments/files/35905033/q3-three-orderings.zip",
+    "sha256": "9cd96b902406a431eb1e1140acd80247f6e3d9be9428359cf476a41ba7c1d010"
+  },
+  "witness_sources": [
+    "https://github.com/open-goat/pequalnp-proofs/discussions/27603#discussioncomment-19994175",
+    "https://github.com/open-goat/pequalnp-proofs/discussions/27603#discussioncomment-19994394"
+  ],
+  "verification": "Python integer and rational checks, with PARI/GP polynomial checks for the three orderings."
+}

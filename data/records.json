@@ -1031,7 +1031,7 @@
     "kind": "Computational result",
     "status": "Documented",
     "date": "2026-11-29",
-    "method": null,
+    "method": "Kapre supplied the finite enumeration and exact certificates. NathanNT subsequently reproduced all 110,904 signed patterns with separate C++ and Python programs, testing all 512 sign choices directly. The count applies to normalized span at most 24.",
     "links": [
       {
         "label": "Original questions",
@@ -1040,6 +1040,10 @@
       {
         "label": "Public computation",
         "url": "https://github.com/open-goat/pequalnp-proofs/discussions/27603#discussioncomment-20005460"
+      },
+      {
+        "label": "NathanNT’s independent reproduction",
+        "url": "https://github.com/open-goat/pequalnp-proofs/discussions/27603#discussioncomment-20008107"
       }
     ],
     "prs": []
@@ -7497,5 +7501,74 @@
     "prs": [
       "crypto-conjura/crypto-conjura.github.io#260"
     ]
+  },
+  {
+    "id": "three-trinomial-cubes-three-strict-orders",
+    "title": "Three exponent orderings with at most 27 positive roots",
+    "problem": "For which exponent orderings does the span-24 bound persist when the gaps between exponents can grow arbitrarily?",
+    "result": "A nonzero sum of three cubed real trinomials has at most 27 positive roots, counted with multiplicity, whenever its 30 labeled expanded powers have the same strict order as one of the three representatives listed in the proof package. There is no span restriction within those orders. The global bound is 28, and attainability is open.",
+    "field": "Real algebraic geometry",
+    "domain": "Mathematics",
+    "kind": "Partial result",
+    "status": "Public argument and exact arithmetic replay",
+    "date": "2026-12-05",
+    "method": "Kapre posted the three proofs in response to NathanNT’s question. Each proof combines two inequalities obtained by Rolle’s theorem and proves a strict inequality in the exponent gaps. The Python and PARI/GP checkers verify the polynomial comparisons. NathanNT independently reproduced the earlier finite scan.",
+    "links": [
+      {
+        "label": "Original questions",
+        "url": "https://github.com/NathanNT/pequalnp-proofs/blob/7899eeecc840bc735de49f344f83a2da5fad36dd/notes/note-sparse-root-bounds/paper/sparse-root-bounds.tex"
+      },
+      {
+        "label": "Published proof and checker",
+        "url": "https://github.com/open-goat/pequalnp-proofs/discussions/27603#discussioncomment-20156881"
+      }
+    ],
+    "prs": []
+  },
+  {
+    "id": "three-trinomial-cubes-within-cube-test",
+    "title": "A limitation of within-cube Rolle inequalities",
+    "problem": "Do the weighted Rolle inequalities on triples from individual cubes suffice to rule out 28 positive roots in every admissible layout?",
+    "result": "For supports (0,9,210), (78,255,256), (103,188,193), there is a single rational choice of coefficient magnitudes satisfying all 108 eligible within-cube inequalities for the specified signs. Three cross-cube inequalities together exclude 28 positive roots for that signed layout.",
+    "field": "Real algebraic geometry",
+    "domain": "Mathematics",
+    "kind": "Counterexample",
+    "status": "Public argument and exact arithmetic replay",
+    "date": "2026-11-29",
+    "method": "Kapre’s posted checker uses the same coefficient magnitudes for every within-cube test and cancels all nine coefficient variables in the cross-cube contradiction. This concerns a proposed method of proof.",
+    "links": [
+      {
+        "label": "Original questions",
+        "url": "https://github.com/NathanNT/pequalnp-proofs/blob/7899eeecc840bc735de49f344f83a2da5fad36dd/notes/note-sparse-root-bounds/paper/sparse-root-bounds.tex"
+      },
+      {
+        "label": "Published proof and checker",
+        "url": "https://github.com/open-goat/pequalnp-proofs/discussions/27603#discussioncomment-19994175"
+      }
+    ],
+    "prs": []
+  },
+  {
+    "id": "three-trinomial-cubes-single-pair-test",
+    "title": "A limitation of mixed Rolle tests on one binomial pair",
+    "problem": "Must some single pair of binomial subexpressions from different cubes have infeasible mixed Rolle inequalities in every layout excluded by the combined tests?",
+    "result": "For supports (0,248,261), (40,48,135), (68,70,80) and the specified signs, each of 27 binomial pairs separately admits coefficient magnitudes satisfying all of its mixed inequalities. The witnesses may differ by pair. Two within-cube inequalities exclude 28 positive roots for the layout.",
+    "field": "Real algebraic geometry",
+    "domain": "Mathematics",
+    "kind": "Counterexample",
+    "status": "Public argument and exact arithmetic replay",
+    "date": "2026-11-29",
+    "method": "Kapre posted 27 rational witnesses. The exact replay checks 336 mixed inequalities and verifies the within-cube contradiction. Simultaneous feasibility of all pairs with one shared assignment is a different condition.",
+    "links": [
+      {
+        "label": "Original questions",
+        "url": "https://github.com/NathanNT/pequalnp-proofs/blob/7899eeecc840bc735de49f344f83a2da5fad36dd/notes/note-sparse-root-bounds/paper/sparse-root-bounds.tex"
+      },
+      {
+        "label": "Published proof and checker",
+        "url": "https://github.com/open-goat/pequalnp-proofs/discussions/27603#discussioncomment-19994394"
+      }
+    ],
+    "prs": []
   }
 ]

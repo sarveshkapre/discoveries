@@ -1,0 +1,39 @@
+verify_first_order.py
+512 sign assignments checked; masks 233 and 278 have 28 changes.
+Both projections alternate and their coefficient weights cancel.
+Same strict order with A < 1 verified by exact fractions.
+Both selected-cube height comparisons hold for every T > 3.
+L2 > 1: 799 positive coefficients, zero negative (before cancellation).
+L1 times L2 > 1: 3014 positive coefficients, zero negative (before cancellation).
+verify_second_order.py
+30 distinct powers; order comparisons, coefficient cancellation, and both signs checked.
+Lower bound for B > 1: 1419 positive coefficients and zero negative before cancellation.
+Lower bound for A times B > 1: 5324 positive coefficients and zero negative before cancellation.
+verify_third_order.py
+512 sign assignments checked; both 28-change assignments have alternating projections.
+selected cube, ratio 1: 455 positive coefficients, zero negative.
+selected cube, ratio 2: 455 positive coefficients, zero negative.
+other cube, ratio 1: 8545 positive coefficients, zero negative.
+other cube, ratio 2: 8545 positive coefficients, zero negative.
+Both height ratios exceed 1 throughout the strict ordering.
+check_same_cube.py
+Separated-family bound, 108 same-cube checks, and cross-cube contradiction passed.
+check_single_pair.py
+The original three inequalities hold for 0 < epsilon <= 2^-32.
+The alternate product is below 2^-350 for every 0 < epsilon <= 4.
+The same alternate triples also exclude the 29-power endpoint.
+Verified 336 mixed inequalities across all 27 separately feasible subcube pairs.
+Two same-cube inequalities still exclude this layout.
+verify_first_order.gp
+[[799, 0], [617, 0]]
+[[944, 0], [756, 0]]
+PASS: both rational lower bounds are strictly greater than one.
+verify_second_order.gp
+[[934, 0], [806, 0]]
+[[930, 0], [860, 0]]
+PASS: B > 1 and A*B > 1 throughout the strict order.
+verify_third_order.gp
+[455, 0]
+[455, 0]
+[8545, 0]
+[8545, 0]
