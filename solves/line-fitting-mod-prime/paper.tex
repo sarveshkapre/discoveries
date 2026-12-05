@@ -1,0 +1,60 @@
+\documentclass{aicr-solution}
+\runninghead{DISTANCE FROM LINES}
+\hypersetup{pdftitle={Integer and rational lines under reduction modulo a prime},
+  pdfauthor={Sarvesh Kapre and OpenAI Codex}}
+\begin{document}
+\cjkicker{AICR \textperiodcentered{} REFUTATION 0074}
+\cjtitle{Integer and rational lines under reduction modulo a prime}
+\cjresolves{The corrected conjecture fails already at $n=2$ with deterministic
+$f$, including if signed integer coefficients are allowed.}
+
+\paragraph{A two-point witness.}
+Take $\mathcal S=\{0,2\}$ and $f(x)=1+\lfloor x/2\rfloor$ on
+$\{0,1,2\}$. An integer line through the evaluated points would satisfy
+$b=1$ and $2a=1$. The constant line $y=1$ agrees at one point, so
+$\alpha=1/2$. For every odd prime, take $b=1$ and the residue
+$a=2^{-1}\pmod p$. These coefficients agree at both points, so
+$\widehat\alpha_\kappa=0$ for all $\kappa\ge3$. Consequently the
+corrected gap stays at least $1/2$ for fixed $n=2$, which lies in
+the conjectured domain for every sufficiently large $\kappa$.
+
+\paragraph{Exact gap for nonnegative integer coefficients.}
+Suppose every prime being averaged exceeds $n\ge1$. For any nonempty
+$\mathcal S$, put $w=\max_{x\in\mathcal S,\ 0\le y\le n}
+\Pr[f(x)=y]$. A constant integer line has agreement at least
+$w/|\mathcal S|$. As the residues of $0,\ldots,n$ are distinct, each
+modular line has agreement at most $w$. The improvement is therefore
+at most $w(1-1/|\mathcal S|)\le1-1/(n+1)$, even for randomized $f$.
+Take $\mathcal S=\{0,\ldots,n\}$ and $f(x)=n-x$. A nonnegative-slope
+integer line agrees at at most one point, and the constant line $y=n$
+attains one. The modular slope $-1$ and intercept $n$ agree everywhere.
+The exact worst-case gap is thus $1-1/(n+1)$.
+
+\paragraph{Rational coefficients.}
+If rational coefficients are allowed, the optimum agreement equals the
+modular optimum for each prime $p>n^2$ with $n\ge1$. For three grid
+points with $x_1<x_2<x_3$, the collinearity determinant is
+\[
+(x_2-x_1)y_3+(x_3-x_2)y_1-(x_3-x_1)y_2.
+\]
+Its first two terms sum to a value in $[0,n(x_3-x_1)]$, as does the
+quantity subtracted. Its absolute value is at most $n^2$. Therefore
+collinearity modulo $p$ among distinct abscissas implies rational
+collinearity. A modular line meeting at least two grid points agrees
+with their rational line on the full set of matched grid points.
+Distinct grid points at the same abscissa cannot both match. A line
+meeting just one grid point can be replaced by a constant line.
+Conversely, any rational line meeting at least two grid points has
+slope and intercept with denominators dividing a nonzero abscissa
+difference of size at most $n$. Its reduction agrees wherever the
+rational line agrees. These maps preserve the corresponding agreements
+with any nonnegative weights $\Pr[f(x)=y]$, so they compare the two
+maxima also for randomized functions.
+
+\medskip
+\noindent The integer conjecture is Conjecture 5.37 of Doerner, Haitner,
+Ishai and Makriyannis,
+\href{https://eprint.iacr.org/2025/1722}{\emph{From OT to OLE with
+Subquadratic Communication}}. The result uses the corrected sign
+$\alpha-\widehat\alpha_\kappa$ recorded by AICR.
+\end{document}

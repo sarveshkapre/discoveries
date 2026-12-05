@@ -109,7 +109,7 @@ Dates follow the public contribution records. Pull-request opening and merge dat
 - [Explicit constants for jumps in Boolean-terminal martingales](<records/crypto-0030.md>) · Under review
 - [An online threshold for hypergrid contraction](<records/crypto-0094.md>) · Under review
 - [Level-optimal trees beyond disjunctive search](<records/crypto-0016.md>) · Under review
-- [Integer-line fitting modulo a prime](<records/crypto-0074.md>) · Under review
+- [Integer-line fitting modulo a prime](<records/crypto-0074.md>) · Lean-verified; community submission open
 - [A linear gap for best-first search trees](<records/crypto-0015.md>) · Under review
 - [Distance of expand–accumulate codes over finite rings](<records/crypto-0086.md>) · Under review
 - [Growing groups in systematic quasi-abelian codes](<records/crypto-0105.md>) · Under review
