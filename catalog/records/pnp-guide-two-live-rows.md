@@ -8,7 +8,7 @@ Circuit complexity · 2026-11-26 · Partial result
 
 **Verification.** Documented.
 
-**Method and credit.** The author identifies Codex as assisting with this public contribution. The linked sources describe the proof and its checks.
+**Method and credit.** Kapre used Codex to test a 28-gate layout against the grid proposed by Amritpal Nijjar. It rejected all 153 maximal negative inputs and missed three of the 24 required pairs. A 29-gate reference passed all 177 tests. Nijjar’s edit recovered two of the three pairs. The two-live-row lower bound concerns a class of possible repairs.
 
 ## Sources
 
@@ -22,3 +22,5 @@ Circuit complexity · 2026-11-26 · Partial result
 - [Related result](<https://github.com/open-goat/pequalnp-proofs/discussions/22682#discussioncomment-19909709>)
 - [Lean proof](<https://github.com/sarveshkapre/pequalnp-proofs/blob/6309e7c129f4f3e95affe3f853e322450e8bcdf1/research/L-meta-8277/L_meta_8277_side_witness.lean>)
 - [Replay](<https://github.com/sarveshkapre/pequalnp-proofs/blob/6309e7c129f4f3e95affe3f853e322450e8bcdf1/research/L-meta-8277/README.md#which-internal-gates-must-turn-on>)
+- [Original near miss and reference layout](<https://github.com/open-goat/pequalnp-proofs/discussions/21642#discussioncomment-19905957>)
+- [Grid circuits at the tested revision](<https://github.com/sarveshkapre/pequalnp-proofs/tree/57390b5251bba2f7382843c0d8d0fdb61f2f3e2c/research/L-meta-8277>)
