@@ -4,6 +4,12 @@ Paul D. Hanna observed that the terms of [OEIS A396846](https://oeis.org/A396846
 
 After normalization, the terms increase from index two. The two end terms of the coefficient recurrence supply most of each new term. Bounds on the intervening binomial weights and an exact calculation at index 64 give an upper bound valid at every subsequent index. Monotone convergence then gives the limit.
 
+## Companion note: two congruences modulo three
+
+The [note (TeX)](paper.tex) proves Hanna’s mod-three conjectures for A396846 and [A397245](https://oeis.org/A397245). The first sequence is 1 at powers of three and 0 elsewhere. A397245 is 2 exactly when the index plus two is a sum of distinct powers of three. [Congruences.lean](Congruences.lean) verifies both stated conjectures for the original integer recurrence, with no index bound. The note also classifies when A397245 is 0 or 1. The [finite checker](check_congruences.py) checks the full classifications through 4,096; it is not used by either Lean proof.
+
+The previously formalized mod-eight result is due to [TrureTuring](https://www.trureturing.org/research/oeis-a396846-logarithmic-quarter-normalization-mod-eight/) and is not claimed here.
+
 ## Replay the proof
 
 The package pins Lean 4.33.1 and Mathlib revision `0df444a360eaa60ab8c11dca51a86af692955474`. From this directory run
@@ -11,10 +17,11 @@ The package pins Lean 4.33.1 and Mathlib revision `0df444a360eaa60ab8c11dca51a86
 ```sh
 lake exe cache get
 lake build
-for module in Source Weights Convergence FactorialLimit GeneratingSeries; do
+for module in Source Weights Convergence FactorialLimit GeneratingSeries Congruences; do
   lake env leanchecker "$module" || exit 1
 done
 python3 -IB check.py
+python3 -IB check_congruences.py
 ```
 
 [GeneratingSeries.lean](GeneratingSeries.lean) connects the formal logarithm to the coefficient recurrence. [FactorialLimit.lean](FactorialLimit.lean) proves positive convergence for that recurrence. The final declaration is `HannaFactorial.hanna_factorial_limit_original`. Both limit theorems use `propext`, `Classical.choice` and `Quot.sound`.
