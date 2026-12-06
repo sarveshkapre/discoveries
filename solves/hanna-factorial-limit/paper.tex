@@ -1,0 +1,70 @@
+\documentclass[10pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,hyperref}
+\newtheorem{theorem}{Theorem}
+\title{Two modulo-three classifications for Hanna's logarithmic recurrence}
+\author{Sarvesh Kapre\\Independent researcher}
+\date{December 5, 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+We prove Paul D.~Hanna's modulo-three conjectures for OEIS A396846 and its companion A397245. For the first sequence, the nonzero residues occur exactly at powers of three. For the second, shifting the index by two yields a classification in terms of one or two powers of three. Both statements follow from a division-free formal-power-series identity.
+\end{abstract}
+
+Write \(a_n\) and \(b_n\) for A396846 and A397245, respectively, and set
+\(A(x)=\sum_{n\ge0}a_nx^n\) and \(B(x)=\sum_{n\ge0}b_nx^n\), with
+\(a_0=0\) and \(a_1=b_0=b_1=1\). Hanna's defining logarithm gives \(xB'=AB\)
+in characteristic zero, together with \(b_n=4na_n/(4n^2-1)\) for \(n\ge2\).
+There is no need to reduce this quotient modulo three. Instead put
+\[
+ S_n=\sum_{j=1}^{n-1}b_j a_{n-j},\qquad
+ a_n=(4n^2-1)S_n,\qquad b_n=4nS_n \quad(n\ge2).
+\]
+Indeed, coefficient comparison gives \(nb_n=a_n+S_n\), and substitution
+gives these integer formulas. Conversely they imply the differentiated identity
+coefficient by coefficient, including at indices zero and one. In particular
+\(xB'=AB\) is an identity over the integers before reduction.
+
+\begin{theorem}
+For every \(n\ge1\), \(a_n\equiv1\pmod3\) when \(n\) is a power of three, and
+\(a_n\equiv0\pmod3\) otherwise.
+For every \(n\ge0\), \(b_n\equiv2\pmod3\) precisely when \(n+2\) is a sum
+of two distinct powers of three. The residue is \(1\) if \(n+2\) is a
+power of three or twice a power of three; it is \(0\) otherwise.
+\end{theorem}
+
+\begin{proof}
+Work in \(\mathbb F_3[[x]]\) and put \(t=x^3\). The recurrence gives
+\(A=x+C(t)\) and \(B=1+xU(t)+x^2V(t)\) for series \(C,U,V\), with \(C(0)=0\).
+For \(m\ge1\), only the summand \(b_{3m-1}a_1\) can contribute to \(S_{3m}\):
+any other nonzero \(a\)-index must be divisible by three, which forces
+the positive \(b\)-index to be divisible by three. Thus \(C=-tV\).
+The coefficients in the residue classes \(1\) and \(2\) modulo three in
+\(xB'=AB\) give
+\[
+ U(1+tV)=1,\qquad U=tV^2-V.
+\]
+Eliminating \(U\) gives \(t^2V^3-V=1\), or \(C=t+C^3\). Cubing in characteristic
+three replaces \(t\) by \(t^3\), so coefficient comparison determines
+\(C=\sum_{r\ge0}t^{3^r}\), and therefore \(A=\sum_{r\ge0}x^{3^r}\).
+This proves the first claim.
+
+The same equations give \(V=-C/t\) and \(U=(C+C^2)/t\), where the quotients
+denote shifts of series with zero constant coefficient. Substituting into
+\(B\) gives \(x^2 B=A+A^2-x\). For \(n\ge0\), take the coefficient of \(x^{n+2}\).
+The support of \(A\) is the set of powers of three. The square has one
+ordered representation for twice a power, and two for a sum of distinct
+powers. These cases and the support of \(A\) are disjoint by uniqueness of
+ternary expansion.
+\end{proof}
+
+\paragraph{Relation to earlier work.}
+The positive factorial limit is established separately in the
+\href{https://github.com/sarveshkapre/discoveries/pull/20}{public Lean package}.
+The mod-eight congruence for A396846 has an independent
+\href{https://www.trureturing.org/research/oeis-a396846-logarithmic-quarter-normalization-mod-eight/}{TrureTuring formalization}
+whose scope explicitly excludes the mod-three conjecture. The original
+questions are in \href{https://oeis.org/A396846}{OEIS A396846} and
+\href{https://oeis.org/A397245}{OEIS A397245}.
+paragraph{Contributions.} This is independent research. Sarvesh Kapre directed the investigation; OpenAI models assisted with derivation, formalization and computational checking.
+\end{document}
