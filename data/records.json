@@ -8073,6 +8073,44 @@
     "prs": []
   },
   {
+    "id": "oeis-a396846-mod-three",
+    "title": "Hanna’s mod-three conjecture for A396846",
+    "problem": "Are the coefficients 1 modulo 3 exactly at powers of 3, and zero otherwise?",
+    "domain": "Mathematics",
+    "field": "Combinatorics and number theory",
+    "result": "For every positive n, a(n) is 1 modulo 3 if n is a power of 3, and 0 otherwise.",
+    "kind": "Formal proof",
+    "status": "Lean kernel replay and independent finite regression check",
+    "date": "2026-12-05",
+    "method": "Use the integer coefficient recurrence, formal series in characteristic three, and uniqueness of sums of two ordered powers of three. Sarvesh Kapre directed the research; OpenAI models assisted.",
+    "links": [
+      {
+        "label": "Original OEIS conjecture by Paul D. Hanna",
+        "url": "https://oeis.org/A396846"
+      }
+    ],
+    "prs": []
+  },
+  {
+    "id": "oeis-a397245-mod-three",
+    "title": "Hanna’s mod-three conjecture for A397245",
+    "problem": "Is the coefficient 2 modulo 3 exactly when its index plus 2 is a sum of two distinct powers of 3?",
+    "domain": "Mathematics",
+    "field": "Combinatorics and number theory",
+    "result": "For every n ≥ 0, b(n) is 2 modulo 3 if and only if n + 2 is a sum of two distinct powers of 3. The written note also classifies the other two residues.",
+    "kind": "Formal proof",
+    "status": "Lean kernel replay and independent finite regression check",
+    "date": "2026-12-05",
+    "method": "Use the integer coefficient recurrence, formal series in characteristic three, and uniqueness of sums of two ordered powers of three. Sarvesh Kapre directed the research; OpenAI models assisted.",
+    "links": [
+      {
+        "label": "Original OEIS conjecture by Paul D. Hanna",
+        "url": "https://oeis.org/A397245"
+      }
+    ],
+    "prs": []
+  },
+  {
     "id": "riffle-32-all-fields-93",
     "title": "At least 93 terms for two-block riffle rank on 32 symbols",
     "domain": "Complexity",
