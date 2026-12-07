@@ -4,6 +4,12 @@ For every starting value `k > 2`, the initialized greedy row is not periodic fro
 
 The proof rules out a late copy of the startup block `k, k+1, …, 2k`. Assuming such a copy forces incompatible values at one earlier position. The proof handles odd `k`, even `k ≥ 6`, and `k = 4`.
 
+The stronger theorem `catalog_mismatch_on_startup` gives a witness `t ≤ k` for **every** positive shift, not just shifts aligned to the eventual tail. Equivalently, the opening block occurs only at index zero. The first-symbol clock confines any earlier candidate copy to the first four positive multiples of `k + 1`; the gap rule excludes them.
+
+## Prior work
+
+The positive-preperiod conclusion already follows from [Tyler B. Hughes’s December 1 preprint](https://mathdiscoveries.org/results/self-banning-rows-opening-run-departure) and its [December 3 Lean record](https://delphi.science/r/palomar/PALOMAR-2026-12-03-000038). Hughes identifies the exact mismatch at aligned starts of the periodic tail. A sufficiently large common multiple of any hypothetical pure period and the tail period would be one of those starts. This package gives a direct proof and checks arbitrary positive shifts; it makes no priority claim.
+
 ## Replay
 
 With [Elan](https://lean-lang.org/install/) installed, run these from this directory:

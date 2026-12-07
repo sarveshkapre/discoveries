@@ -214,7 +214,106 @@ theorem positive_preperiod (k : ℕ) (hk : 2 < k) (r : ℕ → ℕ) (hr : IsRow 
   apply hne
   rw [Nat.add_comm, translate_period hperiod, startup_ramp hr i hi]
 
+private theorem clock_dvd (hr : IsRow k r) (hk : 2 < k) (c : ℕ) (hc : r c = k) :
+    (k + 1) ∣ c := by
+  induction c using Nat.strong_induction_on with
+  | h c ih =>
+    by_cases hz : c = 0
+    · simp [hz]
+    have hh := gap hr (show 0 < c by omega) (hr.1.trans hc.symm)
+    have hprev := clock_predecessor hr (show 0 < k by omega) (show 1 < c by omega) hc
+    obtain ⟨m, hm⟩ := ih (c - 1 - k) (by omega) hprev
+    refine ⟨m + 1, ?_⟩
+    rw [Nat.mul_succ]
+    omega
+
+/-- Every strictly positive shift breaks the initial ascending ramp at some index at most k. -/
+theorem startup_ramp_unique (k : ℕ) (hk : 2 < k) (r : ℕ → ℕ) (hr : IsRow k r)
+    (c : ℕ) (hc : 0 < c) : ∃ i ≤ k, r (c + i) ≠ k + i := by
+  by_cases hl : 4 * k + 8 ≤ c
+  · exact startup_ramp_no_late_copy k hk r hr c hl
+  by_contra! hcopy
+  have hc₀ : r c = k := by simpa using hcopy 0 (by omega)
+  obtain ⟨m, hm⟩ := clock_dvd hr hk c hc₀
+  have hm₀ : 0 < m := by
+    by_contra! hh
+    have hh' : m = 0 := by omega
+    simp [hh'] at hm
+    omega
+  have hm₄ : m ≤ 4 := by
+    by_contra! hh
+    have hle := Nat.mul_le_mul_left (k + 1) (show 5 ≤ m by omega)
+    rw [← hm] at hle
+    omega
+  have hlarge (s : ℕ) (hlo : c - k ≤ s) (hhi : s < c) : 2 * k < r s := by
+    have hs := lower hr s
+    by_contra! hn
+    let j := r s - k
+    have hj : j ≤ k := by omega
+    have he := hcopy j hj
+    have hgap := gap hr (show s < c + j by omega) (show r s = r (c + j) by omega)
+    omega
+  have htwo (hcc : 2 * k + 2 < c) (i : ℕ) (hi : i < k) :
+      r (c - 2 * (k + 1 + i)) = k + i := by
+    have ha := descending hr (by omega) hcc hcopy i hi.le
+    have hb := descending hr (by omega) hcc hcopy (i + 1) (by omega)
+    have he : c - (k + 1) - i - 1 = c - (k + 1) - (i + 1) := by omega
+    have hf := predecessor hr (show 1 < c - (k + 1) - i by omega)
+      ha (by rw [he, hb]; omega)
+    have he' : c - (k + 1) - i - 1 - (k + i) = c - 2 * (k + 1 + i) := by omega
+    rwa [he'] at hf
+  interval_cases m
+  · simp at hm
+    have h1 := startup_ramp hr 1 (by omega)
+    have h2 := hcopy 1 (by omega)
+    have hg := gap hr (show 1 < c + 1 by omega) (h1.trans h2.symm)
+    omega
+  · have he : c = 2 * (k + 1) := by simpa [Nat.mul_comm] using hm
+    obtain ⟨s, hs, hv, hb⟩ := blocker hr (show 0 < c - 1 by omega)
+      (show k ≤ k + 1 by omega) (show k + 1 < r (c - 1) by
+        have hh := hlarge (c - 1) (by omega) (by omega)
+        omega)
+    have hsu : s ≤ k + 1 := by
+      by_contra! hh
+      have h := hlarge s (by omega) (by omega)
+      omega
+    have hsk : s = k ∨ s = k + 1 := by omega
+    rcases hsk with h | h
+    · rw [h, startup_ramp hr k (by omega)] at hv
+      omega
+    · have hp := clock_predecessor hr (show 0 < k by omega) (show 1 < c by omega) hc₀
+      rw [show c - 1 - k = k + 1 by omega] at hp
+      rw [h, hp] at hv
+      omega
+  · have he : c = 3 * (k + 1) := by simpa [Nat.mul_comm] using hm
+    have hh := htwo (by omega) 1 (by omega)
+    rw [show c - 2 * (k + 1 + 1) = k - 1 by omega, startup_ramp hr _ (by omega)] at hh
+    omega
+  · have he : c = 4 * (k + 1) := by simpa [Nat.mul_comm] using hm
+    by_cases hodd : k % 2 = 1
+    · let i := (k + 1) / 2
+      have hh := htwo (by omega) i (by omega)
+      have hp : r (k + 1) = k := by
+        have h := clock_predecessor hr (show 0 < k by omega) (show 1 < c by omega) hc₀
+        have h' := clock_predecessor hr (show 0 < k by omega)
+          (show 1 < c - 1 - k by omega) h
+        have h'' := clock_predecessor hr (show 0 < k by omega)
+          (show 1 < c - 1 - k - 1 - k by omega) h'
+        rwa [show c - 1 - k - 1 - k - 1 - k = k + 1 by omega] at h''
+      rw [show c - 2 * (k + 1 + i) = k + 1 by omega, hp] at hh
+      omega
+    · have hh := htwo (by omega) (k - 1) (by omega)
+      rw [show c - 2 * (k + 1 + (k - 1)) = 4 by omega,
+        startup_ramp hr 4 (by omega)] at hh
+      omega
+
+theorem mismatch_on_startup (k : ℕ) (hk : 2 < k) (r : ℕ → ℕ) (hr : IsRow k r)
+    (p : ℕ) (hp : 0 < p) : ∃ t ≤ k, r (t + p) ≠ r t := by
+  obtain ⟨i, hi, h⟩ := startup_ramp_unique k hk r hr p hp
+  exact ⟨i, hi, by rwa [Nat.add_comm, startup_ramp hr i hi]⟩
+
 end A398589
 
 #print axioms A398589.startup_ramp_no_late_copy
 #print axioms A398589.positive_preperiod
+#print axioms A398589.mismatch_on_startup
