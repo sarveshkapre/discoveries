@@ -2,6 +2,10 @@
 
 Dates follow the public contribution records. Pull-request opening and merge dates are available in the [submission index](submissions.md).
 
+## 2026-12-07
+
+- [Modulo-three generating series for OEIS A397244](<records/oeis-a397244-mod-three.md>) · Lean checked
+
 ## 2026-12-05
 
 - [The greedy digit stream of A081088](<records/oeis-a081088-growth.md>) · Formal proof of previously reported sequence properties
