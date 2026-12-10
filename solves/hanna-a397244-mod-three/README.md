@@ -12,6 +12,11 @@ The identity determines all residues: each new coefficient uses only earlier
 ones through the reciprocal. This is not the separate parity conjecture in
 the OEIS entry, and no claim of priority is made.
 
+If an index contains `111` in base three, its coefficient is also divisible
+by three. More precisely, for any `k, m ≥ 0` and `0 ≤ lo < 3^k`, the index
+`lo + 3^k (13 + 27m)` has zero residue. Taking `m = 0` gives a run of
+`3^k` consecutive multiples of three starting at index `13 · 3^k`.
+
 ## Proof and replay
 
 [HannaMod3.lean](HannaMod3.lean) proves `HannaMod3.hanna_mod_three` from the
@@ -31,12 +36,15 @@ python3 independent.py
 ```
 
 Lean 4.33.1 and pinned Mathlib checked the identity and
-`HannaMod3.hanna_off_multiples`. Both use only `propext`,
+`HannaMod3.hanna_off_multiples`. These use only `propext`,
 `Classical.choice` and `Quot.sound`. The Python checks are separate:
 the ten-state calculator agrees with the reciprocal recurrence through
 index 4,096 and with the directly solved defining diagonal through index
 300. It also matches Hanna’s published terms through index 400. All 30 transitions are also derived in two ways. The table itself
-is not formalized in Lean.
+is not formalized in Lean. The separate theorem `HannaMod3.hanna_ternary_111`
+uses six series closed under digit sections (and their linear combinations).
+Three successive digit-one sections annihilate them, and lower digits
+preserve the simultaneous vanishing condition.
 
 Hanna introduced the sequence and defining equation. See TrureTuring's
 [separate parity result](https://the-omega-institute.github.io/trureturing-mdbook/Problems/oeis-a397244-quadratic-power-diagonal-fibbinary-parity.html)

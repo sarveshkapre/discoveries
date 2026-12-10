@@ -337,4 +337,165 @@ theorem hanna_off_multiples (a : PowerSeries ℤ)
   simp [show n ≠ 0 by omega, show n ≠ 1 by omega]
 
 #print axioms hanna_off_multiples
+
+private noncomputable def tin (a b c : R) : R := E a + x * E b + x^2 * E c
+
+private theorem ctin (a b c : R) (m d : ℕ) (hd : d < 3) :
+    coeff (3*m+d) (tin a b c) = if d=0 then coeff m a else
+      if d=1 then coeff m b else coeff m c := by
+  have h1 := coeff_shift b m d 1 hd (by decide)
+  rw [pow_one] at h1
+  unfold tin
+  rw [map_add,map_add,coeff_e _ _ _ hd,h1,coeff_shift _ _ _ 2 hd (by decide)]
+  have hh : d=0 ∨ d=1 ∨ d=2 := by omega
+  rcases hh with rfl | rfl | rfl <;> simp
+
+private noncomputable def U : R := x*reciprocal^2
+private noncomputable def V : R := x^2*reciprocal^3
+private noncomputable def A : R := reciprocal-U+V
+private noncomputable def B : R := -reciprocal-U
+
+private theorem tin_one : (1:R) = tin 1 0 0 := by simp [tin]
+
+private theorem tin_c : candidate = tin G 1 0 := by simp [candidate,tin,add_comm]
+
+private theorem gd : G*reciprocal = reciprocal+U := by unfold G U; ring
+
+private theorem ggd : G^2*reciprocal = A := by
+  unfold G A U V
+  linear_combination x*reciprocal^2*xthree
+
+private theorem twogd : G*reciprocal+G*reciprocal=B := by
+  rw [gd]
+  unfold B
+  linear_combination (reciprocal+U)*xthree
+
+private theorem tin_r : reciprocal = tin A B reciprocal := by
+  calc
+    reciprocal = E reciprocal * candidate^2 := by
+      rw [←cube,show reciprocal^3*candidate^2=reciprocal*(candidate*reciprocal)^2 by ring,
+        candidate_inverse,one_pow,mul_one]
+    _ = tin A B reciprocal := by rw [cand_sq_mul,ggd,twogd,tin]
+
+private theorem tin_g : G = tin G A B := by
+  calc
+    G = 1+x*tin A B reciprocal := by conv_lhs => rw [G,tin_r]
+    _ = 1 + x^3*E reciprocal + x*E A + x^2*E B := by unfold tin; ring
+    _ = tin G A B := by
+      have h : E G = 1+x^3*E reciprocal := by
+        unfold G
+        rw [map_add,map_one,map_mul,PowerSeries.expand_X]
+      rw [tin,h]
+
+private theorem tin_u : U = tin 0 (reciprocal+U) reciprocal := by
+  calc
+    U = x*(E reciprocal*candidate) := by
+      unfold U
+      rw [← cube,show reciprocal^3*candidate=reciprocal^2*(candidate*reciprocal) by ring,
+        candidate_inverse,mul_one]
+    _ = _ := by rw [cand_mul,gd,tin,map_zero,zero_add]; ring
+
+private theorem tin_v : V = tin 0 0 reciprocal := by simp [V,tin,cube]
+
+private noncomputable def kill (n : ℕ) : Prop :=
+  coeff n candidate=0 ∧ coeff n (1:R)=0 ∧ coeff n G=0 ∧
+    coeff n reciprocal=0 ∧ coeff n U=0 ∧ coeff n V=0
+
+private theorem kill_step (m d : ℕ) (hd : d<3) (h : kill m) : kill (3*m+d) := by
+  rcases h with ⟨hc,hi,hg,hr,hu,hv⟩
+  have ha : coeff m A=0 := by simp [A,hr,hu,hv]
+  have hb : coeff m B=0 := by simp [B,hr,hu]
+  unfold kill
+  conv =>
+    congr
+    · lhs; rw [tin_c]
+    · congr
+      · lhs; rw [tin_one]
+      · congr
+        · lhs; rw [tin_g]
+        · congr
+          · lhs; rw [tin_r]
+          · congr
+            · lhs; rw [tin_u]
+            · lhs; rw [tin_v]
+  simp [ctin,hd,hi,hg,hr,hu,ha,hb]
+
+private theorem kill_base (m : ℕ) : kill (13+27*m) := by
+  have e (j : ℕ) : coeff (3*j+1) (0:R)=0 := map_zero _
+  have hi (j : ℕ) : coeff (3*j+1) (1:R)=0 := by
+    conv_lhs => rw [tin_one]
+    simp [ctin]
+  have hc (j : ℕ) : coeff (3*j+1) candidate=coeff j (1:R) := by
+    conv_lhs => rw [tin_c]
+    simp [ctin]
+  have hg (j : ℕ) : coeff (3*j+1) G=coeff j A := by
+    conv_lhs => rw [tin_g]
+    simp [ctin]
+  have hr (j : ℕ) : coeff (3*j+1) reciprocal=coeff j B := by
+    conv_lhs => rw [tin_r]
+    simp [ctin]
+  have hu (j : ℕ) : coeff (3*j+1) U=coeff j reciprocal+coeff j U := by
+    conv_lhs => rw [tin_u]
+    simp [ctin]
+  have hv (j : ℕ) : coeff (3*j+1) V=0 := by
+    conv_lhs => rw [tin_v]
+    simp [ctin]
+  let j := 3*m+1
+  have hb (n : ℕ) : coeff n B=-coeff n reciprocal-coeff n U := by simp [B]
+  have ha (n : ℕ) : coeff n A=coeff n reciprocal-coeff n U+coeff n V := by simp [A]
+  rw [show 13+27*m=3*(3*j+1)+1 by dsimp [j]; omega]
+  refine ⟨?_,hi _,?_,?_,?_,hv _⟩
+  · rw [hc,hi]
+  · rw [hg,ha,hr,hu,hv,hb]
+    rw [hr,hu,hb]
+    ring
+  · rw [hr,hb,hr,hu,hb]
+    ring
+  · rw [hu,hr,hu,hb]
+    ring
+
+private theorem kill_prefix (k lo m : ℕ) (hlo : lo < 3^k) :
+    kill (lo + 3^k * (13+27*m)) := by
+  induction k generalizing lo with
+  | zero =>
+    have : lo=0 := by simpa using hlo
+    subst lo
+    simpa using kill_base m
+  | succ k ih =>
+    have hp : 3^k * 3 = 3^(k+1) := (pow_succ 3 k).symm
+    have hq : lo/3 < 3^k := by omega
+    have hs : lo + 3^(k+1)*(13+27*m) =
+        3*(lo/3 + 3^k*(13+27*m)) + lo%3 := by
+      rw [←hp,show (3^k*3)*(13+27*m)=3*(3^k*(13+27*m)) by ring]
+      have := Nat.mod_add_div lo 3
+      omega
+    rw [hs]
+    exact kill_step _ _ (by omega) (ih _ hq)
+
+theorem candidate_ternary_111 (k lo m : ℕ) (hlo : lo < 3^k) :
+    coeff (lo+3^k*(13+27*m)) candidate = 0 :=
+  (kill_prefix k lo m hlo).1
+
+/-- Any index whose ternary expansion contains 111 has coefficient divisible by three.
+    The low k digits are lo, the next three digits encode 13, and m is the prefix above them. -/
+theorem hanna_ternary_111 (a : PowerSeries ℤ)
+    (ha0 : coeff 0 a=1) (ha1 : coeff 1 a=1)
+    (hd : ∀ n : ℕ, 1<n →
+      (2*(n:ℤ))*coeff n (a^(2*n)) = (2*(n:ℤ)-1)*coeff n (a^(2*n+1)))
+    (k lo m : ℕ) (hlo : lo < 3^k) :
+    (↑(coeff (R := ℤ) (lo+3^k*(13+27*m)) a) : ZMod 3) = 0 := by
+  let ρ := Int.castRingHom (ZMod 3)
+  let b := PowerSeries.map ρ a
+  have h0 : coeff 0 b=1 := by simp [b,PowerSeries.coeff_map,ha0]
+  have h1 : coeff 1 b=1 := by simp [b,PowerSeries.coeff_map,ha1]
+  have he : b=candidate := by
+    apply diagonal_unique b candidate h0 candidate_zero h1 candidate_one _ candidate_diagonal
+    intro n hn
+    have hh := congrArg ρ (hd n hn)
+    simpa [ρ,b,← map_pow,PowerSeries.coeff_map] using hh
+  change ρ (coeff (lo+3^k*(13+27*m)) a) = 0
+  rw [←PowerSeries.coeff_map,show PowerSeries.map ρ a=candidate from he]
+  exact candidate_ternary_111 k lo m hlo
+
+#print axioms hanna_ternary_111
 end HannaMod3
