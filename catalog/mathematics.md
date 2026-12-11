@@ -1,6 +1,6 @@
 # Mathematics
 
-90 public records. Each title opens the statement, evidence and review history.
+91 public records. Each title opens the statement, evidence and review history.
 
 ## Closed attempt
 
@@ -99,6 +99,7 @@
 
 ## Research result
 
+- [Modulo-three generating series for OEIS A397244](<records/oeis-a397244-mod-three.md>) · Lean checked · 2026-12-07
 - [Hanna’s inverse-power triangle ratio](<records/lts-a107055.md>) · Merged proof · 2026-12-01
 - [Divisor counts along nondecreasing subsequences](<records/lts-a365485.md>) · Merged proof · 2026-11-30
 - [Ulas–Żmija Conjecture 6.6](<records/ulas-zmija-6-6.md>) · Registered proof · 2026-11-29
