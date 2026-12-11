@@ -498,4 +498,270 @@ theorem hanna_ternary_111 (a : PowerSeries ℤ)
   exact candidate_ternary_111 k lo m hlo
 
 #print axioms hanna_ternary_111
+
+/-- The ten reachable coefficient sections of the mod-three generating series. -/
+inductive Section
+  | c | g | one | zero | a | b | plus | r | negA | negR
+  deriving DecidableEq
+
+private noncomputable def series : Section → R
+  | .c => candidate | .g => G | .one => 1 | .zero => 0
+  | .a => A | .b => B | .plus => reciprocal+U | .r => reciprocal
+  | .negA => -A | .negR => -reciprocal
+
+def step0 : Section → Section
+  | .c | .g => .g | .one => .one | .zero => .zero
+  | .a | .plus | .r => .a | .b | .negA | .negR => .negA
+
+def step1 : Section → Section
+  | .c => .one | .g => .a
+  | .one | .zero | .b | .plus => .zero
+  | .a | .negR => .plus | .r | .negA => .b
+
+def step2 : Section → Section
+  | .c | .one | .zero => .zero | .g => .b
+  | .a | .b | .r => .r | .plus | .negA | .negR => .negR
+
+def step (s : Section) (d : ℕ) : Section :=
+  if d=0 then step0 s else if d=1 then step1 s else step2 s
+
+private theorem tin_a : A = tin A (reciprocal+U) reciprocal := by
+  calc
+    A = tin A B reciprocal - tin 0 (reciprocal+U) reciprocal +
+        tin 0 0 reciprocal :=
+      congrArg₂ (· + ·) (congrArg₂ (· - ·) tin_r tin_u) tin_v
+    _ = _ := by
+      simp only [tin,map_sub,map_add,map_neg,map_zero,B]
+      linear_combination -(x*E reciprocal + x*E U)*xthree
+
+private theorem sectionSplit (s : Section) :
+    series s = tin (series (step0 s)) (series (step1 s)) (series (step2 s)) := by
+  cases s
+  · exact tin_c
+  · exact tin_g
+  · exact tin_one
+  · simp [series,step0,step1,step2,tin]
+  · exact tin_a
+  · calc
+      B = -tin A B reciprocal - tin 0 (reciprocal+U) reciprocal :=
+        congrArg₂ (· - ·) (congrArg Neg.neg tin_r) tin_u
+      _ = _ := by
+        simp [series,step0,step1,step2,tin,B]
+        linear_combination -x^2*E reciprocal*xthree
+  · calc
+      reciprocal+U = tin A B reciprocal + tin 0 (reciprocal+U) reciprocal :=
+        congrArg₂ (· + ·) tin_r tin_u
+      _ = _ := by
+        simp only [series,step0,step1,step2,tin,map_sub,map_add,map_neg,map_zero,B]
+        linear_combination x^2*E reciprocal*xthree
+  · exact tin_r
+  · calc
+      -A = -tin A (reciprocal+U) reciprocal := congrArg Neg.neg tin_a
+      _ = _ := by simp [series,step0,step1,step2,tin,B]; ring
+  · calc
+      -reciprocal = -tin A B reciprocal := congrArg Neg.neg tin_r
+      _ = _ := by simp [series,step0,step1,step2,tin,B]; ring
+
+private theorem sectionCoeff (s : Section) (m d : ℕ) (hd : d<3) :
+    coeff (3*m+d) (series s) = coeff m (series (step s d)) := by
+  calc
+    _ = coeff (3*m+d) (tin (series (step0 s)) (series (step1 s)) (series (step2 s))) :=
+      congrArg (coeff (3*m+d)) (sectionSplit s)
+    _ = _ := by rw [ctin _ _ _ _ _ hd]; by_cases h : d=0 <;> by_cases h' : d=1 <;> simp [step,h,h']
+
+def output : Section → ZMod 3
+  | .c | .g | .one | .a | .plus | .r => 1
+  | .zero => 0
+  | .b | .negA | .negR => 2
+
+private theorem r_zero : coeff 0 reciprocal = 1 := by
+  have h := congrArg (PowerSeries.constantCoeff (R := ZMod 3)) candidate_inverse
+  simpa [map_mul, ← coeff_zero_eq_constantCoeff, candidate_zero] using h
+
+private theorem seriesZero (s : Section) : coeff 0 (series s) = output s := by
+  have hr : PowerSeries.constantCoeff reciprocal = 1 := by
+    simpa [coeff_zero_eq_constantCoeff] using r_zero
+  cases s <;> simp [series,output,candidate_zero,G,A,B,U,V,r_zero,
+    coeff_zero_eq_constantCoeff,hr] <;> decide
+
+/-- Consume a fixed number of ternary digits, least significant first. -/
+def readDigits : ℕ → Section → ℕ → ZMod 3
+  | 0,s,_ => output s
+  | k+1,s,n => readDigits k (step s (n%3)) (n/3)
+
+private theorem readDigits_spec (k : ℕ) (s : Section) (n : ℕ) (hn : n<3^k) :
+    readDigits k s n = coeff n (series s) := by
+  induction k generalizing s n with
+  | zero =>
+    have : n=0 := by simpa using hn
+    subst n
+    exact (seriesZero s).symm
+  | succ k ih =>
+    have hq : n/3 < 3^k := by
+      rw [pow_succ] at hn
+      omega
+    rw [readDigits,ih _ _ hq]
+    have he : n = 3*(n/3)+n%3 := by omega
+    exact (sectionCoeff s (n/3) (n%3) (by omega)).symm.trans
+      (congrArg (fun j => coeff j (series s)) he.symm)
+
+theorem candidate_residue_by_digits (k n : ℕ) (hn : n<3^k) :
+    coeff n candidate = readDigits k .c n := (readDigits_spec k .c n hn).symm
+
+theorem hanna_residue_by_digits (a : PowerSeries ℤ)
+    (ha0 : coeff 0 a=1) (ha1 : coeff 1 a=1)
+    (hd : ∀ n : ℕ, 1<n →
+      (2*(n:ℤ))*coeff n (a^(2*n)) = (2*(n:ℤ)-1)*coeff n (a^(2*n+1)))
+    (k n : ℕ) (hn : n<3^k) :
+    (↑(coeff (R := ℤ) n a) : ZMod 3) = readDigits k .c n := by
+  let ρ := Int.castRingHom (ZMod 3)
+  let b := PowerSeries.map ρ a
+  have h0 : coeff 0 b=1 := by simp [b,PowerSeries.coeff_map,ha0]
+  have h1 : coeff 1 b=1 := by simp [b,PowerSeries.coeff_map,ha1]
+  have he : b=candidate := by
+    apply diagonal_unique b candidate h0 candidate_zero h1 candidate_one _ candidate_diagonal
+    intro n hh
+    have hh' := congrArg ρ (hd n hh)
+    simpa [ρ,b,← map_pow,PowerSeries.coeff_map] using hh'
+  change ρ (coeff (R := ℤ) n a) = _
+  rw [←PowerSeries.coeff_map,show PowerSeries.map ρ a=candidate from he]
+  exact candidate_residue_by_digits k n hn
+
+#print axioms hanna_residue_by_digits
+
+/-- Sum a terminal weight over all words of a fixed length. -/
+def digitWeight (f : Section → ℤ) : ℕ → Section → ℤ
+  | 0,s => f s
+  | k+1,s => digitWeight f k (step0 s) + digitWeight f k (step1 s) +
+      digitWeight f k (step2 s)
+
+def countNonzeroFrom : ℕ → Section → ℤ :=
+  digitWeight (fun s => if output s = 0 then 0 else 1)
+
+def nonzeroCount (k : ℕ) : ℤ := countNonzeroFrom k .c
+
+private def offset : Section → ℤ
+  | .c | .one => -3
+  | _ => 0
+
+private theorem fixedOffset (s : Section) :
+    offset (step0 s) + offset (step1 s) + offset (step2 s) = offset s := by
+  cases s <;> decide
+
+private theorem affineResidueCount (k : ℕ) (s : Section) :
+    countNonzeroFrom (k+3) s =
+      2*countNonzeroFrom (k+2) s + 2*countNonzeroFrom (k+1) s + offset s := by
+  induction k generalizing s with
+  | zero => cases s <;> decide
+  | succ k ih =>
+    change countNonzeroFrom (k+3) (step0 s) + countNonzeroFrom (k+3) (step1 s) +
+      countNonzeroFrom (k+3) (step2 s) =
+      2*(countNonzeroFrom (k+2) (step0 s) + countNonzeroFrom (k+2) (step1 s) +
+          countNonzeroFrom (k+2) (step2 s)) +
+        2*(countNonzeroFrom (k+1) (step0 s) + countNonzeroFrom (k+1) (step1 s) +
+          countNonzeroFrom (k+1) (step2 s)) + offset s
+    rw [ih (step0 s),ih (step1 s),ih (step2 s)]
+    have h := fixedOffset s
+    omega
+
+theorem nonzeroCount_recurrence (k : ℕ) :
+    nonzeroCount (k+3) = 2*nonzeroCount (k+2) + 2*nonzeroCount (k+1) - 3 := by
+  exact affineResidueCount k .c
+
+theorem nonzeroCount_initial : nonzeroCount 0 = 1 ∧ nonzeroCount 1 = 2 ∧
+    nonzeroCount 2 = 4 := by decide
+
+#print axioms nonzeroCount_recurrence
+
+open scoped BigOperators
+
+private theorem sumThree (f : ℕ → ℤ) (m : ℕ) :
+    (∑ n ∈ Finset.range (3*m), f n) =
+      ∑ j ∈ Finset.range m, (f (3*j) + f (3*j+1) + f (3*j+2)) := by
+  induction m with
+  | zero => simp
+  | succ m ih =>
+    rw [show 3*(m+1)=(3*m+2)+1 by omega]
+    rw [Finset.sum_range_succ, Finset.sum_range_succ, Finset.sum_range_succ,
+      Finset.sum_range_succ, ih]
+    ring
+
+private theorem digitWeight_eq_sum (f : Section → ℤ) (g : ZMod 3 → ℤ)
+    (hg : ∀ s, f s = g (output s)) (k : ℕ) (s : Section) :
+    digitWeight f k s = ∑ n ∈ Finset.range (3^k), g (readDigits k s n) := by
+  induction k generalizing s with
+  | zero => simp [digitWeight,readDigits,hg]
+  | succ k ih =>
+    rw [digitWeight, ih (step0 s), ih (step1 s), ih (step2 s),
+      ← Finset.sum_add_distrib, ← Finset.sum_add_distrib,
+      pow_succ, mul_comm (3^k), sumThree]
+    apply Finset.sum_congr rfl
+    intro n _
+    have h0 : (3*n)/3 = n := by omega
+    have h1 : (3*n+1)/3 = n := by omega
+    have h2 : (3*n+2)/3 = n := by omega
+    have h0' : (3*n)%3=0 := by omega
+    have h1' : (3*n+1)%3=1 := by omega
+    have h2' : (3*n+2)%3=2 := by omega
+    simp [readDigits,step,h0,h1,h2,h0',h1',h2']
+
+/-- The recurrence counts the actual nonzero residues, not just automaton paths. -/
+theorem hanna_nonzeroCount (a : PowerSeries ℤ)
+    (ha0 : coeff 0 a=1) (ha1 : coeff 1 a=1)
+    (hd : ∀ n : ℕ, 1<n →
+      (2*(n:ℤ))*coeff n (a^(2*n)) = (2*(n:ℤ)-1)*coeff n (a^(2*n+1)))
+    (k : ℕ) :
+    nonzeroCount k =
+      ∑ n ∈ Finset.range (3^k), if (↑(coeff (R := ℤ) n a) : ZMod 3) = 0 then 0 else 1 := by
+  unfold nonzeroCount countNonzeroFrom
+  rw [digitWeight_eq_sum _ (fun t => if t=0 then 0 else 1) (fun _ => rfl)]
+  apply Finset.sum_congr rfl
+  intro n hn
+  rw [hanna_residue_by_digits a ha0 ha1 hd k n (Finset.mem_range.mp hn)]
+
+#print axioms hanna_nonzeroCount
+
+private def signedFrom : ℕ → Section → ℤ :=
+  digitWeight (fun s => if output s = 1 then 1 else if output s = 2 then -1 else 0)
+
+def signedCount (k : ℕ) : ℤ := signedFrom k .c
+
+private theorem signedRec (k : ℕ) (s : Section) :
+    signedFrom (k+4) s = 3*signedFrom (k+3) s - 6*signedFrom (k+1) s + 4*signedFrom k s := by
+  induction k generalizing s with
+  | zero => cases s <;> decide
+  | succ k ih =>
+    change signedFrom (k+4) (step0 s) + signedFrom (k+4) (step1 s) +
+      signedFrom (k+4) (step2 s) =
+      3*(signedFrom (k+3) (step0 s) + signedFrom (k+3) (step1 s) +
+          signedFrom (k+3) (step2 s)) -
+        6*(signedFrom (k+1) (step0 s) + signedFrom (k+1) (step1 s) +
+          signedFrom (k+1) (step2 s)) +
+        4*(signedFrom k (step0 s) + signedFrom k (step1 s) + signedFrom k (step2 s))
+    rw [ih (step0 s),ih (step1 s),ih (step2 s)]
+    omega
+
+theorem signedCount_recurrence (k : ℕ) :
+    signedCount (k+4) = 3*signedCount (k+3) - 6*signedCount (k+1) + 4*signedCount k :=
+  signedRec k .c
+
+theorem signedCount_initial : signedCount 0 = 1 ∧ signedCount 1 = 2 ∧
+    signedCount 2 = 2 ∧ signedCount 3 = 5 := by decide
+
+theorem hanna_signedCount (a : PowerSeries ℤ)
+    (ha0 : coeff 0 a=1) (ha1 : coeff 1 a=1)
+    (hd : ∀ n : ℕ, 1<n →
+      (2*(n:ℤ))*coeff n (a^(2*n)) = (2*(n:ℤ)-1)*coeff n (a^(2*n+1)))
+    (k : ℕ) :
+    signedCount k =
+      ∑ n ∈ Finset.range (3^k), if (↑(coeff (R := ℤ) n a) : ZMod 3) = 1 then 1
+        else if (↑(coeff (R := ℤ) n a) : ZMod 3) = 2 then -1 else 0 := by
+  unfold signedCount signedFrom
+  rw [digitWeight_eq_sum _ (fun t => if t=1 then 1 else if t=2 then -1 else 0)
+    (fun _ => rfl)]
+  apply Finset.sum_congr rfl
+  intro n hn
+  rw [hanna_residue_by_digits a ha0 ha1 hd k n (Finset.mem_range.mp hn)]
+
+#print axioms hanna_signedCount
 end HannaMod3
