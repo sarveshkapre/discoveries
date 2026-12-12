@@ -107,6 +107,8 @@ The Crypto Conjura arguments below are public submissions. Each entry identifies
 
 ## Collaboration with Sunidhi Ashtekar
 
+The [working research collection](collaborations/working-notes/README.md) includes partial proofs, computational searches, Boolean model audits and ten studies in machine learning and perception. Its [question index](collaborations/working-notes/QUESTIONS.md) links the evidence and unresolved steps for each problem.
+
 Our [joint papers and verification notes](collaborations/README.md) include results on coprime permutations, primitive roots and simultaneous divisor identities. The [contributed archive](collaborations/sunidhiashtekar/README.md) also preserves Sunidhi’s independent work and its original attribution.
 
 ## Papers
