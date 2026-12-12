@@ -1,0 +1,164 @@
+"""Render the portable report and reconcile a Sites checkout with reviewed archive data."""
+import argparse
+from collections import Counter
+from html import escape as e
+import json
+from pathlib import Path
+import re
+from urllib.parse import quote
+
+ROOT = Path(__file__).resolve().parents[1]
+BASE = 'https://github.com/sarveshkapre/discoveries'
+JOINT = 'collaborations/sunidhiashtekar/manuscripts'
+PROJECTS = {'left-to-solve':'lefttosolve2/open-math-agents','small-circuits':'open-goat/pequalnp-proofs',
+            'crypto-conjura':'crypto-conjura/crypto-conjura.github.io'}
+
+
+def read(path):
+    return json.loads((ROOT/path).read_text())
+
+
+def encode(obj):
+    return json.dumps(obj, indent=2, ensure_ascii=False)+'\n'
+
+
+def joint_index():
+    source = (ROOT/JOINT/'README.md').read_text()
+    rows = []
+    for line in source.splitlines():
+        if not line.startswith('| ['):
+            continue
+        _, name, claim, status, _ = line.split('|')
+        title, path = re.fullmatch(r'\[([^]]+)\]\(([^)]+\.pdf)\)', name.strip()).groups()
+        pdf = (ROOT/JOINT/path).resolve()
+        if not pdf.is_relative_to(ROOT/JOINT) or not pdf.is_file():
+            raise ValueError(path)
+        plain = lambda s: re.sub(r'\[([^]]+)\]\([^)]+\)',r'\1',s.strip()).replace('*','')
+        rows.append(dict(title=title, url=f'{BASE}/blob/main/{JOINT}/'+quote(path),
+                         summary=plain(claim), status=plain(status.split(' [')[0])))
+    if not rows or len({r['url'] for r in rows})!=len(rows) or f'{len(rows)} joint' not in source:
+        raise ValueError('Review joint manuscript inventory')
+    return rows
+
+
+def group(r):
+    if r['id'].startswith(('lts-','oeis-')):
+        return 1
+    return {'Mathematics':0,'Complexity':2,'Cryptography':3,'Engineering':4}[r['domain']]
+
+
+def report(records, submissions, joint, papers, date):
+    headings = ['Mathematics and counterexamples','Sequences and community Lean proofs',
+                'Circuit and computational complexity','Cryptography and information theory',
+                'Experiments and engineering']
+    counts = Counter(p['state'] for rows in submissions.values() for p in rows)
+    output = ['''<!doctype html><html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Research contributions · Sarvesh Kapre</title>
+<style>
+:root{color-scheme:light;--paper:#fcfbf8;--ink:#21242a;--muted:#505a67;--link:#24538d;--line:#dcdedc}
+:root[data-theme=dark]{color-scheme:dark;--paper:#101012;--ink:#efefed;--muted:#b9bec7;--link:#aac7ff;--line:#35363b}
+body{margin:auto;padding:2rem clamp(1rem,4vw,3rem);max-width:60rem;background:var(--paper);color:var(--ink);font: .94rem/1.52 system-ui,sans-serif;overflow-wrap:anywhere}
+h1,h2{font:400 1.5rem/1.2 Georgia,serif;letter-spacing:-.025em}h1{font-size:clamp(1.9rem,4vw,2.5rem);margin:.65rem 0}
+h2{margin:2rem 0 .6rem}p{margin:.5rem 0;color:var(--muted)}a{color:var(--link);text-underline-offset:.18em}
+nav{display:flex;gap:.5rem 1.3rem;flex-wrap:wrap;margin:1.3rem 0;font-size:.87rem}
+ul{padding-left:1.15rem;margin:0}li{padding:.6rem 0;border-bottom:1px solid var(--line);break-inside:avoid}
+li::marker,small{color:var(--muted)}li>a:first-child{font-weight:600;text-decoration:none}li>a:hover{text-decoration:underline}
+small{font-size:.82rem}button{font:inherit;color:var(--link);background:none;border:0;cursor:pointer;float:right}
+@media print{body{color:black;background:white;font-size:10pt;padding:0}a,small,p{color:black}nav,button{display:none}h2{break-after:avoid}}
+</style>
+<script>try{if(localStorage.getItem('sarvesh-color-scheme')==='dark')document.documentElement.dataset.theme='dark'}catch{}</script>
+<main id="top"><button type="button" onclick="const root=document.documentElement;root.dataset.theme=root.dataset.theme==='dark'?'light':'dark';try{localStorage.setItem('sarvesh-color-scheme',root.dataset.theme)}catch{}">Light / Dark</button>
+<a href="https://sarveshkapre.com/">Sarvesh Kapre</a><h1>Research contributions</h1>''',
+        f'<p>{date} · {len(records)} catalog records · {sum(counts.values())} community PRs ({counts["merged"]} merged, {counts["open"]} open, {counts["closed"]} closed without merge).</p>',
+        '<p>Each title links to the original question, evidence and attribution. A single result can have several records. A merged statement or partial reduction alone does not settle the general question.</p>',
+        '<nav>'+''.join(f'<a href="#group-{i}">{h}</a>' for i,h in enumerate(headings))+
+        f'<a href="#papers">Papers</a><a href="#joint">Joint manuscripts</a><a href="{BASE}/pulls">Pending repository work</a></nav>']
+    for i,h in enumerate(headings):
+        items = sorted((r for r in records if group(r)==i),key=lambda r:r['date'],reverse=True)
+        output.append(f'<section><h2 id="group-{i}">{h} <small>({len(items)})</small></h2><ul>')
+        for r in items:
+            rid = r['id']
+            links = [f'<a href="{e(l["url"])}">{e(l["label"])}</a>' for l in r['links']
+                     if re.search(r'Lean|preprint|^paper$|PR #|journal PDF',l['label'],re.I)][:2]
+            meta = ' · '.join([e(r['kind']),e(r['status']),*links])
+            output.append(f'<li id="{rid}"><a href="{BASE}/blob/main/catalog/records/{rid}.md">{e(r["title"])}</a> — {e(r["result"])} <small>{meta}</small></li>')
+        output.append('</ul></section>')
+    output.append('<h2 id="papers">Papers and research notes</h2><ul>')
+    for slug,title in papers.items():
+        output.append(f'<li><a href="https://sarveshkapre.com/papers/{slug}/">{e(title)}</a> · <a href="{BASE}/blob/main/solves/{slug}/paper.pdf">PDF</a></li>')
+    output.append('<li><a href="https://doi.org/10.5281/zenodo.22922">Advanced Security Guard with PIR Sensor for Commercial and Residential Use</a> · Coauthored journal article, 2014</li></ul>')
+    output.append(f'<h2 id="joint">Joint manuscripts and verification notes</h2><p>Sunidhi Ashtekar and Sarvesh Kapre · {len(joint)} works listed separately. <a href="{BASE}/blob/main/{JOINT}/README.md">Prior work, proofs and editorial history</a></p><ul>')
+    for r in joint:
+        output.append(f'<li><a href="{e(r["url"])}">{e(r["title"])}</a> — {e(r["summary"])} <small>{e(r["status"])}</small></li>')
+    output.append(f'</ul><nav><a href="#top">Back to top</a><a href="{BASE}/blob/main/catalog/submissions.md">PR register</a><a href="{BASE}/blob/main/catalog/lean.md">Lean sources</a><a href="{BASE}/blob/main/catalog/software-history.md">Software history</a></nav></main></html>')
+    return '\n'.join(output)+'\n'
+
+
+def main():
+    parser=argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--site',type=Path)
+    parser.add_argument('--write',action='store_true')
+    args=parser.parse_args()
+    records=read('data/records.json')
+    prs=read('data/submissions.json')
+    stamp=read('upstream.json')['as_of']
+    joint=joint_index()
+    md=(ROOT/'README.md').read_text()
+    figures=re.findall(r'<img src="solves/([^/]+)/preview.png" alt="First page of ([^"]+)"',md)
+    papers=dict(figures)
+    if len(figures)!=len(papers) or set(papers)!={p.parent.name for p in ROOT.glob('solves/*/paper.pdf')}:
+        raise ValueError('Paper gallery differs from archived manuscripts')
+    if f'{len(joint)} coauthored' not in md:
+        raise ValueError('Update the joint manuscript count')
+    html=report(records,prs,joint,papers,stamp)
+    outputs={ROOT/'research-report.html':html}
+    if args.site:
+        site=args.site.resolve()
+        snapshot=read(site/'content/research-record.json')
+        for project,repo in PROJECTS.items():
+            def states(rows):
+                return sorted((r['number'],r['state'],r.get('merged')) for r in rows)
+            if states(snapshot[project])!=states(prs[repo]):
+                raise ValueError('Reconcile public PR snapshot for '+repo+' before release')
+        snapshot['checked']=stamp
+        if set(papers)!={p['slug'] for p in read(site/'content/papers.json')}:
+            raise ValueError('Reconcile site publication list')
+        for slug in papers:
+            if (site/f'public/papers/{slug}/{slug}.pdf').read_bytes()!=(ROOT/f'solves/{slug}/paper.pdf').read_bytes():
+                raise ValueError('Check paper edition for '+slug)
+        old=read(site/'content/contribution-catalog.json')
+        existing={r['id']:r for r in old}
+        canonical={r['id']:r for r in records}
+        if existing.keys()-canonical.keys():
+            raise ValueError('Unreconciled website records')
+        rows=[]
+        for key in dict.fromkeys([*existing,*canonical]):
+            prev=existing.get(key,{})
+            r=canonical[key]
+            row={**prev,**r}
+            # Preserve landing pages, inline links and local display labels.
+            links={l['url']:l for l in prev.get('links',[])}
+            for link in r['links']:
+                links.setdefault(link['url'],link)
+            row['links']=list(links.values())
+            rows.append(row)
+        ledger=read(site/'content/discoveries.json')
+        for key,entry in ledger.items():
+            r=canonical[key]
+            if entry['stage']=='candidates' and r['status'] in ('Closed without merge','Merged reduction','Merged proof'):
+                raise ValueError('Reassess discovery stage for '+key)
+        outputs.update({site/'content/research-record.json':encode(snapshot),
+                        site/'content/contribution-catalog.json':encode(rows),
+                        site/'content/joint-manuscripts.json':encode(joint),
+                        site/'public/research-report.html':html})
+    for p,content in outputs.items():
+        if args.write:
+            p.write_text(content)
+        elif not p.exists() or p.read_text()!=content:
+            raise ValueError('Out of date: '+p.name)
+    print(f'{len(records)} catalog entries, {len(papers)} manuscripts and {len(joint)} joint works reconciled.')
+
+
+if __name__=='__main__':
+    main()

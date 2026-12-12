@@ -32,3 +32,12 @@ For a new Lean source, record the stable claim ID, public source revision, file 
 ## Reuse
 
 Preserve the upstream notices included with code. Paper licenses follow the cited editions. Independently authored third-party papers, dependencies and community infrastructure remain at their original sources unless redistribution terms have been established. Link a public source when rights or provenance are unclear.
+
+## Keeping the report and website aligned
+
+The reviewed claims in `data/records.json` and the PR states in `data/submissions.json` drive the catalog and report. Preserve precise scope, negative results and author credit. The [joint manuscript index](collaborations/sunidhiashtekar/manuscripts/README.md) is a separate bibliography. The same theorem may occur in several places. Count each work in its own collection only.
+
+1. Refresh GitHub and Palomar metadata in a current website checkout with `npm run sync:contributions`. Compare the three upstream repositories against the register, including closed PRs. Review public paper editions, the joint index, and [pending archive proposals](https://github.com/sarveshkapre/discoveries/pulls). Keep new claims, revised attribution and unclear corrections for human review.
+2. Update reviewed records, PR states, evidence manifests, README highlights, pending links, thumbnails and the discovery stages together. Preserve upstream blob IDs, copyright notices, prior work and edition hashes. Set the dates in `upstream.json` to the actual check dates.
+3. Run `python3 -IB scripts/catalog.py --write`, then `python3 -IB scripts/portfolio.py --site "$SITE" --write` with SITE pointing to the website checkout. The latter checks PR states and paper bytes, preserves website links, and renders the joint bibliography and portable HTML report. Run it again without `--write` to check parity. Run `python3 -IB scripts/verify.py` and the website release suite. The archive workflow also checks the generated report on push.
+4. Check both published copies of the report and the live catalog, PR register and papers after release. If the two publication steps diverge, record the exact versions and resume the missing step. Never promote a conjecture based solely on a PR merge.

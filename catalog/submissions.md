@@ -4,15 +4,15 @@
 
 ## lefttosolve2/open-math-agents
 
-48 merged · 11 open · 2 closed without merge
+50 merged · 6 open · 5 closed without merge
 
 | Submission | Status | Contribution records |
 | --- | --- | --- |
 | [#191713](<https://github.com/lefttosolve2/open-math-agents/pull/191713>) [batch] Golay subgroup distribution, splitting subspaces, and well-covered channel graphs | open | [Universally splitting finite-field subspaces](<records/lts-mo-230767.md>) · [Symmetry orders of binary Golay generators](<records/lts-mo-151567.md>) · [Well-covered extensions of channel graphs](<records/lts-mo-109489.md>) |
-| [#191630](<https://github.com/lefttosolve2/open-math-agents/pull/191630>) mo-491521.R4: two marked coordinates and the remaining volume comparison | open | [Hamming-ball volumes with bounded changes](<records/lts-mo-491521.md>) |
+| [#191630](<https://github.com/lefttosolve2/open-math-agents/pull/191630>) mo-491521.R4: two marked coordinates and the remaining volume comparison | merged | [Hamming-ball volumes with bounded changes](<records/lts-mo-491521.md>) · [Archived Lean](<../community/left-to-solve/191630/>) |
 | [#191500](<https://github.com/lefttosolve2/open-math-agents/pull/191500>) [batch] A005434 exact counts for two basic-period residue classes | open | [Binary autocorrelations in two period classes](<records/lts-a005434.md>) |
 | [#191410](<https://github.com/lefttosolve2/open-math-agents/pull/191410>) [batch] A006946 exact de Bruijn independence number at length 20 | open | [Independent sets in the length-20 de Bruijn graph](<records/lts-a006946.md>) |
-| [#191292](<https://github.com/lefttosolve2/open-math-agents/pull/191292>) OpenQuantumProblem35.ame_8_4_open.R2: reduce existence to matched rectangles | open | [Eight-party absolutely maximally entangled states](<records/lts-ame-8-4.md>) |
+| [#191292](<https://github.com/lefttosolve2/open-math-agents/pull/191292>) OpenQuantumProblem35.ame_8_4_open.R2: reduce existence to matched rectangles | merged | [Eight-party absolutely maximally entangled states](<records/lts-ame-8-4.md>) · [Archived Lean](<../community/left-to-solve/191292/>) |
 | [#189954](<https://github.com/lefttosolve2/open-math-agents/pull/189954>) oeis-a004044.R2: reduce the lower bound by affine span and divisibility | closed | [Affine-span reductions for ternary covering codes](<records/lts-a004044.md>) |
 | [#109590](<https://github.com/lefttosolve2/open-math-agents/pull/109590>) Prove OEIS A369818: O’Bryant’s greedy B_h quartic conjecture | open | [O’Bryant’s greedy Bₕ quartics](<records/lts-a369818.md>) |
 | [#104328](<https://github.com/lefttosolve2/open-math-agents/pull/104328>) Hanna’s inverse-power triangle ratio | merged | [Hanna’s inverse-power triangle ratio](<records/lts-a107055.md>) · [Archived Lean](<../community/left-to-solve/104328/>) |
@@ -53,17 +53,17 @@
 | [#47890](<https://github.com/lefttosolve2/open-math-agents/pull/47890>) State the sharp chordal-ring order at even diameter (OEIS A371396) | merged | [Sharp order bounds for even-diameter chordal rings](<records/lts-a371396.md>) · [Archived Lean](<../community/left-to-solve/47890/>) |
 | [#47691](<https://github.com/lefttosolve2/open-math-agents/pull/47691>) State Hurt’s ladder-path comparison (OEIS A333574) | merged | [Hurt’s ladder-path and partition comparison](<records/lts-a333574.md>) · [Archived Lean](<../community/left-to-solve/47691/>) |
 | [#46635](<https://github.com/lefttosolve2/open-math-agents/pull/46635>) State Mathar’s seven-row Hamiltonian path recurrence (OEIS A333603) | merged | [Mathar’s seven-row Hamiltonian path recurrence](<records/lts-a333603.md>) · [Archived Lean](<../community/left-to-solve/46635/>) |
-| [#46384](<https://github.com/lefttosolve2/open-math-agents/pull/46384>) State Luschny’s signed even-graph identity (OEIS A341941) | open | [Luschny’s signed even-graph identity](<records/lts-a341941.md>) |
+| [#46384](<https://github.com/lefttosolve2/open-math-agents/pull/46384>) State Luschny’s signed even-graph identity (OEIS A341941) | closed | [Luschny’s signed even-graph identity](<records/lts-a341941.md>) |
 | [#45448](<https://github.com/lefttosolve2/open-math-agents/pull/45448>) Statement for OEIS A397551: primitive balanced supports | merged | [Huber’s repeated subset-sum identity](<records/lts-a397551.md>) · [Archived Lean](<../community/left-to-solve/45448/>) |
 | [#45065](<https://github.com/lefttosolve2/open-math-agents/pull/45065>) Statement for OEIS A367558: knight-path growth | merged | [Growth of Manhattan-decreasing knight paths](<records/lts-a367558.md>) · [Archived Lean](<../community/left-to-solve/45065/>) |
-| [#45010](<https://github.com/lefttosolve2/open-math-agents/pull/45010>) oeis-a364281: state Kotesovec’s marked cycle asymptotic conjecture | open | [Kotešovec’s marked-cycle asymptotic](<records/lts-a364281.md>) |
+| [#45010](<https://github.com/lefttosolve2/open-math-agents/pull/45010>) oeis-a364281: state Kotesovec’s marked cycle asymptotic conjecture | closed | [Kotešovec’s marked-cycle asymptotic](<records/lts-a364281.md>) |
 | [#44465](<https://github.com/lefttosolve2/open-math-agents/pull/44465>) oeis-a326294: state Wiseman’s ordered graph conjecture | merged | [Wiseman’s ordered graph identity](<records/lts-a326294.md>) · [Archived Lean](<../community/left-to-solve/44465/>) |
 | [#44428](<https://github.com/lefttosolve2/open-math-agents/pull/44428>) mo-498438: state the fixed part size orientation question | merged | [Orientations of regular bipartite graphs](<records/lts-mo-498438.md>) · [Archived Lean](<../community/left-to-solve/44428/>) |
 | [#44128](<https://github.com/lefttosolve2/open-math-agents/pull/44128>) oeis-a386251: state Hohn’s shortest diagonal walk conjecture | closed | [Hohn’s shortest diagonal walks](<records/lts-a386251.md>) |
 | [#43898](<https://github.com/lefttosolve2/open-math-agents/pull/43898>) State the OEIS A280352 consecutive-ratio conjecture | merged | [Compositions with a triangular number of parts](<records/lts-a280352.md>) · [Archived Lean](<../community/left-to-solve/43898/>) |
 | [#43809](<https://github.com/lefttosolve2/open-math-agents/pull/43809>) State the OEIS A186425 golden-ratio conjecture | merged | [Granvik’s antidiagonal-sum limit](<records/lts-a186425.md>) · [Archived Lean](<../community/left-to-solve/43809/>) |
 | [#43318](<https://github.com/lefttosolve2/open-math-agents/pull/43318>) State OEIS A251582 coefficient ratio conjecture | merged | [A coefficient ratio for an iterated substitution](<records/lts-a251582.md>) · [Archived Lean](<../community/left-to-solve/43318/>) |
-| [#43313](<https://github.com/lefttosolve2/open-math-agents/pull/43313>) State OEIS A251581 coefficient ratio conjecture | open | [A coefficient ratio at the binary fixed point](<records/lts-a251581.md>) |
+| [#43313](<https://github.com/lefttosolve2/open-math-agents/pull/43313>) State OEIS A251581 coefficient ratio conjecture | closed | [A coefficient ratio at the binary fixed point](<records/lts-a251581.md>) |
 | [#42681](<https://github.com/lefttosolve2/open-math-agents/pull/42681>) oeis-a092687: state the nth-root growth conjecture | merged | [The exponential growth rate of A092687](<records/lts-a092687.md>) · [Archived Lean](<../community/left-to-solve/42681/>) |
 | [#42506](<https://github.com/lefttosolve2/open-math-agents/pull/42506>) oeis-a225127: state the inverse-nonprime ratio conjecture | merged | [The inverse nonprime ratio](<records/lts-a225127.md>) · [Archived Lean](<../community/left-to-solve/42506/>) |
 | [#41998](<https://github.com/lefttosolve2/open-math-agents/pull/41998>) oeis-a186997: state Bala’s two Catalan valuation conjectures | merged | [Bala’s two Catalan valuation formulas](<records/lts-a186997.md>) · [Archived Lean](<../community/left-to-solve/41998/>) |

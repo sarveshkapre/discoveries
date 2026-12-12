@@ -601,7 +601,7 @@
     "domain": "Mathematics",
     "result": "The reduction establishes the comparison at centers with two marked positions and isolates a counting inequality for arbitrary centers.",
     "kind": "Partial result",
-    "status": "Under review",
+    "status": "Merged reduction",
     "date": "2026-12-04",
     "method": null,
     "links": [
@@ -628,7 +628,8 @@
     ],
     "prs": [
       "lefttosolve2/open-math-agents#191630"
-    ]
+    ],
+    "reviewNote": "Left to Solve merged the partial reduction on December 11, 2026. The general question remains open."
   },
   {
     "id": "lts-mo-230767",
@@ -903,9 +904,9 @@
     "problem": "Does an absolutely maximally entangled state exist for eight parties with four local levels each?",
     "field": "Quantum information",
     "domain": "Mathematics",
-    "result": "The submission reduces construction to matching support rectangles with a parity condition. Existence of a suitable support remains open.",
+    "result": "Constructing the state reduces to matching support rectangles subject to a parity condition. Existence of a suitable support remains open.",
     "kind": "Partial result",
-    "status": "Under review",
+    "status": "Merged reduction",
     "date": "2026-12-03",
     "method": "The submission credits Codex for AI assistance and reports checking the argument in Lean.",
     "links": [
@@ -924,7 +925,8 @@
     ],
     "prs": [
       "lefttosolve2/open-math-agents#191292"
-    ]
+    ],
+    "reviewNote": "Left to Solve merged the partial reduction on December 11, 2026. The general question remains open."
   },
   {
     "id": "lts-a004044",
@@ -3043,7 +3045,8 @@
     ],
     "prs": [
       "crypto-conjura/crypto-conjura.github.io#267"
-    ]
+    ],
+    "reviewNote": "The counterexample addresses the positive-gap formulation in AICR 0074. The printed Definition 5.36 subtracts in the other direction. The community submission remains open."
   },
   {
     "id": "crypto-0015",
@@ -3684,7 +3687,7 @@
     "domain": "Mathematics",
     "result": "The submitted statement expresses the marked-cycle count as an ordered composition sum. A separate proof is described in the PR.",
     "kind": "Problem statement",
-    "status": "Under review",
+    "status": "Closed without merge",
     "date": "2026-11-28",
     "method": "The submission credits Codex for AI assistance and reports checking the formal statement in Lean.",
     "links": [
@@ -3703,7 +3706,8 @@
     ],
     "prs": [
       "lefttosolve2/open-math-agents#45010"
-    ]
+    ],
+    "reviewNote": "The statement PR closed on December 8, 2026. Its closure does not decide the conjecture."
   },
   {
     "id": "lts-a362733",
@@ -3912,7 +3916,7 @@
     "domain": "Mathematics",
     "result": "The submitted statement formalizes vertex relabeling, switching and the signed edge-count sum at every order.",
     "kind": "Problem statement",
-    "status": "Under review",
+    "status": "Closed without merge",
     "date": "2026-11-28",
     "method": "The submission credits Codex for AI assistance and reports checking the formal statement in Lean.",
     "links": [
@@ -3931,7 +3935,8 @@
     ],
     "prs": [
       "lefttosolve2/open-math-agents#46384"
-    ]
+    ],
+    "reviewNote": "The statement PR closed on December 8, 2026. Its closure does not decide the conjecture."
   },
   {
     "id": "lts-a333603",
@@ -4158,7 +4163,7 @@
     "domain": "Mathematics",
     "result": "The submitted Lean statement specifies the generating function and limit. The PR describes a separately checked proof.",
     "kind": "Problem statement",
-    "status": "Under review",
+    "status": "Closed without merge",
     "date": "2026-11-28",
     "method": "The submission credits Codex for AI assistance and reports checking the formal statement in Lean.",
     "links": [
@@ -4177,7 +4182,8 @@
     ],
     "prs": [
       "lefttosolve2/open-math-agents#43313"
-    ]
+    ],
+    "reviewNote": "The statement PR closed on December 8, 2026. Its closure does not decide the conjecture."
   },
   {
     "id": "lts-a225132",
@@ -7151,7 +7157,7 @@
   },
   {
     "id": "pnp-guide-riffle-32",
-    "title": "A 90-term rational riffle-rank lower bound",
+    "title": "Rational riffle rank on 32 symbols and the later all-field bound",
     "problem": "Can 89 rational terms realize the two-block identity on 32 symbols?",
     "field": "Algebraic complexity",
     "domain": "Complexity",
@@ -7186,7 +7192,8 @@
         "url": "https://github.com/sarveshkapre/pequalnp-proofs/blob/17e38960bb0b9b17af70b3505300fb9449f52d1e/notes/riffle-rank-lower-bound/QuotientIncidence.lean"
       }
     ],
-    "prs": []
+    "prs": [],
+    "reviewNote": "The stronger bound is also indexed under riffle-32-all-fields-93. Both records concern the same 32-symbol problem."
   },
   {
     "id": "pnp-guide-riffle-interpolation",

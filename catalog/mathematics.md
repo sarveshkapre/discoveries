@@ -45,11 +45,11 @@
 ## Partial result
 
 - [Three exponent orderings with at most 27 positive roots](<records/three-trinomial-cubes-three-strict-orders.md>) · Public argument and exact arithmetic replay · 2026-12-05
-- [Hamming-ball volumes with bounded changes](<records/lts-mo-491521.md>) · Under review · 2026-12-04
+- [Hamming-ball volumes with bounded changes](<records/lts-mo-491521.md>) · Merged reduction · 2026-12-04
 - [Universally splitting finite-field subspaces](<records/lts-mo-230767.md>) · Under review · 2026-12-04
 - [Well-covered extensions of channel graphs](<records/lts-mo-109489.md>) · Under review · 2026-12-04
 - [Binary autocorrelations in two period classes](<records/lts-a005434.md>) · Under review · 2026-12-04
-- [Eight-party absolutely maximally entangled states](<records/lts-ame-8-4.md>) · Under review · 2026-12-03
+- [Eight-party absolutely maximally entangled states](<records/lts-ame-8-4.md>) · Merged reduction · 2026-12-03
 - [Affine-span reductions for ternary covering codes](<records/lts-a004044.md>) · Closed without merge · 2026-12-03
 - [Root obstructions for separated trinomial supports](<records/three-trinomial-cubes-separated.md>) · Documented · 2026-11-29
 - [A 28-root upper bound for three trinomial cubes](<records/three-trinomial-cubes-positive-roots.md>) · Documented · 2026-11-29
@@ -69,11 +69,11 @@
 
 - [Two phase limits of the trampled carousel](<records/lts-a398367.md>) · Under review · 2026-11-29
 - [Orientations of regular bipartite graphs](<records/lts-mo-498438.md>) · Statement merged · 2026-11-28
-- [Kotešovec’s marked-cycle asymptotic](<records/lts-a364281.md>) · Under review · 2026-11-28
-- [Luschny’s signed even-graph identity](<records/lts-a341941.md>) · Under review · 2026-11-28
+- [Kotešovec’s marked-cycle asymptotic](<records/lts-a364281.md>) · Closed without merge · 2026-11-28
+- [Luschny’s signed even-graph identity](<records/lts-a341941.md>) · Closed without merge · 2026-11-28
 - [Hurt’s ladder-path and partition comparison](<records/lts-a333574.md>) · Statement merged · 2026-11-28
 - [The domination number of a Sierpiński carpet graph](<records/lts-a291775.md>) · Statement merged · 2026-11-28
-- [A coefficient ratio at the binary fixed point](<records/lts-a251581.md>) · Under review · 2026-11-28
+- [A coefficient ratio at the binary fixed point](<records/lts-a251581.md>) · Closed without merge · 2026-11-28
 - [Stabilization of directed multigraph counts](<records/lts-a136564.md>) · Statement merged · 2026-11-28
 - [Alternating connectivity in labeled digraphs](<records/lts-a005333.md>) · Statement merged · 2026-11-28
 
