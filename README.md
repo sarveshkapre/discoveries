@@ -105,6 +105,10 @@ The Crypto Conjura arguments below are public submissions. Each entry identifies
 - **Hashing in restricted models.** Gave matching static word-probe locality bounds in the specified word-size and storage regime. For a separate locality-preserving hash walk, showed that the two proposed path laws can differ almost maximally. [Word-probe bounds](https://github.com/sarveshkapre/crypto-conjura.github.io/blob/1d22fbbe76019433d469272ec96a0818d955cbca/c/0066/pdf/adaptive.pdf) · [Walk comparison](https://github.com/sarveshkapre/crypto-conjura.github.io/blob/48a055de5bfcff7730008d41f616e5d58c069243/c/0062/pdf/meeting.pdf)
 - **Boolean-terminal martingales.** Gave a stopping argument with explicit constants for a jump bound whose asymptotic form already follows from Cleve and Impagliazzo. [Proof with constants](https://github.com/sarveshkapre/crypto-conjura.github.io/blob/e6b83a3cd0e98a0e04bb4c1386530c7760ce204d/c/0030/pdf/proof.pdf) · [Submission](https://github.com/crypto-conjura/crypto-conjura.github.io/pull/270)
 
+## Collaboration with Sunidhi Ashtekar
+
+Our [joint papers and verification notes](collaborations/README.md) include results on coprime permutations, primitive roots and simultaneous divisor identities. The [contributed archive](collaborations/sunidhiashtekar/README.md) also preserves Sunidhi’s independent work and its original attribution.
+
 ## Papers
 
 <table>
