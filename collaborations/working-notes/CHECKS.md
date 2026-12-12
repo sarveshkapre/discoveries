@@ -20,7 +20,7 @@ The handoff check compared the snapshot with all 1,493 tracked source files by G
 ## Two additional verification records
 
 * The [Class 110 comparison](sources/research/portfolio-2026-12/audit/class110-comparison.json) preserves selected fields and the SHA-256 of the full Palomar report. Its challenge, solution and comparator hashes match the extracted Class 110 project. The [public workflow](https://github.com/PalomarRegistry/PalomarSubmission/actions/runs/49008910745) finished successfully. The report records acceptance by con-ron and nanoda for the three named declarations. The later translation algorithm is outside that comparison.
-* The [standalone totient replay](sources/research/portfolio-2026-12/audit/totient-lean.log) records 38 range files and the combined theorem for the repeated-prime case. The saved proof concerns bounded witnesses divisible by the square of a prime above 10,000. The remaining cases use a separate computation.
+* The [standalone totient replay](sources/research/portfolio-2026-12/audit/totient-lean.log) checks 37 ranges covering all 2,325 cofactors and the combined theorem for the repeated-prime case. An overlapping pilot file also passed and is independent of the combined proof. The saved proof concerns bounded witnesses divisible by the square of a prime above 10,000. The remaining cases use a separate computation.
 
 ## Selected replays
 

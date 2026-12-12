@@ -32,4 +32,4 @@ export REPEATED
 lake env sh -c 'cd "$REPEATED" && sh replay.sh'
 ```
 
-The generated Lean files include all 2325 cofactor cases, so regenerating them is unnecessary. The saved logs in that directory are historical checks of the original dependency setup. The standalone copy defines the conjecture explicitly to remove an external statement import.
+The generated Lean files include all 2325 cofactor cases. The [fresh replay](../audit/totient-lean.log) checked all 37 ranges, one overlapping pilot and the combined theorem. The pilot is not an input to the combined proof. The saved logs in that directory are historical checks of the original dependency setup. The standalone copy defines the conjecture explicitly to remove an external statement import.
