@@ -1,4 +1,4 @@
-# A 90-term rational riffle-rank lower bound
+# Rational riffle rank on 32 symbols and the later all-field bound
 
 Algebraic complexity · 2026-11-26 · Partial result
 
@@ -6,7 +6,7 @@ Algebraic complexity · 2026-11-26 · Partial result
 
 **Result.** The rational quotient argument excludes 89 terms. A subsequent proof using products of linear codes excludes widths through 92 over every field. Attainment at 93 remains open.
 
-**Verification.** Documented.
+**Verification.** Documented. The stronger bound is also indexed under riffle-32-all-fields-93. Both records concern the same 32-symbol problem.
 
 **AI assistance.** The catalog has no result-specific disclosure.
 

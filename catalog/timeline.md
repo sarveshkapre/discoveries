@@ -18,7 +18,7 @@ Dates follow the public contribution records. Pull-request opening and merge dat
 
 ## 2026-12-04
 
-- [Hamming-ball volumes with bounded changes](<records/lts-mo-491521.md>) · Under review
+- [Hamming-ball volumes with bounded changes](<records/lts-mo-491521.md>) · Merged reduction
 - [Universally splitting finite-field subspaces](<records/lts-mo-230767.md>) · Under review
 - [Symmetry orders of binary Golay generators](<records/lts-mo-151567.md>) · Under review
 - [Well-covered extensions of channel graphs](<records/lts-mo-109489.md>) · Under review
@@ -31,7 +31,7 @@ Dates follow the public contribution records. Pull-request opening and merge dat
 
 ## 2026-12-03
 
-- [Eight-party absolutely maximally entangled states](<records/lts-ame-8-4.md>) · Under review
+- [Eight-party absolutely maximally entangled states](<records/lts-ame-8-4.md>) · Merged reduction
 - [Affine-span reductions for ternary covering codes](<records/lts-a004044.md>) · Closed without merge
 - [Exact worst-case repetition thresholds for any finite number of rounds](<records/crypto-0077-general-threshold.md>) · Public working draft with a written proof
 
@@ -137,20 +137,20 @@ Dates follow the public contribution records. Pull-request opening and merge dat
 - [Maximum orders of mixed chordal rings](<records/lts-a374622.md>) · Merged proof
 - [Sharp order bounds for even-diameter chordal rings](<records/lts-a371396.md>) · Merged proof
 - [The cubic supercongruence tower for A365029](<records/lts-a365029.md>) · Merged proof
-- [Kotešovec’s marked-cycle asymptotic](<records/lts-a364281.md>) · Under review
+- [Kotešovec’s marked-cycle asymptotic](<records/lts-a364281.md>) · Closed without merge
 - [The iterated Apéry congruence for A362733](<records/lts-a362733.md>) · Merged proof
 - [Bala’s cubic supercongruence for A362732](<records/lts-a362732.md>) · Merged proof
 - [Bala’s Apéry diagonal supercongruences](<records/lts-a362723.md>) · Merged proof
 - [Odd coefficients of an Apéry exponential transform](<records/lts-a362722.md>) · Merged proof
 - [Circles determined by a two-row grid](<records/lts-a359859.md>) · Statement merged
-- [Luschny’s signed even-graph identity](<records/lts-a341941.md>) · Under review
+- [Luschny’s signed even-graph identity](<records/lts-a341941.md>) · Closed without merge
 - [Mathar’s seven-row Hamiltonian path recurrence](<records/lts-a333603.md>) · Under review
 - [Hurt’s ladder-path and partition comparison](<records/lts-a333574.md>) · Statement merged
 - [Wiseman’s ordered graph identity](<records/lts-a326294.md>) · Merged proof
 - [The crossing–nesting statement for ordered digraphs](<records/lts-a326251.md>) · Merged proof
 - [The domination number of a Sierpiński carpet graph](<records/lts-a291775.md>) · Statement merged
 - [A coefficient ratio for an iterated substitution](<records/lts-a251582.md>) · Merged proof
-- [A coefficient ratio at the binary fixed point](<records/lts-a251581.md>) · Under review
+- [A coefficient ratio at the binary fixed point](<records/lts-a251581.md>) · Closed without merge
 - [Kimberling’s inverse Thue–Morse ratio](<records/lts-a225132.md>) · Merged proof
 - [Bala’s two Catalan valuation formulas](<records/lts-a186997.md>) · Merged proof
 - [Mathar’s recurrence for noncrossing graph distances](<records/lts-a143020.md>) · Merged proof
@@ -248,7 +248,7 @@ Dates follow the public contribution records. Pull-request opening and merge dat
 - [Dense coordinates for Hall planes](<records/pnp-guide-hall-plane.md>) · Documented
 - [Fourteen rectangles cover 334 of 336 nonincidences](<records/pnp-guide-fourteen-rectangles.md>) · Documented
 - [Four-symbol riffle rank over two fields](<records/pnp-guide-riffle-four.md>) · Documented
-- [A 90-term rational riffle-rank lower bound](<records/pnp-guide-riffle-32.md>) · Documented
+- [Rational riffle rank on 32 symbols and the later all-field bound](<records/pnp-guide-riffle-32.md>) · Documented
 - [An interpolation upper bound for rational riffle rank](<records/pnp-guide-riffle-interpolation.md>) · Lean-verified upper bound
 - [Recoloring the leaves of a cubic fragment](<records/cubic-boundary-leaf-recoloring.md>) · Written proof and exhaustive local checks
 - [A six-color obstruction to fixed-neighborhood recoloring](<records/cubic-boundary-six-color-local.md>) · Explicit local configuration and exact replay

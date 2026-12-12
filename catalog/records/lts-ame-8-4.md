@@ -4,11 +4,13 @@ Quantum information · 2026-12-03 · Partial result
 
 **Question.** Does an absolutely maximally entangled state exist for eight parties with four local levels each?
 
-**Result.** The submission reduces construction to matching support rectangles with a parity condition. Existence of a suitable support remains open.
+**Result.** Constructing the state reduces to matching support rectangles subject to a parity condition. Existence of a suitable support remains open.
 
-**Verification.** Under review.
+**Verification.** Merged reduction. Left to Solve merged the partial reduction on December 11, 2026. The general question remains open.
 
 **Method and credit.** The submission credits Codex for AI assistance and reports checking the argument in Lean.
+
+[Archived Lean files for lefttosolve2/open-math-agents#191292](<../../community/left-to-solve/191292/>)
 
 ## Sources
 

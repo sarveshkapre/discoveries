@@ -91,6 +91,7 @@ def verify_lean_sources(submissions):
 
 def verify():
     subprocess.run([sys.executable, "-I", "-B", str(ROOT/"scripts/catalog.py")], check=True)
+    subprocess.run([sys.executable, "-I", "-B", str(ROOT/"scripts/portfolio.py")], check=True)
     archive = json.loads((ROOT/"data/community-files.json").read_text())
     submissions = json.loads((ROOT/"data/submissions.json").read_text())
     lean_sources = verify_lean_sources(submissions)
