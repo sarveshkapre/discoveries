@@ -2,6 +2,8 @@
 
 ## Sunidhi Ashtekar and Sarvesh Kapre
 
+For work in progress, start with the [research notes](working-notes/README.md), [question index](working-notes/QUESTIONS.md) or [ten studies](working-notes/STUDIES.md). The notes preserve drafts, negative results, search code and incomplete proof attempts. These have their own [inventory](working-notes/INVENTORY.md) and do not change the catalog counts.
+
 The [joint manuscript index](sunidhiashtekar/manuscripts/README.md) collects 39 papers and verification notes. Each entry identifies the mathematical question, the scope of its answer and earlier work. The papers describe how the authors used AI assistance.
 
 | Start here | What to inspect |
@@ -28,4 +30,4 @@ python3 -I -B scripts/verify.py
 python3 -I -B collaborations/sunidhiashtekar/scripts/verify.py
 ```
 
-To revise a joint result, make the change in the [source repository](https://github.com/sunidhiashtekar/discoveries). A follow-up pull request can refresh this directory and its [recorded revision](source.json) together, preserving a single history for each proof.
+New work can be proposed directly here in a focused pull request. Link the relevant question, identify what changed and follow the [contribution standard](../CONTRIBUTING.md). Keep the December 11 snapshot intact. A future import from the [source repository](https://github.com/sunidhiashtekar/discoveries) should update that snapshot and its [recorded revision](source.json) together.
