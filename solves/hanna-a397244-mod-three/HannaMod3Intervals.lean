@@ -112,7 +112,9 @@ theorem shifted_anti (l h : ℕ) : Anti (shiftedSigned l h) := by
 
 theorem signed_value_bounds (z : ZMod 3) : -1 ≤ signedValue z ∧ signedValue z ≤ 1 := by
   unfold signedValue
-  split <;> try split <;> omega
+  split
+  · decide
+  · split <;> decide
 
 theorem read_zero_state (l h : ℕ) : readDigits l .zero h = 0 := by
   induction l generalizing h with
@@ -244,7 +246,7 @@ theorem shifted_sum (f : ZMod 3 → ℤ) (k l h : ℕ) (s : Section) :
   | succ k ih =>
     rw [digitWeight, ih (step0 s), ih (step1 s), ih (step2 s),
       ← Finset.sum_add_distrib, ← Finset.sum_add_distrib,
-      pow_succ, mul_comm (3^k), sumThreeLocal]
+      pow_succ, show 3^k * 3 = 3 * 3^k by ring, sumThreeLocal]
     apply Finset.sum_congr rfl
     intro n _
     have hread (d : ℕ) (hd : d<3) :
@@ -286,8 +288,8 @@ theorem hanna_shifted_signed_bound (a : PowerSeries ℤ)
     (hd : ∀ n : ℕ, 1<n → (2*(n:ℤ))*PowerSeries.coeff n (a^(2*n)) =
       (2*(n:ℤ)-1)*PowerSeries.coeff n (a^(2*n+1)))
     (k l h : ℕ) (hh : h<3^l) :
-    let S := ∑ n ∈ Finset.range (3^(k+1)),
-      signedValue (↑(PowerSeries.coeff (R := ℤ) (n+3^(k+1)*h) a) : ZMod 3)
+    let S : ℤ := (∑ n ∈ Finset.range (3^(k+1)),
+      signedValue (↑(PowerSeries.coeff (R := ℤ) (n+3^(k+1)*h) a) : ZMod 3));
     -blockBound k ≤ S ∧ S ≤ blockBound k := by
   dsimp only
   rw [← hanna_shifted_sum a ha0 ha1 hd signedValue (k+1) l h hh]
