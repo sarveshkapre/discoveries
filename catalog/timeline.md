@@ -15,6 +15,8 @@ Dates follow the public contribution records. Pull-request opening and merge dat
 - [Asymptotic cost under degree and rank restrictions](<records/circle-polynomial-encoders.md>) · Public argument under review
 - [Three exponent orderings with at most 27 positive roots](<records/three-trinomial-cubes-three-strict-orders.md>) · Public argument and exact arithmetic replay
 - [A counterexample to Mirzavaziri and Yaqubi’s Conjecture 8](<records/factorization-poset-sign.md>) · Checked with Lean and an independent integer calculation
+- [Hanna’s mod-three conjecture for A396846](<records/oeis-a396846-mod-three.md>) · Lean kernel replay and independent finite regression check
+- [Hanna’s mod-three conjecture for A397245](<records/oeis-a397245-mod-three.md>) · Lean kernel replay and independent finite regression check
 
 ## 2026-12-04
 

@@ -1,6 +1,6 @@
 # Mathematics
 
-90 public records. Each title opens the statement, evidence and review history.
+92 public records. Each title opens the statement, evidence and review history.
 
 ## Closed attempt
 
@@ -27,6 +27,11 @@
 ## Finite classification
 
 - [When the ten-vertex fragment requires a fifth color](<records/cubic-fragment-fifth-color.md>) · Written proof and independently enumerated extension counts · 2026-11-26
+
+## Formal proof
+
+- [Hanna’s mod-three conjecture for A397245](<records/oeis-a397245-mod-three.md>) · Lean kernel replay and independent finite regression check · 2026-12-05
+- [Hanna’s mod-three conjecture for A396846](<records/oeis-a396846-mod-three.md>) · Lean kernel replay and independent finite regression check · 2026-12-05
 
 ## Formalization
 
