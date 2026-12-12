@@ -9,7 +9,7 @@ The tab-separated catalogs list the complete extraction paths. Each row records 
 | [boolean-models](catalog/boolean-models.tsv) | 3 | 0 | 3 | 0 | 0 |
 | [circuits](catalog/circuits.tsv) | 6,326 | 1,070 | 0 | 78 | 6,248 |
 | [compression](catalog/compression.tsv) | 3 | 0 | 3 | 0 | 0 |
-| [december](catalog/december.tsv) | 126 | 60 | 34 | 14 | 78 |
+| [december](catalog/december.tsv) | 127 | 60 | 36 | 14 | 77 |
 | [ledger](catalog/ledger.tsv) | 5 | 0 | 5 | 0 | 0 |
 | [manuscript-sources](catalog/manuscript-sources.tsv) | 277 | 7 | 0 | 91 | 186 |
 | [mathematics-a-f](catalog/mathematics-a-f.tsv) | 552 | 229 | 0 | 85 | 467 |
@@ -29,7 +29,7 @@ The tab-separated catalogs list the complete extraction paths. Each row records 
 | [study-scope-witness](catalog/study-scope-witness.tsv) | 287 | 0 | 0 | 0 | 287 |
 | [study-tie-refresh](catalog/study-tie-refresh.tsv) | 100 | 0 | 0 | 0 | 100 |
 | [worktrees](catalog/worktrees.tsv) | 840 | 408 | 3 | 137 | 700 |
-| **Total** | 17,354 | 4,408 | 96 | 668 | 16,590 |
+| **Total** | 17,355 | 4,408 | 98 | 668 | 16,589 |
 
 Counts are paths, including versions, scaffolds and alternative proofs. Multiple copies of one result can appear across the collections.
 
@@ -199,7 +199,7 @@ Use `--only research/<directory>` with the reader. For a problem number, begin i
 | `partition-polynomial-turan` | 5 | `Notes.md` | [paths](catalog/mathematics-g-p.tsv) |
 | `pascal-fibonacci-sparsity` | 12 | `Results.md` | [paths](catalog/mathematics-g-p.tsv) |
 | `polynomial-two-cycle` | 2 | `mo-266783.lean` | [paths](catalog/mathematics-g-p.tsv) |
-| `portfolio-2026-12` | 126 | `totient/README.md` | [paths](catalog/december.tsv) |
+| `portfolio-2026-12` | 127 | `totient/README.md` | [paths](catalog/december.tsv) |
 | `power-two-square-partitions` | 5 | `Notes.md` | [paths](catalog/mathematics-g-p.tsv) |
 | `powerback-exponents` | 8 | `Notes.md` | [paths](catalog/mathematics-g-p.tsv) |
 | `powerful-smooth-minima` | 10 | `first-occurrences.md` | [paths](catalog/mathematics-g-p.tsv) |

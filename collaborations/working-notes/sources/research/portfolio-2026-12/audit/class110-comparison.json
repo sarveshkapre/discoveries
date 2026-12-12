@@ -1,0 +1,55 @@
+{
+  "workflow_url": "https://github.com/PalomarRegistry/PalomarSubmission/actions/runs/49008910745",
+  "checked_at": "2026-12-12T18:19:48Z",
+  "lean_toolchain": "leanprover/lean4:v4.36.0",
+  "toolchain_commit": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+  "status": "pass",
+  "stage": "complete",
+  "source": {
+    "bytes": 107994,
+    "commit": "d6446316f6448b140ea01d1e85bc849346aa19fc",
+    "repository": "sunidhiashtekar/discoveries",
+    "repository_url": "https://github.com/sunidhiashtekar/discoveries",
+    "tree_url": "https://github.com/sunidhiashtekar/discoveries/tree/d6446316f6448b140ea01d1e85bc849346aa19fc"
+  },
+  "comparator": {
+    "challenge_module": "Challenge",
+    "definition_names": [],
+    "path": "comparator.json",
+    "permitted_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "sha256": "2dbf720a0ca4a18b9e3ebc93b9fba64edcf2197df4b22fdc1d350191e5920074",
+    "solution_module": "Class110Solution",
+    "theorem_names": [
+      "Class110.class110",
+      "Class110.left_count",
+      "Class110.right_count"
+    ]
+  },
+  "solution": {
+    "module": "Class110Solution",
+    "path": "Class110Solution.lean",
+    "sha256": "2b97b7501eae2cae80a7aca9f2ade95299992eff8eb2d470dfcf2026c9c4f0c0"
+  },
+  "challenge": {
+    "path": "Challenge.lean",
+    "sha256": "a05fcbba99f0d2fded5af51a39c721e6efadd82afb93d90e062f424fc2e18962",
+    "module": "Challenge"
+  },
+  "kernel_attempts": [
+    {
+      "name": "con-ron",
+      "status": "accepted",
+      "exit_code": 0
+    },
+    {
+      "name": "nanoda",
+      "status": "accepted",
+      "exit_code": 0
+    }
+  ],
+  "full_report_sha256": "416061866dd20f0187e54cbd367930dde4cd76e1e9a4bc095e1c7b573174ab39"
+}

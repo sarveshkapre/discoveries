@@ -17,6 +17,11 @@ python3 -I -B check_evidence.py ../research-copy
 
 The handoff check compared the snapshot with all 1,493 tracked source files by Git tree identity. The two verifiers passed. The reader checked the [file digests](SHA256SUMS), reconstructed the collection in a new directory and checked the individual file hashes and Lean blob IDs. The A260947 check matched the [statement](https://github.com/lefttosolve2/open-math-agents/blob/d99be8a3b5ab3290c57997f6f5548c7e7b83211e/statements/oeis-a260947.lean), 14 source files, their prerequisites and saved acceptance receipts. This is a check of the saved evidence. It does not invoke the external project checker.
 
+## Two additional verification records
+
+* The [Class 110 comparison](sources/research/portfolio-2026-12/audit/class110-comparison.json) preserves selected fields and the SHA-256 of the full Palomar report. Its challenge, solution and comparator hashes match the extracted Class 110 project. The [public workflow](https://github.com/PalomarRegistry/PalomarSubmission/actions/runs/49008910745) finished successfully. The report records acceptance by con-ron and nanoda for the three named declarations. The later translation algorithm is outside that comparison.
+* The [standalone totient replay](sources/research/portfolio-2026-12/audit/totient-lean.log) records 38 range files and the combined theorem for the repeated-prime case. The saved proof concerns bounded witnesses divisible by the square of a prime above 10,000. The remaining cases use a separate computation.
+
 ## Selected replays
 
 Run from the extracted directory, keeping Python assertions enabled.
