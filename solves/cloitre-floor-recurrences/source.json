@@ -5,7 +5,7 @@
     "oeis-a081097-recurrence"
   ],
   "author": "Sarvesh Kapre",
-  "source": "https://github.com/sarveshkapre/discoveries/tree/6b997fafe0057f19cc8f2349dac6f2498e7f29c1/solves/cloitre-floor-recurrences",
+  "source": "https://github.com/sarveshkapre/discoveries/tree/acb323042ccb4e9d458cea98e448708b659b4b5c/solves/cloitre-floor-recurrences",
   "source_date": "2026-12-13",
   "category": "Formal proof",
   "verification": "Lean checks the increasing enumeration, the periodic rational coefficients and the nonzero coefficient on the oldest term. The order is prescribed. Minimality is a separate question.",
@@ -45,7 +45,7 @@
     },
     "citation.bib": {
       "path": "solves/cloitre-floor-recurrences/citation.bib",
-      "git_blob": "3fa1c76695c6bce88902e90b5d0f3a266a6ca351"
+      "git_blob": "b661a062db714115eab4d182b6034d893f43b02b"
     },
     "lake-manifest.json": {
       "path": "solves/cloitre-floor-recurrences/lake-manifest.json",
@@ -81,5 +81,6 @@
     "edition": "Author preprint, December 13, 2026",
     "sha256": "f3800439a5cc156f40b1acf4572216066bc66efa3b57d72017bce76b830af24f"
   },
-  "revision": "6b997fafe0057f19cc8f2349dac6f2498e7f29c1"
+  "revision": "acb323042ccb4e9d458cea98e448708b659b4b5c",
+  "site_pending": true
 }
