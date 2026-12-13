@@ -104,7 +104,7 @@
 
 ## Research result
 
-- [The exact supremum for nested cycle cutoffs](<records/cycle-cut-nested-optimum.md>) · Lean-checked family optimum · 2026-12-12
+- [The exact supremum for centered nested cycle cutoffs](<records/cycle-cut-nested-optimum.md>) · Lean-checked family optimum · 2026-12-12
 - [Hanna’s inverse-power triangle ratio](<records/lts-a107055.md>) · Merged proof · 2026-12-01
 - [Divisor counts along nondecreasing subsequences](<records/lts-a365485.md>) · Merged proof · 2026-11-30
 - [Ulas–Żmija Conjecture 6.6](<records/ulas-zmija-6-6.md>) · Registered proof · 2026-11-29

@@ -5,7 +5,7 @@ Dates follow the public contribution records. Pull-request opening and merge dat
 ## 2026-12-12
 
 - [A stronger lower bound for one-round cycle coloring](<records/cycle-cut-nested-bound.md>) · Lean-checked lower bound
-- [The exact supremum for nested cycle cutoffs](<records/cycle-cut-nested-optimum.md>) · Lean-checked family optimum
+- [The exact supremum for centered nested cycle cutoffs](<records/cycle-cut-nested-optimum.md>) · Lean-checked family optimum
 - [Alternating compression for overlapping windows](<records/shift-cut-alternating-compression.md>) · Lean-checked finite theorem
 
 ## 2026-12-05
