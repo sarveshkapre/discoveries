@@ -4,6 +4,9 @@ Dates follow the public contribution records. Pull-request opening and merge dat
 
 ## 2026-12-13
 
+- [Records of the seventh greedy term](<records/greedy-seventh-records.md>) · Lean checks the table
+- [Sharp cutoffs for the seventh greedy term](<records/greedy-bh-seventh-period.md>) · Exact arithmetic and Lean
+- [An irrational density of inverted pairs](<records/greedy-seventh-inversions.md>) · Two counting checks
 - [A recurrence between consecutive strengths of binary arrays](<records/array-adjacent-strengths.md>) · Bijections checked in Lean
 - [Four-column arrays via colored partitions](<records/arrays-a130145-alternate.md>) · Lean checked
 - [An exponent test for termwise binomial digit descent](<records/apery-product-balance.md>) · Algebra checked in Lean

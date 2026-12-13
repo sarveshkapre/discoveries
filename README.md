@@ -131,6 +131,19 @@ Our [joint papers and verification notes](collaborations/README.md) include resu
 <table>
 <tr>
 <td width="50%" valign="top">
+<a href="solves/greedy-seventh-cutoffs/paper.pdf"><img src="solves/greedy-seventh-cutoffs/preview.png" alt="First page of Records and inversions of the seventh term of a greedy additive sequence" width="480"></a>
+<p><strong><a href="solves/greedy-seventh-cutoffs/paper.pdf">Records and inversions of the seventh term of a greedy additive sequence</a></strong><br>
+Preprint v1 · <a href="solves/greedy-seventh-cutoffs/README.md">Lean and verification</a></p>
+</td>
+<td width="50%" valign="top">
+<p><strong><a href="catalog/records/greedy-seventh-records.md">Two increasing lists with infinitely many drops</a></strong></p>
+<p>The seventh positive term of the greedy Bₕ set has a formula of least period 300 from h = 92. Separating the inputs into two classes gives two strictly increasing subsequences. Every high input is a record, and the last low record occurs at 2,100. The limiting fraction of inverted pairs is irrational.</p>
+<p>Six Lean modules verify the period, cutoffs and record rule on the explicit table. Separate integer checks establish the greedy minimum. The paper proves the inversion asymptotic.</p>
+<p><a href="solves/greedy-seventh-cutoffs/citation.bib">BibTeX</a> · <a href="solves/greedy-seventh-cutoffs/replay.txt">Lean replay</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 <a href="solves/orthogonal-array-count/paper.pdf"><img src="solves/orthogonal-array-count/preview.png" alt="First page of Binary orthogonal arrays at consecutive strengths" width="480"></a>
 <p><strong><a href="solves/orthogonal-array-count/paper.pdf">Binary orthogonal arrays at consecutive strengths</a></strong><br>
 Preprint v1 · <a href="solves/orthogonal-array-count/README.md">Lean and verification</a></p>
