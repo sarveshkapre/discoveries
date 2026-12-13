@@ -4,6 +4,12 @@ Dates follow the public contribution records. Pull-request opening and merge dat
 
 ## 2026-12-13
 
+- [A forest derivation of the fixed-column asymptotic](<records/dyck-uduudu-fixed-column.md>) · Algebra checked in Lean
+- [A cubic from adjacent trees in an ordered forest](<records/dyck-uduudu-cubic.md>) · Lean and finite checks
+- [Comparing two ways to count maximal rook placements](<records/rook-gap-coefficient-comparison.md>) · Series identity in Lean
+- [A factorial cube in the triangular-board recurrence](<records/rook-unique-weight-cube.md>) · Lean verified
+- [The inverse conditions for well-mixing permutations](<records/well-mixing-latin-equivalence.md>) · Lean and finite checks
+- [Prime slopes up to arbitrary symbol permutations](<records/well-mixing-prime-slopes.md>) · Lean verified
 - [A narrower interval for the proportion of abundant powerful numbers](<records/powerful-abundance-law.md>) · Computer-assisted proof
 - [Young’s polygon formula for odd primes and orders without small prime factors](<records/young-odd-polygon-faces.md>) · Computer-assisted proof
 - [Two failures with a placement on every board](<records/lozenge-attainable-stencils.md>) · Lean with 6 native checks

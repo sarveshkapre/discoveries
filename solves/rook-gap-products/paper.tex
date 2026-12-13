@@ -1,0 +1,157 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,hmargin=0.82in,vmargin=0.75in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={Binary gaps and maximal rook placements on a triangle},pdfauthor={Sarvesh Kapre}}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\setlength{\emergencystretch}{1.5em}
+\setlength{\parindent}{1em}
+\linespread{0.97}
+\begin{document}
+\setlength{\abovedisplayskip}{6pt}
+\setlength{\belowdisplayskip}{6pt}
+\begin{center}
+{\LARGE\bfseries Binary gaps and maximal rook placements on a triangle\par}
+\vspace{7pt}
+Sarvesh Kapre \quad December 13, 2026
+\end{center}
+
+
+\begin{abstract}
+A recurrence that removes the lowest set bit looks quite different from
+a placement of rooks. We give both objects a description by weighted
+gaps. After grouping by the number of marks, a discrepancy for an odd
+number of marks cancels with one for the next even number. This gives a
+direct derivation of two known consequences of formulas for OEIS A290615.
+\end{abstract}
+
+Write \(a(n)\) for the number of maximal nonattacking rook sets on
+\(1\le i\le j\le n\), with \(a(0)=1\). Maximal means that no rook can be
+added. Following Kurkov \cite{oeis}, take \(b(0)=b(1)=1\) and, for \(n>0\)
+and \(L=2^{\nu_2(n)}\), set
+\[
+ b(2n+1)=b(n-L),\qquad b(2n)=b(n)+b(2n-L).
+\]
+Every argument on the right is smaller than the input. Hence these values
+determine a unique sequence. We give a proof of the identities
+\[
+ a(n)=\sum_{0\le k<2^{n-1}} b(k)\quad(n\ge1),\qquad
+ b\left(\frac{4^n-1}{3}\right)=\left(\left\lfloor\frac{n+1}{2}\right\rfloor!\right)^3
+ \quad(n\ge0).
+\]
+Taylor and Alekseyev treated more general recurrences in 2021
+\cite{taylor,aleks,sum}. We spell out the relation to their formulas below.
+
+\section{The weights of the zero gaps}
+
+Allow leading zeros and write \(b(W)\) for the value on a binary word,
+with the empty word representing zero. Let \(D(W)\) turn the last one
+into a zero, leaving an all-zero word alone. The recurrence becomes
+\[
+ b(W1)=b(D(W)),\qquad
+ b(W10^{s+1})=b(W10^s)+b(W010^s).
+\]
+Indeed, subtracting the lowest set bit of \(W10^s\) from twice that word's
+value produces \(W010^s\). Since \(D(W0)=D(W)0\), induction using Pascal's
+rule gives
+\[
+ b(W10^t)=\sum_{j=0}^t\binom tj b(D(W)0^j).
+\]
+
+Suppose a word contains \(k\) ones. Let \(g_i\) count its zeros after exactly
+\(i\) ones, for \(0\le i\le k\). Then
+\[
+ b(W)=\left\lceil k/2\right\rceil!
+ \prod_{i=0}^{k}
+ \left(1+\left\lfloor\frac{i+(k\bmod 2)}{2}\right\rfloor\right)^{g_i}.
+ \tag{1}
+\]
+For \(k=0\) the product is one. For \(k=1\) the binomial sum gives
+\(2^{g_1}\). For the induction write the word as \(V10^s10^t\).
+If the last gap of \(V\) has weight \(h\), the sum gives
+\(b(V)h^{s+1}(1+h)^t\). Here \(h=\lceil k/2\rceil\), which supplies
+the new factorial factor. The two new weights are \(h\) and \(h+1\), as required.
+
+For \(n>0\), the word \(1(01)^{n-1}\) represents \((4^n-1)/3\).
+When \(n=2r\), the interior weights are \(1,2,2,\ldots,r,r\), with
+just \(1\) when \(r=1\). When \(n=2r+1\), they are two copies of
+\(2,\ldots,r+1\). Their product is \(\lceil n/2\rceil!^2\).
+Including the prefactor gives the cube. The empty word covers \(n=0\).
+
+\section{Which rook sets are maximal?}
+
+Replace a rook at \((i,j)\) by an arc \(i\to j+1\) on \(1,\ldots,n+1\).
+Row and column constraints say that each point has at most one outgoing
+and at most one incoming arc. The components are increasing paths,
+including isolated vertices. They specify a partition, and the elements
+of each block in increasing order recover its arcs.
+
+A further arc can be drawn exactly when some block maximum lies strictly
+before a block minimum. Maximality is therefore equivalent to all the
+closed block spans having a common point. Mark each minimum and maximum
+in \(2,\ldots,n\), counting a singleton only once. For \(n\ge1\), a
+singleton at 1 or \(n+1\) would be disjoint from another span. There
+can be at most one singleton anywhere.
+
+With \(2r\) marks the \(r+1\) minima, including 1, precede all the
+maxima, including \(n+1\). We can pair the ends in \((r+1)!\) ways.
+An unmarked point chooses any block already started and still open.
+The gap weights thus rise from 1 to \(r+1\) and fall to 1.
+With \(2r+1\) marks the middle mark must be a singleton. The other
+\(r+1\) blocks span it. The same factorial counts pairings, and now the
+peak weight \(r+1\) occurs twice. Choices in the gaps are independent,
+since sorting each block recovers exactly one path.
+
+\section{Cancellation at adjacent mark counts}
+
+Let \(G_h=(1-hx)^{-1}\), the series of a gap of weight \(h\), and
+\(H_r=\prod_{h=1}^rG_h^2\), with \(H_0=1\). The letter \(x\) counts
+positions in the word of length \(n-1\). The ordinary series from
+(1) with \(2r\) and \(2r+1\) ones, respectively, are
+\[
+ E_r=r!x^{2r}H_rG_{r+1},\qquad
+ O_r=(r+1)!x^{2r+1}H_{r+1}(1-x)G_{r+2}.
+\]
+The endpoint model with the same numbers of marks gives
+\[
+ E'_r=(r+1)E_r,\qquad O'_r=(r+1)!x^{2r+1}H_{r+1}.
+\]
+Because \((1-x)G_{r+2}-1=(r+1)xG_{r+2}\),
+\[
+ O_r-O'_r=(r+1)(r+1)!x^{2r+2}H_{r+1}G_{r+2}=E'_{r+1}-E_{r+1}.
+\]
+Also \(E_0=E'_0\). At each length only finitely many summands contribute,
+so the entire series agree coefficient by coefficient. The words of
+length \(n-1\) give exactly the integers from \(0\) to \(2^{n-1}-1\),
+which proves the rook formula.
+
+\par\smallskip\noindent\textbf{Relation to earlier work.}
+At \(p=q=1\), Taylor's product gives the cube and Alekseyev's gap
+factors reduce to (1). In the latter formula one evaluates
+\((q^j-1)/(q-1)\) via its geometric sum. Alekseyev's series for
+partial sums by binary length, after including leading zeros, gives
+\(C(x)=G_1+\sum_{k\ge1}k!x^{2k-1}H_kG_{k+1}\). The double Stirling
+formula credited to him in \cite{oeis} gives
+\(\sum_{n\ge0}a(n)x^n=\sum_{k\ge0}k!x^{2k}H_kG_{k+1}=1+xC(x)\),
+using \(\sum_{m\ge0}S(m,k)x^m=x^k\prod_{h=1}^kG_h\).
+Thus the rook identity follows from the earlier formulas as well.
+
+\par\smallskip\noindent\textbf{Verification and authorship.}
+The \href{https://github.com/sarveshkapre/discoveries/tree/5ae691366a525e9784149cd5d404ad72cecd915e/solves/rook-gap-products}{proof package} verifies uniqueness, the gap
+evaluation and cube in Lean. It also verifies the finite cancellation
+of the power series with even terms through \(r+1\) and odd terms through
+\(r\). The board interpretation is a written proof. An independent
+program checks all 16,384 inputs below \(2^{14}\) and enumerates maximal
+rook sets up to side nine. Sarvesh Kapre directed this study. OpenAI Codex
+developed arguments, wrote the Lean proofs and checker and drafted the paper.
+
+\small
+\begin{thebibliography}{9}
+\setlength\itemsep{0pt}
+\bibitem{oeis} OEIS \href{https://oeis.org/A290615}{A290615}, maximal rook placements on a triangle.
+\bibitem{taylor} P. Taylor, \href{https://mathoverflow.net/a/404182}{answer on the subsequence of cubes}, MathOverflow, 2021.
+\bibitem{aleks} M. Alekseyev, \href{https://mathoverflow.net/a/405996}{answer on subsequences of odd powers}, MathOverflow, 2021.
+\bibitem{sum} M. Alekseyev, \href{https://mathoverflow.net/a/406085}{answer on a generating function for partial sums}, MathOverflow, 2021.
+\end{thebibliography}
+\end{document}

@@ -1,6 +1,11 @@
 # Mathematics
 
-122 public records. Each title opens the statement, evidence and review history.
+128 public records. Each title opens the statement, evidence and review history.
+
+## Alternate proof
+
+- [Comparing two ways to count maximal rook placements](<records/rook-gap-coefficient-comparison.md>) · Series identity in Lean · 2026-12-13
+- [A forest derivation of the fixed-column asymptotic](<records/dyck-uduudu-fixed-column.md>) · Algebra checked in Lean · 2026-12-13
 
 ## Alternative proof
 
@@ -46,12 +51,18 @@
 
 ## Formal proof
 
+- [Prime slopes up to arbitrary symbol permutations](<records/well-mixing-prime-slopes.md>) · Lean verified · 2026-12-13
 - [Alternating compression for overlapping windows](<records/shift-cut-alternating-compression.md>) · Lean-checked finite theorem · 2026-12-12
 - [Thirty quintics for the sixth positive greedy Bₕ term](<records/oeis-a369819-sixth.md>) · Lean-checked · 2026-12-12
 - [Every fixed term of the greedy Bₕ sequence](<records/greedy-bh-fixed-position.md>) · Lean-checked · 2026-12-12
 - [Hanna’s generating series modulo three](<records/oeis-a397244-mod-three.md>) · Lean proof from the defining integer diagonal. The separate parity conjecture remains outside this claim. PR #29 is open · 2026-12-11
 - [The residue two in A397245](<records/oeis-a397245-mod-three.md>) · Lean-checked criterion for residue two. The full classification of all residues has a separate written argument and a finite check through 4,096. PR #27 is open · 2026-12-06
 - [Powers of three in A396846](<records/oeis-a396846-mod-three.md>) · Lean and kernel checks reported for all indices. Separate recurrence check through 4,096. PR #27 is open · 2026-12-06
+
+## Formal verification
+
+- [The inverse conditions for well-mixing permutations](<records/well-mixing-latin-equivalence.md>) · Lean and finite checks · 2026-12-13
+- [A cubic from adjacent trees in an ordered forest](<records/dyck-uduudu-cubic.md>) · Lean and finite checks · 2026-12-13
 
 ## Formalization
 
@@ -127,6 +138,7 @@
 
 ## Replication
 
+- [A factorial cube in the triangular-board recurrence](<records/rook-unique-weight-cube.md>) · Lean verified · 2026-12-13
 - [Checking Mathar’s recurrence for A394578](<records/mathar-interpolation-recurrence.md>) · Lean-checked · 2026-12-13
 - [The consecutive ratio for A394578 tends to four](<records/mathar-interpolation-ratio.md>) · Lean-checked · 2026-12-13
 - [The signed Catalan correction to a geometric term](<records/mathar-interpolation-catalan.md>) · Lean-checked · 2026-12-13

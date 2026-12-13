@@ -1,0 +1,20 @@
+Lean 4.33.1 with Mathlib at 0df444a360eaa60ab8c11dca51a86af692955474
+All 3 source modules compiled and passed individual kernel replay.
+
+'WellMixingCounts.wellMixing_iff' depends on axioms: [Quot.sound]
+'WellMixingCounts.isotopic_iff' depends on axioms: [propext, Quot.sound]
+'WellMixingCounts.slope_classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WellMixingCounts.finSlope_isotopic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WellMixingCounts.finSlope_mixes' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+replaying Coordinates
+replaying LatinBridge
+replaying PrimeMix
+
+
+Lean verifies the coordinate correspondence, the equivalence operations, and the prime-field slope classification. Small-order enumeration is separate.
+
+n=2, reduced ordered pairs=0, classes=0, sizes=[]
+n=3, reduced ordered pairs=1, classes=1, sizes=[1]
+n=4, reduced ordered pairs=2, classes=1, sizes=[2]
+n=5, reduced ordered pairs=18, classes=2, sizes=[6, 12]
