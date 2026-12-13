@@ -2,6 +2,12 @@
 
 Dates follow the public contribution records. Pull-request opening and merge dates are available in the [submission index](submissions.md).
 
+## 2026-12-13
+
+- [Periodic affine recurrences of every prescribed order from two onward](<records/oeis-a081097-recurrence.md>) · Lean-checked
+- [Exact deletion minima for a unique cycle on six-row grids](<records/six-row-unique-cycle.md>) · Lean-checked
+- [The golden-ratio limit for Hanna’s A251572](<records/composition-a251572.md>) · Lean-checked
+
 ## 2026-12-12
 
 - [The prescribed extremal steps for even three-sector diameter](<records/three-sector-even-steps.md>) · Lean-checked

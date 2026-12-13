@@ -1,6 +1,6 @@
 # Mathematics
 
-107 public records. Each title opens the statement, evidence and review history.
+110 public records. Each title opens the statement, evidence and review history.
 
 ## Closed attempt
 
@@ -115,6 +115,9 @@
 
 ## Research result
 
+- [Exact deletion minima for a unique cycle on six-row grids](<records/six-row-unique-cycle.md>) · Lean-checked · 2026-12-13
+- [Periodic affine recurrences of every prescribed order from two onward](<records/oeis-a081097-recurrence.md>) · Lean-checked · 2026-12-13
+- [The golden-ratio limit for Hanna’s A251572](<records/composition-a251572.md>) · Lean-checked · 2026-12-13
 - [A finite prefix criterion for Problem 6.3](<records/uz-c63-prefix.md>) · Lean-checked · 2026-12-12
 - [The prescribed extremal steps for even three-sector diameter](<records/three-sector-even-steps.md>) · Lean-checked · 2026-12-12
 - [Maximum order at every positive three-sector diameter](<records/three-sector-all-radii.md>) · Lean-checked · 2026-12-12
