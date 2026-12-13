@@ -4,6 +4,7 @@ Dates follow the public contribution records. Pull-request opening and merge dat
 
 ## 2026-12-13
 
+- [The exact exponential rate of witness density in a strip](<records/witness-density-strip-rate.md>) · Exact rate proved in Lean
 - [A forest derivation of the fixed-column asymptotic](<records/dyck-uduudu-fixed-column.md>) · Algebra checked in Lean
 - [A cubic from adjacent trees in an ordered forest](<records/dyck-uduudu-cubic.md>) · Lean and finite checks
 - [Comparing two ways to count maximal rook placements](<records/rook-gap-coefficient-comparison.md>) · Series identity in Lean
@@ -20,6 +21,11 @@ Dates follow the public contribution records. Pull-request opening and merge dat
 - [Periodic affine recurrences of every prescribed order from two onward](<records/oeis-a081097-recurrence.md>) · Lean-checked
 - [Exact deletion minima for a unique cycle on six-row grids](<records/six-row-unique-cycle.md>) · Lean-checked
 - [The golden-ratio limit for Hanna’s A251572](<records/composition-a251572.md>) · Lean-checked
+- [Three-way collisions without repeated queries](<records/crypto-0007.md>) · Public fork · restricted Lean proof
+- [Noisy points and quadratic images](<records/crypto-0044.md>) · Public fork · finite checks only
+- [From a two-key cycle to one encrypted key](<records/crypto-0054.md>) · Public fork · conditional argument
+- [Non-adaptive DDH with preprocessing](<records/crypto-0061.md>) · Public fork · finite checks only
+- [A sound challenge can still be recognizable](<records/crypto-0092.md>) · Public fork · review pending
 - [Integer recovery from mixed quadratic measurements](<records/crypto-0045.md>) · Under review
 - [Independent-key XOR at low noise](<records/crypto-0106.md>) · Under review
 - [A high-success parity reduction](<records/crypto-0034.md>) · Under review

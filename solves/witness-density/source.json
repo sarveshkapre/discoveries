@@ -1,0 +1,123 @@
+{
+  "slug": "witness-density",
+  "title": "The exact exponential rate of witness density in a strip",
+  "records": [
+    "witness-density-strip-rate"
+  ],
+  "author": "Sarvesh Kapre",
+  "source": "https://github.com/sarveshkapre/discoveries/tree/1d74da6e29494ff13c14a8e352520304b138392d/solves/witness-density",
+  "revision": "1d74da6e29494ff13c14a8e352520304b138392d",
+  "source_date": "2026-12-13",
+  "category": "Research result",
+  "site_pending": true,
+  "verification": "Lean proves the matched exponential rate for finite walks in strips, including arbitrarily long closed examples. All ten modules passed leanchecker. The infimum and root limit follow on paper. Chardine’s unrestricted witness–descent conjecture remains open.",
+  "lean": "4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "targets": [
+    "Walk",
+    "Charge",
+    "Scale",
+    "Upper",
+    "Words",
+    "Period",
+    "Height",
+    "Realize",
+    "Lower",
+    "Rate"
+  ],
+  "public_files": {
+    "Charge.lean": {
+      "path": "solves/witness-density/Charge.lean",
+      "git_blob": "27e9b1db559eb1d4381865c5f8fd3c3877a3a783"
+    },
+    "Height.lean": {
+      "path": "solves/witness-density/Height.lean",
+      "git_blob": "c15d94a26d69776ac33bd9edf042512308cdc3a2"
+    },
+    "Lower.lean": {
+      "path": "solves/witness-density/Lower.lean",
+      "git_blob": "040f06ae21bdb57812b215366a9f4e5697f4e6d2"
+    },
+    "Period.lean": {
+      "path": "solves/witness-density/Period.lean",
+      "git_blob": "022260d7925082c2f3f80cb6e5ccd1cee68b2bf4"
+    },
+    "README.md": {
+      "path": "solves/witness-density/README.md",
+      "git_blob": "a600769a98c86c6cce7d3a35f631d84b8ce28556"
+    },
+    "Rate.lean": {
+      "path": "solves/witness-density/Rate.lean",
+      "git_blob": "dd23ba57f5dbe6d7de3bf61a5d53178a59f3478c"
+    },
+    "Realize.lean": {
+      "path": "solves/witness-density/Realize.lean",
+      "git_blob": "06995f420bdd27bf06488917599d9251217c34a4"
+    },
+    "Scale.lean": {
+      "path": "solves/witness-density/Scale.lean",
+      "git_blob": "b65ec363155001a7e1e1455ae69f4d0d2f41e977"
+    },
+    "Upper.lean": {
+      "path": "solves/witness-density/Upper.lean",
+      "git_blob": "9cac0d7afc29d750abd8b33ac899ec02f4d3a06c"
+    },
+    "Walk.lean": {
+      "path": "solves/witness-density/Walk.lean",
+      "git_blob": "1d72e3fac44e3df11866acde623a2cbd6f7f8cac"
+    },
+    "Words.lean": {
+      "path": "solves/witness-density/Words.lean",
+      "git_blob": "f143d9080a4183886b2909e68338d0d4145358e0"
+    },
+    "axioms.txt": {
+      "path": "solves/witness-density/axioms.txt",
+      "git_blob": "44702025401b0c89b38ec677a7d89f8f17b1d06e"
+    },
+    "check.py": {
+      "path": "solves/witness-density/check.py",
+      "git_blob": "284eae801dabf41fa28d45064ecc96d485c0fc99"
+    },
+    "citation.bib": {
+      "path": "solves/witness-density/citation.bib",
+      "git_blob": "66bb6f53f799f35554baeeb81d8dd6a14945d4a5"
+    },
+    "lake-manifest.json": {
+      "path": "solves/witness-density/lake-manifest.json",
+      "git_blob": "732aec5f98e23fdf521475aeda41a7a2829736a1"
+    },
+    "lakefile.toml": {
+      "path": "solves/witness-density/lakefile.toml",
+      "git_blob": "c7ce9f1c12fca15f04ec6a7e6cb57225c0635f27"
+    },
+    "lean-toolchain": {
+      "path": "solves/witness-density/lean-toolchain",
+      "git_blob": "a8afa7d1b02d96f0671eba854a8dc4b416beb473"
+    },
+    "paper.pdf": {
+      "path": "solves/witness-density/paper.pdf",
+      "git_blob": "e8d91006e57cfbdb0cfd8975943e41b88dbec884"
+    },
+    "paper.py": {
+      "path": "solves/witness-density/paper.py",
+      "git_blob": "620e85fa5926019d7aea39c2b3563d1d0b12737e"
+    },
+    "preview.png": {
+      "path": "solves/witness-density/preview.png",
+      "git_blob": "aba9de527bd637d016e783131e8c008bf13b9301"
+    },
+    "replay.txt": {
+      "path": "solves/witness-density/replay.txt",
+      "git_blob": "902834a43052e4614b7af695ddc9e899e231fa86"
+    },
+    "tests.txt": {
+      "path": "solves/witness-density/tests.txt",
+      "git_blob": "012103f2ec1cc444353e2b238fbc2886c8009d21"
+    }
+  },
+  "paper": {
+    "version": "v1",
+    "edition": "Preprint v1, 13 December 2026",
+    "sha256": "835f2f8ad628e38de8bcd8445807a877e652e245f7ec1b2d374c48baa09ba7d3"
+  }
+}
