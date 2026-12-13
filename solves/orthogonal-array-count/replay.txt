@@ -1,0 +1,63 @@
+Lean 4.33.1 with Mathlib at 0df444a360eaa60ab8c11dca51a86af692955474
+All 13 source modules compiled and passed individual kernel replay.
+
+'A130145.gapCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A130145.markedEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A130145.coloredPartitionSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A130145.arrays_count_from_classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A130145.normalEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A130145.arrays_count_from_stufken_tang' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A130145.histogram_chooseArray' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A130145.rowPermutation_of_multiplicity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A130145.arrayIso_iff_multiplicity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A130145.walshInverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A130145.inverseWalsh' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A130145.reconstructHistogram' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A130145.spectrumModEight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A130145.histogramOfSpectrum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A130145.spectralEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A130145.arrayIso_iff_spectrum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A130145.arrayIso_iff_signature' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A130145.normalRealized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A130145.signature_fixed_of_canonical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A130145.normalizeSpectrum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A130145.canonicalTuple_signature' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A130145.stufkenTangClassification' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A130145.arrays_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrengthPair.signEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrengthPair.signWeight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrengthPair.strengthStep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrengthPair.lowIndex' depends on axioms: [propext, Quot.sound]
+'StrengthPair.countStep' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+replaying A130145Count
+replaying A130145Arrays
+replaying A130145Normal
+replaying A130145Rows
+replaying A130145Walsh
+replaying A130145Spectrum
+replaying A130145SpectrumAction
+replaying A130145SpectrumSignature
+replaying A130145CanonicalFeasible
+replaying A130145NormalizeSpectrum
+replaying A130145CanonicalForm
+replaying A130145Classification
+replaying StrengthPair
+
+
+The A130145 files check odd-index strength two at the level of actual array classes. StrengthPair verifies the paired recurrence on finite parameter fibers, including the sign bijection. The passage from the published general classification to these parameters is a written argument.
+
+All 25 published coefficients agree with direct normal-form counting.
+
+strength 2 indices 1..52
+0 2 1 5 3 10 7 19 15 32 28 54 48 84 79 128 123 188 184 270 268 376 379 517 523 694 709 919 943 1198 1234 1543 1594 1960 2032 2468 2560 3072 3194 3792 3946 4640 4832 5636 5872 6792 7082 8137 8482 9682 10097 11457
+strengths 2 3 first difference 10 counts 32 33
+strength 3 indices 1..52
+0 2 1 5 3 10 7 19 15 33 28 56 49 89 82 138 130 207 199 303 296 432 428 606 605 832 839 1126 1142 1501 1530 1975 2022 2566 2637 3300 3399 4198 4336 5293 5476 6615 6854 8202 8509 10092 10481 12335 12818 14975 15573 18072
+strength 4 indices 1..52
+0 2 0 5 1 9 3 17 7 29 14 49 26 77 46 120 77 179 123 265 190 380 285 539 418 747 599 1025 842 1383 1163 1848 1582 2435 2123 3181 2813 4108 3684 5266 4774 6685 6126 8428 7792 10538 9828 13095 12300 16158 15282 19826
+strengths 4 5 first difference 14 counts 77 78
+strengths 6 7 first difference 18 counts 174 175
+strengths 8 9 first difference 22 counts 369 370
+strengths 10 11 first difference 26 counts 742 743
+Signed-tuple comparisons: 520
