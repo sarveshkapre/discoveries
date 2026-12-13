@@ -1,5 +1,41 @@
 [
   {
+    "id": "witness-density-strip-rate",
+    "title": "The exact exponential rate of witness density in a strip",
+    "problem": "How fast can the fraction of rises without a witness decay as the allowed width of a closed unit walk increases?",
+    "result": "The exact exponential base is 3/5. In width at most h+3 the infimum is between (3/5)^h / 5 and (3/5)^h, even for arbitrarily long closed walks.",
+    "kind": "Research result",
+    "field": "Extremal combinatorics",
+    "domain": "Mathematics",
+    "status": "Exact rate proved in Lean",
+    "date": "2026-12-13",
+    "method": "AFTD posed the question in §5, gave the construction and identified the candidate factor 3/5. Counting a forced pair of rises in each witness window gives a universal bound. A sharper analysis of AFTD’s construction meets its exponential rate. Sarvesh Kapre directed the research. OpenAI Codex developed the argument, wrote the proofs and tests and drafted the preprint.",
+    "links": [
+      {
+        "label": "Preprint v1",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/1d74da6e29494ff13c14a8e352520304b138392d/solves/witness-density/paper.pdf"
+      },
+      {
+        "label": "Lean proof package",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/1d74da6e29494ff13c14a8e352520304b138392d/solves/witness-density"
+      },
+      {
+        "label": "AFTD’s construction and §5 question",
+        "url": "https://rainwangphy.github.io/aftd-platform/blog/2026-12-09-arxiv-2612-03291-5/"
+      },
+      {
+        "label": "AFTD’s Fibonacci estimate",
+        "url": "https://rainwangphy.github.io/aftd-platform/d/recaman_strip_unwitnessed_rise_fibonacci_bound/"
+      },
+      {
+        "label": "Chardine, Conjecture 7.3",
+        "url": "https://arxiv.org/abs/2612.03291"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "Strip.sharp proves the optimal reciprocal base 5/3. Strip.strip_upper and Strip.Build.realize give the finite bounds. The paper derives the limit. Chardine’s Conjecture 7.3 remains open. Independent review and priority are unconfirmed."
+  },
+  {
     "id": "dyck-uduudu-fixed-column",
     "title": "A forest derivation of the fixed-column asymptotic",
     "problem": "How many Dyck paths contain a fixed number k of copies of UDUUDU, counting overlaps?",
