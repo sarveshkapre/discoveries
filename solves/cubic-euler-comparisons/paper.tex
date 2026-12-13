@@ -1,0 +1,187 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,hmargin=0.87in,vmargin=0.78in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={A divisor convolution for squares of reduced Euler logarithms},pdfauthor={Sarvesh Kapre}}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\setlength{\emergencystretch}{1.5em}
+\setlength{\parindent}{1em}
+\linespread{0.97}
+\begin{document}
+\begin{center}
+{\LARGE\bfseries A divisor convolution for squares of\\ reduced Euler logarithms\par}
+\vspace{7pt}
+Sarvesh Kapre \quad December 13, 2026
+\end{center}
+
+\begin{abstract}
+We use a six-term divisor identity to give an elementary proof of a
+coefficient estimate for reduced logarithms of Euler products with
+square or fourth-power weights. The same argument permits an
+odd-denominator restriction in the square case. Its polynomial step
+has a sharp limitation. A three-point linear functional rules out the
+analogous symmetric degree-ten identity for sixth powers.
+\end{abstract}
+
+\section{The coefficient estimate}
+
+Fix a prime $p$. In $\mathbb Z_{(p)}[[x]]$ define
+\[
+       L_e(x)=\sum_{\substack{a,u\ge1\\ p\nmid a}}
+                 \frac{u^e}{a}x^{au}.
+\]
+Write $L_e^{\rm odd}$ for its subsum over odd $a$. For
+$G(x)=\prod_{u\ge1}(1-x^u)^{-u^e}$ we have
+$L_e=\log G(x)-p^{-1}\log G(x^p)$ by expansion. For odd $p$, replacing
+each factor inside the product by
+$((1+x^u)/(1-x^u))^{u^e}$ gives $2L_e^{\rm odd}$ instead.
+
+\begin{theorem}\label{thm:square}
+Suppose $s,N\ge1$ and $p^s\mid N$. Then $[x^N]L^2$ is zero modulo
+$p^s$ for these choices of $L$ and $p$.
+\[
+  L=L_2,\ L_4 \quad (p\ge7),\qquad
+  L=L_2^{\rm odd}\quad(p\ge5).
+\]
+\end{theorem}
+
+Bajaj \cite{bajaj} isolates this coefficient condition in a reduction
+of several cubic Euler-product congruences. Su's prior work \cite{su}
+proves more general congruences for the square and fourth-power products.
+There is also a public Lean proof of the square-weight problem
+\cite{henry}. We give a separate derivation of the coefficient estimate
+and a specific obstruction to extending the calculation.
+
+For the remainder of the proof work modulo $p^s$ and call an integer
+a unit if $p$ does not divide it. For each solution in positive integers
+of $au+bv=N$ with at least one of $a,b$ a unit, write
+\[
+        t=u/b\ \text{if $b$ is a unit},\qquad
+        t=-v/a\ \text{otherwise}.
+\]
+The ratios agree when both exist. In every case $u=bt$ and $v=-at$
+in the residue ring. For the unrestricted cases set $\chi=1$,
+and in the odd case put $\chi(a,b)=\mathbb{I}_{a,b\ {\rm odd}}$.
+Define $W(a,b,u,v)=\chi(a,b)(ab)^{e-1}t^{2e}$.
+When both $a,b$ are units this is the exact summand of $[x^N]L^2$.
+
+\section{A polynomial calculation}
+
+For integers $A,B,U,V$, let $f(A,B,U,V)=F(A,B)z^{2e}$, with
+$z=U/B$ if $B$ is a unit, $z=V/A$ if only $A$ is a unit, and
+$f=0$ when neither is. Use the least nonnegative residue as an
+integer lift. Define
+\begin{align*}
+ \Delta F(a,b)={}&F(a,b)-F(a,-b)+F(a,a-b)-F(a,a+b)\\
+                 &+F(b-a,b)-F(a+b,b).
+\end{align*}
+The choices below give $\Delta F=C\chi(a,b)(ab)^{e-1}$.
+\[
+\begin{array}{c|l|r}
+ L & F(A,B) & C\\\hline
+ L_2 & AB & -2\\
+ L_4 & 2A^3B^3-A^5B-AB^5 & 36\\
+ L_2^{\rm odd} & AB\,\mathbb{I}_{A+B\ {\rm odd}} & -4
+\end{array}
+\]
+Expansion verifies the first two rows. In the third row the three
+differences give $2ab$ times
+$\mathbb{I}_{a+b\ {\rm odd}}-\mathbb{I}_{b\ {\rm odd}}-\mathbb{I}_{a\ {\rm odd}}$.
+
+We apply Theorem 1 of Huard, Ou, Spearman and Williams \cite{H}.
+The required symmetry follows since simultaneously negating either
+pair $(A,B)$ or $(U,V)$ preserves the lift of $f$. For each solution
+the six arguments of $f$, in alternating signs, have first pairs as in
+$\Delta F$ and second pairs
+\[
+   (u,-v),\ (u,v),\ (u+v,v),\ (v-u,v),\ (u,u+v),\ (u,u-v).
+\]
+A change of first pair preserves the condition that at least one entry
+is a unit. Substituting $u=bt$, $v=-at$ gives $z=t$ or $-t$ in all six
+terms. Thus their sum is $CW$ for an admissible pair, and zero otherwise.
+The cited identity now gives, for the sum $S$ of $W$ over all solutions
+with at least one unit denominator,
+\begin{align*}
+ CS\equiv\sum_{dh=N}\sum_{x=1}^{d-1}\bigl(&f(0,h,x,d)+f(h,0,d,x)
+                 +f(h,h,d-x,-x)\\[-2pt]
+                &-f(x,x-d,h,h)-f(x,d,0,h)-f(d,x,h,0)\bigr).
+\end{align*}
+
+\section{The boundary and the two-unit sum}
+
+We use two elementary cancellations. Over a complete block modulo
+$p^q$ with $q\ge1$, the sum of the $j$th powers of all residues is zero
+modulo $p^q$ when $j>0$ and $p-1\nmid j$. The same holds for the
+inverse squares of units when $p\ge5$. Indeed multiply the summation
+set by a lift of a generator modulo $p$. It permutes the set and the
+change in the power factor is a unit after subtracting one.
+
+The first two terms vanish because $F$ has a factor $AB$.
+The third vanishes unless $h$ is a unit, so suppose $p^s\mid d$.
+It is then a constant times $x^{2e}/h^2$ by homogeneity, and is
+identically zero for the parity filter. Otherwise $p\ge7$ and
+$p-1\nmid2e$, so summation over $x$ gives zero, including the omitted
+zero endpoint.
+
+For $f(x,x-d,h,h)$ put $w=v_p(h)$. When $w\ge s$ its value is zero.
+Otherwise $p^{s-w}\mid d$, and both first entries are units if $x$ is a
+unit, neither if it is not. For a unit $x$ extract $h^{2e}$ and replace
+$x-d$ by $x$ in the polynomial and denominator modulo $p^{s-w}$.
+Keep the parity filter at its original value $\mathbb{I}_{d\ {\rm odd}}$
+if present. The remaining expression is a constant times $x^{-2}$.
+Complete blocks give zero modulo $p^{s-w}$, which suffices since
+$2ew+s-w\ge s$. In the last two terms a unit $d$ forces $p^s\mid h$.
+For a nonunit $d$ a surviving term requires a unit $x$ and contains
+$d h^{2e}$, also zero. Thus $CS\equiv0$ and $C$ is invertible.
+
+Let $U(N)$ sum $W$ over solutions with $b$ a unit, and $V(N)$ over
+solutions with both denominators units. In the part of $U(N)$ with
+$p\mid a$, the equation forces $p\mid v$. Dividing $a,v,N$ by $p$
+scales the weight down by $p^{e-1}$, leaves $u/b$ unchanged and
+preserves parity. By the same argument after swapping the two terms,
+\[
+ S-U(N)\equiv U(N)-V(N)\equiv p^{e-1}U(N/p)\pmod{p^s}.
+\]
+Here $U$ uses the ratio $u/b$ at every scale. Inducting on $s$,
+starting with the trivial modulus one, gives $U(N)\equiv V(N)\equiv0$.
+This proves Theorem \ref{thm:square}.
+
+\clearpage
+\section{An obstruction at weight six}
+
+A symmetric homogeneous degree-ten polynomial over $\mathbb Q$ odd in
+each variable is a linear combination of
+$A^9B+AB^9$, $A^7B^3+A^3B^7$ and $A^5B^5$.
+For any such polynomial $F$, evaluation on these three basis vectors gives
+\[
+  1657425\,\Delta F(1,1)-50688\,\Delta F(1,2)+1237\,\Delta F(1,3)=0.
+\]
+On $c\,a^5b^5$ the same functional gives $336000c$. Hence
+$\Delta F=c\,a^5b^5$ forces $c=0$. This excludes only this polynomial
+choice. It leaves other approaches to sixth powers open.
+
+\paragraph{Verification.}
+The \href{https://github.com/sarveshkapre/discoveries/tree/df64222aeef8b3ac95a1e6ee547f3582fc339426/solves/cubic-euler-comparisons}{proof package} includes Lean proofs of the three
+identities and the obstruction after clearing denominators. The divisor
+identity, boundary argument and induction are used in the written proof.
+Direct tests checked all six terms and boundary sums in 91 cases.
+A separate scan for $L_2$ found no failures through index 40,000 for
+the 22 primes from 7 through 97. At the excluded prime 5 it gave
+$[x^5]L_2^2\equiv3\pmod5$.
+
+\paragraph{Research process.}
+Sarvesh Kapre directed this investigation. OpenAI Codex assisted with
+the divisor argument, obstruction, formal checks, computation and writing.
+
+\begin{thebibliography}{9}
+\bibitem{H} J.~G.~Huard, Z.~M.~Ou, B.~K.~Spearman and K.~S.~Williams,
+\href{https://people.math.carleton.ca/~williams/papers/pdf/249.pdf}{Elementary
+evaluation of certain convolution sums involving divisor functions}
+(2002), Theorem 1.
+\bibitem{bajaj} R.~Bajaj, \href{https://github.com/rbajaj5/a183068-supercongruence/blob/main/related-results/EulerProductCubicCartierMoments.md}{One Cartier-square obstruction behind four cubic Euler-product towers}.
+\bibitem{su} L.-H.~Su, \href{https://doi.org/10.5281/zenodo.23696124}{Cubic
+supercongruences for coefficients of powers of Euler products} (2026).
+\bibitem{henry} \texttt{Hennyrick}, \href{https://github.com/lefttosolve2/open-math-agents/pull/13674}{Lean proof for A023871}, Left to Solve, contribution 13674.
+\end{thebibliography}
+\end{document}

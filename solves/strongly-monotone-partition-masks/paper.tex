@@ -1,0 +1,130 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,hmargin=0.87in,vmargin=0.78in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={Block-minimum masks for strongly monotone set partitions},pdfauthor={Sarvesh Kapre}}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\setlength{\emergencystretch}{1.5em}
+\setlength{\parindent}{1em}
+\linespread{0.97}
+\begin{document}
+\begin{center}
+{\LARGE\bfseries Block-minimum masks for strongly monotone set partitions\par}
+\vspace{7pt}
+Sarvesh Kapre \quad December 13, 2026
+\end{center}
+\begin{abstract}
+Mikhail Kurkov conjectured that the number of strongly monotone set
+partitions is a sum of terms from a recurrence indexed by binary integers.
+An earlier proof by Huang uses generating functions. Here we identify each auxiliary term with the number
+of partitions having a prescribed set of block minima. Deleting the last
+block gives the recurrence, with its binomial coefficient counting the
+suffix positions retained by the earlier blocks.
+\end{abstract}
+
+\section{The conjecture}
+
+A partition of $[N]=\{1,\ldots,N\}$ is \emph{strongly monotone} if listing
+its blocks in increasing order of minimum also lists them in increasing
+order of maximum. Let $a(N)$ count such partitions. In 2023 Kurkov
+conjectured the following formula in OEIS A092920 \cite{oeis}. Huang
+\cite{huang} established the total via generating functions and continued
+fractions. The proof here assigns a separate count to each binary integer.
+
+\begin{theorem}
+There is a unique function $b\colon\mathbb N\to\mathbb N$ satisfying
+$b(0)=1$ and, for all $t,u\ge0$,
+\begin{equation}
+  b\bigl(2^t(2u+1)\bigr)
+  =\sum_{j=0}^{(t-1)_+}\binom{(t-1)_+}{j}b(2^j u),
+  \qquad (t-1)_+=\max(t-1,0).
+  \label{eq:recurrence}
+\end{equation}
+The partition count is $a(0)=1$ and
+\[
+  a(N)=\sum_{k=0}^{2^{N-1}-1} b(k)
+  \qquad (N\ge1).
+\]
+\end{theorem}
+
+For $N\ge1$, let $M(P)$ be the set of block minima other than 1. Record
+their positions by the integer
+\[
+  K(P)=\sum_{i\in M(P)}2^{N-i}.
+\]
+Write $B_N(k)$ for the number of strongly monotone partitions with
+$K(P)=k$. We prove the mask-by-mask identity $B_N(k)=b(k)$ for every
+$0\le k<2^{N-1}$. For example, when $N=5$ and $k=8$, the sole additional
+minimum is 2. The block beginning at 2 must contain 5. Each of the two
+positions 3 and 4 can be assigned independently to either block, giving
+$B_5(8)=4$.
+
+\newpage
+\section{Deleting the last block}
+
+The zero mask specifies one block, giving $B_N(0)=1$. For a nonzero mask
+write $k=2^t(2u+1)$. The final block starts at $v=N-t$, since the least
+significant set bit occurs at position $t$ in the binary expansion of $k$.
+The positions before $v$ encode the older minima in the mask $u$.
+Monotonicity of the maxima places $N$ in the final block.
+
+If $t=0$, this final block is the singleton $\{N\}$. Deleting it gives a
+bijection with partitions of $[N-1]$ of mask $u$.
+
+If $t>0$, let $J\subseteq\{v+1,\ldots,N-1\}$ be the positions belonging
+to the earlier blocks. Delete the final block and relabel the surviving
+points increasingly. If $|J|=j$, the resulting partition has
+$v-1+j$ points. The points before $v$ retain their order and positions,
+and each of the $j$ trailing positions is a nonminimum. Its new mask is
+therefore $2^j u$.
+
+Conversely, given $J$ and a partition of $[v-1+j]$ with mask $2^j u$,
+place the last $j$ points onto $J$ in their given order. The other points
+from $v$ through $N$ form the final block. Its minimum is $v$ and its
+maximum is $N$, so this reconstruction preserves strong monotonicity.
+These operations are inverse. For every admissible $N$ the bijection gives
+\begin{equation}
+  B_N\bigl(2^t(2u+1)\bigr)
+  =\sum_{j=0}^{(t-1)_+}
+     \binom{(t-1)_+}{j} B_{N-t-1+j}(2^j u).
+  \label{eq:masks}
+\end{equation}
+At $t=0$ the single term is the singleton-deletion count above.
+
+\section{The recurrence and the total count}
+
+Every argument $2^j u$ in \eqref{eq:recurrence} is strictly smaller than
+$2^t(2u+1)$, since $j\le t$ and $u<2u+1$. Every positive integer has a
+unique decomposition $2^t(2u+1)$. Equation \eqref{eq:recurrence} therefore
+defines a unique $b$ by strong induction.
+
+For each term of \eqref{eq:masks}, the mask $2^j u$ fits the shorter
+ordered set. Indeed, $k<2^{N-1}$ implies $u<2^{N-t-2}$, and multiplication
+by $2^j$ proves the required bound. Strong induction on $k$, simultaneously
+over all admissible $N$, now compares \eqref{eq:masks} with
+\eqref{eq:recurrence} and proves $B_N(k)=b(k)$.
+The block-minimum masks partition the set of all strongly monotone
+partitions, so summing the identity gives the theorem. The empty set
+has a single partition.
+
+\paragraph{Verification.}
+The \href{https://github.com/sarveshkapre/discoveries/tree/df64222aeef8b3ac95a1e6ee547f3582fc339426/solves/strongly-monotone-partition-masks}{proof package} models each partition by the
+function that sends every element to the minimum of its block. Three
+Lean modules verify the deletion bijection, the binomial factors, the
+mask identities and the final theorem. An independent program enumerates
+partitions through size 11. It agrees on all 1,024 masks at size 11 and
+gives 20,075 partitions in total.
+
+\paragraph{Research process.}
+Sarvesh Kapre directed the investigation. OpenAI Codex identified the
+fixed-minimum interpretation and assisted with the argument, formalization,
+computations and writing.
+
+\begin{thebibliography}{9}
+\bibitem{oeis} OEIS Foundation, \href{https://oeis.org/A092920}{A092920}.
+Recurrence proposed by Mikhail Kurkov, April 24, 2023.
+\bibitem{huang} Kolin Huang,
+\href{https://github.com/kolinhuang0427/open-math-results/blob/5697c5af6a422ea6ded896ee2808414308178443/targets/oeis-A092920/PROOF.md}{Proof of OEIS A092920 Conjecture (Kurkov 2023)}.
+\end{thebibliography}
+\end{document}

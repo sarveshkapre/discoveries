@@ -1,0 +1,188 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,hmargin=0.87in,vmargin=0.78in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={A balance criterion for binomial digit descent},pdfauthor={Sarvesh Kapre}}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\setlength{\emergencystretch}{1.5em}
+\setlength{\parindent}{1em}
+\linespread{0.97}
+\begin{document}
+\begin{center}
+{\LARGE\bfseries A balance criterion for binomial digit descent\par}
+\vspace{7pt}
+Sarvesh Kapre \quad December 13, 2026
+\end{center}
+
+\begin{abstract}
+An elementary divisibility test characterizes when a five-factor
+binomial product descends digit by digit modulo $p^{2r}$ for an odd
+prime $p$ and $r=v_p(N)>0$. Two entries of the row $k=1$ force the
+entire criterion. Conversely, after combining the products, a single
+binomial factor absorbs the harmonic correction at each surviving
+index. One specialization gives a short proof of the digit lemma in
+Bajaj's proof of the ordinary A376466 supercongruence.
+\end{abstract}
+
+\section{A criterion from two entries}
+
+For integers $N\ge1$ and $k\ge0$, put
+\[
+ F_N(k)=(-1)^k\binom{N-1}{k},\qquad
+ G_N(k)=\binom{N+k}{k},\qquad J_N(k)=\binom{N+k-1}{k}.
+\]
+Fix nonnegative integers $a,b,c,d,m$ and, for $0\le j\le k$, let
+\[
+ E_N(k,j)=F_N(k)^a G_N(k)^b F_N(k-j)^c G_N(k-j)^d J_N(j)^m.
+\]
+A factor with exponent zero is one even when the base is zero.
+
+\begin{theorem}\label{thm:test}
+Let $p$ be an odd prime dividing $N$, $r=v_p(N)$, and $M=N/p$.
+The congruence
+\[
+ E_N(k,j)\equiv
+ \begin{cases}
+ E_M(\lfloor k/p\rfloor,j/p)& p\mid j,\\
+ 0& p\nmid j
+ \end{cases}
+ \pmod{p^{2r}}
+ \tag{1}
+\]
+holds for every $0\le j\le k$ if and only if
+\[
+                 m\ge2,\qquad b+d\equiv a+c\pmod{p^r}.
+\]
+In fact it suffices to test $(k,j)=(1,1)$ and $(1,0)$.
+\end{theorem}
+
+At $(1,1)$ the only nonunit factor is $N^m$, which has valuation $mr$.
+At $(1,0)$, the proposed lower entry is one and the upper entry is
+\[
+ (1-N)^{a+c}(1+N)^{b+d}\equiv 1+N(b+d-a-c)\pmod{p^{2r}}.
+\]
+This proves necessity. In particular, with exponents fixed, the test
+holds at every scale and odd prime exactly when $m\ge2$ and $b+d=a+c$.
+
+\paragraph{A fixed scale.}
+Take $N=15$, $p=5$, $(a,b,c,d,m)=(0,6,1,0,2)$. The imbalance is five, so
+(1) holds modulo $25$ for every entry. With the same $N$ and $p=3$,
+the row at $(1,0)$ already fails modulo $9$. This illustrates why the
+criterion is a congruence at a single scale.
+
+\clearpage
+\section{Combining the factorials}
+
+Work in $\mathbb Z_{(p)}$, the rational numbers with denominators prime
+to $p$. For $x\ge0$ define
+\[
+ H(x)=\sum_{\substack{1\le h\le x\\p\nmid h}}\frac1h .
+\]
+If $j>0$ is divisible by $p$, the reciprocals of units in any interval
+of length $j$ sum to a multiple of $j$ in this ring. Indeed, writing
+$t=v_p(j)$, each block of $p^t$ consecutive integers contains each
+unit class once. Inversion permutes those classes and opposite classes
+cancel modulo $p^t$. This proves the assertion since $j/p^t$ is a unit.
+
+\begin{proof}[Sufficiency in Theorem \ref{thm:test}]
+The identities
+\[
+ F_N(k)=\prod_{h=1}^k(1-N/h),\quad
+ G_N(k)=\prod_{h=1}^k(1+N/h),\quad
+ jJ_N(j)=N G_N(j-1)\quad(j>0)
+\]
+show immediately that $p\nmid j$ gives zero in (1), using $m\ge2$.
+
+Suppose $j=p\ell$ and put $q=\lfloor k/p\rfloor$. Separate the factors
+with $p\mid h$ from the others. They give $F_M(q)$ and $G_M(q)$,
+or the analogous factors at $q-\ell$ for the products at $k-j$.
+For $j>0$ use $J_N(j)=(N/j)G_N(j-1)$, where the lower product together
+with $N/j=M/\ell$ gives $J_M(\ell)$. For $j=0$ the two $J$ factors
+are one. We have factored the product exactly without dividing by the
+lower entry, which could be zero.
+
+Each remaining factor is $1\pm N/h$ with $p\nmid h$. Since $N^2$
+vanishes modulo $p^{2r}$, multiplying them gives $1+NC$ modulo $p^{2r}$,
+where
+\begin{align*}
+ C&=(b-a)H(k)+(d-c)H(k-j)+mH(j)\\
+  &=(b+d-a-c)H(k)+(c-d)\bigl(H(k)-H(k-j)\bigr)+mH(j).
+\end{align*}
+The first term disappears after multiplication by $N$ by the balance
+condition. The remaining terms vanish at $j=0$. At positive $j$ they
+sum to $j w$ for some $w\in\mathbb Z_{(p)}$ by the interval observation.
+But the lower product contains $J_M(\ell)$, and
+\[
+                 j J_M(\ell)=N G_M(\ell-1).
+\]
+Hence the correction contains $N^2$. This gives (1).
+\end{proof}
+
+\paragraph{Passing to a sum.}
+For every balanced choice satisfying the theorem define
+$R_N(k)=\sum_{j=0}^k E_N(k,j)$. The multiples of $p$ in the index set
+are in bijection with $0,\ldots,\lfloor k/p\rfloor$. Consequently
+\[
+ R_N(k)\equiv R_M(\lfloor k/p\rfloor)\pmod{p^{2r}}.
+\]
+An unbalanced product need not pass the entrywise test even if there
+is extra cancellation after summation. The necessity in Theorem
+\ref{thm:test} concerns the entries.
+
+\clearpage
+\section{The companion row}
+
+The OEIS entry A376466 \cite{bala} concerns
+\[
+ T(N-1,k)=\sum_{i=0}^{k}\binom{N-1}{i}\binom{N+i-1}{i}\binom{k}{i},
+ \qquad
+ B(N)=\sum_{k=0}^N(-1)^{N+k}\binom Nk G_N(k)^2 T(N-1,k).
+\]
+We use the alternative row expression
+\[
+                 T(N-1,k)=\sum_{j=0}^k J_N(j)^2 F_N(k-j).
+\]
+To see it set $s=N-1$. Differentiating the power series for
+$z^s/(1-z)^{s+1}$ exactly $s$ times and dividing by $s!$ produces
+$\sum_{j\ge0}J_N(j)^2 z^j$. Applying the product rule instead and
+then multiplying by $(1-z)^s$ gives
+\[
+  (1-z)^s\sum_{j\ge0}J_N(j)^2 z^j
+     =\sum_{i=0}^s\binom si\binom{s+i}{i}\frac{z^i}{(1-z)^{i+1}}.
+\]
+Equating coefficients proves the claim.
+
+In Theorem \ref{thm:test} choose $(a,b,c,d,m)=(1,2,1,0,2)$ and sum
+over $j$. Since $N$ and $M$ have the same parity, the signed kernel
+\[
+              D_N(k)=(-1)^{N-1}F_N(k)G_N(k)^2 T(N-1,k)
+\]
+satisfies $D_N(k)\equiv D_M(\lfloor k/p\rfloor)\pmod{p^{2r}}$.
+For $p\ge5$ this recovers Lemma 2 of Bajaj \cite{bajaj} by a different
+argument. The digit statement includes $p=3$. The further steps
+yielding $B(np^r)\equiv B(np^{r-1})\pmod{p^{3r}}$ for $p\ge5$ are
+Bajaj's. His shifted counterexample \cite{shift} gives
+$B(9)-B(1)=18063466831218978\equiv3\pmod5$.
+
+\paragraph{Verification.}
+The \href{https://github.com/sarveshkapre/discoveries/tree/df64222aeef8b3ac95a1e6ee547f3582fc339426/solves/apery-companion-descent}{proof package} checks the linearization,
+balance, absorption and summation steps in Lean under the stated
+factorizations. The interval lemma and the binomial factorizations have
+written proofs. Direct tests on 28 scales and 415 exponent choices
+per scale reproduced 1,980 passes and 9,640 failures predicted by
+the criterion. The specialized check compares 171,264 individual
+summands, with a separate modular scan of 28 tower instances.
+
+\paragraph{Research process.}
+Sarvesh Kapre directed the investigation. OpenAI Codex contributed to
+the combined-product argument, its extension, the formal proofs,
+the calculations and the manuscript.
+
+\begin{thebibliography}{9}
+\bibitem{bala} OEIS Foundation, \href{https://oeis.org/A376466}{A376466},
+congruences proposed by Peter Bala.
+\bibitem{bajaj} R.~Bajaj, \href{https://github.com/rbajaj5/a183068-supercongruence/blob/a1fb5ba98798d258d669a18dcc11bc4e4b425f69/related-results/A376466OrdinaryTower.md}{The ordinary A376466 cubic tower}, Lemma 2.
+\bibitem{shift} R.~Bajaj, \href{https://github.com/rbajaj5/a183068-supercongruence/blob/main/related-results/A376AperyCompanionReduction.md}{The two remaining A376 Ap\'ery companions}, Theorem 4.
+\end{thebibliography}
+\end{document}

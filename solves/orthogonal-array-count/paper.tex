@@ -1,0 +1,232 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,hmargin=0.87in,vmargin=0.78in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={Binary orthogonal arrays at consecutive strengths},pdfauthor={Sarvesh Kapre}}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\setlength{\emergencystretch}{1.5em}
+\setlength{\parindent}{1em}
+\linespread{0.97}
+\begin{document}
+\begin{center}
+{\LARGE\bfseries Binary orthogonal arrays at consecutive strengths\par}
+\vspace{7pt}
+Sarvesh Kapre \quad December 13, 2026
+\end{center}
+
+\begin{abstract}
+Let $g_d(\lambda)$ count binary orthogonal arrays of strength $d$ with
+$d+2$ columns and index $\lambda$, up to isomorphism. For even $d\ge2$
+we pair the classifications at strengths $d$ and $d+1$. The two counts
+agree below index $2(d+3)$, where they first differ by one. At every
+larger index their difference is a shifted copy of the odd-strength
+count. The proof replaces a marked decrease in an integer partition by
+an unrestricted coordinate. This gives rational generating functions,
+their least quasiperiods and a specialization to OEIS A130145.
+\end{abstract}
+
+\section{Comparing two different run sizes}
+
+An $\mathrm{OA}(\lambda 2^d,d+2,2,d)$ is a binary matrix with
+$\lambda 2^d$ rows and $d+2$ columns in which each choice of $d$ columns
+contains every possible binary word exactly $\lambda$ times. Repeated
+rows are allowed. Row and column permutations and independent flips of
+the two levels in each column generate the equivalence relation.
+We compare counts at equal index, so the array with the greater strength
+has twice as many rows. Write $g_d(0)=1$ by convention and set
+$g_d(\lambda)=0$ at negative indices.
+
+\begin{theorem}\label{thm:main}
+For every even $d\ge2$ and every $\lambda\ge0$,
+\[
+ \boxed{g_{d+1}(\lambda)=g_d(\lambda)+g_{d+1}(\lambda-2(d+3)).}
+\]
+In particular the first unequal counts occur at $\lambda=2(d+3)$.
+\end{theorem}
+
+\begin{center}
+\begin{tabular}{c|r|r|r}
+Strengths & First unequal index & $g_d$ & $g_{d+1}$\\ \hline
+2 and 3 & 10 & 32 & 33\\
+4 and 5 & 14 & 77 & 78\\
+6 and 7 & 18 & 174 & 175\\
+8 and 9 & 22 & 369 & 370\\
+10 and 11 & 26 & 742 & 743
+\end{tabular}
+\end{center}
+
+The starting point is the complete classification by Stufken and Tang
+\cite{ST}. In their Tables 3 and 6 for strengths 2 and 3 at even
+indices, the counts begin $2,5,10,19$ in both cases. At the next step
+a single extra class appears. The task is to locate this extra class
+in their parameters and to see what replaces it in higher strength.
+
+\section{The two sets of parameters}
+
+Put $r=d+2$. Use Theorems 1--4 of \cite{ST}. When $\lambda$ is even,
+double each signed coordinate in their even-index parameterization,
+keeping $k$ unchanged. Both index parities then use
+\[
+              \lambda+\sum_j u_j=4k,\qquad k\in\mathbb Z_{\ge0}.
+\]
+The first $r+1$ entries have the parity of $\lambda$ and absolute
+value at most $\lambda-2$ for odd $\lambda$ or $\lambda$ for even
+$\lambda$.
+
+\paragraph{Strength $d$.}
+There are exactly $r+1$ entries. Their two possible orders are
+\begin{align*}
+ &u_1\le\cdots\le u_r\le-|u_{r+1}|, \quad\text{or}\\
+ &u_1\le\cdots\le u_{r-1}\le-|u_r|,\qquad u_{r+1}\le-|u_r|-2.
+\end{align*}
+\paragraph{Strength $d+1$.}
+The first $r+1$ entries have the first order above. There is one more
+entry $u_{r+2}=-2w$ with $0\le 2w\le\lambda$ and $w$ integral.
+This even entry automatically has magnitude at most $\lambda-1$ for
+odd $\lambda$.
+
+\section{How the extra classes arise}
+
+Sort the first $r+1$ magnitudes in decreasing order, allowing ties,
+as $a_1\ge\cdots\ge a_{r+1}=M$. Write $a_i-a_{i+1}=2z_i$.
+All entries are nonpositive except for a designated minimum, which can
+be $+M$ or $-M$. Include zero only in the positive branch. Set
+\[
+ \phi(M)=\begin{cases}
+ (r-1)M &\text{for }+M,\ M\ge0,\\
+ (r+1)M &\text{for }-M,\ M\ge1 .
+ \end{cases}
+\]
+The negative of the sum of these entries is
+$\phi(M)+2\sum_{i=1}^r i z_i$.
+
+At strength $d$, mark the \emph{value} $|u_{r+1}|$. If it is $M$,
+put $p=0$ and $y_i=z_i$. Otherwise let $p$ be the last position of
+this value in the sorted list. Then $z_p>0$. Subtract one from $z_p$
+to obtain $y_p$ and leave the other gaps alone. This gives $0\le p\le r$.
+
+Conversely, from nonnegative $y_i$ restore the unit at $p$ when $p>0$.
+Reconstruct the sorted magnitudes from the bottom upwards. If $p=0$,
+place the signed minimum last and assign the others nonpositive signs
+in order. If $p>0$, remove one occurrence of $a_p$ and put $-a_p$
+last. In the remaining list put the signed minimum at position $r$
+and the other entries in nondecreasing order with nonpositive signs.
+The restored strict drop implies $a_p\ge M+2$, exactly the second
+order condition. Equal entries create no choice of label.
+
+At strength $d+1$ simply use $y_i=z_i$. The ordered first $r+1$
+entries are recovered by placing the signed minimum last among them.
+The two cases now have a common weight
+\[
+       W=4k+2\sum_{i=1}^r i y_i+\phi(M),\qquad
+       \lambda=\begin{cases}
+          W+2p& (0\le p\le r),\\
+          W+2w& (w\ge0).
+       \end{cases}
+\]
+No cutoff has been lost. Since $r$ is even, $M$ has the parity of
+$\lambda$. The largest magnitude is $M+2\sum_i z_i$, so the index
+exceeds it by at least $(r-2)M$. This is at least two at odd index.
+At even index it is nonnegative. The free last entry satisfies
+$2w\le\lambda$.
+
+\begin{proof}[Proof of Theorem \ref{thm:main}]
+If $w\le r$, set $p=w$. This identifies precisely those classes with
+the strength-$d$ classes of the same index. If $w\ge r+1$, subtract
+$r+1$ from $w$, decreasing the index by $2(r+1)$. The inverse adds it
+back. All other parameters stay fixed. At index zero there is a unique
+all-zero parameter choice. It accounts for the first extra class.
+\end{proof}
+
+\section{Generating functions and least periods}
+
+Let $G_j(t)=\sum_{\lambda\ge0}g_j(\lambda)t^\lambda$. In the positive
+branch send $(y_r,M)$ to $(i,j)=(y_r+M,y_r)$, and in the negative branch
+to $(i,j)=(y_r,y_r+M)$. The two images partition the nonnegative quadrant
+according to $i\ge j$ or $i<j$, and in each
+$2r y_r+\phi(M)=(r-1)i+(r+1)j$. Consequently
+\[
+ B_r(t)=\frac{1}{(1-t^4)(1-t^{r-1})(1-t^{r+1})
+                    \prod_{i=1}^{r-1}(1-t^{2i})},\qquad
+ G_{d+1}(t)=\frac{B_r(t)}{1-t^2}.
+\]
+The bounded label gives
+\[
+ G_d(t)=B_r(t)\sum_{p=0}^r t^{2p}=
+ \frac{1+t^{r+1}}{(1-t^4)(1-t^{r-1})(1-t^2)
+                       \prod_{i=1}^{r-1}(1-t^{2i})}.
+\]
+
+\begin{theorem}
+The functions $g_d$ and $g_{d+1}$ on nonnegative indices are
+quasipolynomials of degrees $r+1$ and $r+2$, respectively. Their
+least periods for the polynomial constituents are
+\[
+  2\,\mathrm{lcm}(1,\ldots,r-1),\qquad
+  2\,\mathrm{lcm}(1,\ldots,r-1,r+1).
+\]
+\end{theorem}
+
+\begin{proof}
+A proper rational series with poles at roots of unity has coefficients
+that are sums of polynomials times roots of unity raised to the index,
+by partial fractions. Thus the least common multiple of the pole orders
+as roots of unity is a period. Conversely a quasipolynomial of period
+$P$ has generating function with denominator dividing a power of
+$1-t^P$, by summing each residue class separately. This proves
+minimality. The maximum pole multiplicity minus one is the degree,
+as is seen here at $t=1$.
+
+For the odd strength the numerator is one, so all denominator roots
+survive. For the even strength a primitive $2i$-th root with $i\le r-1$
+can cancel a factor only when $r+1$ is an odd multiple of $i$. In that
+case $i\le(r+1)/3$. Since $r\ge4$ is even, $2i\le r-1$
+(the case $r=4$ gives $i=1$). Both indices $i$ and $2i$ therefore
+supply vanishing factors in the product. The numerator zero is simple,
+so a pole remains. These roots supply the stated periods, and all
+other denominator orders divide them.
+\end{proof}
+
+\section{Four columns and independent checks}
+
+At strength two multiply the numerator and denominator of $G_2$ by
+$1+t^3$. The odd part of its numerator is $t^3(1+t^2)$. Cancelling
+and putting $x=t^2$ gives
+\[
+ \sum_{n\ge1}g_2(2n+1)x^n=
+ \frac{x}{(1-x)^3(1-x^2)(1-x^3)^2}.
+\]
+This is Colin Barker's empirical series in \cite{oeis}. It gives
+Sean A.~Irvine's partial sum of A115266 by leaving out one factor
+$(1-x)^{-1}$ and the shift $x$. The four-column conjecture already
+has a public Lean proof by \texttt{@julianibarz} \cite{prior}.
+
+The \href{https://github.com/sarveshkapre/discoveries/tree/df64222aeef8b3ac95a1e6ee547f3582fc339426/solves/orthogonal-array-count}{proof package} includes a separate Lean derivation
+for odd-index strength two, from array isomorphism to colored partitions.
+For general strengths Lean checks the weights of marked drops, the sign transformation
+and the recurrence for finite sets of parameters of a given weight. The passage
+from the classification to those parameters and the pole argument
+are written proofs. A direct signed-tuple counter agrees with the two
+series on all 520 cases of strengths 2 through 11 and indices 1 through
+52. The counts also agree with the 136 entries in Tables 1--6 of
+\cite{ST}. A separate program checks the periods and degrees at strengths
+2 through 299 directly from the unsimplified list of poles.
+
+\paragraph{Research process.}
+Sarvesh Kapre directed this investigation. OpenAI Codex contributed to
+the mathematical arguments, including the extension to consecutive
+strengths, the formalization, computations and writing.
+
+\begin{thebibliography}{9}
+\bibitem{ST} J.~Stufken and B.~Tang,
+\href{https://doi.org/10.1214/009053606000001325}{Complete enumeration
+of two-level orthogonal arrays of strength $d$ with $d+2$ constraints},
+\emph{Ann. Statist.} 35 (2007), 793--814.
+\bibitem{oeis} OEIS Foundation, \href{https://oeis.org/A130145}{A130145}
+and \href{https://oeis.org/A115266}{A115266}.
+\bibitem{prior} \texttt{@julianibarz},
+\href{https://github.com/lefttosolve2/open-math-agents/pull/51035}{Lean
+proof for A130145}, Left to Solve, contribution 51035.
+\end{thebibliography}
+\end{document}
