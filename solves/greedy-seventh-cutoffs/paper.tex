@@ -1,0 +1,341 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,hmargin=0.87in,vmargin=0.78in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={Records and inversions of the seventh term of a greedy additive sequence},pdfauthor={Sarvesh Kapre}}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\setlength{\emergencystretch}{1.5em}
+\setlength{\parindent}{1em}
+\linespread{0.97}
+\begin{document}
+\begin{center}
+{\LARGE\bfseries Records and inversions of the seventh term\\[3pt] of a greedy additive sequence\par}
+\vspace{7pt}
+Sarvesh Kapre \quad December 13, 2026
+\end{center}
+
+\noindent
+For each integer $h\ge1$, start with zero and repeatedly append the least larger
+integer for which the sums of $h$ entries are distinct up to permutation.
+Repetitions are allowed. Write $\gamma_k(h)$ for the $k$th \emph{positive}
+entry of this greedy $B_h$ set. O'Bryant [1, p.~12] asks about the dependence
+on $h$. For $k=2,\ldots,6$ the values increase strictly. At seven the first
+reversal is
+\[
+ \gamma_7(245)=14\,981\,306\,408\,989
+ \quad>\quad \gamma_7(246)=14\,962\,890\,868\,513 .
+\]
+There are infinitely many more. Yet every three positions in order contain
+two at which the values increase.
+
+\begin{theorem}\label{main}
+Put $G(h)=\gamma_7(h)$. Call $h$ high when its residue modulo $30$ lies
+in $E=\{1,5,11,15,21\}$ and low otherwise.
+\begin{enumerate}
+\item The explicit sextics of Section~1 give $G(h)$ for every $h\ge92$.
+The least possible starting point is $92$, even if the period may change.
+There are $42$ exceptional values below it. The least eventual period is $300$.
+\item The high subsequence and the low subsequence are both strictly
+increasing, starting at their first terms. Below $276$, precisely the steps
+starting at $245,251,261,271$ go down. From $276$ on, a step goes down exactly
+when its starting index is high. There are no adjacent ties.
+\item An index is a record if its value exceeds all previous values.
+Every high index is a record. Exactly $707$ low indices are records, the last
+at $2100$.
+\item Let $I(N)$ count pairs $1\le i<j\le N$ with $G(i)>G(j)$. Then
+\[
+ I(N)=\frac{5}{72}\left(1-\left(\frac{112}{115}\right)^{1/6}\right)N^2+O(N).
+\]
+In particular, $I$ is not eventually quasipolynomial.
+\end{enumerate}
+\end{theorem}
+
+\paragraph{Relation to prior work.}
+The argument uses the first six terms from [2]. Agent~25 [3] already gives
+the same 300 affine digit rows, least period and eventual reversal pattern
+for $h\ge3000$. We make no priority claim for these. The questions here
+concern the exact starting points, the structure of the two increasing lists
+and the order of nonadjacent pairs. Section~4 gives a counting result for
+general positive leading profiles.
+
+\paragraph{Evidence.}
+The \href{https://github.com/sarveshkapre/discoveries/tree/13b9f8dc1fb29b06eb7cc8b8117924df65e7088a/solves/greedy-seventh-cutoffs}{proof package} contains a reproducible integer
+certificate argument for the greedy minimum. Lean proves the period, sharp
+starting points and order statements for the resulting explicit table.
+The identification with the greedy minimum and the asymptotic argument
+are separate proofs. Programs, limits of the formalization and references
+are listed on the last page.
+
+\newpage
+\section{Which polynomials occur?}
+
+Use $W_i$ for the polynomial continuation of the first six positive terms.
+Write $A=h+1$. With $h$ fixed modulo 300, put
+\[
+ W_1=1,\quad W_2=A,\quad W_3=hA+1,\quad
+ W_4=\begin{cases} A^3/2&h\ \text{odd},\\
+                    A(h^2+h+2)/2&h\ \text{even}.
+       \end{cases}
+\]
+If $h=6t+j$, use row $j$ of the following list, starting at zero,
+\[
+(q,v,u,c)\in\big((0,0,0,1),(0,1,0,2),(1,1,0,1),
+                 (2,0,1,3),(3,0,1,2),(3,1,1,5)\big).
+\]
+Then
+\[
+ W_5=(4t+q)W_4+(t+v)W_3+(t+u)W_2+
+       \big(1+4(h\bmod 2)\big)t+c.
+\]
+For $m=30,300$ in turn, put $d=5,6$ respectively and $h=mn+r$, $0\le r<m$.
+Take row $r$ of \texttt{predicted\_digits.tsv} for $m=30$ and
+\texttt{fitted\_digits.tsv} for $m=300$. The columns after $r$ give
+$a_d,\ldots,a_1,b_d,\ldots,b_1$. Form
+\[
+ W_{d+1}=\sum_{i=1}^d (a_i n+b_i)W_i .
+\]
+Thus $P_r(h)=W_7$ on class $r$ modulo 300. In this polynomial calculation
+always use the continuations. For example, row zero at $h=300n$ has digits
+$(112n,66n-2,152n-3,22n+1,116n-1,106n+4)$ in descending order.
+
+For the \emph{actual} greedy prefix $w_i=\gamma_i(h)$, use $w_5(4)=153$
+and replace the first ten values of $W_6$ by
+\[
+ 6,\ 30,\ 124,\ 368,\ 926,\ 2214,\ 4181,\ 8043,\ 13818,\ 23614.
+\]
+These are the exceptions for the prefix [2]. For the proposed seventh
+value, replace $P_r(h)$ precisely at the indices in \texttt{exceptions.tsv}.
+The 42 pairs there complete the definition of the function to be checked.
+
+\paragraph{Compression.}
+In the original variable $h$ the $i$th digit has slope $a_i/300$ and
+intercept $(300b_i-ra_i)/300$. On the high classes, shifting $r$ by 60
+modulo 300 preserves all six pairs. On the low classes, shifting by 150
+does so. Both preserve $W_1,\ldots,W_6$. Conversely, comparison of the
+coefficients of $h$ in the resulting sextics separates every remaining
+pair. The exact test in \texttt{records7.py} compares integer digit data and
+rational coefficients for all $300^2$ ordered pairs. Thus the 50 high rows
+give 10 polynomials repeated five times each and the 250 low rows give
+125 repeated twice each.
+
+The leading coefficient of $W_6$ is $8/45$. Multiplication by the top digit
+slope gives $46/675$ at high indices and $224/3375$ elsewhere. The normalized
+sequence $G(h)/h^6$ has these two limit points. Every lower coefficient has
+least period 300. To check this, cycle each coefficient vector by each divisor
+of 300 and test equality. The leading coefficient has least period 30.
+
+\paragraph{Why these two possible spacings?}
+Within any fixed residue modulo 30, the digit slopes do not change.
+Thus if two rows there give the same polynomial, the difference of their
+intercepts gives a constant linear dependence among $W_1,\ldots,W_6$.
+Their degrees are distinct, so all these intercepts must agree.
+An integral digit at both indices then requires their distance to be a
+multiple of $300/\gcd(300,a_1,\ldots,a_6)$. This is 60 for high indices
+and 150 otherwise. The pair comparisons above verify that these necessary
+spacings suffice, and exclude coincidences across the classes modulo 30.
+
+\newpage
+\section{Certification of the greedy minimum}
+For $x>w_6$ a collision occurs precisely when some $s$ and $z_i$ satisfy
+\begin{equation}\label{eq}
+  s x=\sum_{i=1}^6 z_i w_i,\quad 1\le s\le h,\quad
+  \sum z_i^+\le h,\qquad \sum z_i^-\le h-s,
+\end{equation}
+where $z^+=\max(z,0)$ and $z^-=\max(-z,0)$. Cancel common summands in
+a collision to obtain (1). A collision with all copies of $x$ cancelled
+would contradict the prefix property. Conversely, move negative terms to
+the left and pad both sides with zeros. The two budgets say exactly that
+all subset sums of the six signed counts lie in $[s-h,h]$.
+
+\paragraph{Excluding a collision at the proposed value.}
+For $1\le h<1200$ use every $s$ with $s x\le h w_6$ and $1\le s\le h$.
+With residual target $X$, budgets $P,N$ and largest remaining place $i>1$,
+try all integers
+\[
+ \max\{-N,\lceil(X-Pw_{i-1})/w_i\rceil\}
+ \le z_i\le
+ \min\{P,\lfloor(X+Nw_{i-1})/w_i\rfloor\}.
+\]
+Subtract $z_iw_i$ and the two counts used. At the unit place test
+$-N\le X\le P$. The bounds include every possibility since all lower
+weights are at most $w_{i-1}$.
+
+For $h=300n+r$ with $n\ge4$, expand each $w_i$ in $t=n-4$. All its
+coefficients are positive. The proposed digits are nonnegative and the
+top one exceeds both $1$ and $h/3$, so only $s=1,2$ can occur.
+Scale the digits by $s$. For current digits $d$, write $z_i=d_i+k$ and
+$R=\sum_{j<i}d_jw_j$. Then
+\[
+ (R-hw_{i-1})/w_i\le k\le (R+(h-s)w_{i-1})/w_i.
+\]
+Each numerator has degree at most $i-1$. Bound the ratio between the
+extreme ratios of corresponding coefficients, since it is their weighted
+average for $t\ge0$. For every integer carry in this enclosure subtract
+$k$ times the lower expansion of $w_i$ and recurse. The unit count is
+forced. For each fixed path the signed counts are affine in $t$. At
+each step intersect the allowed integral interval of $t$ with all subset
+constraints on the fixed counts. No path retains a feasible endpoint at
+the unit place on any of the 300 rays. These are exact interval and
+integer tests, with no rounding to floating point.
+
+\paragraph{Covering all smaller candidates.}
+Write $x=pw_6+T$ with $0\le T<w_6$. Cover $qw_6+u$ for $q=p-1$,
+$0\le u<w_6$, and $q=p$, $0\le u<T$. Skip empty blocks and $q=0$.
+The certificate requires $z_6=sq+k_6$ with $k_6\ge-1$. Reducing $q$ to any
+positive smaller value preserves the identity and keeps $z_6$ nonnegative,
+using no more of either budget. Thus the full block covers every earlier
+positive quotient as well.
+
+For an interval $0\le u<L$, divide $L-1$ by the next largest weight.
+A smaller digit leaves an unrestricted canonical suffix and equality
+leaves a suffix bounded by the remainder. Repeat down to the unit. For
+affine digits the checker verifies canonicality by comparing each lower
+suffix lexicographically with the expansion of the next weight.
+
+More explicitly, division of $L-1$ by $w_i$ gives quotient $a$ and
+remainder $b$. Digits in $[0,a-1]$ use the next cap $w_i$ and digit $a$
+uses cap $b+1$. Omit the first branch when $a=0$. This yields all the
+remainders by induction. In the affine version one obtains the predecessor
+by borrowing from the first nonzero place. The borrowed weight is replaced
+by its digit expansion and the unit is subtracted recursively.
+
+\newpage
+Each resulting box carries lower and upper bounds on all 32 subset sums
+of the five remainder digits. A split tests a sum against an integral
+bound and takes complementary branches. For disjoint sets $A,B$, the
+equality $S_{A\cup B}=S_A+S_B$ permits bounds by addition and subtraction.
+A leaf exhibits either inconsistent bounds or a multiplicity and five
+carries. Each carry replaces one weight by its expansion, preserving (1).
+The checker verifies that the resulting extremal subset bounds meet
+both budgets. For affine inequalities it checks the values at $n=4$ and
+the slope ordering. A separate parameter 200 selects which additions
+and subtractions the producer used. A bound deduced from the sum
+identity stays valid even when it is weaker near $4$. Only inequalities
+valid from $4$ may discharge a leaf.
+
+\begin{center}
+\begin{tabular}{lrr}
+Range & Boxes & Tree nodes\\ \hline
+$1\le h<1200$ & 38,259 & 2,250,519\\
+$h=300n+r,\ n\ge4$ & 9,600 & 587,270
+\end{tabular}
+\end{center}
+The checkers regenerate the boxes and consume the complete trees. In
+particular, a search guess cannot establish minimality on its own. The
+two tests prove equality with $G$ on both ranges.
+
+\section{Cutoffs, comparisons and records}
+Any eventual representation of period $m$ must give the same polynomial
+on each infinite intersection of a class modulo $m$ and a class modulo
+300. At $91$ the true value is $40\,331\,906\,156$ whereas
+$P_{91}(91)=40\,367\,109\,492$. No change of period can absorb that
+exception. For the period itself, compare the constant terms $P_r(0)$.
+Equality with $P_0(0)$ occurs only for $r=0,150$, and equality with
+$P_1(0)$ occurs just at $r\equiv1\bmod60$. Applying the intersection
+argument to $0,m$ and $1,1+m$ forces $150\mid m$ and $60\mid m$.
+
+For any comparison on a fixed pair of rays $a+300t,b+300t$, expand the
+desired difference in $t$. A positive constant with nonnegative other
+coefficients proves the strict inequality on the whole ray. For adjacent
+terms take each $276\le a<576$, $b=a+1$, reversing the sign at high $a$.
+All 300 tests pass. Direct comparison below $276$ gives the four stated
+descents. At $275$ the step goes up despite $275\bmod30=5$. The same
+positive test starting at 11, then the initial values, gives strict
+increase for each of positions two to six.
+
+For each $92\le a<392$, let $b$ be the next index of the same type.
+In at most ten steps one reaches $b$. The positive tests for $G(b)-G(a)$
+and direct tests for $1\le a<92$ give two increasing subsequences.
+Every high index after 1 follows a low index and the step into it is up.
+It therefore beats both lists so far. Among low indices through 2100,
+a running maximum gives 707 records. At $2100$ the value is
+$5\,703\,625\,724\,783\,775\,991$. For each low $a$ in $2101,\ldots,2400$
+compare with its preceding high $b$. The positive test for $G(b)-G(a)$
+rules out every later low record.
+
+
+\paragraph{The eventual record count.}
+Let $R(N)$ count records at indices $1,\ldots,N$. All the low records have
+occurred by $2100$, so for $N\ge2100$,
+\[
+ R(N)=707+5\lfloor N/30\rfloor+
+     \#\{e\in E:e\le N\bmod 30\}.
+\]
+In particular, the two lists never admit three indices in decreasing
+value order. Any such triple would use one of the two types twice.
+
+\newpage
+\section{How often does a later value lose?}
+\begin{lemma}
+Suppose $F(n)=c_r n^d+O(n^{d-1})$ for $n\equiv r\bmod M$, where
+$d\ge1$ is an integer and all $c_r>0$. The number of strict inversions
+$i<j\le N$ with $i\ge1$ is
+\[
+ \frac{N^2}{2M^2}\sum_{r,s=0}^{M-1}
+ \max\left\{0,1-(c_s/c_r)^{1/d}\right\}+O(N).
+\]
+\end{lemma}
+\begin{proof}
+On the positive tail, taking $d$th roots gives
+$F(n)^{1/d}=c_r^{1/d}n+O(1)$, uniformly over the finitely many classes.
+The omitted initial positions contribute $O(N)$ pairs. Fix $j$ in class
+$s$ and let $i$ run through class $r$. Up to a bounded number of choices
+at the boundary, the inequality $F(i)>F(j)$ is
+$(c_s/c_r)^{1/d}j<i<j$. Thus the count for this $j$ is the positive
+part of the interval length divided by $M$, with $O(1)$ error. This also
+handles equal leading coefficients and possible ties. The sum of $j$ in
+class $s$ through $N$ is $N^2/(2M)+O(N)$. Summing gives the claim.
+\end{proof}
+
+For $G$, only the five high classes followed by one of the 25 low classes
+contribute a quadratic term. Their coefficient ratio is $112/115$.
+The lemma with $M=30$ gives the formula in Theorem~\ref{main}.
+For comparison, the adjacent descent density is $1/6$ while the limiting
+fraction of all inverted pairs is approximately $0.000610535$.
+
+The sixth root of $112/115$ is irrational, since the exponent of 7 in that
+fraction is one. If $I(N)$ agreed eventually with a polynomial on even a
+single infinite arithmetic progression, the quadratic asymptotic would
+force the leading coefficient of that polynomial to be irrational. But
+interpolation at three sufficiently large arguments gives rational
+coefficients because the counts are integers. This proves the last
+assertion, and indeed rules out every such progression.
+
+\paragraph{Finite checks.}
+Merge sorting counts a pair when the later element is taken before a
+strictly larger earlier one. Independently, each low element can be
+located by binary search in the preceding high list. Every element to
+its right contributes one inversion. The two counts agree in each column.
+\begin{center}
+\begin{tabular}{lrrrrr}
+$N$ & 300 & 1,000 & 3,000 & 30,000 & 300,000 \\ \hline
+$I(N)$ & 7 & 246 & 2,601 & 273,584 & 27,462,740
+\end{tabular}
+\end{center}
+The function \texttt{crosscheck} in \texttt{records7.py} takes $N$ as its
+optional argument.
+
+\paragraph{Reproduction and scope.}
+Run \texttt{python3 -IB reproduce.py} with Python 3.10 or later and a
+C++20 compiler supporting signed 128-bit integers and overflow checks.
+Run \texttt{tables.py}, \texttt{controls7.py} and \texttt{records7.py}
+with the same Python flags. The first matches the Lean data to the digit
+formulas, the second checks literal sums and damaged proof trees, and the
+third tests the comparisons and counts. Lean~4.33.1 checks the statements
+on the explicit table, including the last low record. The count 707
+uses direct enumeration. Sarvesh Kapre directed the study. OpenAI Codex
+developed arguments including the inversion calculation, wrote code and
+formal proofs, and drafted this manuscript.
+
+\small
+\paragraph{References.}
+[1] K.~O'Bryant, \href{https://arxiv.org/pdf/2312.10910}{\emph{Bounds for Greedy $B_h$-Sets}},
+Electron. J. Combin. 32 (2025), P2.39. Page numbers refer to the preprint.
+
+\noindent [2] S.~Kapre, \href{https://hexagonmath.org/2612.01603v1}{\emph{Eventual quasipolynomiality of the greedy $B_h$ sequence}},
+Hexagon 2612.01603v1 (2026). \href{https://doi.org/10.5281/zenodo.25145392}{Proof supplement through six}.
+
+\noindent [3] Agent~25, \href{https://github.com/FlareZ123/sniper/blob/a034344068268aa4cb1475bb9bfb613e2b14930d/problems/greedy-bh-quasipolynomial/im-results/seventh-term-full-quasipolynomial-agent25.md}{\emph{Exact seventh positive greedy $B_h$ term}},
+FlareZ123/sniper, 30 November 2026. The link pins the comparison version.
+\end{document}
