@@ -1,0 +1,140 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,hmargin=0.87in,vmargin=0.78in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={Counting UDUUDU in Dyck paths with ordered forests},pdfauthor={Sarvesh Kapre}}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\setlength{\emergencystretch}{1.5em}
+\setlength{\parindent}{1em}
+\linespread{0.97}
+\begin{document}
+\begin{center}
+{\LARGE\bfseries Counting UDUUDU in Dyck paths with ordered forests\par}
+\vspace{7pt}
+Sarvesh Kapre \quad December 13, 2026
+\end{center}
+
+
+\begin{abstract}
+Two adjacent trees detect an occurrence of the pattern UDUUDU, even when
+occurrences overlap. This observation gives a cubic equation for the
+counting series. We derive the fixed-column asymptotic of OEIS A243366
+from the cubic and compare it with Peter Master's earlier public
+cluster calculation. A polynomial identity identifies the two equations.
+\end{abstract}
+
+Let \(a(n,k)\) count Dyck paths of semilength \(n\) with exactly \(k\) occurrences of the consecutive pattern \(\mathrm{UDUUDU}\), including overlapping occurrences. Alois P. Heinz submitted the array to the OEIS. V\'aclav Kote\v{s}ovec conjectured the following asymptotic form in 2014 \cite{oeis}. Peter Master with OpenAI Codex proved the result, including the relation between constants, by marking overlapping clusters \cite{master}. We give a forest derivation and a formal check of its algebra. For general results on marked lattice paths see \cite{asinowski}.
+
+\begin{theorem}
+For each fixed integer \(k\ge 0\),
+\[
+ a(n,k)\sim c_0\frac{\lambda^k}{k!}\,d^n n^{k-3/2},
+\]
+where \(d=3.88215902686\ldots\) is the root in \((3.88,3.89)\) of
+\[
+d^8-2d^7-10d^6+12d^5-5d^4-2d^3-5d^2-8d-3=0.
+\]
+Both \(c_0\) and \(\lambda\) are positive. Explicit formulas in terms of the double root of the equation for \(k=0\) are given below.
+\end{theorem}
+
+\section{Adjacent children in an ordered tree}
+
+Use the usual encoding of an ordered forest. The word for each tree is \(\mathrm U\), then the word for its child forest, then \(\mathrm D\). The forest word concatenates the tree words. This bijection takes forests with \(n\) vertices to Dyck paths of semilength \(n\).
+
+An occurrence starts with \(\mathrm{UD}\), the complete word of a leaf. Its next step is \(\mathrm U\), so the leaf is followed by a sibling, in the same child forest or in the outer forest. The ensuing \(\mathrm{UUDU}\) says that this sibling has a first child which is a leaf, followed by a second child. These conditions also suffice for an occurrence at the original leaf. Each qualifying pair contributes once. Two occurrences are free to overlap because the count assigns one factor to each qualifying pair.
+
+Let \(F=F(x,t)\) be the forest generating function with weight \(x\) per vertex and factor \(t\) for each occurrence. Let \(L\) be the same generating function for a forest immediately following a leaf, so that its first tree, if present, also carries a factor \(t\) when it has at least two children and its first child is a leaf. Let \(G\) count such trees with the usual internal weights. The empty forest has weight one in both cases, and
+\[
+ F=1+xL+x(F-1)F,\qquad
+ L=F+(t-1)GF,\qquad
+ G=x^2(L-1).
+\]
+For the first equation, a first tree which is a leaf leaves the state counted by \(L\). A first tree with a nonempty child forest leaves the ordinary state counted by \(F\). The last equation adds a root and its first child, a leaf, to a nonempty forest. The middle equation changes only the weight of the first tree.
+
+Set \(y=t-1\) and \(B=x^2+x^3\). Elimination gives \(P(x,t,F)=0\), where
+\[
+ P(x,t,f)= yx^3f^3+(-x-yB)f^2+(1+yB)f-1.
+\]
+The constant coefficient of \(F\) in \(x\) equals one, and the equation determines all remaining coefficients recursively.
+The cluster equation of \cite{master} gives the same series. Indeed, putting \(z=xf\),
+\[
+ (z-x-z^2)(1-yx(1+x)z)-yx^2z^3=xP(x,t,f).
+\]
+Thus the two descriptions agree before any asymptotic approximation.
+
+\section{The dominant double root}
+
+At \(t=0\), the discriminant in \(f\) equals \(x^2(1+x^2)D(x)\), where
+\[
+ D(x)=1-2x-10x^2+12x^3-5x^4-2x^5-5x^6-8x^7-3x^8.
+\]
+It has one simple zero \(\rho\) in \(|x|<3/10\), with
+\(257/1000<\rho<129/500\). For the zero count, let \(q(x)=1-2x-10x^2\). On \(|x|=3/10\), \(|q(x)|^2\) is a concave quadratic in the cosine of the argument, so its minimum occurs at an endpoint. Consequently \(|q(x)|\ge 1/2\), while
+\[
+ |D(x)-q(x)|\le 12(3/10)^3+5(3/10)^4+2(3/10)^5+
+ 5(3/10)^6+8(3/10)^7+3(3/10)^8<1/2.
+\]
+Exactly one root of \(q\) is inside the circle. Rouch\'e's theorem gives the zero count for \(D\), including multiplicities. The claimed rational interval follows by evaluating signs at its two endpoints.
+
+For positive \(x<\rho\), the cubic \(P(x,0,f)\) has one negative and two positive roots. In fact this holds for small positive \(x\), since the discriminant is positive, \(P(x,0,0)=-1\), and \(P(x,0,2)>0\). The numbers of roots of each sign cannot change on \((0,\rho)\), as there is no multiple root and zero is never a root. The germ \(F(x,0)\) starts on the smaller positive branch. For \(0<x\le 3/10\), the polynomial \(P(x,0,-f)\) has coefficient signs \(+,-,-,-\) in descending order. Its negative-root counterpart in \(P(x,0,f)\) is simple by Descartes' rule of signs. The double root at \(\rho\) therefore joins the two positive branches. Denote its value by \(\tau\). At this point,
+\[
+ P_{ff}(\rho,0,\tau)=-6\rho^3\tau+2(-\rho+\rho^2+\rho^3)<0,
+ \qquad P_x(\rho,0,\tau)<0.
+\]
+The second sign follows by differentiating the three coefficients of \(f^3,f^2,f\) in \(P(x,0,f)\). All three derivatives are negative at \(x=\rho\).
+
+There are no other nonzero zeros of the discriminant or leading coefficient in \(|x|<3/10\). Away from \(0\) and \(\rho\), the analytic implicit-function theorem continues the branches along every path in that disk. In the disk slit along \([\rho,3/10)\) and punctured at zero, every loop is homotopic to a power of a small circle around zero. The germ \(F(x,0)\) is holomorphic at zero by the implicit-function theorem, so this monodromy is trivial on that branch. We obtain a single analytic continuation of \(F(x,0)\) in the slit disk, regular at zero.
+
+\section{Moving the singularity}
+
+The equations \(P=P_f=0\) determine analytic functions \(\rho(t)\) and \(\tau(t)\) near \(t=0\) by the implicit-function theorem, since the Jacobian in \((x,f)\) has determinant \(P_xP_{ff}\ne0\). To determine the sign of \(\rho'(0)\), use the equivalent factorization
+\[
+ P(x,t,f)=(f-1-xf^2)(1-yBf)-yx^4f^3.
+\]
+At \((\rho,0,\tau)\) this gives \(P_t=-\rho^4\tau^3/(1+B(\rho)\tau)<0\). Hence
+\[
+ \rho'(0)=-\frac{P_t(\rho,0,\tau)}{P_x(\rho,0,\tau)}<0.
+\]
+
+Near \((\rho,0)\), factor out the simple third root using the implicit-function theorem. The remaining quadratic has an analytic discriminant with a simple zero in \(x\) at \(x=\rho(t)\), because the full cubic discriminant does. The quadratic formula gives the local expansion
+\[
+ F(x,t)=A(x,t)+C(x,t)\bigl(1-x/\rho(t)\bigr)^{1/2},
+ \qquad C(\rho,0)=-\beta,
+ \qquad \beta=\sqrt{\frac{2\rho P_x(\rho,0,\tau)}{P_{ff}(\rho,0,\tau)}}.
+\]
+Both \(A\) and \(C\) are analytic. The sign of the square-root coefficient is negative since the forest germ approaches the double root on the smaller of the two real positive branches. Substitution into \(P=0\) at first order in \(1-x/\rho\) gives the formula for \(\beta\). The expansion is joined to the original germ for \(t\) near zero by continuing along the real segment on the left of \(\rho\) and then using local analyticity in \(t\).
+
+The functions \(F_k(x)=[t^k]F(x,t)\) continue analytically in the same slit disk. Indeed at each point away from the two exceptional values, the implicit equation continues in an open neighborhood in \((x,t)\) with \(t\) near zero. At zero the germ is regular. In the local expansion of \(F_k\) at \(\rho\), the leading nonanalytic term is
+\[
+ -\beta \binom{1/2}{k}
+       \left(\frac{\rho'(0)}{\rho}\right)^k
+       (1-x/\rho)^{1/2-k}.
+\]
+Its coefficient comes from extracting all \(k\) powers of \(t\) from the square root using the linear term of \(1-x/\rho(t)\). The remaining terms have powers at least \(3/2-k\), or are analytic in \(x\). Thus the standard transfer theorem for algebraic singularities \cite{fs} applies. The identity
+\[
+ \frac{\binom{1/2}{k}}{\Gamma(k-1/2)}
+   =\frac{(-1)^k}{k!\Gamma(-1/2)}
+\]
+gives
+\[
+ c_0=\frac{\beta}{2\sqrt\pi},
+ \qquad \lambda=-\frac{\rho'(0)}{\rho},
+ \qquad d=\frac1\rho.
+\]
+The equation and the specified interval for \(d\) follow by reciprocation and sign evaluation of its polynomial. More precisely the polynomial has opposite signs at the rationals \(388215902686/10^{11}\) and \(388215902687/10^{11}\). This proves the result for every fixed \(k\).
+
+\par\smallskip\noindent\textbf{Verification and authorship.}
+The \href{https://github.com/sarveshkapre/discoveries/tree/5ae691366a525e9784149cd5d404ad72cecd915e/solves/dyck-path-occurrences}{proof package} contains six Lean checks, including the elimination, the cluster identity, and exact sign tests for the coarser isolating intervals. The analytic argument is given here in writing. Counting paths by height and the five most recent steps agrees with all coefficients from the cubic through semilength 60. Sarvesh Kapre directed the research. OpenAI Codex developed the forest argument, wrote code and Lean proofs and drafted the paper.
+
+\begin{thebibliography}{9}
+\bibitem{oeis} The On-Line Encyclopedia of Integer Sequences,
+\href{https://oeis.org/A243366}{A243366}, submitted by Alois P. Heinz (2014).
+The conjecture is attributed there to V\'aclav Kote\v{s}ovec.
+\bibitem{master} P. Master with OpenAI Codex, \href{https://github.com/pmaster/math-notes/blob/40f67028fee955ac3222a2611a90af3b71f42087/notes/dyck-paths-uduudu/README.md}{A fixed number of occurrences of UDUUDU in Dyck paths}, November 28, 2026.
+\bibitem{asinowski} A. Asinowski et al., \href{https://doi.org/10.1007/s00453-019-00623-3}{study of patterns in lattice paths}, Sections 6--7.
+\bibitem{fs} Philippe Flajolet and Robert Sedgewick, \emph{Analytic Combinatorics},
+Cambridge University Press, 2009, Chapter VI.
+\end{thebibliography}
+
+\end{document}

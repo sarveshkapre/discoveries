@@ -1,0 +1,146 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,hmargin=0.87in,vmargin=0.78in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={Well-mixing permutations and pairs of Latin squares},pdfauthor={Sarvesh Kapre}}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\setlength{\emergencystretch}{1.5em}
+\setlength{\parindent}{1em}
+\linespread{0.97}
+\begin{document}
+\begin{center}
+{\LARGE\bfseries Well-mixing permutations and pairs of Latin squares\par}
+\vspace{7pt}
+Sarvesh Kapre \quad December 13, 2026
+\end{center}
+
+
+\begin{abstract}
+We identify the equivalence relation in Joseph Van Name's counting
+question with trisotopy for sets of two mutually orthogonal Latin
+squares. This identifies the correct column in a published census.
+We give a short derivation and a Lean verification of the equivalence,
+and classify the prime-field examples \((x+y,x+ry)\) under arbitrary
+permutations of the four alphabets.
+\end{abstract}
+
+\section{Four coordinate conditions from two}
+
+Let \(X\) be a finite alphabet of size \(n\). A Latin square is a function
+\(X^2\to X\) that is bijective in either variable with the other fixed.
+A permutation \(T\) of \(X^2\) is \emph{well-mixing} if the two coordinates
+of \(T\) and the two coordinates of \(T^{-1}\) are Latin squares.
+Van Name \cite{van} allows independent relabeling of the two input and
+two output alphabets, interchanging the two inputs and interchanging
+the two outputs.
+
+\begin{theorem}
+Well-mixing permutations modulo these operations are in bijection with
+trisotopy classes of unordered pairs of orthogonal Latin squares for
+\(n\ge2\).
+\end{theorem}
+
+\begin{proof}
+Write \(T=(A,B)\). Orthogonality says that each ordered pair of symbols
+occurs in exactly one cell, precisely the condition that \(T\) be a
+bijection. If \(A\) and \(B\) are Latin, specifying one input coordinate
+and one output coordinate determines the other input coordinate
+uniquely. Thus fixing one output and varying the other gives every
+possible value of either input exactly once. This proves both inverse
+conditions.
+
+Independent alphabet maps permute the rows, columns and the two sets
+of symbols. Interchanging inputs transposes both squares simultaneously,
+while interchanging outputs forgets the order of the pair. These are
+exactly the operations of trisotopy on sets in \cite{ew}. For \(n\ge2\)
+the two squares are necessarily different, since an equal pair misses
+all off-diagonal symbol pairs. Both descriptions reconstruct the map up
+to the stated operations.
+\end{proof}
+
+At orders zero and one there is a single permutation in each case.
+Table 6 of Egan and Wanless \cite{ew}, for sets with two squares and
+with simultaneous transposition allowed, gives the positive counts below.
+The nonexistence at order six is the classical 36 officers result.
+At order two, a square forces every mate to repeat a pair on a diagonal.
+\[
+\begin{array}{c|rrrrrrrr}
+ n&2&3&4&5&6&7&8&9\\ \hline
+ \text{classes}&0&1&1&2&0&14&11\,887&550\,907\,773
+\end{array}
+\]
+
+\section{The prime-field slopes}
+
+Let \(p\) be prime. For \(r\in\mathbb F_p\setminus\{0,1\}\) put
+\(T_r(x,y)=(x+y,x+ry)\). The determinant is \(r-1\), and the four
+coefficients are nonzero. The theorem shows that \(T_r\) is well-mixing.
+
+\begin{theorem}
+For admissible slopes \(r,s\), the maps \(T_s\) and \(T_r\) are equivalent
+if and only if \(s=r\) or \(sr=1\). For odd \(p\) the family represents
+exactly \((p-1)/2\) classes.
+\end{theorem}
+
+\begin{proof}
+Absorb the two possible interchanges into the rows and columns of the
+coefficient matrix of \(T_r\). Write the resulting matrix with rows
+\((A,B)\) and \((C,D)\). Equivalence implies the existence of four
+permutations \(U,V,P,Q\) of \(\mathbb F_p\) satisfying
+\[
+ U(x+y)=AP(x)+BQ(y),\qquad V(x+sy)=CP(x)+DQ(y).
+\]
+After subtracting each function's value at zero, both equations still
+hold. Use the same letters for the translated functions. Setting one
+argument to zero in the first relation gives \(U(x)=AP(x)\),
+\(U(y)=BQ(y)\), and hence \(U(x+y)=U(x)+U(y)\). Since 1 generates
+the additive group, \(U(s)=sU(1)\). Thus \(AP(s)=sBQ(1)\).
+Taking \((x,y)=(s,0),(0,1)\) in the second relation gives
+\(CP(s)=DQ(1)\). Since \(Q(1)\ne0\), we have \(AD=sBC\).
+
+The ratio \(AD/(BC)\) starts at \(r\) and is inverted by either single
+interchange. Conversely, interchanging the inputs and multiplying the
+second output by \(r^{-1}\) takes \(T_r\) to \(T_{r^{-1}}\). Of the
+\(p-2\) slopes when \(p\) is odd, only \(-1\) is fixed by inversion.
+The orbit count is \(1+(p-3)/2\).
+\end{proof}
+
+In particular the family gives five classes at order eleven. The full
+count at that order does not follow. Already at seven the three
+slope classes account for only part of the fourteen classes.
+
+\section{Checks and scope}
+
+The \href{https://github.com/sarveshkapre/discoveries/tree/5ae691366a525e9784149cd5d404ad72cecd915e/solves/well-mixing-permutations}{proof package} includes a direct enumeration at
+orders two to five. Normalize the first row of each square and the
+first column of the first square to the alphabet in order. This can
+always be done by permuting rows and symbols. Enumerate the remaining
+rows as permutations, rejecting repeated column symbols or repeated
+ordered pairs. For each choice of the two swaps, row order and first
+column, the first square's first column forces its symbol labels.
+Its first row then forces the column order, and the other first row
+forces the remaining labels. This visits every normalized representative
+of the orbit.
+
+The counts of normalized ordered pairs are \(0,1,2,18\), respectively.
+At order four the two representatives are equivalent. At order five
+the two classes have 6 and 12 representatives. The program also checks
+all inverse conditions. The counts for larger orders in the table come
+from the literature.
+
+The Lean files check the coordinate equivalence and the classification
+of slopes with independent alphabet permutations. They use the
+conventions of the formal question \cite{stmt}, whose numerical target
+covers orders zero through three. The census is separate. Sarvesh
+Kapre directed the study. OpenAI Codex developed the verification,
+wrote code and Lean proofs and drafted this note. No priority is claimed.
+
+\begin{thebibliography}{9}
+\bibitem{van} J. Van Name, \href{https://mathoverflow.net/questions/454973}{MathOverflow question 454973}.
+\bibitem{ew} J. Egan and I. M. Wanless, \emph{Enumeration of MOLS of small order},
+\href{https://arxiv.org/abs/1406.3681}{arXiv:1406.3681}, Section 2 and Table 6.
+\bibitem{stmt} M. Buffett, \href{https://github.com/lefttosolve2/open-math-agents/pull/151361}{Open Math Agents statement 151361}.
+See also the \href{https://github.com/lefttosolve2/open-math-agents/issues/271786}{scope review by CydeWeys}.
+\end{thebibliography}
+\end{document}
