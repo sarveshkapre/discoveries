@@ -1,6 +1,6 @@
 # Mathematics
 
-128 public records. Each title opens the statement, evidence and review history.
+129 public records. Each title opens the statement, evidence and review history.
 
 ## Alternate proof
 
@@ -147,6 +147,7 @@
 
 ## Research result
 
+- [The exact exponential rate of witness density in a strip](<records/witness-density-strip-rate.md>) · Exact rate proved in Lean · 2026-12-13
 - [Exact deletion minima for a unique cycle on six-row grids](<records/six-row-unique-cycle.md>) · Lean-checked · 2026-12-13
 - [Periodic affine recurrences of every prescribed order from two onward](<records/oeis-a081097-recurrence.md>) · Lean-checked · 2026-12-13
 - [The golden-ratio limit for Hanna’s A251572](<records/composition-a251572.md>) · Lean-checked · 2026-12-13

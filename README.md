@@ -4,6 +4,7 @@ Mathematical proofs, counterexamples, exact bounds and cryptographic research by
 
 ## 1. Mathematical proofs and counterexamples
 
+- **Witness density in a strip.** The smallest possible fraction of unwitnessed rises decays with exponential base 3/5 as the strip widens. This answers AFTD’s rate question. Chardine’s conjecture remains open. [Preprint](solves/witness-density/paper.pdf) · [Lean proofs and verification](solves/witness-density/)
 - **One-round cycle coloring.** A rule using 24 random bits per vertex cuts more than 0.758841614915536 of the edges in expectation. A seven-bit example beats the exact supremum for the centered family. The unrestricted problem remains open. [Partial-result preprint](solves/nested-cycle-cuts/paper.pdf) · [Lean proofs and verification](solves/nested-cycle-cuts/)
 - **Colored partitions.** Proved all six parts of Ulas–Żmija Conjecture 6.6 for positive color counts, with positive indices in part (5). Four-ary partition valuations are unbounded exactly when the color count is 6 modulo 8. [Preprint](https://hexagonmath.org/2612.00392v1) · [Lean proof](solves/colored-partition-valuations/proof/UlasZmijaConjecture66.lean)
 - **A 1,023-color counterexample.** Disproved Ulas–Żmija Conjecture 6.5. At this single color count, every finite odd-part valuation from 12 onward occurs infinitely often. [Paper](solves/colored-partition-valuations/paper.pdf) · [Lean proof](solves/colored-partition-valuations/proof/UlasZmijaConjecture65.lean)
@@ -128,6 +129,19 @@ Our [joint papers and verification notes](collaborations/README.md) include resu
 ## Papers
 
 <table>
+<tr>
+<td width="50%" valign="top">
+<a href="solves/witness-density/paper.pdf"><img src="solves/witness-density/preview.png" alt="First page of The exact exponential rate of witness density in a strip" width="480"></a>
+<p><strong><a href="solves/witness-density/paper.pdf">The exact exponential rate of witness density in a strip</a></strong><br>
+Preprint v1 · <a href="solves/witness-density/README.md">Lean proofs and scope</a></p>
+</td>
+<td width="50%" valign="top">
+<p><strong><a href="catalog/records/witness-density-strip-rate.md">How many rises can a narrow walk witness?</a></strong></p>
+<p>Every witness window contains two consecutive rises at specific heights. Counting that pair bounds the fraction of rises left unwitnessed from below. AFTD’s construction matches the exponential rate of 3/5.</p>
+<p>Lean checks both bounds. The result holds even for arbitrarily long closed walks. Chardine’s conjecture for general walks remains open.</p>
+<p><a href="solves/witness-density/citation.bib">BibTeX</a> · <a href="solves/witness-density/replay.txt">Lean replay</a></p>
+</td>
+</tr>
 <tr>
 <td width="50%" valign="top">
 <a href="solves/dyck-path-occurrences/paper.pdf"><img src="solves/dyck-path-occurrences/preview.png" alt="First page of Counting UDUUDU in Dyck paths with ordered forests" width="480"></a>
