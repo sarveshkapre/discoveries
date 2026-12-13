@@ -17,6 +17,16 @@ Building NestedOptimum
 'NestedCut.algebraic_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
 'NestedCut.tight_bracket' depends on axioms: [propext, Classical.choice, Quot.sound]
 'NestedCut.bits24_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building Unequal
+Building Beyond
+'NestedCut.Unequal.beyond_centered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NestedCut.Unequal.stronger_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building Flipped
+'NestedCut.Unequal.flipped_probability' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NestedCut.Unequal.flipped_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Flipped
+replaying Beyond
+replaying Unequal
 replaying NestedOptimum
 replaying Envelope
 replaying LowerBound
@@ -26,4 +36,4 @@ replaying SumLayers
 replaying Layers
 replaying Alternating
 replaying Compression
-All nine packaged modules replayed.
+All twelve packaged modules replayed.
