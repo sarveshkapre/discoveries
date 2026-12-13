@@ -1,0 +1,34 @@
+Source build passed for 9 modules with Lean 4.36.0.
+BinaryPartitionCongruences.entry_dvd depends on propext, Classical.choice, Quot.sound
+BinaryPartitionCongruences.entry_support depends on propext, Quot.sound
+BinaryPartitionCongruences.initialCertificates depends on propext, Classical.choice, Quot.sound
+BinaryPartitionCongruences.sevenColorCertificates depends on propext, Classical.choice, Quot.sound
+BinaryPartitionCongruences.laurent_weight depends on propext, Quot.sound
+BinaryPartitionCongruences.high_unshifted_weight depends on propext, Classical.choice, Quot.sound
+BinaryPartitionCongruences.high_shifted_weight depends on propext, Classical.choice, Quot.sound
+BinaryPartitionCongruences.lowDegreeResidues depends on propext, Quot.sound
+BinaryPartitionCongruences.add_consecutive_powers depends on propext
+BinaryDilation.Basis.propagate depends on propext, Classical.choice, Quot.sound
+BinaryDilation.Basis.even_double_from_seed depends on propext, Classical.choice, Quot.sound
+BinaryDilation.Basis.seed_certificate depends on propext, Classical.choice, Quot.sound
+BinaryDilation.Basis.sample_seeds depends on propext, Classical.choice, Quot.sound
+BinaryDilation.seven_odd depends on propext, Classical.choice, Quot.sound
+BinaryDilation.counterexample_5_6 depends on propext, Classical.choice, Quot.sound
+BinaryDilation.count_from_product depends on propext, Classical.choice, Quot.sound
+BinaryDilation.seven_families depends on propext, Classical.choice, Quot.sound
+BinaryDilation.UlasZmija61.stronger_divisibility depends on propext, Classical.choice, Quot.sound
+BinaryDilation.UlasZmija61.conjecture_6_1_sharpness_false depends on propext, Classical.choice, Quot.sound
+
+Independent kernel replay passed for the following modules.
+replaying WeakSection
+replaying UlasZmija61
+replaying Seven
+replaying Seeds
+replaying SectionBasis
+replaying Propagation
+replaying PartitionSeries
+replaying EvenColors
+replaying Certificate
+
+[0, -48000, 67416960, -22149591040, 2932064778240, -201398775447552, 8293650707251200, -224551032253317120, 4258470976139427840, -59204126524120760320, 624236880807308820480, -5122550770088017920000, 33378504145588400947200, -175421948241073731010560, 752722996000325841715200, -2661986777394914009284608, 7813755250201904283648000, -19132141712532888543559680, 39197559158995693443481600, -67280559084507470946631680, 96690103886915871518490624, -116031713661535463984332800, 115688956211852342533816320, -95080729599929158037667840, 63665938313488643936747520, -34149392004188236180094976, 14313405187543544522342400, -4514287209718201471467520, 1007192226424541518233600, -141670994486089356410880, 9444732965739290427392]
+The weighted seed holds, and the original counts confirm the first 128 indices.

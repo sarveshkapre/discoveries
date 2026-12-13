@@ -1,0 +1,32 @@
+Source build passed for 14 modules with Lean 4.33.1.
+CompositePartitions.baseSixOne_valuation_unbounded depends on propext, Classical.choice, Quot.sound
+CompositePartitions.baseSixOne_valuation_not_regular depends on propext, Classical.choice, Quot.sound
+
+Independent kernel replay passed for the following modules.
+replaying ValuationAutomatic
+replaying Source
+replaying SmallMatrices
+replaying ResidueLevels
+replaying RepeatedTwo
+replaying Regularity
+replaying RationalDigits
+replaying PrimeDenominator
+replaying Nonregular
+replaying ModularIteration
+replaying MatrixBounds
+replaying DigitMatrices
+replaying Cartier
+replaying Audit
+
+4 1 5 6 None
+6 1 6 9 2795
+6 2 4 11 2169
+10 1 5 12 38
+12 3 4 33 247
+No all-zero subsequence among 640 states mod 8
+6^3 divides the count at the index with 72 digits 2
+6^6 divides the count at the index with 168 digits 2
+6^12 divides the count at the index with 7208 digits 2
+6^24 divides the count at the index with 27352104 digits 2
+6^48 divides the count at the index with 344222328773672 digits 2
+6^64 divides the count at the index with 25187851038305115176 digits 2

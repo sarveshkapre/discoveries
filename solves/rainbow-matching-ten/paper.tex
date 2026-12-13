@@ -1,0 +1,30 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,margin=0.85in]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage[hidelinks]{hyperref}
+\setlength{\emergencystretch}{2em}
+\hypersetup{pdftitle={A rainbow perfect matching on ten vertices with eight spanning colors},pdfauthor={Sarvesh Kapre}}
+\begin{document}
+\begin{center}
+{\Large\bfseries A rainbow perfect matching on ten vertices with eight spanning colors\par}
+\medskip Sarvesh Kapre \quad December 12, 2026
+\end{center}
+
+\noindent\textbf{Theorem.} Let $G$ be a simple graph on ten vertices with edges colored in eight colors. Suppose that every vertex is incident to at least one edge of each color. Then $G$ has five disjoint edges of pairwise different colors.
+
+\medskip
+\noindent This resolves the ten-vertex case of \href{https://mathoverflow.net/q/396913}{Alex Ravsky's question, MathOverflow 396913}. The proof is computer-assisted. We describe the reduction and give the precise checks needed to reproduce the finite part. The argument makes no assertion about all even orders.
+
+\paragraph{Three forced matchings.} Each color covers ten vertices, so it has at least five edges. A class of exactly five edges has ten endpoints counted with multiplicity. Since each vertex occurs, every vertex occurs once. Such a class is a perfect matching. There are at most $\binom{10}2=45$ edges. The eight classes use at least $8\cdot5=40$ of them, leaving room for at most five classes with an extra edge. Choose three of the resulting perfect matchings.
+
+\paragraph{Two shapes.} The first two chosen matchings are edge-disjoint. In their union every vertex has degree two, and colors alternate around each component. An even cycle in a simple graph has length at least four. The only possibilities are therefore a ten-cycle and a disjoint union of a four-cycle and a six-cycle. Relabel along these cycles. For each shape the proof reduces the third disjoint perfect matching to a finite list of representatives under the remaining relabelings. The lists have 29 and 13 entries respectively. Completeness of the lists is part of the formal reduction, and minimality is unnecessary.
+
+\paragraph{What a counterexample would need.} On the remaining pairs one must encode a missing edge or one of the five residual colors. Each vertex must still see each residual color. For every perfect matching using at most one edge from each fixed color, the remaining pairs in that matching must contain a missing edge or a repeated residual color. Otherwise those five edges would be rainbow. The use of a missing-edge value lets the test cover incomplete graphs.
+
+\paragraph{Checking the contradictions.} The modules \texttt{Reduction} and \texttt{GraphBridge} turn a hypothetical graph counterexample into this finite problem. For each representative a file in \texttt{SlicedCertificates} supplies a contradiction for a propositional encoding. The checker verifies the origin of input clauses and the unit-propagation steps leading to contradiction. In such a step, assuming a new clause false forces inconsistent literals using earlier clauses, so adjoining the clause preserves every satisfying assignment. Deriving the empty clause excludes all assignments.
+
+The final module \texttt{RainbowTen.lean} combines those 42 proofs and transfers the conclusion to any ten-element vertex type. The terminal theorem is {\small\texttt{rainbow\_perfect\_matching\_of\_eight\_spanning\_colors}} in namespace \texttt{RainbowTen}. The linked proof files include all case data and require no external solver for verification.
+
+\par\medskip\noindent{\small\textbf{Proof files and authorship.}
+\href{https://github.com/sarveshkapre/discoveries/tree/455bd8e7ad35d92e4be0a9a040e54573e6d30ee2/solves/rainbow-matching-ten}{Lean source at the proof revision}. Sarvesh Kapre directed the research and reviewed the full mathematical argument. OpenAI Codex developed the arguments, wrote the Lean proofs and drafted the manuscript. The text is licensed under \href{https://creativecommons.org/licenses/by/4.0/}{CC BY 4.0}.}
+\end{document}

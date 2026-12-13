@@ -1,0 +1,221 @@
+\documentclass[11pt]{article}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[hmargin=1in,vmargin=0.82in]{geometry}
+\usepackage[hidelinks]{hyperref}
+\newtheorem{theorem}{Theorem}
+\linespread{0.965}\newcommand{\val}{\varphi_6}
+\title{Unbounded valuations and nonregularity for a colored senary partition sequence}
+\author{Sarvesh Kapre}
+\date{December 12, 2026}
+\hypersetup{pdftitle={Unbounded valuations and nonregularity for a colored senary partition sequence},pdfauthor={Sarvesh Kapre}}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Let \(S(n)\) count partitions into powers of six with six colors for parts
+of size one and five for all other parts. We prove that the largest \(r\)
+such that \(6^r\mid S(n)\) is unbounded, and that the resulting sequence is
+not \(6\)-regular. This establishes both parts of Ulas and \.{Z}mija's
+Conjecture 6.8 for \(k=6\) and \(m=1\). A common subsequence, indexed by
+numbers whose senary digits are all two, supplies both conclusions.
+\end{abstract}
+
+Let
+\[
+H(x)=\sum_{n\ge0}S(n)x^n
+    =\frac{1}{1-x}\prod_{i\ge0}(1-x^{6^i})^{-5},
+\qquad
+\val(a)=\max\{r:6^r\mid a\}\quad(a>0).
+\]
+This is the series \(H_{6,1}\) of Ulas and \.{Z}mija~\cite{uz}.
+Every coefficient is positive since one may use only parts of size one.
+Put \(n_t=2(6^t-1)/5\), \(f(t)=S(n_t)\), and \(g(u)=\val(f(8u))\).
+
+\begin{theorem}
+For each \(r\ge0\), there is a positive \(t\) such that \(6^r\mid f(t)\).
+For every \(j\ge0\) there is a residue \(\beta_j\) modulo \(2^j\)
+such that, for all sufficiently large \(u\),
+\[
+  g(u)\ge j+2\quad\Longleftrightarrow\quad u\equiv\beta_j\pmod{2^j}.
+\]
+The sequence \((\val(S(n)))_{n\ge0}\) is not \(6\)-regular.
+\end{theorem}
+
+\section{The digit operator}
+
+Write \(B_k=1+x+\cdots+x^{k-1}\). The Euler product gives
+\((1-x)^5H(x)=B_6(x)H(x^6)\).
+Fix \(r\ge3\) and work in \(R=\mathbb Z/6^r\mathbb Z\).
+With \(D=r+3\), there is a unique polynomial \(Q\in R[x]\) satisfying
+\[
+    (1-x)^5 Q=B_6^{D+1}.
+\]
+Indeed, \(B_6=6+(1-x)C\) and every term in the binomial expansion
+has at least five factors \(1-x\) or at least \(r\) factors \(6\).
+The divisor has a unit leading coefficient, giving uniqueness and
+\(\deg Q\le5D\).
+
+Define \(\Lambda_{k,d}(\sum a_i x^i)=\sum_{i\ge0}a_{ki+d}x^i\)
+and \(\Lambda=\Lambda_{6,2}\). For \(\deg P\le D\),
+\[
+ \Lambda\left(\frac{P(x)H(x)}{(1-x)^D}\right)
+     =\frac{H(x)}{(1-x)^D}\Lambda(PQ)(x).
+\]
+This follows by writing the input as
+\(P(x)Q(x)H(x^6)/(1-x^6)^D\) and taking the factor in \(x^6\)
+outside the section. Let \(T(P)=\Lambda(PQ)\) on polynomials of degree
+at most \(D\). The output again has degree at most \(D\), and
+\begin{equation}\label{eq:read}
+ f(t)=[x^0]T^t(1-x)^D\pmod{6^r}.
+\end{equation}
+Indeed, the repeated sections read successive digits \(2\) and
+the series \(H(x)/(1-x)^D\) has constant term one.
+
+\section{Reduction at two and three}
+
+The operator on the rational factors, after suppressing \(H\), sends
+\(F\) to \(\Lambda(FB_6/(1-x)^5)\).
+For \(p\in\{2,3\}\) let \(v=6/p\). Over \(\mathbb F_p\),
+\[
+ \frac{B_6(x)}{(1-x)^5}
+   =\frac{B_v(x^p)}{(1-x)^{6-p}}.
+\]
+Given \(F=P/(1-x)^d\) with \(\deg P\le d\), put
+\(e=\lceil(d+6-p)/p\rceil\). Multiply the numerator by
+\((1-x)^{pe-d-(6-p)}\) to express the denominator as
+\((1-x^p)^e\). Sectioning by \(p\) at digit \(2\bmod p\) leaves
+a numerator of degree at most \(e-v+1\) before multiplication by
+\(B_v(x)\), hence at most \(e\) afterwards. Rewrite the denominator as
+\((1-x^v)^e\) by multiplying the numerator by \(B_v(x)^e\).
+Sectioning by \(v\) at digit \(\lfloor2/p\rfloor\) now leaves a numerator
+of degree at most \(e\) over \((1-x)^e\). The composition is \(\Lambda\).
+
+If \(d>5\) at \(p=2\), or \(d>2\) at \(p=3\), then \(e<d\).
+At or below the respective bounds the same operation stays at or below
+them. Thus at most \(D\) iterations reach the subspaces represented at
+denominator degrees five and two. At these degrees the respective
+matrices are
+\[
+ M_2=\begin{pmatrix}
+ 0&1&1&0&0&0\\
+ 0&0&0&1&1&0\\
+ 0&1&1&0&0&0\\
+ 1&0&0&0&0&0\\
+ 0&1&1&0&0&1\\
+ 0&0&0&0&0&0
+ \end{pmatrix},\qquad
+ M_3=\begin{pmatrix}0&2&1\\0&0&0\\0&0&0\end{pmatrix}.
+\]
+For example, the quotient \(Q\) at degree five modulo two is
+\((1+x)(1+x^4+x^{12}+x^{20}+x^{24})\). At degree two modulo three it is
+\((1+2x)(1+x^9)\). For either quotient the matrix entry in row \(i\),
+column \(j\), is \([x^{6i+2-j}]Q\) with negative exponents read as zero.
+Direct multiplication gives \(M_2^6=M_2^2\) and \(M_3^2=0\).
+Since identifying rational factors at a common denominator is injective,
+writing \(L=D+2\) yields the operator congruences
+\begin{equation}\label{eq:small}
+    (T^4-I)T^L\equiv0\pmod2,\qquad T^L\equiv0\pmod3.
+\end{equation}
+In particular, \(f(t)\equiv0\pmod{3^r}\) for \(t\ge rL\).
+
+\section{Lifting the binary bits}
+
+Set \(U=T^8\) and \(W_s=U^{2^s}-I\). The first congruence of
+\eqref{eq:small} gives \(W_0T^{2L}\equiv0\pmod4\), by squaring
+\(T^4-I\) and adding twice that difference. For \(A_s=2L2^s\), induction
+now gives
+\[
+  W_s T^{A_s}\equiv0\pmod{2^{s+2}},
+  \qquad
+  (W_s-2^sW_0)T^{A_s}\equiv0\pmod{2^{s+3}}.
+\]
+For the induction, use \(W_{s+1}=2W_s+W_s^2\) and \(A_{s+1}=2A_s\).
+All the operators commute. The quadratic term after multiplying by
+\(T^{2A_s}\) is divisible by \(2^{2s+4}\), and doubling the previous
+error gives the second congruence at level \(s+1\).
+By \eqref{eq:read}, for \(s\le r-3\) and \(t\ge A_s\),
+\begin{equation}\label{eq:shift}
+ f(t+8\cdot2^s)-f(t)\equiv 2^s(f(t+8)-f(t))\pmod{2^{s+3}}.
+\end{equation}
+
+\newpage
+At modulus eight use the same quotient construction with \(D=6\).
+It gives the matrix and input vector
+\[
+ M_8=\begin{pmatrix}
+ 6&4&1&0&0&0&0\\
+ 4&4&1&0&5&4&6\\
+ 4&4&3&0&1&4&4\\
+ 7&0&5&4&4&4&4\\
+ 3&0&7&4&4&4&7\\
+ 0&0&7&4&2&4&3\\
+ 0&0&0&0&0&0&0
+ \end{pmatrix},\qquad
+ v_8=(1,2,7,4,7,2,1)^{\top}.
+\]
+The entries follow by dividing \(B_6^7\) by \((1-x)^5\) and taking
+the indicated section. Matrix multiplication gives \(M_8^{18}=M_8^2\),
+\((M_8^{16}v_8)_0=4\), and \((M_8^{24}v_8)_0=0\).
+Consequently \(4\mid f(t)\) and \(f(t+8)-f(t)\equiv4\pmod8\)
+for every multiple \(t\ge16\) of eight.
+
+Choose a sufficiently large multiple \(t_0\) of sixteen so that all
+thresholds \(t\ge rL\) and \(t\ge A_s\) for \(0\le s\le r-3\) hold.
+If the current \(f(t)\) is divisible by \(2^{s+2}\), equation
+\eqref{eq:shift} allows a choice of \(t\) or \(t+8\cdot2^s\) for which
+the value is divisible by \(2^{s+3}\). This takes divisibility by four
+to divisibility by \(2^r\). The threshold at three is preserved by
+every shift, so the final index satisfies \(6^r\mid f(t)\).
+
+\section{Nonregularity}
+
+For any prescribed number of levels, choose \(r\) large enough that
+the three-adic condition holds at every one of those levels for all
+sufficiently large \(t\). Divisibility by \(2^{j+2}\) then tests
+\(g(u)\ge j+2\) at \(t=8u\).
+At level zero the sole residue class is automatic from divisibility
+by four. If the condition at level \(j\) holds on one residue class
+modulo \(2^j\), equation \eqref{eq:shift} alternates the bit in
+position \(j+2\) along that entire class in the tail.
+Exactly one lift of the residue class to modulus \(2^{j+1}\) has
+that bit zero. This proves the stated description by induction.
+
+If \(g\bmod 2\) were eventually periodic with positive period \(P\),
+put \(h=\nu_2(P)\). Take an arbitrarily large \(u\) in the class
+\(\beta_{h+1}\) and outside its lift \(\beta_{h+2}\).
+Then \(g(u)=h+3\), while \(u+P\) stays in \(\beta_h\) and leaves
+\(\beta_{h+1}\), giving \(g(u+P)=h+2\). These values have opposite parity.
+
+Let \(a(n)=\val(S(n))\). If \(a\) were \(6\)-regular, the
+\(\mathbb Z\)-span of its \(6\)-kernel would have a finite generating
+set~\cite{as}. Record the vector of generator values modulo two at
+\(n_{8u}\). Its range is finite, so two distinct indices \(u_0<u_1\)
+have equal vectors. Equality at generators implies equality for every
+member of the kernel span at the same pair of arguments.
+The map \(b(n)\mapsto b(6n+2)\) preserves that span, since it takes
+\(a(6^\ell n+d)\) to \(a(6^{\ell+1}n+2\cdot6^\ell+d)\).
+Thus equality persists after appending any number of twos.
+Appending \(8u\) twos gives \(g(u_0+u)\equiv g(u_1+u)\pmod2\)
+for all \(u\), the contradiction.
+
+\paragraph{Formal verification.}
+The accompanying Lean 4 proof identifies the count with the defining
+Euler product and verifies unboundedness and nonregularity for that count
+using only the standard axioms. The kernel checks the finite matrix
+identities, and the congruence induction applies at arbitrary precision.
+
+
+\par\medskip\noindent{\small\textbf{Proof files and authorship.}
+\href{https://github.com/sarveshkapre/discoveries/tree/455bd8e7ad35d92e4be0a9a040e54573e6d30ee2/solves/colored-partitions-68}{Lean source at the proof revision}. Sarvesh Kapre directed the research and reviewed the full mathematical argument. OpenAI Codex developed the arguments, wrote the Lean proofs and drafted the manuscript. The text is licensed under \href{https://creativecommons.org/licenses/by/4.0/}{CC BY 4.0}.}
+
+\begin{thebibliography}{9}
+\bibitem{uz} M. Ulas and B. \.{Z}mija,
+\emph{On \(p\)-adic valuations of certain \(m\) colored \(p\)-ary
+partition functions}, Ramanujan J. \textbf{55} (2021), 623--660.
+\href{https://doi.org/10.1007/s11139-020-00256-z}{doi:10.1007/s11139-020-00256-z}.
+\bibitem{as} J.-P. Allouche and J. Shallit,
+\emph{The ring of \(k\)-regular sequences},
+Theoret. Comput. Sci. \textbf{98} (1992), 163--197.
+\href{https://doi.org/10.1016/0304-3975(92)90001-V}{doi:10.1016/0304-3975(92)90001-V}.
+\end{thebibliography}
+\end{document}
