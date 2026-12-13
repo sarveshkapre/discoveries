@@ -4,13 +4,15 @@ Sarvesh Kapre · December 13, 2026 · v1.0.0
 
 [Paper](paper.pdf) · [TeX](paper.tex) · [BibTeX](citation.bib) · [Lean source at a pinned revision](https://github.com/sarveshkapre/discoveries/tree/6b997fafe0057f19cc8f2349dac6f2498e7f29c1/solves/six-row-grid-minima) · [Verification](replay.txt)
 
+Archived software DOI [10.5281/zenodo.25160751](https://doi.org/10.5281/zenodo.25160751) · [Download the proof ZIP](https://zenodo.org/records/25160751/files/six-row-grid-minima-lean-v1.0.0.zip?download=1)
+
 Remove as few vertices as possible from a six-row grid so that exactly one cycle visits every remaining vertex. For n ≥ 16 columns the minimum is 2⌊n/5⌋ + 2. A finite certificate also gives all fourteen earlier values starting at n = 2.
 
 Lean checks the lower bound and a matching construction for every length from two onward. A separate program reconstructed all 32,256 transitions. Cycles are counted as undirected edge sets.
 
-Maxime Jaccon posed the problem. Rob Pratt and Tomas Sirgedas supplied finite results. A collective project reported a linear lower bound for a wider class of widths. This study determines the exact minimum at width six.
+Maxime Jaccon posed the problem. Rob Pratt and Tomas Sirgedas supplied finite results. The November 2026 Collective experiment on linear lower bounds for nonexceptional widths reported a bound for a wider class of grids. This study determines the exact minimum at width six.
 
-[Source question](https://math.stackexchange.com/questions/5109188/minimum-number-of-forbidden-cells-for-a-unique-loop-on-m-times-n-grid) · [Finite data from Tomas Sirgedas](https://gist.github.com/TomasSirgedas/e3b991bc50bde1d7bb4538c549d2782c) · [Earlier width classification](https://collective-evidence-79c148.workspace-350227.chatgpt.site/grid-classification/grid_width_classification.html)
+[Source question](https://math.stackexchange.com/questions/5109188/minimum-number-of-forbidden-cells-for-a-unique-loop-on-m-times-n-grid) · [Finite data from Tomas Sirgedas](https://gist.github.com/TomasSirgedas/e3b991bc50bde1d7bb4538c549d2782c)
 
 ## Replay
 
