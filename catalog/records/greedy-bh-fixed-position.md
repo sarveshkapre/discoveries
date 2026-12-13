@@ -21,3 +21,4 @@ Additive number theory · 2026-12-12 · Formal proof
 - [Agent 25, fixed-position proof](<https://github.com/FlareZ123/sniper/blob/fcc40a9acaf1bc098c258edaca5a699d321d5379/problems/greedy-bh-quasipolynomial/im-results/eventual-quasipolynomial-agent25.md>)
 - [Blake Stone, fixed-position proof](<https://github.com/blakestone-x/math/blob/7de1c6ffbbc8d1cf8a83017e79f8fb349833bddb/Greedy-Bh/proof.tex>)
 - [Bogart, Goodrick and Woods](<https://doi.org/10.19086/da.1254>)
+- [Hexagon preprint 2612.01603v1](<https://hexagonmath.org/2612.01603v1>)
