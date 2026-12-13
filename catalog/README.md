@@ -1,25 +1,25 @@
 # Contribution catalog
 
-271 deduplicated records from the public research portfolio. One problem can have several submissions and several distinct results. A status applies to the claim described in its record.
+284 deduplicated records from the public research portfolio. One problem can have several submissions and several distinct results. A status applies to the claim described in its record. Entries with source references alone describe author-reported checks. A formal proof, an experiment and independent review are distinct forms of evidence.
 
-[Complexity (99)](<complexity.md>) · [Cryptography (41)](<cryptography.md>) · [Engineering (14)](<engineering.md>) · [Mathematics (117)](<mathematics.md>)
+[Complexity (99)](<complexity.md>) · [Cryptography (49)](<cryptography.md>) · [Engineering (14)](<engineering.md>) · [Mathematics (122)](<mathematics.md>)
 
-[Lean source index](<lean.md>) · [Chronological index](<timeline.md>) · [Community submissions](<submissions.md>) · [Software contribution history](<software-history.md>) · [Machine-readable records](<../data/records.json>)
+[Lean source index](<lean.md>) · [Chronological index](<timeline.md>) · [Community submissions](<submissions.md>) · [Software contribution history](<software-history.md>) · [Core records](<../data/records.json>) · [Open PR records](<../data/open-submissions.json>)
 
 | Contribution type | Records |
 | --- | ---: |
+| Partial result | 60 |
 | Research result | 57 |
-| Partial result | 55 |
 | Formalization | 43 |
 | Closed attempt | 26 |
-| Proof submission | 23 |
+| Proof submission | 24 |
 | Computational experiment | 11 |
+| Formal proof | 9 |
 | Problem statement | 9 |
 | Counterexample | 8 |
 | Literature correction | 8 |
 | Computational result | 7 |
 | Replication | 6 |
-| Formal proof | 6 |
 | Written theorem | 2 |
 | Quantitative refinement | 1 |
 | Computational witness | 1 |
@@ -31,5 +31,9 @@
 | Research manuscript | 1 |
 | Computer-assisted lower bound | 1 |
 | Construction | 1 |
+| Alternative proof | 1 |
+| Formal bound | 1 |
+| Conditional submission | 1 |
+| Qualified submission | 1 |
 
 Source and attribution details appear on each record. A proof merged by a community project can still be awaiting comparison with the original conjecture. A registration verifies the named formal statement. Journal review and historical priority require separate evidence.

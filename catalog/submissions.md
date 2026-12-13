@@ -1,6 +1,6 @@
 # Community submissions
 
-173 distinct pull requests. A merged statement, partial proof or correction retains its role in the linked contribution record.
+177 distinct pull requests. A merged statement, partial proof or correction retains its role in the linked contribution record.
 
 ## lefttosolve2/open-math-agents
 
@@ -137,10 +137,14 @@
 
 ## crypto-conjura/crypto-conjura.github.io
 
-0 merged · 54 open · 0 closed without merge
+0 merged · 58 open · 0 closed without merge
 
 | Submission | Status | Contribution records |
 | --- | --- | --- |
+| [#317](<https://github.com/crypto-conjura/crypto-conjura.github.io/pull/317>) c/0103: bound multi-instance extraction by the entropy threshold and error | open | [Entropy and error in multi-instance extraction](<records/crypto-0103.md>) |
+| [#316](<https://github.com/crypto-conjura/crypto-conjura.github.io/pull/316>) c/0034: preserve the binomial law in a high-success parity reduction | open | [A high-success parity reduction](<records/crypto-0034.md>) |
+| [#315](<https://github.com/crypto-conjura/crypto-conjura.github.io/pull/315>) c/0106: separate independent-key XOR under low-noise LPN | open | [Independent-key XOR at low noise](<records/crypto-0106.md>) |
+| [#314](<https://github.com/crypto-conjura/crypto-conjura.github.io/pull/314>) c/0045: recover integer vectors from mixed quadratic measurements | open | [Integer recovery from mixed quadratic measurements](<records/crypto-0045.md>) |
 | [#311](<https://github.com/crypto-conjura/crypto-conjura.github.io/pull/311>) c/0056: prove classical presampling for every finite alphabet | open | [Classical presampling against quantum queries](<records/crypto-0056.md>) |
 | [#310](<https://github.com/crypto-conjura/crypto-conjura.github.io/pull/310>) c/0028: credit the quantum-state puzzle separation | open | [One-copy quantum time-lock puzzles](<records/crypto-0028.md>) |
 | [#309](<https://github.com/crypto-conjura/crypto-conjura.github.io/pull/309>) c/0053: credit the tight two-block quantum tradeoff | open | [Two-block Merkle–Damgård tradeoffs](<records/crypto-0053.md>) |

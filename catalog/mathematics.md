@@ -1,6 +1,10 @@
 # Mathematics
 
-117 public records. Each title opens the statement, evidence and review history.
+122 public records. Each title opens the statement, evidence and review history.
+
+## Alternative proof
+
+- [The opening block in self-banning rows](<records/oeis-a398589-preperiod.md>) · Direct Lean proof and bridge to the catalog definition. The preperiod conclusion follows from prior work by Tyler B. Hughes. The eventual-periodicity proof is separate. PR #28 is open · 2026-12-07
 
 ## Closed attempt
 
@@ -36,11 +40,18 @@
 
 - [When the ten-vertex fragment requires a fifth color](<records/cubic-fragment-fifth-color.md>) · Written proof and independently enumerated extension counts · 2026-11-26
 
+## Formal bound
+
+- [Sharp imbalance in ternary blocks](<records/oeis-a397244-aligned-block-discrepancy.md>) · Draft PR #30 depends on #29. Lean CI passed for the aligned-block bound and attainment. The arbitrary-interval asymptotics remain a written deduction only · 2026-12-12
+
 ## Formal proof
 
 - [Alternating compression for overlapping windows](<records/shift-cut-alternating-compression.md>) · Lean-checked finite theorem · 2026-12-12
 - [Thirty quintics for the sixth positive greedy Bₕ term](<records/oeis-a369819-sixth.md>) · Lean-checked · 2026-12-12
 - [Every fixed term of the greedy Bₕ sequence](<records/greedy-bh-fixed-position.md>) · Lean-checked · 2026-12-12
+- [Hanna’s generating series modulo three](<records/oeis-a397244-mod-three.md>) · Lean proof from the defining integer diagonal. The separate parity conjecture remains outside this claim. PR #29 is open · 2026-12-11
+- [The residue two in A397245](<records/oeis-a397245-mod-three.md>) · Lean-checked criterion for residue two. The full classification of all residues has a separate written argument and a finite check through 4,096. PR #27 is open · 2026-12-06
+- [Powers of three in A396846](<records/oeis-a396846-mod-three.md>) · Lean and kernel checks reported for all indices. Separate recurrence check through 4,096. PR #27 is open · 2026-12-06
 
 ## Formalization
 

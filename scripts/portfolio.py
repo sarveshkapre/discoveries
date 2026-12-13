@@ -2,6 +2,7 @@
 import argparse
 from collections import Counter
 from html import escape as e
+from hashlib import sha256
 import json
 from pathlib import Path
 import re
@@ -71,7 +72,7 @@ small{font-size:.82rem}button{font:inherit;color:var(--link);background:none;bor
 <main id="top"><button type="button" onclick="const root=document.documentElement;root.dataset.theme=root.dataset.theme==='dark'?'light':'dark';try{localStorage.setItem('sarvesh-color-scheme',root.dataset.theme)}catch{}">Light / Dark</button>
 <a href="https://sarveshkapre.com/">Sarvesh Kapre</a><h1>Research contributions</h1>''',
         f'<p>{date} · {len(records)} catalog records · {sum(counts.values())} community PRs ({counts["merged"]} merged, {counts["open"]} open, {counts["closed"]} closed without merge).</p>',
-        '<p>Each title links to the original question, evidence and attribution. A single result can have several records. A merged statement or partial reduction alone does not settle the general question.</p>',
+        '<p>Each title opens the question, attribution and review status. Where only the original sources are linked, the checks are author-reported. Several records can address one problem. A partial reduction leaves the general question open.</p>',
         '<nav>'+''.join(f'<a href="#group-{i}">{h}</a>' for i,h in enumerate(headings))+
         f'<a href="#papers">Papers</a><a href="#joint">Joint manuscripts</a><a href="{BASE}/pulls">Pending repository work</a></nav>']
     for i,h in enumerate(headings):
@@ -80,7 +81,7 @@ small{font-size:.82rem}button{font:inherit;color:var(--link);background:none;bor
         for r in items:
             rid = r['id']
             links = [f'<a href="{e(l["url"])}">{e(l["label"])}</a>' for l in r['links']
-                     if re.search(r'Lean|preprint|^paper$|PR #|journal PDF',l['label'],re.I)][:2]
+                     if re.search(r'Lean|preprint|^paper$|PR #|journal PDF|^Proof and scope|^Trial data|^Evidence|^Checks|^GitHub submission|^Research note|^Verification package|^Submitted witnesses|^Finite proof|^Progression proof|^Draft PR|^Certificates|^Computation|^Data and checks',l['label'],re.I)][:2]
             meta = ' · '.join([e(r['kind']),e(r['status']),*links])
             output.append(f'<li id="{rid}"><a href="{BASE}/blob/main/catalog/records/{rid}.md">{e(r["title"])}</a> — {e(r["result"])} <small>{meta}</small></li>')
         output.append('</ul></section>')
@@ -104,7 +105,7 @@ def main():
     parser.add_argument('--site',type=Path)
     parser.add_argument('--write',action='store_true')
     args=parser.parse_args()
-    records=read('data/records.json')
+    records=read('data/records.json')+read('data/open-submissions.json')
     prs=read('data/submissions.json')
     stamp=read('upstream.json')['as_of']
     joint=joint_index()
@@ -128,8 +129,18 @@ def main():
         snapshot['checked']=stamp
         if set(papers)!={p['slug'] for p in read(site/'content/papers.json')}:
             raise ValueError('Reconcile site publication list')
-        for slug in papers:
-            if (site/f'public/papers/{slug}/{slug}.pdf').read_bytes()!=(ROOT/f'solves/{slug}/paper.pdf').read_bytes():
+        for paper in read(site/'content/papers.json'):
+            slug=paper['slug']
+            current=paper['editions'][0]
+            pdf=(ROOT/f'solves/{slug}/paper.pdf').read_bytes()
+            if sha256(pdf).hexdigest()!=current['sha256']:
+                raise ValueError('Archive PDF digest differs for '+slug)
+            if 'archivePdf' in current:
+                pinned=paper['github'].replace('github.com/', 'raw.githubusercontent.com/').replace('/tree/','/')+'/paper.pdf'
+                if pinned!=current['archivePdf'] or not re.fullmatch(
+                    r'https://raw\.githubusercontent\.com/sarveshkapre/discoveries/[a-f0-9]{40}/solves/'+re.escape(slug)+r'/paper\.pdf',pinned):
+                    raise ValueError('Check pinned archive edition for '+slug)
+            elif (site/f'public/papers/{slug}/{slug}.pdf').read_bytes()!=pdf:
                 raise ValueError('Check paper edition for '+slug)
         old=read(site/'content/contribution-catalog.json')
         existing={r['id']:r for r in old}
@@ -144,6 +155,9 @@ def main():
             # Preserve landing pages, inline links and local display labels.
             links={l['url']:l for l in prev.get('links',[])}
             for link in r['links']:
+                # Keep old workspace addresses out of the website export.
+                if re.search(r'[.]workspace-[0-9]+[.]chatgpt[.]site/', link['url']):
+                    continue
                 links.setdefault(link['url'],link)
             row['links']=list(links.values())
             rows.append(row)
