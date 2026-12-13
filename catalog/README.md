@@ -1,8 +1,8 @@
 # Contribution catalog
 
-296 deduplicated records from the public research portfolio. One problem can have several submissions and several distinct results. A status applies to the claim described in its record. Entries with source references alone describe author-reported checks. A formal proof, an experiment and independent review are distinct forms of evidence.
+303 deduplicated records from the public research portfolio. One problem can have several submissions and several distinct results. A status applies to the claim described in its record. Entries with source references alone describe author-reported checks. A formal proof, an experiment and independent review are distinct forms of evidence.
 
-[Complexity (99)](<complexity.md>) · [Cryptography (54)](<cryptography.md>) · [Engineering (14)](<engineering.md>) · [Mathematics (129)](<mathematics.md>)
+[Complexity (99)](<complexity.md>) · [Cryptography (54)](<cryptography.md>) · [Engineering (14)](<engineering.md>) · [Mathematics (136)](<mathematics.md>)
 
 [Lean source index](<lean.md>) · [Chronological index](<timeline.md>) · [Community submissions](<submissions.md>) · [Software contribution history](<software-history.md>) · [Core records](<../data/records.json>) · [Open PR records](<../data/open-submissions.json>)
 
@@ -13,16 +13,16 @@
 | Formalization | 43 |
 | Closed attempt | 26 |
 | Proof submission | 24 |
+| Formal proof | 11 |
 | Computational experiment | 11 |
-| Formal proof | 10 |
 | Problem statement | 9 |
 | Counterexample | 8 |
 | Literature correction | 8 |
 | Replication | 7 |
 | Computational result | 7 |
-| Alternate proof | 2 |
+| Alternate proof | 6 |
+| Written theorem | 4 |
 | Formal verification | 2 |
-| Written theorem | 2 |
 | Quantitative refinement | 1 |
 | Computational witness | 1 |
 | Published engineering study | 1 |

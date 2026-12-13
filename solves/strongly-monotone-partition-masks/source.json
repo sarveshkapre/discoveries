@@ -1,0 +1,77 @@
+{
+  "slug": "strongly-monotone-partition-masks",
+  "title": "Block-minimum masks for strongly monotone set partitions",
+  "records": [
+    "kurkov-block-minima"
+  ],
+  "author": "Sarvesh Kapre",
+  "source": "https://github.com/sarveshkapre/discoveries/tree/df64222aeef8b3ac95a1e6ee547f3582fc339426/solves/strongly-monotone-partition-masks",
+  "source_date": "2026-12-13",
+  "category": "Set partitions",
+  "verification": "Three Lean modules verify the deletion bijection, mask recurrence and total count. Exhaustive enumeration agrees on all 1,024 masks at size 11 and gives 20,075 partitions.",
+  "lean": "4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "targets": [
+    "BinaryMasks",
+    "MaskCount",
+    "PartitionSplit"
+  ],
+  "public_files": {
+    "BinaryMasks.lean": {
+      "path": "solves/strongly-monotone-partition-masks/BinaryMasks.lean",
+      "git_blob": "f7e03072cf300e4bc21c6638b4dbddba137c727d"
+    },
+    "LICENSE": {
+      "path": "solves/strongly-monotone-partition-masks/LICENSE",
+      "git_blob": "1cadab39e352e2ba42c5a550b2bcab6011e88e72"
+    },
+    "MaskCount.lean": {
+      "path": "solves/strongly-monotone-partition-masks/MaskCount.lean",
+      "git_blob": "14039192607c5a7a7d1fb6cb3707983e171c0275"
+    },
+    "PartitionSplit.lean": {
+      "path": "solves/strongly-monotone-partition-masks/PartitionSplit.lean",
+      "git_blob": "db710b26b165ec0ec8d253495f779fbc8ed676b9"
+    },
+    "check.py": {
+      "path": "solves/strongly-monotone-partition-masks/check.py",
+      "git_blob": "00e968acdb3444294421cf41b4a6385afd985a36"
+    },
+    "lake-manifest.json": {
+      "path": "solves/strongly-monotone-partition-masks/lake-manifest.json",
+      "git_blob": "8dc94d6b083b2ca5541ed81aa035b513687b55d3"
+    },
+    "lakefile.toml": {
+      "path": "solves/strongly-monotone-partition-masks/lakefile.toml",
+      "git_blob": "5a21fa3fa382fd6ee4402a28e691fe3e71dd77fb"
+    },
+    "lean-toolchain": {
+      "path": "solves/strongly-monotone-partition-masks/lean-toolchain",
+      "git_blob": "a8afa7d1b02d96f0671eba854a8dc4b416beb473"
+    },
+    "paper.pdf": {
+      "path": "solves/strongly-monotone-partition-masks/paper.pdf",
+      "git_blob": "a18bd45c777b043948e0ec5c6abc364e7859df71"
+    },
+    "paper.tex": {
+      "path": "solves/strongly-monotone-partition-masks/paper.tex",
+      "git_blob": "89a565305912f47d626dab5bd0905faddca00b6d"
+    },
+    "preview.png": {
+      "path": "solves/strongly-monotone-partition-masks/preview.png",
+      "git_blob": "705ace8901054551ba58359f9cf8223365ff00ad"
+    },
+    "replay.txt": {
+      "path": "solves/strongly-monotone-partition-masks/replay.txt",
+      "git_blob": "06c123e8786fccba7a430c2e24cabf40a9f7d667"
+    }
+  },
+  "paper": {
+    "version": "v1",
+    "edition": "Author preprint, December 13, 2026",
+    "sha256": "b750870887c0ee5eb679dfbce882229818380ce7d81b894dbd95ce9c350bf67a",
+    "url": "https://github.com/sarveshkapre/discoveries/blob/9b1ad3b3a3abd824ba40c6241f3ea2b1b3aeefcc/solves/strongly-monotone-partition-masks/paper.pdf"
+  },
+  "revision": "9b1ad3b3a3abd824ba40c6241f3ea2b1b3aeefcc",
+  "site_pending": true
+}

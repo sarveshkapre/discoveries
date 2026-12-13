@@ -1,11 +1,15 @@
 # Mathematics
 
-129 public records. Each title opens the statement, evidence and review history.
+136 public records. Each title opens the statement, evidence and review history.
 
 ## Alternate proof
 
 - [Comparing two ways to count maximal rook placements](<records/rook-gap-coefficient-comparison.md>) · Series identity in Lean · 2026-12-13
+- [Counting partitions with a specified set of block minima](<records/kurkov-block-minima.md>) · Lean checked · 2026-12-13
+- [A six-term divisor calculation for squared reduced logarithms](<records/euler-reduced-log-comparison.md>) · Identities checked in Lean · 2026-12-13
 - [A forest derivation of the fixed-column asymptotic](<records/dyck-uduudu-fixed-column.md>) · Algebra checked in Lean · 2026-12-13
+- [Four-column arrays via colored partitions](<records/arrays-a130145-alternate.md>) · Lean checked · 2026-12-13
+- [Combining products for the ordinary Apéry companion](<records/apery-companion-digit-products.md>) · Lean and finite checks · 2026-12-13
 
 ## Alternative proof
 
@@ -52,6 +56,7 @@
 ## Formal proof
 
 - [Prime slopes up to arbitrary symbol permutations](<records/well-mixing-prime-slopes.md>) · Lean verified · 2026-12-13
+- [A three-point obstruction to the degree-ten polynomial method](<records/euler-degree-ten-obstruction.md>) · Lean checked over integers · 2026-12-13
 - [Alternating compression for overlapping windows](<records/shift-cut-alternating-compression.md>) · Lean-checked finite theorem · 2026-12-12
 - [Thirty quintics for the sixth positive greedy Bₕ term](<records/oeis-a369819-sixth.md>) · Lean-checked · 2026-12-12
 - [Every fixed term of the greedy Bₕ sequence](<records/greedy-bh-fixed-position.md>) · Lean-checked · 2026-12-12
@@ -189,4 +194,6 @@
 ## Written theorem
 
 - [The exact error one side before the odd-column cutoff](<records/lozenge-odd-cutoff-gap.md>) · Proof on paper · 2026-12-13
+- [A recurrence between consecutive strengths of binary arrays](<records/array-adjacent-strengths.md>) · Bijections checked in Lean · 2026-12-13
+- [An exponent test for termwise binomial digit descent](<records/apery-product-balance.md>) · Algebra checked in Lean · 2026-12-13
 - [Classification of maximizing three-sector step pairs](<records/three-sector-step-classification.md>) · Written proof · 2026-12-12
