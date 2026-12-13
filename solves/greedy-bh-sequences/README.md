@@ -10,6 +10,12 @@ Start with zero and repeatedly append the least larger integer that keeps all su
 | Quartic.lean | `A369818.source_formula` | Six quartics give the fifth positive term, except for 153 at h = 4. |
 | AllIndices.lean | `A369819.a369819_all_indices` | Thirty quintics give the sixth positive term from h = 11 onward. Ten initial values complete the formula. |
 
+[Preprint v1](paper.pdf) · [TeX](paper.tex) · [BibTeX](citation.bib) · [Replay log](replay.txt) · [Proofs at the archived revision](https://github.com/sarveshkapre/discoveries/tree/189168d8c7279443168eeb15065fe13a5910ab21/solves/greedy-bh-sequences)
+
+The manuscript is available under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The proof supplement contains just the code, its license and replay instructions.
+
+Archived software DOI [10.5281/zenodo.25145392](https://doi.org/10.5281/zenodo.25145392) · [Download the proof ZIP](https://zenodo.org/records/25145392/files/greedy-bh-proofs-v1.0.0.zip?download=1)
+
 ## Replay
 
 Use Git, Python 3.9 or later and elan. Start in the folder containing `replay.py` and `lean-toolchain`. This setup fetches Lean, Mathlib and its module cache into the toolchain directory and a sibling checkout.
