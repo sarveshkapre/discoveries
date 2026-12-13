@@ -1,0 +1,109 @@
+{
+  "slug": "abundant-powerful-density",
+  "title": "A narrow interval for the density of abundant powerful numbers",
+  "records": [
+    "powerful-abundance-law"
+  ],
+  "author": "Sarvesh Kapre",
+  "source": "https://github.com/sarveshkapre/discoveries/tree/467ff19a227145f620efb0b513e1ae558952ff79/solves/abundant-powerful-density",
+  "source_date": "2026-12-13",
+  "category": "Computer-assisted number theory",
+  "verification": "At each prime a bound on all remaining contributions lets the calculation discard states far from the threshold. The two implementations use different series and rounding rules. The written proof handles the probability law and tail estimates. Lean checks the counting argument and an antichain lemma.",
+  "lean": "4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "targets": [
+    "Antichain",
+    "Asymptotic",
+    "Powerful"
+  ],
+  "public_files": {
+    "Antichain.lean": {
+      "path": "solves/abundant-powerful-density/Antichain.lean",
+      "git_blob": "d824bfc3480e8c5226cae886f660f3ab0f26fc51"
+    },
+    "Asymptotic.lean": {
+      "path": "solves/abundant-powerful-density/Asymptotic.lean",
+      "git_blob": "e2d7b8399e9589db1239eff90fe297c87953db1e"
+    },
+    "LICENSE": {
+      "path": "solves/abundant-powerful-density/LICENSE",
+      "git_blob": "1cadab39e352e2ba42c5a550b2bcab6011e88e72"
+    },
+    "Powerful.lean": {
+      "path": "solves/abundant-powerful-density/Powerful.lean",
+      "git_blob": "a51539876ee152aeba2e295ff605bc8c8abfb45b"
+    },
+    "bands.cpp": {
+      "path": "solves/abundant-powerful-density/bands.cpp",
+      "git_blob": "cefaacc09a31dd685ad0854b5531b99d1c4210c8"
+    },
+    "bands.py": {
+      "path": "solves/abundant-powerful-density/bands.py",
+      "git_blob": "ae566493c266ac16db2d0b187afb77155de57e83"
+    },
+    "bounds_tests.py": {
+      "path": "solves/abundant-powerful-density/bounds_tests.py",
+      "git_blob": "d9956c9f1f6d1f4427185fad5b84afb66107ad1e"
+    },
+    "certificate.py": {
+      "path": "solves/abundant-powerful-density/certificate.py",
+      "git_blob": "abd1d8a72787dbd4f2b4925bee41bc00c7607f38"
+    },
+    "certified_dp.cpp": {
+      "path": "solves/abundant-powerful-density/certified_dp.cpp",
+      "git_blob": "f3cb33c704c4b9c2060b1a21a57385cc6d979e18"
+    },
+    "check.py": {
+      "path": "solves/abundant-powerful-density/check.py",
+      "git_blob": "98be16f50091de2414a8ddf2125d105d7ada3962"
+    },
+    "comparison.json": {
+      "path": "solves/abundant-powerful-density/comparison.json",
+      "git_blob": "7fbdf1e12da59069d50e1eeb7e838f7e30f480aa"
+    },
+    "incoming.cpp": {
+      "path": "solves/abundant-powerful-density/incoming.cpp",
+      "git_blob": "abffb4c2a414c9b76318de245cc99b70154f0ecd"
+    },
+    "incoming.py": {
+      "path": "solves/abundant-powerful-density/incoming.py",
+      "git_blob": "cde3447a7f28376576636798691396110c300587"
+    },
+    "lake-manifest.json": {
+      "path": "solves/abundant-powerful-density/lake-manifest.json",
+      "git_blob": "2721172e01adb26aabfc1973d9cfd5256a11905a"
+    },
+    "lakefile.toml": {
+      "path": "solves/abundant-powerful-density/lakefile.toml",
+      "git_blob": "2989995ef7cc2ac5bdd47779a5a0b277df513ef0"
+    },
+    "lean-toolchain": {
+      "path": "solves/abundant-powerful-density/lean-toolchain",
+      "git_blob": "a8afa7d1b02d96f0671eba854a8dc4b416beb473"
+    },
+    "paper.pdf": {
+      "path": "solves/abundant-powerful-density/paper.pdf",
+      "git_blob": "6d015a40114e8d8d362297e96213a96f2f88188f"
+    },
+    "paper.tex": {
+      "path": "solves/abundant-powerful-density/paper.tex",
+      "git_blob": "c96a3310a7de3915fa29cf4a4b3e01dc33e6f4b1"
+    },
+    "preview.png": {
+      "path": "solves/abundant-powerful-density/preview.png",
+      "git_blob": "386f0f1b14c394a26d784accd8368f806f7e4310"
+    },
+    "replay.txt": {
+      "path": "solves/abundant-powerful-density/replay.txt",
+      "git_blob": "0241f65bb7c3fbf79bfc5a1795b54c2b48ccbcae"
+    }
+  },
+  "paper": {
+    "version": "v1",
+    "edition": "Author preprint, December 13, 2026",
+    "sha256": "9ecd865a9673fa3841c29919204a6b2e1a20dbf1e235c517ec49a2d2ff8d27d7",
+    "url": "https://github.com/sarveshkapre/discoveries/blob/007df8cfa42186a40976c2dd459e912ade8cb919/solves/abundant-powerful-density/paper.pdf"
+  },
+  "revision": "007df8cfa42186a40976c2dd459e912ade8cb919",
+  "site_pending": true
+}

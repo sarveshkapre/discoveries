@@ -1,6 +1,6 @@
 # Mathematics
 
-116 public records. Each title opens the statement, evidence and review history.
+117 public records. Each title opens the statement, evidence and review history.
 
 ## Closed attempt
 
@@ -109,6 +109,10 @@
 - [Comparing binary and larger-field dual-distance estimates](<records/crypto-0059.md>) · Under review · 2026-11-29
 - [Polynomial compatibility under low influence](<records/crypto-0023.md>) · Under review · 2026-11-29
 - [Mathar’s seven-row Hamiltonian path recurrence](<records/lts-a333603.md>) · Under review · 2026-11-28
+
+## Quantitative refinement
+
+- [A narrower interval for the proportion of abundant powerful numbers](<records/powerful-abundance-law.md>) · Computer-assisted proof · 2026-12-13
 
 ## Replication
 

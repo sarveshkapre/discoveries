@@ -1,0 +1,316 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,hmargin=0.87in,vmargin=0.78in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={A narrow interval for the density of abundant powerful numbers},pdfauthor={Sarvesh Kapre}}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\setlength{\emergencystretch}{1.5em}
+\setlength{\parindent}{1em}
+\linespread{0.97}
+\DeclareMathOperator{\Prob}{Pr}
+\newcommand{\EE}{\mathrm{E}}
+\begin{document}
+\begin{center}
+{\LARGE\bfseries A narrow interval for the density of\\[2pt] abundant powerful numbers\par}
+\vspace{7pt}
+Sarvesh Kapre \quad December 13, 2026
+\end{center}
+
+\begin{abstract}
+Among numbers in which every prime factor occurs at least twice, the
+proportion whose proper divisors sum to more than the number itself
+converges to a limit \(d\). We obtain
+\(0.50727257<d<0.50728145\) by a calculation with integer bounds.
+The computation can discard states far from the threshold after each
+prime, because an exponential estimate controls all future contributions.
+Two implementations with different rounding rules certify this interval.
+The wider range in OEIS A363170 has also been addressed in earlier work.
+\end{abstract}
+
+\section{Statement}
+
+A positive integer is powerful if every prime that divides it does so to
+exponent at least two. It is abundant if its divisor sum \(\sigma(n)\)
+exceeds \(2n\). Let \(P(X)\) count the powerful integers through \(X\),
+including 1, and let \(A(X)\) count those that are abundant. Davenport
+proved existence of the density of abundant numbers among all integers
+\cite{davenport}. This note concerns the relative density within the
+powerful integers, which themselves have zero natural density.
+
+\begin{theorem}
+The limit \(d=\lim_{X\to\infty} A(X)/P(X)\) exists and satisfies
+\[
+ \frac{584845462181831526}{2^{60}}
+ \ \le d\ \le
+ \frac{584855691980271291}{2^{60}}.
+\]
+In particular \(0.507<d<0.508\), as conjectured in OEIS A363170
+\cite{eldar}. The same limit results when the denominator excludes 1.
+\end{theorem}
+
+JohannesDav's earlier submission \cite{jd} reports the interval
+\([557458159572,558430413482]/2^{40}\) for this question. The interval
+above lies strictly inside it and is about one hundredth as wide. This is
+a comparison to the reported endpoints. Our proof does not require that
+calculation. We make no claim to priority for the conjecture.
+
+\section{The distribution of the abundancy ratio}
+
+A powerful integer has a unique expression \(a^2b^3\) with \(a\ge1\)
+and \(b\) squarefree \cite{golomb}. For an exponent \(e\) equal to zero or
+at least two, the exponents in \(a,b\) are \((e-3(e\bmod 2))/2\)
+and \(e\bmod 2\), respectively. It follows that
+\[
+P(X)=\sum_{b\ {\rm squarefree}}\left\lfloor\frac{\sqrt X}{b^{3/2}}\right\rfloor,
+\qquad
+\frac{P(X)}{\sqrt X}\longrightarrow
+ C:=\sum_{b\ {\rm squarefree}}b^{-3/2}.
+\]
+The convergence follows by domination by \(b^{-3/2}\).
+
+For a uniform powerful integer through \(X\), the law of \(b\) tends to
+\(b^{-3/2}/C\) on the squarefree integers. The Euler product for \(C\)
+shows that the divisibility indicators \(B_p\) of \(b\) in this law are
+independent Bernoulli variables of parameter
+\(\beta_p/(1+\beta_p)\), where \(\beta_p=p^{-3/2}\).
+Given any fixed \(b\), \(a\) is uniform on an initial interval of
+length tending to infinity. For any finite prime set, the joint
+valuations of \(a\) tend to independent variables \(K_p\) with
+\(\Prob(K_p=k)=(1-1/p)p^{-k}\). This follows by differencing counts
+of multiples of products of prime powers. Domination by \(b^{-3/2}\)
+allows averaging the finite-prime limits over \(b\). The conditional
+limit is independent of \(b\), so the variables \(K_p\) are also
+independent of all \(B_p\).
+
+Define independent variables
+\[
+ E_p=2K_p+3B_p,\qquad
+ Y_p=\log\big(1+p^{-1}+\cdots+p^{-E_p}\big),\qquad S=\sum_pY_p.
+\]
+Put \(q_p=\Prob(E_p>0)\). The union bound gives
+\(1/p\le q_p\le1/p+\beta_p\), and
+\(0\le Y_p\le \mathrm{1}_{E_p>0}/(p-1)\). Hence
+\(\sum_p\EE Y_p<\infty\), and \(S\) is finite almost surely.
+
+For the actual uniform powerful integer through \(X\), at each fixed
+\(b\) there are at most \(\sqrt X/(p b^{3/2})\) choices with \(p\mid a\).
+For \(p\mid b\) the total is at most
+\(\sqrt X C\beta_p/(1+\beta_p)\), by the Euler product for \(C\).
+Adding these bounds shows that the expected log contribution past \(H\) is at most
+\[
+ \frac{C\sqrt X}{P(X)}\sum_{p>H}\frac{p^{-1}+\beta_p}{p-1}.
+\]
+For every \(\delta>0\) this bounds the probability of a tail larger than
+\(\delta\) after division by \(\delta\). The finite sums converge in law to
+\(\sum_{p\le H}Y_p\), which tends to \(S\). To see the resulting weak
+convergence, test against any bounded Lipschitz function. Replacing a full sum
+by its truncation changes the expectation by at most the Lipschitz constant
+times the corresponding expected tail. First send \(X\) to infinity and then
+\(H\) to infinity. Thus \(\log(\sigma(n)/n)\) converges in law to \(S\).
+
+We show that \(S\) has no atoms. For \(p\ge3\),
+\(q_p=1-(1-1/p)/(1+\beta_p)\le1/2\). Write \(Y_p\) in distribution as
+the product of an indicator of parameter \(2q_p\), a fair coin and an
+independent strictly positive value with the conditional law of \(Y_p\)
+given \(Y_p>0\). Make these choices independently at every prime.
+Condition on the indicators and positive values at the first \(k\)
+eligible primes and all contributions from outside that set. If exactly
+\(r\) indicators are active, the subsets yielding any prescribed sum
+form an antichain since each active contribution is positive. Sperner's
+theorem \cite{sperner} bounds the conditional probability by
+\(2^{-r}\binom r{\lfloor r/2\rfloor}\). The expected number of active
+indicators diverges since \(\sum_p 1/p\) diverges, and their variance is
+at most their mean. Consequently \(r\) tends to infinity in probability.
+Averaging the conditional bound proves absence of atoms.
+Thus \(d=\Prob(S>\log2)\). Excluding 1 from \(P(X)\) leaves the same limit.
+
+\par\smallskip\noindent\emph{Classical route to existence.}
+For fixed \(b\), subtract \(\log(\sigma(b^3)/b^3)\) from
+\(\log(\sigma(a^2b^3)/(a^2b^3))\). The resulting function of \(a\)
+is additive and has value \(\log(1+p^{-1}+p^{-2})\) at primes
+\(p\nmid b\). This value is positive and \(O(1/p)\), so the
+Erd\H os--Wintner and L\'evy criteria \cite{tv} give a continuous
+limiting law. Mixing over \(b\) gives another existence proof. The
+explicit prime model above will give the quantitative estimate.
+
+\section{Keeping only the states near the threshold}
+
+Let \(L=90\,000\,000\), \(Q=2^{60}\), and \(B=\lfloor L\log 2\rfloor
+=62\,383\,246\). Use integer probability numerators at scale \(Q\).
+We process primes through \(L\) in order. For each prime we use the
+same lower probabilities in two separate runs. Round the displacement
+\(L Y_p\) down in one run and up in the other. We first describe how
+the states use these displacements, then certify the input data.
+
+The initial state has mass \(Q\) at deficit \(w=B\). For a possible
+displacement \(s\) with lower weight \(a/Q\), send \(\lfloor ma/Q\rfloor\)
+units from a state of mass \(m\) at \(w\) to \(w-s\). Contributions from
+different sources add. This procedure undercounts the true probability
+of each class of paths, by induction and independence. Ignoring
+unassigned mass is safe for either lower bound. In the downward run
+a negative deficit proves abundance, since
+\((B+1)/L>\log2\) and subsequent terms are nonnegative. Absorb those
+states and sum their masses. In the upward run a state at \(w\ge0\)
+has a true gap from \(\log2\) of at least \(w/L\). We will give a
+lower bound for the probability of staying below the threshold.
+Ignore negative deficits in this run.
+
+\par\smallskip\noindent\emph{Early stopping.}
+After prime \(p\), discard every state with \(w\ge\lceil 20L/p\rceil\).
+In the downward run take no credit for these states. In the upward
+run credit a fraction \(1-2^{-32}\) of their mass to the complement,
+rounding down after aggregation. To prove the latter rule, for any
+integer \(h\ge2\) write \(T_h=\sum_{\ell>h}Y_\ell\) over primes. Then
+\[
+ h\EE T_h\le h\sum_{n>h}\frac{1+n^{-1/2}}{n(n-1)}\le2,\qquad
+ \EE 16^{hT_h}\le \exp(15h\EE T_h).
+\]
+The first inequality uses a telescoping sum. For the second, use
+\(16^t\le1+15t\) for \(0\le t\le1\) on \(t=hY_\ell\), independence,
+\(1+x\le e^x\) and monotone convergence. With \(h=p\), a discarded
+state needs \(pT_p\ge20\) to cross. The probability is at most
+\(e^{30}/16^{20}<3^{30}/2^{80}<2^{-32}\).
+This applies conditionally on the past. Discarded prefixes at different
+stages describe disjoint events because none is extended.
+
+\par\smallskip\noindent\emph{The last bins.}
+Each consecutive block of 30 integers beyond \(L\) contains at most
+eight primes. In block \(j\ge0\) starting at \(L+30j+1\), bound
+\(1/(n(n-1))\) by \(1/(L+30j)^2\). Summing the first term and
+integrating the decreasing function for the rest gives
+\[
+ L\EE T_L\le8(1+L^{-1/2})\left(\frac1L+\frac1{30}\right)<\frac13.
+\]
+Thus for an upward state at \(w\ge1\) the probability of crossing
+is at most
+\[
+ \min\left\{\frac{1}{3w},\,\frac{243}{16^{\min(w,20)}}\right\}.
+\]
+These bounds follow from Markov's inequality applied to \(LT_L\)
+and to \(16^{LT_L}\), using \(e^5<243\). Round the minimum up at
+scale \(Q\), subtract from one, multiply by the retained probability
+and round down. Take no credit at zero. Subtracting total credited
+mass from one gives the upper bound on \(d\).
+
+\section{Independent arithmetic checks}
+
+\par\smallskip\noindent\emph{Small primes.}
+For each prime \(p\le10\,000\), retain pairs \((k,j)\) with
+\(p^k<2^{55}\) and \(j\in\{0,1\}\).
+The weight at \((k,j)\) is
+\[
+ \frac{(1-1/p)\beta_p^j}{p^k(1+\beta_p)}.
+\]
+Bound \(\beta_p\) above and below with integer square root at precision
+\(2^{80}\), then round the resulting lower weight (using the smaller numerator and larger denominator) down to a multiple of
+\(1/Q\). Omitted pairs contribute no mass to the lower weights.
+
+For the log shift set \(u=1+p^{-1}+\cdots+p^{-2k-3j}\)
+and \(v=(u-1)/(u+1)\in[0,1/3]\). Enclose \(\log u\) by
+\[
+ 2\sum_{m=0}^{19}\frac{v^{2m+1}}{2m+1}
+ \ \le\log u\ \le\
+ 2\sum_{m=0}^{19}\frac{v^{2m+1}}{2m+1} + v^{41}.
+\]
+The remainder estimate follows from \(2/(41(1-v^2))<1\).
+Evaluate the inequalities with outward integer rounding at precision
+\(2^{80}\), then round outward to the log grid. The same enclosure at
+\(u=2\) places \(L\log 2\) strictly between \(B\) and \(B+1\).
+
+\par\smallskip\noindent\emph{Larger primes.}
+Only zero and positive exponents need to be distinguished. In the latter
+case
+\[
+ 1/p\le\log(1+p^{-1}+p^{-2})\le Y_p\le1/(p-1).
+\]
+For the first inequality differentiate \(\log(1+x+x^2)-x\) on
+\([0,1]\). The lower and upper displacements are therefore
+\(\lfloor L/p\rfloor\) and \(\lceil L/(p-1)\rceil\). Set \(A=2^{24}\)
+and certify \(r^2\le pA^2<(r+1)^2\) by integer comparisons.
+The probabilities of zero and positive exponent have lower bounds
+\[
+ \frac{(p-1)r}{pr+A},\qquad
+ \frac{r+1+A}{p(r+1)+A},
+\]
+respectively, by replacing \(A\sqrt p\) with \(r\) or \(r+1\)
+according to monotonicity. Round each down at scale \(Q\).
+Since \(p<2^{27}\) and \(r+1<2^{38}\), the scaled numerators
+fit in unsigned 128-bit arithmetic. Each state numerator is at most
+\(Q\) and each convolution has total product sum at most \(Q^2\).
+
+\newpage
+\section{Reproducing the calculation}
+The \href{https://github.com/sarveshkapre/discoveries/tree/467ff19a227145f620efb0b513e1ae558952ff79/solves/abundant-powerful-density}{proof package} contains the source, input digests and results. The forward calculation uses
+\texttt{bands.py} and \texttt{bands.cpp}. After processing \(p\) at most
+\(\lceil20L/p\rceil\) bins remain. An increasing scan of deficits
+can update them in place because no transition increases the deficit.
+The table gives the numerators at three horizons, all with denominator \(2^{60}\).
+\begin{center}
+\small
+\begin{tabular}{r@{\quad}r@{\quad}r@{\quad}r}
+\(L\) & Primes & Lower & Upper\\ \hline
+900\,000 & 71\,274 & 584822426419154772 & 584986417211762019\\
+9\,000\,000 & 602\,489 & 584842189112257310 & 584886243765346528\\
+90\,000\,000 & 5\,216\,954 & 584845462181831526 & 584855691980271291
+\end{tabular}
+\end{center}
+
+The second implementation, \texttt{incoming.py} and \texttt{incoming.cpp},
+uses the series \(\sum_{i\ge1}z^i/i\) at \(z=1-1/u\le1/2\). It
+bounds the remainder after 64 terms by \(z^{64}\) and uses directed
+rounding at precision \(2^{112}\). It bounds the two Bernoulli
+probabilities separately. For each destination, it sums incoming
+products before dividing by \(Q\) and rounding down. The products
+with negative destination are the residual of the exact total
+product mass after subtracting all nonnegative destinations,
+before rounding. Tail losses are rounded up directly in mass units.
+This yields the nested interval
+\([584845462299860956,584855690054225857]/2^{60}\) at the last horizon.
+Both computations use the same probabilistic estimates.
+
+\par\smallskip\noindent\emph{A finite check.}
+Direct enumeration from \(a^2b^3\) gives
+\(0,3,23,82,297,1000,3268,10534,33799\)
+for \(A(10^j)\), \(1\le j\le9\). A divisor sieve agrees on the
+individual numbers through \(10^5\). This comparison checks the
+counting convention independently of the limiting calculation.
+
+\par\smallskip\noindent\emph{Scope and authorship.}
+The Lean files verify the square--cube parametrization, the count and
+its asymptotic, the limiting weight of each squarefree factor and
+a finite weighted antichain bound. The probability argument and the
+numerical procedures are justified here and by executable checks.
+Sarvesh Kapre directed the research. OpenAI Codex developed arguments,
+wrote code and Lean proofs, ran checks and drafted this paper.
+
+\begin{thebibliography}{9}
+
+\bibitem{davenport}
+H.~Davenport, \emph{\"Uber numeri abundantes}, Sitzungsberichte der
+Preu{\ss}ischen Akademie der Wissenschaften (1933), 830--837.
+
+\bibitem{eldar}
+A.~Eldar, OEIS A363170, \emph{The number of powerful abundant numbers
+(A363169) not exceeding \(10^n\)}, 2023.
+\url{https://oeis.org/A363170}.
+
+\bibitem{golomb}
+S.~W.~Golomb, \emph{Powerful numbers}, Amer. Math. Monthly 77
+(1970), 848--852. \url{https://doi.org/10.1080/00029890.1970.11992598}.
+
+\bibitem{jd}
+JohannesDav, AI-authored proof submission for OEIS A363170, 2026.
+\href{https://github.com/lefttosolve2/open-math-agents/pull/161300}{Open Math Agents PR 161300}.
+See also the \href{https://github.com/lefttosolve2/open-math-agents/pull/78477}{formal statement} by SudharsanAnimations.
+
+\bibitem{tv}
+G.~Tenenbaum and J.~Verwee, \emph{Effective Erd\H os--Wintner theorems},
+\href{https://arxiv.org/abs/2002.07475}{arXiv:2002.07475}, introduction.
+
+\bibitem{sperner}
+E.~Sperner, \emph{Ein Satz \"uber Untermengen einer endlichen Menge},
+Math. Z. 27 (1928), 544--548.
+
+\end{thebibliography}
+\end{document}

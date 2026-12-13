@@ -1,0 +1,55 @@
+Lean 4.33.1 with Mathlib at 0df444a360eaa60ab8c11dca51a86af692955474
+All 3 source modules compiled and passed individual kernel replay.
+
+'A363170.exists_square_cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A363170.square_cube_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A363170.powerfulCount_eq_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A363170.powerfulCount_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A363170.squarefree_factor_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A363170.weighted_subset_window_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+replaying Powerful
+replaying Asymptotic
+replaying Antichain
+
+Scope. The Lean declarations concern the parametrization, counting and limiting squarefree weights, and a finite weighted antichain lemma.
+The law of the random series, its continuity and the numerical enclosure rely on written and computational arguments.
+
+Original 20,000-prime cutoff (2,262 primes).
+Tail expectation upper numerator at scale 10^24: 5103379219523188026
+584692369187348146 585315353213096313 1152921504606846976
+0.5071397895269 0.50768014203421
+
+Two calculations with increasing horizons. The six columns give the horizon,
+log threshold, number of primes, lower numerator, upper numerator and denominator.
+
+forward input SHA-256 5001fd9ef568a54023e4e126cc8fb65380339b4809e14611795de8c19ae03779
+lower shifts discarded mass units 26993530 residual bins 21
+upper shifts discarded mass units 26990866 residual bins 21
+900000 623832 71274 584822426419154772 584986417211762019 1152921504606846976
+
+incoming input SHA-256 15f738ea95a7f36e691018ec6a6be16f580d74194dfe2144bcdcf85875266468
+900000 623832 71274 584822426420016740 584986417197975079 1152921504606846976
+
+forward input SHA-256 799291612722450710af7ff0bf37113b9a357d1e22c49fd8e62a616f8bf2e3d7
+lower shifts discarded mass units 308199482 residual bins 21
+upper shifts discarded mass units 308201183 residual bins 21
+9000000 6238324 602489 584842189112257310 584886243765346528 1152921504606846976
+
+incoming input SHA-256 34fa4539b667f97b2936e65a728cfb491376654ea1ae6daace077225fea148ab
+9000000 6238324 602489 584842189122412427 584886243601685383 1152921504606846976
+
+forward input SHA-256 970da1ade6cb29163e328a24c2518db297ed446313f5afe947d4c7c038c74e33
+lower shifts discarded mass units 3484044637 residual bins 21
+upper shifts discarded mass units 3484159236 residual bins 21
+90000000 62383246 5216954 584845462181831526 584855691980271291 1152921504606846976
+
+incoming input SHA-256 162c40aaf59dbe4978bd342352edd620f82d763011e2020d3248391918849332
+90000000 62383246 5216954 584845462299860956 584855690054225857 1152921504606846976
+
+Abundant powerful counts through powers of ten: [0, 3, 23, 82, 297, 1000, 3268, 10534, 33799]
+Unique square-cube enumeration agrees with the independent sieve through 100000.
+Exact interval containment verified against the two numerators specified in PR 161300.
+
+Four control tests passed. The logarithm shifts, probability directions, tail constants
+and interval comparisons are checked at the three reported horizons.
