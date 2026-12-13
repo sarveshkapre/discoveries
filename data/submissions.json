@@ -799,6 +799,34 @@
   ],
   "crypto-conjura/crypto-conjura.github.io": [
     {
+      "number": 317,
+      "title": "c/0103: bound multi-instance extraction by the entropy threshold and error",
+      "state": "open",
+      "created": "2026-12-13",
+      "paper": "https://github.com/sarveshkapre/crypto-conjura.github.io/blob/69f1f08199e3af8b0d458542ceb194975b23979f/c/0103/pdf/proof.pdf"
+    },
+    {
+      "number": 316,
+      "title": "c/0034: preserve the binomial law in a high-success parity reduction",
+      "state": "open",
+      "created": "2026-12-13",
+      "paper": "https://github.com/sarveshkapre/crypto-conjura.github.io/blob/0cbf5e20f2ad84cb3a1229cf7f7d12571ffd5b97/c/0034/pdf/proof.pdf"
+    },
+    {
+      "number": 315,
+      "title": "c/0106: separate independent-key XOR under low-noise LPN",
+      "state": "open",
+      "created": "2026-12-13",
+      "paper": "https://github.com/sarveshkapre/crypto-conjura.github.io/blob/d0b2a60af5e1acb03a8bf7e485703d47d3d7e345/c/0106/pdf/proof.pdf"
+    },
+    {
+      "number": 314,
+      "title": "c/0045: recover integer vectors from mixed quadratic measurements",
+      "state": "open",
+      "created": "2026-12-13",
+      "paper": "https://github.com/sarveshkapre/crypto-conjura.github.io/blob/97de26fe6b48be95b55592e96b590f0dbe06fe28/c/0045/pdf/proof.pdf"
+    },
+    {
       "number": 311,
       "title": "c/0056: prove classical presampling for every finite alphabet",
       "state": "open",

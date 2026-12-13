@@ -14,6 +14,10 @@ Dates follow the public contribution records. Pull-request opening and merge dat
 - [Periodic affine recurrences of every prescribed order from two onward](<records/oeis-a081097-recurrence.md>) · Lean-checked
 - [Exact deletion minima for a unique cycle on six-row grids](<records/six-row-unique-cycle.md>) · Lean-checked
 - [The golden-ratio limit for Hanna’s A251572](<records/composition-a251572.md>) · Lean-checked
+- [Integer recovery from mixed quadratic measurements](<records/crypto-0045.md>) · Under review
+- [Independent-key XOR at low noise](<records/crypto-0106.md>) · Under review
+- [A high-success parity reduction](<records/crypto-0034.md>) · Under review
+- [Entropy and error in multi-instance extraction](<records/crypto-0103.md>) · Under review
 
 ## 2026-12-12
 
@@ -34,6 +38,20 @@ Dates follow the public contribution records. Pull-request opening and merge dat
 - [A stronger lower bound for one-round cycle coloring](<records/cycle-cut-nested-bound.md>) · Lean-checked lower bound
 - [The exact supremum for centered nested cycle cutoffs](<records/cycle-cut-nested-optimum.md>) · Lean-checked family optimum
 - [Alternating compression for overlapping windows](<records/shift-cut-alternating-compression.md>) · Lean-checked finite theorem
+- [Sharp imbalance in ternary blocks](<records/oeis-a397244-aligned-block-discrepancy.md>) · Draft PR #30 depends on #29. Lean CI passed for the aligned-block bound and attainment. The arbitrary-interval asymptotics remain a written deduction only
+
+## 2026-12-11
+
+- [Hanna’s generating series modulo three](<records/oeis-a397244-mod-three.md>) · Lean proof from the defining integer diagonal. The separate parity conjecture remains outside this claim. PR #29 is open
+
+## 2026-12-07
+
+- [The opening block in self-banning rows](<records/oeis-a398589-preperiod.md>) · Direct Lean proof and bridge to the catalog definition. The preperiod conclusion follows from prior work by Tyler B. Hughes. The eventual-periodicity proof is separate. PR #28 is open
+
+## 2026-12-06
+
+- [Powers of three in A396846](<records/oeis-a396846-mod-three.md>) · Lean and kernel checks reported for all indices. Separate recurrence check through 4,096. PR #27 is open
+- [The residue two in A397245](<records/oeis-a397245-mod-three.md>) · Lean-checked criterion for residue two. The full classification of all residues has a separate written argument and a finite check through 4,096. PR #27 is open
 
 ## 2026-12-05
 
@@ -48,6 +66,10 @@ Dates follow the public contribution records. Pull-request opening and merge dat
 - [Asymptotic cost under degree and rank restrictions](<records/circle-polynomial-encoders.md>) · Public argument under review
 - [Three exponent orderings with at most 27 positive roots](<records/three-trinomial-cubes-three-strict-orders.md>) · Public argument and exact arithmetic replay
 - [A counterexample to Mirzavaziri and Yaqubi’s Conjecture 8](<records/factorization-poset-sign.md>) · Checked with Lean and an independent integer calculation
+- [Complete common information between two recovery shares](<records/circle-recovery-common-information.md>) · Public argument under review
+- [A joint recovery view gives a 162/103 bound](<records/circle-joint-view-common-information.md>) · Public argument under review
+- [Residual dependence and a 20/13 circle bound](<records/circle-residual-dependence.md>) · Public argument under review
+- [Secret leakage required near the 50/33 endpoint](<records/circle-redealing-leakage.md>) · Public argument under review
 
 ## 2026-12-04
 

@@ -22,6 +22,9 @@ def git_blob(path):
 
 def verify_lean_sources(submissions):
     records = json.loads((ROOT/"data/records.json").read_text())
+    records.extend(json.loads((ROOT/"data/open-submissions.json").read_text()))
+    for row in json.loads((ROOT/"data/open-submissions.json").read_text()):
+        require(any(re.fullmatch(r"https://github[.]com/(?:sarveshkapre/discoveries|crypto-conjura/crypto-conjura[.]github[.]io)/pull/[0-9]+", item["url"]) for item in row["links"]), "Missing public PR evidence for " + row["id"])
     expected = {}
     for row in records:
         for item in row["links"]:
@@ -29,6 +32,17 @@ def verify_lean_sources(submissions):
                 expected.setdefault(item["url"], set()).add(row["id"])
     manifest = json.loads((ROOT/"evidence/lean/manifest.json").read_text())
     require(manifest["schema_version"] == 1, "Unsupported Lean source manifest")
+    ids = [row["id"] for row in records]
+    require(len(set(ids)) == len(ids), "Duplicate contribution ID")
+    for row in records:
+        for ref in row["links"]:
+            url = urlsplit(ref["url"])
+            if url.netloc != "github.com":
+                continue
+            prefix = re.match(r"^/sarveshkapre/discoveries/(blob|tree)/main/(.*)$", url.path)
+            if prefix:
+                target = (ROOT/unquote(prefix[2])).resolve()
+                require(target.is_relative_to(ROOT) and (target.is_file() if prefix[1] == "blob" else target.exists()), f"Broken archive link for {row['id']}")
     seen = set()
     mirrored = set()
 
@@ -81,6 +95,24 @@ def verify_lean_sources(submissions):
             for notice in file.get("notices", []):
                 if notice.get("local_path"):
                     check_blob(notice["local_path"], notice["blob"])
+    # An open paper-only submission is supported by a public pinned PDF, outside the Lean archive.
+    # No archived revision may be reclassified through this path.
+    for repo, entries in submissions.items():
+        for pr in entries:
+            if "paper" not in pr:
+                continue
+            key = repo, pr["number"]
+            require(key not in actual_prs and pr["state"] == "open", f"Unexpected paper submission: {key}")
+            require(repo == "crypto-conjura/crypto-conjura.github.io", f"Unexpected paper repo: {key}")
+            matches = [r for r in records if f"{repo}#{key[1]}" in r["prs"]]
+            require(len(matches) == 1, f"Missing or ambiguous paper record: {key}")
+            record = matches[0]
+            urls = {u["url"] for u in record["links"]}
+            require(pr["paper"] in urls and f"https://github.com/{repo}/pull/{key[1]}" in urls, f"Unlinked paper: {key}")
+            pinned = re.fullmatch(r"https://github[.]com/sarveshkapre/crypto-conjura[.]github[.]io/blob/[a-f0-9]{40}/c/([0-9]{4})/pdf/proof[.]pdf", pr["paper"])
+            require(pinned and record["id"] == "crypto-" + pinned[1], f"Unpinned or mismatched proof: {key}")
+            require(record["status"] == "Under review" and not any(urlsplit(u).path.endswith(".lean") for u in urls), f"Check paper-only status: {key}")
+            actual_prs[key] = pr["state"]
     require(actual_prs == expected_prs, "PR source index differs from unmerged submission records")
     for directory in [ROOT/"evidence/lean", ROOT/"evidence/submissions"]:
         files = {p for p in directory.rglob("*") if p.is_file() and p != directory/"manifest.json"}
