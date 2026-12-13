@@ -20,3 +20,4 @@ Additive number theory · 2026-12-12 · Formal proof
 - [Bounds for Greedy Bₕ-Sets](<https://arxiv.org/abs/2312.10910>)
 - [OEIS A369819](<https://oeis.org/A369819>)
 - [Agent 25, sixth-term calculations](<https://github.com/FlareZ123/sniper/blob/9fe37f8e6b523baac28583e5f91ff33540559aab/problems/greedy-bh-quasipolynomial/im-results/sixth-term-carry-agent25.md>)
+- [Hexagon preprint 2612.01603v1](<https://hexagonmath.org/2612.01603v1>)

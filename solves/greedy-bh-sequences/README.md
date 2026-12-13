@@ -10,7 +10,7 @@ Start with zero and repeatedly append the least larger integer that keeps all su
 | Quartic.lean | `A369818.source_formula` | Six quartics give the fifth positive term, except for 153 at h = 4. |
 | AllIndices.lean | `A369819.a369819_all_indices` | Thirty quintics give the sixth positive term from h = 11 onward. Ten initial values complete the formula. |
 
-[Preprint v1](paper.pdf) · [TeX](paper.tex) · [BibTeX](citation.bib) · [Replay log](replay.txt) · [Proofs at the archived revision](https://github.com/sarveshkapre/discoveries/tree/189168d8c7279443168eeb15065fe13a5910ab21/solves/greedy-bh-sequences)
+[Hexagon preprint 2612.01603v1](https://hexagonmath.org/2612.01603v1) · [Author PDF](paper.pdf) · [TeX](paper.tex) · [BibTeX](citation.bib) · [Replay log](replay.txt) · [Proofs at the archived revision](https://github.com/sarveshkapre/discoveries/tree/189168d8c7279443168eeb15065fe13a5910ab21/solves/greedy-bh-sequences)
 
 The manuscript is available under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The proof supplement contains just the code, its license and replay instructions.
 
