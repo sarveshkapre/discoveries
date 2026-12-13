@@ -9489,5 +9489,190 @@
         "url": "https://github.com/kolinhuang0427/open-math-results/blob/5697c5af6a422ea6ded896ee2808414308178443/lean/OpenMath/OeisA394511.lean"
       }
     ]
+  },
+  {
+    "id": "crypto-0007",
+    "title": "Three-way collisions without repeated queries",
+    "problem": "In P. Farshim’s c/0007, how much memory does a program need to find a triple collision in a uniform random function on N points?",
+    "result": "For a deterministic program of width W with T fixed, distinct queries and success at least ½, Lean gives N² ≤ 4T³ and N² ln N ≤ 8T² ln W when ln N ≥ 8.",
+    "domain": "Cryptography",
+    "field": "Time–space tradeoffs",
+    "kind": "Partial result",
+    "date": "2026-12-13",
+    "status": "Public fork · restricted Lean proof",
+    "displayStatus": "Lean checked · public fork",
+    "method": "Sarvesh Kapre directed the investigation. OpenAI Codex developed the argument and formalization. The proof counts only guesses used in the final output.",
+    "links": [
+      {
+        "label": "Original question",
+        "url": "https://aicr.info/c/0007/"
+      },
+      {
+        "label": "Research note",
+        "url": "https://github.com/sarveshkapre/crypto-conjura.github.io/blob/5aa472d505fc8c6f3d920d96a83f02b46514e8af/c/0007/pdf/proof.pdf"
+      },
+      {
+        "label": "Verification scope",
+        "url": "https://github.com/sarveshkapre/crypto-conjura.github.io/blob/5aa472d505fc8c6f3d920d96a83f02b46514e8af/c/0007/lean/MATCH.md"
+      },
+      {
+        "label": "Dinur, 2020",
+        "url": "https://eprint.iacr.org/2020/229"
+      },
+      {
+        "label": "Guo, Nan and Yao, 2025",
+        "url": "https://eprint.iacr.org/2025/1550"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "The two Lean modules cover fixed schedules. The adaptive extension without repeats and the matching construction are written arguments. Repeated queries, independent review and priority remain open."
+  },
+  {
+    "id": "crypto-0044",
+    "title": "Noisy points and quadratic images",
+    "problem": "For c/0044, can a uniform test distinguish the output of m quadratics in n variables from the same output with independent integer noise?",
+    "result": "The note gives a polynomial-time test for m ≥ a n² with fixed a > 0. For m = ⌈n^(1+ε)⌉ and 0 < ε < 1, its bound is subexponential and the polynomial-time question remains open.",
+    "domain": "Cryptography",
+    "field": "Pseudorandomness",
+    "kind": "Partial result",
+    "date": "2026-12-13",
+    "status": "Public fork · finite checks only",
+    "displayStatus": "Finite checks · public fork",
+    "method": "This AI-assisted note uses a weighted rank bound. It builds on Ünal’s relation counts and compares the grid bound of Golovnev and coauthors with the noisy setting of Barak, Hopkins, Jain, Kothari and Sahai.",
+    "links": [
+      {
+        "label": "Original question",
+        "url": "https://aicr.info/c/0044/"
+      },
+      {
+        "label": "Research note",
+        "url": "https://github.com/sarveshkapre/crypto-conjura.github.io/blob/bba303d7d543752e366e2a16cd4fc3acc9eeca57/c/0044/pdf/proof.pdf"
+      },
+      {
+        "label": "Checks",
+        "url": "https://github.com/sarveshkapre/crypto-conjura.github.io/blob/bba303d7d543752e366e2a16cd4fc3acc9eeca57/c/0044/check.py"
+      },
+      {
+        "label": "Original hypothesis",
+        "url": "https://eprint.iacr.org/2018/1237"
+      },
+      {
+        "label": "Ünal, 2023",
+        "url": "https://eprint.iacr.org/2023/119"
+      },
+      {
+        "label": "Grid bounds",
+        "url": "https://arxiv.org/abs/2405.10277"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "Checks cover all 66,048 subsets of two small grids. The general argument awaits independent review. The claim uses the coefficient and input bounds of Hypothesis 1 and the stated noise condition."
+  },
+  {
+    "id": "crypto-0054",
+    "title": "From a two-key cycle to one encrypted key",
+    "problem": "When would a partner scheme as in c/0055 imply full-length circular security in the formulation of c/0054?",
+    "result": "With a safe partner for the seed version and efficiently decodable keys, the proposed construction encrypts its own seed as one full-length message. Both conjectures remain open.",
+    "domain": "Cryptography",
+    "field": "Circular security",
+    "kind": "Conditional result",
+    "date": "2026-12-13",
+    "status": "Public fork · conditional argument",
+    "displayStatus": "Conditional · public fork",
+    "method": "Sarvesh Kapre directed the study. OpenAI Codex developed the argument. It relates Micciancio’s two questions and uses the full-length seed test discussed by Hajiabadi and Kapron.",
+    "links": [
+      {
+        "label": "Question 0054",
+        "url": "https://aicr.info/c/0054/"
+      },
+      {
+        "label": "Research note",
+        "url": "https://github.com/sarveshkapre/crypto-conjura.github.io/blob/fd4b7d288faae1381162482f791202d71bbdb490/c/0054/pdf/proof.pdf"
+      },
+      {
+        "label": "Checks",
+        "url": "https://github.com/sarveshkapre/crypto-conjura.github.io/blob/fd4b7d288faae1381162482f791202d71bbdb490/c/0054/check.py"
+      },
+      {
+        "label": "Question 0055",
+        "url": "https://aicr.info/c/0055/"
+      },
+      {
+        "label": "Micciancio",
+        "url": "https://eprint.iacr.org/2024/1545"
+      },
+      {
+        "label": "Hajiabadi and Kapron",
+        "url": "https://eprint.iacr.org/2017/146"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "The examples check 32,768 decryptions and 1,875 conditioning cases. They do not prove security. The reduction assumes perfect correctness and two known distinct messages of equal length. Independent review remains open."
+  },
+  {
+    "id": "crypto-0061",
+    "title": "Non-adaptive DDH with preprocessing",
+    "problem": "In c/0061, what is the success probability for decisional Diffie–Hellman with S advice bits and T queries fixed before the challenge labels arrive?",
+    "result": "For prime order N, S advice bits and T fixed queries, the note proposes an upper bound of ½ + O((T² + ST log(2N))/N) in the permutation model. The projection and entropy estimates await independent review.",
+    "domain": "Cryptography",
+    "field": "Generic group model",
+    "kind": "Proposed bound",
+    "date": "2026-12-13",
+    "status": "Public fork · finite checks only",
+    "displayStatus": "Finite checks · public fork",
+    "method": "Sarvesh Kapre directed the investigation. OpenAI Codex developed the argument in the model of Dinur, Keller and Marmor. The note groups parallel queries before applying an entropy bound.",
+    "links": [
+      {
+        "label": "Original question",
+        "url": "https://aicr.info/c/0061/"
+      },
+      {
+        "label": "Research note",
+        "url": "https://github.com/sarveshkapre/crypto-conjura.github.io/blob/a7012db8caa858479906aa6aea5d1b70274fd318/c/0061/pdf/proof.pdf"
+      },
+      {
+        "label": "Checks",
+        "url": "https://github.com/sarveshkapre/crypto-conjura.github.io/blob/a7012db8caa858479906aa6aea5d1b70274fd318/c/0061/check.py"
+      },
+      {
+        "label": "Source paper",
+        "url": "https://eprint.iacr.org/2025/783"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "The checker tests finite permutation identities and incidence bounds, with numerical tolerance for relative entropy. It does not establish the general theorem. The proposal assumes T ≥ 1 and counts input labels as queries."
+  },
+  {
+    "id": "crypto-0092",
+    "title": "A sound challenge can still be recognizable",
+    "problem": "Does the sound challenge condition displayed in c/0092 imply Definition 4.2 of Kalai, Vaikuntanathan and Zhang?",
+    "result": "Under a hard-core bit assumption, the proposed example separates a perfectly sound challenge from one indistinguishable from an ordinary challenge. The original Conjecture 1.3 remains open.",
+    "domain": "Cryptography",
+    "field": "Interactive proofs",
+    "kind": "Statement comparison",
+    "date": "2026-12-13",
+    "status": "Public fork · review pending",
+    "displayStatus": "Public fork",
+    "method": "Sarvesh Kapre directed the comparison. OpenAI Codex developed the four-message example. Definition 4.2 also requires indistinguishable message pairs and straight-line reductions.",
+    "links": [
+      {
+        "label": "Original question",
+        "url": "https://aicr.info/c/0092/"
+      },
+      {
+        "label": "Research note",
+        "url": "https://github.com/sarveshkapre/crypto-conjura.github.io/blob/b871e0bf2f5d1e1d6654ed8c4a52da7ca28ad5b3/c/0092/pdf/slice.pdf"
+      },
+      {
+        "label": "Source text",
+        "url": "https://github.com/sarveshkapre/crypto-conjura.github.io/blob/b871e0bf2f5d1e1d6654ed8c4a52da7ca28ad5b3/c/0092/latex/slice.tex"
+      },
+      {
+        "label": "Definition 4.2",
+        "url": "https://eprint.iacr.org/2021/788"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "The note derives a lower bound of 1 − 2⁻ᵏ on the sum of soundness failure and distinguishing advantage for every selector with k-bit challenges. The argument awaits independent review."
   }
 ]

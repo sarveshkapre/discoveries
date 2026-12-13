@@ -1,6 +1,10 @@
 # Cryptography
 
-49 public records. Each title opens the statement, evidence and review history.
+54 public records. Each title opens the statement, evidence and review history.
+
+## Conditional result
+
+- [From a two-key cycle to one encrypted key](<records/crypto-0054.md>) · Public fork · conditional argument · 2026-12-13
 
 ## Conditional submission
 
@@ -22,7 +26,9 @@
 
 ## Partial result
 
+- [Noisy points and quadratic images](<records/crypto-0044.md>) · Public fork · finite checks only · 2026-12-13
 - [A high-success parity reduction](<records/crypto-0034.md>) · Under review · 2026-12-13
+- [Three-way collisions without repeated queries](<records/crypto-0007.md>) · Public fork · restricted Lean proof · 2026-12-13
 - [Residual dependence and a 20/13 circle bound](<records/circle-residual-dependence.md>) · Public argument under review · 2026-12-05
 - [Secret leakage required near the 50/33 endpoint](<records/circle-redealing-leakage.md>) · Public argument under review · 2026-12-05
 - [Complete common information between two recovery shares](<records/circle-recovery-common-information.md>) · Public argument under review · 2026-12-05
@@ -63,6 +69,10 @@
 - [Budget-independent split-source decomposition](<records/crypto-0010.md>) · Under review · 2026-11-29
 - [The missing offset condition in mirror theory](<records/crypto-0002.md>) · Under review · 2026-11-29
 
+## Proposed bound
+
+- [Non-adaptive DDH with preprocessing](<records/crypto-0061.md>) · Public fork · finite checks only · 2026-12-13
+
 ## Qualified submission
 
 - [Entropy and error in multi-instance extraction](<records/crypto-0103.md>) · Under review · 2026-12-13
@@ -74,3 +84,7 @@
 ## Research result
 
 - [Csirmaz’s conjecture on perfect secret-sharing duality](<records/csirmaz-connected-perfect.md>) · Lean checked · 2026-12-05
+
+## Statement comparison
+
+- [A sound challenge can still be recognizable](<records/crypto-0092.md>) · Public fork · review pending · 2026-12-13
