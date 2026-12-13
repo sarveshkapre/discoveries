@@ -130,6 +130,45 @@ Our [joint papers and verification notes](collaborations/README.md) include resu
 <table>
 <tr>
 <td width="50%" valign="top">
+<a href="solves/dyck-path-occurrences/paper.pdf"><img src="solves/dyck-path-occurrences/preview.png" alt="First page of Counting UDUUDU in Dyck paths with ordered forests" width="480"></a>
+<p><strong><a href="solves/dyck-path-occurrences/paper.pdf">Counting UDUUDU in Dyck paths with ordered forests</a></strong><br>
+Preprint v1 · <a href="solves/dyck-path-occurrences/README.md">Lean and verification</a></p>
+</td>
+<td width="50%" valign="top">
+<p><strong><a href="catalog/records/dyck-uduudu-fixed-column.md">A six-step pattern hidden in a forest</a></strong></p>
+<p>For every fixed k, the number of Dyck paths of semilength n containing exactly k occurrences of UDUUDU grows like c₀ λᵏ dⁿ n^(k−3/2) / k!, where d is about 3.882159. A pair of adjacent trees detects each occurrence.</p>
+<p>Lean verifies that the two counting equations agree after a change of variable. Two independent calculations give identical counts through semilength 60. The analytic argument for all fixed k is a written proof.</p>
+<p><a href="solves/dyck-path-occurrences/citation.bib">BibTeX</a> · <a href="solves/dyck-path-occurrences/replay.txt">Lean replay</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="solves/rook-gap-products/paper.pdf"><img src="solves/rook-gap-products/preview.png" alt="First page of Binary gaps and maximal rook placements on a triangle" width="480"></a>
+<p><strong><a href="solves/rook-gap-products/paper.pdf">Binary gaps and maximal rook placements on a triangle</a></strong><br>
+Preprint v1 · <a href="solves/rook-gap-products/README.md">Lean and verification</a></p>
+</td>
+<td width="50%" valign="top">
+<p><strong><a href="catalog/records/rook-gap-coefficient-comparison.md">How binary gaps count maximal rook placements</a></strong></p>
+<p>A binary recurrence and a triangular rook board give two counts by weighted gaps. The discrepancy at an odd number of marks cancels the discrepancy at the next even number. The same gap weights give a factorial cube on alternating binary words.</p>
+<p>Lean verifies uniqueness of the recurrence, the factorial cube and the formal series cancellation. A separate program checks 16,384 inputs and directly counts maximal placements through side nine. The board correspondence is proved in writing.</p>
+<p><a href="solves/rook-gap-products/citation.bib">BibTeX</a> · <a href="solves/rook-gap-products/replay.txt">Lean replay</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="solves/well-mixing-permutations/paper.pdf"><img src="solves/well-mixing-permutations/preview.png" alt="First page of Well-mixing permutations and pairs of Latin squares" width="480"></a>
+<p><strong><a href="solves/well-mixing-permutations/paper.pdf">Well-mixing permutations and pairs of Latin squares</a></strong><br>
+Preprint v1 · <a href="solves/well-mixing-permutations/README.md">Lean and verification</a></p>
+</td>
+<td width="50%" valign="top">
+<p><strong><a href="catalog/records/well-mixing-latin-equivalence.md">When two mixing rules are the same</a></strong></p>
+<p>A well-mixing permutation is equivalent to a pair of orthogonal Latin squares under independent relabeling and two swaps. For odd prime p, the family (x + y, x + ry) has exactly (p−1)/2 classes. The slopes r and 1/r give the same class.</p>
+<p>Lean checks the inverse conditions, the allowed relabelings and the classification within the prime-field family. Direct enumeration verifies orders two through five. At order eleven the family gives five examples and leaves the total open here.</p>
+<p><a href="solves/well-mixing-permutations/citation.bib">BibTeX</a> · <a href="solves/well-mixing-permutations/replay.txt">Lean replay</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 <a href="solves/abundant-powerful-density/paper.pdf"><img src="solves/abundant-powerful-density/preview.png" alt="First page of A narrow interval for the density of abundant powerful numbers" width="480"></a>
 <p><strong><a href="solves/abundant-powerful-density/paper.pdf">A narrow interval for the density of abundant powerful numbers</a></strong><br>
 Preprint v1 · <a href="solves/abundant-powerful-density/README.md">Lean and verification</a></p>

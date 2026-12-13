@@ -1,0 +1,73 @@
+{
+  "slug": "dyck-path-occurrences",
+  "title": "Counting UDUUDU in Dyck paths with ordered forests",
+  "records": [
+    "dyck-uduudu-fixed-column",
+    "dyck-uduudu-cubic"
+  ],
+  "author": "Sarvesh Kapre",
+  "source": "https://github.com/sarveshkapre/discoveries/tree/5ae691366a525e9784149cd5d404ad72cecd915e/solves/dyck-path-occurrences",
+  "source_date": "2026-12-13",
+  "category": "Analytic combinatorics",
+  "verification": "Lean verifies that the two counting equations agree after a change of variable. Two independent calculations give identical counts through semilength 60. The analytic argument for all fixed k is a written proof.",
+  "lean": "4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "targets": [
+    "Comparison",
+    "DyckAlgebra"
+  ],
+  "public_files": {
+    "Comparison.lean": {
+      "path": "solves/dyck-path-occurrences/Comparison.lean",
+      "git_blob": "2d61cdb79e2fa15b51b0739e458c4e153b7d0665"
+    },
+    "DyckAlgebra.lean": {
+      "path": "solves/dyck-path-occurrences/DyckAlgebra.lean",
+      "git_blob": "2942f67bfd6e1481edb014c16bff35c145d42e85"
+    },
+    "LICENSE": {
+      "path": "solves/dyck-path-occurrences/LICENSE",
+      "git_blob": "1cadab39e352e2ba42c5a550b2bcab6011e88e72"
+    },
+    "lake-manifest.json": {
+      "path": "solves/dyck-path-occurrences/lake-manifest.json",
+      "git_blob": "da1929023334fd9ecf813ecfa269cec658c68b0a"
+    },
+    "lakefile.toml": {
+      "path": "solves/dyck-path-occurrences/lakefile.toml",
+      "git_blob": "e9586c427529b997c1f3216f0cef4b169b962732"
+    },
+    "lean-toolchain": {
+      "path": "solves/dyck-path-occurrences/lean-toolchain",
+      "git_blob": "a8afa7d1b02d96f0671eba854a8dc4b416beb473"
+    },
+    "paper.pdf": {
+      "path": "solves/dyck-path-occurrences/paper.pdf",
+      "git_blob": "b961655ad67ad13024456889c7cf335dba2b7db7"
+    },
+    "paper.tex": {
+      "path": "solves/dyck-path-occurrences/paper.tex",
+      "git_blob": "17ba29d9d6c90f509dd96027884ef54a3cc2e241"
+    },
+    "preview.png": {
+      "path": "solves/dyck-path-occurrences/preview.png",
+      "git_blob": "4d886211932d41cdf15c61ab20586950e5158d99"
+    },
+    "replay.txt": {
+      "path": "solves/dyck-path-occurrences/replay.txt",
+      "git_blob": "df6f76d043d6a07824d26b03f7dd954ff56c7950"
+    },
+    "verify.py": {
+      "path": "solves/dyck-path-occurrences/verify.py",
+      "git_blob": "6e00e13e0ae5791cb4923455d37a8a7598061ed3"
+    }
+  },
+  "paper": {
+    "version": "v1",
+    "edition": "Author preprint, December 13, 2026",
+    "sha256": "fd1c0c1a5a2c77e1541d6de8668b6894037e37f7efc1012d97057b12f8dd8557",
+    "url": "https://github.com/sarveshkapre/discoveries/blob/53164121a40f75e73bea4b349a3001dbed7fdb6e/solves/dyck-path-occurrences/paper.pdf"
+  },
+  "revision": "53164121a40f75e73bea4b349a3001dbed7fdb6e",
+  "site_pending": true
+}

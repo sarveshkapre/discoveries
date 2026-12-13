@@ -1,5 +1,245 @@
 [
   {
+    "id": "dyck-uduudu-fixed-column",
+    "title": "A forest derivation of the fixed-column asymptotic",
+    "problem": "How many Dyck paths contain a fixed number k of copies of UDUUDU, counting overlaps?",
+    "result": "The number is asymptotic to c₀ λᵏ dⁿ n^(k−3/2) / k!, with d about 3.882159 and positive constants c₀ and λ.",
+    "kind": "Alternate proof",
+    "field": "Combinatorics",
+    "domain": "Mathematics",
+    "status": "Algebra checked in Lean",
+    "date": "2026-12-13",
+    "method": "Alois P. Heinz submitted the array and Václav Kotešovec conjectured the asymptotics. Peter Master with OpenAI Codex gave a public cluster proof including the leading constants. The forest calculation recovers that result by a different route. Sarvesh Kapre directed the study. OpenAI Codex developed arguments, wrote the Lean proofs and verification code and drafted the manuscript.",
+    "links": [
+      {
+        "label": "Original question",
+        "url": "https://oeis.org/A243366"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/53164121a40f75e73bea4b349a3001dbed7fdb6e/solves/dyck-path-occurrences/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/5ae691366a525e9784149cd5d404ad72cecd915e/solves/dyck-path-occurrences"
+      },
+      {
+        "label": "Peter Master’s proof",
+        "url": "https://github.com/pmaster/math-notes/blob/40f67028fee955ac3222a2611a90af3b71f42087/notes/dyck-paths-uduudu/README.md"
+      },
+      {
+        "label": "General results on marked paths",
+        "url": "https://doi.org/10.1007/s00453-019-00623-3"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "Peter Master’s public derivation gives the same constants. Singularity analysis is written out in the paper."
+  },
+  {
+    "id": "dyck-uduudu-cubic",
+    "title": "A cubic from adjacent trees in an ordered forest",
+    "problem": "Can one detect every copy without separating overlapping clusters?",
+    "result": "A leaf followed by a sibling whose first child is a leaf and which has a second child marks one copy. Eliminating the auxiliary series gives the earlier cluster equation after substituting z = xF.",
+    "kind": "Formal verification",
+    "field": "Combinatorics",
+    "domain": "Mathematics",
+    "status": "Lean and finite checks",
+    "date": "2026-12-13",
+    "method": "Alois P. Heinz submitted the array and Václav Kotešovec conjectured the asymptotics. Peter Master with OpenAI Codex gave a public cluster proof including the leading constants. The forest calculation recovers that result by a different route. Sarvesh Kapre directed the study. OpenAI Codex developed arguments, wrote the Lean proofs and verification code and drafted the manuscript.",
+    "links": [
+      {
+        "label": "Original question",
+        "url": "https://oeis.org/A243366"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/53164121a40f75e73bea4b349a3001dbed7fdb6e/solves/dyck-path-occurrences/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/5ae691366a525e9784149cd5d404ad72cecd915e/solves/dyck-path-occurrences"
+      },
+      {
+        "label": "Peter Master’s proof",
+        "url": "https://github.com/pmaster/math-notes/blob/40f67028fee955ac3222a2611a90af3b71f42087/notes/dyck-paths-uduudu/README.md"
+      },
+      {
+        "label": "General results on marked paths",
+        "url": "https://doi.org/10.1007/s00453-019-00623-3"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "The elimination and comparison hold over any commutative ring. The bijection is a written argument."
+  },
+  {
+    "id": "rook-gap-coefficient-comparison",
+    "title": "Comparing two ways to count maximal rook placements",
+    "problem": "Why should the sum of binary weights below 2^(n−1) count maximal rook sets on a triangle of side n?",
+    "result": "The marked endpoints of blocks in a partition give the rook generating function. The odd gap terms cancel the excess at the next even index.",
+    "kind": "Alternate proof",
+    "field": "Combinatorics",
+    "domain": "Mathematics",
+    "status": "Series identity in Lean",
+    "date": "2026-12-13",
+    "method": "Kurkov proposed the two identities. Peter Taylor and Max Alekseyev gave more general formulas in 2021 that already imply them. This note gives a direct explanation by block endpoints and a Lean verification of the algebra. Sarvesh Kapre directed the study. OpenAI Codex developed arguments, wrote the Lean proofs and verification code and drafted the manuscript.",
+    "links": [
+      {
+        "label": "Original question",
+        "url": "https://oeis.org/A290615"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/53164121a40f75e73bea4b349a3001dbed7fdb6e/solves/rook-gap-products/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/5ae691366a525e9784149cd5d404ad72cecd915e/solves/rook-gap-products"
+      },
+      {
+        "label": "Peter Taylor’s cube formula",
+        "url": "https://mathoverflow.net/a/404182"
+      },
+      {
+        "label": "Max Alekseyev’s gap product",
+        "url": "https://mathoverflow.net/a/405996"
+      },
+      {
+        "label": "Partial sums by bit length",
+        "url": "https://mathoverflow.net/a/406085"
+      },
+      {
+        "label": "Prior-work discussion",
+        "url": "https://github.com/lefttosolve2/open-math-agents/issues/266568"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "The identity follows from Alekseyev’s formulas. The paper gives the combinatorial interpretation and the passage to coefficients."
+  },
+  {
+    "id": "rook-unique-weight-cube",
+    "title": "A factorial cube in the triangular-board recurrence",
+    "problem": "What happens to the unique recurrence at the integer (4ⁿ−1)/3?",
+    "result": "The alternating bits give the cube of the factorial of ⌈n/2⌉, including n = 0.",
+    "kind": "Replication",
+    "field": "Combinatorics",
+    "domain": "Mathematics",
+    "status": "Lean verified",
+    "date": "2026-12-13",
+    "method": "Kurkov proposed the two identities. Peter Taylor and Max Alekseyev gave more general formulas in 2021 that already imply them. This note gives a direct explanation by block endpoints and a Lean verification of the algebra. Sarvesh Kapre directed the study. OpenAI Codex developed arguments, wrote the Lean proofs and verification code and drafted the manuscript.",
+    "links": [
+      {
+        "label": "Original question",
+        "url": "https://oeis.org/A290615"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/53164121a40f75e73bea4b349a3001dbed7fdb6e/solves/rook-gap-products/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/5ae691366a525e9784149cd5d404ad72cecd915e/solves/rook-gap-products"
+      },
+      {
+        "label": "Peter Taylor’s cube formula",
+        "url": "https://mathoverflow.net/a/404182"
+      },
+      {
+        "label": "Max Alekseyev’s gap product",
+        "url": "https://mathoverflow.net/a/405996"
+      },
+      {
+        "label": "Partial sums by bit length",
+        "url": "https://mathoverflow.net/a/406085"
+      },
+      {
+        "label": "Prior-work discussion",
+        "url": "https://github.com/lefttosolve2/open-math-agents/issues/266568"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "The product is a specialization of prior formulas. The Lean theorem includes uniqueness."
+  },
+  {
+    "id": "well-mixing-latin-equivalence",
+    "title": "The inverse conditions for well-mixing permutations",
+    "problem": "Does the inverse of a permutation with two Latin output coordinates also have Latin coordinates?",
+    "result": "Yes. The allowed relabelings and two interchanges agree with trisotopy on sets of two orthogonal Latin squares for order at least two.",
+    "kind": "Formal verification",
+    "field": "Combinatorics",
+    "domain": "Mathematics",
+    "status": "Lean and finite checks",
+    "date": "2026-12-13",
+    "method": "Joseph Van Name asked the counting question. Judith Egan and Ian M. Wanless tabulated the small orders. Marcus Buffett supplied a formal statement for orders zero to three. The prime-field family gives a lower bound for general prime orders. Its historical priority has not been established. Sarvesh Kapre directed the study. OpenAI Codex developed arguments, wrote the Lean proofs and verification code and drafted the manuscript.",
+    "links": [
+      {
+        "label": "Original question",
+        "url": "https://mathoverflow.net/questions/454973"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/53164121a40f75e73bea4b349a3001dbed7fdb6e/solves/well-mixing-permutations/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/5ae691366a525e9784149cd5d404ad72cecd915e/solves/well-mixing-permutations"
+      },
+      {
+        "label": "Egan and Wanless, Table 6",
+        "url": "https://arxiv.org/abs/1406.3681"
+      },
+      {
+        "label": "Formal statement by Marcus Buffett",
+        "url": "https://github.com/lefttosolve2/open-math-agents/pull/151361"
+      },
+      {
+        "label": "Scope discussion",
+        "url": "https://github.com/lefttosolve2/open-math-agents/issues/271786"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "Order five gives two classes with six and twelve reduced pairs. The larger counts in the paper come from the census of Egan and Wanless."
+  },
+  {
+    "id": "well-mixing-prime-slopes",
+    "title": "Prime slopes up to arbitrary symbol permutations",
+    "problem": "When are the rules (x+y, x+ry) and (x+y, x+sy) equivalent under the allowed relabelings and swaps?",
+    "result": "For prime order and slopes outside {0,1}, this holds exactly when r = s or rs = 1. The family gives (p−1)/2 classes for odd primes.",
+    "kind": "Formal proof",
+    "field": "Combinatorics",
+    "domain": "Mathematics",
+    "status": "Lean verified",
+    "date": "2026-12-13",
+    "method": "Joseph Van Name asked the counting question. Judith Egan and Ian M. Wanless tabulated the small orders. Marcus Buffett supplied a formal statement for orders zero to three. The prime-field family gives a lower bound for general prime orders. Its historical priority has not been established. Sarvesh Kapre directed the study. OpenAI Codex developed arguments, wrote the Lean proofs and verification code and drafted the manuscript.",
+    "links": [
+      {
+        "label": "Original question",
+        "url": "https://mathoverflow.net/questions/454973"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/53164121a40f75e73bea4b349a3001dbed7fdb6e/solves/well-mixing-permutations/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/5ae691366a525e9784149cd5d404ad72cecd915e/solves/well-mixing-permutations"
+      },
+      {
+        "label": "Egan and Wanless, Table 6",
+        "url": "https://arxiv.org/abs/1406.3681"
+      },
+      {
+        "label": "Formal statement by Marcus Buffett",
+        "url": "https://github.com/lefttosolve2/open-math-agents/pull/151361"
+      },
+      {
+        "label": "Scope discussion",
+        "url": "https://github.com/lefttosolve2/open-math-agents/issues/271786"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "This classifies the displayed family only. No claim of priority or of an exhaustive enumeration at order eleven."
+  },
+  {
     "id": "powerful-abundance-law",
     "title": "A narrower interval for the proportion of abundant powerful numbers",
     "problem": "Among numbers in which every prime occurs at least twice if it occurs at all, how often do the proper divisors sum to more than the number?",
