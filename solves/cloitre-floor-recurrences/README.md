@@ -4,6 +4,8 @@ Sarvesh Kapre · December 13, 2026 · v1.0.0
 
 [Paper](paper.pdf) · [TeX](paper.tex) · [BibTeX](citation.bib) · [Lean source at a pinned revision](https://github.com/sarveshkapre/discoveries/tree/6b997fafe0057f19cc8f2349dac6f2498e7f29c1/solves/cloitre-floor-recurrences) · [Verification](replay.txt)
 
+Archived software DOI [10.5281/zenodo.25160026](https://doi.org/10.5281/zenodo.25160026) · [Download the proof ZIP](https://zenodo.org/records/25160026/files/cloitre-floor-recurrences-lean-v1.0.0.zip?download=1)
+
 Cloitre’s equation contains two floor operations. Its positive solutions split into two possible Pell norm classes. For each nonsquare integer m ≥ 2, one period works for affine recurrences of every prescribed order r ≥ 2, including r = m.
 
 Lean checks the increasing enumeration, the periodic rational coefficients and the nonzero coefficient on the oldest term. The order is prescribed. Minimality is a separate question.
