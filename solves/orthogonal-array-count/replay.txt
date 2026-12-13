@@ -1,5 +1,5 @@
 Lean 4.33.1 with Mathlib at 0df444a360eaa60ab8c11dca51a86af692955474
-All 13 source modules compiled and passed individual kernel replay.
+All 14 source modules compiled and passed individual kernel replay.
 
 'A130145.gapCount' depends on axioms: [propext, Classical.choice, Quot.sound]
 'A130145.markedEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -29,6 +29,9 @@ All 13 source modules compiled and passed individual kernel replay.
 'StrengthPair.strengthStep' depends on axioms: [propext, Classical.choice, Quot.sound]
 'StrengthPair.lowIndex' depends on axioms: [propext, Quot.sound]
 'StrengthPair.countStep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrengthPair.markedGaps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrengthPair.bumpWeight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrengthPair.markedWeight' depends on axioms: [propext, Classical.choice, Quot.sound]
 
 replaying A130145Count
 replaying A130145Arrays
@@ -43,9 +46,10 @@ replaying A130145NormalizeSpectrum
 replaying A130145CanonicalForm
 replaying A130145Classification
 replaying StrengthPair
+replaying MarkedGaps
 
 
-The A130145 files check odd-index strength two at the level of actual array classes. StrengthPair verifies the paired recurrence on finite parameter fibers, including the sign bijection. The passage from the published general classification to these parameters is a written argument.
+The A130145 files check odd-index strength two at the level of actual array classes. MarkedGaps verifies the weights of marked decreases and StrengthPair verifies the paired recurrence on finite parameter fibers, including the sign bijection. The passage from the published general classification to these parameters is a written argument.
 
 All 25 published coefficients agree with direct normal-form counting.
 
@@ -61,3 +65,11 @@ strengths 6 7 first difference 18 counts 174 175
 strengths 8 9 first difference 22 counts 369 370
 strengths 10 11 first difference 26 counts 742 743
 Signed-tuple comparisons: 520
+
+strength 2 period 12
+strength 3 period 60
+strength 4 period 120
+strength 5 period 840
+strength 6 period 840
+strength 7 period 2520
+298 degree and period checks passed.
