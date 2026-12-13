@@ -1,0 +1,64 @@
+Lean 4.33.1 with Mathlib at 0df444a360eaa60ab8c11dca51a86af692955474
+All 6 source modules compiled and passed individual kernel replay.
+
+'Seventh.earlyTable' depends on axioms: [propext]
+'Seventh.rayTable' depends on axioms: [propext]
+'Seventh.boundary' depends on axioms: [propext]
+'Seventh.every_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Seventh.decreases_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Seventh.no_earlier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Seventh.first_decrease' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Seventh.ray_start_is_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Seventh.increasing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Seventh.avoids_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Seventh.upper_record' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Seventh.records_from' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Seventh.last_low' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Seventh.record_start_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Seventh.optimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+replaying SeventhRows
+replaying SeventhOrder
+replaying SeventhDescent
+replaying SeventhStreams
+replaying SeventhRecords
+replaying SeventhCutoff
+
+Scope
+The six Lean modules reason about the explicit integral sextics and the correction list.
+They prove the least cutoff, primitive period, all signs, two increasing lists and the sharp record threshold.
+They do not formalize the greedy-minimum certificates or the inversion-density argument.
+The sixth digit table matches all 30 rows in the predecessor package at revision 09637739d44317d8a3f5797ea71a13477390cbf6.
+
+python3 -IB tables.py
+All 300 integral rows and 42 corrections match SeventhRows.lean.
+
+python3 -IB controls7.py
+All first seven positive terms agree with literal multiset sums at h=1..6.
+Rejected 4 bad finite leaves and 5 impossible affine root claims.
+A bound valid only from 200 is rejected at the actual cutoff of 4.
+
+python3 -IB records7.py
+135 constituents. The linear coefficient identifies the entire polynomial.
+Each of 10 repeats five times. Each of 125 repeats twice.
+Least coefficient periods, from degree 0 to degree 6 [300, 300, 300, 300, 300, 300, 30]
+Both color subsequences increase. Every high is a record.
+Exactly 707 other records. The last occurs at 2100, value 5703625724783775991
+Strict inversions among the first 30000 values 273584
+
+python3 -IB reproduce.py
+Finite search agrees on 1..1199. Exactly 42 exceptions, last h=91.
+Fifth-term region verified by exact divisor counts and polynomial bounds.
+Positions 2..6 strictly increasing. Coefficient and boundary tests passed.
+Early descents [245, 251, 261, 271] then exactly [1, 5, 11, 15, 21] mod 30 from h=276.
+All 300 upper bounds verified for h >= 1200.
+Finite lower bounds checked for h=1..1199. 38259 boxes and 2250519 tree nodes.
+0..299: 9600 boxes, 587270 nodes
+Both sides verified for h = 1..1199 and every h = 300n + r with n >= 4.
+
+The disposable certificate files were regenerated from the inputs.
+SHA-256 on this run (Clang C++20, signed overflow sanitizer)
+e793184ac73d549186674d2a515062654b39cdd70ba73d5393df5558f2ef5f26  finite.tsv
+bced48ff9839e0fcffd1858916a3ec922193bc1136167c088be3b6ea817aa942  affine.tsv
+122f962a2486714b1ef0c19ffa3aec2c244463c979320dfe3354ddfda0decaf9  terms.tsv
+Different valid cover trees can have different hashes. Acceptance depends on the checked identities.

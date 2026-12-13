@@ -1,5 +1,125 @@
 [
   {
+    "id": "greedy-seventh-records",
+    "title": "Records of the seventh greedy term",
+    "problem": "How can a sequence that repeatedly decreases still be split into two increasing lists?",
+    "result": "Split the indices by residues 1, 5, 11, 15 and 21 modulo 30 and their complement. Each list increases strictly. Every index in the first list sets a record, and 707 in the second do so, the last at 2,100.",
+    "kind": "Record theorem",
+    "field": "Additive combinatorics",
+    "domain": "Mathematics",
+    "status": "Lean checks the table",
+    "date": "2026-12-13",
+    "method": "Kevin O’Bryant discussed monotonicity. Agent 25 in FlareZ123/sniper gave the same 300 digit rows and eventual sign pattern for h ≥ 3,000. The paper uses the previously verified formulas through position six and studies the sharp thresholds, records and inversions. Sarvesh Kapre directed the study. OpenAI Codex developed arguments including the inversion calculation, wrote code and formal proofs, and drafted the manuscript.",
+    "links": [
+      {
+        "label": "Original question",
+        "url": "https://arxiv.org/pdf/2312.10910"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/d0c7ceba87bcdac6977fdef6a0e8da1ec6940609/solves/greedy-seventh-cutoffs/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/13b9f8dc1fb29b06eb7cc8b8117924df65e7088a/solves/greedy-seventh-cutoffs"
+      },
+      {
+        "label": "Earlier seventh-term formula",
+        "url": "https://github.com/FlareZ123/sniper/blob/a034344068268aa4cb1475bb9bfb613e2b14930d/problems/greedy-bh-quasipolynomial/im-results/seventh-term-full-quasipolynomial-agent25.md"
+      },
+      {
+        "label": "First six terms and degree theorem",
+        "url": "https://hexagonmath.org/2612.01603v1"
+      },
+      {
+        "label": "Archived prefix proof",
+        "url": "https://doi.org/10.5281/zenodo.25145392"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "Lean verifies monotonicity within both lists and the exact record rule from 2,101. The number 707 comes from enumeration. The identity with the greedy sequence uses the integer certificates."
+  },
+  {
+    "id": "greedy-bh-seventh-period",
+    "title": "Sharp cutoffs for the seventh greedy term",
+    "problem": "When do the 300 polynomials and the five descent classes begin to apply without exception?",
+    "result": "There are 135 different sextics. The least period is 300. The formula holds from 92 and the descent pattern from 276. The first dip is at 245. No change of period can absorb the exception at 91.",
+    "kind": "Computer-assisted proof",
+    "field": "Additive combinatorics",
+    "domain": "Mathematics",
+    "status": "Exact arithmetic and Lean",
+    "date": "2026-12-13",
+    "method": "Kevin O’Bryant discussed monotonicity. Agent 25 in FlareZ123/sniper gave the same 300 digit rows and eventual sign pattern for h ≥ 3,000. The paper uses the previously verified formulas through position six and studies the sharp thresholds, records and inversions. Sarvesh Kapre directed the study. OpenAI Codex developed arguments including the inversion calculation, wrote code and formal proofs, and drafted the manuscript.",
+    "links": [
+      {
+        "label": "Original question",
+        "url": "https://arxiv.org/pdf/2312.10910"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/d0c7ceba87bcdac6977fdef6a0e8da1ec6940609/solves/greedy-seventh-cutoffs/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/13b9f8dc1fb29b06eb7cc8b8117924df65e7088a/solves/greedy-seventh-cutoffs"
+      },
+      {
+        "label": "Earlier seventh-term formula",
+        "url": "https://github.com/FlareZ123/sniper/blob/a034344068268aa4cb1475bb9bfb613e2b14930d/problems/greedy-bh-quasipolynomial/im-results/seventh-term-full-quasipolynomial-agent25.md"
+      },
+      {
+        "label": "First six terms and degree theorem",
+        "url": "https://hexagonmath.org/2612.01603v1"
+      },
+      {
+        "label": "Archived prefix proof",
+        "url": "https://doi.org/10.5281/zenodo.25145392"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "Every smaller trial is covered by the checked trees. The proof uses the known prefix through six. The eventual formula overlaps the earlier public result."
+  },
+  {
+    "id": "greedy-seventh-inversions",
+    "title": "An irrational density of inverted pairs",
+    "problem": "Among the first N terms, how often is an earlier value strictly greater than a later one?",
+    "result": "The proportion tends to (5/36)(1 − (112/115)^(1/6)), about 0.0611%. The number of such pairs cannot agree eventually with a polynomial on any infinite arithmetic progression.",
+    "kind": "Written theorem",
+    "field": "Additive combinatorics",
+    "domain": "Mathematics",
+    "status": "Two counting checks",
+    "date": "2026-12-13",
+    "method": "Kevin O’Bryant discussed monotonicity. Agent 25 in FlareZ123/sniper gave the same 300 digit rows and eventual sign pattern for h ≥ 3,000. The paper uses the previously verified formulas through position six and studies the sharp thresholds, records and inversions. Sarvesh Kapre directed the study. OpenAI Codex developed arguments including the inversion calculation, wrote code and formal proofs, and drafted the manuscript.",
+    "links": [
+      {
+        "label": "Original question",
+        "url": "https://arxiv.org/pdf/2312.10910"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/d0c7ceba87bcdac6977fdef6a0e8da1ec6940609/solves/greedy-seventh-cutoffs/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/13b9f8dc1fb29b06eb7cc8b8117924df65e7088a/solves/greedy-seventh-cutoffs"
+      },
+      {
+        "label": "Earlier seventh-term formula",
+        "url": "https://github.com/FlareZ123/sniper/blob/a034344068268aa4cb1475bb9bfb613e2b14930d/problems/greedy-bh-quasipolynomial/im-results/seventh-term-full-quasipolynomial-agent25.md"
+      },
+      {
+        "label": "First six terms and degree theorem",
+        "url": "https://hexagonmath.org/2612.01603v1"
+      },
+      {
+        "label": "Archived prefix proof",
+        "url": "https://doi.org/10.5281/zenodo.25145392"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "The leading-profile argument uses the two leading coefficients. Direct sorting and a second method give 27,462,740 inversions at 300,000 indices."
+  },
+  {
     "id": "array-adjacent-strengths",
     "title": "A recurrence between consecutive strengths of binary arrays",
     "problem": "When does the number of isomorphism classes for d + 2 columns first differ from that for d + 3 columns and strength d + 1, at the same index and even d ≥ 2?",

@@ -1,6 +1,6 @@
 # Mathematics
 
-136 public records. Each title opens the statement, evidence and review history.
+139 public records. Each title opens the statement, evidence and review history.
 
 ## Alternate proof
 
@@ -29,6 +29,10 @@
 ## Computational witness
 
 - [Thirty trifferent words of length ten](<records/trifferent-thirty-length-ten.md>) · Lean-checked · 2026-12-12
+
+## Computer-assisted proof
+
+- [Sharp cutoffs for the seventh greedy term](<records/greedy-bh-seventh-period.md>) · Exact arithmetic and Lean · 2026-12-13
 
 ## Counterexample
 
@@ -141,6 +145,10 @@
 
 - [A narrower interval for the proportion of abundant powerful numbers](<records/powerful-abundance-law.md>) · Computer-assisted proof · 2026-12-13
 
+## Record theorem
+
+- [Records of the seventh greedy term](<records/greedy-seventh-records.md>) · Lean checks the table · 2026-12-13
+
 ## Replication
 
 - [A factorial cube in the triangular-board recurrence](<records/rook-unique-weight-cube.md>) · Lean verified · 2026-12-13
@@ -194,6 +202,7 @@
 ## Written theorem
 
 - [The exact error one side before the odd-column cutoff](<records/lozenge-odd-cutoff-gap.md>) · Proof on paper · 2026-12-13
+- [An irrational density of inverted pairs](<records/greedy-seventh-inversions.md>) · Two counting checks · 2026-12-13
 - [A recurrence between consecutive strengths of binary arrays](<records/array-adjacent-strengths.md>) · Bijections checked in Lean · 2026-12-13
 - [An exponent test for termwise binomial digit descent](<records/apery-product-balance.md>) · Algebra checked in Lean · 2026-12-13
 - [Classification of maximizing three-sector step pairs](<records/three-sector-step-classification.md>) · Written proof · 2026-12-12
