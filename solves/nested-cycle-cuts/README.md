@@ -4,6 +4,8 @@
 
 Sarvesh Kapre · [Paper](paper.pdf) · [TeX](paper.tex) · [Lean replay](replay.txt) · [Cite this preprint](citation.bib)
 
+[Paper and citation](https://sarveshkapre.com/papers/nested-cycle-cuts/) · [Lean software DOI 10.5281/zenodo.25146782](https://doi.org/10.5281/zenodo.25146782) · [Download the proof ZIP](https://zenodo.org/records/25146782/files/nested-cycle-cuts-v2.0.0.zip?download=1)
+
 How often can neighbors choose different colors when each vertex sees only its own independent random seed and its two neighbors’ seeds? On an oriented cycle of length at least four, a rule using 24 random bits per vertex cuts more than **0.758841614915536** of the edges in expectation. The exact optimum over all rules remains open.
 
 [Version 1](https://github.com/sarveshkapre/discoveries/tree/601e106b8c6b010e3667fce123d4b0e7a7b39440/solves/nested-cycle-cuts) determined the limit of a centered construction. Version 2 beats it with just seven bits by giving the outer intervals different widths and inverting the inner color.

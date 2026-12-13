@@ -2,6 +2,8 @@
 
 Sarvesh Kapre · v1.0.0 · December 2026
 
+[Paper and citation](https://sarveshkapre.com/papers/colored-partitions-63/) · [Lean software DOI 10.5281/zenodo.25146727](https://doi.org/10.5281/zenodo.25146727) · [Download the proof ZIP](https://zenodo.org/records/25146727/files/colored-partitions-63-v1.0.0.zip?download=1)
+
 For an odd prime p, positive color parameter m and precision K ≥ 1, the congruence dₘ(pn) ≡ dₘ(n) modulo pᴷ holds for every positive n exactly when it holds through (p − 1)(K − 1). The test depends only on m modulo p to the power K − 1.
 
 Lean verifies the finite criterion and its application to the printed exponent. A separate written formula explains the numerical table in the original paper.

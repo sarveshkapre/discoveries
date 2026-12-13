@@ -2,6 +2,8 @@
 
 Sarvesh Kapre · v1.0.0 · December 2026
 
+[Paper and citation](https://sarveshkapre.com/papers/colored-partitions-61/) · [Lean software DOI 10.5281/zenodo.25146689](https://doi.org/10.5281/zenodo.25146689) · [Download the proof ZIP](https://zenodo.org/records/25146689/files/colored-partitions-61-v1.0.0.zip?download=1)
+
 Consider partitions into powers of two with 2m colors for unit parts and m colors for larger parts. At m = 15 the difference between the counts at 4n and n is divisible by 2 raised to 7 + ν₂(n) for every positive n. This refutes the proposed sharpness in Conjecture 6.1.
 
 The formal proof covers m = 15. The written proof extends the strict bound to every positive m congruent to 15 modulo 16 and treats the other parity classes.
