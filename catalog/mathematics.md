@@ -1,6 +1,6 @@
 # Mathematics
 
-93 public records. Each title opens the statement, evidence and review history.
+95 public records. Each title opens the statement, evidence and review history.
 
 ## Closed attempt
 
@@ -31,6 +31,8 @@
 ## Formal proof
 
 - [Alternating compression for overlapping windows](<records/shift-cut-alternating-compression.md>) · Lean-checked finite theorem · 2026-12-12
+- [Thirty quintics for the sixth positive greedy Bₕ term](<records/oeis-a369819-sixth.md>) · Lean-checked · 2026-12-12
+- [Every fixed term of the greedy Bₕ sequence](<records/greedy-bh-fixed-position.md>) · Lean-checked · 2026-12-12
 
 ## Formalization
 
@@ -85,7 +87,7 @@
 ## Proof submission
 
 - [Symmetry orders of binary Golay generators](<records/lts-mo-151567.md>) · Under review · 2026-12-04
-- [O’Bryant’s greedy Bₕ quartics](<records/lts-a369818.md>) · Under review · 2026-11-29
+- [O’Bryant’s greedy Bₕ quartics](<records/lts-a369818.md>) · Lean-checked · 2026-11-29
 - [Growing groups in systematic quasi-abelian codes](<records/crypto-0105.md>) · Under review · 2026-11-29
 - [Weak random erasure recovery for Reed–Muller codes](<records/crypto-0097.md>) · Under review · 2026-11-29
 - [Conflict-checkable codes beyond the half-Singleton bound](<records/crypto-0096.md>) · Under review · 2026-11-29
