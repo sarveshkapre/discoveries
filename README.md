@@ -117,7 +117,9 @@ The Crypto Conjura arguments below are public submissions. Each entry identifies
 
 ## Collaboration with Sunidhi Ashtekar
 
-The [joint manuscript index](collaborations/sunidhiashtekar/manuscripts/README.md) lists 39 coauthored papers and verification notes, with sources, prior work and editorial status for each.
+The [joint manuscript index](collaborations/sunidhiashtekar/manuscripts/README.md) lists 41 coauthored papers and verification notes, with sources, prior work and editorial status for each.
+
+Our two latest notes identify [the first two exceptions to a squared-totient bound](collaborations/sunidhiashtekar/manuscripts/squared-totients/README.md) and establish [a sharp threshold for large character degrees](collaborations/sunidhiashtekar/manuscripts/solvable-sylow/README.md).
 
 The [working research collection](collaborations/working-notes/README.md) includes Sunidhi’s partial proofs, computational searches, Boolean model audits and ten studies in machine learning and perception. Its [question index](collaborations/working-notes/QUESTIONS.md) links the evidence and unresolved steps for each problem.
 
