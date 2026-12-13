@@ -4,6 +4,7 @@ Dates follow the public contribution records. Pull-request opening and merge dat
 
 ## 2026-12-13
 
+- [Young’s polygon formula for odd primes and orders without small prime factors](<records/young-odd-polygon-faces.md>) · Computer-assisted proof
 - [Two failures with a placement on every board](<records/lozenge-attainable-stencils.md>) · Lean with 6 native checks
 - [The exact error one side before the odd-column cutoff](<records/lozenge-odd-cutoff-gap.md>) · Proof on paper
 - [Checking Mathar’s recurrence for A394578](<records/mathar-interpolation-recurrence.md>) · Lean-checked
