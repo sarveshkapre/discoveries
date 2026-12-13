@@ -130,6 +130,19 @@ Our [joint papers and verification notes](collaborations/README.md) include resu
 <table>
 <tr>
 <td width="50%" valign="top">
+<a href="solves/young-odd-polygon-faces/paper.pdf"><img src="solves/young-odd-polygon-faces/preview.png" alt="First page of Young’s polygon dissection for odd primes and orders with no small prime factors" width="480"></a>
+<p><strong><a href="solves/young-odd-polygon-faces/paper.pdf">Young’s polygon dissection for odd primes and orders with no small prime factors</a></strong><br>
+Preprint v1 · <a href="solves/young-odd-polygon-faces/README.md">Lean and verification</a></p>
+</td>
+<td width="50%" valign="top">
+<p><strong><a href="catalog/records/young-odd-polygon-faces.md">When three lines meet in a polygon</a></strong></p>
+<p>For N = 2n + 1 sides, Young’s proposed count nN(4n² − 3n + 5)/3 is an upper bound. The computer-assisted proof gives equality for every odd N from 3 to 255 and whenever all prime factors of N exceed 23. This includes every odd prime.</p>
+<p>Two programs agree on 120 signed matchings. A separate calculation checks 16,129 finite charts. Lean verifies counting and algebraic lemmas. The geometry and cyclotomic argument are written proofs. Larger odd composites with a prime factor at most 23 remain open here.</p>
+<p><a href="solves/young-odd-polygon-faces/citation.bib">BibTeX</a> · <a href="solves/young-odd-polygon-faces/replay.txt">Lean replay</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 <a href="solves/fixed-lozenge-differences/paper.pdf"><img src="solves/fixed-lozenge-differences/preview.png" alt="First page of The exact gap in odd columns of triangular lozenge counts" width="480"></a>
 <p><strong><a href="solves/fixed-lozenge-differences/paper.pdf">The exact gap in odd columns of triangular lozenge counts</a></strong><br>
 Preprint v1 · <a href="solves/fixed-lozenge-differences/README.md">Lean and verification</a></p>

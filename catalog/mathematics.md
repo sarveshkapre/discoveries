@@ -1,6 +1,6 @@
 # Mathematics
 
-115 public records. Each title opens the statement, evidence and review history.
+116 public records. Each title opens the statement, evidence and review history.
 
 ## Closed attempt
 
@@ -59,6 +59,7 @@
 
 ## Partial result
 
+- [Young’s polygon formula for odd primes and orders without small prime factors](<records/young-odd-polygon-faces.md>) · Computer-assisted proof · 2026-12-13
 - [A composite-base case of Conjecture 6.8](<records/uz-c68-six.md>) · Lean-checked · 2026-12-12
 - [A stronger lower bound for one-round cycle coloring](<records/cycle-cut-nested-bound.md>) · Lean-checked lower bound · 2026-12-12
 - [Three exponent orderings with at most 27 positive roots](<records/three-trinomial-cubes-three-strict-orders.md>) · Public argument and exact arithmetic replay · 2026-12-05
