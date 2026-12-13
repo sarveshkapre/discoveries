@@ -1,0 +1,179 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,hmargin=0.87in,vmargin=0.78in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={Single-cycle position maps of binary de Bruijn words at orders 25 to 32},pdfauthor={Sarvesh Kapre}}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\setlength{\emergencystretch}{1.5em}
+\setlength{\parindent}{1em}
+\linespread{0.97}
+\begin{document}
+\begin{center}
+{\LARGE\bfseries Single-cycle position maps of binary de Bruijn\\[3pt] words at orders 25 to 32\par}
+\vspace{7pt}
+Sarvesh Kapre \quad December 13, 2026
+\end{center}
+
+\noindent
+Read a binary word cyclically. Starting at any position, take the next $n$ bits
+as the address of the next position. Can one visit every address before
+returning to zero? Weninger, Miller and Parrish [1] report witnesses through
+order 24. This note gives eight more orders. Together the eight exception
+lists occupy $70\,247$ bytes. They reconstruct $1\,069\,547\,520$ bytes of
+packed words by a deterministic procedure.
+
+\section{An extra condition on a de Bruijn word}
+Put $N=2^n$ and identify positions with the residues modulo $N$, using
+representatives $0,\ldots,N-1$. For bits $w_i$, put
+\[
+   f(i)=\sum_{j=0}^{n-1}2^{n-1-j}w_{i+j}.
+\]
+A binary de Bruijn word of order $n$ has every $n$-bit window once. This
+makes $f$ a permutation. Requiring its cycle decomposition to have just
+one part is stronger. For instance the second example in [1], $00111010$,
+has
+\[
+ \bigl(f(0),\ldots,f(7)\bigr)=(1,3,7,6,5,2,4,0),\qquad
+ 0\to1\to3\to6\to4\to5\to2\to7\to0 .
+\]
+Rotating to $00011101$ preserves window uniqueness and makes $0$ a fixed
+point. The starting position is part of a witness.
+
+\begin{theorem}[Finite computation]
+For every $25\le n\le32$ there exists a single-cycle permutation $f$ of
+$\mathbb Z/2^n\mathbb Z$ such that $f(i+1)\in\{2f(i),2f(i)+1\}$ for all $i$.
+\end{theorem}
+\begin{proof}
+The \href{https://github.com/sarveshkapre/discoveries/tree/ee4fab56179b8a9608046deba53344b207512499/solves/debruijn-position-cycle}{companion files} specify the eight words by the
+decoder in Section~2. For each word the first positive return of zero under
+$f$ is the length in the second column, as verified by the test in Section~3.
+Consequently $f$ is one cycle. The defining sum gives
+$f(i+1)=2f(i)+w_{i+n}\pmod{2^n}$. The final three columns parameterize
+the decoder. All use seed $20261128$.
+\end{proof}
+\begin{center}
+\small
+\begin{tabular}{rrrrr}\hline
+$n$ & First return & Tree index & Exceptions & List size in bytes\\ \hline
+25 & 33,554,432 & 2 & 19 & 331\\
+26 & 67,108,864 & 0 & 12 & 212\\
+27 & 134,217,728 & 1 & 14 & 263\\
+28 & 268,435,456 & 0 & 20 & 381\\
+29 & 536,870,912 & 1 & 12 & 237\\
+30 & 1,073,741,824 & 0 & 20 & 407\\
+31 & 2,147,483,648 & 0 & 2,390 & 49,644\\
+32 & 4,294,967,296 & 0 & 875 & 18,772\\ \hline
+\end{tabular}
+\end{center}
+
+\newpage
+\section{Recovering the words}
+A word of order $n$ traces edges between $(n-1)$-bit vertices. Write
+$M=N/2$. An edge from $v$ appending the bit $b$ leads to
+$2v+b\bmod M$. On the first visit to $v$ the decoder makes a choice.
+On the next it uses the other bit. It predicts the first choice from a
+directed tree, so it need only store disagreements. A separate orbit
+check makes the validity of the result independent of any claim about
+the tree distribution or the search that found the word.
+
+\paragraph{Tree.}
+Use the C++17 engine \texttt{std::mt19937\_64} with the integer seed above.
+A draw means one call to the engine. The first draw modulo $M$ gives the
+root. The low bit of the second draw gives its preferred last bit. Mark
+the root. Visit the starting vertices $v=0,1,\ldots,M-1$ in that order.
+For each $v$ carry out two passes.
+\begin{enumerate}
+\item Starting at $x=v$, while $x$ is unmarked, draw a low bit $b$,
+replace the stored bit of $x$ by $b$ and set $x=2x+b\bmod M$.
+A return to an unmarked vertex overwrites the old bit.
+\item Restart at $v$, mark each still unmarked vertex and follow its
+stored edge until reaching a marked vertex. No further draws occur on
+this pass.
+\end{enumerate}
+The last departures in the first pass form a path to the earlier marked
+set. Indeed the last departure times strictly increase along it until it
+hits that set. For tree index $j$, generate $j+1$ trees and use the last,
+clearing the vertices between trees while continuing the same engine.
+
+\paragraph{Word.}
+Return to the final root. At step $i$, output the most significant bit of
+the current vertex $v$ as $w_i$. On a first departure from $v$ predict the
+complement of its stored bit. If $(i,v)$ is listed in
+\texttt{moves}$n$\texttt{.txt}, flip this prediction. Save the unused
+bit for the second departure. Then traverse the chosen edge. The lists
+are in increasing time order. The second coordinate detects loss of
+synchronization. Every line must apply and every listed departure must
+be a first departure. The decoder checks that all $M$ vertices were
+visited and that the final vertex is the root. It packs bits from left
+to right, high bit first in each byte.
+
+\paragraph{Order 32.}
+The root is $132\,921\,609$. The original search first constructed a tour
+with four cycles in the position permutation. Swapping two pairs of
+blocks of lengths $156$ and $1\,389$ brought the count to two and then
+one. The final list encodes the repaired word directly. Using the same
+word to extract the disagreements recovers all 875 lines. The reader
+needs neither the original tour nor the search files. The complete
+packed SHA-256 digest is
+\begin{center}
+\small\texttt{5deb2eef3ef9729f836fe42aa76df7d2e13d5847bc1362644931ec110687b335}.
+\end{center}
+
+\newpage
+\section{Verification by first returns}
+The following observation allows a parallel test with no array of seen
+windows. It works on a function even before we know it is a permutation.
+
+\begin{lemma}
+Let $f$ be a self-map of a set of $N$ points. Choose a set $B$ of $b$
+marked points containing $o$. For each $x\in B$, compute its first
+positive time $d(x)$ to reach $B$, and write $g(x)=f^{d(x)}(x)$. If
+any such time is missing the test fails. Then $f$ is one cycle exactly
+when
+\begin{enumerate}
+\item starting from $o$, the first positive return under $g$ takes $b$ steps,
+\item the $b$ segment lengths on this orbit sum to $N$.
+\end{enumerate}
+\end{lemma}
+\begin{proof}
+For one cycle the marked points split it into $b$ consecutive segments,
+which proves necessity. Conversely no segment interior contains $o$.
+No earlier endpoint equals $o$ by the first test. Thus $f^N(o)=o$ with
+no earlier positive return. If $f^i(o)=f^j(o)$ for $0\le i<j<N$, apply
+$f^{N-j}$ to obtain the impossible return at $N-j+i$. The first $N$
+points of the orbit are therefore distinct.
+\end{proof}
+
+Use $B=\{0,\ldots,65535\}$ for the orders in the table. The implementation
+stores an endpoint and a length per marked point. Each worker reports
+its evaluation count after at most $4096$ steps or on reaching $B$,
+whichever comes first. More than $N$ evaluations implies failure, since
+a single cycle would require exactly $N$. With $p$ workers even an input
+that never returns takes at most $N+4096p$ evaluations. At order 32 the
+main arrays use $512$ MiB for the word, four wraparound bytes and
+$768$ KiB for the endpoints and lengths. Counts and lengths use 64 bits.
+
+\paragraph{Checks.}
+The program \texttt{orbit.cpp} implements this test. A second program
+checks every window with a bitmap before checking the boundary paths.
+Both tests give the table. A serial check at order 32 also found every
+window once and returned to zero at step $2^{32}$. The self-tests cover all
+$50\,069$ self-maps on one through six labelled points at every boundary
+size and all binary words of orders three and four. Reproduction commands
+and digests accompany the code.
+
+Lean checks the sufficiency of the trace, the shift identity and the
+single-cycle conclusion, including the order-three example. The eight
+large traces rely on the external computations. The all-order existence
+and the counting asymptotic in [1] remain open in this work.
+
+\small
+\paragraph{Sources and authorship.}
+[1] N.~Weninger, T.~C.~Miller and B.~Parrish,
+\href{https://oeis.org/A395616}{OEIS A395616}, June 2026.
+See also \href{https://github.com/lefttosolve2/open-math-agents/pull/22653}{the Lean problem statement}
+by \texttt{esracummings31-blip}.
+Sarvesh Kapre directed the study. OpenAI Codex assisted with the construction,
+wrote the programs and formal proofs, and drafted the manuscript.
+\end{document}
