@@ -130,6 +130,32 @@ Our [joint papers and verification notes](collaborations/README.md) include resu
 <table>
 <tr>
 <td width="50%" valign="top">
+<a href="solves/fixed-lozenge-differences/paper.pdf"><img src="solves/fixed-lozenge-differences/preview.png" alt="First page of The exact gap in odd columns of triangular lozenge counts" width="480"></a>
+<p><strong><a href="solves/fixed-lozenge-differences/paper.pdf">The exact gap in odd columns of triangular lozenge counts</a></strong><br>
+Preprint v1 · <a href="solves/fixed-lozenge-differences/README.md">Lean and verification</a></p>
+</td>
+<td width="50%" valign="top">
+<p><strong><a href="catalog/records/lozenge-attainable-stencils.md">Why the first board matters</a></strong></p>
+<p>For k = 2r + 1 lozenges with r ≥ 1, the polynomial for large triangular boards overcounts the tilings at side r by exactly 2ʳ binom(r + 1, 2). At k = 15 every board in two failing finite differences admits a tiling.</p>
+<p>Lean checks two finite failures at 15 lozenges. Six counts use native_decide and rely on the compiler. Two integer calculations agree on both residues. The general gap formula has a written proof.</p>
+<p><a href="solves/fixed-lozenge-differences/citation.bib">BibTeX</a> · <a href="solves/fixed-lozenge-differences/replay.txt">Lean replay</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="solves/mathar-interpolation/paper.pdf"><img src="solves/mathar-interpolation/preview.png" alt="First page of Verifying Mathar’s recurrence for Kimberling’s interpolation sequence" width="480"></a>
+<p><strong><a href="solves/mathar-interpolation/paper.pdf">Verifying Mathar’s recurrence for Kimberling’s interpolation sequence</a></strong><br>
+Preprint v1 · <a href="solves/mathar-interpolation/README.md">Lean and verification</a></p>
+</td>
+<td width="50%" valign="top">
+<p><strong><a href="catalog/records/mathar-interpolation-recurrence.md">One false prediction and one true recurrence</a></strong></p>
+<p>Kimberling’s interpolation sequence has consecutive ratio tending to 4. Mathar’s four-term recurrence holds starting at index 3. The Lean proof verifies both results and the signed Catalan formula directly from the interpolation data.</p>
+<p>The three Lean theorems use the standard axioms. A separate barycentric calculation checks 151 terms in exact rational arithmetic and reproduces the 26 displayed OEIS terms.</p>
+<p><a href="solves/mathar-interpolation/citation.bib">BibTeX</a> · <a href="solves/mathar-interpolation/replay.txt">Lean replay</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 <a href="solves/cloitre-floor-recurrences/paper.pdf"><img src="solves/cloitre-floor-recurrences/preview.png" alt="First page of Periodic recurrences for Cloitre’s floor equation" width="480"></a>
 <p><strong><a href="solves/cloitre-floor-recurrences/paper.pdf">Periodic recurrences for Cloitre’s floor equation</a></strong><br>
 Preprint v1 · <a href="solves/cloitre-floor-recurrences/README.md">Lean proofs and verification</a></p>

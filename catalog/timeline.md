@@ -4,6 +4,11 @@ Dates follow the public contribution records. Pull-request opening and merge dat
 
 ## 2026-12-13
 
+- [Two failures with a placement on every board](<records/lozenge-attainable-stencils.md>) · Lean with 6 native checks
+- [The exact error one side before the odd-column cutoff](<records/lozenge-odd-cutoff-gap.md>) · Proof on paper
+- [Checking Mathar’s recurrence for A394578](<records/mathar-interpolation-recurrence.md>) · Lean-checked
+- [The signed Catalan correction to a geometric term](<records/mathar-interpolation-catalan.md>) · Lean-checked
+- [The consecutive ratio for A394578 tends to four](<records/mathar-interpolation-ratio.md>) · Lean-checked
 - [Periodic affine recurrences of every prescribed order from two onward](<records/oeis-a081097-recurrence.md>) · Lean-checked
 - [Exact deletion minima for a unique cycle on six-row grids](<records/six-row-unique-cycle.md>) · Lean-checked
 - [The golden-ratio limit for Hanna’s A251572](<records/composition-a251572.md>) · Lean-checked

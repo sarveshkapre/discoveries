@@ -1,5 +1,217 @@
 [
   {
+    "id": "lozenge-attainable-stencils",
+    "title": "Two failures with a placement on every board",
+    "problem": "Do the fixed-column identities hold if every sampled board has room for the specified number of lozenges?",
+    "result": "For 15 lozenges the order-30 backward difference at side 37 is 1 modulo 3. The order-31 difference at side 38 is 2 modulo 3. Both predictions are divisible by 3, even though every side from 7 to 38 supports a matching of size 15.",
+    "kind": "Counterexample",
+    "field": "Enumerative combinatorics",
+    "domain": "Mathematics",
+    "status": "Lean with 6 native checks",
+    "date": "2026-12-13",
+    "method": "Petros Hadjicostas proposed the identities. NOELOO6 gave an earlier example at k = 3 and proved eventual polynomiality. In a December 9 comment, ckpxgfnksd-max established the cutoff and its sharpness for odd columns. This paper counts the discrepancy and tests two differences in which every board admits a placement. Sarvesh Kapre directed the study. OpenAI Codex assisted with the argument, wrote the formal proofs and checking code, and drafted the manuscript.",
+    "links": [
+      {
+        "label": "Original question",
+        "url": "https://oeis.org/A273464"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/eb83e46b4e1d7c0435f4c13a8acae8a8b6c26230/solves/fixed-lozenge-differences/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/f005afd84eb8b4e39447fd577030202c03e744bb/solves/fixed-lozenge-differences"
+      },
+      {
+        "label": "Source paper",
+        "url": "https://arxiv.org/abs/1909.06336"
+      },
+      {
+        "label": "Earlier counterexamples and eventual polynomiality",
+        "url": "https://github.com/lefttosolve2/open-math-agents/pull/45443"
+      },
+      {
+        "label": "Prior method",
+        "url": "https://github.com/lefttosolve2/open-math-agents/issues/236518#issuecomment-7547552317"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "Six fixed counts use native_decide. Two integer calculations reproduce the residues."
+  },
+  {
+    "id": "lozenge-odd-cutoff-gap",
+    "title": "The exact error one side before the odd-column cutoff",
+    "problem": "By how much does the eventual polynomial for k = 2r + 1 lozenges overcount at side r?",
+    "result": "For r ≥ 1 the difference P₂ᵣ₊₁(r) − T(r, 2r + 1) equals 2ʳ binom(r + 1, 2). The first four discrepancies are 2, 12, 48 and 160.",
+    "kind": "Written theorem",
+    "field": "Enumerative combinatorics",
+    "domain": "Mathematics",
+    "status": "Proof on paper",
+    "date": "2026-12-13",
+    "method": "Petros Hadjicostas proposed the identities. NOELOO6 gave an earlier example at k = 3 and proved eventual polynomiality. In a December 9 comment, ckpxgfnksd-max established the cutoff and its sharpness for odd columns. This paper counts the discrepancy and tests two differences in which every board admits a placement. Sarvesh Kapre directed the study. OpenAI Codex assisted with the argument, wrote the formal proofs and checking code, and drafted the manuscript.",
+    "links": [
+      {
+        "label": "Original question",
+        "url": "https://oeis.org/A273464"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/eb83e46b4e1d7c0435f4c13a8acae8a8b6c26230/solves/fixed-lozenge-differences/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/f005afd84eb8b4e39447fd577030202c03e744bb/solves/fixed-lozenge-differences"
+      },
+      {
+        "label": "Source paper",
+        "url": "https://arxiv.org/abs/1909.06336"
+      },
+      {
+        "label": "Earlier counterexamples and eventual polynomiality",
+        "url": "https://github.com/lefttosolve2/open-math-agents/pull/45443"
+      },
+      {
+        "label": "Prior method",
+        "url": "https://github.com/lefttosolve2/open-math-agents/issues/236518#issuecomment-7547552317"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "The proof counts three paths from a degree-three center. The per-class weight is two. The general calculation is independent of the formalized finite examples."
+  },
+  {
+    "id": "mathar-interpolation-recurrence",
+    "title": "Checking Mathar’s recurrence for A394578",
+    "problem": "Does the relation among four terms hold despite the failed ratio conjecture?",
+    "result": "The recurrence n aₙ + 2(1 − 2n)aₙ₋₁ + 16(3 − n)aₙ₋₂ + 32(2n − 7)aₙ₋₃ = 0 holds for all n ≥ 3.",
+    "kind": "Replication",
+    "field": "Enumerative combinatorics",
+    "domain": "Mathematics",
+    "status": "Lean-checked",
+    "date": "2026-12-13",
+    "method": "Stephen Lamb gave the recurrence, the Catalan formula and the limit in October 2026. TruReTuring also reported a Lean candidate for the recurrence. agchua refuted the proposed ratio of one quarter. The contribution here is a separate formal verification of known results. Sarvesh Kapre directed the verification. OpenAI Codex assisted with the derivation and wrote the formal proof, the rational checker and the exposition.",
+    "links": [
+      {
+        "label": "Original question",
+        "url": "https://oeis.org/A394578"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/eb83e46b4e1d7c0435f4c13a8acae8a8b6c26230/solves/mathar-interpolation/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/f005afd84eb8b4e39447fd577030202c03e744bb/solves/mathar-interpolation"
+      },
+      {
+        "label": "Stephen Lamb’s paper",
+        "url": "https://doi.org/10.5281/zenodo.23282934"
+      },
+      {
+        "label": "Earlier Lean candidate",
+        "url": "https://github.com/the-omega-institute/trureturing/issues/24071#issuecomment-6516414455"
+      },
+      {
+        "label": "Earlier ratio refutation",
+        "url": "https://github.com/lefttosolve2/open-math-agents/pull/19668"
+      },
+      {
+        "label": "Credit & review",
+        "url": "https://github.com/lefttosolve2/open-math-agents/issues/113263"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "The proof derives the recurrence from the first-order relation for the interpolation correction."
+  },
+  {
+    "id": "mathar-interpolation-catalan",
+    "title": "The signed Catalan correction to a geometric term",
+    "problem": "What is the exact value of Kimberling’s moving interpolation?",
+    "result": "The sequence starts at a₀ = 0. For every n ≥ 0, aₙ₊₁ = 2·4ⁿ − (−1)ⁿ Cₙ, where Cₙ is the nth Catalan number.",
+    "kind": "Replication",
+    "field": "Enumerative combinatorics",
+    "domain": "Mathematics",
+    "status": "Lean-checked",
+    "date": "2026-12-13",
+    "method": "Stephen Lamb gave the recurrence, the Catalan formula and the limit in October 2026. TruReTuring also reported a Lean candidate for the recurrence. agchua refuted the proposed ratio of one quarter. The contribution here is a separate formal verification of known results. Sarvesh Kapre directed the verification. OpenAI Codex assisted with the derivation and wrote the formal proof, the rational checker and the exposition.",
+    "links": [
+      {
+        "label": "Original question",
+        "url": "https://oeis.org/A394578"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/eb83e46b4e1d7c0435f4c13a8acae8a8b6c26230/solves/mathar-interpolation/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/f005afd84eb8b4e39447fd577030202c03e744bb/solves/mathar-interpolation"
+      },
+      {
+        "label": "Stephen Lamb’s paper",
+        "url": "https://doi.org/10.5281/zenodo.23282934"
+      },
+      {
+        "label": "Earlier Lean candidate",
+        "url": "https://github.com/the-omega-institute/trureturing/issues/24071#issuecomment-6516414455"
+      },
+      {
+        "label": "Earlier ratio refutation",
+        "url": "https://github.com/lefttosolve2/open-math-agents/pull/19668"
+      },
+      {
+        "label": "Credit & review",
+        "url": "https://github.com/lefttosolve2/open-math-agents/issues/113263"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "The declaration term_succ_eq uses the actual interpolant. The closed form is known."
+  },
+  {
+    "id": "mathar-interpolation-ratio",
+    "title": "The consecutive ratio for A394578 tends to four",
+    "problem": "Does aₙ₊₁/aₙ tend to one quarter?",
+    "result": "The limit equals 4. For n ≥ 1 the absolute normalized interpolation correction is at most 1/(2n).",
+    "kind": "Replication",
+    "field": "Enumerative combinatorics",
+    "domain": "Mathematics",
+    "status": "Lean-checked",
+    "date": "2026-12-13",
+    "method": "Stephen Lamb gave the recurrence, the Catalan formula and the limit in October 2026. TruReTuring also reported a Lean candidate for the recurrence. agchua refuted the proposed ratio of one quarter. The contribution here is a separate formal verification of known results. Sarvesh Kapre directed the verification. OpenAI Codex assisted with the derivation and wrote the formal proof, the rational checker and the exposition.",
+    "links": [
+      {
+        "label": "Original question",
+        "url": "https://oeis.org/A394578"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/eb83e46b4e1d7c0435f4c13a8acae8a8b6c26230/solves/mathar-interpolation/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/f005afd84eb8b4e39447fd577030202c03e744bb/solves/mathar-interpolation"
+      },
+      {
+        "label": "Stephen Lamb’s paper",
+        "url": "https://doi.org/10.5281/zenodo.23282934"
+      },
+      {
+        "label": "Earlier Lean candidate",
+        "url": "https://github.com/the-omega-institute/trureturing/issues/24071#issuecomment-6516414455"
+      },
+      {
+        "label": "Earlier ratio refutation",
+        "url": "https://github.com/lefttosolve2/open-math-agents/pull/19668"
+      },
+      {
+        "label": "Credit & review",
+        "url": "https://github.com/lefttosolve2/open-math-agents/issues/113263"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "The real limit is proved in ratio_tendsto_four. Lamb and agchua had already identified the correct value."
+  },
+  {
     "id": "oeis-a081097-recurrence",
     "title": "Periodic affine recurrences of every prescribed order from two onward",
     "problem": "For each nonsquare integer m ≥ 2, do the positive solutions of Cloitre’s nested floor equation satisfy a recurrence of order m?",
