@@ -1,0 +1,69 @@
+{
+  "slug": "mathar-interpolation",
+  "title": "Verifying Mathar’s recurrence for Kimberling’s interpolation sequence",
+  "records": [
+    "mathar-interpolation-recurrence",
+    "mathar-interpolation-catalan",
+    "mathar-interpolation-ratio"
+  ],
+  "author": "Sarvesh Kapre",
+  "source": "https://github.com/sarveshkapre/discoveries/tree/f005afd84eb8b4e39447fd577030202c03e744bb/solves/mathar-interpolation",
+  "source_date": "2026-12-13",
+  "category": "Verification of prior results",
+  "verification": "The three Lean theorems use the standard axioms. A separate barycentric calculation checks 151 terms in exact rational arithmetic and reproduces the 26 displayed OEIS terms.",
+  "lean": "4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "targets": [
+    "InterpolationRecurrence"
+  ],
+  "public_files": {
+    "InterpolationRecurrence.lean": {
+      "path": "solves/mathar-interpolation/InterpolationRecurrence.lean",
+      "git_blob": "3115e6223ab7407d24e060ba04a9077afdf5d1c0"
+    },
+    "LICENSE": {
+      "path": "solves/mathar-interpolation/LICENSE",
+      "git_blob": "1cadab39e352e2ba42c5a550b2bcab6011e88e72"
+    },
+    "check.py": {
+      "path": "solves/mathar-interpolation/check.py",
+      "git_blob": "2998c93c185106f74f0dd9478e1010e6bd6faf85"
+    },
+    "lake-manifest.json": {
+      "path": "solves/mathar-interpolation/lake-manifest.json",
+      "git_blob": "3756cc474c88c4dafd1b9040f3af8dda5a7df0fe"
+    },
+    "lakefile.toml": {
+      "path": "solves/mathar-interpolation/lakefile.toml",
+      "git_blob": "f201ed85a106dcf8ba26e2c55cda9eea98cd63a0"
+    },
+    "lean-toolchain": {
+      "path": "solves/mathar-interpolation/lean-toolchain",
+      "git_blob": "a8afa7d1b02d96f0671eba854a8dc4b416beb473"
+    },
+    "paper.pdf": {
+      "path": "solves/mathar-interpolation/paper.pdf",
+      "git_blob": "3209f356a2e939adc02feb54c5c7c3ee77fd0d42"
+    },
+    "paper.tex": {
+      "path": "solves/mathar-interpolation/paper.tex",
+      "git_blob": "c8a8ceaa1cb0753b49f83d3d06e03939a42396a1"
+    },
+    "preview.png": {
+      "path": "solves/mathar-interpolation/preview.png",
+      "git_blob": "2639b2608419194382938bfe542efdbb6f2ed0a8"
+    },
+    "replay.txt": {
+      "path": "solves/mathar-interpolation/replay.txt",
+      "git_blob": "af187b7950ff873fe91496d02c7a10200e4e2a18"
+    }
+  },
+  "paper": {
+    "version": "v1",
+    "edition": "Author preprint, December 13, 2026",
+    "sha256": "a6b36bcd7c923c155f256c3df7cc5f9676cdc8ec0ea4644a01a045f943af78ad",
+    "url": "https://github.com/sarveshkapre/discoveries/blob/eb83e46b4e1d7c0435f4c13a8acae8a8b6c26230/solves/mathar-interpolation/paper.pdf"
+  },
+  "revision": "eb83e46b4e1d7c0435f4c13a8acae8a8b6c26230",
+  "site_pending": true
+}

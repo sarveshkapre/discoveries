@@ -1,0 +1,107 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,hmargin=0.87in,vmargin=0.78in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={The exact gap in odd columns of triangular lozenge counts},pdfauthor={Sarvesh Kapre}}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\setlength{\emergencystretch}{1.5em}
+\setlength{\parindent}{1em}
+\linespread{0.97}
+\begin{document}
+\begin{center}
+{\LARGE\bfseries The exact gap in odd columns of\\[2pt] triangular lozenge counts\par}
+\vspace{7pt}
+Sarvesh Kapre \quad December 13, 2026
+\end{center}
+\begin{abstract}
+Let $T(n,k)$ count tilings of a triangular board of side $n$ by $k$ lozenges and the remaining unit triangles. At the last exceptional side of an odd column $k=2r+1$, extrapolating the eventual polynomial overcounts by exactly $2^r\binom{r+1}{2}$. We count the connected configurations responsible for this error. At $k=15$ every board in two failing finite differences admits a tiling. A separate computation in Lean and two integer calculations check those failures modulo three.
+\end{abstract}
+
+\section{What fails at the first side}
+Write $D_m(n,k)=\sum_{s=0}^m(-1)^s\binom ms T(n-s,k)$ and $c_k=\prod_{j=0}^{k-1}(6j+3)$.
+In \href{https://oeis.org/A273464}{OEIS A273464}, Petros Hadjicostas proposed
+$D_{2k}=c_k$ and $D_{2k+1}=0$ starting as soon as all sampled side lengths are positive.
+Mathar's \href{https://arxiv.org/abs/1909.06336}{tiling model} makes the count zero if no placement exists.
+The \href{https://github.com/lefttosolve2/open-math-agents/pull/45443}{proof by NOELOO6} supplies counterexamples at $k=3$ and eventual polynomiality.
+In a \href{https://github.com/lefttosolve2/open-math-agents/issues/236518#issuecomment-7547552317}{December 9 argument},
+\texttt{ckpxgfnksd-max} gives the threshold $\lceil k/2\rceil$ and proves sharpness for odd $k$.
+We give a direct count of the discrepancy there.
+
+\begin{theorem}
+For $k\ge1$, let $P_k$ be the polynomial agreeing with $T(n,k)$ for large $n$.
+It agrees for $n\ge\lceil k/2\rceil$ and has degree $2k$. For $k=2r+1$, $r\ge1$, set $G_r=2^r\binom{r+1}{2}$. Then
+\[
+ P_k(r)-T(r,k)=G_r,\qquad
+ D_{2k}(r+2k,k)=c_k-G_r,\qquad D_{2k+1}(r+2k+1,k)=G_r .
+\]
+For $r\ge6$ all boards in both differences admit a placement of $k$ lozenges.
+\end{theorem}
+
+\section{The polynomial from collisions}
+The down triangles have coordinates $x,y\ge0$, $x+y\le n-2$. Each is adjacent to the up triangles at $(x,y),(x+1,y),(x,y+1)$. Thus a placement is a matching of $k$ incidence edges. Order the edges and choose their orientations, then apply inclusion--exclusion to the events that two labels have the same down endpoint or the same up endpoint. Divide by $k!$ at the end.
+
+Join labels for each imposed equality. In a connected component the displacements of the down endpoints are fixed by the orientations and the equalities. Inconsistent equations contribute zero. In a consistent component let
+\[
+ S=\max(x+y)-\min x-\min y
+\]
+over its relative down positions. After shifting both minima to zero, the number of translations is $\binom{n-S}{2}$ if $n\ge S$, and zero otherwise. The three allowed up neighbors require no additional restriction. Counts multiply across components because the selected constraints do.
+
+\newpage
+\section{The largest possible span}
+\begin{lemma}
+For a connected component of $m$ labels the span satisfies $S\le\lceil m/2\rceil$.
+\end{lemma}
+\begin{proof}
+Ignore repetitions in the incidence graph. Retain the $h$ up vertices of degree at least two. With just one down vertex the span is zero. Otherwise every down vertex has a retained neighbor and the retained centers are connected by shared down vertices. A connected set of $b$ nearest-neighbor points in the triangular lattice has span at most $b-1$. Indeed, each of the six unit steps can extend at most one of $-\min x,-\min y,\max(x+y)$, by at most one.
+
+If all retained centers have degree two, they give $h$ nearest-neighbor edges connecting the down points. Hence $S\le h\le m/2$. If a center has degree three then $2h+1\le m$. The centers have span at most $h-1$, and allowing the down neighbors at offsets $(0,0),(-1,0),(0,-1)$ adds at most two. Thus $S\le h+1\le\lceil m/2\rceil$.
+\end{proof}
+
+Replace the truncated translation counts by $(n-S)(n-S-1)/2$. The resulting polynomial agrees from $n=\lceil k/2\rceil$. The unconstrained term gives $3^k\binom n2^k/k!$, while every nonempty constraint set has at most $k-1$ components. Thus the leading coefficient is $3^k/(2^k k!)$ and the order-$2k$ difference is $c_k$.
+
+\section{Counting the missing configurations}
+When $k=2r+1$ and $n=r$, a discrepancy can only come from one component using all labels with $S=r+1$. Its polynomial translation count is one and its true count zero. The lemma forces $h=r$ with exactly one center of degree three and every other center of degree two. These use all $2r+1$ edges, so no edge is repeated. At least $r+2$ down vertices are needed for this span. Together with the $r$ centers this exhausts the vertex bound for a connected graph on $2r+1$ edges. The incidence graph is a tree.
+
+Place the unique degree-three center at the origin. Its three down neighbors are $(-1,0),(0,-1),(0,0)$. They attain the three respective extrema uniquely. Contract each degree-two center into the edge between its two neighbors and grow the tree from these starting points. Each of the $r-1$ steps must increase the span by one. It must therefore start at the unique current extremum in that direction.
+The allowable steps are
+\[
+\begin{array}{c|c|c}
+\text{starting point}&\text{extremum extended}&\text{step choices}\\ \hline
+ (-1,0)&-\min x&(-1,0),\,(-1,1)\\
+ (0,-1)&-\min y&(0,-1),\,(1,-1)\\
+ (0,0)&\max(x+y)&(1,0),\,(0,1).
+\end{array}
+\]
+In each row both choices maintain strict slack at the other two extrema. The new point uniquely takes over its extremum. The three paths therefore grow independently.
+
+\newpage
+Conversely every choice gives a tree. The left path uses successive centers with $x\le-1,y\ge0$ and strictly decreasing $x$. The lower path uses $x\ge0,y\le-1$ and strictly decreasing $y$. The last path uses $x,y\ge0$ with strictly increasing positive $x+y$. These regions are disjoint and exclude the origin. Consecutive down points determine the intervening center uniquely. The analogous disjoint regions for the down points exclude collisions between paths. The rooted tree recovers the three paths, so different growth orders add no multiplicity. The lengths form a weak composition of $r-1$ into three parts. This gives $2^{r-1}\binom{r+1}{2}$ translation classes.
+
+For each class, the selected collision constraints have to connect all labels. The graph of all available collisions is a triangle on the root edges with three paths attached. Its path edges are compulsory. There are $k-3=2r-2$ such edges. A connected spanning set of the triangle uses two edges in three ways or all three in one way. The signed inclusion--exclusion weight is therefore $3-1=2$. Every labeling gives the same weight, cancelling $k!$. Multiplying by the number of classes gives $G_r$.
+
+Only the earliest term differs from the polynomial in either stated difference. Its sign is positive at order $2k$ and negative at order $2k+1$, proving both formulas. Parallel lozenges give a matching of size $\binom n2$ by taking one fixed orientation at each down triangle. For $r\ge6$, $\binom r2\ge 2r+1$, which proves attainability. \hfill\qed
+
+\section{A separate finite check}
+At $r=7$ the discrepancy is $3{,}584$. For a check independent of the general formula, rotate the board by $120^\circ$. Nonfixed tilings occur in triples. A fixed 15-lozenge tiling consists of five mutually compatible three-edge orbits. In the sums modulo three the only surviving sides and their fixed counts are
+\[
+\begin{array}{r|rrrr}
+ n&7&8&10&11\\
+ \text{count}&1{,}326&15{,}271&421{,}352&1{,}482{,}656\\ \hline
+ n&34&35&37&38\\
+ \text{count}&420{,}273{,}319{,}904&567{,}161{,}428{,}462&1{,}006{,}285{,}011{,}686&1{,}324{,}313{,}756{,}186
+\end{array}
+\]
+For order 30 the weights at $37,34,10,7$ are $1,-1,-1,1$. For order 31 at $38,37,35,34,11,10,8,7$ they are $1,-1,-1,1,-1,1,1,-1$. The residues are $1$ and $2$, respectively. The predicted constant and zero are both divisible by three.
+
+The \href{https://github.com/sarveshkapre/discoveries/tree/f005afd84eb8b4e39447fd577030202c03e744bb/solves/fixed-lozenge-differences}{proof package} counts compatible sets by subtracting sets classified by their first conflicting pair. A second calculation counts matchings of the quotient graph, retaining edge multiplicity. Lean's \texttt{both\_stencils} covers the two finite failures and all sampled boards. Six counts use \texttt{native\_decide}, which trusts the Lean compiler. The general gap formula has the written proof above.
+
+\subsection*{Sources}
+{\small
+\noindent R.~J. Mathar, \href{https://arxiv.org/abs/1909.06336}{\emph{Lozenge tilings of the equilateral triangle}}, arXiv:1909.06336 (2019). P.~Hadjicostas, conjectures in \href{https://oeis.org/A273464}{A273464}, September 13, 2019.\par
+\noindent NOELOO6, \href{https://github.com/lefttosolve2/open-math-agents/pull/45443}{Left to Solve submission 45443} (2026).
+\texttt{ckpxgfnksd-max}, \href{https://github.com/lefttosolve2/open-math-agents/issues/236518#issuecomment-7547552317}{comment 7547552317 on issue 236518}, December 9, 2026.\par}
+
+\medskip
+\noindent\small Sarvesh Kapre directed the study. OpenAI Codex assisted with the argument, wrote the formal proofs and checking code, and drafted this manuscript. \href{https://creativecommons.org/licenses/by/4.0/}{CC BY 4.0}.
+\end{document}

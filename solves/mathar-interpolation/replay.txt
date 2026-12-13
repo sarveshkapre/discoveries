@@ -1,0 +1,11 @@
+Lean 4.33.1 with Mathlib at 0df444a360eaa60ab8c11dca51a86af692955474
+The source module compiled and passed kernel replay.
+
+'InterpolationRecurrence.mathar_recurrence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InterpolationRecurrence.term_succ_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InterpolationRecurrence.ratio_tendsto_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+replaying InterpolationRecurrence
+
+Independent barycentric calculation
+26 OEIS terms, 151 exact rational interpolations, 150 Catalan evaluations and 148 recurrence rows passed.

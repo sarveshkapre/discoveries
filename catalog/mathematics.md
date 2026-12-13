@@ -1,6 +1,6 @@
 # Mathematics
 
-110 public records. Each title opens the statement, evidence and review history.
+115 public records. Each title opens the statement, evidence and review history.
 
 ## Closed attempt
 
@@ -19,6 +19,7 @@
 
 ## Counterexample
 
+- [Two failures with a placement on every board](<records/lozenge-attainable-stencils.md>) · Lean with 6 native checks · 2026-12-13
 - [A Wolstenholme-prime obstruction to Conjecture 6.2](<records/uz-c62-wolstenholme.md>) · Lean-checked · 2026-12-12
 - [Sharpness in the colored binary partition dilation conjecture](<records/uz-c61-sharpness.md>) · Lean-checked · 2026-12-12
 - [Nonconfluence of forbidden-pattern deletion](<records/signed-patterns-noncanonical.md>) · Lean-checked · 2026-12-12
@@ -110,6 +111,9 @@
 
 ## Replication
 
+- [Checking Mathar’s recurrence for A394578](<records/mathar-interpolation-recurrence.md>) · Lean-checked · 2026-12-13
+- [The consecutive ratio for A394578 tends to four](<records/mathar-interpolation-ratio.md>) · Lean-checked · 2026-12-13
+- [The signed Catalan correction to a geometric term](<records/mathar-interpolation-catalan.md>) · Lean-checked · 2026-12-13
 - [Huber’s repeated subset-sum identity](<records/lts-a397551.md>) · Merged proof · 2026-11-29
 - [Formal replication of the 37-cell shell counterexample](<records/truncated-square-shell-replication.md>) · Separate Lean proof of the 37-cell witness and infinite-exterior connectivity. The exact minimum at 37 remains undetermined by the witness · 2026-11-28
 
@@ -155,4 +159,5 @@
 
 ## Written theorem
 
+- [The exact error one side before the odd-column cutoff](<records/lozenge-odd-cutoff-gap.md>) · Proof on paper · 2026-12-13
 - [Classification of maximizing three-sector step pairs](<records/three-sector-step-classification.md>) · Written proof · 2026-12-12
