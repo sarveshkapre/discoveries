@@ -48,7 +48,16 @@ def group(r):
     return {'Mathematics':0,'Complexity':2,'Cryptography':3,'Engineering':4}[r['domain']]
 
 
-def report(records, submissions, joint, papers, date):
+def software_dois(papers):
+    """Use the verified software records only. A cited paper may also have a Zenodo DOI."""
+    software = read('data/software-dois.json')
+    for slug, doi in software.items():
+        if slug not in papers or not re.fullmatch(r'10[.]5281/zenodo[.][0-9]+', doi):
+            raise ValueError('Check software deposit for '+slug)
+    return software
+
+
+def report(records, submissions, joint, papers, date, software):
     headings = ['Mathematics and counterexamples','Sequences and community Lean proofs',
                 'Circuit and computational complexity','Cryptography and information theory',
                 'Experiments and engineering']
@@ -91,7 +100,9 @@ small{font-size:.82rem}button{font:inherit;color:var(--link);background:none;bor
         source = ROOT / 'solves' / slug / 'source.json'
         if source.is_file() and read(source).get('site_pending'):
             url = f'{BASE}/tree/main/solves/{slug}/'
-        output.append(f'<li><a href="{url}">{e(title)}</a> · <a href="{BASE}/blob/main/solves/{slug}/paper.pdf">PDF</a></li>')
+        proof = (f' · <a href="https://doi.org/{software[slug]}">Lean archive</a>'
+                 if slug in software else '')
+        output.append(f'<li><a href="{url}">{e(title)}</a> · <a href="{BASE}/blob/main/solves/{slug}/paper.pdf">PDF</a>{proof}</li>')
     output.append('<li><a href="https://doi.org/10.5281/zenodo.22922">Advanced Security Guard with PIR Sensor for Commercial and Residential Use</a> · Coauthored journal article, 2014</li></ul>')
     output.append(f'<h2 id="joint">Joint manuscripts and verification notes</h2><p>Sunidhi Ashtekar and Sarvesh Kapre · {len(joint)} works listed separately. <a href="{BASE}/blob/main/{JOINT}/README.md">Prior work, proofs and editorial history</a></p><ul>')
     for r in joint:
@@ -116,7 +127,8 @@ def main():
         raise ValueError('Paper gallery differs from archived manuscripts')
     if f'{len(joint)} coauthored' not in md:
         raise ValueError('Update the joint manuscript count')
-    html=report(records,prs,joint,papers,stamp)
+    software = software_dois(papers)
+    html=report(records,prs,joint,papers,stamp,software)
     outputs={ROOT/'research-report.html':html}
     if args.site:
         site=args.site.resolve()
@@ -127,10 +139,18 @@ def main():
             if states(snapshot[project])!=states(prs[repo]):
                 raise ValueError('Reconcile public PR snapshot for '+repo+' before release')
         snapshot['checked']=stamp
-        if set(papers)!={p['slug'] for p in read(site/'content/papers.json')}:
+        editions = read(site/'content/papers.json')
+        if set(papers)!={p['slug'] for p in editions}:
             raise ValueError('Reconcile site publication list')
-        for paper in read(site/'content/papers.json'):
+        for paper in editions:
             slug=paper['slug']
+            doi = software.get(slug)
+            if paper.get('softwareDoi') and paper['softwareDoi'] != doi:
+                raise ValueError('Reconcile the software DOI for '+slug)
+            if doi:
+                if doi == paper.get('doi') or doi in (paper.get('journal') or {}).get('url',''):
+                    raise ValueError('Check the separate paper citation for '+slug)
+                paper['softwareDoi'] = doi
             current=paper['editions'][0]
             pdf=(ROOT/f'solves/{slug}/paper.pdf').read_bytes()
             if sha256(pdf).hexdigest()!=current['sha256']:
@@ -142,6 +162,7 @@ def main():
                     raise ValueError('Check pinned archive edition for '+slug)
             elif (site/f'public/papers/{slug}/{slug}.pdf').read_bytes()!=pdf:
                 raise ValueError('Check paper edition for '+slug)
+        outputs[site/'content/papers.json'] = encode(editions)
         old=read(site/'content/contribution-catalog.json')
         existing={r['id']:r for r in old}
         canonical={r['id']:r for r in records}
