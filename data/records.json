@@ -1,5 +1,49 @@
 [
   {
+    "id": "powerful-abundance-law",
+    "title": "A narrower interval for the proportion of abundant powerful numbers",
+    "problem": "Among numbers in which every prime occurs at least twice if it occurs at all, how often do the proper divisors sum to more than the number?",
+    "result": "The limiting proportion d satisfies 0.50727257 < d < 0.50728145. The forward interval is about 1/100 as wide as the one reported in JohannesDav’s PR 161300. A second implementation yields a strictly nested interval.",
+    "kind": "Quantitative refinement",
+    "field": "Number theory",
+    "domain": "Mathematics",
+    "status": "Computer-assisted proof",
+    "date": "2026-12-13",
+    "method": "Amiram Eldar posed the density question. SudharsanAnimations formalized the statement. JohannesDav’s earlier submission reports an interval within the conjectured range. The interval here has about one hundredth of that width. Existence also follows from classical distribution criteria. Priority of the tighter bound is unverified. Sarvesh Kapre directed the study. OpenAI Codex developed the arguments and computations, wrote the Lean proofs and drafted the manuscript.",
+    "links": [
+      {
+        "label": "Original question",
+        "url": "https://oeis.org/A363170"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/007df8cfa42186a40976c2dd459e912ade8cb919/solves/abundant-powerful-density/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/467ff19a227145f620efb0b513e1ae558952ff79/solves/abundant-powerful-density"
+      },
+      {
+        "label": "Earlier proof submission",
+        "url": "https://github.com/lefttosolve2/open-math-agents/pull/161300"
+      },
+      {
+        "label": "Formal statement",
+        "url": "https://github.com/lefttosolve2/open-math-agents/pull/78477"
+      },
+      {
+        "label": "Golomb’s parametrization",
+        "url": "https://doi.org/10.1080/00029890.1970.11992598"
+      },
+      {
+        "label": "Distribution criteria",
+        "url": "https://arxiv.org/abs/2002.07475"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "Lean verifies the parametrization, counts, limiting squarefree weights and an antichain bound. The limiting law and tail estimates use written proofs. Two programs check the arithmetic."
+  },
+  {
     "id": "young-odd-polygon-faces",
     "title": "Young’s polygon formula for odd primes and orders without small prime factors",
     "problem": "How many regions arise when each vertex of a regular odd polygon is joined to every nonincident side midpoint?",

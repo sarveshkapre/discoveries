@@ -130,6 +130,19 @@ Our [joint papers and verification notes](collaborations/README.md) include resu
 <table>
 <tr>
 <td width="50%" valign="top">
+<a href="solves/abundant-powerful-density/paper.pdf"><img src="solves/abundant-powerful-density/preview.png" alt="First page of A narrow interval for the density of abundant powerful numbers" width="480"></a>
+<p><strong><a href="solves/abundant-powerful-density/paper.pdf">A narrow interval for the density of abundant powerful numbers</a></strong><br>
+Preprint v1 · <a href="solves/abundant-powerful-density/README.md">Lean and verification</a></p>
+</td>
+<td width="50%" valign="top">
+<p><strong><a href="catalog/records/powerful-abundance-law.md">How often a powerful number is abundant</a></strong></p>
+<p>Among the integers in which every prime factor occurs at least twice, the proportion whose proper divisors sum to more than the number itself tends to a limit d. Two integer calculations place d strictly between 0.50727257 and 0.50728145.</p>
+<p>At each prime a bound on all remaining contributions lets the calculation discard states far from the threshold. The two implementations use different series and rounding rules. The written proof handles the probability law and tail estimates. Lean checks the counting argument and an antichain lemma.</p>
+<p><a href="solves/abundant-powerful-density/citation.bib">BibTeX</a> · <a href="solves/abundant-powerful-density/replay.txt">Lean replay</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 <a href="solves/young-odd-polygon-faces/paper.pdf"><img src="solves/young-odd-polygon-faces/preview.png" alt="First page of Young’s polygon dissection for odd primes and orders with no small prime factors" width="480"></a>
 <p><strong><a href="solves/young-odd-polygon-faces/paper.pdf">Young’s polygon dissection for odd primes and orders with no small prime factors</a></strong><br>
 Preprint v1 · <a href="solves/young-odd-polygon-faces/README.md">Lean and verification</a></p>
