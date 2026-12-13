@@ -1,5 +1,109 @@
 [
   {
+    "id": "cycle-cut-nested-bound",
+    "title": "A stronger lower bound for one-round cycle coloring",
+    "problem": "How large can the expected fraction of bichromatic edges be when each vertex of an oriented cycle uses the same rule on three neighboring independent uniform seeds?",
+    "domain": "Mathematics",
+    "field": "Extremal combinatorics",
+    "result": "A 24-bit rule cuts more than 0.75882437858541 of the edges in expectation, about 0.00000225538 above the construction of Flin et al. The unrestricted optimum 2λ₃ remains open.",
+    "kind": "Partial result",
+    "status": "Lean-checked lower bound",
+    "date": "2026-12-12",
+    "method": "Thirteen nested layers extend the recursive cutoff of Flin, Raevskaya, Stimpert, Suomela and Yang. Opposite tie conventions allow exact integer counts. Sarvesh Kapre directed the research. OpenAI Codex developed the arguments, wrote the Lean proofs and drafted the preprint.",
+    "links": [
+      {
+        "label": "Preprint v1",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/4a9357897dd69d2e9802489aa3e67d0f0a279989/solves/nested-cycle-cuts/paper.pdf"
+      },
+      {
+        "label": "Lean proof package",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/4a9357897dd69d2e9802489aa3e67d0f0a279989/solves/nested-cycle-cuts"
+      },
+      {
+        "label": "Majer and Novaga, equations (1)–(2)",
+        "url": "https://arxiv.org/abs/2604.14671v2"
+      },
+      {
+        "label": "Flin et al., 2-Coloring Cycles in One Round",
+        "url": "https://arxiv.org/abs/2603.04235v2"
+      },
+      {
+        "label": "Earlier construction and formal comparison",
+        "url": "https://github.com/suomela/2-coloring-1-round/tree/aa04b54db9a48d7a5084e263c147607af7744498/Distributed2Coloring/UpperBound/Recursive3Param"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "NestedCut.real_probability and NestedCut.compare_to_published compare the rule with 1 − 94835/393216. The formal model uses Borel rules and iterated integrals. Preprint v1 has no external review or claim of historical priority."
+  },
+  {
+    "id": "cycle-cut-nested-optimum",
+    "title": "The exact supremum for nested cycle cutoffs",
+    "problem": "Among the finite centered substitutions in Section 3 of the preprint, how large can the cut probability be?",
+    "domain": "Mathematics",
+    "field": "Extremal combinatorics",
+    "result": "The supremum is (37 − 9ρ²)/48, where ρ is the positive root of 3ρ³ + 3ρ² + 3ρ = 1. A 24-bit rule falls short by less than 3.6 × 10⁻¹⁶. The upper bound applies only to this family.",
+    "kind": "Research result",
+    "status": "Lean-checked family optimum",
+    "date": "2026-12-12",
+    "method": "A polynomial identity bounds each layer. Integer scaling and a limit give the reverse inequality for the supremum. Sarvesh Kapre directed the research. OpenAI Codex developed the arguments, wrote the Lean proofs and drafted the preprint.",
+    "links": [
+      {
+        "label": "Preprint v1",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/4a9357897dd69d2e9802489aa3e67d0f0a279989/solves/nested-cycle-cuts/paper.pdf"
+      },
+      {
+        "label": "Lean proof package",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/4a9357897dd69d2e9802489aa3e67d0f0a279989/solves/nested-cycle-cuts"
+      },
+      {
+        "label": "Majer and Novaga, equations (1)–(2)",
+        "url": "https://arxiv.org/abs/2604.14671v2"
+      },
+      {
+        "label": "Flin et al., 2-Coloring Cycles in One Round",
+        "url": "https://arxiv.org/abs/2603.04235v2"
+      },
+      {
+        "label": "Earlier construction and formal comparison",
+        "url": "https://github.com/suomela/2-coloring-1-round/tree/aa04b54db9a48d7a5084e263c147607af7744498/Distributed2Coloring/UpperBound/Recursive3Param"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "NestedCut.algebraic_bound and NestedCut.bits24_gap concern the same preprint as the lower bound on 2λ₃. Preprint v1 has no external review or claim of historical priority."
+  },
+  {
+    "id": "shift-cut-alternating-compression",
+    "title": "Alternating compression for overlapping windows",
+    "problem": "Can an arbitrary binary rule on words be made monotone in alternating directions without losing accepted words or directed cut score?",
+    "domain": "Mathematics",
+    "field": "Extremal combinatorics",
+    "result": "For every positive finite alphabet size and every window length, compression preserves the number of accepted words and never decreases the one-to-zero shift count. All words, including repeats, are allowed.",
+    "kind": "Formal proof",
+    "status": "Lean-checked finite theorem",
+    "date": "2026-12-12",
+    "method": "Compress opposite sections of the two windows together. The one-coordinate offset leaves both windows with the same rule. Flin et al. used monotonicity to restrict their search. Sarvesh Kapre directed the research. OpenAI Codex developed the arguments, wrote the Lean proofs and drafted the preprint.",
+    "links": [
+      {
+        "label": "Preprint v1",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/4a9357897dd69d2e9802489aa3e67d0f0a279989/solves/nested-cycle-cuts/paper.pdf"
+      },
+      {
+        "label": "Lean proof package",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/4a9357897dd69d2e9802489aa3e67d0f0a279989/solves/nested-cycle-cuts"
+      },
+      {
+        "label": "Majer and Novaga, equations (1)–(2)",
+        "url": "https://arxiv.org/abs/2604.14671v2"
+      },
+      {
+        "label": "Flin et al., 2-Coloring Cycles in One Round",
+        "url": "https://arxiv.org/abs/2603.04235v2"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "Shift.alternating_compression gives no reduction from all compressed rules to the nested family. Preprint v1 has no external review or claim of historical priority."
+  },
+  {
     "id": "oeis-a081088-growth",
     "title": "The greedy digit stream of A081088",
     "problem": "What determines the reversed digits and their logarithmic growth ratio?",

@@ -1,0 +1,175 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amsthm,amssymb,graphicx}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={Nested cutoffs for one-round cycle coloring},pdfauthor={Sarvesh Kapre}}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newcommand{\Prb}{\mathop{\rm Pr}}
+\newcommand{\R}{\mathbb R}
+\newcommand{\N}{\mathbb N}
+\newcommand{\cut}{\operatorname{cut}}
+\newcommand{\Qset}{\mathcal Q}
+\newcommand{\Snest}{S_{\mathrm{nest}}}
+\setlength{\parindent}{1.2em}
+\setlength{\parskip}{2.5pt}
+\setlength{\abovedisplayskip}{7pt}
+\setlength{\belowdisplayskip}{7pt}
+\raggedbottom
+\begin{document}
+\begin{center}
+{\LARGE\bfseries Nested cutoffs for one-round cycle coloring\par}
+\medskip
+{\large \href{https://orcid.org/0009-0002-9326-9895}{Sarvesh Kapre}}\par
+{\small Preprint v1 \enspace $\cdot$ \enspace Partial result \enspace $\cdot$ \enspace 12 December 2026}
+\end{center}
+\begin{abstract}
+On an oriented cycle each vertex colors itself from its own random letter and those of its two neighbors. We extend the recursive cutoff of Flin, Raevskaya, Stimpert, Suomela and Yang to an arbitrary finite sequence of centered substitutions. A rule using 24 independent random bits per vertex cuts a fraction greater than $0.75882437858541$ of the edges in expectation. We determine the supremum of this family and prove that this finite rule is within $3.6\cdot10^{-16}$ of it. We also prove an alternating compression theorem for arbitrary finite windows. The optimum over all one-round rules remains open.
+\end{abstract}
+
+\section{The problem and the bound}
+Let $W,X,Y,Z$ be independent letters with the same law and let $f$ be a measurable binary rule on triples. Define
+\[
+ D(f)=\Prb\{f(W,X,Y)=1,\ f(X,Y,Z)=0\},\qquad
+ C(f)=\Prb\{f(W,X,Y)\ne f(X,Y,Z)\}.
+\]
+The two outputs have the same marginal, so $C(f)=2D(f)$. These four letters describe any edge of an oriented cycle of length at least four. With uniform real letters in $[0,1]$, write $\lambda_3=\sup_f D(f)$ as in \cite[eqs.~(1)--(2)]{mn}. Borel rules suffice since changing either window on a null set leaves both probabilities unchanged.
+
+Flin et al.\ \cite{flin} give $0.75882<2\lambda_3\le0.76121$. Their formal construction \cite{code} has cut rate $1-94835/393216=0.7588221232096\ldots$ We improve the lower bound by extending the construction and optimizing the resulting family.
+
+\begin{theorem}\label{th:main}
+Let $\rho$ be the unique positive root of $3\rho^3+3\rho^2+3\rho=1$. Over the finite nested rules of Section~\ref{sec:rule}, with uniform letters, the supremum of $C$ is
+\[
+ \Snest=\frac{37-9\rho^2}{48}=0.7588243785854181429\ldots\ \le 2\lambda_3.
+\]
+The explicit rule of Section~\ref{sec:bits} has $0<\Snest-C(f)<3.6\cdot10^{-16}$.
+\end{theorem}
+The sharp upper bound here concerns the nested family. The compression result below applies to arbitrary rules, but it gives no reduction from all compressed rules to the nested family.
+
+\newpage
+\section{Alternating compression}
+Flin et al.\ \cite[Section 4]{flin} use monotonicity as a search restriction. The following result justifies this choice for the full uniform model. In particular, the words may have repeated letters.
+\begin{theorem}\label{th:compress}
+Let $A$ be a set of length-$k$ words over an ordered alphabet of $q\ge1$ letters. There is a set $B$ of the same size with at least as many one-to-zero shifts, such that membership is preserved by decreasing an even-indexed letter or increasing an odd-indexed letter. Indexing starts at zero.
+\end{theorem}
+\begin{proof}
+On words of length $k+1$ take two events, membership in $A$ of the first and last $k$ letters, respectively. For each coordinate in order, fix the other letters. Move the first event to an initial segment on the line and the second to a final segment, reversing directions on odd coordinates. If the two line sizes are $p,s$, the number in the first event alone becomes $\min(p,q-s)$, the largest possible value.
+
+Intrinsic position $j$ is processed at time $j$ in the first event and at time $j+1$ in the second. The opposite directions cancel the parity change. An unused coordinate leaves its event unchanged. Thus both windows end with the same set $B$. Later operations preserve earlier orders since nested sections compress to nested segments.
+\end{proof}
+
+\section{The nested family}\label{sec:rule}
+Write $\Qset_q=\{0,\ldots,q-1\}$ and $q=2l+m$, where $l,m\ge0$. Split the alphabet in order into $L,M,H$ of sizes $l,m,l$. Put $t=l+m$. Given a rule $g$ on $m$ letters, the extension $f$ accepts $(x,y,z)$ according to the following conditions.
+\begin{center}
+\begin{tabular}{cl}
+\hline
+Center & Condition for output one\\ \hline
+$y\in L$ & $x,z<t$ and either $x\le y$ or $z<y$\\
+$y\in M$ & $x,z<t$ and either $x\in L$, $z\in L$, or $g(x-l,y-l,z-l)=1$\\
+$y\in H$ & $x<t$ or $z<t$\\ \hline
+\end{tabular}
+\end{center}
+Use $g$ only on $M^3$. Start at the empty alphabet and extend finitely many times, keeping a positive final size. The unequal tie conventions in the first row are deliberate.
+\begin{center}
+\includegraphics[width=.85\linewidth]{slices.pdf}\\[-2pt]
+\small Dark cells give one, light cells zero and gold repeats the rule. The first slice shows a representative low center. Boundaries are schematic.
+\end{center}
+
+\newpage
+\section{Exact counting}
+For a $q$-letter rule set $T(f)=q^4 C(f)$, the integer count of cut shifts. Let $A(x,y)$ count letters $z$ for which $f(x,y,z)=1$ and let $B(x,y)$ count letters $w$ for which $f(w,x,y)=1$. Conditioning on the shared letters gives
+\[
+ T(f)=\sum_{x,y\in\Qset_q} P_q(A(x,y),B(x,y)),\qquad
+ P_q(u,v)=q(u+v)-2uv .
+\]
+For the empty rule put $T=0$. The following identity reduces each extension to a constant number of operations on integers.
+
+\begin{lemma}\label{lem:count}
+For the extension in Section~\ref{sec:rule} one has
+\begin{align*}
+ 3T(f)&=3T(g)+G(l,m)-2lm,\\
+ G(l,m)&=\tfrac14\big(9q^4+mq^3-3m^2q^2+3m^3q-10m^4\big),
+ \qquad q=2l+m.
+\end{align*}
+\end{lemma}
+\begin{proof}
+If both shared letters are high, both counts are $t$. If exactly one is high, the counts are $0,q$ in some order. These cases give $2tl^3+2tlq^2$ in total.
+
+If both shared letters lie in $M$, the two counts are $l+u,l+v$ for the corresponding counts of $g$. The identity
+\[
+ P_q(l+u,l+v)=2lt+P_m(u,v)
+\]
+gives $2ltm^2+T(g)$ from the middle square. In particular no information about the shape or bias of the inner rule is needed.
+
+It remains to consider $x,y<t$ with $h=\min(x,y)<l$. For $x=h\le y$ the counts are $(t,h+1)$ and there are $t-h$ pairs. For $y=h<x$ they are $(h,t)$ and there are $t-h-1$ pairs. Their total is
+\begin{align*}
+ &\sum_{h=0}^{l-1}\big[(t-h)P_q(t,h+1)+(t-h-1)P_q(h,t)\big]\\
+ &\hspace{1.5em}=tq(t^2-m^2)-m\left(tl^2-\frac{2l(l^2-1)}{3}\right).
+\end{align*}
+Indeed, the summand is $(2t-2h-1)tq-m\big(2h(t-h-1)+t\big)$. Summing the constant, linear and quadratic terms gives the displayed value. Adding the four regions and substituting $t=l+m$ proves the formula.
+\end{proof}
+
+The degree-four term is homogeneous under scaling of the alphabet. The finite penalty $2lm$ has degree two. This difference is the reason a finite rule can approximate the sharp bound so closely.
+
+\newpage
+\section{The exact supremum}
+Write $U=(37-9\rho^2)/48$. The cubic in Theorem~\ref{th:main} is strictly increasing on the nonnegative axis and changes sign between zero and one after subtraction of one. Thus $0<\rho<1$. For real $a,b\ge0$ put $Q=2a+b$. Expanding and using the cubic gives the identity
+\begin{align}
+ 16\big[3U(Q^4-b^4)-G(a,b)\big]
+ &=2a(b-\rho Q)^2\big[2a(3+9\rho^2)+12\rho Q\big].\label{eq:gap}
+\end{align}
+The right side is nonnegative. Lemma~\ref{lem:count} now gives
+\[
+ 3T(f)\le 3T(g)+3U(q^4-m^4).
+\]
+Summing down the layers proves $\Snest\le U$.
+
+\subsection*{The reverse bound}
+Multiplying every width in a rule by an integer $n\ge1$ multiplies its alphabet size by $n$ and its cut count by at least $n^4$. This follows by induction from Lemma~\ref{lem:count}, since the subtracted term scales by $n^2$.
+
+Take integers $a\ge0$, $b\ge1$. Start with any nested rule of rate $c$ on $s>0$ letters. Scale its widths by $b$ and prepend a new outer width $sa$. The resulting alphabet has size $sQ$. Its count, divided by $s^4$, gives
+\[
+ 3\Snest Q^4\ \ge\ 3b^4 c+G(a,b)-2ab/s^2
+             \ \ge\ 3b^4 c+G(a,b)-2ab .
+\]
+Taking the supremum over starting rules yields
+\[
+ G(a,b)-2ab\le3\Snest(Q^4-b^4).
+\]
+For real $a\ge0$, $b>0$, apply this inequality to $\lceil na\rceil,\lceil nb\rceil$, divide by $n^4$ and let $n$ tend to infinity. The penalty vanishes, giving $G(a,b)\le 3\Snest(Q^4-b^4)$. Set $a=(1-\rho)/2$ and $b=\rho$. Now $Q=1$, so \eqref{eq:gap} gives equality with $3U(1-\rho^4)$ on the left. Since $1-\rho^4>0$, it follows that $U\le\Snest$.
+
+\subsection*{Transfer to continuous seeds}
+For independent real seeds in $[0,1)$ apply $x\mapsto\lfloor qx\rfloor$ before the rule. The $q$ bins have equal measure and the four binned letters are independent. The endpoint $1$ is immaterial. Thus every finite rate is attained in the continuous model, and taking the supremum gives $\Snest\le2\lambda_3$. This completes the algebraic part of Theorem~\ref{th:main}.
+
+\newpage
+\section{A rule with 24 random bits per vertex}\label{sec:bits}
+Use the following outer widths, listed from the outside inward,
+\[
+\begin{gathered}
+6265648,\ 1585689,\ 401300,\ 101560,\ 25702,\ 6505,\ 1646,\\
+417,\ 105,\ 27,\ 7,\ 1,\ 1 .
+\end{gathered}
+\]
+Their doubled sum is $2^{24}$. At each stage the remaining middle size is the current alphabet size minus twice the current width. The choices approximate the ratio $m/q=\rho$. The integer recurrence gives $T=60120261186351127714530146680$, so
+\[
+ C(f)=\frac{T}{2^{96}}=\frac{7515032648293890964316268335}{9903520314283042199192993792}.
+\]
+This exceeds $1-94835/393216$ by about $2.25538\cdot10^{-6}$. Substitution of the rational endpoints $0.25307658654159946227$ and $0.25307658654159946228$ into the cubic brackets its root. Consequently
+\[
+ 0.7588243785854181429 < \Snest < 0.7588243785854181430.
+\]
+Comparison with the fraction above gives the error claimed in Theorem~\ref{th:main}.
+
+\subsection*{Verification and attribution}
+The Lean 4.33.1 sources check the finite compression theorem, the count of literal four-letter shifts, the conversion to iterated real integrals, the exact nested supremum and the numerical comparisons. The quantity \texttt{NestedCut.lambda3} uses Borel rules on real triples and iterated integrals over the unit interval. The equivalence with the measurable-set formulation in \cite{mn} follows by Borel representatives and Fubini's theorem.
+
+The construction builds on the recursive cutoff of \cite{code}. Its centered split has $t=5/8$ and the inner cutoff is at $17/32$. Here the number and widths of the layers vary, and ties have an explicit finite convention. Sarvesh Kapre directed the research project. OpenAI Codex developed the arguments, wrote the formal proofs and drafted the manuscript. No external review or claim of historical priority is implied.
+
+\begin{thebibliography}{3}
+\small
+\bibitem{flin} M. Flin, A. Raevskaya, R. Stimpert, J. Suomela and Q. Yang.
+\emph{2-Coloring Cycles in One Round}. \href{https://arxiv.org/abs/2603.04235v2}{arXiv:2603.04235v2}, 2026.
+\bibitem{code} J. Suomela and contributors. \emph{2-Coloring Cycles in One Round, formalization in Lean 4}. Revision \texttt{aa04b54d}. \href{https://github.com/suomela/2-coloring-1-round/blob/aa04b54db9a48d7a5084e263c147607af7744498/Distributed2Coloring/UpperBound/Recursive3Param.lean}{Cutoff definition} and \href{https://github.com/suomela/2-coloring-1-round/blob/aa04b54db9a48d7a5084e263c147607af7744498/Distributed2Coloring/UpperBound/Recursive3Param/Final.lean}{exact probability}.
+\bibitem{mn} P. Majer and M. Novaga. \emph{On the independence number of de Bruijn graphs}. \href{https://arxiv.org/abs/2604.14671v2}{arXiv:2604.14671v2}, 2026.
+\end{thebibliography}
+\end{document}

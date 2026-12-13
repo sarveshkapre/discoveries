@@ -86,7 +86,11 @@ small{font-size:.82rem}button{font:inherit;color:var(--link);background:none;bor
         output.append('</ul></section>')
     output.append('<h2 id="papers">Papers and research notes</h2><ul>')
     for slug,title in papers.items():
-        output.append(f'<li><a href="https://sarveshkapre.com/papers/{slug}/">{e(title)}</a> · <a href="{BASE}/blob/main/solves/{slug}/paper.pdf">PDF</a></li>')
+        url = f'https://sarveshkapre.com/papers/{slug}/'
+        source = ROOT / 'solves' / slug / 'source.json'
+        if source.is_file() and read(source).get('site_pending'):
+            url = f'{BASE}/tree/main/solves/{slug}/'
+        output.append(f'<li><a href="{url}">{e(title)}</a> · <a href="{BASE}/blob/main/solves/{slug}/paper.pdf">PDF</a></li>')
     output.append('<li><a href="https://doi.org/10.5281/zenodo.22922">Advanced Security Guard with PIR Sensor for Commercial and Residential Use</a> · Coauthored journal article, 2014</li></ul>')
     output.append(f'<h2 id="joint">Joint manuscripts and verification notes</h2><p>Sunidhi Ashtekar and Sarvesh Kapre · {len(joint)} works listed separately. <a href="{BASE}/blob/main/{JOINT}/README.md">Prior work, proofs and editorial history</a></p><ul>')
     for r in joint:
