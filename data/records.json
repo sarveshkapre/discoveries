@@ -1,5 +1,365 @@
 [
   {
+    "id": "three-sector-even-steps",
+    "title": "The prescribed extremal steps for even three-sector diameter",
+    "problem": "Do the steps in Dalfó, Fiol and Reyes’s Conjecture 2.3 attain maximum order at every positive even sector diameter?",
+    "result": "For k = 4s with s ≥ 1, order 18s² + 11s + 1 is attained by steps 1 and 18s² + 5s − 1. For k = 4s + 2 with s ≥ 0, order 18s² + 29s + 11 is attained by steps 1 and 18s² + 23s + 7. Both maxima use the paper’s three signed sectors.",
+    "kind": "Research result",
+    "field": "Graph theory",
+    "domain": "Mathematics",
+    "status": "Lean-checked",
+    "date": "2026-12-12",
+    "method": "Source of the question or construction — Dalfó, Fiol and Reyes, Conjecture 2.3. Sarvesh Kapre directed the research and reviewed the full mathematical argument. OpenAI Codex developed the arguments, wrote the Lean proofs and drafted the manuscript.",
+    "links": [
+      {
+        "label": "Original question",
+        "url": "https://arxiv.org/abs/2609.33718"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/affca0c87fb9e4ad41276e52463e2b3b0a1c3571/solves/three-sector-circulants/paper.pdf"
+      },
+      {
+        "label": "Lean proof and replay",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/affca0c87fb9e4ad41276e52463e2b3b0a1c3571/solves/three-sector-circulants"
+      },
+      {
+        "label": "Separate work on Conjecture 2.4",
+        "url": "https://github.com/the-omega-institute/trureturing/pull/11317"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "Lean verifies the maximum for every radius and the proposed even-radius generators. The classification of all maximizing pairs has a written proof. An independent program checked the exact radii of 1,875 pairs through k = 1,500."
+  },
+  {
+    "id": "three-sector-all-radii",
+    "title": "Maximum order at every positive three-sector diameter",
+    "problem": "What maximum order can a cyclic two-step system have if the three signed sectors cover the group within k steps?",
+    "result": "For every integer k ≥ 1, the exact maximum order is floor((9k² + 22k + 9)/8). The construction reaches all residues at radius k and misses at least one at radius k − 1. The upper bound allows arbitrary step pairs.",
+    "kind": "Research result",
+    "field": "Graph theory",
+    "domain": "Mathematics",
+    "status": "Lean-checked",
+    "date": "2026-12-12",
+    "method": "Source of the question or construction — Dalfó, Fiol and Reyes, Conjecture 2.3. Sarvesh Kapre directed the research and reviewed the full mathematical argument. OpenAI Codex developed the arguments, wrote the Lean proofs and drafted the manuscript.",
+    "links": [
+      {
+        "label": "Original question",
+        "url": "https://arxiv.org/abs/2609.33718"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/affca0c87fb9e4ad41276e52463e2b3b0a1c3571/solves/three-sector-circulants/paper.pdf"
+      },
+      {
+        "label": "Lean proof and replay",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/affca0c87fb9e4ad41276e52463e2b3b0a1c3571/solves/three-sector-circulants"
+      },
+      {
+        "label": "Separate work on Conjecture 2.4",
+        "url": "https://github.com/the-omega-institute/trureturing/pull/11317"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "Lean verifies the maximum for every radius and the proposed even-radius generators. The classification of all maximizing pairs has a written proof. An independent program checked the exact radii of 1,875 pairs through k = 1,500."
+  },
+  {
+    "id": "three-sector-step-classification",
+    "title": "Classification of maximizing three-sector step pairs",
+    "problem": "How many inequivalent step pairs realize the maximum order at fixed positive sector diameter k?",
+    "result": "Up to interchanging the steps and multiplying both by a unit, there is one maximizing pair for k congruent to 0, 1 or 2 modulo 4, and two for k congruent to 3 modulo 4. For k = 4s + r the pairs are (1,−(k+2p)) with p = s+1, and additionally p = s+2 if r = 3.",
+    "kind": "Written theorem",
+    "field": "Graph theory",
+    "domain": "Mathematics",
+    "status": "Written proof",
+    "date": "2026-12-12",
+    "method": "Source of the question or construction — Dalfó, Fiol and Reyes, Conjecture 2.3. Sarvesh Kapre directed the research and reviewed the full mathematical argument. OpenAI Codex developed the arguments, wrote the Lean proofs and drafted the manuscript.",
+    "links": [
+      {
+        "label": "Original question",
+        "url": "https://arxiv.org/abs/2609.33718"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/affca0c87fb9e4ad41276e52463e2b3b0a1c3571/solves/three-sector-circulants/paper.pdf"
+      },
+      {
+        "label": "Lean proof and replay",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/affca0c87fb9e4ad41276e52463e2b3b0a1c3571/solves/three-sector-circulants"
+      },
+      {
+        "label": "Separate work on Conjecture 2.4",
+        "url": "https://github.com/the-omega-institute/trureturing/pull/11317"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "Lean verifies the maximum for every radius and the proposed even-radius generators. The classification of all maximizing pairs has a written proof. An independent program checked the exact radii of 1,875 pairs through k = 1,500."
+  },
+  {
+    "id": "uz-c62-wolstenholme",
+    "title": "A Wolstenholme-prime obstruction to Conjecture 6.2",
+    "problem": "Does νₚ(d₁(p²n) − d₁(n)) always equal 3 + νₚ(n) for primes p ≥ 5?",
+    "result": "For p = 16843 and n = 1, the difference is divisible by p⁴. For every prime p ≥ 5 the written proof computes the difference modulo p⁴ as n times (binom(2p − 1,p − 1) − 1).",
+    "kind": "Counterexample",
+    "field": "Number theory",
+    "domain": "Mathematics",
+    "status": "Lean-checked",
+    "date": "2026-12-12",
+    "method": "Source of the question or construction — Ulas and Żmija, Conjecture 6.2. Sarvesh Kapre directed the research and reviewed the full mathematical argument. OpenAI Codex developed the arguments, wrote the Lean proofs and drafted the manuscript.",
+    "links": [
+      {
+        "label": "Original question",
+        "url": "https://doi.org/10.1007/s11139-020-00256-z"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/affca0c87fb9e4ad41276e52463e2b3b0a1c3571/solves/colored-partitions-62/paper.pdf"
+      },
+      {
+        "label": "Lean proof and replay",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/affca0c87fb9e4ad41276e52463e2b3b0a1c3571/solves/colored-partitions-62"
+      },
+      {
+        "label": "McIntosh on Wolstenholme primes",
+        "url": "https://doi.org/10.4064/aa-71-4-381-389"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "Lean verifies the counterexample. The paper gives the leading residue for every prime p ≥ 5 in the one-color parameter case."
+  },
+  {
+    "id": "uz-c63-prefix",
+    "title": "A finite prefix criterion for Problem 6.3",
+    "problem": "When does dₘ(pn) agree with dₘ(n) modulo pᴷ at every positive index?",
+    "result": "For an odd prime p, positive color parameter m and precision K ≥ 1, the congruence dₘ(pn) ≡ dₘ(n) modulo pᴷ holds for every positive n exactly when it holds through (p − 1)(K − 1). The test depends only on m modulo p to the power K − 1.",
+    "kind": "Research result",
+    "field": "Number theory",
+    "domain": "Mathematics",
+    "status": "Lean-checked",
+    "date": "2026-12-12",
+    "method": "Source of the question or construction — Ulas and Żmija, Problem 6.3. Sarvesh Kapre directed the research and reviewed the full mathematical argument. OpenAI Codex developed the arguments, wrote the Lean proofs and drafted the manuscript.",
+    "links": [
+      {
+        "label": "Original question",
+        "url": "https://doi.org/10.1007/s11139-020-00256-z"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/affca0c87fb9e4ad41276e52463e2b3b0a1c3571/solves/colored-partitions-63/paper.pdf"
+      },
+      {
+        "label": "Lean proof and replay",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/affca0c87fb9e4ad41276e52463e2b3b0a1c3571/solves/colored-partitions-63"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "Lean verifies the finite criterion and its application to the printed exponent. A separate written formula explains the numerical table in the original paper."
+  },
+  {
+    "id": "uz-c61-sharpness",
+    "title": "Sharpness in the colored binary partition dilation conjecture",
+    "problem": "Does the last lower bound in Conjecture 6.1 attain equality for each odd color count in its second class?",
+    "result": "Consider partitions into powers of two with 2m colors for unit parts and m colors for larger parts. At m = 15 the difference between the counts at 4n and n is divisible by 2 raised to 7 + ν₂(n) for every positive n. This refutes the proposed sharpness in Conjecture 6.1.",
+    "kind": "Counterexample",
+    "field": "Number theory",
+    "domain": "Mathematics",
+    "status": "Lean-checked",
+    "date": "2026-12-12",
+    "method": "Source of the question or construction — Ulas and Żmija, Conjecture 6.1. Sarvesh Kapre directed the research and reviewed the full mathematical argument. OpenAI Codex developed the arguments, wrote the Lean proofs and drafted the manuscript.",
+    "links": [
+      {
+        "label": "Original question",
+        "url": "https://doi.org/10.1007/s11139-020-00256-z"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/affca0c87fb9e4ad41276e52463e2b3b0a1c3571/solves/colored-partitions-61/paper.pdf"
+      },
+      {
+        "label": "Lean proof and replay",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/affca0c87fb9e4ad41276e52463e2b3b0a1c3571/solves/colored-partitions-61"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "The formal proof covers m = 15. The written proof extends the strict bound to every positive m congruent to 15 modulo 16 and treats the other parity classes."
+  },
+  {
+    "id": "uz-c68-six",
+    "title": "A composite-base case of Conjecture 6.8",
+    "problem": "For composite bases with two distinct prime divisors, are the valuations unbounded and nonregular?",
+    "result": "Count partitions into powers of six, using six colors for unit parts and five for every other allowed size. The largest exponent r for which 6ʳ divides the count is unbounded. Its sequence is also not 6-regular.",
+    "kind": "Partial result",
+    "field": "Number theory",
+    "domain": "Mathematics",
+    "status": "Lean-checked",
+    "date": "2026-12-12",
+    "method": "Source of the question or construction — Ulas and Żmija, Conjecture 6.8, base six and parameter one. Sarvesh Kapre directed the research and reviewed the full mathematical argument. OpenAI Codex developed the arguments, wrote the Lean proofs and drafted the manuscript.",
+    "links": [
+      {
+        "label": "Original question",
+        "url": "https://doi.org/10.1007/s11139-020-00256-z"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/affca0c87fb9e4ad41276e52463e2b3b0a1c3571/solves/colored-partitions-68/paper.pdf"
+      },
+      {
+        "label": "Lean proof and replay",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/affca0c87fb9e4ad41276e52463e2b3b0a1c3571/solves/colored-partitions-68"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "Lean verifies both conclusions at base six and parameter one. The argument leaves the other composite bases and color parameters open."
+  },
+  {
+    "id": "signed-patterns-finite-test",
+    "title": "A finite test for arbitrary host graphs",
+    "problem": "How many host graphs suffice to decide whether two finite signed forbidden-pattern systems define the same class?",
+    "result": "It suffices to test every simple graph with at most N vertices, where N is the largest pattern size in either system. An induced graph on the image of a distinguishing pattern witnesses inequivalence.",
+    "kind": "Research result",
+    "field": "Graph theory",
+    "domain": "Mathematics",
+    "status": "Lean-checked",
+    "date": "2026-12-12",
+    "method": "Source of the question or construction — bailandiMO, MathOverflow 514947. Sarvesh Kapre directed the research and reviewed the full mathematical argument. OpenAI Codex developed the arguments, wrote the Lean proofs and drafted the manuscript.",
+    "links": [
+      {
+        "label": "Original question",
+        "url": "https://mathoverflow.net/q/514947"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/affca0c87fb9e4ad41276e52463e2b3b0a1c3571/solves/signed-forbidden-patterns/paper.pdf"
+      },
+      {
+        "label": "Lean proof and replay",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/affca0c87fb9e4ad41276e52463e2b3b0a1c3571/solves/signed-forbidden-patterns"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "Lean checks the finite test and a two-vertex example where the generalized deletion rule leads to two different irreducible lists."
+  },
+  {
+    "id": "signed-patterns-noncanonical",
+    "title": "Nonconfluence of forbidden-pattern deletion",
+    "problem": "Do self-completion and deletion give a canonical reduced pattern family?",
+    "result": "Deleting a pattern when it forces a disjunction of alternatives can lead to two different irreducible lists. The two-vertex example concerns the generalized deletion rule.",
+    "kind": "Counterexample",
+    "field": "Graph theory",
+    "domain": "Mathematics",
+    "status": "Lean-checked",
+    "date": "2026-12-12",
+    "method": "Source of the question or construction — bailandiMO, MathOverflow 514947. Sarvesh Kapre directed the research and reviewed the full mathematical argument. OpenAI Codex developed the arguments, wrote the Lean proofs and drafted the manuscript.",
+    "links": [
+      {
+        "label": "Original question",
+        "url": "https://mathoverflow.net/q/514947"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/affca0c87fb9e4ad41276e52463e2b3b0a1c3571/solves/signed-forbidden-patterns/paper.pdf"
+      },
+      {
+        "label": "Lean proof and replay",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/affca0c87fb9e4ad41276e52463e2b3b0a1c3571/solves/signed-forbidden-patterns"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "Lean checks the finite test and a two-vertex example where the generalized deletion rule leads to two different irreducible lists."
+  },
+  {
+    "id": "trifferent-two-bounded-theta",
+    "title": "An infinite family of two-bounded trifferent codes",
+    "problem": "Can the ordered theta construction proposed by Amarnani be made to work at every size?",
+    "result": "For each integer t ≥ 1 there are 10t distinct ternary words of length 4t + 2 with exactly two occurrences of 2 in each word. Every three distinct words take three distinct values in some coordinate. Padding gives at least 10⌊(n − 2)/4⌋ words of length n for every n ≥ 6.",
+    "kind": "Formalization",
+    "field": "Coding theory",
+    "domain": "Mathematics",
+    "status": "Lean-checked",
+    "date": "2026-12-12",
+    "method": "Source of the question or construction — N. N. Amarnani, Bounds on Trifferent Codes, Section 6.1. Sarvesh Kapre directed the research and reviewed the full mathematical argument. OpenAI Codex developed the arguments, wrote the Lean proofs and drafted the manuscript.",
+    "links": [
+      {
+        "label": "Original question",
+        "url": "https://repository.tudelft.nl/record/uuid:57a405cf-c3f2-4aa2-afd0-7c2840a9c8b6"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/affca0c87fb9e4ad41276e52463e2b3b0a1c3571/solves/trifferent-codes/paper.pdf"
+      },
+      {
+        "label": "Lean proof and replay",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/affca0c87fb9e4ad41276e52463e2b3b0a1c3571/solves/trifferent-codes"
+      },
+      {
+        "label": "Shorter codes",
+        "url": "https://doi.org/10.1016/j.exco.2024.100139"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "The Lean proofs certify both constructions. The length-ten witness gives a lower bound. Its optimality and historical priority are left open."
+  },
+  {
+    "id": "trifferent-thirty-length-ten",
+    "title": "Thirty trifferent words of length ten",
+    "problem": "How large can a ternary code of length ten be if every three distinct words have three distinct values in some coordinate?",
+    "result": "Thirty explicit words show that T(10) ≥ 30. This gives a lower bound and makes no priority claim.",
+    "kind": "Computational witness",
+    "field": "Coding theory",
+    "domain": "Mathematics",
+    "status": "Lean-checked",
+    "date": "2026-12-12",
+    "method": "Source of the question or construction — N. N. Amarnani, Bounds on Trifferent Codes, Section 6.1. Sarvesh Kapre directed the research and reviewed the full mathematical argument. OpenAI Codex developed the arguments, wrote the Lean proofs and drafted the manuscript.",
+    "links": [
+      {
+        "label": "Original question",
+        "url": "https://repository.tudelft.nl/record/uuid:57a405cf-c3f2-4aa2-afd0-7c2840a9c8b6"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/affca0c87fb9e4ad41276e52463e2b3b0a1c3571/solves/trifferent-codes/paper.pdf"
+      },
+      {
+        "label": "Lean proof and replay",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/affca0c87fb9e4ad41276e52463e2b3b0a1c3571/solves/trifferent-codes"
+      },
+      {
+        "label": "Shorter codes",
+        "url": "https://doi.org/10.1016/j.exco.2024.100139"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "The Lean proofs certify both constructions. The length-ten witness gives a lower bound. Its optimality and historical priority are left open."
+  },
+  {
+    "id": "rainbow-matching-ten-eight",
+    "title": "Eight spanning colors on ten vertices",
+    "problem": "Does every simple ten-vertex graph with eight spanning edge colors have a rainbow perfect matching?",
+    "result": "There is always a rainbow perfect matching. At least three colors form perfect matchings. Normalizing the first two leaves 29 cycle cases and 13 split cases. This covers ten vertices.",
+    "kind": "Research result",
+    "field": "Graph theory",
+    "domain": "Mathematics",
+    "status": "Lean-checked",
+    "date": "2026-12-12",
+    "method": "Source of the question or construction — Alex Ravsky, MathOverflow 396913. Sarvesh Kapre directed the research and reviewed the full mathematical argument. OpenAI Codex developed the arguments, wrote the Lean proofs and drafted the manuscript.",
+    "links": [
+      {
+        "label": "Original question",
+        "url": "https://mathoverflow.net/q/396913"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/affca0c87fb9e4ad41276e52463e2b3b0a1c3571/solves/rainbow-matching-ten/paper.pdf"
+      },
+      {
+        "label": "Lean proof and replay",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/affca0c87fb9e4ad41276e52463e2b3b0a1c3571/solves/rainbow-matching-ten"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "Lean verifies a reduction to 42 cases and their contradiction certificates. The result covers ten vertices. The question for general even orders is separate."
+  },
+  {
     "id": "greedy-bh-fixed-position",
     "title": "Every fixed term of the greedy Bₕ sequence",
     "problem": "As h grows, what happens at a fixed positive position k in the greedy Bₕ sequence?",
@@ -12,6 +372,10 @@
     "method": "Bounding the multiplicity of the proposed element reduces the minimum test to a Presburger formula. The Lean proof uses bounded digits and semilinearity. Sarvesh Kapre directed the research and followed the full argument. OpenAI Codex developed the arguments, generated the Lean proofs and replay code, and drafted the paper.",
     "links": [
       {
+        "label": "Original question",
+        "url": "https://arxiv.org/abs/2312.10910"
+      },
+      {
         "label": "Preprint v1",
         "url": "https://github.com/sarveshkapre/discoveries/blob/abbcc4f5bbc01a97c7b97530077a55d9104d07b6/solves/greedy-bh-sequences/paper.pdf"
       },
@@ -22,10 +386,6 @@
       {
         "label": "Archived proof supplement v1.0.0",
         "url": "https://doi.org/10.5281/zenodo.25145392"
-      },
-      {
-        "label": "Bounds for Greedy Bₕ-Sets",
-        "url": "https://arxiv.org/abs/2312.10910"
       },
       {
         "label": "Agent 25, fixed-position proof",
@@ -96,6 +456,10 @@
     "method": "Unequal outer intervals and color inversion extend the recursive cutoff of Flin, Raevskaya, Stimpert, Suomela and Yang. A weighted count accounts for the bias of the inner rule. Sarvesh Kapre directed the research. OpenAI Codex developed the arguments, wrote the Lean proofs and drafted the preprint.",
     "links": [
       {
+        "label": "Original question",
+        "url": "https://arxiv.org/abs/2603.04235v2"
+      },
+      {
         "label": "Preprint v2",
         "url": "https://github.com/sarveshkapre/discoveries/blob/782cc696fd540a3193335755c70438e5bc74dbb6/solves/nested-cycle-cuts/paper.pdf"
       },
@@ -106,10 +470,6 @@
       {
         "label": "Majer and Novaga, equations (1)–(2)",
         "url": "https://arxiv.org/abs/2604.14671v2"
-      },
-      {
-        "label": "Flin et al., 2-Coloring Cycles in One Round",
-        "url": "https://arxiv.org/abs/2603.04235v2"
       },
       {
         "label": "Earlier construction and formal comparison",

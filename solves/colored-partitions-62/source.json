@@ -1,0 +1,94 @@
+{
+  "slug": "colored-partitions-62",
+  "title": "A Wolstenholme-prime obstruction to a colored partition valuation conjecture",
+  "records": [
+    "uz-c62-wolstenholme"
+  ],
+  "author": "Sarvesh Kapre",
+  "source": "https://github.com/sarveshkapre/discoveries/tree/affca0c87fb9e4ad41276e52463e2b3b0a1c3571/solves/colored-partitions-62",
+  "source_date": "2026-12-12",
+  "category": "Formal proof",
+  "verification": "Lean verifies the counterexample. The paper gives the leading residue for every prime p ≥ 5 in the one-color parameter case.",
+  "lean": "4.36.0",
+  "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "targets": [
+    "PartitionSeries",
+    "PrimeSection",
+    "UlasZmija62",
+    "WolstenholmeBinomial",
+    "WolstenholmeCertificate",
+    "WolstenholmeScan"
+  ],
+  "public_files": {
+    "LICENSE": {
+      "path": "solves/colored-partitions-62/LICENSE",
+      "git_blob": "1cadab39e352e2ba42c5a550b2bcab6011e88e72"
+    },
+    "PartitionSeries.lean": {
+      "path": "solves/colored-partitions-62/PartitionSeries.lean",
+      "git_blob": "bd99093bdc54fa81985f64bc684a5e31d38d4abe"
+    },
+    "PrimeSection.lean": {
+      "path": "solves/colored-partitions-62/PrimeSection.lean",
+      "git_blob": "68469e9e4a9f151bb3481121133dde61939563b6"
+    },
+    "README.md": {
+      "path": "solves/colored-partitions-62/README.md",
+      "git_blob": "24c5cbd6645f628feaa48eb9d567734a24bce2f4"
+    },
+    "UlasZmija62.lean": {
+      "path": "solves/colored-partitions-62/UlasZmija62.lean",
+      "git_blob": "567a0e95301dd4e70cfe31044deebb5be49b9565"
+    },
+    "WolstenholmeBinomial.lean": {
+      "path": "solves/colored-partitions-62/WolstenholmeBinomial.lean",
+      "git_blob": "aafdce05daf8aafbd82a62a65184d82aa92c6075"
+    },
+    "WolstenholmeCertificate.lean": {
+      "path": "solves/colored-partitions-62/WolstenholmeCertificate.lean",
+      "git_blob": "44faf1bf3d77f70b25a10f16a0507888a2fb0226"
+    },
+    "WolstenholmeScan.lean": {
+      "path": "solves/colored-partitions-62/WolstenholmeScan.lean",
+      "git_blob": "39072f8b0b30493aa5525ea19ea649debc2c7a92"
+    },
+    "citation.bib": {
+      "path": "solves/colored-partitions-62/citation.bib",
+      "git_blob": "a8cd5208583afb1c7ecb7d8c89718bf0c1570495"
+    },
+    "generate_certificate.py": {
+      "path": "solves/colored-partitions-62/generate_certificate.py",
+      "git_blob": "d26d435b2d22ca777fbc41fba3fcebc4e40895b1"
+    },
+    "lakefile.toml": {
+      "path": "solves/colored-partitions-62/lakefile.toml",
+      "git_blob": "244eb70dee840c1ee9186a3d1ce6c975496285a4"
+    },
+    "lean-toolchain": {
+      "path": "solves/colored-partitions-62/lean-toolchain",
+      "git_blob": "00f848359b1cdaf7c12cd6b7acc5b4364752e154"
+    },
+    "paper.pdf": {
+      "path": "solves/colored-partitions-62/paper.pdf",
+      "git_blob": "339a82530a1ab21e135d74b21fc383010581a6af"
+    },
+    "paper.tex": {
+      "path": "solves/colored-partitions-62/paper.tex",
+      "git_blob": "cca73fb7093d6c1b9f301b30f1982e593a2e4772"
+    },
+    "preview.png": {
+      "path": "solves/colored-partitions-62/preview.png",
+      "git_blob": "270226a7938d73d4ab4388e8f5b8197c8a8cb2aa"
+    },
+    "replay.txt": {
+      "path": "solves/colored-partitions-62/replay.txt",
+      "git_blob": "cddc3241343dfe79a5336f67963c895f5b7607de"
+    }
+  },
+  "paper": {
+    "version": "v1",
+    "edition": "Author preprint, December 12, 2026",
+    "sha256": "08d9534af0c3448629ce4955f018ba7aafd9b176ff8a6c999dc5d03eeab90142"
+  },
+  "revision": "affca0c87fb9e4ad41276e52463e2b3b0a1c3571"
+}

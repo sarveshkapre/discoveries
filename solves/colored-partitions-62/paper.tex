@@ -1,0 +1,130 @@
+\documentclass[11pt]{article}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[margin=0.84in]{geometry}
+\usepackage[hidelinks]{hyperref}
+\linespread{0.96}\newtheorem{theorem}{Theorem}
+\title{A Wolstenholme-prime obstruction to a colored partition valuation conjecture}
+\author{Sarvesh Kapre}
+\date{December 12, 2026}
+\hypersetup{pdftitle={A Wolstenholme-prime obstruction to a colored partition valuation conjecture},pdfauthor={Sarvesh Kapre}}
+\begin{document}
+\maketitle
+\noindent\textbf{Abstract.} A binomial coefficient controls the leading residue in a dilation congruence. The Wolstenholme prime $16843$ yields a counterexample to Conjecture 6.2 of Ulas and \.{Z}mija at the first positive index.
+\medskip
+
+
+Let \(p\ge5\) be prime. Write
+\[
+ D(x)=\frac1{1-x}\prod_{i\ge0}(1-x^{p^i})^{-(p-1)}
+      =\sum_{n\ge0}d_1(n)x^n
+\]
+for the color-one parameter in Ulas and \.{Z}mija's notation \cite{uz}.
+Their Conjecture 6.2 predicts
+\(\nu_p(d_1(p^2n)-d_1(n))=3+\nu_p(n)\).
+We compute its leading residue in terms of a Wolstenholme binomial
+coefficient and disprove the equality at \(p=16843\), \(n=1\).
+
+\begin{theorem}
+For every prime \(p\ge5\) and every \(n\ge0\),
+\[
+ d_1(p^2 n)-d_1(n)
+ \equiv n\left(\binom{2p-1}{p-1}-1\right)\pmod{p^4}.
+\]
+In particular for \(p\nmid n\) the claimed valuation is exactly
+three if and only if \(p\) is not a Wolstenholme prime. For
+\(p=16843\) the difference is divisible by \(p^4\) for every \(n\).
+\end{theorem}
+
+\section{Extraction at multiples of the base}
+
+Let \(\Lambda_p\) retain the coefficients at multiples of \(p\)
+and rescale their indices by \(p\). Define
+\[
+ h(x)=(1-x^p)(1-x)^{-p}.
+\]
+The functional equation \(D(x)=D(x^p)h(x)\) follows directly from the
+product. Thus \(\Lambda_p D=D\Lambda_p h\). The binomial theorem
+gives \(h\equiv1\pmod p\), and iteration of the functional equation
+gives \(D\equiv1\pmod p\). For \(r\ge0\) put
+\[
+ U(r)=\binom{pr+p-1}{p-1}
+     =\prod_{a=1}^{p-1}\left(1+\frac{pr}{a}\right).
+\]
+The constant coefficient of \(\Lambda_p h\) is one, and its
+coefficient at \(x^r\), \(r\ge1\), is \(U(r)-U(r-1)\).
+
+\section{The first nonzero residue}
+
+Work with rational numbers of denominator prime to \(p\), and
+write \(H_j=\sum_{a=1}^{p-1}a^{-j}\). For \(j=1,2,3\), the sum is
+zero modulo \(p\) since \(1\le j<p-1\). Also
+\[
+ 2H_1\equiv-pH_2-p^2H_3\equiv-pH_2\pmod{p^3}.
+\]
+Indeed, substitute \(p-a\) for \(a\) and expand
+\((p-a)^{-1}\) through terms of degree two in \(p\).
+In particular \(H_1\equiv0\pmod{p^2}\).
+The elementary symmetric polynomials in \(a^{-1}\) have the first
+three values
+\[
+ H_1,\qquad \frac{H_1^2-H_2}{2},\qquad
+ \frac{H_1^3-3H_1H_2+2H_3}{6}.
+\]
+The last is zero modulo \(p\), so product expansion yields
+\[
+ U(r)\equiv1+prH_1-\frac{p^2r^2}{2}H_2
+       \equiv1-\frac{p^2H_2}{2}r(r+1)\pmod{p^4}.
+\]
+In particular, if \(E=U(1)-1\), then \(p^3\mid E\) and
+\[
+ U(r)-U(r-1)\equiv rE\pmod{p^4}.
+\]
+Consequently
+\[
+ \Lambda_p D-D
+ =D(\Lambda_p h-1)
+ \equiv E\sum_{r\ge1}r x^r\pmod{p^4},
+\]
+where we used \(D\equiv1\pmod p\). The resulting congruence
+\(d_1(pn)-d_1(n)\equiv nE\pmod{p^4}\), applied at \(n\) and
+\(pn\), gives the theorem since \(pE\equiv0\pmod{p^4}\).
+
+\section{An integer certificate for 16843}
+
+This value of \(p\) is classical \cite{mcintosh}. A direct calculation
+of a truncated product verifies the relevant congruence without using
+a Bernoulli-number table. Put \(M=p^4=80478114820849201\) and form
+\[
+ P(z)=\prod_{a=1}^{p-1}(a+z)\pmod{(M,z^4)}.
+\]
+The four coefficients in ascending order are
+\[
+ (57610133467800119,\ 32300187388763320,\ %
+  25421591820596480,\ 31655843094410044).
+\]
+They can be reproduced starting from \((1,0,0,0)\) and replacing
+\((b_0,b_1,b_2,b_3)\) by
+\((ab_0,b_0+ab_1,b_1+ab_2,b_2+ab_3)\) modulo \(M\) at each step.
+Multiplying the last three entries by \(p,p^2,p^3\), respectively,
+gives zero modulo \(M\). Hence \(P(pr)\equiv P(0)\pmod M\).
+The constant term is \((p-1)!\), which is coprime to \(M\), so
+\(U(r)\equiv1\pmod M\) for all \(r\).
+For \(n=1\), this gives a valuation of at least four where the
+conjecture predicts three. The color parameter is one, so the
+witness is also outside the separately stated class
+\(m\equiv p-1\pmod p\).
+
+\paragraph{Verification.} Lean verifies the counterexample at $16843$ using a modular certificate. The general leading residue is a written argument.
+
+\par\medskip\noindent{\small\textbf{Proof files and authorship.}
+\href{https://github.com/sarveshkapre/discoveries/tree/455bd8e7ad35d92e4be0a9a040e54573e6d30ee2/solves/colored-partitions-62}{Lean source at the proof revision}. Sarvesh Kapre directed the research and reviewed the full mathematical argument. OpenAI Codex developed the arguments, wrote the Lean proofs and drafted the manuscript. The text is licensed under \href{https://creativecommons.org/licenses/by/4.0/}{CC BY 4.0}.}
+
+\begin{thebibliography}{9}
+\bibitem{uz} M. Ulas and B. \.{Z}mija, \emph{On p-adic valuations of certain m colored p-ary partition functions}, Ramanujan J. 55 (2021), 623--660.
+\href{https://doi.org/10.1007/s11139-020-00256-z}{DOI}.
+\bibitem{mcintosh} R. J. McIntosh, \emph{On the converse of Wolstenholme's theorem},
+Acta Arith. 71 (1995), 381--389.
+\href{https://doi.org/10.4064/aa-71-4-381-389}{DOI}.
+\end{thebibliography}
+
+\end{document}

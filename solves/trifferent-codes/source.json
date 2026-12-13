@@ -1,0 +1,67 @@
+{
+  "slug": "trifferent-codes",
+  "title": "Two certificates for trifferent codes",
+  "records": [
+    "trifferent-two-bounded-theta",
+    "trifferent-thirty-length-ten"
+  ],
+  "author": "Sarvesh Kapre",
+  "source": "https://github.com/sarveshkapre/discoveries/tree/affca0c87fb9e4ad41276e52463e2b3b0a1c3571/solves/trifferent-codes",
+  "source_date": "2026-12-12",
+  "category": "Formal proof",
+  "verification": "The Lean proofs certify both constructions. The length-ten witness gives a lower bound. Its optimality and historical priority are left open.",
+  "lean": "4.36.0",
+  "mathlib": null,
+  "targets": [
+    "Code30",
+    "ThetaFamily_Verified"
+  ],
+  "public_files": {
+    "Code30.lean": {
+      "path": "solves/trifferent-codes/Code30.lean",
+      "git_blob": "ddadfcd3697b5bd893eb863b06cabc9165c902bc"
+    },
+    "LICENSE": {
+      "path": "solves/trifferent-codes/LICENSE",
+      "git_blob": "1cadab39e352e2ba42c5a550b2bcab6011e88e72"
+    },
+    "README.md": {
+      "path": "solves/trifferent-codes/README.md",
+      "git_blob": "07d6a8be13cd662d07336050ee0fefc72efe10b4"
+    },
+    "ThetaFamily_Verified.lean": {
+      "path": "solves/trifferent-codes/ThetaFamily_Verified.lean",
+      "git_blob": "2cf22aefdee7a26ad39214660bc8bb77796d4ab9"
+    },
+    "citation.bib": {
+      "path": "solves/trifferent-codes/citation.bib",
+      "git_blob": "f44cd2ae5feaa3959062f253bae305536edfefef"
+    },
+    "lean-toolchain": {
+      "path": "solves/trifferent-codes/lean-toolchain",
+      "git_blob": "00f848359b1cdaf7c12cd6b7acc5b4364752e154"
+    },
+    "paper.pdf": {
+      "path": "solves/trifferent-codes/paper.pdf",
+      "git_blob": "591bca3469c293b9f942ad092d0a6096fbc60283"
+    },
+    "paper.tex": {
+      "path": "solves/trifferent-codes/paper.tex",
+      "git_blob": "b229a4e39ae40c9b7baebe701a7434421c93a22a"
+    },
+    "preview.png": {
+      "path": "solves/trifferent-codes/preview.png",
+      "git_blob": "16f45f92e0dff5b20e28751a0302366fb56fb810"
+    },
+    "replay.txt": {
+      "path": "solves/trifferent-codes/replay.txt",
+      "git_blob": "5ab34875e0a66c56141bb9e8b813945bb08eae39"
+    }
+  },
+  "paper": {
+    "version": "v1",
+    "edition": "Author preprint, December 12, 2026",
+    "sha256": "c5c0457a4ba68d5b9359a402af0db87aaf41f90ea68910d05eb4673925940a13"
+  },
+  "revision": "affca0c87fb9e4ad41276e52463e2b3b0a1c3571"
+}

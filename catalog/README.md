@@ -1,25 +1,27 @@
 # Contribution catalog
 
-249 deduplicated records from the public research portfolio. One problem can have several submissions and several distinct results. A status applies to the claim described in its record.
+261 deduplicated records from the public research portfolio. One problem can have several submissions and several distinct results. A status applies to the claim described in its record.
 
-[Complexity (99)](<complexity.md>) · [Cryptography (41)](<cryptography.md>) · [Engineering (14)](<engineering.md>) · [Mathematics (95)](<mathematics.md>)
+[Complexity (99)](<complexity.md>) · [Cryptography (41)](<cryptography.md>) · [Engineering (14)](<engineering.md>) · [Mathematics (107)](<mathematics.md>)
 
 [Lean source index](<lean.md>) · [Chronological index](<timeline.md>) · [Community submissions](<submissions.md>) · [Software contribution history](<software-history.md>) · [Machine-readable records](<../data/records.json>)
 
 | Contribution type | Records |
 | --- | ---: |
-| Partial result | 53 |
-| Research result | 49 |
-| Formalization | 42 |
+| Research result | 54 |
+| Partial result | 54 |
+| Formalization | 43 |
 | Closed attempt | 26 |
 | Proof submission | 23 |
 | Computational experiment | 11 |
 | Problem statement | 9 |
 | Literature correction | 8 |
+| Counterexample | 7 |
 | Computational result | 7 |
 | Formal proof | 6 |
-| Counterexample | 4 |
 | Replication | 3 |
+| Written theorem | 1 |
+| Computational witness | 1 |
 | Published engineering study | 1 |
 | Counterexample to a local inference | 1 |
 | Finite classification | 1 |

@@ -10,7 +10,6 @@
   "source": "https://github.com/sarveshkapre/discoveries/tree/abbcc4f5bbc01a97c7b97530077a55d9104d07b6/solves/greedy-bh-sequences",
   "source_date": "2026-12-12",
   "category": "Formal proof",
-  "site_pending": true,
   "verification": "All 195 modules rebuilt from source. Three theorem audits found only propext, Classical.choice and Quot.sound. The sixth-term table matched 144 saved computations. The release does not establish historical priority.",
   "lean": "4.33.1",
   "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",

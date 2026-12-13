@@ -1,0 +1,9 @@
+Source build passed for 1 modules with Lean 4.33.1.
+ForbiddenPatterns.finite_criterion depends on propext, Classical.choice, Quot.sound
+ForbiddenPatterns.inclusion_criterion depends on propext, Quot.sound
+ForbiddenPatterns.canonical_criterion depends on propext, Classical.choice, Quot.sound
+ForbiddenPatterns.noncanonical depends on propext, Classical.choice, Quot.sound
+ForbiddenPatterns.deletion_not_confluent depends on propext, Classical.choice, Quot.sound
+
+Independent kernel replay passed for the following modules.
+replaying ForbiddenPatterns
