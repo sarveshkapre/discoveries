@@ -1,0 +1,141 @@
+{
+  "slug": "orthogonal-array-count",
+  "title": "Binary orthogonal arrays at consecutive strengths",
+  "records": [
+    "array-adjacent-strengths",
+    "arrays-a130145-alternate"
+  ],
+  "author": "Sarvesh Kapre",
+  "source": "https://github.com/sarveshkapre/discoveries/tree/df64222aeef8b3ac95a1e6ee547f3582fc339426/solves/orthogonal-array-count",
+  "source_date": "2026-12-13",
+  "category": "Orthogonal arrays",
+  "verification": "The recurrence and the least periods follow from the signed parameters. Direct counts agree for all 520 strength-index pairs tested and all 136 published table entries. Lean checks the four-column odd-index count, the marked gaps and the recurrence on parameter sets.",
+  "lean": "4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "targets": [
+    "A130145Arrays",
+    "A130145CanonicalFeasible",
+    "A130145CanonicalForm",
+    "A130145Classification",
+    "A130145Count",
+    "A130145Normal",
+    "A130145NormalizeSpectrum",
+    "A130145Rows",
+    "A130145Spectrum",
+    "A130145SpectrumAction",
+    "A130145SpectrumSignature",
+    "A130145Walsh",
+    "MarkedGaps",
+    "StrengthPair"
+  ],
+  "public_files": {
+    "A130145Arrays.lean": {
+      "path": "solves/orthogonal-array-count/A130145Arrays.lean",
+      "git_blob": "6f18787094eaa299153e395186fc650da0ea6b5f"
+    },
+    "A130145CanonicalFeasible.lean": {
+      "path": "solves/orthogonal-array-count/A130145CanonicalFeasible.lean",
+      "git_blob": "00cc59e60441aa252674e6761cee70e8905a5fbf"
+    },
+    "A130145CanonicalForm.lean": {
+      "path": "solves/orthogonal-array-count/A130145CanonicalForm.lean",
+      "git_blob": "16593f91a25208295e40b9073645bb085eac6d9b"
+    },
+    "A130145Classification.lean": {
+      "path": "solves/orthogonal-array-count/A130145Classification.lean",
+      "git_blob": "dbe56cfa54a9f1b9ebcd0f19b081a46f57579bbb"
+    },
+    "A130145Count.lean": {
+      "path": "solves/orthogonal-array-count/A130145Count.lean",
+      "git_blob": "514244a3d6712b89695fd1ae26edc39b6e4fac8a"
+    },
+    "A130145Normal.lean": {
+      "path": "solves/orthogonal-array-count/A130145Normal.lean",
+      "git_blob": "5aeda6e4a909558423af22d5b8726cf6d677379d"
+    },
+    "A130145NormalizeSpectrum.lean": {
+      "path": "solves/orthogonal-array-count/A130145NormalizeSpectrum.lean",
+      "git_blob": "3178f96eecb8071bfa2bf4fd5de39513d5d1cfd9"
+    },
+    "A130145Rows.lean": {
+      "path": "solves/orthogonal-array-count/A130145Rows.lean",
+      "git_blob": "3a4e3c900bc02f2056dee3ba8953113ac6283845"
+    },
+    "A130145Spectrum.lean": {
+      "path": "solves/orthogonal-array-count/A130145Spectrum.lean",
+      "git_blob": "aba9abc7cd821559847fda8337e5d03ef295932f"
+    },
+    "A130145SpectrumAction.lean": {
+      "path": "solves/orthogonal-array-count/A130145SpectrumAction.lean",
+      "git_blob": "0441e21606ff49963968d73f886ed81b35366d5a"
+    },
+    "A130145SpectrumSignature.lean": {
+      "path": "solves/orthogonal-array-count/A130145SpectrumSignature.lean",
+      "git_blob": "72d66f3a05de05e9d1a977fafac3131bd9c13652"
+    },
+    "A130145Walsh.lean": {
+      "path": "solves/orthogonal-array-count/A130145Walsh.lean",
+      "git_blob": "19bfcda27d14c95f17cf65bb9471558d650141bc"
+    },
+    "LICENSE": {
+      "path": "solves/orthogonal-array-count/LICENSE",
+      "git_blob": "1cadab39e352e2ba42c5a550b2bcab6011e88e72"
+    },
+    "MarkedGaps.lean": {
+      "path": "solves/orthogonal-array-count/MarkedGaps.lean",
+      "git_blob": "964e390d8ae55763420987062caa8eb20598e945"
+    },
+    "StrengthPair.lean": {
+      "path": "solves/orthogonal-array-count/StrengthPair.lean",
+      "git_blob": "0df2fafec45b49b38f9a244030cc1d2abf5282bd"
+    },
+    "check_periods.py": {
+      "path": "solves/orthogonal-array-count/check_periods.py",
+      "git_blob": "ad1f64d50f3f6c54ab4ed0e65d8f787d6024b075"
+    },
+    "compare.py": {
+      "path": "solves/orthogonal-array-count/compare.py",
+      "git_blob": "1a595967faddee41d444e417522d761fa4899f71"
+    },
+    "lake-manifest.json": {
+      "path": "solves/orthogonal-array-count/lake-manifest.json",
+      "git_blob": "ba5530c6b60d31ac8b3b24ec530758a2366dc4b3"
+    },
+    "lakefile.toml": {
+      "path": "solves/orthogonal-array-count/lakefile.toml",
+      "git_blob": "09ff6565907e17842d1203e7e91fb6a41b5c673d"
+    },
+    "lean-toolchain": {
+      "path": "solves/orthogonal-array-count/lean-toolchain",
+      "git_blob": "a8afa7d1b02d96f0671eba854a8dc4b416beb473"
+    },
+    "paper.pdf": {
+      "path": "solves/orthogonal-array-count/paper.pdf",
+      "git_blob": "ed50483aadcc167e119e85cd7d99eb1859da9002"
+    },
+    "paper.tex": {
+      "path": "solves/orthogonal-array-count/paper.tex",
+      "git_blob": "41e016b8bc3677eb754d204dd086fda00766ea8c"
+    },
+    "preview.png": {
+      "path": "solves/orthogonal-array-count/preview.png",
+      "git_blob": "8133e31a03d30ac27809a45953eddfe510a75f50"
+    },
+    "replay.txt": {
+      "path": "solves/orthogonal-array-count/replay.txt",
+      "git_blob": "edb3dfa45e1994a05a3fe3b8bd233c03d5f57022"
+    },
+    "strength_pairs.py": {
+      "path": "solves/orthogonal-array-count/strength_pairs.py",
+      "git_blob": "a6225f934ef82739c6b50077b086626d05ca22fd"
+    }
+  },
+  "paper": {
+    "version": "v1",
+    "edition": "Author preprint, December 13, 2026",
+    "sha256": "50ee525d496115d2372fc0022d4de7e4a5f6f534e475155117b545b6597d5b1b",
+    "url": "https://github.com/sarveshkapre/discoveries/blob/9b1ad3b3a3abd824ba40c6241f3ea2b1b3aeefcc/solves/orthogonal-array-count/paper.pdf"
+  },
+  "revision": "9b1ad3b3a3abd824ba40c6241f3ea2b1b3aeefcc",
+  "site_pending": true
+}

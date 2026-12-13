@@ -1,0 +1,48 @@
+import Mathlib.Algebra.BigOperators.Group.Finset.Piecewise
+import Mathlib.Data.Fintype.Basic
+import Mathlib.Data.Fintype.Fin
+import Mathlib.Tactic.Ring
+
+/- The mark records the end of a run of equal magnitudes. At position
+   zero no gap is required. Other marks require a strict drop. -/
+namespace StrengthPair
+
+variable {r : ℕ}
+
+def bump (p : Fin (r+1)) (i : Fin r) : ℕ := if i.succ = p then 1 else 0
+
+abbrev Admissible (p : Fin (r+1)) := {z : Fin r → ℕ // ∀ i, i.succ = p → 0 < z i}
+
+def restore (p : Fin (r+1)) (y : Fin r → ℕ) : Admissible p :=
+  ⟨fun i => y i + bump p i, fun i h => by simp [bump,h]⟩
+
+def markedGaps (p : Fin (r+1)) : (Fin r → ℕ) ≃ Admissible p where
+  toFun := restore p
+  invFun z i := z.val i - bump p i
+  left_inv y := by funext i; simp [restore]
+  right_inv z := by
+    apply Subtype.ext
+    funext i
+    change z.val i - bump p i + bump p i = z.val i
+    apply Nat.sub_add_cancel
+    by_cases h : i.succ = p
+    · simpa [bump,h] using (Nat.succ_le_of_lt (z.property i h))
+    · simp [bump,h]
+
+def gapWeight (y : Fin r → ℕ) : ℕ := ∑ i, 2*i.succ.val*y i
+
+theorem bumpWeight (p : Fin (r+1)) : gapWeight (bump p) = 2*p.val := by
+  refine Fin.cases ?_ (fun j => ?_) p
+  · simp [gapWeight,bump]
+  · simp [gapWeight,bump, Finset.sum_ite_eq', mul_ite]
+
+theorem markedWeight (p : Fin (r+1)) (y : Fin r → ℕ) :
+    gapWeight ((markedGaps p) y).val = gapWeight y + 2*p.val := by
+  rw [← bumpWeight]
+  simp [gapWeight,markedGaps,restore,Nat.mul_add,Finset.sum_add_distrib]
+
+#print axioms markedGaps
+#print axioms bumpWeight
+#print axioms markedWeight
+
+end StrengthPair

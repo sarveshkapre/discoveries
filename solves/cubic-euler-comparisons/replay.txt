@@ -1,0 +1,41 @@
+Lean 4.33.1 with Mathlib at 0df444a360eaa60ab8c11dca51a86af692955474
+All 1 source modules compiled and passed individual kernel replay.
+
+'ReducedEuler.square_profile' depends on axioms: [propext, Quot.sound]
+'ReducedEuler.fourth_profile' depends on axioms: [propext, Quot.sound]
+'ReducedEuler.odd_profile' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReducedEuler.annihilator' depends on axioms: [propext, Quot.sound]
+'ReducedEuler.sixth_obstruction' depends on axioms: [propext, Quot.sound]
+
+replaying DivisorProfiles
+
+
+Lean verifies the three six-term identities and the degree-ten obstruction. The boundary estimates and descent have written proofs. The scan columns are prime, cutoff, failures, and up to ten examples (index, modulus, residue). The prime 5 is an excluded control for this scan.
+
+weight 2 all denominators 28 indices with prime specified, 55278 tuples checked.
+weight 4 all denominators 28 indices with prime specified, 55278 tuples checked.
+weight 2 odd denominators 35 indices with prime specified, 59357 tuples checked.
+
+5 40000 5341 [(5, 5, 3), (10, 5, 3), (15, 5, 1), (20, 5, 4), (25, 25, 10), (30, 5, 1), (35, 5, 3), (45, 5, 1), (50, 25, 10), (55, 5, 1)]
+7 40000 0 []
+11 40000 0 []
+13 40000 0 []
+17 40000 0 []
+19 40000 0 []
+23 40000 0 []
+29 40000 0 []
+31 40000 0 []
+37 40000 0 []
+41 40000 0 []
+43 40000 0 []
+47 40000 0 []
+53 40000 0 []
+59 40000 0 []
+61 40000 0 []
+67 40000 0 []
+71 40000 0 []
+73 40000 0 []
+79 40000 0 []
+83 40000 0 []
+89 40000 0 []
+97 40000 0 []

@@ -1,0 +1,81 @@
+{
+  "slug": "apery-companion-descent",
+  "title": "A balance criterion for binomial digit descent",
+  "records": [
+    "apery-product-balance",
+    "apery-companion-digit-products"
+  ],
+  "author": "Sarvesh Kapre",
+  "source": "https://github.com/sarveshkapre/discoveries/tree/df64222aeef8b3ac95a1e6ee547f3582fc339426/solves/apery-companion-descent",
+  "source_date": "2026-12-13",
+  "category": "Supercongruences",
+  "verification": "Direct integer tests matched all 11,620 predictions across 28 scales. Lean checks the product algebra. The harmonic divisibility and the connection to the binomial row are proved in the text.",
+  "lean": "4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "targets": [
+    "Balance",
+    "CombinedProduct"
+  ],
+  "public_files": {
+    "Balance.lean": {
+      "path": "solves/apery-companion-descent/Balance.lean",
+      "git_blob": "4858dfc46e162a3e7fb4dd0d24ebd66443f43c77"
+    },
+    "CombinedProduct.lean": {
+      "path": "solves/apery-companion-descent/CombinedProduct.lean",
+      "git_blob": "b53b16dae24d80660faa33aea8012791e36eef08"
+    },
+    "LICENSE": {
+      "path": "solves/apery-companion-descent/LICENSE",
+      "git_blob": "1cadab39e352e2ba42c5a550b2bcab6011e88e72"
+    },
+    "check.py": {
+      "path": "solves/apery-companion-descent/check.py",
+      "git_blob": "cdcb050eeef8774a87afa3463de193574d8d0f9c"
+    },
+    "check_balance.py": {
+      "path": "solves/apery-companion-descent/check_balance.py",
+      "git_blob": "253b84d091a7d8efee3ec35dfbbd79c1ea349c49"
+    },
+    "check_terms.py": {
+      "path": "solves/apery-companion-descent/check_terms.py",
+      "git_blob": "bc096760d2048135ca2978954e59aec880511a24"
+    },
+    "lake-manifest.json": {
+      "path": "solves/apery-companion-descent/lake-manifest.json",
+      "git_blob": "6c51f7e4d1fa6eeaf71c3190f767316ec5785532"
+    },
+    "lakefile.toml": {
+      "path": "solves/apery-companion-descent/lakefile.toml",
+      "git_blob": "0e73cacec3c331664fcf54e942da13e1156ad005"
+    },
+    "lean-toolchain": {
+      "path": "solves/apery-companion-descent/lean-toolchain",
+      "git_blob": "a8afa7d1b02d96f0671eba854a8dc4b416beb473"
+    },
+    "paper.pdf": {
+      "path": "solves/apery-companion-descent/paper.pdf",
+      "git_blob": "fa599b3b1e59724820ace77406c17690b31b5ec4"
+    },
+    "paper.tex": {
+      "path": "solves/apery-companion-descent/paper.tex",
+      "git_blob": "7844aef0b3e8c6190b43b3d8d4b8e6e2dba05d37"
+    },
+    "preview.png": {
+      "path": "solves/apery-companion-descent/preview.png",
+      "git_blob": "0ca59cc21aba188fd68d0f8468a13c7f9a84617e"
+    },
+    "replay.txt": {
+      "path": "solves/apery-companion-descent/replay.txt",
+      "git_blob": "59703373eb2e4c88372e0e1b753665d5a2169344"
+    }
+  },
+  "paper": {
+    "version": "v1",
+    "edition": "Author preprint, December 13, 2026",
+    "sha256": "b743468d8b5f785241c4ef9fc8a625d1db8019378e149731df7ea1708daf13f3",
+    "url": "https://github.com/sarveshkapre/discoveries/blob/9b1ad3b3a3abd824ba40c6241f3ea2b1b3aeefcc/solves/apery-companion-descent/paper.pdf"
+  },
+  "revision": "9b1ad3b3a3abd824ba40c6241f3ea2b1b3aeefcc",
+  "site_pending": true
+}

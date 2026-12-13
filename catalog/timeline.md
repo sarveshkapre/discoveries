@@ -4,6 +4,13 @@ Dates follow the public contribution records. Pull-request opening and merge dat
 
 ## 2026-12-13
 
+- [A recurrence between consecutive strengths of binary arrays](<records/array-adjacent-strengths.md>) · Bijections checked in Lean
+- [Four-column arrays via colored partitions](<records/arrays-a130145-alternate.md>) · Lean checked
+- [An exponent test for termwise binomial digit descent](<records/apery-product-balance.md>) · Algebra checked in Lean
+- [Combining products for the ordinary Apéry companion](<records/apery-companion-digit-products.md>) · Lean and finite checks
+- [Counting partitions with a specified set of block minima](<records/kurkov-block-minima.md>) · Lean checked
+- [A six-term divisor calculation for squared reduced logarithms](<records/euler-reduced-log-comparison.md>) · Identities checked in Lean
+- [A three-point obstruction to the degree-ten polynomial method](<records/euler-degree-ten-obstruction.md>) · Lean checked over integers
 - [The exact exponential rate of witness density in a strip](<records/witness-density-strip-rate.md>) · Exact rate proved in Lean
 - [A forest derivation of the fixed-column asymptotic](<records/dyck-uduudu-fixed-column.md>) · Algebra checked in Lean
 - [A cubic from adjacent trees in an ordered forest](<records/dyck-uduudu-cubic.md>) · Lean and finite checks

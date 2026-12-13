@@ -1,0 +1,52 @@
+Lean 4.33.1 with Mathlib at 0df444a360eaa60ab8c11dca51a86af692955474
+All 2 source modules compiled and passed individual kernel replay.
+
+'Companion.linear_units' depends on axioms: [propext]
+'Companion.absorbed' depends on axioms: [propext]
+'Companion.killed' depends on axioms: [propext]
+'Companion.collect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Companion.digit_descent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Companion.split_correction' depends on axioms: [propext, Quot.sound]
+'Companion.balance_test' depends on axioms: [propext, Quot.sound]
+'Companion.unit_index' depends on axioms: [propext]
+'Companion.balanced_term' depends on axioms: [propext, Quot.sound]
+
+replaying CombinedProduct
+replaying Balance
+
+
+Lean verifies linearization, exponent balance, absorption and collection under the displayed splitting hypotheses. The binomial identities and harmonic divisibility are written arguments. The last columns report failures in the digit condition, the first such indices, the ordinary difference, and the scaled shell difference after the columns p, r, n.
+
+28 scales. 1980 passes and 9640 failures as predicted.
+
+92 scales, 4951 digits, 171264 summands checked.
+Shifted control: B(9)-B(1) = 18063466831218978 = 3 mod 5.
+
+5 1 1 0 [] 0 0
+5 1 2 0 [] 0 0
+5 2 1 0 [] 0 0
+5 2 2 0 [] 0 0
+5 3 1 0 [] 0 0
+5 3 2 0 [] 0 0
+5 4 1 0 [] 0 0
+5 4 2 0 [] 0 0
+5 5 1 0 [] 0 0
+5 5 2 0 [] 0 0
+7 1 1 0 [] 0 0
+7 1 2 0 [] 0 0
+7 2 1 0 [] 0 0
+7 2 2 0 [] 0 0
+7 3 1 0 [] 0 0
+7 3 2 0 [] 0 0
+7 4 1 0 [] 0 0
+7 4 2 0 [] 0 0
+7 5 1 0 [] 0 0
+7 5 2 0 [] 0 0
+11 1 1 0 [] 0 0
+11 1 2 0 [] 0 0
+11 2 1 0 [] 0 0
+11 2 2 0 [] 0 0
+11 3 1 0 [] 0 0
+11 3 2 0 [] 0 0
+11 4 1 0 [] 0 0
+11 4 2 0 [] 0 0

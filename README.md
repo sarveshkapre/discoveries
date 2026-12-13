@@ -131,6 +131,58 @@ Our [joint papers and verification notes](collaborations/README.md) include resu
 <table>
 <tr>
 <td width="50%" valign="top">
+<a href="solves/orthogonal-array-count/paper.pdf"><img src="solves/orthogonal-array-count/preview.png" alt="First page of Binary orthogonal arrays at consecutive strengths" width="480"></a>
+<p><strong><a href="solves/orthogonal-array-count/paper.pdf">Binary orthogonal arrays at consecutive strengths</a></strong><br>
+Preprint v1 · <a href="solves/orthogonal-array-count/README.md">Lean and verification</a></p>
+</td>
+<td width="50%" valign="top">
+<p><strong><a href="catalog/records/array-adjacent-strengths.md">When one more column gives one more array</a></strong></p>
+<p>For binary orthogonal arrays with d + 2 columns and even strength d, the number of classes at index λ agrees with the count at strength d + 1 and d + 3 columns until λ = 2(d + 3). At and above that index, the extra classes are counted by the higher-strength sequence shifted by 2(d + 3).</p>
+<p>The recurrence and the least periods follow from the signed parameters. Direct counts agree for all 520 strength-index pairs tested and all 136 published table entries. Lean checks the four-column odd-index count, the marked gaps and the recurrence on parameter sets.</p>
+<p><a href="solves/orthogonal-array-count/citation.bib">BibTeX</a> · <a href="solves/orthogonal-array-count/replay.txt">Lean replay</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="solves/apery-companion-descent/paper.pdf"><img src="solves/apery-companion-descent/preview.png" alt="First page of A balance criterion for binomial digit descent" width="480"></a>
+<p><strong><a href="solves/apery-companion-descent/paper.pdf">A balance criterion for binomial digit descent</a></strong><br>
+Preprint v1 · <a href="solves/apery-companion-descent/README.md">Lean and verification</a></p>
+</td>
+<td width="50%" valign="top">
+<p><strong><a href="catalog/records/apery-product-balance.md">Two entries that decide every digit</a></strong></p>
+<p>For a family of products of five binomial factors and an odd prime p dividing N, two entries decide whether every term obeys digit descent modulo p²ʳ, where r is the exponent of p in N. One exponent must be at least two, and the other four must balance modulo pʳ.</p>
+<p>Direct integer tests matched all 11,620 predictions across 28 scales. Lean checks the product algebra. The harmonic divisibility and the connection to the binomial row are proved in the text.</p>
+<p><a href="solves/apery-companion-descent/citation.bib">BibTeX</a> · <a href="solves/apery-companion-descent/replay.txt">Lean replay</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="solves/strongly-monotone-partition-masks/paper.pdf"><img src="solves/strongly-monotone-partition-masks/preview.png" alt="First page of Block-minimum masks for strongly monotone set partitions" width="480"></a>
+<p><strong><a href="solves/strongly-monotone-partition-masks/paper.pdf">Block-minimum masks for strongly monotone set partitions</a></strong><br>
+Preprint v1 · <a href="solves/strongly-monotone-partition-masks/README.md">Lean and verification</a></p>
+</td>
+<td width="50%" valign="top">
+<p><strong><a href="catalog/records/kurkov-block-minima.md">What the first members of the blocks tell us</a></strong></p>
+<p>Mark the minima of the blocks of a strongly monotone partition, leaving out the first minimum. Every binary mask k occurs in exactly b(k) partitions at each size where it fits, with b given by Kurkov’s recurrence.</p>
+<p>Three Lean modules verify the deletion bijection, mask recurrence and total count. Exhaustive enumeration agrees on all 1,024 masks at size 11 and gives 20,075 partitions.</p>
+<p><a href="solves/strongly-monotone-partition-masks/citation.bib">BibTeX</a> · <a href="solves/strongly-monotone-partition-masks/replay.txt">Lean replay</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="solves/cubic-euler-comparisons/paper.pdf"><img src="solves/cubic-euler-comparisons/preview.png" alt="First page of A divisor convolution for squares of reduced Euler logarithms" width="480"></a>
+<p><strong><a href="solves/cubic-euler-comparisons/paper.pdf">A divisor convolution for squares of reduced Euler logarithms</a></strong><br>
+Preprint v1 · <a href="solves/cubic-euler-comparisons/README.md">Lean and verification</a></p>
+</td>
+<td width="50%" valign="top">
+<p><strong><a href="catalog/records/euler-reduced-log-comparison.md">A divisibility trick that stops at sixth powers</a></strong></p>
+<p>A divisor convolution proves a coefficient estimate for squared reduced logarithms at weights two and four, including an odd-denominator variant at weight two. A linear combination of three evaluations rules out the corresponding symmetric polynomial identity at weight six.</p>
+<p>Lean verifies all three polynomial identities and the restricted degree-ten obstruction. A separate scan found no failure through index 40,000 at any of the 22 primes from 7 through 97. The excluded prime 5 fails at index 5.</p>
+<p><a href="solves/cubic-euler-comparisons/citation.bib">BibTeX</a> · <a href="solves/cubic-euler-comparisons/replay.txt">Lean replay</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 <a href="solves/witness-density/paper.pdf"><img src="solves/witness-density/preview.png" alt="First page of The exact exponential rate of witness density in a strip" width="480"></a>
 <p><strong><a href="solves/witness-density/paper.pdf">The exact exponential rate of witness density in a strip</a></strong><br>
 Preprint v1 · <a href="solves/witness-density/README.md">Lean proofs and scope</a></p>
