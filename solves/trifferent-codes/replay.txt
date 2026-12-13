@@ -21,4 +21,8 @@ ThetaFamily.pad_trifferent depends on propext
 ThetaFamily.pad_two_twos depends on propext, Quot.sound
 ThetaFamily.certified_all_lengths depends on propext, Classical.choice, Quot.sound
 
+Independent kernel replay passed for the following modules.
+replaying ThetaFamily_Verified
+replaying Code30
+
 Independent enumeration checked all 4060 triples in the length-ten code and all triples of the ordered family for t = 1, 2, 3.
