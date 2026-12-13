@@ -1,0 +1,108 @@
+{
+  "slug": "composition-coefficient-ratios",
+  "title": "Consecutive coefficient ratios for a family of composition series",
+  "records": [
+    "composition-a251572",
+    "lts-a251582",
+    "lts-a251581"
+  ],
+  "author": "Sarvesh Kapre",
+  "source": "https://github.com/sarveshkapre/discoveries/tree/6b997fafe0057f19cc8f2349dac6f2498e7f29c1/solves/composition-coefficient-ratios",
+  "source_date": "2026-12-13",
+  "category": "Formal proof",
+  "verification": "The same proof gives 2 for A251581 and 1 + √2 for A251582. All three limits already occur in the Lean file for A251582. This paper presents the common argument.",
+  "lean": "4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "targets": [
+    "AxiomChecks",
+    "CompositionBounds",
+    "CompositionComparison",
+    "CompositionKernels",
+    "CompositionNear",
+    "CompositionOEIS",
+    "CompositionRatios",
+    "CompositionRenewal",
+    "CompositionSeries",
+    "CompositionTails"
+  ],
+  "public_files": {
+    "AxiomChecks.lean": {
+      "path": "solves/composition-coefficient-ratios/AxiomChecks.lean",
+      "git_blob": "93d1e6d734fc613387339de4d62d4658bac52b23"
+    },
+    "CompositionBounds.lean": {
+      "path": "solves/composition-coefficient-ratios/CompositionBounds.lean",
+      "git_blob": "d00b1c37f49ae58b345f3cba7bd3af63217c390d"
+    },
+    "CompositionComparison.lean": {
+      "path": "solves/composition-coefficient-ratios/CompositionComparison.lean",
+      "git_blob": "979e1f1d3a5b0ebe94d9d8bc51fbf554bb880d5b"
+    },
+    "CompositionKernels.lean": {
+      "path": "solves/composition-coefficient-ratios/CompositionKernels.lean",
+      "git_blob": "6306c06eb458cd406332895b1a0b1dbf641391ba"
+    },
+    "CompositionNear.lean": {
+      "path": "solves/composition-coefficient-ratios/CompositionNear.lean",
+      "git_blob": "896ff425ec340958f9eaeb4cf7fccd5cd1e7fb69"
+    },
+    "CompositionOEIS.lean": {
+      "path": "solves/composition-coefficient-ratios/CompositionOEIS.lean",
+      "git_blob": "944548d1effe4244e9e2725c88b44a14c6481a56"
+    },
+    "CompositionRatios.lean": {
+      "path": "solves/composition-coefficient-ratios/CompositionRatios.lean",
+      "git_blob": "45e944aa94918415d99644c77e7496312dd44d9d"
+    },
+    "CompositionRenewal.lean": {
+      "path": "solves/composition-coefficient-ratios/CompositionRenewal.lean",
+      "git_blob": "d1f244e86fbbfd4ab43052d3010327175f9dbbd4"
+    },
+    "CompositionSeries.lean": {
+      "path": "solves/composition-coefficient-ratios/CompositionSeries.lean",
+      "git_blob": "0dfc809ab3377f38513b82e771d45a3115d990b2"
+    },
+    "CompositionTails.lean": {
+      "path": "solves/composition-coefficient-ratios/CompositionTails.lean",
+      "git_blob": "bf08a038e66806c49d60aa5d29397bf0f9c17c17"
+    },
+    "LICENSE": {
+      "path": "solves/composition-coefficient-ratios/LICENSE",
+      "git_blob": "1cadab39e352e2ba42c5a550b2bcab6011e88e72"
+    },
+    "citation.bib": {
+      "path": "solves/composition-coefficient-ratios/citation.bib",
+      "git_blob": "17776147b3e8e1cb04c0a3dcd56d663920e8d6a5"
+    },
+    "lake-manifest.json": {
+      "path": "solves/composition-coefficient-ratios/lake-manifest.json",
+      "git_blob": "fa14d08d978cbe6b571dd015f470d4e974fa54c2"
+    },
+    "lakefile.toml": {
+      "path": "solves/composition-coefficient-ratios/lakefile.toml",
+      "git_blob": "e7afd7563b49c4d8ec9f7de5c353f60ebca48618"
+    },
+    "lean-toolchain": {
+      "path": "solves/composition-coefficient-ratios/lean-toolchain",
+      "git_blob": "a8afa7d1b02d96f0671eba854a8dc4b416beb473"
+    },
+    "paper.pdf": {
+      "path": "solves/composition-coefficient-ratios/paper.pdf",
+      "git_blob": "1c9eec02ea05cd958f0d18ae63251e4f87f1d89b"
+    },
+    "paper.tex": {
+      "path": "solves/composition-coefficient-ratios/paper.tex",
+      "git_blob": "870d76f4d855e49ed519b830a51462ac6250ce30"
+    },
+    "preview.png": {
+      "path": "solves/composition-coefficient-ratios/preview.png",
+      "git_blob": "e744827f59abab39b9ad20e3171ea69931a0f248"
+    }
+  },
+  "paper": {
+    "version": "v1",
+    "edition": "Author preprint, December 13, 2026",
+    "sha256": "ceac9dfa278edf32d00fa2c2f32eeaacf4af908babba35b23c03e6217663baa4"
+  },
+  "revision": "6b997fafe0057f19cc8f2349dac6f2498e7f29c1"
+}

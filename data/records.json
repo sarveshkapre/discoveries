@@ -1,5 +1,113 @@
 [
   {
+    "id": "oeis-a081097-recurrence",
+    "title": "Periodic affine recurrences of every prescribed order from two onward",
+    "problem": "For each nonsquare integer m ≥ 2, do the positive solutions of Cloitre’s nested floor equation satisfy a recurrence of order m?",
+    "result": "Cloitre’s equation contains two floor operations. Its positive solutions split into two possible Pell norm classes. For each nonsquare integer m ≥ 2, one period works for affine recurrences of every prescribed order r ≥ 2, including r = m.",
+    "kind": "Research result",
+    "field": "Number theory",
+    "domain": "Mathematics",
+    "status": "Lean-checked",
+    "date": "2026-12-13",
+    "method": "Benoit Cloitre posed the question. The earlier formal proof by caa1982 treats the explicit formulas for m = 5. Here the coefficients are rational and periodic in the index. Sarvesh Kapre directed this study. OpenAI Codex assisted with the mathematics, wrote the formal proofs and code, and drafted the manuscript.",
+    "links": [
+      {
+        "label": "Original question",
+        "url": "https://oeis.org/A081097"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/6b997fafe0057f19cc8f2349dac6f2498e7f29c1/solves/cloitre-floor-recurrences/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/6b997fafe0057f19cc8f2349dac6f2498e7f29c1/solves/cloitre-floor-recurrences"
+      },
+      {
+        "label": "Fixed case m = 5 by caa1982",
+        "url": "https://github.com/lefttosolve2/open-math-agents/pull/76426"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "Lean checks the increasing enumeration, the periodic rational coefficients and the nonzero coefficient on the oldest term. The order is prescribed. Minimality is a separate question."
+  },
+  {
+    "id": "six-row-unique-cycle",
+    "title": "Exact deletion minima for a unique cycle on six-row grids",
+    "problem": "How few vertices can one remove from a six-row grid so that the induced graph has exactly one undirected Hamiltonian cycle?",
+    "result": "Remove as few vertices as possible from a six-row grid so that exactly one cycle visits every remaining vertex. For n ≥ 16 columns the minimum is 2⌊n/5⌋ + 2. A finite certificate also gives all fourteen earlier values starting at n = 2. The minima for n = 2 through 15 are 0, 2, 2, 4, 4, 4, 4, 4, 6, 6, 6, 6, 6, 6.",
+    "kind": "Research result",
+    "field": "Graph theory",
+    "domain": "Mathematics",
+    "status": "Lean-checked",
+    "date": "2026-12-13",
+    "method": "Maxime Jaccon posed the problem. Rob Pratt and Tomas Sirgedas supplied finite results. A collective project reported a linear lower bound for a wider class of widths. This study determines the exact minimum at width six. Sarvesh Kapre directed this study. OpenAI Codex assisted with the mathematics, wrote the formal proofs and code, and drafted the manuscript.",
+    "links": [
+      {
+        "label": "Original question",
+        "url": "https://math.stackexchange.com/questions/5109188/minimum-number-of-forbidden-cells-for-a-unique-loop-on-m-times-n-grid"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/6b997fafe0057f19cc8f2349dac6f2498e7f29c1/solves/six-row-grid-minima/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/6b997fafe0057f19cc8f2349dac6f2498e7f29c1/solves/six-row-grid-minima"
+      },
+      {
+        "label": "Finite data from Tomas Sirgedas",
+        "url": "https://gist.github.com/TomasSirgedas/e3b991bc50bde1d7bb4538c549d2782c"
+      },
+      {
+        "label": "Earlier width classification",
+        "url": "https://collective-evidence-79c148.workspace-350227.chatgpt.site/grid-classification/grid_width_classification.html"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "Lean checks the lower bound and a matching construction for every length from two onward. A separate program reconstructed all 32,256 transitions. Cycles are counted as undirected edge sets."
+  },
+  {
+    "id": "composition-a251572",
+    "title": "The golden-ratio limit for Hanna’s A251572",
+    "problem": "For A(0) = 1 and (1−x)A(x) = A(x²+x³), what is the limiting ratio of consecutive coefficients?",
+    "result": "The limit for Hanna’s sequence A251572 is the golden ratio. More generally, for positive α and β, the substitution αx² + βx³ gives limit 1/r when αr + βr² = 1 and r lies strictly between zero and one.",
+    "kind": "Research result",
+    "field": "Analytic combinatorics",
+    "domain": "Mathematics",
+    "status": "Lean-checked",
+    "date": "2026-12-13",
+    "method": "Paul D. Hanna posed the three questions. Sarvesh Kapre’s A251582 proof includes the general ratio theorem and all three specializations. CydeWeys used the general argument in the merged A251581 proof. Sarvesh Kapre directed this study. OpenAI Codex assisted with the mathematics, wrote the formal proofs and code, and drafted the manuscript.",
+    "links": [
+      {
+        "label": "Original question",
+        "url": "https://oeis.org/A251572"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/6b997fafe0057f19cc8f2349dac6f2498e7f29c1/solves/composition-coefficient-ratios/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/6b997fafe0057f19cc8f2349dac6f2498e7f29c1/solves/composition-coefficient-ratios"
+      },
+      {
+        "label": "Kapre’s A251582 proof",
+        "url": "https://github.com/lefttosolve2/open-math-agents/pull/49090"
+      },
+      {
+        "label": "A251581 proof by CydeWeys",
+        "url": "https://github.com/lefttosolve2/open-math-agents/pull/66455"
+      },
+      {
+        "label": "Merged Lean file containing ratio_a251572",
+        "url": "https://github.com/lefttosolve2/open-math-agents/blob/a354971b8bc8279c55e968224b412cf7b7e98e8d/proofs/oeis-a251582.lean"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "The same proof gives 2 for A251581 and 1 + √2 for A251582. All three limits already occur in the Lean file for A251582. This paper presents the common argument."
+  },
+  {
     "id": "three-sector-even-steps",
     "title": "The prescribed extremal steps for even three-sector diameter",
     "problem": "Do the steps in Dalfó, Fiol and Reyes’s Conjecture 2.3 attain maximum order at every positive even sector diameter?",
@@ -4740,6 +4848,10 @@
       {
         "label": "Lean proof",
         "url": "https://github.com/lefttosolve2/open-math-agents/blob/a354971b8bc8279c55e968224b412cf7b7e98e8d/proofs/oeis-a251582.lean"
+      },
+      {
+        "label": "Shared preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/6b997fafe0057f19cc8f2349dac6f2498e7f29c1/solves/composition-coefficient-ratios/paper.pdf"
       }
     ],
     "prs": [
@@ -4771,12 +4883,20 @@
       {
         "label": "Lean statement",
         "url": "https://github.com/lefttosolve2/open-math-agents/blob/5b12aa9f6d0e9b1a47914623c094b04e15b7439b/statements/oeis-a251581.lean"
+      },
+      {
+        "label": "Shared preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/6b997fafe0057f19cc8f2349dac6f2498e7f29c1/solves/composition-coefficient-ratios/paper.pdf"
+      },
+      {
+        "label": "CydeWeys’s merged proof",
+        "url": "https://github.com/lefttosolve2/open-math-agents/pull/66455"
       }
     ],
     "prs": [
       "lefttosolve2/open-math-agents#43313"
     ],
-    "reviewNote": "The statement PR closed on December 8, 2026. Its closure does not decide the conjecture."
+    "reviewNote": "This status concerns the original statement submission. CydeWeys later supplied the merged proof using the coefficient argument in Kapre’s A251582 submission."
   },
   {
     "id": "lts-a225132",

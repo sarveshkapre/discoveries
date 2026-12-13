@@ -1,0 +1,85 @@
+{
+  "slug": "cloitre-floor-recurrences",
+  "title": "Periodic recurrences for Cloitre’s floor equation",
+  "records": [
+    "oeis-a081097-recurrence"
+  ],
+  "author": "Sarvesh Kapre",
+  "source": "https://github.com/sarveshkapre/discoveries/tree/6b997fafe0057f19cc8f2349dac6f2498e7f29c1/solves/cloitre-floor-recurrences",
+  "source_date": "2026-12-13",
+  "category": "Formal proof",
+  "verification": "Lean checks the increasing enumeration, the periodic rational coefficients and the nonzero coefficient on the oldest term. The order is prescribed. Minimality is a separate question.",
+  "lean": "4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "targets": [
+    "Enumeration",
+    "FloorPell",
+    "OrbitBlocks",
+    "OrbitPoints",
+    "Recurrence"
+  ],
+  "public_files": {
+    "Enumeration.lean": {
+      "path": "solves/cloitre-floor-recurrences/Enumeration.lean",
+      "git_blob": "0d729021b912f36d856a28d628c1a82648b813e4"
+    },
+    "FloorPell.lean": {
+      "path": "solves/cloitre-floor-recurrences/FloorPell.lean",
+      "git_blob": "87db4b1234200068e0df7e611a80d1a1fdfdc7da"
+    },
+    "LICENSE": {
+      "path": "solves/cloitre-floor-recurrences/LICENSE",
+      "git_blob": "1cadab39e352e2ba42c5a550b2bcab6011e88e72"
+    },
+    "OrbitBlocks.lean": {
+      "path": "solves/cloitre-floor-recurrences/OrbitBlocks.lean",
+      "git_blob": "9b2b456314146ea016353681198abd0cef39381e"
+    },
+    "OrbitPoints.lean": {
+      "path": "solves/cloitre-floor-recurrences/OrbitPoints.lean",
+      "git_blob": "932c76be0302f288decfcbf073b962880eff1422"
+    },
+    "Recurrence.lean": {
+      "path": "solves/cloitre-floor-recurrences/Recurrence.lean",
+      "git_blob": "887ed9f193b32bb122cf832d51ea4094d235da04"
+    },
+    "citation.bib": {
+      "path": "solves/cloitre-floor-recurrences/citation.bib",
+      "git_blob": "3fa1c76695c6bce88902e90b5d0f3a266a6ca351"
+    },
+    "lake-manifest.json": {
+      "path": "solves/cloitre-floor-recurrences/lake-manifest.json",
+      "git_blob": "02b6898af8554ac5047c7034167ad3ef5e5c6a67"
+    },
+    "lakefile.toml": {
+      "path": "solves/cloitre-floor-recurrences/lakefile.toml",
+      "git_blob": "0c8d90d6e2eedb2d4b6dc7c0d34e160e6d6a8adf"
+    },
+    "lean-toolchain": {
+      "path": "solves/cloitre-floor-recurrences/lean-toolchain",
+      "git_blob": "a8afa7d1b02d96f0671eba854a8dc4b416beb473"
+    },
+    "paper.pdf": {
+      "path": "solves/cloitre-floor-recurrences/paper.pdf",
+      "git_blob": "696f8e441792b911a05e766bf304fd75c3da90eb"
+    },
+    "paper.tex": {
+      "path": "solves/cloitre-floor-recurrences/paper.tex",
+      "git_blob": "9171ff8ba921320d649ce13d4c3669f1ab6be8e0"
+    },
+    "preview.png": {
+      "path": "solves/cloitre-floor-recurrences/preview.png",
+      "git_blob": "2b16dbfc05170cc8dbc2cea27e70b429745aa5aa"
+    },
+    "verify.py": {
+      "path": "solves/cloitre-floor-recurrences/verify.py",
+      "git_blob": "b36f622091d82716ffb254a6690d7b531a97085d"
+    }
+  },
+  "paper": {
+    "version": "v1",
+    "edition": "Author preprint, December 13, 2026",
+    "sha256": "f3800439a5cc156f40b1acf4572216066bc66efa3b57d72017bce76b830af24f"
+  },
+  "revision": "6b997fafe0057f19cc8f2349dac6f2498e7f29c1"
+}

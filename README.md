@@ -128,6 +128,45 @@ Our [joint papers and verification notes](collaborations/README.md) include resu
 <table>
 <tr>
 <td width="50%" valign="top">
+<a href="solves/cloitre-floor-recurrences/paper.pdf"><img src="solves/cloitre-floor-recurrences/preview.png" alt="First page of Periodic recurrences for Cloitre’s floor equation" width="480"></a>
+<p><strong><a href="solves/cloitre-floor-recurrences/paper.pdf">Periodic recurrences for Cloitre’s floor equation</a></strong><br>
+Preprint v1 · <a href="solves/cloitre-floor-recurrences/README.md">Lean proofs and verification</a></p>
+</td>
+<td width="50%" valign="top">
+<p><strong><a href="catalog/records/oeis-a081097-recurrence.md">A repeating rule behind nested floors</a></strong></p>
+<p>Cloitre’s equation contains two floor operations. Its positive solutions split into two possible Pell norm classes. For each nonsquare integer m ≥ 2, one period works for affine recurrences of every prescribed order r ≥ 2, including r = m.</p>
+<p>Lean checks the increasing enumeration, the periodic rational coefficients and the nonzero coefficient on the oldest term. The order is prescribed. Minimality is a separate question.</p>
+<p><a href="solves/cloitre-floor-recurrences/citation.bib">BibTeX</a> · <a href="solves/cloitre-floor-recurrences/replay.txt">Lean replay</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="solves/six-row-grid-minima/paper.pdf"><img src="solves/six-row-grid-minima/preview.png" alt="First page of Exact deletion minima for unique Hamiltonian cycles on six-row grids" width="480"></a>
+<p><strong><a href="solves/six-row-grid-minima/paper.pdf">Exact deletion minima for unique Hamiltonian cycles on six-row grids</a></strong><br>
+Preprint v1 · <a href="solves/six-row-grid-minima/README.md">Lean proofs and verification</a></p>
+</td>
+<td width="50%" valign="top">
+<p><strong><a href="catalog/records/six-row-unique-cycle.md">How to leave one loop on a six-row grid</a></strong></p>
+<p>Remove as few vertices as possible from a six-row grid so that exactly one cycle visits every remaining vertex. For n ≥ 16 columns the minimum is 2⌊n/5⌋ + 2. A finite certificate also gives all fourteen earlier values starting at n = 2.</p>
+<p>Lean checks the lower bound and a matching construction for every length from two onward. A separate program reconstructed all 32,256 transitions. Cycles are counted as undirected edge sets.</p>
+<p><a href="solves/six-row-grid-minima/citation.bib">BibTeX</a> · <a href="solves/six-row-grid-minima/replay.txt">Lean replay</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="solves/composition-coefficient-ratios/paper.pdf"><img src="solves/composition-coefficient-ratios/preview.png" alt="First page of Consecutive coefficient ratios for a family of composition series" width="480"></a>
+<p><strong><a href="solves/composition-coefficient-ratios/paper.pdf">Consecutive coefficient ratios for a family of composition series</a></strong><br>
+Preprint v1 · <a href="solves/composition-coefficient-ratios/README.md">Lean proofs and verification</a></p>
+</td>
+<td width="50%" valign="top">
+<p><strong><a href="catalog/records/composition-a251572.md">Why three substitution rules give three different ratios</a></strong></p>
+<p>The limit for Hanna’s sequence A251572 is the golden ratio. More generally, for positive α and β, the substitution αx² + βx³ gives limit 1/r when αr + βr² = 1 and r lies strictly between zero and one.</p>
+<p>The same proof gives 2 for A251581 and 1 + √2 for A251582. All three limits already occur in the Lean file for A251582. This paper presents the common argument.</p>
+<p><a href="solves/composition-coefficient-ratios/citation.bib">BibTeX</a> · <a href="solves/composition-coefficient-ratios/replay.txt">Lean replay</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 <a href="solves/three-sector-circulants/paper.pdf"><img src="solves/three-sector-circulants/preview.png" alt="First page of Sharp orders for three-quarters circulant digraphs" width="480"></a>
 <p><strong><a href="solves/three-sector-circulants/paper.pdf">Sharp orders for three-quarters circulant digraphs</a></strong><br>
 Preprint v1 · <a href="solves/three-sector-circulants/README.md">Lean proofs and verification</a></p>

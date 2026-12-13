@@ -1,0 +1,24 @@
+Lean 4.33.1, Mathlib 0df444a360eaa60ab8c11dca51a86af692955474
+Source build passed for 10 modules.
+
+'CompositionRatios.existsUnique_original_series' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CompositionRatios.ratio_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CompositionRatios.ratio_a251572' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CompositionRatios.ratio_a251581' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CompositionRatios.ratio_a251582' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CompositionRatios.ratio_a251572' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CompositionRatios.ratio_a251581' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CompositionRatios.ratio_a251582' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CompositionRatios.ratio_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Independent kernel replay passed for these modules.
+replaying AxiomChecks
+replaying CompositionBounds
+replaying CompositionComparison
+replaying CompositionKernels
+replaying CompositionNear
+replaying CompositionOEIS
+replaying CompositionRatios
+replaying CompositionRenewal
+replaying CompositionSeries
+replaying CompositionTails
