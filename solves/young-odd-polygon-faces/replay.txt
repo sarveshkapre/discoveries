@@ -1,0 +1,49 @@
+Lean 4.33.1 with Mathlib at 0df444a360eaa60ab8c11dca51a86af692955474
+Both Lean modules compiled and passed kernel replay.
+
+'Dissection.buckets_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Dissection.axis_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Dissection.upper_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Dissection.lower_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Dissection.on_vertex' depends on axioms: [propext, Quot.sound]
+'Dissection.on_midpoint' depends on axioms: [propext, Quot.sound]
+'Dissection.minor_expansion' depends on axioms: [propext, Quot.sound]
+'Dissection.concurrent' depends on axioms: [propext, Quot.sound]
+'Dissection.symmetric_expansion' depends on axioms: [propext, Quot.sound]
+'Dissection.lift_twice' depends on axioms: [propext, Quot.sound]
+'Dissection.pivot_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+replaying Dissection
+replaying Incidences
+
+Scope. Lean checks algebraic identities, unit elimination and counting lemmas.
+The geometric and cyclotomic arguments are written. The programs verify the separate finite certificates.
+
+Symbolic classification. Python 3.9+.
+The generator and independent determinant traversal agreed on the following totals.
+axes 43
+dimension 1 7066
+dimension 2 1066
+dimension 3 92
+dimension 4 4
+endpoints 5002
+h 1198
+maximum width 210
+mirror 616
+side 3138
+signed matchings 120
+
+Finite charts for all 127 odd sizes, 3 through 255.
+16,129 representative chords. The C++ totals agree with the independent Python checker.
+The two ranges checked were 3 to 131 and 133 to 255. Their concatenated totals are in counts.txt.
+At 255 sides the count is 692391300.
+
+All six control tests passed, including rejection of a singular chart, invalid order,
+altered totals, a nonunit pivot and a false term choice.
+
+The earlier two-field search through 131 reproduced the old log.
+It is a diagnostic only. Its handling of degenerate intersections cannot certify equality.
+
+e24cae079dcbbb245fe8761ad216d7f95a83492265e63d6eff1b5d01b089306b  charts.csv
+beb663d38ba1fa7deea352ac1a9e88197ebdd1aa1e4c0d3fe90cefc5304facea  anchors.txt
+ba34d5f46c1d9355d61c631a747243ec792fa8faf1c077ab8328f2993ac00454  counts.txt
