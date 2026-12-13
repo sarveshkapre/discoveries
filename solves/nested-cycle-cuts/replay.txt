@@ -1,0 +1,29 @@
+Building Compression
+Building Alternating
+'Shift.alternating_compression' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building Layers
+Building SumLayers
+'NestedCut.layer_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building Bits24
+'NestedCut.cuts24' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NestedCut.bits24_benchmark' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building RealCut
+Building LowerBound
+'NestedCut.new_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NestedCut.real_probability' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NestedCut.compare_to_published' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building Envelope
+Building NestedOptimum
+'NestedCut.algebraic_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NestedCut.tight_bracket' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NestedCut.bits24_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying NestedOptimum
+replaying Envelope
+replaying LowerBound
+replaying RealCut
+replaying Bits24
+replaying SumLayers
+replaying Layers
+replaying Alternating
+replaying Compression
+All nine packaged modules replayed.
