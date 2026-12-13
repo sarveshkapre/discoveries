@@ -1,0 +1,82 @@
+version: v0.4
+project:
+  name: Nested cutoffs for one-round cycle coloring
+  description: An explicit one-round rule on oriented cycles uses 24 independent random bits per vertex and cuts more than 0.758841614915536 of the edges in expectation. The rule uses unequal outer intervals and inverts the inner response. It beats the exact supremum of the centered recursive family, which is determined by a cubic root.
+  authors:
+  - Sarvesh Kapre
+  responsible_maintainers:
+  - Sarvesh Kapre
+  license: Apache-2.0
+sources:
+- title: Nested cutoffs for one-round cycle coloring
+  id: https://github.com/sarveshkapre/discoveries/blob/782cc696fd540a3193335755c70438e5bc74dbb6/solves/nested-cycle-cuts/paper.pdf
+  authors:
+  - Sarvesh Kapre
+  location: Preprint v2, 12 December 2026, centered optimum and unequal cutoffs
+  relationship: formalizes
+  type: paper
+- title: On the independence number of de Bruijn graphs
+  id: https://arxiv.org/abs/2604.14671v2
+  authors:
+  - P. Majer
+  - M. Novaga
+  location: Equations (1) and (2), directed shift constant
+  relationship: background
+  type: paper
+- title: 2-Coloring Cycles in One Round
+  id: https://arxiv.org/abs/2603.04235v2
+  authors:
+  - M. Flin
+  - A. Raevskaya
+  - R. Stimpert
+  - J. Suomela
+  - Q. Yang
+  location: Recursive cutoff construction and earlier lower bound
+  relationship: adapts
+  type: paper
+related_formalizations:
+- id: https://github.com/sarveshkapre/discoveries/tree/782cc696fd540a3193335755c70438e5bc74dbb6/solves/nested-cycle-cuts
+  relationship: adapts
+  note: The earlier Lean 4.33.1 development supplies the definitions and proofs. This port separates the statements from their proofs and updates the modules for Lean 4.36.
+- id: https://github.com/suomela/2-coloring-1-round/blob/aa04b54db9a48d7a5084e263c147607af7744498/Distributed2Coloring/UpperBound/Recursive3Param.lean
+  relationship: other
+  note: Earlier recursive construction. This project develops a separate implementation.
+- id: https://github.com/suomela/2-coloring-1-round/blob/aa04b54db9a48d7a5084e263c147607af7744498/Distributed2Coloring/UpperBound/Recursive3Param/Final.lean
+  relationship: other
+  note: Earlier exact probability calculation.
+- id: https://doi.org/10.5281/zenodo.25146782
+  relationship: builds-on
+  note: Archived release of the earlier development. This registry edition uses Lean 4.36.0 and separate statement and proof modules.
+classification:
+  arxiv:
+  - math.CO
+  - cs.DC
+automation:
+  methods:
+  - method: agent
+    framework: OpenAI Codex
+    tool_setup: Lean 4.36.0, Mathlib, local statement comparison and kernel replay.
+  notes: OpenAI Codex developed the mathematical arguments, wrote the Lean proofs, drafted the text and prepared the Lean 4.36 port. Sarvesh Kapre directed the research and selected the result for submission. The starting construction is due to Flin and coauthors. The Lean implementation was written independently of their code.
+status:
+  scope: The sharp optimum is for the centered family only. The asymmetric construction gives a lower bound for the unrestricted optimum 2λ₃, whose exact value remains open. No claim is made for deterministic labels or cycles shorter than four vertices.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+  - propext
+  - Classical.choice
+  - Quot.sound
+  main_results:
+  - declaration: NestedCut.algebraic_bound
+    file: NestedOptimum.lean
+    sorry_count: 0
+  - declaration: NestedCut.Unequal.flipped_probability
+    file: Flipped.lean
+    sorry_count: 0
+  - declaration: NestedCut.Unequal.flipped_bound
+    file: Flipped.lean
+    sorry_count: 0
+fidelity:
+  divergences: The sharp optimum is for the centered family only. The asymmetric construction gives a lower bound for the unrestricted optimum 2λ₃, whose exact value remains open. No claim is made for deterministic labels or cycles shorter than four vertices.
+review:
+  status: agent-reviewed
+  notes: Codex checked the statement against the source, compared the separately elaborated declarations and replayed the proofs locally. This submission makes no claim of external peer review or historical priority.

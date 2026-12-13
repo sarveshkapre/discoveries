@@ -1,0 +1,27 @@
+name: Verify the two Lean proof packages
+'on':
+  push:
+    branches: [palomar/strip-rate-cycle-bound]
+permissions:
+  contents: read
+jobs:
+  witness-density:
+    uses: PalomarRegistry/PalomarSubmission/.github/workflows/submission.yml@e54accd4d2753bddebc7a485cad6f6ca73ec6df5
+    with:
+      repository: ${{ github.repository }}
+      commit: ${{ github.sha }}
+      pipeline_commit: e54accd4d2753bddebc7a485cad6f6ca73ec6df5
+      request_id: striprate001
+      mode: full
+      execution_profile: palomar-standard-v1
+      options: '{"project_path":"witness-density","comparator_config_path":"witness-density/comparator.json","authorization_relationship":"I am a responsible author or maintainer"}'
+  nested-cycle-cuts:
+    uses: PalomarRegistry/PalomarSubmission/.github/workflows/submission.yml@e54accd4d2753bddebc7a485cad6f6ca73ec6df5
+    with:
+      repository: ${{ github.repository }}
+      commit: ${{ github.sha }}
+      pipeline_commit: e54accd4d2753bddebc7a485cad6f6ca73ec6df5
+      request_id: cyclecut2401
+      mode: full
+      execution_profile: palomar-standard-v1
+      options: '{"project_path":"nested-cycle-cuts","comparator_config_path":"nested-cycle-cuts/comparator.json","authorization_relationship":"I am a responsible author or maintainer"}'

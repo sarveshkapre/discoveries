@@ -1,0 +1,77 @@
+version: v0.4
+project:
+  name: The exact exponential rate of witness density in a strip
+  description: A finite walk with steps of size one stays in an integer strip of width at most k + 3. The least exponential base in the bound U ≤ C rᵏ E is 5/3, where U counts rises and E counts unwitnessed rises. The same sharp base holds for closed walks and for any prescribed minimum length depending on k. Equivalently, the optimal unwitnessed fraction decays with exponential base 3/5.
+  authors:
+  - Sarvesh Kapre
+  responsible_maintainers:
+  - Sarvesh Kapre
+  license: Apache-2.0
+sources:
+- title: The exact exponential rate of witness density in a strip
+  id: https://github.com/sarveshkapre/discoveries/blob/1d74da6e29494ff13c14a8e352520304b138392d/solves/witness-density/paper.pdf
+  authors:
+  - Sarvesh Kapre
+  location: Preprint v1, 13 December 2026, sharp rate and matching bounds
+  relationship: formalizes
+  type: paper
+- title: Recamán’s sequence at high altitude
+  id: https://arxiv.org/abs/2612.03291v1
+  authors:
+  - Clément Chardine
+  location: Section 7 and Conjecture 7.3
+  relationship: background
+  type: paper
+- title: Balanced sign walks in strips of width h+3 achieve witness density at least 1 − (2/3)^h
+  id: https://rainwangphy.github.io/aftd-platform/blog/2026-12-09-arxiv-2612-03291-5/
+  authors:
+  - AFTD
+  location: Sections 4 and 5, neutral words, predicted factor and open question
+  relationship: adapts
+  type: other
+- title: Fibonacci bound for unwitnessed rises in a strip
+  id: https://rainwangphy.github.io/aftd-platform/d/recaman_strip_unwitnessed_rise_fibonacci_bound/
+  authors:
+  - AFTD
+  location: Earlier estimate for all walks in a strip
+  relationship: background
+  type: other
+related_formalizations:
+- id: https://github.com/sarveshkapre/discoveries/tree/1d74da6e29494ff13c14a8e352520304b138392d/solves/witness-density
+  relationship: adapts
+  note: The earlier Lean 4.33.1 development supplies the definitions and proofs. This port separates the statements from their proofs and updates the modules for Lean 4.36.
+- id: https://rainwangphy.github.io/aftd-platform/d/recaman_strip_unwitnessed_rise_fibonacci_bound/
+  relationship: other
+  note: AFTD records an earlier formal bound. This proof uses its own weighted counting argument and imports no AFTD code.
+classification:
+  arxiv:
+  - math.CO
+automation:
+  methods:
+  - method: agent
+    framework: OpenAI Codex
+    tool_setup: Lean 4.36.0, Mathlib, local statement comparison and kernel replay.
+  notes: OpenAI Codex developed the mathematical arguments, wrote the Lean proofs, drafted the text and prepared the Lean 4.36 port. Sarvesh Kapre directed the research and selected the result for submission. The construction and the suggested factor 3/5 come from AFTD. Codex refined its analysis and developed the universal bound.
+status:
+  scope: The three compared statements are the universal bound, the construction and the least admissible base. The infimum and its root limit are consequences derived in the paper. The exact infimum at each width and Chardine’s unrestricted witness–descent conjecture remain open here.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+  - propext
+  - Classical.choice
+  - Quot.sound
+  main_results:
+  - declaration: Strip.strip_upper
+    file: Rate.lean
+    sorry_count: 0
+  - declaration: Strip.Build.realize
+    file: Lower.lean
+    sorry_count: 0
+  - declaration: Strip.sharp
+    file: Rate.lean
+    sorry_count: 0
+fidelity:
+  divergences: The three compared statements are the universal bound, the construction and the least admissible base. The infimum and its root limit are consequences derived in the paper. The exact infimum at each width and Chardine’s unrestricted witness–descent conjecture remain open here.
+review:
+  status: agent-reviewed
+  notes: Codex checked the statement against the source, compared the separately elaborated declarations and replayed the proofs locally. This submission makes no claim of external peer review or historical priority.
