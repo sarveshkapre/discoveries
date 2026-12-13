@@ -4,6 +4,18 @@ Dates follow the public contribution records. Pull-request opening and merge dat
 
 ## 2026-12-12
 
+- [The prescribed extremal steps for even three-sector diameter](<records/three-sector-even-steps.md>) · Lean-checked
+- [Maximum order at every positive three-sector diameter](<records/three-sector-all-radii.md>) · Lean-checked
+- [Classification of maximizing three-sector step pairs](<records/three-sector-step-classification.md>) · Written proof
+- [A Wolstenholme-prime obstruction to Conjecture 6.2](<records/uz-c62-wolstenholme.md>) · Lean-checked
+- [A finite prefix criterion for Problem 6.3](<records/uz-c63-prefix.md>) · Lean-checked
+- [Sharpness in the colored binary partition dilation conjecture](<records/uz-c61-sharpness.md>) · Lean-checked
+- [A composite-base case of Conjecture 6.8](<records/uz-c68-six.md>) · Lean-checked
+- [A finite test for arbitrary host graphs](<records/signed-patterns-finite-test.md>) · Lean-checked
+- [Nonconfluence of forbidden-pattern deletion](<records/signed-patterns-noncanonical.md>) · Lean-checked
+- [An infinite family of two-bounded trifferent codes](<records/trifferent-two-bounded-theta.md>) · Lean-checked
+- [Thirty trifferent words of length ten](<records/trifferent-thirty-length-ten.md>) · Lean-checked
+- [Eight spanning colors on ten vertices](<records/rainbow-matching-ten-eight.md>) · Lean-checked
 - [Every fixed term of the greedy Bₕ sequence](<records/greedy-bh-fixed-position.md>) · Lean-checked
 - [Thirty quintics for the sixth positive greedy Bₕ term](<records/oeis-a369819-sixth.md>) · Lean-checked
 - [A stronger lower bound for one-round cycle coloring](<records/cycle-cut-nested-bound.md>) · Lean-checked lower bound

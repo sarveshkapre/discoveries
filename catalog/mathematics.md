@@ -1,6 +1,6 @@
 # Mathematics
 
-95 public records. Each title opens the statement, evidence and review history.
+107 public records. Each title opens the statement, evidence and review history.
 
 ## Closed attempt
 
@@ -13,8 +13,15 @@
 - [Root multiplicities in sums of three binomial cubes](<records/three-binomial-cubes-span-64.md>) · Documented · 2026-11-27
 - [A bounded census for the Lužar–Soták conjecture](<records/luzar-sotak-census.md>) · Documented · 2026-11-26
 
+## Computational witness
+
+- [Thirty trifferent words of length ten](<records/trifferent-thirty-length-ten.md>) · Lean-checked · 2026-12-12
+
 ## Counterexample
 
+- [A Wolstenholme-prime obstruction to Conjecture 6.2](<records/uz-c62-wolstenholme.md>) · Lean-checked · 2026-12-12
+- [Sharpness in the colored binary partition dilation conjecture](<records/uz-c61-sharpness.md>) · Lean-checked · 2026-12-12
+- [Nonconfluence of forbidden-pattern deletion](<records/signed-patterns-noncanonical.md>) · Lean-checked · 2026-12-12
 - [Failure at seven of the iterated Duchon supercongruence](<records/oeis-a060941-iteration.md>) · Checked with Lean and exact rational arithmetic · 2026-12-05
 - [A counterexample to Mirzavaziri and Yaqubi’s Conjecture 8](<records/factorization-poset-sign.md>) · Checked with Lean and an independent integer calculation · 2026-12-05
 - [A limitation of within-cube Rolle inequalities](<records/three-trinomial-cubes-within-cube-test.md>) · Public argument and exact arithmetic replay · 2026-11-29
@@ -36,6 +43,7 @@
 
 ## Formalization
 
+- [An infinite family of two-bounded trifferent codes](<records/trifferent-two-bounded-theta.md>) · Lean-checked · 2026-12-12
 - [The greedy digit stream of A081088](<records/oeis-a081088-growth.md>) · Formal proof of previously reported sequence properties · 2026-12-05
 - [Blue beads on a ten-bead ring](<records/pnp-l-lib-19119.md>) · Proof landed in upstream archive batch · 2026-12-04
 - [Bethe–Hessian values on a 13-vertex graph](<records/pnp-l-lib-17691.md>) · Proof landed in upstream archive batch · 2026-12-04
@@ -50,6 +58,7 @@
 
 ## Partial result
 
+- [A composite-base case of Conjecture 6.8](<records/uz-c68-six.md>) · Lean-checked · 2026-12-12
 - [A stronger lower bound for one-round cycle coloring](<records/cycle-cut-nested-bound.md>) · Lean-checked lower bound · 2026-12-12
 - [Three exponent orderings with at most 27 positive roots](<records/three-trinomial-cubes-three-strict-orders.md>) · Public argument and exact arithmetic replay · 2026-12-05
 - [Hamming-ball volumes with bounded changes](<records/lts-mo-491521.md>) · Merged reduction · 2026-12-04
@@ -106,6 +115,11 @@
 
 ## Research result
 
+- [A finite prefix criterion for Problem 6.3](<records/uz-c63-prefix.md>) · Lean-checked · 2026-12-12
+- [The prescribed extremal steps for even three-sector diameter](<records/three-sector-even-steps.md>) · Lean-checked · 2026-12-12
+- [Maximum order at every positive three-sector diameter](<records/three-sector-all-radii.md>) · Lean-checked · 2026-12-12
+- [A finite test for arbitrary host graphs](<records/signed-patterns-finite-test.md>) · Lean-checked · 2026-12-12
+- [Eight spanning colors on ten vertices](<records/rainbow-matching-ten-eight.md>) · Lean-checked · 2026-12-12
 - [The exact supremum for centered nested cycle cutoffs](<records/cycle-cut-nested-optimum.md>) · Lean-checked family optimum · 2026-12-12
 - [Hanna’s inverse-power triangle ratio](<records/lts-a107055.md>) · Merged proof · 2026-12-01
 - [Divisor counts along nondecreasing subsequences](<records/lts-a365485.md>) · Merged proof · 2026-11-30
@@ -135,3 +149,7 @@
 - [A coefficient ratio for an iterated substitution](<records/lts-a251582.md>) · Merged proof · 2026-11-28
 - [Mathar’s recurrence for noncrossing graph distances](<records/lts-a143020.md>) · Merged proof · 2026-11-28
 - [Exley’s 23-cell trihexagonal boundary](<records/a395802-trihexagonal-shell.md>) · Lean checks the size-23 witness and its infinite exterior. The radius family and the asymptotic bound have written proofs. · 2026-11-28
+
+## Written theorem
+
+- [Classification of maximizing three-sector step pairs](<records/three-sector-step-classification.md>) · Written proof · 2026-12-12

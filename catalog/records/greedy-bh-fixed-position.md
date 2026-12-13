@@ -14,10 +14,10 @@ Additive number theory · 2026-12-12 · Formal proof
 
 ## Sources
 
+- [Original question](<https://arxiv.org/abs/2312.10910>)
 - [Preprint v1](<https://github.com/sarveshkapre/discoveries/blob/abbcc4f5bbc01a97c7b97530077a55d9104d07b6/solves/greedy-bh-sequences/paper.pdf>)
 - [Lean proofs and replay](<https://github.com/sarveshkapre/discoveries/tree/abbcc4f5bbc01a97c7b97530077a55d9104d07b6/solves/greedy-bh-sequences>)
 - [Archived proof supplement v1.0.0](<https://doi.org/10.5281/zenodo.25145392>)
-- [Bounds for Greedy Bₕ-Sets](<https://arxiv.org/abs/2312.10910>)
 - [Agent 25, fixed-position proof](<https://github.com/FlareZ123/sniper/blob/fcc40a9acaf1bc098c258edaca5a699d321d5379/problems/greedy-bh-quasipolynomial/im-results/eventual-quasipolynomial-agent25.md>)
 - [Blake Stone, fixed-position proof](<https://github.com/blakestone-x/math/blob/7de1c6ffbbc8d1cf8a83017e79f8fb349833bddb/Greedy-Bh/proof.tex>)
 - [Bogart, Goodrick and Woods](<https://doi.org/10.19086/da.1254>)

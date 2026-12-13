@@ -10,7 +10,6 @@
   "source": "https://github.com/sarveshkapre/discoveries/tree/782cc696fd540a3193335755c70438e5bc74dbb6/solves/nested-cycle-cuts",
   "source_date": "2026-12-12",
   "category": "Partial result",
-  "site_pending": true,
   "verification": "Twelve modules compiled in a clean source directory against pinned dependencies and replayed with leanchecker. A seven-bit construction beats the centered family. The general optimum remains open.",
   "lean": "4.33.1",
   "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",

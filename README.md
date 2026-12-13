@@ -128,6 +128,110 @@ Our [joint papers and verification notes](collaborations/README.md) include resu
 <table>
 <tr>
 <td width="50%" valign="top">
+<a href="solves/three-sector-circulants/paper.pdf"><img src="solves/three-sector-circulants/preview.png" alt="First page of Sharp orders for three-quarters circulant digraphs" width="480"></a>
+<p><strong><a href="solves/three-sector-circulants/paper.pdf">Sharp orders for three-quarters circulant digraphs</a></strong><br>
+Preprint v1 · <a href="solves/three-sector-circulants/README.md">Lean proofs and verification</a></p>
+</td>
+<td width="50%" valign="top">
+<p><strong><a href="catalog/records/three-sector-even-steps.md">How far can two steps take you around a circle?</a></strong></p>
+<p>Start at zero on a cyclic group and allow two integer steps. A walk may use either step backwards, provided both coefficients are never negative together. At radius k ≥ 1, the largest group one can cover has order ⌊(9k² + 22k + 9)/8⌋.</p>
+<p>Lean verifies the maximum for every radius and the proposed even-radius generators. The classification of all maximizing pairs has a written proof. An independent program checked the exact radii of 1,875 pairs through k = 1,500.</p>
+<p><a href="solves/three-sector-circulants/citation.bib">BibTeX</a> · <a href="solves/three-sector-circulants/replay.txt">Lean replay</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="solves/colored-partitions-62/paper.pdf"><img src="solves/colored-partitions-62/preview.png" alt="First page of A Wolstenholme-prime obstruction to a colored partition valuation conjecture" width="480"></a>
+<p><strong><a href="solves/colored-partitions-62/paper.pdf">A Wolstenholme-prime obstruction to a colored partition valuation conjecture</a></strong><br>
+Preprint v1 · <a href="solves/colored-partitions-62/README.md">Lean proofs and verification</a></p>
+</td>
+<td width="50%" valign="top">
+<p><strong><a href="catalog/records/uz-c62-wolstenholme.md">Why the prime 16,843 changes a partition count</a></strong></p>
+<p>For a colored partition sequence studied by Ulas and Żmija, Conjecture 6.2 predicts exactly three factors of p in the difference at index one for the color parameter one. At p = 16,843 the difference is divisible by p⁴.</p>
+<p>Lean verifies the counterexample. The paper gives the leading residue for every prime p ≥ 5 in the one-color parameter case.</p>
+<p><a href="solves/colored-partitions-62/citation.bib">BibTeX</a> · <a href="solves/colored-partitions-62/replay.txt">Lean replay</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="solves/colored-partitions-63/paper.pdf"><img src="solves/colored-partitions-63/preview.png" alt="First page of Classifying one-step congruences for colored partitions" width="480"></a>
+<p><strong><a href="solves/colored-partitions-63/paper.pdf">Classifying one-step congruences for colored partitions</a></strong><br>
+Preprint v1 · <a href="solves/colored-partitions-63/README.md">Lean proofs and verification</a></p>
+</td>
+<td width="50%" valign="top">
+<p><strong><a href="catalog/records/uz-c63-prefix.md">When eight checks settle infinitely many congruences</a></strong></p>
+<p>For an odd prime p, positive color parameter m and precision K ≥ 1, the congruence dₘ(pn) ≡ dₘ(n) modulo pᴷ holds for every positive n exactly when it holds through (p − 1)(K − 1). The test depends only on m modulo p to the power K − 1.</p>
+<p>Lean verifies the finite criterion and its application to the printed exponent. A separate written formula explains the numerical table in the original paper.</p>
+<p><a href="solves/colored-partitions-63/citation.bib">BibTeX</a> · <a href="solves/colored-partitions-63/replay.txt">Lean replay</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="solves/colored-partitions-61/paper.pdf"><img src="solves/colored-partitions-61/preview.png" alt="First page of Dilation congruences for colored binary partitions with extra unit colors" width="480"></a>
+<p><strong><a href="solves/colored-partitions-61/paper.pdf">Dilation congruences for colored binary partitions with extra unit colors</a></strong><br>
+Preprint v1 · <a href="solves/colored-partitions-61/README.md">Lean proofs and verification</a></p>
+</td>
+<td width="50%" valign="top">
+<p><strong><a href="catalog/records/uz-c61-sharpness.md">An extra factor of two at every index</a></strong></p>
+<p>Consider partitions into powers of two with 2m colors for unit parts and m colors for larger parts. At m = 15 the difference between the counts at 4n and n is divisible by 2 raised to 7 + ν₂(n) for every positive n. This refutes the proposed sharpness in Conjecture 6.1.</p>
+<p>The formal proof covers m = 15. The written proof extends the strict bound to every positive m congruent to 15 modulo 16 and treats the other parity classes.</p>
+<p><a href="solves/colored-partitions-61/citation.bib">BibTeX</a> · <a href="solves/colored-partitions-61/replay.txt">Lean replay</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="solves/colored-partitions-68/paper.pdf"><img src="solves/colored-partitions-68/preview.png" alt="First page of Unbounded valuations and nonregularity for a colored senary partition sequence" width="480"></a>
+<p><strong><a href="solves/colored-partitions-68/paper.pdf">Unbounded valuations and nonregularity for a colored senary partition sequence</a></strong><br>
+Preprint v1 · <a href="solves/colored-partitions-68/README.md">Lean proofs and verification</a></p>
+</td>
+<td width="50%" valign="top">
+<p><strong><a href="catalog/records/uz-c68-six.md">A string of twos in base six</a></strong></p>
+<p>Count partitions into powers of six, using six colors for unit parts and five for every other allowed size. The largest exponent r for which 6ʳ divides the count is unbounded. Its sequence is also not 6-regular.</p>
+<p>Lean verifies both conclusions at base six and parameter one. The argument leaves the other composite bases and color parameters open.</p>
+<p><a href="solves/colored-partitions-68/citation.bib">BibTeX</a> · <a href="solves/colored-partitions-68/replay.txt">Lean replay</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="solves/signed-forbidden-patterns/paper.pdf"><img src="solves/signed-forbidden-patterns/preview.png" alt="First page of A finite equivalence test for signed forbidden patterns" width="480"></a>
+<p><strong><a href="solves/signed-forbidden-patterns/paper.pdf">A finite equivalence test for signed forbidden patterns</a></strong><br>
+Preprint v1 · <a href="solves/signed-forbidden-patterns/README.md">Lean proofs and verification</a></p>
+</td>
+<td width="50%" valign="top">
+<p><strong><a href="catalog/records/signed-patterns-finite-test.md">When two forbidden lists describe the same graphs</a></strong></p>
+<p>A signed pattern can require an edge, forbid it or leave it unspecified. Two finite lists have the same avoidance class on arbitrary simple graphs exactly when they agree on graphs up to the largest pattern size.</p>
+<p>Lean checks the finite test and a two-vertex example where the generalized deletion rule leads to two different irreducible lists.</p>
+<p><a href="solves/signed-forbidden-patterns/citation.bib">BibTeX</a> · <a href="solves/signed-forbidden-patterns/replay.txt">Lean replay</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="solves/trifferent-codes/paper.pdf"><img src="solves/trifferent-codes/preview.png" alt="First page of Two certificates for trifferent codes" width="480"></a>
+<p><strong><a href="solves/trifferent-codes/paper.pdf">Two certificates for trifferent codes</a></strong><br>
+Preprint v1 · <a href="solves/trifferent-codes/README.md">Lean proofs and verification</a></p>
+</td>
+<td width="50%" valign="top">
+<p><strong><a href="catalog/records/trifferent-two-bounded-theta.md">How three words can certify a whole code family</a></strong></p>
+<p>A trifferent code separates every three different words in some coordinate using all three symbols. The ordered construction proposed by Amarnani gives 10t words of length 4t + 2 with exactly two occurrences of 2 in each word. A separate unrestricted example gives 30 words at length ten.</p>
+<p>The Lean proofs certify both constructions. The length-ten witness gives a lower bound. Its optimality and historical priority are left open.</p>
+<p><a href="solves/trifferent-codes/citation.bib">BibTeX</a> · <a href="solves/trifferent-codes/replay.txt">Lean replay</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="solves/rainbow-matching-ten/paper.pdf"><img src="solves/rainbow-matching-ten/preview.png" alt="First page of A rainbow perfect matching on ten vertices with eight spanning colors" width="480"></a>
+<p><strong><a href="solves/rainbow-matching-ten/paper.pdf">A rainbow perfect matching on ten vertices with eight spanning colors</a></strong><br>
+Preprint v1 · <a href="solves/rainbow-matching-ten/README.md">Lean proofs and verification</a></p>
+</td>
+<td width="50%" valign="top">
+<p><strong><a href="catalog/records/rainbow-matching-ten-eight.md">Why eight colors force a perfect matching on ten vertices</a></strong></p>
+<p>In a simple graph on ten vertices, suppose each vertex touches an edge of every one of eight colors. Five disjoint edges can then be chosen with five different colors.</p>
+<p>Lean verifies a reduction to 42 cases and their contradiction certificates. The result covers ten vertices. The question for general even orders is separate.</p>
+<p><a href="solves/rainbow-matching-ten/citation.bib">BibTeX</a> · <a href="solves/rainbow-matching-ten/replay.txt">Lean replay</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 <a href="solves/greedy-bh-sequences/paper.pdf"><img src="solves/greedy-bh-sequences/preview.png" alt="First page of Eventual quasipolynomiality of the greedy Bₕ sequence" width="480"></a>
 <p><strong><a href="solves/greedy-bh-sequences/paper.pdf">Eventual quasipolynomiality of the greedy Bₕ sequence</a></strong><br>
 Preprint v1 · <a href="solves/greedy-bh-sequences/README.md">Lean proofs and related work</a></p>
