@@ -2,6 +2,12 @@
 
 Dates follow the public contribution records. Pull-request opening and merge dates are available in the [submission index](submissions.md).
 
+## 2026-12-12
+
+- [A stronger lower bound for one-round cycle coloring](<records/cycle-cut-nested-bound.md>) · Lean-checked lower bound
+- [The exact supremum for nested cycle cutoffs](<records/cycle-cut-nested-optimum.md>) · Lean-checked family optimum
+- [Alternating compression for overlapping windows](<records/shift-cut-alternating-compression.md>) · Lean-checked finite theorem
+
 ## 2026-12-05
 
 - [The greedy digit stream of A081088](<records/oeis-a081088-growth.md>) · Formal proof of previously reported sequence properties

@@ -1,6 +1,6 @@
 # Mathematics
 
-90 public records. Each title opens the statement, evidence and review history.
+93 public records. Each title opens the statement, evidence and review history.
 
 ## Closed attempt
 
@@ -28,6 +28,10 @@
 
 - [When the ten-vertex fragment requires a fifth color](<records/cubic-fragment-fifth-color.md>) · Written proof and independently enumerated extension counts · 2026-11-26
 
+## Formal proof
+
+- [Alternating compression for overlapping windows](<records/shift-cut-alternating-compression.md>) · Lean-checked finite theorem · 2026-12-12
+
 ## Formalization
 
 - [The greedy digit stream of A081088](<records/oeis-a081088-growth.md>) · Formal proof of previously reported sequence properties · 2026-12-05
@@ -44,6 +48,7 @@
 
 ## Partial result
 
+- [A stronger lower bound for one-round cycle coloring](<records/cycle-cut-nested-bound.md>) · Lean-checked lower bound · 2026-12-12
 - [Three exponent orderings with at most 27 positive roots](<records/three-trinomial-cubes-three-strict-orders.md>) · Public argument and exact arithmetic replay · 2026-12-05
 - [Hamming-ball volumes with bounded changes](<records/lts-mo-491521.md>) · Merged reduction · 2026-12-04
 - [Universally splitting finite-field subspaces](<records/lts-mo-230767.md>) · Under review · 2026-12-04
@@ -99,6 +104,7 @@
 
 ## Research result
 
+- [The exact supremum for nested cycle cutoffs](<records/cycle-cut-nested-optimum.md>) · Lean-checked family optimum · 2026-12-12
 - [Hanna’s inverse-power triangle ratio](<records/lts-a107055.md>) · Merged proof · 2026-12-01
 - [Divisor counts along nondecreasing subsequences](<records/lts-a365485.md>) · Merged proof · 2026-11-30
 - [Ulas–Żmija Conjecture 6.6](<records/ulas-zmija-6-6.md>) · Registered proof · 2026-11-29

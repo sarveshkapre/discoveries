@@ -4,6 +4,7 @@ Mathematical proofs, counterexamples, exact bounds and cryptographic research by
 
 ## 1. Mathematical proofs and counterexamples
 
+- **One-round cycle coloring.** A rule using 24 random bits per vertex cuts more than 0.75882437858541 of the edges in expectation. The exact supremum is proved for a nested family. The unrestricted problem remains open. [Partial-result preprint](solves/nested-cycle-cuts/paper.pdf) · [Lean proofs and verification](solves/nested-cycle-cuts/)
 - **Colored partitions.** Proved all six parts of Ulas–Żmija Conjecture 6.6 for positive color counts, with positive indices in part (5). Four-ary partition valuations are unbounded exactly when the color count is 6 modulo 8. [Preprint](https://hexagonmath.org/2612.00392v1) · [Lean proof](solves/colored-partition-valuations/proof/UlasZmijaConjecture66.lean)
 - **A 1,023-color counterexample.** Disproved Ulas–Żmija Conjecture 6.5. At this single color count, every finite odd-part valuation from 12 onward occurs infinitely often. [Paper](solves/colored-partition-valuations/paper.pdf) · [Lean proof](solves/colored-partition-valuations/proof/UlasZmijaConjecture65.lean)
 - **Exact divisibility formulas.** Proved Gawron–Miska–Ulas Conjecture 5.5 and extended the formula to every positive even color count. The seven-color formula gives new counterexamples to 5.6 at scales 5, 6, 7 and 9 for odd indices. [Preprint](https://hexagonmath.org/2612.00355v1) · [Lean proofs](solves/exact-dilation-valuations/proof/Solution.lean)
@@ -125,6 +126,19 @@ Our [joint papers and verification notes](collaborations/README.md) include resu
 ## Papers
 
 <table>
+<tr>
+<td width="50%" valign="top">
+<a href="solves/nested-cycle-cuts/paper.pdf"><img src="solves/nested-cycle-cuts/preview.png" alt="First page of Nested cutoffs for one-round cycle coloring" width="480"></a>
+<p><strong><a href="solves/nested-cycle-cuts/paper.pdf">Nested cutoffs for one-round cycle coloring</a></strong><br>
+Preprint v1 · Partial result · <a href="solves/nested-cycle-cuts/README.md">Proofs and scope</a></p>
+</td>
+<td width="50%" valign="top">
+<p><strong>What the preprint proves</strong></p>
+<p>Each vertex sees three random letters. When all three fall in the middle interval, the same rule runs again on a smaller alphabet. This gives a <a href="catalog/records/cycle-cut-nested-bound.md">better lower bound</a> and an <a href="catalog/records/cycle-cut-nested-optimum.md">exact supremum for these nested rules</a>.</p>
+<p>A separate <a href="catalog/records/shift-cut-alternating-compression.md">compression theorem</a> applies to windows of any length. Whether another rule can beat the nested family remains open.</p>
+<p><a href="solves/nested-cycle-cuts/citation.bib">BibTeX</a> · <a href="solves/nested-cycle-cuts/replay.txt">Lean replay</a></p>
+</td>
+</tr>
 <tr>
 <td width="50%" valign="top">
 <a href="solves/line-fitting-mod-prime/paper.pdf"><img src="solves/line-fitting-mod-prime/preview.png" alt="First page of Integer and rational lines under reduction modulo a prime" width="480"></a>
