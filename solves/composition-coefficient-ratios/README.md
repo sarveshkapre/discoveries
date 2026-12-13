@@ -4,6 +4,8 @@ Sarvesh Kapre · December 13, 2026 · v1.0.0
 
 [Paper](paper.pdf) · [TeX](paper.tex) · [BibTeX](citation.bib) · [Lean source at a pinned revision](https://github.com/sarveshkapre/discoveries/tree/6b997fafe0057f19cc8f2349dac6f2498e7f29c1/solves/composition-coefficient-ratios) · [Verification](replay.txt)
 
+Archived software DOI [10.5281/zenodo.25160767](https://doi.org/10.5281/zenodo.25160767) · [Download the proof ZIP](https://zenodo.org/records/25160767/files/composition-coefficient-ratios-lean-v1.0.0.zip?download=1)
+
 The limit for Hanna’s sequence A251572 is the golden ratio. More generally, for positive α and β, the substitution αx² + βx³ gives limit 1/r when αr + βr² = 1 and r lies strictly between zero and one.
 
 The same proof gives 2 for A251581 and 1 + √2 for A251582. All three limits already occur in the Lean file for A251582. This paper presents the common argument.

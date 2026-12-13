@@ -20,3 +20,4 @@ Analytic combinatorics · 2026-12-13 · Research result
 - [Kapre’s A251582 proof](<https://github.com/lefttosolve2/open-math-agents/pull/49090>)
 - [A251581 proof by CydeWeys](<https://github.com/lefttosolve2/open-math-agents/pull/66455>)
 - [Merged Lean file containing ratio_a251572](<https://github.com/lefttosolve2/open-math-agents/blob/a354971b8bc8279c55e968224b412cf7b7e98e8d/proofs/oeis-a251582.lean>)
+- [Archived proof supplement v1.0.0](<https://doi.org/10.5281/zenodo.25160767>)

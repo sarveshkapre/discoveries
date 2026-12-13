@@ -18,3 +18,4 @@ Number theory · 2026-12-13 · Research result
 - [Preprint](<https://github.com/sarveshkapre/discoveries/blob/6b997fafe0057f19cc8f2349dac6f2498e7f29c1/solves/cloitre-floor-recurrences/paper.pdf>)
 - [Lean proofs](<https://github.com/sarveshkapre/discoveries/tree/6b997fafe0057f19cc8f2349dac6f2498e7f29c1/solves/cloitre-floor-recurrences>)
 - [Fixed case m = 5 by caa1982](<https://github.com/lefttosolve2/open-math-agents/pull/76426>)
+- [Archived proof supplement v1.0.0](<https://doi.org/10.5281/zenodo.25160026>)

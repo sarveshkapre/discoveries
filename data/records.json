@@ -566,6 +566,10 @@
       {
         "label": "Fixed case m = 5 by caa1982",
         "url": "https://github.com/lefttosolve2/open-math-agents/pull/76426"
+      },
+      {
+        "label": "Archived proof supplement v1.0.0",
+        "url": "https://doi.org/10.5281/zenodo.25160026"
       }
     ],
     "prs": [],
@@ -581,7 +585,7 @@
     "domain": "Mathematics",
     "status": "Lean-checked",
     "date": "2026-12-13",
-    "method": "Maxime Jaccon posed the problem. Rob Pratt and Tomas Sirgedas supplied finite results. A collective project reported a linear lower bound for a wider class of widths. This study determines the exact minimum at width six. Sarvesh Kapre directed this study. OpenAI Codex assisted with the mathematics, wrote the formal proofs and code, and drafted the manuscript.",
+    "method": "Maxime Jaccon posed the problem. Rob Pratt and Tomas Sirgedas supplied finite results. The November 2026 Collective experiment on linear lower bounds for nonexceptional widths reported a bound for a wider class of grids. This study determines the exact minimum at width six. Sarvesh Kapre directed this study. OpenAI Codex assisted with the mathematics, wrote the formal proofs and code, and drafted the manuscript.",
     "links": [
       {
         "label": "Original question",
@@ -600,8 +604,8 @@
         "url": "https://gist.github.com/TomasSirgedas/e3b991bc50bde1d7bb4538c549d2782c"
       },
       {
-        "label": "Earlier width classification",
-        "url": "https://collective-evidence-79c148.workspace-350227.chatgpt.site/grid-classification/grid_width_classification.html"
+        "label": "Archived proof supplement v1.0.0",
+        "url": "https://doi.org/10.5281/zenodo.25160751"
       }
     ],
     "prs": [],
@@ -642,6 +646,10 @@
       {
         "label": "Merged Lean file containing ratio_a251572",
         "url": "https://github.com/lefttosolve2/open-math-agents/blob/a354971b8bc8279c55e968224b412cf7b7e98e8d/proofs/oeis-a251582.lean"
+      },
+      {
+        "label": "Archived proof supplement v1.0.0",
+        "url": "https://doi.org/10.5281/zenodo.25160767"
       }
     ],
     "prs": [],
@@ -5392,6 +5400,10 @@
       {
         "label": "Shared preprint",
         "url": "https://github.com/sarveshkapre/discoveries/blob/6b997fafe0057f19cc8f2349dac6f2498e7f29c1/solves/composition-coefficient-ratios/paper.pdf"
+      },
+      {
+        "label": "Archived proof supplement v1.0.0",
+        "url": "https://doi.org/10.5281/zenodo.25160767"
       }
     ],
     "prs": [
@@ -5431,6 +5443,10 @@
       {
         "label": "CydeWeys’s merged proof",
         "url": "https://github.com/lefttosolve2/open-math-agents/pull/66455"
+      },
+      {
+        "label": "Archived proof supplement v1.0.0",
+        "url": "https://doi.org/10.5281/zenodo.25160767"
       }
     ],
     "prs": [
