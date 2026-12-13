@@ -7,7 +7,7 @@
     "lts-a251581"
   ],
   "author": "Sarvesh Kapre",
-  "source": "https://github.com/sarveshkapre/discoveries/tree/6b997fafe0057f19cc8f2349dac6f2498e7f29c1/solves/composition-coefficient-ratios",
+  "source": "https://github.com/sarveshkapre/discoveries/tree/acb323042ccb4e9d458cea98e448708b659b4b5c/solves/composition-coefficient-ratios",
   "source_date": "2026-12-13",
   "category": "Formal proof",
   "verification": "The same proof gives 2 for A251581 and 1 + √2 for A251582. All three limits already occur in the Lean file for A251582. This paper presents the common argument.",
@@ -72,7 +72,7 @@
     },
     "citation.bib": {
       "path": "solves/composition-coefficient-ratios/citation.bib",
-      "git_blob": "17776147b3e8e1cb04c0a3dcd56d663920e8d6a5"
+      "git_blob": "08d977ea916a448169b986f9c0f11913538f99df"
     },
     "lake-manifest.json": {
       "path": "solves/composition-coefficient-ratios/lake-manifest.json",
@@ -104,5 +104,6 @@
     "edition": "Author preprint, December 13, 2026",
     "sha256": "ceac9dfa278edf32d00fa2c2f32eeaacf4af908babba35b23c03e6217663baa4"
   },
-  "revision": "6b997fafe0057f19cc8f2349dac6f2498e7f29c1"
+  "revision": "acb323042ccb4e9d458cea98e448708b659b4b5c",
+  "site_pending": true
 }

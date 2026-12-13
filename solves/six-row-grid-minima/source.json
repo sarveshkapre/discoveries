@@ -5,7 +5,7 @@
     "six-row-unique-cycle"
   ],
   "author": "Sarvesh Kapre",
-  "source": "https://github.com/sarveshkapre/discoveries/tree/6b997fafe0057f19cc8f2349dac6f2498e7f29c1/solves/six-row-grid-minima",
+  "source": "https://github.com/sarveshkapre/discoveries/tree/acb323042ccb4e9d458cea98e448708b659b4b5c/solves/six-row-grid-minima",
   "source_date": "2026-12-13",
   "category": "Formal proof",
   "verification": "Lean checks the lower bound and a matching construction for every length from two onward. A separate program reconstructed all 32,256 transitions. Cycles are counted as undirected edge sets.",
@@ -114,7 +114,7 @@
     },
     "citation.bib": {
       "path": "solves/six-row-grid-minima/citation.bib",
-      "git_blob": "6624abd47a5eee63e656e2e4f38e0d36a7b55673"
+      "git_blob": "fcff89f8ac96713892c2fc4cce1163b98f254025"
     },
     "lake-manifest.json": {
       "path": "solves/six-row-grid-minima/lake-manifest.json",
@@ -150,5 +150,6 @@
     "edition": "Author preprint, December 13, 2026",
     "sha256": "c2a2f56c753c7cac43514a84f7965b1e8145171bdee9853af0782fffabfb1a27"
   },
-  "revision": "6b997fafe0057f19cc8f2349dac6f2498e7f29c1"
+  "revision": "acb323042ccb4e9d458cea98e448708b659b4b5c",
+  "site_pending": true
 }
