@@ -4,6 +4,8 @@ Dates follow the public contribution records. Pull-request opening and merge dat
 
 ## 2026-12-12
 
+- [Every fixed term of the greedy Bₕ sequence](<records/greedy-bh-fixed-position.md>) · Lean-checked
+- [Thirty quintics for the sixth positive greedy Bₕ term](<records/oeis-a369819-sixth.md>) · Lean-checked
 - [A stronger lower bound for one-round cycle coloring](<records/cycle-cut-nested-bound.md>) · Lean-checked lower bound
 - [The exact supremum for centered nested cycle cutoffs](<records/cycle-cut-nested-optimum.md>) · Lean-checked family optimum
 - [Alternating compression for overlapping windows](<records/shift-cut-alternating-compression.md>) · Lean-checked finite theorem
@@ -66,7 +68,7 @@ Dates follow the public contribution records. Pull-request opening and merge dat
 - [Root obstructions for separated trinomial supports](<records/three-trinomial-cubes-separated.md>) · Documented
 - [Six to 26 roots for one fixed trinomial pattern](<records/three-trinomial-cubes-fixed-support.md>) · Documented
 - [Two phase limits of the trampled carousel](<records/lts-a398367.md>) · Under review
-- [O’Bryant’s greedy Bₕ quartics](<records/lts-a369818.md>) · Under review
+- [O’Bryant’s greedy Bₕ quartics](<records/lts-a369818.md>) · Lean-checked
 - [Growth of Manhattan-decreasing knight paths](<records/lts-a367558.md>) · Merged proof
 - [Continued fractions at distance records](<records/lts-a309815.md>) · Merged proof
 - [Compositions with a triangular number of parts](<records/lts-a280352.md>) · Merged proof

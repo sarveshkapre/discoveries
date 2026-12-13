@@ -1,8 +1,8 @@
 # Contribution catalog
 
-247 deduplicated records from the public research portfolio. One problem can have several submissions and several distinct results. A status applies to the claim described in its record.
+249 deduplicated records from the public research portfolio. One problem can have several submissions and several distinct results. A status applies to the claim described in its record.
 
-[Complexity (99)](<complexity.md>) · [Cryptography (41)](<cryptography.md>) · [Engineering (14)](<engineering.md>) · [Mathematics (93)](<mathematics.md>)
+[Complexity (99)](<complexity.md>) · [Cryptography (41)](<cryptography.md>) · [Engineering (14)](<engineering.md>) · [Mathematics (95)](<mathematics.md>)
 
 [Lean source index](<lean.md>) · [Chronological index](<timeline.md>) · [Community submissions](<submissions.md>) · [Software contribution history](<software-history.md>) · [Machine-readable records](<../data/records.json>)
 
@@ -17,7 +17,7 @@
 | Problem statement | 9 |
 | Literature correction | 8 |
 | Computational result | 7 |
-| Formal proof | 4 |
+| Formal proof | 6 |
 | Counterexample | 4 |
 | Replication | 3 |
 | Published engineering study | 1 |

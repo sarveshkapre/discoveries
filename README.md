@@ -43,7 +43,7 @@ Left to Solve records a proof merge and a check against the original question se
 - **Reversed continued fractions.** Derived Havermann and Hanna’s A081088 from its defining minimum. Each digit divides the next and successive logarithms have ratio tending to $1+\sqrt2$. The eighth term has 83 digits, correcting the archived description. [Paper](solves/reversed-fractions/paper.pdf) · [Greedy proof](solves/reversed-fractions/Greedy.lean) · [Growth proof](solves/reversed-fractions/Growth.lean)
 - **Mixed chordal multi-rings.** For odd positive $r$, the maximum order at diameter $2r$ is $2r^2+2$ over all positive ring counts. Two rings attain the maximum. The extremal theorem appears in the merged Lean proof. [Lean theorem](https://github.com/lefttosolve2/open-math-agents/blob/cf2666d52b6a6453589e7d1d26e5a39fbade8183/proofs/oeis-a374622.lean) · [Merged PR](https://github.com/lefttosolve2/open-math-agents/pull/53901)
 - **Ordered and noncrossing graphs.** Derived Wiseman’s binomial identity for A326294 at every index. For Mathar’s A143020, derived the second-order recurrence from index four onward assuming the recorded generating-function identity. [Ordered graphs](https://github.com/lefttosolve2/open-math-agents/blob/3acfc9a9e2e42399f463ab7c67195f7f4c8dcda3/proofs/oeis-a326294.lean) · [Conditional recurrence](https://github.com/lefttosolve2/open-math-agents/blob/4b41e4b0e1e24617541ea4226a935c5295589300/proofs/oeis-a143020.lean)
-- **Greedy additive sequences.** Submitted six quartic formulas for the fifth positive term of O’Bryant’s greedy $B_h$ sequence, with exceptional value 153 at $h=4$. [Lean proof](https://github.com/lefttosolve2/open-math-agents/blob/2f187d240bddb03d8670a72042539c4787039be2/proofs/oeis-a369818.lean) · [Submission](https://github.com/lefttosolve2/open-math-agents/pull/109590)
+- **Greedy additive sequences.** At every fixed positive position $k$, the greedy $B_h$ term eventually follows polynomials of degree $k-1$ on residue classes. The paper also gives exact formulas for the fifth and sixth terms. [Preprint](solves/greedy-bh-sequences/paper.pdf) · [Lean proofs](solves/greedy-bh-sequences/) · [Related work](solves/greedy-bh-sequences/README.md#related-work)
 - **Binary words and Hamiltonian paths.** Submitted exact autocorrelation counts for two infinite period classes in Rowland’s problem, and a 45-state transfer recurrence for Mathar’s seven-row Hamiltonian paths. The full autocorrelation conjecture remains open. [Autocorrelations](https://github.com/lefttosolve2/open-math-agents/blob/a9baad49085c2a7eca76fe9f9acfb5d677b1e9d0/reductions/oeis-a005434.R2.lean) · [Path recurrence and submission](catalog/records/lts-a333603.md)
 - **An independent set of 499,319 words.** Submitted a certificate attaining Lichiardopol’s upper bound in the length-20 binary de Bruijn graph. The even-length question from 22 onward remains open. [Submission](https://github.com/lefttosolve2/open-math-agents/pull/191410) · [Lean certificate](https://github.com/lefttosolve2/open-math-agents/blob/a62a762c3f9e64c00f3255716259fa5ecd14a78a/reductions/oeis-a006946.R2.H2.R1.H2.R1.lean)
 - **Two finite graph counts.** Certified 11 constrained colorings of a ten-bead ring and Bethe–Hessian quadratic-form values of 320 and 828 for a specified 13-vertex graph. Both Lean files landed in upstream archive batches. [Reproducibility note](solves/pequalnp-batch-proofs/paper.pdf) · [Beads](https://github.com/sarveshkapre/pequalnp-proofs/blob/0e3c56b51855539776d7eb0619747cded3b05467/lean/PEqualNP/Outside/L_lib_19119.lean) · [Graph](https://github.com/sarveshkapre/pequalnp-proofs/blob/a2b6946325dad6882f8eb317e0f38bc132f48c4c/lean/PEqualNP/Outside/L_lib_17691.lean)
@@ -126,6 +126,18 @@ Our [joint papers and verification notes](collaborations/README.md) include resu
 ## Papers
 
 <table>
+<tr>
+<td width="50%" valign="top">
+<a href="solves/greedy-bh-sequences/paper.pdf"><img src="solves/greedy-bh-sequences/preview.png" alt="First page of Eventual quasipolynomiality of the greedy Bₕ sequence" width="480"></a>
+<p><strong><a href="solves/greedy-bh-sequences/paper.pdf">Eventual quasipolynomiality of the greedy Bₕ sequence</a></strong><br>
+Preprint v1 · <a href="solves/greedy-bh-sequences/README.md">Lean proofs and related work</a></p>
+</td>
+<td width="50%" valign="top">
+<p><strong>What the preprint proves</strong></p>
+<p>At a <a href="catalog/records/greedy-bh-fixed-position.md">fixed position</a> the degree is determined by the position alone. The <a href="catalog/records/lts-a369818.md">fifth positive term</a> has six quartics and one exception. The <a href="catalog/records/oeis-a369819-sixth.md">sixth</a> follows thirty quintics from h = 11 onward.</p>
+<p><a href="solves/greedy-bh-sequences/citation.bib">BibTeX</a> · <a href="solves/greedy-bh-sequences/replay.txt">Lean replay</a></p>
+</td>
+</tr>
 <tr>
 <td width="50%" valign="top">
 <a href="solves/nested-cycle-cuts/paper.pdf"><img src="solves/nested-cycle-cuts/preview.png" alt="First page of Nested cutoffs for one-round cycle coloring" width="480"></a>

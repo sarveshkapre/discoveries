@@ -1,5 +1,89 @@
 [
   {
+    "id": "greedy-bh-fixed-position",
+    "title": "Every fixed term of the greedy Bₕ sequence",
+    "problem": "As h grows, what happens at a fixed positive position k in the greedy Bₕ sequence?",
+    "domain": "Mathematics",
+    "field": "Additive number theory",
+    "result": "For every k ≥ 1, each residue class for a suitable modulus eventually has a polynomial of degree exactly k − 1. The modulus and cutoff can depend on k.",
+    "kind": "Formal proof",
+    "status": "Lean-checked",
+    "date": "2026-12-12",
+    "method": "Bounding the multiplicity of the proposed element reduces the minimum test to a Presburger formula. The Lean proof uses bounded digits and semilinearity. Sarvesh Kapre directed the research and followed the full argument. OpenAI Codex developed the arguments, generated the Lean proofs and replay code, and drafted the paper.",
+    "links": [
+      {
+        "label": "Preprint v1",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/abbcc4f5bbc01a97c7b97530077a55d9104d07b6/solves/greedy-bh-sequences/paper.pdf"
+      },
+      {
+        "label": "Lean proofs and replay",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/abbcc4f5bbc01a97c7b97530077a55d9104d07b6/solves/greedy-bh-sequences"
+      },
+      {
+        "label": "Archived proof supplement v1.0.0",
+        "url": "https://doi.org/10.5281/zenodo.25145392"
+      },
+      {
+        "label": "Bounds for Greedy Bₕ-Sets",
+        "url": "https://arxiv.org/abs/2312.10910"
+      },
+      {
+        "label": "Agent 25, fixed-position proof",
+        "url": "https://github.com/FlareZ123/sniper/blob/fcc40a9acaf1bc098c258edaca5a699d321d5379/problems/greedy-bh-quasipolynomial/im-results/eventual-quasipolynomial-agent25.md"
+      },
+      {
+        "label": "Blake Stone, fixed-position proof",
+        "url": "https://github.com/blakestone-x/math/blob/7de1c6ffbbc8d1cf8a83017e79f8fb349833bddb/Greedy-Bh/proof.tex"
+      },
+      {
+        "label": "Bogart, Goodrick and Woods",
+        "url": "https://doi.org/10.19086/da.1254"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "GreedyQuasipolynomial.greedy_terms_exact_degree checks the general result. The linked notes give the same theorem. Priority remains unresolved."
+  },
+  {
+    "id": "oeis-a369819-sixth",
+    "title": "Thirty quintics for the sixth positive greedy Bₕ term",
+    "problem": "What is the sixth positive element of the greedy Bₕ sequence for each h ≥ 1?",
+    "domain": "Mathematics",
+    "field": "Additive number theory",
+    "result": "For h ≥ 11, one quintic per residue class modulo 30 gives the exact term. All have leading coefficient 8/45. Ten explicit initial values complete the formula.",
+    "kind": "Formal proof",
+    "status": "Lean-checked",
+    "date": "2026-12-12",
+    "method": "Bounded carries rule out collisions at the proposed value and supply collisions at smaller candidates. Sarvesh Kapre directed the research and followed the full argument. OpenAI Codex developed the arguments, generated the Lean proofs and replay code, and drafted the paper.",
+    "links": [
+      {
+        "label": "Preprint v1",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/abbcc4f5bbc01a97c7b97530077a55d9104d07b6/solves/greedy-bh-sequences/paper.pdf"
+      },
+      {
+        "label": "Lean proofs and replay",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/abbcc4f5bbc01a97c7b97530077a55d9104d07b6/solves/greedy-bh-sequences"
+      },
+      {
+        "label": "Archived proof supplement v1.0.0",
+        "url": "https://doi.org/10.5281/zenodo.25145392"
+      },
+      {
+        "label": "Bounds for Greedy Bₕ-Sets",
+        "url": "https://arxiv.org/abs/2312.10910"
+      },
+      {
+        "label": "OEIS A369819",
+        "url": "https://oeis.org/A369819"
+      },
+      {
+        "label": "Agent 25, sixth-term calculations",
+        "url": "https://github.com/FlareZ123/sniper/blob/9fe37f8e6b523baac28583e5f91ff33540559aab/problems/greedy-bh-quasipolynomial/im-results/sixth-term-carry-agent25.md"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "A369819.a369819_all_indices covers every positive h. Agent 25 gives the same affine digits and tabulates the inputs below 30 separately."
+  },
+  {
     "id": "cycle-cut-nested-bound",
     "title": "A stronger lower bound for one-round cycle coloring",
     "problem": "How large can the expected fraction of bichromatic edges be when each vertex of an oriented cycle uses the same rule on three neighboring independent uniform seeds?",
@@ -1383,11 +1467,11 @@
     "problem": "What is the fifth positive term of the greedy Bₕ sequence for every h?",
     "field": "Additive number theory",
     "domain": "Mathematics",
-    "result": "The submitted proof derives six quartic formulas and the exceptional value 153 at h = 4. Review is pending.",
+    "result": "Six quartics give the fifth positive term. At h = 4 the greedy value is 153, while the quartic gives 172.",
     "kind": "Proof submission",
-    "status": "Under review",
+    "status": "Lean-checked",
     "date": "2026-11-29",
-    "method": "The submission credits Codex for AI assistance and reports checking the argument in Lean.",
+    "method": "Signed counts verify admissibility and minimality. Sarvesh Kapre directed the research and followed the full argument. OpenAI Codex developed the arguments, generated the Lean proofs and replay code, and drafted the paper.",
     "links": [
       {
         "label": "Original problem",
@@ -1404,11 +1488,32 @@
       {
         "label": "Original paper",
         "url": "https://www.combinatorics.org/ojs/index.php/eljc/article/download/v32i2p39/pdf/"
+      },
+      {
+        "label": "Preprint v1",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/abbcc4f5bbc01a97c7b97530077a55d9104d07b6/solves/greedy-bh-sequences/paper.pdf"
+      },
+      {
+        "label": "Lean proofs and replay",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/abbcc4f5bbc01a97c7b97530077a55d9104d07b6/solves/greedy-bh-sequences"
+      },
+      {
+        "label": "Archived proof supplement v1.0.0",
+        "url": "https://doi.org/10.5281/zenodo.25145392"
+      },
+      {
+        "label": "Agent 25, fifth-term calculations",
+        "url": "https://github.com/FlareZ123/sniper/blob/661ae705d3f12f16412cd076842e8d1ca5869ec3/problems/greedy-bh-quasipolynomial/im-results/fifth-term-carry-agent25.md"
+      },
+      {
+        "label": "Separate merged proof by mjkang-estrella",
+        "url": "https://github.com/lefttosolve2/open-math-agents/pull/232226"
       }
     ],
     "prs": [
       "lefttosolve2/open-math-agents#109590"
-    ]
+    ],
+    "reviewNote": "A369818.source_formula verifies the formula. Kapre’s PR #109590 remains open. The project merged a separate proof in PR #232226."
   },
   {
     "id": "lts-a367558",
