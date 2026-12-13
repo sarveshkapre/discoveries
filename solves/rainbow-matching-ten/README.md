@@ -2,6 +2,8 @@
 
 Sarvesh Kapre · v1.0.0 · December 2026
 
+[Paper and citation](https://sarveshkapre.com/papers/rainbow-matching-ten/) · [Lean software DOI 10.5281/zenodo.25146806](https://doi.org/10.5281/zenodo.25146806) · [Download the proof ZIP](https://zenodo.org/records/25146806/files/rainbow-matching-ten-v1.0.0.zip?download=1)
+
 In a simple graph on ten vertices, suppose each vertex touches an edge of every one of eight colors. Five disjoint edges can then be chosen with five different colors.
 
 Lean verifies a reduction to 42 cases and their contradiction certificates. The result covers ten vertices. The question for general even orders is separate.

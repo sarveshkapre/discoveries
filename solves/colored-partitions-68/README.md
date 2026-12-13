@@ -2,6 +2,8 @@
 
 Sarvesh Kapre · v1.0.0 · December 2026
 
+[Paper and citation](https://sarveshkapre.com/papers/colored-partitions-68/) · [Lean software DOI 10.5281/zenodo.25146754](https://doi.org/10.5281/zenodo.25146754) · [Download the proof ZIP](https://zenodo.org/records/25146754/files/colored-partitions-68-v1.0.0.zip?download=1)
+
 Count partitions into powers of six, using six colors for unit parts and five for every other allowed size. The largest exponent r for which 6ʳ divides the count is unbounded. Its sequence is also not 6-regular.
 
 Lean verifies both conclusions at base six and parameter one. The argument leaves the other composite bases and color parameters open.

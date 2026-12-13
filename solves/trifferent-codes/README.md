@@ -2,6 +2,8 @@
 
 Sarvesh Kapre · v1.0.0 · December 2026
 
+[Paper and citation](https://sarveshkapre.com/papers/trifferent-codes/) · [Lean software DOI 10.5281/zenodo.25146878](https://doi.org/10.5281/zenodo.25146878) · [Download the proof ZIP](https://zenodo.org/records/25146878/files/trifferent-codes-v1.0.0.zip?download=1)
+
 A trifferent code separates every three different words in some coordinate using all three symbols. The ordered construction proposed by Amarnani gives 10t words of length 4t + 2 with exactly two occurrences of 2 in each word. A separate unrestricted example gives 30 words at length ten.
 
 The Lean proofs certify both constructions. The length-ten witness gives a lower bound. Its optimality and historical priority are left open.
