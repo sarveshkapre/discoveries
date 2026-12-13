@@ -1,0 +1,23 @@
+Lean 4.33.1 with Mathlib at 0df444a360eaa60ab8c11dca51a86af692955474
+All 2 source modules compiled and passed individual kernel replay.
+
+'KurkovA290615.cube_with_unique_sequence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KurkovA290615.formal_series_equality' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+replaying GapWeights
+replaying GapSeries
+
+
+Lean verifies the unique sequence and cube evaluation and the formal power series equality. The board decomposition and coefficient identification have written proofs.
+
+Independent check on words of up to 14 bits, direct enumeration at sizes 1 through 9,
+and cube checks on 14 recurrence inputs and 70 gap products.
+1 1
+2 2
+3 5
+4 14
+5 45
+6 164
+7 661
+8 2906
+9 13829
