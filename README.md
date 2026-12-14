@@ -131,6 +131,26 @@ Our [joint papers and verification notes](collaborations/README.md) include resu
 <table>
 <tr>
 <td width="50%" valign="top">
+<a href="solves/witnessed-rise-bound/paper.pdf"><img src="solves/witnessed-rise-bound/preview.png" alt="First page of A six-fifths bound for witnessed rises and the growth of Recamán’s sequence" width="480"></a>
+<p><strong><a href="solves/witnessed-rise-bound/paper.pdf">A six-fifths bound for witnessed rises and the growth of Recamán’s sequence</a></strong></p>
+</td>
+<td width="50%" valign="top">
+<p>A bound on witnessed rises and its consequence for the growth of Recamán’s sequence.</p>
+<p><a href="catalog/records/recaman-witnessed-rises.md">Scope and attribution</a> · <a href="solves/witnessed-rise-bound/replay.txt">Replay notes</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="solves/debruijn-position-cycle/paper.pdf"><img src="solves/debruijn-position-cycle/preview.png" alt="First page of Single-cycle position maps of binary de Bruijn words at orders 25 to 32" width="480"></a>
+<p><strong><a href="solves/debruijn-position-cycle/paper.pdf">Single-cycle position maps of binary de Bruijn words at orders 25 to 32</a></strong></p>
+</td>
+<td width="50%" valign="top">
+<p>Computational witnesses at orders 25–32; the Lean first-return lemma is distinct from the computation.</p>
+<p><a href="catalog/records/debruijn-position-cycle-32.md">Scope and attribution</a> · <a href="solves/debruijn-position-cycle/replay.txt">Replay notes</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 <a href="solves/greedy-seventh-cutoffs/paper.pdf"><img src="solves/greedy-seventh-cutoffs/preview.png" alt="First page of Records and inversions of the seventh term of a greedy additive sequence" width="480"></a>
 <p><strong><a href="solves/greedy-seventh-cutoffs/paper.pdf">Records and inversions of the seventh term of a greedy additive sequence</a></strong><br>
 Preprint v1 · <a href="solves/greedy-seventh-cutoffs/README.md">Lean and verification</a></p>
