@@ -1,0 +1,67 @@
+{
+  "weights_sha256": "5008e02e161a4288f5dda5c25ae4d8ed822eeec7d04a03a7af141f18b1562c10",
+  "range_is_strictly_inside_public_claim": true,
+  "local_numerators_and_denominator": [
+    584692369187348146,
+    585315353213096313,
+    1152921504606846976
+  ],
+  "public_pr_161300_numerators_and_denominator": [
+    557458159572,
+    558430413482,
+    1099511627776
+  ],
+  "local_width_divided_by_public_width": "622984025748167/1019482115932160",
+  "public_evidence": "Endpoints reported in JohannesDav’s PR 161300. Only the comparison with these numbers is asserted here. The calculations packaged here were replayed separately.",
+  "reference": "https://github.com/lefttosolve2/open-math-agents/pull/161300",
+  "enclosures": {
+    "900000": {
+      "forward": [
+        584822426419154772,
+        584986417211762019,
+        1152921504606846976
+      ],
+      "forward_inputs_sha256": "5001fd9ef568a54023e4e126cc8fb65380339b4809e14611795de8c19ae03779",
+      "threshold": 623832,
+      "primes": 71274,
+      "incoming": [
+        584822426420016740,
+        584986417197975079,
+        1152921504606846976
+      ],
+      "incoming_inputs_sha256": "15f738ea95a7f36e691018ec6a6be16f580d74194dfe2144bcdcf85875266468"
+    },
+    "9000000": {
+      "forward": [
+        584842189112257310,
+        584886243765346528,
+        1152921504606846976
+      ],
+      "forward_inputs_sha256": "799291612722450710af7ff0bf37113b9a357d1e22c49fd8e62a616f8bf2e3d7",
+      "threshold": 6238324,
+      "primes": 602489,
+      "incoming": [
+        584842189122412427,
+        584886243601685383,
+        1152921504606846976
+      ],
+      "incoming_inputs_sha256": "34fa4539b667f97b2936e65a728cfb491376654ea1ae6daace077225fea148ab"
+    },
+    "90000000": {
+      "forward": [
+        584845462181831526,
+        584855691980271291,
+        1152921504606846976
+      ],
+      "forward_inputs_sha256": "970da1ade6cb29163e328a24c2518db297ed446313f5afe947d4c7c038c74e33",
+      "threshold": 62383246,
+      "primes": 5216954,
+      "incoming": [
+        584845462299860956,
+        584855690054225857,
+        1152921504606846976
+      ],
+      "incoming_inputs_sha256": "162c40aaf59dbe4978bd342352edd620f82d763011e2020d3248391918849332"
+    }
+  }
+}

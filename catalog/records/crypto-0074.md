@@ -6,7 +6,7 @@ Discrete mathematics · 2026-11-29 · Proof submission
 
 **Result.** Two points give agreement 1/2 for the best signed integer line and 1 modulo every odd prime. The worst gap for nonnegative coefficients is 1 − 1/(n+1) when all primes exceed n. Rational and modular optima agree for every prime p > n², including nonnegative weighted data.
 
-**Verification.** Lean-verified; community submission open.
+**Verification.** Lean-verified; community submission open. The counterexample addresses the positive-gap formulation in AICR 0074. The printed Definition 5.36 subtracts in the other direction. The community submission remains open.
 
 **Method and credit.** Sarvesh Kapre directed the study. OpenAI Codex developed the arguments, independent computations and Lean proofs. The community submission is open.
 

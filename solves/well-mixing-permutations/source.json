@@ -1,0 +1,78 @@
+{
+  "slug": "well-mixing-permutations",
+  "title": "Well-mixing permutations and pairs of Latin squares",
+  "records": [
+    "well-mixing-latin-equivalence",
+    "well-mixing-prime-slopes"
+  ],
+  "author": "Sarvesh Kapre",
+  "source": "https://github.com/sarveshkapre/discoveries/tree/5ae691366a525e9784149cd5d404ad72cecd915e/solves/well-mixing-permutations",
+  "source_date": "2026-12-13",
+  "category": "Latin squares and finite fields",
+  "verification": "Lean checks the inverse conditions, the allowed relabelings and the classification within the prime-field family. Direct enumeration verifies orders two through five. At order eleven the family gives five examples and leaves the total open here.",
+  "lean": "4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "targets": [
+    "Coordinates",
+    "LatinBridge",
+    "PrimeMix"
+  ],
+  "public_files": {
+    "Coordinates.lean": {
+      "path": "solves/well-mixing-permutations/Coordinates.lean",
+      "git_blob": "c6f654d35ab43850748b51894c450d6d50cdc103"
+    },
+    "LICENSE": {
+      "path": "solves/well-mixing-permutations/LICENSE",
+      "git_blob": "1cadab39e352e2ba42c5a550b2bcab6011e88e72"
+    },
+    "LatinBridge.lean": {
+      "path": "solves/well-mixing-permutations/LatinBridge.lean",
+      "git_blob": "5fd4dcc0d00f87b28e4559632fec1d7839935ff7"
+    },
+    "PrimeMix.lean": {
+      "path": "solves/well-mixing-permutations/PrimeMix.lean",
+      "git_blob": "a6a9bc93cd2dde9339e7e227d96081ef24320bf8"
+    },
+    "enumerate_small.py": {
+      "path": "solves/well-mixing-permutations/enumerate_small.py",
+      "git_blob": "b97d4e79ef0ff81da7a0418819f8eb8b15771df0"
+    },
+    "lake-manifest.json": {
+      "path": "solves/well-mixing-permutations/lake-manifest.json",
+      "git_blob": "6da566d1540ac25dc6a7e30ba29f15b97bfa240e"
+    },
+    "lakefile.toml": {
+      "path": "solves/well-mixing-permutations/lakefile.toml",
+      "git_blob": "714a06d1ed84a8b17c4a18dfa4d95fedd5487f72"
+    },
+    "lean-toolchain": {
+      "path": "solves/well-mixing-permutations/lean-toolchain",
+      "git_blob": "a8afa7d1b02d96f0671eba854a8dc4b416beb473"
+    },
+    "paper.pdf": {
+      "path": "solves/well-mixing-permutations/paper.pdf",
+      "git_blob": "400328bc7c465b36091191ca8640cae52cf786ea"
+    },
+    "paper.tex": {
+      "path": "solves/well-mixing-permutations/paper.tex",
+      "git_blob": "3f14aa2f8098963bd5c1b1edb0cc54d17d47c1b4"
+    },
+    "preview.png": {
+      "path": "solves/well-mixing-permutations/preview.png",
+      "git_blob": "db7da46f98a3c347562f1ef9d8a4877d0ced7f67"
+    },
+    "replay.txt": {
+      "path": "solves/well-mixing-permutations/replay.txt",
+      "git_blob": "f5627bdb544b3855cf6c4b6b7f6ce4a7e8339e24"
+    }
+  },
+  "paper": {
+    "version": "v1",
+    "edition": "Author preprint, December 13, 2026",
+    "sha256": "f87fa44ac981bea5357849ecd235e17e779b5a39d7ea97f4edf452d9ffe14717",
+    "url": "https://github.com/sarveshkapre/discoveries/blob/53164121a40f75e73bea4b349a3001dbed7fdb6e/solves/well-mixing-permutations/paper.pdf"
+  },
+  "revision": "53164121a40f75e73bea4b349a3001dbed7fdb6e",
+  "site_pending": true
+}

@@ -1,0 +1,73 @@
+{
+  "slug": "rook-gap-products",
+  "title": "Binary gaps and maximal rook placements on a triangle",
+  "records": [
+    "rook-gap-coefficient-comparison",
+    "rook-unique-weight-cube"
+  ],
+  "author": "Sarvesh Kapre",
+  "source": "https://github.com/sarveshkapre/discoveries/tree/5ae691366a525e9784149cd5d404ad72cecd915e/solves/rook-gap-products",
+  "source_date": "2026-12-13",
+  "category": "Enumerative combinatorics",
+  "verification": "Lean verifies uniqueness of the recurrence, the factorial cube and the formal series cancellation. A separate program checks 16,384 inputs and directly counts maximal placements through side nine. The board correspondence is proved in writing.",
+  "lean": "4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "targets": [
+    "GapSeries",
+    "GapWeights"
+  ],
+  "public_files": {
+    "GapSeries.lean": {
+      "path": "solves/rook-gap-products/GapSeries.lean",
+      "git_blob": "ec874a6f76b22576c2c62cc4c59b6ed88b8f41ef"
+    },
+    "GapWeights.lean": {
+      "path": "solves/rook-gap-products/GapWeights.lean",
+      "git_blob": "1da12fee6175f8d7fab04e354b1e21b245cbc0e4"
+    },
+    "LICENSE": {
+      "path": "solves/rook-gap-products/LICENSE",
+      "git_blob": "1cadab39e352e2ba42c5a550b2bcab6011e88e72"
+    },
+    "check.py": {
+      "path": "solves/rook-gap-products/check.py",
+      "git_blob": "4417da77df3b9fd8925c0ce9de3eb8b2385c843b"
+    },
+    "lake-manifest.json": {
+      "path": "solves/rook-gap-products/lake-manifest.json",
+      "git_blob": "3aacb3eadabf8d9ebafad140e0c7734ac0c0fef7"
+    },
+    "lakefile.toml": {
+      "path": "solves/rook-gap-products/lakefile.toml",
+      "git_blob": "bed1f5c0252e247cf80c25636fd199d1cbbe3e8d"
+    },
+    "lean-toolchain": {
+      "path": "solves/rook-gap-products/lean-toolchain",
+      "git_blob": "a8afa7d1b02d96f0671eba854a8dc4b416beb473"
+    },
+    "paper.pdf": {
+      "path": "solves/rook-gap-products/paper.pdf",
+      "git_blob": "e811f6fe5bc9667d0b4f8abf8c168f27b9bfcd62"
+    },
+    "paper.tex": {
+      "path": "solves/rook-gap-products/paper.tex",
+      "git_blob": "bacc3e48451871df8aee9a8a05812fd2accff23f"
+    },
+    "preview.png": {
+      "path": "solves/rook-gap-products/preview.png",
+      "git_blob": "3b07f604dbf94c75f1bd78896ef6af1ac4da9370"
+    },
+    "replay.txt": {
+      "path": "solves/rook-gap-products/replay.txt",
+      "git_blob": "d10699dbf2c04e6255f68ee9e65b050cc625d5a9"
+    }
+  },
+  "paper": {
+    "version": "v1",
+    "edition": "Author preprint, December 13, 2026",
+    "sha256": "660e5e234d81757a7f9854326c4cf262e47b66bc877682ff58abd7c773edd45d",
+    "url": "https://github.com/sarveshkapre/discoveries/blob/53164121a40f75e73bea4b349a3001dbed7fdb6e/solves/rook-gap-products/paper.pdf"
+  },
+  "revision": "53164121a40f75e73bea4b349a3001dbed7fdb6e",
+  "site_pending": true
+}

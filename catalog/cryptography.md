@@ -1,6 +1,14 @@
 # Cryptography
 
-41 public records. Each title opens the statement, evidence and review history.
+54 public records. Each title opens the statement, evidence and review history.
+
+## Conditional result
+
+- [From a two-key cycle to one encrypted key](<records/crypto-0054.md>) · Public fork · conditional argument · 2026-12-13
+
+## Conditional submission
+
+- [Independent-key XOR at low noise](<records/crypto-0106.md>) · Under review · 2026-12-13
 
 ## Formalization
 
@@ -18,8 +26,15 @@
 
 ## Partial result
 
+- [Noisy points and quadratic images](<records/crypto-0044.md>) · Public fork · finite checks only · 2026-12-13
+- [A high-success parity reduction](<records/crypto-0034.md>) · Under review · 2026-12-13
+- [Three-way collisions without repeated queries](<records/crypto-0007.md>) · Public fork · restricted Lean proof · 2026-12-13
+- [Residual dependence and a 20/13 circle bound](<records/circle-residual-dependence.md>) · Public argument under review · 2026-12-05
+- [Secret leakage required near the 50/33 endpoint](<records/circle-redealing-leakage.md>) · Public argument under review · 2026-12-05
+- [Complete common information between two recovery shares](<records/circle-recovery-common-information.md>) · Public argument under review · 2026-12-05
 - [Binary realizations of every proper endpoint projection](<records/circle-proper-projections.md>) · Public argument under review · 2026-12-05
 - [Asymptotic cost under degree and rank restrictions](<records/circle-polynomial-encoders.md>) · Public argument under review · 2026-12-05
+- [A joint recovery view gives a 162/103 bound](<records/circle-joint-view-common-information.md>) · Public argument under review · 2026-12-05
 - [A finite-alphabet correction to the 50/33 bound](<records/circle-finite-alphabet-penalty.md>) · Public argument under review · 2026-12-05
 - [Representability of minors of the symmetric endpoint matroid](<records/circle-entropy-matroid-minors.md>) · Public argument under review · 2026-12-05
 - [A conditional rank bound for the seven-seat circle](<records/circle-conditional-rank.md>) · Public argument under review · 2026-12-05
@@ -43,6 +58,7 @@
 
 ## Proof submission
 
+- [Integer recovery from mixed quadratic measurements](<records/crypto-0045.md>) · Under review · 2026-12-13
 - [A counterexample to universal source overhead](<records/crypto-0102.md>) · Under review · 2026-11-29
 - [The eventual independence range of independently keyed AES](<records/crypto-0091.md>) · Under review · 2026-11-29
 - [Share size in public-information threshold sharing](<records/crypto-0085.md>) · Under review · 2026-11-29
@@ -53,6 +69,14 @@
 - [Budget-independent split-source decomposition](<records/crypto-0010.md>) · Under review · 2026-11-29
 - [The missing offset condition in mirror theory](<records/crypto-0002.md>) · Under review · 2026-11-29
 
+## Proposed bound
+
+- [Non-adaptive DDH with preprocessing](<records/crypto-0061.md>) · Public fork · finite checks only · 2026-12-13
+
+## Qualified submission
+
+- [Entropy and error in multi-instance extraction](<records/crypto-0103.md>) · Under review · 2026-12-13
+
 ## Research manuscript
 
 - [Exact worst-case repetition thresholds for any finite number of rounds](<records/crypto-0077-general-threshold.md>) · Public working draft with a written proof · 2026-12-03
@@ -60,3 +84,7 @@
 ## Research result
 
 - [Csirmaz’s conjecture on perfect secret-sharing duality](<records/csirmaz-connected-perfect.md>) · Lean checked · 2026-12-05
+
+## Statement comparison
+
+- [A sound challenge can still be recognizable](<records/crypto-0092.md>) · Public fork · review pending · 2026-12-13

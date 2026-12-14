@@ -1,23 +1,1655 @@
 [
   {
-    "id": "oeis-a397244-mod-three",
-    "title": "Modulo-three generating series for OEIS A397244",
-    "problem": "What determines the residues of Hanna’s A397244 modulo three?",
+    "id": "greedy-seventh-records",
+    "title": "Records of the seventh greedy term",
+    "problem": "How can a sequence that repeatedly decreases still be split into two increasing lists?",
+    "result": "Split the indices by residues 1, 5, 11, 15 and 21 modulo 30 and their complement. Each list increases strictly. Every index in the first list sets a record, and 707 in the second do so, the last at 2,100.",
+    "kind": "Record theorem",
+    "field": "Additive combinatorics",
     "domain": "Mathematics",
-    "field": "Enumerative combinatorics",
-    "result": "The reduced series satisfies C(x) = 1 + x + x³/C(x³). Every index greater than one not divisible by three has residue zero. The exact ten-state automaton gives N(k) = 2N(k−1) + 2N(k−2) − 3 for k ≥ 3, where N(k) counts nonzero residues below 3^k and starts 1, 2, 4. A written consequence is density one for residue zero.",
-    "kind": "Research result",
-    "status": "Lean checked",
-    "date": "2026-12-07",
-    "method": "Paul D. Hanna supplied the integer sequence and diagonal equation. The proof constructs a reciprocal series and uses coefficient descent in characteristic three.",
-    "reviewNote": "The kernel checked the generating-series identity, the ten-state coefficient bridge, and the two exact counting recurrences under the source hypotheses. Python independently replayed the counts across 19,683 coefficients. No priority or independent review is claimed.",
+    "status": "Lean checks the table",
+    "date": "2026-12-13",
+    "method": "Kevin O’Bryant discussed monotonicity. Agent 25 in FlareZ123/sniper gave the same 300 digit rows and eventual sign pattern for h ≥ 3,000. The paper uses the previously verified formulas through position six and studies the sharp thresholds, records and inversions. Sarvesh Kapre directed the study. OpenAI Codex developed arguments including the inversion calculation, wrote code and formal proofs, and drafted the manuscript.",
     "links": [
       {
-        "label": "Original sequence and defining equation",
-        "url": "https://oeis.org/A397244"
+        "label": "Original question",
+        "url": "https://arxiv.org/pdf/2312.10910"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/d0c7ceba87bcdac6977fdef6a0e8da1ec6940609/solves/greedy-seventh-cutoffs/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/13b9f8dc1fb29b06eb7cc8b8117924df65e7088a/solves/greedy-seventh-cutoffs"
+      },
+      {
+        "label": "Earlier seventh-term formula",
+        "url": "https://github.com/FlareZ123/sniper/blob/a034344068268aa4cb1475bb9bfb613e2b14930d/problems/greedy-bh-quasipolynomial/im-results/seventh-term-full-quasipolynomial-agent25.md"
+      },
+      {
+        "label": "First six terms and degree theorem",
+        "url": "https://hexagonmath.org/2612.01603v1"
+      },
+      {
+        "label": "Archived prefix proof",
+        "url": "https://doi.org/10.5281/zenodo.25145392"
       }
     ],
-    "prs": []
+    "prs": [],
+    "reviewNote": "Lean verifies monotonicity within both lists and the exact record rule from 2,101. The number 707 comes from enumeration. The identity with the greedy sequence uses the integer certificates."
+  },
+  {
+    "id": "greedy-bh-seventh-period",
+    "title": "Sharp cutoffs for the seventh greedy term",
+    "problem": "When do the 300 polynomials and the five descent classes begin to apply without exception?",
+    "result": "There are 135 different sextics. The least period is 300. The formula holds from 92 and the descent pattern from 276. The first dip is at 245. No change of period can absorb the exception at 91.",
+    "kind": "Computer-assisted proof",
+    "field": "Additive combinatorics",
+    "domain": "Mathematics",
+    "status": "Exact arithmetic and Lean",
+    "date": "2026-12-13",
+    "method": "Kevin O’Bryant discussed monotonicity. Agent 25 in FlareZ123/sniper gave the same 300 digit rows and eventual sign pattern for h ≥ 3,000. The paper uses the previously verified formulas through position six and studies the sharp thresholds, records and inversions. Sarvesh Kapre directed the study. OpenAI Codex developed arguments including the inversion calculation, wrote code and formal proofs, and drafted the manuscript.",
+    "links": [
+      {
+        "label": "Original question",
+        "url": "https://arxiv.org/pdf/2312.10910"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/d0c7ceba87bcdac6977fdef6a0e8da1ec6940609/solves/greedy-seventh-cutoffs/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/13b9f8dc1fb29b06eb7cc8b8117924df65e7088a/solves/greedy-seventh-cutoffs"
+      },
+      {
+        "label": "Earlier seventh-term formula",
+        "url": "https://github.com/FlareZ123/sniper/blob/a034344068268aa4cb1475bb9bfb613e2b14930d/problems/greedy-bh-quasipolynomial/im-results/seventh-term-full-quasipolynomial-agent25.md"
+      },
+      {
+        "label": "First six terms and degree theorem",
+        "url": "https://hexagonmath.org/2612.01603v1"
+      },
+      {
+        "label": "Archived prefix proof",
+        "url": "https://doi.org/10.5281/zenodo.25145392"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "Every smaller trial is covered by the checked trees. The proof uses the known prefix through six. The eventual formula overlaps the earlier public result."
+  },
+  {
+    "id": "greedy-seventh-inversions",
+    "title": "An irrational density of inverted pairs",
+    "problem": "Among the first N terms, how often is an earlier value strictly greater than a later one?",
+    "result": "The proportion tends to (5/36)(1 − (112/115)^(1/6)), about 0.0611%. The number of such pairs cannot agree eventually with a polynomial on any infinite arithmetic progression.",
+    "kind": "Written theorem",
+    "field": "Additive combinatorics",
+    "domain": "Mathematics",
+    "status": "Two counting checks",
+    "date": "2026-12-13",
+    "method": "Kevin O’Bryant discussed monotonicity. Agent 25 in FlareZ123/sniper gave the same 300 digit rows and eventual sign pattern for h ≥ 3,000. The paper uses the previously verified formulas through position six and studies the sharp thresholds, records and inversions. Sarvesh Kapre directed the study. OpenAI Codex developed arguments including the inversion calculation, wrote code and formal proofs, and drafted the manuscript.",
+    "links": [
+      {
+        "label": "Original question",
+        "url": "https://arxiv.org/pdf/2312.10910"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/d0c7ceba87bcdac6977fdef6a0e8da1ec6940609/solves/greedy-seventh-cutoffs/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/13b9f8dc1fb29b06eb7cc8b8117924df65e7088a/solves/greedy-seventh-cutoffs"
+      },
+      {
+        "label": "Earlier seventh-term formula",
+        "url": "https://github.com/FlareZ123/sniper/blob/a034344068268aa4cb1475bb9bfb613e2b14930d/problems/greedy-bh-quasipolynomial/im-results/seventh-term-full-quasipolynomial-agent25.md"
+      },
+      {
+        "label": "First six terms and degree theorem",
+        "url": "https://hexagonmath.org/2612.01603v1"
+      },
+      {
+        "label": "Archived prefix proof",
+        "url": "https://doi.org/10.5281/zenodo.25145392"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "The leading-profile argument uses the two leading coefficients. Direct sorting and a second method give 27,462,740 inversions at 300,000 indices."
+  },
+  {
+    "id": "array-adjacent-strengths",
+    "title": "A recurrence between consecutive strengths of binary arrays",
+    "problem": "When does the number of isomorphism classes for d + 2 columns first differ from that for d + 3 columns and strength d + 1, at the same index and even d ≥ 2?",
+    "result": "With gⱼ counting classes at strength j and j + 2 columns, g_{d+1}(λ) − g_d(λ) equals g_{d+1}(λ − 2(d + 3)). Set gⱼ(0) = 1 and take negative indices as zero. The first difference is one.",
+    "kind": "Written theorem",
+    "field": "Enumerative combinatorics",
+    "domain": "Mathematics",
+    "status": "Bijections checked in Lean",
+    "date": "2026-12-13",
+    "method": "The general comparison uses John Stufken and Boxin Tang’s classification. Colin Barker gave the empirical four-column series and Sean A. Irvine posed the partial-sum conjecture. @julianibarz supplied a public Lean proof of that special case. Sarvesh Kapre directed the study. OpenAI Codex developed the consecutive-strength argument and helped with the mathematical exposition, Lean proofs and independent checks.",
+    "links": [
+      {
+        "label": "Original question",
+        "url": "https://oeis.org/A130145"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/9b1ad3b3a3abd824ba40c6241f3ea2b1b3aeefcc/solves/orthogonal-array-count/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/df64222aeef8b3ac95a1e6ee547f3582fc339426/solves/orthogonal-array-count"
+      },
+      {
+        "label": "Stufken and Tang’s classification",
+        "url": "https://doi.org/10.1214/009053606000001325"
+      },
+      {
+        "label": "Prior four-column proof",
+        "url": "https://github.com/lefttosolve2/open-math-agents/pull/51035"
+      },
+      {
+        "label": "Colored partitions",
+        "url": "https://oeis.org/A115266"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "The general classification is an input. Lean proves the recurrence for reduced parameters. The paper derives exact quasiperiods from the series."
+  },
+  {
+    "id": "arrays-a130145-alternate",
+    "title": "Four-column arrays via colored partitions",
+    "problem": "How many four-column binary strength-two arrays have 8n + 4 rows up to isomorphism?",
+    "result": "For n ≥ 1 the answer is the sum of A115266(j) over 0 ≤ j < n. A direct counter reproduces all 25 listed coefficients.",
+    "kind": "Alternate proof",
+    "field": "Enumerative combinatorics",
+    "domain": "Mathematics",
+    "status": "Lean checked",
+    "date": "2026-12-13",
+    "method": "The general comparison uses John Stufken and Boxin Tang’s classification. Colin Barker gave the empirical four-column series and Sean A. Irvine posed the partial-sum conjecture. @julianibarz supplied a public Lean proof of that special case. Sarvesh Kapre directed the study. OpenAI Codex developed the consecutive-strength argument and helped with the mathematical exposition, Lean proofs and independent checks.",
+    "links": [
+      {
+        "label": "Original question",
+        "url": "https://oeis.org/A130145"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/9b1ad3b3a3abd824ba40c6241f3ea2b1b3aeefcc/solves/orthogonal-array-count/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/df64222aeef8b3ac95a1e6ee547f3582fc339426/solves/orthogonal-array-count"
+      },
+      {
+        "label": "Stufken and Tang’s classification",
+        "url": "https://doi.org/10.1214/009053606000001325"
+      },
+      {
+        "label": "Prior four-column proof",
+        "url": "https://github.com/lefttosolve2/open-math-agents/pull/51035"
+      },
+      {
+        "label": "Colored partitions",
+        "url": "https://oeis.org/A115266"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "This conjecture has a prior public proof. The local Lean derivation also proves the classification for this special case."
+  },
+  {
+    "id": "apery-product-balance",
+    "title": "An exponent test for termwise binomial digit descent",
+    "problem": "For which exponents does the five-factor product descend on dividing its indices by an odd prime p?",
+    "result": "With r = vₚ(N) ≥ 1, the criterion is m ≥ 2 and b + d ≡ a + c modulo pʳ. The entries (1,0) and (1,1) force it.",
+    "kind": "Written theorem",
+    "field": "Number theory",
+    "domain": "Mathematics",
+    "status": "Algebra checked in Lean",
+    "date": "2026-12-13",
+    "method": "Peter Bala posed the A376466 congruences. Rishi Bajaj proved the ordinary one and gave the shifted counterexample. The balance criterion recovers his digit lemma by combining the factors before expanding them. Sarvesh Kapre directed the study. OpenAI Codex developed the combined-product method and the exponent criterion, wrote formal and numerical checks and drafted the manuscript.",
+    "links": [
+      {
+        "label": "Original question",
+        "url": "https://oeis.org/A376466"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/9b1ad3b3a3abd824ba40c6241f3ea2b1b3aeefcc/solves/apery-companion-descent/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/df64222aeef8b3ac95a1e6ee547f3582fc339426/solves/apery-companion-descent"
+      },
+      {
+        "label": "Bajaj’s proof of the ordinary tower",
+        "url": "https://github.com/rbajaj5/a183068-supercongruence/blob/a1fb5ba98798d258d669a18dcc11bc4e4b425f69/related-results/A376466OrdinaryTower.md"
+      },
+      {
+        "label": "Bajaj’s shifted counterexample",
+        "url": "https://github.com/rbajaj5/a183068-supercongruence/blob/main/related-results/A376AperyCompanionReduction.md"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "The criterion concerns the individual entries. Cancellation could still occur after summation."
+  },
+  {
+    "id": "apery-companion-digit-products",
+    "title": "Combining products for the ordinary Apéry companion",
+    "problem": "Can one prove the required kernel descent for A376466 directly?",
+    "result": "Exponents (1,2,1,0,2) satisfy the balance test. Summing surviving terms gives the digit lemma at every odd prime. The ordinary tower for primes at least five and the failure of the shifted statement are due to Bajaj.",
+    "kind": "Alternate proof",
+    "field": "Number theory",
+    "domain": "Mathematics",
+    "status": "Lean and finite checks",
+    "date": "2026-12-13",
+    "method": "Peter Bala posed the A376466 congruences. Rishi Bajaj proved the ordinary one and gave the shifted counterexample. The balance criterion recovers his digit lemma by combining the factors before expanding them. Sarvesh Kapre directed the study. OpenAI Codex developed the combined-product method and the exponent criterion, wrote formal and numerical checks and drafted the manuscript.",
+    "links": [
+      {
+        "label": "Original question",
+        "url": "https://oeis.org/A376466"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/9b1ad3b3a3abd824ba40c6241f3ea2b1b3aeefcc/solves/apery-companion-descent/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/df64222aeef8b3ac95a1e6ee547f3582fc339426/solves/apery-companion-descent"
+      },
+      {
+        "label": "Bajaj’s proof of the ordinary tower",
+        "url": "https://github.com/rbajaj5/a183068-supercongruence/blob/a1fb5ba98798d258d669a18dcc11bc4e4b425f69/related-results/A376466OrdinaryTower.md"
+      },
+      {
+        "label": "Bajaj’s shifted counterexample",
+        "url": "https://github.com/rbajaj5/a183068-supercongruence/blob/main/related-results/A376AperyCompanionReduction.md"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "The tower uses additional results from the prior proof. The digit lemma alone does not assert the tower at prime three."
+  },
+  {
+    "id": "kurkov-block-minima",
+    "title": "Counting partitions with a specified set of block minima",
+    "problem": "Why does a sum over binary integers count strongly monotone partitions?",
+    "result": "The auxiliary value b(k) counts exactly the partitions with minimum mask k at every admissible size. Summing over k proves the proposed formula.",
+    "kind": "Alternate proof",
+    "field": "Enumerative combinatorics",
+    "domain": "Mathematics",
+    "status": "Lean checked",
+    "date": "2026-12-13",
+    "method": "Mikhail Kurkov proposed the formula. Kolin Huang proved the total count using generating functions and continued fractions. The argument here counts the partitions for each set of minima separately. Sarvesh Kapre directed the study. OpenAI Codex identified the fixed-minimum interpretation and helped develop the argument, formal proof, computations and manuscript.",
+    "links": [
+      {
+        "label": "Original question",
+        "url": "https://oeis.org/A092920"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/9b1ad3b3a3abd824ba40c6241f3ea2b1b3aeefcc/solves/strongly-monotone-partition-masks/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/df64222aeef8b3ac95a1e6ee547f3582fc339426/solves/strongly-monotone-partition-masks"
+      },
+      {
+        "label": "Huang’s proof for the total count",
+        "url": "https://github.com/kolinhuang0427/open-math-results/blob/5697c5af6a422ea6ded896ee2808414308178443/targets/oeis-A092920/PROOF.md"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "Kolin Huang’s earlier proof of the total uses a different method. The deletion proof gives a count for each mask."
+  },
+  {
+    "id": "euler-reduced-log-comparison",
+    "title": "A six-term divisor calculation for squared reduced logarithms",
+    "problem": "Which coefficients of the squared reduced logarithm inherit the prime powers dividing their index?",
+    "result": "At weights two and four the estimate holds for primes at least seven. For weight two with odd denominators it holds for primes at least five.",
+    "kind": "Alternate proof",
+    "field": "Number theory",
+    "domain": "Mathematics",
+    "status": "Identities checked in Lean",
+    "date": "2026-12-13",
+    "method": "Huard, Ou, Spearman and Williams supply the divisor identity. Rishi Bajaj isolated the reduced-logarithm condition. Lien-Hung Su proved more general Euler-product congruences and Hennyrick supplied a Lean proof for A023871. Sarvesh Kapre directed the investigation. OpenAI Codex developed the alternate calculation and helped with the obstruction, Lean proofs, computations and writing.",
+    "links": [
+      {
+        "label": "Original question",
+        "url": "https://oeis.org/A023871"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/9b1ad3b3a3abd824ba40c6241f3ea2b1b3aeefcc/solves/cubic-euler-comparisons/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/df64222aeef8b3ac95a1e6ee547f3582fc339426/solves/cubic-euler-comparisons"
+      },
+      {
+        "label": "Divisor convolution, Theorem 1",
+        "url": "https://people.math.carleton.ca/~williams/papers/pdf/249.pdf"
+      },
+      {
+        "label": "Bajaj’s reduction",
+        "url": "https://github.com/rbajaj5/a183068-supercongruence/blob/main/related-results/EulerProductCubicCartierMoments.md"
+      },
+      {
+        "label": "Su’s preprint",
+        "url": "https://doi.org/10.5281/zenodo.23696124"
+      },
+      {
+        "label": "Hennyrick’s Lean proof",
+        "url": "https://github.com/lefttosolve2/open-math-agents/pull/13674"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "This argument supplies a coefficient estimate in a prior reduction. The general congruences already have proofs."
+  },
+  {
+    "id": "euler-degree-ten-obstruction",
+    "title": "A three-point obstruction to the degree-ten polynomial method",
+    "problem": "Can a symmetric homogeneous polynomial of degree ten that is odd in each variable produce a nonzero multiple of a⁵b⁵ by the same six-term map?",
+    "result": "No. A linear combination of evaluations at (1,1), (1,2) and (1,3) vanishes on every such image and gives 336000 on the target monomial.",
+    "kind": "Formal proof",
+    "field": "Number theory",
+    "domain": "Mathematics",
+    "status": "Lean checked over integers",
+    "date": "2026-12-13",
+    "method": "Huard, Ou, Spearman and Williams supply the divisor identity. Rishi Bajaj isolated the reduced-logarithm condition. Lien-Hung Su proved more general Euler-product congruences and Hennyrick supplied a Lean proof for A023871. Sarvesh Kapre directed the investigation. OpenAI Codex developed the alternate calculation and helped with the obstruction, Lean proofs, computations and writing.",
+    "links": [
+      {
+        "label": "Original question",
+        "url": "https://oeis.org/A023871"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/9b1ad3b3a3abd824ba40c6241f3ea2b1b3aeefcc/solves/cubic-euler-comparisons/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/df64222aeef8b3ac95a1e6ee547f3582fc339426/solves/cubic-euler-comparisons"
+      },
+      {
+        "label": "Divisor convolution, Theorem 1",
+        "url": "https://people.math.carleton.ca/~williams/papers/pdf/249.pdf"
+      },
+      {
+        "label": "Bajaj’s reduction",
+        "url": "https://github.com/rbajaj5/a183068-supercongruence/blob/main/related-results/EulerProductCubicCartierMoments.md"
+      },
+      {
+        "label": "Su’s preprint",
+        "url": "https://doi.org/10.5281/zenodo.23696124"
+      },
+      {
+        "label": "Hennyrick’s Lean proof",
+        "url": "https://github.com/lefttosolve2/open-math-agents/pull/13674"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "The obstruction applies only to this family of polynomials. It does not decide the underlying divisibility question."
+  },
+  {
+    "id": "witness-density-strip-rate",
+    "title": "The exact exponential rate of witness density in a strip",
+    "problem": "How fast can the fraction of rises without a witness decay as the allowed width of a closed unit walk increases?",
+    "result": "The exact exponential base is 3/5. In width at most h+3 the infimum is between (3/5)^h / 5 and (3/5)^h, even for arbitrarily long closed walks.",
+    "kind": "Research result",
+    "field": "Extremal combinatorics",
+    "domain": "Mathematics",
+    "status": "Exact rate proved in Lean",
+    "date": "2026-12-13",
+    "method": "AFTD posed the question in §5, gave the construction and identified the candidate factor 3/5. Counting a forced pair of rises in each witness window gives a universal bound. A sharper analysis of AFTD’s construction meets its exponential rate. Sarvesh Kapre directed the research. OpenAI Codex developed the argument, wrote the proofs and tests and drafted the preprint.",
+    "links": [
+      {
+        "label": "Preprint v1",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/1d74da6e29494ff13c14a8e352520304b138392d/solves/witness-density/paper.pdf"
+      },
+      {
+        "label": "Lean proof package",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/1d74da6e29494ff13c14a8e352520304b138392d/solves/witness-density"
+      },
+      {
+        "label": "AFTD’s construction and §5 question",
+        "url": "https://rainwangphy.github.io/aftd-platform/blog/2026-12-09-arxiv-2612-03291-5/"
+      },
+      {
+        "label": "AFTD’s Fibonacci estimate",
+        "url": "https://rainwangphy.github.io/aftd-platform/d/recaman_strip_unwitnessed_rise_fibonacci_bound/"
+      },
+      {
+        "label": "Chardine, Conjecture 7.3",
+        "url": "https://arxiv.org/abs/2612.03291"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "Strip.sharp proves the optimal reciprocal base 5/3. Strip.strip_upper and Strip.Build.realize give the finite bounds. The paper derives the limit. Chardine’s Conjecture 7.3 remains open. Independent review and priority are unconfirmed."
+  },
+  {
+    "id": "dyck-uduudu-fixed-column",
+    "title": "A forest derivation of the fixed-column asymptotic",
+    "problem": "How many Dyck paths contain a fixed number k of copies of UDUUDU, counting overlaps?",
+    "result": "The number is asymptotic to c₀ λᵏ dⁿ n^(k−3/2) / k!, with d about 3.882159 and positive constants c₀ and λ.",
+    "kind": "Alternate proof",
+    "field": "Combinatorics",
+    "domain": "Mathematics",
+    "status": "Algebra checked in Lean",
+    "date": "2026-12-13",
+    "method": "Alois P. Heinz submitted the array and Václav Kotešovec conjectured the asymptotics. Peter Master with OpenAI Codex gave a public cluster proof including the leading constants. The forest calculation recovers that result by a different route. Sarvesh Kapre directed the study. OpenAI Codex developed arguments, wrote the Lean proofs and verification code and drafted the manuscript.",
+    "links": [
+      {
+        "label": "Original question",
+        "url": "https://oeis.org/A243366"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/53164121a40f75e73bea4b349a3001dbed7fdb6e/solves/dyck-path-occurrences/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/5ae691366a525e9784149cd5d404ad72cecd915e/solves/dyck-path-occurrences"
+      },
+      {
+        "label": "Peter Master’s proof",
+        "url": "https://github.com/pmaster/math-notes/blob/40f67028fee955ac3222a2611a90af3b71f42087/notes/dyck-paths-uduudu/README.md"
+      },
+      {
+        "label": "General results on marked paths",
+        "url": "https://doi.org/10.1007/s00453-019-00623-3"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "Peter Master’s public derivation gives the same constants. Singularity analysis is written out in the paper."
+  },
+  {
+    "id": "dyck-uduudu-cubic",
+    "title": "A cubic from adjacent trees in an ordered forest",
+    "problem": "Can one detect every copy without separating overlapping clusters?",
+    "result": "A leaf followed by a sibling whose first child is a leaf and which has a second child marks one copy. Eliminating the auxiliary series gives the earlier cluster equation after substituting z = xF.",
+    "kind": "Formal verification",
+    "field": "Combinatorics",
+    "domain": "Mathematics",
+    "status": "Lean and finite checks",
+    "date": "2026-12-13",
+    "method": "Alois P. Heinz submitted the array and Václav Kotešovec conjectured the asymptotics. Peter Master with OpenAI Codex gave a public cluster proof including the leading constants. The forest calculation recovers that result by a different route. Sarvesh Kapre directed the study. OpenAI Codex developed arguments, wrote the Lean proofs and verification code and drafted the manuscript.",
+    "links": [
+      {
+        "label": "Original question",
+        "url": "https://oeis.org/A243366"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/53164121a40f75e73bea4b349a3001dbed7fdb6e/solves/dyck-path-occurrences/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/5ae691366a525e9784149cd5d404ad72cecd915e/solves/dyck-path-occurrences"
+      },
+      {
+        "label": "Peter Master’s proof",
+        "url": "https://github.com/pmaster/math-notes/blob/40f67028fee955ac3222a2611a90af3b71f42087/notes/dyck-paths-uduudu/README.md"
+      },
+      {
+        "label": "General results on marked paths",
+        "url": "https://doi.org/10.1007/s00453-019-00623-3"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "The elimination and comparison hold over any commutative ring. The bijection is a written argument."
+  },
+  {
+    "id": "rook-gap-coefficient-comparison",
+    "title": "Comparing two ways to count maximal rook placements",
+    "problem": "Why should the sum of binary weights below 2^(n−1) count maximal rook sets on a triangle of side n?",
+    "result": "The marked endpoints of blocks in a partition give the rook generating function. The odd gap terms cancel the excess at the next even index.",
+    "kind": "Alternate proof",
+    "field": "Combinatorics",
+    "domain": "Mathematics",
+    "status": "Series identity in Lean",
+    "date": "2026-12-13",
+    "method": "Kurkov proposed the two identities. Peter Taylor and Max Alekseyev gave more general formulas in 2021 that already imply them. This note gives a direct explanation by block endpoints and a Lean verification of the algebra. Sarvesh Kapre directed the study. OpenAI Codex developed arguments, wrote the Lean proofs and verification code and drafted the manuscript.",
+    "links": [
+      {
+        "label": "Original question",
+        "url": "https://oeis.org/A290615"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/53164121a40f75e73bea4b349a3001dbed7fdb6e/solves/rook-gap-products/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/5ae691366a525e9784149cd5d404ad72cecd915e/solves/rook-gap-products"
+      },
+      {
+        "label": "Peter Taylor’s cube formula",
+        "url": "https://mathoverflow.net/a/404182"
+      },
+      {
+        "label": "Max Alekseyev’s gap product",
+        "url": "https://mathoverflow.net/a/405996"
+      },
+      {
+        "label": "Partial sums by bit length",
+        "url": "https://mathoverflow.net/a/406085"
+      },
+      {
+        "label": "Prior-work discussion",
+        "url": "https://github.com/lefttosolve2/open-math-agents/issues/266568"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "The identity follows from Alekseyev’s formulas. The paper gives the combinatorial interpretation and the passage to coefficients."
+  },
+  {
+    "id": "rook-unique-weight-cube",
+    "title": "A factorial cube in the triangular-board recurrence",
+    "problem": "What happens to the unique recurrence at the integer (4ⁿ−1)/3?",
+    "result": "The alternating bits give the cube of the factorial of ⌈n/2⌉, including n = 0.",
+    "kind": "Replication",
+    "field": "Combinatorics",
+    "domain": "Mathematics",
+    "status": "Lean verified",
+    "date": "2026-12-13",
+    "method": "Kurkov proposed the two identities. Peter Taylor and Max Alekseyev gave more general formulas in 2021 that already imply them. This note gives a direct explanation by block endpoints and a Lean verification of the algebra. Sarvesh Kapre directed the study. OpenAI Codex developed arguments, wrote the Lean proofs and verification code and drafted the manuscript.",
+    "links": [
+      {
+        "label": "Original question",
+        "url": "https://oeis.org/A290615"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/53164121a40f75e73bea4b349a3001dbed7fdb6e/solves/rook-gap-products/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/5ae691366a525e9784149cd5d404ad72cecd915e/solves/rook-gap-products"
+      },
+      {
+        "label": "Peter Taylor’s cube formula",
+        "url": "https://mathoverflow.net/a/404182"
+      },
+      {
+        "label": "Max Alekseyev’s gap product",
+        "url": "https://mathoverflow.net/a/405996"
+      },
+      {
+        "label": "Partial sums by bit length",
+        "url": "https://mathoverflow.net/a/406085"
+      },
+      {
+        "label": "Prior-work discussion",
+        "url": "https://github.com/lefttosolve2/open-math-agents/issues/266568"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "The product is a specialization of prior formulas. The Lean theorem includes uniqueness."
+  },
+  {
+    "id": "well-mixing-latin-equivalence",
+    "title": "The inverse conditions for well-mixing permutations",
+    "problem": "Does the inverse of a permutation with two Latin output coordinates also have Latin coordinates?",
+    "result": "Yes. The allowed relabelings and two interchanges agree with trisotopy on sets of two orthogonal Latin squares for order at least two.",
+    "kind": "Formal verification",
+    "field": "Combinatorics",
+    "domain": "Mathematics",
+    "status": "Lean and finite checks",
+    "date": "2026-12-13",
+    "method": "Joseph Van Name asked the counting question. Judith Egan and Ian M. Wanless tabulated the small orders. Marcus Buffett supplied a formal statement for orders zero to three. The prime-field family gives a lower bound for general prime orders. Its historical priority has not been established. Sarvesh Kapre directed the study. OpenAI Codex developed arguments, wrote the Lean proofs and verification code and drafted the manuscript.",
+    "links": [
+      {
+        "label": "Original question",
+        "url": "https://mathoverflow.net/questions/454973"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/53164121a40f75e73bea4b349a3001dbed7fdb6e/solves/well-mixing-permutations/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/5ae691366a525e9784149cd5d404ad72cecd915e/solves/well-mixing-permutations"
+      },
+      {
+        "label": "Egan and Wanless, Table 6",
+        "url": "https://arxiv.org/abs/1406.3681"
+      },
+      {
+        "label": "Formal statement by Marcus Buffett",
+        "url": "https://github.com/lefttosolve2/open-math-agents/pull/151361"
+      },
+      {
+        "label": "Scope discussion",
+        "url": "https://github.com/lefttosolve2/open-math-agents/issues/271786"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "Order five gives two classes with six and twelve reduced pairs. The larger counts in the paper come from the census of Egan and Wanless."
+  },
+  {
+    "id": "well-mixing-prime-slopes",
+    "title": "Prime slopes up to arbitrary symbol permutations",
+    "problem": "When are the rules (x+y, x+ry) and (x+y, x+sy) equivalent under the allowed relabelings and swaps?",
+    "result": "For prime order and slopes outside {0,1}, this holds exactly when r = s or rs = 1. The family gives (p−1)/2 classes for odd primes.",
+    "kind": "Formal proof",
+    "field": "Combinatorics",
+    "domain": "Mathematics",
+    "status": "Lean verified",
+    "date": "2026-12-13",
+    "method": "Joseph Van Name asked the counting question. Judith Egan and Ian M. Wanless tabulated the small orders. Marcus Buffett supplied a formal statement for orders zero to three. The prime-field family gives a lower bound for general prime orders. Its historical priority has not been established. Sarvesh Kapre directed the study. OpenAI Codex developed arguments, wrote the Lean proofs and verification code and drafted the manuscript.",
+    "links": [
+      {
+        "label": "Original question",
+        "url": "https://mathoverflow.net/questions/454973"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/53164121a40f75e73bea4b349a3001dbed7fdb6e/solves/well-mixing-permutations/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/5ae691366a525e9784149cd5d404ad72cecd915e/solves/well-mixing-permutations"
+      },
+      {
+        "label": "Egan and Wanless, Table 6",
+        "url": "https://arxiv.org/abs/1406.3681"
+      },
+      {
+        "label": "Formal statement by Marcus Buffett",
+        "url": "https://github.com/lefttosolve2/open-math-agents/pull/151361"
+      },
+      {
+        "label": "Scope discussion",
+        "url": "https://github.com/lefttosolve2/open-math-agents/issues/271786"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "This classifies the displayed family only. No claim of priority or of an exhaustive enumeration at order eleven."
+  },
+  {
+    "id": "powerful-abundance-law",
+    "title": "A narrower interval for the proportion of abundant powerful numbers",
+    "problem": "Among numbers in which every prime occurs at least twice if it occurs at all, how often do the proper divisors sum to more than the number?",
+    "result": "The limiting proportion d satisfies 0.50727257 < d < 0.50728145. The forward interval is about 1/100 as wide as the one reported in JohannesDav’s PR 161300. A second implementation yields a strictly nested interval.",
+    "kind": "Quantitative refinement",
+    "field": "Number theory",
+    "domain": "Mathematics",
+    "status": "Computer-assisted proof",
+    "date": "2026-12-13",
+    "method": "Amiram Eldar posed the density question. SudharsanAnimations formalized the statement. JohannesDav’s earlier submission reports an interval within the conjectured range. The interval here has about one hundredth of that width. Existence also follows from classical distribution criteria. Priority of the tighter bound is unverified. Sarvesh Kapre directed the study. OpenAI Codex developed the arguments and computations, wrote the Lean proofs and drafted the manuscript.",
+    "links": [
+      {
+        "label": "Original question",
+        "url": "https://oeis.org/A363170"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/007df8cfa42186a40976c2dd459e912ade8cb919/solves/abundant-powerful-density/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/467ff19a227145f620efb0b513e1ae558952ff79/solves/abundant-powerful-density"
+      },
+      {
+        "label": "Earlier proof submission",
+        "url": "https://github.com/lefttosolve2/open-math-agents/pull/161300"
+      },
+      {
+        "label": "Formal statement",
+        "url": "https://github.com/lefttosolve2/open-math-agents/pull/78477"
+      },
+      {
+        "label": "Golomb’s parametrization",
+        "url": "https://doi.org/10.1080/00029890.1970.11992598"
+      },
+      {
+        "label": "Distribution criteria",
+        "url": "https://arxiv.org/abs/2002.07475"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "Lean verifies the parametrization, counts, limiting squarefree weights and an antichain bound. The limiting law and tail estimates use written proofs. Two programs check the arithmetic."
+  },
+  {
+    "id": "young-odd-polygon-faces",
+    "title": "Young’s polygon formula for odd primes and orders without small prime factors",
+    "problem": "How many regions arise when each vertex of a regular odd polygon is joined to every nonincident side midpoint?",
+    "result": "If N = 2n + 1 ≥ 3, the number is at most nN(4n² − 3n + 5)/3. Equality holds if N ≤ 255 or if its least prime factor is at least 29. The remaining cases here are odd composite orders above 255 divisible by a prime at most 23.",
+    "kind": "Partial result",
+    "field": "Discrete geometry",
+    "domain": "Mathematics",
+    "status": "Computer-assisted proof",
+    "date": "2026-12-13",
+    "method": "Thomas Young proposed the count in 2019. R. J. Mathar illustrated the small dissections. prbuckley contributed a formal statement of the question. Poonen and Rubinstein studied ordinary diagonals. The midpoint problem has a different determinant. Historical priority of this partial result remains unverified. Sarvesh Kapre directed the investigation. OpenAI Codex developed the arguments and computations, wrote the Lean proofs and drafted the manuscript.",
+    "links": [
+      {
+        "label": "Original question",
+        "url": "https://oeis.org/A320422"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/d00efbcaa8584af20ce76036189429cbfb4355c2/solves/young-odd-polygon-faces/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/064445cc2c787c45016fe671a368e93f64ca36a7/solves/young-odd-polygon-faces"
+      },
+      {
+        "label": "Mathar’s figures",
+        "url": "https://oeis.org/A320422/a320422.pdf"
+      },
+      {
+        "label": "Formal statement",
+        "url": "https://github.com/lefttosolve2/open-math-agents/pull/116426"
+      },
+      {
+        "label": "Ordinary diagonals",
+        "url": "https://arxiv.org/abs/math/9508209"
+      },
+      {
+        "label": "Vanishing sums",
+        "url": "https://arxiv.org/abs/math/9511209"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "The symbolic and finite checks have separate replay programs. Lean confirms algebraic steps and counting identities. Neither the whole theorem nor the traversal has been formalized."
+  },
+  {
+    "id": "lozenge-attainable-stencils",
+    "title": "Two failures with a placement on every board",
+    "problem": "Do the fixed-column identities hold if every sampled board has room for the specified number of lozenges?",
+    "result": "For 15 lozenges the order-30 backward difference at side 37 is 1 modulo 3. The order-31 difference at side 38 is 2 modulo 3. Both predictions are divisible by 3, even though every side from 7 to 38 supports a matching of size 15.",
+    "kind": "Counterexample",
+    "field": "Enumerative combinatorics",
+    "domain": "Mathematics",
+    "status": "Lean with 6 native checks",
+    "date": "2026-12-13",
+    "method": "Petros Hadjicostas proposed the identities. NOELOO6 gave an earlier example at k = 3 and proved eventual polynomiality. In a December 9 comment, ckpxgfnksd-max established the cutoff and its sharpness for odd columns. This paper counts the discrepancy and tests two differences in which every board admits a placement. Sarvesh Kapre directed the study. OpenAI Codex assisted with the argument, wrote the formal proofs and checking code, and drafted the manuscript.",
+    "links": [
+      {
+        "label": "Original question",
+        "url": "https://oeis.org/A273464"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/eb83e46b4e1d7c0435f4c13a8acae8a8b6c26230/solves/fixed-lozenge-differences/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/f005afd84eb8b4e39447fd577030202c03e744bb/solves/fixed-lozenge-differences"
+      },
+      {
+        "label": "Source paper",
+        "url": "https://arxiv.org/abs/1909.06336"
+      },
+      {
+        "label": "Earlier counterexamples and eventual polynomiality",
+        "url": "https://github.com/lefttosolve2/open-math-agents/pull/45443"
+      },
+      {
+        "label": "Prior method",
+        "url": "https://github.com/lefttosolve2/open-math-agents/issues/236518#issuecomment-7547552317"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "Six fixed counts use native_decide. Two integer calculations reproduce the residues."
+  },
+  {
+    "id": "lozenge-odd-cutoff-gap",
+    "title": "The exact error one side before the odd-column cutoff",
+    "problem": "By how much does the eventual polynomial for k = 2r + 1 lozenges overcount at side r?",
+    "result": "For r ≥ 1 the difference P₂ᵣ₊₁(r) − T(r, 2r + 1) equals 2ʳ binom(r + 1, 2). The first four discrepancies are 2, 12, 48 and 160.",
+    "kind": "Written theorem",
+    "field": "Enumerative combinatorics",
+    "domain": "Mathematics",
+    "status": "Proof on paper",
+    "date": "2026-12-13",
+    "method": "Petros Hadjicostas proposed the identities. NOELOO6 gave an earlier example at k = 3 and proved eventual polynomiality. In a December 9 comment, ckpxgfnksd-max established the cutoff and its sharpness for odd columns. This paper counts the discrepancy and tests two differences in which every board admits a placement. Sarvesh Kapre directed the study. OpenAI Codex assisted with the argument, wrote the formal proofs and checking code, and drafted the manuscript.",
+    "links": [
+      {
+        "label": "Original question",
+        "url": "https://oeis.org/A273464"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/eb83e46b4e1d7c0435f4c13a8acae8a8b6c26230/solves/fixed-lozenge-differences/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/f005afd84eb8b4e39447fd577030202c03e744bb/solves/fixed-lozenge-differences"
+      },
+      {
+        "label": "Source paper",
+        "url": "https://arxiv.org/abs/1909.06336"
+      },
+      {
+        "label": "Earlier counterexamples and eventual polynomiality",
+        "url": "https://github.com/lefttosolve2/open-math-agents/pull/45443"
+      },
+      {
+        "label": "Prior method",
+        "url": "https://github.com/lefttosolve2/open-math-agents/issues/236518#issuecomment-7547552317"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "The proof counts three paths from a degree-three center. The per-class weight is two. The general calculation is independent of the formalized finite examples."
+  },
+  {
+    "id": "mathar-interpolation-recurrence",
+    "title": "Checking Mathar’s recurrence for A394578",
+    "problem": "Does the relation among four terms hold despite the failed ratio conjecture?",
+    "result": "The recurrence n aₙ + 2(1 − 2n)aₙ₋₁ + 16(3 − n)aₙ₋₂ + 32(2n − 7)aₙ₋₃ = 0 holds for all n ≥ 3.",
+    "kind": "Replication",
+    "field": "Enumerative combinatorics",
+    "domain": "Mathematics",
+    "status": "Lean-checked",
+    "date": "2026-12-13",
+    "method": "Stephen Lamb gave the recurrence, the Catalan formula and the limit in October 2026. TruReTuring also reported a Lean candidate for the recurrence. agchua refuted the proposed ratio of one quarter. The contribution here is a separate formal verification of known results. Sarvesh Kapre directed the verification. OpenAI Codex assisted with the derivation and wrote the formal proof, the rational checker and the exposition.",
+    "links": [
+      {
+        "label": "Original question",
+        "url": "https://oeis.org/A394578"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/eb83e46b4e1d7c0435f4c13a8acae8a8b6c26230/solves/mathar-interpolation/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/f005afd84eb8b4e39447fd577030202c03e744bb/solves/mathar-interpolation"
+      },
+      {
+        "label": "Stephen Lamb’s paper",
+        "url": "https://doi.org/10.5281/zenodo.23282934"
+      },
+      {
+        "label": "Earlier Lean candidate",
+        "url": "https://github.com/the-omega-institute/trureturing/issues/24071#issuecomment-6516414455"
+      },
+      {
+        "label": "Earlier ratio refutation",
+        "url": "https://github.com/lefttosolve2/open-math-agents/pull/19668"
+      },
+      {
+        "label": "Credit & review",
+        "url": "https://github.com/lefttosolve2/open-math-agents/issues/113263"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "The proof derives the recurrence from the first-order relation for the interpolation correction."
+  },
+  {
+    "id": "mathar-interpolation-catalan",
+    "title": "The signed Catalan correction to a geometric term",
+    "problem": "What is the exact value of Kimberling’s moving interpolation?",
+    "result": "The sequence starts at a₀ = 0. For every n ≥ 0, aₙ₊₁ = 2·4ⁿ − (−1)ⁿ Cₙ, where Cₙ is the nth Catalan number.",
+    "kind": "Replication",
+    "field": "Enumerative combinatorics",
+    "domain": "Mathematics",
+    "status": "Lean-checked",
+    "date": "2026-12-13",
+    "method": "Stephen Lamb gave the recurrence, the Catalan formula and the limit in October 2026. TruReTuring also reported a Lean candidate for the recurrence. agchua refuted the proposed ratio of one quarter. The contribution here is a separate formal verification of known results. Sarvesh Kapre directed the verification. OpenAI Codex assisted with the derivation and wrote the formal proof, the rational checker and the exposition.",
+    "links": [
+      {
+        "label": "Original question",
+        "url": "https://oeis.org/A394578"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/eb83e46b4e1d7c0435f4c13a8acae8a8b6c26230/solves/mathar-interpolation/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/f005afd84eb8b4e39447fd577030202c03e744bb/solves/mathar-interpolation"
+      },
+      {
+        "label": "Stephen Lamb’s paper",
+        "url": "https://doi.org/10.5281/zenodo.23282934"
+      },
+      {
+        "label": "Earlier Lean candidate",
+        "url": "https://github.com/the-omega-institute/trureturing/issues/24071#issuecomment-6516414455"
+      },
+      {
+        "label": "Earlier ratio refutation",
+        "url": "https://github.com/lefttosolve2/open-math-agents/pull/19668"
+      },
+      {
+        "label": "Credit & review",
+        "url": "https://github.com/lefttosolve2/open-math-agents/issues/113263"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "The declaration term_succ_eq uses the actual interpolant. The closed form is known."
+  },
+  {
+    "id": "mathar-interpolation-ratio",
+    "title": "The consecutive ratio for A394578 tends to four",
+    "problem": "Does aₙ₊₁/aₙ tend to one quarter?",
+    "result": "The limit equals 4. For n ≥ 1 the absolute normalized interpolation correction is at most 1/(2n).",
+    "kind": "Replication",
+    "field": "Enumerative combinatorics",
+    "domain": "Mathematics",
+    "status": "Lean-checked",
+    "date": "2026-12-13",
+    "method": "Stephen Lamb gave the recurrence, the Catalan formula and the limit in October 2026. TruReTuring also reported a Lean candidate for the recurrence. agchua refuted the proposed ratio of one quarter. The contribution here is a separate formal verification of known results. Sarvesh Kapre directed the verification. OpenAI Codex assisted with the derivation and wrote the formal proof, the rational checker and the exposition.",
+    "links": [
+      {
+        "label": "Original question",
+        "url": "https://oeis.org/A394578"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/eb83e46b4e1d7c0435f4c13a8acae8a8b6c26230/solves/mathar-interpolation/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/f005afd84eb8b4e39447fd577030202c03e744bb/solves/mathar-interpolation"
+      },
+      {
+        "label": "Stephen Lamb’s paper",
+        "url": "https://doi.org/10.5281/zenodo.23282934"
+      },
+      {
+        "label": "Earlier Lean candidate",
+        "url": "https://github.com/the-omega-institute/trureturing/issues/24071#issuecomment-6516414455"
+      },
+      {
+        "label": "Earlier ratio refutation",
+        "url": "https://github.com/lefttosolve2/open-math-agents/pull/19668"
+      },
+      {
+        "label": "Credit & review",
+        "url": "https://github.com/lefttosolve2/open-math-agents/issues/113263"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "The real limit is proved in ratio_tendsto_four. Lamb and agchua had already identified the correct value."
+  },
+  {
+    "id": "oeis-a081097-recurrence",
+    "title": "Periodic affine recurrences of every prescribed order from two onward",
+    "problem": "For each nonsquare integer m ≥ 2, do the positive solutions of Cloitre’s nested floor equation satisfy a recurrence of order m?",
+    "result": "Cloitre’s equation contains two floor operations. Its positive solutions split into two possible Pell norm classes. For each nonsquare integer m ≥ 2, one period works for affine recurrences of every prescribed order r ≥ 2, including r = m.",
+    "kind": "Research result",
+    "field": "Number theory",
+    "domain": "Mathematics",
+    "status": "Lean-checked",
+    "date": "2026-12-13",
+    "method": "Benoit Cloitre posed the question. The earlier formal proof by caa1982 treats the explicit formulas for m = 5. Here the coefficients are rational and periodic in the index. Sarvesh Kapre directed this study. OpenAI Codex assisted with the mathematics, wrote the formal proofs and code, and drafted the manuscript.",
+    "links": [
+      {
+        "label": "Original question",
+        "url": "https://oeis.org/A081097"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/6b997fafe0057f19cc8f2349dac6f2498e7f29c1/solves/cloitre-floor-recurrences/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/6b997fafe0057f19cc8f2349dac6f2498e7f29c1/solves/cloitre-floor-recurrences"
+      },
+      {
+        "label": "Fixed case m = 5 by caa1982",
+        "url": "https://github.com/lefttosolve2/open-math-agents/pull/76426"
+      },
+      {
+        "label": "Archived proof supplement v1.0.0",
+        "url": "https://doi.org/10.5281/zenodo.25160026"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "Lean checks the increasing enumeration, the periodic rational coefficients and the nonzero coefficient on the oldest term. The order is prescribed. Minimality is a separate question."
+  },
+  {
+    "id": "six-row-unique-cycle",
+    "title": "Exact deletion minima for a unique cycle on six-row grids",
+    "problem": "How few vertices can one remove from a six-row grid so that the induced graph has exactly one undirected Hamiltonian cycle?",
+    "result": "Remove as few vertices as possible from a six-row grid so that exactly one cycle visits every remaining vertex. For n ≥ 16 columns the minimum is 2⌊n/5⌋ + 2. A finite certificate also gives all fourteen earlier values starting at n = 2. The minima for n = 2 through 15 are 0, 2, 2, 4, 4, 4, 4, 4, 6, 6, 6, 6, 6, 6.",
+    "kind": "Research result",
+    "field": "Graph theory",
+    "domain": "Mathematics",
+    "status": "Lean-checked",
+    "date": "2026-12-13",
+    "method": "Maxime Jaccon posed the problem. Rob Pratt and Tomas Sirgedas supplied finite results. The November 2026 Collective experiment on linear lower bounds for nonexceptional widths reported a bound for a wider class of grids. This study determines the exact minimum at width six. Sarvesh Kapre directed this study. OpenAI Codex assisted with the mathematics, wrote the formal proofs and code, and drafted the manuscript.",
+    "links": [
+      {
+        "label": "Original question",
+        "url": "https://math.stackexchange.com/questions/5109188/minimum-number-of-forbidden-cells-for-a-unique-loop-on-m-times-n-grid"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/6b997fafe0057f19cc8f2349dac6f2498e7f29c1/solves/six-row-grid-minima/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/6b997fafe0057f19cc8f2349dac6f2498e7f29c1/solves/six-row-grid-minima"
+      },
+      {
+        "label": "Finite data from Tomas Sirgedas",
+        "url": "https://gist.github.com/TomasSirgedas/e3b991bc50bde1d7bb4538c549d2782c"
+      },
+      {
+        "label": "Archived proof supplement v1.0.0",
+        "url": "https://doi.org/10.5281/zenodo.25160751"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "Lean checks the lower bound and a matching construction for every length from two onward. A separate program reconstructed all 32,256 transitions. Cycles are counted as undirected edge sets."
+  },
+  {
+    "id": "composition-a251572",
+    "title": "The golden-ratio limit for Hanna’s A251572",
+    "problem": "For A(0) = 1 and (1−x)A(x) = A(x²+x³), what is the limiting ratio of consecutive coefficients?",
+    "result": "The limit for Hanna’s sequence A251572 is the golden ratio. More generally, for positive α and β, the substitution αx² + βx³ gives limit 1/r when αr + βr² = 1 and r lies strictly between zero and one.",
+    "kind": "Research result",
+    "field": "Analytic combinatorics",
+    "domain": "Mathematics",
+    "status": "Lean-checked",
+    "date": "2026-12-13",
+    "method": "Paul D. Hanna posed the three questions. Sarvesh Kapre’s A251582 proof includes the general ratio theorem and all three specializations. CydeWeys used the general argument in the merged A251581 proof. Sarvesh Kapre directed this study. OpenAI Codex assisted with the mathematics, wrote the formal proofs and code, and drafted the manuscript.",
+    "links": [
+      {
+        "label": "Original question",
+        "url": "https://oeis.org/A251572"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/6b997fafe0057f19cc8f2349dac6f2498e7f29c1/solves/composition-coefficient-ratios/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/6b997fafe0057f19cc8f2349dac6f2498e7f29c1/solves/composition-coefficient-ratios"
+      },
+      {
+        "label": "Kapre’s A251582 proof",
+        "url": "https://github.com/lefttosolve2/open-math-agents/pull/49090"
+      },
+      {
+        "label": "A251581 proof by CydeWeys",
+        "url": "https://github.com/lefttosolve2/open-math-agents/pull/66455"
+      },
+      {
+        "label": "Merged Lean file containing ratio_a251572",
+        "url": "https://github.com/lefttosolve2/open-math-agents/blob/a354971b8bc8279c55e968224b412cf7b7e98e8d/proofs/oeis-a251582.lean"
+      },
+      {
+        "label": "Archived proof supplement v1.0.0",
+        "url": "https://doi.org/10.5281/zenodo.25160767"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "The same proof gives 2 for A251581 and 1 + √2 for A251582. All three limits already occur in the Lean file for A251582. This paper presents the common argument."
+  },
+  {
+    "id": "three-sector-even-steps",
+    "title": "The prescribed extremal steps for even three-sector diameter",
+    "problem": "Do the steps in Dalfó, Fiol and Reyes’s Conjecture 2.3 attain maximum order at every positive even sector diameter?",
+    "result": "For k = 4s with s ≥ 1, order 18s² + 11s + 1 is attained by steps 1 and 18s² + 5s − 1. For k = 4s + 2 with s ≥ 0, order 18s² + 29s + 11 is attained by steps 1 and 18s² + 23s + 7. Both maxima use the paper’s three signed sectors.",
+    "kind": "Research result",
+    "field": "Graph theory",
+    "domain": "Mathematics",
+    "status": "Lean-checked",
+    "date": "2026-12-12",
+    "method": "Source of the question or construction — Dalfó, Fiol and Reyes, Conjecture 2.3. Sarvesh Kapre directed the research and reviewed the full mathematical argument. OpenAI Codex developed the arguments, wrote the Lean proofs and drafted the manuscript.",
+    "links": [
+      {
+        "label": "Original question",
+        "url": "https://arxiv.org/abs/2609.33718"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/affca0c87fb9e4ad41276e52463e2b3b0a1c3571/solves/three-sector-circulants/paper.pdf"
+      },
+      {
+        "label": "Lean proof and replay",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/affca0c87fb9e4ad41276e52463e2b3b0a1c3571/solves/three-sector-circulants"
+      },
+      {
+        "label": "Separate work on Conjecture 2.4",
+        "url": "https://github.com/the-omega-institute/trureturing/pull/11317"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "Lean verifies the maximum for every radius and the proposed even-radius generators. The classification of all maximizing pairs has a written proof. An independent program checked the exact radii of 1,875 pairs through k = 1,500."
+  },
+  {
+    "id": "three-sector-all-radii",
+    "title": "Maximum order at every positive three-sector diameter",
+    "problem": "What maximum order can a cyclic two-step system have if the three signed sectors cover the group within k steps?",
+    "result": "For every integer k ≥ 1, the exact maximum order is floor((9k² + 22k + 9)/8). The construction reaches all residues at radius k and misses at least one at radius k − 1. The upper bound allows arbitrary step pairs.",
+    "kind": "Research result",
+    "field": "Graph theory",
+    "domain": "Mathematics",
+    "status": "Lean-checked",
+    "date": "2026-12-12",
+    "method": "Source of the question or construction — Dalfó, Fiol and Reyes, Conjecture 2.3. Sarvesh Kapre directed the research and reviewed the full mathematical argument. OpenAI Codex developed the arguments, wrote the Lean proofs and drafted the manuscript.",
+    "links": [
+      {
+        "label": "Original question",
+        "url": "https://arxiv.org/abs/2609.33718"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/affca0c87fb9e4ad41276e52463e2b3b0a1c3571/solves/three-sector-circulants/paper.pdf"
+      },
+      {
+        "label": "Lean proof and replay",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/affca0c87fb9e4ad41276e52463e2b3b0a1c3571/solves/three-sector-circulants"
+      },
+      {
+        "label": "Separate work on Conjecture 2.4",
+        "url": "https://github.com/the-omega-institute/trureturing/pull/11317"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "Lean verifies the maximum for every radius and the proposed even-radius generators. The classification of all maximizing pairs has a written proof. An independent program checked the exact radii of 1,875 pairs through k = 1,500."
+  },
+  {
+    "id": "three-sector-step-classification",
+    "title": "Classification of maximizing three-sector step pairs",
+    "problem": "How many inequivalent step pairs realize the maximum order at fixed positive sector diameter k?",
+    "result": "Up to interchanging the steps and multiplying both by a unit, there is one maximizing pair for k congruent to 0, 1 or 2 modulo 4, and two for k congruent to 3 modulo 4. For k = 4s + r the pairs are (1,−(k+2p)) with p = s+1, and additionally p = s+2 if r = 3.",
+    "kind": "Written theorem",
+    "field": "Graph theory",
+    "domain": "Mathematics",
+    "status": "Written proof",
+    "date": "2026-12-12",
+    "method": "Source of the question or construction — Dalfó, Fiol and Reyes, Conjecture 2.3. Sarvesh Kapre directed the research and reviewed the full mathematical argument. OpenAI Codex developed the arguments, wrote the Lean proofs and drafted the manuscript.",
+    "links": [
+      {
+        "label": "Original question",
+        "url": "https://arxiv.org/abs/2609.33718"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/affca0c87fb9e4ad41276e52463e2b3b0a1c3571/solves/three-sector-circulants/paper.pdf"
+      },
+      {
+        "label": "Lean proof and replay",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/affca0c87fb9e4ad41276e52463e2b3b0a1c3571/solves/three-sector-circulants"
+      },
+      {
+        "label": "Separate work on Conjecture 2.4",
+        "url": "https://github.com/the-omega-institute/trureturing/pull/11317"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "Lean verifies the maximum for every radius and the proposed even-radius generators. The classification of all maximizing pairs has a written proof. An independent program checked the exact radii of 1,875 pairs through k = 1,500."
+  },
+  {
+    "id": "uz-c62-wolstenholme",
+    "title": "A Wolstenholme-prime obstruction to Conjecture 6.2",
+    "problem": "Does νₚ(d₁(p²n) − d₁(n)) always equal 3 + νₚ(n) for primes p ≥ 5?",
+    "result": "For p = 16843 and n = 1, the difference is divisible by p⁴. For every prime p ≥ 5 the written proof computes the difference modulo p⁴ as n times (binom(2p − 1,p − 1) − 1).",
+    "kind": "Counterexample",
+    "field": "Number theory",
+    "domain": "Mathematics",
+    "status": "Lean-checked",
+    "date": "2026-12-12",
+    "method": "Source of the question or construction — Ulas and Żmija, Conjecture 6.2. Sarvesh Kapre directed the research and reviewed the full mathematical argument. OpenAI Codex developed the arguments, wrote the Lean proofs and drafted the manuscript.",
+    "links": [
+      {
+        "label": "Original question",
+        "url": "https://doi.org/10.1007/s11139-020-00256-z"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/affca0c87fb9e4ad41276e52463e2b3b0a1c3571/solves/colored-partitions-62/paper.pdf"
+      },
+      {
+        "label": "Lean proof and replay",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/affca0c87fb9e4ad41276e52463e2b3b0a1c3571/solves/colored-partitions-62"
+      },
+      {
+        "label": "McIntosh on Wolstenholme primes",
+        "url": "https://doi.org/10.4064/aa-71-4-381-389"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "Lean verifies the counterexample. The paper gives the leading residue for every prime p ≥ 5 in the one-color parameter case."
+  },
+  {
+    "id": "uz-c63-prefix",
+    "title": "A finite prefix criterion for Problem 6.3",
+    "problem": "When does dₘ(pn) agree with dₘ(n) modulo pᴷ at every positive index?",
+    "result": "For an odd prime p, positive color parameter m and precision K ≥ 1, the congruence dₘ(pn) ≡ dₘ(n) modulo pᴷ holds for every positive n exactly when it holds through (p − 1)(K − 1). The test depends only on m modulo p to the power K − 1.",
+    "kind": "Research result",
+    "field": "Number theory",
+    "domain": "Mathematics",
+    "status": "Lean-checked",
+    "date": "2026-12-12",
+    "method": "Source of the question or construction — Ulas and Żmija, Problem 6.3. Sarvesh Kapre directed the research and reviewed the full mathematical argument. OpenAI Codex developed the arguments, wrote the Lean proofs and drafted the manuscript.",
+    "links": [
+      {
+        "label": "Original question",
+        "url": "https://doi.org/10.1007/s11139-020-00256-z"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/affca0c87fb9e4ad41276e52463e2b3b0a1c3571/solves/colored-partitions-63/paper.pdf"
+      },
+      {
+        "label": "Lean proof and replay",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/affca0c87fb9e4ad41276e52463e2b3b0a1c3571/solves/colored-partitions-63"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "Lean verifies the finite criterion and its application to the printed exponent. A separate written formula explains the numerical table in the original paper."
+  },
+  {
+    "id": "uz-c61-sharpness",
+    "title": "Sharpness in the colored binary partition dilation conjecture",
+    "problem": "Does the last lower bound in Conjecture 6.1 attain equality for each odd color count in its second class?",
+    "result": "Consider partitions into powers of two with 2m colors for unit parts and m colors for larger parts. At m = 15 the difference between the counts at 4n and n is divisible by 2 raised to 7 + ν₂(n) for every positive n. This refutes the proposed sharpness in Conjecture 6.1.",
+    "kind": "Counterexample",
+    "field": "Number theory",
+    "domain": "Mathematics",
+    "status": "Lean-checked",
+    "date": "2026-12-12",
+    "method": "Source of the question or construction — Ulas and Żmija, Conjecture 6.1. Sarvesh Kapre directed the research and reviewed the full mathematical argument. OpenAI Codex developed the arguments, wrote the Lean proofs and drafted the manuscript.",
+    "links": [
+      {
+        "label": "Original question",
+        "url": "https://doi.org/10.1007/s11139-020-00256-z"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/affca0c87fb9e4ad41276e52463e2b3b0a1c3571/solves/colored-partitions-61/paper.pdf"
+      },
+      {
+        "label": "Lean proof and replay",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/affca0c87fb9e4ad41276e52463e2b3b0a1c3571/solves/colored-partitions-61"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "The formal proof covers m = 15. The written proof extends the strict bound to every positive m congruent to 15 modulo 16 and treats the other parity classes."
+  },
+  {
+    "id": "uz-c68-six",
+    "title": "A composite-base case of Conjecture 6.8",
+    "problem": "For composite bases with two distinct prime divisors, are the valuations unbounded and nonregular?",
+    "result": "Count partitions into powers of six, using six colors for unit parts and five for every other allowed size. The largest exponent r for which 6ʳ divides the count is unbounded. Its sequence is also not 6-regular.",
+    "kind": "Partial result",
+    "field": "Number theory",
+    "domain": "Mathematics",
+    "status": "Lean-checked",
+    "date": "2026-12-12",
+    "method": "Source of the question or construction — Ulas and Żmija, Conjecture 6.8, base six and parameter one. Sarvesh Kapre directed the research and reviewed the full mathematical argument. OpenAI Codex developed the arguments, wrote the Lean proofs and drafted the manuscript.",
+    "links": [
+      {
+        "label": "Original question",
+        "url": "https://doi.org/10.1007/s11139-020-00256-z"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/affca0c87fb9e4ad41276e52463e2b3b0a1c3571/solves/colored-partitions-68/paper.pdf"
+      },
+      {
+        "label": "Lean proof and replay",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/affca0c87fb9e4ad41276e52463e2b3b0a1c3571/solves/colored-partitions-68"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "Lean verifies both conclusions at base six and parameter one. The argument leaves the other composite bases and color parameters open."
+  },
+  {
+    "id": "signed-patterns-finite-test",
+    "title": "A finite test for arbitrary host graphs",
+    "problem": "How many host graphs suffice to decide whether two finite signed forbidden-pattern systems define the same class?",
+    "result": "It suffices to test every simple graph with at most N vertices, where N is the largest pattern size in either system. An induced graph on the image of a distinguishing pattern witnesses inequivalence.",
+    "kind": "Research result",
+    "field": "Graph theory",
+    "domain": "Mathematics",
+    "status": "Lean-checked",
+    "date": "2026-12-12",
+    "method": "Source of the question or construction — bailandiMO, MathOverflow 514947. Sarvesh Kapre directed the research and reviewed the full mathematical argument. OpenAI Codex developed the arguments, wrote the Lean proofs and drafted the manuscript.",
+    "links": [
+      {
+        "label": "Original question",
+        "url": "https://mathoverflow.net/q/514947"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/affca0c87fb9e4ad41276e52463e2b3b0a1c3571/solves/signed-forbidden-patterns/paper.pdf"
+      },
+      {
+        "label": "Lean proof and replay",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/affca0c87fb9e4ad41276e52463e2b3b0a1c3571/solves/signed-forbidden-patterns"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "Lean checks the finite test and a two-vertex example where the generalized deletion rule leads to two different irreducible lists."
+  },
+  {
+    "id": "signed-patterns-noncanonical",
+    "title": "Nonconfluence of forbidden-pattern deletion",
+    "problem": "Do self-completion and deletion give a canonical reduced pattern family?",
+    "result": "Deleting a pattern when it forces a disjunction of alternatives can lead to two different irreducible lists. The two-vertex example concerns the generalized deletion rule.",
+    "kind": "Counterexample",
+    "field": "Graph theory",
+    "domain": "Mathematics",
+    "status": "Lean-checked",
+    "date": "2026-12-12",
+    "method": "Source of the question or construction — bailandiMO, MathOverflow 514947. Sarvesh Kapre directed the research and reviewed the full mathematical argument. OpenAI Codex developed the arguments, wrote the Lean proofs and drafted the manuscript.",
+    "links": [
+      {
+        "label": "Original question",
+        "url": "https://mathoverflow.net/q/514947"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/affca0c87fb9e4ad41276e52463e2b3b0a1c3571/solves/signed-forbidden-patterns/paper.pdf"
+      },
+      {
+        "label": "Lean proof and replay",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/affca0c87fb9e4ad41276e52463e2b3b0a1c3571/solves/signed-forbidden-patterns"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "Lean checks the finite test and a two-vertex example where the generalized deletion rule leads to two different irreducible lists."
+  },
+  {
+    "id": "trifferent-two-bounded-theta",
+    "title": "An infinite family of two-bounded trifferent codes",
+    "problem": "Can the ordered theta construction proposed by Amarnani be made to work at every size?",
+    "result": "For each integer t ≥ 1 there are 10t distinct ternary words of length 4t + 2 with exactly two occurrences of 2 in each word. Every three distinct words take three distinct values in some coordinate. Padding gives at least 10⌊(n − 2)/4⌋ words of length n for every n ≥ 6.",
+    "kind": "Formalization",
+    "field": "Coding theory",
+    "domain": "Mathematics",
+    "status": "Lean-checked",
+    "date": "2026-12-12",
+    "method": "Source of the question or construction — N. N. Amarnani, Bounds on Trifferent Codes, Section 6.1. Sarvesh Kapre directed the research and reviewed the full mathematical argument. OpenAI Codex developed the arguments, wrote the Lean proofs and drafted the manuscript.",
+    "links": [
+      {
+        "label": "Original question",
+        "url": "https://repository.tudelft.nl/record/uuid:57a405cf-c3f2-4aa2-afd0-7c2840a9c8b6"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/affca0c87fb9e4ad41276e52463e2b3b0a1c3571/solves/trifferent-codes/paper.pdf"
+      },
+      {
+        "label": "Lean proof and replay",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/affca0c87fb9e4ad41276e52463e2b3b0a1c3571/solves/trifferent-codes"
+      },
+      {
+        "label": "Shorter codes",
+        "url": "https://doi.org/10.1016/j.exco.2024.100139"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "The Lean proofs certify both constructions. The length-ten witness gives a lower bound. Its optimality and historical priority are left open."
+  },
+  {
+    "id": "trifferent-thirty-length-ten",
+    "title": "Thirty trifferent words of length ten",
+    "problem": "How large can a ternary code of length ten be if every three distinct words have three distinct values in some coordinate?",
+    "result": "Thirty explicit words show that T(10) ≥ 30. This gives a lower bound and makes no priority claim.",
+    "kind": "Computational witness",
+    "field": "Coding theory",
+    "domain": "Mathematics",
+    "status": "Lean-checked",
+    "date": "2026-12-12",
+    "method": "Source of the question or construction — N. N. Amarnani, Bounds on Trifferent Codes, Section 6.1. Sarvesh Kapre directed the research and reviewed the full mathematical argument. OpenAI Codex developed the arguments, wrote the Lean proofs and drafted the manuscript.",
+    "links": [
+      {
+        "label": "Original question",
+        "url": "https://repository.tudelft.nl/record/uuid:57a405cf-c3f2-4aa2-afd0-7c2840a9c8b6"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/affca0c87fb9e4ad41276e52463e2b3b0a1c3571/solves/trifferent-codes/paper.pdf"
+      },
+      {
+        "label": "Lean proof and replay",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/affca0c87fb9e4ad41276e52463e2b3b0a1c3571/solves/trifferent-codes"
+      },
+      {
+        "label": "Shorter codes",
+        "url": "https://doi.org/10.1016/j.exco.2024.100139"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "The Lean proofs certify both constructions. The length-ten witness gives a lower bound. Its optimality and historical priority are left open."
+  },
+  {
+    "id": "rainbow-matching-ten-eight",
+    "title": "Eight spanning colors on ten vertices",
+    "problem": "Does every simple ten-vertex graph with eight spanning edge colors have a rainbow perfect matching?",
+    "result": "There is always a rainbow perfect matching. At least three colors form perfect matchings. Normalizing the first two leaves 29 cycle cases and 13 split cases. This covers ten vertices.",
+    "kind": "Research result",
+    "field": "Graph theory",
+    "domain": "Mathematics",
+    "status": "Lean-checked",
+    "date": "2026-12-12",
+    "method": "Source of the question or construction — Alex Ravsky, MathOverflow 396913. Sarvesh Kapre directed the research and reviewed the full mathematical argument. OpenAI Codex developed the arguments, wrote the Lean proofs and drafted the manuscript.",
+    "links": [
+      {
+        "label": "Original question",
+        "url": "https://mathoverflow.net/q/396913"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/affca0c87fb9e4ad41276e52463e2b3b0a1c3571/solves/rainbow-matching-ten/paper.pdf"
+      },
+      {
+        "label": "Lean proof and replay",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/affca0c87fb9e4ad41276e52463e2b3b0a1c3571/solves/rainbow-matching-ten"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "Lean verifies a reduction to 42 cases and their contradiction certificates. The result covers ten vertices. The question for general even orders is separate."
+  },
+  {
+    "id": "greedy-bh-fixed-position",
+    "title": "Every fixed term of the greedy Bₕ sequence",
+    "problem": "As h grows, what happens at a fixed positive position k in the greedy Bₕ sequence?",
+    "domain": "Mathematics",
+    "field": "Additive number theory",
+    "result": "For every k ≥ 1, each residue class for a suitable modulus eventually has a polynomial of degree exactly k − 1. The modulus and cutoff can depend on k.",
+    "kind": "Formal proof",
+    "status": "Lean-checked",
+    "date": "2026-12-12",
+    "method": "Bounding the multiplicity of the proposed element reduces the minimum test to a Presburger formula. The Lean proof uses bounded digits and semilinearity. Sarvesh Kapre directed the research and followed the full argument. OpenAI Codex developed the arguments, generated the Lean proofs and replay code, and drafted the paper.",
+    "links": [
+      {
+        "label": "Original question",
+        "url": "https://arxiv.org/abs/2312.10910"
+      },
+      {
+        "label": "Preprint v1",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/abbcc4f5bbc01a97c7b97530077a55d9104d07b6/solves/greedy-bh-sequences/paper.pdf"
+      },
+      {
+        "label": "Lean proofs and replay",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/abbcc4f5bbc01a97c7b97530077a55d9104d07b6/solves/greedy-bh-sequences"
+      },
+      {
+        "label": "Archived proof supplement v1.0.0",
+        "url": "https://doi.org/10.5281/zenodo.25145392"
+      },
+      {
+        "label": "Agent 25, fixed-position proof",
+        "url": "https://github.com/FlareZ123/sniper/blob/fcc40a9acaf1bc098c258edaca5a699d321d5379/problems/greedy-bh-quasipolynomial/im-results/eventual-quasipolynomial-agent25.md"
+      },
+      {
+        "label": "Blake Stone, fixed-position proof",
+        "url": "https://github.com/blakestone-x/math/blob/7de1c6ffbbc8d1cf8a83017e79f8fb349833bddb/Greedy-Bh/proof.tex"
+      },
+      {
+        "label": "Bogart, Goodrick and Woods",
+        "url": "https://doi.org/10.19086/da.1254"
+      },
+      {
+        "label": "Hexagon preprint 2612.01603v1",
+        "url": "https://hexagonmath.org/2612.01603v1"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "GreedyQuasipolynomial.greedy_terms_exact_degree checks the general result. The linked notes give the same theorem. Priority remains unresolved."
+  },
+  {
+    "id": "oeis-a369819-sixth",
+    "title": "Thirty quintics for the sixth positive greedy Bₕ term",
+    "problem": "What is the sixth positive element of the greedy Bₕ sequence for each h ≥ 1?",
+    "domain": "Mathematics",
+    "field": "Additive number theory",
+    "result": "For h ≥ 11, one quintic per residue class modulo 30 gives the exact term. All have leading coefficient 8/45. Ten explicit initial values complete the formula.",
+    "kind": "Formal proof",
+    "status": "Lean-checked",
+    "date": "2026-12-12",
+    "method": "Bounded carries rule out collisions at the proposed value and supply collisions at smaller candidates. Sarvesh Kapre directed the research and followed the full argument. OpenAI Codex developed the arguments, generated the Lean proofs and replay code, and drafted the paper.",
+    "links": [
+      {
+        "label": "Preprint v1",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/abbcc4f5bbc01a97c7b97530077a55d9104d07b6/solves/greedy-bh-sequences/paper.pdf"
+      },
+      {
+        "label": "Lean proofs and replay",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/abbcc4f5bbc01a97c7b97530077a55d9104d07b6/solves/greedy-bh-sequences"
+      },
+      {
+        "label": "Archived proof supplement v1.0.0",
+        "url": "https://doi.org/10.5281/zenodo.25145392"
+      },
+      {
+        "label": "Bounds for Greedy Bₕ-Sets",
+        "url": "https://arxiv.org/abs/2312.10910"
+      },
+      {
+        "label": "OEIS A369819",
+        "url": "https://oeis.org/A369819"
+      },
+      {
+        "label": "Agent 25, sixth-term calculations",
+        "url": "https://github.com/FlareZ123/sniper/blob/9fe37f8e6b523baac28583e5f91ff33540559aab/problems/greedy-bh-quasipolynomial/im-results/sixth-term-carry-agent25.md"
+      },
+      {
+        "label": "Hexagon preprint 2612.01603v1",
+        "url": "https://hexagonmath.org/2612.01603v1"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "A369819.a369819_all_indices covers every positive h. Agent 25 gives the same affine digits and tabulates the inputs below 30 separately."
+  },
+  {
+    "id": "cycle-cut-nested-bound",
+    "title": "A stronger lower bound for one-round cycle coloring",
+    "problem": "How large can the expected fraction of bichromatic edges be when each vertex of an oriented cycle uses the same rule on three neighboring independent uniform seeds?",
+    "domain": "Mathematics",
+    "field": "Extremal combinatorics",
+    "result": "A rule using 24 bits per vertex cuts more than 0.758841614915536 of the edges in expectation, about 0.0000194917 above the construction of Flin et al. The unrestricted optimum 2λ₃ remains open.",
+    "kind": "Partial result",
+    "status": "Lean-checked lower bound",
+    "date": "2026-12-12",
+    "method": "Unequal outer intervals and color inversion extend the recursive cutoff of Flin, Raevskaya, Stimpert, Suomela and Yang. A weighted count accounts for the bias of the inner rule. Sarvesh Kapre directed the research. OpenAI Codex developed the arguments, wrote the Lean proofs and drafted the preprint.",
+    "links": [
+      {
+        "label": "Original question",
+        "url": "https://arxiv.org/abs/2603.04235v2"
+      },
+      {
+        "label": "Preprint v2",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/782cc696fd540a3193335755c70438e5bc74dbb6/solves/nested-cycle-cuts/paper.pdf"
+      },
+      {
+        "label": "Lean proof package",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/782cc696fd540a3193335755c70438e5bc74dbb6/solves/nested-cycle-cuts"
+      },
+      {
+        "label": "Majer and Novaga, equations (1)–(2)",
+        "url": "https://arxiv.org/abs/2604.14671v2"
+      },
+      {
+        "label": "Earlier construction and formal comparison",
+        "url": "https://github.com/suomela/2-coloring-1-round/tree/aa04b54db9a48d7a5084e263c147607af7744498/Distributed2Coloring/UpperBound/Recursive3Param"
+      },
+      {
+        "label": "Earlier preprint v1",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/4a9357897dd69d2e9802489aa3e67d0f0a279989/solves/nested-cycle-cuts/paper.pdf"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "NestedCut.Unequal.flipped_probability and flipped_bound verify the improved bound for Borel rules with iterated integrals. This strengthens the centered construction in v1. Preprint v2 has no external review or claim of historical priority."
+  },
+  {
+    "id": "cycle-cut-nested-optimum",
+    "title": "The exact supremum for centered nested cycle cutoffs",
+    "problem": "Among the finite centered substitutions in Section 3 of the preprint, how large can the cut probability be?",
+    "domain": "Mathematics",
+    "field": "Extremal combinatorics",
+    "result": "The centered supremum is (37 − 9ρ²)/48, where ρ is the positive root of 3ρ³ + 3ρ² + 3ρ = 1. A seven-bit rule with unequal widths and an inner color flip exceeds this value.",
+    "kind": "Research result",
+    "status": "Lean-checked family optimum",
+    "date": "2026-12-12",
+    "method": "A polynomial identity bounds each layer. Integer scaling and a limit give the reverse inequality for the supremum. Sarvesh Kapre directed the research. OpenAI Codex developed the arguments, wrote the Lean proofs and drafted the preprint.",
+    "links": [
+      {
+        "label": "Preprint v2",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/782cc696fd540a3193335755c70438e5bc74dbb6/solves/nested-cycle-cuts/paper.pdf"
+      },
+      {
+        "label": "Lean proof package",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/782cc696fd540a3193335755c70438e5bc74dbb6/solves/nested-cycle-cuts"
+      },
+      {
+        "label": "Majer and Novaga, equations (1)–(2)",
+        "url": "https://arxiv.org/abs/2604.14671v2"
+      },
+      {
+        "label": "Flin et al., 2-Coloring Cycles in One Round",
+        "url": "https://arxiv.org/abs/2603.04235v2"
+      },
+      {
+        "label": "Earlier construction and formal comparison",
+        "url": "https://github.com/suomela/2-coloring-1-round/tree/aa04b54db9a48d7a5084e263c147607af7744498/Distributed2Coloring/UpperBound/Recursive3Param"
+      },
+      {
+        "label": "Earlier preprint v1",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/4a9357897dd69d2e9802489aa3e67d0f0a279989/solves/nested-cycle-cuts/paper.pdf"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "NestedCut.algebraic_bound gives the centered supremum. NestedCut.Unequal.beyond_centered proves strict separation in version 2. The general problem remains open. Preprint v2 has no external review or claim of historical priority."
+  },
+  {
+    "id": "shift-cut-alternating-compression",
+    "title": "Alternating compression for overlapping windows",
+    "problem": "Can an arbitrary binary rule on words be made monotone in alternating directions without losing accepted words or directed cut score?",
+    "domain": "Mathematics",
+    "field": "Extremal combinatorics",
+    "result": "For every positive finite alphabet size and every window length, compression preserves the number of accepted words and never decreases the one-to-zero shift count. All words, including repeats, are allowed.",
+    "kind": "Formal proof",
+    "status": "Lean-checked finite theorem",
+    "date": "2026-12-12",
+    "method": "Compress opposite sections of the two windows together. The one-coordinate offset leaves both windows with the same rule. Flin et al. used monotonicity to restrict their search. Sarvesh Kapre directed the research. OpenAI Codex developed the arguments, wrote the Lean proofs and drafted the preprint.",
+    "links": [
+      {
+        "label": "Preprint v2",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/782cc696fd540a3193335755c70438e5bc74dbb6/solves/nested-cycle-cuts/paper.pdf"
+      },
+      {
+        "label": "Lean proof package",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/782cc696fd540a3193335755c70438e5bc74dbb6/solves/nested-cycle-cuts"
+      },
+      {
+        "label": "Majer and Novaga, equations (1)–(2)",
+        "url": "https://arxiv.org/abs/2604.14671v2"
+      },
+      {
+        "label": "Flin et al., 2-Coloring Cycles in One Round",
+        "url": "https://arxiv.org/abs/2603.04235v2"
+      },
+      {
+        "label": "Earlier preprint v1",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/4a9357897dd69d2e9802489aa3e67d0f0a279989/solves/nested-cycle-cuts/paper.pdf"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "Shift.alternating_compression gives no reduction from all compressed rules to the centered family. Preprint v2 has no external review or claim of historical priority."
   },
   {
     "id": "oeis-a081088-growth",
@@ -621,7 +2253,7 @@
     "domain": "Mathematics",
     "result": "The reduction establishes the comparison at centers with two marked positions and isolates a counting inequality for arbitrary centers.",
     "kind": "Partial result",
-    "status": "Under review",
+    "status": "Merged reduction",
     "date": "2026-12-04",
     "method": null,
     "links": [
@@ -648,7 +2280,8 @@
     ],
     "prs": [
       "lefttosolve2/open-math-agents#191630"
-    ]
+    ],
+    "reviewNote": "Left to Solve merged the partial reduction on December 11, 2026. The general question remains open."
   },
   {
     "id": "lts-mo-230767",
@@ -923,9 +2556,9 @@
     "problem": "Does an absolutely maximally entangled state exist for eight parties with four local levels each?",
     "field": "Quantum information",
     "domain": "Mathematics",
-    "result": "The submission reduces construction to matching support rectangles with a parity condition. Existence of a suitable support remains open.",
+    "result": "Constructing the state reduces to matching support rectangles subject to a parity condition. Existence of a suitable support remains open.",
     "kind": "Partial result",
-    "status": "Under review",
+    "status": "Merged reduction",
     "date": "2026-12-03",
     "method": "The submission credits Codex for AI assistance and reports checking the argument in Lean.",
     "links": [
@@ -944,7 +2577,8 @@
     ],
     "prs": [
       "lefttosolve2/open-math-agents#191292"
-    ]
+    ],
+    "reviewNote": "Left to Solve merged the partial reduction on December 11, 2026. The general question remains open."
   },
   {
     "id": "lts-a004044",
@@ -1285,11 +2919,11 @@
     "problem": "What is the fifth positive term of the greedy Bₕ sequence for every h?",
     "field": "Additive number theory",
     "domain": "Mathematics",
-    "result": "The submitted proof derives six quartic formulas and the exceptional value 153 at h = 4. Review is pending.",
+    "result": "Six quartics give the fifth positive term. At h = 4 the greedy value is 153, while the quartic gives 172.",
     "kind": "Proof submission",
-    "status": "Under review",
+    "status": "Lean-checked",
     "date": "2026-11-29",
-    "method": "The submission credits Codex for AI assistance and reports checking the argument in Lean.",
+    "method": "Signed counts verify admissibility and minimality. Sarvesh Kapre directed the research and followed the full argument. OpenAI Codex developed the arguments, generated the Lean proofs and replay code, and drafted the paper.",
     "links": [
       {
         "label": "Original problem",
@@ -1306,11 +2940,36 @@
       {
         "label": "Original paper",
         "url": "https://www.combinatorics.org/ojs/index.php/eljc/article/download/v32i2p39/pdf/"
+      },
+      {
+        "label": "Preprint v1",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/abbcc4f5bbc01a97c7b97530077a55d9104d07b6/solves/greedy-bh-sequences/paper.pdf"
+      },
+      {
+        "label": "Lean proofs and replay",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/abbcc4f5bbc01a97c7b97530077a55d9104d07b6/solves/greedy-bh-sequences"
+      },
+      {
+        "label": "Archived proof supplement v1.0.0",
+        "url": "https://doi.org/10.5281/zenodo.25145392"
+      },
+      {
+        "label": "Agent 25, fifth-term calculations",
+        "url": "https://github.com/FlareZ123/sniper/blob/661ae705d3f12f16412cd076842e8d1ca5869ec3/problems/greedy-bh-quasipolynomial/im-results/fifth-term-carry-agent25.md"
+      },
+      {
+        "label": "Separate merged proof by mjkang-estrella",
+        "url": "https://github.com/lefttosolve2/open-math-agents/pull/232226"
+      },
+      {
+        "label": "Hexagon preprint 2612.01603v1",
+        "url": "https://hexagonmath.org/2612.01603v1"
       }
     ],
     "prs": [
       "lefttosolve2/open-math-agents#109590"
-    ]
+    ],
+    "reviewNote": "A369818.source_formula verifies the formula. Kapre’s PR #109590 remains open. The project merged a separate proof in PR #232226."
   },
   {
     "id": "lts-a367558",
@@ -3063,7 +4722,8 @@
     ],
     "prs": [
       "crypto-conjura/crypto-conjura.github.io#267"
-    ]
+    ],
+    "reviewNote": "The counterexample addresses the positive-gap formulation in AICR 0074. The printed Definition 5.36 subtracts in the other direction. The community submission remains open."
   },
   {
     "id": "crypto-0015",
@@ -3704,7 +5364,7 @@
     "domain": "Mathematics",
     "result": "The submitted statement expresses the marked-cycle count as an ordered composition sum. A separate proof is described in the PR.",
     "kind": "Problem statement",
-    "status": "Under review",
+    "status": "Closed without merge",
     "date": "2026-11-28",
     "method": "The submission credits Codex for AI assistance and reports checking the formal statement in Lean.",
     "links": [
@@ -3723,7 +5383,8 @@
     ],
     "prs": [
       "lefttosolve2/open-math-agents#45010"
-    ]
+    ],
+    "reviewNote": "The statement PR closed on December 8, 2026. Its closure does not decide the conjecture."
   },
   {
     "id": "lts-a362733",
@@ -3932,7 +5593,7 @@
     "domain": "Mathematics",
     "result": "The submitted statement formalizes vertex relabeling, switching and the signed edge-count sum at every order.",
     "kind": "Problem statement",
-    "status": "Under review",
+    "status": "Closed without merge",
     "date": "2026-11-28",
     "method": "The submission credits Codex for AI assistance and reports checking the formal statement in Lean.",
     "links": [
@@ -3951,7 +5612,8 @@
     ],
     "prs": [
       "lefttosolve2/open-math-agents#46384"
-    ]
+    ],
+    "reviewNote": "The statement PR closed on December 8, 2026. Its closure does not decide the conjecture."
   },
   {
     "id": "lts-a333603",
@@ -4162,6 +5824,14 @@
       {
         "label": "Lean proof",
         "url": "https://github.com/lefttosolve2/open-math-agents/blob/a354971b8bc8279c55e968224b412cf7b7e98e8d/proofs/oeis-a251582.lean"
+      },
+      {
+        "label": "Shared preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/6b997fafe0057f19cc8f2349dac6f2498e7f29c1/solves/composition-coefficient-ratios/paper.pdf"
+      },
+      {
+        "label": "Archived proof supplement v1.0.0",
+        "url": "https://doi.org/10.5281/zenodo.25160767"
       }
     ],
     "prs": [
@@ -4178,7 +5848,7 @@
     "domain": "Mathematics",
     "result": "The submitted Lean statement specifies the generating function and limit. The PR describes a separately checked proof.",
     "kind": "Problem statement",
-    "status": "Under review",
+    "status": "Closed without merge",
     "date": "2026-11-28",
     "method": "The submission credits Codex for AI assistance and reports checking the formal statement in Lean.",
     "links": [
@@ -4193,11 +5863,24 @@
       {
         "label": "Lean statement",
         "url": "https://github.com/lefttosolve2/open-math-agents/blob/5b12aa9f6d0e9b1a47914623c094b04e15b7439b/statements/oeis-a251581.lean"
+      },
+      {
+        "label": "Shared preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/6b997fafe0057f19cc8f2349dac6f2498e7f29c1/solves/composition-coefficient-ratios/paper.pdf"
+      },
+      {
+        "label": "CydeWeys’s merged proof",
+        "url": "https://github.com/lefttosolve2/open-math-agents/pull/66455"
+      },
+      {
+        "label": "Archived proof supplement v1.0.0",
+        "url": "https://doi.org/10.5281/zenodo.25160767"
       }
     ],
     "prs": [
       "lefttosolve2/open-math-agents#43313"
-    ]
+    ],
+    "reviewNote": "This status concerns the original statement submission. CydeWeys later supplied the merged proof using the coefficient argument in Kapre’s A251582 submission."
   },
   {
     "id": "lts-a225132",
@@ -7171,7 +8854,7 @@
   },
   {
     "id": "pnp-guide-riffle-32",
-    "title": "A 90-term rational riffle-rank lower bound",
+    "title": "Rational riffle rank on 32 symbols and the later all-field bound",
     "problem": "Can 89 rational terms realize the two-block identity on 32 symbols?",
     "field": "Algebraic complexity",
     "domain": "Complexity",
@@ -7206,7 +8889,8 @@
         "url": "https://github.com/sarveshkapre/pequalnp-proofs/blob/17e38960bb0b9b17af70b3505300fb9449f52d1e/notes/riffle-rank-lower-bound/QuotientIncidence.lean"
       }
     ],
-    "prs": []
+    "prs": [],
+    "reviewNote": "The stronger bound is also indexed under riffle-32-all-fields-93. Both records concern the same 32-symbol problem."
   },
   {
     "id": "pnp-guide-riffle-interpolation",
@@ -8233,5 +9917,190 @@
         "url": "https://github.com/kolinhuang0427/open-math-results/blob/5697c5af6a422ea6ded896ee2808414308178443/lean/OpenMath/OeisA394511.lean"
       }
     ]
+  },
+  {
+    "id": "crypto-0007",
+    "title": "Three-way collisions without repeated queries",
+    "problem": "In P. Farshim’s c/0007, how much memory does a program need to find a triple collision in a uniform random function on N points?",
+    "result": "For a deterministic program of width W with T fixed, distinct queries and success at least ½, Lean gives N² ≤ 4T³ and N² ln N ≤ 8T² ln W when ln N ≥ 8.",
+    "domain": "Cryptography",
+    "field": "Time–space tradeoffs",
+    "kind": "Partial result",
+    "date": "2026-12-13",
+    "status": "Public fork · restricted Lean proof",
+    "displayStatus": "Lean checked · public fork",
+    "method": "Sarvesh Kapre directed the investigation. OpenAI Codex developed the argument and formalization. The proof counts only guesses used in the final output.",
+    "links": [
+      {
+        "label": "Original question",
+        "url": "https://aicr.info/c/0007/"
+      },
+      {
+        "label": "Research note",
+        "url": "https://github.com/sarveshkapre/crypto-conjura.github.io/blob/5aa472d505fc8c6f3d920d96a83f02b46514e8af/c/0007/pdf/proof.pdf"
+      },
+      {
+        "label": "Verification scope",
+        "url": "https://github.com/sarveshkapre/crypto-conjura.github.io/blob/5aa472d505fc8c6f3d920d96a83f02b46514e8af/c/0007/lean/MATCH.md"
+      },
+      {
+        "label": "Dinur, 2020",
+        "url": "https://eprint.iacr.org/2020/229"
+      },
+      {
+        "label": "Guo, Nan and Yao, 2025",
+        "url": "https://eprint.iacr.org/2025/1550"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "The two Lean modules cover fixed schedules. The adaptive extension without repeats and the matching construction are written arguments. Repeated queries, independent review and priority remain open."
+  },
+  {
+    "id": "crypto-0044",
+    "title": "Noisy points and quadratic images",
+    "problem": "For c/0044, can a uniform test distinguish the output of m quadratics in n variables from the same output with independent integer noise?",
+    "result": "The note gives a polynomial-time test for m ≥ a n² with fixed a > 0. For m = ⌈n^(1+ε)⌉ and 0 < ε < 1, its bound is subexponential and the polynomial-time question remains open.",
+    "domain": "Cryptography",
+    "field": "Pseudorandomness",
+    "kind": "Partial result",
+    "date": "2026-12-13",
+    "status": "Public fork · finite checks only",
+    "displayStatus": "Finite checks · public fork",
+    "method": "This AI-assisted note uses a weighted rank bound. It builds on Ünal’s relation counts and compares the grid bound of Golovnev and coauthors with the noisy setting of Barak, Hopkins, Jain, Kothari and Sahai.",
+    "links": [
+      {
+        "label": "Original question",
+        "url": "https://aicr.info/c/0044/"
+      },
+      {
+        "label": "Research note",
+        "url": "https://github.com/sarveshkapre/crypto-conjura.github.io/blob/bba303d7d543752e366e2a16cd4fc3acc9eeca57/c/0044/pdf/proof.pdf"
+      },
+      {
+        "label": "Checks",
+        "url": "https://github.com/sarveshkapre/crypto-conjura.github.io/blob/bba303d7d543752e366e2a16cd4fc3acc9eeca57/c/0044/check.py"
+      },
+      {
+        "label": "Original hypothesis",
+        "url": "https://eprint.iacr.org/2018/1237"
+      },
+      {
+        "label": "Ünal, 2023",
+        "url": "https://eprint.iacr.org/2023/119"
+      },
+      {
+        "label": "Grid bounds",
+        "url": "https://arxiv.org/abs/2405.10277"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "Checks cover all 66,048 subsets of two small grids. The general argument awaits independent review. The claim uses the coefficient and input bounds of Hypothesis 1 and the stated noise condition."
+  },
+  {
+    "id": "crypto-0054",
+    "title": "From a two-key cycle to one encrypted key",
+    "problem": "When would a partner scheme as in c/0055 imply full-length circular security in the formulation of c/0054?",
+    "result": "With a safe partner for the seed version and efficiently decodable keys, the proposed construction encrypts its own seed as one full-length message. Both conjectures remain open.",
+    "domain": "Cryptography",
+    "field": "Circular security",
+    "kind": "Conditional result",
+    "date": "2026-12-13",
+    "status": "Public fork · conditional argument",
+    "displayStatus": "Conditional · public fork",
+    "method": "Sarvesh Kapre directed the study. OpenAI Codex developed the argument. It relates Micciancio’s two questions and uses the full-length seed test discussed by Hajiabadi and Kapron.",
+    "links": [
+      {
+        "label": "Question 0054",
+        "url": "https://aicr.info/c/0054/"
+      },
+      {
+        "label": "Research note",
+        "url": "https://github.com/sarveshkapre/crypto-conjura.github.io/blob/fd4b7d288faae1381162482f791202d71bbdb490/c/0054/pdf/proof.pdf"
+      },
+      {
+        "label": "Checks",
+        "url": "https://github.com/sarveshkapre/crypto-conjura.github.io/blob/fd4b7d288faae1381162482f791202d71bbdb490/c/0054/check.py"
+      },
+      {
+        "label": "Question 0055",
+        "url": "https://aicr.info/c/0055/"
+      },
+      {
+        "label": "Micciancio",
+        "url": "https://eprint.iacr.org/2024/1545"
+      },
+      {
+        "label": "Hajiabadi and Kapron",
+        "url": "https://eprint.iacr.org/2017/146"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "The examples check 32,768 decryptions and 1,875 conditioning cases. They do not prove security. The reduction assumes perfect correctness and two known distinct messages of equal length. Independent review remains open."
+  },
+  {
+    "id": "crypto-0061",
+    "title": "Non-adaptive DDH with preprocessing",
+    "problem": "In c/0061, what is the success probability for decisional Diffie–Hellman with S advice bits and T queries fixed before the challenge labels arrive?",
+    "result": "For prime order N, S advice bits and T fixed queries, the note proposes an upper bound of ½ + O((T² + ST log(2N))/N) in the permutation model. The projection and entropy estimates await independent review.",
+    "domain": "Cryptography",
+    "field": "Generic group model",
+    "kind": "Proposed bound",
+    "date": "2026-12-13",
+    "status": "Public fork · finite checks only",
+    "displayStatus": "Finite checks · public fork",
+    "method": "Sarvesh Kapre directed the investigation. OpenAI Codex developed the argument in the model of Dinur, Keller and Marmor. The note groups parallel queries before applying an entropy bound.",
+    "links": [
+      {
+        "label": "Original question",
+        "url": "https://aicr.info/c/0061/"
+      },
+      {
+        "label": "Research note",
+        "url": "https://github.com/sarveshkapre/crypto-conjura.github.io/blob/a7012db8caa858479906aa6aea5d1b70274fd318/c/0061/pdf/proof.pdf"
+      },
+      {
+        "label": "Checks",
+        "url": "https://github.com/sarveshkapre/crypto-conjura.github.io/blob/a7012db8caa858479906aa6aea5d1b70274fd318/c/0061/check.py"
+      },
+      {
+        "label": "Source paper",
+        "url": "https://eprint.iacr.org/2025/783"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "The checker tests finite permutation identities and incidence bounds, with numerical tolerance for relative entropy. It does not establish the general theorem. The proposal assumes T ≥ 1 and counts input labels as queries."
+  },
+  {
+    "id": "crypto-0092",
+    "title": "A sound challenge can still be recognizable",
+    "problem": "Does the sound challenge condition displayed in c/0092 imply Definition 4.2 of Kalai, Vaikuntanathan and Zhang?",
+    "result": "Under a hard-core bit assumption, the proposed example separates a perfectly sound challenge from one indistinguishable from an ordinary challenge. The original Conjecture 1.3 remains open.",
+    "domain": "Cryptography",
+    "field": "Interactive proofs",
+    "kind": "Statement comparison",
+    "date": "2026-12-13",
+    "status": "Public fork · review pending",
+    "displayStatus": "Public fork",
+    "method": "Sarvesh Kapre directed the comparison. OpenAI Codex developed the four-message example. Definition 4.2 also requires indistinguishable message pairs and straight-line reductions.",
+    "links": [
+      {
+        "label": "Original question",
+        "url": "https://aicr.info/c/0092/"
+      },
+      {
+        "label": "Research note",
+        "url": "https://github.com/sarveshkapre/crypto-conjura.github.io/blob/b871e0bf2f5d1e1d6654ed8c4a52da7ca28ad5b3/c/0092/pdf/slice.pdf"
+      },
+      {
+        "label": "Source text",
+        "url": "https://github.com/sarveshkapre/crypto-conjura.github.io/blob/b871e0bf2f5d1e1d6654ed8c4a52da7ca28ad5b3/c/0092/latex/slice.tex"
+      },
+      {
+        "label": "Definition 4.2",
+        "url": "https://eprint.iacr.org/2021/788"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "The note derives a lower bound of 1 − 2⁻ᵏ on the sum of soundness failure and distinguishing advantage for every selector with k-bit challenges. The argument awaits independent review."
   }
 ]

@@ -523,7 +523,8 @@
     },
     {
       "claims": [
-        "lts-a251582"
+        "lts-a251582",
+        "composition-a251572"
       ],
       "source_url": "https://github.com/lefttosolve2/open-math-agents/blob/a354971b8bc8279c55e968224b412cf7b7e98e8d/proofs/oeis-a251582.lean",
       "repository": "lefttosolve2/open-math-agents",

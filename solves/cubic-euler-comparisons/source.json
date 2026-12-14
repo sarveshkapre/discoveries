@@ -1,0 +1,72 @@
+{
+  "slug": "cubic-euler-comparisons",
+  "title": "A divisor convolution for squares of reduced Euler logarithms",
+  "records": [
+    "euler-reduced-log-comparison",
+    "euler-degree-ten-obstruction"
+  ],
+  "author": "Sarvesh Kapre",
+  "source": "https://github.com/sarveshkapre/discoveries/tree/df64222aeef8b3ac95a1e6ee547f3582fc339426/solves/cubic-euler-comparisons",
+  "source_date": "2026-12-13",
+  "category": "Euler products",
+  "verification": "Lean verifies all three polynomial identities and the restricted degree-ten obstruction. A separate scan found no failure through index 40,000 at any of the 22 primes from 7 through 97. The excluded prime 5 fails at index 5.",
+  "lean": "4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "targets": [
+    "DivisorProfiles"
+  ],
+  "public_files": {
+    "DivisorProfiles.lean": {
+      "path": "solves/cubic-euler-comparisons/DivisorProfiles.lean",
+      "git_blob": "89ec174728598a2e0443160ad4b764d36e993d86"
+    },
+    "LICENSE": {
+      "path": "solves/cubic-euler-comparisons/LICENSE",
+      "git_blob": "1cadab39e352e2ba42c5a550b2bcab6011e88e72"
+    },
+    "check_cartier.py": {
+      "path": "solves/cubic-euler-comparisons/check_cartier.py",
+      "git_blob": "579b09422353f7995c63d6b1432b2a9bc0d7a438"
+    },
+    "check_profiles.py": {
+      "path": "solves/cubic-euler-comparisons/check_profiles.py",
+      "git_blob": "8f2e32aa0078ef4c98f41aae54c428bda8bb11cd"
+    },
+    "lake-manifest.json": {
+      "path": "solves/cubic-euler-comparisons/lake-manifest.json",
+      "git_blob": "48e5fc385bfd96a52fe4405ec56b4c23909de17d"
+    },
+    "lakefile.toml": {
+      "path": "solves/cubic-euler-comparisons/lakefile.toml",
+      "git_blob": "5bd104aee0804e3f89314dcc1ade793a6d3bde32"
+    },
+    "lean-toolchain": {
+      "path": "solves/cubic-euler-comparisons/lean-toolchain",
+      "git_blob": "a8afa7d1b02d96f0671eba854a8dc4b416beb473"
+    },
+    "paper.pdf": {
+      "path": "solves/cubic-euler-comparisons/paper.pdf",
+      "git_blob": "386ba3bbfe8d78ff2b3af1770cdcc8619c0c8be6"
+    },
+    "paper.tex": {
+      "path": "solves/cubic-euler-comparisons/paper.tex",
+      "git_blob": "f63f481863d855a5f5fef5c1fe721262235809a4"
+    },
+    "preview.png": {
+      "path": "solves/cubic-euler-comparisons/preview.png",
+      "git_blob": "37b4ef8752dac99d28f5dbf1a0f177882b7ab736"
+    },
+    "replay.txt": {
+      "path": "solves/cubic-euler-comparisons/replay.txt",
+      "git_blob": "6e57e044824e463a34332b5f20c4886ecb4dda04"
+    }
+  },
+  "paper": {
+    "version": "v1",
+    "edition": "Author preprint, December 13, 2026",
+    "sha256": "002e7a7f599c2a454d2bd7af7019d28b708a33d80bc07cc952b17cdd033da77b",
+    "url": "https://github.com/sarveshkapre/discoveries/blob/9b1ad3b3a3abd824ba40c6241f3ea2b1b3aeefcc/solves/cubic-euler-comparisons/paper.pdf"
+  },
+  "revision": "9b1ad3b3a3abd824ba40c6241f3ea2b1b3aeefcc",
+  "site_pending": true
+}

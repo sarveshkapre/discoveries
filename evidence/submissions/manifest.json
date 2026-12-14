@@ -1484,7 +1484,7 @@
     {
       "repository": "lefttosolve2/open-math-agents",
       "number": 43313,
-      "state": "open",
+      "state": "closed",
       "commit": "5b12aa9f6d0e9b1a47914623c094b04e15b7439b",
       "base_commit": "636b017ddb48593f33467627b76ae261ed8cb966",
       "head_repository": "sarveshkapre/open-math-agents",
@@ -1537,7 +1537,7 @@
     {
       "repository": "lefttosolve2/open-math-agents",
       "number": 45010,
-      "state": "open",
+      "state": "closed",
       "commit": "0833f61cb3cc0d5d1c78f879369e77fc119ff61c",
       "base_commit": "8fc220dee53fce45791d0ad3438187a9f489b765",
       "head_repository": "sarveshkapre/open-math-agents",
@@ -1564,7 +1564,7 @@
     {
       "repository": "lefttosolve2/open-math-agents",
       "number": 46384,
-      "state": "open",
+      "state": "closed",
       "commit": "6d1cc7a56a88c7b77b879d727f059b335da75ce5",
       "base_commit": "a7bcaa786b76013915f4c24b9ccb4e8c160e5132",
       "head_repository": "sarveshkapre/open-math-agents",
@@ -1699,32 +1699,6 @@
     },
     {
       "repository": "lefttosolve2/open-math-agents",
-      "number": 191292,
-      "state": "open",
-      "commit": "fb27bb213c06e822710c53470917912d232ccb83",
-      "base_commit": "6deae202f17b44fad617b2989ad415ee321bca96",
-      "head_repository": "sarveshkapre/open-math-agents",
-      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/191292",
-      "claims": [
-        "lts-ame-8-4"
-      ],
-      "files": [
-        {
-          "upstream_path": "reductions/OpenQuantumProblem35.ame_8_4_open.R2.lean",
-          "source_url": "https://github.com/sarveshkapre/open-math-agents/blob/fb27bb213c06e822710c53470917912d232ccb83/reductions/OpenQuantumProblem35.ame_8_4_open.R2.lean",
-          "blob": "d4677860c436730fd303329da096f98f785ee4df",
-          "status": "catalog",
-          "catalog_source_url": "https://github.com/lefttosolve2/open-math-agents/blob/fb27bb213c06e822710c53470917912d232ccb83/reductions/OpenQuantumProblem35.ame_8_4_open.R2.lean"
-        }
-      ],
-      "merge_base": "33630696a53788378b0c3cafa2ab6454219162e2",
-      "authored_base": "33630696a53788378b0c3cafa2ab6454219162e2",
-      "authored_commits": [
-        "fb27bb213c06e822710c53470917912d232ccb83"
-      ]
-    },
-    {
-      "repository": "lefttosolve2/open-math-agents",
       "number": 191410,
       "state": "open",
       "commit": "a62a762c3f9e64c00f3255716259fa5ecd14a78a",
@@ -1773,32 +1747,6 @@
       "authored_base": "1a7b35a0e59dee0180f66894ad88426baf98619e",
       "authored_commits": [
         "a9baad49085c2a7eca76fe9f9acfb5d677b1e9d0"
-      ]
-    },
-    {
-      "repository": "lefttosolve2/open-math-agents",
-      "number": 191630,
-      "state": "open",
-      "commit": "4bb0533b111aadf28eceee93a21cbe0a701467a8",
-      "base_commit": "e93d7e463cabbbcba85100c84e9da862436a019c",
-      "head_repository": "sarveshkapre/open-math-agents",
-      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/191630",
-      "claims": [
-        "lts-mo-491521"
-      ],
-      "files": [
-        {
-          "upstream_path": "reductions/mo-491521.R4.lean",
-          "source_url": "https://github.com/sarveshkapre/open-math-agents/blob/4bb0533b111aadf28eceee93a21cbe0a701467a8/reductions/mo-491521.R4.lean",
-          "blob": "b7f0390c4ef16d514deb3d8793e21c3b21d2fb2c",
-          "status": "catalog",
-          "catalog_source_url": "https://github.com/lefttosolve2/open-math-agents/blob/4bb0533b111aadf28eceee93a21cbe0a701467a8/reductions/mo-491521.R4.lean"
-        }
-      ],
-      "merge_base": "a6955ee74b54dd6a5a17c7ee915f3a61a996b845",
-      "authored_base": "a6955ee74b54dd6a5a17c7ee915f3a61a996b845",
-      "authored_commits": [
-        "4bb0533b111aadf28eceee93a21cbe0a701467a8"
       ]
     },
     {

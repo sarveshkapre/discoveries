@@ -1,0 +1,199 @@
+\documentclass[11pt]{article}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[margin=0.9in]{geometry}
+\usepackage[hidelinks]{hyperref}
+\newtheorem{theorem}{Theorem}
+\title{Classifying one-step congruences for colored partitions}
+\author{Sarvesh Kapre}
+\date{December 12, 2026}
+\hypersetup{pdftitle={Classifying one-step congruences for colored partitions},pdfauthor={Sarvesh Kapre}}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We give a finite criterion for every triple in Problem 6.3 of Ulas and
+\.{Z}mija. It reduces the color to a bounded residue class and uses a
+number of explicit binomial sums linear in the modulus exponent.
+At three and at primes that are not Wolstenholme primes, a valuation
+formula replaces the finite test. It also reproduces the source's
+numerical table with the prime-adic exponent.
+\end{abstract}
+
+For a prime \(p\) and a positive color parameter \(m\), define
+\[
+ D_m(x)=\sum_{n\ge0}d_m(n)x^n
+     = (1-x)^{-m}\prod_{i\ge0}(1-x^{p^i})^{-(p-1)m}.
+\]
+Problem 6.3 of Ulas and \.{Z}mija~\cite{uz} asks when
+\(d_m(pn)\equiv d_m(n)\pmod{p^K}\) for every \(n>0\), with
+\(K=\nu_2(m)+k\), \(p\ge3\), and \(k\ge3\). Their Theorem 5.5 supplies a general
+lower bound. We treat an arbitrary modulus exponent \(K\ge1\), so
+the criterion also applies with \(K=\nu_p(m)+k\).
+
+\begin{theorem}
+\label{thm:criterion}
+Let \(K\ge1\) and \(a=m\bmod p^{K-1}\). If \(a=0\), the congruence
+\(d_m(pn)\equiv d_m(n)\pmod{p^K}\) holds for every \(n>0\).
+If \(a>0\), it holds for every \(n>0\) exactly when
+\begin{equation}
+ \sum_{j=0}^{n}(-1)^j\binom aj
+           \binom{p(a+n-j)-1}{p(n-j)}\equiv0\pmod{p^K}
+ \qquad (1\le n\le(p-1)(K-1)).
+ \label{eq:criterion}
+\end{equation}
+The same test using \(m\) in place of \(a\) also decides the
+congruence. Equivalently, it suffices to verify the original
+congruence through index \((p-1)(K-1)\).
+\end{theorem}
+
+\begin{proof}
+Let \(\Lambda(\sum f_nx^n)=\sum f_{pn}x^n\) and write
+\(h=(1-x^p)/(1-x)^p\). The defining product gives
+\(D_m(x)=h(x)^m D_m(x^p)\). Thus
+\(\Lambda D_m-D_m=D_m(\Lambda h^m-1)\). The factor \(D_m\)
+has constant term 1, so it is a unit in the formal power series
+ring over \(\mathbb Z/p^K\mathbb Z\). Multiplication by \(D_m\)
+preserves vanishing through any fixed index.
+
+In characteristic \(p\) one has \(h=1\). Raising any series
+congruent to 1 modulo \(p^r\) to the \(p\)th power gives 1
+modulo \(p^{r+1}\), for \(r\ge1\), by the binomial expansion.
+It follows that \(h^{p^{K-1}}\equiv1\pmod{p^K}\), so \(m\) can
+be reduced to \(a\). A zero residue contributes only 1.
+
+Put \(C(x)=1+x+\cdots+x^{p-1}\). Then
+\[
+ h-1=\frac{C(x)-(1-x)^{p-1}}{(1-x)^{p-1}} .
+\]
+As \(p^K\) divides \((h-1)^K\) coefficientwise, expand \(h^a\)
+in powers of \(h-1\) through exponent \(K-1\) modulo \(p^K\).
+With \(B=(p-1)(K-1)\), this gives a numerator of degree at most
+\(B\) over \((1-x)^B\). Multiply its numerator by \(C(x)^B\)
+to obtain the same series over \((1-x^p)^B\), with numerator
+of degree at most \(pB\). Applying \(\Lambda\) gives a numerator
+of degree at most \(B\) over \((1-x)^B\). Hence \(\Lambda h^a=1\)
+if and only if its first \(B\) positive coefficients vanish.
+Finally,
+\[
+ \Lambda h^a=(1-x)^a\Lambda(1-x)^{-pa},
+\]
+whose \(n\)th coefficient is the sum in \eqref{eq:criterion}.
+\end{proof}
+
+The test also computes the largest admissible exponent at each
+\((p,m)\). At \(n=1\), the difference equals
+\(\binom{p(m+1)-1}{p}-m\), which is positive by writing the
+binomial as \(m\prod_{j=1}^{p-1}(1+pm/j)\).
+Its valuation bounds the search for \(K\).
+
+\begin{theorem}
+\label{thm:ordinary}
+Set \(s=2\nu_p(m)+\nu_p(m+1)\). If \(p=3\), the largest
+\(K\) for which all the differences \(d_m(pn)-d_m(n)\)
+are divisible by \(p^K\) is \(s+2\). If \(p\ge5\) is
+not a Wolstenholme prime, it is \(s+3\). In both cases every
+positive index prime to \(p\) attains the stated valuation.
+At a Wolstenholme prime all the differences are divisible
+by \(p^{s+4}\).
+\end{theorem}
+
+\begin{proof}
+All coefficient congruences below are in the localization of
+\(\mathbb Z\) away from \(p\). Write
+\[
+ L(x)=\sum_{i\in I_p}\frac{x^i}{i},
+ \qquad T_j(n)=[x^{pn}]L(x)^j.
+\]
+Here \(I_p\) is the set of positive integers prime to \(p\).
+The formal series identity \(\log h=pL\) follows by canceling
+the multiples of \(p\) in the two logarithms. For \(n>0\),
+the coefficient \(E_n(m)=[x^{pn}](h^m-1)\) is therefore a
+polynomial in \(m\) over \(\mathbb Q\), with terms
+\(p^jT_j(n)m^j/j!\) for \(j\ge2\). The linear term vanishes
+because \(L\) has no coefficient at degree \(pn\).
+Also \(E_n(-1)=0\) because
+\(\Lambda h^{-1}=\Lambda((1-x)^p)/(1-x)=1\) for odd \(p\).
+
+Let \(H_i=\sum_{a=1}^{p-1}a^{-i}\). In \(T_2(n)\), group the first
+index as \(p\ell+a\) for \(0\le\ell<n\) and \(1\le a<p\).
+The second index is \(p(n-\ell)-a\). Then
+\[
+ T_2(n)\equiv-nH_2\pmod p.
+\]
+If \(p\ge5\), both \(H_2\) and \(H_3\) vanish modulo \(p\),
+by summation over the nonzero residues. Expanding the two
+reciprocals one term further gives
+\[
+ T_2(n)\equiv
+   -nH_2+p\sum_{\ell=0}^{n-1}(2\ell-n)H_3
+   \equiv -nH_2\pmod {p^2}.
+\]
+Set \(c=2\) for \(p=3\) and \(c=3\) otherwise. The bound
+\((p-1)\nu_p(j!)\le j-1\) shows that after dividing by
+\(p^cm^2\), the terms with \(j\ge4\) vanish modulo \(p\).
+The terms \(j=2,3\) have integral normalized coefficients,
+using \(H_2\equiv0\pmod p\) when \(p\ge5\).
+Hence the normalized polynomial reduces to \(u_n+v_nm\).
+Since \(m=-1\) is an exact root, dividing by the monic
+factor \(m+1\) gives an integral polynomial whose reduction
+is the constant \(u_n\). Here
+\[
+ u_n\equiv
+ \begin{cases}
+ n/2 & (p=3),\\
+ -nH_2/(2p) & (p\ge5)
+ \end{cases}
+ \quad\bmod p.
+\]
+For \(p\ge5\), the formula with \(m=n=1\) gives
+\(\binom{2p-1}{p-1}-1\equiv-p^2H_2\pmod{p^4}\).
+Thus \(H_2/p\) is a unit exactly when \(p\) is
+not a Wolstenholme prime.
+
+Finally \(D_m\equiv1\pmod p\), by iterating
+\(D_m(x)\equiv D_m(x^p)\) at each fixed degree.
+Multiplication by \(D_m\) therefore preserves the reduction of
+the uniformly normalized difference. This gives the claimed
+valuation at each index prime to \(p\) and the stated bound
+at all indices.
+\end{proof}
+
+\newpage
+\section*{The printed exponent and the numerical table}
+For the source's search range \(3\le p\le29\), \(2\le m\le100\),
+Theorem~\ref{thm:ordinary} reproduces both published lists at
+\(k=5,6\) when \(K=\nu_p(m)+k\).
+\[
+\begin{array}{lrr}
+ & k=5 & k=6\\
+\text{Pairs in the published lists} & 18 & 2\\
+\text{Pairs with } K=\nu_p(m)+k & 18 & 2\\
+\text{Pairs with } K=\nu_2(m)+k & 52 & 12
+\end{array}
+\]
+The matches in the second row agree pair for pair with the published
+lists. For example, \((p,m)=(5,24)\) appears in the \(k=5\) list
+and has largest exponent \(K=5\). At \(n=1\) the difference is
+\(\binom{124}{5}-24=225150000\), of valuation exactly 5. The printed
+threshold is \(\nu_2(24)+5=8\).
+
+\paragraph{Verification.}
+Lean 4.33.1 verifies Theorem~\ref{thm:criterion} for the source
+partition coefficients and the literal exponent. The audit
+reports only \texttt{propext}, \texttt{Classical.choice}, and
+\texttt{Quot.sound}. Theorem~\ref{thm:ordinary} is proved above
+and tested by exact arithmetic on the paper's search range.
+
+
+
+\par\medskip\noindent{\small\textbf{Proof files and authorship.}
+\href{https://github.com/sarveshkapre/discoveries/tree/455bd8e7ad35d92e4be0a9a040e54573e6d30ee2/solves/colored-partitions-63}{Lean source at the proof revision}. Sarvesh Kapre directed the research and reviewed the full mathematical argument. OpenAI Codex developed the arguments, wrote the Lean proofs and drafted the manuscript. The text is licensed under \href{https://creativecommons.org/licenses/by/4.0/}{CC BY 4.0}.}
+
+\begin{thebibliography}{1}
+\bibitem{uz}
+M. Ulas and B. \.{Z}mija,
+\emph{On \(p\)-adic valuations of certain \(m\) colored \(p\)-ary partition functions},
+Ramanujan J. \textbf{55} (2021), 623--660.
+\href{https://doi.org/10.1007/s11139-020-00256-z}{doi:10.1007/s11139-020-00256-z}.
+\end{thebibliography}
+\end{document}

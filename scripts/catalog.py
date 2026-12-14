@@ -142,7 +142,7 @@ def unmerged_index(submissions, lean_sources, records):
 
 
 def render():
-    records = read("data/records.json")
+    records = read("data/records.json") + read("data/open-submissions.json")
     submissions = read("data/submissions.json")
     archive = read("data/community-files.json")
     packages = [read(p) for p in sorted((ROOT / "solves").glob("*/source.json"))]
@@ -230,9 +230,9 @@ def render():
             subset = [x for x in group if x["kind"]==kind]
             parts += [f"## {kind}", "\n".join("- " + link(x["title"],f"records/{x['id']}.md") + f" · {x['status']} · {x['date']}" for x in subset)]
         outputs[f"catalog/{domain.lower()}.md"] = "\n\n".join(parts)
-    index = ["# Contribution catalog", f"{len(records)} deduplicated records from the public research portfolio. One problem can have several submissions and several distinct results. A status applies to the claim described in its record.",
+    index = ["# Contribution catalog", f"{len(records)} deduplicated records from the public research portfolio. One problem can have several submissions and several distinct results. A status applies to the claim described in its record. Entries with source references alone describe author-reported checks. A formal proof, an experiment and independent review are distinct forms of evidence.",
         " · ".join(link(f"{domain} ({len(domains[domain])})",domain.lower()+".md") for domain in sorted(domains)),
-        link("Lean source index","lean.md")+" · "+link("Chronological index","timeline.md")+" · "+link("Community submissions","submissions.md")+" · "+link("Software contribution history","software-history.md")+" · "+link("Machine-readable records","../data/records.json"),
+        link("Lean source index","lean.md")+" · "+link("Chronological index","timeline.md")+" · "+link("Community submissions","submissions.md")+" · "+link("Software contribution history","software-history.md")+" · "+link("Core records","../data/records.json")+" · "+link("Open PR records","../data/open-submissions.json"),
         "| Contribution type | Records |\n| --- | ---: |\n"+"\n".join(f"| {k} | {n} |" for k,n in Counter(x["kind"] for x in records).most_common()),
         "Source and attribution details appear on each record. A proof merged by a community project can still be awaiting comparison with the original conjecture. A registration verifies the named formal statement. Journal review and historical priority require separate evidence."]
     outputs["catalog/README.md"] = "\n\n".join(index)

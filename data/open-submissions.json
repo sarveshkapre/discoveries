@@ -1,0 +1,467 @@
+[
+  {
+    "id": "crypto-0045",
+    "title": "Integer recovery from mixed quadratic measurements",
+    "problem": "Can both hidden integer vectors be recovered efficiently in the blockwise-random sparse-plus-dense model?",
+    "field": "Cryptography",
+    "domain": "Cryptography",
+    "result": "The submission proposes polynomial-time recovery of both vectors with probability 1 − o(1) from O(n log⁶ n) observations with fresh coefficients.",
+    "kind": "Proof submission",
+    "status": "Under review",
+    "date": "2026-12-13",
+    "method": "Sarvesh Kapre directed the investigation. OpenAI Codex developed the argument and checks. The matching estimates address the unobserved diagonal. The experimental SDP threshold remains open.",
+    "links": [
+      {
+        "label": "Original question",
+        "url": "https://aicr.info/c/0045/"
+      },
+      {
+        "label": "GitHub submission",
+        "url": "https://github.com/crypto-conjura/crypto-conjura.github.io/pull/314"
+      },
+      {
+        "label": "Research note",
+        "url": "https://github.com/sarveshkapre/crypto-conjura.github.io/blob/97de26fe6b48be95b55592e96b590f0dbe06fe28/c/0045/pdf/proof.pdf"
+      },
+      {
+        "label": "Source paper",
+        "url": "https://eprint.iacr.org/2018/1237"
+      }
+    ],
+    "prs": [
+      "crypto-conjura/crypto-conjura.github.io#314"
+    ]
+  },
+  {
+    "id": "oeis-a396846-mod-three",
+    "title": "Powers of three in A396846",
+    "problem": "Which coefficients in Hanna’s sequence survive reduction modulo three?",
+    "result": "The residue of A396846(n) is 1 at powers of three and 0 everywhere else.",
+    "domain": "Mathematics",
+    "field": "Integer sequences",
+    "date": "2026-12-06",
+    "method": "Sarvesh Kapre directed the research. OpenAI Codex assisted with the reasoning, implementation and checks. The linked revision records dependencies and prior work.",
+    "kind": "Formal proof",
+    "status": "Lean and kernel checks reported for all indices. Separate recurrence check through 4,096. PR #27 is open",
+    "displayStatus": "Lean checked",
+    "prs": [],
+    "links": [
+      {
+        "label": "Original sequence",
+        "url": "https://oeis.org/A396846"
+      },
+      {
+        "label": "PR #27",
+        "url": "https://github.com/sarveshkapre/discoveries/pull/27"
+      },
+      {
+        "label": "Proof and scope",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/3fe4a25cd44f7ea54d8a8e7c676268b5d0072661/solves/hanna-factorial-limit/README.md"
+      },
+      {
+        "label": "Note",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/3fe4a25cd44f7ea54d8a8e7c676268b5d0072661/solves/hanna-factorial-limit/paper.tex"
+      }
+    ]
+  },
+  {
+    "id": "oeis-a397245-mod-three",
+    "title": "The residue two in A397245",
+    "problem": "When does the companion sequence have residue two modulo three?",
+    "result": "A397245(n) ≡ 2 (mod 3) exactly when n + 2 = 3ᵃ + 3ᵇ for nonnegative integers a < b.",
+    "domain": "Mathematics",
+    "field": "Integer sequences",
+    "date": "2026-12-06",
+    "method": "Sarvesh Kapre directed the research. OpenAI Codex assisted with the reasoning, implementation and checks. The linked revision records dependencies and prior work.",
+    "kind": "Formal proof",
+    "status": "Lean-checked criterion for residue two. The full classification of all residues has a separate written argument and a finite check through 4,096. PR #27 is open",
+    "displayStatus": "Lean checked",
+    "prs": [],
+    "links": [
+      {
+        "label": "Original sequence",
+        "url": "https://oeis.org/A397245"
+      },
+      {
+        "label": "PR #27",
+        "url": "https://github.com/sarveshkapre/discoveries/pull/27"
+      },
+      {
+        "label": "Proof and scope",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/3fe4a25cd44f7ea54d8a8e7c676268b5d0072661/solves/hanna-factorial-limit/README.md"
+      },
+      {
+        "label": "Note",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/3fe4a25cd44f7ea54d8a8e7c676268b5d0072661/solves/hanna-factorial-limit/paper.tex"
+      }
+    ]
+  },
+  {
+    "id": "oeis-a398589-preperiod",
+    "title": "The opening block in self-banning rows",
+    "problem": "Can a positive shift preserve the start of the initialized row at k > 2?",
+    "result": "For every k > 2 and p > 0, some t ≤ k satisfies r(t+p) ≠ r(t). In particular, the row cannot be periodic from its first term.",
+    "domain": "Mathematics",
+    "field": "Integer sequences",
+    "date": "2026-12-07",
+    "method": "Sarvesh Kapre directed the research. OpenAI Codex assisted with the reasoning, implementation and checks. The linked revision records dependencies and prior work.",
+    "kind": "Alternative proof",
+    "status": "Direct Lean proof and bridge to the catalog definition. The preperiod conclusion follows from prior work by Tyler B. Hughes. The eventual-periodicity proof is separate. PR #28 is open",
+    "displayStatus": "Alternative proof",
+    "prs": [],
+    "links": [
+      {
+        "label": "Original sequence",
+        "url": "https://oeis.org/A398589"
+      },
+      {
+        "label": "PR #28",
+        "url": "https://github.com/sarveshkapre/discoveries/pull/28"
+      },
+      {
+        "label": "Proof and scope",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/d2bff5ee10e7d55de62a91d2664fa1d33d58c718/solves/self-banning-preperiod/README.md"
+      },
+      {
+        "label": "Hughes’s earlier result",
+        "url": "https://mathdiscoveries.org/results/self-banning-rows-opening-run-departure"
+      },
+      {
+        "label": "Prior Lean record",
+        "url": "https://delphi.science/r/palomar/PALOMAR-2026-12-03-000038"
+      },
+      {
+        "label": "Eventual periodicity",
+        "url": "https://github.com/lefttosolve2/open-math-agents/pull/60555"
+      }
+    ]
+  },
+  {
+    "id": "oeis-a397244-mod-three",
+    "title": "Hanna’s generating series modulo three",
+    "problem": "What determines all coefficients of A397244 modulo three?",
+    "result": "Over the field of three elements the ordinary series satisfies C(x) = 1 + x + x³/C(x³). Thus a(n) is divisible by three if n > 1 and 3 does not divide n. The base-three digit block 111 also forces a zero residue.",
+    "domain": "Mathematics",
+    "field": "Integer sequences",
+    "date": "2026-12-11",
+    "method": "Sarvesh Kapre directed the research. OpenAI Codex assisted with the reasoning, implementation and checks. The linked revision records dependencies and prior work.",
+    "kind": "Formal proof",
+    "status": "Lean proof from the defining integer diagonal. The separate parity conjecture remains outside this claim. PR #29 is open",
+    "displayStatus": "Lean checked",
+    "prs": [],
+    "links": [
+      {
+        "label": "Original sequence",
+        "url": "https://oeis.org/A397244"
+      },
+      {
+        "label": "PR #29",
+        "url": "https://github.com/sarveshkapre/discoveries/pull/29"
+      },
+      {
+        "label": "Proof and scope",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/01174535963e1bf14b4856a2e54e88e17f08a9da/solves/hanna-a397244-mod-three/README.md"
+      }
+    ]
+  },
+  {
+    "id": "oeis-a397244-aligned-block-discrepancy",
+    "title": "Sharp imbalance in ternary blocks",
+    "problem": "How far apart can the counts of residues one and two be in an aligned block of A397244?",
+    "result": "On [h·3ᵏ,(h+1)·3ᵏ), the maximum absolute count difference over h ≥ 0 is 1 for k = 0, 1 + 2^(k−1) for odd k, and 2^(k−1) + 2^(k/2−1) for positive even k. The maxima occur at h = 0 for odd k and h = 8 for positive even k.",
+    "domain": "Mathematics",
+    "field": "Integer sequences",
+    "date": "2026-12-12",
+    "method": "Sarvesh Kapre directed the research. OpenAI Codex assisted with the reasoning, implementation and checks. The linked revision records dependencies and prior work.",
+    "kind": "Formal bound",
+    "status": "Draft PR #30 depends on #29. Lean CI passed for the aligned-block bound and attainment. The arbitrary-interval asymptotics remain a written deduction only",
+    "displayStatus": "Lean checked · draft",
+    "prs": [],
+    "links": [
+      {
+        "label": "Original sequence",
+        "url": "https://oeis.org/A397244"
+      },
+      {
+        "label": "Draft PR #30",
+        "url": "https://github.com/sarveshkapre/discoveries/pull/30"
+      },
+      {
+        "label": "Proof and scope",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/e319725dc6e01328ca39311b23405c2f6054a185/solves/hanna-a397244-mod-three/INTERVALS.md"
+      },
+      {
+        "label": "Lean CI",
+        "url": "https://github.com/sarveshkapre/discoveries/actions/runs/48918062988"
+      },
+      {
+        "label": "Base PR #29",
+        "url": "https://github.com/sarveshkapre/discoveries/pull/29"
+      }
+    ],
+    "reviewNote": "The last commit after the successful run changed only the artifact manifest. No independent kernel replay is claimed."
+  },
+  {
+    "id": "circle-recovery-common-information",
+    "title": "Complete common information between two recovery shares",
+    "problem": "When is the eight-for-five cost also sharp for nonlinear seven-seat schemes?",
+    "result": "For each rotation and reflection set A = X₆, D = X₄ and T = (X₀, X₁, X₃). Suppose a variable is recoverable separately from (A,T) and (D,T) and has conditional entropy I(A;D ∣ T) given T. The mean share entropy is at least 8H(S)/5. An eight-for-five linear scheme attains equality.",
+    "field": "Secret sharing",
+    "domain": "Cryptography",
+    "kind": "Partial result",
+    "date": "2026-12-05",
+    "status": "Public argument under review",
+    "reviewNote": "The public checker covers the integer coefficients. The auxiliary-variable arguments are in the linked note.",
+    "method": "Herranz and Sáez posed the line–circle question. Thomas Julsgaard proved the 50/33 lower bound and the optimal linear ratio. Sarvesh Kapre directed the work on these conditional bounds and OpenAI Codex developed the arguments.",
+    "prs": [],
+    "links": [
+      {
+        "label": "GitHub submission",
+        "url": "https://github.com/crypto-conjura/crypto-conjura.github.io/pull/260"
+      },
+      {
+        "label": "Original problem",
+        "url": "https://doi.org/10.1007/s10623-025-01651-7"
+      },
+      {
+        "label": "Julsgaard’s manuscript",
+        "url": "https://doi.org/10.6084/m9.figshare.35151964.v2"
+      },
+      {
+        "label": "Public proof note",
+        "url": "https://github.com/sarveshkapre/crypto-conjura.github.io/blob/75430328bf6ccbcf9d04b0d5fc8ff760af80db18/c/0111/pdf/common.pdf"
+      },
+      {
+        "label": "Coefficient checker",
+        "url": "https://github.com/sarveshkapre/crypto-conjura.github.io/blob/75430328bf6ccbcf9d04b0d5fc8ff760af80db18/c/0111/lean/verify.py"
+      }
+    ],
+    "displayStatus": "Under review"
+  },
+  {
+    "id": "circle-joint-view-common-information",
+    "title": "A joint recovery view gives a 162/103 bound",
+    "problem": "How much must shares cost if a third seat shares complete common information with a pair of recovery seats?",
+    "result": "In every rotation and reflection, let T = (X₀, X₁, X₃). Suppose ((X₆,X₄),T) and (X₂,T) each determine a variable whose conditional entropy given T equals I(X₂;X₆,X₄ ∣ T). The submitted bound on the mean share entropy is 162H(S)/103. The two recovery seats themselves may have incomplete common information.",
+    "field": "Secret sharing",
+    "domain": "Cryptography",
+    "kind": "Partial result",
+    "date": "2026-12-05",
+    "status": "Public argument under review",
+    "reviewNote": "The public checker covers the integer coefficients. The auxiliary-variable arguments are in the linked note.",
+    "method": "Herranz and Sáez posed the line–circle question. Thomas Julsgaard proved the 50/33 lower bound and the optimal linear ratio. Sarvesh Kapre directed the work on these conditional bounds and OpenAI Codex developed the arguments.",
+    "prs": [],
+    "links": [
+      {
+        "label": "GitHub submission",
+        "url": "https://github.com/crypto-conjura/crypto-conjura.github.io/pull/260"
+      },
+      {
+        "label": "Original problem",
+        "url": "https://doi.org/10.1007/s10623-025-01651-7"
+      },
+      {
+        "label": "Julsgaard’s manuscript",
+        "url": "https://doi.org/10.6084/m9.figshare.35151964.v2"
+      },
+      {
+        "label": "Public proof note",
+        "url": "https://github.com/sarveshkapre/crypto-conjura.github.io/blob/75430328bf6ccbcf9d04b0d5fc8ff760af80db18/c/0111/pdf/common.pdf"
+      },
+      {
+        "label": "Coefficient checker",
+        "url": "https://github.com/sarveshkapre/crypto-conjura.github.io/blob/75430328bf6ccbcf9d04b0d5fc8ff760af80db18/c/0111/lean/verify.py"
+      }
+    ],
+    "displayStatus": "Under review"
+  },
+  {
+    "id": "circle-residual-dependence",
+    "title": "Residual dependence and a 20/13 circle bound",
+    "problem": "Can a uniform improvement survive some residual dependence between recovery shares?",
+    "result": "Let A = X₆, D = X₄ and T = (X₀,X₁,X₃) in each relabeling, and let J be recoverable from either view given T. If all auxiliaries W obey I(W;A ∣ J,T) + I(W;D ∣ J,T) ≤ p I(W;A,D ∣ J,T) with the same p in [1,2], the mean share ratio is at least 8(p+1)/(6p+4). This is 20/13 at p = 3/2 and exceeds 50/33 for p < 16/9. The note also treats additive error.",
+    "field": "Secret sharing",
+    "domain": "Cryptography",
+    "kind": "Partial result",
+    "date": "2026-12-05",
+    "status": "Public argument under review",
+    "reviewNote": "The public checker covers the integer coefficients. The auxiliary-variable arguments are in the linked note.",
+    "method": "Herranz and Sáez posed the line–circle question. Thomas Julsgaard proved the 50/33 lower bound and the optimal linear ratio. Sarvesh Kapre directed the work on these conditional bounds and OpenAI Codex developed the arguments.",
+    "prs": [],
+    "links": [
+      {
+        "label": "GitHub submission",
+        "url": "https://github.com/crypto-conjura/crypto-conjura.github.io/pull/260"
+      },
+      {
+        "label": "Original problem",
+        "url": "https://doi.org/10.1007/s10623-025-01651-7"
+      },
+      {
+        "label": "Julsgaard’s manuscript",
+        "url": "https://doi.org/10.6084/m9.figshare.35151964.v2"
+      },
+      {
+        "label": "Public proof note",
+        "url": "https://github.com/sarveshkapre/crypto-conjura.github.io/blob/75430328bf6ccbcf9d04b0d5fc8ff760af80db18/c/0111/pdf/residual.pdf"
+      },
+      {
+        "label": "Coefficient checker",
+        "url": "https://github.com/sarveshkapre/crypto-conjura.github.io/blob/75430328bf6ccbcf9d04b0d5fc8ff760af80db18/c/0111/lean/verify.py"
+      }
+    ],
+    "displayStatus": "Under review"
+  },
+  {
+    "id": "circle-redealing-leakage",
+    "title": "Secret leakage required near the 50/33 endpoint",
+    "problem": "How much information must conditional re-deals reveal if unrestricted schemes approach the lower endpoint?",
+    "result": "In each relabeling, draw fresh copies of X₅ given (X₆,X₄,T), where T = (X₀,X₁,X₃). Along a sequence whose largest-share ratio approaches 50/33, the normalized average information about S that one copy reveals given (X₂,T) has limit inferior at least 7/33. After four conditionally independent copies every accumulation point is in [16/33,17/33]. Whether such a sequence exists remains open.",
+    "field": "Secret sharing",
+    "domain": "Cryptography",
+    "kind": "Partial result",
+    "date": "2026-12-05",
+    "status": "Public argument under review",
+    "reviewNote": "The public checker covers the integer coefficients. The auxiliary-variable arguments are in the linked note.",
+    "method": "Herranz and Sáez posed the line–circle question. Thomas Julsgaard proved the 50/33 lower bound and the optimal linear ratio. Sarvesh Kapre directed the work on these conditional bounds and OpenAI Codex developed the arguments.",
+    "prs": [],
+    "links": [
+      {
+        "label": "GitHub submission",
+        "url": "https://github.com/crypto-conjura/crypto-conjura.github.io/pull/260"
+      },
+      {
+        "label": "Original problem",
+        "url": "https://doi.org/10.1007/s10623-025-01651-7"
+      },
+      {
+        "label": "Julsgaard’s manuscript",
+        "url": "https://doi.org/10.6084/m9.figshare.35151964.v2"
+      },
+      {
+        "label": "Public proof note",
+        "url": "https://github.com/sarveshkapre/crypto-conjura.github.io/blob/75430328bf6ccbcf9d04b0d5fc8ff760af80db18/c/0111/pdf/leakage.pdf"
+      },
+      {
+        "label": "Coefficient checker",
+        "url": "https://github.com/sarveshkapre/crypto-conjura.github.io/blob/75430328bf6ccbcf9d04b0d5fc8ff760af80db18/c/0111/lean/verify.py"
+      }
+    ],
+    "displayStatus": "Under review"
+  },
+  {
+    "id": "crypto-0106",
+    "title": "Independent-key XOR at low noise",
+    "problem": "Does XOR with independent keys always yield weak immunization?",
+    "result": "The note proposes a conditional counterexample under a low-noise decisional LPN assumption. The square-root-weight regime is outside this argument.",
+    "domain": "Cryptography",
+    "field": "Cryptography",
+    "kind": "Conditional submission",
+    "date": "2026-12-13",
+    "status": "Under review",
+    "displayStatus": "Under review",
+    "method": "Sarvesh Kapre directed the research. OpenAI Codex developed the argument and checks. The finite checks do not establish the general claim. Independent review and formalization remain open.",
+    "links": [
+      {
+        "label": "Original question",
+        "url": "https://aicr.info/c/0106/"
+      },
+      {
+        "label": "GitHub submission",
+        "url": "https://github.com/crypto-conjura/crypto-conjura.github.io/pull/315"
+      },
+      {
+        "label": "Research note",
+        "url": "https://github.com/sarveshkapre/crypto-conjura.github.io/blob/d0b2a60af5e1acb03a8bf7e485703d47d3d7e345/c/0106/pdf/proof.pdf"
+      },
+      {
+        "label": "Finite checks",
+        "url": "https://github.com/sarveshkapre/crypto-conjura.github.io/blob/d0b2a60af5e1acb03a8bf7e485703d47d3d7e345/c/0106/check.py"
+      },
+      {
+        "label": "Source paper",
+        "url": "https://eprint.iacr.org/2023/1778"
+      }
+    ],
+    "prs": [
+      "crypto-conjura/crypto-conjura.github.io#315"
+    ]
+  },
+  {
+    "id": "crypto-0034",
+    "title": "A high-success parity reduction",
+    "problem": "Can a parity reduction preserve the centered binomial error law?",
+    "result": "The submitted reduction preserves the law of each ideal query and gives full success at least max(0, 3ε − 2) from three calls. The guarantee is positive only above 2/3. Arbitrary positive success remains open.",
+    "domain": "Cryptography",
+    "field": "Cryptography",
+    "kind": "Partial result",
+    "date": "2026-12-13",
+    "status": "Under review",
+    "displayStatus": "Under review",
+    "method": "Sarvesh Kapre directed the research. OpenAI Codex developed the argument and checks. The finite checks do not establish the general claim. Independent review and formalization remain open.",
+    "links": [
+      {
+        "label": "Original question",
+        "url": "https://aicr.info/c/0034/"
+      },
+      {
+        "label": "GitHub submission",
+        "url": "https://github.com/crypto-conjura/crypto-conjura.github.io/pull/316"
+      },
+      {
+        "label": "Research note",
+        "url": "https://github.com/sarveshkapre/crypto-conjura.github.io/blob/0cbf5e20f2ad84cb3a1229cf7f7d12571ffd5b97/c/0034/pdf/proof.pdf"
+      },
+      {
+        "label": "Finite checks",
+        "url": "https://github.com/sarveshkapre/crypto-conjura.github.io/blob/0cbf5e20f2ad84cb3a1229cf7f7d12571ffd5b97/c/0034/check.py"
+      },
+      {
+        "label": "Source paper",
+        "url": "https://eprint.iacr.org/2021/1352"
+      }
+    ],
+    "prs": [
+      "crypto-conjura/crypto-conjura.github.io#316"
+    ]
+  },
+  {
+    "id": "crypto-0103",
+    "title": "Entropy and error in multi-instance extraction",
+    "problem": "What loss is possible for general seeded extractors?",
+    "result": "The submission gives two examples against the unrestricted loss and proposes a transfer bound that depends on the extractor’s entropy threshold and ordinary error. The examples address only the unrestricted formulation.",
+    "domain": "Cryptography",
+    "field": "Cryptography",
+    "kind": "Qualified submission",
+    "date": "2026-12-13",
+    "status": "Under review",
+    "displayStatus": "Under review",
+    "method": "Sarvesh Kapre directed the research. OpenAI Codex developed the argument and checks. The finite checks do not establish the general claim. Independent review and formalization remain open.",
+    "links": [
+      {
+        "label": "Original question",
+        "url": "https://aicr.info/c/0103/"
+      },
+      {
+        "label": "GitHub submission",
+        "url": "https://github.com/crypto-conjura/crypto-conjura.github.io/pull/317"
+      },
+      {
+        "label": "Research note",
+        "url": "https://github.com/sarveshkapre/crypto-conjura.github.io/blob/69f1f08199e3af8b0d458542ceb194975b23979f/c/0103/pdf/proof.pdf"
+      },
+      {
+        "label": "Finite checks",
+        "url": "https://github.com/sarveshkapre/crypto-conjura.github.io/blob/69f1f08199e3af8b0d458542ceb194975b23979f/c/0103/check.py"
+      },
+      {
+        "label": "Source paper",
+        "url": "https://eprint.iacr.org/2023/409"
+      }
+    ],
+    "prs": [
+      "crypto-conjura/crypto-conjura.github.io#317"
+    ],
+    "reviewNote": "The revised six-page note and finite checks are pinned to the December 13 submission. The general transfer bound awaits review."
+  }
+]

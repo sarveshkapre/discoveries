@@ -1052,5 +1052,35 @@
       }
     ],
     "license": "d645695673349e3947e8e5ae42332d0ac3164cd7"
+  },
+  "lefttosolve2/open-math-agents#191292": {
+    "repository": "lefttosolve2/open-math-agents",
+    "number": 191292,
+    "commit": "fb27bb213c06e822710c53470917912d232ccb83",
+    "directory": "community/left-to-solve/191292",
+    "files": [
+      {
+        "path": "reductions/OpenQuantumProblem35.ame_8_4_open.R2.lean",
+        "blob": "d4677860c436730fd303329da096f98f785ee4df",
+        "name": "OpenQuantumProblem35.ame_8_4_open.R2.lean"
+      }
+    ],
+    "license": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+    "notice": "beec8fdffac2c6d8cf70589cb7cd1011a4a9fe2a"
+  },
+  "lefttosolve2/open-math-agents#191630": {
+    "repository": "lefttosolve2/open-math-agents",
+    "number": 191630,
+    "commit": "4bb0533b111aadf28eceee93a21cbe0a701467a8",
+    "directory": "community/left-to-solve/191630",
+    "files": [
+      {
+        "path": "reductions/mo-491521.R4.lean",
+        "blob": "b7f0390c4ef16d514deb3d8793e21c3b21d2fb2c",
+        "name": "mo-491521.R4.lean"
+      }
+    ],
+    "license": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+    "notice": "beec8fdffac2c6d8cf70589cb7cd1011a4a9fe2a"
   }
 }

@@ -1,0 +1,339 @@
+{
+  "slug": "rainbow-matching-ten",
+  "title": "A rainbow perfect matching on ten vertices with eight spanning colors",
+  "records": [
+    "rainbow-matching-ten-eight"
+  ],
+  "author": "Sarvesh Kapre",
+  "source": "https://github.com/sarveshkapre/discoveries/tree/affca0c87fb9e4ad41276e52463e2b3b0a1c3571/solves/rainbow-matching-ten",
+  "source_date": "2026-12-12",
+  "category": "Partial result",
+  "verification": "Lean verifies a reduction to 42 cases and their contradiction certificates. The result covers ten vertices. The question for general even orders is separate.",
+  "lean": "4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "targets": [
+    "Anchor",
+    "Encoding",
+    "Enumerate",
+    "GraphBridge",
+    "Literal",
+    "NormalizationData",
+    "Normalize",
+    "Origin",
+    "Permute",
+    "RainbowTen",
+    "RankedCNF",
+    "Reduction",
+    "Rup",
+    "SlicedCertificates.Case0_0",
+    "SlicedCertificates.Case0_1",
+    "SlicedCertificates.Case0_10",
+    "SlicedCertificates.Case0_11",
+    "SlicedCertificates.Case0_12",
+    "SlicedCertificates.Case0_13",
+    "SlicedCertificates.Case0_14",
+    "SlicedCertificates.Case0_15",
+    "SlicedCertificates.Case0_16",
+    "SlicedCertificates.Case0_17",
+    "SlicedCertificates.Case0_18",
+    "SlicedCertificates.Case0_19",
+    "SlicedCertificates.Case0_2",
+    "SlicedCertificates.Case0_20",
+    "SlicedCertificates.Case0_21",
+    "SlicedCertificates.Case0_22",
+    "SlicedCertificates.Case0_23",
+    "SlicedCertificates.Case0_24",
+    "SlicedCertificates.Case0_25",
+    "SlicedCertificates.Case0_26",
+    "SlicedCertificates.Case0_27",
+    "SlicedCertificates.Case0_28",
+    "SlicedCertificates.Case0_3",
+    "SlicedCertificates.Case0_4",
+    "SlicedCertificates.Case0_5",
+    "SlicedCertificates.Case0_6",
+    "SlicedCertificates.Case0_7",
+    "SlicedCertificates.Case0_8",
+    "SlicedCertificates.Case0_9",
+    "SlicedCertificates.Case1_0",
+    "SlicedCertificates.Case1_1",
+    "SlicedCertificates.Case1_10",
+    "SlicedCertificates.Case1_11",
+    "SlicedCertificates.Case1_12",
+    "SlicedCertificates.Case1_2",
+    "SlicedCertificates.Case1_3",
+    "SlicedCertificates.Case1_4",
+    "SlicedCertificates.Case1_5",
+    "SlicedCertificates.Case1_6",
+    "SlicedCertificates.Case1_7",
+    "SlicedCertificates.Case1_8",
+    "SlicedCertificates.Case1_9"
+  ],
+  "public_files": {
+    "Anchor.lean": {
+      "path": "solves/rainbow-matching-ten/Anchor.lean",
+      "git_blob": "f8bca7a5a92d2a60707a471fc7501fd46ef0a4b0"
+    },
+    "Encoding.lean": {
+      "path": "solves/rainbow-matching-ten/Encoding.lean",
+      "git_blob": "2d08b97beb71e9df8536a88616aeb764135d7ef1"
+    },
+    "Enumerate.lean": {
+      "path": "solves/rainbow-matching-ten/Enumerate.lean",
+      "git_blob": "f33275dae05148b89a35a92e8c747a47f7f51ee1"
+    },
+    "GraphBridge.lean": {
+      "path": "solves/rainbow-matching-ten/GraphBridge.lean",
+      "git_blob": "39a5e94302bed276aa838bc071963d8b87c2c18f"
+    },
+    "LICENSE": {
+      "path": "solves/rainbow-matching-ten/LICENSE",
+      "git_blob": "1cadab39e352e2ba42c5a550b2bcab6011e88e72"
+    },
+    "Literal.lean": {
+      "path": "solves/rainbow-matching-ten/Literal.lean",
+      "git_blob": "db1872bbec8edf118e578f78732c99bad674ef66"
+    },
+    "NormalizationData.lean": {
+      "path": "solves/rainbow-matching-ten/NormalizationData.lean",
+      "git_blob": "8806f7f6eaa1d2fe4089f01b28051c9312b46872"
+    },
+    "Normalize.lean": {
+      "path": "solves/rainbow-matching-ten/Normalize.lean",
+      "git_blob": "68dce32ed553a15746c35296981afd64a22aa7bc"
+    },
+    "Origin.lean": {
+      "path": "solves/rainbow-matching-ten/Origin.lean",
+      "git_blob": "e5a176ec02f3ea344fd1089d1d22f097b1b82eaf"
+    },
+    "Permute.lean": {
+      "path": "solves/rainbow-matching-ten/Permute.lean",
+      "git_blob": "75a29db0995fc0150d9f7387da2c7ec4ed5443a0"
+    },
+    "README.md": {
+      "path": "solves/rainbow-matching-ten/README.md",
+      "git_blob": "0fc5567eb9d6f4fbe5b4cf8d9c2dfe11e79530f3"
+    },
+    "RainbowTen.lean": {
+      "path": "solves/rainbow-matching-ten/RainbowTen.lean",
+      "git_blob": "903133906c9991bf7435e7fdeca07548a04d52ed"
+    },
+    "RankedCNF.lean": {
+      "path": "solves/rainbow-matching-ten/RankedCNF.lean",
+      "git_blob": "193d6f4e019d65903daf247ad1373f4b538cab28"
+    },
+    "Reduction.lean": {
+      "path": "solves/rainbow-matching-ten/Reduction.lean",
+      "git_blob": "f45db7fea5ecac3a9de89217d58e8d8ed4e922f1"
+    },
+    "Rup.lean": {
+      "path": "solves/rainbow-matching-ten/Rup.lean",
+      "git_blob": "45062293ace9579c8587c980b90ca08e0f307163"
+    },
+    "SlicedCertificates/Case0_0.lean": {
+      "path": "solves/rainbow-matching-ten/SlicedCertificates/Case0_0.lean",
+      "git_blob": "65011f05cbb2b4325d55d034c33127785bf35745"
+    },
+    "SlicedCertificates/Case0_1.lean": {
+      "path": "solves/rainbow-matching-ten/SlicedCertificates/Case0_1.lean",
+      "git_blob": "b4953744147fb276eb9e17989dc21e038452f1c4"
+    },
+    "SlicedCertificates/Case0_10.lean": {
+      "path": "solves/rainbow-matching-ten/SlicedCertificates/Case0_10.lean",
+      "git_blob": "965931880ce309bbb5e168058a0e93d5509b2526"
+    },
+    "SlicedCertificates/Case0_11.lean": {
+      "path": "solves/rainbow-matching-ten/SlicedCertificates/Case0_11.lean",
+      "git_blob": "84b1627e35f2b29b66d48d95538ca6e014ac72ce"
+    },
+    "SlicedCertificates/Case0_12.lean": {
+      "path": "solves/rainbow-matching-ten/SlicedCertificates/Case0_12.lean",
+      "git_blob": "16c3d9a1eb48257acf93b7fbb2d58fca27cfc4cf"
+    },
+    "SlicedCertificates/Case0_13.lean": {
+      "path": "solves/rainbow-matching-ten/SlicedCertificates/Case0_13.lean",
+      "git_blob": "bbac5a4df4c70e138028cf6ce4411fba2dd214a6"
+    },
+    "SlicedCertificates/Case0_14.lean": {
+      "path": "solves/rainbow-matching-ten/SlicedCertificates/Case0_14.lean",
+      "git_blob": "69762442826b51024dae2abc87c738f5c5178fd3"
+    },
+    "SlicedCertificates/Case0_15.lean": {
+      "path": "solves/rainbow-matching-ten/SlicedCertificates/Case0_15.lean",
+      "git_blob": "725e96ef424d4f6ce25fdcd760b6dbabd2d921a7"
+    },
+    "SlicedCertificates/Case0_16.lean": {
+      "path": "solves/rainbow-matching-ten/SlicedCertificates/Case0_16.lean",
+      "git_blob": "d7b4ef488173b6c1f852679cdc2ab561a93d3f6e"
+    },
+    "SlicedCertificates/Case0_17.lean": {
+      "path": "solves/rainbow-matching-ten/SlicedCertificates/Case0_17.lean",
+      "git_blob": "e41d5a27b8d594b0c40c8476989bd6241cebb09a"
+    },
+    "SlicedCertificates/Case0_18.lean": {
+      "path": "solves/rainbow-matching-ten/SlicedCertificates/Case0_18.lean",
+      "git_blob": "c3490aa53d46534e0efdcf814b564a29317b1921"
+    },
+    "SlicedCertificates/Case0_19.lean": {
+      "path": "solves/rainbow-matching-ten/SlicedCertificates/Case0_19.lean",
+      "git_blob": "52ae795a1977a4033527f21be8b9a47a30ed565c"
+    },
+    "SlicedCertificates/Case0_2.lean": {
+      "path": "solves/rainbow-matching-ten/SlicedCertificates/Case0_2.lean",
+      "git_blob": "d4326009ae1f19c9230ed64fdbb9091a7267aee6"
+    },
+    "SlicedCertificates/Case0_20.lean": {
+      "path": "solves/rainbow-matching-ten/SlicedCertificates/Case0_20.lean",
+      "git_blob": "256f936aced539a1f07bc5036b59b9ca78b1b3e6"
+    },
+    "SlicedCertificates/Case0_21.lean": {
+      "path": "solves/rainbow-matching-ten/SlicedCertificates/Case0_21.lean",
+      "git_blob": "5ae6dca0c5f5d86d08c48716ce7d230385303735"
+    },
+    "SlicedCertificates/Case0_22.lean": {
+      "path": "solves/rainbow-matching-ten/SlicedCertificates/Case0_22.lean",
+      "git_blob": "6a3ec374b2c2ae51b69a0a28837b0fbc56a8c949"
+    },
+    "SlicedCertificates/Case0_23.lean": {
+      "path": "solves/rainbow-matching-ten/SlicedCertificates/Case0_23.lean",
+      "git_blob": "df3c2a7d2c77467e27c84ecd75ef0dab8de92c42"
+    },
+    "SlicedCertificates/Case0_24.lean": {
+      "path": "solves/rainbow-matching-ten/SlicedCertificates/Case0_24.lean",
+      "git_blob": "c056008507ae7729394c0621914a34412c970830"
+    },
+    "SlicedCertificates/Case0_25.lean": {
+      "path": "solves/rainbow-matching-ten/SlicedCertificates/Case0_25.lean",
+      "git_blob": "b8e2e0321438eeb55f0dd074e097d5a500733619"
+    },
+    "SlicedCertificates/Case0_26.lean": {
+      "path": "solves/rainbow-matching-ten/SlicedCertificates/Case0_26.lean",
+      "git_blob": "519e86be32467e19d46e4dc29f6ac815b578b890"
+    },
+    "SlicedCertificates/Case0_27.lean": {
+      "path": "solves/rainbow-matching-ten/SlicedCertificates/Case0_27.lean",
+      "git_blob": "f8b68015f5f16813c0843dafce7b5e0a2a111b63"
+    },
+    "SlicedCertificates/Case0_28.lean": {
+      "path": "solves/rainbow-matching-ten/SlicedCertificates/Case0_28.lean",
+      "git_blob": "de0a979af4c07cd84aff7bebbf133581b2687e47"
+    },
+    "SlicedCertificates/Case0_3.lean": {
+      "path": "solves/rainbow-matching-ten/SlicedCertificates/Case0_3.lean",
+      "git_blob": "f02f9e105dd567d1ecd07596ecb564ae96862aa2"
+    },
+    "SlicedCertificates/Case0_4.lean": {
+      "path": "solves/rainbow-matching-ten/SlicedCertificates/Case0_4.lean",
+      "git_blob": "b15570d26de616aaf52b557db7e2eb18f3120b15"
+    },
+    "SlicedCertificates/Case0_5.lean": {
+      "path": "solves/rainbow-matching-ten/SlicedCertificates/Case0_5.lean",
+      "git_blob": "ee2d1df25ced7dff4b69ef5967fae198ed6bab9b"
+    },
+    "SlicedCertificates/Case0_6.lean": {
+      "path": "solves/rainbow-matching-ten/SlicedCertificates/Case0_6.lean",
+      "git_blob": "a789e2efea7ff1710e824120ee62146831dd53e3"
+    },
+    "SlicedCertificates/Case0_7.lean": {
+      "path": "solves/rainbow-matching-ten/SlicedCertificates/Case0_7.lean",
+      "git_blob": "7cf3b03f5ff8c8132e756dfea8c501fc9b699fec"
+    },
+    "SlicedCertificates/Case0_8.lean": {
+      "path": "solves/rainbow-matching-ten/SlicedCertificates/Case0_8.lean",
+      "git_blob": "78747319939d498e13cc7bd7a64803f5c711d0d4"
+    },
+    "SlicedCertificates/Case0_9.lean": {
+      "path": "solves/rainbow-matching-ten/SlicedCertificates/Case0_9.lean",
+      "git_blob": "db9cc5be37e773d3f2258824656049783ed46a06"
+    },
+    "SlicedCertificates/Case1_0.lean": {
+      "path": "solves/rainbow-matching-ten/SlicedCertificates/Case1_0.lean",
+      "git_blob": "ee74644ebb5c43bd6c73541cb38a73bed635888e"
+    },
+    "SlicedCertificates/Case1_1.lean": {
+      "path": "solves/rainbow-matching-ten/SlicedCertificates/Case1_1.lean",
+      "git_blob": "fc41078745b5ab1c442c9c70dfbb7de3102bcb43"
+    },
+    "SlicedCertificates/Case1_10.lean": {
+      "path": "solves/rainbow-matching-ten/SlicedCertificates/Case1_10.lean",
+      "git_blob": "d095d6bd5545eacb7528dfb21f6c28a1eaf5edb2"
+    },
+    "SlicedCertificates/Case1_11.lean": {
+      "path": "solves/rainbow-matching-ten/SlicedCertificates/Case1_11.lean",
+      "git_blob": "e6d81f1bda9e3814c7cc3a6218f0531356348deb"
+    },
+    "SlicedCertificates/Case1_12.lean": {
+      "path": "solves/rainbow-matching-ten/SlicedCertificates/Case1_12.lean",
+      "git_blob": "2d6a8e6e3096b265444ca67cef55fd746f0811a7"
+    },
+    "SlicedCertificates/Case1_2.lean": {
+      "path": "solves/rainbow-matching-ten/SlicedCertificates/Case1_2.lean",
+      "git_blob": "dc7df5cedb361acafa82ec9542176d6278422b65"
+    },
+    "SlicedCertificates/Case1_3.lean": {
+      "path": "solves/rainbow-matching-ten/SlicedCertificates/Case1_3.lean",
+      "git_blob": "d9993ab7a477a8e5d65447ea696f08c6312418a1"
+    },
+    "SlicedCertificates/Case1_4.lean": {
+      "path": "solves/rainbow-matching-ten/SlicedCertificates/Case1_4.lean",
+      "git_blob": "a155b336db284ecb3e1c5755e21a30a120a7acd2"
+    },
+    "SlicedCertificates/Case1_5.lean": {
+      "path": "solves/rainbow-matching-ten/SlicedCertificates/Case1_5.lean",
+      "git_blob": "e60f0e4ea153570b08725331ca807399f7b10c65"
+    },
+    "SlicedCertificates/Case1_6.lean": {
+      "path": "solves/rainbow-matching-ten/SlicedCertificates/Case1_6.lean",
+      "git_blob": "103209a1c491f736ec6daa14b617ba282576080c"
+    },
+    "SlicedCertificates/Case1_7.lean": {
+      "path": "solves/rainbow-matching-ten/SlicedCertificates/Case1_7.lean",
+      "git_blob": "687b9f78392e1d35e68f773391e7c56478b5b1bd"
+    },
+    "SlicedCertificates/Case1_8.lean": {
+      "path": "solves/rainbow-matching-ten/SlicedCertificates/Case1_8.lean",
+      "git_blob": "f264e828a9952a96913085b362c034c97e279556"
+    },
+    "SlicedCertificates/Case1_9.lean": {
+      "path": "solves/rainbow-matching-ten/SlicedCertificates/Case1_9.lean",
+      "git_blob": "6f9769bf18e46d32c8804d1c292de89dad4f2dcc"
+    },
+    "citation.bib": {
+      "path": "solves/rainbow-matching-ten/citation.bib",
+      "git_blob": "5d2dd6bc734f41f6c049b36df9e0ecda478f028c"
+    },
+    "lake-manifest.json": {
+      "path": "solves/rainbow-matching-ten/lake-manifest.json",
+      "git_blob": "a8b00df2b032ec5abee649013b06cc8fe0be63fb"
+    },
+    "lakefile.toml": {
+      "path": "solves/rainbow-matching-ten/lakefile.toml",
+      "git_blob": "b583c2d56d97e7973336c2840a87ac460fbfc609"
+    },
+    "lean-toolchain": {
+      "path": "solves/rainbow-matching-ten/lean-toolchain",
+      "git_blob": "a8afa7d1b02d96f0671eba854a8dc4b416beb473"
+    },
+    "paper.pdf": {
+      "path": "solves/rainbow-matching-ten/paper.pdf",
+      "git_blob": "feb126d728b8561c479a494a943a28c2011573a3"
+    },
+    "paper.tex": {
+      "path": "solves/rainbow-matching-ten/paper.tex",
+      "git_blob": "d18bf404f96132bbc958e247924b6fc9753d0fa8"
+    },
+    "preview.png": {
+      "path": "solves/rainbow-matching-ten/preview.png",
+      "git_blob": "587baf5c3d789100281a5b49bc0f9f43f2dd3c85"
+    },
+    "replay.txt": {
+      "path": "solves/rainbow-matching-ten/replay.txt",
+      "git_blob": "450d1d0a0baf3ef5ce5b3f45ba417edf17778cac"
+    }
+  },
+  "paper": {
+    "version": "v1",
+    "edition": "Author preprint, December 12, 2026",
+    "sha256": "5e2a1932eefb4c39df0be68bd4650a4793d8821d8a3433df52aaa35608f1e41a"
+  },
+  "revision": "affca0c87fb9e4ad41276e52463e2b3b0a1c3571"
+}

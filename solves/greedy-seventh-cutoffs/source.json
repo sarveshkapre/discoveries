@@ -1,0 +1,166 @@
+{
+  "slug": "greedy-seventh-cutoffs",
+  "title": "Records and inversions of the seventh term of a greedy additive sequence",
+  "records": [
+    "greedy-seventh-records",
+    "greedy-bh-seventh-period",
+    "greedy-seventh-inversions"
+  ],
+  "author": "Sarvesh Kapre",
+  "source": "https://github.com/sarveshkapre/discoveries/tree/13b9f8dc1fb29b06eb7cc8b8117924df65e7088a/solves/greedy-seventh-cutoffs",
+  "source_date": "2026-12-13",
+  "category": "Additive number theory",
+  "verification": "Six Lean modules verify the period, cutoffs and record rule on the explicit table. Separate integer checks establish the greedy minimum. The paper proves the inversion asymptotic.",
+  "lean": "4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "targets": [
+    "SeventhCutoff",
+    "SeventhDescent",
+    "SeventhOrder",
+    "SeventhRecords",
+    "SeventhRows",
+    "SeventhStreams"
+  ],
+  "public_files": {
+    "LICENSE": {
+      "path": "solves/greedy-seventh-cutoffs/LICENSE",
+      "git_blob": "1cadab39e352e2ba42c5a550b2bcab6011e88e72"
+    },
+    "SeventhCutoff.lean": {
+      "path": "solves/greedy-seventh-cutoffs/SeventhCutoff.lean",
+      "git_blob": "7320c04fd4c144ec4e31843a2016dbe0ebd821b8"
+    },
+    "SeventhDescent.lean": {
+      "path": "solves/greedy-seventh-cutoffs/SeventhDescent.lean",
+      "git_blob": "c956066cc479e1ee4a10bfeaa89f2e043c900743"
+    },
+    "SeventhOrder.lean": {
+      "path": "solves/greedy-seventh-cutoffs/SeventhOrder.lean",
+      "git_blob": "eb7fbc46281a2fec1cbc33fa2a2e294c44c0ae24"
+    },
+    "SeventhRecords.lean": {
+      "path": "solves/greedy-seventh-cutoffs/SeventhRecords.lean",
+      "git_blob": "e854237f1211fb231169665c19a0bb105092d2dd"
+    },
+    "SeventhRows.lean": {
+      "path": "solves/greedy-seventh-cutoffs/SeventhRows.lean",
+      "git_blob": "8c6132d20512c5cdf63269af8a63486ea492e3ae"
+    },
+    "SeventhStreams.lean": {
+      "path": "solves/greedy-seventh-cutoffs/SeventhStreams.lean",
+      "git_blob": "3038edee2678d2cea2a0a4c6be9affebcbaefcdd"
+    },
+    "affine_candidates.py": {
+      "path": "solves/greedy-seventh-cutoffs/affine_candidates.py",
+      "git_blob": "9f487cdded968ea5edb5d60dd8722713064f2e6b"
+    },
+    "affine_cover.cpp": {
+      "path": "solves/greedy-seventh-cutoffs/affine_cover.cpp",
+      "git_blob": "3a54dcaca2629823d443ff790206abda92cf7e52"
+    },
+    "box_search.cpp": {
+      "path": "solves/greedy-seventh-cutoffs/box_search.cpp",
+      "git_blob": "7a505446cee18e38fc25c5973802930398ef6244"
+    },
+    "check_affine_cover.py": {
+      "path": "solves/greedy-seventh-cutoffs/check_affine_cover.py",
+      "git_blob": "072ad0a18c60bb776b8c24d6d1884f107a834b3d"
+    },
+    "check_finite.py": {
+      "path": "solves/greedy-seventh-cutoffs/check_finite.py",
+      "git_blob": "0ca2c520dca77a6dd4a0ae38a503949c05ec7ee0"
+    },
+    "controls7.py": {
+      "path": "solves/greedy-seventh-cutoffs/controls7.py",
+      "git_blob": "3a9ef78c4b8f8be765d10562a8fd9e295729fb54"
+    },
+    "exceptions.tsv": {
+      "path": "solves/greedy-seventh-cutoffs/exceptions.tsv",
+      "git_blob": "a1fd91f75f9a4b0a3afa7218ecf3327d4420cf48"
+    },
+    "finite_cover.cpp": {
+      "path": "solves/greedy-seventh-cutoffs/finite_cover.cpp",
+      "git_blob": "f45ee5444f72840226bf3a5d6f2e65529f24255b"
+    },
+    "fitted_digits.tsv": {
+      "path": "solves/greedy-seventh-cutoffs/fitted_digits.tsv",
+      "git_blob": "a966b8ea97d3c6fe8737d6509c589626878b0fb5"
+    },
+    "lake-manifest.json": {
+      "path": "solves/greedy-seventh-cutoffs/lake-manifest.json",
+      "git_blob": "2881de54c4d0f1d3184009ddf0c48c0b506dda7e"
+    },
+    "lakefile.toml": {
+      "path": "solves/greedy-seventh-cutoffs/lakefile.toml",
+      "git_blob": "d3ac945385f9bb0b31751278e0eef07dafa2cba7"
+    },
+    "lean-toolchain": {
+      "path": "solves/greedy-seventh-cutoffs/lean-toolchain",
+      "git_blob": "a8afa7d1b02d96f0671eba854a8dc4b416beb473"
+    },
+    "paper.pdf": {
+      "path": "solves/greedy-seventh-cutoffs/paper.pdf",
+      "git_blob": "79f6841039b9cfe90130eb954d2020a2d2c5efcb"
+    },
+    "paper.tex": {
+      "path": "solves/greedy-seventh-cutoffs/paper.tex",
+      "git_blob": "e108d4a4a4a1c10b800ef7bbca7b83bfd3d49b9d"
+    },
+    "predicted_digits.tsv": {
+      "path": "solves/greedy-seventh-cutoffs/predicted_digits.tsv",
+      "git_blob": "9b202b9fb56348a4cf38c4ec590eec8d85d72fff"
+    },
+    "prefix.hpp": {
+      "path": "solves/greedy-seventh-cutoffs/prefix.hpp",
+      "git_blob": "aa9cbc33e744820640d957e18d77cd372b44db2c"
+    },
+    "preview.png": {
+      "path": "solves/greedy-seventh-cutoffs/preview.png",
+      "git_blob": "96d751a63c6165e081a850485214e3d4769ba4fb"
+    },
+    "quasiperiod.py": {
+      "path": "solves/greedy-seventh-cutoffs/quasiperiod.py",
+      "git_blob": "9fc338c9b09161a04597c1159fb06275a87f7c3f"
+    },
+    "records7.py": {
+      "path": "solves/greedy-seventh-cutoffs/records7.py",
+      "git_blob": "9b4a6131fc2dade4eaa2cebd9e43f8420b35b92d"
+    },
+    "replay.txt": {
+      "path": "solves/greedy-seventh-cutoffs/replay.txt",
+      "git_blob": "69502e48f302cd99b68006957480975bcb5c9dd7"
+    },
+    "reproduce.py": {
+      "path": "solves/greedy-seventh-cutoffs/reproduce.py",
+      "git_blob": "40e6a318978202de40f43c5c435412ce46848709"
+    },
+    "scan.tsv": {
+      "path": "solves/greedy-seventh-cutoffs/scan.tsv",
+      "git_blob": "845ddc06bc9f2bc7a3d4f50fc9ec1e97dada2d20"
+    },
+    "seventh.py": {
+      "path": "solves/greedy-seventh-cutoffs/seventh.py",
+      "git_blob": "aafa089f5ae3b96359b68e5056677ee36123c046"
+    },
+    "tables.py": {
+      "path": "solves/greedy-seventh-cutoffs/tables.py",
+      "git_blob": "470eef7815504ef8154e908a8803f8b4b56607ab"
+    },
+    "uniform_upper.py": {
+      "path": "solves/greedy-seventh-cutoffs/uniform_upper.py",
+      "git_blob": "9be00fc2ee508f0b0d23db8c4f9148cd0220c620"
+    },
+    "verify_seventh.py": {
+      "path": "solves/greedy-seventh-cutoffs/verify_seventh.py",
+      "git_blob": "2ee2a03f84561cde338007151b81b26a3f54771d"
+    }
+  },
+  "paper": {
+    "version": "v1",
+    "edition": "Author preprint, December 13, 2026",
+    "sha256": "d714f3824650ac9599a4630ee045a0796bf9cf5244dfdd16c8934eba06f1f936",
+    "url": "https://github.com/sarveshkapre/discoveries/blob/d0c7ceba87bcdac6977fdef6a0e8da1ec6940609/solves/greedy-seventh-cutoffs/paper.pdf"
+  },
+  "revision": "d0c7ceba87bcdac6977fdef6a0e8da1ec6940609",
+  "site_pending": true
+}

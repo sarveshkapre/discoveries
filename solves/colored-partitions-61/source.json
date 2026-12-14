@@ -1,0 +1,109 @@
+{
+  "slug": "colored-partitions-61",
+  "title": "Dilation congruences for colored binary partitions with extra unit colors",
+  "records": [
+    "uz-c61-sharpness"
+  ],
+  "author": "Sarvesh Kapre",
+  "source": "https://github.com/sarveshkapre/discoveries/tree/affca0c87fb9e4ad41276e52463e2b3b0a1c3571/solves/colored-partitions-61",
+  "source_date": "2026-12-12",
+  "category": "Formal proof",
+  "verification": "The formal proof covers m = 15. The written proof extends the strict bound to every positive m congruent to 15 modulo 16 and treats the other parity classes.",
+  "lean": "4.36.0",
+  "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "targets": [
+    "Certificate",
+    "EvenColors",
+    "PartitionSeries",
+    "Propagation",
+    "SectionBasis",
+    "Seeds",
+    "Seven",
+    "UlasZmija61",
+    "WeakSection"
+  ],
+  "public_files": {
+    "Certificate.lean": {
+      "path": "solves/colored-partitions-61/Certificate.lean",
+      "git_blob": "697cbaea38fb793dd8702b7d57d2bcc6b0a6603a"
+    },
+    "EvenColors.lean": {
+      "path": "solves/colored-partitions-61/EvenColors.lean",
+      "git_blob": "6e4b83c86253d1ccc0fb5f7a2c5406751994875c"
+    },
+    "LICENSE": {
+      "path": "solves/colored-partitions-61/LICENSE",
+      "git_blob": "1cadab39e352e2ba42c5a550b2bcab6011e88e72"
+    },
+    "PartitionSeries.lean": {
+      "path": "solves/colored-partitions-61/PartitionSeries.lean",
+      "git_blob": "bd99093bdc54fa81985f64bc684a5e31d38d4abe"
+    },
+    "Propagation.lean": {
+      "path": "solves/colored-partitions-61/Propagation.lean",
+      "git_blob": "cfa0763c9678749e68c762c908256039e7ea2e6d"
+    },
+    "README.md": {
+      "path": "solves/colored-partitions-61/README.md",
+      "git_blob": "54b8274f9ddd7594637c6c1ceaba02d822ab9b7e"
+    },
+    "SectionBasis.lean": {
+      "path": "solves/colored-partitions-61/SectionBasis.lean",
+      "git_blob": "4a63b749dbba0fd6e60b6b1f2030726a47883d5f"
+    },
+    "Seeds.lean": {
+      "path": "solves/colored-partitions-61/Seeds.lean",
+      "git_blob": "eb20e3509b07ac95b158003bf729fd4a4784317c"
+    },
+    "Seven.lean": {
+      "path": "solves/colored-partitions-61/Seven.lean",
+      "git_blob": "7359c94af695b044b29934bacf41d630f12d1a18"
+    },
+    "UlasZmija61.lean": {
+      "path": "solves/colored-partitions-61/UlasZmija61.lean",
+      "git_blob": "e135c652e67166265471cdf0a70eec85912b21fd"
+    },
+    "WeakSection.lean": {
+      "path": "solves/colored-partitions-61/WeakSection.lean",
+      "git_blob": "2c754eae0e325a5d92c389d3e7a844f14bc766d3"
+    },
+    "citation.bib": {
+      "path": "solves/colored-partitions-61/citation.bib",
+      "git_blob": "0529c1e82e311a46ecba4a23e3953e6eebbe8bc4"
+    },
+    "lakefile.toml": {
+      "path": "solves/colored-partitions-61/lakefile.toml",
+      "git_blob": "2db6029a9d027503f4c051c58651eeb19fdae73d"
+    },
+    "lean-toolchain": {
+      "path": "solves/colored-partitions-61/lean-toolchain",
+      "git_blob": "00f848359b1cdaf7c12cd6b7acc5b4364752e154"
+    },
+    "paper.pdf": {
+      "path": "solves/colored-partitions-61/paper.pdf",
+      "git_blob": "7f9fd8ae62032733e2f87340b92078a90bf6438b"
+    },
+    "paper.tex": {
+      "path": "solves/colored-partitions-61/paper.tex",
+      "git_blob": "f6f3e51b6befabf15f4fb2dbcb4297525010ad54"
+    },
+    "preview.png": {
+      "path": "solves/colored-partitions-61/preview.png",
+      "git_blob": "9b4135b3798473546972ea29ebca3bda14f2f0c2"
+    },
+    "replay.txt": {
+      "path": "solves/colored-partitions-61/replay.txt",
+      "git_blob": "11318e82759bb30ae1dd2b02afcf1be5362dedc1"
+    },
+    "verify.py": {
+      "path": "solves/colored-partitions-61/verify.py",
+      "git_blob": "a75c7dad2aea01ed22e5a4ce5c7752de08d67c8f"
+    }
+  },
+  "paper": {
+    "version": "v1",
+    "edition": "Author preprint, December 12, 2026",
+    "sha256": "8530dc813a8218df490132ae07d26d67e3d2fa37280ce9d70c42ac022d273850"
+  },
+  "revision": "affca0c87fb9e4ad41276e52463e2b3b0a1c3571"
+}

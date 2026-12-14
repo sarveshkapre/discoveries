@@ -1,0 +1,90 @@
+{
+  "slug": "three-sector-circulants",
+  "title": "Sharp orders for three-quarters circulant digraphs",
+  "records": [
+    "three-sector-even-steps",
+    "three-sector-all-radii",
+    "three-sector-step-classification"
+  ],
+  "author": "Sarvesh Kapre",
+  "source": "https://github.com/sarveshkapre/discoveries/tree/affca0c87fb9e4ad41276e52463e2b3b0a1c3571/solves/three-sector-circulants",
+  "source_date": "2026-12-12",
+  "category": "Formal proof",
+  "verification": "Lean verifies the maximum for every radius and the proposed even-radius generators. The classification of all maximizing pairs has a written proof. An independent program checked the exact radii of 1,875 pairs through k = 1,500.",
+  "lean": "4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "targets": [
+    "EvenConstruction",
+    "RectangleUpper",
+    "SectorFinal",
+    "SectorUpper"
+  ],
+  "public_files": {
+    "EvenConstruction.lean": {
+      "path": "solves/three-sector-circulants/EvenConstruction.lean",
+      "git_blob": "ecefe6cf015df6b6382d5bbb85bc02c704550fe7"
+    },
+    "LICENSE": {
+      "path": "solves/three-sector-circulants/LICENSE",
+      "git_blob": "1cadab39e352e2ba42c5a550b2bcab6011e88e72"
+    },
+    "README.md": {
+      "path": "solves/three-sector-circulants/README.md",
+      "git_blob": "88c6e652d930223a0f24b13cdd022d705d48f01d"
+    },
+    "RectangleUpper.lean": {
+      "path": "solves/three-sector-circulants/RectangleUpper.lean",
+      "git_blob": "bd6337cf63c80b0e0ee0289f74b689acae9c0b5b"
+    },
+    "SectorFinal.lean": {
+      "path": "solves/three-sector-circulants/SectorFinal.lean",
+      "git_blob": "c2d9ba4445c7889ffa19e504c63bb7ac800d90e3"
+    },
+    "SectorUpper.lean": {
+      "path": "solves/three-sector-circulants/SectorUpper.lean",
+      "git_blob": "91aafa7bd466e6d8e8b52e8273ef2ce700202ba7"
+    },
+    "citation.bib": {
+      "path": "solves/three-sector-circulants/citation.bib",
+      "git_blob": "3176aa1054dfc9af926322da10273af0c0390d0e"
+    },
+    "lake-manifest.json": {
+      "path": "solves/three-sector-circulants/lake-manifest.json",
+      "git_blob": "fc17b705e82ff3d8c1c394b1726f881967b02cb4"
+    },
+    "lakefile.toml": {
+      "path": "solves/three-sector-circulants/lakefile.toml",
+      "git_blob": "edce2d161766ae6055af51b6aef5a3017abe3e65"
+    },
+    "lean-toolchain": {
+      "path": "solves/three-sector-circulants/lean-toolchain",
+      "git_blob": "a8afa7d1b02d96f0671eba854a8dc4b416beb473"
+    },
+    "paper.pdf": {
+      "path": "solves/three-sector-circulants/paper.pdf",
+      "git_blob": "f4150f923bc5e00706422e7a4abcefca824c420a"
+    },
+    "paper.tex": {
+      "path": "solves/three-sector-circulants/paper.tex",
+      "git_blob": "7ba5e218a74c33d4d6dbc4a0da4ef74da137aa46"
+    },
+    "preview.png": {
+      "path": "solves/three-sector-circulants/preview.png",
+      "git_blob": "dc15f2d1c0fc83c666acae8473716a186b7941ca"
+    },
+    "replay.txt": {
+      "path": "solves/three-sector-circulants/replay.txt",
+      "git_blob": "0601b85c74e77ba18973c8f0a0da63a3bea54981"
+    },
+    "verify_family.py": {
+      "path": "solves/three-sector-circulants/verify_family.py",
+      "git_blob": "cd763f5d9e7fb33962a01f87865234536762cb48"
+    }
+  },
+  "paper": {
+    "version": "v1",
+    "edition": "Author preprint, December 12, 2026",
+    "sha256": "1a371f808dce5601cd3db642b7e5c219b06a8cb64391ba4281e66b541154a37e"
+  },
+  "revision": "affca0c87fb9e4ad41276e52463e2b3b0a1c3571"
+}

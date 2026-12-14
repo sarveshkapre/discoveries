@@ -1,0 +1,148 @@
+Class129OriginalRight.lean:206:18: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  g ≥ 0
+  d ≥ 0
+  d - g ≥ 2
+  c ≥ 0
+  c - g ≥ 1
+  b ≥ 0
+  b - c ≥ 1
+where
+ b := ↑s.gap
+ c := ↑a
+ d := ↑s.position
+ g := ↑(s.maximum - (s.maximum - 1 - a + 1))
+Class129OriginalRight.lean:212:6: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  d ≥ 0
+  c ≥ 0
+  c - d ≥ 1
+  b ≥ 0
+  b - c + d ≥ -1
+  a ≥ 0
+  a + b ≥ -1
+where
+ a := ↑s.maximum
+ b := ↑(s.position - (s.maximum + 1))
+ c := ↑(if True then { position := s.position + 1, maximum := s.maximum, cutoff := s.cutoff }
+    else { position := s.position + 1, maximum := s.maximum, cutoff := s.maximum }).position
+ d := ↑(if True then { position := s.position + 1, maximum := s.maximum, cutoff := s.cutoff }
+    else { position := s.position + 1, maximum := s.maximum, cutoff := s.maximum }).maximum
+Class129OriginalRight.lean:234:41: error: Application type mismatch: The argument
+  hk
+has type
+  k ∈ Finset.range (s.high + 1)
+but is expected to have type
+  k ∈ Finset.range (s.position - s.maximum)
+in the application
+  Finset.mem_range.mp hk
+Class129OriginalRight.lean:253:8: error: Tactic `rfl` failed: equality lhs
+  walkCount branches steps (s.next s.maximum) +
+    (∑ x ∈ Finset.range s.gap, walkCount branches steps (s.next (s.maximum - 1 - x)) +
+      ∑ x ∈ Finset.range (s.position - s.maximum), walkCount branches steps (s.next (s.position - x)))
+is not definitionally equal to rhs
+  f (s.high + 1 - s.high) s.high +
+    (∑ x ∈ Finset.range s.high, f (s.high + 1 - x) x + ∑ x ∈ Finset.range (s.gap + 1), f x (s.high + 1))
+
+steps : ℕ
+ih :
+  ∀ {e : ℕ → ℕ} {n : ℕ} {s : OriginalRightState},
+    Realizes e n s → walkCount branches steps s = rightCount steps s.gap s.high
+e : ℕ → ℕ
+n : ℕ
+s : OriginalRightState
+h : Realizes e n s
+f : Level := rightCount steps
+low : ∀ a < s.gap, f (s.next (s.maximum - 1 - a)).gap (s.next (s.maximum - 1 - a)).high = f a (s.high + 1)
+same : f (s.next s.maximum).gap (s.next s.maximum).high = f s.gap (s.high + 1)
+newer :
+  ∀ k < s.position - s.maximum, f (s.next (s.position - k)).gap (s.next (s.position - k)).high = f (s.high + 1 - k) k
+lowerSum :
+  ∑ a ∈ Finset.range s.gap, f (s.next (s.maximum - 1 - a)).gap (s.next (s.maximum - 1 - a)).high =
+    ∑ a ∈ Finset.range s.gap, f a (s.high + 1)
+upperSum :
+  ∑ k ∈ Finset.range (s.position - s.maximum), f (s.next (s.position - k)).gap (s.next (s.position - k)).high =
+    ∑ k ∈ Finset.range (s.high + 1), f (s.high + 1 - k) k
+changeEach :
+  (List.map (fun x => walkCount branches steps (s.next x)) s.values).sum =
+    (List.map (fun x => f (s.next x).gap (s.next x).high) s.values).sum
+⊢ walkCount branches steps (s.next s.maximum) +
+      (∑ x ∈ Finset.range s.gap, walkCount branches steps (s.next (s.maximum - 1 - x)) +
+        ∑ x ∈ Finset.range (s.position - s.maximum), walkCount branches steps (s.next (s.position - x))) =
+    f (s.high + 1 - s.high) s.high +
+      (∑ x ∈ Finset.range s.high, f (s.high + 1 - x) x + ∑ x ∈ Finset.range (s.gap + 1), f x (s.high + 1))
+Class129OriginalRight.lean:256:8: error: Tactic `rfl` failed: equality lhs
+  f (s.high + 1 - 0) 0 +
+    (∑ x ∈ Finset.range s.high, f (s.high + 1 - (x + 1)) (x + 1) + ∑ x ∈ Finset.range (s.gap + 1), f x (s.high + 1))
+is not definitionally equal to rhs
+  f 0 (s.high + 1) +
+    (f (s.high + 1 - 0) 0 +
+      (∑ x ∈ Finset.range s.gap, f (x + 1) (s.high + 1) + ∑ x ∈ Finset.range s.high, f (s.high + 1 - (x + 1)) (x + 1)))
+
+steps : ℕ
+ih :
+  ∀ {e : ℕ → ℕ} {n : ℕ} {s : OriginalRightState},
+    Realizes e n s → walkCount branches steps s = rightCount steps s.gap s.high
+e : ℕ → ℕ
+n : ℕ
+s : OriginalRightState
+h : Realizes e n s
+f : Level := rightCount steps
+low : ∀ a < s.gap, f (s.next (s.maximum - 1 - a)).gap (s.next (s.maximum - 1 - a)).high = f a (s.high + 1)
+same : f (s.next s.maximum).gap (s.next s.maximum).high = f s.gap (s.high + 1)
+newer :
+  ∀ k < s.position - s.maximum, f (s.next (s.position - k)).gap (s.next (s.position - k)).high = f (s.high + 1 - k) k
+lowerSum :
+  ∑ a ∈ Finset.range s.gap, f (s.next (s.maximum - 1 - a)).gap (s.next (s.maximum - 1 - a)).high =
+    ∑ a ∈ Finset.range s.gap, f a (s.high + 1)
+upperSum :
+  ∑ k ∈ Finset.range (s.position - s.maximum), f (s.next (s.position - k)).gap (s.next (s.position - k)).high =
+    ∑ k ∈ Finset.range (s.high + 1), f (s.high + 1 - k) k
+changeEach :
+  (List.map (fun x => walkCount branches steps (s.next x)) s.values).sum =
+    (List.map (fun x => f (s.next x).gap (s.next x).high) s.values).sum
+⊢ f (s.high + 1 - 0) 0 +
+      (∑ x ∈ Finset.range s.high, f (s.high + 1 - (x + 1)) (x + 1) + ∑ x ∈ Finset.range (s.gap + 1), f x (s.high + 1)) =
+    f 0 (s.high + 1) +
+      (f (s.high + 1 - 0) 0 +
+        (∑ x ∈ Finset.range s.gap, f (x + 1) (s.high + 1) +
+          ∑ x ∈ Finset.range s.high, f (s.high + 1 - (x + 1)) (x + 1)))
+Class129OriginalRight.lean:210:48: warning: This simp argument is unused:
+  if_pos rfl
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [next, Nat.lt_irrefl, if_false, high]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Class129OriginalRight.lean:242:69: warning: This simp argument is unused:
+  changeEach
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [walkCount, branches, List.map_map, Function.comp_def, values, List.map_append, List.map_cons,
+    List.sum_append, List.sum_cons, range_sum, lowerSum, upperSum, same]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Class129OriginalRight.lean:244:6: warning: This simp argument is unused:
+  lowerSum
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [walkCount, branches, List.map_map, Function.comp_def, changeEach, values, List.map_append,
+    List.map_cons, List.sum_append, List.sum_cons, range_sum, upperSum, same]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Class129OriginalRight.lean:244:16: warning: This simp argument is unused:
+  upperSum
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [walkCount, branches, List.map_map, Function.comp_def, changeEach, values, List.map_append,
+    List.map_cons, List.sum_append, List.sum_cons, range_sum, lowerSum, same]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Class129OriginalRight.lean:244:26: warning: This simp argument is unused:
+  same
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [walkCount, branches, List.map_map, Function.comp_def, changeEach, values, List.map_append,
+    List.map_cons, List.sum_append, List.sum_cons, range_sum, lowerSum, upperSum]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`

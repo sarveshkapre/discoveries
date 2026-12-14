@@ -1,6 +1,19 @@
 # Mathematics
 
-91 public records. Each title opens the statement, evidence and review history.
+139 public records. Each title opens the statement, evidence and review history.
+
+## Alternate proof
+
+- [Comparing two ways to count maximal rook placements](<records/rook-gap-coefficient-comparison.md>) · Series identity in Lean · 2026-12-13
+- [Counting partitions with a specified set of block minima](<records/kurkov-block-minima.md>) · Lean checked · 2026-12-13
+- [A six-term divisor calculation for squared reduced logarithms](<records/euler-reduced-log-comparison.md>) · Identities checked in Lean · 2026-12-13
+- [A forest derivation of the fixed-column asymptotic](<records/dyck-uduudu-fixed-column.md>) · Algebra checked in Lean · 2026-12-13
+- [Four-column arrays via colored partitions](<records/arrays-a130145-alternate.md>) · Lean checked · 2026-12-13
+- [Combining products for the ordinary Apéry companion](<records/apery-companion-digit-products.md>) · Lean and finite checks · 2026-12-13
+
+## Alternative proof
+
+- [The opening block in self-banning rows](<records/oeis-a398589-preperiod.md>) · Direct Lean proof and bridge to the catalog definition. The preperiod conclusion follows from prior work by Tyler B. Hughes. The eventual-periodicity proof is separate. PR #28 is open · 2026-12-07
 
 ## Closed attempt
 
@@ -13,8 +26,20 @@
 - [Root multiplicities in sums of three binomial cubes](<records/three-binomial-cubes-span-64.md>) · Documented · 2026-11-27
 - [A bounded census for the Lužar–Soták conjecture](<records/luzar-sotak-census.md>) · Documented · 2026-11-26
 
+## Computational witness
+
+- [Thirty trifferent words of length ten](<records/trifferent-thirty-length-ten.md>) · Lean-checked · 2026-12-12
+
+## Computer-assisted proof
+
+- [Sharp cutoffs for the seventh greedy term](<records/greedy-bh-seventh-period.md>) · Exact arithmetic and Lean · 2026-12-13
+
 ## Counterexample
 
+- [Two failures with a placement on every board](<records/lozenge-attainable-stencils.md>) · Lean with 6 native checks · 2026-12-13
+- [A Wolstenholme-prime obstruction to Conjecture 6.2](<records/uz-c62-wolstenholme.md>) · Lean-checked · 2026-12-12
+- [Sharpness in the colored binary partition dilation conjecture](<records/uz-c61-sharpness.md>) · Lean-checked · 2026-12-12
+- [Nonconfluence of forbidden-pattern deletion](<records/signed-patterns-noncanonical.md>) · Lean-checked · 2026-12-12
 - [Failure at seven of the iterated Duchon supercongruence](<records/oeis-a060941-iteration.md>) · Checked with Lean and exact rational arithmetic · 2026-12-05
 - [A counterexample to Mirzavaziri and Yaqubi’s Conjecture 8](<records/factorization-poset-sign.md>) · Checked with Lean and an independent integer calculation · 2026-12-05
 - [A limitation of within-cube Rolle inequalities](<records/three-trinomial-cubes-within-cube-test.md>) · Public argument and exact arithmetic replay · 2026-11-29
@@ -28,8 +53,29 @@
 
 - [When the ten-vertex fragment requires a fifth color](<records/cubic-fragment-fifth-color.md>) · Written proof and independently enumerated extension counts · 2026-11-26
 
+## Formal bound
+
+- [Sharp imbalance in ternary blocks](<records/oeis-a397244-aligned-block-discrepancy.md>) · Draft PR #30 depends on #29. Lean CI passed for the aligned-block bound and attainment. The arbitrary-interval asymptotics remain a written deduction only · 2026-12-12
+
+## Formal proof
+
+- [Prime slopes up to arbitrary symbol permutations](<records/well-mixing-prime-slopes.md>) · Lean verified · 2026-12-13
+- [A three-point obstruction to the degree-ten polynomial method](<records/euler-degree-ten-obstruction.md>) · Lean checked over integers · 2026-12-13
+- [Alternating compression for overlapping windows](<records/shift-cut-alternating-compression.md>) · Lean-checked finite theorem · 2026-12-12
+- [Thirty quintics for the sixth positive greedy Bₕ term](<records/oeis-a369819-sixth.md>) · Lean-checked · 2026-12-12
+- [Every fixed term of the greedy Bₕ sequence](<records/greedy-bh-fixed-position.md>) · Lean-checked · 2026-12-12
+- [Hanna’s generating series modulo three](<records/oeis-a397244-mod-three.md>) · Lean proof from the defining integer diagonal. The separate parity conjecture remains outside this claim. PR #29 is open · 2026-12-11
+- [The residue two in A397245](<records/oeis-a397245-mod-three.md>) · Lean-checked criterion for residue two. The full classification of all residues has a separate written argument and a finite check through 4,096. PR #27 is open · 2026-12-06
+- [Powers of three in A396846](<records/oeis-a396846-mod-three.md>) · Lean and kernel checks reported for all indices. Separate recurrence check through 4,096. PR #27 is open · 2026-12-06
+
+## Formal verification
+
+- [The inverse conditions for well-mixing permutations](<records/well-mixing-latin-equivalence.md>) · Lean and finite checks · 2026-12-13
+- [A cubic from adjacent trees in an ordered forest](<records/dyck-uduudu-cubic.md>) · Lean and finite checks · 2026-12-13
+
 ## Formalization
 
+- [An infinite family of two-bounded trifferent codes](<records/trifferent-two-bounded-theta.md>) · Lean-checked · 2026-12-12
 - [The greedy digit stream of A081088](<records/oeis-a081088-growth.md>) · Formal proof of previously reported sequence properties · 2026-12-05
 - [Blue beads on a ten-bead ring](<records/pnp-l-lib-19119.md>) · Proof landed in upstream archive batch · 2026-12-04
 - [Bethe–Hessian values on a 13-vertex graph](<records/pnp-l-lib-17691.md>) · Proof landed in upstream archive batch · 2026-12-04
@@ -44,12 +90,15 @@
 
 ## Partial result
 
+- [Young’s polygon formula for odd primes and orders without small prime factors](<records/young-odd-polygon-faces.md>) · Computer-assisted proof · 2026-12-13
+- [A composite-base case of Conjecture 6.8](<records/uz-c68-six.md>) · Lean-checked · 2026-12-12
+- [A stronger lower bound for one-round cycle coloring](<records/cycle-cut-nested-bound.md>) · Lean-checked lower bound · 2026-12-12
 - [Three exponent orderings with at most 27 positive roots](<records/three-trinomial-cubes-three-strict-orders.md>) · Public argument and exact arithmetic replay · 2026-12-05
-- [Hamming-ball volumes with bounded changes](<records/lts-mo-491521.md>) · Under review · 2026-12-04
+- [Hamming-ball volumes with bounded changes](<records/lts-mo-491521.md>) · Merged reduction · 2026-12-04
 - [Universally splitting finite-field subspaces](<records/lts-mo-230767.md>) · Under review · 2026-12-04
 - [Well-covered extensions of channel graphs](<records/lts-mo-109489.md>) · Under review · 2026-12-04
 - [Binary autocorrelations in two period classes](<records/lts-a005434.md>) · Under review · 2026-12-04
-- [Eight-party absolutely maximally entangled states](<records/lts-ame-8-4.md>) · Under review · 2026-12-03
+- [Eight-party absolutely maximally entangled states](<records/lts-ame-8-4.md>) · Merged reduction · 2026-12-03
 - [Affine-span reductions for ternary covering codes](<records/lts-a004044.md>) · Closed without merge · 2026-12-03
 - [Root obstructions for separated trinomial supports](<records/three-trinomial-cubes-separated.md>) · Documented · 2026-11-29
 - [A 28-root upper bound for three trinomial cubes](<records/three-trinomial-cubes-positive-roots.md>) · Documented · 2026-11-29
@@ -69,18 +118,18 @@
 
 - [Two phase limits of the trampled carousel](<records/lts-a398367.md>) · Under review · 2026-11-29
 - [Orientations of regular bipartite graphs](<records/lts-mo-498438.md>) · Statement merged · 2026-11-28
-- [Kotešovec’s marked-cycle asymptotic](<records/lts-a364281.md>) · Under review · 2026-11-28
-- [Luschny’s signed even-graph identity](<records/lts-a341941.md>) · Under review · 2026-11-28
+- [Kotešovec’s marked-cycle asymptotic](<records/lts-a364281.md>) · Closed without merge · 2026-11-28
+- [Luschny’s signed even-graph identity](<records/lts-a341941.md>) · Closed without merge · 2026-11-28
 - [Hurt’s ladder-path and partition comparison](<records/lts-a333574.md>) · Statement merged · 2026-11-28
 - [The domination number of a Sierpiński carpet graph](<records/lts-a291775.md>) · Statement merged · 2026-11-28
-- [A coefficient ratio at the binary fixed point](<records/lts-a251581.md>) · Under review · 2026-11-28
+- [A coefficient ratio at the binary fixed point](<records/lts-a251581.md>) · Closed without merge · 2026-11-28
 - [Stabilization of directed multigraph counts](<records/lts-a136564.md>) · Statement merged · 2026-11-28
 - [Alternating connectivity in labeled digraphs](<records/lts-a005333.md>) · Statement merged · 2026-11-28
 
 ## Proof submission
 
 - [Symmetry orders of binary Golay generators](<records/lts-mo-151567.md>) · Under review · 2026-12-04
-- [O’Bryant’s greedy Bₕ quartics](<records/lts-a369818.md>) · Under review · 2026-11-29
+- [O’Bryant’s greedy Bₕ quartics](<records/lts-a369818.md>) · Lean-checked · 2026-11-29
 - [Growing groups in systematic quasi-abelian codes](<records/crypto-0105.md>) · Under review · 2026-11-29
 - [Weak random erasure recovery for Reed–Muller codes](<records/crypto-0097.md>) · Under review · 2026-11-29
 - [Conflict-checkable codes beyond the half-Singleton bound](<records/crypto-0096.md>) · Under review · 2026-11-29
@@ -92,14 +141,35 @@
 - [Polynomial compatibility under low influence](<records/crypto-0023.md>) · Under review · 2026-11-29
 - [Mathar’s seven-row Hamiltonian path recurrence](<records/lts-a333603.md>) · Under review · 2026-11-28
 
+## Quantitative refinement
+
+- [A narrower interval for the proportion of abundant powerful numbers](<records/powerful-abundance-law.md>) · Computer-assisted proof · 2026-12-13
+
+## Record theorem
+
+- [Records of the seventh greedy term](<records/greedy-seventh-records.md>) · Lean checks the table · 2026-12-13
+
 ## Replication
 
+- [A factorial cube in the triangular-board recurrence](<records/rook-unique-weight-cube.md>) · Lean verified · 2026-12-13
+- [Checking Mathar’s recurrence for A394578](<records/mathar-interpolation-recurrence.md>) · Lean-checked · 2026-12-13
+- [The consecutive ratio for A394578 tends to four](<records/mathar-interpolation-ratio.md>) · Lean-checked · 2026-12-13
+- [The signed Catalan correction to a geometric term](<records/mathar-interpolation-catalan.md>) · Lean-checked · 2026-12-13
 - [Huber’s repeated subset-sum identity](<records/lts-a397551.md>) · Merged proof · 2026-11-29
 - [Formal replication of the 37-cell shell counterexample](<records/truncated-square-shell-replication.md>) · Separate Lean proof of the 37-cell witness and infinite-exterior connectivity. The exact minimum at 37 remains undetermined by the witness · 2026-11-28
 
 ## Research result
 
-- [Modulo-three generating series for OEIS A397244](<records/oeis-a397244-mod-three.md>) · Lean checked · 2026-12-07
+- [The exact exponential rate of witness density in a strip](<records/witness-density-strip-rate.md>) · Exact rate proved in Lean · 2026-12-13
+- [Exact deletion minima for a unique cycle on six-row grids](<records/six-row-unique-cycle.md>) · Lean-checked · 2026-12-13
+- [Periodic affine recurrences of every prescribed order from two onward](<records/oeis-a081097-recurrence.md>) · Lean-checked · 2026-12-13
+- [The golden-ratio limit for Hanna’s A251572](<records/composition-a251572.md>) · Lean-checked · 2026-12-13
+- [A finite prefix criterion for Problem 6.3](<records/uz-c63-prefix.md>) · Lean-checked · 2026-12-12
+- [The prescribed extremal steps for even three-sector diameter](<records/three-sector-even-steps.md>) · Lean-checked · 2026-12-12
+- [Maximum order at every positive three-sector diameter](<records/three-sector-all-radii.md>) · Lean-checked · 2026-12-12
+- [A finite test for arbitrary host graphs](<records/signed-patterns-finite-test.md>) · Lean-checked · 2026-12-12
+- [Eight spanning colors on ten vertices](<records/rainbow-matching-ten-eight.md>) · Lean-checked · 2026-12-12
+- [The exact supremum for centered nested cycle cutoffs](<records/cycle-cut-nested-optimum.md>) · Lean-checked family optimum · 2026-12-12
 - [Hanna’s inverse-power triangle ratio](<records/lts-a107055.md>) · Merged proof · 2026-12-01
 - [Divisor counts along nondecreasing subsequences](<records/lts-a365485.md>) · Merged proof · 2026-11-30
 - [Ulas–Żmija Conjecture 6.6](<records/ulas-zmija-6-6.md>) · Registered proof · 2026-11-29
@@ -128,3 +198,11 @@
 - [A coefficient ratio for an iterated substitution](<records/lts-a251582.md>) · Merged proof · 2026-11-28
 - [Mathar’s recurrence for noncrossing graph distances](<records/lts-a143020.md>) · Merged proof · 2026-11-28
 - [Exley’s 23-cell trihexagonal boundary](<records/a395802-trihexagonal-shell.md>) · Lean checks the size-23 witness and its infinite exterior. The radius family and the asymptotic bound have written proofs. · 2026-11-28
+
+## Written theorem
+
+- [The exact error one side before the odd-column cutoff](<records/lozenge-odd-cutoff-gap.md>) · Proof on paper · 2026-12-13
+- [An irrational density of inverted pairs](<records/greedy-seventh-inversions.md>) · Two counting checks · 2026-12-13
+- [A recurrence between consecutive strengths of binary arrays](<records/array-adjacent-strengths.md>) · Bijections checked in Lean · 2026-12-13
+- [An exponent test for termwise binomial digit descent](<records/apery-product-balance.md>) · Algebra checked in Lean · 2026-12-13
+- [Classification of maximizing three-sector step pairs](<records/three-sector-step-classification.md>) · Written proof · 2026-12-12

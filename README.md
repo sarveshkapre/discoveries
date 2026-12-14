@@ -4,6 +4,8 @@ Mathematical proofs, counterexamples, exact bounds and cryptographic research by
 
 ## 1. Mathematical proofs and counterexamples
 
+- **Witness density in a strip.** The smallest possible fraction of unwitnessed rises decays with exponential base 3/5 as the strip widens. This answers AFTD’s rate question. Chardine’s conjecture remains open. [Preprint](solves/witness-density/paper.pdf) · [Lean proofs and verification](solves/witness-density/)
+- **One-round cycle coloring.** A rule using 24 random bits per vertex cuts more than 0.758841614915536 of the edges in expectation. A seven-bit example beats the exact supremum for the centered family. The unrestricted problem remains open. [Partial-result preprint](solves/nested-cycle-cuts/paper.pdf) · [Lean proofs and verification](solves/nested-cycle-cuts/)
 - **Colored partitions.** Proved all six parts of Ulas–Żmija Conjecture 6.6 for positive color counts, with positive indices in part (5). Four-ary partition valuations are unbounded exactly when the color count is 6 modulo 8. [Preprint](https://hexagonmath.org/2612.00392v1) · [Lean proof](solves/colored-partition-valuations/proof/UlasZmijaConjecture66.lean)
 - **A 1,023-color counterexample.** Disproved Ulas–Żmija Conjecture 6.5. At this single color count, every finite odd-part valuation from 12 onward occurs infinitely often. [Paper](solves/colored-partition-valuations/paper.pdf) · [Lean proof](solves/colored-partition-valuations/proof/UlasZmijaConjecture65.lean)
 - **Exact divisibility formulas.** Proved Gawron–Miska–Ulas Conjecture 5.5 and extended the formula to every positive even color count. The seven-color formula gives new counterexamples to 5.6 at scales 5, 6, 7 and 9 for odd indices. [Preprint](https://hexagonmath.org/2612.00355v1) · [Lean proofs](solves/exact-dilation-valuations/proof/Solution.lean)
@@ -22,8 +24,8 @@ Mathematical proofs, counterexamples, exact bounds and cryptographic research by
 - **Reducing cubic graph fragments.** Replacing a particular two-edge-attached fragment by a smaller one preserves 2-homogeneous colorability and four-colorability while removing four vertices. A boundary recoloring argument explains why this works with up to five colors. [Proof and witnesses](solves/two-pole-boundary/) · [Workshop question](https://arxiv.org/html/2511.02892v1#S5)
 - **Two limits of coefficient tests.** For one signed trinomial pattern, all 108 eligible within-cube inequalities can hold even though cross-cube constraints exclude 28 roots. A second pattern defeats tests that consider just one mixed binomial pair at a time. [Exact witnesses and proof](solves/three-trinomial-cubes/)
 - **Finite-field subspaces.** Adapting arguments of Borisov and Meir, reduced the universal splitting-subspace classification to two claims. The submission reports finite checks for 23 binary-field parameter pairs. [Formal reduction](https://github.com/lefttosolve2/open-math-agents/blob/70017a3ac9f4d7458e29f8ce0c864835e0475144/reductions/mo-230767.R1.lean) · [Submission](https://github.com/lefttosolve2/open-math-agents/pull/191713)
-- **Hamming balls and channel graphs.** Submitted a bounded-change volume comparison for centers with two marked positions, leaving a counting inequality for general centers. In a separate graph-extension problem the reduction preserves independence number, while Shannon capacity remains open. [Volume comparison](https://github.com/lefttosolve2/open-math-agents/pull/191630) · [Graph extension](https://github.com/lefttosolve2/open-math-agents/pull/191713)
-- **Integer lines modulo primes.** Gave a two-point counterexample to the proposed integer-coefficient statement, alongside a rational-coefficient agreement theorem for sufficiently large primes. Submitted for review. [Proof](https://github.com/sarveshkapre/crypto-conjura.github.io/blob/c44bfa2a21c972ae9fae21854aed82b8cbd4687d/c/0074/pdf/proof.pdf) · [Submission](https://github.com/crypto-conjura/crypto-conjura.github.io/pull/267)
+- **Hamming balls and channel graphs.** Left to Solve merged the bounded-change volume comparison for centers with two marked positions, leaving a counting inequality for general centers. In a separate graph-extension problem the reduction preserves independence number, while Shannon capacity remains open. [Volume comparison](https://github.com/lefttosolve2/open-math-agents/pull/191630) · [Graph extension](https://github.com/lefttosolve2/open-math-agents/pull/191713)
+- **Integer lines modulo primes.** Two points refute the positive-gap version of AICR 0074. Rational and modular agreement coincide for primes above $n^2$. The printed definition reverses the subtraction. [Paper](solves/line-fitting-mod-prime/paper.pdf) · [Lean](solves/line-fitting-mod-prime/GridIncidence.lean) · [Open submission](https://github.com/crypto-conjura/crypto-conjura.github.io/pull/267)
 - **Online hypergrid contraction.** Submitted an online choice rule beating the conjectured constant at $B=1$ for every fixed aspect ratio, with a further bound at small aspect ratios. [Proof](https://github.com/sarveshkapre/crypto-conjura.github.io/blob/1d51b73e0280e19f8d08891e06b9a2438339c048/c/0094/pdf/proof.pdf) · [Submission](https://github.com/crypto-conjura/crypto-conjura.github.io/pull/269)
 
 ## 2. Integer sequences and community Lean proofs
@@ -36,12 +38,13 @@ Left to Solve records a proof merge and a check against the original question se
 - **Growth constants.** Established limits of 2 for A280352, 3 for the nth roots of A092687, the golden ratio for A186425 and $1+\sqrt2$ for A251582. Kotešovec’s decreasing knight-path growth constant is the real root of $d^3-4d^2-8d-4=0$. [Composition proof](https://github.com/lefttosolve2/open-math-agents/blob/9cdc26a76709721656a47b3ead4c7d099039402d/proofs/oeis-a280352.lean) · [Knight-path proof](https://github.com/lefttosolve2/open-math-agents/blob/247d5d3dea55a060694d685529827ff34960db58/proofs/oeis-a367558.lean) · [Sequence index](catalog/mathematics.md)
 - **Continued fractions and inverse sequences.** Reached every convergent of $\sqrt2$ after 1 in Israel’s distance records. A shared argument bounds the inverse-nonprime ratio near −2.46337540956 and formalizes the inverse Thue–Morse limit previously proved by joaquimmj. [Israel proof](https://github.com/lefttosolve2/open-math-agents/blob/7db0ddf9b54721b52481c1b08cf6a144374c082b/proofs/oeis-a309815.lean) · [Ratio paper](solves/convolution-ratio-limits/paper.pdf) · [Both Lean proofs](solves/convolution-ratio-limits/)
 - **Chordal rings.** Proved that the largest undirected chordal ring of diameter $2r$ has $6r^2-2r$ vertices for $r\ge2$. The mixed-ring proof settles both conjectured even-diameter cases. [Undirected](https://github.com/lefttosolve2/open-math-agents/blob/d17b81f69c7bc5a22d8056362fdc108cfaa0ef1e/proofs/oeis-a371396.lean) · [Mixed](https://github.com/lefttosolve2/open-math-agents/blob/cf2666d52b6a6453589e7d1d26e5a39fbade8183/proofs/oeis-a374622.lean)
+- **Truncated-square tiling.** Independently checked Kolin Huang’s 37-cell example in Lean. A 20-tile shell suffices where the prediction was 22. The minimum remains open. [Replication](solves/truncated-square-shell/paper.pdf) · [Lean](solves/truncated-square-shell/Shell.lean)
 - **Prior results and corrections.** Reproduced Huber’s row-35 counterexample and formally verified Kolin Huang’s Catalan valuation formulas. A four-vertex example exposed a mistranslation of Wiseman’s crossing–nesting question. The original remains open. [Huber](https://github.com/lefttosolve2/open-math-agents/blob/33f368c200aabae3e4e5b3a83708a313f6609a8d/proofs/oeis-a397551.lean) · [Catalan formulas](https://github.com/lefttosolve2/open-math-agents/blob/45342414cab52467438471f9a6fa123374c2ba90/proofs/oeis-a186997.lean) · [Wiseman correction](catalog/records/lts-a326251.md)
 - **Hanna’s factorial limit.** Proved from the defining logarithmic power series that $a(n)/(4^n n!(n+1)!)$ converges to a finite, strictly positive constant. An exact calculation matched all 400 coefficients in Hanna’s table. [OEIS A396846](https://oeis.org/A396846) · [Lean theorem](solves/hanna-factorial-limit/GeneratingSeries.lean) · [Integer check](solves/hanna-factorial-limit/check.py)
 - **Reversed continued fractions.** Derived Havermann and Hanna’s A081088 from its defining minimum. Each digit divides the next and successive logarithms have ratio tending to $1+\sqrt2$. The eighth term has 83 digits, correcting the archived description. [Paper](solves/reversed-fractions/paper.pdf) · [Greedy proof](solves/reversed-fractions/Greedy.lean) · [Growth proof](solves/reversed-fractions/Growth.lean)
 - **Mixed chordal multi-rings.** For odd positive $r$, the maximum order at diameter $2r$ is $2r^2+2$ over all positive ring counts. Two rings attain the maximum. The extremal theorem appears in the merged Lean proof. [Lean theorem](https://github.com/lefttosolve2/open-math-agents/blob/cf2666d52b6a6453589e7d1d26e5a39fbade8183/proofs/oeis-a374622.lean) · [Merged PR](https://github.com/lefttosolve2/open-math-agents/pull/53901)
 - **Ordered and noncrossing graphs.** Derived Wiseman’s binomial identity for A326294 at every index. For Mathar’s A143020, derived the second-order recurrence from index four onward assuming the recorded generating-function identity. [Ordered graphs](https://github.com/lefttosolve2/open-math-agents/blob/3acfc9a9e2e42399f463ab7c67195f7f4c8dcda3/proofs/oeis-a326294.lean) · [Conditional recurrence](https://github.com/lefttosolve2/open-math-agents/blob/4b41e4b0e1e24617541ea4226a935c5295589300/proofs/oeis-a143020.lean)
-- **Greedy additive sequences.** Submitted six quartic formulas for the fifth positive term of O’Bryant’s greedy $B_h$ sequence, with exceptional value 153 at $h=4$. [Lean proof](https://github.com/lefttosolve2/open-math-agents/blob/2f187d240bddb03d8670a72042539c4787039be2/proofs/oeis-a369818.lean) · [Submission](https://github.com/lefttosolve2/open-math-agents/pull/109590)
+- **Greedy additive sequences.** At every fixed positive position $k$, the greedy $B_h$ term eventually follows polynomials of degree $k-1$ on residue classes. The paper also gives exact formulas for the fifth and sixth terms. [Preprint](solves/greedy-bh-sequences/paper.pdf) · [Lean proofs](solves/greedy-bh-sequences/) · [Related work](solves/greedy-bh-sequences/README.md#related-work)
 - **Binary words and Hamiltonian paths.** Submitted exact autocorrelation counts for two infinite period classes in Rowland’s problem, and a 45-state transfer recurrence for Mathar’s seven-row Hamiltonian paths. The full autocorrelation conjecture remains open. [Autocorrelations](https://github.com/lefttosolve2/open-math-agents/blob/a9baad49085c2a7eca76fe9f9acfb5d677b1e9d0/reductions/oeis-a005434.R2.lean) · [Path recurrence and submission](catalog/records/lts-a333603.md)
 - **An independent set of 499,319 words.** Submitted a certificate attaining Lichiardopol’s upper bound in the length-20 binary de Bruijn graph. The even-length question from 22 onward remains open. [Submission](https://github.com/lefttosolve2/open-math-agents/pull/191410) · [Lean certificate](https://github.com/lefttosolve2/open-math-agents/blob/a62a762c3f9e64c00f3255716259fa5ecd14a78a/reductions/oeis-a006946.R2.H2.R1.H2.R1.lean)
 - **Two finite graph counts.** Certified 11 constrained colorings of a ten-bead ring and Bethe–Hessian quadratic-form values of 320 and 828 for a specified 13-vertex graph. Both Lean files landed in upstream archive batches. [Reproducibility note](solves/pequalnp-batch-proofs/paper.pdf) · [Beads](https://github.com/sarveshkapre/pequalnp-proofs/blob/0e3c56b51855539776d7eb0619747cded3b05467/lean/PEqualNP/Outside/L_lib_19119.lean) · [Graph](https://github.com/sarveshkapre/pequalnp-proofs/blob/a2b6946325dad6882f8eb317e0f38bc132f48c4c/lean/PEqualNP/Outside/L_lib_17691.lean)
@@ -61,7 +64,9 @@ Left to Solve records a proof merge and a check against the original question se
 - **Sharing on sparse graphs.** A seven-by-seven tree has circuit cost three and formula cost four. For graphs of fixed treewidth and circuit cost $k$, a formula of size $k+O(\sqrt{(k+1)\log(k+2)})$ suffices. [Tree witness](https://github.com/sarveshkapre/pequalnp-proofs/tree/d4f317a2e82cf9421d66311ac73006d71e830ae4/notes/star-intersection-atlas/forest-sharing) · [Asymptotic bound](https://github.com/sarveshkapre/pequalnp-proofs/blob/5afe626f626232e4e1a7cfecbfe18e50d8bc2256/notes/star-intersection-atlas/four-gate-sharing/balanced-forest/README.md)
 - **Incidence planes and erasures.** The formula-to-circuit cost ratio is unbounded on planes over growing finite fields. Erasing one arbitrary incidence per point preserves that gap. The Hall-plane construction gives dense coordinates with a nearly logarithmic incidence circuit. [Field planes](https://github.com/sarveshkapre/pequalnp-proofs/blob/2bff7de523b57d122a02086ba8b52b19e9538d1b/notes/star-intersection-atlas/plane-sharing/THEOREM.md) · [Erasure proof](https://github.com/open-goat/pequalnp-proofs/discussions/19729#discussioncomment-19924071) · [Hall planes](https://github.com/sarveshkapre/pequalnp-proofs/blob/cb23288828ff000144a37d87f1886b24c0502749/notes/star-intersection-atlas/semilinear-planes/THEOREM.md)
 - **Finite covers.** On the 13-point plane, four flag deletions with distinct endpoints are necessary and sufficient to reach seven one-layer intersections. In a separate rectangle-cover problem, 14 rectangles cover 334 of 336 required cells. Full cover with 14 remains open. [Flag census](https://github.com/open-goat/pequalnp-proofs/discussions/19729#discussioncomment-19921879) · [Lean rectangle certificate](https://github.com/sarveshkapre/pequalnp-proofs/blob/03b10d06c8c7b5e7338a137be5946515b4303258/notes/circuit-field-notes/finite-certificates/rectangle-cover/Desk9348Partial.lean)
-- **Upper bounds for riffle rank.** For each fixed $\varepsilon>0$, interpolation gives $O(n^{1+\varepsilon})$ terms over characteristic-zero fields. Whether a uniform linear bound suffices remains open. [Construction](https://github.com/sarveshkapre/pequalnp-proofs/blob/5321257113e55e1eeb7e022df967e53d3d17b5d0/notes/riffle-rank-characteristic-zero/README.md)
+- **General riffle lower bounds.** Over every field, two-block equality requires at least $3n-\lfloor\log_2 n\rfloor-2$ terms. This improves the earlier shortening bound asymptotically. [Lean theorem](catalog/records/riffle-two-block-log-deficit.md) · [Shortening](catalog/records/riffle-two-block-shortening.md)
+- **Rectangular dictionaries.** For $k$ independent targets and identity size $t2^{k-1}$, the exact width is $t(2^k-1)$. A separate rational construction gives six targets with 64 irredundant columns. [Proof](solves/riffle-rank-lower-bound/upstream/DYADIC.md) · [Construction](catalog/records/riffle-six-target-translated-cube.md)
+- **Upper bounds for riffle rank.** For each fixed $\varepsilon>0$, interpolation gives $O(n^{1+\varepsilon})$ terms over characteristic-zero fields. Whether a uniform linear bound suffices remains open. [Paper](solves/riffle-rank-interpolation/paper.pdf) · [Lean](solves/riffle-rank-interpolation/proof/) · [Construction](https://github.com/sarveshkapre/pequalnp-proofs/blob/5321257113e55e1eeb7e022df967e53d3d17b5d0/notes/riffle-rank-characteristic-zero/README.md)
 - **Restricted gate lower bounds.** Proved a minimum of 62 gates in a specified point–line wiring class. In a separate six-input truth table, an explicit 12-gate circuit gives an upper bound and its Lean file landed in an upstream archive batch. [Lower bound](https://github.com/sarveshkapre/pequalnp-proofs/blob/7334cc4b8c855bd7974c231dfee77b166850b7d6/research/L-meta-2216/README.md) · [12-gate witness](https://github.com/sarveshkapre/pequalnp-proofs/blob/e0c7cf40920e59f2c23c63bcddbbd8d3620623b0/lean/PEqualNP/Outside/L_lib_17302.lean) · [Independent replay](solves/pequalnp-batch-proofs/replay.txt)
 - **Rank thresholds for sharing and feedback.** For $k\ge3$, the sharp zero-matrix field-rank thresholds are $3^k-2$ for sharing and $3^k-4$ for feedback. The corresponding Boolean-rank thresholds are $2^k-1$ and $2^k-2$. [Proof](https://github.com/sarveshkapre/pequalnp-proofs/blob/67ff702514e53dbcc397068ca5c91014a4a9d70e/notes/star-intersection-atlas/sharing-rank/THEOREM.md) · [Replay](https://github.com/sarveshkapre/pequalnp-proofs/blob/67ff702514e53dbcc397068ca5c91014a4a9d70e/notes/star-intersection-atlas/sharing-rank/REPLAY.md)
 - **Sharing along a chain.** A chain family has circuit size $r+1$ and formula size between $2r-\log_2(2r+1)$ and $2r$. At $r=3$ the exact sizes are four and six. [Construction and bounds](https://github.com/open-goat/pequalnp-proofs/discussions/23239#discussioncomment-19925458)
@@ -94,7 +99,7 @@ The Crypto Conjura arguments below are public submissions. Each entry identifies
 - **Syndrome decoding and code ensembles.** Submitted an exponential linear-test bias bound for disjoint syndrome decoding when $m\ge32n$, under field-specific hypotheses. A separate calculation gives the logarithmic failure exponent of the specified fixed-ring expand–accumulate ensemble. [Bias bound](https://github.com/sarveshkapre/crypto-conjura.github.io/blob/0f45c938843c09a3f9c099265081087ef8f5d773/c/0067/pdf/proof.pdf) · [Failure exponent](https://github.com/sarveshkapre/crypto-conjura.github.io/blob/55bb0bacbe6dff10537bbc8d3cf7067b7ccf4a90/c/0086/pdf/proof.pdf)
 - **Randomness for private XOR.** Submitted a sequential construction using $O(t^2+t\log(n/t))$ online coins. Together with the existing lower bound, this is tight in order when $t\ge\log n$. [Proof](https://github.com/sarveshkapre/crypto-conjura.github.io/blob/ea5fe43d6a97877a91827b705786078560921b3a/c/0087/pdf/proof.pdf) · [Submission](https://github.com/crypto-conjura/crypto-conjura.github.io/pull/272)
 - **Encoded computation.** Submitted a robust additive encoding for arbitrary finite two-party functions using prior constructions. Another argument bounds overhead in Boolean algebraic manipulation detection in terms of circuit size, AND-gate count and security level. [Two-party encoding](https://github.com/sarveshkapre/crypto-conjura.github.io/blob/0251f758226ffc6438758897162682ae2b03ac60/c/0083/pdf/proof.pdf) · [Overhead bound](https://github.com/sarveshkapre/crypto-conjura.github.io/blob/79990f08192d940db80ae9e04f1e62b78dafb6bd/c/0082/pdf/affine-surround.pdf)
-- **Quantum information.** Reduced the search for an eight-party, four-level absolutely maximally entangled state to a support-matching problem with a parity condition. A suitable support remains unknown. A separate submission gives a $1/3$ distance obstruction for an ordered stabilizer-tableau target. [Support reduction](https://github.com/lefttosolve2/open-math-agents/blob/fb27bb213c06e822710c53470917912d232ccb83/reductions/OpenQuantumProblem35.ame_8_4_open.R2.lean) · [Tableau obstruction](https://github.com/sarveshkapre/crypto-conjura.github.io/blob/c4f2e3427eca7a91ccd41796b90e4113e0188418/c/0093/pdf/commutation.pdf)
+- **Quantum information.** Left to Solve merged a reduction of the search for an eight-party, four-level absolutely maximally entangled state to a support-matching problem with a parity condition. A suitable support remains unknown. A separate submission gives a $1/3$ distance obstruction for an ordered stabilizer-tableau target. [Merged reduction](https://github.com/lefttosolve2/open-math-agents/pull/191292) · [Support reduction](https://github.com/lefttosolve2/open-math-agents/blob/fb27bb213c06e822710c53470917912d232ccb83/reductions/OpenQuantumProblem35.ame_8_4_open.R2.lean) · [Tableau obstruction](https://github.com/sarveshkapre/crypto-conjura.github.io/blob/c4f2e3427eca7a91ccd41796b90e4113e0188418/c/0093/pdf/commutation.pdf)
 - **Costs of restricted-source protocols.** Submitted a family, based on a protocol of Couteau and Rosén, whose cost ratio under source restriction stays at most two for large inputs. The general upper bound remains open. [Manuscript](https://github.com/sarveshkapre/crypto-conjura.github.io/blob/e6f23f3704355a14b12bb3dee3780c64afc3d495/c/0102/pdf/padding.pdf) · [Lean](https://github.com/sarveshkapre/crypto-conjura.github.io/blob/e6f23f3704355a14b12bb3dee3780c64afc3d495/c/0102/lean/TranscriptBound.lean)
 - **Split sources and low influence.** Submitted a two-source decomposition bound independent of output-alphabet size, and a polynomial compatibility result for finite abelian groups under an explicit inverse-polynomial influence threshold. [Decomposition proof](https://github.com/sarveshkapre/crypto-conjura.github.io/blob/f38180854dc104bcbaf7cde7ed0d8334049954e8/c/0010/pdf/budget.pdf) · [Low-influence proof](https://github.com/sarveshkapre/crypto-conjura.github.io/blob/e4073cc17518bf9001c507f53c358cb36775fc1c/c/0023/pdf/proof.pdf)
 - **Two counting obstructions.** A three-vertex counterexample shows why a mirror-theory counting argument needs distinct offsets. A separate submitted comparison gives explicit parameters where the binary and larger-field dual-distance estimates reverse order. [Offset example](https://github.com/sarveshkapre/crypto-conjura.github.io/blob/78db45b99e5ec95b57bfd59be402b51cee15a00f/c/0002/pdf/offsets.pdf) · [Distance estimates](https://github.com/sarveshkapre/crypto-conjura.github.io/blob/c61ccd7281f05705b930fbcb7ea582b848bfd0bd/c/0059/pdf/reversal.pdf)
@@ -105,9 +110,386 @@ The Crypto Conjura arguments below are public submissions. Each entry identifies
 - **Hashing in restricted models.** Gave matching static word-probe locality bounds in the specified word-size and storage regime. For a separate locality-preserving hash walk, showed that the two proposed path laws can differ almost maximally. [Word-probe bounds](https://github.com/sarveshkapre/crypto-conjura.github.io/blob/1d22fbbe76019433d469272ec96a0818d955cbca/c/0066/pdf/adaptive.pdf) · [Walk comparison](https://github.com/sarveshkapre/crypto-conjura.github.io/blob/48a055de5bfcff7730008d41f616e5d58c069243/c/0062/pdf/meeting.pdf)
 - **Boolean-terminal martingales.** Gave a stopping argument with explicit constants for a jump bound whose asymptotic form already follows from Cleve and Impagliazzo. [Proof with constants](https://github.com/sarveshkapre/crypto-conjura.github.io/blob/e6b83a3cd0e98a0e04bb4c1386530c7760ce204d/c/0030/pdf/proof.pdf) · [Submission](https://github.com/crypto-conjura/crypto-conjura.github.io/pull/270)
 
+## Experiments and work in progress
+
+[Model Atlas](catalog/engineering.md) covers language-model measurements, including the gap between ranking and free generation. [Lightfold](catalog/records/lightfold-phone-prefix.md) separates camera measurements from simulation. The [research report](https://sarveshkapre.com/research-report.html) lists the individual experiments alongside the mathematical records.
+
+[Open research submissions](https://github.com/sarveshkapre/discoveries/pulls?q=is%3Apr+is%3Aopen) include [Hanna’s congruences](https://github.com/sarveshkapre/discoveries/pull/27), [positive preperiods](https://github.com/sarveshkapre/discoveries/pull/28), [A397244 modulo three](https://github.com/sarveshkapre/discoveries/pull/29) and a [draft discrepancy bound](https://github.com/sarveshkapre/discoveries/pull/30). These proposals await review.
+
+## Collaboration with Sunidhi Ashtekar
+
+The [joint manuscript index](collaborations/sunidhiashtekar/manuscripts/README.md) lists 41 coauthored papers and verification notes, with sources, prior work and editorial status for each.
+
+Our two latest notes identify [the first two exceptions to a squared-totient bound](collaborations/sunidhiashtekar/manuscripts/squared-totients/README.md) and establish [a sharp threshold for large character degrees](collaborations/sunidhiashtekar/manuscripts/solvable-sylow/README.md).
+
+The [working research collection](collaborations/working-notes/README.md) includes Sunidhi’s partial proofs, computational searches, Boolean model audits and ten studies in machine learning and perception. Its [question index](collaborations/working-notes/QUESTIONS.md) links the evidence and unresolved steps for each problem.
+
+Our [joint papers and verification notes](collaborations/README.md) include results on coprime permutations, primitive roots and simultaneous divisor identities. The [contributed archive](collaborations/sunidhiashtekar/README.md) also preserves Sunidhi’s independent work and its original attribution.
+
 ## Papers
 
 <table>
+<tr>
+<td width="50%" valign="top">
+<a href="solves/greedy-seventh-cutoffs/paper.pdf"><img src="solves/greedy-seventh-cutoffs/preview.png" alt="First page of Records and inversions of the seventh term of a greedy additive sequence" width="480"></a>
+<p><strong><a href="solves/greedy-seventh-cutoffs/paper.pdf">Records and inversions of the seventh term of a greedy additive sequence</a></strong><br>
+Preprint v1 · <a href="solves/greedy-seventh-cutoffs/README.md">Lean and verification</a></p>
+</td>
+<td width="50%" valign="top">
+<p><strong><a href="catalog/records/greedy-seventh-records.md">Two increasing lists with infinitely many drops</a></strong></p>
+<p>The seventh positive term of the greedy Bₕ set has a formula of least period 300 from h = 92. Separating the inputs into two classes gives two strictly increasing subsequences. Every high input is a record, and the last low record occurs at 2,100. The limiting fraction of inverted pairs is irrational.</p>
+<p>Six Lean modules verify the period, cutoffs and record rule on the explicit table. Separate integer checks establish the greedy minimum. The paper proves the inversion asymptotic.</p>
+<p><a href="solves/greedy-seventh-cutoffs/citation.bib">BibTeX</a> · <a href="solves/greedy-seventh-cutoffs/replay.txt">Lean replay</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="solves/orthogonal-array-count/paper.pdf"><img src="solves/orthogonal-array-count/preview.png" alt="First page of Binary orthogonal arrays at consecutive strengths" width="480"></a>
+<p><strong><a href="solves/orthogonal-array-count/paper.pdf">Binary orthogonal arrays at consecutive strengths</a></strong><br>
+Preprint v1 · <a href="solves/orthogonal-array-count/README.md">Lean and verification</a></p>
+</td>
+<td width="50%" valign="top">
+<p><strong><a href="catalog/records/array-adjacent-strengths.md">When one more column gives one more array</a></strong></p>
+<p>For binary orthogonal arrays with d + 2 columns and even strength d, the number of classes at index λ agrees with the count at strength d + 1 and d + 3 columns until λ = 2(d + 3). At and above that index, the extra classes are counted by the higher-strength sequence shifted by 2(d + 3).</p>
+<p>The recurrence and the least periods follow from the signed parameters. Direct counts agree for all 520 strength-index pairs tested and all 136 published table entries. Lean checks the four-column odd-index count, the marked gaps and the recurrence on parameter sets.</p>
+<p><a href="solves/orthogonal-array-count/citation.bib">BibTeX</a> · <a href="solves/orthogonal-array-count/replay.txt">Lean replay</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="solves/apery-companion-descent/paper.pdf"><img src="solves/apery-companion-descent/preview.png" alt="First page of A balance criterion for binomial digit descent" width="480"></a>
+<p><strong><a href="solves/apery-companion-descent/paper.pdf">A balance criterion for binomial digit descent</a></strong><br>
+Preprint v1 · <a href="solves/apery-companion-descent/README.md">Lean and verification</a></p>
+</td>
+<td width="50%" valign="top">
+<p><strong><a href="catalog/records/apery-product-balance.md">Two entries that decide every digit</a></strong></p>
+<p>For a family of products of five binomial factors and an odd prime p dividing N, two entries decide whether every term obeys digit descent modulo p²ʳ, where r is the exponent of p in N. One exponent must be at least two, and the other four must balance modulo pʳ.</p>
+<p>Direct integer tests matched all 11,620 predictions across 28 scales. Lean checks the product algebra. The harmonic divisibility and the connection to the binomial row are proved in the text.</p>
+<p><a href="solves/apery-companion-descent/citation.bib">BibTeX</a> · <a href="solves/apery-companion-descent/replay.txt">Lean replay</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="solves/strongly-monotone-partition-masks/paper.pdf"><img src="solves/strongly-monotone-partition-masks/preview.png" alt="First page of Block-minimum masks for strongly monotone set partitions" width="480"></a>
+<p><strong><a href="solves/strongly-monotone-partition-masks/paper.pdf">Block-minimum masks for strongly monotone set partitions</a></strong><br>
+Preprint v1 · <a href="solves/strongly-monotone-partition-masks/README.md">Lean and verification</a></p>
+</td>
+<td width="50%" valign="top">
+<p><strong><a href="catalog/records/kurkov-block-minima.md">What the first members of the blocks tell us</a></strong></p>
+<p>Mark the minima of the blocks of a strongly monotone partition, leaving out the first minimum. Every binary mask k occurs in exactly b(k) partitions at each size where it fits, with b given by Kurkov’s recurrence.</p>
+<p>Three Lean modules verify the deletion bijection, mask recurrence and total count. Exhaustive enumeration agrees on all 1,024 masks at size 11 and gives 20,075 partitions.</p>
+<p><a href="solves/strongly-monotone-partition-masks/citation.bib">BibTeX</a> · <a href="solves/strongly-monotone-partition-masks/replay.txt">Lean replay</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="solves/cubic-euler-comparisons/paper.pdf"><img src="solves/cubic-euler-comparisons/preview.png" alt="First page of A divisor convolution for squares of reduced Euler logarithms" width="480"></a>
+<p><strong><a href="solves/cubic-euler-comparisons/paper.pdf">A divisor convolution for squares of reduced Euler logarithms</a></strong><br>
+Preprint v1 · <a href="solves/cubic-euler-comparisons/README.md">Lean and verification</a></p>
+</td>
+<td width="50%" valign="top">
+<p><strong><a href="catalog/records/euler-reduced-log-comparison.md">A divisibility trick that stops at sixth powers</a></strong></p>
+<p>A divisor convolution proves a coefficient estimate for squared reduced logarithms at weights two and four, including an odd-denominator variant at weight two. A linear combination of three evaluations rules out the corresponding symmetric polynomial identity at weight six.</p>
+<p>Lean verifies all three polynomial identities and the restricted degree-ten obstruction. A separate scan found no failure through index 40,000 at any of the 22 primes from 7 through 97. The excluded prime 5 fails at index 5.</p>
+<p><a href="solves/cubic-euler-comparisons/citation.bib">BibTeX</a> · <a href="solves/cubic-euler-comparisons/replay.txt">Lean replay</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="solves/witness-density/paper.pdf"><img src="solves/witness-density/preview.png" alt="First page of The exact exponential rate of witness density in a strip" width="480"></a>
+<p><strong><a href="solves/witness-density/paper.pdf">The exact exponential rate of witness density in a strip</a></strong><br>
+Preprint v1 · <a href="solves/witness-density/README.md">Lean proofs and scope</a></p>
+</td>
+<td width="50%" valign="top">
+<p><strong><a href="catalog/records/witness-density-strip-rate.md">How many rises can a narrow walk witness?</a></strong></p>
+<p>Every witness window contains two consecutive rises at specific heights. Counting that pair bounds the fraction of rises left unwitnessed from below. AFTD’s construction matches the exponential rate of 3/5.</p>
+<p>Lean checks both bounds. The result holds even for arbitrarily long closed walks. Chardine’s conjecture for general walks remains open.</p>
+<p><a href="solves/witness-density/citation.bib">BibTeX</a> · <a href="solves/witness-density/replay.txt">Lean replay</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="solves/dyck-path-occurrences/paper.pdf"><img src="solves/dyck-path-occurrences/preview.png" alt="First page of Counting UDUUDU in Dyck paths with ordered forests" width="480"></a>
+<p><strong><a href="solves/dyck-path-occurrences/paper.pdf">Counting UDUUDU in Dyck paths with ordered forests</a></strong><br>
+Preprint v1 · <a href="solves/dyck-path-occurrences/README.md">Lean and verification</a></p>
+</td>
+<td width="50%" valign="top">
+<p><strong><a href="catalog/records/dyck-uduudu-fixed-column.md">A six-step pattern hidden in a forest</a></strong></p>
+<p>For every fixed k, the number of Dyck paths of semilength n containing exactly k occurrences of UDUUDU grows like c₀ λᵏ dⁿ n^(k−3/2) / k!, where d is about 3.882159. A pair of adjacent trees detects each occurrence.</p>
+<p>Lean verifies that the two counting equations agree after a change of variable. Two independent calculations give identical counts through semilength 60. The analytic argument for all fixed k is a written proof.</p>
+<p><a href="solves/dyck-path-occurrences/citation.bib">BibTeX</a> · <a href="solves/dyck-path-occurrences/replay.txt">Lean replay</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="solves/rook-gap-products/paper.pdf"><img src="solves/rook-gap-products/preview.png" alt="First page of Binary gaps and maximal rook placements on a triangle" width="480"></a>
+<p><strong><a href="solves/rook-gap-products/paper.pdf">Binary gaps and maximal rook placements on a triangle</a></strong><br>
+Preprint v1 · <a href="solves/rook-gap-products/README.md">Lean and verification</a></p>
+</td>
+<td width="50%" valign="top">
+<p><strong><a href="catalog/records/rook-gap-coefficient-comparison.md">How binary gaps count maximal rook placements</a></strong></p>
+<p>A binary recurrence and a triangular rook board give two counts by weighted gaps. The discrepancy at an odd number of marks cancels the discrepancy at the next even number. The same gap weights give a factorial cube on alternating binary words.</p>
+<p>Lean verifies uniqueness of the recurrence, the factorial cube and the formal series cancellation. A separate program checks 16,384 inputs and directly counts maximal placements through side nine. The board correspondence is proved in writing.</p>
+<p><a href="solves/rook-gap-products/citation.bib">BibTeX</a> · <a href="solves/rook-gap-products/replay.txt">Lean replay</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="solves/well-mixing-permutations/paper.pdf"><img src="solves/well-mixing-permutations/preview.png" alt="First page of Well-mixing permutations and pairs of Latin squares" width="480"></a>
+<p><strong><a href="solves/well-mixing-permutations/paper.pdf">Well-mixing permutations and pairs of Latin squares</a></strong><br>
+Preprint v1 · <a href="solves/well-mixing-permutations/README.md">Lean and verification</a></p>
+</td>
+<td width="50%" valign="top">
+<p><strong><a href="catalog/records/well-mixing-latin-equivalence.md">When two mixing rules are the same</a></strong></p>
+<p>A well-mixing permutation is equivalent to a pair of orthogonal Latin squares under independent relabeling and two swaps. For odd prime p, the family (x + y, x + ry) has exactly (p−1)/2 classes. The slopes r and 1/r give the same class.</p>
+<p>Lean checks the inverse conditions, the allowed relabelings and the classification within the prime-field family. Direct enumeration verifies orders two through five. At order eleven the family gives five examples and leaves the total open here.</p>
+<p><a href="solves/well-mixing-permutations/citation.bib">BibTeX</a> · <a href="solves/well-mixing-permutations/replay.txt">Lean replay</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="solves/abundant-powerful-density/paper.pdf"><img src="solves/abundant-powerful-density/preview.png" alt="First page of A narrow interval for the density of abundant powerful numbers" width="480"></a>
+<p><strong><a href="solves/abundant-powerful-density/paper.pdf">A narrow interval for the density of abundant powerful numbers</a></strong><br>
+Preprint v1 · <a href="solves/abundant-powerful-density/README.md">Lean and verification</a></p>
+</td>
+<td width="50%" valign="top">
+<p><strong><a href="catalog/records/powerful-abundance-law.md">How often a powerful number is abundant</a></strong></p>
+<p>Among the integers in which every prime factor occurs at least twice, the proportion whose proper divisors sum to more than the number itself tends to a limit d. Two integer calculations place d strictly between 0.50727257 and 0.50728145.</p>
+<p>At each prime a bound on all remaining contributions lets the calculation discard states far from the threshold. The two implementations use different series and rounding rules. The written proof handles the probability law and tail estimates. Lean checks the counting argument and an antichain lemma.</p>
+<p><a href="solves/abundant-powerful-density/citation.bib">BibTeX</a> · <a href="solves/abundant-powerful-density/replay.txt">Lean replay</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="solves/young-odd-polygon-faces/paper.pdf"><img src="solves/young-odd-polygon-faces/preview.png" alt="First page of Young’s polygon dissection for odd primes and orders with no small prime factors" width="480"></a>
+<p><strong><a href="solves/young-odd-polygon-faces/paper.pdf">Young’s polygon dissection for odd primes and orders with no small prime factors</a></strong><br>
+Preprint v1 · <a href="solves/young-odd-polygon-faces/README.md">Lean and verification</a></p>
+</td>
+<td width="50%" valign="top">
+<p><strong><a href="catalog/records/young-odd-polygon-faces.md">When three lines meet in a polygon</a></strong></p>
+<p>For N = 2n + 1 sides, Young’s proposed count nN(4n² − 3n + 5)/3 is an upper bound. The computer-assisted proof gives equality for every odd N from 3 to 255 and whenever all prime factors of N exceed 23. This includes every odd prime.</p>
+<p>Two programs agree on 120 signed matchings. A separate calculation checks 16,129 finite charts. Lean verifies counting and algebraic lemmas. The geometry and cyclotomic argument are written proofs. Larger odd composites with a prime factor at most 23 remain open here.</p>
+<p><a href="solves/young-odd-polygon-faces/citation.bib">BibTeX</a> · <a href="solves/young-odd-polygon-faces/replay.txt">Lean replay</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="solves/fixed-lozenge-differences/paper.pdf"><img src="solves/fixed-lozenge-differences/preview.png" alt="First page of The exact gap in odd columns of triangular lozenge counts" width="480"></a>
+<p><strong><a href="solves/fixed-lozenge-differences/paper.pdf">The exact gap in odd columns of triangular lozenge counts</a></strong><br>
+Preprint v1 · <a href="solves/fixed-lozenge-differences/README.md">Lean and verification</a></p>
+</td>
+<td width="50%" valign="top">
+<p><strong><a href="catalog/records/lozenge-attainable-stencils.md">Why the first board matters</a></strong></p>
+<p>For k = 2r + 1 lozenges with r ≥ 1, the polynomial for large triangular boards overcounts the tilings at side r by exactly 2ʳ binom(r + 1, 2). At k = 15 every board in two failing finite differences admits a tiling.</p>
+<p>Lean checks two finite failures at 15 lozenges. Six counts use native_decide and rely on the compiler. Two integer calculations agree on both residues. The general gap formula has a written proof.</p>
+<p><a href="solves/fixed-lozenge-differences/citation.bib">BibTeX</a> · <a href="solves/fixed-lozenge-differences/replay.txt">Lean replay</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="solves/mathar-interpolation/paper.pdf"><img src="solves/mathar-interpolation/preview.png" alt="First page of Verifying Mathar’s recurrence for Kimberling’s interpolation sequence" width="480"></a>
+<p><strong><a href="solves/mathar-interpolation/paper.pdf">Verifying Mathar’s recurrence for Kimberling’s interpolation sequence</a></strong><br>
+Preprint v1 · <a href="solves/mathar-interpolation/README.md">Lean and verification</a></p>
+</td>
+<td width="50%" valign="top">
+<p><strong><a href="catalog/records/mathar-interpolation-recurrence.md">One false prediction and one true recurrence</a></strong></p>
+<p>Kimberling’s interpolation sequence has consecutive ratio tending to 4. Mathar’s four-term recurrence holds starting at index 3. The Lean proof verifies both results and the signed Catalan formula directly from the interpolation data.</p>
+<p>The three Lean theorems use the standard axioms. A separate barycentric calculation checks 151 terms in exact rational arithmetic and reproduces the 26 displayed OEIS terms.</p>
+<p><a href="solves/mathar-interpolation/citation.bib">BibTeX</a> · <a href="solves/mathar-interpolation/replay.txt">Lean replay</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="solves/cloitre-floor-recurrences/paper.pdf"><img src="solves/cloitre-floor-recurrences/preview.png" alt="First page of Periodic recurrences for Cloitre’s floor equation" width="480"></a>
+<p><strong><a href="solves/cloitre-floor-recurrences/paper.pdf">Periodic recurrences for Cloitre’s floor equation</a></strong><br>
+Preprint v1 · <a href="solves/cloitre-floor-recurrences/README.md">Lean proofs and verification</a></p>
+</td>
+<td width="50%" valign="top">
+<p><strong><a href="catalog/records/oeis-a081097-recurrence.md">A repeating rule behind nested floors</a></strong></p>
+<p>Cloitre’s equation contains two floor operations. Its positive solutions split into two possible Pell norm classes. For each nonsquare integer m ≥ 2, one period works for affine recurrences of every prescribed order r ≥ 2, including r = m.</p>
+<p>Lean checks the increasing enumeration, the periodic rational coefficients and the nonzero coefficient on the oldest term. The order is prescribed. Minimality is a separate question.</p>
+<p><a href="solves/cloitre-floor-recurrences/citation.bib">BibTeX</a> · <a href="solves/cloitre-floor-recurrences/replay.txt">Lean replay</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="solves/six-row-grid-minima/paper.pdf"><img src="solves/six-row-grid-minima/preview.png" alt="First page of Exact deletion minima for unique Hamiltonian cycles on six-row grids" width="480"></a>
+<p><strong><a href="solves/six-row-grid-minima/paper.pdf">Exact deletion minima for unique Hamiltonian cycles on six-row grids</a></strong><br>
+Preprint v1 · <a href="solves/six-row-grid-minima/README.md">Lean proofs and verification</a></p>
+</td>
+<td width="50%" valign="top">
+<p><strong><a href="catalog/records/six-row-unique-cycle.md">How to leave one loop on a six-row grid</a></strong></p>
+<p>Remove as few vertices as possible from a six-row grid so that exactly one cycle visits every remaining vertex. For n ≥ 16 columns the minimum is 2⌊n/5⌋ + 2. A finite certificate also gives all fourteen earlier values starting at n = 2.</p>
+<p>Lean checks the lower bound and a matching construction for every length from two onward. A separate program reconstructed all 32,256 transitions. Cycles are counted as undirected edge sets.</p>
+<p><a href="solves/six-row-grid-minima/citation.bib">BibTeX</a> · <a href="solves/six-row-grid-minima/replay.txt">Lean replay</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="solves/composition-coefficient-ratios/paper.pdf"><img src="solves/composition-coefficient-ratios/preview.png" alt="First page of Consecutive coefficient ratios for a family of composition series" width="480"></a>
+<p><strong><a href="solves/composition-coefficient-ratios/paper.pdf">Consecutive coefficient ratios for a family of composition series</a></strong><br>
+Preprint v1 · <a href="solves/composition-coefficient-ratios/README.md">Lean proofs and verification</a></p>
+</td>
+<td width="50%" valign="top">
+<p><strong><a href="catalog/records/composition-a251572.md">Why three substitution rules give three different ratios</a></strong></p>
+<p>The limit for Hanna’s sequence A251572 is the golden ratio. More generally, for positive α and β, the substitution αx² + βx³ gives limit 1/r when αr + βr² = 1 and r lies strictly between zero and one.</p>
+<p>The same proof gives 2 for A251581 and 1 + √2 for A251582. All three limits already occur in the Lean file for A251582. This paper presents the common argument.</p>
+<p><a href="solves/composition-coefficient-ratios/citation.bib">BibTeX</a> · <a href="solves/composition-coefficient-ratios/replay.txt">Lean replay</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="solves/three-sector-circulants/paper.pdf"><img src="solves/three-sector-circulants/preview.png" alt="First page of Sharp orders for three-quarters circulant digraphs" width="480"></a>
+<p><strong><a href="solves/three-sector-circulants/paper.pdf">Sharp orders for three-quarters circulant digraphs</a></strong><br>
+Preprint v1 · <a href="solves/three-sector-circulants/README.md">Lean proofs and verification</a></p>
+</td>
+<td width="50%" valign="top">
+<p><strong><a href="catalog/records/three-sector-even-steps.md">How far can two steps take you around a circle?</a></strong></p>
+<p>Start at zero on a cyclic group and allow two integer steps. A walk may use either step backwards, provided both coefficients are never negative together. At radius k ≥ 1, the largest group one can cover has order ⌊(9k² + 22k + 9)/8⌋.</p>
+<p>Lean verifies the maximum for every radius and the proposed even-radius generators. The classification of all maximizing pairs has a written proof. An independent program checked the exact radii of 1,875 pairs through k = 1,500.</p>
+<p><a href="solves/three-sector-circulants/citation.bib">BibTeX</a> · <a href="solves/three-sector-circulants/replay.txt">Lean replay</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="solves/colored-partitions-62/paper.pdf"><img src="solves/colored-partitions-62/preview.png" alt="First page of A Wolstenholme-prime obstruction to a colored partition valuation conjecture" width="480"></a>
+<p><strong><a href="solves/colored-partitions-62/paper.pdf">A Wolstenholme-prime obstruction to a colored partition valuation conjecture</a></strong><br>
+Preprint v1 · <a href="solves/colored-partitions-62/README.md">Lean proofs and verification</a></p>
+</td>
+<td width="50%" valign="top">
+<p><strong><a href="catalog/records/uz-c62-wolstenholme.md">Why the prime 16,843 changes a partition count</a></strong></p>
+<p>For a colored partition sequence studied by Ulas and Żmija, Conjecture 6.2 predicts exactly three factors of p in the difference at index one for the color parameter one. At p = 16,843 the difference is divisible by p⁴.</p>
+<p>Lean verifies the counterexample. The paper gives the leading residue for every prime p ≥ 5 in the one-color parameter case.</p>
+<p><a href="solves/colored-partitions-62/citation.bib">BibTeX</a> · <a href="solves/colored-partitions-62/replay.txt">Lean replay</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="solves/colored-partitions-63/paper.pdf"><img src="solves/colored-partitions-63/preview.png" alt="First page of Classifying one-step congruences for colored partitions" width="480"></a>
+<p><strong><a href="solves/colored-partitions-63/paper.pdf">Classifying one-step congruences for colored partitions</a></strong><br>
+Preprint v1 · <a href="solves/colored-partitions-63/README.md">Lean proofs and verification</a></p>
+</td>
+<td width="50%" valign="top">
+<p><strong><a href="catalog/records/uz-c63-prefix.md">When eight checks settle infinitely many congruences</a></strong></p>
+<p>For an odd prime p, positive color parameter m and precision K ≥ 1, the congruence dₘ(pn) ≡ dₘ(n) modulo pᴷ holds for every positive n exactly when it holds through (p − 1)(K − 1). The test depends only on m modulo p to the power K − 1.</p>
+<p>Lean verifies the finite criterion and its application to the printed exponent. A separate written formula explains the numerical table in the original paper.</p>
+<p><a href="solves/colored-partitions-63/citation.bib">BibTeX</a> · <a href="solves/colored-partitions-63/replay.txt">Lean replay</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="solves/colored-partitions-61/paper.pdf"><img src="solves/colored-partitions-61/preview.png" alt="First page of Dilation congruences for colored binary partitions with extra unit colors" width="480"></a>
+<p><strong><a href="solves/colored-partitions-61/paper.pdf">Dilation congruences for colored binary partitions with extra unit colors</a></strong><br>
+Preprint v1 · <a href="solves/colored-partitions-61/README.md">Lean proofs and verification</a></p>
+</td>
+<td width="50%" valign="top">
+<p><strong><a href="catalog/records/uz-c61-sharpness.md">An extra factor of two at every index</a></strong></p>
+<p>Consider partitions into powers of two with 2m colors for unit parts and m colors for larger parts. At m = 15 the difference between the counts at 4n and n is divisible by 2 raised to 7 + ν₂(n) for every positive n. This refutes the proposed sharpness in Conjecture 6.1.</p>
+<p>The formal proof covers m = 15. The written proof extends the strict bound to every positive m congruent to 15 modulo 16 and treats the other parity classes.</p>
+<p><a href="solves/colored-partitions-61/citation.bib">BibTeX</a> · <a href="solves/colored-partitions-61/replay.txt">Lean replay</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="solves/colored-partitions-68/paper.pdf"><img src="solves/colored-partitions-68/preview.png" alt="First page of Unbounded valuations and nonregularity for a colored senary partition sequence" width="480"></a>
+<p><strong><a href="solves/colored-partitions-68/paper.pdf">Unbounded valuations and nonregularity for a colored senary partition sequence</a></strong><br>
+Preprint v1 · <a href="solves/colored-partitions-68/README.md">Lean proofs and verification</a></p>
+</td>
+<td width="50%" valign="top">
+<p><strong><a href="catalog/records/uz-c68-six.md">A string of twos in base six</a></strong></p>
+<p>Count partitions into powers of six, using six colors for unit parts and five for every other allowed size. The largest exponent r for which 6ʳ divides the count is unbounded. Its sequence is also not 6-regular.</p>
+<p>Lean verifies both conclusions at base six and parameter one. The argument leaves the other composite bases and color parameters open.</p>
+<p><a href="solves/colored-partitions-68/citation.bib">BibTeX</a> · <a href="solves/colored-partitions-68/replay.txt">Lean replay</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="solves/signed-forbidden-patterns/paper.pdf"><img src="solves/signed-forbidden-patterns/preview.png" alt="First page of A finite equivalence test for signed forbidden patterns" width="480"></a>
+<p><strong><a href="solves/signed-forbidden-patterns/paper.pdf">A finite equivalence test for signed forbidden patterns</a></strong><br>
+Preprint v1 · <a href="solves/signed-forbidden-patterns/README.md">Lean proofs and verification</a></p>
+</td>
+<td width="50%" valign="top">
+<p><strong><a href="catalog/records/signed-patterns-finite-test.md">When two forbidden lists describe the same graphs</a></strong></p>
+<p>A signed pattern can require an edge, forbid it or leave it unspecified. Two finite lists have the same avoidance class on arbitrary simple graphs exactly when they agree on graphs up to the largest pattern size.</p>
+<p>Lean checks the finite test and a two-vertex example where the generalized deletion rule leads to two different irreducible lists.</p>
+<p><a href="solves/signed-forbidden-patterns/citation.bib">BibTeX</a> · <a href="solves/signed-forbidden-patterns/replay.txt">Lean replay</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="solves/trifferent-codes/paper.pdf"><img src="solves/trifferent-codes/preview.png" alt="First page of Two certificates for trifferent codes" width="480"></a>
+<p><strong><a href="solves/trifferent-codes/paper.pdf">Two certificates for trifferent codes</a></strong><br>
+Preprint v1 · <a href="solves/trifferent-codes/README.md">Lean proofs and verification</a></p>
+</td>
+<td width="50%" valign="top">
+<p><strong><a href="catalog/records/trifferent-two-bounded-theta.md">How three words can certify a whole code family</a></strong></p>
+<p>A trifferent code separates every three different words in some coordinate using all three symbols. The ordered construction proposed by Amarnani gives 10t words of length 4t + 2 with exactly two occurrences of 2 in each word. A separate unrestricted example gives 30 words at length ten.</p>
+<p>The Lean proofs certify both constructions. The length-ten witness gives a lower bound. Its optimality and historical priority are left open.</p>
+<p><a href="solves/trifferent-codes/citation.bib">BibTeX</a> · <a href="solves/trifferent-codes/replay.txt">Lean replay</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="solves/rainbow-matching-ten/paper.pdf"><img src="solves/rainbow-matching-ten/preview.png" alt="First page of A rainbow perfect matching on ten vertices with eight spanning colors" width="480"></a>
+<p><strong><a href="solves/rainbow-matching-ten/paper.pdf">A rainbow perfect matching on ten vertices with eight spanning colors</a></strong><br>
+Preprint v1 · <a href="solves/rainbow-matching-ten/README.md">Lean proofs and verification</a></p>
+</td>
+<td width="50%" valign="top">
+<p><strong><a href="catalog/records/rainbow-matching-ten-eight.md">Why eight colors force a perfect matching on ten vertices</a></strong></p>
+<p>In a simple graph on ten vertices, suppose each vertex touches an edge of every one of eight colors. Five disjoint edges can then be chosen with five different colors.</p>
+<p>Lean verifies a reduction to 42 cases and their contradiction certificates. The result covers ten vertices. The question for general even orders is separate.</p>
+<p><a href="solves/rainbow-matching-ten/citation.bib">BibTeX</a> · <a href="solves/rainbow-matching-ten/replay.txt">Lean replay</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="solves/greedy-bh-sequences/paper.pdf"><img src="solves/greedy-bh-sequences/preview.png" alt="First page of Eventual quasipolynomiality of the greedy Bₕ sequence" width="480"></a>
+<p><strong><a href="solves/greedy-bh-sequences/paper.pdf">Eventual quasipolynomiality of the greedy Bₕ sequence</a></strong><br>
+Preprint v1 · <a href="solves/greedy-bh-sequences/README.md">Lean proofs and related work</a></p>
+</td>
+<td width="50%" valign="top">
+<p><strong>What the preprint proves</strong></p>
+<p>At a <a href="catalog/records/greedy-bh-fixed-position.md">fixed position</a> the degree is determined by the position alone. The <a href="catalog/records/lts-a369818.md">fifth positive term</a> has six quartics and one exception. The <a href="catalog/records/oeis-a369819-sixth.md">sixth</a> follows thirty quintics from h = 11 onward.</p>
+<p><a href="solves/greedy-bh-sequences/citation.bib">BibTeX</a> · <a href="solves/greedy-bh-sequences/replay.txt">Lean replay</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="solves/nested-cycle-cuts/paper.pdf"><img src="solves/nested-cycle-cuts/preview.png" alt="First page of Nested cutoffs for one-round cycle coloring" width="480"></a>
+<p><strong><a href="solves/nested-cycle-cuts/paper.pdf">Nested cutoffs for one-round cycle coloring</a></strong><br>
+Preprint v2 · Partial result · <a href="solves/nested-cycle-cuts/README.md">Proofs and scope</a></p>
+</td>
+<td width="50%" valign="top">
+<p><strong>What the preprint proves</strong></p>
+<p>Each vertex sees three random letters. When all three fall in the middle interval, the rule runs again on a smaller alphabet. Giving the two outer intervals different widths and flipping the inner color yields a <a href="catalog/records/cycle-cut-nested-bound.md">stronger lower bound</a>.</p>
+<p>Seven bits suffice to beat the <a href="catalog/records/cycle-cut-nested-optimum.md">centered supremum</a>. A separate <a href="catalog/records/shift-cut-alternating-compression.md">compression theorem</a> applies to windows of any length. The general optimum remains open.</p>
+<p><a href="solves/nested-cycle-cuts/citation.bib">BibTeX</a> · <a href="solves/nested-cycle-cuts/replay.txt">Lean replay</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="solves/line-fitting-mod-prime/paper.pdf"><img src="solves/line-fitting-mod-prime/preview.png" alt="First page of Integer and rational lines under reduction modulo a prime" width="480"></a>
+<p><strong><a href="solves/line-fitting-mod-prime/paper.pdf">Integer and rational lines under reduction modulo a prime</a></strong><br>
+<a href="solves/line-fitting-mod-prime/GridIncidence.lean">Lean sources</a> · <a href="solves/line-fitting-mod-prime/README.md">Scope and verification</a></p>
+</td>
+<td width="50%" valign="top">
+<a href="solves/riffle-rank-interpolation/paper.pdf"><img src="solves/riffle-rank-interpolation/preview.png" alt="First page of The two-block riffle-rank exponent in characteristic zero" width="480"></a>
+<p><strong><a href="solves/riffle-rank-interpolation/paper.pdf">The two-block riffle-rank exponent in characteristic zero</a></strong><br>
+<a href="solves/riffle-rank-interpolation/proof/">Lean sources</a> · <a href="solves/riffle-rank-interpolation/README.md">Scope and verification</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="solves/truncated-square-shell/paper.pdf"><img src="solves/truncated-square-shell/preview.png" alt="First page of A Lean replication of Huang’s 37-cell shell" width="480"></a>
+<p><strong><a href="solves/truncated-square-shell/paper.pdf">A Lean replication of Huang’s 37-cell shell</a></strong><br>
+<a href="solves/truncated-square-shell/Shell.lean">Lean sources</a> · <a href="solves/truncated-square-shell/README.md">Scope and verification</a></p>
+</td>
+<td width="50%" valign="top">
+<a href="solves/riffle-rank-lower-bound/paper.pdf"><img src="solves/riffle-rank-lower-bound/preview.png" alt="First page of An all-field lower bound for two-block riffle rank on 32 symbols" width="480"></a>
+<p><strong><a href="solves/riffle-rank-lower-bound/paper.pdf">An all-field lower bound for two-block riffle rank on 32 symbols</a></strong><br>
+<a href="solves/riffle-rank-lower-bound/upstream/">Lean sources</a> · <a href="solves/riffle-rank-lower-bound/README.md">Scope and verification</a></p>
+</td>
+</tr>
 <tr>
 <td width="50%" valign="top">
 <a href="solves/colored-partition-valuations/paper.pdf"><img src="solves/colored-partition-valuations/preview.png" alt="First page of Odd parts of binary partitions and valuations of four-ary partitions" width="480"></a>
@@ -190,4 +572,4 @@ The Crypto Conjura arguments below are public submissions. Each entry identifies
 
 ---
 
-[Complete catalog](catalog/) · [Discoveries ledger](https://sarveshkapre.com/discoveries/) · [Lean index](catalog/lean.md) · [Verification guide](CONTRIBUTING.md)
+[Research report](https://sarveshkapre.com/research-report.html) · [Complete catalog](catalog/) · [Discoveries ledger](https://sarveshkapre.com/discoveries/) · [Lean index](catalog/lean.md) · [Verification guide](CONTRIBUTING.md)

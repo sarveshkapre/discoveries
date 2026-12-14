@@ -2,9 +2,78 @@
 
 Dates follow the public contribution records. Pull-request opening and merge dates are available in the [submission index](submissions.md).
 
+## 2026-12-13
+
+- [Records of the seventh greedy term](<records/greedy-seventh-records.md>) · Lean checks the table
+- [Sharp cutoffs for the seventh greedy term](<records/greedy-bh-seventh-period.md>) · Exact arithmetic and Lean
+- [An irrational density of inverted pairs](<records/greedy-seventh-inversions.md>) · Two counting checks
+- [A recurrence between consecutive strengths of binary arrays](<records/array-adjacent-strengths.md>) · Bijections checked in Lean
+- [Four-column arrays via colored partitions](<records/arrays-a130145-alternate.md>) · Lean checked
+- [An exponent test for termwise binomial digit descent](<records/apery-product-balance.md>) · Algebra checked in Lean
+- [Combining products for the ordinary Apéry companion](<records/apery-companion-digit-products.md>) · Lean and finite checks
+- [Counting partitions with a specified set of block minima](<records/kurkov-block-minima.md>) · Lean checked
+- [A six-term divisor calculation for squared reduced logarithms](<records/euler-reduced-log-comparison.md>) · Identities checked in Lean
+- [A three-point obstruction to the degree-ten polynomial method](<records/euler-degree-ten-obstruction.md>) · Lean checked over integers
+- [The exact exponential rate of witness density in a strip](<records/witness-density-strip-rate.md>) · Exact rate proved in Lean
+- [A forest derivation of the fixed-column asymptotic](<records/dyck-uduudu-fixed-column.md>) · Algebra checked in Lean
+- [A cubic from adjacent trees in an ordered forest](<records/dyck-uduudu-cubic.md>) · Lean and finite checks
+- [Comparing two ways to count maximal rook placements](<records/rook-gap-coefficient-comparison.md>) · Series identity in Lean
+- [A factorial cube in the triangular-board recurrence](<records/rook-unique-weight-cube.md>) · Lean verified
+- [The inverse conditions for well-mixing permutations](<records/well-mixing-latin-equivalence.md>) · Lean and finite checks
+- [Prime slopes up to arbitrary symbol permutations](<records/well-mixing-prime-slopes.md>) · Lean verified
+- [A narrower interval for the proportion of abundant powerful numbers](<records/powerful-abundance-law.md>) · Computer-assisted proof
+- [Young’s polygon formula for odd primes and orders without small prime factors](<records/young-odd-polygon-faces.md>) · Computer-assisted proof
+- [Two failures with a placement on every board](<records/lozenge-attainable-stencils.md>) · Lean with 6 native checks
+- [The exact error one side before the odd-column cutoff](<records/lozenge-odd-cutoff-gap.md>) · Proof on paper
+- [Checking Mathar’s recurrence for A394578](<records/mathar-interpolation-recurrence.md>) · Lean-checked
+- [The signed Catalan correction to a geometric term](<records/mathar-interpolation-catalan.md>) · Lean-checked
+- [The consecutive ratio for A394578 tends to four](<records/mathar-interpolation-ratio.md>) · Lean-checked
+- [Periodic affine recurrences of every prescribed order from two onward](<records/oeis-a081097-recurrence.md>) · Lean-checked
+- [Exact deletion minima for a unique cycle on six-row grids](<records/six-row-unique-cycle.md>) · Lean-checked
+- [The golden-ratio limit for Hanna’s A251572](<records/composition-a251572.md>) · Lean-checked
+- [Three-way collisions without repeated queries](<records/crypto-0007.md>) · Public fork · restricted Lean proof
+- [Noisy points and quadratic images](<records/crypto-0044.md>) · Public fork · finite checks only
+- [From a two-key cycle to one encrypted key](<records/crypto-0054.md>) · Public fork · conditional argument
+- [Non-adaptive DDH with preprocessing](<records/crypto-0061.md>) · Public fork · finite checks only
+- [A sound challenge can still be recognizable](<records/crypto-0092.md>) · Public fork · review pending
+- [Integer recovery from mixed quadratic measurements](<records/crypto-0045.md>) · Under review
+- [Independent-key XOR at low noise](<records/crypto-0106.md>) · Under review
+- [A high-success parity reduction](<records/crypto-0034.md>) · Under review
+- [Entropy and error in multi-instance extraction](<records/crypto-0103.md>) · Under review
+
+## 2026-12-12
+
+- [The prescribed extremal steps for even three-sector diameter](<records/three-sector-even-steps.md>) · Lean-checked
+- [Maximum order at every positive three-sector diameter](<records/three-sector-all-radii.md>) · Lean-checked
+- [Classification of maximizing three-sector step pairs](<records/three-sector-step-classification.md>) · Written proof
+- [A Wolstenholme-prime obstruction to Conjecture 6.2](<records/uz-c62-wolstenholme.md>) · Lean-checked
+- [A finite prefix criterion for Problem 6.3](<records/uz-c63-prefix.md>) · Lean-checked
+- [Sharpness in the colored binary partition dilation conjecture](<records/uz-c61-sharpness.md>) · Lean-checked
+- [A composite-base case of Conjecture 6.8](<records/uz-c68-six.md>) · Lean-checked
+- [A finite test for arbitrary host graphs](<records/signed-patterns-finite-test.md>) · Lean-checked
+- [Nonconfluence of forbidden-pattern deletion](<records/signed-patterns-noncanonical.md>) · Lean-checked
+- [An infinite family of two-bounded trifferent codes](<records/trifferent-two-bounded-theta.md>) · Lean-checked
+- [Thirty trifferent words of length ten](<records/trifferent-thirty-length-ten.md>) · Lean-checked
+- [Eight spanning colors on ten vertices](<records/rainbow-matching-ten-eight.md>) · Lean-checked
+- [Every fixed term of the greedy Bₕ sequence](<records/greedy-bh-fixed-position.md>) · Lean-checked
+- [Thirty quintics for the sixth positive greedy Bₕ term](<records/oeis-a369819-sixth.md>) · Lean-checked
+- [A stronger lower bound for one-round cycle coloring](<records/cycle-cut-nested-bound.md>) · Lean-checked lower bound
+- [The exact supremum for centered nested cycle cutoffs](<records/cycle-cut-nested-optimum.md>) · Lean-checked family optimum
+- [Alternating compression for overlapping windows](<records/shift-cut-alternating-compression.md>) · Lean-checked finite theorem
+- [Sharp imbalance in ternary blocks](<records/oeis-a397244-aligned-block-discrepancy.md>) · Draft PR #30 depends on #29. Lean CI passed for the aligned-block bound and attainment. The arbitrary-interval asymptotics remain a written deduction only
+
+## 2026-12-11
+
+- [Hanna’s generating series modulo three](<records/oeis-a397244-mod-three.md>) · Lean proof from the defining integer diagonal. The separate parity conjecture remains outside this claim. PR #29 is open
+
 ## 2026-12-07
 
-- [Modulo-three generating series for OEIS A397244](<records/oeis-a397244-mod-three.md>) · Lean checked
+- [The opening block in self-banning rows](<records/oeis-a398589-preperiod.md>) · Direct Lean proof and bridge to the catalog definition. The preperiod conclusion follows from prior work by Tyler B. Hughes. The eventual-periodicity proof is separate. PR #28 is open
+
+## 2026-12-06
+
+- [Powers of three in A396846](<records/oeis-a396846-mod-three.md>) · Lean and kernel checks reported for all indices. Separate recurrence check through 4,096. PR #27 is open
+- [The residue two in A397245](<records/oeis-a397245-mod-three.md>) · Lean-checked criterion for residue two. The full classification of all residues has a separate written argument and a finite check through 4,096. PR #27 is open
 
 ## 2026-12-05
 
@@ -19,10 +88,14 @@ Dates follow the public contribution records. Pull-request opening and merge dat
 - [Asymptotic cost under degree and rank restrictions](<records/circle-polynomial-encoders.md>) · Public argument under review
 - [Three exponent orderings with at most 27 positive roots](<records/three-trinomial-cubes-three-strict-orders.md>) · Public argument and exact arithmetic replay
 - [A counterexample to Mirzavaziri and Yaqubi’s Conjecture 8](<records/factorization-poset-sign.md>) · Checked with Lean and an independent integer calculation
+- [Complete common information between two recovery shares](<records/circle-recovery-common-information.md>) · Public argument under review
+- [A joint recovery view gives a 162/103 bound](<records/circle-joint-view-common-information.md>) · Public argument under review
+- [Residual dependence and a 20/13 circle bound](<records/circle-residual-dependence.md>) · Public argument under review
+- [Secret leakage required near the 50/33 endpoint](<records/circle-redealing-leakage.md>) · Public argument under review
 
 ## 2026-12-04
 
-- [Hamming-ball volumes with bounded changes](<records/lts-mo-491521.md>) · Under review
+- [Hamming-ball volumes with bounded changes](<records/lts-mo-491521.md>) · Merged reduction
 - [Universally splitting finite-field subspaces](<records/lts-mo-230767.md>) · Under review
 - [Symmetry orders of binary Golay generators](<records/lts-mo-151567.md>) · Under review
 - [Well-covered extensions of channel graphs](<records/lts-mo-109489.md>) · Under review
@@ -35,7 +108,7 @@ Dates follow the public contribution records. Pull-request opening and merge dat
 
 ## 2026-12-03
 
-- [Eight-party absolutely maximally entangled states](<records/lts-ame-8-4.md>) · Under review
+- [Eight-party absolutely maximally entangled states](<records/lts-ame-8-4.md>) · Merged reduction
 - [Affine-span reductions for ternary covering codes](<records/lts-a004044.md>) · Closed without merge
 - [Exact worst-case repetition thresholds for any finite number of rounds](<records/crypto-0077-general-threshold.md>) · Public working draft with a written proof
 
@@ -64,7 +137,7 @@ Dates follow the public contribution records. Pull-request opening and merge dat
 - [Root obstructions for separated trinomial supports](<records/three-trinomial-cubes-separated.md>) · Documented
 - [Six to 26 roots for one fixed trinomial pattern](<records/three-trinomial-cubes-fixed-support.md>) · Documented
 - [Two phase limits of the trampled carousel](<records/lts-a398367.md>) · Under review
-- [O’Bryant’s greedy Bₕ quartics](<records/lts-a369818.md>) · Under review
+- [O’Bryant’s greedy Bₕ quartics](<records/lts-a369818.md>) · Lean-checked
 - [Growth of Manhattan-decreasing knight paths](<records/lts-a367558.md>) · Merged proof
 - [Continued fractions at distance records](<records/lts-a309815.md>) · Merged proof
 - [Compositions with a triangular number of parts](<records/lts-a280352.md>) · Merged proof
@@ -141,20 +214,20 @@ Dates follow the public contribution records. Pull-request opening and merge dat
 - [Maximum orders of mixed chordal rings](<records/lts-a374622.md>) · Merged proof
 - [Sharp order bounds for even-diameter chordal rings](<records/lts-a371396.md>) · Merged proof
 - [The cubic supercongruence tower for A365029](<records/lts-a365029.md>) · Merged proof
-- [Kotešovec’s marked-cycle asymptotic](<records/lts-a364281.md>) · Under review
+- [Kotešovec’s marked-cycle asymptotic](<records/lts-a364281.md>) · Closed without merge
 - [The iterated Apéry congruence for A362733](<records/lts-a362733.md>) · Merged proof
 - [Bala’s cubic supercongruence for A362732](<records/lts-a362732.md>) · Merged proof
 - [Bala’s Apéry diagonal supercongruences](<records/lts-a362723.md>) · Merged proof
 - [Odd coefficients of an Apéry exponential transform](<records/lts-a362722.md>) · Merged proof
 - [Circles determined by a two-row grid](<records/lts-a359859.md>) · Statement merged
-- [Luschny’s signed even-graph identity](<records/lts-a341941.md>) · Under review
+- [Luschny’s signed even-graph identity](<records/lts-a341941.md>) · Closed without merge
 - [Mathar’s seven-row Hamiltonian path recurrence](<records/lts-a333603.md>) · Under review
 - [Hurt’s ladder-path and partition comparison](<records/lts-a333574.md>) · Statement merged
 - [Wiseman’s ordered graph identity](<records/lts-a326294.md>) · Merged proof
 - [The crossing–nesting statement for ordered digraphs](<records/lts-a326251.md>) · Merged proof
 - [The domination number of a Sierpiński carpet graph](<records/lts-a291775.md>) · Statement merged
 - [A coefficient ratio for an iterated substitution](<records/lts-a251582.md>) · Merged proof
-- [A coefficient ratio at the binary fixed point](<records/lts-a251581.md>) · Under review
+- [A coefficient ratio at the binary fixed point](<records/lts-a251581.md>) · Closed without merge
 - [Kimberling’s inverse Thue–Morse ratio](<records/lts-a225132.md>) · Merged proof
 - [Bala’s two Catalan valuation formulas](<records/lts-a186997.md>) · Merged proof
 - [Mathar’s recurrence for noncrossing graph distances](<records/lts-a143020.md>) · Merged proof
@@ -252,7 +325,7 @@ Dates follow the public contribution records. Pull-request opening and merge dat
 - [Dense coordinates for Hall planes](<records/pnp-guide-hall-plane.md>) · Documented
 - [Fourteen rectangles cover 334 of 336 nonincidences](<records/pnp-guide-fourteen-rectangles.md>) · Documented
 - [Four-symbol riffle rank over two fields](<records/pnp-guide-riffle-four.md>) · Documented
-- [A 90-term rational riffle-rank lower bound](<records/pnp-guide-riffle-32.md>) · Documented
+- [Rational riffle rank on 32 symbols and the later all-field bound](<records/pnp-guide-riffle-32.md>) · Documented
 - [An interpolation upper bound for rational riffle rank](<records/pnp-guide-riffle-interpolation.md>) · Lean-verified upper bound
 - [Recoloring the leaves of a cubic fragment](<records/cubic-boundary-leaf-recoloring.md>) · Written proof and exhaustive local checks
 - [A six-color obstruction to fixed-neighborhood recoloring](<records/cubic-boundary-six-color-local.md>) · Explicit local configuration and exact replay

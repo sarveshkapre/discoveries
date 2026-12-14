@@ -1,0 +1,158 @@
+\documentclass[11pt]{article}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[letterpaper,hmargin=0.81in,vmargin=0.72in]{geometry}
+\usepackage[hidelinks]{hyperref}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}{Lemma}
+\title{Periodic recurrences for Cloitre's floor equation}
+\author{Sarvesh Kapre}
+\date{}
+\hypersetup{pdftitle={Periodic recurrences for Cloitre's floor equation},pdfauthor={Sarvesh Kapre}}
+\setlength{\emergencystretch}{1em}
+\makeatletter
+\renewcommand{\@maketitle}{\begin{center}
+  {\LARGE \@title\par}\vspace{.55em}
+  {\large \@author\quad December 13, 2026\par}
+\end{center}}
+\makeatother
+\AtBeginDocument{\setlength{\abovedisplayskip}{7pt}\setlength{\belowdisplayskip}{7pt}}
+\linespread{0.95}\begin{document}
+\maketitle
+\begin{abstract}
+For every positive nonsquare integer $m$, we classify the positive
+integer solutions of Cloitre's nested floor equation by two generalized
+Pell equations. A common cutoff in the real quadratic embedding gives
+an increasing enumeration in finite blocks from the first solution.
+The enumeration satisfies an affine recurrence of any prescribed order
+at least two, with periodic rational coefficients and a nonzero
+coefficient at the oldest lag. It also satisfies a constant-coefficient
+affine recurrence with integral coefficients on each Pell orbit. The
+classification, enumeration, and recurrences have been formalized in Lean.
+\end{abstract}
+
+For $m\ge2$ nonsquare, consider the set of positive integers $n$ such that
+\begin{equation}\label{eq:floor}
+ n^2=\frac{1}{m}\left(n+\left\lfloor n\sqrt m\left\lfloor n\sqrt m
+ \right\rfloor\right\rfloor\right).
+\end{equation}
+Benoit Cloitre conjectured in OEIS A081097~\cite{oeis} that for each
+such $m$ the increasing sequence of solutions satisfies a recurrence
+of order $m$. The question leaves the coefficient class unspecified. His example for $m=6$ uses an affine recurrence on an
+index residue class. The case $m=5$ has a separate Lean
+proof of its explicit row formulas~\cite{fixed}.
+
+\begin{theorem}\label{thm:main}
+For every nonsquare integer $m\ge2$, the positive solutions of
+\eqref{eq:floor} form an infinite increasing sequence $(a_k)_{k\ge0}$.
+There is an integer $L\ge1$ such that for every prescribed integer
+$r\ge2$ there exist $L$-periodic functions $B,C,D\colon\mathbb N\to\mathbb Q$
+with $C(k)\ne0$ for every $k$ and
+\begin{equation}\label{eq:recurrence}
+ a_{k+r}=B(k)a_{k+r-1}+C(k)a_k+D(k)\qquad(k\ge0).
+\end{equation}
+In particular, taking $r=m$ gives a periodic affine recurrence of
+order $m$. Taking $r=2$ uses the two immediately preceding terms.
+\end{theorem}
+
+\section{Two possible norms}
+Let $x=mn-1$ and $y=\lfloor n\sqrt m\rfloor$. Equation~\eqref{eq:floor}
+is equivalent to $0\le y\sqrt m-x<1/n$. Set $\delta=y\sqrt m-x$ and
+$K=my^2-x^2$. Since $K=\delta(2x+\delta)$, we have
+$0\le K<2m$, and $K\equiv-1\pmod m$. Thus
+\begin{equation}\label{eq:norm}
+ my^2-(mn-1)^2\in\{m-1,2m-1\}.
+\end{equation}
+
+Conversely, suppose $n,y\ge1$ satisfy \eqref{eq:norm}. Then
+$\delta=K/(y\sqrt m+x)>0$. If $K=m-1$, the inequality
+$2x\ge n(m-1)$ gives $\delta<1/n$. If $K=2m-1$, then $n\ne1$, since
+$n=1$ would give $y^2=m$. For $n>1$ the identity
+\[
+ x^2+2m-1-((m-1)n+1)^2=(2m-1)(n-1)^2>0
+\]
+implies $y\sqrt m+x>(2m-1)n$ and again $\delta<1/n$. In either case,
+$0<n\sqrt m-y=(1-\delta)/\sqrt m<1$, so
+$y=\lfloor n\sqrt m\rfloor$ and \eqref{eq:floor} follows.
+
+\section{Exact ordered blocks}
+Call $z=x+y\sqrt m$ admissible if $x,y\in\mathbb Z$,
+$x\equiv-1\pmod m$, and its norm is $-K$ for
+$K\in\{m-1,2m-1\}$. For an admissible $z>0$, its conjugate is $-K/z$,
+so $y>0$ and $z=2x+K/z$. If $x\ge m-1$, then $z>2m-2\ge m$.
+If $x\le-1$ and $z\ge m$, then $K=z(z-2x)\ge m(m+2)>2m-1$,
+a contradiction. The congruence on $x$ exhausts the possibilities.
+Thus the positive solutions of \eqref{eq:floor} correspond exactly
+to the admissible values $z\ge m$ under $n=(x+1)/m$.
+
+By the Pell existence theorem, there is a unit of norm one with both coordinates positive.
+Square such a unit to obtain $U=u+v\sqrt m>1$ with $u\equiv1\pmod m$.
+Multiplication by $U^{\pm1}$ preserves admissibility. Every admissible
+$z\ge m$ lies in a unique band $[mU^j,mU^{j+1})$, $j\ge0$, and its
+normalized value $zU^{-j}$ lies in the first band $[m,mU)$.
+This band has finitely many admissible points because both integer
+coordinates are positive and bounded there. It has at least one,
+since $-1+\sqrt m>0$ is admissible and a power of $U$ brings it above
+the common cutoff.
+
+Let $L$ be the number of points in the first band. Order them by their
+real values and list their $U^j$ multiples in the same order in band $j$.
+On the positive solution set, real-value order agrees with $n$ order
+because $x=mn-1$ strictly increases and $y=\lfloor n\sqrt m\rfloor$
+is nondecreasing. Thus this procedure enumerates every term in order
+from the start. If $P_k=(x_k,y_k)$ is the $k$th point, then
+\begin{equation}\label{eq:shift}
+ (x_{k+L}+y_{k+L}\sqrt m)=U(x_k+y_k\sqrt m).
+\end{equation}
+
+\section{The recurrence}
+Two distinct points of the enumeration are linearly independent over $\mathbb Q$.
+Indeed, if $P,Q$ are proportional, the ratio between their norms is
+a square in $\mathbb Q$. With equal norms this forces equality, by
+positivity. With different norms, orient the pair so that the ratio is
+$(2m-1)/(m-1)$. Its numerator and denominator are coprime, so both
+must be squares, say $b^2=2m-1$ and $a^2=m-1$ with $0<a<b<m$.
+Proportionality now gives $aQ=bP$. Taking the first coordinates modulo
+$m$ yields $a\equiv b\pmod m$, a contradiction.
+
+Fix $r\ge2$ and set $P=P_k$, $Q=P_{k+r-1}$, and $R=P_{k+r}$.
+Writing $\det$ for the coordinate determinant in $\mathbb Z^2$, the
+identity $R=B(k)Q+C(k)P$ holds with
+\[
+ B(k)=\frac{\det(P,R)}{\det(P,Q)},\qquad
+ C(k)=\frac{\det(R,Q)}{\det(P,Q)}.
+\]
+The determinants in both denominators and in the numerator of $C(k)$
+are nonzero by independence. The coordinate map for multiplication by
+$U$ has determinant $u^2-mv^2=1$. By \eqref{eq:shift}, it follows
+that $B$ and $C$ are $L$-periodic. Taking the first coordinate and
+using $x_k=ma_k-1$ gives \eqref{eq:recurrence} with
+$D(k)=(1-B(k)-C(k))/m$, also $L$-periodic. This proves
+Theorem~\ref{thm:main}.
+
+The unit relation $U^2-2uU+1=0$ gives a second recurrence, with
+constant coefficients and step $L$:
+\[
+ a_{k+2L}=2u a_{k+L}-a_k+\frac{2(1-u)}m\qquad(k\ge0).
+\]
+Its constant term is integral. Subtracting the shifted relation
+eliminates that constant and gives a homogeneous recurrence, so the
+ordinary generating function is rational.
+
+\section*{Verification}
+Lean checks the equivalence with the literal floor equation, the
+increasing enumeration, the determinant argument, and both recurrence
+types. The final proof declarations use only the standard axioms of
+Lean's Mathlib. Independent integer arithmetic checked 690{,}000
+floor classifications and 5{,}099 initial recurrence steps across
+66 nonsquare parameters for the order-two and order-$m$ formulas.
+\href{https://github.com/sarveshkapre/discoveries/tree/8fb09769e0636fbd29f3ee8e7234a760657f164a/solves/cloitre-floor-recurrences}{Lean sources and arithmetic checks} accompany this paper.
+Sarvesh Kapre directed the study. OpenAI Codex assisted with the mathematics, wrote the formal proofs and drafted the paper. \href{https://creativecommons.org/licenses/by/4.0/}{CC BY 4.0}.
+
+\begin{thebibliography}{9}
+\bibitem{oeis} B. Cloitre, OEIS A081097, 2003.
+\url{https://oeis.org/A081097}.
+\bibitem{fixed} caa1982, formal proof for the
+$m=5$ row of A081097.
+\url{https://github.com/lefttosolve2/open-math-agents/pull/76426}.
+\end{thebibliography}
+\end{document}

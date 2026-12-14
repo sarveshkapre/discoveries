@@ -1,0 +1,174 @@
+{
+  "slug": "fixed-lozenge-differences",
+  "title": "The exact gap in odd columns of triangular lozenge counts",
+  "records": [
+    "lozenge-attainable-stencils",
+    "lozenge-odd-cutoff-gap"
+  ],
+  "author": "Sarvesh Kapre",
+  "source": "https://github.com/sarveshkapre/discoveries/tree/f005afd84eb8b4e39447fd577030202c03e744bb/solves/fixed-lozenge-differences",
+  "source_date": "2026-12-13",
+  "category": "Written theorem and finite counterexamples",
+  "verification": "Lean checks two finite failures at 15 lozenges. Six counts use native_decide and rely on the compiler. Two integer calculations agree on both residues. The general gap formula has a written proof.",
+  "lean": "4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "targets": [
+    "AttainableArithmetic",
+    "AttainableCounting",
+    "AttainableSide10",
+    "AttainableSide7",
+    "BothStencils",
+    "Counting",
+    "EvenArithmetic",
+    "FastCount",
+    "Fixed11",
+    "Fixed34",
+    "Fixed35",
+    "Fixed37",
+    "Fixed38",
+    "Fixed8",
+    "Geometry",
+    "NativeStencils",
+    "Orbits",
+    "PackedCertificate",
+    "PackedCount",
+    "TwoCounts"
+  ],
+  "public_files": {
+    "AttainableArithmetic.lean": {
+      "path": "solves/fixed-lozenge-differences/AttainableArithmetic.lean",
+      "git_blob": "d71be334be9a4a7f8351da5b08f35b25d145280e"
+    },
+    "AttainableCounting.lean": {
+      "path": "solves/fixed-lozenge-differences/AttainableCounting.lean",
+      "git_blob": "61b6e6e0235b9fb0bb164b457a13b86d3e927662"
+    },
+    "AttainableSide10.lean": {
+      "path": "solves/fixed-lozenge-differences/AttainableSide10.lean",
+      "git_blob": "2fc11f60c3c1948d5173b18336a403f4c5887cb5"
+    },
+    "AttainableSide7.lean": {
+      "path": "solves/fixed-lozenge-differences/AttainableSide7.lean",
+      "git_blob": "53b8af11a83c20328a2cb4daa7ae31bdbac2345c"
+    },
+    "BothStencils.lean": {
+      "path": "solves/fixed-lozenge-differences/BothStencils.lean",
+      "git_blob": "136b16e41663e6a9d4e3d509ee9f1329812eb5c2"
+    },
+    "Counting.lean": {
+      "path": "solves/fixed-lozenge-differences/Counting.lean",
+      "git_blob": "7264f6774afdd2c5e73a2359959f087bff3c5461"
+    },
+    "EvenArithmetic.lean": {
+      "path": "solves/fixed-lozenge-differences/EvenArithmetic.lean",
+      "git_blob": "684ea40fb0dd6c381f2a058f218a4bbd4a9ceb07"
+    },
+    "FastCount.lean": {
+      "path": "solves/fixed-lozenge-differences/FastCount.lean",
+      "git_blob": "243fc2cfc73df0965ca029464d20a999015c34cd"
+    },
+    "Fixed11.lean": {
+      "path": "solves/fixed-lozenge-differences/Fixed11.lean",
+      "git_blob": "bd7fa4916f462b072c652ee9a4d5ad2bbb01fad7"
+    },
+    "Fixed34.lean": {
+      "path": "solves/fixed-lozenge-differences/Fixed34.lean",
+      "git_blob": "581dc21a1af28badb7c92b1b57d18405c5dfd8c4"
+    },
+    "Fixed35.lean": {
+      "path": "solves/fixed-lozenge-differences/Fixed35.lean",
+      "git_blob": "65190540a06eda6764a4cf999b5ba67b2659c482"
+    },
+    "Fixed37.lean": {
+      "path": "solves/fixed-lozenge-differences/Fixed37.lean",
+      "git_blob": "6b1c72b2391fb6591de1bc8fe1d89edbf3f6f195"
+    },
+    "Fixed38.lean": {
+      "path": "solves/fixed-lozenge-differences/Fixed38.lean",
+      "git_blob": "6a4c9a1b9bf85a2116a21f0629cf90476e1e6fdc"
+    },
+    "Fixed8.lean": {
+      "path": "solves/fixed-lozenge-differences/Fixed8.lean",
+      "git_blob": "dd152ec96aab323df752f17bae4ced9d7b079425"
+    },
+    "Geometry.lean": {
+      "path": "solves/fixed-lozenge-differences/Geometry.lean",
+      "git_blob": "41b040b51c84d06ee1bbec0ef593af963edf0e78"
+    },
+    "LICENSE": {
+      "path": "solves/fixed-lozenge-differences/LICENSE",
+      "git_blob": "1cadab39e352e2ba42c5a550b2bcab6011e88e72"
+    },
+    "NativeStencils.lean": {
+      "path": "solves/fixed-lozenge-differences/NativeStencils.lean",
+      "git_blob": "9a5009bded25c57fd0f508663bf2af662a4ddf3d"
+    },
+    "Orbits.lean": {
+      "path": "solves/fixed-lozenge-differences/Orbits.lean",
+      "git_blob": "8c850a98ee04ccb835d56a5008541bac361374f8"
+    },
+    "PackedCertificate.lean": {
+      "path": "solves/fixed-lozenge-differences/PackedCertificate.lean",
+      "git_blob": "bf06bed4392eff7d36649a348a87041e45659068"
+    },
+    "PackedCount.lean": {
+      "path": "solves/fixed-lozenge-differences/PackedCount.lean",
+      "git_blob": "bd3867de965a024284fd4db1a4e598d9dca271ae"
+    },
+    "TwoCounts.lean": {
+      "path": "solves/fixed-lozenge-differences/TwoCounts.lean",
+      "git_blob": "5e3ec825afec2d0c9f6172a3ba804f7b6ce7de19"
+    },
+    "attainable_rotation.py": {
+      "path": "solves/fixed-lozenge-differences/attainable_rotation.py",
+      "git_blob": "4c2ac1821087738e9bbf8c662be28f33614f4570"
+    },
+    "gap_check.py": {
+      "path": "solves/fixed-lozenge-differences/gap_check.py",
+      "git_blob": "0fe62ae157bc02ea3c2aae8bbd0f6bd5276a5186"
+    },
+    "lake-manifest.json": {
+      "path": "solves/fixed-lozenge-differences/lake-manifest.json",
+      "git_blob": "87a6435d8f1dd2bc4d97299bcbad598e6b853c33"
+    },
+    "lakefile.toml": {
+      "path": "solves/fixed-lozenge-differences/lakefile.toml",
+      "git_blob": "b85a7b629b679f4796a75886c00763a778f1ab1f"
+    },
+    "lean-toolchain": {
+      "path": "solves/fixed-lozenge-differences/lean-toolchain",
+      "git_blob": "a8afa7d1b02d96f0671eba854a8dc4b416beb473"
+    },
+    "paper.pdf": {
+      "path": "solves/fixed-lozenge-differences/paper.pdf",
+      "git_blob": "7f34a27b859720f77cb90fdeabac9b5c532d973f"
+    },
+    "paper.tex": {
+      "path": "solves/fixed-lozenge-differences/paper.tex",
+      "git_blob": "ab8804c934345581a641e3da0ec86f8a6f39fffc"
+    },
+    "preview.png": {
+      "path": "solves/fixed-lozenge-differences/preview.png",
+      "git_blob": "478e1bd93e10e3b51fe94c3fc2c6f4a9e3303698"
+    },
+    "replay.txt": {
+      "path": "solves/fixed-lozenge-differences/replay.txt",
+      "git_blob": "0003da9153268a97d3b9da5d47ee837c5fd94140"
+    },
+    "rotation.py": {
+      "path": "solves/fixed-lozenge-differences/rotation.py",
+      "git_blob": "879f59dc73c56fb8ae8a189255971f6cd74fe762"
+    },
+    "verify.py": {
+      "path": "solves/fixed-lozenge-differences/verify.py",
+      "git_blob": "3563874bc828eb3ad8ca4daf82275d8afbe11245"
+    }
+  },
+  "paper": {
+    "version": "v1",
+    "edition": "Author preprint, December 13, 2026",
+    "sha256": "f7c2f55ad5b186af641c04954de6f22506ebafb81ce90a18bc75036611353877",
+    "url": "https://github.com/sarveshkapre/discoveries/blob/eb83e46b4e1d7c0435f4c13a8acae8a8b6c26230/solves/fixed-lozenge-differences/paper.pdf"
+  },
+  "revision": "eb83e46b4e1d7c0435f4c13a8acae8a8b6c26230"
+}

@@ -1,0 +1,845 @@
+{
+  "slug": "greedy-bh-sequences",
+  "title": "Eventual quasipolynomiality of the greedy Bₕ sequence",
+  "records": [
+    "greedy-bh-fixed-position",
+    "lts-a369818",
+    "oeis-a369819-sixth"
+  ],
+  "author": "Sarvesh Kapre",
+  "source": "https://github.com/sarveshkapre/discoveries/tree/abbcc4f5bbc01a97c7b97530077a55d9104d07b6/solves/greedy-bh-sequences",
+  "source_date": "2026-12-12",
+  "category": "Formal proof",
+  "verification": "All 195 modules rebuilt from source. Three theorem audits found only propext, Classical.choice and Quot.sound. The sixth-term table matched 144 saved computations. The release does not establish historical priority.",
+  "lean": "4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "targets": [
+    "Degree",
+    "Quartic",
+    "AllIndices"
+  ],
+  "public_files": {
+    "LICENSE": {
+      "path": "solves/greedy-bh-sequences/LICENSE",
+      "git_blob": "1cadab39e352e2ba42c5a550b2bcab6011e88e72"
+    },
+    "Proof/A369819Formula.lean": {
+      "path": "solves/greedy-bh-sequences/Proof/A369819Formula.lean",
+      "git_blob": "9fdab5d20c89bc5625d5f76598108e278d821955"
+    },
+    "Proof/AffineData.lean": {
+      "path": "solves/greedy-bh-sequences/Proof/AffineData.lean",
+      "git_blob": "59e22f5d4cc242cb00e2facff1fa5d257ebc5c30"
+    },
+    "Proof/AllIndices.lean": {
+      "path": "solves/greedy-bh-sequences/Proof/AllIndices.lean",
+      "git_blob": "2e67489aaa1906f7e633ac8bb6d6e44bec568d4d"
+    },
+    "Proof/ApplyCarry.lean": {
+      "path": "solves/greedy-bh-sequences/Proof/ApplyCarry.lean",
+      "git_blob": "5e4b06a4a81e437e2ba008f26e948ad85b3468ec"
+    },
+    "Proof/BoundedCarries.lean": {
+      "path": "solves/greedy-bh-sequences/Proof/BoundedCarries.lean",
+      "git_blob": "6cb0a4c562812462fc7def9cdf5df4d6cde7ce71"
+    },
+    "Proof/BoundedPresburger.lean": {
+      "path": "solves/greedy-bh-sequences/Proof/BoundedPresburger.lean",
+      "git_blob": "13926a7cc03f6419527cf97826a0c8ffd1c4f685"
+    },
+    "Proof/CanonicalBlock.lean": {
+      "path": "solves/greedy-bh-sequences/Proof/CanonicalBlock.lean",
+      "git_blob": "ac0be9cc9e5762fb48452e23ee444155c5442c92"
+    },
+    "Proof/CanonicalDigits.lean": {
+      "path": "solves/greedy-bh-sequences/Proof/CanonicalDigits.lean",
+      "git_blob": "09479bc9c0f8c2b51bd17b9b9b36e5cfc3e55f4b"
+    },
+    "Proof/CanonicalFive.lean": {
+      "path": "solves/greedy-bh-sequences/Proof/CanonicalFive.lean",
+      "git_blob": "104f6d4eabdf97dc7192c95b2379d0729ff61278"
+    },
+    "Proof/CombinedFastR00.lean": {
+      "path": "solves/greedy-bh-sequences/Proof/CombinedFastR00.lean",
+      "git_blob": "b330edfffc701bce1f6f1bc20ed71e5d20ba8c5f"
+    },
+    "Proof/CombinedFastR01.lean": {
+      "path": "solves/greedy-bh-sequences/Proof/CombinedFastR01.lean",
+      "git_blob": "147527f760d35c4ce15e6ab86ed14c022b4cdcaf"
+    },
+    "Proof/CombinedFastR02.lean": {
+      "path": "solves/greedy-bh-sequences/Proof/CombinedFastR02.lean",
+      "git_blob": "eb48f2049d45beffe0b520852f2bcf775e079fd4"
+    },
+    "Proof/CombinedFastR03.lean": {
+      "path": "solves/greedy-bh-sequences/Proof/CombinedFastR03.lean",
+      "git_blob": "ba83c171550c94d6953aac3effe949e0dd9bdd58"
+    },
+    "Proof/CombinedFastR04.lean": {
+      "path": "solves/greedy-bh-sequences/Proof/CombinedFastR04.lean",
+      "git_blob": "3412e0bfa6fe7ff709599426ac9341215d032e01"
+    },
+    "Proof/CombinedFastR05.lean": {
+      "path": "solves/greedy-bh-sequences/Proof/CombinedFastR05.lean",
+      "git_blob": "ca7e86eccd8295516b8bd80b908338759302d4da"
+    },
+    "Proof/CombinedFastR06.lean": {
+      "path": "solves/greedy-bh-sequences/Proof/CombinedFastR06.lean",
+      "git_blob": "b2654ef03b308ea885f091fc0a9ea39db9ff684b"
+    },
+    "Proof/CombinedFastR07.lean": {
+      "path": "solves/greedy-bh-sequences/Proof/CombinedFastR07.lean",
+      "git_blob": "0e12f77e23a6a385d54b50e44e9acc33869a055b"
+    },
+    "Proof/CombinedFastR08.lean": {
+      "path": "solves/greedy-bh-sequences/Proof/CombinedFastR08.lean",
+      "git_blob": "22d7ea203713e9f15f37a7d5a9c50112ceb19a93"
+    },
+    "Proof/CombinedFastR09.lean": {
+      "path": "solves/greedy-bh-sequences/Proof/CombinedFastR09.lean",
+      "git_blob": "47d0f99a37ea93b75e240bb9c0e38a5ca805fd16"
+    },
+    "Proof/CombinedFastR10.lean": {
+      "path": "solves/greedy-bh-sequences/Proof/CombinedFastR10.lean",
+      "git_blob": "93f4e206cec6d9714cb08abb3cd607abdb6b4985"
+    },
+    "Proof/CombinedFastR11.lean": {
+      "path": "solves/greedy-bh-sequences/Proof/CombinedFastR11.lean",
+      "git_blob": "d3366c84ac95b7e31dc9af9213517ba298361142"
+    },
+    "Proof/CombinedFastR12.lean": {
+      "path": "solves/greedy-bh-sequences/Proof/CombinedFastR12.lean",
+      "git_blob": "c02712dae0c5ceb14f66d2fe3eab7e9089161e90"
+    },
+    "Proof/CombinedFastR13.lean": {
+      "path": "solves/greedy-bh-sequences/Proof/CombinedFastR13.lean",
+      "git_blob": "1a5ea9440d51e2f342d397fdaf103a2df8bfac2f"
+    },
+    "Proof/CombinedFastR14.lean": {
+      "path": "solves/greedy-bh-sequences/Proof/CombinedFastR14.lean",
+      "git_blob": "48a406a3fe6f0897400bb3a67255d56fbf6a3188"
+    },
+    "Proof/CombinedFastR15.lean": {
+      "path": "solves/greedy-bh-sequences/Proof/CombinedFastR15.lean",
+      "git_blob": "c42acb047f91715e0e2a865ff3e7e77b071a7c4f"
+    },
+    "Proof/CombinedFastR16.lean": {
+      "path": "solves/greedy-bh-sequences/Proof/CombinedFastR16.lean",
+      "git_blob": "2dc9eda8d64dfb4036f3247d16f454447acfa18c"
+    },
+    "Proof/CombinedFastR17.lean": {
+      "path": "solves/greedy-bh-sequences/Proof/CombinedFastR17.lean",
+      "git_blob": "406d715aa86de55144758813a33b845ff38aba4f"
+    },
+    "Proof/CombinedFastR18.lean": {
+      "path": "solves/greedy-bh-sequences/Proof/CombinedFastR18.lean",
+      "git_blob": "71a469b174548dd394783ce7aabf36b1295a64df"
+    },
+    "Proof/CombinedFastR19.lean": {
+      "path": "solves/greedy-bh-sequences/Proof/CombinedFastR19.lean",
+      "git_blob": "aa097d409de1e8c49d7a524f4180a7b6e9a6b3f1"
+    },
+    "Proof/CombinedFastR20.lean": {
+      "path": "solves/greedy-bh-sequences/Proof/CombinedFastR20.lean",
+      "git_blob": "9c0cfdda9da7ddf98e8a6a6f317777d034305e66"
+    },
+    "Proof/CombinedFastR21.lean": {
+      "path": "solves/greedy-bh-sequences/Proof/CombinedFastR21.lean",
+      "git_blob": "c9b67972414d0b23441c777260add74b5319dfc3"
+    },
+    "Proof/CombinedFastR22.lean": {
+      "path": "solves/greedy-bh-sequences/Proof/CombinedFastR22.lean",
+      "git_blob": "8d2ae9a2a440518e1b8cab2e60735bb42b8659e5"
+    },
+    "Proof/CombinedFastR23.lean": {
+      "path": "solves/greedy-bh-sequences/Proof/CombinedFastR23.lean",
+      "git_blob": "a1b2a2dfebcb3ab5fb79ac44765966515d237913"
+    },
+    "Proof/CombinedFastR24.lean": {
+      "path": "solves/greedy-bh-sequences/Proof/CombinedFastR24.lean",
+      "git_blob": "cc9c1954d43e281d6646acaab0ff7d8ef0d8508c"
+    },
+    "Proof/CombinedFastR25.lean": {
+      "path": "solves/greedy-bh-sequences/Proof/CombinedFastR25.lean",
+      "git_blob": "86bf3bcf668f31a5f148b0246e55e8e7c5146d33"
+    },
+    "Proof/CombinedFastR26.lean": {
+      "path": "solves/greedy-bh-sequences/Proof/CombinedFastR26.lean",
+      "git_blob": "f48d9b59a027547ae31b2666386487f87c3effd9"
+    },
+    "Proof/CombinedFastR27.lean": {
+      "path": "solves/greedy-bh-sequences/Proof/CombinedFastR27.lean",
+      "git_blob": "2ed4d2f21d57f0d2942dcbddb93dde38e7861a6d"
+    },
+    "Proof/CombinedFastR28.lean": {
+      "path": "solves/greedy-bh-sequences/Proof/CombinedFastR28.lean",
+      "git_blob": "a631bdd377bd87969ba8fedfca398121da5904d9"
+    },
+    "Proof/CombinedFastR29.lean": {
+      "path": "solves/greedy-bh-sequences/Proof/CombinedFastR29.lean",
+      "git_blob": "5f1e949f834e855f3e4f2850606251bf9e88ce83"
+    },
+    "Proof/CoverBudget.lean": {
+      "path": "solves/greedy-bh-sequences/Proof/CoverBudget.lean",
+      "git_blob": "8b3f024d59b9d8c5c6f66a47e3caaa6f0a3bb242"
+    },
+    "Proof/Degree.lean": {
+      "path": "solves/greedy-bh-sequences/Proof/Degree.lean",
+      "git_blob": "159de36c3a1533d81e6c188bb450ecf11db5f420"
+    },
+    "Proof/DigitData.lean": {
+      "path": "solves/greedy-bh-sequences/Proof/DigitData.lean",
+      "git_blob": "9ce80283a7fc1727d45a663b8798dd052f77c76a"
+    },
+    "Proof/Digits.lean": {
+      "path": "solves/greedy-bh-sequences/Proof/Digits.lean",
+      "git_blob": "6d50d9c0b19c792d42bd41bd39fc7badbe9f9458"
+    },
+    "Proof/ExactFormula.lean": {
+      "path": "solves/greedy-bh-sequences/Proof/ExactFormula.lean",
+      "git_blob": "b2167ab0ebd3e409df67d2996430f3b8b354edb5"
+    },
+    "Proof/ExactGreedy.lean": {
+      "path": "solves/greedy-bh-sequences/Proof/ExactGreedy.lean",
+      "git_blob": "f69094f25b4ac08fd4a71c11c1fc1061f3c6078c"
+    },
+    "Proof/ExactPrefix.lean": {
+      "path": "solves/greedy-bh-sequences/Proof/ExactPrefix.lean",
+      "git_blob": "1d73316d031fa242a4d15240f4a9c58b288f68c4"
+    },
+    "Proof/ExactR00.lean": {
+      "path": "solves/greedy-bh-sequences/Proof/ExactR00.lean",
+      "git_blob": "9dedf15ce4c580626497a959b08da761968318ed"
+    },
+    "Proof/ExactR01.lean": {
+      "path": "solves/greedy-bh-sequences/Proof/ExactR01.lean",
+      "git_blob": "a1d5b1a3628a1ee9dc0171bd52b84b59af5cc4b3"
+    },
+    "Proof/ExactR02.lean": {
+      "path": "solves/greedy-bh-sequences/Proof/ExactR02.lean",
+      "git_blob": "6d2e8aa6e0bdd389b1829aab268b31a25eccb3a6"
+    },
+    "Proof/ExactR03.lean": {
+      "path": "solves/greedy-bh-sequences/Proof/ExactR03.lean",
+      "git_blob": "8b8ad273d5be64e2fcbe4471cb68a5167b947ce4"
+    },
+    "Proof/ExactR04.lean": {
+      "path": "solves/greedy-bh-sequences/Proof/ExactR04.lean",
+      "git_blob": "ad09f1d062a12165d2a469f8f69c73b611ba64bc"
+    },
+    "Proof/ExactR05.lean": {
+      "path": "solves/greedy-bh-sequences/Proof/ExactR05.lean",
+      "git_blob": "9c3e0b6ea89e6d68d7481c01f2101e62adab3d67"
+    },
+    "Proof/ExactR06.lean": {
+      "path": "solves/greedy-bh-sequences/Proof/ExactR06.lean",
+      "git_blob": "022b2765a8ca9565ca04f87bc01bdc1f3b7cdea0"
+    },
+    "Proof/ExactR07.lean": {
+      "path": "solves/greedy-bh-sequences/Proof/ExactR07.lean",
+      "git_blob": "adf0d77cdc93743205a579ee6eb07ec6bd26b5f4"
+    },
+    "Proof/ExactR08.lean": {
+      "path": "solves/greedy-bh-sequences/Proof/ExactR08.lean",
+      "git_blob": "7cba3a13ccf5ace418a85f8f650987d215500997"
+    },
+    "Proof/ExactR09.lean": {
+      "path": "solves/greedy-bh-sequences/Proof/ExactR09.lean",
+      "git_blob": "d2ad0464c492e8921b5dc4861b46a4822643e802"
+    },
+    "Proof/ExactR10.lean": {
+      "path": "solves/greedy-bh-sequences/Proof/ExactR10.lean",
+      "git_blob": "bec083a57895a65bc046cb821acc0323433c6fa5"
+    },
+    "Proof/ExactR11.lean": {
+      "path": "solves/greedy-bh-sequences/Proof/ExactR11.lean",
+      "git_blob": "3c73449d14503b49f5145b5094dda9de92f68e46"
+    },
+    "Proof/ExactR12.lean": {
+      "path": "solves/greedy-bh-sequences/Proof/ExactR12.lean",
+      "git_blob": "58924244f4ec0153f7a23bc28197c87689826dcc"
+    },
+    "Proof/ExactR13.lean": {
+      "path": "solves/greedy-bh-sequences/Proof/ExactR13.lean",
+      "git_blob": "442b5ad8110e28c547991ba86c19e8bdfcaa129e"
+    },
+    "Proof/ExactR14.lean": {
+      "path": "solves/greedy-bh-sequences/Proof/ExactR14.lean",
+      "git_blob": "bb47f7f7801944cfc69820b2f37bda44e239882f"
+    },
+    "Proof/ExactR15.lean": {
+      "path": "solves/greedy-bh-sequences/Proof/ExactR15.lean",
+      "git_blob": "843042b416655e5bc8229e88e6eabe790f901574"
+    },
+    "Proof/ExactR16.lean": {
+      "path": "solves/greedy-bh-sequences/Proof/ExactR16.lean",
+      "git_blob": "23aded6e2b6d4cd37adc695e4f6187f8080f36d2"
+    },
+    "Proof/ExactR17.lean": {
+      "path": "solves/greedy-bh-sequences/Proof/ExactR17.lean",
+      "git_blob": "d459d4dce26be77cd473660d51031671b225d8ab"
+    },
+    "Proof/ExactR18.lean": {
+      "path": "solves/greedy-bh-sequences/Proof/ExactR18.lean",
+      "git_blob": "fe8b6cc03d2fc16f07b540674ef667d4a8baa635"
+    },
+    "Proof/ExactR19.lean": {
+      "path": "solves/greedy-bh-sequences/Proof/ExactR19.lean",
+      "git_blob": "b4f820f62a39c867136bdb3a960235f0ced2050d"
+    },
+    "Proof/ExactR20.lean": {
+      "path": "solves/greedy-bh-sequences/Proof/ExactR20.lean",
+      "git_blob": "19b0396e457c199845347aea3588a54197633763"
+    },
+    "Proof/ExactR21.lean": {
+      "path": "solves/greedy-bh-sequences/Proof/ExactR21.lean",
+      "git_blob": "ed1b53986bfca30d5dd3d01cdd63ac6ed47cf4e4"
+    },
+    "Proof/ExactR22.lean": {
+      "path": "solves/greedy-bh-sequences/Proof/ExactR22.lean",
+      "git_blob": "bdbd23c998772f0c01095d19d9a6a07477121f7e"
+    },
+    "Proof/ExactR23.lean": {
+      "path": "solves/greedy-bh-sequences/Proof/ExactR23.lean",
+      "git_blob": "42684c3becef93a0fe4d0d9ef643d343ad54b2c7"
+    },
+    "Proof/ExactR24.lean": {
+      "path": "solves/greedy-bh-sequences/Proof/ExactR24.lean",
+      "git_blob": "a9299a11add6619ac2c8bfd7105f6f8f77e08994"
+    },
+    "Proof/ExactR25.lean": {
+      "path": "solves/greedy-bh-sequences/Proof/ExactR25.lean",
+      "git_blob": "1f81c97dc148e881441e576f245b14d375494a4a"
+    },
+    "Proof/ExactR26.lean": {
+      "path": "solves/greedy-bh-sequences/Proof/ExactR26.lean",
+      "git_blob": "e24b7b21d29736d652d392101d2bc5763cc36eda"
+    },
+    "Proof/ExactR27.lean": {
+      "path": "solves/greedy-bh-sequences/Proof/ExactR27.lean",
+      "git_blob": "0fcf1d92d97cfae0613f7ca4ce0b939784c429d4"
+    },
+    "Proof/ExactR28.lean": {
+      "path": "solves/greedy-bh-sequences/Proof/ExactR28.lean",
+      "git_blob": "76a61b4896790f28775b646b6196f5ab32c64148"
+    },
+    "Proof/ExactR29.lean": {
+      "path": "solves/greedy-bh-sequences/Proof/ExactR29.lean",
+      "git_blob": "f15fdc09081ced0cb0c38cb4d427a98482b019cd"
+    },
+    "Proof/ExactUpperBudget.lean": {
+      "path": "solves/greedy-bh-sequences/Proof/ExactUpperBudget.lean",
+      "git_blob": "044f77fa63e713436910f12296c79e197ae996bf"
+    },
+    "Proof/ExplicitValue.lean": {
+      "path": "solves/greedy-bh-sequences/Proof/ExplicitValue.lean",
+      "git_blob": "153bcc45690464937788cc971e9f40980828dd9e"
+    },
+    "Proof/FitRows.lean": {
+      "path": "solves/greedy-bh-sequences/Proof/FitRows.lean",
+      "git_blob": "89b796d4561975361832fc1d7ceb7295e6b054ab"
+    },
+    "Proof/FiveDigitCarries.lean": {
+      "path": "solves/greedy-bh-sequences/Proof/FiveDigitCarries.lean",
+      "git_blob": "c9f10a397dd1389aa4818846c5c15f2f9b3be92e"
+    },
+    "Proof/FixedUpper.lean": {
+      "path": "solves/greedy-bh-sequences/Proof/FixedUpper.lean",
+      "git_blob": "ea3575ee46514d4d4a22467ed97321d71326a696"
+    },
+    "Proof/GreedyBounds.lean": {
+      "path": "solves/greedy-bh-sequences/Proof/GreedyBounds.lean",
+      "git_blob": "485c414577c823585c92f8737d512319adce0424"
+    },
+    "Proof/GreedyCollision.lean": {
+      "path": "solves/greedy-bh-sequences/Proof/GreedyCollision.lean",
+      "git_blob": "8c57464c95327411f3efe5b0f4cbc5a7c2df162b"
+    },
+    "Proof/GreedyExtension.lean": {
+      "path": "solves/greedy-bh-sequences/Proof/GreedyExtension.lean",
+      "git_blob": "3e928f32539944e100a21c59cbecfde6ae7b2a51"
+    },
+    "Proof/GreedyPrefix.lean": {
+      "path": "solves/greedy-bh-sequences/Proof/GreedyPrefix.lean",
+      "git_blob": "7889702d7f63608a417af123916da8dba6e6dd96"
+    },
+    "Proof/GreedyQuasipolynomial.lean": {
+      "path": "solves/greedy-bh-sequences/Proof/GreedyQuasipolynomial.lean",
+      "git_blob": "496aef71c85403ca6102e77e3ce03c58b8d64d99"
+    },
+    "Proof/GreedySearchFormula.lean": {
+      "path": "solves/greedy-bh-sequences/Proof/GreedySearchFormula.lean",
+      "git_blob": "045d3387a026c807c21b50abb40c903ad10018e4"
+    },
+    "Proof/IntervalCertificate.lean": {
+      "path": "solves/greedy-bh-sequences/Proof/IntervalCertificate.lean",
+      "git_blob": "b79974d89959bd27c60f66cb34e183fae7524ca5"
+    },
+    "Proof/LowerR00.lean": {
+      "path": "solves/greedy-bh-sequences/Proof/LowerR00.lean",
+      "git_blob": "09557c814c9ac57900f94c9443cd19972e4cc351"
+    },
+    "Proof/LowerR01.lean": {
+      "path": "solves/greedy-bh-sequences/Proof/LowerR01.lean",
+      "git_blob": "0a247a8e9c8d75cafa45a00481e1c3b15935ad4d"
+    },
+    "Proof/LowerR02.lean": {
+      "path": "solves/greedy-bh-sequences/Proof/LowerR02.lean",
+      "git_blob": "c6753c4994ba6d3c70b9253a7c3061730d294dcc"
+    },
+    "Proof/LowerR03.lean": {
+      "path": "solves/greedy-bh-sequences/Proof/LowerR03.lean",
+      "git_blob": "3df24ce30ac25b46878596e723662773b3c4a52d"
+    },
+    "Proof/LowerR04.lean": {
+      "path": "solves/greedy-bh-sequences/Proof/LowerR04.lean",
+      "git_blob": "d7e900375b23bb124f7ebcc80d7540856858c1d9"
+    },
+    "Proof/LowerR05.lean": {
+      "path": "solves/greedy-bh-sequences/Proof/LowerR05.lean",
+      "git_blob": "dffae545b44c22911b79800672fc3031bb5c49eb"
+    },
+    "Proof/LowerR06.lean": {
+      "path": "solves/greedy-bh-sequences/Proof/LowerR06.lean",
+      "git_blob": "f617496be2165b24b8c62de7024a22eff0c7fe8c"
+    },
+    "Proof/LowerR07.lean": {
+      "path": "solves/greedy-bh-sequences/Proof/LowerR07.lean",
+      "git_blob": "3d3d30aedd5c36078eacf9c4b43e3dbec10d0e6e"
+    },
+    "Proof/LowerR08.lean": {
+      "path": "solves/greedy-bh-sequences/Proof/LowerR08.lean",
+      "git_blob": "df1d39989b93bcd8fdc5790f9d5cbaee98b7e70e"
+    },
+    "Proof/LowerR09.lean": {
+      "path": "solves/greedy-bh-sequences/Proof/LowerR09.lean",
+      "git_blob": "a7c7ae0bdfd5f9c996a592fa721464ee7e660238"
+    },
+    "Proof/LowerR10.lean": {
+      "path": "solves/greedy-bh-sequences/Proof/LowerR10.lean",
+      "git_blob": "0abef10ad4d88a230f7809ace6072c2bde2939cb"
+    },
+    "Proof/LowerR11.lean": {
+      "path": "solves/greedy-bh-sequences/Proof/LowerR11.lean",
+      "git_blob": "d0f5264d69a5336efd3492fce54810d7ebc0afd6"
+    },
+    "Proof/LowerR12.lean": {
+      "path": "solves/greedy-bh-sequences/Proof/LowerR12.lean",
+      "git_blob": "ab27bf57c6c1ae11626a8942ca87eaec4c34178e"
+    },
+    "Proof/LowerR13.lean": {
+      "path": "solves/greedy-bh-sequences/Proof/LowerR13.lean",
+      "git_blob": "4504fe918b3cfce85ffdc7bd59f301c43dab0b2e"
+    },
+    "Proof/LowerR14.lean": {
+      "path": "solves/greedy-bh-sequences/Proof/LowerR14.lean",
+      "git_blob": "2ae4dc106f188cb4c8c2a99ab45f5a61fbc80310"
+    },
+    "Proof/LowerR15.lean": {
+      "path": "solves/greedy-bh-sequences/Proof/LowerR15.lean",
+      "git_blob": "16231b6a44fdba7448284c45c779dd99bd710938"
+    },
+    "Proof/LowerR16.lean": {
+      "path": "solves/greedy-bh-sequences/Proof/LowerR16.lean",
+      "git_blob": "0bf329e28efed24a15906ac8721a3ad15dfb5dda"
+    },
+    "Proof/LowerR17.lean": {
+      "path": "solves/greedy-bh-sequences/Proof/LowerR17.lean",
+      "git_blob": "877b2fee50f45c26fdb2e8c1e9c0983f3da85a30"
+    },
+    "Proof/LowerR18.lean": {
+      "path": "solves/greedy-bh-sequences/Proof/LowerR18.lean",
+      "git_blob": "c230cb71d7b13534fc1faada18e84ad80575ad01"
+    },
+    "Proof/LowerR19.lean": {
+      "path": "solves/greedy-bh-sequences/Proof/LowerR19.lean",
+      "git_blob": "a2bbe0f30e1763907de7ea76b031808c6494635a"
+    },
+    "Proof/LowerR20.lean": {
+      "path": "solves/greedy-bh-sequences/Proof/LowerR20.lean",
+      "git_blob": "0f8a90813daa6bbb71dec221dd83a26523839177"
+    },
+    "Proof/LowerR21.lean": {
+      "path": "solves/greedy-bh-sequences/Proof/LowerR21.lean",
+      "git_blob": "a039c4e9d4c271690639a57dba4bb75859f6a43e"
+    },
+    "Proof/LowerR22.lean": {
+      "path": "solves/greedy-bh-sequences/Proof/LowerR22.lean",
+      "git_blob": "b1efc0f1401b9f584e436863e9c84a25eb578ed0"
+    },
+    "Proof/LowerR23.lean": {
+      "path": "solves/greedy-bh-sequences/Proof/LowerR23.lean",
+      "git_blob": "401841b1981fd08fdac1cfa1f084bdb9058264fc"
+    },
+    "Proof/LowerR24.lean": {
+      "path": "solves/greedy-bh-sequences/Proof/LowerR24.lean",
+      "git_blob": "8c11a072fc46ef07e7b5b6a3df0687305bd593e9"
+    },
+    "Proof/LowerR25.lean": {
+      "path": "solves/greedy-bh-sequences/Proof/LowerR25.lean",
+      "git_blob": "5f64f9ee7e592658c9cb17dbb6fcda1d40eb3edf"
+    },
+    "Proof/LowerR26.lean": {
+      "path": "solves/greedy-bh-sequences/Proof/LowerR26.lean",
+      "git_blob": "ceeb337ad11f379874fce69fa38c702b7b7e4f43"
+    },
+    "Proof/LowerR27.lean": {
+      "path": "solves/greedy-bh-sequences/Proof/LowerR27.lean",
+      "git_blob": "b67519a1c4ee855857dda6e68b141e4c5a922a8a"
+    },
+    "Proof/LowerR28.lean": {
+      "path": "solves/greedy-bh-sequences/Proof/LowerR28.lean",
+      "git_blob": "70d8f9ae7e68fcbd467f4763771d80bc8b3c5a87"
+    },
+    "Proof/LowerR29.lean": {
+      "path": "solves/greedy-bh-sequences/Proof/LowerR29.lean",
+      "git_blob": "4783e3033897fa059bbade06422ab97fc452187f"
+    },
+    "Proof/MultisetBridge.lean": {
+      "path": "solves/greedy-bh-sequences/Proof/MultisetBridge.lean",
+      "git_blob": "0f8202039ae96db2269637b28b9f64c0f28cb966"
+    },
+    "Proof/OffsetCover.lean": {
+      "path": "solves/greedy-bh-sequences/Proof/OffsetCover.lean",
+      "git_blob": "c38ba70d08cbaf8d5d56d5245d853499f0908c33"
+    },
+    "Proof/PolynomialAtoms.lean": {
+      "path": "solves/greedy-bh-sequences/Proof/PolynomialAtoms.lean",
+      "git_blob": "55ee7f5f43ae924f728042761dfb11b26e8d0b62"
+    },
+    "Proof/PrefixFour.lean": {
+      "path": "solves/greedy-bh-sequences/Proof/PrefixFour.lean",
+      "git_blob": "98d0d10b6c25d55409029004371981c10aad2a20"
+    },
+    "Proof/Progressions.lean": {
+      "path": "solves/greedy-bh-sequences/Proof/Progressions.lean",
+      "git_blob": "c233dde935172547cff4d2fc2fa478faab28728f"
+    },
+    "Proof/Quartic.lean": {
+      "path": "solves/greedy-bh-sequences/Proof/Quartic.lean",
+      "git_blob": "128af88ae8f9092387df48154018adc4288c9d18"
+    },
+    "Proof/QuasipolynomialFromFormula.lean": {
+      "path": "solves/greedy-bh-sequences/Proof/QuasipolynomialFromFormula.lean",
+      "git_blob": "a0261da1b0715729dafdcfe8488b1cb27324c487"
+    },
+    "Proof/RadixBounds.lean": {
+      "path": "solves/greedy-bh-sequences/Proof/RadixBounds.lean",
+      "git_blob": "6d5de78fd231978759f4454a107f8d8181e3c067"
+    },
+    "Proof/RawSmall.lean": {
+      "path": "solves/greedy-bh-sequences/Proof/RawSmall.lean",
+      "git_blob": "2379660b3f3bbc106f1841f1e485713ed179c85e"
+    },
+    "Proof/RawSmallRows.lean": {
+      "path": "solves/greedy-bh-sequences/Proof/RawSmallRows.lean",
+      "git_blob": "a5d90dedbc857ba3990e3f959577919d4b637fef"
+    },
+    "Proof/SemilinearFunction.lean": {
+      "path": "solves/greedy-bh-sequences/Proof/SemilinearFunction.lean",
+      "git_blob": "305527ccd74464bb682f1200cf25ca3357bf0059"
+    },
+    "Proof/SignedMultiplicity.lean": {
+      "path": "solves/greedy-bh-sequences/Proof/SignedMultiplicity.lean",
+      "git_blob": "a6a9c3787d0b79469c37e75e0e7ee36c981d8f34"
+    },
+    "Proof/SignedRadix.lean": {
+      "path": "solves/greedy-bh-sequences/Proof/SignedRadix.lean",
+      "git_blob": "7c1fab13e06b5302786c63cf496f6780727c5d2f"
+    },
+    "Proof/SmallCertificate.lean": {
+      "path": "solves/greedy-bh-sequences/Proof/SmallCertificate.lean",
+      "git_blob": "859e717707ffdb5942c09326a8007aad38679834"
+    },
+    "Proof/SmallGreedy.lean": {
+      "path": "solves/greedy-bh-sequences/Proof/SmallGreedy.lean",
+      "git_blob": "1c38644d692a513f63f6e5985c385ab1a12e01e4"
+    },
+    "Proof/SmallR04.lean": {
+      "path": "solves/greedy-bh-sequences/Proof/SmallR04.lean",
+      "git_blob": "668575c3b5871c079eb6309f4aa516639eba73af"
+    },
+    "Proof/SmallR05.lean": {
+      "path": "solves/greedy-bh-sequences/Proof/SmallR05.lean",
+      "git_blob": "e6038a073a48daf5607066438028439b9b139298"
+    },
+    "Proof/SmallR06.lean": {
+      "path": "solves/greedy-bh-sequences/Proof/SmallR06.lean",
+      "git_blob": "ac9cc585ca3ec819eb4907452b1db9de6c55b287"
+    },
+    "Proof/SmallR07.lean": {
+      "path": "solves/greedy-bh-sequences/Proof/SmallR07.lean",
+      "git_blob": "71a8d7e9afc5d31d8e721916b25b3f4b68b07163"
+    },
+    "Proof/SmallR08.lean": {
+      "path": "solves/greedy-bh-sequences/Proof/SmallR08.lean",
+      "git_blob": "34b9f617163a0b0b4c713db58813483cb908041d"
+    },
+    "Proof/SmallR09.lean": {
+      "path": "solves/greedy-bh-sequences/Proof/SmallR09.lean",
+      "git_blob": "f9e13fbb0873942b87b8a63de526479c1b5f2af5"
+    },
+    "Proof/SmallR10.lean": {
+      "path": "solves/greedy-bh-sequences/Proof/SmallR10.lean",
+      "git_blob": "2fafb9a0d5356c24a2d3145e09eca3775931f291"
+    },
+    "Proof/SmallR11.lean": {
+      "path": "solves/greedy-bh-sequences/Proof/SmallR11.lean",
+      "git_blob": "c39542a8ca28c283333d261f09ac4d55a2a25a5f"
+    },
+    "Proof/SmallR12.lean": {
+      "path": "solves/greedy-bh-sequences/Proof/SmallR12.lean",
+      "git_blob": "5509a0d38aae69a66e84a184d605a6bc570528da"
+    },
+    "Proof/SmallR13.lean": {
+      "path": "solves/greedy-bh-sequences/Proof/SmallR13.lean",
+      "git_blob": "2dd0c88c77397cf6c7a676e2da7b33ed4da34a56"
+    },
+    "Proof/SmallR14.lean": {
+      "path": "solves/greedy-bh-sequences/Proof/SmallR14.lean",
+      "git_blob": "46c5d5c9fbf429b5c736f8ef69d6bf660239d054"
+    },
+    "Proof/SmallR15.lean": {
+      "path": "solves/greedy-bh-sequences/Proof/SmallR15.lean",
+      "git_blob": "11caeddf415e385e6f342a9f3fb968bef06d2917"
+    },
+    "Proof/SmallR16.lean": {
+      "path": "solves/greedy-bh-sequences/Proof/SmallR16.lean",
+      "git_blob": "8a7fc68551400c12cb76524a6f3ab77f80abecbb"
+    },
+    "Proof/SmallR17.lean": {
+      "path": "solves/greedy-bh-sequences/Proof/SmallR17.lean",
+      "git_blob": "20e2021c3dad54923f15625fe567befb260991fa"
+    },
+    "Proof/SmallR18.lean": {
+      "path": "solves/greedy-bh-sequences/Proof/SmallR18.lean",
+      "git_blob": "5eca8a85e911ffd13862b2a3b7b4c387d5f60c0a"
+    },
+    "Proof/SmallR19.lean": {
+      "path": "solves/greedy-bh-sequences/Proof/SmallR19.lean",
+      "git_blob": "5a2db11d7561090ea98817e502cc763a0256de00"
+    },
+    "Proof/SmallR20.lean": {
+      "path": "solves/greedy-bh-sequences/Proof/SmallR20.lean",
+      "git_blob": "aa26a5e2961958c92ed5bbc48a6808384b04f3e2"
+    },
+    "Proof/SmallR21.lean": {
+      "path": "solves/greedy-bh-sequences/Proof/SmallR21.lean",
+      "git_blob": "34fe0e47ce50dd908e043b8a4ff724e8f20b150a"
+    },
+    "Proof/SmallR22.lean": {
+      "path": "solves/greedy-bh-sequences/Proof/SmallR22.lean",
+      "git_blob": "e87b44dfaf7110ae039e5d3d3e9ddf22f17de2a5"
+    },
+    "Proof/SmallR23.lean": {
+      "path": "solves/greedy-bh-sequences/Proof/SmallR23.lean",
+      "git_blob": "a1258c13ee0c07581df4e2308fb274cc38132a64"
+    },
+    "Proof/SmallR24.lean": {
+      "path": "solves/greedy-bh-sequences/Proof/SmallR24.lean",
+      "git_blob": "2696f8a3cdfeaeaf2843e486aafc0b897515204d"
+    },
+    "Proof/SmallR25.lean": {
+      "path": "solves/greedy-bh-sequences/Proof/SmallR25.lean",
+      "git_blob": "0d1cae35a2defc81c07a72d1a8dce5dd0c3192e1"
+    },
+    "Proof/SmallR26.lean": {
+      "path": "solves/greedy-bh-sequences/Proof/SmallR26.lean",
+      "git_blob": "2ec5a42b439defd2ff021d97e670419a0063d7c9"
+    },
+    "Proof/SmallR27.lean": {
+      "path": "solves/greedy-bh-sequences/Proof/SmallR27.lean",
+      "git_blob": "150382f2e331aaedc711a0a48c4e4ea9ad8e5235"
+    },
+    "Proof/SmallR28.lean": {
+      "path": "solves/greedy-bh-sequences/Proof/SmallR28.lean",
+      "git_blob": "bae3b5f4896ee4a6b77c8f275dd954c6d2a2b344"
+    },
+    "Proof/SmallR29.lean": {
+      "path": "solves/greedy-bh-sequences/Proof/SmallR29.lean",
+      "git_blob": "b3b33cd8fdb0f3737ec23da71b5fd22077a1e7ba"
+    },
+    "Proof/SmallSearch.lean": {
+      "path": "solves/greedy-bh-sequences/Proof/SmallSearch.lean",
+      "git_blob": "ceddce4ecaab398dbf054ca87f1dc5bd4831b978"
+    },
+    "Proof/UpperBound.lean": {
+      "path": "solves/greedy-bh-sequences/Proof/UpperBound.lean",
+      "git_blob": "8d41e1db82a2e58b608a97ac1b989fb443904f8e"
+    },
+    "Proof/UpperBudget.lean": {
+      "path": "solves/greedy-bh-sequences/Proof/UpperBudget.lean",
+      "git_blob": "e88a710a7df87e98e21220a96b32f64c9c5c6104"
+    },
+    "Proof/UpperCandidate.lean": {
+      "path": "solves/greedy-bh-sequences/Proof/UpperCandidate.lean",
+      "git_blob": "57b7973e319ac802988b5e21a9f6a46b195f904f"
+    },
+    "Proof/UpperCertificate.lean": {
+      "path": "solves/greedy-bh-sequences/Proof/UpperCertificate.lean",
+      "git_blob": "b291842e5f8a1a2780149d7d38d3167d6c772317"
+    },
+    "Proof/UpperGreedy.lean": {
+      "path": "solves/greedy-bh-sequences/Proof/UpperGreedy.lean",
+      "git_blob": "33ed1642d573b3c0180ffda85cebc256b829c1a9"
+    },
+    "Proof/ValidR00.lean": {
+      "path": "solves/greedy-bh-sequences/Proof/ValidR00.lean",
+      "git_blob": "66943bed8c2ad38ce74339e16e11d5c22bcf01a8"
+    },
+    "Proof/ValidR01.lean": {
+      "path": "solves/greedy-bh-sequences/Proof/ValidR01.lean",
+      "git_blob": "82f751f978d93459b072ddc012c1d07ba0752db4"
+    },
+    "Proof/ValidR02.lean": {
+      "path": "solves/greedy-bh-sequences/Proof/ValidR02.lean",
+      "git_blob": "2061dad39e14c2883363061d4d3d1d7143a11cdd"
+    },
+    "Proof/ValidR03.lean": {
+      "path": "solves/greedy-bh-sequences/Proof/ValidR03.lean",
+      "git_blob": "1a0da5c0538ba5596fe5c6a2a9b467787d3b6626"
+    },
+    "Proof/ValidR04.lean": {
+      "path": "solves/greedy-bh-sequences/Proof/ValidR04.lean",
+      "git_blob": "e9c19bdb5934e379d4243db7e7bae95c06a49a1a"
+    },
+    "Proof/ValidR05.lean": {
+      "path": "solves/greedy-bh-sequences/Proof/ValidR05.lean",
+      "git_blob": "4c869b6dfe759aa0fbe51368f81d3e3c03bee743"
+    },
+    "Proof/ValidR06.lean": {
+      "path": "solves/greedy-bh-sequences/Proof/ValidR06.lean",
+      "git_blob": "6f43bdcc01bb462f3c7dc7fcff513109b5295854"
+    },
+    "Proof/ValidR07.lean": {
+      "path": "solves/greedy-bh-sequences/Proof/ValidR07.lean",
+      "git_blob": "93f773358fc089767355db9c6e3436cccd8bc3ed"
+    },
+    "Proof/ValidR08.lean": {
+      "path": "solves/greedy-bh-sequences/Proof/ValidR08.lean",
+      "git_blob": "98c6764041ec0b55b20b2e1128a4c9884486ba05"
+    },
+    "Proof/ValidR09.lean": {
+      "path": "solves/greedy-bh-sequences/Proof/ValidR09.lean",
+      "git_blob": "fe50c7aed446c5ba932f37cdca99dbaa31a35a01"
+    },
+    "Proof/ValidR10.lean": {
+      "path": "solves/greedy-bh-sequences/Proof/ValidR10.lean",
+      "git_blob": "270abf248f1aa7a4e1e379c9580ccdc1eea914d8"
+    },
+    "Proof/ValidR11.lean": {
+      "path": "solves/greedy-bh-sequences/Proof/ValidR11.lean",
+      "git_blob": "500deb74fa45c98d885a66397a937702b9358b41"
+    },
+    "Proof/ValidR12.lean": {
+      "path": "solves/greedy-bh-sequences/Proof/ValidR12.lean",
+      "git_blob": "909853d0396ab9e25343c7f643540beb47d5b7fa"
+    },
+    "Proof/ValidR13.lean": {
+      "path": "solves/greedy-bh-sequences/Proof/ValidR13.lean",
+      "git_blob": "ea0aee06481885a05bf67605e6fa02f95f23f38b"
+    },
+    "Proof/ValidR14.lean": {
+      "path": "solves/greedy-bh-sequences/Proof/ValidR14.lean",
+      "git_blob": "82bed1f623481a6c980593f7963ddf5a7b948c90"
+    },
+    "Proof/ValidR15.lean": {
+      "path": "solves/greedy-bh-sequences/Proof/ValidR15.lean",
+      "git_blob": "0abde834f8253c76359095ff7e56f373289ee148"
+    },
+    "Proof/ValidR16.lean": {
+      "path": "solves/greedy-bh-sequences/Proof/ValidR16.lean",
+      "git_blob": "b93d5893b566e3ad18324bf2c8d91486f4cb2240"
+    },
+    "Proof/ValidR17.lean": {
+      "path": "solves/greedy-bh-sequences/Proof/ValidR17.lean",
+      "git_blob": "0b22724a2eb039bcfc4b55f9cde2b9808c6a6c83"
+    },
+    "Proof/ValidR18.lean": {
+      "path": "solves/greedy-bh-sequences/Proof/ValidR18.lean",
+      "git_blob": "022df20e6f497afc665510ceb6e6956b18eaf52f"
+    },
+    "Proof/ValidR19.lean": {
+      "path": "solves/greedy-bh-sequences/Proof/ValidR19.lean",
+      "git_blob": "df5d8e071423c459ec8da4b0ddbfe4b2cf546a84"
+    },
+    "Proof/ValidR20.lean": {
+      "path": "solves/greedy-bh-sequences/Proof/ValidR20.lean",
+      "git_blob": "fa2a30d5d484a423f35390f2863b8abc90b86eeb"
+    },
+    "Proof/ValidR21.lean": {
+      "path": "solves/greedy-bh-sequences/Proof/ValidR21.lean",
+      "git_blob": "e8547a02032c1cb776337c8173a533743075aef5"
+    },
+    "Proof/ValidR22.lean": {
+      "path": "solves/greedy-bh-sequences/Proof/ValidR22.lean",
+      "git_blob": "82a320fe637f6f85b331d477ae30ca8600c944c7"
+    },
+    "Proof/ValidR23.lean": {
+      "path": "solves/greedy-bh-sequences/Proof/ValidR23.lean",
+      "git_blob": "6a140964dace542c2cf2f1e38711a6add3725de2"
+    },
+    "Proof/ValidR24.lean": {
+      "path": "solves/greedy-bh-sequences/Proof/ValidR24.lean",
+      "git_blob": "1931d70c2b8f55a72a8d26d762e70429c7405e15"
+    },
+    "Proof/ValidR25.lean": {
+      "path": "solves/greedy-bh-sequences/Proof/ValidR25.lean",
+      "git_blob": "c18046ea0e43fa0605be1811c2aa240a7f08a5ff"
+    },
+    "Proof/ValidR26.lean": {
+      "path": "solves/greedy-bh-sequences/Proof/ValidR26.lean",
+      "git_blob": "554ca3e34c8ff13be279b574eb8af99ecbad1c67"
+    },
+    "Proof/ValidR27.lean": {
+      "path": "solves/greedy-bh-sequences/Proof/ValidR27.lean",
+      "git_blob": "04469b14ae1acb19918407075efc0b3828405a62"
+    },
+    "Proof/ValidR28.lean": {
+      "path": "solves/greedy-bh-sequences/Proof/ValidR28.lean",
+      "git_blob": "b543dae57317c653e9193009a7ab234fb351b9a6"
+    },
+    "Proof/ValidR29.lean": {
+      "path": "solves/greedy-bh-sequences/Proof/ValidR29.lean",
+      "git_blob": "7d8c1ec76aabdb4583fc763800a577c6783899ce"
+    },
+    "README.md": {
+      "path": "solves/greedy-bh-sequences/README.md",
+      "git_blob": "74f7104a62c23758e8bd7e8265b63f14aa128aba"
+    },
+    "citation.bib": {
+      "path": "solves/greedy-bh-sequences/citation.bib",
+      "git_blob": "a9c4dfe19c32eddfa075f0c89e481627b627e2ce"
+    },
+    "lean-toolchain": {
+      "path": "solves/greedy-bh-sequences/lean-toolchain",
+      "git_blob": "a8afa7d1b02d96f0671eba854a8dc4b416beb473"
+    },
+    "paper.pdf": {
+      "path": "solves/greedy-bh-sequences/paper.pdf",
+      "git_blob": "9d71645b6a9065fd21cdb8080129e2776520cbb5"
+    },
+    "paper.tex": {
+      "path": "solves/greedy-bh-sequences/paper.tex",
+      "git_blob": "31cff1c3e6e629707160c9e4c206bc0b880d79f1"
+    },
+    "preview.png": {
+      "path": "solves/greedy-bh-sequences/preview.png",
+      "git_blob": "07d84d39f55cb4532b865fbb1cb2b759f7d42a7e"
+    },
+    "replay.py": {
+      "path": "solves/greedy-bh-sequences/replay.py",
+      "git_blob": "4473ed5e7fe1dc5e147bc738b600db128103af72"
+    },
+    "replay.txt": {
+      "path": "solves/greedy-bh-sequences/replay.txt",
+      "git_blob": "964dce7888045de40a327375fc7cb3c335b9487f"
+    }
+  },
+  "paper": {
+    "version": "v1",
+    "edition": "Preprint v1, 12 December 2026",
+    "sha256": "c7d810a10ec233764f14d48d1aa8996e022cf2a2e27f130ee3262fdc4fa9495a"
+  },
+  "revision": "abbcc4f5bbc01a97c7b97530077a55d9104d07b6"
+}
