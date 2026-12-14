@@ -1,5 +1,0 @@
-import FiniteClassification
-#print axioms CompositePartitions.ulasZmija_problem63
-#print axioms CompositePartitions.primeDilation_congruence_iff_prefix
-#print axioms CompositePartitions.primeDilation_congruence_iff_colorResidue
-#print axioms CompositePartitions.printedExponent_example_fails

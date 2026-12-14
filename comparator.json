@@ -1,0 +1,22 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "A363170.exists_square_cube",
+    "A363170.square_cube_unique",
+    "A363170.powerfulCount_eq_sum",
+    "A363170.powerfulCount_tendsto",
+    "A363170.squarefree_factor_tendsto",
+    "A363170.weighted_subset_window_card"
+  ],
+  "definition_names": [
+    "A363170.Powerful",
+    "A363170.powerfulCount",
+    "A363170.baseWeight"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

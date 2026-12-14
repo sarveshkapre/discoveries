@@ -1,0 +1,40 @@
+version: "v0.4"
+project:
+  name: "Counting limits and a subset bound for powerful numbers"
+  description: "Lean verification of powerful-number parametrization and counting, the normalized counting limit, limiting weights of squarefree factors, and a weighted antichain bound."
+  authors:
+    - name: "Sarvesh Kapre"
+      orcid: "0009-0002-9326-9895"
+  license: "MIT"
+  responsible_maintainers: ["Sarvesh Kapre"]
+classification:
+  arxiv: ["math.NT"]
+  msc2020: ["11A25", "11N25"]
+sources:
+  - title: "A narrow interval for the density of abundant powerful numbers"
+    authors: ["Sarvesh Kapre"]
+    id: "https://github.com/sarveshkapre/discoveries/blob/007df8cfa42186a40976c2dd459e912ade8cb919/solves/abundant-powerful-density/paper.pdf"
+    type: "preprint"
+    relationship: "formalizes"
+    note: "Verifies the counting and antichain components, not the complete density theorem."
+  - title: "OEIS A363170"
+    contributors:
+      - name: "Amiram Eldar"
+        role: "problem proposer"
+    id: "https://oeis.org/A363170"
+    relationship: "background"
+status:
+  scope: "The existence and numerical enclosure of the abundant-powerful density are outside the Comparator claims."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: []
+automation:
+  methods:
+    - method: "agent"
+      framework: "OpenAI Codex and Lean"
+  notes: "Sarvesh Kapre directed the research. Codex developed arguments and computations, wrote Lean proofs, and drafted the preprint."
+fidelity:
+  divergences: "Only the named auxiliary results are included. The computer-assisted enclosure and written limit law for abundancy are excluded."
+review:
+  status: "self-assessed"
+  notes: "The original archived modules passed Lean and kernel checks; this Comparator packaging requires a separate replay."
