@@ -1,6 +1,6 @@
 # Mathematics
 
-288 public records. Each title opens the statement, evidence and review history.
+290 public records. Each title opens the statement, evidence and review history.
 
 ## Accounting
 
@@ -63,6 +63,11 @@
 ## Catalogue calculation
 
 - [A pentad extension test](<records/packing-six-steiner-extensions.md>) · Two exact searches agree · 2026-12-15
+
+## Circuit bounds
+
+- [An address bound with two exceptional matchings](<records/matching-blocks-two-cycle-completion.md>) · Proof and computation · 2026-12-15
+- [Seven cycles allow a small completion](<records/matching-blocks-seven-cycle-completion.md>) · Proof and computation · 2026-12-15
 
 ## Classical consequence
 
