@@ -1,0 +1,157 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,hmargin=0.86in,vmargin=0.83in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={A Gaussian mass cutoff for the root lattice},pdfauthor={Sarvesh Kapre}}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\setlength{\emergencystretch}{1.6em}
+\begin{document}
+\begin{center}
+{\LARGE\bfseries A Gaussian mass cutoff for the root lattice\par}
+\vspace{7pt}
+Sarvesh Kapre \quad December 15, 2026
+\end{center}
+
+\begin{abstract}
+The number of shortest vectors of the root lattice $A_n$ determines the leading logarithmic scale of its Gaussian mass cutoff. It misses the constant term. At the critical scale every fixed number of disjoint positive and negative unit entries contributes. Their sum is a Bessel function. We obtain a convergent expansion at inverse dimension zero and give its first two finite-size corrections. We also give a tree-packing bound that applies to every graph of nonnegative weights with connected support, even when the associated lattice fails weak stability.
+\end{abstract}
+
+\section{The cutoff and its normalization}
+
+Write $N=n+1$, $A_n=\{x\in\mathbb Z^N:\sum_i x_i=0\}$, and
+\[
+ M_N(z)=\sum_{x\in A_n}(z/N)^{\|x\|^2},\qquad
+ F(z)=\sum_{j\ge0}\frac{z^{2j}}{(j!)^2}=I_0(2z).
+\]
+For $0<z<N$ the mass increases continuously from one to infinity, strictly since there are nonzero terms. This follows by uniform convergence on compact subintervals and by taking arbitrarily many terms at the right endpoint. Write $z_N$ for the unique solution of $M_N(z_N)=3/2$ and $z_*$ for the positive solution of $F(z_*)=3/2$.
+
+\begin{theorem}\label{main}
+For all sufficiently large $N$, $z_N$ is the value at $1/N$ of a function analytic at zero. Put
+\[
+ G(z)=\frac{z^2}{2}F''(z),\quad
+ J(z)=\frac{z^3}{3}F'''(z)+\frac{z^4}{8}F^{(4)}(z),\quad
+ c=\frac{G}{F'},\quad d=\frac{cG'-c^2 F''/2-J}{F'},
+\]
+where the last two quotients are evaluated at $z_*$. Then
+\[
+ z_N=z_*+\frac cN+\frac d{N^2}+O(N^{-3}).
+\]
+For the determinant-one lattice $L_n=N^{-1/(2n)}A_n$, the positive solution $s_n$ of $\sum_{v\in L_n}e^{-\pi s_n^2\|v\|^2}=3/2$ satisfies
+\[
+ \pi s_n^2=N^{1/n}\left(\log N-\log z_*-\frac{c/z_*}{N}
+ -\frac{d/z_*-(c/z_*)^2/2}{N^2}+O(N^{-3})\right).
+\]
+\end{theorem}
+
+The first three constants $z_*,c,d$ start with $0.6688795767$, $0.4740259677$, $0.2859420498$. In contrast, keeping only the $N(N-1)$ shortest roots would give a limiting $z$ of $1/\sqrt{2}$. The difference persists as the dimension grows.
+
+\newpage
+\section{Extracting a constant term}
+
+For $|y|=1$ set $A=y+y^{-1}$ and $B=y^2+y^{-2}$. Let $\langle f\rangle$ denote the average over the unit circle, which selects the constant Laurent coefficient. Define
+\[
+ D(w,z,y)=\sum_{m\in\mathbb Z}(wz)^{m^2}y^m
+ =1+wzA+w^4z^4B+O(w^9).
+\]
+At $w=1/N$, taking the constant term of $D^N$ enforces the single constraint $\sum_i x_i=0$. This is the source of the following exact interpolation in $1/N$.
+
+\begin{proof}[Proof of Theorem \ref{main}]
+For $|z|\le R$ and $|w|$ sufficiently small, the series converges absolutely and uniformly in $y$, with $|D-1|<1/2$. Hence the logarithm defined by its power series at 1 has a zero at $w=0$. The quotient $\log D/w$ extends holomorphically there. Averaging its exponential gives a function
+\[
+ M(w,z)=\left\langle\exp\!\left(\frac{\log D(w,z,y)}w\right)\right\rangle
+\]
+analytic near $(0,z_*)$, with $M(1/N,z)=M_N(z)$ for all large $N$. The power series and integrations here converge locally uniformly. Expanding gives
+\[
+ \frac{\log D}{w}=zA-\frac{wz^2A^2}{2}+\frac{w^2z^3A^3}{3}
+      +w^3z^4(B-A^4/4)+O(w^4).
+\]
+Since $\langle e^{zA}\rangle=F(z)$ by multiplying the two exponential series, $\langle A^j e^{zA}\rangle=F^{(j)}(z)$. Thus
+\[
+ M(w,z)=F(z)-wG(z)+w^2 J(z)+O(w^3).
+\]
+In particular the coordinates $\pm2$ first contribute at order $w^3$. The displayed remainder is uniform on each fixed bounded $z$-disk as $w\to0$.
+
+Now $F'(z_*)>0$. The analytic implicit function theorem gives a locally unique analytic solution $z(w)$ of $M(w,z(w))=3/2$ with $z(0)=z_*$. It is real and positive for small real $w$ by conjugation and continuity. Uniqueness of the positive cutoff identifies it at $w=1/N$. Matching the coefficients of $w,w^2$ gives exactly $c,d$ above.
+
+The vectors $e_i-e_N$, $1\le i\le n$, have Gram matrix $I+u u^\top$ with $u=(1,\ldots,1)^\top$. This matrix has determinant $N$. Consequently $A_n$ has covolume $\sqrt N$, and the scaling in the theorem gives covolume one. Substitute $z_N/N=\exp(-\pi s_n^2 N^{-1/n})$ and expand $\log z_N$.
+\end{proof}
+
+The same argument applies to any fixed target mass greater than one. The dependence on that target enters through its positive inverse image under $F$.
+
+\newpage
+\section{A finite check and an elementary explanation}
+
+Configurations with entries $0,\pm1$ have $j$ entries of each nonzero sign. Their mass is
+\[
+ \sum_{j\ge0}\frac{z^{2j}}{(j!)^2}P_N(2j),\qquad
+ P_N(r)=\prod_{i=0}^{r-1}(1-i/N)
+\]
+with $P_N(r)=0$ when $r>N$. If $S=r(r-1)/(2N)$, then
+\begin{equation}\label{prod}
+ 0\le P_N(r)-1+S\le S^2/2 .
+\end{equation}
+Indeed, appending a factor $1-a$ for $0\le a\le1$ changes the remainder $R$ to $(1-a)R+aS$ and $S$ to $S+a$. Induction proves both bounds. For $r>N$, $S\ge1$ suffices. The coefficient of $1/N$ is therefore
+$-\sum_j j(2j-1)z^{2j}/(j!)^2=-G(z)$, with a uniform $O(N^{-2})$ remainder on bounded real $z\ge0$.
+
+For $q=z/N<1$, discard the zero-sum condition and mark a coordinate of magnitude at least two. Its contribution to the full mass is bounded above by
+\[
+ N\frac{2q^4}{1-q^5}\exp\!\left(\frac{2Nq}{1-q^3}\right)=O_R(N^{-3})
+ \quad(0\le z\le R,\ N\to\infty).
+\]
+This uses successive square gaps of at least five beyond two and at least three beyond one. It explains without complex analysis why the unit entries give the correct first correction.
+
+\paragraph{Rational intervals.}
+Summing $F$ and its first four derivatives through $j=19$ on $0<z\le1$, the omitted tail is bounded by twice its first term by the ratio test. Bisection gives $0.668879576737<z_*<0.668879576738$. Interval evaluation gives $c/z_*$ between $0.708686562120$ and $0.708686562121$, and $d/z_*-(c/z_*)^2/2$ between $0.176375744247$ and $0.176375744248$.
+
+For a separate finite check, count words of $h$ nonzero integers by sum and energy, appending one letter at a time through energy 44. Retain sum zero and multiply by $\binom{N}{h}$ to place the nonzeros. Energy is even. For $z\le0.8$, $N\ge10$, the remaining mass is at most $4^{-46}M_N(4z)<3^7/4^{46}$ by the preceding one-coordinate bound on the unrestricted product, since $8z/(1-(4z/N)^3)<7$. Bisection yields
+\[
+\begin{array}{r|cc}
+ N & \mathrm{lower\ bound\ on}\ z_N &\mathrm{upper\ bound\ on}\ z_N\\\hline
+ 10&0.719250333501&0.719250333502\\
+ 100&0.673648539650&0.673648539651\\
+ 1000&0.669353888756&0.669353888757\\
+ 10000&0.668926982194&0.668926982195\\
+ 100000&0.668884317026&0.668884317027
+\end{array}
+\]
+
+\newpage
+\section{Graph bounds and the role of stability}
+
+For a graph on $N=n+1$ vertices with nonnegative weights and connected positive support, pin one integer potential at zero. Write
+\[
+ Q_G(x)=\sum_{ij\in E} w_{ij}(x_i-x_j)^2,\quad
+ \Theta_G(t)=\sum_x e^{-tQ_G(x)},\quad \theta(t)=\sum_{j\in\mathbb Z}e^{-tj^2}.
+\]
+Let $\tau$ be the maximum of $\sum_T y_T$ over nonnegative spanning-tree weights with $\sum_{T\ni e}y_T\le w_e$, and $\delta$ the minimum nontrivial cut weight.
+
+\begin{proposition}
+For $t>0$, $\Theta_G(t)\le\theta(t\tau)^n$ and $\tau\ge N\delta/(2n)$. Thus $t\tau\ge\log(6n)$ suffices for mass at most $3/2$.
+\end{proposition}
+\begin{proof}
+Take an optimal packing and put $p_T=y_T/\tau$. Write $Q_T$ for the tree energy with unit edges. By the capacities and convexity,
+\[
+ e^{-tQ_G(x)}\le \exp\!\left(-t\tau\sum_T p_T Q_T(x)\right)
+ \le\sum_T p_T e^{-t\tau Q_T(x)} .
+\]
+Integer differences along a rooted tree are free coordinates in $\mathbb Z^n$, giving the stated product after summation. By fractional tree packing [1], $\tau$ is the minimum crossing weight divided by $k-1$ over partitions into $k\ge2$ blocks. The crossing weight is at least $k\delta/2$, and $k/(k-1)\ge N/n$. For $q=e^{-t\tau}\le1/(6n)$ we have $\theta(t\tau)\le(1+q)/(1-q)\le(1-q)^{-2}$ and $(1-q)^{2n}\ge1-2nq\ge2/3$.
+\end{proof}
+
+An obtuse superbase $b_0,\ldots,b_n$ sums to zero, has nonpositive off-diagonal inner products, and $b_1,\ldots,b_n$ form a basis. Taking $w_{ij}=-\langle b_i,b_j\rangle$ realizes the squared norm as $Q_G$. Its minimum nonzero value is $\delta$ by cut indicators and a nontrivial integer level cut in any nonconstant potential. On a cycle the differences run through $A_n$. With edge weights $1/2$ the squared minimum is one, but the squared covolume is $N/2^n<1$ for $n\ge2$.
+
+For comparison, the least rank-$k$ covolume in $A_n$ is $\sqrt{k+1}$. Choose $k$ independent rows of an integer basis matrix with $k$ columns. All rows sum to zero, so each chosen row can be replaced by some outside row preserving independence. These $k+1$ distinct minors have modulus at least one. Cauchy--Binet gives the bound, attained by $A_k$. For $L_n$ the minimum is $\sqrt{k+1}\,N^{-k/(2n)}\ge1$ by concavity of $\log(1+x)$. Stability is known [2]. The general reverse Minkowski scale is established in [3]. The packing argument is a specialization of classical ideas related to tree reweighting [4].
+
+\footnotesize
+\paragraph{Evidence.}
+The \href{https://github.com/sarveshkapre/discoveries/tree/e12cd51799fdab278e7a54be2d6c4e9b6405c0db/solves/tree-packing-theta}{proof package} contains the exact checks. Lean proves the Bernoulli endpoint and (\ref{prod}). The analytic and lattice proofs are written here. OpenAI Codex developed arguments, wrote code, ran the checks and drafted the paper.
+\begin{enumerate}
+\setlength\itemsep{0pt}
+\item C. Chekuri, K. Quanrud and C. Xu, \href{https://chekuri.cs.illinois.edu/papers/kcut-revisited-sidma.pdf}{LP Relaxation and Tree Packing for Minimum $k$-Cut}, Theorem 2.1.
+\item J.-B. Bost and H. Chen, \href{https://arxiv.org/abs/1203.0216}{Concerning the semistability of tensor products in Arakelov geometry}, Proposition 1.11.
+\item B. Letwin, V. Reis and T. Rothvoss, \href{https://arxiv.org/abs/2610.29238}{arXiv:2610.29238v2}, Theorem 1.7.
+\item M. Wainwright, T. Jaakkola and A. Willsky, \href{https://people.csail.mit.edu/tommi/papers/WaiJaaWil05_Upper.pdf}{A New Class of Upper Bounds on the Log Partition Function} (2005).
+\end{enumerate}
+\end{document}
