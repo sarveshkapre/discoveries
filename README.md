@@ -149,6 +149,19 @@ Our [joint papers and verification notes](collaborations/README.md) include resu
 <table>
 <tr>
 <td width="50%" valign="top">
+<a href="solves/ten-input-graph-restrictions/paper.pdf"><img src="solves/ten-input-graph-restrictions/preview.png" alt="First page of Exact circuit sizes on every restriction of three graph functions" width="480"></a>
+<p><strong><a href="solves/ten-input-graph-restrictions/paper.pdf">Exact circuit sizes on every restriction of three graph functions</a></strong><br>
+Preprint v1 · <a href="solves/ten-input-graph-restrictions/README.md">Lean and verification</a></p>
+</td>
+<td width="50%" valign="top">
+<p><strong><a href="catalog/records/edge-function-all-restrictions.md">What one fixed input can save</a></strong></p>
+<p>Select vertices of a graph and ask whether both ends of an edge are selected. For three ten-vertex graphs I determine the exact circuit size after any partial assignment. One formula covers all 177,147 cases.</p>
+<p>Fixing one or more inputs leaves maxima of 14, 15 and 15 gates. Lean certifies 446 restricted lower bounds and a further nine-vertex calculation. A Python verifier checks the reductions to 168 graphs.</p>
+<p><a href="solves/ten-input-graph-restrictions/citation.bib">BibTeX</a> · <a href="solves/ten-input-graph-restrictions/replay.txt">Lean replay</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 <a href="solves/sharing-and-feedback-rank/paper.pdf"><img src="solves/sharing-and-feedback-rank/preview.png" alt="First page of Two ranks from the wiring of a circuit with feedback" width="480"></a>
 <p><strong><a href="solves/sharing-and-feedback-rank/paper.pdf">Two ranks from the wiring of a circuit with feedback</a></strong><br>
 Preprint v1 · <a href="solves/sharing-and-feedback-rank/README.md">Lean and verification</a></p>
