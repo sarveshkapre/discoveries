@@ -1,5 +1,93 @@
 [
   {
+    "id": "erdos307-bounded-pair-sector",
+    "title": "A restriction on the largest two primes in a 60-prime solution",
+    "problem": "Can the reciprocal sums of two prime sets multiply to one if the union has 60 primes and its smallest 59 have reciprocal sum below two?",
+    "result": "No. Two traversals cover 17,008,215 nonempty families. Testing quadratic residues through 103 leaves eight supports, and each fails at 107, 109 or 113.",
+    "kind": "Finite exclusion",
+    "field": "Number theory",
+    "domain": "Mathematics",
+    "status": "Two complete enumerations",
+    "date": "2026-12-15",
+    "method": "Barbeau posed the problem. Israel and Rosen gave the disjointness and mass observations. Seva discussed two-cycles, Bado studied congruences, and Bonfioli excluded 59 primes and formalized that bound. Sarvesh Kapre directed the study. OpenAI Codex contributed derivations, proofs, programs, checks and the draft preprint.",
+    "links": [
+      {
+        "label": "Erdős problem 307",
+        "url": "https://www.erdosproblems.com/307"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/55a7ee701fd75f96a1e8b3407a92a81d30926fa6/solves/erdos307-reciprocal-primes/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/e03411be15f5652b0f4019d95c9c7cb767920327/solves/erdos307-reciprocal-primes"
+      },
+      {
+        "label": "Vico Bonfioli’s 60-prime bound",
+        "url": "https://github.com/ElVec1o/erdos307/tree/5dc4cf41412123aea72558b177ee5a4fc8ca343b"
+      },
+      {
+        "label": "Idriss Olivier Bado on structural constraints",
+        "url": "https://doi.org/10.13140/RG.2.2.32245.54245"
+      },
+      {
+        "label": "Israel and Rosen on MathOverflow",
+        "url": "https://mathoverflow.net/questions/320838/product-of-sum-of-reciprocals-of-prime-numbers"
+      },
+      {
+        "label": "Seva on two-cycles",
+        "url": "https://mathoverflow.net/questions/323194/a-recursion-with-a-number-theoretic-function"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "The larger prime is at most 113,698,667 in this range. The earlier additional Jacobi filter left four candidates. Both current traversals omit it. The case above two on the first 59 remains."
+  },
+  {
+    "id": "erdos307-odd-support",
+    "title": "The all-odd reciprocal-product certificate",
+    "problem": "How many distinct odd primes would a solution need?",
+    "result": "At least 1,414. With 1,412 primes the mass bound forces 1,174. Combining 326 quadratic-residue equations at forced primes gives a contradiction. Parity excludes 1,413.",
+    "kind": "Formal verification",
+    "field": "Number theory",
+    "domain": "Mathematics",
+    "status": "Lean and exact certificate",
+    "date": "2026-12-15",
+    "method": "Barbeau posed the problem. Israel and Rosen gave the disjointness and mass observations. Seva discussed two-cycles, Bado studied congruences, and Bonfioli excluded 59 primes and formalized that bound. Sarvesh Kapre directed the study. OpenAI Codex contributed derivations, proofs, programs, checks and the draft preprint.",
+    "links": [
+      {
+        "label": "Erdős problem 307",
+        "url": "https://www.erdosproblems.com/307"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/55a7ee701fd75f96a1e8b3407a92a81d30926fa6/solves/erdos307-reciprocal-primes/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/e03411be15f5652b0f4019d95c9c7cb767920327/solves/erdos307-reciprocal-primes"
+      },
+      {
+        "label": "Vico Bonfioli’s 60-prime bound",
+        "url": "https://github.com/ElVec1o/erdos307/tree/5dc4cf41412123aea72558b177ee5a4fc8ca343b"
+      },
+      {
+        "label": "Idriss Olivier Bado on structural constraints",
+        "url": "https://doi.org/10.13140/RG.2.2.32245.54245"
+      },
+      {
+        "label": "Israel and Rosen on MathOverflow",
+        "url": "https://mathoverflow.net/questions/320838/product-of-sum-of-reciprocals-of-prime-numbers"
+      },
+      {
+        "label": "Seva on two-cycles",
+        "url": "https://mathoverflow.net/questions/323194/a-recursion-with-a-number-theoretic-function"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "The all-odd Lean theorem includes eight native-decision axioms. The separate Python script checks the row list and derives a contradiction by elimination."
+  },
+  {
     "id": "hybrid-seeded-field-selection",
     "title": "Selecting ciphertext fields under seed exposure",
     "problem": "Which fixed selections guarantee key-to-ciphertext binding from standalone assumptions when honest generation reveals the master seed?",

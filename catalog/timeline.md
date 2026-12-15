@@ -4,6 +4,8 @@ Dates follow the public contribution records. Pull-request opening and merge dat
 
 ## 2026-12-15
 
+- [A restriction on the largest two primes in a 60-prime solution](<records/erdos307-bounded-pair-sector.md>) · Two complete enumerations
+- [The all-odd reciprocal-product certificate](<records/erdos307-odd-support.md>) · Lean and exact certificate
 - [Selecting ciphertext fields under seed exposure](<records/hybrid-seeded-field-selection.md>) · Written proof and finite models
 - [Acceptance under two public keys](<records/hybrid-acceptance-product.md>) · Finite models and counting proof
 - [Three overlapping pair commitments](<records/hybrid-event-cover.md>) · Lean and indicator proof

@@ -1,6 +1,6 @@
 # Mathematics
 
-213 public records. Each title opens the statement, evidence and review history.
+215 public records. Each title opens the statement, evidence and review history.
 
 ## Alternate derivation
 
@@ -165,6 +165,10 @@
 
 - [The top two counts through order fifteen](<records/connected-functions-through-fifteen.md>) · Orbit counts and small cases cross-checked · 2026-12-15
 
+## Finite exclusion
+
+- [A restriction on the largest two primes in a 60-prime solution](<records/erdos307-bounded-pair-sector.md>) · Two complete enumerations · 2026-12-15
+
 ## Formal bound
 
 - [Sharp imbalance in ternary blocks](<records/oeis-a397244-aligned-block-discrepancy.md>) · Draft PR #30 depends on #29. Lean CI passed for the aligned-block bound and attainment. The arbitrary-interval asymptotics remain a written deduction only · 2026-12-12
@@ -187,6 +191,7 @@
 ## Formal verification
 
 - [Prime-power scaling of the unshifted cut sum](<records/path-words-denominator-tower.md>) · Cut sum verified in Lean · 2026-12-15
+- [The all-odd reciprocal-product certificate](<records/erdos307-odd-support.md>) · Lean and exact certificate · 2026-12-15
 - [The inverse conditions for well-mixing permutations](<records/well-mixing-latin-equivalence.md>) · Lean and finite checks · 2026-12-13
 - [A cubic from adjacent trees in an ordered forest](<records/dyck-uduudu-cubic.md>) · Lean and finite checks · 2026-12-13
 
