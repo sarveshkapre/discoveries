@@ -1,0 +1,21 @@
+{
+  "small": {
+    "permutationPairs": 576,
+    "labelledCells": 589824,
+    "randomBasePatterns": 60,
+    "obsBlocks": 1020,
+    "gaugedCells": 114240,
+    "at16384": 73189,
+    "allEdges": 81920,
+    "bigChecks": 163840,
+    "bound": 73400
+  },
+  "board": {
+    "N": 16384,
+    "gates": 73189,
+    "cells": 268435456,
+    "edges": 81920,
+    "nonedges": 268353536,
+    "updates": 5660700
+  }
+}
