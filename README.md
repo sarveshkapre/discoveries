@@ -149,6 +149,19 @@ Our [joint papers and verification notes](collaborations/README.md) include resu
 <table>
 <tr>
 <td width="50%" valign="top">
+<a href="solves/parity-bruhat/paper.pdf"><img src="solves/parity-bruhat/preview.png" alt="First page of Simultaneous Bruhat comparisons by inserting large letters" width="480"></a>
+<p><strong><a href="solves/parity-bruhat/paper.pdf">Simultaneous Bruhat comparisons by inserting large letters</a></strong><br>
+Preprint v1 · <a href="solves/parity-bruhat/README.md">Lean and verification</a></p>
+</td>
+<td width="50%" valign="top">
+<p><strong><a href="catalog/records/bruhat-poset-completion.md">How many extra letters make the whole chain work?</a></strong></p>
+<p>Fix a permutation of m letters at each vertex of a finite partial order. Insert the same k new largest letters into each word, preserving its old order. How small can k be if all required Bruhat comparisons must hold at once?</p>
+<p>For m ≥ 3 and a longest chain of L ≥ 1 steps, the sharp worst case is L(m − 2) + 1. At m = 2 it is the ceiling of L/2. For a given assignment, the solver returns earliest placements and a sequence of rank inequalities witnessing optimality. Four Lean modules check key implications.</p>
+<p><a href="solves/parity-bruhat/citation.bib">BibTeX</a> · <a href="solves/parity-bruhat/replay.txt">Lean replay</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 <a href="solves/markstrom-covers/paper.pdf"><img src="solves/markstrom-covers/preview.png" alt="First page of Rooted power-of-two cycles in covers of the Markström graph" width="480"></a>
 <p><strong><a href="solves/markstrom-covers/paper.pdf">Rooted power-of-two cycles in covers of the Markström graph</a></strong><br>
 Preprint v1 · <a href="solves/markstrom-covers/README.md">Lean and verification</a></p>

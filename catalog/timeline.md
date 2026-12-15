@@ -4,6 +4,10 @@ Dates follow the public contribution records. Pull-request opening and merge dat
 
 ## 2026-12-15
 
+- [The sharp cost of simultaneous Bruhat comparisons](<records/bruhat-poset-completion.md>) · Proof with Lean checks
+- [Earliest placements with a matching lower bound](<records/bruhat-earliest-placements.md>) · Written proof and checks
+- [A single threshold for paired suffix swaps](<records/parity-bruhat-lifting.md>) · Lean rank criterion
+- [A weighted audit of the parity bijection through length 20](<records/parity-bruhat-finite.md>) · Weighted enumeration
 - [Rooted cycles in every abelian Markström cover](<records/markstrom-abelian-sharp.md>) · Lean and graph checks
 - [Exactly how many fibers can 16-cycles miss?](<records/markstrom-three-sheets.md>) · Computer-assisted proof
 - [The cyclic five- and seven-sheet exceptions](<records/markstrom-five-sheets.md>) · Computer-assisted proof
