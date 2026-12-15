@@ -4,6 +4,10 @@ Dates follow the public contribution records. Pull-request opening and merge dat
 
 ## 2026-12-15
 
+- [Conservation in a serialized budget ledger](<records/proofbox-ledger.md>) · Proof
+- [When an allowance can be safely reissued](<records/proofbox-safe-regrant.md>) · Proof
+- [Counting the old charges that can still arrive](<records/proofbox-exposure-flow.md>) · Proof and computation
+- [A worst case for two policies sharing a capacity budget](<records/proofbox-budgeted-comparison.md>) · Proof and computation
 - [Log-concavity for any two component sizes](<records/kursungoz-two-components.md>) · Proof
 - [One part of size three and any number of ones](<records/kursungoz-sparse-log-concavity.md>) · Proof
 - [Strict log-concavity with one part of size four](<records/kursungoz-four-singletons.md>) · Proof and computation

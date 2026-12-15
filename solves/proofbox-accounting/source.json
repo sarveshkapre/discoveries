@@ -1,0 +1,89 @@
+{
+  "slug": "proofbox-accounting",
+  "title": "Comparing delayed charges under a budget for extra capacity",
+  "records": [
+    "proofbox-ledger",
+    "proofbox-safe-regrant",
+    "proofbox-exposure-flow",
+    "proofbox-budgeted-comparison"
+  ],
+  "author": "Sarvesh Kapre",
+  "source": "https://github.com/sarveshkapre/discoveries/tree/211bd501a95666948102c6ddf3755129bebf8d66/solves/proofbox-accounting",
+  "source_date": "2026-12-15",
+  "category": "Discrete optimization",
+  "verification": "Four Lean modules check the serialized accounting model and the comparison under cut and attainment hypotheses. Two Python checks test 31,616 matching optima and 61,000 policy comparisons. The flow construction and the matching argument for prices are written proofs.",
+  "lean": "4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "targets": [
+    "GateCuts",
+    "LossComparison",
+    "ProofBox",
+    "Reclamation"
+  ],
+  "public_files": {
+    "GateCuts.lean": {
+      "path": "solves/proofbox-accounting/GateCuts.lean",
+      "git_blob": "199274852f44a84339c05a6f2b448f22e4f657cb"
+    },
+    "LICENSE": {
+      "path": "solves/proofbox-accounting/LICENSE",
+      "git_blob": "1cadab39e352e2ba42c5a550b2bcab6011e88e72"
+    },
+    "LossComparison.lean": {
+      "path": "solves/proofbox-accounting/LossComparison.lean",
+      "git_blob": "8f5d0f412dd471167530b624d61c9343c2d38743"
+    },
+    "ProofBox.lean": {
+      "path": "solves/proofbox-accounting/ProofBox.lean",
+      "git_blob": "3ce1c1e8a40f4ea1429014b84b8d4924777c2468"
+    },
+    "Reclamation.lean": {
+      "path": "solves/proofbox-accounting/Reclamation.lean",
+      "git_blob": "a8f6649a0f4dc5da7cb95f8aef2f1b56210e1120"
+    },
+    "compare.py": {
+      "path": "solves/proofbox-accounting/compare.py",
+      "git_blob": "c6f25e63c8ef36cda6432f2083a6856ab75a0ae6"
+    },
+    "lake-manifest.json": {
+      "path": "solves/proofbox-accounting/lake-manifest.json",
+      "git_blob": "47ea15630f0c3a93adf643003cc0f989c494b17a"
+    },
+    "lakefile.toml": {
+      "path": "solves/proofbox-accounting/lakefile.toml",
+      "git_blob": "3712d49c60b005cbec11c0ed8dd0f0f7478c8051"
+    },
+    "lean-toolchain": {
+      "path": "solves/proofbox-accounting/lean-toolchain",
+      "git_blob": "a8afa7d1b02d96f0671eba854a8dc4b416beb473"
+    },
+    "matching.py": {
+      "path": "solves/proofbox-accounting/matching.py",
+      "git_blob": "cc9ec7d3e4ba81d2f8ee5fb51435888b1122352a"
+    },
+    "paper.pdf": {
+      "path": "solves/proofbox-accounting/paper.pdf",
+      "git_blob": "c6d4d575721ba538c29a4466845abe8ee7027016"
+    },
+    "paper.tex": {
+      "path": "solves/proofbox-accounting/paper.tex",
+      "git_blob": "686f723b5648a4b81399728741f529191ac0ffee"
+    },
+    "preview.png": {
+      "path": "solves/proofbox-accounting/preview.png",
+      "git_blob": "351b75b7fc2b659a2d450ecc46b08be667fa9725"
+    },
+    "replay.txt": {
+      "path": "solves/proofbox-accounting/replay.txt",
+      "git_blob": "0338cdae9b58d38a19a6ee4ea8e929d556510264"
+    }
+  },
+  "paper": {
+    "version": "v1",
+    "edition": "Author preprint, December 15, 2026",
+    "sha256": "43bb186379516f2b05e7f026e935ee89f077b8f627eb04d3069b0d9c4eaa0f94",
+    "url": "https://github.com/sarveshkapre/discoveries/blob/665a31938ae0ceb794bab243ee64c7db4ba1738f/solves/proofbox-accounting/paper.pdf"
+  },
+  "revision": "665a31938ae0ceb794bab243ee64c7db4ba1738f",
+  "site_pending": true
+}
