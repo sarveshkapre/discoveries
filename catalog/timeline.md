@@ -4,6 +4,22 @@ Dates follow the public contribution records. Pull-request opening and merge dat
 
 ## 2026-12-15
 
+- [Ten-block stability on 58 points](<records/packing-six-exchanges.md>) · Exhaustive through ten removals
+- [The 56-point transversal case](<records/packing-six-group-resolution.md>) · Group type, resolution and filling verified in Lean
+- [Uncovered pairs on 56 points](<records/packing-six-leave-degrees.md>) · Verified in Lean
+- [Extending a small leave](<records/packing-six-leave-extension.md>) · Verified in Lean
+- [No full transversal design on 58 points](<records/packing-six-group-impossibility.md>) · Verified in Lean
+- [The unique candidate type at 57 points](<records/packing-six-group-filling.md>) · Verified in Lean
+- [Plane orders excluded by two incidence inequalities](<records/packing-six-plane-obstructions.md>) · Verified in Lean
+- [Large prime symmetries](<records/packing-six-prime-symmetry.md>) · Numerical implication verified in Lean
+- [Freeing any two coordinates of the 58-point example](<records/packing-six-coordinate-exchanges.md>) · Exhaustive for this seed
+- [Shortening the 59-point example](<records/packing-six-shortening.md>) · All 59 deletions checked
+- [Opening eight whole block orbits](<records/packing-six-orbit-exchanges.md>) · Exhaustive for this action and budget
+- [A pentad extension test](<records/packing-six-steiner-extensions.md>) · Two exact searches agree
+- [Collinear blocks on invariant point sets](<records/packing-six-homothety.md>) · Exact for these point sets
+- [Cyclic layer samples on 57 points](<records/packing-six-phase-samples.md>) · Exhaustive only within the two samples
+- [Checking both ends of the known interval](<records/packing-six-known-interval.md>) · Bound and example verified in Lean
+- [Validating two sample families](<records/packing-six-repair-controls.md>) · Direct checks on saved samples
 - [Sharp minimum for singular runs](<records/path-words-singular-runs.md>) · Chain bound verified in Lean
 - [A relative congruence before the cut sums are combined](<records/path-words-first-scale.md>) · Written proof and exact tests
 - [Prime-power scaling of the unshifted cut sum](<records/path-words-denominator-tower.md>) · Cut sum verified in Lean

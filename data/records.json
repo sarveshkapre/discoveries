@@ -1,5 +1,709 @@
 [
   {
+    "id": "packing-six-exchanges",
+    "title": "Ten-block stability on 58 points",
+    "problem": "Can we replace at most ten blocks of Boisclair’s family and keep at least 99 blocks?",
+    "result": "No different packing retains 89 or more of its 99 blocks at that size or larger. The other blocks can break all 72 symmetries.",
+    "kind": "Local exclusion",
+    "field": "Combinatorics",
+    "domain": "Mathematics",
+    "status": "Exhaustive through ten removals",
+    "date": "2026-12-15",
+    "method": "Elaqqad asked the question. Jordan Boisclair constructed both examples used here, listed under Bo by Andries Brouwer. The earlier report by qingzhumengxiao-math treated up to five removals. Vedran Krčadinac supplied the catalogue of 45-point designs. Sarvesh Kapre directed the project. OpenAI Codex developed arguments, wrote Lean and search code, ran checks and drafted the preprint.",
+    "links": [
+      {
+        "label": "Original question",
+        "url": "https://mathoverflow.net/questions/349545"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/9c444889b156e839a9b3268817d6e5149d61fff1/solves/six-set-packings/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/a6f5c10ee4bfdd509cd6511633d6393ad6b356d1/solves/six-set-packings"
+      },
+      {
+        "label": "Boisclair’s examples in Brouwer’s table",
+        "url": "https://aeb.win.tue.nl/codes/Andw.html"
+      },
+      {
+        "label": "Earlier five-block calculation",
+        "url": "https://isitsolved.com/journal/2612.00727/excluding-exchanges-of-at-most-five-blocks-in-a-fixed"
+      },
+      {
+        "label": "Krčadinac’s Steiner designs",
+        "url": "https://web.math.pmf.unizg.hr/~krcko/results/steiner.html"
+      },
+      {
+        "label": "Resolvable designs at order 45",
+        "url": "https://bica.the-ica.org/Volumes/84/Reprints/BICA2018-07-Main-Reprint.pdf"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "Two enumeration methods agree in all 30 shared rows. Lean verifies the reduction to a maximum-conflict block, given the fresh family and available deletions. The earlier agent report covers up to five."
+  },
+  {
+    "id": "packing-six-group-resolution",
+    "title": "The 56-point transversal case",
+    "problem": "Which nontrivial group partition can support a transversal six-set design covering every cross pair on 56 points?",
+    "result": "It requires one group of eleven, 45 singletons and 99 blocks. Deleting the eleven labels leaves a resolvable Steiner design on 45 points. Two blocks inside the large group give 101 blocks while retaining the 99.",
+    "kind": "Conditional construction",
+    "field": "Combinatorics",
+    "domain": "Mathematics",
+    "status": "Group type, resolution and filling verified in Lean",
+    "date": "2026-12-15",
+    "method": "Elaqqad asked the question. Jordan Boisclair constructed both examples used here, listed under Bo by Andries Brouwer. The earlier report by qingzhumengxiao-math treated up to five removals. Vedran Krčadinac supplied the catalogue of 45-point designs. Sarvesh Kapre directed the project. OpenAI Codex developed arguments, wrote Lean and search code, ran checks and drafted the preprint.",
+    "links": [
+      {
+        "label": "Original question",
+        "url": "https://mathoverflow.net/questions/349545"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/9c444889b156e839a9b3268817d6e5149d61fff1/solves/six-set-packings/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/a6f5c10ee4bfdd509cd6511633d6393ad6b356d1/solves/six-set-packings"
+      },
+      {
+        "label": "Boisclair’s examples in Brouwer’s table",
+        "url": "https://aeb.win.tue.nl/codes/Andw.html"
+      },
+      {
+        "label": "Earlier five-block calculation",
+        "url": "https://isitsolved.com/journal/2612.00727/excluding-exchanges-of-at-most-five-blocks-in-a-fixed"
+      },
+      {
+        "label": "Krčadinac’s Steiner designs",
+        "url": "https://web.math.pmf.unizg.hr/~krcko/results/steiner.html"
+      },
+      {
+        "label": "Resolvable designs at order 45",
+        "url": "https://bica.the-ica.org/Volumes/84/Reprints/BICA2018-07-Main-Reprint.pdf"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "The converse in the paper attaches a new point to each parallel class. No design is claimed."
+  },
+  {
+    "id": "packing-six-leave-degrees",
+    "title": "Uncovered pairs on 56 points",
+    "problem": "Where can uncovered pairs lie in a 100-block or 101-block packing?",
+    "result": "At 100 blocks the 40 pairs use t points with 11 ≤ t ≤ 16. Exactly 16 − t have degree ten and the remaining support points have degree five. At 101 blocks the leave is five-regular on ten points.",
+    "kind": "Necessary condition",
+    "field": "Combinatorics",
+    "domain": "Mathematics",
+    "status": "Verified in Lean",
+    "date": "2026-12-15",
+    "method": "Elaqqad asked the question. Jordan Boisclair constructed both examples used here, listed under Bo by Andries Brouwer. The earlier report by qingzhumengxiao-math treated up to five removals. Vedran Krčadinac supplied the catalogue of 45-point designs. Sarvesh Kapre directed the project. OpenAI Codex developed arguments, wrote Lean and search code, ran checks and drafted the preprint.",
+    "links": [
+      {
+        "label": "Original question",
+        "url": "https://mathoverflow.net/questions/349545"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/9c444889b156e839a9b3268817d6e5149d61fff1/solves/six-set-packings/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/a6f5c10ee4bfdd509cd6511633d6393ad6b356d1/solves/six-set-packings"
+      },
+      {
+        "label": "Boisclair’s examples in Brouwer’s table",
+        "url": "https://aeb.win.tue.nl/codes/Andw.html"
+      },
+      {
+        "label": "Earlier five-block calculation",
+        "url": "https://isitsolved.com/journal/2612.00727/excluding-exchanges-of-at-most-five-blocks-in-a-fixed"
+      },
+      {
+        "label": "Krčadinac’s Steiner designs",
+        "url": "https://web.math.pmf.unizg.hr/~krcko/results/steiner.html"
+      },
+      {
+        "label": "Resolvable designs at order 45",
+        "url": "https://bica.the-ica.org/Volumes/84/Reprints/BICA2018-07-Main-Reprint.pdf"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "These are conditional counts."
+  },
+  {
+    "id": "packing-six-leave-extension",
+    "title": "Extending a small leave",
+    "problem": "Can a 100-block packing on 56 points whose uncovered pairs touch eleven points be enlarged?",
+    "result": "Five vertices are adjacent to all other support points in the leave. Adding them and any sixth support point as a block preserves the original 100.",
+    "kind": "Extension",
+    "field": "Combinatorics",
+    "domain": "Mathematics",
+    "status": "Verified in Lean",
+    "date": "2026-12-15",
+    "method": "Elaqqad asked the question. Jordan Boisclair constructed both examples used here, listed under Bo by Andries Brouwer. The earlier report by qingzhumengxiao-math treated up to five removals. Vedran Krčadinac supplied the catalogue of 45-point designs. Sarvesh Kapre directed the project. OpenAI Codex developed arguments, wrote Lean and search code, ran checks and drafted the preprint.",
+    "links": [
+      {
+        "label": "Original question",
+        "url": "https://mathoverflow.net/questions/349545"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/9c444889b156e839a9b3268817d6e5149d61fff1/solves/six-set-packings/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/a6f5c10ee4bfdd509cd6511633d6393ad6b356d1/solves/six-set-packings"
+      },
+      {
+        "label": "Boisclair’s examples in Brouwer’s table",
+        "url": "https://aeb.win.tue.nl/codes/Andw.html"
+      },
+      {
+        "label": "Earlier five-block calculation",
+        "url": "https://isitsolved.com/journal/2612.00727/excluding-exchanges-of-at-most-five-blocks-in-a-fixed"
+      },
+      {
+        "label": "Krčadinac’s Steiner designs",
+        "url": "https://web.math.pmf.unizg.hr/~krcko/results/steiner.html"
+      },
+      {
+        "label": "Resolvable designs at order 45",
+        "url": "https://bica.the-ica.org/Volumes/84/Reprints/BICA2018-07-Main-Reprint.pdf"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "Assumes a packing whose leave has the stated support."
+  },
+  {
+    "id": "packing-six-group-impossibility",
+    "title": "No full transversal design on 58 points",
+    "problem": "Can a nontrivial group partition permit transversal blocks covering each cross pair once?",
+    "result": "Groups must have size three or eight. The incidence counts then force incompatible residues modulo three.",
+    "kind": "Restricted impossibility",
+    "field": "Combinatorics",
+    "domain": "Mathematics",
+    "status": "Verified in Lean",
+    "date": "2026-12-15",
+    "method": "Elaqqad asked the question. Jordan Boisclair constructed both examples used here, listed under Bo by Andries Brouwer. The earlier report by qingzhumengxiao-math treated up to five removals. Vedran Krčadinac supplied the catalogue of 45-point designs. Sarvesh Kapre directed the project. OpenAI Codex developed arguments, wrote Lean and search code, ran checks and drafted the preprint.",
+    "links": [
+      {
+        "label": "Original question",
+        "url": "https://mathoverflow.net/questions/349545"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/9c444889b156e839a9b3268817d6e5149d61fff1/solves/six-set-packings/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/a6f5c10ee4bfdd509cd6511633d6393ad6b356d1/solves/six-set-packings"
+      },
+      {
+        "label": "Boisclair’s examples in Brouwer’s table",
+        "url": "https://aeb.win.tue.nl/codes/Andw.html"
+      },
+      {
+        "label": "Earlier five-block calculation",
+        "url": "https://isitsolved.com/journal/2612.00727/excluding-exchanges-of-at-most-five-blocks-in-a-fixed"
+      },
+      {
+        "label": "Krčadinac’s Steiner designs",
+        "url": "https://web.math.pmf.unizg.hr/~krcko/results/steiner.html"
+      },
+      {
+        "label": "Resolvable designs at order 45",
+        "url": "https://bica.the-ica.org/Volumes/84/Reprints/BICA2018-07-Main-Reprint.pdf"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "A packing with uncovered cross pairs can escape this condition."
+  },
+  {
+    "id": "packing-six-group-filling",
+    "title": "The unique candidate type at 57 points",
+    "problem": "What happens if such a group design exists on 57 points?",
+    "result": "The type must be 18 pairs and three sevens with 101 transversal blocks. Filling the seven-point groups gives 104, the incidence upper bound.",
+    "kind": "Conditional construction",
+    "field": "Combinatorics",
+    "domain": "Mathematics",
+    "status": "Verified in Lean",
+    "date": "2026-12-15",
+    "method": "Elaqqad asked the question. Jordan Boisclair constructed both examples used here, listed under Bo by Andries Brouwer. The earlier report by qingzhumengxiao-math treated up to five removals. Vedran Krčadinac supplied the catalogue of 45-point designs. Sarvesh Kapre directed the project. OpenAI Codex developed arguments, wrote Lean and search code, ran checks and drafted the preprint.",
+    "links": [
+      {
+        "label": "Original question",
+        "url": "https://mathoverflow.net/questions/349545"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/9c444889b156e839a9b3268817d6e5149d61fff1/solves/six-set-packings/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/a6f5c10ee4bfdd509cd6511633d6393ad6b356d1/solves/six-set-packings"
+      },
+      {
+        "label": "Boisclair’s examples in Brouwer’s table",
+        "url": "https://aeb.win.tue.nl/codes/Andw.html"
+      },
+      {
+        "label": "Earlier five-block calculation",
+        "url": "https://isitsolved.com/journal/2612.00727/excluding-exchanges-of-at-most-five-blocks-in-a-fixed"
+      },
+      {
+        "label": "Krčadinac’s Steiner designs",
+        "url": "https://web.math.pmf.unizg.hr/~krcko/results/steiner.html"
+      },
+      {
+        "label": "Resolvable designs at order 45",
+        "url": "https://bica.the-ica.org/Volumes/84/Reprints/BICA2018-07-Main-Reprint.pdf"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "Existence of the starting design is not established."
+  },
+  {
+    "id": "packing-six-plane-obstructions",
+    "title": "Plane orders excluded by two incidence inequalities",
+    "problem": "When can each block lie on an assigned projective line?",
+    "result": "With at least 100 blocks, orders 11–43 are ruled out for 56 points, 12–43 for 57, and 13–43 for 58. Multiple blocks can share a line.",
+    "kind": "Incidence bound",
+    "field": "Combinatorics",
+    "domain": "Mathematics",
+    "status": "Verified in Lean",
+    "date": "2026-12-15",
+    "method": "Elaqqad asked the question. Jordan Boisclair constructed both examples used here, listed under Bo by Andries Brouwer. The earlier report by qingzhumengxiao-math treated up to five removals. Vedran Krčadinac supplied the catalogue of 45-point designs. Sarvesh Kapre directed the project. OpenAI Codex developed arguments, wrote Lean and search code, ran checks and drafted the preprint.",
+    "links": [
+      {
+        "label": "Original question",
+        "url": "https://mathoverflow.net/questions/349545"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/9c444889b156e839a9b3268817d6e5149d61fff1/solves/six-set-packings/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/a6f5c10ee4bfdd509cd6511633d6393ad6b356d1/solves/six-set-packings"
+      },
+      {
+        "label": "Boisclair’s examples in Brouwer’s table",
+        "url": "https://aeb.win.tue.nl/codes/Andw.html"
+      },
+      {
+        "label": "Earlier five-block calculation",
+        "url": "https://isitsolved.com/journal/2612.00727/excluding-exchanges-of-at-most-five-blocks-in-a-fixed"
+      },
+      {
+        "label": "Krčadinac’s Steiner designs",
+        "url": "https://web.math.pmf.unizg.hr/~krcko/results/steiner.html"
+      },
+      {
+        "label": "Resolvable designs at order 45",
+        "url": "https://bica.the-ica.org/Volumes/84/Reprints/BICA2018-07-Main-Reprint.pdf"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "The exclusions use the projective plane incidences."
+  },
+  {
+    "id": "packing-six-prime-symmetry",
+    "title": "Large prime symmetries",
+    "problem": "Can a packing of 100 blocks have a point symmetry of prime order at least seven?",
+    "result": "At lengths 56 through 59, the only surviving profiles for 100 or more blocks have 105 blocks on 58 or 59 points with 56 moved by order seven. Exactly 100 blocks therefore allow only prime divisors two, three and five.",
+    "kind": "Symmetry obstruction",
+    "field": "Combinatorics",
+    "domain": "Mathematics",
+    "status": "Numerical implication verified in Lean",
+    "date": "2026-12-15",
+    "method": "Elaqqad asked the question. Jordan Boisclair constructed both examples used here, listed under Bo by Andries Brouwer. The earlier report by qingzhumengxiao-math treated up to five removals. Vedran Krčadinac supplied the catalogue of 45-point designs. Sarvesh Kapre directed the project. OpenAI Codex developed arguments, wrote Lean and search code, ran checks and drafted the preprint.",
+    "links": [
+      {
+        "label": "Original question",
+        "url": "https://mathoverflow.net/questions/349545"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/9c444889b156e839a9b3268817d6e5149d61fff1/solves/six-set-packings/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/a6f5c10ee4bfdd509cd6511633d6393ad6b356d1/solves/six-set-packings"
+      },
+      {
+        "label": "Boisclair’s examples in Brouwer’s table",
+        "url": "https://aeb.win.tue.nl/codes/Andw.html"
+      },
+      {
+        "label": "Earlier five-block calculation",
+        "url": "https://isitsolved.com/journal/2612.00727/excluding-exchanges-of-at-most-five-blocks-in-a-fixed"
+      },
+      {
+        "label": "Krčadinac’s Steiner designs",
+        "url": "https://web.math.pmf.unizg.hr/~krcko/results/steiner.html"
+      },
+      {
+        "label": "Resolvable designs at order 45",
+        "url": "https://bica.the-ica.org/Volumes/84/Reprints/BICA2018-07-Main-Reprint.pdf"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "The derivation of the input inequalities is a written argument."
+  },
+  {
+    "id": "packing-six-coordinate-exchanges",
+    "title": "Freeing any two coordinates of the 58-point example",
+    "problem": "What if we keep only the blocks avoiding a chosen pair of points?",
+    "result": "In each of 1,653 cases only the original and its transposition complete to 99. None reaches 100.",
+    "kind": "Restricted computation",
+    "field": "Combinatorics",
+    "domain": "Mathematics",
+    "status": "Exhaustive for this seed",
+    "date": "2026-12-15",
+    "method": "Elaqqad asked the question. Jordan Boisclair constructed both examples used here, listed under Bo by Andries Brouwer. The earlier report by qingzhumengxiao-math treated up to five removals. Vedran Krčadinac supplied the catalogue of 45-point designs. Sarvesh Kapre directed the project. OpenAI Codex developed arguments, wrote Lean and search code, ran checks and drafted the preprint.",
+    "links": [
+      {
+        "label": "Original question",
+        "url": "https://mathoverflow.net/questions/349545"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/9c444889b156e839a9b3268817d6e5149d61fff1/solves/six-set-packings/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/a6f5c10ee4bfdd509cd6511633d6393ad6b356d1/solves/six-set-packings"
+      },
+      {
+        "label": "Boisclair’s examples in Brouwer’s table",
+        "url": "https://aeb.win.tue.nl/codes/Andw.html"
+      },
+      {
+        "label": "Earlier five-block calculation",
+        "url": "https://isitsolved.com/journal/2612.00727/excluding-exchanges-of-at-most-five-blocks-in-a-fixed"
+      },
+      {
+        "label": "Krčadinac’s Steiner designs",
+        "url": "https://web.math.pmf.unizg.hr/~krcko/results/steiner.html"
+      },
+      {
+        "label": "Resolvable designs at order 45",
+        "url": "https://bica.the-ica.org/Volumes/84/Reprints/BICA2018-07-Main-Reprint.pdf"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "The overall exchange budget differs from the ten-removal test."
+  },
+  {
+    "id": "packing-six-shortening",
+    "title": "Shortening the 59-point example",
+    "problem": "After deleting a point and keeping all surviving blocks, can we insert a six-set?",
+    "result": "No. Ten deletions preserve 89 blocks and 49 preserve 90. Each leave on the remaining 58 points contains zero six-cliques.",
+    "kind": "Restricted computation",
+    "field": "Combinatorics",
+    "domain": "Mathematics",
+    "status": "All 59 deletions checked",
+    "date": "2026-12-15",
+    "method": "Elaqqad asked the question. Jordan Boisclair constructed both examples used here, listed under Bo by Andries Brouwer. The earlier report by qingzhumengxiao-math treated up to five removals. Vedran Krčadinac supplied the catalogue of 45-point designs. Sarvesh Kapre directed the project. OpenAI Codex developed arguments, wrote Lean and search code, ran checks and drafted the preprint.",
+    "links": [
+      {
+        "label": "Original question",
+        "url": "https://mathoverflow.net/questions/349545"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/9c444889b156e839a9b3268817d6e5149d61fff1/solves/six-set-packings/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/a6f5c10ee4bfdd509cd6511633d6393ad6b356d1/solves/six-set-packings"
+      },
+      {
+        "label": "Boisclair’s examples in Brouwer’s table",
+        "url": "https://aeb.win.tue.nl/codes/Andw.html"
+      },
+      {
+        "label": "Earlier five-block calculation",
+        "url": "https://isitsolved.com/journal/2612.00727/excluding-exchanges-of-at-most-five-blocks-in-a-fixed"
+      },
+      {
+        "label": "Krčadinac’s Steiner designs",
+        "url": "https://web.math.pmf.unizg.hr/~krcko/results/steiner.html"
+      },
+      {
+        "label": "Resolvable designs at order 45",
+        "url": "https://bica.the-ica.org/Volumes/84/Reprints/BICA2018-07-Main-Reprint.pdf"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "Uses the published 100-block construction."
+  },
+  {
+    "id": "packing-six-orbit-exchanges",
+    "title": "Opening eight whole block orbits",
+    "problem": "Can the order-six symmetry be retained while increasing the 58-point family?",
+    "result": "Among replacements opening at most eight of the 21 incumbent orbits, none increases the size. All 23 changed equal-size completions are relabelings.",
+    "kind": "Restricted computation",
+    "field": "Combinatorics",
+    "domain": "Mathematics",
+    "status": "Exhaustive for this action and budget",
+    "date": "2026-12-15",
+    "method": "Elaqqad asked the question. Jordan Boisclair constructed both examples used here, listed under Bo by Andries Brouwer. The earlier report by qingzhumengxiao-math treated up to five removals. Vedran Krčadinac supplied the catalogue of 45-point designs. Sarvesh Kapre directed the project. OpenAI Codex developed arguments, wrote Lean and search code, ran checks and drafted the preprint.",
+    "links": [
+      {
+        "label": "Original question",
+        "url": "https://mathoverflow.net/questions/349545"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/9c444889b156e839a9b3268817d6e5149d61fff1/solves/six-set-packings/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/a6f5c10ee4bfdd509cd6511633d6393ad6b356d1/solves/six-set-packings"
+      },
+      {
+        "label": "Boisclair’s examples in Brouwer’s table",
+        "url": "https://aeb.win.tue.nl/codes/Andw.html"
+      },
+      {
+        "label": "Earlier five-block calculation",
+        "url": "https://isitsolved.com/journal/2612.00727/excluding-exchanges-of-at-most-five-blocks-in-a-fixed"
+      },
+      {
+        "label": "Krčadinac’s Steiner designs",
+        "url": "https://web.math.pmf.unizg.hr/~krcko/results/steiner.html"
+      },
+      {
+        "label": "Resolvable designs at order 45",
+        "url": "https://bica.the-ica.org/Volumes/84/Reprints/BICA2018-07-Main-Reprint.pdf"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "The six elements of order six are conjugate in the seed group."
+  },
+  {
+    "id": "packing-six-steiner-extensions",
+    "title": "A pentad extension test",
+    "problem": "Can 98 pentads be grouped in 13 disjointness classes in one of the supplied designs?",
+    "result": "Two searches excluded this for all 1,072 designs in the catalogue. Only designs 39, 40 and 41 pass the first test, with 17 partial choices each and no completion.",
+    "kind": "Catalogue calculation",
+    "field": "Combinatorics",
+    "domain": "Mathematics",
+    "status": "Two exact searches agree",
+    "date": "2026-12-15",
+    "method": "Elaqqad asked the question. Jordan Boisclair constructed both examples used here, listed under Bo by Andries Brouwer. The earlier report by qingzhumengxiao-math treated up to five removals. Vedran Krčadinac supplied the catalogue of 45-point designs. Sarvesh Kapre directed the project. OpenAI Codex developed arguments, wrote Lean and search code, ran checks and drafted the preprint.",
+    "links": [
+      {
+        "label": "Original question",
+        "url": "https://mathoverflow.net/questions/349545"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/9c444889b156e839a9b3268817d6e5149d61fff1/solves/six-set-packings/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/a6f5c10ee4bfdd509cd6511633d6393ad6b356d1/solves/six-set-packings"
+      },
+      {
+        "label": "Boisclair’s examples in Brouwer’s table",
+        "url": "https://aeb.win.tue.nl/codes/Andw.html"
+      },
+      {
+        "label": "Earlier five-block calculation",
+        "url": "https://isitsolved.com/journal/2612.00727/excluding-exchanges-of-at-most-five-blocks-in-a-fixed"
+      },
+      {
+        "label": "Krčadinac’s Steiner designs",
+        "url": "https://web.math.pmf.unizg.hr/~krcko/results/steiner.html"
+      },
+      {
+        "label": "Resolvable designs at order 45",
+        "url": "https://bica.the-ica.org/Volumes/84/Reprints/BICA2018-07-Main-Reprint.pdf"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "The catalogue is a list of examples. The result does not cover every possible design."
+  },
+  {
+    "id": "packing-six-homothety",
+    "title": "Collinear blocks on invariant point sets",
+    "problem": "How many blocks fit when the chosen points in PG(2,11) are invariant under multiplication of affine coordinates by three?",
+    "result": "The maxima are 85, 86 and 87 on 56, 57 and 58 points. The blocks themselves need not be invariant.",
+    "kind": "Restricted computation",
+    "field": "Combinatorics",
+    "domain": "Mathematics",
+    "status": "Exact for these point sets",
+    "date": "2026-12-15",
+    "method": "Elaqqad asked the question. Jordan Boisclair constructed both examples used here, listed under Bo by Andries Brouwer. The earlier report by qingzhumengxiao-math treated up to five removals. Vedran Krčadinac supplied the catalogue of 45-point designs. Sarvesh Kapre directed the project. OpenAI Codex developed arguments, wrote Lean and search code, ran checks and drafted the preprint.",
+    "links": [
+      {
+        "label": "Original question",
+        "url": "https://mathoverflow.net/questions/349545"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/9c444889b156e839a9b3268817d6e5149d61fff1/solves/six-set-packings/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/a6f5c10ee4bfdd509cd6511633d6393ad6b356d1/solves/six-set-packings"
+      },
+      {
+        "label": "Boisclair’s examples in Brouwer’s table",
+        "url": "https://aeb.win.tue.nl/codes/Andw.html"
+      },
+      {
+        "label": "Earlier five-block calculation",
+        "url": "https://isitsolved.com/journal/2612.00727/excluding-exchanges-of-at-most-five-blocks-in-a-fixed"
+      },
+      {
+        "label": "Krčadinac’s Steiner designs",
+        "url": "https://web.math.pmf.unizg.hr/~krcko/results/steiner.html"
+      },
+      {
+        "label": "Resolvable designs at order 45",
+        "url": "https://bica.the-ica.org/Volumes/84/Reprints/BICA2018-07-Main-Reprint.pdf"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "A line supports one block from six points and two from eleven."
+  },
+  {
+    "id": "packing-six-phase-samples",
+    "title": "Cyclic layer samples on 57 points",
+    "problem": "Do the two lists of layer matrices lift to designs?",
+    "result": "The 330 and 4,919 layer matrices yield 616 and 7,064 signed candidates. All fail the residue tests. The first batch also fails direct exact cover.",
+    "kind": "Sample verification",
+    "field": "Combinatorics",
+    "domain": "Mathematics",
+    "status": "Exhaustive only within the two samples",
+    "date": "2026-12-15",
+    "method": "Elaqqad asked the question. Jordan Boisclair constructed both examples used here, listed under Bo by Andries Brouwer. The earlier report by qingzhumengxiao-math treated up to five removals. Vedran Krčadinac supplied the catalogue of 45-point designs. Sarvesh Kapre directed the project. OpenAI Codex developed arguments, wrote Lean and search code, ran checks and drafted the preprint.",
+    "links": [
+      {
+        "label": "Original question",
+        "url": "https://mathoverflow.net/questions/349545"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/9c444889b156e839a9b3268817d6e5149d61fff1/solves/six-set-packings/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/a6f5c10ee4bfdd509cd6511633d6393ad6b356d1/solves/six-set-packings"
+      },
+      {
+        "label": "Boisclair’s examples in Brouwer’s table",
+        "url": "https://aeb.win.tue.nl/codes/Andw.html"
+      },
+      {
+        "label": "Earlier five-block calculation",
+        "url": "https://isitsolved.com/journal/2612.00727/excluding-exchanges-of-at-most-five-blocks-in-a-fixed"
+      },
+      {
+        "label": "Krčadinac’s Steiner designs",
+        "url": "https://web.math.pmf.unizg.hr/~krcko/results/steiner.html"
+      },
+      {
+        "label": "Resolvable designs at order 45",
+        "url": "https://bica.the-ica.org/Volumes/84/Reprints/BICA2018-07-Main-Reprint.pdf"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "A positive control recovered all prescribed pairs on 100 planted instances. Sampling does not eliminate the action."
+  },
+  {
+    "id": "packing-six-known-interval",
+    "title": "Checking both ends of the known interval",
+    "problem": "How many points do the standard incidence bound and a verified construction require?",
+    "result": "The incidence count gives at least 56. The published 100-block example fits on 59 points.",
+    "kind": "Verification",
+    "field": "Combinatorics",
+    "domain": "Mathematics",
+    "status": "Bound and example verified in Lean",
+    "date": "2026-12-15",
+    "method": "Elaqqad asked the question. Jordan Boisclair constructed both examples used here, listed under Bo by Andries Brouwer. The earlier report by qingzhumengxiao-math treated up to five removals. Vedran Krčadinac supplied the catalogue of 45-point designs. Sarvesh Kapre directed the project. OpenAI Codex developed arguments, wrote Lean and search code, ran checks and drafted the preprint.",
+    "links": [
+      {
+        "label": "Original question",
+        "url": "https://mathoverflow.net/questions/349545"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/9c444889b156e839a9b3268817d6e5149d61fff1/solves/six-set-packings/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/a6f5c10ee4bfdd509cd6511633d6393ad6b356d1/solves/six-set-packings"
+      },
+      {
+        "label": "Boisclair’s examples in Brouwer’s table",
+        "url": "https://aeb.win.tue.nl/codes/Andw.html"
+      },
+      {
+        "label": "Earlier five-block calculation",
+        "url": "https://isitsolved.com/journal/2612.00727/excluding-exchanges-of-at-most-five-blocks-in-a-fixed"
+      },
+      {
+        "label": "Krčadinac’s Steiner designs",
+        "url": "https://web.math.pmf.unizg.hr/~krcko/results/steiner.html"
+      },
+      {
+        "label": "Resolvable designs at order 45",
+        "url": "https://bica.the-ica.org/Volumes/84/Reprints/BICA2018-07-Main-Reprint.pdf"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "Jordan Boisclair constructed the example. All 100 Lean blocks match the published hexadecimal data."
+  },
+  {
+    "id": "packing-six-repair-controls",
+    "title": "Validating two sample families",
+    "problem": "Do the saved local searches yield an improved code?",
+    "result": "A 93-block plane example is valid. A 100-row repair attempt repeats nine pair uses and fails the packing condition.",
+    "kind": "Negative control",
+    "field": "Combinatorics",
+    "domain": "Mathematics",
+    "status": "Direct checks on saved samples",
+    "date": "2026-12-15",
+    "method": "Elaqqad asked the question. Jordan Boisclair constructed both examples used here, listed under Bo by Andries Brouwer. The earlier report by qingzhumengxiao-math treated up to five removals. Vedran Krčadinac supplied the catalogue of 45-point designs. Sarvesh Kapre directed the project. OpenAI Codex developed arguments, wrote Lean and search code, ran checks and drafted the preprint.",
+    "links": [
+      {
+        "label": "Original question",
+        "url": "https://mathoverflow.net/questions/349545"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/9c444889b156e839a9b3268817d6e5149d61fff1/solves/six-set-packings/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/a6f5c10ee4bfdd509cd6511633d6393ad6b356d1/solves/six-set-packings"
+      },
+      {
+        "label": "Boisclair’s examples in Brouwer’s table",
+        "url": "https://aeb.win.tue.nl/codes/Andw.html"
+      },
+      {
+        "label": "Earlier five-block calculation",
+        "url": "https://isitsolved.com/journal/2612.00727/excluding-exchanges-of-at-most-five-blocks-in-a-fixed"
+      },
+      {
+        "label": "Krčadinac’s Steiner designs",
+        "url": "https://web.math.pmf.unizg.hr/~krcko/results/steiner.html"
+      },
+      {
+        "label": "Resolvable designs at order 45",
+        "url": "https://bica.the-ica.org/Volumes/84/Reprints/BICA2018-07-Main-Reprint.pdf"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "These samples provide no improved lower or upper bound."
+  },
+  {
     "id": "path-words-singular-runs",
     "title": "Sharp minimum for singular runs",
     "problem": "Which prime power divides every coefficient with a fixed shift mask?",
