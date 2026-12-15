@@ -4,6 +4,12 @@ Dates follow the public contribution records. Pull-request opening and merge dat
 
 ## 2026-12-15
 
+- [Three roots for every positive offset](<records/six-term-sharp-three-roots.md>) · Written proof and exact checks
+- [Excluding five roots for a restricted family](<records/six-term-gap-exclusion.md>) · Lean kernel replay
+- [A six-term polynomial with five positive roots](<records/six-term-five-root-example.md>) · Signs and Sturm sequence
+- [Locating the mass cutoff for the root lattice](<records/lattice-normalized-root-threshold.md>) · Series proof and finite checks
+- [A tree-packing bound for Gaussian mass](<records/lattice-tree-theta.md>) · Written proof and Lean endpoint
+- [The smallest rank-k covolume in the root lattice](<records/lattice-root-minors.md>) · Cauchy–Binet proof
 - [Two endings for a minimal pigeonhole conflict](<records/php-rup-staircases.md>) · Written proof with Lean lemmas
 - [Factorial growth in the number of starting clauses](<records/php-rup-asymptotic.md>) · Written proof and exact checks
 - [Thirteen learned clauses and one empty clause](<records/php-rup-fourteen.md>) · Witness verified in Lean

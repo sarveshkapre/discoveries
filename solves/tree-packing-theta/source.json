@@ -1,0 +1,78 @@
+{
+  "slug": "tree-packing-theta",
+  "title": "A Gaussian mass cutoff for the root lattice",
+  "records": [
+    "lattice-normalized-root-threshold",
+    "lattice-tree-theta",
+    "lattice-root-minors"
+  ],
+  "author": "Sarvesh Kapre",
+  "source": "https://github.com/sarveshkapre/discoveries/tree/e12cd51799fdab278e7a54be2d6c4e9b6405c0db/solves/tree-packing-theta",
+  "source_date": "2026-12-15",
+  "category": "Geometry of numbers",
+  "verification": "The series expansion and lattice proofs are written arguments. Lean checks a product remainder and the Bernoulli endpoint. Rational computations bracket five finite cutoffs through N = 100,000.",
+  "lean": "4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "targets": [
+    "DistinctIndices",
+    "Endpoint"
+  ],
+  "public_files": {
+    "DistinctIndices.lean": {
+      "path": "solves/tree-packing-theta/DistinctIndices.lean",
+      "git_blob": "ff75bd2fb67fc2820b33208c6ed6d962fb508f48"
+    },
+    "Endpoint.lean": {
+      "path": "solves/tree-packing-theta/Endpoint.lean",
+      "git_blob": "567ce4b19bc81c44f6f4df57f1fbc85d0043a7d1"
+    },
+    "LICENSE": {
+      "path": "solves/tree-packing-theta/LICENSE",
+      "git_blob": "1cadab39e352e2ba42c5a550b2bcab6011e88e72"
+    },
+    "check_shells.py": {
+      "path": "solves/tree-packing-theta/check_shells.py",
+      "git_blob": "f7b5ef17138f535460429a3162df181ca1c36a43"
+    },
+    "cutoff.py": {
+      "path": "solves/tree-packing-theta/cutoff.py",
+      "git_blob": "3905d3d87f606293f591893c63fbbc7d16225f57"
+    },
+    "lake-manifest.json": {
+      "path": "solves/tree-packing-theta/lake-manifest.json",
+      "git_blob": "42a6c8af4bd94dca8d1aa101b7f9c8c9a3c20bec"
+    },
+    "lakefile.toml": {
+      "path": "solves/tree-packing-theta/lakefile.toml",
+      "git_blob": "60f9023d378f97e83dfd748b8396901dd9a3aaa2"
+    },
+    "lean-toolchain": {
+      "path": "solves/tree-packing-theta/lean-toolchain",
+      "git_blob": "a8afa7d1b02d96f0671eba854a8dc4b416beb473"
+    },
+    "paper.pdf": {
+      "path": "solves/tree-packing-theta/paper.pdf",
+      "git_blob": "f687735c95e7cd3b4563ab7f33bb23d6743b1442"
+    },
+    "paper.tex": {
+      "path": "solves/tree-packing-theta/paper.tex",
+      "git_blob": "b13f058b5dd2fd784f81b2f012522b02dd30a00e"
+    },
+    "preview.png": {
+      "path": "solves/tree-packing-theta/preview.png",
+      "git_blob": "d0888b4d4aa221aab4c410a4c1ffafeb8458c3c1"
+    },
+    "replay.txt": {
+      "path": "solves/tree-packing-theta/replay.txt",
+      "git_blob": "e36aeab7e2334ff55fbe7f175fed5ca3a194fd9c"
+    }
+  },
+  "paper": {
+    "version": "v1",
+    "edition": "Author preprint, December 15, 2026",
+    "sha256": "98ad17f701d56f2027ec8777e84511c4a0afbf99c2666c0c8b5f5a13e6ed1ce4",
+    "url": "https://github.com/sarveshkapre/discoveries/blob/bea1cf91e67622f34777040faa08fd8c9f56924d/solves/tree-packing-theta/paper.pdf"
+  },
+  "revision": "bea1cf91e67622f34777040faa08fd8c9f56924d",
+  "site_pending": true
+}
