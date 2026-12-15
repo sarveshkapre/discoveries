@@ -4,6 +4,7 @@ Dates follow the public contribution records. Pull-request opening and merge dat
 
 ## 2026-12-15
 
+- [The exact period for avoiding even cycles on a circle](<records/erdos555-cyclic-even.md>) · Proof and computation
 - [Connected play can cost arbitrarily many colors](<records/connected-game-corona-gap.md>) · Proof and computation
 - [Two copies of Hollom’s graph joined by an edge](<records/connected-game-bridge.md>) · Exact computation
 - [A lower barrier for 3,836 missing values](<records/pair-count-return-interval.md>) · Proof and computation
