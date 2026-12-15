@@ -149,6 +149,19 @@ Our [joint papers and verification notes](collaborations/README.md) include resu
 <table>
 <tr>
 <td width="50%" valign="top">
+<a href="solves/connected-coloring-game/paper.pdf"><img src="solves/connected-coloring-game/preview.png" alt="First page of An unbounded cost of connected play in the graph coloring game" width="480"></a>
+<p><strong><a href="solves/connected-coloring-game/paper.pdf">An unbounded cost of connected play in the graph coloring game</a></strong><br>
+Preprint v1 · <a href="solves/connected-coloring-game/README.md">Lean and verification</a></p>
+</td>
+<td width="50%" valign="top">
+<p><strong><a href="catalog/records/connected-game-corona-gap.md">How much can one rule cost in a coloring game?</a></strong></p>
+<p>For any fixed nonempty graph H, there are connected base graphs whose corona with H needs n + 1 colors in connected play while a fixed number depending only on the order of H suffices in ordinary play. Alice starts in both games. The construction adds an unequal number of local neighbors to the two sides of a crown.</p>
+<p>The written proof gives both strategies, including a Bob win at each palette from 1 through n. For H with one vertex and n = 61, the resulting graph has 736 vertices. Alice wins the ordinary game with 60 colors. Connected play needs exactly 62. Six Lean modules verify component lemmas. A Python simulator checks sample plays. The complete theorem is proved in the paper.</p>
+<p><a href="solves/connected-coloring-game/citation.bib">BibTeX</a> · <a href="solves/connected-coloring-game/replay.txt">Lean replay</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 <a href="solves/pair-count-growth/paper.pdf"><img src="solves/pair-count-growth/preview.png" alt="First page of Return barriers for the earlier-pair-counting sequence" width="480"></a>
 <p><strong><a href="solves/pair-count-growth/paper.pdf">Return barriers for the earlier-pair-counting sequence</a></strong><br>
 Preprint v1 · <a href="solves/pair-count-growth/README.md">Lean and verification</a></p>
