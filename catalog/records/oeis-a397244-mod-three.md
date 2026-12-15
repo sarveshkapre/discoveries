@@ -10,6 +10,8 @@ Integer sequences · 2026-12-11 · Formal proof
 
 **Method and credit.** Sarvesh Kapre directed the research. OpenAI Codex assisted with the reasoning, implementation and checks. The linked revision records dependencies and prior work.
 
+**In this archive.** [The modulo-three generating series of OEIS A397244](<../../solves/hanna-a397244-mod-three/>)
+
 ## Sources
 
 - [Original sequence](<https://oeis.org/A397244>)

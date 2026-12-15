@@ -1,0 +1,11 @@
+{
+  "slug": "hanna-a397244-mod-three",
+  "title": "The modulo-three generating series of OEIS A397244",
+  "records": ["oeis-a397244-mod-three"],
+  "author": "Sarvesh Kapre",
+  "source": "https://oeis.org/A397244",
+  "category": "Formal proof",
+  "verification": "Lean 4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "targets": ["HannaMod3"]
+}
