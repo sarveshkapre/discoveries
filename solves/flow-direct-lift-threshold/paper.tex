@@ -1,0 +1,136 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,hmargin=0.86in,vmargin=0.83in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={Sharp length thresholds for lifting modular flow steps},pdfauthor={Sarvesh Kapre}}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\setlength{\emergencystretch}{1.6em}
+\begin{document}
+\begin{center}
+{\LARGE\bfseries Sharp length thresholds for lifting\\[2pt]modular flow steps\par}
+\vspace{7pt}
+Sarvesh Kapre \quad December 15, 2026
+\end{center}
+\begin{abstract}
+When two nowhere-zero modular flows differ along a cycle, can they be represented by integer flows one cycle move apart? We give the shortest counterexamples for every modulus and increment for which a counterexample exists. They attain a lower bound of Dave Goel even on simple planar cubic graphs with an induced cycle. We also determine the sharp threshold under simultaneous edge-connectivity requirements on the graph and on the graph left after deleting the cycle edges. Simple bipartite graphs suffice in this setting.
+\end{abstract}
+
+\section{One step between fibres}
+Fix an orientation of a finite loopless graph, allowing parallel edges. A flow conserves its values at every vertex. A modular flow here takes nonzero values in $\mathbb Z/k\mathbb Z$ and an integer flow takes integer values of absolute size from $1$ to $k-1$. An integer lift reduces edgewise to the given modular flow. A move changes precisely the edges of one cycle. On orienting that cycle consistently, conservation makes the change constant.
+
+Write $C$ for the cycle of a legal modular move and $c\in\{1,\ldots,k-1\}$ for its increment. Call the move \emph{directly liftable} if some lifts of its two endpoints are adjacent. Their difference must include all of $C$ in its support, so its supporting cycle can only be $C$. The integer increment can be any $d\equiv c\bmod k$ compatible with the edge bounds.
+
+Let $t,s$ be nonnegative integers. Require every nontrivial cut to have at least $t$ edges in $G$ and at least $s$ in the spanning graph $G-E(C)$. For $j\ge3$ put
+\[
+ A(j)=\max\left\{\left\lceil\frac{k+s}{j-2}\right\rceil,
+                    \left\lceil\frac{k+t}{j}\right\rceil\right\}.
+\]
+\begin{theorem}\label{main}
+For $3\le c\le k-3$, the minimum length of a cycle supporting a legal move with no direct lift is
+\[
+                    2A(c)+2A(k-c).
+\]
+The minimum is attained on a simple bipartite graph with $C$ induced. When $t=s=0$, it is also attained on a simple planar cubic graph with $C$ induced.
+\end{theorem}
+
+Goel \cite[Lemma 4.1 and (5)]{goel} gives the lower bound for $t=s=0$ and shows that the remaining increments always lift directly. We prove the cut refinement and give the matching examples. The connectivity question of Esperet et al.\ \cite[Problem 2.6]{eh} allows a path through other flows. Failure of one direct move does not imply disconnectedness. For example, when $k=6$ and $c=3$, the minimum is $24$ without cut requirements, yet Goel's half-modulus argument connects the fibres \cite[Lemma 5.1]{goel}.
+
+\newpage
+\section{Accounting for all edges of a cut}
+Take positive representatives $r(e)\in\{1,\ldots,k-1\}$ of the initial flow, with the reference directions along $C$. No cycle edge has label $k-c$. Let $H$ consist of cycle edges with $r>k-c$, and put $L=E(C)\setminus H$. Use outgoing minus incoming for divergence.
+
+We recall Goel's cut criterion \cite[Lemma 3.3]{goel}. An initial lift has the form $r-kz$ with $z$ a zero-one map of divergence $b=\operatorname{div}(r)/k$. To accept the increment $c$, every edge of $H$ needs $z=1$. All other edges are free. Thus a suitable lift exists exactly when, for every vertex set $U$,
+\[
+ b(U)\le |\delta^+(U)|-|H\cap\delta^-(U)|,
+ \qquad b(U)=\sum_{v\in U} b(v).
+\]
+Indeed, subtract the fixed map $1_H$. The remaining free arcs have capacity one and required divergence $b'=b-\operatorname{div}(1_H)$. Add source arcs to the vertices with positive $b'$ and sink arcs from those with negative $b'$, with capacities $|b'|$. A cut with original vertices $U$ on the source side has sufficient capacity exactly when the free arcs leaving $U$ number at least $b'(U)$. Integral max-flow gives the claim.
+
+If no direct lift exists, choose a violating cut. Its deficit is at least one. Multiplying by $k$ and substituting the residues gives
+\begin{equation}\label{cut}
+ k\le
+ \sum_{e\in H\cap\delta^-(U)}(k-r(e))
+ +\sum_{e\in\delta^+(U)}(r(e)-k)
+ -\sum_{e\in\delta^-(U)\setminus H}r(e).
+\end{equation}
+Let $x,y$ count entering and leaving edges of $H$, and $z,w$ entering and leaving edges of $L$, respectively. Write $D=|\delta(U)|$ and $e_0=|\delta(U)\setminus E(C)|$. Start with $-1$ per edge as an upper bound and make two corrections. Add $c$ for each entering high edge, whose contribution is at most $c-1$. Subtract $c$ for each leaving low edge, whose contribution is at most $-c-1$. Consequently
+\[
+ k+D\le c(x-w), \qquad p:=x-w=y-z,
+\]
+where the equality follows from $x+z=y+w$. In particular $p>0$. The cut is nontrivial, $x,y\ge p$, and $D\ge 2p+e_0$. Hence
+\[
+ (c-2)p\ge k+e_0\ge k+s,\qquad cp\ge k+D\ge k+t .
+\]
+We get $|H|\ge x+y\ge 2A(c)$. Reverse the cycle directions, replace its labels by $k-r$, and use increment $k-c$. Its high set is the old low set. A lift accepting this increment would accept $c-k$ in the original directions, so the same reasoning gives $|L|\ge 2A(k-c)$. This proves the lower bound.
+
+For $k=7,c=3$ the two counts $A(3),A(4)$ are $7,4$ with no requirements. They become $9,7$ for $(t,s)=(20,0)$ and $12,7$ for $(20,5)$. The three minimum lengths are $22$, $32$ and $38$.
+
+\newpage
+\section{Two obstructions on a single cycle}
+Set $a=A(c),\ b=A(k-c)$. Both are at least two. Orient a cycle of length $2a+2b$ consistently and give it two consecutive blocks of label pairs
+\[
+ \underbrace{(k-c+1,k-c+1+u_i)}_{1\le i\le a},
+ \qquad
+ \underbrace{(1,1+v_j)}_{1\le j\le b},
+\]
+where $1\le u_i\le c-2$ and $1\le v_j\le k-c-2$. Denote the middle vertices of the first pairs by $X$, those of the second by $Y$, and the even positions between pairs by $Z$. We enlarge these sets by new vertices as needed. All labels are nonzero before and after adding $c$ modulo $k$.
+
+Suppose $\sum u_i=k+m_X$ and $\sum v_j=k+m_Y$, with $m_X,m_Y\ge0$. Add $m_X$ edges from $X$ to $Z$ and $m_Y$ from $Y$ to $Z$, each labelled $k-1$. All other new edges will be internal to one of the three sets. The bare cycle gives total divergence $k+m_X$ on $X$. Adding the extra edges makes this total $k(1+m_X)$. The analogous total on $Y$ is $k(1+m_Y)$, and the total on $Z$ is their negative. Thus each set can be balanced internally modulo $k$.
+
+Once balanced, these flows cannot have adjacent lifts. For $d>0$ we have $d\ge c$. Every cycle edge crossing the cut of $X$ must start at $r-k$, since $r+d\ge k$. The change of representative cancels within each pair, leaving a total of $k+m_X$. Each extra outgoing edge contributes at least $-1$. The cut has integer divergence at least $k$, a contradiction. For $d<0$ we have $d\le c-k$. Each cycle edge at the cut of $Y$ must start at $r$, since $r-k+d\le-k$ there. The same contradiction follows on $Y$. This treats every possible integer increment.
+
+\subsection*{Prescribed connectivity}
+Take all $u_i=c-2$ and all $v_j=k-c-2$. Then
+\[
+ m_X=a(c-2)-k\ge s,\qquad 2a+m_X=ac-k\ge t
+\]
+and likewise $m_Y\ge s$, $2b+m_Y\ge t$. Use new, distinct endpoints for all extra edges. Put the cycle vertices of $X,Y$ and their new endpoints on one side of a bipartition, those of $Z$ on the other. Within each set all vertices so far are on the same side. Call them rows.
+
+Let $M=\max(2,t,s)$. Pad each set to at least $M$ rows with new vertices, then add two more rows. Add any even number of new columns at least $M$ on the opposite side, and all edges directed from rows to columns within the set. No new edge joins two cycle vertices. The graph is simple, bipartite and connected.
+
+\paragraph{Example.} With $(k,c,t,s)=(7,3,20,0)$, take nine copies of $(5,6)$ and seven of $(1,3)$. The first block contributes $9$ on $X$, the second $14$ on $Y$. Two edges from $X$ and seven from $Y$, all labelled $6$, suffice. The $X$ cut has size $18+2=20$. Removing the cycle leaves just two crossing edges there.
+
+\newpage
+The desired row sums are the negatives of the present divergences, modulo $k$. Their sum within each set is zero. In each row except the last two, split its target into two nonzero residues. This is possible since we need only avoid zero and the target when choosing the first summand. Split the negative of the first column total so far in the same way, placing its two summands in the last two positions of that column. Use their negatives in column two. Now both columns sum to zero, all rows have their targets and all entries are nonzero. Fill further columns in pairs by copying column one and its negative.
+
+Any cut splitting a complete bipartite block has at least $M$ internal edges. Indeed, if one side of the bipartition is split, each vertex on the opposite side sees a crossing edge. Otherwise the claim is immediate. These edges survive deletion of $E(C)$. Any remaining nontrivial cut isolates one of the three whole blocks. For $X$ and $Y$ the bounds follow from the displayed counts, and for $Z$ the counts add. This proves the first attainment statement of Theorem~\ref{main}.
+
+\section{A planar cubic realization}
+For $t=s=0$, take $m_X=m_Y=0$. Write $k$ as a sum of $a$ positive parts $u_i$ by using as many copies of $c-2$ as possible followed by the nonzero remainder, if any. Do the same with $b$ parts $v_j$ and cap $k-c-2$.
+
+Every cycle vertex has nonzero divergence modulo $k$ on the bare cycle. This is immediate within pairs. Between successive pairs of the same block the divergence is the negative of the preceding jump. At the two transitions the labels belong to disjoint ranges. The total divergence within each set is zero modulo $k$.
+
+We describe how to feed these divergences into the vertices using only trivalent internal nodes. Draw the cycle as a circle. Attach $X$ and $Y$ on the inside in disjoint regions along their respective arcs. Attach $Z$ on the outside. In each set read the required incoming amounts in circular order, splitting the list whenever the running sum first returns to zero modulo $k$. All pieces have size at least two. Within each piece all nonempty proper prefix sums are nonzero.
+
+For a piece of size $q\ge3$, keep the first leaf as a one-leaf subtree. Successively join the current subtree and leaf $j$ to a new parent for $j=2,\ldots,q-1$. Finally attach the last leaf to the last parent. Each edge to a child carries the sum of the demands below it towards that child. In particular, the last leaf receives its own demand. The edges to prefix subtrees are nonzero by the splitting rule. Conservation holds at every internal vertex, including the final parent because the piece sums to zero. This tree embeds with the leaves in the given order by extending the prefix at its end. Different pieces occupy disjoint regions.
+
+\newpage
+For a piece of size two a direct chord could carry value $r$ from the first vertex to the second, where the demands are $-r,r$. To keep the cycle induced, use four new vertices $A,B,D,E$. Bring $r$ into $A$ from the first vertex, and send $r$ from $E$ to the second. Choose distinct $x,y\notin\{0,r\}$ and give the internal edges the following values modulo $k$.
+\[
+\begin{array}{c|ccccc}
+ \mathrm{edge}& A\to B & A\to D & B\to D & B\to E & D\to E\\ \hline
+ \mathrm{value}& x & r-x & x-y & y & r-y
+\end{array}
+\]
+These edges are nonzero and conserve flow. The two triangles sharing $BD$ fit in a narrow strip along the chord, with $A,E$ on the outside. Every old vertex now has one additional incident edge and every new vertex has degree three. This proves the planar assertion.
+
+\section{Checks and limits}
+The \href{https://github.com/sarveshkapre/discoveries/tree/2cd6b0deedbf6feb90803b14f62f8ab0ca7b8957/solves/flow-direct-lift-threshold}{proof package} contains seven Lean files and both families of examples. \texttt{CutCharge} and \texttt{CutThreshold} prove the numerical lower bound from violating cut data. \texttt{LiftSigns} and \texttt{TwoCuts} exclude simultaneous integer balances. \texttt{Attainment} proves sharpness for the cut data and the existence of the two blocks at the stated length. \texttt{BipartiteFill} proves the two-column filling lemma over an abelian group, and \texttt{PlanarBlocks} gives the bounded positive parts. The passage from graphs to cuts, the graph realizations and the planar argument are proved in the text.
+
+The program \texttt{examples.py} checks $2{,}145$ cubic examples for $6\le k\le70$ using the rotation at every vertex and the Euler characteristic. It checks $468$ bipartite examples for $6\le k\le17$ at six pairs of cut requirements. Checks include both modular endpoints and every possible integer increment on the cut. In \texttt{tests.py}, an independent augmenting path computation verifies both cut requirements on 60 examples. For $(k,c,t,s)=(7,3,20,0)$ it gives minimum cuts $20$ and $2$ before and after deleting the cycle edges. These tests supplement the proof.
+
+\paragraph{Disclosure.} OpenAI Codex developed the connectivity refinement and the cubic construction, generated code and Lean proofs, and assisted with the arguments and writing. This is an author preprint.
+
+\begin{thebibliography}{2}
+\bibitem{eh}
+L. Esperet, K. Hendrey, A. Lagoutte, M. Marseloo, S. Norin and R. Steiner.
+\emph{Nowhere-zero flow reconfiguration}.
+\href{https://arxiv.org/abs/2512.17342v4}{arXiv:2512.17342v4}, 2026.
+\bibitem{goel}
+D. Goel. \emph{Integer and modular flow reconfiguration: the moduli up to six, chords, and large moduli}.
+\href{https://hexagonmath.org/2611.00521v1}{Hexagon 2611.00521v1}, 2026.
+\end{thebibliography}
+\end{document}

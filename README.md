@@ -149,6 +149,19 @@ Our [joint papers and verification notes](collaborations/README.md) include resu
 <table>
 <tr>
 <td width="50%" valign="top">
+<a href="solves/flow-direct-lift-threshold/paper.pdf"><img src="solves/flow-direct-lift-threshold/preview.png" alt="First page of Sharp length thresholds for lifting modular flow steps" width="480"></a>
+<p><strong><a href="solves/flow-direct-lift-threshold/paper.pdf">Sharp length thresholds for lifting modular flow steps</a></strong><br>
+Preprint v1 · <a href="solves/flow-direct-lift-threshold/README.md">Lean and verification</a></p>
+</td>
+<td width="50%" valign="top">
+<p><strong><a href="catalog/records/flow-shortest-direct-obstruction.md">When a modular flow needs a detour</a></strong></p>
+<p>For a nonzero modular flow step of increment c on a cycle C, impose lower bounds t and s on the edge cuts of G and G minus the edges of C. For 3 ≤ c ≤ k − 3 the shortest step without adjacent integer representatives has length 2A(c) + 2A(k − c), where A(j) is the larger of ⌈(k + s)/(j − 2)⌉ and ⌈(k + t)/j⌉. Simple bipartite graphs attain the bound with C induced. With both requirements zero, simple planar cubic graphs also attain it.</p>
+<p>At modulus seven and increment three the threshold rises from 22 to 32 when every cut has at least 20 edges, then to 38 if every cut must retain five edges outside the cycle. The obstruction concerns direct adjacency. No claim of disconnectedness follows.</p>
+<p><a href="solves/flow-direct-lift-threshold/citation.bib">BibTeX</a> · <a href="solves/flow-direct-lift-threshold/replay.txt">Lean replay</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 <a href="solves/arithmetic-graph-211/paper.pdf"><img src="solves/arithmetic-graph-211/preview.png" alt="First page of A period bound for 212-colorings of the arithmetic graph at 211" width="480"></a>
 <p><strong><a href="solves/arithmetic-graph-211/paper.pdf">A period bound for 212-colorings of the arithmetic graph at 211</a></strong><br>
 Preprint v1 · <a href="solves/arithmetic-graph-211/README.md">Lean and verification</a></p>
