@@ -13,18 +13,18 @@ The [joint manuscript index](sunidhiashtekar/manuscripts/README.md) collects 41 
 | [Coprime square-successor permutations](sunidhiashtekar/manuscripts/coprime-successor-permutations/permutations.pdf) | The positive-sign existence assertion of A229130, including the finite cases left by an earlier asymptotic argument. [Lean source](sunidhiashtekar/solves/left-to-solve/proofs/oeis-a229130.lean) |
 | [Three simultaneous divisor identities](sunidhiashtekar/manuscripts/divisor-commutation/README.md) | Two multipliers turn a form of Chen’s theorem into three equalities on the same infinite family. The supplement checks the arithmetic. |
 | [Primitive roots with an ordinary sum](sunidhiashtekar/manuscripts/primitive-root-sums/README.md) | A computer-assisted argument for A260947 with 362,240 finite witnesses. The complete finite certificate in Lean remains open. |
-| [Sylow subgroup counterexamples](sunidhiashtekar/manuscripts/affine-sylow/README.md) | The [Palomar check](https://github.com/PalomarRegistry/PalomarSubmission/actions/runs/49045696787) verified the counterexample of order 2,880. Registration is pending. The paper extends the example to a family. |
+| [Sylow subgroup counterexamples](sunidhiashtekar/manuscripts/affine-sylow/README.md) | [Palomar registered the Lean proof](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-15-000045&version=1) of the counterexample of order 2,880 and the disproof of Simon’s conjecture. The paper extends the example to a family. [Verification run](https://github.com/PalomarRegistry/PalomarSubmission/actions/runs/49045696787). |
 | [Attribution and review status](sunidhiashtekar/manuscripts/2026-12-11-results.md) | The source proofs, how other submissions used them and which claims the formal checks cover. |
 
 ## Contributed archive
 
-[Sunidhi Ashtekar’s complete archive](sunidhiashtekar/README.md) is a snapshot of [her public repository](https://github.com/sunidhiashtekar/discoveries/tree/c13eb92911c2f15a3a3a1073fb3122941512dfd7) on December 14, 2026. It also contains independent work by Sunidhi, papers with other coauthors, and community contributions. The author lists, citations, license notices and attribution in each item apply to that item. The two archives keep separate catalogs so overlapping results do not inflate either set of totals.
+[Sunidhi Ashtekar’s complete archive](sunidhiashtekar/README.md) is a snapshot of [her public repository](https://github.com/sunidhiashtekar/discoveries/tree/505635b329c749b26efc4059b6a68f9d83555796) on December 15, 2026. It also contains independent work by Sunidhi, papers with other coauthors, and community contributions. The author lists, citations, license notices and attribution in each item apply to that item. The two archives keep separate catalogs so overlapping results do not inflate either set of totals.
 
-The snapshot includes Sunidhi’s independent [Class 110 preprint](https://hexagonmath.org/2612.01523v1), its [Lean proof](sunidhiashtekar/solves/inversion-gap-count/REPLAY.md), [Lean replay archive](sunidhiashtekar/solves/left-to-solve/README.md), [research catalog](sunidhiashtekar/catalog/README.md) and [citation metadata](sunidhiashtekar/CITATION.cff). The existing Zenodo DOI refers specifically to the [December 6 v1.0.0 release](https://doi.org/10.5281/zenodo.24908767).
+The snapshot includes Sunidhi’s independent [Class 110 preprint](https://hexagonmath.org/2612.01523v1), its [Lean proof](sunidhiashtekar/solves/inversion-gap-count/REPLAY.md) and [Palomar registration](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-15-000044&version=1), [Lean replay archive](sunidhiashtekar/solves/left-to-solve/README.md), [research catalog](sunidhiashtekar/catalog/README.md) and [citation metadata](sunidhiashtekar/CITATION.cff). The existing Zenodo DOI refers specifically to the [December 6 v1.0.0 release](https://doi.org/10.5281/zenodo.24908767).
 
 ## Verify the snapshot
 
-From the root of the repository, check that the first command prints `2c434c5b55606f347f6a73cdac4978e3e9a2200f`, the Git tree of the pinned source. The two scripts check the separate catalogs and evidence. Individual mathematical packages have their own replay instructions.
+From the root of the repository, check that the first command prints `dfc9b387003cf1d2e6c5dd8eecb47d977286dc56`, the Git tree of the pinned source. The two scripts check the separate catalogs and evidence. Individual mathematical packages have their own replay instructions.
 
 ```sh
 git rev-parse HEAD:collaborations/sunidhiashtekar
