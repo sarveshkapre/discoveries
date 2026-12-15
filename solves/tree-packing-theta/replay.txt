@@ -1,0 +1,35 @@
+Lean 4.33.1 with Mathlib at 0df444a360eaa60ab8c11dca51a86af692955474
+All 2 source modules compiled and passed individual kernel replay.
+
+'ReverseMinkowski.homogeneousBernoulli' depends on axioms: [propext, Quot.sound]
+'ReverseMinkowski.threeHalvesEndpointAdd' depends on axioms: [propext, Quot.sound]
+'ReverseMinkowski.threeHalvesEndpoint' depends on axioms: [propext, Quot.sound]
+'ReverseMinkowski.threeHalvesCriticalDenominator' depends on axioms: [propext, Quot.sound]
+'DistinctIndices.error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DistinctIndices.sum_risks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DistinctIndices.probability_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+replaying Endpoint
+replaying DistinctIndices
+
+The Lean modules cover arithmetic and the finite product remainder. The graph
+and lattice arguments and the analytic expansion are given in the paper.
+
+$ python3 -IB check_shells.py
+rank 2, unweighted energies 0,2,4,6,8: 1, 6, 0, 6, 6
+rank 3, unweighted energies 0,2,4,6,8: 1, 12, 6, 24, 12
+rank 4, unweighted energies 0,2,4,6,8: 1, 20, 30, 60, 60
+rank 5, unweighted energies 0,2,4,6,8: 1, 30, 90, 140, 270
+rank 6, unweighted energies 0,2,4,6,8: 1, 42, 210, 350, 882
+
+$ python3 -IB cutoff.py
+z* in [0.668879576737, 0.668879576738]
+c in [0.474025967710, 0.474025967711]
+d in [0.285942049865, 0.285942049866]
+c/z* in [0.708686562120, 0.708686562121]
+d/z* - (c/z*)^2/2 in [0.176375744247, 0.176375744248]
+N=10 z_N in [0.719250333501, 0.719250333502]
+N=100 z_N in [0.673648539650, 0.673648539651]
+N=1000 z_N in [0.669353888756, 0.669353888757]
+N=10000 z_N in [0.668926982194, 0.668926982195]
+N=100000 z_N in [0.668884317026, 0.668884317027]

@@ -1,0 +1,107 @@
+Lean 4.33.1 with Mathlib at 0df444a360eaa60ab8c11dca51a86af692955474
+All 3 source modules compiled and passed individual kernel replay.
+
+'FirstReturn.trace_closes' depends on axioms: [propext, Quot.sound]
+'FirstReturn.full_cycle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstReturn.permutation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PositionCycle.overlap' depends on axioms: [propext, Quot.sound]
+'PositionCycle.follows' depends on axioms: [propext, Quot.sound]
+'PositionCycle.of_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PositionCycle.count_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PositionCycle.three_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+replaying FirstReturn
+replaying PositionCycle
+replaying Example
+
+Scope
+Lean verifies a first-return criterion, the shift law and the implication to positivity.
+The order-three demonstration is evaluated inside Lean. The large traces below use the C++ implementations.
+
+Low-memory first returns
+All boundary sizes on 50069 functions of sizes 1 through 6 passed.
+Order 3: 2 out of 256 words.
+Order 4: 16 out of 65536 words.
+Order 25: first return after 33554432 positions.
+Order 26: first return after 67108864 positions.
+Order 27: first return after 134217728 positions.
+Order 28: first return after 268435456 positions.
+Order 29: first return after 536870912 positions.
+Order 30: first return after 1073741824 positions.
+Order 31: first return after 2147483648 positions.
+Order 32: first return after 4294967296 positions.
+
+Independent checks
+
+Order 25 with seed 20261128 and tree 2
+Root 8835552
+16777216 first departures, 19 exceptions
+Checked 33554432 distinct windows
+Order 25: the boundary paths form one cycle of 33554432 positions
+Packed word SHA-256 1050014aac6922e4d26f25f278e6b671526110538851a7234fe2e9c27b8c7be7
+Exception list SHA-256 efad384a87000b866f542372db2de6f36ed9feea8a101537de5cc4f518028ab5
+
+Order 26 with seed 20261128 and tree 0
+Root 32258313
+33554432 first departures, 12 exceptions
+Checked 67108864 distinct windows
+Order 26: the boundary paths form one cycle of 67108864 positions
+Packed word SHA-256 a897b9e3d8a89f8d2a29cf2e9ec257cc9f45465281861f4dc0b5b1d4b630b3c7
+Exception list SHA-256 7e447bb5dc08f4d6a52a7ba48194ee517157c13fee41b86141fc2860a8304890
+
+Order 27 with seed 20261128 and tree 1
+Root 9646269
+67108864 first departures, 14 exceptions
+Checked 134217728 distinct windows
+Order 27: the boundary paths form one cycle of 134217728 positions
+Packed word SHA-256 2f7e61924385d16cd3306007edd86c8c279baf8779b01c23e23340a1507f3807
+Exception list SHA-256 39d6612812f53855a81ea5812f4753bb8014ecb26dcac5bcefb04c204ea06baa
+
+Order 28 with seed 20261128 and tree 0
+Root 132921609
+134217728 first departures, 20 exceptions
+Checked 268435456 distinct windows
+Order 28: the boundary paths form one cycle of 268435456 positions
+Packed word SHA-256 fe5f9e7fa23cc71af3bc7db7a77fe32bc34bdb23c1eeea8f7610fc6384453287
+Exception list SHA-256 ce4a1fbb658744ee31497399114b2678609921bb24092477c822a9ab06df9950
+
+Order 29 with seed 20261128 and tree 1
+Root 233022925
+268435456 first departures, 12 exceptions
+Checked 536870912 distinct windows
+Order 29: the boundary paths form one cycle of 536870912 positions
+Packed word SHA-256 0aefdc13afcf0f89fb8f5637df218e72266cc84e2883dfa0b5b00b1436d3189b
+Exception list SHA-256 4f45e78c8f701af567afb9003c586fed192fabef3e1b536eff9bdf731d13546c
+
+Order 30 with seed 20261128 and tree 0
+Root 132921609
+536870912 first departures, 20 exceptions
+Checked 1073741824 distinct windows
+Order 30: the boundary paths form one cycle of 1073741824 positions
+Packed word SHA-256 2ea80cef0a9b3760fe216392517b079feffc983eed9512074cde5498446a7d22
+Exception list SHA-256 3ce7bb80636e5fddac173630b8ae32aa1bf202eafc1735f5bf7daa383cc06973
+
+Order 31 with seed 20261128 and tree 0
+Root 132921609
+1073741824 first departures, 2390 exceptions
+Checked 2147483648 distinct windows
+Order 31: the boundary paths form one cycle of 2147483648 positions
+Packed word SHA-256 f05a5cafeb6dcb76a41c15a9be5aa7f3019331470e9e0791b5d2299f2400b8dd
+Exception list SHA-256 c334823951df0bedb40a1c55027a543ee46e482177c4c87326f864dd9e32bb80
+
+Order 32 with seed 20261128 and tree 0
+Root 132921609
+2147483648 first departures, 875 exceptions
+Checked 4294967296 distinct windows
+Order 32: the boundary paths form one cycle of 4294967296 positions
+Packed word SHA-256 5deb2eef3ef9729f836fe42aa76df7d2e13d5847bc1362644931ec110687b335
+Exception list SHA-256 40ea2386621034ccc76a102c3ae7bb8d0c06769cf97a81dadd9e36a59e91af77
+
+Controls
+The order-three files agree with a direct orbit. All three checkers reject malformed or constant inputs.
+Order 25 SHA-256 1050014aac6922e4d26f25f278e6b671526110538851a7234fe2e9c27b8c7be7
+Order 25: first return after 33554432 positions.
+Checked 33554432 distinct windows
+Order 25: the boundary paths form one cycle of 33554432 positions
+Order 25: 33554432 distinct windows and a full position cycle
+Order 25 round trip, output collision, digest failure and wrong first departure passed.

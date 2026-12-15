@@ -1,0 +1,151 @@
+{
+  "slug": "balanced-coloring-rows",
+  "title": "A quadratic local bound for balanced edge colorings",
+  "records": [
+    "erdos617-quartic",
+    "erdos617-two-layer",
+    "erdos617-color-edges"
+  ],
+  "author": "Sarvesh Kapre",
+  "source": "https://github.com/sarveshkapre/discoveries/tree/60ac34b7aecb7a698887ff73f542d5009c177572/solves/balanced-coloring-rows",
+  "source_date": "2026-12-15",
+  "category": "Graph theory",
+  "verification": "The sufficient threshold is quadratic in s. The local argument uses a minimum partition and independently enlarges its rows. A separate theorem excludes translation-invariant balanced colorings on a prime layer of size 2r + 1 < p < (r + 1)². The main theorem gives no new global cutoff for Erdős 617.",
+  "lean": "4.36.0",
+  "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "targets": [
+    "BlockingPair",
+    "CostMatrix",
+    "CyclicLayer",
+    "FractionalPrice",
+    "ListProduct",
+    "LocalContradiction",
+    "LocalEnvelope",
+    "PairPayments",
+    "PriceLimit",
+    "RowSelection",
+    "ShortRatio"
+  ],
+  "public_files": {
+    "BlockingPair.lean": {
+      "path": "solves/balanced-coloring-rows/BlockingPair.lean",
+      "git_blob": "d3f779eabdab2007555eae4a94e7a88ea3273f3e"
+    },
+    "CostMatrix.lean": {
+      "path": "solves/balanced-coloring-rows/CostMatrix.lean",
+      "git_blob": "19008acc22c83f564905395f0df05562632b53c9"
+    },
+    "CyclicLayer.lean": {
+      "path": "solves/balanced-coloring-rows/CyclicLayer.lean",
+      "git_blob": "6a73f4422040eed2da7d916f75e97776cd9dcbe9"
+    },
+    "FractionalPrice.lean": {
+      "path": "solves/balanced-coloring-rows/FractionalPrice.lean",
+      "git_blob": "6b7866b84ac2e3adef8e34862ab843f80e91f6b2"
+    },
+    "LICENSE": {
+      "path": "solves/balanced-coloring-rows/LICENSE",
+      "git_blob": "1cadab39e352e2ba42c5a550b2bcab6011e88e72"
+    },
+    "ListProduct.lean": {
+      "path": "solves/balanced-coloring-rows/ListProduct.lean",
+      "git_blob": "a07a5dbaeff3e5f4404fc4d1166734da2c9faa70"
+    },
+    "LocalContradiction.lean": {
+      "path": "solves/balanced-coloring-rows/LocalContradiction.lean",
+      "git_blob": "21595f6898d06defb6697b9d402275a15bd5a4d9"
+    },
+    "LocalEnvelope.lean": {
+      "path": "solves/balanced-coloring-rows/LocalEnvelope.lean",
+      "git_blob": "a1b7cc72c8e58018f5a65eaf29e735fa19dab8fd"
+    },
+    "PairPayments.lean": {
+      "path": "solves/balanced-coloring-rows/PairPayments.lean",
+      "git_blob": "f7be5b8843242f494e0bc220a7961ec8f080552a"
+    },
+    "PriceLimit.lean": {
+      "path": "solves/balanced-coloring-rows/PriceLimit.lean",
+      "git_blob": "db7db504a327fd3b018bb7e45a386897b7207e86"
+    },
+    "RowSelection.lean": {
+      "path": "solves/balanced-coloring-rows/RowSelection.lean",
+      "git_blob": "ef0bec6be02983992128f61d5ef8a9bd01a250bc"
+    },
+    "ShortRatio.lean": {
+      "path": "solves/balanced-coloring-rows/ShortRatio.lean",
+      "git_blob": "2fdd9a6c25086288b3144ddb3efe09b33075e4e2"
+    },
+    "lake-manifest.json": {
+      "path": "solves/balanced-coloring-rows/lake-manifest.json",
+      "git_blob": "41a60b866b9e7d122bd1078d49f078c82938e02f"
+    },
+    "lakefile.toml": {
+      "path": "solves/balanced-coloring-rows/lakefile.toml",
+      "git_blob": "caa265f8016139073f1ff2752a0b4807a068fa1d"
+    },
+    "lean-toolchain": {
+      "path": "solves/balanced-coloring-rows/lean-toolchain",
+      "git_blob": "00f848359b1cdaf7c12cd6b7acc5b4364752e154"
+    },
+    "originals/affine/layer.py": {
+      "path": "solves/balanced-coloring-rows/originals/affine/layer.py",
+      "git_blob": "ad6fe7b60fdf1810e66b8236c9280348071d6534"
+    },
+    "originals/affine/layer.txt": {
+      "path": "solves/balanced-coloring-rows/originals/affine/layer.txt",
+      "git_blob": "97fce1cd4110064b89ba51feb8b19df89f56e22c"
+    },
+    "originals/affine/rescue.cpp": {
+      "path": "solves/balanced-coloring-rows/originals/affine/rescue.cpp",
+      "git_blob": "785130ea876a13fb30c8fa7d234bb7c163f5641b"
+    },
+    "originals/affine/rescue.txt": {
+      "path": "solves/balanced-coloring-rows/originals/affine/rescue.txt",
+      "git_blob": "6b8b89f22e8178e6b75c1e0fbeafb0e321bf2216"
+    },
+    "originals/affine/two_layer_translation_A_clique_certificate.json": {
+      "path": "solves/balanced-coloring-rows/originals/affine/two_layer_translation_A_clique_certificate.json",
+      "git_blob": "3159846193833f59b4074b61c9c1e4c4a195f9c3"
+    },
+    "originals/arithmetic/audit_quartic_bases.py": {
+      "path": "solves/balanced-coloring-rows/originals/arithmetic/audit_quartic_bases.py",
+      "git_blob": "8917c1e6cf02148cb17f9f9d18bc46dd7aff9166"
+    },
+    "originals/arithmetic/check.txt": {
+      "path": "solves/balanced-coloring-rows/originals/arithmetic/check.txt",
+      "git_blob": "df2758d8654e8aa0bccc613ba033f02333f3178c"
+    },
+    "originals/arithmetic/dp.json": {
+      "path": "solves/balanced-coloring-rows/originals/arithmetic/dp.json",
+      "git_blob": "1dd5542de3a5541bb753671ec2dd5c6189ae22a3"
+    },
+    "originals/arithmetic/verify_quartic.py": {
+      "path": "solves/balanced-coloring-rows/originals/arithmetic/verify_quartic.py",
+      "git_blob": "86b77b751025e9961068611f48a6eecf1f8d224e"
+    },
+    "paper.pdf": {
+      "path": "solves/balanced-coloring-rows/paper.pdf",
+      "git_blob": "ba4098702305538bce2580be7f481d50193c2d11"
+    },
+    "paper.tex": {
+      "path": "solves/balanced-coloring-rows/paper.tex",
+      "git_blob": "86b39c7c296328690b7e1d03ecaf6e20de853128"
+    },
+    "preview.png": {
+      "path": "solves/balanced-coloring-rows/preview.png",
+      "git_blob": "220942f1be05f677172e0c1beb885fd57ae03a9c"
+    },
+    "replay.txt": {
+      "path": "solves/balanced-coloring-rows/replay.txt",
+      "git_blob": "a54a01659f0996f3f0a71bdcc4d3e89783738826"
+    }
+  },
+  "paper": {
+    "version": "v1",
+    "edition": "Author preprint, December 15, 2026",
+    "sha256": "11dee131eb7818f279ff4de5415760ed32a2d8fcf8c15764e1d6b4e3dc627de0",
+    "url": "https://github.com/sarveshkapre/discoveries/blob/81d2261520cb0c0997060f8a5613c771e1f9a144/solves/balanced-coloring-rows/paper.pdf"
+  },
+  "revision": "81d2261520cb0c0997060f8a5613c771e1f9a144",
+  "site_pending": true
+}

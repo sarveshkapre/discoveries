@@ -1,0 +1,16 @@
+# Origins, scope and supplementary arguments
+
+Sarvesh Kapre · December 2026. OpenAI Codex assisted in developing the arguments, implementing the checks and drafting the text. The paper and supplementary arguments are author manuscripts. The code uses the [Apache 2.0 license](LICENSE).
+
+Benjamin Rossman introduced the model and posed the identity question in [Appendix C](https://users.cs.duke.edu/~br148/riffle-rank.pdf). The [PEqualNP discussion](https://github.com/open-goat/pequalnp-proofs/discussions/26249) includes tomatotomata’s proposal based on disjoint recovery sets in positive characteristic. The construction of a small dictionary by such recoveries is not claimed here as a new principle.
+
+The definition in RiffleRank.lean is the PEqualNP two-block definition, Git blob 4880d70261b9b86813673784af7cb8470118a0ae. We moved it to the replay root and added a heading. The import in ThreeSymbols.lean follows this change. See the [earlier interpolation package](https://github.com/sarveshkapre/discoveries/tree/b8dfbceb8910c1194aeacd20a2365a26d48769d7/solves/riffle-rank-interpolation) for its source layout, earlier proof and references. The [32-symbol lower bound](https://github.com/sarveshkapre/discoveries/tree/b8dfbceb8910c1194aeacd20a2365a26d48769d7/solves/riffle-rank-lower-bound) is separate work and supersedes the early shortening calculation.
+
+## Reading order
+
+* [Polynomial evaluations](LINEAR.md) gives exact evaluation-target widths, a preliminary Hankel bound, the disjoint recovery obstruction, an overlapping example, and the induced matching argument. The main paper improves the arbitrary-basis result to a quadratic bound. KernelWidth.lean proves the coefficient detection, repeated-root implication and dimension inequality under explicit linear hypotheses. RationalSix.lean checks a basis, the recovery weights and disjointness. The apolarity step and the passage from decoder matrices to these hypotheses are written proofs. The independent finite checks in check_apolar.py do not replace these steps.
+* [Interpolation](INTERPOLATION.md), [one-parameter limits](LIMIT.md) and [exact width at three symbols](EXACT.md) distinguish a limit of sums from an exact sum. The earlier files PackedRiffle and PairBound are linked in the interpolation note. They belong to their own package and are not counted in this replay.
+* [Two-dimensional inputs](PENCILS.md) and [higher restrictions](PROJECTIONS.md) give the plane criterion, the five-input obstruction and exact polynomial thresholds. Check the 96-column example with check_projection.py. The degree-four obstruction has a positive control that would be rejected by dropping the unit condition.
+* [Shortening](SHORTENING.md), [binary translations](WALSH.md) and [three translation blocks](THREE-BLOCKS.md) give the historical estimate, symmetry hypotheses, generic exclusions and explicit limitations. The arguments credit the underlying tools in the text. A generic exclusion leaves exceptional dictionaries undecided.
+
+The nine Lean modules in this folder include the definition file. See [replay.txt](replay.txt) for the individual declarations, kernel runs and finite computations. The code does not claim a formal verification of the complete paper.

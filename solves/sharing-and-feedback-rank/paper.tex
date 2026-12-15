@@ -1,0 +1,359 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,hmargin=0.86in,vmargin=0.83in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={Two ranks from the wiring of a circuit with feedback},pdfauthor={Sarvesh Kapre}}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\setlength{\emergencystretch}{1.6em}
+\begin{document}
+\begin{center}
+{\LARGE\bfseries Two ranks from the wiring of a circuit\\[2pt]with feedback\par}
+\vspace{7pt}
+Sarvesh Kapre \quad December 15, 2026
+\end{center}
+
+\begin{abstract}
+Give each arm of an intersection gate its own input. To count the
+rectangles needed to cover the zeros of the universal matrix, choose one
+arm per gate and trace backwards from the outputs. To compute the rank
+of the zero indicator over any field, allow both arms as a third choice.
+In each count identify traces with identical visible choices. We prove
+these rules for least-fixed-point evaluation. They give simultaneous
+sharp bounds for formulas with a prescribed number of roots, and show
+how close a genuine saving from feedback can come to maximum rank. A
+restriction to selected inputs can make the field matter again.
+\end{abstract}
+
+\section{The two counts}
+
+On a finite row set and column set a star is an entire row or an entire
+column. Starting from stars, take unions freely and charge one gate for
+a binary intersection. In a parallel circuit each operand is just a
+union of stars. A formula can nest gates but pays for each occurrence.
+An ordinary circuit can reuse a result in an acyclic diagram. Finally we
+allow cycles and use the least fixed point, obtained by starting with all
+gates off and repeatedly turning on enabled gates. The cost in each
+model is the least number of paid gates computing the given graph.
+
+Flatten the unions. At each gate $i$ there are two arms $j=0,1$, each
+taking the disjunction of a raw bit $x_{ij}$ and the values of a specified
+set of predecessor gates. Both arms must be true to fire $i$. The output
+is the disjunction of a set $D$ of gates. Direct self-reads can be erased,
+since they cannot help a gate fire for the first time. For $k$ gates the
+universal graph has a row and a column for each word of $2k$ raw bits.
+At cell $(x,y)$ evaluate the diagram on $x\lor y$. Any choices of the
+input stars just select words, possibly with repeats. Additional free
+output stars only turn whole rows or columns of the zero indicator into
+zeros. Conversely, each bit can be realized by free stars on this host.
+
+Write $Z$ for the zero indicator, $J$ for the least number of all-one
+rectangles covering its ones, and $R$ for its field rank. A rectangle is
+a product of arbitrary subsets of the shores. Unless specified, $J,R$
+refer to the universal graph. Restriction cannot increase either number.
+
+\paragraph{Background.}
+The setting comes from the
+\href{https://github.com/open-goat/pequalnp-proofs/discussions/19729}{star intersection discussion}
+and the \href{https://github.com/open-goat/pequalnp-proofs/discussions/23239}{three-intersection example}.
+\href{https://github.com/pjscruggs/pequalnp-proofs/blob/7da7d81614b93ea808c11ac27f27136942fec385/notes/star-intersection-atlas/larger-planes.md}{Pjscruggs} gave the $3^k$ bound for ordinary circuits
+by reverse expansion. The author's
+\href{https://github.com/sarveshkapre/pequalnp-proofs/blob/67ff702514e53dbcc397068ca5c91014a4a9d70e/notes/star-intersection-atlas/sharing-rank/THEOREM.md}{earlier argument} and
+\href{https://github.com/sarveshkapre/pequalnp-proofs/tree/67ff702514e53dbcc397068ca5c91014a4a9d70e/lean/PEqualNP/SharingRank}{Lean files} give the $3^k-2$ real-rank threshold
+for sharing. The \href{https://github.com/open-goat/pequalnp-proofs/discussions/19729#discussioncomment-19919194}{rectangle} and
+\href{https://github.com/open-goat/pequalnp-proofs/discussions/19729#discussioncomment-19920366}{field} follow-ups motivate the two counts below.
+The matrix factorization is classical, see
+\href{https://arxiv.org/abs/2010.08994}{Knop, Lovett, McGuire and Yuan, Claim 4.1}.
+
+\begin{theorem}\label{counts}
+Choose one arm at each gate, or in the ternary version any nonempty
+subset of its two arms. Start at $D$ and visit every predecessor read on
+a selected arm of a visited gate. Record the selected arm positions at
+visited gates only, as a set called a mask. The number of distinct binary
+masks is $J$. The number of distinct ternary masks is $R$ over every
+field.
+\end{theorem}
+
+\begin{proof}
+A binary mask of absent bits keeps its visited gates off at every step,
+by induction. Conversely, at closure take a false arm at each unfired
+gate and choose arbitrarily elsewhere. If the output is false, every
+visited gate is unfired and every recorded bit is absent. For a fixed
+mask the pairs avoiding it form a rectangle. The choices giving a mask
+are precisely those agreeing on its visited gates, since the traversal
+never consults the others. Two distinct binary masks must therefore
+disagree at some gate visited by both, or their sets of choices would
+overlap. In particular neither contains the other. The word with exactly
+a given mask absent is maximal false. Each such word gives a diagonal
+one of $Z$, and the union of two different such words is true. These
+diagonal witnesses force a separate rectangle for every mask.
+
+For the field count use absent bits $z$, and write $N_D$ for the
+indicator that all outputs in $D$ stay off. Erase every read of gates in
+$D$. Until one first fires these reads have no effect, so this preserves
+$N_D$. If $D$ is empty then $N_D=1$. Otherwise choose $g\in D$ by a
+fixed rule, put $D'=D\setminus\{g\}$, and let $L,H$ be the remaining
+predecessor sets on its left and right. In the smaller diagram obtained
+by deleting $g$, the other gates are independent of it. Inclusion and
+exclusion for the two ways to keep $g$ off gives
+\[
+ N_D=z_{g0}N_{D'\cup L}+z_{g1}N_{D'\cup H}
+             -z_{g0}z_{g1}N_{D'\cup L\cup H}.
+\]
+Each term has a different set of $g$ variables. Recursion therefore
+produces disjoint monomials with coefficients in $\{1,-1\}$. The
+pending gates are exactly those discovered and yet to be processed.
+Erased reads only skip gates already pending or processed. Thus each
+branch records a ternary mask. Conversely a mask specifies the branch
+at every step, with sign $(-1)^e$ for $e$ visited double choices.
+
+Index the words by their sets of absent positions $A,B$. The entry is
+$N_D(A\cap B)$. With $c_S$ the coefficient on subset $S$ (zero when
+absent), this gives
+\[
+ Z=V\operatorname{diag}(c_S)V^{\top},\qquad
+ V_{A,S}=[S\subseteq A].
+\]
+Order by cardinality to make $V$ unit triangular. Its inverse is
+integral. Every nonzero coefficient stays nonzero over every field,
+proving the assertion.
+\end{proof}
+
+All nonzero Smith invariants are one. Over the reals the positive and
+negative indices are $(R+1)/2$ and $(R-1)/2$, since the sum of
+coefficients is one by setting every raw bit absent. For $D\ne\varnothing$
+the constant coefficient is zero, as every gate fires with all raw bits
+present. The one indicator then has rank $R+1$ and equal indices by
+replacing $N_D$ by $1-N_D$.
+
+\section{Formulas with a prescribed number of roots}
+
+\begin{theorem}\label{roots}
+In a formula with $k$ gates and $r$ outermost gates after flattening the
+output union, $1\le r\le k$, the two maxima are attained together:
+\[
+ J_{\max}=2^{k-1}+2^{r-1},\qquad
+ R_{\max}=2\cdot3^{k-1}+3^{r-1}.
+\]
+\end{theorem}
+\begin{proof}
+Ignore unused gates, which can only increase the stated bounds if
+counted. Write $m=2$ or $3$ for the number of choices. If a tree has
+$i$ and $j$ gates below its two arms, the forests on them have mask
+counts $a\le m^i$ and $b\le m^j$, with one mask for an empty forest.
+Their gate sets are disjoint. The root gives $a+b+(m-2)ab$ masks.
+Using $m^i+m^j\le 1+m^{i+j}$ bounds this by
+$C_m(i+j)=1+(m-1)m^{i+j}$. Counts multiply across the roots. Since
+\[
+ m C_m(i+j)-C_m(i)C_m(j)=(m-1)(m^i-1)(m^j-1)\ge0,
+\]
+the product is at most $m^{r-1}C_m(k-r)$. Put all $k-r$ nonroots
+as independent parallel gates read on one arm of one root. Leave the
+other roots isolated. In the universal graph both inequalities are now
+equalities for both choices of $m$.
+\end{proof}
+
+\section{Near maximum rank}
+
+A mask reaching $s$ gates has $m^{k-s}$ choices in its fiber. Subtract
+one for each fiber and retain just the ternary masks with single
+choices, which are precisely the binary masks $M$. With $h_M$ the
+number of missed gates,
+\begin{equation}\label{defect}
+ 3^k-R\ \ge\ \sum_M(3^{h_M}-1)\ \ge\ 2(2^k-J).
+\end{equation}
+Here $3^h-1\ge 2(2^h-1)$ with equality only for $h=0,1$. This
+comparison uses the host's $J$, even when we bound the rank of a
+restriction.
+
+If each binary trace omits at most one gate, so does each ternary
+trace by choosing a binary subtrace. For an omittable gate $g$, write
+$d_g$ for the number of direct readers and $a_g=k-1-d_g$. A trace
+missing $g$ reaches every reader and each must select its unique arm
+avoiding $g$. Conversely, those choices suffice to miss $g$ as it is
+not an output. The $a_g$ other visited gates are free, giving
+\[
+ J=2^k-\sum_g 2^{a_g},\qquad R=3^k-2\sum_g 3^{a_g}.
+\]
+The sums run over omittable gates. Hence equality between the ends of
+\eqref{defect} holds exactly when no binary trace misses two gates and
+every omittable gate has $k-1$ readers.
+
+\begin{lemma}\label{near}
+If $J\ge2^k-1$, the function has an ordinary circuit of cost at most
+$k$. This holds in particular when any restriction has field rank at
+least $3^k-3$. If the diagram is acyclic and $J\ge2^k-2$, a parallel
+circuit of cost at most $k+1$ computes its graph.
+\end{lemma}
+
+\begin{proof}
+Write $P$ for the disjunction of all $k$ raw pair products, using
+juxtaposition for conjunction. A true word must meet every binary
+mask. Meeting every full choice of one bit per pair is equivalent to
+$P$. Each full choice contains its traversed mask, so the output is
+$P$ conjoined with the clauses from the short masks, a clause being the
+disjunction of its selected bits. If $J=2^k$, no mask is short.
+
+If $J=2^k-1$, there is just one double fiber. Call its omitted pair
+$(a,b)$ and label the others $(c_i,d_i)$ so that the short clause is
+$\bigvee_i d_i$. Distributing gives
+\begin{equation}\label{share}
+ \bigvee_{i=1}^{k-1}(c_i\lor ab)d_i.
+\end{equation}
+This costs at most $k$ ordinary gates by sharing $ab$. The field claim
+now follows from \eqref{defect} and monotonicity under restriction.
+
+For the parallel bound, include individually true rows and columns
+freely. On the remaining words, write $U/V$ for a biclique in both
+directions between words satisfying $U$ and words satisfying $V$.
+When the shores are disjoint, intersecting the two corresponding
+unions of row and column stars gives precisely this relation. For
+\eqref{share} take $(c_i\lor ab)/d_i$ for each $i$, together with
+$a/(bL)$ and $b/(aL)$ where $L=\bigvee_i d_i$. The former cover a
+split $c_i,d_i$ and a complete $ab$ opposite a $d_i$. The latter cover
+a split $a,b$ with $L$ on either side. All shores are disjoint on
+individually false words.
+
+At $J=2^k-2$ there must be two double fibers, as a larger fiber loses
+at least three. If two gates are omittable, the formula for $J$ forces
+each to have $k-1$ readers. They read each other, contrary to
+acyclicity. Thus one gate is omittable, and exactly one other gate is
+free when it is missed. For that free pair $(x,y)$ the two short clauses
+are $H\lor x,H\lor y$ with $H$ the same disjunction of the remaining
+selected bits. Their intersection is $H\lor xy$. Conjoining with $P$
+gives $xy$ or an instance of \eqref{share} on $k-1$ pairs. The total
+parallel cost is at most $1+k$.
+\end{proof}
+
+\section{A saving from sharing and a saving from feedback}
+
+\begin{theorem}
+For $k\ge3$, the simultaneous maxima of the zero rectangle count and
+the field rank in the two indicated classes of graphs are
+\normalfont
+\[
+\begin{array}{lcc}
+ &\text{\normalfont rectangles}&\text{\normalfont field rank}\\
+ \text{\normalfont ordinary cost }k,\ \text{\normalfont formula cost }>k & 2^k-1 &3^k-2\\
+ \text{\normalfont feedback cost }k,\ \text{\normalfont ordinary cost }>k& 2^k-2 &3^k-4.
+\end{array}
+\]
+For the second row the same witness has ordinary cost $k+1$ and
+parallel cost $k+2$ over the star model.
+\end{theorem}
+
+\begin{proof}
+The upper bounds follow by passing to a universal host. A host with
+$J=2^k$ is parallel, and Lemma~\ref{near} handles the next level.
+Then apply \eqref{defect}. Any circuit for a host graph restricts to
+one of the same or smaller cost, restoring free output stars if needed.
+
+For the first row use \eqref{share} with independent raw coordinates.
+Only the source $ab$ can be missed, and only when every output chooses
+$d_i$. Its $k-1$ readers give both stated ranks. The rectangle count
+rules out $k-1$ gates, and a nested $k$-gate formula has at most
+$3\cdot2^{k-2}$ rectangles by Theorem~\ref{roots}. To exclude $k$
+parallel gates, use the six ordered complementary nonempty splits of
+$\{a,b,d_1\}$ and both directions of $\{c_i\}/\{d_i\}$ for $i\ge2$.
+Identify a word with its present set. These $2k+2$ positive cells have
+individually false endpoints and any two have a false cross cell. For
+the splits, one cross union omits a required bit. Between a split and
+a new pair use the cross union containing $c_i$, and between new pairs
+use the absence of a complete pair. On such endpoints a parallel gate
+covers at most two positive rectangles, since its arms must be met on
+opposite shores. Each rectangle contains at most one listed cell.
+The parallel cost is therefore $k+1$, also an upper bound on formula
+cost.
+
+For the second row set $t=k-2$. Start $g,h$ at zero and take
+\[
+ g=(a\lor h)b,\qquad h=(c\lor g)d,\qquad
+ T_i=(e_i\lor g)(f_i\lor h)\quad(1\le i\le t).
+\]
+Output the union of the $T_i$. To miss $g$, all terminals must take
+the $h$ arm and $h$ its $d$ arm. The other omission is symmetric,
+and no trace misses both. Each has $k-1$ readers. This gives $2^k-2$
+and $3^k-4$. The rectangle count excludes fewer feedback gates.
+
+Write $E=\bigvee_i e_i$, $F=\bigvee_i f_i$, $L=d\lor F$,
+$K=b\lor E$. A core firing must start with $ab$ or $cd$. These starts
+propagate to the other gate just when $d$ or $b$, respectively, holds.
+Thus the output is
+\begin{equation}\label{truth}
+ \bigvee_i e_if_i\ \lor\ abL\ \lor\ cdK.
+\end{equation}
+An ordinary circuit uses $P'=ab$, $Q=d(c\lor P')$, $X=bQ$ and outputs
+$X\lor\bigvee_i(e_i\lor P')(f_i\lor Q)$. Expanding gives
+\eqref{truth}, since $dP'$ implies $X$. This costs $k+1$.
+
+For a parallel lower bound take both orders of the following pairs:
+\[
+ \{f_1\}/\{e_1\},\quad \{b\}/\{a,f_1\},\quad
+ \{a\}/\{b,f_1\},\quad \{d\}/\{c,e_1\},\quad
+ \{c\}/\{d,e_1\}.
+\]
+One can check the cross condition by listing the positive partners
+within these ten endpoints. Each of $a,b,c,d$ alone has only its
+displayed partner. Each of $e_1,f_1$ alone has its displayed partner
+and the two doubletons containing the opposite terminal bit. The
+doubletons on the same side of the list join positively in distinct
+pairs, and those on different sides join positively by $e_1f_1$.
+In particular two ordered cells with a singleton on the same shore
+have a false cross cell unless both are terminal singletons, when the
+crosses are diagonal. For opposite singleton shores the singleton
+cross is false unless the two singletons are $e_1,f_1$, which would
+give the same cell. Add both orders of $\{e_i\}/\{f_i\}$ for $i\ge2$.
+No earlier endpoint has a complete core pair. Hence these $2k+4$
+cells force at least $k+2$ parallel gates. Lemma~\ref{near} excludes
+an acyclic realization of cost $k$.
+
+Finally use $(e_i\lor ab)/(f_i\lor cd)$ for every $i$ and
+\[
+ a/(bL),\quad b/(aL\lor cd),\quad c/(dK),\quad d/(cK\lor ab).
+\]
+Each cross union satisfies \eqref{truth}. The indexed pairs cover
+split terminal products and complete cores opposite a terminal. The
+four others cover split cores and a complete core opposite $d$ or $b$.
+All shores are disjoint on false words, giving $k+2$ parallel gates.
+\end{proof}
+
+\section{Restrictions can distinguish fields}
+
+On both shores take a wildcard and $n$ ordinary labels. Accept exactly
+two unequal ordinary labels. Encode an ordinary label by
+$\lceil\log_2 n\rceil$ bits and let the wildcard supply neither value.
+One parallel intersection per position suffices. With wildcard first,
+\[
+ Z_n=\begin{pmatrix}1&\mathrm{1}^{\top}\\ \mathrm{1}&I_n\end{pmatrix},
+ \qquad \det Z_n=1-n.
+\]
+Subtract all ordinary rows from the wildcard row. Rank is $n+1$ unless
+$n-1$ vanishes, when it is $n$. Thus two gates suffice to distinguish
+the rationals from characteristic two at $n=3$. One gate cannot do so:
+after discarding zero and repeated rows and columns the one-gate
+universal matrix is $Z_2$, whose minors are $0,1,-1$.
+
+Take $t$ copies for $n=4$, accepting if any copy accepts. The zero
+matrix is a Kronecker power with ranks $5^t$ over the rationals and
+$4^t$ in characteristic three. The $4^t$ ordinary diagonal entries
+force distinct rectangles. Theorem~\ref{counts} therefore gives
+feedback cost at least $2t$, matching the parallel construction.
+
+\paragraph{Verification and authorship.}
+The \href{https://github.com/sarveshkapre/discoveries/tree/2bdf6417c1af2fd7bd8d86d33fb6eb5462548bf3/solves/sharing-and-feedback-rank}{proof package} includes twelve Lean files. The
+formal results cover false cuts, the signed expansion, the universal
+field rank, the rank deficit, the field threshold, the extremal
+feedback rank, and the numerical inequalities for the formula
+recurrences. The forest interpretation, cost comparisons and
+restriction examples use the written arguments here. Independent
+programs check small diagrams, including all 28,721 labelled wirings
+without self-reads and with nonempty outputs through three gates. A
+recurrence check covers all 1,830 size and root pairs through 60 gates.
+Sarvesh Kapre directed this work. OpenAI Codex contributed to the
+mathematics, formal proofs, programs, checks and writing.
+
+\smallskip
+\noindent Author preprint, version 1. \quad CC BY 4.0.
+\end{document}

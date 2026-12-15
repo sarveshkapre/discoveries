@@ -1,0 +1,15 @@
+name = "factorization_bounds"
+version = "0.1.0"
+defaultTargets = ["Theory"]
+
+[leanOptions]
+autoImplicit = false
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "0df444a360eaa60ab8c11dca51a86af692955474"
+
+[[lean_lib]]
+name = "Theory"
+roots = ["FactorPoset", "Cone", "Moves", "Remainder", "Spine", "Peel", "Guard", "Fan", "Overlap", "Projection", "Indicator", "Alternatives", "Fiber", "SumRule", "Orders", "Formula", "Relabel", "Threshold", "Square", "Transfer", "Unique", "PrimeSquare", "Encoding", "Tables", "Numbers", "Extract", "Columns", "Invert", "Destinations", "OverlapTerm", "PairSets", "Double", "Counting", "DoubleRule", "Signed", "Attach", "Cancellation", "Shapes", "Cube", "Strict", "RepeatedCube", "Rounded", "Permute", "SmallLabels", "Rectangle", "Edges", "Alternating", "Cascade", "Rivals", "LabelMap", "Translate", "Splits", "Combined", "Distinct", "Whole", "MixedResult", "Weights", "Peak", "Remove", "Sieve", "Cost", "Many", "DistinctWord", "Multiplicity", "Residual", "IntegerPart", "SquareWord", "Shallow", "Result", "Linear", "Cases", "Range"]

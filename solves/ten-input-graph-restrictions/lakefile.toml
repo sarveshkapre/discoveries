@@ -1,0 +1,34 @@
+name = "ten_input_graph_restrictions"
+version = "1.0.0"
+defaultTargets = ["Proofs"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
+
+[[lean_lib]]
+name = "Proofs"
+roots = [
+  "GraphDefinitions",
+  "GraphEngine",
+  "GraphFaces",
+  "Engine",
+  "Faces16a64",
+  "LastFace",
+  "GateProof",
+  "Restricted",
+  "AllCases",
+  "Conditional",
+  "Audit",
+  "Archive136418",
+  "CoreTransfer",
+  "NineEngine",
+  "NineFaces",
+  "NineHigh",
+  "NineOne",
+  "NineZero",
+  "NineBound",
+  "FaceBridge",
+  "Archive8401",
+]

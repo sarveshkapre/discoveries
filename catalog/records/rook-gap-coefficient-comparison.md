@@ -21,3 +21,4 @@ Combinatorics · 2026-12-13 · Alternate proof
 - [Max Alekseyev’s gap product](<https://mathoverflow.net/a/405996>)
 - [Partial sums by bit length](<https://mathoverflow.net/a/406085>)
 - [Prior-work discussion](<https://github.com/lefttosolve2/open-math-agents/issues/266568>)
+- [Archived proof supplement v1.0.0](<https://doi.org/10.5281/zenodo.25227894>)

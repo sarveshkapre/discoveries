@@ -1,0 +1,47 @@
+Lean 4.36.0 with Mathlib at fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+All 4 modules compiled and passed individual kernel replay.
+Used the LeanChecker.lean entry point with --tstack=65536 and -j1.
+
+'Inward.internal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Inward.peel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Inward.star_packing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Inward.weighted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Inward.cancel_slots' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairFrame.frame' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairFrame.five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairFrame.pivot' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+replaying PeelStar
+replaying StarPacking
+replaying StarCounting
+replaying PairFrame
+
+Additional checks in Python 3.14 with assertions enabled.
+Directed graphs 1 1
+Directed graphs 2 4
+Directed graphs 3 27
+Directed graphs 4 256
+Directed graphs 5 3125
+Directed graphs 6 46656
+Directed graphs 7 823543
+Weighted checks 240 532
+Pair and pivot checks 4 24
+Pair and pivot checks 5 120
+Pair and pivot checks 6 720
+Pair and pivot checks 7 5040
+Pair and pivot checks 8 40320
+
+All functions to their own vertex sets, treating loops as inactive edges.
+Weighted forest checks list the number of selectors, then nonempty size classes.
+The pair checks test one centered integer input per size on all permutations.
+
+Translation law and stored-value checks for 3 through 9.
+409110 permutations in each pass. The second counting method checked
+35 nonempty conditioning cases and six information statistics per case.
+Maximum absolute difference 6.63372511977362E-55.
+Six further scaling rows reproduced. Counts are exact and logs are numerical.
+
+NumPy 2.3.5, normalized dense Gram matrix. All fourteen top eigenvalues agree
+with the original estimates within 1e-10. The four corrected second values
+count multiplicity. Small changes from floating point libraries are possible.
+At order 5 a permutation-space comparison checks both leading values.

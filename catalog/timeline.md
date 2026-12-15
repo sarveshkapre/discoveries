@@ -2,8 +2,181 @@
 
 Dates follow the public contribution records. Pull-request opening and merge dates are available in the [submission index](submissions.md).
 
+## 2026-12-15
+
+- [A quantitative gap at every fixed axis degree](<records/packing-4d-axis-gap.md>) · Proof and computation
+- [A tighter ordinary degree-13 lattice certificate](<records/packing-4d-degree13-ordinary.md>) · Computational certificate
+- [A tighter strengthened degree-13 lattice certificate](<records/packing-4d-degree13-strengthened.md>) · Computational certificate
+- [Shortest modular flow steps without a direct integer lift](<records/flow-shortest-direct-obstruction.md>) · Proof and computation
+- [A period index of at least 846 at 211](<records/arithmetic211-equivariant-exclusion.md>) · Proof and computation
+- [A binary family with a linear excess over half](<records/fang-shortening.md>) · Proof and computation
+- [How many copies of each letter must a shortest maximizer leave unused?](<records/fang-shortest-maximizer.md>) · Formal proof
+- [Strict interlacing of the squared Eulerian triangle through row 1,024](<records/eulerian-square-interlacing-100.md>) · Proof and computation
+- [A missing plateau midpoint at row 352](<records/eulerian-square-tie-obstruction.md>) · Formal proof
+- [A quadratic local threshold for balanced colorings](<records/erdos617-quartic.md>) · Proof and computation
+- [A prime orbit forces too many colors](<records/erdos617-two-layer.md>) · Proof and computation
+- [The one-color edge floor on 26 vertices](<records/erdos617-color-edges.md>) · Proof and computation
+- [Sharp cycle counts after extending a block coloring](<records/erdos556-standard-extension.md>) · Proof and computation
+- [Odd cycles from a few fixed differences](<records/erdos556-cyclic-nine.md>) · Proof and computation
+- [The exact period for avoiding even cycles on a circle](<records/erdos555-cyclic-even.md>) · Proof and computation
+- [Connected play can cost arbitrarily many colors](<records/connected-game-corona-gap.md>) · Proof and computation
+- [Two copies of Hollom’s graph joined by an edge](<records/connected-game-bridge.md>) · Exact computation
+- [A lower barrier for 3,836 missing values](<records/pair-count-return-interval.md>) · Proof and computation
+- [When eight old pairs are necessary and sufficient](<records/pair-count-sharp-test.md>) · Lean proof
+- [Each repeated positive predecessor adds at least two](<records/pair-count-positive-growth.md>) · Lean proof
+- [Sharp cutoffs for doubling decimals](<records/decimal-cyclic-cores.md>) · Lean and computation
+- [A sharp entropy bound for two adaptive reads](<records/permutation-adaptive-kl.md>) · Written proof and Lean
+- [Information in a maximizing shift and its stored value](<records/permutation-shift-advice.md>) · Proof and enumeration
+- [Quadratic information under permutation selectors](<records/permutation-selector-chi-square.md>) · Proof and Lean algebra
+- [Repeated leading eigenvalues for cyclic translations](<records/permutation-translation-spectrum.md>) · Spectral computation
+- [The sharp cost of simultaneous Bruhat comparisons](<records/bruhat-poset-completion.md>) · Proof with Lean checks
+- [Earliest placements with a matching lower bound](<records/bruhat-earliest-placements.md>) · Written proof and checks
+- [A single threshold for paired suffix swaps](<records/parity-bruhat-lifting.md>) · Lean rank criterion
+- [A weighted audit of the parity bijection through length 20](<records/parity-bruhat-finite.md>) · Weighted enumeration
+- [Rooted cycles in every abelian Markström cover](<records/markstrom-abelian-sharp.md>) · Lean and graph checks
+- [Exactly how many fibers can 16-cycles miss?](<records/markstrom-three-sheets.md>) · Computer-assisted proof
+- [The cyclic five- and seven-sheet exceptions](<records/markstrom-five-sheets.md>) · Computer-assisted proof
+- [Binary supports in cubic bipartite graphs](<records/markstrom-binary-descent.md>) · Written proof
+- [Few high-degree vertices in a minimum counterexample](<records/markstrom-high-degree.md>) · Computer-assisted proof
+- [Mixing triangle and larger replacements](<records/markstrom-mixed-replacements.md>) · Certificate verified
+- [The triangle-free cut maxima through 21 vertices](<records/triangle-free-census-ten.md>) · Computer-assisted proof
+- [A third color repairs three uncut edges](<records/triangle-free-three-defects.md>) · Written proof
+- [The marked Wagner obstruction to recoloring](<records/triangle-free-wagner-cover.md>) · Written proof
+- [Optimal cuts in the Mycielskian of a cycle](<records/mycielski-cycle-bipartization.md>) · Written proof
+- [Why the proposed square-root blocks cannot work](<records/hereditary-defect-square-root.md>) · Lean-checked correction
+- [The vertex formulation of Erdős 580 at orders 32 and 33](<records/tree-vertex-32-33.md>) · Computer-assisted proof
+- [The vertex formulation of Erdős 580 at orders 30 and 31](<records/tree-vertex-30-31.md>) · Computer-assisted proof
+- [The vertex formulation of Erdős 580 at orders 28 and 29](<records/tree-vertex-28-29.md>) · Computer-assisted proof
+- [A written reconstruction of Erdős 580 through order 21](<records/tree-vertex-through21.md>) · Written reconstruction
+- [A sharp sampling bound for signed ternary blocks](<records/trifferent-graph-sampling.md>) · Proof and Lean arithmetic
+- [Counting failed triples by rank](<records/trifferent-block-rank-formula.md>) · Lean kernel checked
+- [All ternary linear blocks through rank four](<records/trifferent-block-dimension-four.md>) · Two exact enumerations
+- [The distance cost of changing the port counts](<records/trifferent-refined-base.md>) · Rational certificates
+- [An optimal coefficient for two hole-count identities](<records/trifferent-optimal-moment-charge.md>) · Lean kernel checked
+- [Weighted projections in a box count](<records/trifferent-upper-leading-constant.md>) · Finite inequality and proof
+- [One vanishing input bounds the order by seven](<records/binomial-cubes-one-vanishing.md>) · Lean kernel checked
+- [A collision of means bounds the order by six](<records/binomial-cubes-equal-means.md>) · Lean kernel checked
+- [A shared midpoint allows at most seven](<records/binomial-cubes-common-midpoint.md>) · Written proof and algebra
+- [A reflected pair with rational exponents](<records/binomial-cubes-reflected-rational.md>) · Exact elimination
+- [A reflected example of order eight](<records/binomial-cubes-reflected-real.md>) · Two algebraic checks
+- [Five necessary congruences on six endpoints](<records/binomial-cubes-prime-collisions.md>) · Modular rank checks
+- [Four input exponents do not suffice](<records/binomial-cubes-four-input-exponents.md>) · Algebra and enumeration
+- [Five endpoints in a short progression](<records/binomial-cubes-six-progression.md>) · Two exact projections
+- [The sharp bound through span 65](<records/binomial-cubes-span65.md>) · Exhaustive through 65
+- [Five endpoints require eleven powers](<records/binomial-cubes-five-layout.md>) · Exact case analysis
+- [Testing an eleven-power support](<records/binomial-cubes-eleven-cubic.md>) · Written proof and checks
+- [Finitely many five-endpoint shapes](<records/binomial-cubes-eleven-finite.md>) · Written proof and algebra
+- [A million-height exclusion for five endpoints](<records/binomial-cubes-height10000.md>) · Two counters and algebra
+- [Algebraic points from modular lifts](<records/binomial-cubes-complex-lifts.md>) · Hensel lifting
+- [A quadratic lower bound after every change of basis](<records/riffle-univariate-arbitrary-basis.md>) · Written proof and Lean
+- [The exact cost of recovering evaluation targets](<records/riffle-univariate-evaluation-width.md>) · Lean and written proof
+- [Fixed block count over arbitrary fields](<records/riffle-fixed-block-all-fields.md>) · Written proof and examples
+- [The width of a rational one-parameter limit](<records/riffle-rational-degeneration-width.md>) · Written proof and examples
+- [Five in a limit and six for exact equality](<records/riffle-three-symbol-exact.md>) · Lean and written proof
+- [The cost of disjoint recoveries](<records/riffle-disjoint-recovery-width.md>) · Sampling and enumeration
+- [A group-size obstruction for coefficient selection](<records/riffle-unique-coefficient-group.md>) · Written deduction
+- [An early shortening calculation](<records/riffle-shortening-rational-early.md>) · Lean and written proof
+- [Exact decoder capacity on a plane](<records/riffle-pencil-capacity.md>) · Lean and enumeration
+- [Passing all planes and failing on five inputs](<records/riffle-two-planes-five-input-failure.md>) · Written and exact checks
+- [A threshold for polynomial restrictions](<records/riffle-polynomial-projection-threshold.md>) · Lean and written proof
+- [The cost of all target permutations](<records/riffle-symmetry-width.md>) · Written proof and examples
+- [Counting Walsh spectral profiles](<records/riffle-walsh-spectrum-obstructions.md>) · Written proof and examples
+- [Generic triples of translation masks](<records/riffle-generic-translation-triples.md>) · Lean and exact checks
+- [Exclusions for separated binary masks](<records/riffle-separated-translation-masks.md>) · Written proof and examples
+- [Exact gate counts for three restricted graph functions](<records/edge-function-all-restrictions.md>) · Lean and enumeration
+- [From twelve masks to 190](<records/side-graph-136358-restrictions.md>) · Lean and formulas
+- [Sixty-six choices for a first gate](<records/side-graph-136358-first-gates.md>) · Lean verification
+- [Four layers of zero restrictions](<records/side-graph-136220-four-layers.md>) · Lean and formulas
+- [Two smaller graphs and a nine-vertex restriction](<records/side-graph-136418-two-cores.md>) · Lean and formulas
+- [Tracing one or both gate inputs](<records/sharing-rank-orientations.md>) · Lean and enumeration
+- [The signs in the universal zero matrix](<records/sharing-rank-integral.md>) · Integral congruence
+- [How far feedback must fall below maximum rank](<records/sharing-rank-defect.md>) · Lean and written proof
+- [How reader counts determine both ranks](<records/sharing-rank-single-omissions.md>) · Written proof and checks
+- [Maximum ranks of a forest of formulas](<records/sharing-rank-formula-roots.md>) · Recurrences and Lean lemmas
+- [Parallel cost near the rectangle maximum](<records/sharing-rank-near-parallel.md>) · Written proof and controls
+- [A restriction that distinguishes fields](<records/sharing-rank-restrictions.md>) · Determinant and products
+- [A restriction on the largest two primes in a 60-prime solution](<records/erdos307-bounded-pair-sector.md>) · Two complete enumerations
+- [The all-odd reciprocal-product certificate](<records/erdos307-odd-support.md>) · Lean and exact certificate
+- [Selecting ciphertext fields under seed exposure](<records/hybrid-seeded-field-selection.md>) · Written proof and finite models
+- [Acceptance under two public keys](<records/hybrid-acceptance-product.md>) · Finite models and counting proof
+- [Three overlapping pair commitments](<records/hybrid-event-cover.md>) · Lean and indicator proof
+- [An equality check with two Boolean rows](<records/hybrid-equality-closure.md>) · Lean and written proof
+- [A product bound at equal query budgets](<records/verifier-fractional-local-product.md>) · Written proof and Lean estimates
+- [A support bound for local tests](<records/verifier-optimized-local-product.md>) · Calculus and Lean estimates
+- [Thresholding on known total support](<records/verifier-total-support-transfer.md>) · Written reduction and Lean
+- [Appending a finite random tape](<records/verifier-finite-tape-transfer.md>) · Written reduction and Lean
+- [A finite difference on the Boolean cube](<records/verifier-cube-obstruction.md>) · Lean cancellation and proof
+- [Checking an annotated Merkle path](<records/verifier-annotated-quantum-path.md>) · Written proof
+- [Three roots for every positive offset](<records/six-term-sharp-three-roots.md>) · Written proof and exact checks
+- [Excluding five roots for a restricted family](<records/six-term-gap-exclusion.md>) · Lean kernel replay
+- [A six-term polynomial with five positive roots](<records/six-term-five-root-example.md>) · Signs and Sturm sequence
+- [Locating the mass cutoff for the root lattice](<records/lattice-normalized-root-threshold.md>) · Series proof and finite checks
+- [A tree-packing bound for Gaussian mass](<records/lattice-tree-theta.md>) · Written proof and Lean endpoint
+- [The smallest rank-k covolume in the root lattice](<records/lattice-root-minors.md>) · Cauchy–Binet proof
+- [Two endings for a minimal pigeonhole conflict](<records/php-rup-staircases.md>) · Written proof with Lean lemmas
+- [Factorial growth in the number of starting clauses](<records/php-rup-asymptotic.md>) · Written proof and exact checks
+- [Thirteen learned clauses and one empty clause](<records/php-rup-fourteen.md>) · Witness verified in Lean
+- [All minimal first clauses for five pigeons and four holes](<records/php-rup-initial-clauses.md>) · Two finite checks agree
+- [A sixteen-step comparison trace](<records/php-rup-sixteen.md>) · Witness verified in Lean
+- [Stable partial assignments on four pigeons](<records/php-rup-small-stable.md>) · Exhaustive finite check
+- [A quarter of the collision rules in the large-grid limit](<records/php-resolution-reuse-density.md>) · Written proof with Lean lemmas
+- [Every five-by-four rectangle needs a repeated input](<records/php-resolution-rectangle.md>) · Local implication in Lean
+- [Reusing a collision on five pigeons](<records/php-resolution-single-collision.md>) · Lean lemma and finite check
+- [A limit on children with several negative literals](<records/php-resolution-critical-capacity.md>) · Capacity arithmetic in Lean
+- [Counting consistent orders of sixteen slots](<records/php-resolution-parent-order.md>) · Formula and dynamic program
+- [Solareyon’s 156-line resolution control](<records/php-resolution-solareyon-replay.md>) · Exact certificate replay
+- [Ten-block stability on 58 points](<records/packing-six-exchanges.md>) · Exhaustive through ten removals
+- [The 56-point transversal case](<records/packing-six-group-resolution.md>) · Group type, resolution and filling verified in Lean
+- [Uncovered pairs on 56 points](<records/packing-six-leave-degrees.md>) · Verified in Lean
+- [Extending a small leave](<records/packing-six-leave-extension.md>) · Verified in Lean
+- [No full transversal design on 58 points](<records/packing-six-group-impossibility.md>) · Verified in Lean
+- [The unique candidate type at 57 points](<records/packing-six-group-filling.md>) · Verified in Lean
+- [Plane orders excluded by two incidence inequalities](<records/packing-six-plane-obstructions.md>) · Verified in Lean
+- [Large prime symmetries](<records/packing-six-prime-symmetry.md>) · Numerical implication verified in Lean
+- [Freeing any two coordinates of the 58-point example](<records/packing-six-coordinate-exchanges.md>) · Exhaustive for this seed
+- [Shortening the 59-point example](<records/packing-six-shortening.md>) · All 59 deletions checked
+- [Opening eight whole block orbits](<records/packing-six-orbit-exchanges.md>) · Exhaustive for this action and budget
+- [A pentad extension test](<records/packing-six-steiner-extensions.md>) · Two exact searches agree
+- [Collinear blocks on invariant point sets](<records/packing-six-homothety.md>) · Exact for these point sets
+- [Cyclic layer samples on 57 points](<records/packing-six-phase-samples.md>) · Exhaustive only within the two samples
+- [Checking both ends of the known interval](<records/packing-six-known-interval.md>) · Bound and example verified in Lean
+- [Validating two sample families](<records/packing-six-repair-controls.md>) · Direct checks on saved samples
+- [Sharp minimum for singular runs](<records/path-words-singular-runs.md>) · Chain bound verified in Lean
+- [A relative congruence before the cut sums are combined](<records/path-words-first-scale.md>) · Written proof and exact tests
+- [Prime-power scaling of the unshifted cut sum](<records/path-words-denominator-tower.md>) · Cut sum verified in Lean
+- [Separated shifts in the path coefficient](<records/path-words-isolated-shifts.md>) · Corollary and finite checks
+- [Cubic scaling without commuting matrices](<records/path-words-ordered-products.md>) · Written proof and exact tests
+- [Ten boundary projections at higher levels](<records/path-words-ten-boundaries.md>) · Written proof and exact tests
+- [A limit on local scaling at unequal depths](<records/path-words-adjacent-obstruction.md>) · Exact integer calculation
+- [Selected transfer certificates for the word count](<records/path-words-finite-box.md>) · Box reduction verified in Lean
+- [The least period of the normalized even terms of A386381](<records/reflected-triangle-dyadic-periods.md>) · Lifting verified in Lean
+- [Two recurrences among the even terms of A386381](<records/reflected-triangle-even-recurrence.md>) · Written proof and exact checks
+- [Two isometric residue classes in A386381](<records/reflected-triangle-dyadic-slopes.md>) · Slope stability verified in Lean
+- [Reconstructing integer clique sizes from a sink law](<records/clique-path-inverse-sink-law.md>) · Reconstruction identities checked in Lean
+- [A composition identity for the ordinary ladder](<records/ordinary-ladder-positivity.md>) · Weighted transfer checked in Lean
+- [Sink polynomials for equal-size clique paths](<records/ordinary-ladder-sink-polynomials.md>) · Written proof and direct enumeration
+- [The gap below the maximum near an omission star](<records/connected-functions-second-gap.md>) · Comparison and ties checked in Lean
+- [Two shapes with the maximal connected-map count](<records/connected-functions-two-witnesses.md>) · Written counting argument
+- [The top two counts through order fifteen](<records/connected-functions-through-fifteen.md>) · Orbit counts and small cases cross-checked
+
 ## 2026-12-13
 
+- [Eventual quasipolynomials for greedy Bₕ\[g\] sequences](<records/greedy-bounded-representations.md>) · Lean 4.33.1 · formal proof
+- [Reciprocal sums of greedy Bₕ sequences](<records/greedy-reciprocal-finite.md>) · Exact finite computation
+- [Reciprocal sums at orders 28 modulo 30](<records/greedy-reciprocal-progression.md>) · Partial verification · argument pending review
+- [The exact limit of nested cycle cutoffs](<records/cycle-cut-unequal-supremum.md>) · Lean 4.33.1 · formal proof
+- [A strict gap for one-round cycle cuts](<records/cycle-gap-rectangles.md>) · Lean 4.33.1 · formal proof
+- [Limits of the local optimality test](<records/cycle-variation-reflection.md>) · Lean 4.33.1 · formal proof
+- [Balancing ternary words outside 21 rows](<records/tokushige-ternary-uniform.md>) · Lean 4.33.1 · formal proof
+- [Reusing witnesses in integer walks](<records/chardine-reuse-walks.md>) · Lean 4.33.1 · compiler-backed checks
+- [Two possible Möbius values for unordered factorizations](<records/factorization-word-band.md>) · Lean 4.33.1 · formal proof
+- [A column bound for the factorization recurrence](<records/factorization-reverse-columns.md>) · Lean 4.33.1 · formal proof
+- [Correctness in three-move blind signatures](<records/crypto-0014.md>) · Public fork · informal comparison
+- [The cost of replicating VOLE keys](<records/crypto-0057.md>) · Public fork · finite checks only
+- [A proposed overhead bound for single-output obfuscation](<records/crypto-0101.md>) · Public fork · finite checks only
+- [A six-fifths bound for witnessed rises](<records/recaman-witnessed-rises.md>) · Lean and compiled search
+- [One witnessed rise per distinct descent height](<records/recaman-distinct-heights.md>) · Lean checked
+- [Single-cycle position maps at orders 25 through 32](<records/debruijn-position-cycle-32.md>) · Computed and cross-checked
 - [Records of the seventh greedy term](<records/greedy-seventh-records.md>) · Lean checks the table
 - [Sharp cutoffs for the seventh greedy term](<records/greedy-bh-seventh-period.md>) · Exact arithmetic and Lean
 - [An irrational density of inverted pairs](<records/greedy-seventh-inversions.md>) · Two counting checks
@@ -43,6 +216,7 @@ Dates follow the public contribution records. Pull-request opening and merge dat
 
 ## 2026-12-12
 
+- [Equal travel times along chords](<records/galileo-chord-times.md>) · Classical formalization · Lean 4.15.0
 - [The prescribed extremal steps for even three-sector diameter](<records/three-sector-even-steps.md>) · Lean-checked
 - [Maximum order at every positive three-sector diameter](<records/three-sector-all-radii.md>) · Lean-checked
 - [Classification of maximizing three-sector step pairs](<records/three-sector-step-classification.md>) · Written proof

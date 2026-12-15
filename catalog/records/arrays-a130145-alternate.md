@@ -20,3 +20,4 @@ Enumerative combinatorics · 2026-12-13 · Alternate proof
 - [Stufken and Tang’s classification](<https://doi.org/10.1214/009053606000001325>)
 - [Prior four-column proof](<https://github.com/lefttosolve2/open-math-agents/pull/51035>)
 - [Colored partitions](<https://oeis.org/A115266>)
+- [Archived proof supplement v1.0.0](<https://doi.org/10.5281/zenodo.25228346>)

@@ -1,0 +1,15 @@
+import AnalyticCore
+import ReductionAccounting
+import QuantumFiniteDifference
+import CubeCancellation
+
+#print axioms MerkleROM.sharp_log_coupling
+#print axioms MerkleROM.sharp_coupling
+#print axioms MerkleROM.finite_transcript_bound
+#print axioms MerkleROM.optimized_cost_minimizes
+#print axioms MerkleROM.ReductionAccounting.threshold_completeness_transfer
+#print axioms MerkleROM.ReductionAccounting.threshold_binding_transfer
+#print axioms MerkleROM.ReductionAccounting.sampled_tapes_joint_acceptance
+#print axioms MerkleROM.ReductionAccounting.finite_tape_binding_loss
+#print axioms MerkleROM.QuantumFiniteDifference.cube_probability_obstruction
+#print axioms MerkleROM.CubeCancellation.low_degree_probability_obstruction

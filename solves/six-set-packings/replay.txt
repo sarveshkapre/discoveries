@@ -1,0 +1,225 @@
+Lean 4.33.1 with Mathlib at 0df444a360eaa60ab8c11dca51a86af692955474
+All 7 source modules compiled and passed individual kernel replay.
+
+'SixPointPacking.anchor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SixPointPacking.fresh_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SixPointPacking.GroupDesign.no_58' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SixPointPacking.GroupDesign.type_57' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SixPointPacking.GroupDesign.fill_57' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SixPointPacking.GroupDesign.upper_57' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SixPointPacking.GroupDesign.type_56' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SixPointPacking.GroupDesign.resolve_56' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SixPointPacking.GroupDesign.fill_56' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SixPointPacking.Packing.leave_100' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SixPointPacking.Packing.leave_101' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SixPointPacking.Packing.extend_support_eleven' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SixPointPacking.prime_orbit_profile' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SixPointPacking.minimum_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SixPointPacking.threshold_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SixPointPacking.host_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SixPointPacking.no_plane11_56' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SixPointPacking.second_host_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SixPointPacking.finite_plane_exclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+replaying ExchangeAnchor
+replaying GroupDesign
+replaying Leave
+replaying OrbitProfiles
+replaying PackingBound
+replaying PackingWitness
+replaying PlaneBound
+
+Computed checks and selected summaries, with compiler setup and progress output omitted.
+
+python3 checks.py codes data scratch
+58 99 checked pairs 4851
+59 100 checked pairs 4950
+All 100 Lean blocks match the original hex data.
+pg11-58-best.txt distinct blocks 93 excess pair uses 0
+seed58-repair-best.txt distinct blocks 100 excess pair uses 9
+
+python3 checks.py exchanges data scratch
+conflicts=0 candidates=0
+conflicts=1 candidates=0
+conflicts=2 candidates=0
+conflicts=3 candidates=72
+conflicts=4 candidates=3960
+conflicts=5 candidates=25722
+conflicts=6 candidates=167028
+six-subsets checked 40475358
+conflicts 0, candidates 0
+conflicts 1, candidates 0
+conflicts 2, candidates 0
+conflicts 3, candidates 72
+conflicts 4, candidates 3960
+conflicts 5, candidates 25722
+conflicts 6, candidates 167028
+removed=0 neutral-or-better sets=0 improving sets=0
+removed=1 neutral-or-better sets=0 improving sets=0
+removed=2 neutral-or-better sets=0 improving sets=0
+removed=3 neutral-or-better sets=0 improving sets=0
+removed=4 neutral-or-better sets=0 improving sets=0
+removed=5 neutral-or-better sets=0 improving sets=0
+removed=6 neutral-or-better sets=0 improving sets=0
+
+python3 checks.py coordinates data scratch
+10 coordinates: kept 89, candidates 0, 100-block completion False
+49 coordinates: kept 90, candidates 0, 100-block completion False
+1653 coordinate pairs: 2 completions of size 99, beyond transposition False, improvement False
+
+python3 checks.py symmetry data scratch
+automorphisms 72 containing a six-cycle 6 conjugates 6 type {2: 2, 3: 2, 6: 8}
+group element orders [(1, 1), (2, 21), (3, 26), (4, 18), (6, 6)]
+Increase search
+size 8 masks 203490 eligible 188182 cumulative nodes 7477882 families 0
+Equal-size search
+size 8 masks 203490 eligible 188713 cumulative nodes 11440110 families 23
+verified counts by (size,isomorphism class) {(99, 0): 23}
+
+python3 checks.py steiner data scratch
+1072 validated Steiner designs
+design 39, large families 17, survivors 0
+design 40, large families 17, survivors 0
+design 41, large families 17, survivors 0
+max bonus 0, designs 286
+max bonus 1, designs 262
+max bonus 2, designs 245
+max bonus 3, designs 188
+max bonus 4, designs 25
+max bonus 5, designs 63
+max bonus 8, designs 3
+designs 1072, surviving class families 0
+designs 1072 survivors []
+
+python3 checks.py plane data scratch
+9 orbits, subsets 1307504
+10 orbits, subsets 1961256
+11 orbits, subsets 2496144
+length 56, optimum 85
+length 57, optimum 86
+length 58, optimum 87
+
+python3 checks.py phases data scratch
+matrices 330 excluded 283 with signs 47 capped without signs 0 signs saved 616 unexhausted 0
+statuses {'linear': 616} reduced dimensions {0: 616} nodes 0
+results {'infeasible': 568, 'parity': 48} nodes 610968
+matrices 4919 excluded 4347 with signs 572 capped without signs 0 signs saved 7064 unexhausted 0
+statuses {'linear': 7064} reduced dimensions {0: 7064} nodes 0
+100 planted four-orbit instances recovered all 360 prescribed point pairs each
+
+python3 checks.py heuristics data scratch
+best excess=5
+best excess pair orbits 25, direct excess 125
+best line-supported blocks 93
+
+tally.cpp
+cost, fresh blocks, representatives, sum of orbit sizes
+0 0 0 0
+1 0 0 0
+2 0 0 0
+3 72 3 72
+4 3960 56 3960
+5 25722 370 25722
+6 167028 2357 167028
+7 671964 9378 671964
+8 1964832 27433 1964832
+9 4451424 61983 4451424
+10 7443216 103681 7443216
+11 9104070 126692 9104070
+12 8337108 115984 8337108
+13 5439270 75761 5439270
+14 2179062 30367 2179062
+15 687531 9754 687531
+
+test_exchange.cpp
+1200 synthetic cases: 669 positive, 531 negative, all agree
+
+extend.cpp
+budget 6 gain 0 validated automorphisms 72
+maximum 3 candidates 72 anchors 3 qualifying 3 pool entries 101 cumulative nodes 3
+maximum 4 candidates 3960 anchors 56 qualifying 53 pool entries 877 cumulative nodes 56
+maximum 5 candidates 25722 anchors 370 qualifying 8 pool entries 255 cumulative nodes 64
+maximum 6 candidates 167028 anchors 2357 qualifying 0 pool entries 0 cumulative nodes 64
+no family of 6 fresh blocks with at most 6 owners
+
+extend.cpp
+budget 7 gain 0 validated automorphisms 72
+maximum 3 candidates 72 anchors 3 qualifying 3 pool entries 101 cumulative nodes 3
+maximum 4 candidates 3960 anchors 56 qualifying 56 pool entries 21853 cumulative nodes 62
+maximum 5 candidates 25722 anchors 370 qualifying 368 pool entries 10988 cumulative nodes 430
+maximum 6 candidates 167028 anchors 2357 qualifying 70 pool entries 2526 cumulative nodes 500
+maximum 7 candidates 671964 anchors 9378 qualifying 0 pool entries 2 cumulative nodes 500
+no family of 7 fresh blocks with at most 7 owners
+
+extend.cpp
+budget 8 gain 0 validated automorphisms 72
+maximum 3 candidates 72 anchors 3 qualifying 3 pool entries 101 cumulative nodes 3
+maximum 4 candidates 3960 anchors 56 qualifying 56 pool entries 200636 cumulative nodes 482
+maximum 5 candidates 25722 anchors 370 qualifying 370 pool entries 256870 cumulative nodes 1069
+maximum 6 candidates 167028 anchors 2357 qualifying 2355 pool entries 114568 cumulative nodes 3478
+maximum 7 candidates 671964 anchors 9378 qualifying 187 pool entries 14513 cumulative nodes 3665
+maximum 8 candidates 1964832 anchors 27433 qualifying 0 pool entries 23 cumulative nodes 3665
+no family of 8 fresh blocks with at most 8 owners
+
+extend.cpp
+budget 9 gain 0 validated automorphisms 72
+maximum 3 candidates 72 anchors 3 qualifying 3 pool entries 101 cumulative nodes 64
+maximum 4 candidates 3960 anchors 56 qualifying 56 pool entries 200636 cumulative nodes 23488
+maximum 5 candidates 25722 anchors 370 qualifying 370 pool entries 2692247 cumulative nodes 38859
+maximum 6 candidates 167028 anchors 2357 qualifying 2357 pool entries 2417726 cumulative nodes 44972
+maximum 7 candidates 671964 anchors 9378 qualifying 9378 pool entries 661192 cumulative nodes 54382
+maximum 8 candidates 1964832 anchors 27433 qualifying 1285 pool entries 75861 cumulative nodes 55667
+maximum 9 candidates 4451424 anchors 61983 qualifying 0 pool entries 157 cumulative nodes 55667
+no family of 9 fresh blocks with at most 9 owners
+
+extend.cpp
+budget 10 gain 0 validated automorphisms 72
+maximum 3 candidates 72 anchors 3 qualifying 3 pool entries 101 cumulative nodes 64
+maximum 4 candidates 3960 anchors 56 qualifying 56 pool entries 200636 cumulative nodes 205727
+maximum 5 candidates 25722 anchors 370 qualifying 370 pool entries 9809492 cumulative nodes 628144
+maximum 6 candidates 167028 anchors 2357 qualifying 2357 pool entries 26361905 cumulative nodes 843922
+maximum 7 candidates 671964 anchors 9378 qualifying 9378 pool entries 12874140 cumulative nodes 864273
+maximum 8 candidates 1964832 anchors 27433 qualifying 27433 pool entries 2895371 cumulative nodes 892176
+maximum 9 candidates 4451424 anchors 61983 qualifying 6099 pool entries 273803 cumulative nodes 898275
+maximum 10 candidates 7443216 anchors 103681 qualifying 0 pool entries 552 cumulative nodes 898275
+no family of 10 fresh blocks with at most 10 owners
+
+cross.cpp
+budget, largest cost, fresh blocks, representatives, qualifying lists, partner entries
+3 3 72 3 0 0
+4 3 72 3 0 0
+5 3 72 3 0 0
+6 3 72 3 3 101
+7 3 72 3 3 101
+8 3 72 3 3 101
+9 3 72 3 3 101
+10 3 72 3 3 101
+4 4 3960 56 0 0
+5 4 3960 56 0 21
+6 4 3960 56 53 877
+7 4 3960 56 56 21853
+8 4 3960 56 56 200636
+9 4 3960 56 56 200636
+10 4 3960 56 56 200636
+5 5 25722 370 0 0
+6 5 25722 370 8 255
+7 5 25722 370 368 10988
+8 5 25722 370 370 256870
+9 5 25722 370 370 2692247
+10 5 25722 370 370 9809492
+6 6 167028 2357 0 0
+7 6 167028 2357 70 2526
+8 6 167028 2357 2355 114568
+9 6 167028 2357 2357 2417726
+10 6 167028 2357 2357 26361905
+7 7 671964 9378 0 2
+8 7 671964 9378 187 14513
+9 7 671964 9378 9378 661192
+10 7 671964 9378 9378 12874140
+8 8 1964832 27433 0 23
+9 8 1964832 27433 1285 75861
+10 8 1964832 27433 27433 2895371
+9 9 4451424 61983 0 157
+10 9 4451424 61983 6099 273803
+10 10 7443216 103681 0 552
+no exchanges through ten

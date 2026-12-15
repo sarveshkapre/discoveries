@@ -1,0 +1,89 @@
+Lean 4.36.0 with Mathlib at fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+All 8 modules compiled and passed individual kernel replay.
+Used the LeanChecker.lean entry point with --tstack=65536 and -j1.
+
+'HamiltonLoss.insertion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HamiltonLoss.residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HamiltonLoss.star_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HamiltonLoss.leaf_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictDeletion.many' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictDeletion.few' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SplitFactorials.step' depends on axioms: [propext, Quot.sound]
+'SplitFactorials.central' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SplitFactorials.path_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SplitFactorials.nine' depends on axioms: [propext]
+'PathCoverage.left_over' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PathCoverage.uniform_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BlockDescent.descend' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BlockDescent.root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SplitNeighbors.overlap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SplitNeighbors.distinct_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SplitNeighbors.connect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SplitNeighbors.close_path' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SplitNeighbors.totals' depends on axioms: [propext]
+'NineRings.cases_ok' depends on axioms: [propext]
+'NineRings.nine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DyadicRails.collision' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DyadicRails.ratio' depends on axioms: [propext, Quot.sound]
+'DyadicRails.fit' depends on axioms: [propext, Quot.sound]
+'DyadicRails.disjoint' depends on axioms: [propext, Quot.sound]
+
+replaying HamiltonLoss
+replaying StrictDeletion
+replaying SplitFactorials
+replaying PathCoverage
+replaying BlockDescent
+replaying SplitNeighbors
+replaying NineRings
+replaying DyadicRails
+
+
+Complete extensions by neighborhood sizes, split paths and dyadic witnesses
+profiles 4100625 assignments 1853020188851841 minimum 20160
+optimal profiles 512 optimal assignments 826524
+paths with fixed endpoints at splits of size 8 and 16: 44100 7452900
+steps 1 2 cycle 0 1 3 5 7 8 6 4 2
+steps 1 4 cycle 0 1 2 3 7 11 12 8 4
+steps 1 8 cycle 0 1 2 3 4 5 6 7 8
+steps 2 4 cycle 0 2 6 10 14 16 12 8 4
+steps 2 8 cycle 0 2 4 6 14 22 24 16 8
+steps 4 8 cycle 0 4 12 20 28 32 24 16 8
+pairs checked across 10 palettes and 32 lengths each 7040
+
+Clique deletions. Columns are m, missing edges, tested sets, minimum cycles and minimizing sets.
+Both optimized and undefined-behavior-checked runs give identical counts.
+2 0 1 1 1
+3 0 1 3 1
+3 1 6 1 6
+4 0 1 12 1
+4 1 10 6 10
+4 2 45 2 30
+5 0 1 60 1
+5 1 15 36 15
+5 2 105 18 60
+5 3 455 6 80
+6 0 1 360 1
+6 1 21 240 21
+6 2 210 144 105
+6 3 1330 72 175
+6 4 5985 24 105
+7 0 1 2520 1
+7 1 28 1800 28
+7 2 378 1200 168
+7 3 3276 720 336
+7 4 20475 360 280
+7 5 98280 120 168
+8 0 1 20160 1
+8 1 36 15120 36
+8 2 630 10800 252
+8 3 7140 7200 588
+8 4 58905 4320 630
+8 5 376992 2160 504
+8 6 1947792 720 252
+
+Recovered certificates
+cyclic_K33_C9: 3207 distance support sets produce a 9-cycle
+cyclic_K33_C9: 3238 cycle clauses justified, 1 RUP additions checked
+standard_K32_plus_vertex_C9: 496 cycle clauses justified, 13 RUP additions checked
+3207 verified supports, 2129 remaining masks, 0 ordered three-color partitions
+All 496 edges agree with the four-block coloring

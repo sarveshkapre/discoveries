@@ -1,0 +1,294 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,hmargin=0.86in,vmargin=0.83in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={How many collision axioms must resolution reuse?},pdfauthor={Sarvesh Kapre}}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\setlength{\emergencystretch}{1.6em}
+\begin{document}
+\begin{center}
+{\LARGE\bfseries How many collision axioms\\[2pt] must resolution reuse?\par}
+\vspace{7pt}
+Sarvesh Kapre \quad December 15, 2026
+\end{center}
+\begin{abstract}
+Consider ordinary non-tautological DAG resolution for $n+1$ pigeons
+and $n\ge4$ holes, with no functionality clauses. Mark a pair of
+pigeons and a hole if their collision input supplies a parent in
+two or more inferences. We show that every five pigeons and four
+holes contain a mark. Applying the Moon--Moser clique inequality
+to the unmarked pairs in each hole shows that a fraction at least
+$1/4-O(1/n)$ of all collision inputs must be reused. This fraction
+is best possible for the covering condition alone. On the
+five-pigeon formula the argument gives at least 41 collision-parent
+inferences. It leaves the 130-line question open.
+\end{abstract}
+
+\section{Proof model and statement}
+Put $N=n+1$. A cell $x_{ih}$ says that pigeon $i$ occupies
+hole $h$. Use the $N$ row clauses and $M=n\binom{N}{2}$ collisions
+\[
+ R_i=\bigvee_{h=1}^n x_{ih},\qquad
+ B_{uvh}=\neg x_{uh}\vee\neg x_{vh}\quad(u<v).
+\]
+The order of the two indices of $B$ is immaterial. The input permits
+one pigeon to occupy multiple holes. This detail will matter in
+the countermodels.
+
+A derivation lists input occurrences and exact binary resolvents,
+ending in the empty clause. Each inference fixes two earlier parent
+occurrences and a pivot $x$. Its child is the union of the positive
+parent with $x$ removed and the negative parent with $\neg x$
+removed. Clauses are sets. No line contains a complementary pair.
+Parents may be reused, with no tree or regularity requirement.
+For $B_{uvh}$ count the inferences that take an \emph{input}
+occurrence of this clause as their negative parent. Combine all
+copies of the same input. A derived line with the same literal set
+keeps its status as a derived line.
+
+Mark $(\{u,v\},h)$ when the count is at least two, and let $r$
+be the number of marks. This parameter records how often the proof
+returns to particular inputs. Classical size lower bounds such as
+Haken's [1] concern the total length of a refutation. Our argument
+does not improve the exponential size bound.
+
+\begin{theorem}\label{main}
+Every set of five pigeons and four holes contains a mark. In particular,
+\[
+ r\ \ge\ \max\left\{
+ \frac{n-3}{10}\binom{N}{2},\
+ \frac{nN(N-4)}8-\frac{480}{N^3}\binom N5
+ \right\}.
+\]
+Thus $r/M\ge 1/4-O(1/n)$. The total number of collision-parent
+inferences is at least $M+r$.
+\end{theorem}
+
+\section{What a single use forces}
+Fix $B=B_{uvh}$. Seat $u,v$ in $h$ and match the remaining
+$n-1$ pigeons bijectively to the remaining holes. Each of the
+$(n-1)!$ resulting assignments falsifies just $B$ among the inputs.
+Starting at empty, a falsified inference has at least one falsified
+parent. Following such parents backward ends at an occurrence of
+$B$. In particular $B$ must be used. If used once, its sole child
+is false on every one of these assignments.
+
+Name the pivot $x_{vh}$ and the retained literal $\neg x_{uh}$,
+interchanging the two rows if necessary. The only cells true in
+every assignment are $(u,h)$ and $(v,h)$. The negative pivot cannot
+survive through the positive parent, since that parent is
+non-tautological. All other cells that are true somewhere are
+excluded as positive literals of the child. Consequently the child
+has just the retained negative literal and positive literals in
+\[
+ S_{uvh}=\{(u,g),(v,g):g\ne h\}
+       \cup\{(i,h):i\ne u,v\}.
+\]
+The positive parent consists of those positive literals, the
+pivot and possibly the retained negative literal. For $n=4$
+there are nine possible positive positions.
+
+\begin{lemma}\label{local}
+Fix five rows $I$ and four holes $J$. Match the outside rows
+bijectively to the outside holes. Set all cells outside $I\times J$
+according to this matching, with all cells crossing the boundary
+false. Within the rectangle require each row to be nonempty and
+require
+\[
+ x_{uh}\ \Longrightarrow\ \bigvee_{g\in J\setminus\{h\}} x_{vg}
+ \qquad(u,v\in I,\ u\ne v,\ h\in J).
+ \tag{1}
+\]
+For any collision within the rectangle used exactly once, if its
+positive parent holds on this family of assignments, its child
+also holds on the family.
+\end{lemma}
+
+\begin{proof}
+Every off-rectangle cell of $S_{uvh}$ is false in this family.
+Take $g\in J\setminus\{h\}$ and suppose the parent omits $x_{vg}$.
+Inside the rectangle seat $u$ only in $h$, $v$ only in $g$, and
+each of the other three rows in both remaining holes. Each
+singleton has its hole to itself and every other row has two
+options, so (1) holds. On this assignment the pivot and the
+optional negative literal are false. Among the allowed positive
+positions only $(v,g)$ is true, a contradiction. The child
+therefore contains every literal of the clause in (1) written as
+a disjunction. This proves the implication.
+\end{proof}
+
+\begin{proof}[Proof of the covering assertion]
+If a rectangle has no mark, each of its collision inputs is used
+once. The family of Lemma~\ref{local} is nonempty since we can set
+every cell of the rectangle true. All rows and all outside
+collisions hold throughout the family. Inductively every derived
+line holds as well. When one parent is an input collision of the
+rectangle, its positive parent must be a row or a derived line,
+so apply the lemma. In every other inference both parents hold
+and soundness applies. This contradicts the empty line. Finally,
+all $M$ inputs are used, and each mark charges at least one more
+use.
+\end{proof}
+
+\section{From rectangles to density}
+For each hole $h$, let $G_h$ be the graph on the $N$ pigeons in
+which a pair is adjacent exactly when its collision in $h$ is
+unmarked. Write $e_h$ and $z_h$ for its counts of edges and
+five-cliques. A fixed five-set can be a clique in at most three
+of these graphs. Hence
+\[
+ \sum_h z_h\le 3\binom N5,\qquad
+ r=n\binom N2-\sum_h e_h.                                      \tag{2}
+\]
+Each five-set requires marks in at least $n-3$ holes. A mark
+belongs to $\binom{N-2}{3}$ five-sets. Double counting gives
+the first bound in Theorem~\ref{main}.
+
+\begin{lemma}\label{density}
+A graph on $N$ vertices with $e$ edges and $z$ five-cliques satisfies
+\[
+ N^3(e-3N^2/8)\le160z .
+\]
+\end{lemma}
+\begin{proof}
+Put $D=2e/N$ and assume $D>3N/4$, the only case of interest.
+The Moon--Moser estimate [2] gives
+\[
+ 120z\ \ge\ ND(2D-N)(3D-2N)(4D-3N).
+\]
+For completeness, if $k_i$ counts $i$-cliques, let $d(T)$ count the
+common neighbours of a clique $T$. For an $(i-1)$-clique $S$,
+the sum of $d(T)$ over its $(i-2)$-faces is at most
+$N+(i-2)d(S)$. Indeed a vertex outside the common neighbourhood
+contributes at most once. Sum over $S$ and apply Cauchy--Schwarz:
+\[
+ \frac{(i-1)^2 k_{i-1}^2}{k_{i-2}}
+ \le \sum_{|T|=i-2}d(T)^2
+ \le Nk_{i-1}+(i-2)i k_i ,
+\]
+with the sum over cliques. Starting at $2k_2/k_1=D$, induction
+gives $ik_i/k_{i-1}\ge(i-1)D-(i-2)N$ through $i=5$. Each bound
+is positive, justifying successive divisions. Multiplication proves
+the estimate. Lower-bound the three factors after $N$ by
+$3N/4,N/2,N/4$ respectively and substitute $D=2e/N$.
+\end{proof}
+
+Summing the lemma in (2) proves the second bound. To see its
+asymptotic meaning, partition the pigeons into four nearly equal
+parts. In $n-3$ fixed holes mark every pair within a part and make
+no other marks. Every five rows contain a same-part pair and every
+four columns contain a selected column. This abstract cover has
+$(1/4+O(1/n))M$ marks. Whether a refutation can have this
+multiplicity pattern is a different question.
+
+\paragraph{A finite variant.}
+Let $b(t)=\sum_{i=1}^4\binom{a_i}2$ for a balanced four-partition
+of $t$ vertices. On any $t$ chosen rows, $5\le t\le N$, add a mark
+for one edge of each unmarked five-clique in each column. This
+costs at most $3\binom t5$ marks by (2). Each column now has at
+least $b(t)$ marks by Tur\'an's theorem. Averaging over all choices
+of rows gives
+\[
+ r\ \ge\ \frac{\binom N2}{\binom t2}
+ \left(n b(t)-3\binom t5\right).
+\]
+For $n=100$ the simple five-row count gives 48,985, optimizing
+this variant gives 61,274 after rounding up, and Lemma~\ref{density}
+gives 85,561. The abstract cover uses 118,825.
+
+\section{The five-pigeon instance}
+For $n=4$, $M=40$ and $r\ge1$. A second constraint applies when
+some collisions have several uses. Fix $B$ and one of its children
+with $j$ negative literals. To be false on a critical assignment,
+the child must retain the marker and may use only $j-1$ further
+negative cells of the three matched pigeons. Distinct compatible
+cells specify assignments of distinct rows to distinct holes.
+The maximum number of critical assignments covered is therefore
+$6,2,1,1,0$ for $j=1,2,3,4,\ge5$ respectively. The positive
+literals can only decrease these capacities.
+
+Write the total collision uses as $40+s$. If all $a$ children of
+one collision have at least two negative literals, then $a\ge3$
+to cover its six assignments. Otherwise at most $a-1$ children
+have this property. In both cases their number $b$ satisfies
+$2b+3\le3a$. Summing yields at most $\lfloor3s/2\rfloor$ children
+with two or more negative literals.
+
+The 156-line certificate by Solareyon [3] has 45 input lines, 69
+collision-parent steps and 42 other resolutions. The earlier
+110-line lower bound is due to flixen5 [4]. The present result
+does not prove that 130 lines are necessary. A bound on the number
+of repeated inputs cannot simply be added to a bound on total
+lines. Also, deleting tautological lines by replacing subsequent
+clauses by subclauses can change which inputs are reused. We make
+the multiplicity claim for the stated non-tautological model.
+
+\section{A schedule calculation}
+A separate test concerns sixteen designated steps in a proposed
+113-line profile. We give its precise combinatorial content without
+assuming that a passing schedule is realizable by legal parents.
+Consider $a\ge3$ rows and $2\le c\le a$ columns of slots. Order
+all slots, restrict the order to any choice of one per column
+in distinct rows, and at a chosen slot record the set of columns
+from that position to the end. Require this set to depend only on
+the slot, independently of the choice containing it.
+
+\begin{proposition}
+The number of passing orders is
+$c!\,a!\big(a!+(a-1)!\big)^{c-1}$.
+\end{proposition}
+\begin{proof}
+Between two columns, comparisons of different-row slots are fixed
+at either endpoint because any such pair extends to a choice.
+The bipartite graph of these comparisons is the complete bipartite
+graph minus a matching. It is connected for $a\ge3$, so the
+comparison has one direction throughout. Any complete choice shows
+that these directions form a total column order. Conversely this
+condition suffices.
+
+Fix that order and the order of rows inside every column. Only
+equal-row slots can cross a column boundary. Nonconsecutive columns
+cannot cross since an intermediate slot from a different row lies
+between them. At an adjacent boundary only the last slot on the
+left and the first on the right can invert, and only if their row
+labels agree. Indeed any other left slot has a later left slot in
+a different row, and similarly on the right. All such swaps are
+independent as the boundary pairs are disjoint. Thus there are
+$a!$ ways to start, then $a!$ ordinary choices and $(a-1)!$ choices
+with a swap each time a column is appended. Finally choose the
+column order.
+\end{proof}
+
+At $a=c=4$ the count is $15{,}552{,}000$ of the $16!$
+orders. An independent count by linear extensions agrees for
+$3\le a\le9$ and all $2\le c\le a$. This test alone rules out
+neither a total proof length nor any other allocation of steps.
+
+\paragraph{Verification.}
+The \href{https://github.com/sarveshkapre/discoveries/tree/0cc0f93aecfd320698fb1d9d4e4d787d855e6a71/solves/pigeonhole-resolution}{proof and computation package} checks all
+81,920 positive-parent shapes in the smallest rectangle.
+\texttt{CollisionStep} formalizes preservation given the permitted
+support, the four-hole room condition and the summed capacity
+inequality. \texttt{ReuseDensity} proves the numerical density step
+from the clique and covering estimates. The proof-trace argument,
+graph counting and schedule theorem are written proofs.
+
+\section*{Sources and credit}
+\small
+\noindent [1] A. Haken, \href{https://doi.org/10.1016/0304-3975(85)90144-6}{The intractability of resolution}, Theoretical Computer Science 39 (1985), 297--308.
+
+\noindent [2] S. Kopparty, \href{https://www.math.toronto.edu/swastik/courses/rutgers/graphtheory-F11/hom-inequalities.pdf}{Local Structure: Subgraph Counts II}, Theorem 4, Moon--Moser inequality (2011).
+
+\noindent [3] Solareyon, \href{https://gist.github.com/Solareyon/ce9f7f4e0c270c5b0e0fa3613bf4f46e/60400caed34b56d281cf841007ca05ae0e44c9be}{pinned 156-line certificate}, \texttt{certificate.json}.
+
+\noindent [4] flixen5, \href{https://github.com/open-goat/pequalnp-proofs/pull/22485}{PEqualNP L-pcx-162}, PR 22485.
+
+\paragraph{Disclosure.}
+Sarvesh Kapre directed this project. OpenAI Codex developed
+the arguments, wrote the Lean and checking code, ran replays
+and drafted this preprint. The public example is a control.
+No priority claim is made.
+\end{document}

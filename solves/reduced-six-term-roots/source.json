@@ -1,0 +1,90 @@
+{
+  "slug": "reduced-six-term-roots",
+  "title": "Three positive roots in a six-term reduction",
+  "records": [
+    "six-term-sharp-three-roots",
+    "six-term-gap-exclusion",
+    "six-term-five-root-example"
+  ],
+  "author": "Sarvesh Kapre",
+  "source": "https://github.com/sarveshkapre/discoveries/tree/e12cd51799fdab278e7a54be2d6c4e9b6405c0db/solves/reduced-six-term-roots",
+  "source_date": "2026-12-15",
+  "category": "Real algebra",
+  "verification": "Lean checks a restricted exclusion and Wronskian lemmas. The full multiplicity argument uses a written proof and two exact calculations covering 95 boxes and 12,586 strata.",
+  "lean": "4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "targets": [
+    "SignBridge",
+    "SixTerm"
+  ],
+  "public_files": {
+    "LICENSE": {
+      "path": "solves/reduced-six-term-roots/LICENSE",
+      "git_blob": "1cadab39e352e2ba42c5a550b2bcab6011e88e72"
+    },
+    "LICENSE-Apache-2.0": {
+      "path": "solves/reduced-six-term-roots/LICENSE-Apache-2.0",
+      "git_blob": "d645695673349e3947e8e5ae42332d0ac3164cd7"
+    },
+    "SignBridge.lean": {
+      "path": "solves/reduced-six-term-roots/SignBridge.lean",
+      "git_blob": "036637116259c046083585e683ad4a324fa9cea1"
+    },
+    "SixTerm.lean": {
+      "path": "solves/reduced-six-term-roots/SixTerm.lean",
+      "git_blob": "dab48de0ac9699d301c6c62584b81e99d9a3ac5e"
+    },
+    "boxes.py": {
+      "path": "solves/reduced-six-term-roots/boxes.py",
+      "git_blob": "fc34992e92a4a4df9208dd3c2c7f2a3351e548e5"
+    },
+    "interpolation.py": {
+      "path": "solves/reduced-six-term-roots/interpolation.py",
+      "git_blob": "bd9ef6d04b88273a68bcc65c409977cc54bc8cd5"
+    },
+    "lake-manifest.json": {
+      "path": "solves/reduced-six-term-roots/lake-manifest.json",
+      "git_blob": "e55d7e0a677f18c95eb9ebdc5506980e81f7416f"
+    },
+    "lakefile.toml": {
+      "path": "solves/reduced-six-term-roots/lakefile.toml",
+      "git_blob": "b61d6813f9d947e9ab94d1d7c637542613632c4d"
+    },
+    "lean-toolchain": {
+      "path": "solves/reduced-six-term-roots/lean-toolchain",
+      "git_blob": "a8afa7d1b02d96f0671eba854a8dc4b416beb473"
+    },
+    "paper.pdf": {
+      "path": "solves/reduced-six-term-roots/paper.pdf",
+      "git_blob": "d9da6969092e18eecd9ab280f8dd446a7f3ebc7a"
+    },
+    "paper.tex": {
+      "path": "solves/reduced-six-term-roots/paper.tex",
+      "git_blob": "8d23286e471e73449e4df804849e973449df3c88"
+    },
+    "preview.png": {
+      "path": "solves/reduced-six-term-roots/preview.png",
+      "git_blob": "a7e801c4212e52ca94d25ab0f626d6dbb88959ab"
+    },
+    "replay.txt": {
+      "path": "solves/reduced-six-term-roots/replay.txt",
+      "git_blob": "43a55b255a457c56b9679529ce700f26aee248f4"
+    },
+    "weights.py": {
+      "path": "solves/reduced-six-term-roots/weights.py",
+      "git_blob": "a7cc44ae1371e4c0f7e567a603547d4bfd5bb196"
+    },
+    "witness.py": {
+      "path": "solves/reduced-six-term-roots/witness.py",
+      "git_blob": "bb6e46f3e8b404b185fa8248ec661594406d58fd"
+    }
+  },
+  "paper": {
+    "version": "v1",
+    "edition": "Author preprint, December 15, 2026",
+    "sha256": "1463c4effec4eed6544c903b24bd4850c4754d6302d141441953cf9928f2d23b",
+    "url": "https://github.com/sarveshkapre/discoveries/blob/bea1cf91e67622f34777040faa08fd8c9f56924d/solves/reduced-six-term-roots/paper.pdf"
+  },
+  "revision": "bea1cf91e67622f34777040faa08fd8c9f56924d",
+  "site_pending": true
+}

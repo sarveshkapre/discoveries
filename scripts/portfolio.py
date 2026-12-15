@@ -140,7 +140,7 @@ def main():
                 raise ValueError('Reconcile public PR snapshot for '+repo+' before release')
         snapshot['checked']=stamp
         editions = read(site/'content/papers.json')
-        if set(papers)!={p['slug'] for p in editions}:
+        if len(editions)!=len(papers) or set(papers)!={p['slug'] for p in editions}:
             raise ValueError('Reconcile site publication list')
         for paper in editions:
             slug=paper['slug']
@@ -162,6 +162,11 @@ def main():
                     raise ValueError('Check pinned archive edition for '+slug)
             elif (site/f'public/papers/{slug}/{slug}.pdf').read_bytes()!=pdf:
                 raise ValueError('Check paper edition for '+slug)
+        # A staged site with all current editions should never send readers
+        # back to a temporary repository location in the generated report.
+        pending = sorted(slug for slug in papers if read(f'solves/{slug}/source.json').get('site_pending'))
+        if pending:
+            raise ValueError('Reconcile site_pending for matching editions before publishing: ' + ', '.join(pending))
         outputs[site/'content/papers.json'] = encode(editions)
         old=read(site/'content/contribution-catalog.json')
         existing={r['id']:r for r in old}

@@ -1,0 +1,258 @@
+{
+  "status": "PASS",
+  "scope": "finite audits, not proof of universal geometric premises",
+  "tournaments": {
+    "3": {
+      "matrices": 8,
+      "isolation_histogram": {
+        "1": 8
+      },
+      "max_isolation_witness": [
+        [
+          0,
+          -1,
+          -1
+        ],
+        [
+          1,
+          0,
+          -1
+        ],
+        [
+          1,
+          1,
+          0
+        ]
+      ]
+    },
+    "4": {
+      "matrices": 64,
+      "isolation_histogram": {
+        "0": 48,
+        "4": 16
+      },
+      "max_isolation_witness": [
+        [
+          0,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          1,
+          0,
+          -1,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          -1
+        ],
+        [
+          1,
+          -1,
+          1,
+          0
+        ]
+      ]
+    },
+    "5": {
+      "matrices": 1024,
+      "isolation_histogram": {
+        "0": 384,
+        "1": 640
+      },
+      "max_isolation_witness": [
+        [
+          0,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          1,
+          0,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          1,
+          1,
+          0,
+          -1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          0,
+          -1
+        ],
+        [
+          1,
+          1,
+          -1,
+          1,
+          0
+        ]
+      ]
+    },
+    "6": {
+      "matrices": 32768,
+      "isolation_histogram": {
+        "0": 23808,
+        "1": 7680,
+        "2": 1280
+      },
+      "max_isolation_witness": [
+        [
+          0,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          1,
+          0,
+          -1,
+          -1,
+          -1,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          -1,
+          1,
+          -1
+        ],
+        [
+          1,
+          1,
+          1,
+          0,
+          -1,
+          -1
+        ],
+        [
+          1,
+          1,
+          -1,
+          1,
+          0,
+          -1
+        ],
+        [
+          1,
+          -1,
+          1,
+          1,
+          1,
+          0
+        ]
+      ]
+    }
+  },
+  "codes": [
+    {
+      "name": "six",
+      "n": 3,
+      "M": 6,
+      "Z": 3,
+      "D": 24,
+      "A": 9,
+      "H": 1,
+      "H0": 1,
+      "degree_isolation_histogram": {
+        "3,1": 3
+      },
+      "charge_slack": 66,
+      "all_cutoffs_verified": 4
+    },
+    {
+      "name": "tetracode",
+      "n": 4,
+      "M": 9,
+      "Z": 9,
+      "D": 72,
+      "A": 36,
+      "H": 12,
+      "H0": 12,
+      "degree_isolation_histogram": {
+        "4,4": 9
+      },
+      "charge_slack": 0,
+      "all_cutoffs_verified": 5
+    },
+    {
+      "name": "four-coordinate-square",
+      "n": 4,
+      "M": 8,
+      "Z": 17,
+      "D": 64,
+      "A": 44,
+      "H": 4,
+      "H0": 0,
+      "degree_isolation_histogram": {
+        "2,0": 8,
+        "3,1": 8,
+        "4,0": 1
+      },
+      "charge_slack": 524,
+      "all_cutoffs_verified": 5
+    },
+    {
+      "name": "ordered-star-5",
+      "n": 5,
+      "M": 10,
+      "Z": 83,
+      "D": 160,
+      "A": 175,
+      "H": 10,
+      "H0": 0,
+      "degree_isolation_histogram": {
+        "0,0": 2,
+        "1,0": 10,
+        "2,0": 50,
+        "3,1": 20,
+        "5,0": 1
+      },
+      "charge_slack": 3315,
+      "all_cutoffs_verified": 6
+    },
+    {
+      "name": "ordered-star-6",
+      "n": 6,
+      "M": 12,
+      "Z": 345,
+      "D": 384,
+      "A": 594,
+      "H": 20,
+      "H0": 0,
+      "degree_isolation_histogram": {
+        "0,0": 28,
+        "1,0": 84,
+        "2,0": 192,
+        "3,1": 40,
+        "6,0": 1
+      },
+      "charge_slack": 16314,
+      "all_cutoffs_verified": 7
+    }
+  ],
+  "abstract_moment_certificate": {
+    "Z": 19,
+    "A": 80,
+    "H": 36,
+    "H0": 0,
+    "note": "Moment relaxation only; no code realizing these data is asserted."
+  }
+}

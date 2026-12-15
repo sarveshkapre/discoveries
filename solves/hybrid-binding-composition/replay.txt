@@ -1,0 +1,53 @@
+Lean 4.33.1 with Mathlib at 0df444a360eaa60ab8c11dca51a86af692955474
+All 8 source modules compiled and passed individual kernel replay.
+
+'HybridKEM.weighted_event_cover' depends on axioms: [propext, Quot.sound]
+'HybridKEM.threshold_event_cover' depends on axioms: [propext, Quot.sound]
+'HybridKEM.triangle_two_failures' depends on axioms: [propext, Quot.sound]
+'HybridKEM.triangle_count_bound' depends on axioms: [propext, Quot.sound]
+'HybridKEM.product_event_count' depends on axioms: [propext, Quot.sound]
+'HybridKEM.product_pool_length' depends on axioms: [propext, Quot.sound]
+'HybridKEM.acceptance_overlap_factorization' depends on axioms: [propext, Quot.sound]
+'HybridKEM.exists_accepted_vector_iff' depends on axioms: [Classical.choice]
+'HybridKEM.countermodel_of_not_derivable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HybridKEM.derivable_iff_universal_binding' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HybridKEM.failure_extracts_rule' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HybridKEM.hashes_induce_admissible_triangle' depends on axioms: [propext]
+'HybridKEM.hash_triangle_collision_bound' depends on axioms: [propext, Quot.sound]
+'HybridKEM.exposed_seed_collision' depends on axioms: [propext]
+'HybridKEM.outside_range_collision_extracts_base' depends on axioms: [propext]
+'HybridKEM.exposed_seed_survives_omitting_combiner' depends on axioms: [propext]
+'HybridKEM.finite_seed_image_count_bound' depends on axioms: [propext, Quot.sound]
+'HybridKEM.all_selected_extracts_hash_collision' depends on axioms: [Quot.sound]
+'HybridKEM.omitted_coordinate_counterexample' depends on axioms: [propext, Quot.sound]
+'HybridKEM.filtered_projection_injective_iff_all_selected' depends on axioms: [propext, Quot.sound]
+'HybridKEM.lift_omitted_local_collision' depends on axioms: [propext, Quot.sound]
+'HybridKEM.seed_exposure_lifts_through_filtered_combiner' depends on axioms: [propext, Quot.sound]
+'HybridKEM.all_wrappers_omitted_coordinate_collision' depends on axioms: [propext, Quot.sound]
+'HybridKEM.finite_hash_binding_reduction' depends on axioms: [propext, Quot.sound]
+'HybridKEM.full_ciphertext_finite_game_bound' depends on axioms: [propext, Quot.sound]
+'HybridKEM.exposed_seed_finite_game_exact_count' depends on axioms: [propext]
+'HybridKEM.wrapper_binding_finite_game_bound' depends on axioms: [propext, Quot.sound]
+'HybridKEM.tagged_overlap_iff' depends on axioms: [propext]
+'HybridKEM.tagged_vector_overlap_iff' depends on axioms: [propext]
+'HybridKEM.wrapper_oracle_simulation' depends on axioms: [propext]
+
+replaying EventCuts
+replaying AcceptanceProduct
+replaying DependencyClosure
+replaying TriangleHashes
+replaying SeedExposure
+replaying FilteredCombiner
+replaying FiniteGames
+replaying TaggedWrapper
+
+'HybridKEM.derives_sound' does not depend on any axioms
+'HybridKEM.triangle_half_coefficient_attained' does not depend on any axioms
+'HybridKEM.correlated_triple_overlap_count' does not depend on any axioms
+'HybridKEM.pairwise_independence_does_not_factorize_triples' does not depend on any axioms
+
+$ python3 -IB independent_verifier.py
+Output SHA-256 39f161cedeeb78a2b493a9a99b0be012f7e0d603abef5288eef28ad489eee301 (models.json).
+All nine finite cases passed, including all 24 masks for three and four coordinates.
+The finite models use toy distributions and have no real cryptographic parameters.
+The computational assumptions and reductions are given in the paper.

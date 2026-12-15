@@ -1,0 +1,341 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,hmargin=0.86in,vmargin=0.83in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={The vertex formulation of Erdős problem 580 at orders 28 through 33},pdfauthor={Sarvesh Kapre}}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\setlength{\emergencystretch}{1.6em}
+\begin{document}
+\begin{center}
+{\LARGE\bfseries The vertex formulation of Erd\H{o}s problem 580\\[2pt]at orders 28 through 33\par}
+\vspace{7pt}
+Sarvesh Kapre \quad December 15, 2026
+\end{center}
+\begin{abstract}
+We give a computer-assisted proof at six consecutive host orders. Two
+devices keep the search small. Sorted low degrees can force a tree by
+common-neighbor counts alone. Conversely, if a tree is missing, an embedding
+of its leaf-deleted core with one degree-two vertex removed can force
+two high vertices to have disjoint sets of low neighbors. This converts
+partial embeddings into constraints on a graph of at most sixteen
+vertices. Two tree generators agree on 30,220 types. The computation
+uses no earlier list of residual graphs. The key extension and counting
+lemmas have Lean proofs. The enumeration is a separate computation.
+\end{abstract}
+
+\section{What is being tested}
+
+Let $P(n)$ mean that every simple undirected graph on $n$ vertices with at
+least $\lceil n/2\rceil$ vertices of degree at least $\lceil n/2\rceil$
+contains every nonempty tree with at most $\lfloor n/2\rfloor$
+\emph{vertices}. A copy is an injective edge-preserving map. Extra edges
+are allowed.
+
+\begin{theorem}
+$P(n)$ holds for $28\le n\le33$.
+\end{theorem}
+
+The bound counts vertices. At $n=32$, for instance, we embed trees
+with up to 16 vertices. The stronger edge formulation would allow
+17 vertices. The general problem remains open.
+
+The question is \href{https://www.erdosproblems.com/580}{Erd\H{o}s problem 580}.
+\href{https://doi.org/10.37236/514}{Zhao's large-order theorem} addresses
+a stronger statement for sufficiently large graphs. Earlier finite work
+includes Zeraoulia through 19, Marshall through 21, Jain through 25 and
+\href{https://github.com/bmr3/Erdos580Public/tree/77e1c7857e60249344d0968e4852c96af2d2acd6}{Marquez Rivera through 27}.
+The \href{https://www.erdosproblemaday.com/day/580-trees-in-half-dense-graphs-every-n-up-to-27-lean-proof-rebuilt}{independent account of the earlier checks}
+links those studies. We use Marquez Rivera's normalization and bipartite
+approach and give the reductions needed here. The proof starts afresh at
+28. A short supplement reconstructs the already covered range through 21.
+
+It suffices to treat $n=2k$ and a tree $T$ of order exactly $k$, for
+$k=14,15,16$. Extend smaller trees with new leaves, then restrict a copy.
+For $2k+1$ delete any vertex. At least $k$ of the original high vertices
+remain and still have degree at least $k$.
+
+\paragraph{External inputs.}
+We use the Erd\H{o}s--S\'os theorem, proved by GPT-6 Astra
+and presented by \href{https://arxiv.org/abs/2609.15893v3}{Riordan and Scott}.
+Average degree strictly greater than $u-2$ forces every $u$-vertex tree.
+We do not need the equality case for the six orders here.
+\href{https://arxiv.org/abs/0712.3382}{Piguet and Stein, Theorem 2}
+handle diameter at most five. The same paper records the theorem of
+Bazgan, Li and Wo\'zniak for paths and for a path with additional leaves
+at one vertex. In a tree with a single branching vertex the latter
+condition holds whenever at most two of its neighbors are nonleaves.
+We skip exactly those elementary families and the diameter range above.
+Finally the Erd\H{o}s--Gallai cycle bound, as stated by
+\href{https://arxiv.org/abs/1704.02866}{F\"uredi, Kostochka, Luo and Verstra\"ete},
+gives $2e\le c(v-1)$ in a graph of order $v$ with no cycle longer than
+$c$, for $c\ge2$.
+
+\section{Reduce to the high vertices}
+
+Suppose a fixed $T$ is missing. Take such a host $G$ with as few edges
+as possible. Let $L$ consist of vertices of degree at least $k$.
+If $|L|\ge k+2$, any edge deletion works. If $|L|=k+1$, every edge must
+have both ends of degree exactly $k$ in $L$, since otherwise a deletion
+would lose at most one high vertex. Thus $L$ is a clique and contains $T$.
+Consequently $|L|=k$. Its complement $S$ is independent by minimality.
+A vertex of degree above $k$ would have a neighbor in $S$, and that edge
+could be removed. Every high vertex therefore has degree $k$.
+Write
+\[
+ H=G[L],\quad m=e(H),\quad E=e(L,S)=k^2-2m,\quad e(G)=k^2-m.
+\]
+
+Let $F$ be the tree induced by the nonleaves of $T$, of order $f$.
+Write $\lambda$ for the largest number of original leaves at any one
+parent. Once we have embedded all but leaves with high parents, we can
+finish greedily. Each such parent has $k$ neighbors and there are fewer
+than $k$ used images. In particular, $H$ must omit $F$.
+The average-degree theorem on $G$ and $H$ now gives
+\[
+          2k\le m\le\lfloor k(f-2)/2\rfloor .
+\]
+For a low vertex $s$ of degree $d$, the graph $H+s$ contains $F$
+if $2(m+d)>(k+1)(f-2)$. If also $d\ge f-1+\lambda$, a copy using $s$
+can be extended by placing the leaves at $s$ first. It has used at most
+$f-1$ high vertices. Thus every low degree is at most
+\[
+ U=\min\left\{k-1,\;
+ \max\left(f-1+\lambda,\left\lfloor (k+1)(f-2)/2\right\rfloor+1-m\right)-1
+ \right\}.
+\]
+
+\section{A test on the largest low degrees}
+
+Choose either color class $X$ of $T$ and put $d=|X|$.
+Let $B=V(F)\setminus X$ and $b=|B|$. From $X\cap V(F)$ remove the
+leaves of $F$, retaining the full intersection if this would leave it
+empty. Denote the resulting set by $A$ and put $p=|A|$. Call a low
+vertex good if it has at least $d$ neighbors.
+
+A copy of $F[A\cup B]$ with $A$ high and $B$ good suffices. Each
+vertex of $X\setminus A$ has just one neighbor in $B$. The vertices of
+$B$ see at least $d$ highs each, enough to fill all of $X$ greedily.
+The remaining vertices are original leaves with high parents.
+
+\begin{lemma}
+If there are $g$ good lows, their degrees sum to at most
+\[
+ R(k,g,p,b)=kg-(k-p+1)_+(g-b+1)_+,
+ \qquad z_+=\max(0,z).
+\]
+\end{lemma}
+\begin{proof}
+An oriented tree of part sizes $p,b$ embeds greedily if the two parts
+have minimum degrees at least $b,p$ respectively. Repeatedly delete an
+underfull vertex in the bipartite graph from $L$ to the good lows.
+If both parts start large enough, stop when one first falls below its
+target size. If the high side falls to $p-1$ with $z$ lows remaining,
+there were at most
+\[
+ (b-1)(k-p+1)+(p-1)(g-z)+(p-1)z
+\]
+edges initially. The other stopping order gives the same expression
+after simplification. If a part starts too small the bound is $kg$.
+\end{proof}
+It follows that for each orientation some $0\le g\le k$ must satisfy
+\[
+ gd\le E\le \min(gU,R(k,g,p,b))+(k-g)\min(U,d-1).
+ \tag{1}
+\]
+We exclude positive $g$ when $U<d$.
+
+\begin{lemma}[Degree profiles]
+Assign the vertices of $B$ injectively to low vertices. For $x\in X$ let
+\[
+ q_x=\sum_{v\in B,\;xv\in E(T)}(k-\deg_G(\phi(v))).
+\]
+If the costs in decreasing order satisfy $q_{(i)}\le k-i$ for
+$1\le i\le d$, then $G$ contains $T$.
+\end{lemma}
+\begin{proof}
+The union of missed high neighbors at $x$ has size at most $q_x$.
+The $i$th choice has at least $i$ candidates, of which at most $i-1$
+are used. Finish at the high parents.
+\end{proof}
+
+\paragraph{Implementing the profile test.}
+Take the first $\max b$ low degrees in decreasing order, where the maximum
+runs over the two orientations. Only the first $b$ are needed for each
+test. Try all distinct assignments of these degrees. Increasing a degree
+can only improve the bound for the same assignment. It suffices to check
+the coordinatewise minimal vectors in any covering list of possible
+prefixes.
+
+Here is the enumeration criterion in full. A prefix of length $i$,
+sum $a$ and final entry $z$ is extended by values at most $z$ and at
+least the remaining average. For each orientation retain only counts
+$g$ allowed by (1), writing $M=\min(gU,R)$. If $z\ge d$ we still need
+\[
+ g\ge i,\qquad a+(g-i)d\le M,\qquad
+ E\le a+(g-i)z+(k-g)(d-1).
+\]
+If $z<d$ the prefix already determines $g$, and its first $g$ entries
+must sum to at most $M$. These are necessary conditions, so retaining
+extra vectors is harmless. A vector may pass in either orientation.
+
+For speed we apply this last test only for $m<46,52,57$ respectively.
+For each tree let $m_0$ be the least edge count surviving the tests.
+A missing tree must have $m\ge m_0$, regardless of gaps above $m_0$.
+The search below uses this lower bound alone.
+\section{A missing vertex imposes disjointness}
+
+Choose a longest cycle $C$ of $H$, of length $c$. Its existence follows
+from $m\ge2k$. The census gives $2m_0>7(k-1)$ in every residual case.
+By Erd\H{o}s--Gallai we need only test $8\le c\le k$ with
+$2m_0\le c(k-1)$. Label the cycle in order from 0 to $c-1$.
+The edges of the cycle are fixed. All other pairs of high vertices
+are initially optional.
+
+\begin{lemma}[Shared neighbor]
+Let $w$ have degree two in $T$, with neighbors $a,b$. Map
+\[
+ D=(V(F)\setminus\{w\})\cup\{a,b\}
+\]
+injectively into $H$, preserving the edges of $T[D]$. In a host omitting
+$T$, the images of $a$ and $b$ have disjoint low neighborhoods.
+\end{lemma}
+\begin{proof}
+A shared low would receive $w$. Both its neighbors are already placed,
+including any original leaf next to $w$. Every remaining leaf has a high
+parent, so greedy extension finishes the copy.
+\end{proof}
+
+Call the image pair a \emph{demand}. Several embeddings may force many
+such pairs at once. If $Q$ is a clique in the graph of demands, its
+vertices use pairwise disjoint low neighborhoods. This gives
+\[
+                      \sum_{v\in Q}(k-\deg_H(v))\le k.             \tag{2}
+\]
+For example, at $k=16$ three mutually demanding vertices with high
+degrees at most ten would need at least eighteen distinct lows.
+
+\section{The finite search}
+
+\paragraph{Local witnesses.}
+A small set of optional edges is forbidden if, together with the fixed
+edges, it exhibits an injective copy of $F$ or a cycle longer than $C$.
+We use sets of size at most three and try cycles of lengths $c+1,c+2$
+that fit. A set of at most two optional edges can instead imply a
+demand by the preceding lemma. An empty set is allowed in both tests.
+
+To generate witnesses, break up to the specified number of edges in
+the pattern, keep path components, and fit these on the fixed cycle
+or the auxiliary path described below. Singletons may use spare
+vertices. The checker tests injectivity and recomputes the optional
+edges required by each representative. A rotation or reflection of $C$
+preserves the fixed graph. Before fixing an exterior path, permutations
+of all exterior vertices do so too. Only displayed witnesses impose
+constraints. Missing a possible witness would weaken the search.
+
+\paragraph{Exhaustive branching.}
+Mark each optional edge present, absent or undecided. A forbidden
+singleton is absent. A forbidden pair is a conflict. A forbidden triple
+gives a pair conflict as soon as one member is present. Selecting an edge
+removes its conflicting partners and activates demands whose prerequisites
+are now present. These rules suffice for the mask sizes in use.
+
+Greedily partition undecided edges into classes of pairwise conflicting
+edges. At most one edge in each class can be selected. Add the class
+count to the number of known edges to bound $m$ from above. Apply the
+same argument to incident edges to bound each $\deg_H(v)$ from above.
+An exterior vertex has at most $\lfloor c/2\rfloor$ neighbors on $C$,
+since two consecutive ones would extend it. Use this additional
+bound where applicable. In (2) substitute upper bounds on degrees,
+giving lower bounds on demand. Any clique, even a greedily chosen one,
+with total above $k$ closes the branch.
+
+For clarity, the branching invariant is as follows. Write the
+undecided edges in class order, let $r$ be the remaining number needed
+to reach $m_0$, and let $j$ be the last position selected by a putative
+completion. Try $j$ from last to first, setting the edge at $j$ present
+and the suffix absent. The new target is $r-1$. If the prefix ends in
+class number less than $r$, that prefix and all shorter ones are
+impossible. This exhausts the choices while $r>0$. Reaching the target
+without a contradiction reports an inconclusive case and fails the run.
+
+We also split according to the minimum circular span of a chord.
+A chord of span $z$ can be rotated or reflected to $0,z$, and shorter
+spans are then absent. The chordless case is included.
+
+\paragraph{An auxiliary path.}
+If a first pass is inconclusive, we may start again with a longest path
+in $H-V(C)$ fixed in order. All possible path orders $r=1,\ldots,k-c$
+are tried. This time the fixed graph is the disjoint union of a cycle,
+a path and isolated vertices. Each endpoint of the path has no outside
+extension. An internal vertex at position $i$ cannot extend to an unused
+exterior vertex if the first path vertex sees position $i+1$. Reversing
+the prefix through $i$ would make $i$ an endpoint. Use the reversed
+rule at the other end. At $r=2$ all exterior edges form a matching.
+Two path vertices at distance $t$ cannot see distinct cycle vertices at
+cyclic distance less than $t+2$, as the path segment with the two contacts
+would replace the shorter arc and give a longer cycle.
+
+At $r=1$ the exterior is independent. Each exterior high misses at most
+$\lfloor c/2\rfloor$ lows. Averaging over the cycle gives some cycle
+vertex missing at most
+\[
+        c-1+\left\lfloor (k-c)\lfloor c/2\rfloor/c\right\rfloor
+\]
+lows. Try one \emph{whole} tree color class on the exterior, with at most
+one extra image at that cycle vertex. For each possible exceptional tree
+vertex use the same common-neighbor test in $S$ for the opposite class.
+This is a sufficient test only. If it fails, the ordinary branching
+rules still apply.
+
+\section{Reproduction and scope}
+
+Starting at the singleton, attach a new leaf at every vertex and retain
+one copy of each type. The code of a rooted tree brackets the sorted
+list of child codes. Minimize over the one or two centers found by
+successively stripping leaves. Equality of rooted codes gives an
+isomorphism by induction. Isomorphic trees have corresponding centers,
+and deleting a leaf reverses the generation step.
+
+An independent generation at a centroid takes multisets of rooted
+branches of size at most $\lfloor k/2\rfloor$ totaling $k-1$.
+Such a centroid exists by moving toward any component of size above
+$k/2$, which strictly decreases the size of the largest component.
+Both generators give the same set of unrooted codes for each order.
+
+\begin{center}
+\begin{tabular}{rrrrr}
+$k$ & Tree types & Surviving types & Pairs $(T,c)$ & Search nodes\\
+\hline
+14 & 3,159 & 187 & 1,293 & 287,571\\
+15 & 7,741 & 683 & 5,175 & 3,452,466\\
+16 & 19,320 & 1,831 & 15,337 & 38,214,389\\
+\hline
+Total & 30,220 & 2,701 & 21,805 & 41,954,426
+\end{tabular}
+\end{center}
+
+Every required pair closed. The node counts include exploratory calls.
+The exterior path split was used in 11, 142 and 1,089 cases respectively.
+The largest count for one pair was 381,031. An exhausted final node
+budget, a missing row or an open case fails verification. This rules out
+the hypothesized missing tree and proves the theorem.
+
+The \href{https://github.com/sarveshkapre/discoveries/tree/7b828ca48b79d3bcec9910a2145bc0064c4ba86f/solves/erdos-tree-orders}{proof package at a fixed revision} contains the
+tree census, C++ search, expected digests, two Lean modules and the
+separate note through order 21. The usual compiler and execution
+assumptions apply to the enumeration. Lean checks the extension and
+shared-neighbor arguments, the disjoint-set capacity inequality,
+and the greedy common-neighbor selection. The host normalization,
+extremal inputs, translation to masks, census and branch coverage
+remain mathematical or computational parts of the proof outside Lean.
+
+\paragraph{Authorship.}
+Sarvesh Kapre used OpenAI Codex to develop the argument, write the
+programs and formal lemmas, run the checks and draft this manuscript.
+The computation replaces an earlier partial calculation that left 128
+tree types at order 30. This is an author preprint with no claim of
+priority or independent peer review.
+\end{document}

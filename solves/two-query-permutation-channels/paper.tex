@@ -1,0 +1,310 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,hmargin=0.86in,vmargin=0.83in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={Sharp information amplification in two-query permutation channels},pdfauthor={Sarvesh Kapre}}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\setlength{\emergencystretch}{1.6em}
+\begin{document}
+\begin{center}
+{\LARGE\bfseries Sharp information amplification in\\[3pt] two-query permutation channels\par}
+\vspace{7pt}
+Sarvesh Kapre \quad December 15, 2026
+\end{center}
+
+\newcommand{\E}{\mathbb E}
+\newcommand{\Prob}{\mathbb P}
+\newcommand{\one}{\mathrm{1}}
+\newcommand{\KL}{D}
+\newcommand{\Var}{\operatorname{Var}}
+\newcommand{\e}{\mathrm e}
+\newcommand{\ip}[2]{\langle #1,#2\rangle}
+\begin{abstract}
+Read a uniform permutation at one address, then use the answer to permute the address and read again. How much can these transcripts, taken one at a time and summed over all starting addresses, amplify a change of law? For relative entropy the worst ratio is
+$\log n/\log\log n+O(\log\log n)$ on $n$ addresses. The upper bound holds for every family of permutation selectors. Cyclic translations attain the leading term. For chi-square divergence the ratio is at most five, with a uniform asymptotic upper bound of three. For translations its limit is $(3+\sqrt5)/2$. The entropy argument combines a random cut with a count of disjoint stars. The quadratic argument uses an exact identity for projections onto pairs of coordinates.
+\end{abstract}
+
+\section{The channel and the two constants}
+Let $Q$ be the uniform law on permutations $\sigma$ of a set $X$ of size $n\ge2$.
+Fix, before drawing $\sigma$, a permutation $h_y$ of $X$ for each $y\in X$.
+Write
+\[
+ T_i=(\sigma(i),\sigma(h_{\sigma(i)}(i))),\qquad i\in X .
+\]
+The translation rule on $X=\mathbb Z/n\mathbb Z$ takes $h_y(i)=i+y$. Denote this family by $+$.
+In either model every address receives one initial read and, under $Q$, one further read in expectation. Indeed for a prescribed destination and each first answer $y$ there is precisely one possible starting address.
+
+For $d=D$ (relative entropy, in nats) or $d=\chi^2$, set
+\[
+ K_d(h)=\sup_{P\ne Q}\frac{\sum_i d(P_{T_i}\Vert Q_{T_i})}{d(P\Vert Q)} ,
+ \quad D(P\Vert Q)=\E_P\log(P/Q),\quad
+ \chi^2(P\Vert Q)=\E_Q[(P/Q-1)^2].
+\]
+Zero-mass terms have their usual limiting interpretation. If one reveals a uniformly chosen independent $i$ together with $T_i$, its divergence ratio is the displayed ratio divided by $n$.
+
+\begin{theorem}\label{th:main}
+With $L=\log n$ and $b=\log L$, as $n$ tends to infinity,
+\begin{align*}
+ L/b-O(1)&\le K_D(+)\le \sup_h K_D(h)\le L/b+O(b),\\
+ K_{\chi^2}(+)&\longrightarrow (3+\sqrt5)/2,\qquad
+ \limsup_{n\to\infty}\sup_h K_{\chi^2}(h)\le3 .
+\end{align*}
+For every $n$, $\sup_h K_{\chi^2}(h)\le5$.
+\end{theorem}
+
+\paragraph{Context.}
+Dinur, Keller and Marmor \cite{dkm} singled out the composition $\sigma(i+\sigma(i))$ in their discussion of the limits of fixed-set entropy inequalities. We determine the above information scales for this composition. There is no assertion about challenge recovery, arbitrary multi-round queries or their time--space conjecture. Even among permutation selectors, a rule independent of the answer has bounded entropy amplification by the fixed-coordinate inequalities below.
+
+The underlying distinctions between entropy contraction, maximal correlation and quadratic contraction are classical \cite{agkn,rag}. Our estimates concern this family of channels. We use the permutation inequality of Carlen, Lieb and Loss \cite{cll} and the maximum-shift analysis of Czumaj, Kontogeorgiou and Paterson \cite{ckp}. We give the upper bounds first.
+
+\section{Small changes in the transcript probabilities}
+Use $D_0=D(P\Vert Q)$ and $H^2(p,q)=\sum_x(\sqrt{p_x}-\sqrt{q_x})^2$, also for subprobability measures. This quantity contracts upon discarding coordinates by Cauchy--Schwarz and is at most $D(p\Vert q)$ for probability laws. The latter follows from $-\log t\ge1-t$ applied to the square root of the likelihood ratio in the reverse direction.
+
+For a uniform permutation on any two sets of equal size, with marginals denoted by subscripts, we use
+\begin{equation}\label{eq:one}
+ \sum_i D(P_i\Vert Q_i)\le2D_0 .
+\end{equation}
+Indeed \cite{cll} gives $\E_Q\prod_i f_i(\sigma(i))\le\prod_i(\E_{Q_i} f_i^2)^{1/2}$ for nonnegative functions. Take $f_i=\sqrt{P_i/Q_i}$ and use $\E_P W\le D_0+\log\E_Q\e^W$ with $W=\sum_i\log f_i$. The variational bound follows by tilting $Q$ and using nonnegativity of relative entropy, with limits for zero factors. This also proves \eqref{eq:one} conditionally whenever the reference remains a uniform bijection.
+
+\begin{lemma}\label{lem:h}
+Uniformly in the selectors, $\sum_i H^2(P_{T_i},Q_{T_i})\le50D_0$.
+\end{lemma}
+\begin{proof}
+Fix a cut $A,B=X\setminus A$ with $s=|A|=\lceil n/2\rceil$. Consider only cells $(i,y,z)$ with $i\in A$ and $j=h_y(i)\in B$. They have masses $P_{ij}(y,z)$ and $Q_{ij}(y,z)$, where $ij$ denotes the two positions in the given order. Insert the intermediate masses
+\[
+ R_i(y,z)=s^{-1}\sum_{k\in A}P_{kj}(y,z).
+\]
+These arise by retaining the outputs on $B$ and uniformly reshuffling the others among $A$. In particular the column $j$ used in this average is determined by $i,y$, regardless of $k$.
+
+For the first comparison condition on all the outputs on $B$. The reshuffle now gives each $i\in A$ a uniform unused value. On crossing cells the second answer is determined by this conditioning and the first value. Thus the sum of squared distances from $P$ to $R$ over these cells is at most $2D_0$ by marginalization, \eqref{eq:one} on the remaining bijection, and the relative entropy chain rule.
+
+For the second comparison use convexity and sum first over $i$ for each $y$. Since $h_y$ is injective and $Q_{kj}=Q_{ij}$ on the cut, the total squared distance from $R$ to $Q$ is at most
+\[
+ s^{-1}\sum_{k\in A,\, j\in B}D(P_{kj}\Vert Q_{kj})
+ \le s^{-1}(2|B|+2s)D_0\le4D_0.
+\]
+Here the first-coordinate costs repeat $|B|$ times, and for each $k$ the second-coordinate costs given $\sigma(k)$ sum to at most $2D_0$ by \eqref{eq:one}.
+The squared triangle inequality with factor two now gives $12D_0$ on the cut. A uniform cut of this size catches each ordered pair $i\ne j$ with probability $s(n-s)/(n(n-1))\ge1/4$. Self-reads depend only on the first value, so their total contribution is at most $2D_0$.
+\end{proof}
+
+\section{Rare transcripts and disjoint stars}
+A non-self cell $a=(i,y,z)$ has $j=h_y(i)\ne i$ and $z\ne y$. It prescribes the two assignments $\sigma(i)=y,\sigma(j)=z$. Its reference mass is $q_a=1/(n(n-1))$. Designate any collection of these cells and attach scores $0\le v_a\le L$ to them. For a permutation let $W$ be the sum of scores of designated cells that occur. Think of an occurring cell as an edge $i\to j$.
+
+\begin{lemma}\label{lem:stars}
+If $\theta>0$ and $t_a=\exp(\theta v_a)$, then
+\[
+ \log\E_Q\exp(\theta W)
+ \le \e^{2+2\theta L}\sum_{a} q_a\,t_a\exp(t_a).
+\]
+\end{lemma}
+\begin{proof}
+The occurring edges have outdegree at most one. There is a set of vertex-disjoint inward stars omitting at most two edges per nonempty star. To see this let $S$ be the active tails and $T$ their targets. If some $c\in T$ receives no edge from $T$, take all its incoming edges. Their tails have no incoming edge. Deleting these tails and $c$ costs at most the outgoing edge of $c$.
+
+Otherwise each member of $T$ receives an edge from $T$. There are at most $|T|$ such edges, so they form a permutation of $T$. If a tail outside $T$ exists, take its target and all the incoming edges there from outside $T$. Deleting this star also loses at most one internal incoming edge and the outgoing edge. If all tails are in $T$, choose one cycle edge and delete both endpoints. At most two other edges are lost. Iterate on the remaining graph.
+
+Consequently $\exp(\theta W)$ is bounded by the sum over all occurring star families of the product of their weights, with each star weighted by $\exp(2\theta L)$ times the product of its $t_a$'s. Include the empty family. At least one summand covers the entire exponential cost.
+
+Write $(n)_r=n(n-1)\cdots(n-r+1)$. Order a family of $s$ stars and distinguish in each a largest-score edge, resolving ties deterministically. Its cell fixes the center and a first leaf, including their labels. For $r_j$ additional leaves at star $j$, put $r=\sum_j r_j$. With valid distinguished cells fixed, there are at most
+\[
+ \frac{(n-2s)_r}{\prod_j r_j!}
+\]
+choices for the extra leaves. Assign unused distinct first answers to ordered slots. A center $c$ and a first answer $y$ force the leaf address $h_y^{-1}(c)$. Invalid choices only reduce the count. Each actual collection of extra leaves allows every within-star ordering.
+
+For $2s+r\le n$, each valid family has probability $1/(n)_{2s+r}$. The numerator above cancels all the factors after $(n)_{2s}$. The total weight from a star with distinguished cell $a$ contributes at most $t_a^{1+r_j}$ apart from the common star factor. Now sum the resulting nonnegative bounds, dropping all compatibility restrictions on the distinguished cells and extending each series in $r_j$ to infinity. Dividing by $s!$ for the ordering gives a bound for the contribution of $s$ stars of
+\[
+ \frac{\exp(2s\theta L)}{s!(n)_{2s}}
+ \left(\sum_a t_a \exp(t_a)\right)^s .
+\]
+The geometric mean of the largest $2s$ integers up to $n$ is at least $(n!)^{1/n}\ge n/\e$, the last inequality by integrating $\log x$. Use $1/n^2\le q_a$ and sum the exponential series in $s$.
+\end{proof}
+
+\begin{proof}[Relative entropy upper bound in Theorem~\ref{th:main}]
+For each cell with reference mass $q$ and mass $p$ under $P$, let $x=p/q$ and $\phi(x)=x\log x-x+1$. The sum to bound is $\sum q\phi(x)$. Self-reads cost at most $2D_0$ by \eqref{eq:one}. Work with $n$ sufficiently large and put
+\[
+ B=12b,\qquad \theta=\frac{b-16b/L}{L}.
+\]
+For $x\le \e^B$ we have $\phi(x)\le (9+4B)(\sqrt x-1)^2$, by using $(x-1)^2$ up to $x=4$ and $xB$ thereafter. These cells cost $O(b)D_0$ by Lemma~\ref{lem:h}.
+
+Designate the remaining non-self cells, with scores $v_a=\min(\log x_a,L)$. Their total $P$-mass, summed over starting addresses, is at most $200D_0$ since $x_a>4$. For such a cell,
+\[
+ \log x_a\le v_a+(\log(nP_i(y)))_+ ,
+\]
+because its conditional probability given the first answer is at most one. The total cost of this excess is $O(D_0)$. Indeed $(\log u)_+\le 2+2\phi(u)/u$ for $u>0$, and for fixed $i,y$ the designated masses sum to at most $P_i(y)$. Apply \eqref{eq:one}. Thus it suffices to bound $\E_P W$.
+
+On $B\le v\le L$ the convex function $\exp(\theta v)-v$ is at most $-10b$ for large $n$. At the lower endpoint its exponential is $1+o(1)$ and at the upper endpoint it is $L-16b+o(1)$. Since $t_a\le L$ and $q_a\le p_a\exp(-v_a)$, Lemma~\ref{lem:stars} gives
+\[
+ \log\E_Q\exp(\theta W)\le \e^2 L^3 L^{-10}\sum_a p_a=O(L^{-7})D_0 .
+\]
+The variational bound gives $\E_P W\le(1+O(L^{-7}))D_0/\theta$. Since $1/\theta=L/b+O(1/b)$, the asserted bound follows, uniformly even for $D_0$ arbitrarily small.
+\end{proof}
+
+
+\section{Translations attain the entropy scale}
+Suppose $n\ge4$ and $1\le k\le n-3$. Take the translation rule and condition on the event $E$ that $\sigma(0)=0$ and exactly $k$ nonzero addresses satisfy $\sigma(i)=-i$. Put $m=n-1$ and let $d_r$ count derangements on $r$ symbols. The permutation $-\sigma$ has a uniform $k$-set of fixed points on the nonzero symbols under this conditioning. Thus with $P=Q(\cdot\mid E)$,
+\[
+ R=\binom mk d_{m-k},\qquad D_0=\log(n!/R)\le\log(3n k!).
+\]
+Here $d_r/r!\ge 1/3$ for $r\ge2$ by the alternating series. Address zero contributes $L$. At $i\ne0$ the cell $(-i,0)$ has $P$-mass $k/m$ and $Q$-mass $1/(nm)$. Binary data processing and $D(\mathrm{Bern}(a)\Vert\mathrm{Bern}(q))\ge a\log(a/q)-a$ give
+\[
+ \sum_i D(P_{T_i}\Vert Q_{T_i})\ge L+k\log(kn)-k .
+\]
+With $k=\lfloor L\rfloor$, the numerator is at least $L^2+Lb-O(L)$ and the denominator at most $Lb+O(b)$ by Stirling's formula. This proves the lower bound of Theorem~\ref{th:main}.
+
+\paragraph{Counting the remaining cells.}
+The following gives a direct check for either parity of $n$. In a partially assigned bijection with $M$ free rows and columns and $r$ common free labels, the number of completions having $u$ further fixed points is
+\[
+ C(M,r,u)=\binom ru\sum_{a=0}^{M-r}\binom{M-r}{a}d_{M-u-a}.
+\]
+Set this to zero outside $0\le u\le r\le M$. After fixing the $u$ labels, align the unmatched rows and columns by an arbitrary pairing on the $M-r$ noncommon labels. Choose the coincidences in that artificial pairing and derange everything else.
+
+For $i\ne0$, take $\tau=-\sigma$, $y=\tau(i)\ne i$, $j=i-y$, $z=\tau(j)$. The two assignments on the nonzero set determine a cell of probability $C(m-2,r,k-f)/R$, where $f$ is their number of fixed points. For $n\ge5$, with $h=|\{y:2y=i\}|$, the multiplicities are
+\[
+\begin{array}{c|rrrr}
+ (f,r)&(0,m-2)&(0,m-3)&(1,m-3)&(0,m-4)\\ \hline
+ \text{count}&h&h(m-3)+m-1&m-1-h&(m-1-h)(m-3).
+\end{array}
+\]
+Indeed for $j=y$, separate $z=i$ from the other choices. Otherwise separate $z=i$, $z=j$, and all remaining allowed labels. Add back the distinguished cell $(-i,0)$ of mass $k/m$.
+
+\paragraph{Two kinds of advice cost.}
+For a uniform permutation and finite advice $A$, averaging over its posterior laws gives $\sum_i I(A;T_i)\le K_D(h)I(A;\sigma)$. The bit $\one_E$ already attains the leading factor relative to its own entropy. Its numerator is at least $Q(E)$ times the last divergence lower bound, while $H(\one_E)\le Q(E)(D_0+1)$. This bit is very biased.
+
+For an example measured against actual storage, write $L_j=|\{i:i+\sigma(i)=j\}|$. Choose the least maximizing residue $J$ and store $(J,\sigma(J))$ in $2\lceil\log_2 n\rceil$ bits. The maximizing shift and $\mu=\E_Q\max_j L_j\sim L/b$ are due to Czumaj, Kontogeorgiou and Paterson \cite[Sections 3--4]{ckp}, using $-\sigma$ to reverse the sign. The extra stored value allows the following test.
+
+For an independent uniform $U$ compare this advice with $(U,T_U)$. Test whether both the second address and its answer match the advice. The joint hit probability is $\mu/n$. Under the product of the two marginals, for any fixed advice $(j,w)$ the start $U=j$ contributes at most $1/n^2$, and the $n-1$ other starts together at most $1/n^2$. By binary data processing,
+\[
+ \sum_i I((J,\sigma(J));T_i)
+ \ge\mu\log(n\mu/2)-\mu\ge (1-o(1))L^2/b.
+\]
+The sum can count the same information more than once. Only the register length is in bits.
+
+\section{The quadratic problem}
+Use $L^2(Q)$ from here on. Writing $f=P/Q-1$ gives the exact variational problem
+\[
+ K_{\chi^2}(h)=\sup_{\E f=0,\ \|f\|=1}\sum_i\|\E[f\mid T_i]\|^2.
+\]
+Indeed the transcript density minus one is the conditional expectation of $f$, and any centered direction can be scaled down to give a density. We use ordinary coordinate spans, as in the low-degree setting of \cite{eff}.
+
+\begin{lemma}[Pair projection identity]\label{lem:pair}
+Let $\E[g\mid\sigma(i)]=0$ at every address, and write
+$b_{ij}(y,z)=\E[g\mid \sigma(i)=y,\sigma(j)=z]$ for distinct addresses and distinct labels. Let $P_{ij}$ be projection onto functions of these two positions and $V=\sum_{i<j}P_{ij}g$. For $n\ge4$,
+\[
+ (P_{ij}V)(y,z)=\left(1+\frac{2}{n-2}\right)b_{ij}(y,z)
+ +\frac{b_{ij}(y,z)+b_{ij}(z,y)}{(n-2)(n-3)} .
+\]
+In particular $\sum_{i<j}\|P_{ij}g\|^2\le (n-1)\|g\|^2/(n-3)$.
+\end{lemma}
+\begin{proof}
+Put zero on the diagonal of each label matrix. Its row and column sums are zero and $b_{ji}=b_{ij}^{\top}$. For fixed $i,y,z$ with $z\ne y$ we also have $\sum_{j\ne i}b_{ij}(y,z)=0$, by conditioning on the unique address of $z$ given $\sigma(i)=y$.
+
+A pair $i,k$ sharing just the first address contributes $-b_{ik}(y,z)/(n-2)$ since label $z$ is excluded. Summing over $k\ne i,j$ gives $b_{ij}(y,z)/(n-2)$, and the other endpoint gives the same. For a disjoint pair, delete rows and columns $y,z$ from its matrix. The remaining sum equals $b_{k\ell}(y,z)+b_{\ell k}(y,z)$ by the zero margins. Summing over disjoint pairs leaves $b_{ij}(y,z)+b_{ji}(y,z)$ by the zero address sums in both directions. Divide by the number of remaining ordered label pairs.
+
+With $a=\sum_{i<j}\|P_{ij}g\|^2=\ip{g}{V}$, take the inner product of the identity with $b_{ij}$ and sum. Transposition is an isometry, so $\|V\|^2\le (n-1)a/(n-3)$. Cauchy--Schwarz gives the result.
+\end{proof}
+
+\subsection{Linear and residual parts}
+Write a centered input as $F+g$ with $F$ its projection onto the one-coordinate span and $g$ as in Lemma~\ref{lem:pair}. By subtracting row and column means one can write $F=\sum_i a_{i,\sigma(i)}$ with both margins of $a$ zero. Direct averaging without replacement gives
+\[
+ \|F\|^2=\frac{\sum_{i,y}a_{iy}^2}{n-1},\qquad
+ A_i(y)=\E[F\mid \sigma(i)=y]=\frac{n}{n-1}a_{iy}.
+\]
+For the norm formula, the cross terms sum to $\sum a_{iy}^2/[n(n-1)]$ by the two zero margins. Thus the first answers contribute $\alpha\|F\|^2$, $\alpha=n/(n-1)$. For $i\ne j$ put
+\begin{align*}
+ M_{ij}(y,z)&=\E[F\mid\sigma(i)=y,\sigma(j)=z]
+  =\frac{(n-1)(a_{iy}+a_{jz})+a_{jy}+a_{iz}}{n-2},\\
+ R_{ij}(y,z)&=M_{ij}(y,z)-A_i(y)=\frac{(n-1)B_j(y,z)+B_i(y,z)}{n-2},\\
+ B_i(y,z)&=a_{iz}+a_{iy}/(n-1).
+\end{align*}
+The remaining $n-2$ rows in the first formula use the labels other than $y,z$ uniformly.
+
+For arrays on ordered pairs use the inner product summing over $i\ne j$ and averaging over ordered distinct $y,z$. Let $D$ in this section denote the mask $j=h_y(i)$, omitting self-reads. The total energy beyond the first answers is exactly $\|D(R+b)\|^2$, by conditional centering. We will use
+\begin{equation}\label{eq:norms}
+ \|R\|^2=n\|F\|^2,\quad
+ \|DR\|^2\le \lambda\|F\|^2,\quad
+ \|b\|^2\le \beta\|g\|^2,\quad
+ \lambda=\frac{n^2}{(n-1)(n-2)},\quad
+ \beta=\frac{2(n-1)}{n-3}.
+\end{equation}
+Indeed $\sum_i\E_{y\ne z}B_i^2=(n-2)\|F\|^2/(n-1)$ and $\sum_i B_i=0$ pointwise. Expanding the ordered square for $R$ gives the first equality. On selected cells the squared sums of both $B_i$ and $B_j$ are at most this same single-index sum, since $h_y$ is bijective. The triangle inequality gives the second estimate. The last is Lemma~\ref{lem:pair} in ordered notation.
+
+
+\subsection{A uniform bound and a symmetry refinement}
+Test the residual energy against a unit array $S$ supported on $D$, with zero sum in $z$ at each $i,j,y$. These tests suffice since the residual itself has those properties. If the test space is zero only the first answers matter. Put
+\[
+ u=\sup_{\|F\|=1}\ip{S}{R(F)}^2\le\lambda,
+\]
+taking the supremum only in the centered one-coordinate span. Choose a unit $F_*$ attaining it. Whenever $|\ip{S}{b(g)}|^2\le v\|g\|^2$, a constant $c>\alpha$ suffices for this test provided
+\begin{equation}\label{eq:schur}
+ \frac{u}{c-\alpha}+\frac{v}{c}\le1 .
+\end{equation}
+Indeed by weighted Cauchy--Schwarz the squared residual pairing is at most $(c-\alpha)\|F\|^2+c\|g\|^2$, and the first-answer contribution completes the estimate.
+
+Since $b(g)$ is orthogonal to $R(F_*)$ by its zero label margins, we can project $S$ off this array. By \eqref{eq:norms} we may use $v=\beta(1-u/n)$. For $n\ge6$, \eqref{eq:schur} with $c=5$ follows by checking $u=0,\lambda$. At the second endpoint, after clearing positive denominators, it reduces to
+\[
+ 7n^3-68n^2+189n-130\ge0,
+\]
+whose coefficients after shifting by $n=6+x$ are all positive. At $n\le5$ the sum of $n$ projections has norm at most $n$.
+
+For the limiting bounds write $S^*_{ij}(y,z)=S_{ji}(z,y)$ and $S_\pm=(S\pm S^*)/2$. As $b=b^*$, one may instead take $v=\beta\|S_+\|^2$. In the next estimates $a$ represents $F_*$. Define
+\[
+ J_{ij}(y,z)=\frac{(n-1)a_{jz}+a_{iz}}{n-2}.
+\]
+The zero sums of $S$ in $z$ give $\ip{S}{R(F_*)}=\ip{S}{J}=\ip{S_-}{J-J^*}$. Both $\|DJ\|^2$ and $\|DJ^*\|^2$ are at most $n(n-1)/(n-2)^2$ by the same selected-sum argument as in \eqref{eq:norms}. Also $\ip{DJ}{DJ^*}=O(1/n)$ since, for fixed $i,j,y$, averaging the $z$ terms of $J$ replaces each $a_{\ell z}$ by $-a_{\ell y}/(n-1)$. The squared norm of $J-J^*$ on the union of $D$ and its reversal is therefore at most $4+O(1/n)$. Consequently
+\[
+ u\le(4+O(1/n))\|S_-\|^2,\qquad v\le 2-u/2+O(1/n).
+\]
+With $u\le1+O(1/n)$, the left side of \eqref{eq:schur} at $c=3$ is bounded by $2/3+u/3$ up to $o(1)$. Taking any fixed $c>3$ proves the uniform limit superior.
+
+\paragraph{Translations.}
+A cell belongs to both masks only when $z=-y$. On that overlap the squared norm of $J$ is $O(1/n)$, since $i\mapsto i+y$ and $y\mapsto-y$ are bijections and $\sum a_{iy}^2=n-1$. On singly selected cells the squared norm of $S$ is at most $2\|S_-\|^2$ by pairing each cell with its unselected reverse. Thus
+\[
+ \sqrt u\le \sqrt{2}\,\|S_-\|\|DJ\|+O(n^{-1/2}),\qquad
+ v\le 2-u+o(1).
+\]
+For fixed $c>1$ the limiting expression $u/(c-1)+(2-u)/c$ is increasing in $u\in[0,1]$. At $u=1$ it equals one for $c=(3+\sqrt5)/2$. Again any strictly larger $c$ suffices for large $n$.
+
+\paragraph{A matching quadratic test.}
+The adjoint of the map sending centered $f$ to $(\E[f\mid T_i])_i$ sends a tuple of transcript functions to their centered sum. For $n\ge3$ choose real $w$ on the labels of mean zero and mean square one, with $w(0)=0$. Take $X_0=w(\sigma(0))$ as the function at zero and take $t\one_{\sigma(i)=-i}X_0$ at each $i\ne0$. Each product is observable because on its event the second read is at zero.
+
+Let $Z$ count those nonzero hits. Given any nonzero $\sigma(0)$, there are $n-2$ eligible consistent assignments on the remaining $n-1$ rows, all with distinct columns. Hence $\E[Z\mid\sigma(0)]=(n-2)/(n-1)$ and $\E[Z(Z-1)\mid\sigma(0)]=(n-3)/(n-1)$ there. The sum $X_0(1+tZ)$ has mean zero. Dividing its squared norm by the sum of the individual squared norms gives
+\[
+ \frac{1+2t(n-2)/(n-1)+t^2(2n-5)/(n-1)}
+ {1+t^2(n-2)/(n-1)}\ \longrightarrow\
+ \frac{1+2t+2t^2}{1+t^2}.
+\]
+Take $t=(1+\sqrt5)/2$. This proves the remaining assertion of Theorem~\ref{th:main}.
+
+\newpage
+\section{Checks and scope}
+The \href{https://github.com/sarveshkapre/discoveries/tree/fe24ef5eb7e7d8dec16bdeb81d30d95142ba6918/solves/two-query-permutation-channels}{proof package} includes four Lean modules. They verify the star deletion and packing argument, its weighted form, the cancellation of falling factorials, and scalar steps of the quadratic proof. The probability arguments, operator identities and limits are written proofs. The exact graph check covers every map on up to seven vertices with loops inactive. A separate weighted count tests 240 selector families. The pair identity and the pivot moments are tested on full permutation spaces through eight addresses.
+
+Direct enumeration over sizes three through nine visits 409,110 permutations in each of two passes. The separate completion formula agrees on all 35 nonempty conditioning cases. An earlier iterative spectral experiment missed a repeated top eigenvalue for translations at each of $n=5,6,7,8$. The corrected dense Gram calculation gives top multiplicities $4,2,6,2$ at tolerance $10^{-8}$. All fourteen tested leading values agree with the earlier maxima within $10^{-10}$. Here are the corrected values alongside one conditioning example per size.
+\begin{center}
+\begin{tabular}{r|rr|rr}
+ $n$ & $|E|$ at $k=1$ & KL ratio at $k=1$ & top eigenvalue & multiplicity\\ \hline
+ 5&8&2.203707&3.035845&4\\
+ 6&45&1.902506&3.001619&2\\
+ 7&264&1.901803&2.950699&6\\
+ 8&1855&1.917954&2.915356&2
+\end{tabular}
+\end{center}
+The two numerical columns measure different things. The KL column evaluates one law. The spectral column estimates the optimum over all laws for chi-square divergence. To see why it also lower-bounds the optimal KL ratio, perturb $Q$ by a bounded centered eigenfunction and expand relative entropy to second order. Both the global and the marginal leading terms are one half of the corresponding quadratic terms. The finite computations alone imply no limit.
+
+This revision of an earlier draft replaces its $64/3$ quadratic bound and answers its question about a matching translation entropy upper bound. The sharp finite universal quadratic constant and the optimal lower-order entropy term remain open here. Sarvesh Kapre used ChatGPT and OpenAI Codex in developing the arguments, writing and checking code and Lean proofs, and drafting and revising the manuscript. The manuscript is an author preprint. Independent review and priority assessment remain open.
+
+\begin{thebibliography}{9}\small\raggedright
+\bibitem{dkm} I. Dinur, N. Keller and A. Marmor.
+\href{https://arxiv.org/abs/2505.00894v3}{Non-adaptive cryptanalytic time-space lower bounds via a Shearer-like inequality for permutations}. Full version, arXiv:2505.00894v3.
+\bibitem{cll} E. Carlen, E. Lieb and M. Loss.
+\href{https://arxiv.org/abs/math/0508096}{An inequality of Hadamard type for permanents}. arXiv:math/0508096.
+\bibitem{ckp} A. Czumaj, G. Kontogeorgiou and M. Paterson.
+\href{https://doi.org/10.1002/rsa.21114}{Haystack hunting hints and locker room communication}. Random Structures \& Algorithms 62 (2023), 832--856.
+\bibitem{agkn} V. Anantharam, A. Gohari, S. Kamath and C. Nair.
+\href{https://arxiv.org/abs/1304.6133}{On maximal correlation, hypercontractivity, and the data processing inequality studied by Erkip and Cover}. arXiv:1304.6133.
+\bibitem{rag} M. Raginsky. \href{https://arxiv.org/abs/1411.3575}{Strong data processing inequalities and $\Phi$-Sobolev inequalities for discrete channels}. arXiv:1411.3575.
+\bibitem{eff} D. Ellis, Y. Filmus and E. Friedgut. \href{https://arxiv.org/abs/1511.08694}{Low-degree Boolean functions on $S_n$, with an application to isoperimetry}. arXiv:1511.08694.
+\end{thebibliography}
+\end{document}

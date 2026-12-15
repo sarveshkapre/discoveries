@@ -1,0 +1,315 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,hmargin=0.86in,vmargin=0.83in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={Binding in hybrid key encapsulation with an exposed seed},pdfauthor={Sarvesh Kapre}}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\setlength{\emergencystretch}{1.6em}
+\begin{document}
+\begin{center}
+{\LARGE\bfseries Binding in hybrid key encapsulation\\[2pt]with an exposed seed\par}
+\vspace{7pt}
+Sarvesh Kapre \quad December 15, 2026
+\end{center}
+
+\begin{abstract}
+Suppose a combiner hashes the vector of component keys and a fixed
+selection of ciphertext fields. In an abstract model that reveals the
+generation seed and permits components to depend on the public expander,
+we characterize which selections guarantee key-to-ciphertext binding
+from standalone assumptions. Including every ciphertext gives direct
+collision extraction. For every proper selection there are jointly
+designed ingredients with secure standalone distributions and a
+probability-one failure after seed exposure. In a different model, with
+independent components and explicit rejection, we compute the exact
+probability of a common accepted ciphertext on two independent draws, counting
+success only for distinct public-key vectors, and show where pairwise independence
+falls short.
+\end{abstract}
+
+\section{Two binding questions}
+
+A key encapsulation mechanism (KEM) generates a public and secret key
+pair $(p,d)$. Encapsulation using $p$ gives a ciphertext and a shared
+key. Deterministic decapsulation with $d$ gives a shared key or $\bot$.
+All spaces below have canonical encodings. In particular distinct byte
+representations of the same mathematical object are excluded.
+For a vector of $n$ components, write $P=(p_i)$, $D=(d_i)$,
+$C=(c_i)$. We use the following distinct events.
+
+\begin{itemize}
+\item \emph{Key to ciphertext.} Two distinct ciphertexts give the same
+accepted shared key. The experiment uses the same honest keypair twice
+or permits a second independently generated honest pair. In the leakage
+experiment the adversary knows the secret keys.
+\item \emph{Ciphertext to public key.} A single ciphertext is accepted
+for two independently generated honest keypairs with different public
+keys. The two shared keys can differ. Equality of the public keys is
+a loss, and the draws are never conditioned to exclude it.
+\end{itemize}
+
+Kr\"amer, Struck and Weish\"aupl [1] study binding and selected fields.
+Connolly et al.\ [2] analyze related preservation questions including
+public-key collisions. The CFRG draft [3] and the analysis of Stebila
+and Steckel [4] make an important distinction between leaking expanded
+keys and leaking their seed. With only expanded keys, replacing a
+pseudorandom expansion by independent tapes can be justified when the
+rest of the experiment is efficiently simulable from those tapes.
+With the seed disclosed, consistency can be checked directly.
+
+Here we ask a universal question about a class of mathematical
+combiners. We allow the public algorithms to be chosen together, as
+in description-dependent separations [5,6]. Our negative example
+does not address any concrete parameter set, standardized construction
+or proof with an independent programmable oracle.
+
+\section{A fixed selection with an exposed master seed}
+
+Let $n\ge2$ be fixed or polynomially bounded in the parameter $\lambda$.
+The component algorithms are efficient. Each has a deterministic
+key-generation interface on a uniform tape whose distribution is
+exactly its standalone keypair distribution. A public pseudorandom
+generator expands a master seed $s$ into the component tapes. The
+composite secret key discloses $s$. Each component may evaluate the
+public functions defining the generator.
+
+For a fixed set of positions $S$, reject on any component rejection.
+Otherwise, with $k_i$ the component decapsulations, return
+\begin{equation}\label{hash}
+ H\big(\mathrm{enc}(k_1,\ldots,k_n,(c_i)_{i\in S},Z)\big).
+\end{equation}
+Encoding is injective, including positions and lengths. $Z$ is fixed
+context and any selected public-key fields. It cannot carry other
+ciphertext information. In particular a separate commitment to an
+omitted field is outside this class. We study binding only. Collision
+resistance by itself need not produce pseudorandom keys.
+
+\begin{theorem}\label{selection}
+For $S=[n]$, a key-to-ciphertext success in either leakage experiment
+gives an $H$ collision with the same probability.
+
+Conversely assume the existence of secure pseudorandom generators of
+the required polynomial stretch and base KEMs secure under adaptive
+chosen-ciphertext attack (IND-CCA) and key-to-ciphertext binding under
+ordinary secret-key leakage. For each proper $S$ there exist a secure
+generator and components preserving these standalone properties for
+which same-key binding in \eqref{hash} fails with probability one for
+every deterministic $H$.
+\end{theorem}
+
+\begin{proof}
+For full selection, simulate honest key generation, leakage and
+decapsulation. Distinct accepted ciphertext vectors give distinct
+encoded inputs. If the combined keys agree, return this collision.
+Aborting on every unsuccessful run gives equality of success
+probabilities, with ordinary simulation overhead.
+
+\paragraph{A sparse projection.}
+Pad the base generation tapes to a common length $r\ge\lambda$.
+Let $m=2\lambda+r$ and use $m$ bits for both the master seed and
+each component tape. Write $s=(u,v)$ where $u$ has $\lambda$ bits.
+Take a secure generator
+\[
+ G_0:\{0,1\}^{\lambda}\longrightarrow\{0,1\}^{(n-1)m+\lambda}.
+\]
+Use its first $2n\lambda$ bits as $n$ labels $L_i(u)$ of length
+$2\lambda$. This fits since $(n-1)r-\lambda\ge0$. The remainder
+together with $v$ has exactly $nr$ bits. Divide those into $r$-bit
+strings $R_i$. The new expansion $G(s)=((L_i(u),R_i))_{i=1}^n$
+is a permutation of the bits of $(G_0(u),v)$. A distinguisher can
+be simulated with independent uniform $v$, preserving its advantage
+exactly. Yet for a uniform standalone label $\ell$,
+\[
+ \rho_i=\Pr[\ell\in{\rm im}\,L_i]\le 2^{-\lambda},
+\]
+since the image has at most $2^\lambda$ elements.
+
+\paragraph{The component distributions.}
+For a standalone tape $(\ell,R)$, run base generation on $R$ and
+attach $\ell$ to both keys. Use two disjoint ciphertext types.
+Ordinary encapsulation and decapsulation use the base algorithms
+with a single canonical tag on the ciphertext. The second type is
+a formal pair $(u',b)$ with $|u'|=\lambda$ and $b$ a bit.
+Its decapsulation is a fixed element of the key space when
+$L_i(u')=\ell$, and $\bot$ otherwise. The bit distinguishes two
+elements of this type. Honest encapsulation uses only the first type,
+so correctness is inherited.
+
+In the standalone IND-CCA game the label is independent of the base
+keypair. A simulator samples it, tags the base challenge, handles the
+second type publicly, and relays ordinary calls. Only the tagged base
+challenge is excluded, and no encoding of the other type is an alias.
+Thus a simulated adversary has exactly the original distinguishing
+advantage. In a standalone binding game, unless a label lies in the
+sparse image, any successful pair is ordinary and yields a base pair.
+Extraction on ordinary outputs requires no image-membership test.
+The extra success probability is at most $\rho_i$ for one key and
+$2\rho_i-\rho_i^2$ for two independent keys. These bounds are negligible.
+
+\paragraph{The difference under joint generation.}
+Every derived label equals $L_i(u)$ for the same disclosed $u$.
+For $j\notin S$, the vectors consisting of second-type elements
+$(u,0)$ everywhere and the vector changing only the bit in position
+$j$ are distinct. All their component keys coincide, as do the
+selected fields and context. Thus even the inputs to $H$ are equal,
+for every master seed.
+\end{proof}
+
+The quantifiers matter. The example chooses the component definitions
+together with the generator. The theorem does not say that every
+generator or every omitted-field construction admits such a pair.
+Additional restrictions on joint generation can change the conclusion.
+For instance, for same-key binding it suffices that each omitted
+coordinate admit an efficient simulation of the full disclosed view
+from a standalone honest keypair with its secret key, placing that pair
+at that coordinate. Indeed, outside an $H$ collision, two successful
+records agree on every component key and every selected ciphertext.
+A change must occur at an omitted position. Simulating separately for
+each such position and adding the resulting binding bounds proves
+the assertion when these simulations are exact. This is a joint
+sampling condition, stronger than indistinguishability of the unexposed
+generator output.
+
+\section{A different experiment with independent components}
+
+Return to genuinely independent generation. Assume the ciphertext
+space is a Cartesian product and the combiner accepts exactly when
+all components accept. Draw two honest keypairs per component. Let
+$O_i$ mean that the two local sets of accepted ciphertexts have
+nonempty intersection and $E_i$ mean that their public keys coincide.
+Write $o_i=\Pr[O_i]$ and $e_i=\Pr[O_i\cap E_i]$.
+
+\begin{theorem}\label{overlap}
+If the coordinate keypair pairs are mutually independent, the exact
+probability of existence of a ciphertext-to-public-key witness is
+\[
+             \prod_i o_i-\prod_i e_i.
+\]
+This bounds success with or without secret-key leakage. An efficient
+algorithm attains the bound whenever it can efficiently find a common
+accepted ciphertext in every nonempty local intersection using the
+information actually available to it.
+\end{theorem}
+
+\begin{proof}
+Selecting one element of each intersection is equivalent to selecting
+a common accepted product ciphertext. This gives the event
+$\bigcap_i O_i$. For a witness the public-key vectors must differ,
+so remove $\bigcap_i(O_i\cap E_i)$. Both probabilities factor by
+independence. Complete local witness procedures attain their difference
+by assembling the tuple.
+\end{proof}
+
+With leakage, the local procedures may use both secret keys. Without
+leakage, public procedures suffice. Access to combined decapsulation
+does not automatically give local oracle access. The factors above
+are existence probabilities. Independent input pairs do not give
+independence of the choices or successes of a joint algorithm.
+
+Perfect correctness implies $e_i=\Pr[E_i]$, since an honestly
+encapsulated ciphertext at a common public key works for both secret
+keys. In general one needs the intersection in $e_i$. If every
+well-formed ciphertext is accepted, the formula becomes one minus
+the public-vector collision probability. With shared setup $U$ and
+conditional independence the answer instead is
+$\mathbb E_U[\prod_i o_i(U)-\prod_i e_i(U)]$.
+
+\paragraph{An attained value.}
+For this separate family append a random tag $T_i$ to both keys.
+Ordinary ciphertexts carry the tag and the base ciphertext. An
+additional element for each tag returns a fixed key. All ciphertexts
+with the wrong tag reject. Encapsulation always uses the ordinary
+form. The standalone IND-CCA simulation samples the tag, handles the
+extra element and mismatches locally and relays matching ordinary
+calls. Two acceptance sets intersect exactly when their tags agree,
+and the additional element is then a public witness.
+
+For independent uniform tags from sets of sizes $q_i$ and independent
+base keys of public-key collision probabilities $\delta_i$, the exact
+success probability is
+\[
+            \left(\prod_i q_i^{-1}\right)
+            \left(1-\prod_i\delta_i\right).
+\]
+More generally let the tag vector have distribution $D$ independent
+of the base tuple, and let $\delta$ be the base public-vector collision
+probability. Two independent draws give
+\[
+            (1-\delta)\sum_t D(t)^2.
+\]
+For two independent fair bits $a,b$, take $(a,b,a\oplus b)$.
+Each pair is independent but the entire vector has only four values.
+The tag collision probability is $1/4$, twice the marginal prediction.
+More generally $T=MZ$ with $Z$ uniform over a finite vector space over
+$\mathbb F_q$ and $M$ of rank $d$ gives $q^{-d}$ by counting fibers.
+Using all $2^d-1$ nonzero binary rows of length $d$ gives pairwise
+independent tags with collision probability $1/(n+1)$.
+
+\section{Two elementary checks on composition arguments}
+
+\paragraph{Equality implications.}
+For a finite set of fields let $A\Rightarrow b$ require equality
+on $b$ whenever two rows agree on every field in $A$. Start from
+the fields known equal and repeatedly add forced fields. Each addition
+is sound. Conversely take the final closed set $F$, one all-zero row,
+and a second Boolean row equal to zero exactly on $F$. These rows
+satisfy every rule and disagree on every field outside $F$.
+Thus closure decides implication in this rule language. This familiar
+functional-dependency argument need not give a realizable pair of
+cryptographic records.
+
+\paragraph{An event bound.}
+Suppose three separate commitments cover pairs $12,23,13$ and their
+outputs agree on two records with some coordinate changed. At least
+two commitments then have distinct inputs and equal outputs. With
+collision bounds $\epsilon_{ij}$ for the three events under the actual
+joint distribution, the probability of the stated event is at most
+\[
+              (\epsilon_{12}+\epsilon_{23}+\epsilon_{13})/2.
+\]
+This follows by adding indicators, without independence. At equal
+marginals $\epsilon\le2/3$ assign mass $\epsilon/2$ to each of the
+three two-failure patterns and the rest to no failures. The bound is
+sharp for abstract events, an instance of classical probability
+bounds [7]. Establishing the marginals for a concrete experiment
+requires separate reductions. Equality after an additional compression
+step can also require a separate collision term.
+
+\section*{Scope and verification}
+The \href{https://github.com/sarveshkapre/discoveries/tree/31149437731714de308924ff0d0a117ea309107b/solves/hybrid-binding-composition}{proof package} includes eight Lean modules
+covering finite implications, equality closure, overlap counts,
+the seed and tag models, and event bounds. A separate enumerator
+checks nine finite examples including all 24 selections for three
+and four positions. They illustrate the statements on small domains.
+The asymptotic assumptions, generator and IND-CCA simulations and full
+computational games remain written arguments. No security conclusion
+about a named system is intended. Sarvesh Kapre directed the work.
+OpenAI Codex developed arguments, wrote code, ran checks and drafted
+this preprint.
+
+\begin{thebibliography}{9}
+\bibitem{comb} J. Kr\"amer, P. Struck and M. Weish\"aupl.
+\href{https://eprint.iacr.org/2025/1416}{Binding Security of Combined KEMs}.
+Cryptology ePrint Archive 2025/1416.
+\bibitem{star} D. Connolly, K. H\"ovelmanns, A. H\"ulsing, S. Kousidis
+and M. Meijers.
+\href{https://eprint.iacr.org/2025/1397}{Starfighters---On the General Applicability of X-Wing}.
+Cryptology ePrint Archive 2025/1397.
+\bibitem{cfrg} D. Connolly, R. Barnes and P. Grubbs.
+\href{https://datatracker.ietf.org/doc/html/draft-irtf-cfrg-hybrid-kems-12}{Hybrid PQ/T Key Encapsulation Mechanisms},
+draft 12. See also the
+\href{https://cfrg.github.io/draft-irtf-cfrg-hybrid-kems/rglc-fixes/draft-irtf-cfrg-hybrid-kems.html}{editor draft}, Section 6.4.2, work in progress.
+\bibitem{st} D. Stebila and C. Steckel.
+\href{https://github.com/ProofFrog/examples/blob/main/applications/cfrg-hybrid-kems/REPORT-CFRG-20260722.md}{A machine-checked analysis of the four hybrid KEM combiners of draft-irtf-cfrg-hybrid-kems}, 2026.
+\bibitem{cgh} R. Canetti, O. Goldreich and S. Halevi.
+\href{https://eprint.iacr.org/1998/011}{The random oracle methodology, revisited}, 1998.
+\bibitem{ggm} O. Goldreich.
+\href{https://www.wisdom.weizmann.ac.il/~oded/COL/on-ggm.pdf}{The GGM construction does not yield correlation intractable function ensembles}.
+\bibitem{hail} T. Hailperin.
+\href{https://doi.org/10.1080/00029890.1965.11970533}{Best possible inequalities for the probability of a logical function of events}.
+American Mathematical Monthly, 1965.
+\end{thebibliography}
+\end{document}

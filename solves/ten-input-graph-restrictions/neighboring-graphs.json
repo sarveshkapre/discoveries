@@ -1,0 +1,233 @@
+{
+  "cases": [
+    {
+      "id": 136220,
+      "public_pr": 177985,
+      "public_author": "Henri-Mertens",
+      "public_blob": "cfea99f0219a80a3bd9cbc66eed8c39518a48678",
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          9
+        ],
+        [
+          1,
+          8
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          4,
+          9
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          6,
+          9
+        ],
+        [
+          7,
+          8
+        ]
+      ],
+      "positive_inputs": 920,
+      "truth_table_sha256_little_endian": "97d7ca1c2bc73e015208c1f8ff955604e2807113f4a7b686c886865ba57ca4c2"
+    },
+    {
+      "id": 136358,
+      "public_pr": 180038,
+      "public_author": "Sheep12358",
+      "public_blob": "fa852e420ed45d73ac4c09e8d168de6a6ddd748b",
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          7
+        ],
+        [
+          1,
+          9
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          9
+        ],
+        [
+          3,
+          9
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          5,
+          9
+        ],
+        [
+          6,
+          8
+        ],
+        [
+          6,
+          9
+        ],
+        [
+          8,
+          9
+        ]
+      ],
+      "positive_inputs": 911,
+      "truth_table_sha256_little_endian": "d4c8061ac338b8884a23bcabc3969dbf3bb9f0334548c44cba9fd893df38628a"
+    },
+    {
+      "id": 136418,
+      "public_pr": 172323,
+      "public_author": "Henri-Mertens",
+      "public_blob": "eb4727b33f9772a12f16065ea3f6b00fdfd8cb55",
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          2,
+          9
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          3,
+          7
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          4,
+          9
+        ],
+        [
+          5,
+          8
+        ],
+        [
+          5,
+          9
+        ],
+        [
+          6,
+          8
+        ],
+        [
+          7,
+          9
+        ],
+        [
+          8,
+          9
+        ]
+      ],
+      "positive_inputs": 923,
+      "truth_table_sha256_little_endian": "5f6172b8d13fbe35fc37660b270ea5b520634c08af6086eda8902ba040724cfa"
+    }
+  ],
+  "first_separating_input": [
+    {
+      "tasks": [
+        136220,
+        136358
+      ],
+      "input": 72,
+      "vertices_set": [
+        3,
+        6
+      ],
+      "answers": [
+        1,
+        0
+      ]
+    },
+    {
+      "tasks": [
+        136220,
+        136418
+      ],
+      "input": 5,
+      "vertices_set": [
+        0,
+        2
+      ],
+      "answers": [
+        0,
+        1
+      ]
+    },
+    {
+      "tasks": [
+        136358,
+        136418
+      ],
+      "input": 5,
+      "vertices_set": [
+        0,
+        2
+      ],
+      "answers": [
+        0,
+        1
+      ]
+    }
+  ]
+}

@@ -3143,6 +3143,25 @@
       "blob": "4cd6f57547613f9c80b5753dd4136dd7931b066e",
       "status": "linked",
       "reason": "The prior author’s general result is cited for provenance. The replication package contains Sarvesh Kapre’s separate proof."
+    },
+    {
+      "claims": [
+        "path-words-singular-runs",
+        "path-words-first-scale",
+        "path-words-denominator-tower",
+        "path-words-isolated-shifts",
+        "path-words-ordered-products",
+        "path-words-ten-boundaries",
+        "path-words-adjacent-obstruction",
+        "path-words-finite-box"
+      ],
+      "source_url": "https://github.com/lefttosolve2/open-math-agents/blob/a927c766fca0c4eb0cf215e133b25ef7815a20d9/proofs/oeis-a331562.lean",
+      "repository": "lefttosolve2/open-math-agents",
+      "commit": "a927c766fca0c4eb0cf215e133b25ef7815a20d9",
+      "upstream_path": "proofs/oeis-a331562.lean",
+      "blob": "fc05760a622222e937d80ccf77e95efa83d6e7f1",
+      "status": "linked",
+      "reason": "Earlier work by @antanairesis on the supported coefficients and word congruence. The link is a comparison with the published formal proof. Sarvesh Kapre does not claim authorship of that file."
     }
   ]
 }

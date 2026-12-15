@@ -1,0 +1,462 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,hmargin=0.86in,vmargin=0.83in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={A quadratic local bound for balanced edge colorings},pdfauthor={Sarvesh Kapre}}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\setlength{\emergencystretch}{1.6em}
+\begin{document}
+\begin{center}
+{\LARGE\bfseries A quadratic local bound for\\[2pt]balanced edge colorings\par}
+\vspace{7pt}
+Sarvesh Kapre \quad December 15, 2026
+\end{center}
+
+\begin{abstract}
+Suppose every $r+1$ vertices of an edge-colored complete graph see all $r$
+colors. Fix a color. If $s\ge5$ and $r\ge 7s(s-3)+2$, every $sr+1$
+vertices contain $s+1$ vertices avoiding that color. A separate argument
+allows $r\ge56$ for $s=5$. The size $sr+1$ is sharp for prime power $r$
+in this range. We combine a minimum partition with a fractional enlargement
+of its rows. In a different direction, we exclude translation-invariant
+balanced colorings on prime layers of order $2r+1<p<(r+1)^2$.
+\end{abstract}
+
+\section{A local question}
+A coloring is \emph{balanced} if every $r+1$ vertices see all $r$ colors.
+Equivalently each color graph has independence number at most $r$.
+Erd\H{o}s and Gy\'arf\'as \cite{eg} asked whether such a coloring is
+impossible on $r^2+1$ vertices for $r\ge3$. Here the size parameter $s$
+can be much smaller than $r$.
+
+\begin{theorem}\label{thm:main}
+Let $s\ge5$ and
+\[
+ r\ge B(s)=\begin{cases}56&s=5,\\ 7s(s-3)+2&s\ge6.\end{cases}
+\]
+In a balanced $r$-coloring, for every color $a$ and every set $W$ of
+$sr+1$ vertices, $\alpha(G_a[W])\ge s+1$.
+\end{theorem}
+
+For the local assertion with the additional hypothesis that $G_a[W]$
+contains no $K_r$, Sneiderman \cite[Section 9, Theorem 14]{core}
+gave a sufficient threshold of order $s^6$. The following are
+sufficient bounds, with no claim that they are optimal in $r$.
+\[
+\begin{array}{c|rrrr}
+s &5&6&7&8\\\hline
+\mbox{Theorem 14 of \cite{core}}&350&3833&19508&67638\\
+\mbox{earlier quartic calculation}&56&204&538&1166\\
+B(s)&56&128&198&282
+\end{array}
+\]
+The middle row is the author's earlier calculation with
+$R(s)=s^4-8s^3+20s^2-15s+6$. The proof here implies that whole bound:
+at $s=6+u$, $R(s)-(7s(s-3)+2)$ equals $u^4+16u^3+85u^2+162u+76$.
+This is a local result. It gives no new uniform cutoff for the
+Erd\H{o}s--Gy\'arf\'as problem, where taking $s=r$ would be necessary
+for a direct application.
+
+For sharpness in $|W|$, take the affine plane over a field with $r$
+elements. Color by direction, merging two directions into one color.
+Any $r+1$ points share some pair on a line in each direction, by the
+$r$ parallel lines. On the union of $s$ parallel lines in an unmerged
+direction the corresponding color graph is $s$ disjoint $r$-cliques.
+
+\paragraph{Method and attribution.}
+The local framework and the private-clique argument in Section~\ref{sec:five}
+come from \cite{core}. The minimum-row, fractional enlargement and
+endpoint ideas in the next two sections are adapted from the global
+cutoff work described in \cite{cut}. That account credits Jack Larmer,
+Cinna Davis, OpenAI GPT-6.3 Astra, Andr\'e R\"ohrig, wanli1145 and Robert
+Sneiderman for steps in that program. Here a local edge budget supplies
+a single partition directly. The proof uses a particular truncated linear
+weight and two product inequalities. There is no light-row decomposition
+or computer optimization of constants.
+
+\section{Edges and rows}
+Let $p_k(n)$ be the sum of the internal pair counts of $k$ parts of
+sizes as equal as possible. Tur\'an's theorem in complementary form
+gives $e(H)\ge p_k(n)$ when $\alpha(H)\le k$. We use the following
+sharpening \cite[Theorem 2]{brouwer}: if $n>2k$ and $H$ cannot be
+covered by $k$ cliques, then under the same independence bound
+\begin{equation}\label{eq:bro}
+ e(H)\ge p_k(n)+\lfloor n/k\rfloor-1 .
+\end{equation}
+
+\begin{lemma}\label{lem:stability}
+If $\alpha(H)\le k$, the vertices admit a partition into $k$ rows
+with at most $e(H)-p_k(n)$ internal nonedges in total.
+\end{lemma}
+\begin{proof}
+Use the stability proof of F\"uredi \cite{furedi}. In the complement
+choose a vertex of maximum degree, put it and all current nonneighbors in
+a row, and recurse on its neighbors. The pivots form a clique. Pad with
+empty rows if needed. In the complement the degree sum of row $R_i$
+at its selection is at most $|R_i|\sum_{j>i}|R_j|$. Summing counts
+all complement edges once and the internal ones twice. The sum of the
+upper bounds is at most $\binom n2-p_k(n)$.
+\end{proof}
+
+For the quadratic bound let $s\ge5$, $r\ge7s(s-3)+2$ and suppose
+that $G=G_a[W]$ has independence number at most $s$. Each other color
+has clique number at most $s$, so $r$ of its cliques cannot cover
+$sr+1$ vertices. At this order
+\[
+ p_s=s\binom r2+r,\qquad p_r=r\binom s2+s.
+\]
+Subtracting the other $r-1$ floors $p_r+s-1$ from the pair count
+by \eqref{eq:bro} gives
+\begin{equation}\label{eq:budget}
+ E=e(G)-p_s,\qquad 2E\le rs(s-3)+4s-2\le r^2/7 .
+\end{equation}
+Indeed $r\ge72$ and $2r\ge7(4s-2)$.
+
+Choose a partition into $s$ rows minimizing the number $M=\sum_i M_i$
+of internal nonedges, with $M_i$ in row $R_i$. By
+Lemma~\ref{lem:stability}, $M\le E$. Write $Z$ for the number of
+edges of $G$ between rows. Comparing internal pair counts gives
+\[
+ Z+\tfrac12\left(\sum_i (|R_i|-r)^2-1\right)=E+M,
+ \qquad Z\le 2E\le r^2/7 .
+\]
+The squared deviations sum to at least one since the deviations
+are integers summing to one.
+
+For any $S\subseteq W$ the number of nonedges of $G$ on $S$ is at least
+\begin{equation}\label{eq:capacity}
+ (r-1)(|S|-r).
+\end{equation}
+In each other color deleting one endpoint of each edge leaves at most
+$r$ vertices. Put $d_i=|R_i|/r-1$, so $r\sum_i d_i=1$.
+Applying \eqref{eq:capacity} to oversized rows bounds the sum of positive
+deviations $r d_i$ by $M/(r-1)$. This also bounds the magnitude of any
+negative deviation. In particular
+\begin{equation}\label{eq:range}
+ |d_i|\le r/(14(r-1))\le 0.073 .
+\end{equation}
+
+\section{Enlarging one row at a time}
+For $x\notin R_i$ let $n_{xi}=|N_G(x)\cap R_i|/r$ and set $n_{xi}=0$
+on the row itself. Define
+\[
+ p_i^*=d_i+1/7,\qquad
+ w_{xi}=\begin{cases}\min(1,2n_{xi})&n_{xi}>p_i^*,\\0&\mbox{otherwise},\end{cases}
+ \qquad f_{xi}=w_{xi}(n_{xi}-p_i^*),\quad c_x=\sum_i f_{xi}.
+\]
+All these quantities are nonnegative. Let $h_i=\sum_x w_{xi}$.
+The edges meeting a fixed row from outside number at most $Z$, and
+the total counts each cross edge twice. Hence
+\[
+ h_i\le 2Z/r\le 2r/7,\qquad \sum_i h_i\le4Z/r<r-1.
+\]
+For any outside set $T$, apply \eqref{eq:capacity} on $R_i\cup T$.
+The nonedges to the row number $\sum_{x\in T}r(1+d_i-n_{xi})$,
+and there are at most $\binom{|T|}2$ nonedges inside $T$. Thus
+\[
+ \sum_{x\in T}\big(r(n_{xi}-d_i)-1\big)
+ \le M_i-(r-1)r d_i+\binom{|T|}2 .
+\]
+Select the vertices of $T$ independently with probabilities $w_{xi}$.
+The expected last term is at most $h_i^2/2\le rh_i/7$. It follows that
+\[
+ (r-1)r d_i+r\sum_x f_{xi}\le M_i+h_i.
+\]
+Summing and using $r\sum_i d_i=1$ gives the strict upper bound
+\begin{equation}\label{eq:strict}
+ r\sum_x c_x<M .
+\end{equation}
+
+\subsection*{Tests with one and two prescribed vertices}
+We use a simple list observation. Suppose there are at least two
+lists in distinct rows and no choice of one vertex per list is
+independent in $G$. The product of the two smallest sizes is at most
+$Z$. This holds if a list is empty. Otherwise sample uniformly and
+independently from each list. A cross edge is selected with probability
+at most the reciprocal of that product. The union of the edge events
+has probability one.
+
+For $x$ put $a_x$ equal to its number of nonneighbors in its own
+row, excluding itself, divided by $r$. By minimality of $M$,
+\begin{equation}\label{eq:move}
+ a_x\le b_i=1+d_i-n_{xi}
+\end{equation}
+for any other row: otherwise move $x$ to that row.
+
+\begin{lemma}\label{lem:single}
+If $c_x<a_x$, then $a_x<0.30$.
+\end{lemma}
+\begin{proof}
+Use the lists of nonneighbors of $x$ in all rows, excluding $x$
+itself. An independent transversal would extend by $x$ to size $s+1$.
+By \eqref{eq:move} the smallest scaled size is $a=a_x$, and some
+other row has scaled size $b=b_i$ with $ab\le1/7$.
+If $a\ge0.30$, then $a\le b\le1/(7\cdot0.30)<0.477$ and
+\[
+ 0\le(a-0.30)(b-0.30)\quad\Longrightarrow\quad
+ a+b\le (1/7+0.09)/0.30<0.777 .
+\]
+Now $n_{xi}=1+d_i-b\ge0.45$ and
+$n_{xi}-p_i^*=6/7-b>a+0.08$.
+Thus $c_x\ge f_{xi}>0.90(a+0.08)>a$.
+\end{proof}
+
+\begin{lemma}\label{lem:double}
+If $x,y$ form an internal nonedge, then $c_x+c_y>0.30$.
+\end{lemma}
+\begin{proof}
+For every other row $i$, let $b_i$ now be the scaled size of the
+list of common nonneighbors of $x,y$ in that row. The two prescribed
+vertices and an independent transversal would have size $2+s-1$.
+Thus some two distinct other rows $i,j$ satisfy $b_i b_j\le1/7$.
+
+For each row, write $n=n_{xi}$ and $p=p_i^*$. Then
+\[
+ n-f_{xi}\le\tfrac12(1/2+p)^2.
+\]
+Indeed for $n\le p$ or $n\ge1/2$ the left side is at most $p$, and
+in between it is $(1+2p)n-2n^2$. Using this for both vertices, the
+union bound on their neighborhoods gives
+\[
+ b_i+f_{xi}+f_{yi}
+ \ge 1+d_i-(1/2+d_i+1/7)^2\ge0.56,
+\]
+by checking the two endpoints in \eqref{eq:range}. Put
+$u=f_{xi}+f_{yi}$ and $v=f_{xj}+f_{yj}$. If $c_x+c_y\le0.30$ then
+$u+v\le0.30$ and
+\[
+ b_i b_j\ge (0.56-u)(0.56-v)
+ \ge 0.56(0.56-0.30)>1/7.
+\]
+\end{proof}
+
+Each internal nonedge $xy$ consequently satisfies
+$c_x/a_x+c_y/a_y\ge1$. Indeed if neither summand reaches one,
+both denominators are below $0.30$ by Lemma~\ref{lem:single},
+and Lemma~\ref{lem:double} applies. Summing over internal nonedges,
+each vertex with $a_x>0$ contributes $r c_x$ in total. This gives
+$M\le r\sum_x c_x$, contradicting \eqref{eq:strict} and proving the
+quadratic bound.
+
+\section{The smaller bound at five rows}\label{sec:five}
+Here $r\ge56$ throughout. We include the separate calculation to keep
+the strongest small case. Follow the local argument in \cite{core},
+retaining the actual number of roots met by each vertex when bounding
+a loss.
+
+Suppose $t\le5$ is least such that some $tr+1$ vertices have
+independence number at most $t$ in the target color. Then $t\ge2$.
+On these vertices the target graph $G$ has minimum degree at least $r$:
+otherwise the nonneighbors of a vertex contain $(t-1)r+1$ vertices
+of independence number at most $t-1$. Also $\alpha(G)=t$ by minimality.
+There is no target $K_r$. Each vertex outside such a clique would have
+at most one target neighbor in it, by balance. The remaining
+$(t-1)r+1$ vertices contain an independent $t$-set by minimality,
+and it can be extended inside the clique since $t<r$.
+
+At order $tr+1$ write $E=e(G)-p_t$, $\eta_c=e(G_c)-p_r$ for other
+colors, $\eta=\min_{c\ne a}\eta_c$, and
+$X=\sum_x(\deg_G(x)-r)\ge0$. By \eqref{eq:bro}, the absence of a target
+$K_r$ and the other clique limits,
+\begin{equation}\label{eq:five}
+ E\ge r-1,\quad\eta\ge t-1,\quad
+ E+\sum_{c\ne a}\eta_c=r\binom t2-(r-t),\quad
+ 2E=(t-1)r+X.
+\end{equation}
+For $t=2,3$ the available excess after subtracting the lower bounds
+is respectively $4-2r,6-r$, both negative.
+
+Apply Lemma~\ref{lem:stability} to a color attaining $\eta$.
+If a row has size $n_i$ and $\mu_i$ internal pairs missing that
+color, deleting an endpoint per missing pair gives a clique of size
+at least $n_i-\mu_i$. Thus $t+\mu_i-n_i\ge0$. These integer deficits
+sum to $\sum_i\mu_i-1\le\eta-1$. Hence there are at least $r+1-\eta$
+disjoint target-independent $t$-sets.
+
+\paragraph{Private cliques.}
+Fix such an independent set of roots $u_1,\ldots,u_t$ (or any
+maximum independent set). The root $u_i$ and vertices adjacent among
+the roots only to $u_i$ form a clique $Q_i$: a nonadjacent pair could
+replace the root. Write $|Q_i|=r-1-\tau_i$, $T=\sum_i\tau_i$,
+where $\tau_i\ge0$. The $D=t+1+T$ remaining vertices $y$ each meet
+$j_y\ge2$ roots. Let $\sigma=\sum_y(j_y-2)$, and let $z_i$ count
+these vertices meeting $u_i$. Then
+\[
+ \sum_i\deg_G(u_i)=tr+2+T+\sigma,\qquad
+ 2+\tau_i\le z_i\le D,\qquad \sum_i z_i=2D+\sigma.
+\]
+The lower bound on $z_i$ uses minimum degree. If $t=4$,
+$X\ge2(r+1-\eta)$ by disjointness. Substitution in \eqref{eq:five}
+gives $(r-2)\eta\le5r/2+3$. Since $\eta\ge3$, this requires $r\le18$.
+
+\paragraph{Five roots.}
+Suppose $t=5$ and $T+\sigma\le4$. For each $y$ and incident root
+$i$, let $m_i(y)$ count nonneighbors in $Q_i$. They are all different
+from the root, so $m_i(y)\le r-2$. Write $L_y$ for their sum over
+incident roots. By \eqref{eq:capacity} applied to $Q_i$ enlarged by
+its $z_i$ incident vertices, and then to pairs of cliques, respectively,
+\begin{align}
+ \sum_y\big((r-1)j_y-L_y\big)
+ &\le (r-1)(5+T)+\sum_i\binom{z_i}{2},\label{eq:incident}\\
+ e_G(Q_i,Q_k)&\le r-1+\tau_i\tau_k\qquad(i\ne k).\label{eq:cross}
+\end{align}
+For the first inequality the available nonedges number at most
+$\sum_y m_i(y)+\binom{z_i}2$ for that root, with the sum restricted
+to its incident vertices.
+
+For $j=j_y$, consider the $j$ missed lists of sizes $m_i(y)$.
+No independent transversal exists, since it would extend by $y$ and
+the $5-j$ nonincident roots. An empty list gives
+$L_y\le(j-1)(r-2)$. For $j=2$ and positive sizes, the lists are
+completely joined, so their product is at most $r-1+16\le2r-5$
+by \eqref{eq:cross}. Their sum is at most $r-1$, since a sum of
+$r$ or more forces a product at least $2(r-2)$.
+
+For $j\ge3$ the two smallest list sizes have product at most
+$\binom j2(r-1+T^2)$ by the list observation restricted to those
+$j$ cliques. If the second size is below $(r-2)/2$,
+$L_y\le(j-1)(r-2)$. Otherwise the smallest size is at most
+$j(j-1)(1+(T^2+1)/(r-2))$. Bounding the others by $r-2$ gives
+\[
+ (r-1)j-L_y\ge(r-1)-\ell_\sigma(j),\qquad
+ \ell_\sigma(j)=
+ \left\lfloor (j-1)^2+j(j-1)\frac{(4-\sigma)^2+1}{54}\right\rfloor
+ \quad(j\ge3).
+\]
+Set $\ell_\sigma(2)=0$. There are $6+T$ summands on the left
+of \eqref{eq:incident}, whence
+\[
+ r-1\le \sum_i\binom{z_i}2+\sum_y\ell_\sigma(j_y).
+\]
+The following two separate maxima bound the right side.
+\[
+\begin{array}{c|rrrrr}
+ \sigma&0&1&2&3&4\\\hline
+ \mbox{incidence sum}&54&45&37&30&24\\
+ \mbox{loss}&0&5&10&16&20\\
+ \mbox{total bound}&54&50&47&46&44
+\end{array}
+\]
+For the first row take $D=10-\sigma$, put two in each of the
+five bins and concentrate the remaining $2D+\sigma-10$ units up to
+capacity $D$ per bin. This maximizes a convex sum. Increasing $D$ by
+one also increases the total by two, which can always be allocated
+within the new capacities. For the second row partition $\sigma$
+into parts $1,2,3$, counting loss $\ell_\sigma(j)$ for part $j-2$.
+The table contradicts $r\ge56$. Thus $T+\sigma\ge5$ for every
+independent five-set, so $X\ge7(r+1-\eta)$. By \eqref{eq:five}
+this implies $(2r-9)\eta\le7r+3$, which with $\eta\ge4$
+forces $r\le39$. This finishes Theorem~\ref{thm:main}.
+
+\clearpage
+\section{A prime layer and two finite checks}
+The next result uses only the balance condition on progressions.
+
+\begin{proposition}\label{prop:prime}
+Let $p$ be prime and $r\ge2$. If $2r+1<p<(r+1)^2$, there is no
+balanced $r$-coloring on $\mathbb Z/p\mathbb Z$ invariant under translation.
+If $p=2r+1$ is prime, such a coloring exists.
+\end{proposition}
+\begin{proof}
+Colors depend only on the signed distance class $\{x,-x\}$.
+The progression $0,d,\ldots,rd$ has just $r$ classes, so the classes
+of $d,2d,\ldots,rd$ have different colors for every $d\ne0$.
+
+For any nonzero $z$, the $r+1$ points $0,z,\ldots,rz$ around the
+residue circle have a consecutive gap of length at most
+$\lfloor p/(r+1)\rfloor\le r$. Thus $az=\pm b$ for some
+$1\le a,b\le r$. Given different classes of $x,y$, apply this to $z=x/y$
+and take $d=y/a$. Then $ad=y$ and $bd=\pm x$, so the two classes have
+different colors. There are $(p-1)/2>r$ classes. At equality, color
+each class separately. Each is a $p$-cycle and has independence number
+$r$, as required.
+\end{proof}
+
+For example a coloring on two layers of $13$ points, invariant under
+simultaneous cyclic translation, already fails with five colors on
+the first layer. The $25$ orbits are six in each layer and thirteen
+between layers. The archived fifteen witnesses give a direct
+check for the fifteen pairs of classes on one layer. The exclusion
+at $13$ also follows from OutBlade's argument \cite{symmetry}:
+a single class has an independent six-set, so five colors would
+require ten classes.
+
+In any putative balanced five-coloring on $26$ vertices each color
+would require at least $p_5(26)+4=59$ edges by \eqref{eq:bro}.
+No monochromatic six-set is possible, so five cliques of one color
+could cover at most $25$ vertices. This strengthens the elementary
+$56$ obtained by excluding equality in Tur\'an's theorem. The
+unrestricted five-color case was settled by
+Sneiderman \cite{five} and Xia and Szeider \cite{xs}. The two calculations here are consistency checks.
+
+\paragraph{A reproducible affine test.}
+In the five-color affine example on $25$ vertices, give the two axis
+directions color zero and use slopes $1$ through $4$ for the others.
+The archived test considers a restricted change to the old edges.
+One nonzero edge takes color zero. Translation and separate nonzero
+scalings of the coordinates send it to $(0,0)(1,1)$ up to a permutation
+of the nonzero colors. For each slope color choose two distinct parallel
+lines, two points on the first, and join each of the five points on
+the second to one of the two points, changing those five edges to that
+slope color. Require all changed edges to be distinct.
+
+The test asks for four such patterns compatible with keeping each
+color on all six-sets. For a removed slope edge $uv$, one may choose
+$u,v$ and a point on each of the other four lines. If the removed edge
+is outside the first line of the pattern, or the two endpoints do not
+meet every one of the five new edges, one can make this choice with no
+edge of the slope color. Indeed on the second line choose an endpoint
+whose new edge misses $\{u,v\}$ when $uv$ is on the first line.
+When $uv$ is on another line choose an unused point on the first.
+Thus the removed edge must lie in the first line and meet all five
+new edges. For a star this test allows every edge of that line through the center.
+
+For color zero, any six-set missing the added edge and originally
+having just two zero edges forbids removing that pair. The program
+checks all $168\,245$ six-sets missing the added edge and verifies that
+each contains such a forbidden pair. It then enforces these necessary
+conditions within patterns and between pairs of patterns. The first
+three slope classes already have no compatible triple. This calculation
+concerns the specified family only.
+
+\paragraph{Verification and disclosure.}
+The \href{https://github.com/sarveshkapre/discoveries/tree/60ac34b7aecb7a698887ff73f542d5009c177572/solves/balanced-coloring-rows}{proof package} contains eleven Lean modules.
+Nine check parts of the row argument, including the list count, the
+fractional subset bound, and the final contradiction from explicit
+array hypotheses. The graph reduction to those hypotheses,
+Lemma~\ref{lem:stability}, the external extremal theorem and the
+five-row argument are mathematical proofs in the text. Two modules
+check the prime-layer obstruction, with differences as inputs, using
+a short-ratio proof by pigeonholing intervals. Specifically, if all $r$ nonzero multiples $z,2z,\ldots,rz$ lie strictly between $r$ and $p-r$ in least residues, they occupy at most $r-1$ integer intervals of length $r+1$ (partition starting at $r+1$). Two in one interval differ by at most $r$. The code also retains
+both arithmetic replays of the earlier quartic calculation and the
+finite tests above. Sarvesh Kapre is the author. OpenAI Codex assisted
+with developing the arguments, the literature search, the code,
+the formalization and the writing.
+
+\begin{thebibliography}{9}
+\bibitem{eg} P. Erd\H{o}s and A. Gy\'arf\'as,
+\href{https://www.renyi.hu/~gyarfas/Cikkek/92_splitandbalanced.pdf}{Split and balanced colorings of complete graphs},
+Discrete Math. 200 (1999), 79--86.
+\bibitem{core} R. Sneiderman,
+\href{https://github.com/Robby955/erdos-617-fixed-cases/blob/3fcf23c7aa153bf98870dcd5fea2cf9efa7038fd/cutoff/proof/overfull-core.md}{The overfull core of a sparsest hue in Erd\H{o}s 617},
+especially Sections 8--9, revision 3fcf23c.
+\bibitem{cut} R. Sneiderman, repository account,
+\href{https://github.com/Robby955/erdos-617-fixed-cases/blob/ae193aeb7acba177219a70394197460b6ce2701d/cutoff-9825/Argument.md}{A uniform cutoff of 9,825 for the Erd\H{o}s--Gy\'arf\'as balanced colouring conjecture},
+revision ae193ae.
+\bibitem{brouwer} A. E. Brouwer,
+\href{https://ir.cwi.nl/pub/6791/6791D.pdf}{Some lotto numbers from an extension of Tur\'an's theorem},
+Mathematisch Centrum, ZW 152/81.
+\bibitem{furedi} Z. F\"uredi,
+\href{https://arxiv.org/abs/1501.03129}{A proof of the stability of extremal graphs, Simonovits' stability from Szemer\'edi's regularity},
+arXiv:1501.03129.
+\bibitem{symmetry} OutBlade,
+\href{https://github.com/OutBlade/erdos-notes/blob/main/notes/617-prime-symmetries.md}{Note on prime symmetries in problem 617}, section on prime orders at least five.
+\bibitem{five} R. Sneiderman,
+\href{https://github.com/Robby955/erdos-617-fixed-cases/blob/ae193aeb7acba177219a70394197460b6ce2701d/r5/main.tex}{The five-color case of an Erd\H{o}s--Gy\'arf\'as balanced-coloring problem}.
+\bibitem{xs} H. Xia and S. Szeider,
+\href{https://arxiv.org/abs/2610.24484}{Erd\H{o}s--Gy\'arf\'as balanced five-colorings}, arXiv:2610.24484.
+\end{thebibliography}
+\end{document}

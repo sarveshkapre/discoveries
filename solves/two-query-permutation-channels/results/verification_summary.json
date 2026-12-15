@@ -1,0 +1,27 @@
+{
+  "status": "PASS",
+  "precision_decimal_digits": 60,
+  "n_values": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "total_permutations": 409110,
+  "conditioning_cases": 35,
+  "exact_checks": [
+    "event counts",
+    "per-coordinate event marginals",
+    "reference marginals"
+  ],
+  "numerical_checks": [
+    "full transcript KL",
+    "data processing lower bound",
+    "one-bit mutual information identity",
+    "stated finite bounds"
+  ],
+  "scope": "finite exhaustive validation; the asymptotic statement requires the mathematical proof"
+}

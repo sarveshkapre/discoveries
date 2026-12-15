@@ -21,3 +21,4 @@ Enumerative combinatorics · 2026-12-13 · Replication
 - [Earlier Lean candidate](<https://github.com/the-omega-institute/trureturing/issues/24071#issuecomment-6516414455>)
 - [Earlier ratio refutation](<https://github.com/lefttosolve2/open-math-agents/pull/19668>)
 - [Credit & review](<https://github.com/lefttosolve2/open-math-agents/issues/113263>)
+- [Archived proof supplement v1.0.0](<https://doi.org/10.5281/zenodo.25227637>)

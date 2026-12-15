@@ -1,0 +1,23 @@
+p=41 anchored diagrams=246753 affine orbits=41325
+  degree=3 anchored=246273 orbits=41243
+  degree=4 anchored=480 orbits=82
+  example=((0, 1), (2, 3), (4, 5)), moment rank=8, degree=3, certificate rank=20
+p=31 anchored diagrams=71253 affine orbits=11991
+  degree=3 anchored=70913 orbits=11931
+  degree=4 anchored=340 orbits=60
+  example=((0, 1), (2, 3), (4, 5)), moment rank=8, degree=3, certificate rank=20
+p=19 anchored diagrams=7140 affine orbits=1228
+  degree=3 anchored=6964 orbits=1196
+  degree=4 anchored=176 orbits=32
+  example=((0, 1), (2, 3), (4, 5)), moment rank=8, degree=3, certificate rank=20
+p=17 anchored diagrams=4095 affine orbits=707
+  degree=3 anchored=3951 orbits=681
+  degree=4 anchored=144 orbits=26
+  example=((0, 1), (2, 3), (4, 5)), moment rank=8, degree=3, certificate rank=20
+p=11 anchored diagrams=378 affine orbits=70
+  degree=3 anchored=315 orbits=58
+  degree=4 anchored=63 orbits=12
+  example=((0, 1), (2, 3), (4, 5)), moment rank=8, degree=3, certificate rank=20
+Common shifts removed. Six distinct integer endpoints in [0,64].
+Survived the first five prime collision tests: 54848 sets.
+Of their 822720 pairings, all certified over at least one larger prime.

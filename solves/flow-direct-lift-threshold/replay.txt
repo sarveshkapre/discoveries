@@ -1,0 +1,50 @@
+Lean 4.36.0 with Mathlib at fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+All 7 modules compiled and passed individual kernel replay.
+Used the LeanChecker.lean entry point with --tstack=65536 and -j1.
+
+'DirectLift.cut_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DirectLift.threshold_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DirectLift.size_conditions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DirectLift.signed_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DirectLift.high_gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DirectLift.low_gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DirectLift.no_direct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DirectLift.saturated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DirectLift.least_cut_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DirectLift.paired_blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DirectLift.columns' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DirectLift.no_extra' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+replaying CutCharge
+replaying CutThreshold
+replaying LiftSigns
+replaying TwoCuts
+replaying Attainment
+replaying BipartiteFill
+replaying PlanarBlocks
+
+Kernel replay covers the arithmetic of the violating cuts, the size formula,
+the sign obstruction, the two column fill and the capped jumps.
+The circulation criterion, graph realizations and embeddings are proved in the paper.
+
+python3 examples.py
+2145 simple cubic examples with spherical rotation systems
+468 simple bipartite examples with both cut bounds
+k=7 c=3 t=0 s=0 length=22
+k=7 c=3 t=5 s=2 length=28
+k=7 c=3 t=20 s=0 length=32
+k=7 c=3 t=20 s=5 length=38
+
+python3 tests.py
+60 two-level tests by augmenting paths
+k=7 c=3 t=20 s=0 has minimum cut 20 and off-cycle minimum cut 2
+Rejected all five changes to labels, edges, rotation or cut membership
+
+Original checks
+Checked 2145 modulus/increment pairs.
+k=6, c=3, cycle length=24, edges=45
+k=7, c=3, cycle length=22, edges=41
+k=11, c=5, cycle length=14, edges=25
+2145 induced-cycle witnesses checked at the exact threshold, including 8580 possible integer increments and both modular endpoint flows.
+Tested 402 pairs, 401 with flows, and 0 with a modular move lacking a direct lift.
+Tested 726 pairs, 696 with flows, and 0 with a modular move lacking a direct lift.

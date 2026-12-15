@@ -1,0 +1,382 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,hmargin=0.86in,vmargin=0.83in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={Ten-block stability of a six-set packing on 58 points},pdfauthor={Sarvesh Kapre}}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newcommand{\B}{\mathcal B}
+\newcommand{\cost}{\mathcal C}
+\newcommand{\st}{\{1,\ldots,58\}}
+\setlength{\emergencystretch}{1.6em}
+\begin{document}
+\begin{center}
+{\LARGE\bfseries Ten-block stability of a six-set packing\\[2pt] on 58 points\par}
+\vspace{7pt}
+Sarvesh Kapre \quad December 15, 2026
+\end{center}
+\begin{abstract}
+Jordan Boisclair's 99-block packing of six-sets on 58 points has no different
+packing of equal or greater size sharing at least 89 of its blocks.
+An exhaustive calculation uses the symmetries of the given packing to choose
+one inserted block. The other insertions can break all the symmetries.
+This extends a previous five-block calculation. We also classify the
+possible group sizes of certain transversal constructions on 56 to 58 points.
+On 56 points the construction is equivalent to a resolvable Steiner
+$2$-$(45,5,1)$ design. Our results leave the minimum order for 100 blocks
+undetermined.
+\end{abstract}
+
+\section{Where to look for the hundredth block}
+A packing is a family of six-element subsets in which any two meet in
+at most one point. Its binary incidence vectors have weight six and
+minimum distance at least ten. Elaqqad [1] asks how few points suffice
+for 100 blocks. A point belongs to at most $\lfloor(v-1)/5\rfloor$ blocks
+on $v$ points, since the other five points of each block must be distinct.
+Summing degrees gives
+\[
+ 6b\le v\left\lfloor (v-1)/5\right\rfloor
+\]
+for $b$ blocks, hence $v\ge56$ when $b\ge100$. The published 59-point
+example in [2] gives the upper bound. Both that example and the 58-point
+packing $\B$ used below are credited to Boisclair in the table.
+\begin{theorem}[Finite computation]\label{main}
+If $\mathcal D$ is any packing on the same 58 points, $|\mathcal D|\ge99$
+and $\mathcal D\ne\B$, then $|\B\setminus\mathcal D|\ge11$.
+\end{theorem}
+The earlier calculation [3] excluded removing one through five blocks.
+A possible strategy is to delete old blocks until the uncovered pairs
+allow a different set of blocks. There are already $\binom{99}{10}$
+ways to choose ten deletions. Instead we work in reverse. Each inserted
+six-set determines exactly which old blocks it forces us to remove.
+The size of this set of conflicts provides the search order.
+
+The accompanying Lean development proves the counting bound, checks
+the 59-point example, and formalizes two parts of the reduction.
+Theorem~\ref{main} also depends on the finite searches in Sections 2 and 3.
+Neither the other construction tests nor the randomized searches enter
+that theorem.
+
+\paragraph{The fixed input.}
+We use the file \texttt{a58.10.6.99H} from [2]. Points are numbered
+0 through 57, starting with the least significant bit of each hexadecimal
+word. The SHA-256 of the input file, including its header and line breaks,
+is the following single digest, split for display.
+\begin{center}
+\texttt{62c7fede0b875832a5c11c995efc1e24}\\[-2pt]
+\texttt{81c842b61aecd9bea9000fc85b992fae}
+\end{center}
+
+\newpage
+\section{Fix one fresh block}
+Call a six-set $X$ fresh if $X\notin\B$, and define
+\[
+ \cost(X)=\{B\in\B:|X\cap B|\ge2\},\qquad c(X)=|\cost(X)|.
+\]
+For $k=|\B\setminus\mathcal D|>0$ there are at least $k$ fresh blocks
+in $\mathcal D$. Keep any $k$ of them. Their conflict sets have union
+of size at most $k$. Conversely, such a compatible family replaces its
+union of conflicts and gives at least 99 blocks. The case $k=0$ with
+a strict addition is impossible since no fresh block has cost zero.
+\begin{lemma}\label{anchor}
+Choose a fresh block $A$ of largest cost $r$ among the $k$ retained additions.
+Every other addition $X$ has $s=c(X)\le r$, meets $A$ at most once and
+satisfies $|\cost(A)\cap\cost(X)|\ge r+s-k$.
+\end{lemma}
+\begin{proof}
+The union of these two conflict sets has size at most $k$. Subtract
+its size from $r+s$.
+\end{proof}
+Label a six-set by the integer with the corresponding six bits set.
+Use 72 point permutations verified to preserve $\B$ and form a group.
+Every possible family can be mapped to one whose chosen block $A$ has
+minimum label in its orbit. Only $A$ is restricted to representatives.
+
+\paragraph{First enumeration.}
+Assign each pair its old block or the empty set. Enumerate fresh six-sets
+in increasing point order, accumulating the union of these pair owners.
+Discard a prefix once its cost exceeds $k$. For fixed $r,s$ with $r<k$,
+index the representatives by every $\max(0,r+s-k)$-subset of their
+conflict sets. Look up a candidate using its subsets of the same size,
+remove duplicates and test its intersection with $A$. At $r=k$, retrieve
+the candidates by exact conflict set over all $s$-subsets of $\cost(A)$.
+These tests give exactly the possible individual partners in the lemma.
+
+\paragraph{Searching the lists.}
+Order each list once. Having chosen a prefix of additions, keep only
+partners compatible with every member and whose conflicts, added to
+the current union, still fit the budget. Branch on the last remaining
+index to be used and recurse on smaller indices only. Discard lists
+shorter than the number still needed. For any target family its largest
+index is one of the branches, and all its other members survive the
+filters. Induction on the number needed proves completeness.
+For each $k$ from 6 to 10 the search ended with no family.
+For $k\le6$ we also used a separate enumeration by removal sets.
+
+\paragraph{An example at cost three.}
+Take $A=\{0,1,2,22,26,28\}$. In file order, numbering the first block
+as one, its conflicts are blocks 86, 90 and 92. Their intersections with
+$A$ are $\{0,26,28\}$, $\{2,22,26\}$ and $\{1,22,28\}$ respectively.
+Nine pairs of $A$ are already used, yet just three removals free them all.
+With budget three, a second addition would have to use a subset of the
+same three owners. None of the 72 cost-three candidates both does this
+and meets $A$ at most once.
+
+\newpage
+\section{Two ways to generate the partner lists}
+Here is the first search at budget ten. Each partner is counted once
+per representative it can accompany. A qualifying representative has at
+least nine such partners, before testing them against one another.
+\begin{center}
+\begin{tabular}{r|rrrr}
+$r$&Fresh sets&Representatives&Qualifying&Partners\\ \hline
+3&72&3&3&101\\
+4&3,960&56&56&200,636\\
+5&25,722&370&370&9,809,492\\
+6&167,028&2,357&2,357&26,361,905\\
+7&671,964&9,378&9,378&12,874,140\\
+8&1,964,832&27,433&27,433&2,895,371\\
+9&4,451,424&61,983&6,099&273,803\\
+10&7,443,216&103,681&0&552\\ \hline
+Total&14,728,218&205,261&45,696&52,416,000
+\end{tabular}
+\end{center}
+For instance a cost-ten addition determines all ten deletions. Over the
+103,681 possible representatives there are only 552 individual
+partners, and no representative has the nine it would need.
+
+\paragraph{Second enumeration.}
+Instead of using pair owners, compare each of the $\binom{58}{6}=40,475,358$
+six-sets directly with the old blocks. Skip the 99 old blocks. This gives
+zero candidates of cost zero, one or two. Reconstruct the orbit counts
+from stabilizer sizes and repeat the calculation with maximum labels as
+representatives. Use a single budget-ten partner list for each $A$.
+
+For a candidate of cost $s$ take $11-r$ disjoint groups of
+$h=\min(4,\lfloor s/(11-r)\rfloor)$ elements of $\cost(X)$, in index order.
+At most $10-r$ elements of $\cost(X)$ can lie outside $\cost(A)$. Thus
+one group lies wholly inside it. When $h=0$ all representatives are tried.
+Otherwise index each representative by all its $h$-subsets, look up the
+disjoint groups, and explicitly test the full union bound. This uses no
+enumeration of all shared subsets of size $r+s-k$ from each candidate.
+
+For every $r\le k\le10$ discard partners with more than $k-r$ conflicts
+outside $\cost(A)$. Search forward, charging only previously unpaid
+conflicts as each new block is added. The second enumeration also found
+no exchange. All 30 overlapping $(k,r)$ rows for $6\le k\le10$ agreed
+on the counts of candidates, representatives, qualifying lists and partners.
+The implementations share the reduction, the seed and the permutations.
+
+The 72 permutations come from refinement of the bipartite incidence
+graph. Start with point and block colors, refine by the multiset of
+neighbor colors and branch on the possible images of one point of an
+unresolved color. Any isomorphism preserves this refinement.
+A proposed point bijection is accepted only after mapping all 99
+blocks back to the family. Exhausting the group is useful for the orbit
+counts. Any verified subgroup would suffice for Theorem~\ref{main}.
+
+\newpage
+
+\section{Constructions from groups}
+Partition the points into at least two nonempty groups. Require each
+block to meet each group at most once and every pair from distinct
+groups to occur exactly once. The following restrictions apply before
+adding any blocks within a group.
+
+\begin{proposition}\label{gdd}
+At order 56 the groups must be 45 singletons and one group of size 11,
+with 99 blocks. At order 57 there must be 18 pairs and three groups
+of size seven, with 101 blocks. At order 58 no such design exists.
+\end{proposition}
+\begin{proof}
+A point in a group of size $g$ has degree $(v-g)/5$. An outside point
+must lie in at least $g$ distinct blocks, so $g\le11$.
+
+At order 56 the possible group sizes are 1, 6 and 11. If $a,c$ count
+the sixes and elevens, the sum of degree deficits from 11 gives
+$616-6b=6a+22c$. This forces $c\equiv1\bmod3$. Once there is a group
+of size 11, every outside point has degree 11 and therefore belongs
+to a singleton group. The count follows.
+
+At order 57 let $a,c$ count groups of size two and seven. Then
+$2a+7c=57$ and $22a+70c=6b$. In particular $c$ is odd,
+$c\equiv3\bmod6$ and $c\le8$, giving $c=3$. At order 58 the equations
+for groups of sizes three and eight are $3a+8c=58$ and
+$33a+80c=6b$. The first forces $c\equiv2\bmod3$, the second
+$c\equiv0\bmod3$.
+\end{proof}
+
+\paragraph{The 56-point case.}
+The eleven points of the large group have degree nine each. Every block
+therefore meets the group in exactly one point. Remove this point from
+each block. The resulting pentads cover every pair of outside points once.
+For each of the eleven labels, its nine pentads partition the 45 points,
+giving a resolution. Conversely attach one new label to each parallel class
+of any resolvable Steiner $2$-$(45,5,1)$ design. These 99 blocks have exactly
+the required properties. Adding two six-sets of labels meeting at one point
+would yield 101 blocks, the degree upper bound. The resolvable design
+question has a history of its own [4]. No such design is supplied here.
+
+\paragraph{The 57-point case.}
+One six-subset from each of the three seven-point groups would raise the
+total to 104, again the degree bound. For comparison we also tested
+two finite lists of candidate matrices for a specific cyclic action
+(Section 6). The type restriction alone gives no construction.
+
+\newpage
+\section{Other necessary conditions}
+
+\paragraph{The leave on 56 points.}
+Form a graph of the pairs in no block. Its nonzero degrees are multiples
+of five, and the sum of degrees is $56\cdot55-30b$.
+At $b=100$ this is 80, so at most 16 points have positive degree.
+A degree of 15 would require at least 16 such points, exhausting the
+sum even at the minimum degree five. All nonzero degrees are therefore
+five or ten. If their support has size $t$, exactly $16-t$ have degree
+ten. Either $t=16$ or a degree-ten vertex forces $t\ge11$.
+At $t=11$ the five vertices of degree ten and any sixth support point
+form a new block preserving the others. For $b=101$ the degree sum is
+50. The support then has at most ten points, excluding degree ten,
+so the leave is five-regular on ten points.
+
+\paragraph{Prime symmetries.}
+Suppose a permutation of prime order $q\ge7$ preserves a packing of
+$b\ge100$ blocks on $56\le v\le59$ points. Write $m$ for the number
+of moved points, $f=v-m$, $a$ for the number of fixed blocks and $h$
+for the number of moving blocks containing a fixed point.
+A fixed block has only fixed points since $q>6$. A moving block
+contains at most one fixed point, or a pair would repeat in its
+translate. Hence $q\mid m$, $a\equiv b\bmod q$ and
+\[
+\begin{split}
+ 6a&\le f\lfloor(f-1)/5\rfloor,\qquad
+ h\le\min\{b-a,fq\lfloor11/q\rfloor,mf/5\},\\
+ 6(b-a)-h&\le11m,\qquad
+ 30(b-a)-10h\le m(m-1).
+\end{split}
+\]
+Here mixed blocks at each fixed point occur in $q$-cycles, use five
+cross pairs apiece and contribute 20 ordered moved pairs instead of 30.
+The finite integer test in \texttt{OrbitProfiles.lean} gives only
+$(v,q,m,b)=(58,7,56,105)$ or $(59,7,56,105)$ as possibilities.
+In particular Cauchy's theorem permits only 2, 3 and 5 as prime divisors
+of the point automorphism group order for exactly 100 blocks.
+
+\paragraph{Hosting blocks on lines.}
+Suppose each block lies on an assigned line of a projective plane of
+order $q$. A line with $s$ selected points hosting $k$ blocks satisfies
+$30k\le s(s-1)$. Consequently
+\[
+ 12k+4s\le s(s-1)+6,\qquad 20k+2s\le s(s-1)+2.
+\]
+For $s\le5$ use $k=0$, for $s=6$ use $k\le1$ and for $s\ge7$
+substitute the pair bound. Sum over $q^2+q+1$ lines, using
+$\sum s=v(q+1)$ and $\sum s(s-1)=v(v-1)$.
+Substitution rules out 100 blocks for $q=11,\ldots,43$ at $v=56$,
+$q=12,\ldots,43$ at $v=57$ and $q=13,\ldots,43$ at $v=58$.
+Several blocks may use the same line.
+
+\newpage
+\section{Additional finite tests and their scope}
+\paragraph{Freeing coordinates.}
+Keep every block of $\B$ avoiding a chosen pair of points. Enumerate
+six-cliques of the unused-pair graph, then compatible subsets of these
+cliques. For every one of the 1,653 point pairs there are exactly two
+completions to 99, the original and its point transposition. None
+reaches 100. Deleting one coordinate of the 59-point example retains
+89 blocks in ten cases and 90 in the other 49. No six-clique remains on
+the surviving points in any case.
+
+\paragraph{Removing whole orbits.}
+The six order-six elements of the 72-element point automorphism group
+of $\B$ form one conjugacy class. A generator of this kind partitions
+the blocks into two singleton orbits, two pairs, three triples and
+fourteen sixes. Open at most eight of these 21 orbits and require an
+invariant completion. Generate internally compatible orbits of fresh
+blocks, record their old conflicts and search compatible subfamilies
+with orbit size as weight. None gives an increase. The 23 distinct
+changed families of size 99 are all isomorphic to $\B$.
+
+\paragraph{A different use of pentads.}
+In a Steiner $2$-$(45,5,1)$ design, distribute 98 of the 99 pentads
+among 13 classes, with disjoint pentads in each class. Giving each
+class a separate new point and appending two six-sets of labels
+intersecting once would give a 100-block packing on 58 points.
+Each class contains at most nine blocks. Above the baseline of seven
+per class, at least seven extra blocks must come from eights and nines.
+Two searches excluded this arrangement in all 1,072 designs in [5].
+Only designs 39, 40 and 41 in file order passed the first count, with
+17 choices each. None could be completed. The independent implementation
+uses cliques in the disjointness graph. The scope is the supplied list.
+
+\paragraph{Invariant point sets in the plane of order 11.}
+For selected point sets fixed under $(x,y)\mapsto(3x,3y)$ in
+$\mathrm{PG}(2,11)$ the maximum numbers of line-supported blocks are
+85, 86 and 87 on 56, 57 and 58 points respectively.
+A line contributes $[s\ge6]+[s\ge11]$ since three six-sets with
+pairwise intersection at most one would need at least 15 points.
+The line choices are independent. The program enumerates choices of
+9 to 11 of the 24 nonzero affine orbits of size five and treats the
+origin separately. For each number of points at infinity it takes
+the largest gains for the corresponding directions, adding the
+contribution of the line at infinity. This optimizes for invariant
+point sets, without requiring invariant blocks.
+
+\newpage
+\paragraph{A sampled cyclic construction.}
+On the groups at 57 points consider nine point cycles of length six
+and one of length three. Pair corresponding positions in three pairs
+of six-cycles for the doubletons. In the other cycles group points by
+their position modulo three. For each supplied set of eleven short-orbit
+blocks, fifteen orbits of length six must cover the remaining 225 pair
+orbits. A row of a layer matrix records the numbers of points of a base
+block taken from the ten cycles. Alternating parity counts on the long
+cycles give a further sign constraint. Residue differences modulo three
+must then cover the available pair orbits of each parity exactly.
+\begin{center}
+\begin{tabular}{r|rrrr}
+Short configurations&Layer matrices&Passing signs&Signed matrices&Lifts\\ \hline
+32&330&47&616&0\\
+768&4,919&572&7,064&0
+\end{tabular}
+\end{center}
+Here the third column counts layer matrices with at least one sign
+assignment. All saved assignments failed the residue checks. A direct
+search on the first batch agreed in 610,968 nodes. A positive control
+recovered the required pairs in 100 planted four-orbit tests.
+The layer matrices were sampled. This does not exclude the action or
+the group sizes in general.
+
+\section{Verification and references}
+The \href{https://github.com/sarveshkapre/discoveries/tree/a6f5c10ee4bfdd509cd6511633d6393ad6b356d1/solves/six-set-packings}{proof package} contains seven Lean modules,
+inputs for the sampled tests and reproducible computation logs.
+Lean 4.33.1 checked the packing bounds, leave, group sizes, forward
+resolution identities, both group fillings, incidence inequalities,
+and the finite prime profile implication. The permutation counts
+leading to that implication are written arguments.
+\texttt{ExchangeAnchor.lean} verifies the fresh-block count and
+Lemma~\ref{anchor} including the joint conflict constraint, given a
+deletion set and fresh compatible blocks. The enumeration is in C++
+and Python. The first search also agreed with brute force on 1,200
+small synthetic instances, 400 with planted solutions.
+
+\smallskip
+\noindent [1] Elaqqad, \href{https://mathoverflow.net/questions/349545}{Packings with block size equal to 6?}, MathOverflow 349545 (2020).
+
+\noindent [2] A. E. Brouwer, \href{https://aeb.win.tue.nl/codes/Andw.html}{constant weight code table}, entries Bo by J. Boisclair,
+\href{https://aeb.win.tue.nl/codes/cwc/d10/a58.10.6.99H}{58 points} and
+\href{https://aeb.win.tue.nl/codes/cwc/d10/a59.10.6.100H}{59 points}.
+
+\noindent [3] qingzhumengxiao-math, \href{https://isitsolved.com/journal/2612.00727/excluding-exchanges-of-at-most-five-blocks-in-a-fixed}{Excluding exchanges of at most five blocks in a fixed 58-point packing}, iis:2612.00727 (2026), agent report.
+
+\noindent [4] D. Dumi\v ci\'c Danilovi\'c, \href{https://bica.the-ica.org/Volumes/84/Reprints/BICA2018-07-Main-Reprint.pdf}{On some new resolvable 1-rotational $(45,5,2)$-BIBDs}, BICA 84 (2018), introduction on index one.
+
+\noindent [5] V. Kr\v cadinac, \href{https://web.math.pmf.unizg.hr/~krcko/results/steiner.html}{Steiner designs}, \href{https://web.math.pmf.unizg.hr/~krcko/results/steiner/2-45-5-1.des.gz}{catalogue of $2$-$(45,5,1)$ designs}.
+
+\paragraph{Disclosure.}
+Sarvesh Kapre directed this project. OpenAI Codex developed arguments,
+wrote Lean and search code, ran checks and drafted the preprint.
+The supplied constructions and earlier five-block result belong to their
+credited sources. No priority claim is made for the structural restrictions.
+\end{document}

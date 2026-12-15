@@ -1,0 +1,238 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,hmargin=0.86in,vmargin=0.83in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={Two restrictions on products of prime reciprocal sums},pdfauthor={Sarvesh Kapre}}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\setlength{\emergencystretch}{1.6em}
+\begin{document}
+\begin{center}
+{\LARGE\bfseries Two restrictions on products\\[2pt]of prime reciprocal sums\par}
+\vspace{7pt}
+Sarvesh Kapre \quad December 15, 2026
+\end{center}
+
+\begin{abstract}
+Suppose the reciprocal sums of two finite prime sets have product one.
+If their union has 60 elements, its 59 smallest elements already have
+reciprocal sum greater than two. We check the excluded range by two
+integer enumerations of 17,008,215 families, one of which visits all
+534,096,700 admissible pairs of final primes. Only eight supports pass
+the residue tests through 103, and each fails a further test. Separately,
+if all primes are odd, a certificate involving 326 equations over
+$\mathbb F_2$ and a parity argument give a lower bound of 1,414 primes.
+Neither restriction decides existence.
+\end{abstract}
+
+\section{The two restrictions}
+
+For a finite set of primes $U$ write
+\[
+ s(U)=\sum_{r\in U}\frac1r,\qquad d(U)=\prod_{r\in U}r,\qquad
+ n(U)=\sum_{r\in U}d(U)/r.
+\]
+Barbeau's question, recorded as Erd\H os problem 307 [1], asks if
+$s(P)s(Q)=1$ is possible. Israel and Rosen [2] observed disjointness
+and the lower bound of 59 primes respectively. Seva [3] described the
+two-cycle version. Bado [4] developed congruence and discriminant
+conditions. Bonfioli [5] examined the arithmetic derivative and
+excluded 59 primes, including a Lean verification. We use this
+background to study the next size, with a restriction on its last
+prime, and give a separate verification for odd primes.
+
+\begin{theorem}\label{two}
+Let $s(P)s(Q)=1$ and $U=P\cup Q$.
+\begin{enumerate}
+\item If $|U|=60$ and $p=\max U$, then $s(U\setminus\{p\})>2$.
+\item If $2\notin U$, then $|U|\ge1414$.
+\end{enumerate}
+\end{theorem}
+
+For the first assertion, the case left over has no upper bound on the
+last prime from reciprocal mass alone. In particular we do not deduce
+$|U|\ge61$.
+
+\paragraph{Common necessary conditions.}
+For $r\in U$ only one summand in $n(U)$ is nonzero modulo $r$, so
+$n(U)$ is coprime to $d(U)$. The same holds for each individual set.
+Uniqueness of reduced positive fractions gives $n(P)=d(Q)$ and
+$n(Q)=d(P)$, hence disjointness. Put $A=d(P)$ and $B=d(Q)$.
+Both sets are nonempty. Thus $A\ne B$ and
+\begin{equation}\label{square}
+ d(U)=AB,\quad n(U)=A^2+B^2,\quad n(U)\pm 2d(U)=(A\pm B)^2.
+\end{equation}
+In particular $s(U)>2$. For each odd $r\in U$, reduction modulo $r$
+in \eqref{square} gives the necessary condition
+\begin{equation}\label{leg}
+ \left(\frac{d(U)/r}{r}\right)=1 ,
+\end{equation}
+where parentheses denote the Legendre symbol. Indeed the surviving
+cofactor equals the square of the other product modulo $r$.
+
+\section{A finite search with 60 primes}
+
+Suppose $U$ has 60 elements. Write $U=W\cup\{q,p\}$ with
+$|W|=58$ and $m=\max W<q<p$. A nonempty prime set cannot have
+reciprocal sum exactly two, by the reduced denominator above.
+We exclude $s(W)+1/q<2$.
+
+Let $r_i$ be the $i$th prime, $T_j=\sum_{i=1}^j1/r_i$. Exact
+fraction comparison gives
+\[
+ T_{57}+3/607<2,\qquad T_{58}+2/1588<2,\qquad T_{61}-1/103<2.
+\]
+Since $2<s(U)<T_{57}+3/m$ we have $m<607$, hence $m\le601$.
+Likewise $q<1588$ gives $q\le1583$. Omitting any prime at most 103
+would leave a total at most $T_{61}-1/103$. Thus all first 27 primes
+belong to $W$. These three comparisons are included in the direct
+enumeration.
+
+\paragraph{Exact limits on the last two primes.}
+Put $D=d(W)$ and $E=2D-n(W)>0$. The two strict mass inequalities become
+\[
+             Eq>D,\qquad p(Eq-D)<Dq.
+\]
+Consequently the entire interval to be searched is
+\begin{equation}\label{range}
+ \max(m,D/E)<q<2D/E,\qquad
+ q<p\le \left\lfloor\frac{Dq-1}{Eq-D}\right\rfloor.
+\end{equation}
+Both variables range over primes. The upper bound on $q$ uses $p>q$.
+Writing $y=|A-B|$, the minus sign in \eqref{square} also gives
+\[
+ y^2=D(p+q)-Epq,\qquad (Ep-D)(Eq-D)=D^2-Ey^2 .
+\]
+For completeness, the programs can replace $D,E$ in the integer
+inequalities by $L,L(2-s(W))$, where $L=\prod_{i=1}^{110}r_i$
+is divisible by $D$. Strict comparison before rounding preserves
+exactly the same admissible integers.
+
+\paragraph{Coverage.}
+The Rust search fixes $m$ in decreasing order among the 58th through
+110th primes. It enumerates 57 smaller primes by excluding or
+including each in turn. The other 57 reciprocals must sum to more
+than $2-3/m$. If the current sum plus the largest possible remaining
+reciprocals falls short of this strict target or equals it, every
+continuation fails. This pruning preserves every admissible $W$.
+
+The Python search starts with the first 27 primes. It appends 31
+larger ones in increasing order. With $b$ base slots left and proposed
+next index $i$, the remaining contribution, including both tails,
+is at most
+\[
+       \sum_{h=i}^{i+b-2}1/r_h+3/r_{i+b-1}.
+\]
+For $b=1$ the first sum is empty. The upper bound decreases with $i$,
+so the first failed test terminates that loop. At the last slot
+this is exactly the base test $s(W)+2/m>2$.
+Both enumerations traverse the prime interval for $q$ in \eqref{range}.
+The Rust search can stop when the next prime after $q$ breaks the
+upper bound on $p$, since $Dq/(Eq-D)$ is decreasing and that next
+prime is increasing.
+
+A family is a pair $(W,q)$ with at least one allowed prime $p$.
+Before discarding any family on residue grounds, the programs check
+its upper limit. The largest integer limit is $113\,698\,668$,
+which is even. The preceding integer is prime.
+The largest $q$ in any nonempty family is 1579.
+
+\paragraph{Residue comparisons.}
+Assign each prime a 26-bit word, with one bit per odd prime $r\le103$.
+Set that bit for nonsquares modulo $r$ and use zero for the prime $r$
+itself. By multiplicativity, \eqref{leg} at all these moduli requires
+the exclusive-or of the 60 words to be zero. The Rust program sorts the
+possible last primes by word, then checks order and the exact mass bound
+inside the required group. The Python program instead visits each prime
+in the admissible interval directly. Neither program needs an aggregate
+Jacobi-symbol filter.
+\[
+\begin{array}{lr}
+ \text{Bases passing the mass test}&2\,781\,524\\
+ \text{Bases with an admissible pair}&2\,187\,973\\
+ \text{Nonempty families}&17\,008\,215\\
+ \text{Admissible full supports before residue tests}&534\,096\,700\\
+ \text{Supports passing the first 26 tests}&8
+\end{array}
+\]
+Both searches give the following complete list. In the hexadecimal
+mask, bit $i-1$ marks membership of $r_i$ in $W$. The last column
+is a prime of the support at which the symbol in \eqref{leg} is $-1$.
+\[
+\begin{array}{lrrr}
+ W &q&p&r\\ \hline
+ \mathrm{0000000000003b5bffffffffffff}&353&12361793&107\\
+ \mathrm{000000000000467fffffffffffff}&523&4380461&109\\
+ \mathrm{00000000000125fcffffffffffff}&347&907&107\\
+ \mathrm{0000000000021eadffffffffffff}&347&1303&113\\
+ \mathrm{000000000002913fffffffffffff}&373&7433&107\\
+ \mathrm{000000000008117fffffffffffff}&587&809&109\\
+ \mathrm{00000000001140fbffffffffffff}&419&569&107\\
+ \mathrm{000000000021ac59ffffffffffff}&353&389&107
+\end{array}
+\]
+A separate integer check reconstructs each support, checks primality
+and both strict inequalities, and verifies the displayed failure by
+Euler's criterion. In every row both candidate squares in
+\eqref{square} also fail integer square tests. This proves the first
+assertion by finite computation.
+
+\section{All primes odd}
+
+Let $u_i=r_{i+1}$ and $H_j=\sum_{i=1}^j1/u_i$. We have
+$H_{1411}<2<H_{1412}$. For a union of 1,412 odd primes, the first
+1,174 odd primes, through 9479, are forced: omitting any one of
+them gives at most $H_{1412}-1/9479+1/u_{1413}<2$.
+The largest element must be smaller than $1/(2-H_{1411})$,
+whose floor is 15,592. These inequalities use exact rational arithmetic.
+
+Write $F$ for the forced set and $V$ for the 643 possible remaining
+primes from 9491 through 15,583. Let $x_v$ be the indicator of selecting
+$v\in V$. For distinct primes write $\chi_r(v)=0$ for a square modulo
+$r$ and $1$ otherwise. Equation \eqref{leg} at each $r\in F$ gives
+\[
+       \sum_{v\in V}\chi_r(v)x_v
+       =\sum_{u\in F\setminus\{r\}}\chi_r(u)\pmod 2 .
+\]
+The supplied certificate selects 326 distinct rows. Adding them cancels
+all 643 coefficients and leaves right side one. Thus the system is
+inconsistent even before requiring exactly 238 selections.
+The checker also reconstructs a contradiction from scratch by binary
+elimination. This excludes 1,412. Finally $n(P)=B$ is odd, and the
+summands in $n(P)$ are odd, so $|P|$ is odd. The same holds for $Q$.
+Disjointness gives even total size, proving the second assertion.
+
+\section*{Verification and authorship}
+The \href{https://github.com/sarveshkapre/discoveries/tree/e03411be15f5652b0f4019d95c9c7cb767920327/solves/erdos307-reciprocal-primes}{proof package} includes Rust and Python sources,
+the row certificate, Lean files and a transcript. The 60-prime
+enumeration is external to Lean. The module \emph{PairSectorBound}
+proves the algebraic estimates. The all-odd Lean theorem starts with
+the original reciprocal-product hypothesis and uses eight generated
+native-decision axioms for finite checks, in addition to the standard
+axioms. Replay retains this compiler dependency. The Python certificate
+is a separate check. The accompanying lemmas about the remaining
+one-prime case do not establish an exhaustive search there.
+
+Sarvesh Kapre directed the work. OpenAI Codex contributed the
+derivations, programs, Lean proofs, checks and writing of this preprint.
+The credited earlier observations are used as background.
+
+\begin{thebibliography}{9}
+\bibitem{bar} E. J. Barbeau. Computer challenge corner, Problem 477.
+Journal of Recreational Mathematics 9 (1976--77), 30.
+See \href{https://www.erdosproblems.com/307}{Erd\H os problem 307}.
+\bibitem{mo} R. Israel and J. Rosen. Comments on
+\href{https://mathoverflow.net/questions/320838/product-of-sum-of-reciprocals-of-prime-numbers}{Product of sum of reciprocals of prime numbers},
+MathOverflow, 2019.
+\bibitem{seva} Seva.
+\href{https://mathoverflow.net/questions/323194/a-recursion-with-a-number-theoretic-function}{A recursion with a number-theoretic function},
+MathOverflow, 2019.
+\bibitem{bado} I. O. Bado.
+\href{https://doi.org/10.13140/RG.2.2.32245.54245}{Structural constraints for an Erd\H os unit-fraction problem over primes}, 2026.
+\bibitem{bon} V. Bonfioli.
+\href{https://github.com/ElVec1o/erdos307/tree/5dc4cf41412123aea72558b177ee5a4fc8ca343b}{On the equation $n''=n$ and a problem of Erd\H os and Barbeau on products of prime-reciprocal sums},
+manuscript and verification files, 2026.
+\end{thebibliography}
+\end{document}

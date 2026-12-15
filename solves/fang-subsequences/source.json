@@ -1,0 +1,121 @@
+{
+  "slug": "fang-subsequences",
+  "title": "A linear excess over half for the shortest most frequent binary subsequence",
+  "records": [
+    "fang-shortening",
+    "fang-shortest-maximizer"
+  ],
+  "author": "Sarvesh Kapre",
+  "source": "https://github.com/sarveshkapre/discoveries/tree/e690bbe599a6c9619faa4dda5f70a77f6d8e3d67/solves/fang-subsequences",
+  "source_date": "2026-12-15",
+  "category": "Combinatorics",
+  "verification": "The bound controls all occurrences across block boundaries, including ties and different cuts of one output. A finite run count and a second procedure agree on 107,970 outputs for the block. The paper gives a hand proof and makes no optimality claim.",
+  "lean": "4.36.0",
+  "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "targets": [
+    "BinaryBoundaries",
+    "CoreWeights",
+    "LinearExcess",
+    "RepeatedBlocks",
+    "RunDeletion",
+    "WeightedWords"
+  ],
+  "public_files": {
+    "BinaryBoundaries.lean": {
+      "path": "solves/fang-subsequences/BinaryBoundaries.lean",
+      "git_blob": "a5b539d05e566f216ea635570daeeecd4f99688d"
+    },
+    "CoreWeights.lean": {
+      "path": "solves/fang-subsequences/CoreWeights.lean",
+      "git_blob": "2fede0e90c9bcabcb2e5b2dc3f811032cc287bd7"
+    },
+    "LICENSE": {
+      "path": "solves/fang-subsequences/LICENSE",
+      "git_blob": "1cadab39e352e2ba42c5a550b2bcab6011e88e72"
+    },
+    "LinearExcess.lean": {
+      "path": "solves/fang-subsequences/LinearExcess.lean",
+      "git_blob": "c6ca7fefb640af343589d6ff8cd9bb1927c0c815"
+    },
+    "RepeatedBlocks.lean": {
+      "path": "solves/fang-subsequences/RepeatedBlocks.lean",
+      "git_blob": "e2b773310d3a155960ee1bf3fea812c0692e1a6e"
+    },
+    "RunDeletion.lean": {
+      "path": "solves/fang-subsequences/RunDeletion.lean",
+      "git_blob": "a6d0941fe6660c7200c7f3d9e9660032303ce9d0"
+    },
+    "WeightedWords.lean": {
+      "path": "solves/fang-subsequences/WeightedWords.lean",
+      "git_blob": "87a60de7bd4935f8d7a425da0531f94674c1d8cc"
+    },
+    "block.py": {
+      "path": "solves/fang-subsequences/block.py",
+      "git_blob": "f2c95792af9ac9036cf68a17d4da375dcc388e91"
+    },
+    "block.txt": {
+      "path": "solves/fang-subsequences/block.txt",
+      "git_blob": "cc439ad73cd2a2af9e4f878f9c45c2183661f988"
+    },
+    "lake-manifest.json": {
+      "path": "solves/fang-subsequences/lake-manifest.json",
+      "git_blob": "8719f13cacd07eee46bb170d30801cea4a4cf49c"
+    },
+    "lakefile.toml": {
+      "path": "solves/fang-subsequences/lakefile.toml",
+      "git_blob": "bd56eb1d0bcacdb5b8a56a0eab95582c34976db3"
+    },
+    "lean-toolchain": {
+      "path": "solves/fang-subsequences/lean-toolchain",
+      "git_blob": "00f848359b1cdaf7c12cd6b7acc5b4364752e154"
+    },
+    "originals/probe/rebuild.py": {
+      "path": "solves/fang-subsequences/originals/probe/rebuild.py",
+      "git_blob": "9b838538308a6ee62a633c720364027f109f2d09"
+    },
+    "originals/probe/rebuild.txt": {
+      "path": "solves/fang-subsequences/originals/probe/rebuild.txt",
+      "git_blob": "e6c9974aaae77b2bfc4470ff211fb7436bc50673"
+    },
+    "originals/probe/reflection_check.json": {
+      "path": "solves/fang-subsequences/originals/probe/reflection_check.json",
+      "git_blob": "30fc1ae4acdcafb8e2d2d2ba3f421d91e864ef22"
+    },
+    "originals/probe/reflection_witness.py": {
+      "path": "solves/fang-subsequences/originals/probe/reflection_witness.py",
+      "git_blob": "481dcb6e2bbe66800b5fa95aa524526a81e13e4c"
+    },
+    "originals/probe/targeted_probe.py": {
+      "path": "solves/fang-subsequences/originals/probe/targeted_probe.py",
+      "git_blob": "f4dad285a3e048502016b0bbd4583a00b6407f3a"
+    },
+    "originals/probe/targeted_probe_results.json": {
+      "path": "solves/fang-subsequences/originals/probe/targeted_probe_results.json",
+      "git_blob": "2ec0286a730d6de479af0e3c63aaafdcdc4deb97"
+    },
+    "paper.pdf": {
+      "path": "solves/fang-subsequences/paper.pdf",
+      "git_blob": "7576b654a7f2264f13d5a2ff199ef47744033836"
+    },
+    "paper.tex": {
+      "path": "solves/fang-subsequences/paper.tex",
+      "git_blob": "c5183360f3d4b815c99af7d5c74ee24077aedbe2"
+    },
+    "preview.png": {
+      "path": "solves/fang-subsequences/preview.png",
+      "git_blob": "19d1e71a2a4e4c56b4e721828e5b95e71e16fdbf"
+    },
+    "replay.txt": {
+      "path": "solves/fang-subsequences/replay.txt",
+      "git_blob": "77463ea4bc15472eed556f96d7b8c3aeffb0dd05"
+    }
+  },
+  "paper": {
+    "version": "v1",
+    "edition": "Author preprint, December 15, 2026",
+    "sha256": "2ac7c54919805db21708a3fb2ef42c2827cdb483ee211cad7e51705aa375fb33",
+    "url": "https://github.com/sarveshkapre/discoveries/blob/d5c8e501714e4c0b616c36394ad648d241760a0f/solves/fang-subsequences/paper.pdf"
+  },
+  "revision": "d5c8e501714e4c0b616c36394ad648d241760a0f",
+  "site_pending": true
+}
