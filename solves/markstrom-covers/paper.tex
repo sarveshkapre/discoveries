@@ -1,0 +1,412 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,hmargin=0.86in,vmargin=0.83in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={Rooted power-of-two cycles in covers of the Markstrom graph},pdfauthor={Sarvesh Kapre}}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\setlength{\emergencystretch}{1.6em}
+\begin{document}
+\begin{center}
+{\LARGE\bfseries Rooted power-of-two cycles in covers\\[3pt]of the Markstr\"om graph\par}
+\vspace{7pt}
+Sarvesh Kapre \quad December 15, 2026
+\end{center}
+
+\begin{abstract}
+In any voltage cover of the Markstr\"om graph over an abelian group, every vertex
+lies on a simple cycle of length 8, 16 or 32. The group need not be finite. The
+upper bound 32 is sharp even for a connected cyclic five-sheet cover. We
+classify the cyclic five- and seven-sheet covers with no 4-, 8- or 16-cycle,
+obtaining two and fourteen isomorphism types, respectively. For arbitrary
+three-sheet covers, simple 16-cycles meet at least 17 of the 24 base fibers,
+and this bound is attained. The proof combines local constructions with
+finite certificates. Lean checks the voltage implications. Separate programs
+check the underlying graph data and the classifications.
+\end{abstract}
+
+\section{The vertex question}
+
+The \href{https://www.erdosproblems.com/64}{Erd\H os--Gy\'arf\'as problem}
+asks for a power-of-two cycle in every finite graph of minimum degree at least
+three. Our base $M$ is the 24-vertex cubic
+\href{https://mathworld.wolfram.com/MarkstroemGraph.html}{Markstr\"om graph}.
+It has no 4- or 8-cycle, but it has 16-cycles. When we pass to a cover even
+these may disappear. We ask what can still be guaranteed \emph{through a
+specified vertex}.
+
+Let $A$ be an additive abelian group. Label directed edges by
+$\alpha(v,u)=-\alpha(u,v)\in A$. The lift has vertices $(v,z)$, with an
+edge from $(u,z)$ to $(v,z+\alpha(u,v))$ for every directed edge and $z\in A$.
+No connectedness assumption is made.
+
+\begin{theorem}\label{main}
+Every vertex of every such lift of $M$ lies on a simple cycle of length
+$8$, $16$ or $32$. One cannot replace 32 by a smaller upper bound even
+if length 4 is allowed and only finite connected lifts are considered.
+\end{theorem}
+
+Translations of $A$ act transitively on each fiber. It is therefore enough to
+find a cycle meeting any prescribed fiber. An edge version would fail for
+infinite lifts. Label one edge by 1 in $\mathbb Z$ and all others by zero.
+Between two consecutive layers there is a single crossing edge, which no
+cycle can use.
+
+Two precedents are especially relevant.
+\href{https://itsdavis.com/solved-conjectures/results/erdos-gyarfas-abelian-covers/proof/}{Cinna Davis's result on a subdivided tetrahedron}
+uses collision tests to obtain a sharp bound of 32 on a different base.
+\href{https://hexagonmath.org/2612.01080v1}{MathLab, sponsored by Chengyi Fang},
+proves a vertex statement with lengths 8 and 16 for abelian Petersen covers.
+Here the short witnesses have to be chosen to retain the specified root
+on $M$. The general conjecture remains open.
+
+\paragraph{Coordinates.}
+Start with the ring $0,1,\ldots,8,0$. Let $\rho$ add 3 cyclically
+in each of $[0,8]$ and $[9,17]$, and 1 cyclically in $[18,20]$ and $[21,23]$.
+Add the orbits under $\rho$ of
+\[
+(0,9),(1,11),(2,11),(9,10),(9,18),(10,11),(10,18),(18,21),(21,22).
+\]
+The 36 resulting edges specify $M$. Use the following ordered chords,
+each directed from smaller to larger index.
+\[
+\begin{gathered}
+ (2,11),(4,5),(5,14),(7,17),(10,11),(10,18),(13,14),\\
+ (13,19),(15,16),(15,20),(19,22),(20,23),(22,23).
+\end{gathered}
+\]
+The other 23 edges form a spanning tree. Taking the new origin in each
+fiber to be the sum along its tree path from 0 makes all tree labels zero.
+Write $x_1,\ldots,x_{13}$ for the chord labels in this gauge. A walk $W$
+has a signed traversal row $f_W\in\mathbb Z^{13}$. Its displacement is
+$f_W(x)=\sum_j(f_W)_j x_j$. All row identities in the rooted proof
+are integral, so the argument also applies in groups with torsion.
+
+\section{How to keep the root}
+
+Fix a base vertex $v$ and suppose that no target cycle meets its fiber.
+A simple base 16-cycle containing $v$ must have nonzero displacement,
+since distinct base vertices lift to distinct vertices. We need two
+further restrictions, both of which preserve every vertex of the configuration.
+
+\begin{lemma}\label{dumb}
+Let two disjoint simple cycles $C,D$ be joined by a simple path $P$ of
+positive length that meets them only at its endpoints. Put
+$L=|C|+|D|+2|P|$, counting edges. If both cycle voltages are nonzero,
+there is a simple lifted cycle of length $L$ or $2L$ whose projection
+visits every vertex of $C\cup P\cup D$.
+\end{lemma}
+
+\begin{proof}
+Write $a,b$ for the cycle voltages and take coordinates so that the path
+has displacement zero. Start at its left end. If $b=\pm a$, take the
+orientation of $D$ with displacement $-a$ and follow $C P D P^{-1}$.
+The two passes along the path differ by $a$, including at the attachment
+vertices before closure. Else follow
+\[
+ C P D P^{-1} C^{-1} P D^{-1} P^{-1}.
+\]
+The displacement vanishes. At each position of the path, after removing
+the fixed prefix voltage, the four coordinates in some order are
+$0,a,b,a+b$. They are distinct by hypothesis. These account also for
+the attachments. At an interior vertex of $C$ the two visits differ by
+$\pm b$, and at one of $D$ by $\pm a$. No other coincidences are possible.
+\end{proof}
+
+\begin{lemma}\label{theta}
+Let $P,Q,R$ be three distinct, pairwise internally disjoint simple paths
+from $u$ to $w$, with $u\ne w$. If their voltages $p,q,r$ are pairwise
+distinct, there is a simple lifted cycle of length $2(|P|+|Q|+|R|)$
+projecting onto their union.
+\end{lemma}
+
+\begin{proof}
+Follow $P Q^{-1} R P^{-1} Q R^{-1}$. Its total displacement is zero.
+Before closure the visits to $u$ have coordinates $0,p-q,r-q$ and the
+visits to $w$ have coordinates $p,p-q+r,r$. Both triples have distinct
+entries. The two visits at each internal position on $P,Q,R$ differ,
+up to sign, by $r-q,p-r,p-q$, respectively.
+\end{proof}
+
+For the first configuration with $L=8$ or $16$ and containing $v$, at
+least one of the two cycle rows must vanish on $x$. For the second with
+twice the total path length in $\{8,16,32\}$ and containing $v$, at
+least one of the three pairwise cycle rows must vanish. The cycle whose
+row vanishes need not contain $v$. It is the \emph{whole configuration}
+that has to contain $v$.
+
+\section{A finite proof of the rooted assertion}
+
+We give the verification rules for the trees supplied with this paper.
+The rotation has eight vertex orbits. Relabeling also relabels the
+voltages, so we need not suppose that a particular assignment is invariant.
+For each representative we start with no zero rows and at each internal
+node branch over every alternative in one of the two preceding restrictions.
+The accumulated list of rows that vanish will be denoted by $H$.
+
+\paragraph{Ordinary leaves.}
+It suffices to give a simple 16-cycle through the root with row in
+$\langle H\rangle_{\mathbb Z}$. As a concrete example take the first
+alternative at each of the first three nodes on the left branch for 0.
+The first two configurations use triangles $(1,2,11)$ and $(9,10,18)$,
+respectively, as their first cycles. The third uses three paths between
+21 and 23. These choices give
+\[
+ x_1=0,\qquad x_6=0,\qquad x_2+x_9+x_{12}=0 .
+\]
+The base cycle
+\[
+ (0,1,11,2,3,4,5,6,15,16,20,23,21,18,10,9,0)
+\]
+has voltage $-x_1-x_6+(x_2+x_9+x_{12})$. Its lift closes and contains
+the root. This rules out this branch regardless of the other labels.
+
+\paragraph{Repeated base vertices.}
+Eight leaves use a closed base walk of 32 steps through the root. Write
+$f_i$ for the prefix row after $i$ steps. The verifier first expresses
+$f_{32}$ in the integral span of $H$. Then for every pair $0\le i<j<32$
+at the same base vertex it supplies a simple rooted 16-cycle row $g$ with
+\[
+             g-\varepsilon(f_j-f_i)\in\langle H\rangle_{\mathbb Z},
+                \qquad \varepsilon\in\{-1,1\}.
+\]
+If that pair collided in the lift, $g$ would vanish, which is already
+impossible. Hence all intermediate vertices are distinct and a simple
+32-cycle meets the prescribed fiber. This step is necessary because a
+zero total voltage alone would allow a closed walk with self-intersections.
+
+\begin{center}
+\begin{tabular}{r|rrrr}
+Root & Nodes & Ordinary leaves & Walk leaves & Pairs checked\\ \hline
+0 &95&60&0&0\\
+1 &90&58&0&0\\
+2 &87&56&0&0\\
+9 &83&52&0&0\\
+10 &113&70&4&52\\
+11 &110&67&4&56\\
+18 &87&56&0&0\\
+21 &72&46&0&0\\ \hline
+Total &737&465&8&108
+\end{tabular}
+\end{center}
+
+\paragraph{Checking the computation.}
+There are 25 distinct configurations of Lemma~\ref{dumb} and 37 of
+Lemma~\ref{theta}. The verifier checks the tree, chord directions,
+configurations, the presence of the root and the full list of children
+at each split. It derives the three paths of a theta from pairwise edge
+intersections. It recomputes every walk row from edges. Elimination uses
+only pivots of absolute value one, tracking combinations of the original
+rows. Each successful inclusion is checked by recomputing all thirteen
+integer coordinates. This needs no claim that elimination would succeed
+on arbitrary input. The table accounts for every leaf, proving the
+existence assertion of Theorem~\ref{main}.
+
+\section{Sharpness and a classification}
+
+A connected example over $\mathbb Z/5$ uses the chord vector
+\[
+ (0,1,4,0,0,0,0,0,0,0,3,1,0).
+\]
+A nonzero chord generates the group when closed along the tree. With
+vertex numbers $5u+z$, one simple 32-cycle, closed back to 0, is
+\[
+\begin{gathered}
+0,5,10,15,20,26,31,36,41,1,6,11,16,21,27,32,37,\\
+42,2,7,12,17,22,28,72,67,62,97,110,105,90,45 .
+\end{gathered}
+\]
+For an absence check one can start at $(u,0)$ for each $u$ and extend
+along unused vertices. Test for adjacency to the start after 3, 7 and
+15 edges. The checker finds no closure in any of the three cases.
+Translation covers the remaining starts. This proves sharpness.
+
+\begin{theorem}\label{prime}
+Among additive voltage lifts of $M$ over $\mathbb Z/p$ with no simple
+4-, 8- or 16-cycle there are exactly two abstract graph isomorphism types
+for $p=5$ and fourteen for $p=7$.
+\end{theorem}
+
+\begin{proof}
+The zero assignment is excluded. Quotient the rest by multiplication by
+a common nonzero scalar, which merely relabels the sheets. Fix the first
+nonzero label in the search order to 1. Each of 228 simple base
+16-cycles forbids a single value of the last label in its support, since
+its coefficient is a unit. Thus one can prune whole sets of completions.
+With $k$ positions left, a discarded prefix represents $p^k$ choices if
+already normalized and $(p^k-1)/(p-1)$ otherwise. The check counts
+survivors and discards back to $(p^{13}-1)/(p-1)$.
+
+Any simple cycle upstairs projects to a cyclically nonbacktracking closed
+walk downstairs. Enumerate these walks from a least-numbered vertex of
+the walk, allowing other visits to that vertex. Keep the total row and
+the rows of differences of prefixes at repeated base vertices, omitting
+the closing visit. The lift gives a simple cycle exactly when the total
+vanishes and no difference vanishes. A formally zero difference discards
+the walk. Ignoring signs of individual tests and duplicate tests leaves
+0, 18 and 2,265 conditions for lengths 4, 8 and 16. The last set includes
+the 228 already used. The counts after each filter are
+\[
+\begin{array}{c|r|r|r|r|r}
+ p&\text{projective}&\text{base 16}&\text{through 8}&\text{through 16}&
+ \text{orbits}\\ \hline
+5&305{,}175{,}781&111&74&4&2\\
+7&16{,}148{,}168{,}401&17{,}143&4{,}538&40&14 .
+\end{array}
+\]
+
+To see that the orbit column gives the exact graph count, enumerate base
+automorphisms by extending partial bijections preserving adjacency and
+nonadjacency. There are three. Pull each labeling back along them,
+restore the zero tree and renormalize. Each resulting orbit consists of
+isomorphic lifts. Now form, at each vertex of a representative, the vector
+counting closed walks of lengths 1 through 21 there by successive adjacency
+multiplication. The multiset of these vectors is a graph invariant.
+Every fiber contributes $p$ identical entries, so sorting just one per
+fiber suffices. The computed multisets distinguish every pair of orbits
+for each $p$, even allowing isomorphisms that forget the base. A direct
+cycle search on every representative checks absence again.
+\end{proof}
+
+\section{Arbitrary three-sheet covers}
+
+For each directed base edge we may instead assign any permutation of
+three sheets, using the inverse for the reverse edge. This also describes
+disconnected three-sheet covers.
+
+\begin{theorem}
+The union of the simple 16-cycles of every three-sheet cover meets at least
+17 distinct fibers of $M$. Equality occurs.
+\end{theorem}
+
+\begin{proof}
+Suppose an entire fiber above $v$ is missed. A simple base 16-cycle
+through $v$ has fixed-point-free monodromy, since a fixed point would
+give a simple lift of length 16. That monodromy is a 3-cycle and hence
+even. Relabel along the tree to make all its edge permutations identities.
+The thirteen chord signs in binary notation are therefore orthogonal to
+the chord incidence rows of all the listed 16-cycles through $v$.
+
+Row reduction over $\mathbb F_2$ gives rank 12 for each of the 24 choices
+of $v$. The parity of the fundamental cycle of each chord gives a nonzero
+vector in the common orthogonal space. Its dot product with any cycle is
+its length modulo two, and $M$ contains triangles. Thus the sign assignment
+is zero or this parity vector.
+
+In the zero case each edge is a translation $z\mapsto z+a$ over
+$\mathbb F_3$. In the other case interchange two sheets at the vertices
+of one color class of the tree. Now every edge is odd and so has form
+$z\mapsto -z+a$. In either case local translations can set all tree
+parameters to zero, successively choosing the origin at each child.
+The sixteen-step monodromy is a translation in both cases. Its offset is
+the signed cyclic sum in the first case and, up to sign, the alternating
+sum in the second, where reversing a reflection leaves it unchanged.
+
+For each case use a bit for each of the $3^{13}$ parameter vectors.
+Discard a vector at $v$ if any of the listed cycles through $v$ has
+zero offset. This leaves 132 pairs of vertex and vector in the translation
+case and 144 in the reflection case. On each remaining 72-vertex graph,
+test all three starts over that vertex directly for a simple 16-cycle.
+No reflection case survives. Eight translation vectors have a missed
+fiber. Modulo negation and base rotation two patterns remain.
+\[
+\begin{array}{c|l}
+\text{chord vector}&\text{missed vertices downstairs}\\ \hline
+(0,1,2,0,0,0,0,0,0,0,2,1,0)&0,1,2,9,10,11,18\\
+(0,0,0,0,0,0,0,0,0,0,1,2,0)&21,22,23.
+\end{array}
+\]
+The first has three rotations after normalization, the second one.
+Direct searches from each fiber verify the indicated sets. Hence at most
+seven fibers are missed and the first vector attains the bound.
+\end{proof}
+
+\begin{center}
+\setlength{\unitlength}{0.94pt}
+\begin{picture}(312,308)(-156,-154)
+\thinlines
+\qbezier(-58.2,122)(-22.5,128.5)(13.2,135)
+\qbezier(-76.2,111.7)(-100,84)(-123.8,56.3)
+\qbezier(-63.6,110.4)(-58,100.5)(-52.4,90.6)
+\qbezier(33.5,131.4)(65,113)(96.5,94.6)
+\qbezier(29.4,127.4)(37.5,113)(45.6,98.6)
+\qbezier(109.8,78.7)(122.5,44.5)(135.2,10.3)
+\qbezier(95,89)(78.5,89)(62,89)
+\qbezier(135.2,-10.3)(122.5,-44.5)(109.8,-78.7)
+\qbezier(128,0)(116.5,0)(105,0)
+\qbezier(96.5,-94.6)(65,-113)(33.5,-131.4)
+\qbezier(95,-89)(78.5,-89)(62,-89)
+\qbezier(13.2,-135)(-23,-128.5)(-59.2,-122)
+\qbezier(29.4,-127.4)(37.5,-113)(45.6,-98.6)
+\qbezier(-77.1,-111.6)(-100.5,-84)(-123.9,-56.4)
+\qbezier(-64.4,-110.5)(-58.5,-100.5)(-52.6,-90.5)
+\qbezier(-131,-37)(-131,0)(-131,37)
+\qbezier(-125.5,-38.5)(-117,-24)(-108.5,-9.5)
+\qbezier(-125.5,38.5)(-117,24)(-108.5,9.5)
+\qbezier(-36,80.6)(-20.5,80)(-5,79.4)
+\qbezier(-37.7,75.2)(-31,71)(-24.3,66.8)
+\qbezier(16.7,81.4)(28.5,84)(40.3,86.6)
+\qbezier(-2.4,71.8)(-4.5,70)(-6.6,68.2)
+\qbezier(87.9,-9.2)(79.5,-22)(71.1,-34.8)
+\qbezier(84.2,-5)(77.5,-8.5)(70.8,-12)
+\qbezier(61.7,-54.5)(58,-66.5)(54.3,-78.5)
+\qbezier(63.4,-33.1)(63,-30.5)(62.6,-27.9)
+\qbezier(-52.1,-71.2)(-59,-58)(-65.9,-44.8)
+\qbezier(-46.4,-70)(-46,-62.5)(-45.6,-55)
+\qbezier(-78.4,-26.9)(-87,-17.5)(-95.6,-8.1)
+\qbezier(-60.6,-38.6)(-58,-39.5)(-55.4,-40.4)
+\qbezier(-12.5,50.3)(-11,44)(-9.5,37.7)
+\qbezier(50.4,-14.2)(44,-12.5)(37.6,-10.8)
+\qbezier(-37.2,-36.2)(-32.5,-31.5)(-27.8,-26.8)
+\qbezier(0.7,19.1)(10,9.5)(19.3,-0.1)
+\qbezier(-10,16.4)(-13.5,4)(-17,-8.4)
+\qbezier(16.3,-10.5)(3.5,-13.5)(-9.3,-16.5)
+\put(-69,120){\makebox(0,0){\framebox(18,16){\small 0}}}
+\put(24,137){\makebox(0,0){\framebox(18,16){\small 1}}}
+\put(106,89){\makebox(0,0){\framebox(18,16){\small 2}}}
+\put(139,0){\makebox(0,0){\makebox(18,16){\small 3}}}
+\put(106,-89){\makebox(0,0){\makebox(18,16){\small 4}}}
+\put(24,-137){\makebox(0,0){\makebox(18,16){\small 5}}}
+\put(-70,-120){\makebox(0,0){\makebox(18,16){\small 6}}}
+\put(-131,-48){\makebox(0,0){\makebox(18,16){\small 7}}}
+\put(-131,48){\makebox(0,0){\makebox(18,16){\small 8}}}
+\put(-47,81){\makebox(0,0){\framebox(18,16){\small 9}}}
+\put(6,79){\makebox(0,0){\framebox(18,16){\small 10}}}
+\put(51,89){\makebox(0,0){\framebox(18,16){\small 11}}}
+\put(94,0){\makebox(0,0){\makebox(18,16){\small 12}}}
+\put(65,-44){\makebox(0,0){\makebox(18,16){\small 13}}}
+\put(51,-89){\makebox(0,0){\makebox(18,16){\small 14}}}
+\put(-47,-81){\makebox(0,0){\makebox(18,16){\small 15}}}
+\put(-71,-35){\makebox(0,0){\makebox(18,16){\small 16}}}
+\put(-103,0){\makebox(0,0){\makebox(18,16){\small 17}}}
+\put(-15,61){\makebox(0,0){\framebox(18,16){\small 18}}}
+\put(61,-17){\makebox(0,0){\makebox(18,16){\small 19}}}
+\put(-45,-44){\makebox(0,0){\makebox(18,16){\small 20}}}
+\put(-7,27){\makebox(0,0){\makebox(18,16){\small 21}}}
+\put(27,-8){\makebox(0,0){\makebox(18,16){\small 22}}}
+\put(-20,-19){\makebox(0,0){\makebox(18,16){\small 23}}}
+\end{picture}
+
+\parbox{0.82\linewidth}{\small\textbf{Figure 1.} The base graph. For the first
+three-sheet vector above, the seven framed vertices are exactly those whose
+fibers no simple 16-cycle meets. Rotating the pattern gives the other two
+seven-vertex sets.}
+\end{center}
+
+\paragraph{Reproducibility and scope.}
+The \href{https://github.com/sarveshkapre/discoveries/tree/29733626d6463898c83460236590f5ebac275707/solves/markstrom-covers}{proof package} contains all case trees, the short
+cycle checks, the two prime classifications and the three-sheet search.
+The eight Lean root theorems prove contradictions from the stated
+geometric alternatives and collision implications by integral identities.
+A common module verifies the additive identities and local inequalities.
+The graph-to-row checks use Python. The supplement treats binary descent,
+the deficit of a graph on high-degree vertices and mixed replacements,
+with a tenth Lean module for supporting inequalities. No formal theorem
+about all cubic graphs is asserted.
+
+\paragraph{Assistance.}
+Sarvesh Kapre used OpenAI Codex to develop arguments, search for and check
+certificates, write Lean and other code, and draft this paper.
+\end{document}
