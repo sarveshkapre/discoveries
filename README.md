@@ -149,6 +149,19 @@ Our [joint papers and verification notes](collaborations/README.md) include resu
 <table>
 <tr>
 <td width="50%" valign="top">
+<a href="solves/trifferent-asymptotic-estimates/paper.pdf"><img src="solves/trifferent-asymptotic-estimates/preview.png" alt="First page of Independent sampling from sparse ternary linear blocks" width="480"></a>
+<p><strong><a href="solves/trifferent-asymptotic-estimates/paper.pdf">Independent sampling from sparse ternary linear blocks</a></strong><br>
+Preprint v1 · <a href="solves/trifferent-asymptotic-estimates/README.md">Lean and verification</a></p>
+</td>
+<td width="50%" valign="top">
+<p><strong><a href="catalog/records/trifferent-graph-sampling.md">When four columns are enough</a></strong></p>
+<p>Sample three independent words of a linear ternary code. When every column uses at most two coordinates in a basis of columns, the probability of missing a rainbow is at least (5/9)^(n/2). Only sums of tetracodes attain equality.</p>
+<p>A signed graph argument handles arbitrarily many rows. An independent enumeration proves the inequality for every generator of rank at most four. The general higher-rank question is open in this work.</p>
+<p><a href="solves/trifferent-asymptotic-estimates/citation.bib">BibTeX</a> · <a href="solves/trifferent-asymptotic-estimates/replay.txt">Lean replay</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 <a href="solves/three-binomial-cube-multiplicities/paper.pdf"><img src="solves/three-binomial-cube-multiplicities/preview.png" alt="First page of High multiplicity in sums of three cubed binomials" width="480"></a>
 <p><strong><a href="solves/three-binomial-cube-multiplicities/paper.pdf">High multiplicity in sums of three cubed binomials</a></strong><br>
 Preprint v1 · <a href="solves/three-binomial-cube-multiplicities/README.md">Lean and verification</a></p>

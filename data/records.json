@@ -1,5 +1,245 @@
 [
   {
+    "id": "trifferent-graph-sampling",
+    "title": "A sharp sampling bound for signed ternary blocks",
+    "problem": "Can a block with basis columns and signed two-coordinate columns improve the tetracode sampling calculation?",
+    "result": "No. The failure probability is at least (5/9)^(n/2). For positive length, equality requires a direct sum of tetracodes up to the usual equivalences.",
+    "kind": "Sampling inequality",
+    "field": "Combinatorics",
+    "domain": "Mathematics",
+    "status": "Proof and Lean arithmetic",
+    "date": "2026-12-15",
+    "method": "Körner and Marton used the tetracode. The sampling calculation, overlapping construction and box-counting method follow Bhandari and Khetan. Yuan and Zhu give other blocks. Sun and Ge and, separately, Girardi, Della Fiore, Lami and Dalai have since obtained stronger general asymptotic bounds. Sarvesh Kapre used OpenAI Codex to develop the arguments, formalize lemmas, implement and replay the checks, adapt the subdivision data and draft the paper.",
+    "links": [
+      {
+        "label": "Bhandari and Khetan",
+        "url": "https://arxiv.org/abs/2611.33212v1"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/c50f019a03698b9b76b6bfb705e166c45ed4e8c9/solves/trifferent-asymptotic-estimates/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/88e7ed70535f4c5e4044291784a97957db27a374/solves/trifferent-asymptotic-estimates"
+      },
+      {
+        "label": "Yuan and Zhu",
+        "url": "https://arxiv.org/abs/2611.11262"
+      },
+      {
+        "label": "Sun and Ge",
+        "url": "https://arxiv.org/abs/2612.20852"
+      },
+      {
+        "label": "Girardi and coauthors",
+        "url": "https://arxiv.org/abs/2612.20309"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "One or both signs are allowed on each edge. The proof uses a first-vacancy count in degree three. A direct calculation also checks all 1,052,741 signed graphs through five vertices."
+  },
+  {
+    "id": "trifferent-block-rank-formula",
+    "title": "Counting failed triples by rank",
+    "problem": "How does one count bad triples for any uniform ternary linear map?",
+    "result": "Average 3^(−r(c)) over the message vectors c. Here r(c) is the rank of the columns orthogonal to c.",
+    "kind": "Exact count",
+    "field": "Combinatorics",
+    "domain": "Mathematics",
+    "status": "Lean kernel checked",
+    "date": "2026-12-15",
+    "method": "Körner and Marton used the tetracode. The sampling calculation, overlapping construction and box-counting method follow Bhandari and Khetan. Yuan and Zhu give other blocks. Sun and Ge and, separately, Girardi, Della Fiore, Lami and Dalai have since obtained stronger general asymptotic bounds. Sarvesh Kapre used OpenAI Codex to develop the arguments, formalize lemmas, implement and replay the checks, adapt the subdivision data and draft the paper.",
+    "links": [
+      {
+        "label": "Bhandari and Khetan",
+        "url": "https://arxiv.org/abs/2611.33212v1"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/c50f019a03698b9b76b6bfb705e166c45ed4e8c9/solves/trifferent-asymptotic-estimates/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/88e7ed70535f4c5e4044291784a97957db27a374/solves/trifferent-asymptotic-estimates"
+      },
+      {
+        "label": "Yuan and Zhu",
+        "url": "https://arxiv.org/abs/2611.11262"
+      },
+      {
+        "label": "Sun and Ge",
+        "url": "https://arxiv.org/abs/2612.20852"
+      },
+      {
+        "label": "Girardi and coauthors",
+        "url": "https://arxiv.org/abs/2612.20309"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "The rank is implemented as the rank of the linear map restricted to those output positions. The translated difference count includes repetitions."
+  },
+  {
+    "id": "trifferent-block-dimension-four",
+    "title": "All ternary linear blocks through rank four",
+    "problem": "Can any linear block with rank at most four beat the tetracode in independent sampling and deletion?",
+    "result": "No. At every length n the probability of no rainbow is at least (5/9)^(n/2) for these ranks.",
+    "kind": "Dimension bound",
+    "field": "Combinatorics",
+    "domain": "Mathematics",
+    "status": "Two exact enumerations",
+    "date": "2026-12-15",
+    "method": "Körner and Marton used the tetracode. The sampling calculation, overlapping construction and box-counting method follow Bhandari and Khetan. Yuan and Zhu give other blocks. Sun and Ge and, separately, Girardi, Della Fiore, Lami and Dalai have since obtained stronger general asymptotic bounds. Sarvesh Kapre used OpenAI Codex to develop the arguments, formalize lemmas, implement and replay the checks, adapt the subdivision data and draft the paper.",
+    "links": [
+      {
+        "label": "Bhandari and Khetan",
+        "url": "https://arxiv.org/abs/2611.33212v1"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/c50f019a03698b9b76b6bfb705e166c45ed4e8c9/solves/trifferent-asymptotic-estimates/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/88e7ed70535f4c5e4044291784a97957db27a374/solves/trifferent-asymptotic-estimates"
+      },
+      {
+        "label": "Yuan and Zhu",
+        "url": "https://arxiv.org/abs/2611.11262"
+      },
+      {
+        "label": "Sun and Ge",
+        "url": "https://arxiv.org/abs/2612.20852"
+      },
+      {
+        "label": "Girardi and coauthors",
+        "url": "https://arxiv.org/abs/2612.20309"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "The enumeration covers 10,740,205 normalized subsets. Repeated words settle the longer lengths. A second counter verifies the minima in ranks three and four."
+  },
+  {
+    "id": "trifferent-refined-base",
+    "title": "The distance cost of changing the port counts",
+    "problem": "What rate and distance follow from changing the overlapping construction?",
+    "result": "The Bhandari–Khetan rule gives base 1.162583 and relative distance at least 5671/20160 on lengths 8372k with revised parameters.",
+    "kind": "Construction estimate",
+    "field": "Combinatorics",
+    "domain": "Mathematics",
+    "status": "Rational certificates",
+    "date": "2026-12-15",
+    "method": "Körner and Marton used the tetracode. The sampling calculation, overlapping construction and box-counting method follow Bhandari and Khetan. Yuan and Zhu give other blocks. Sun and Ge and, separately, Girardi, Della Fiore, Lami and Dalai have since obtained stronger general asymptotic bounds. Sarvesh Kapre used OpenAI Codex to develop the arguments, formalize lemmas, implement and replay the checks, adapt the subdivision data and draft the paper.",
+    "links": [
+      {
+        "label": "Bhandari and Khetan",
+        "url": "https://arxiv.org/abs/2611.33212v1"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/c50f019a03698b9b76b6bfb705e166c45ed4e8c9/solves/trifferent-asymptotic-estimates/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/88e7ed70535f4c5e4044291784a97957db27a374/solves/trifferent-asymptotic-estimates"
+      },
+      {
+        "label": "Yuan and Zhu",
+        "url": "https://arxiv.org/abs/2611.11262"
+      },
+      {
+        "label": "Sun and Ge",
+        "url": "https://arxiv.org/abs/2612.20852"
+      },
+      {
+        "label": "Girardi and coauthors",
+        "url": "https://arxiv.org/abs/2612.20309"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "The earlier parameters gave 1.162579 and 9/32. The product checker certifies 49,998 vertices. Sun and Ge subsequently achieved a larger asymptotic base."
+  },
+  {
+    "id": "trifferent-optimal-moment-charge",
+    "title": "An optimal coefficient for two hole-count identities",
+    "problem": "How much do the local caps and the two representation counts imply?",
+    "result": "They imply 19A + 3H₀ ≤ 80Z. Nineteen formal holes attain the coefficient 80/19 in this relaxation.",
+    "kind": "Conditional inequality",
+    "field": "Combinatorics",
+    "domain": "Mathematics",
+    "status": "Lean kernel checked",
+    "date": "2026-12-15",
+    "method": "Körner and Marton used the tetracode. The sampling calculation, overlapping construction and box-counting method follow Bhandari and Khetan. Yuan and Zhu give other blocks. Sun and Ge and, separately, Girardi, Della Fiore, Lami and Dalai have since obtained stronger general asymptotic bounds. Sarvesh Kapre used OpenAI Codex to develop the arguments, formalize lemmas, implement and replay the checks, adapt the subdivision data and draft the paper.",
+    "links": [
+      {
+        "label": "Bhandari and Khetan",
+        "url": "https://arxiv.org/abs/2611.33212v1"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/c50f019a03698b9b76b6bfb705e166c45ed4e8c9/solves/trifferent-asymptotic-estimates/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/88e7ed70535f4c5e4044291784a97957db27a374/solves/trifferent-asymptotic-estimates"
+      },
+      {
+        "label": "Yuan and Zhu",
+        "url": "https://arxiv.org/abs/2611.11262"
+      },
+      {
+        "label": "Sun and Ge",
+        "url": "https://arxiv.org/abs/2612.20852"
+      },
+      {
+        "label": "Girardi and coauthors",
+        "url": "https://arxiv.org/abs/2612.20309"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "A sums paired-contact degrees, Z counts holes and H₀ counts isolated objects. The equality example consists of moments. No code realizing it is asserted."
+  },
+  {
+    "id": "trifferent-upper-leading-constant",
+    "title": "Weighted projections in a box count",
+    "problem": "What does weighting a projection by its number of coordinates buy?",
+    "result": "Within the earlier box-count argument the leading constant at scale (3/2)^n / √n falls from 8 to √(640/19).",
+    "kind": "Method comparison",
+    "field": "Combinatorics",
+    "domain": "Mathematics",
+    "status": "Finite inequality and proof",
+    "date": "2026-12-15",
+    "method": "Körner and Marton used the tetracode. The sampling calculation, overlapping construction and box-counting method follow Bhandari and Khetan. Yuan and Zhu give other blocks. Sun and Ge and, separately, Girardi, Della Fiore, Lami and Dalai have since obtained stronger general asymptotic bounds. Sarvesh Kapre used OpenAI Codex to develop the arguments, formalize lemmas, implement and replay the checks, adapt the subdivision data and draft the paper.",
+    "links": [
+      {
+        "label": "Bhandari and Khetan",
+        "url": "https://arxiv.org/abs/2611.33212v1"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/c50f019a03698b9b76b6bfb705e166c45ed4e8c9/solves/trifferent-asymptotic-estimates/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/88e7ed70535f4c5e4044291784a97957db27a374/solves/trifferent-asymptotic-estimates"
+      },
+      {
+        "label": "Yuan and Zhu",
+        "url": "https://arxiv.org/abs/2611.11262"
+      },
+      {
+        "label": "Sun and Ge",
+        "url": "https://arxiv.org/abs/2612.20852"
+      },
+      {
+        "label": "Girardi and coauthors",
+        "url": "https://arxiv.org/abs/2612.20309"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "The newer exponential upper bound of Girardi and coauthors forces the normalized limit to zero. The finite collision inequality remains a separate statement."
+  },
+  {
     "id": "binomial-cubes-one-vanishing",
     "title": "One vanishing input bounds the order by seven",
     "problem": "Can a root of order at least eight have a single vanishing input?",
