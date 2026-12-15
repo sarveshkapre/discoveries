@@ -4,6 +4,11 @@ Dates follow the public contribution records. Pull-request opening and merge dat
 
 ## 2026-12-15
 
+- [Exact gate counts for three restricted graph functions](<records/edge-function-all-restrictions.md>) · Lean and enumeration
+- [From twelve masks to 190](<records/side-graph-136358-restrictions.md>) · Lean and formulas
+- [Sixty-six choices for a first gate](<records/side-graph-136358-first-gates.md>) · Lean verification
+- [Four layers of zero restrictions](<records/side-graph-136220-four-layers.md>) · Lean and formulas
+- [Two smaller graphs and a nine-vertex restriction](<records/side-graph-136418-two-cores.md>) · Lean and formulas
 - [Tracing one or both gate inputs](<records/sharing-rank-orientations.md>) · Lean and enumeration
 - [The signs in the universal zero matrix](<records/sharing-rank-integral.md>) · Integral congruence
 - [How far feedback must fall below maximum rank](<records/sharing-rank-defect.md>) · Lean and written proof

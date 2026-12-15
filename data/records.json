@@ -1,5 +1,225 @@
 [
   {
+    "id": "edge-function-all-restrictions",
+    "title": "Exact gate counts for three restricted graph functions",
+    "problem": "What is the fewest gates needed after any set of input bits has been fixed?",
+    "result": "After removing variables fixed to zero and absorbing the edges made redundant by singletons, each remaining edge and each vertex in a minimum cover contributes one gate. Add one per singleton and subtract one, with constants free.",
+    "kind": "Exact circuit size",
+    "field": "Circuit complexity",
+    "domain": "Complexity",
+    "status": "Lean and enumeration",
+    "date": "2026-12-15",
+    "method": "Henri-Mertens proved the full 17-gate bounds for 136220 and 136418. Sheep12358 proved 136358. The restricted analysis uses their work, an auxiliary bound by tmuniz1901-code and the search methods credited in the package. Sarvesh Kapre used OpenAI Codex to develop the restriction arguments, adapt the Lean proofs, check the calculations and write the paper.",
+    "links": [
+      {
+        "label": "Edge functions and vertex covers",
+        "url": "https://opengoat.com/papers/note-1"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/56eacc50a518a2475c834f67efacdc23ab1b71d6/solves/ten-input-graph-restrictions/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/d7b272a1343b091a56d3b7857a3e973de2f1a286/solves/ten-input-graph-restrictions"
+      },
+      {
+        "label": "Henri-Mertens on 136220",
+        "url": "https://github.com/open-goat/pequalnp-proofs/pull/177985"
+      },
+      {
+        "label": "Sheep12358 on 136358",
+        "url": "https://github.com/open-goat/pequalnp-proofs/pull/180038"
+      },
+      {
+        "label": "Henri-Mertens on 136418",
+        "url": "https://github.com/open-goat/pequalnp-proofs/pull/172323"
+      },
+      {
+        "label": "Auxiliary result by tmuniz1901-code",
+        "url": "https://github.com/open-goat/pequalnp-proofs/pull/16459"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "These three graphs give 168 induced types after isolated vertices are dropped. A four-cycle shows why the formula needs a hypothesis."
+  },
+  {
+    "id": "side-graph-136358-restrictions",
+    "title": "From twelve masks to 190",
+    "problem": "Which bounds in the proof of graph 136358 work on a whole face of the input cube?",
+    "result": "All 190 distinct masks give sharp lower bounds. Of the original twelve, three need 15 gates, four need 14, two need 13, two need 12 and one needs 11.",
+    "kind": "Exact circuit size",
+    "field": "Circuit complexity",
+    "domain": "Complexity",
+    "status": "Lean and formulas",
+    "date": "2026-12-15",
+    "method": "Henri-Mertens proved the full 17-gate bounds for 136220 and 136418. Sheep12358 proved 136358. The restricted analysis uses their work, an auxiliary bound by tmuniz1901-code and the search methods credited in the package. Sarvesh Kapre used OpenAI Codex to develop the restriction arguments, adapt the Lean proofs, check the calculations and write the paper.",
+    "links": [
+      {
+        "label": "Edge functions and vertex covers",
+        "url": "https://opengoat.com/papers/note-1"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/56eacc50a518a2475c834f67efacdc23ab1b71d6/solves/ten-input-graph-restrictions/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/d7b272a1343b091a56d3b7857a3e973de2f1a286/solves/ten-input-graph-restrictions"
+      },
+      {
+        "label": "Henri-Mertens on 136220",
+        "url": "https://github.com/open-goat/pequalnp-proofs/pull/177985"
+      },
+      {
+        "label": "Sheep12358 on 136358",
+        "url": "https://github.com/open-goat/pequalnp-proofs/pull/180038"
+      },
+      {
+        "label": "Henri-Mertens on 136418",
+        "url": "https://github.com/open-goat/pequalnp-proofs/pull/172323"
+      },
+      {
+        "label": "Auxiliary result by tmuniz1901-code",
+        "url": "https://github.com/open-goat/pequalnp-proofs/pull/16459"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "The other 178 masks occur inside the search. Sheep12358 proved the unrestricted bound."
+  },
+  {
+    "id": "side-graph-136358-first-gates",
+    "title": "Sixty-six choices for a first gate",
+    "problem": "What does the first-gate calculation for graph 136358 establish?",
+    "result": "Given the root bound at a level of at most 16 gates, the same residual bound follows with any of 42 named AND gates or 24 named OR gates supplied.",
+    "kind": "Conditional reduction",
+    "field": "Circuit complexity",
+    "domain": "Complexity",
+    "status": "Lean verification",
+    "date": "2026-12-15",
+    "method": "Henri-Mertens proved the full 17-gate bounds for 136220 and 136418. Sheep12358 proved 136358. The restricted analysis uses their work, an auxiliary bound by tmuniz1901-code and the search methods credited in the package. Sarvesh Kapre used OpenAI Codex to develop the restriction arguments, adapt the Lean proofs, check the calculations and write the paper.",
+    "links": [
+      {
+        "label": "Edge functions and vertex covers",
+        "url": "https://opengoat.com/papers/note-1"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/56eacc50a518a2475c834f67efacdc23ab1b71d6/solves/ten-input-graph-restrictions/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/d7b272a1343b091a56d3b7857a3e973de2f1a286/solves/ten-input-graph-restrictions"
+      },
+      {
+        "label": "Henri-Mertens on 136220",
+        "url": "https://github.com/open-goat/pequalnp-proofs/pull/177985"
+      },
+      {
+        "label": "Sheep12358 on 136358",
+        "url": "https://github.com/open-goat/pequalnp-proofs/pull/180038"
+      },
+      {
+        "label": "Henri-Mertens on 136418",
+        "url": "https://github.com/open-goat/pequalnp-proofs/pull/172323"
+      },
+      {
+        "label": "Auxiliary result by tmuniz1901-code",
+        "url": "https://github.com/open-goat/pequalnp-proofs/pull/16459"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "The premise is essential to this implication. The separate 17-gate proof is due to Sheep12358."
+  },
+  {
+    "id": "side-graph-136220-four-layers",
+    "title": "Four layers of zero restrictions",
+    "problem": "Which ten-input assignments for graph 136220 have exact smaller circuit sizes?",
+    "result": "The four layers give 256 exact values between 5 and 14 gates. Fixing one input to zero costs 14 gates in six cases and 13 in four.",
+    "kind": "Exact circuit size",
+    "field": "Circuit complexity",
+    "domain": "Complexity",
+    "status": "Lean and formulas",
+    "date": "2026-12-15",
+    "method": "Henri-Mertens proved the full 17-gate bounds for 136220 and 136418. Sheep12358 proved 136358. The restricted analysis uses their work, an auxiliary bound by tmuniz1901-code and the search methods credited in the package. Sarvesh Kapre used OpenAI Codex to develop the restriction arguments, adapt the Lean proofs, check the calculations and write the paper.",
+    "links": [
+      {
+        "label": "Edge functions and vertex covers",
+        "url": "https://opengoat.com/papers/note-1"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/56eacc50a518a2475c834f67efacdc23ab1b71d6/solves/ten-input-graph-restrictions/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/d7b272a1343b091a56d3b7857a3e973de2f1a286/solves/ten-input-graph-restrictions"
+      },
+      {
+        "label": "Henri-Mertens on 136220",
+        "url": "https://github.com/open-goat/pequalnp-proofs/pull/177985"
+      },
+      {
+        "label": "Sheep12358 on 136358",
+        "url": "https://github.com/open-goat/pequalnp-proofs/pull/180038"
+      },
+      {
+        "label": "Henri-Mertens on 136418",
+        "url": "https://github.com/open-goat/pequalnp-proofs/pull/172323"
+      },
+      {
+        "label": "Auxiliary result by tmuniz1901-code",
+        "url": "https://github.com/open-goat/pequalnp-proofs/pull/16459"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "The sample calculations use the method of Trey Kind. Henri-Mertens proved the full 17-gate bound."
+  },
+  {
+    "id": "side-graph-136418-two-cores",
+    "title": "Two smaller graphs and a nine-vertex restriction",
+    "problem": "Which smaller calculations certify graph 136418 and its restriction at vertex four?",
+    "result": "Two seven-input bounds of 12 gates imply the full bound of 17. Setting input four to zero gives a separate sharp bound of 15, verified by a new search.",
+    "kind": "Lower bounds",
+    "field": "Circuit complexity",
+    "domain": "Complexity",
+    "status": "Lean and formulas",
+    "date": "2026-12-15",
+    "method": "Henri-Mertens proved the full 17-gate bounds for 136220 and 136418. Sheep12358 proved 136358. The restricted analysis uses their work, an auxiliary bound by tmuniz1901-code and the search methods credited in the package. Sarvesh Kapre used OpenAI Codex to develop the restriction arguments, adapt the Lean proofs, check the calculations and write the paper.",
+    "links": [
+      {
+        "label": "Edge functions and vertex covers",
+        "url": "https://opengoat.com/papers/note-1"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/56eacc50a518a2475c834f67efacdc23ab1b71d6/solves/ten-input-graph-restrictions/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/d7b272a1343b091a56d3b7857a3e973de2f1a286/solves/ten-input-graph-restrictions"
+      },
+      {
+        "label": "Henri-Mertens on 136220",
+        "url": "https://github.com/open-goat/pequalnp-proofs/pull/177985"
+      },
+      {
+        "label": "Sheep12358 on 136358",
+        "url": "https://github.com/open-goat/pequalnp-proofs/pull/180038"
+      },
+      {
+        "label": "Henri-Mertens on 136418",
+        "url": "https://github.com/open-goat/pequalnp-proofs/pull/172323"
+      },
+      {
+        "label": "Auxiliary result by tmuniz1901-code",
+        "url": "https://github.com/open-goat/pequalnp-proofs/pull/16459"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "The two cores and unrestricted result are due to Henri-Mertens. The nine-edge core also occurs in earlier work by Sheep12358."
+  },
+  {
     "id": "sharing-rank-orientations",
     "title": "Tracing one or both gate inputs",
     "problem": "How can the wiring determine two ranks of a universal circuit matrix with feedback?",

@@ -1,6 +1,6 @@
 # Complexity
 
-106 public records. Each title opens the statement, evidence and review history.
+111 public records. Each title opens the statement, evidence and review history.
 
 ## Circuit cost
 
@@ -44,6 +44,10 @@
 
 - [At least 93 terms for two-block riffle rank on 32 symbols](<records/riffle-32-all-fields-93.md>) · Public fork argument and reproduced exact checks. Seven modules passed kernel replay. The product-code reduction is written and the end-to-end statement is not formalized. · 2026-11-26
 
+## Conditional reduction
+
+- [Sixty-six choices for a first gate](<records/side-graph-136358-first-gates.md>) · Lean verification · 2026-12-15
+
 ## Construction
 
 - [A restriction that distinguishes fields](<records/sharing-rank-restrictions.md>) · Determinant and products · 2026-12-15
@@ -52,6 +56,12 @@
 ## Counting identity
 
 - [How reader counts determine both ranks](<records/sharing-rank-single-omissions.md>) · Written proof and checks · 2026-12-15
+
+## Exact circuit size
+
+- [From twelve masks to 190](<records/side-graph-136358-restrictions.md>) · Lean and formulas · 2026-12-15
+- [Four layers of zero restrictions](<records/side-graph-136220-four-layers.md>) · Lean and formulas · 2026-12-15
+- [Exact gate counts for three restricted graph functions](<records/edge-function-all-restrictions.md>) · Lean and enumeration · 2026-12-15
 
 ## Exact rank
 
@@ -102,6 +112,10 @@
 ## Literature correction
 
 - [Theorem 12 for planted orthogonal vectors](<records/crypto-0098.md>) · Under review · 2026-11-29
+
+## Lower bounds
+
+- [Two smaller graphs and a nine-vertex restriction](<records/side-graph-136418-two-cores.md>) · Lean and formulas · 2026-12-15
 
 ## Matrix invariants
 
