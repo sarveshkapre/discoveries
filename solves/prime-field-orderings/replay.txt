@@ -1,0 +1,59 @@
+Lean 4.36.0 with Mathlib at fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+All 6 modules compiled and passed individual kernel replay.
+Used the LeanChecker.lean entry point with --tstack=65536 and -j1.
+
+'PrimeWalk.rotate_valid' depends on axioms: [propext, Quot.sound]
+'PrimeWalk.cut_last' depends on axioms: [propext, Quot.sound]
+'PrimeWalk.insert_after' depends on axioms: [propext, Quot.sound]
+'PrimeWalk.new_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeWalk.repair_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeWalk.boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeWalk.nonempty_single' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeWalk.swap_back' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeWalk.append_removed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeWalk.obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeWalk.slot_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeWalk.two_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeWalk.periodic_extension' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeWalk.projected_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeWalk.centered_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeWalk.scaled_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+replaying CycleCut
+replaying InverseBudget
+replaying ZeroReduction
+replaying BoundaryPaths
+replaying PeriodicExtension
+replaying ProjectedRows
+
+The modules cover the cut, removal, substitution, both size bounds,
+the two-step equivalence, the periodic gap lemma and the centered
+row length. Lin’s constructions, the rank proof, determinant estimates
+and the witness stream are separate from the Lean checks.
+
+python3 -IB check.py
+Checked the lifting rule on 4778 nonzero-total subsets and 5598 two-step instances at primes 3, 5, 7, 11 and 13.
+The normalized p=47 boundary has 306 six-element cores and 1496 eight-element cores, yielding 69,074,944 cases.
+Smallest-counterexample determinant bound floors: [4248, 12867, 40389, 19531250, 278624678]
+Nonempty integer zero-sum subsets of the stated signed interval: 1300819
+
+c++ -O3 -std=c++17 exceptional_generator.cpp -o exceptional_generator
+c++ -O3 -std=c++17 exceptional_verifier.cpp -lcrypto -o exceptional_verifier
+./exceptional_generator 47 | ./exceptional_verifier
+Prime 47. Separate reconstruction of the normalized domain.
+Verified all 69,074,944 permutations with 1,844,969,472 entries.
+Bytes: 1,914,051,642
+SHA-256: a077b421442bcbc70be7f2ec3b596fb73c7c4778a7a369b31463b737f4003613
+See verification.json for the precise domain and totals.
+
+python3 -IB tests.py
+Table columns: size, five-unpaired ceiling, size-only ceiling.
+Projection identities and bounds: 7378
+13 824 4248
+15 3961 40389
+17 20124 438870
+19 107494 5365612
+21 600917 72895829
+23 3502348 1089457290
+Admissible words and proper nonempty vertex sets: 14736
+Prime 17: accepted the intact stream and rejected 8 corruptions.
