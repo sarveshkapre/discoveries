@@ -149,6 +149,32 @@ Our [joint papers and verification notes](collaborations/README.md) include resu
 <table>
 <tr>
 <td width="50%" valign="top">
+<a href="solves/pigeonhole-rup/paper.pdf"><img src="solves/pigeonhole-rup/preview.png" alt="First page of Minimal first clauses in pigeonhole RUP proofs" width="480"></a>
+<p><strong><a href="solves/pigeonhole-rup/paper.pdf">Minimal first clauses in pigeonhole RUP proofs</a></strong><br>
+Preprint v1 · <a href="solves/pigeonhole-rup/README.md">Lean and verification</a></p>
+</td>
+<td width="50%" valign="top">
+<p><strong><a href="catalog/records/php-rup-staircases.md">What can the first clause rule out?</a></strong></p>
+<p>For m pigeons and n holes with m &gt; n ≥ 3, every minimal first RUP clause other than a collision consists of pinned holes and nested bans. The maximum width is n(n−1)/2. With one extra pigeon, dividing the count by n!(n+1)! gives a limit near 1.66807.</p>
+<p>Lean checks the 14- and 16-step traces, the two stopping tests and the width inequalities. The classification and asymptotic count have written proofs. The exact shortest length remains undetermined here.</p>
+<p><a href="solves/pigeonhole-rup/citation.bib">BibTeX</a> · <a href="solves/pigeonhole-rup/replay.txt">Lean replay</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="solves/pigeonhole-resolution/paper.pdf"><img src="solves/pigeonhole-resolution/preview.png" alt="First page of How many collision axioms must resolution reuse?" width="480"></a>
+<p><strong><a href="solves/pigeonhole-resolution/paper.pdf">How many collision axioms must resolution reuse?</a></strong><br>
+Preprint v1 · <a href="solves/pigeonhole-resolution/README.md">Lean and verification</a></p>
+</td>
+<td width="50%" valign="top">
+<p><strong><a href="catalog/records/php-resolution-reuse-density.md">Which pigeonhole rules must a proof use twice?</a></strong></p>
+<p>In any non-tautological DAG-resolution refutation for n+1 pigeons and n ≥ 4 holes, every five rows and four columns contain a repeated collision input. Counting five-cliques gives a lower bound of 1/4 − O(1/n) on the fraction of distinct collision inputs used at least twice.</p>
+<p>Lean checks the local countermodel, capacity arithmetic and density implication under the stated hypotheses. The proof of the covering property and the schedule count are written arguments. The 130-line question remains open here.</p>
+<p><a href="solves/pigeonhole-resolution/citation.bib">BibTeX</a> · <a href="solves/pigeonhole-resolution/replay.txt">Lean replay</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 <a href="solves/six-set-packings/paper.pdf"><img src="solves/six-set-packings/preview.png" alt="First page of Ten-block stability of a six-set packing on 58 points" width="480"></a>
 <p><strong><a href="solves/six-set-packings/paper.pdf">Ten-block stability of a six-set packing on 58 points</a></strong><br>
 Preprint v1 · <a href="solves/six-set-packings/README.md">Lean and verification</a></p>

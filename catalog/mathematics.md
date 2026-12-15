@@ -1,6 +1,6 @@
 # Mathematics
 
-185 public records. Each title opens the statement, evidence and review history.
+197 public records. Each title opens the statement, evidence and review history.
 
 ## Alternate derivation
 
@@ -19,6 +19,10 @@
 
 - [The opening block in self-banning rows](<records/oeis-a398589-preperiod.md>) · Direct Lean proof and bridge to the catalog definition. The preperiod conclusion follows from prior work by Tyler B. Hughes. The eventual-periodicity proof is separate. PR #28 is open · 2026-12-07
 
+## Asymptotic lower bound
+
+- [A quarter of the collision rules in the large-grid limit](<records/php-resolution-reuse-density.md>) · Written proof with Lean lemmas · 2026-12-15
+
 ## Block congruence
 
 - [A relative congruence before the cut sums are combined](<records/path-words-first-scale.md>) · Written proof and exact tests · 2026-12-15
@@ -26,6 +30,10 @@
 ## Boundary estimates
 
 - [Ten boundary projections at higher levels](<records/path-words-ten-boundaries.md>) · Written proof and exact tests · 2026-12-15
+
+## Candidate bound
+
+- [Stable partial assignments on four pigeons](<records/php-rup-small-stable.md>) · Exhaustive finite check · 2026-12-15
 
 ## Catalogue calculation
 
@@ -38,6 +46,10 @@
 ## Closed form
 
 - [Sink polynomials for equal-size clique paths](<records/ordinary-ladder-sink-polynomials.md>) · Written proof and direct enumeration · 2026-12-15
+
+## Comparison
+
+- [A sixteen-step comparison trace](<records/php-rup-sixteen.md>) · Witness verified in Lean · 2026-12-15
 
 ## Computational result
 
@@ -82,9 +94,18 @@
 
 - [Reciprocal sums of greedy Bₕ sequences](<records/greedy-reciprocal-finite.md>) · Exact finite computation · 2026-12-13
 
+## Counting bound
+
+- [A limit on children with several negative literals](<records/php-resolution-critical-capacity.md>) · Capacity arithmetic in Lean · 2026-12-15
+
 ## Divisibility theorem
 
 - [Sharp minimum for singular runs](<records/path-words-singular-runs.md>) · Chain bound verified in Lean · 2026-12-15
+
+## Enumeration
+
+- [Factorial growth in the number of starting clauses](<records/php-rup-asymptotic.md>) · Written proof and exact checks · 2026-12-15
+- [Counting consistent orders of sixteen slots](<records/php-resolution-parent-order.md>) · Formula and dynamic program · 2026-12-15
 
 ## Extension
 
@@ -100,6 +121,7 @@
 
 ## Finite classification
 
+- [All minimal first clauses for five pigeons and four holes](<records/php-rup-initial-clauses.md>) · Two finite checks agree · 2026-12-15
 - [When the ten-vertex fragment requires a fifth color](<records/cubic-fragment-fifth-color.md>) · Written proof and independently enumerated extension counts · 2026-11-26
 
 ## Finite construction
@@ -145,6 +167,10 @@
 - [Kimberling’s inverse Thue–Morse ratio](<records/lts-a225132.md>) · Merged proof · 2026-11-28
 - [Bala’s two Catalan valuation formulas](<records/lts-a186997.md>) · Merged proof · 2026-11-28
 
+## General classification
+
+- [Two endings for a minimal pigeonhole conflict](<records/php-rup-staircases.md>) · Written proof with Lean lemmas · 2026-12-15
+
 ## Growth bound
 
 - [A six-fifths bound for witnessed rises](<records/recaman-witnessed-rises.md>) · Lean and compiled search · 2026-12-13
@@ -173,6 +199,10 @@
 ## Local exclusion
 
 - [Ten-block stability on 58 points](<records/packing-six-exchanges.md>) · Exhaustive through ten removals · 2026-12-15
+
+## Local obstruction
+
+- [Every five-by-four rectangle needs a repeated input](<records/php-resolution-rectangle.md>) · Local implication in Lean · 2026-12-15
 
 ## Matrix congruence
 
@@ -270,6 +300,7 @@
 
 ## Replication
 
+- [Solareyon’s 156-line resolution control](<records/php-resolution-solareyon-replay.md>) · Exact certificate replay · 2026-12-15
 - [A factorial cube in the triangular-board recurrence](<records/rook-unique-weight-cube.md>) · Lean verified · 2026-12-13
 - [Checking Mathar’s recurrence for A394578](<records/mathar-interpolation-recurrence.md>) · Lean-checked · 2026-12-13
 - [The consecutive ratio for A394578 tends to four](<records/mathar-interpolation-ratio.md>) · Lean-checked · 2026-12-13
@@ -341,9 +372,17 @@
 
 - [Cyclic layer samples on 57 points](<records/packing-six-phase-samples.md>) · Exhaustive only within the two samples · 2026-12-15
 
+## Structural bound
+
+- [Reusing a collision on five pigeons](<records/php-resolution-single-collision.md>) · Lean lemma and finite check · 2026-12-15
+
 ## Symmetry obstruction
 
 - [Large prime symmetries](<records/packing-six-prime-symmetry.md>) · Numerical implication verified in Lean · 2026-12-15
+
+## Upper bound
+
+- [Thirteen learned clauses and one empty clause](<records/php-rup-fourteen.md>) · Witness verified in Lean · 2026-12-15
 
 ## Verification
 

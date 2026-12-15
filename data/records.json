@@ -1,5 +1,509 @@
 [
   {
+    "id": "php-rup-staircases",
+    "title": "Two endings for a minimal pigeonhole conflict",
+    "problem": "Which minimal clauses pass reverse unit propagation on the starting database?",
+    "result": "For m > n ≥ 3, after pinning distinct holes every non-collision example either forces the grid down to one free hole or blocks a row with at least three holes left. The two widest shapes have n(n−1)/2 literals.",
+    "kind": "General classification",
+    "field": "Proof complexity",
+    "domain": "Mathematics",
+    "status": "Written proof with Lean lemmas",
+    "date": "2026-12-15",
+    "method": "The short trace recombines two fifteen-step constructions by NlkIas9 and jascal. Mizuho T.’s lower-bound project also uses eleven first-clause classes on this grid. The portable Lean files combine the upstream PEqualNP definitions under Apache 2.0. The two public comparison lists record the mathematical clauses from their credited sources. Sarvesh Kapre directed this research. OpenAI Codex developed the general enumeration, wrote Lean proofs and checks, ran replays and drafted the manuscript.",
+    "links": [
+      {
+        "label": "Original question",
+        "url": "https://isitsolved.com/conjectures/IIS-N-00006"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/a980531e579c640cbdb6afd589460a1b6672df51/solves/pigeonhole-rup/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/0cc0f93aecfd320698fb1d9d4e4d787d855e6a71/solves/pigeonhole-rup"
+      },
+      {
+        "label": "NlkIas9’s 15 steps",
+        "url": "https://github.com/open-goat/pequalnp-proofs/pull/124133"
+      },
+      {
+        "label": "jascal’s 15 steps",
+        "url": "https://github.com/open-goat/pequalnp-proofs/discussions/39203#discussioncomment-20095253"
+      },
+      {
+        "label": "PEqualNP definitions",
+        "url": "https://github.com/open-goat/pequalnp-proofs/tree/7da7d81614b93ea808c11ac27f27136942fec385/lean/PEqualNP/Defs"
+      },
+      {
+        "label": "Mizuho T.’s first-clause classes",
+        "url": "https://github.com/zerotume/rup-proof-complexity-research"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "The input has no row-functionality constraints. Lean checks the stopping tests and the width inequalities."
+  },
+  {
+    "id": "php-rup-asymptotic",
+    "title": "Factorial growth in the number of starting clauses",
+    "problem": "How fast does the number of minimal first clauses grow when one more pigeon than holes is present?",
+    "result": "Dividing by n!(n+1)! gives a limit near 1.6680685565. The two kinds of endings give separate convergent sums.",
+    "kind": "Enumeration",
+    "field": "Proof complexity",
+    "domain": "Mathematics",
+    "status": "Written proof and exact checks",
+    "date": "2026-12-15",
+    "method": "The short trace recombines two fifteen-step constructions by NlkIas9 and jascal. Mizuho T.’s lower-bound project also uses eleven first-clause classes on this grid. The portable Lean files combine the upstream PEqualNP definitions under Apache 2.0. The two public comparison lists record the mathematical clauses from their credited sources. Sarvesh Kapre directed this research. OpenAI Codex developed the general enumeration, wrote Lean proofs and checks, ran replays and drafted the manuscript.",
+    "links": [
+      {
+        "label": "Original question",
+        "url": "https://isitsolved.com/conjectures/IIS-N-00006"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/a980531e579c640cbdb6afd589460a1b6672df51/solves/pigeonhole-rup/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/0cc0f93aecfd320698fb1d9d4e4d787d855e6a71/solves/pigeonhole-rup"
+      },
+      {
+        "label": "NlkIas9’s 15 steps",
+        "url": "https://github.com/open-goat/pequalnp-proofs/pull/124133"
+      },
+      {
+        "label": "jascal’s 15 steps",
+        "url": "https://github.com/open-goat/pequalnp-proofs/discussions/39203#discussioncomment-20095253"
+      },
+      {
+        "label": "PEqualNP definitions",
+        "url": "https://github.com/open-goat/pequalnp-proofs/tree/7da7d81614b93ea808c11ac27f27136942fec385/lean/PEqualNP/Defs"
+      },
+      {
+        "label": "Mizuho T.’s first-clause classes",
+        "url": "https://github.com/zerotume/rup-proof-complexity-research"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "The rational partial sums and the finite counts satisfy the stated identity through n = 30."
+  },
+  {
+    "id": "php-rup-fourteen",
+    "title": "Thirteen learned clauses and one empty clause",
+    "problem": "How short a reverse unit propagation trace can be exhibited for five pigeons and four holes?",
+    "result": "A trace of thirteen nonempty clauses reaches the empty clause on step fourteen from the 45 inputs.",
+    "kind": "Upper bound",
+    "field": "Proof complexity",
+    "domain": "Mathematics",
+    "status": "Witness verified in Lean",
+    "date": "2026-12-15",
+    "method": "The short trace recombines two fifteen-step constructions by NlkIas9 and jascal. Mizuho T.’s lower-bound project also uses eleven first-clause classes on this grid. The portable Lean files combine the upstream PEqualNP definitions under Apache 2.0. The two public comparison lists record the mathematical clauses from their credited sources. Sarvesh Kapre directed this research. OpenAI Codex developed the general enumeration, wrote Lean proofs and checks, ran replays and drafted the manuscript.",
+    "links": [
+      {
+        "label": "Original question",
+        "url": "https://isitsolved.com/conjectures/IIS-N-00006"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/a980531e579c640cbdb6afd589460a1b6672df51/solves/pigeonhole-rup/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/0cc0f93aecfd320698fb1d9d4e4d787d855e6a71/solves/pigeonhole-rup"
+      },
+      {
+        "label": "NlkIas9’s 15 steps",
+        "url": "https://github.com/open-goat/pequalnp-proofs/pull/124133"
+      },
+      {
+        "label": "jascal’s 15 steps",
+        "url": "https://github.com/open-goat/pequalnp-proofs/discussions/39203#discussioncomment-20095253"
+      },
+      {
+        "label": "PEqualNP definitions",
+        "url": "https://github.com/open-goat/pequalnp-proofs/tree/7da7d81614b93ea808c11ac27f27136942fec385/lean/PEqualNP/Defs"
+      },
+      {
+        "label": "Mizuho T.’s first-clause classes",
+        "url": "https://github.com/zerotume/rup-proof-complexity-research"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "This gives 14 steps under PEqualNP counting and 13 under IIS-N-00006 counting. It does not decide the twelve-clause target under either convention."
+  },
+  {
+    "id": "php-rup-initial-clauses",
+    "title": "All minimal first clauses for five pigeons and four holes",
+    "problem": "How many minimal non-tautological choices does the first step have?",
+    "result": "There are 4,505 in eleven orbits. Removing the 45 inputs leaves 4,460 in nine orbits.",
+    "kind": "Finite classification",
+    "field": "Proof complexity",
+    "domain": "Mathematics",
+    "status": "Two finite checks agree",
+    "date": "2026-12-15",
+    "method": "The short trace recombines two fifteen-step constructions by NlkIas9 and jascal. Mizuho T.’s lower-bound project also uses eleven first-clause classes on this grid. The portable Lean files combine the upstream PEqualNP definitions under Apache 2.0. The two public comparison lists record the mathematical clauses from their credited sources. Sarvesh Kapre directed this research. OpenAI Codex developed the general enumeration, wrote Lean proofs and checks, ran replays and drafted the manuscript.",
+    "links": [
+      {
+        "label": "Original question",
+        "url": "https://isitsolved.com/conjectures/IIS-N-00006"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/a980531e579c640cbdb6afd589460a1b6672df51/solves/pigeonhole-rup/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/0cc0f93aecfd320698fb1d9d4e4d787d855e6a71/solves/pigeonhole-rup"
+      },
+      {
+        "label": "NlkIas9’s 15 steps",
+        "url": "https://github.com/open-goat/pequalnp-proofs/pull/124133"
+      },
+      {
+        "label": "jascal’s 15 steps",
+        "url": "https://github.com/open-goat/pequalnp-proofs/discussions/39203#discussioncomment-20095253"
+      },
+      {
+        "label": "PEqualNP definitions",
+        "url": "https://github.com/open-goat/pequalnp-proofs/tree/7da7d81614b93ea808c11ac27f27136942fec385/lean/PEqualNP/Defs"
+      },
+      {
+        "label": "Mizuho T.’s first-clause classes",
+        "url": "https://github.com/zerotume/rup-proof-complexity-research"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "The symmetry enumeration and the input-resolution closure check agree. The general formula also gives this value."
+  },
+  {
+    "id": "php-rup-sixteen",
+    "title": "A sixteen-step comparison trace",
+    "problem": "Can a second run be certified independently in the same formal system?",
+    "result": "The earlier trace reaches empty at step sixteen. The stronger fourteen-step witness is separate.",
+    "kind": "Comparison",
+    "field": "Proof complexity",
+    "domain": "Mathematics",
+    "status": "Witness verified in Lean",
+    "date": "2026-12-15",
+    "method": "The short trace recombines two fifteen-step constructions by NlkIas9 and jascal. Mizuho T.’s lower-bound project also uses eleven first-clause classes on this grid. The portable Lean files combine the upstream PEqualNP definitions under Apache 2.0. The two public comparison lists record the mathematical clauses from their credited sources. Sarvesh Kapre directed this research. OpenAI Codex developed the general enumeration, wrote Lean proofs and checks, ran replays and drafted the manuscript.",
+    "links": [
+      {
+        "label": "Original question",
+        "url": "https://isitsolved.com/conjectures/IIS-N-00006"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/a980531e579c640cbdb6afd589460a1b6672df51/solves/pigeonhole-rup/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/0cc0f93aecfd320698fb1d9d4e4d787d855e6a71/solves/pigeonhole-rup"
+      },
+      {
+        "label": "NlkIas9’s 15 steps",
+        "url": "https://github.com/open-goat/pequalnp-proofs/pull/124133"
+      },
+      {
+        "label": "jascal’s 15 steps",
+        "url": "https://github.com/open-goat/pequalnp-proofs/discussions/39203#discussioncomment-20095253"
+      },
+      {
+        "label": "PEqualNP definitions",
+        "url": "https://github.com/open-goat/pequalnp-proofs/tree/7da7d81614b93ea808c11ac27f27136942fec385/lean/PEqualNP/Defs"
+      },
+      {
+        "label": "Mizuho T.’s first-clause classes",
+        "url": "https://github.com/zerotume/rup-proof-complexity-research"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "Signed JSON rows matched the Lean clauses including order. The result is an upper bound."
+  },
+  {
+    "id": "php-rup-small-stable",
+    "title": "Stable partial assignments on four pigeons",
+    "problem": "How many candidate clauses survive an initial minimality test on the smaller grid?",
+    "result": "Among 531,441 partial assignments there are 304 stable ones. They falsify 736 different clauses. Adding the 214 initially minimal choices gives 950 candidates.",
+    "kind": "Candidate bound",
+    "field": "Proof complexity",
+    "domain": "Mathematics",
+    "status": "Exhaustive finite check",
+    "date": "2026-12-15",
+    "method": "The short trace recombines two fifteen-step constructions by NlkIas9 and jascal. Mizuho T.’s lower-bound project also uses eleven first-clause classes on this grid. The portable Lean files combine the upstream PEqualNP definitions under Apache 2.0. The two public comparison lists record the mathematical clauses from their credited sources. Sarvesh Kapre directed this research. OpenAI Codex developed the general enumeration, wrote Lean proofs and checks, ran replays and drafted the manuscript.",
+    "links": [
+      {
+        "label": "Original question",
+        "url": "https://isitsolved.com/conjectures/IIS-N-00006"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/a980531e579c640cbdb6afd589460a1b6672df51/solves/pigeonhole-rup/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/0cc0f93aecfd320698fb1d9d4e4d787d855e6a71/solves/pigeonhole-rup"
+      },
+      {
+        "label": "NlkIas9’s 15 steps",
+        "url": "https://github.com/open-goat/pequalnp-proofs/pull/124133"
+      },
+      {
+        "label": "jascal’s 15 steps",
+        "url": "https://github.com/open-goat/pequalnp-proofs/discussions/39203#discussioncomment-20095253"
+      },
+      {
+        "label": "PEqualNP definitions",
+        "url": "https://github.com/open-goat/pequalnp-proofs/tree/7da7d81614b93ea808c11ac27f27136942fec385/lean/PEqualNP/Defs"
+      },
+      {
+        "label": "Mizuho T.’s first-clause classes",
+        "url": "https://github.com/zerotume/rup-proof-complexity-research"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "A candidate may never be learned. The count does not imply a shortest run."
+  },
+  {
+    "id": "php-resolution-reuse-density",
+    "title": "A quarter of the collision rules in the large-grid limit",
+    "problem": "How many different collision inputs must a non-tautological resolution refutation use at least twice?",
+    "result": "For n+1 pigeons and n holes, the fraction is at least 1/4 − O(1/n). The covering condition alone has an asymptotically matching construction.",
+    "kind": "Asymptotic lower bound",
+    "field": "Proof complexity",
+    "domain": "Mathematics",
+    "status": "Written proof with Lean lemmas",
+    "date": "2026-12-15",
+    "method": "The graph estimate uses the Moon–Moser inequality. Haken proved exponential total size lower bounds. For five pigeons, flixen5 supplied the earlier 110-line lower bound and Solareyon supplied the 156-line control. Sarvesh Kapre directed this study. OpenAI Codex developed the proofs, wrote the Lean and Python files, ran checks and drafted the preprint.",
+    "links": [
+      {
+        "label": "Original question",
+        "url": "https://github.com/open-goat/pequalnp-proofs/pull/22485"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/a980531e579c640cbdb6afd589460a1b6672df51/solves/pigeonhole-resolution/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/0cc0f93aecfd320698fb1d9d4e4d787d855e6a71/solves/pigeonhole-resolution"
+      },
+      {
+        "label": "Haken on total proof size",
+        "url": "https://doi.org/10.1016/0304-3975(85)90144-6"
+      },
+      {
+        "label": "Moon–Moser inequality, Theorem 4",
+        "url": "https://www.math.toronto.edu/swastik/courses/rutgers/graphtheory-F11/hom-inequalities.pdf"
+      },
+      {
+        "label": "Solareyon’s 156-line certificate",
+        "url": "https://gist.github.com/Solareyon/ce9f7f4e0c270c5b0e0fa3613bf4f46e/60400caed34b56d281cf841007ca05ae0e44c9be"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "The construction is a cover. It need not come from a legal proof. Counting multiplicities is different from bounding total length."
+  },
+  {
+    "id": "php-resolution-rectangle",
+    "title": "Every five-by-four rectangle needs a repeated input",
+    "problem": "Can the proof use each collision inside a chosen five-row, four-column rectangle just once?",
+    "result": "No. Matching the remaining pigeons to the remaining holes gives a nonempty family of assignments satisfying every derived line if all those collisions are used just once.",
+    "kind": "Local obstruction",
+    "field": "Proof complexity",
+    "domain": "Mathematics",
+    "status": "Local implication in Lean",
+    "date": "2026-12-15",
+    "method": "The graph estimate uses the Moon–Moser inequality. Haken proved exponential total size lower bounds. For five pigeons, flixen5 supplied the earlier 110-line lower bound and Solareyon supplied the 156-line control. Sarvesh Kapre directed this study. OpenAI Codex developed the proofs, wrote the Lean and Python files, ran checks and drafted the preprint.",
+    "links": [
+      {
+        "label": "Original question",
+        "url": "https://github.com/open-goat/pequalnp-proofs/pull/22485"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/a980531e579c640cbdb6afd589460a1b6672df51/solves/pigeonhole-resolution/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/0cc0f93aecfd320698fb1d9d4e4d787d855e6a71/solves/pigeonhole-resolution"
+      },
+      {
+        "label": "Haken on total proof size",
+        "url": "https://doi.org/10.1016/0304-3975(85)90144-6"
+      },
+      {
+        "label": "Moon–Moser inequality, Theorem 4",
+        "url": "https://www.math.toronto.edu/swastik/courses/rutgers/graphtheory-F11/hom-inequalities.pdf"
+      },
+      {
+        "label": "Solareyon’s 156-line certificate",
+        "url": "https://gist.github.com/Solareyon/ce9f7f4e0c270c5b0e0fa3613bf4f46e/60400caed34b56d281cf841007ca05ae0e44c9be"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "The argument counts occurrences as input parents, combining any duplicate copies. It assumes non-tautological lines."
+  },
+  {
+    "id": "php-resolution-single-collision",
+    "title": "Reusing a collision on five pigeons",
+    "problem": "Can all forty collision inputs serve only once as parents?",
+    "result": "The refutation needs at least 41 collision-parent inferences. A finite check covers 81,920 possible positive-parent shapes across 80 orientations.",
+    "kind": "Structural bound",
+    "field": "Proof complexity",
+    "domain": "Mathematics",
+    "status": "Lean lemma and finite check",
+    "date": "2026-12-15",
+    "method": "The graph estimate uses the Moon–Moser inequality. Haken proved exponential total size lower bounds. For five pigeons, flixen5 supplied the earlier 110-line lower bound and Solareyon supplied the 156-line control. Sarvesh Kapre directed this study. OpenAI Codex developed the proofs, wrote the Lean and Python files, ran checks and drafted the preprint.",
+    "links": [
+      {
+        "label": "Original question",
+        "url": "https://github.com/open-goat/pequalnp-proofs/pull/22485"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/a980531e579c640cbdb6afd589460a1b6672df51/solves/pigeonhole-resolution/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/0cc0f93aecfd320698fb1d9d4e4d787d855e6a71/solves/pigeonhole-resolution"
+      },
+      {
+        "label": "Haken on total proof size",
+        "url": "https://doi.org/10.1016/0304-3975(85)90144-6"
+      },
+      {
+        "label": "Moon–Moser inequality, Theorem 4",
+        "url": "https://www.math.toronto.edu/swastik/courses/rutgers/graphtheory-F11/hom-inequalities.pdf"
+      },
+      {
+        "label": "Solareyon’s 156-line certificate",
+        "url": "https://gist.github.com/Solareyon/ce9f7f4e0c270c5b0e0fa3613bf4f46e/60400caed34b56d281cf841007ca05ae0e44c9be"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "The proof allows one pigeon to occupy several holes. Adding constraints against this changes the problem."
+  },
+  {
+    "id": "php-resolution-critical-capacity",
+    "title": "A limit on children with several negative literals",
+    "problem": "If the forty inputs are used 40+s times, how many collision children can contain several negative literals?",
+    "result": "At most ⌊3s/2⌋. The capacities of one through four negative literals are 6, 2, 1 and 1 critical assignments. Five or more have zero capacity.",
+    "kind": "Counting bound",
+    "field": "Proof complexity",
+    "domain": "Mathematics",
+    "status": "Capacity arithmetic in Lean",
+    "date": "2026-12-15",
+    "method": "The graph estimate uses the Moon–Moser inequality. Haken proved exponential total size lower bounds. For five pigeons, flixen5 supplied the earlier 110-line lower bound and Solareyon supplied the 156-line control. Sarvesh Kapre directed this study. OpenAI Codex developed the proofs, wrote the Lean and Python files, ran checks and drafted the preprint.",
+    "links": [
+      {
+        "label": "Original question",
+        "url": "https://github.com/open-goat/pequalnp-proofs/pull/22485"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/a980531e579c640cbdb6afd589460a1b6672df51/solves/pigeonhole-resolution/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/0cc0f93aecfd320698fb1d9d4e4d787d855e6a71/solves/pigeonhole-resolution"
+      },
+      {
+        "label": "Haken on total proof size",
+        "url": "https://doi.org/10.1016/0304-3975(85)90144-6"
+      },
+      {
+        "label": "Moon–Moser inequality, Theorem 4",
+        "url": "https://www.math.toronto.edu/swastik/courses/rutgers/graphtheory-F11/hom-inequalities.pdf"
+      },
+      {
+        "label": "Solareyon’s 156-line certificate",
+        "url": "https://gist.github.com/Solareyon/ce9f7f4e0c270c5b0e0fa3613bf4f46e/60400caed34b56d281cf841007ca05ae0e44c9be"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "The finite checker verifies the capacities. The proof of the covering requirement is on paper."
+  },
+  {
+    "id": "php-resolution-parent-order",
+    "title": "Counting consistent orders of sixteen slots",
+    "problem": "How many schedules preserve the remaining columns at a slot across all matchings containing it?",
+    "result": "Exactly 15,552,000 pass among 16! orders. The general formula counts all rectangular versions with at least three rows and no more columns than rows.",
+    "kind": "Enumeration",
+    "field": "Proof complexity",
+    "domain": "Mathematics",
+    "status": "Formula and dynamic program",
+    "date": "2026-12-15",
+    "method": "The graph estimate uses the Moon–Moser inequality. Haken proved exponential total size lower bounds. For five pigeons, flixen5 supplied the earlier 110-line lower bound and Solareyon supplied the 156-line control. Sarvesh Kapre directed this study. OpenAI Codex developed the proofs, wrote the Lean and Python files, ran checks and drafted the preprint.",
+    "links": [
+      {
+        "label": "Original question",
+        "url": "https://github.com/open-goat/pequalnp-proofs/pull/22485"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/a980531e579c640cbdb6afd589460a1b6672df51/solves/pigeonhole-resolution/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/0cc0f93aecfd320698fb1d9d4e4d787d855e6a71/solves/pigeonhole-resolution"
+      },
+      {
+        "label": "Haken on total proof size",
+        "url": "https://doi.org/10.1016/0304-3975(85)90144-6"
+      },
+      {
+        "label": "Moon–Moser inequality, Theorem 4",
+        "url": "https://www.math.toronto.edu/swastik/courses/rutgers/graphtheory-F11/hom-inequalities.pdf"
+      },
+      {
+        "label": "Solareyon’s 156-line certificate",
+        "url": "https://gist.github.com/Solareyon/ce9f7f4e0c270c5b0e0fa3613bf4f46e/60400caed34b56d281cf841007ca05ae0e44c9be"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "The schedule test is a necessary condition in the proposed application. Legal resolution parents require other checks."
+  },
+  {
+    "id": "php-resolution-solareyon-replay",
+    "title": "Solareyon’s 156-line resolution control",
+    "problem": "Does the public certificate replay with exact signed pivots and earlier parent occurrences?",
+    "result": "The input has 45 axiom lines. Of 111 resolutions, 69 use a collision input and 42 use other negative parents.",
+    "kind": "Replication",
+    "field": "Proof complexity",
+    "domain": "Mathematics",
+    "status": "Exact certificate replay",
+    "date": "2026-12-15",
+    "method": "The graph estimate uses the Moon–Moser inequality. Haken proved exponential total size lower bounds. For five pigeons, flixen5 supplied the earlier 110-line lower bound and Solareyon supplied the 156-line control. Sarvesh Kapre directed this study. OpenAI Codex developed the proofs, wrote the Lean and Python files, ran checks and drafted the preprint.",
+    "links": [
+      {
+        "label": "Original question",
+        "url": "https://github.com/open-goat/pequalnp-proofs/pull/22485"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/a980531e579c640cbdb6afd589460a1b6672df51/solves/pigeonhole-resolution/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/0cc0f93aecfd320698fb1d9d4e4d787d855e6a71/solves/pigeonhole-resolution"
+      },
+      {
+        "label": "Haken on total proof size",
+        "url": "https://doi.org/10.1016/0304-3975(85)90144-6"
+      },
+      {
+        "label": "Moon–Moser inequality, Theorem 4",
+        "url": "https://www.math.toronto.edu/swastik/courses/rutgers/graphtheory-F11/hom-inequalities.pdf"
+      },
+      {
+        "label": "Solareyon’s 156-line certificate",
+        "url": "https://gist.github.com/Solareyon/ce9f7f4e0c270c5b0e0fa3613bf4f46e/60400caed34b56d281cf841007ca05ae0e44c9be"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "The control belongs to Solareyon. The saved SHA-256 matches the cited revision."
+  },
+  {
     "id": "packing-six-exchanges",
     "title": "Ten-block stability on 58 points",
     "problem": "Can we replace at most ten blocks of Boisclair’s family and keep at least 99 blocks?",
