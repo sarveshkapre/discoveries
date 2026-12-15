@@ -1,6 +1,6 @@
 # Mathematics
 
-259 public records. Each title opens the statement, evidence and review history.
+262 public records. Each title opens the statement, evidence and review history.
 
 ## Alternate derivation
 
@@ -18,6 +18,10 @@
 ## Alternative proof
 
 - [The opening block in self-banning rows](<records/oeis-a398589-preperiod.md>) · Direct Lean proof and bridge to the catalog definition. The preperiod conclusion follows from prior work by Tyler B. Hughes. The eventual-periodicity proof is separate. PR #28 is open · 2026-12-07
+
+## Arbitrary extensions
+
+- [When eight old pairs are necessary and sufficient](<records/pair-count-sharp-test.md>) · Lean proof · 2026-12-15
 
 ## Asymptotic expansion
 
@@ -166,6 +170,10 @@
 ## Divisibility theorem
 
 - [Sharp minimum for singular runs](<records/path-words-singular-runs.md>) · Chain bound verified in Lean · 2026-12-15
+
+## Earlier-pair counting
+
+- [A lower barrier for 3,836 missing values](<records/pair-count-return-interval.md>) · Proof and computation · 2026-12-15
 
 ## Entropy inequality
 
@@ -418,6 +426,10 @@
 ## Period theorem
 
 - [The least period of the normalized even terms of A386381](<records/reflected-triangle-dyadic-periods.md>) · Lifting verified in Lean · 2026-12-15
+
+## Positive predecessors
+
+- [Each repeated positive predecessor adds at least two](<records/pair-count-positive-growth.md>) · Lean proof · 2026-12-15
 
 ## Problem statement
 

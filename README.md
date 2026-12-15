@@ -149,6 +149,19 @@ Our [joint papers and verification notes](collaborations/README.md) include resu
 <table>
 <tr>
 <td width="50%" valign="top">
+<a href="solves/pair-count-growth/paper.pdf"><img src="solves/pair-count-growth/preview.png" alt="First page of Return barriers for the earlier-pair-counting sequence" width="480"></a>
+<p><strong><a href="solves/pair-count-growth/paper.pdf">Return barriers for the earlier-pair-counting sequence</a></strong><br>
+Preprint v1 · <a href="solves/pair-count-growth/README.md">Lean and verification</a></p>
+</td>
+<td width="50%" valign="top">
+<p><strong><a href="catalog/records/pair-count-return-interval.md">How far must the sequence go before it can return?</a></strong></p>
+<p>A term counts pairs of distinct earlier positions whose values sum to its predecessor. A fixed prefix gives a lower bound on the output at any new occurrence of a value. A descending scan finds the greatest lower endpoint of an interval preserved by that test until the sequence exits at the top.</p>
+<p>Any future return below 15,667 requires an earlier value of at least 141,395,782. Before either 5 or 9 can occur, a term must reach at least 141,444,400. Lean proves the general results and the 32-term starting check. C++ checks 100 million terms, the two intervals and their endpoints. Infinite avoidance remains open.</p>
+<p><a href="solves/pair-count-growth/citation.bib">BibTeX</a> · <a href="solves/pair-count-growth/replay.txt">Lean replay</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 <a href="solves/decimal-doubling-cores/paper.pdf"><img src="solves/decimal-doubling-cores/preview.png" alt="First page of Sharp cutoffs for decimal doubling without equal adjacent digits" width="480"></a>
 <p><strong><a href="solves/decimal-doubling-cores/paper.pdf">Sharp cutoffs for decimal doubling without equal adjacent digits</a></strong><br>
 Preprint v1 · <a href="solves/decimal-doubling-cores/README.md">Lean and verification</a></p>

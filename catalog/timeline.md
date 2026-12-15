@@ -4,6 +4,9 @@ Dates follow the public contribution records. Pull-request opening and merge dat
 
 ## 2026-12-15
 
+- [A lower barrier for 3,836 missing values](<records/pair-count-return-interval.md>) · Proof and computation
+- [When eight old pairs are necessary and sufficient](<records/pair-count-sharp-test.md>) · Lean proof
+- [Each repeated positive predecessor adds at least two](<records/pair-count-positive-growth.md>) · Lean proof
 - [Sharp cutoffs for doubling decimals](<records/decimal-cyclic-cores.md>) · Lean and computation
 - [A sharp entropy bound for two adaptive reads](<records/permutation-adaptive-kl.md>) · Written proof and Lean
 - [Information in a maximizing shift and its stored value](<records/permutation-shift-advice.md>) · Proof and enumeration
