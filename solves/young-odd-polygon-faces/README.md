@@ -4,6 +4,8 @@ Sarvesh Kapre · December 13, 2026 · v1.0.0
 
 [Paper](paper.pdf) · [TeX](paper.tex) · [BibTeX](citation.bib) · [Proof files at a pinned revision](https://github.com/sarveshkapre/discoveries/tree/064445cc2c787c45016fe671a368e93f64ca36a7/solves/young-odd-polygon-faces) · [Verification](replay.txt)
 
+Archived software DOI [10.5281/zenodo.25227674](https://doi.org/10.5281/zenodo.25227674) · [Download the proof ZIP](https://zenodo.org/records/25227674/files/young-odd-polygon-faces-lean-v1.0.0.zip?download=1)
+
 For N = 2n + 1 sides, Young’s proposed count nN(4n² − 3n + 5)/3 is an upper bound. The computer-assisted proof gives equality for every odd N from 3 to 255 and whenever all prime factors of N exceed 23. This includes every odd prime.
 
 Two programs agree on 120 signed matchings. A separate calculation checks 16,129 finite charts. Lean verifies counting and algebraic lemmas. The geometry and cyclotomic argument are written proofs. Larger odd composites with a prime factor at most 23 remain open here.

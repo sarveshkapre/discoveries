@@ -4,6 +4,8 @@ Sarvesh Kapre · December 13, 2026 · v1.0.0
 
 [Paper](paper.pdf) · [TeX](paper.tex) · [BibTeX](citation.bib) · [Proof files at a pinned revision](https://github.com/sarveshkapre/discoveries/tree/df64222aeef8b3ac95a1e6ee547f3582fc339426/solves/orthogonal-array-count) · [Verification](replay.txt)
 
+Archived software DOI [10.5281/zenodo.25228346](https://doi.org/10.5281/zenodo.25228346) · [Download the proof ZIP](https://zenodo.org/records/25228346/files/orthogonal-array-count-lean-v1.0.0.zip?download=1)
+
 For binary orthogonal arrays with d + 2 columns and even strength d, the number of classes at index λ agrees with the count at strength d + 1 and d + 3 columns until λ = 2(d + 3). At and above that index, the extra classes are counted by the higher-strength sequence shifted by 2(d + 3).
 
 The recurrence and the least periods follow from the signed parameters. Direct counts agree for all 520 strength-index pairs tested and all 136 published table entries. Lean checks the four-column odd-index count, the marked gaps and the recurrence on parameter sets.

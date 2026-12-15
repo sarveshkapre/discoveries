@@ -19,3 +19,4 @@ Combinatorics · 2026-12-13 · Formal verification
 - [Lean proofs](<https://github.com/sarveshkapre/discoveries/tree/5ae691366a525e9784149cd5d404ad72cecd915e/solves/dyck-path-occurrences>)
 - [Peter Master’s proof](<https://github.com/pmaster/math-notes/blob/40f67028fee955ac3222a2611a90af3b71f42087/notes/dyck-paths-uduudu/README.md>)
 - [General results on marked paths](<https://doi.org/10.1007/s00453-019-00623-3>)
+- [Archived proof supplement v1.0.0](<https://doi.org/10.5281/zenodo.25227823>)

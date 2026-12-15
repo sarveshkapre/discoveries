@@ -4,6 +4,8 @@ Sarvesh Kapre · December 13, 2026 · v1.0.0
 
 [Paper](paper.pdf) · [TeX](paper.tex) · [BibTeX](citation.bib) · [Proof files at a pinned revision](https://github.com/sarveshkapre/discoveries/tree/f005afd84eb8b4e39447fd577030202c03e744bb/solves/fixed-lozenge-differences) · [Verification](replay.txt)
 
+Archived software DOI [10.5281/zenodo.25227338](https://doi.org/10.5281/zenodo.25227338) · [Download the proof ZIP](https://zenodo.org/records/25227338/files/fixed-lozenge-differences-lean-v1.0.0.zip?download=1)
+
 For k = 2r + 1 lozenges with r ≥ 1, the polynomial for large triangular boards overcounts the tilings at side r by exactly 2ʳ binom(r + 1, 2). At k = 15 every board in two failing finite differences admits a tiling.
 
 Lean checks two finite failures at 15 lozenges. Six counts use native_decide and rely on the compiler. Two integer calculations agree on both residues. The general gap formula has a written proof.

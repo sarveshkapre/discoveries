@@ -4,6 +4,8 @@ Sarvesh Kapre · December 13, 2026 · v1.0.0
 
 [Paper](paper.pdf) · [TeX](paper.tex) · [BibTeX](citation.bib) · [Proof files at a pinned revision](https://github.com/sarveshkapre/discoveries/tree/df64222aeef8b3ac95a1e6ee547f3582fc339426/solves/cubic-euler-comparisons) · [Verification](replay.txt)
 
+Archived software DOI [10.5281/zenodo.25228263](https://doi.org/10.5281/zenodo.25228263) · [Download the proof ZIP](https://zenodo.org/records/25228263/files/cubic-euler-comparisons-lean-v1.0.0.zip?download=1)
+
 A divisor convolution proves a coefficient estimate for squared reduced logarithms at weights two and four, including an odd-denominator variant at weight two. A linear combination of three evaluations rules out the corresponding symmetric polynomial identity at weight six.
 
 Lean verifies all three polynomial identities and the restricted degree-ten obstruction. A separate scan found no failure through index 40,000 at any of the 22 primes from 7 through 97. The excluded prime 5 fails at index 5.
