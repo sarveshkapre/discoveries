@@ -155,6 +155,19 @@ Our [joint papers and verification notes](collaborations/README.md) include resu
 <table>
 <tr>
 <td width="50%" valign="top">
+<a href="solves/consecutive-interval-lcms/paper.pdf"><img src="solves/consecutive-interval-lcms/preview.png" alt="First page of Separation and prime powers in disjoint blocks with equal least common multiples" width="480"></a>
+<p><strong><a href="solves/consecutive-interval-lcms/paper.pdf">Separation and prime powers in disjoint blocks with equal least common multiples</a></strong><br>
+Preprint v1 · <a href="solves/consecutive-interval-lcms/README.md">Lean and verification</a></p>
+</td>
+<td width="50%" valign="top">
+<p><strong><a href="catalog/records/interval-lcm-height.md">How far apart must two equal LCMs be?</a></strong></p>
+<p>Suppose two disjoint blocks of k consecutive positive integers have equal least common multiples. A computational argument gives a distance of at least 17k + 2 between their starts. Every fraction s/t between the smallest and largest cross-block ratios, written in lowest terms with the later number above the earlier one, must have s + t at least 19.</p>
+<p>The key step removes the terms that match exactly after scaling. The remaining product retains a factorial bound. Fourteen Lean modules check the arithmetic reduction. Two finite implementations agree. The estimates about primes and the executable computations are external inputs. The general conjecture remains open.</p>
+<p><a href="solves/consecutive-interval-lcms/citation.bib">BibTeX</a> · <a href="solves/consecutive-interval-lcms/replay.txt">Lean replay</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 <a href="solves/efl-thirteen-points/paper.pdf"><img src="solves/efl-thirteen-points/preview.png" alt="First page of A cyclic pair coloring for every linear space on thirteen points" width="480"></a>
 <p><strong><a href="solves/efl-thirteen-points/paper.pdf">A cyclic pair coloring for every linear space on thirteen points</a></strong><br>
 Preprint v1 · <a href="solves/efl-thirteen-points/README.md">Lean and verification</a></p>

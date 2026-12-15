@@ -1,5 +1,293 @@
 [
   {
+    "id": "interval-lcm-height",
+    "title": "Two bounded lists of equal LCMs",
+    "problem": "At lengths five and six, which later blocks have the same LCM within the earlier-centre cutoff?",
+    "result": "Through n + 3 ≤ 10¹⁰⁰⁰ at length five and 2n + 7 ≤ 10¹⁰⁰⁰ at six, the four and three equalities all overlap. A continued-fraction search recovers the common scale.",
+    "kind": "Interval LCMs",
+    "field": "Number theory",
+    "domain": "Mathematics",
+    "status": "Finite verification",
+    "date": "2026-12-15",
+    "method": "Danesh and Bianchetti developed the prime-power transport method. Wu studied special witnesses, including doubled pairs. Solitude1312 supplied a Farey method used in an earlier bounded check. Julsgaard reports complete arguments at five and six and credits earlier work by MaxwellLaw and k4its1t. Wang reports larger bounded searches. The bounded checks here are included for reproducibility. Sarvesh Kapre is the author. OpenAI ChatGPT assisted the earlier work. OpenAI Codex developed the strengthened separation argument, wrote the Lean modules and new searches, adapted the certificate checks and drafted the paper.",
+    "links": [
+      {
+        "label": "Erdős problem 677",
+        "url": "https://www.erdosproblems.com/677"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/71b08276c6c0fc762212f20706c65e92bbd787c2/solves/consecutive-interval-lcms/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/1202c9a89464ea0ac358c9cff6cd02ddbecec596/solves/consecutive-interval-lcms"
+      },
+      {
+        "label": "Danesh and Bianchetti",
+        "url": "https://doi.org/10.14445/22315373/IJMTT-V72I9P101"
+      },
+      {
+        "label": "Dickson Wu",
+        "url": "https://open-research-index.vercel.app/r/palomar/PALOMAR-2026-11-29-000011"
+      },
+      {
+        "label": "Solitude1312",
+        "url": "https://github.com/Solitude1312/open-math-agents/blob/14746001da4bb7e1cb0ea836cab14216a8872676/research/erdos-2026-12-02/677/LCMApproximants.md"
+      },
+      {
+        "label": "Thomas Julsgaard",
+        "url": "https://aixiv.online/abs/2612.03214"
+      },
+      {
+        "label": "Ethan Cheung Wang",
+        "url": "https://isitsolved.com/journal/2612.01470/erdos-677-theorem-g-exclusions-to-2176-000-000-k-7-and-220"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "Stronger claims at both lengths are credited in the manuscript. This is a check with a finite cutoff."
+  },
+  {
+    "id": "interval-lcm-separation",
+    "title": "A distance bound for disjoint blocks",
+    "problem": "How far apart must the starts of two disjoint equal-LCM blocks of length k be?",
+    "result": "At least 17k + 2. A prime power larger than 18k would have to divide a term in each block. This improves the earlier bound of floor(171k/50) + 2.",
+    "kind": "Interval LCMs",
+    "field": "Number theory",
+    "domain": "Mathematics",
+    "status": "Lean and computation",
+    "date": "2026-12-15",
+    "method": "Danesh and Bianchetti developed the prime-power transport method. Wu studied special witnesses, including doubled pairs. Solitude1312 supplied a Farey method used in an earlier bounded check. Julsgaard reports complete arguments at five and six and credits earlier work by MaxwellLaw and k4its1t. Wang reports larger bounded searches. The bounded checks here are included for reproducibility. Sarvesh Kapre is the author. OpenAI ChatGPT assisted the earlier work. OpenAI Codex developed the strengthened separation argument, wrote the Lean modules and new searches, adapted the certificate checks and drafted the paper.",
+    "links": [
+      {
+        "label": "Erdős problem 677",
+        "url": "https://www.erdosproblems.com/677"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/71b08276c6c0fc762212f20706c65e92bbd787c2/solves/consecutive-interval-lcms/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/1202c9a89464ea0ac358c9cff6cd02ddbecec596/solves/consecutive-interval-lcms"
+      },
+      {
+        "label": "Danesh and Bianchetti",
+        "url": "https://doi.org/10.14445/22315373/IJMTT-V72I9P101"
+      },
+      {
+        "label": "Dickson Wu",
+        "url": "https://open-research-index.vercel.app/r/palomar/PALOMAR-2026-11-29-000011"
+      },
+      {
+        "label": "Solitude1312",
+        "url": "https://github.com/Solitude1312/open-math-agents/blob/14746001da4bb7e1cb0ea836cab14216a8872676/research/erdos-2026-12-02/677/LCMApproximants.md"
+      },
+      {
+        "label": "Thomas Julsgaard",
+        "url": "https://aixiv.online/abs/2612.03214"
+      },
+      {
+        "label": "Ethan Cheung Wang",
+        "url": "https://isitsolved.com/journal/2612.01470/erdos-677-theorem-g-exclusions-to-2176-000-000-k-7-and-220"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "The Lean reduction uses explicit prime estimates, finite factorial comparisons and a search checked by two programs."
+  },
+  {
+    "id": "interval-lcm-rational",
+    "title": "An interval avoiding small fractions",
+    "problem": "Which reduced fractions can lie between the smallest and largest later-to-earlier ratios?",
+    "result": "Their numerator and denominator must add to at least 19. A prime power in an earlier term leaves a cofactor of at least five. In a later term it leaves at least ten.",
+    "kind": "Interval LCMs",
+    "field": "Number theory",
+    "domain": "Mathematics",
+    "status": "Lean and computation",
+    "date": "2026-12-15",
+    "method": "Danesh and Bianchetti developed the prime-power transport method. Wu studied special witnesses, including doubled pairs. Solitude1312 supplied a Farey method used in an earlier bounded check. Julsgaard reports complete arguments at five and six and credits earlier work by MaxwellLaw and k4its1t. Wang reports larger bounded searches. The bounded checks here are included for reproducibility. Sarvesh Kapre is the author. OpenAI ChatGPT assisted the earlier work. OpenAI Codex developed the strengthened separation argument, wrote the Lean modules and new searches, adapted the certificate checks and drafted the paper.",
+    "links": [
+      {
+        "label": "Erdős problem 677",
+        "url": "https://www.erdosproblems.com/677"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/71b08276c6c0fc762212f20706c65e92bbd787c2/solves/consecutive-interval-lcms/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/1202c9a89464ea0ac358c9cff6cd02ddbecec596/solves/consecutive-interval-lcms"
+      },
+      {
+        "label": "Danesh and Bianchetti",
+        "url": "https://doi.org/10.14445/22315373/IJMTT-V72I9P101"
+      },
+      {
+        "label": "Dickson Wu",
+        "url": "https://open-research-index.vercel.app/r/palomar/PALOMAR-2026-11-29-000011"
+      },
+      {
+        "label": "Solitude1312",
+        "url": "https://github.com/Solitude1312/open-math-agents/blob/14746001da4bb7e1cb0ea836cab14216a8872676/research/erdos-2026-12-02/677/LCMApproximants.md"
+      },
+      {
+        "label": "Thomas Julsgaard",
+        "url": "https://aixiv.online/abs/2612.03214"
+      },
+      {
+        "label": "Ethan Cheung Wang",
+        "url": "https://isitsolved.com/journal/2612.01470/erdos-677-theorem-g-exclusions-to-2176-000-000-k-7-and-220"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "Keeping the factorial from the exact matches strengthens the previous cutoff of eleven. This is a necessary condition."
+  },
+  {
+    "id": "interval-lcm-transport",
+    "title": "Prime powers in every cell",
+    "problem": "What distribution must the common prime powers have at a fixed full-degree slope?",
+    "result": "For any positive rational ε, at sufficiently large n each assigned cell product lies between constant multiples of n to the powers 1/k − ε and 1/k + ε, with effective constants.",
+    "kind": "Interval LCMs",
+    "field": "Number theory",
+    "domain": "Mathematics",
+    "status": "Proof",
+    "date": "2026-12-15",
+    "method": "Danesh and Bianchetti developed the prime-power transport method. Wu studied special witnesses, including doubled pairs. Solitude1312 supplied a Farey method used in an earlier bounded check. Julsgaard reports complete arguments at five and six and credits earlier work by MaxwellLaw and k4its1t. Wang reports larger bounded searches. The bounded checks here are included for reproducibility. Sarvesh Kapre is the author. OpenAI ChatGPT assisted the earlier work. OpenAI Codex developed the strengthened separation argument, wrote the Lean modules and new searches, adapted the certificate checks and drafted the paper.",
+    "links": [
+      {
+        "label": "Erdős problem 677",
+        "url": "https://www.erdosproblems.com/677"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/71b08276c6c0fc762212f20706c65e92bbd787c2/solves/consecutive-interval-lcms/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/1202c9a89464ea0ac358c9cff6cd02ddbecec596/solves/consecutive-interval-lcms"
+      },
+      {
+        "label": "Danesh and Bianchetti",
+        "url": "https://doi.org/10.14445/22315373/IJMTT-V72I9P101"
+      },
+      {
+        "label": "Dickson Wu",
+        "url": "https://open-research-index.vercel.app/r/palomar/PALOMAR-2026-11-29-000011"
+      },
+      {
+        "label": "Solitude1312",
+        "url": "https://github.com/Solitude1312/open-math-agents/blob/14746001da4bb7e1cb0ea836cab14216a8872676/research/erdos-2026-12-02/677/LCMApproximants.md"
+      },
+      {
+        "label": "Thomas Julsgaard",
+        "url": "https://aixiv.online/abs/2612.03214"
+      },
+      {
+        "label": "Ethan Cheung Wang",
+        "url": "https://isitsolved.com/journal/2612.01470/erdos-677-theorem-g-exclusions-to-2176-000-000-k-7-and-220"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "This assumes a slope of degree k over the rationals and uses the packet framework of Danesh and Bianchetti."
+  },
+  {
+    "id": "interval-lcm-gcds",
+    "title": "Exact certificates for cross-block divisibility",
+    "problem": "How large would the common divisors have to be for a collision at five or six?",
+    "result": "The auxiliary polynomials and bounded search force each cross-block gcd above 10⁷² at five and 10²⁸ at six. The LCM would need 25 or 36 distinct prime factors, respectively.",
+    "kind": "Interval LCMs",
+    "field": "Number theory",
+    "domain": "Mathematics",
+    "status": "Finite verification",
+    "date": "2026-12-15",
+    "method": "Danesh and Bianchetti developed the prime-power transport method. Wu studied special witnesses, including doubled pairs. Solitude1312 supplied a Farey method used in an earlier bounded check. Julsgaard reports complete arguments at five and six and credits earlier work by MaxwellLaw and k4its1t. Wang reports larger bounded searches. The bounded checks here are included for reproducibility. Sarvesh Kapre is the author. OpenAI ChatGPT assisted the earlier work. OpenAI Codex developed the strengthened separation argument, wrote the Lean modules and new searches, adapted the certificate checks and drafted the paper.",
+    "links": [
+      {
+        "label": "Erdős problem 677",
+        "url": "https://www.erdosproblems.com/677"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/71b08276c6c0fc762212f20706c65e92bbd787c2/solves/consecutive-interval-lcms/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/1202c9a89464ea0ac358c9cff6cd02ddbecec596/solves/consecutive-interval-lcms"
+      },
+      {
+        "label": "Danesh and Bianchetti",
+        "url": "https://doi.org/10.14445/22315373/IJMTT-V72I9P101"
+      },
+      {
+        "label": "Dickson Wu",
+        "url": "https://open-research-index.vercel.app/r/palomar/PALOMAR-2026-11-29-000011"
+      },
+      {
+        "label": "Solitude1312",
+        "url": "https://github.com/Solitude1312/open-math-agents/blob/14746001da4bb7e1cb0ea836cab14216a8872676/research/erdos-2026-12-02/677/LCMApproximants.md"
+      },
+      {
+        "label": "Thomas Julsgaard",
+        "url": "https://aixiv.online/abs/2612.03214"
+      },
+      {
+        "label": "Ethan Cheung Wang",
+        "url": "https://isitsolved.com/journal/2612.01470/erdos-677-theorem-g-exclusions-to-2176-000-000-k-7-and-220"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "All 319 auxiliary polynomials were regenerated and 9,240 vanishing conditions were checked. These are hypothetical constraints."
+  },
+  {
+    "id": "interval-lcm-runge",
+    "title": "Five product ratios ruled out",
+    "problem": "Which ratios at nine and ten give a slope of degree below the length?",
+    "result": "Ratio 8 at nine, and 9/4, 4, 9 and 36 at ten. Polynomial bounds reduce the check to 489,595 targets. The single product equality has overlapping blocks.",
+    "kind": "Interval LCMs",
+    "field": "Number theory",
+    "domain": "Mathematics",
+    "status": "Proof and computation",
+    "date": "2026-12-15",
+    "method": "Danesh and Bianchetti developed the prime-power transport method. Wu studied special witnesses, including doubled pairs. Solitude1312 supplied a Farey method used in an earlier bounded check. Julsgaard reports complete arguments at five and six and credits earlier work by MaxwellLaw and k4its1t. Wang reports larger bounded searches. The bounded checks here are included for reproducibility. Sarvesh Kapre is the author. OpenAI ChatGPT assisted the earlier work. OpenAI Codex developed the strengthened separation argument, wrote the Lean modules and new searches, adapted the certificate checks and drafted the paper.",
+    "links": [
+      {
+        "label": "Erdős problem 677",
+        "url": "https://www.erdosproblems.com/677"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/71b08276c6c0fc762212f20706c65e92bbd787c2/solves/consecutive-interval-lcms/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/1202c9a89464ea0ac358c9cff6cd02ddbecec596/solves/consecutive-interval-lcms"
+      },
+      {
+        "label": "Danesh and Bianchetti",
+        "url": "https://doi.org/10.14445/22315373/IJMTT-V72I9P101"
+      },
+      {
+        "label": "Dickson Wu",
+        "url": "https://open-research-index.vercel.app/r/palomar/PALOMAR-2026-11-29-000011"
+      },
+      {
+        "label": "Solitude1312",
+        "url": "https://github.com/Solitude1312/open-math-agents/blob/14746001da4bb7e1cb0ea836cab14216a8872676/research/erdos-2026-12-02/677/LCMApproximants.md"
+      },
+      {
+        "label": "Thomas Julsgaard",
+        "url": "https://aixiv.online/abs/2612.03214"
+      },
+      {
+        "label": "Ethan Cheung Wang",
+        "url": "https://isitsolved.com/journal/2612.01470/erdos-677-theorem-g-exclusions-to-2176-000-000-k-7-and-220"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "The exclusions hold at every height for the five listed ratios. Other ratios remain."
+  },
+  {
     "id": "efl-thirteen-cyclic",
     "title": "Cyclic pair colorings at order thirteen",
     "problem": "Can the colors of all two-point blocks come from a single labeling, even when larger blocks must be colored too?",
