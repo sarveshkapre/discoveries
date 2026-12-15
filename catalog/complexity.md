@@ -1,6 +1,10 @@
 # Complexity
 
-99 public records. Each title opens the statement, evidence and review history.
+106 public records. Each title opens the statement, evidence and review history.
+
+## Circuit cost
+
+- [Parallel cost near the rectangle maximum](<records/sharing-rank-near-parallel.md>) · Written proof and controls · 2026-12-15
 
 ## Closed attempt
 
@@ -42,7 +46,16 @@
 
 ## Construction
 
+- [A restriction that distinguishes fields](<records/sharing-rank-restrictions.md>) · Determinant and products · 2026-12-15
 - [An irredundant rational 64-column dictionary for six targets](<records/riffle-six-target-translated-cube.md>) · Public fork example and independent local replay of all pairs and triples. The implication about deletions uses the written target-line argument. · 2026-11-26
+
+## Counting identity
+
+- [How reader counts determine both ranks](<records/sharing-rank-single-omissions.md>) · Written proof and checks · 2026-12-15
+
+## Exact rank
+
+- [Tracing one or both gate inputs](<records/sharing-rank-orientations.md>) · Lean and enumeration · 2026-12-15
 
 ## Formal proof
 
@@ -90,6 +103,10 @@
 
 - [Theorem 12 for planted orthogonal vectors](<records/crypto-0098.md>) · Under review · 2026-11-29
 
+## Matrix invariants
+
+- [The signs in the universal zero matrix](<records/sharing-rank-integral.md>) · Integral congruence · 2026-12-15
+
 ## Partial result
 
 - [Boolean AMD overhead and the number of AND gates](<records/crypto-0082.md>) · Under review · 2026-11-29
@@ -133,3 +150,11 @@
 - [Flattening star-intersection circuits to one layer](<records/discussion-parallel-flattening.md>) · Documented · 2026-11-26
 - [Deleting an edge can increase intersection cost](<records/discussion-deleting-edge.md>) · Documented · 2026-11-26
 - [A chain family separating formula and circuit size](<records/discussion-chain-sharing.md>) · Documented · 2026-11-26
+
+## Sharp bounds
+
+- [Maximum ranks of a forest of formulas](<records/sharing-rank-formula-roots.md>) · Recurrences and Lean lemmas · 2026-12-15
+
+## Sharp threshold
+
+- [How far feedback must fall below maximum rank](<records/sharing-rank-defect.md>) · Lean and written proof · 2026-12-15

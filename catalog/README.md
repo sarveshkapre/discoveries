@@ -1,8 +1,8 @@
 # Contribution catalog
 
-386 deduplicated records from the public research portfolio. One problem can have several submissions and several distinct results. A status applies to the claim described in its record. Entries with source references alone describe author-reported checks. A formal proof, an experiment and independent review are distinct forms of evidence.
+393 deduplicated records from the public research portfolio. One problem can have several submissions and several distinct results. A status applies to the claim described in its record. Entries with source references alone describe author-reported checks. A formal proof, an experiment and independent review are distinct forms of evidence.
 
-[Complexity (99)](<complexity.md>) · [Cryptography (57)](<cryptography.md>) · [Engineering (15)](<engineering.md>) · [Mathematics (215)](<mathematics.md>)
+[Complexity (106)](<complexity.md>) · [Cryptography (57)](<cryptography.md>) · [Engineering (15)](<engineering.md>) · [Mathematics (215)](<mathematics.md>)
 
 [Lean source index](<lean.md>) · [Chronological index](<timeline.md>) · [Community submissions](<submissions.md>) · [Software contribution history](<software-history.md>) · [Core records](<../data/records.json>) · [Open PR records](<../data/open-submissions.json>)
 
@@ -26,11 +26,18 @@
 | Formal verification | 4 |
 | Restricted computation | 4 |
 | Proposed bound | 3 |
+| Construction | 2 |
 | Verifier reduction | 2 |
 | Enumeration | 2 |
 | Finite classification | 2 |
 | Conditional construction | 2 |
 | Verification | 2 |
+| Exact rank | 1 |
+| Matrix invariants | 1 |
+| Sharp threshold | 1 |
+| Counting identity | 1 |
+| Sharp bounds | 1 |
+| Circuit cost | 1 |
 | Finite exclusion | 1 |
 | Conditional separation | 1 |
 | Exact probability | 1 |
@@ -95,7 +102,6 @@
 | Software contribution | 1 |
 | Research manuscript | 1 |
 | Computer-assisted lower bound | 1 |
-| Construction | 1 |
 | Conditional result | 1 |
 | Statement comparison | 1 |
 | Alternative proof | 1 |
