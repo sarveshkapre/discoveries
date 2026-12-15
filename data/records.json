@@ -1,5 +1,165 @@
 [
   {
+    "id": "proofbox-ledger",
+    "title": "Conservation in a serialized budget ledger",
+    "problem": "How do delayed charges affect a fixed budget?",
+    "result": "Every modeled transition preserves the initial total. Spending never exceeds that total and a given redemption identity is accepted at most once.",
+    "kind": "Accounting",
+    "field": "Combinatorics",
+    "domain": "Mathematics",
+    "status": "Proof",
+    "date": "2026-12-15",
+    "method": "The models use classical flow and greedy matching results. Balegas and collaborators give context for escrow accounting. The conclusions depend on the stated transition rules. There is no claim about an implementation in service. Sarvesh Kapre is the author. OpenAI ChatGPT and OpenAI Codex contributed to the models, arguments, proofs, code, quantitative comparison and manuscript.",
+    "links": [
+      {
+        "label": "Numeric invariants",
+        "url": "https://arxiv.org/abs/1503.09052"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/665a31938ae0ceb794bab243ee64c7db4ba1738f/solves/proofbox-accounting/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/211bd501a95666948102c6ddf3755129bebf8d66/solves/proofbox-accounting"
+      },
+      {
+        "label": "Ford and Fulkerson on network flow",
+        "url": "https://doi.org/10.4153/CJM-1956-045-5"
+      },
+      {
+        "label": "Hannula on set functions",
+        "url": "https://doi.org/10.4230/LIPIcs.ICDT.2024.19"
+      },
+      {
+        "label": "Edmonds on the greedy algorithm",
+        "url": "https://doi.org/10.1007/BF01584082"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "The model assumes a single history and durable redemption state."
+  },
+  {
+    "id": "proofbox-safe-regrant",
+    "title": "When an allowance can be safely reissued",
+    "problem": "Can all the unused balance be granted again?",
+    "result": "For settled spending s and a maximum of E further old charges, a grant q is safe exactly when s + E + q ≤ B, provided the two maxima can occur together.",
+    "kind": "Accounting",
+    "field": "Combinatorics",
+    "domain": "Mathematics",
+    "status": "Proof",
+    "date": "2026-12-15",
+    "method": "The models use classical flow and greedy matching results. Balegas and collaborators give context for escrow accounting. The conclusions depend on the stated transition rules. There is no claim about an implementation in service. Sarvesh Kapre is the author. OpenAI ChatGPT and OpenAI Codex contributed to the models, arguments, proofs, code, quantitative comparison and manuscript.",
+    "links": [
+      {
+        "label": "Numeric invariants",
+        "url": "https://arxiv.org/abs/1503.09052"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/665a31938ae0ceb794bab243ee64c7db4ba1738f/solves/proofbox-accounting/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/211bd501a95666948102c6ddf3755129bebf8d66/solves/proofbox-accounting"
+      },
+      {
+        "label": "Ford and Fulkerson on network flow",
+        "url": "https://doi.org/10.4153/CJM-1956-045-5"
+      },
+      {
+        "label": "Hannula on set functions",
+        "url": "https://doi.org/10.4230/LIPIcs.ICDT.2024.19"
+      },
+      {
+        "label": "Edmonds on the greedy algorithm",
+        "url": "https://doi.org/10.1007/BF01584082"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "A shared bottleneck can make a sum of separate maxima too conservative."
+  },
+  {
+    "id": "proofbox-exposure-flow",
+    "title": "Counting the old charges that can still arrive",
+    "problem": "What if each old unit has a different set of eligible gates?",
+    "result": "Minimize the sum of capacities in one set and the number of units touching its complement. This is exact for independent unit placement and an upper bound with additional constraints.",
+    "kind": "Network flow",
+    "field": "Combinatorics",
+    "domain": "Mathematics",
+    "status": "Proof and computation",
+    "date": "2026-12-15",
+    "method": "The models use classical flow and greedy matching results. Balegas and collaborators give context for escrow accounting. The conclusions depend on the stated transition rules. There is no claim about an implementation in service. Sarvesh Kapre is the author. OpenAI ChatGPT and OpenAI Codex contributed to the models, arguments, proofs, code, quantitative comparison and manuscript.",
+    "links": [
+      {
+        "label": "Numeric invariants",
+        "url": "https://arxiv.org/abs/1503.09052"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/665a31938ae0ceb794bab243ee64c7db4ba1738f/solves/proofbox-accounting/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/211bd501a95666948102c6ddf3755129bebf8d66/solves/proofbox-accounting"
+      },
+      {
+        "label": "Ford and Fulkerson on network flow",
+        "url": "https://doi.org/10.4153/CJM-1956-045-5"
+      },
+      {
+        "label": "Hannula on set functions",
+        "url": "https://doi.org/10.4230/LIPIcs.ICDT.2024.19"
+      },
+      {
+        "label": "Edmonds on the greedy algorithm",
+        "url": "https://doi.org/10.1007/BF01584082"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "The formula applies the integral max-flow min-cut theorem. The command model proves an upper bound through a placement."
+  },
+  {
+    "id": "proofbox-budgeted-comparison",
+    "title": "A worst case for two policies sharing a capacity budget",
+    "problem": "Which affordable increase maximizes the gap between two policies?",
+    "result": "For any finite downward-closed family, one can concentrate the increase on a single tight cut of the second policy. With nondecreasing prices the inner optimum follows from matching ranks.",
+    "kind": "Optimization",
+    "field": "Combinatorics",
+    "domain": "Mathematics",
+    "status": "Proof and computation",
+    "date": "2026-12-15",
+    "method": "The models use classical flow and greedy matching results. Balegas and collaborators give context for escrow accounting. The conclusions depend on the stated transition rules. There is no claim about an implementation in service. Sarvesh Kapre is the author. OpenAI ChatGPT and OpenAI Codex contributed to the models, arguments, proofs, code, quantitative comparison and manuscript.",
+    "links": [
+      {
+        "label": "Numeric invariants",
+        "url": "https://arxiv.org/abs/1503.09052"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/665a31938ae0ceb794bab243ee64c7db4ba1738f/solves/proofbox-accounting/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/211bd501a95666948102c6ddf3755129bebf8d66/solves/proofbox-accounting"
+      },
+      {
+        "label": "Ford and Fulkerson on network flow",
+        "url": "https://doi.org/10.4153/CJM-1956-045-5"
+      },
+      {
+        "label": "Hannula on set functions",
+        "url": "https://doi.org/10.4230/LIPIcs.ICDT.2024.19"
+      },
+      {
+        "label": "Edmonds on the greedy algorithm",
+        "url": "https://doi.org/10.1007/BF01584082"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "The search over gate sets remains. With enough capacity the outer comparison includes a graph cut problem."
+  },
+  {
     "id": "kursungoz-two-components",
     "title": "Log-concavity for any two component sizes",
     "problem": "Can the two-part profile have a coefficient whose square is smaller than the product of its neighbors?",

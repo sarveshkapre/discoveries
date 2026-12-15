@@ -149,6 +149,19 @@ Our [joint papers and verification notes](collaborations/README.md) include resu
 <table>
 <tr>
 <td width="50%" valign="top">
+<a href="solves/proofbox-accounting/paper.pdf"><img src="solves/proofbox-accounting/preview.png" alt="First page of Comparing delayed charges under a budget for extra capacity" width="480"></a>
+<p><strong><a href="solves/proofbox-accounting/paper.pdf">Comparing delayed charges under a budget for extra capacity</a></strong><br>
+Preprint v1 · <a href="solves/proofbox-accounting/README.md">Lean and verification</a></p>
+</td>
+<td width="50%" valign="top">
+<p><strong><a href="catalog/records/proofbox-ledger.md">How much of an unused budget is really free?</a></strong></p>
+<p>Compare two eligibility policies for delayed charges at the same gate capacities. With a baseline and any finite downward-closed family of capacity increases, the maximum difference is attained by concentrating the increase on the gates of a tight cut. For nondecreasing slot prices a matching calculation gives the optimum on each such set.</p>
+<p>Four Lean modules check the serialized accounting model and the comparison under cut and attainment hypotheses. Two Python checks test 31,616 matching optima and 61,000 policy comparisons. The flow construction and the matching argument for prices are written proofs.</p>
+<p><a href="solves/proofbox-accounting/citation.bib">BibTeX</a> · <a href="solves/proofbox-accounting/replay.txt">Lean replay</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 <a href="solves/kursungoz-profiles/paper.pdf"><img src="solves/kursungoz-profiles/preview.png" alt="First page of Log-concavity for component profiles and minor inequalities for growing boxes" width="480"></a>
 <p><strong><a href="solves/kursungoz-profiles/paper.pdf">Log-concavity for component profiles and minor inequalities for growing boxes</a></strong><br>
 Preprint v1 · <a href="solves/kursungoz-profiles/README.md">Lean and verification</a></p>

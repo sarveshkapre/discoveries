@@ -1,6 +1,11 @@
 # Mathematics
 
-283 public records. Each title opens the statement, evidence and review history.
+287 public records. Each title opens the statement, evidence and review history.
+
+## Accounting
+
+- [When an allowance can be safely reissued](<records/proofbox-safe-regrant.md>) · Proof · 2026-12-15
+- [Conservation in a serialized budget ledger](<records/proofbox-ledger.md>) · Proof · 2026-12-15
 
 ## Alternate derivation
 
@@ -412,6 +417,10 @@
 
 - [Validating two sample families](<records/packing-six-repair-controls.md>) · Direct checks on saved samples · 2026-12-15
 
+## Network flow
+
+- [Counting the old charges that can still arrive](<records/proofbox-exposure-flow.md>) · Proof and computation · 2026-12-15
+
 ## Numerical correction
 
 - [Repeated leading eigenvalues for cyclic translations](<records/permutation-translation-spectrum.md>) · Spectral computation · 2026-12-15
@@ -419,6 +428,10 @@
 ## Optimal cuts
 
 - [Optimal cuts in the Mycielskian of a cycle](<records/mycielski-cycle-bipartization.md>) · Written proof · 2026-12-15
+
+## Optimization
+
+- [A worst case for two policies sharing a capacity budget](<records/proofbox-budgeted-comparison.md>) · Proof and computation · 2026-12-15
 
 ## Optimized bound
 
