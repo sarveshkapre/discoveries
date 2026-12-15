@@ -1,0 +1,349 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,hmargin=0.86in,vmargin=0.83in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={An unbounded cost of connected play in the graph coloring game},pdfauthor={Sarvesh Kapre}}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\setlength{\emergencystretch}{1.6em}
+\begin{document}
+\begin{center}
+{\LARGE\bfseries An unbounded cost of connected play\\[2pt]in the graph coloring game\par}
+\vspace{7pt}
+Sarvesh Kapre \quad December 15, 2026
+\end{center}
+
+\begin{abstract}
+For every fixed nonempty finite graph $H$, we construct connected
+graphs $G_n$ for which the connected game chromatic number of
+$G_n\circ H$ is $n+1$ and the ordinary game chromatic number is bounded
+in terms of $|V(H)|$ alone. This gives affirmative answers to both parts
+of Question~1 of Mesari\v{c} \v{S}tesl. The construction uses two crowns.
+In connected play Bob can copy a color across each missing edge of one
+crown. In ordinary play Alice can reach an extra neighbor of one endpoint
+before playing either endpoint. This lets her reserve colors for one
+side. We show that the other side can be protected by counting the pairs
+that have been opened in just one direction.
+\end{abstract}
+
+\section{Statement and context}
+
+All graphs are finite, simple and undirected. Alice moves first. The
+players alternate, properly coloring one previously uncolored vertex per
+turn from a common palette. Alice wins if the graph is completely
+colored. Bob wins as soon as an uncolored vertex has no available color.
+In the connected game the colored vertices must also induce a connected
+graph after each move. Write $\chi_g$ and $\chi_{cg}$ for the respective
+least winning palette sizes for Alice. We do not use monotonicity in
+the number of colors.
+
+Hollom~\cite{hollom} gave a seven-vertex graph with $\chi_g=4$ and
+$\chi_{cg}=5$. Mesari\v{c} \v{S}tesl~\cite{ms} extended this example
+to an infinite family and showed that $\chi_g-\chi_{cg}$ can be
+arbitrarily large on corona products. Question~1 in that paper asks
+whether the reverse difference can reach two and whether a corona can
+even have strictly positive reverse difference.
+
+\begin{theorem}\label{main}
+Let $H$ have $h\ge1$ vertices. Set
+\[
+ a=\begin{cases}1&h\ \mathrm{odd},\\2&h\ \mathrm{even},\end{cases}
+ \qquad d=h+a,\qquad
+ D=3+4(h+d+1)(h+2),\qquad K=D+3d+3.
+\]
+For every $n\ge K$ the connected graph $G_n$ defined below satisfies
+\[
+       \chi_g(G_n\circ H)\le K,\qquad
+       \chi_{cg}(G_n\circ H)=n+1 .
+\]
+\end{theorem}
+
+In particular $H=K_1$ gives $a=1$, $d=2$, $D=51$ and $K=60$.
+At $n=61$ this gives a 736-vertex corona with a gap of at least two.
+The bound 60 is sufficient for the strategy. We do not assert that
+it is the minimum.
+
+\section{The graph}
+A crown $Q_n$ has two independent sides $X=\{x_i\}_{i=1}^n$ and
+$Y=\{y_i\}_{i=1}^n$, with $x_i y_j$ an edge exactly when $i\ne j$.
+Call $x_i,y_i$ mates. Start $G_n$ with a single edge joining two
+hubs. At each hub put a separate crown and make all its vertices adjacent
+to that hub. Finally give each $x_i$ in each crown $a$ new leaves.
+This completes the base graph.
+
+Form the corona $F=G_n\circ H$ by giving \emph{every} base vertex $v$
+a private copy $H_v$ of $H$ and joining $v$ to each vertex in that copy.
+In particular this operation applies to the new leaves and the hubs.
+The order of $F$ is $(2+2(2+a)n)(h+1)$. A vertex of either crown
+will be called a core vertex. At $x_i$ there are precisely $d$
+neighbors outside its crown other than the hub, and at $y_i$ there
+are precisely $h$. We call these the local neighbors. Each local
+neighbor has just one core neighbor. Every vertex other than a hub or
+a core vertex has degree at most $h+1$.
+
+\begin{center}
+\setlength{\unitlength}{1pt}
+\begin{picture}(360,113)
+\put(24,26){\makebox(0,0){$\bullet$}}
+\put(24,15){\makebox(0,0){$H_{x_i}$}}
+\put(24,26){\line(1,0){60}}
+\put(84,26){\makebox(0,0){$\bullet$}}\put(84,15){\makebox(0,0){$x_i$}}
+\put(84,26){\line(0,1){60}}\put(84,86){\makebox(0,0){$\bullet$}}
+\put(84,97){\makebox(0,0){$v$}}
+\put(84,86){\line(-1,0){60}}\put(24,86){\makebox(0,0){$\bullet$}}
+\put(24,97){\makebox(0,0){$H_v$}}
+\qbezier(84,26)(144,56)(204,86)
+\put(204,86){\makebox(0,0){$\bullet$}}\put(204,97){\makebox(0,0){\small hub}}
+\qbezier(204,86)(264,56)(324,26)
+\put(324,26){\makebox(0,0){$\bullet$}}\put(324,15){\makebox(0,0){$y_i$}}
+\put(324,26){\line(0,1){60}}\put(324,86){\makebox(0,0){$\bullet$}}
+\put(324,97){\makebox(0,0){$H_{y_i}$}}
+\put(204,30){\makebox(0,0){\small missing edge}}
+\end{picture}
+
+\small Figure 1. One pair and its attachments when $H=K_1$. The
+other core vertices and the rest of the graph are omitted.
+\end{center}
+
+\section{Connected play}
+The pairing on a crown and the effect of parity at the hubs build on
+the strategies of~\cite[Proposition 4 and Lemma 10]{ms}. The additional
+leaves break the symmetry of the two endpoints in ordinary play.
+For connected play we need to keep track of the attached vertices.
+
+\begin{lemma}\label{conn}
+For every $1\le k\le n$, Bob wins the connected game with $k$ colors.
+\end{lemma}
+\begin{proof}
+For either crown, group each pair $x_i,y_i$ with its \emph{tail},
+consisting of $H_{x_i},H_{y_i}$ and all $a$ base leaves at $x_i$
+together with their copies of $H$. A tail has size
+\[
+                 2h+a(h+1),
+\]
+which is even by the choice of $a$. After Alice's first move, choose
+as the target a crown such that her move lies outside all its pairs
+and tails. One of the two crowns always permits this. Let $B$ be the
+rest of $F$, including the target hub and its copy of $H$. The set
+$B$ induces a connected graph of even order, as it comprises the
+two hubs with their copies and the other crown with all its tails.
+
+Bob responds to Alice's first and subsequent moves by the following
+rules. Throughout, if some uncolored vertex has no color, Bob has
+already won.
+\begin{enumerate}
+\item On a move in $B$, reply in $B$. Before Alice's move an even
+number of vertices of $B$ have been played. After it there is still
+an uncolored vertex in $B$. Since $B$ is connected, one such vertex
+touches a colored vertex of $B$.
+\item On a move at a target core vertex, copy its color to its mate.
+The target can only be entered through its hub. Neither endpoint
+of this pair was previously colored, by induction, and no tail vertex
+can have been reached before its own attachment vertex. Thus both
+endpoints see the hub and the same set of colors from previously
+completed pairs. They are nonadjacent to one another, so the reply is
+proper and connected.
+\item On a move in a target tail, reply in that same tail. Its two
+attachment vertices are already colored, and an odd, hence positive,
+number of vertices of that tail remain. From any remaining vertex
+there is a path inside the tail to a colored attachment vertex, so
+a legal frontier vertex exists.
+\end{enumerate}
+These rules maintain the parity and matching conditions from one
+Alice turn to the next. Completion would require $n$ monochromatic
+pairs with distinct colors, all different from the hub color. That is
+impossible for $k\le n$. Since the game is finite, Bob wins.
+\end{proof}
+
+For the matching upper bound, Alice starts at a hub and on her next
+turn colors the other hub if Bob has not done so. That second hub has
+only the first as a colored neighbor when Alice needs to play it.
+No uncolored core vertex can have any colored local neighbor, since
+the game started at a hub. It therefore sees at most $n$ colors, from
+the other side of its crown and its hub. All remaining vertices have
+degree at most $h+1\le n$. A connected frontier exists until completion,
+so $n+1$ colors suffice.
+
+\section{Reserving colors in ordinary play}
+
+Fix a crown with its hub colored. A color is \emph{reserved for $X$}
+if some $x_i$ has that color and $y_i$ either has a different color
+or has a colored neighbor of that color. The definition for $Y$ is
+symmetric. Such a color can never occur on the other side. All vertices
+there except the mate are adjacent to its holder, and the mate cannot
+use it either. It also differs from the hub color. Reservation persists
+regardless of later play.
+
+With $d+1$ reserved colors on $X$, every uncolored $x_i$ can always
+use one of them, because at most $d$ can be excluded locally. Similarly
+$h+1$ reserved colors suffice on $Y$. The following opening supplies
+enough for at least one side of each crown.
+
+\begin{lemma}\label{opening}
+With $K$ colors, within the first $D$ moves of the game Alice can
+finish a turn with both hubs colored and, in each crown, either
+$d+1$ colors reserved for $X$ or $h+1$ for $Y$.
+\end{lemma}
+\begin{proof}
+During this opening a fresh color means one unused anywhere in the
+graph. Alice first colors a hub, then the other hub if necessary. In
+each crown in turn she conducts $h+d+1$ trials, each beginning on
+one of her turns. To begin a trial she chooses an index $i$ at which
+neither the pair nor any part of its tail has been touched.
+
+Alice colors a local neighbor of $x_i$ with a fresh color $\alpha$.
+After Bob's next move she proceeds as follows.
+\begin{enumerate}
+\item If Bob colored $x_i$ or $y_i$, Alice colors its mate with a
+fresh color. This new color is reserved.
+\item If Bob colored some $x_j$, $j\ne i$, with $\alpha$, Alice
+colors $y_j$ with a fresh color if it is uncolored. If it was already
+colored, its color differs from $\alpha$ by freshness. In either case
+$\alpha$ is reserved for $X$.
+\item If Bob used $\alpha$ on a local neighbor of $y_i$, Alice repeats
+the probe at a different local neighbor of $x_i$ with a new fresh
+color.
+\item In all other cases Alice colors $y_i$ with $\alpha$. This is
+legal because neither its hub nor any neighbor received $\alpha$.
+The mate $x_i$ cannot copy it, so $\alpha$ is reserved for $Y$.
+\end{enumerate}
+A retry has consumed one of the $h$ local neighbors of $y_i$ and
+none of the unused local neighbors of $x_i$. There are at least
+$h+1$ choices at $x_i$, so each trial uses at most $h+1$ probes and
+one final Alice move. If an action was unnecessary, Alice may use a
+fresh color at any uncolored vertex to finish that turn. The reservation
+is already secure. In particular Bob cannot undo it by switching crowns.
+
+The opening needs at most
+\[
+              2+2(h+d+1)(h+2)
+\]
+Alice moves, ending by move $D$ overall. Since $D<K\le n$, a fresh
+color and an untouched index whenever required are guaranteed, and
+no uncolored vertex can yet see all colors. Each trial adds a color
+unused at its start to the reserved colors of one side. As $h+d+1$
+exceeds $h+d$, the claimed alternative follows.
+\end{proof}
+
+For example, when $H=K_1$ and $a=1$, the local neighbors of $x_i$
+are the vertex of $H_{x_i}$ and the old base leaf $v$ in Figure~1.
+The only local neighbor of $y_i$ is the vertex of $H_{y_i}$. If Bob
+copies the first probe color to that vertex, Alice has a second probe
+and Bob has no second local reply. Four trials in each crown suffice.
+They take at most 24 Alice moves in addition to the first two.
+
+\section{Playing out both crowns}
+
+At the end of the opening choose a side $S$ with enough reserved
+colors in each crown and write $W$ for its other side. Alice can fill
+any open vertex of $S$ with one of those colors without adding a color
+to $S$. Let $b$ be the number of local neighbors at each vertex of $W$,
+so $b$ is $h$ or $d$. For this crown keep the following counts.
+\begin{itemize}
+\item $s$ counts the distinct colors used on $S$.
+\item $u$ counts the indices at which $W$ is colored but $S$ is not.
+\item $r$ counts designated, distinct colors reserved for $W$ in this
+phase. Start with zero, ignoring any earlier reservations for $W$.
+\end{itemize}
+
+A crown is active while $r\le b$ and $S$ has an uncolored vertex.
+At the end of each Alice turn we maintain, for each active crown,
+\begin{equation}\label{budget}
+                       s+u\le D+r .
+\end{equation}
+It holds initially since $s+u$ is at most the number of core vertices
+already played. Only one crown can call for a reply to a given Bob move.
+
+\begin{lemma}\label{endgame}
+Alice can maintain~\eqref{budget} until the game is safe to finish in
+any legal order.
+\end{lemma}
+\begin{proof}
+Consider an active crown at the start of a Bob turn. Even immediately
+after Bob plays, at most $D+r+1$ colors occur on $S$. Every uncolored
+vertex of $W$ sees at most these colors and those of its hub and $b$
+local neighbors. On $S$ the opening reservations still work.
+
+If Bob plays in this crown, use the following rules.
+\begin{enumerate}
+\item If Bob plays on $W$ and the mate on $S$ is free, Alice immediately
+colors that mate with an opening reservation. Neither $s$ nor $u$
+increases across the two moves.
+\item If Bob adds a new color to $S$ at an index with $W$ already
+colored, $s$ rises by one and $u$ drops by one. No special reply is
+needed.
+\item If Bob adds a new color to $S$ with the mate still open, Alice
+colors the mate, avoiding the colors of $S$, the $r$ designated colors,
+the hub color and all colors on its local neighbors. At most
+\[
+           (D+r+1)+r+1+b\ \le\ D+3d+2\ <\ K
+\]
+colors are excluded. This new choice differs from its mate, so Alice
+can designate it as a new reservation for $W$. The increase in $s$ is
+paid for by the increase in $r$, and $u$ is unchanged.
+\end{enumerate}
+All remaining Bob moves leave $s$ unchanged without increasing $u$.
+On any free turn Alice fills a vertex on $S$ of any still active crown
+using an opening reservation. This does not increase $s+u$.
+The inequalities therefore survive arbitrary switches between crowns.
+
+If $r$ reaches $b+1$, both sides are permanently protected. If $S$
+fills first, its final number of colors is at most $D+d+1$. Each
+remaining vertex on $W$ can therefore see at most $D+d+1+1+b<K$
+colors even after all its local neighbors are colored. This also covers
+the case when Bob fills the last vertex of $S$. Thus an inactive crown
+stays safe. The hubs are already colored and all other vertices have
+degree at most $h+1<K$. Each turn colors a new vertex, so the game
+finishes without a blocked vertex.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{main}]
+Lemma~\ref{conn} and the ensuing upper bound give the exact connected
+value. Lemmas~\ref{opening} and~\ref{endgame} give Alice a winning
+ordinary strategy with $K$ colors. For fixed $H$, the gap is at least
+$n+1-K$.
+\end{proof}
+
+\section{Checks and scope}
+The proof for arbitrary $n$ uses the strategies above. The accompanying
+\href{https://github.com/sarveshkapre/discoveries/tree/4dd0054f2664a38c897c30fef845dd52d868bae0/solves/connected-coloring-game}{proof package} supplies six Lean modules checking the
+graph parameters, boundary and parity lemmas, legality of the mirror
+move, persistence of reservations, the probe alternatives and the
+count transitions. Translating play into these lemmas and assembling
+the winning strategies are written arguments. The Python program
+checks 776 sample games on five coronas with separate adjacency and
+move checks. Its samples include every palette from 1 to $n$ for each
+connected lower-bound test.
+
+For context, an earlier search considered joining two copies of
+Hollom's example with one edge. There are 28 labeled choices of its
+endpoints up to exchange of the copies. The original four-color ordinary
+searches all hit a node cap. A new exact minimax computation finds that
+on all 28 graphs Alice loses with four and wins with five in \emph{both}
+games. The four-clique rules out smaller palettes. Direct and reduced
+traversals agree, including on eleven path coronas. In particular
+$P_2\circ P_8$ and $P_3\circ P_5$ have both parameters equal to four
+(they contain triangles). These finite comparisons are separate from
+the construction.
+
+\paragraph{Assistance.}
+OpenAI Codex assisted with the construction, strategy proofs, Lean
+formalization, programming, literature checks and drafting. The earlier
+bridge experiments and the crown construction are distinguished above.
+
+\begin{thebibliography}{9}
+\bibitem{hollom}
+L.~Hollom.
+\href{https://doi.org/10.1016/j.dam.2024.01.007}{On monotonicity in
+Maker--Breaker graph colouring games}.
+\emph{Discrete Applied Mathematics} 347 (2024), 131--138.
+\href{https://arxiv.org/abs/2308.03528v2}{arXiv version}.
+\bibitem{ms}
+D.~Mesari\v{c} \v{S}tesl.
+\href{https://arxiv.org/abs/2610.29650v1}{Connected Coloring Games on
+Corona Products of Graphs}. arXiv:2610.29650v1 (2026), Proposition~4,
+Lemma~10, Theorems~11--12 and Question~1.
+\end{thebibliography}
+\end{document}
