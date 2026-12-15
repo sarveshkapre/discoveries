@@ -1,0 +1,44 @@
+Lean 4.36.0 with Mathlib at fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+All 7 modules compiled and passed individual kernel replay.
+Used the LeanChecker.lean entry point with --tstack=65536 and -j1.
+
+'SeamLogs.ratio8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SeamLogs.ratio9' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SeamLogs.sizes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SeamLogs.window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SeamWeight.right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SeamWeight.up' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SeamWeight.beatsEight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UniquePair.unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UniquePair.index' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UniquePair.bottom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MissingMidpoint.no_midpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MissingMidpoint.closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AlternatingGaps.all_roots' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AlternatingGaps.interlace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HornerEnclosure.enclosing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HornerEnclosure.directed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HornerEnclosure.signed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TieExclusion.forbidden' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TieExclusion.tie' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+replaying SeamLogs
+replaying SeamWeight
+replaying UniquePair
+replaying MissingMidpoint
+replaying AlternatingGaps
+replaying HornerEnclosure
+replaying TieExclusion
+
+
+Reproduced the earlier Python sign test through row 100.
+Through row 100: 99 strict interlacings verified
+
+C++17 generation and separate verification of all 522753 pairs.
+through 1024 rows, 1023 interlacings, 522753 separators, 4152708 signs, 0 full evaluations
+through 1024 rows, 2093060 separate sign checks
+SHA-256 of separators.dat
+d53a4aa851f02842216303e297cb181a48340e051625c7c8222e62ed7b3f2506
+Rows 352 and 1024 are included in samples.txt.
+The full table is generated locally.
+Verified the 100-row input and rejected all six altered certificates.
