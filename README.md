@@ -149,6 +149,32 @@ Our [joint papers and verification notes](collaborations/README.md) include resu
 <table>
 <tr>
 <td width="50%" valign="top">
+<a href="solves/reduced-six-term-roots/paper.pdf"><img src="solves/reduced-six-term-roots/preview.png" alt="First page of Three positive roots in a six-term reduction" width="480"></a>
+<p><strong><a href="solves/reduced-six-term-roots/paper.pdf">Three positive roots in a six-term reduction</a></strong><br>
+Preprint v1 · <a href="solves/reduced-six-term-roots/README.md">Lean and verification</a></p>
+</td>
+<td width="50%" valign="top">
+<p><strong><a href="catalog/records/six-term-sharp-three-roots.md">When can six terms give five roots?</a></strong></p>
+<p>A six-term reduction has at most three positive roots counting multiplicity whenever a &gt; 2, 12(b − 2) ≥ 11(a − 2) and the offset and scale are positive. Large positive values of the linear coefficient parameter attain three. An example outside the range gives five.</p>
+<p>Lean checks a restricted exclusion and Wronskian lemmas. The full multiplicity argument uses a written proof and two exact calculations covering 95 boxes and 12,586 strata.</p>
+<p><a href="solves/reduced-six-term-roots/citation.bib">BibTeX</a> · <a href="solves/reduced-six-term-roots/replay.txt">Lean replay</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="solves/tree-packing-theta/paper.pdf"><img src="solves/tree-packing-theta/preview.png" alt="First page of A Gaussian mass cutoff for the root lattice" width="480"></a>
+<p><strong><a href="solves/tree-packing-theta/paper.pdf">A Gaussian mass cutoff for the root lattice</a></strong><br>
+Preprint v1 · <a href="solves/tree-packing-theta/README.md">Lean and verification</a></p>
+</td>
+<td width="50%" valign="top">
+<p><strong><a href="catalog/records/lattice-normalized-root-threshold.md">What the shortest lattice vectors miss</a></strong></p>
+<p>For the root lattice of integer vectors with N coordinates summing to zero, the Gaussian mass reaches 3/2 at a rescaled parameter tending to 0.6688795767. A convergent expansion gives the next two terms in 1/N. A tree-packing argument gives a separate bound for weighted graphs.</p>
+<p>The series expansion and lattice proofs are written arguments. Lean checks a product remainder and the Bernoulli endpoint. Rational computations bracket five finite cutoffs through N = 100,000.</p>
+<p><a href="solves/tree-packing-theta/citation.bib">BibTeX</a> · <a href="solves/tree-packing-theta/replay.txt">Lean replay</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 <a href="solves/pigeonhole-rup/paper.pdf"><img src="solves/pigeonhole-rup/preview.png" alt="First page of Minimal first clauses in pigeonhole RUP proofs" width="480"></a>
 <p><strong><a href="solves/pigeonhole-rup/paper.pdf">Minimal first clauses in pigeonhole RUP proofs</a></strong><br>
 Preprint v1 · <a href="solves/pigeonhole-rup/README.md">Lean and verification</a></p>

@@ -1,5 +1,245 @@
 [
   {
+    "id": "six-term-sharp-three-roots",
+    "title": "Three roots for every positive offset",
+    "problem": "How many positive roots can the six-term reduction have when the second gap is at least 2 + 11(a − 2)/12?",
+    "result": "At most three, counting multiplicity. For each fixed admissible pair of gaps, offset and positive scale, all sufficiently large positive k give three simple roots.",
+    "kind": "Sharp upper bound",
+    "field": "Real algebra",
+    "domain": "Mathematics",
+    "status": "Written proof and exact checks",
+    "date": "2026-12-15",
+    "method": "NathanNT posed the shifted-product question. Hedanbaomi supplied the earlier eight-root construction for the original problem. This study concerns the intermediate six terms. Sarvesh Kapre directed the study. OpenAI Codex developed arguments, wrote code, ran the checks and drafted the preprint.",
+    "links": [
+      {
+        "label": "Original question",
+        "url": "https://github.com/NathanNT/pequalnp-proofs/blob/7899eeecc840bc735de49f344f83a2da5fad36dd/notes/note-sparse-root-bounds/paper/sparse-root-bounds.tex"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/bea1cf91e67622f34777040faa08fd8c9f56924d/solves/reduced-six-term-roots/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/e12cd51799fdab278e7a54be2d6c4e9b6405c0db/solves/reduced-six-term-roots"
+      },
+      {
+        "label": "Hedanbaomi’s earlier construction",
+        "url": "https://github.com/open-goat/pequalnp-proofs/pull/13871"
+      },
+      {
+        "label": "Original eight-root theorem",
+        "url": "https://sarveshkapre.com/papers/eight-positive-roots/"
+      },
+      {
+        "label": "Source adapted for Lean 4.33.1",
+        "url": "https://github.com/sarveshkapre/eight-positive-roots/tree/6d650fe316d1d3160f038f885e4b77d25a7e8c8a"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "The earlier range required b > a and 2s < a − 2. The new proof includes equality in the gap condition and every s > 0. The gap factor need not be optimal."
+  },
+  {
+    "id": "six-term-gap-exclusion",
+    "title": "Excluding five roots for a restricted family",
+    "problem": "Can there be five distinct positive roots for unit offset and real gaps b ≥ a ≥ 12?",
+    "result": "No. The corresponding sign test at gaps 25 and 57 has exact margin 5,591,560/8,672,587.",
+    "kind": "Restricted theorem",
+    "field": "Real algebra",
+    "domain": "Mathematics",
+    "status": "Lean kernel replay",
+    "date": "2026-12-15",
+    "method": "NathanNT posed the shifted-product question. Hedanbaomi supplied the earlier eight-root construction for the original problem. This study concerns the intermediate six terms. Sarvesh Kapre directed the study. OpenAI Codex developed arguments, wrote code, ran the checks and drafted the preprint.",
+    "links": [
+      {
+        "label": "Original question",
+        "url": "https://github.com/NathanNT/pequalnp-proofs/blob/7899eeecc840bc735de49f344f83a2da5fad36dd/notes/note-sparse-root-bounds/paper/sparse-root-bounds.tex"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/bea1cf91e67622f34777040faa08fd8c9f56924d/solves/reduced-six-term-roots/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/e12cd51799fdab278e7a54be2d6c4e9b6405c0db/solves/reduced-six-term-roots"
+      },
+      {
+        "label": "Hedanbaomi’s earlier construction",
+        "url": "https://github.com/open-goat/pequalnp-proofs/pull/13871"
+      },
+      {
+        "label": "Original eight-root theorem",
+        "url": "https://sarveshkapre.com/papers/eight-positive-roots/"
+      },
+      {
+        "label": "Source adapted for Lean 4.33.1",
+        "url": "https://github.com/sarveshkapre/eight-positive-roots/tree/6d650fe316d1d3160f038f885e4b77d25a7e8c8a"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "SixTerm.lean proves the earlier exclusion. The sharper three-root argument is separate."
+  },
+  {
+    "id": "six-term-five-root-example",
+    "title": "A six-term polynomial with five positive roots",
+    "problem": "Can one remove the gap condition entirely?",
+    "result": "Gaps 15 and 3, unit offset, k = 9/5 and H = 1/114 produce a degree-17 polynomial with five simple positive roots.",
+    "kind": "Counterexample",
+    "field": "Real algebra",
+    "domain": "Mathematics",
+    "status": "Signs and Sturm sequence",
+    "date": "2026-12-15",
+    "method": "NathanNT posed the shifted-product question. Hedanbaomi supplied the earlier eight-root construction for the original problem. This study concerns the intermediate six terms. Sarvesh Kapre directed the study. OpenAI Codex developed arguments, wrote code, ran the checks and drafted the preprint.",
+    "links": [
+      {
+        "label": "Original question",
+        "url": "https://github.com/NathanNT/pequalnp-proofs/blob/7899eeecc840bc735de49f344f83a2da5fad36dd/notes/note-sparse-root-bounds/paper/sparse-root-bounds.tex"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/bea1cf91e67622f34777040faa08fd8c9f56924d/solves/reduced-six-term-roots/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/e12cd51799fdab278e7a54be2d6c4e9b6405c0db/solves/reduced-six-term-roots"
+      },
+      {
+        "label": "Hedanbaomi’s earlier construction",
+        "url": "https://github.com/open-goat/pequalnp-proofs/pull/13871"
+      },
+      {
+        "label": "Original eight-root theorem",
+        "url": "https://sarveshkapre.com/papers/eight-positive-roots/"
+      },
+      {
+        "label": "Source adapted for Lean 4.33.1",
+        "url": "https://github.com/sarveshkapre/eight-positive-roots/tree/6d650fe316d1d3160f038f885e4b77d25a7e8c8a"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "The polynomial belongs to the reduced family. No claim about lifting five roots to the unreduced shifted product is needed."
+  },
+  {
+    "id": "lattice-normalized-root-threshold",
+    "title": "Locating the mass cutoff for the root lattice",
+    "problem": "At what z does the sum of (z/N) raised to the squared norm over zero-sum integer vectors of length N reach 3/2?",
+    "result": "The cutoff has a convergent series in 1/N near zero. Its first terms are approximately 0.6688795767 + 0.4740259677/N + 0.2859420499/N².",
+    "kind": "Asymptotic expansion",
+    "field": "Geometry of numbers",
+    "domain": "Mathematics",
+    "status": "Series proof and finite checks",
+    "date": "2026-12-15",
+    "method": "Bost and Chen proved stability of the root lattice. Letwin, Reis and Rothvoss give the general reverse Minkowski scale. The graph bound uses classical fractional packing and convexity. Sarvesh Kapre directed the study. OpenAI Codex developed arguments, wrote code, ran the checks and drafted the preprint.",
+    "links": [
+      {
+        "label": "Letwin, Reis and Rothvoss, Theorem 1.7",
+        "url": "https://arxiv.org/abs/2610.29238"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/bea1cf91e67622f34777040faa08fd8c9f56924d/solves/tree-packing-theta/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/e12cd51799fdab278e7a54be2d6c4e9b6405c0db/solves/tree-packing-theta"
+      },
+      {
+        "label": "Bost and Chen, Proposition 1.11",
+        "url": "https://arxiv.org/abs/1203.0216"
+      },
+      {
+        "label": "Chekuri, Quanrud and Xu, Theorem 2.1",
+        "url": "https://chekuri.cs.illinois.edu/papers/kcut-revisited-sidma.pdf"
+      },
+      {
+        "label": "Wainwright, Jaakkola and Willsky on tree reweighting",
+        "url": "https://people.csail.mit.edu/tommi/papers/WaiJaaWil05_Upper.pdf"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "The paper gives the exact expressions and the determinant-one conversion. Half-weight cycles have squared covolume N/2^(N−1) and fail weak stability from rank two."
+  },
+  {
+    "id": "lattice-tree-theta",
+    "title": "A tree-packing bound for Gaussian mass",
+    "problem": "How does the mass of root-pinned integer potentials depend on the packing of spanning trees?",
+    "result": "For N = n+1 vertices, nonnegative weights of connected support and packing mass τ, the mass at t is at most θ(tτ) raised to n. Taking tτ ≥ log(6n) suffices for mass at most 3/2.",
+    "kind": "Classical consequence",
+    "field": "Geometry of numbers",
+    "domain": "Mathematics",
+    "status": "Written proof and Lean endpoint",
+    "date": "2026-12-15",
+    "method": "Bost and Chen proved stability of the root lattice. Letwin, Reis and Rothvoss give the general reverse Minkowski scale. The graph bound uses classical fractional packing and convexity. Sarvesh Kapre directed the study. OpenAI Codex developed arguments, wrote code, ran the checks and drafted the preprint.",
+    "links": [
+      {
+        "label": "Letwin, Reis and Rothvoss, Theorem 1.7",
+        "url": "https://arxiv.org/abs/2610.29238"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/bea1cf91e67622f34777040faa08fd8c9f56924d/solves/tree-packing-theta/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/e12cd51799fdab278e7a54be2d6c4e9b6405c0db/solves/tree-packing-theta"
+      },
+      {
+        "label": "Bost and Chen, Proposition 1.11",
+        "url": "https://arxiv.org/abs/1203.0216"
+      },
+      {
+        "label": "Chekuri, Quanrud and Xu, Theorem 2.1",
+        "url": "https://chekuri.cs.illinois.edu/papers/kcut-revisited-sidma.pdf"
+      },
+      {
+        "label": "Wainwright, Jaakkola and Willsky on tree reweighting",
+        "url": "https://people.csail.mit.edu/tommi/papers/WaiJaaWil05_Upper.pdf"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "The packing theorem is classical. The argument uses a tree average, and a cut bound translates it to lattices with an obtuse superbase."
+  },
+  {
+    "id": "lattice-root-minors",
+    "title": "The smallest rank-k covolume in the root lattice",
+    "problem": "How small can the covolume of a rank-k sublattice of the unscaled root lattice be?",
+    "result": "It is √(k+1). An embedded copy of the rank-k root lattice attains the minimum.",
+    "kind": "Covolume formula",
+    "field": "Geometry of numbers",
+    "domain": "Mathematics",
+    "status": "Cauchy–Binet proof",
+    "date": "2026-12-15",
+    "method": "Bost and Chen proved stability of the root lattice. Letwin, Reis and Rothvoss give the general reverse Minkowski scale. The graph bound uses classical fractional packing and convexity. Sarvesh Kapre directed the study. OpenAI Codex developed arguments, wrote code, ran the checks and drafted the preprint.",
+    "links": [
+      {
+        "label": "Letwin, Reis and Rothvoss, Theorem 1.7",
+        "url": "https://arxiv.org/abs/2610.29238"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/bea1cf91e67622f34777040faa08fd8c9f56924d/solves/tree-packing-theta/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/e12cd51799fdab278e7a54be2d6c4e9b6405c0db/solves/tree-packing-theta"
+      },
+      {
+        "label": "Bost and Chen, Proposition 1.11",
+        "url": "https://arxiv.org/abs/1203.0216"
+      },
+      {
+        "label": "Chekuri, Quanrud and Xu, Theorem 2.1",
+        "url": "https://chekuri.cs.illinois.edu/papers/kcut-revisited-sidma.pdf"
+      },
+      {
+        "label": "Wainwright, Jaakkola and Willsky on tree reweighting",
+        "url": "https://people.csail.mit.edu/tommi/papers/WaiJaaWil05_Upper.pdf"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "The proof counts nonzero integer minors. The stability conclusion after determinant normalization is known."
+  },
+  {
     "id": "php-rup-staircases",
     "title": "Two endings for a minimal pigeonhole conflict",
     "problem": "Which minimal clauses pass reverse unit propagation on the starting database?",

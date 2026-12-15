@@ -1,6 +1,6 @@
 # Mathematics
 
-197 public records. Each title opens the statement, evidence and review history.
+203 public records. Each title opens the statement, evidence and review history.
 
 ## Alternate derivation
 
@@ -18,6 +18,10 @@
 ## Alternative proof
 
 - [The opening block in self-banning rows](<records/oeis-a398589-preperiod.md>) · Direct Lean proof and bridge to the catalog definition. The preperiod conclusion follows from prior work by Tyler B. Hughes. The eventual-periodicity proof is separate. PR #28 is open · 2026-12-07
+
+## Asymptotic expansion
+
+- [Locating the mass cutoff for the root lattice](<records/lattice-normalized-root-threshold.md>) · Series proof and finite checks · 2026-12-15
 
 ## Asymptotic lower bound
 
@@ -38,6 +42,10 @@
 ## Catalogue calculation
 
 - [A pentad extension test](<records/packing-six-steiner-extensions.md>) · Two exact searches agree · 2026-12-15
+
+## Classical consequence
+
+- [A tree-packing bound for Gaussian mass](<records/lattice-tree-theta.md>) · Written proof and Lean endpoint · 2026-12-15
 
 ## Closed attempt
 
@@ -77,6 +85,7 @@
 
 ## Counterexample
 
+- [A six-term polynomial with five positive roots](<records/six-term-five-root-example.md>) · Signs and Sturm sequence · 2026-12-15
 - [Two failures with a placement on every board](<records/lozenge-attainable-stencils.md>) · Lean with 6 native checks · 2026-12-13
 - [A Wolstenholme-prime obstruction to Conjecture 6.2](<records/uz-c62-wolstenholme.md>) · Lean-checked · 2026-12-12
 - [Sharpness in the colored binary partition dilation conjecture](<records/uz-c61-sharpness.md>) · Lean-checked · 2026-12-12
@@ -97,6 +106,10 @@
 ## Counting bound
 
 - [A limit on children with several negative literals](<records/php-resolution-critical-capacity.md>) · Capacity arithmetic in Lean · 2026-12-15
+
+## Covolume formula
+
+- [The smallest rank-k covolume in the root lattice](<records/lattice-root-minors.md>) · Cauchy–Binet proof · 2026-12-15
 
 ## Divisibility theorem
 
@@ -368,9 +381,17 @@
 
 - [The exact limit of nested cycle cutoffs](<records/cycle-cut-unequal-supremum.md>) · Lean 4.33.1 · formal proof · 2026-12-13
 
+## Restricted theorem
+
+- [Excluding five roots for a restricted family](<records/six-term-gap-exclusion.md>) · Lean kernel replay · 2026-12-15
+
 ## Sample verification
 
 - [Cyclic layer samples on 57 points](<records/packing-six-phase-samples.md>) · Exhaustive only within the two samples · 2026-12-15
+
+## Sharp upper bound
+
+- [Three roots for every positive offset](<records/six-term-sharp-three-roots.md>) · Written proof and exact checks · 2026-12-15
 
 ## Structural bound
 
