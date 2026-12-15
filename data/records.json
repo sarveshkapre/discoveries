@@ -1,5 +1,77 @@
 [
   {
+    "id": "connected-game-corona-gap",
+    "title": "Connected play can cost arbitrarily many colors",
+    "problem": "Can connected play require at least two extra colors, even on a corona product?",
+    "result": "For each fixed nonempty H, the connected number on these coronas is n + 1. The ordinary number is bounded by a constant depending only on the order of H.",
+    "kind": "Graph coloring games",
+    "field": "Graph theory",
+    "domain": "Mathematics",
+    "status": "Proof and computation",
+    "date": "2026-12-15",
+    "method": "Daša Mesarič Štesl posed both questions and developed the crown and parity arguments for related games. Lawrence Hollom gave the earlier four-versus-five example. The added neighbors allow Alice to reserve colors before engaging the crown, while the even attachments preserve Bob’s connected replies. Sarvesh Kapre is the author. OpenAI Codex assisted with the construction, proof strategies, formalization, code, prior-work checks and writing.",
+    "links": [
+      {
+        "label": "Mesarič Štesl, Question 1",
+        "url": "https://arxiv.org/html/2610.29650v1#S4"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/2efcb065c5ff442a6e8d9b4aad894b962ae2ec58/solves/connected-coloring-game/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/4dd0054f2664a38c897c30fef845dd52d868bae0/solves/connected-coloring-game"
+      },
+      {
+        "label": "Crown and parity arguments",
+        "url": "https://arxiv.org/abs/2610.29650v1"
+      },
+      {
+        "label": "Hollom’s example",
+        "url": "https://doi.org/10.1016/j.dam.2024.01.007"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "The paper gives the two strategies. Six Lean files cover individual lemmas. Simulated game traces serve as checks. No monotonicity assumption is needed."
+  },
+  {
+    "id": "connected-game-bridge",
+    "title": "Two copies of Hollom’s graph joined by an edge",
+    "problem": "Can a bridge between two copies of the seven-vertex example enlarge the gap?",
+    "result": "Across all 28 endpoint choices up to exchanging the copies, both games need exactly five colors. The independent minimax checks resolved the earlier four-color timeouts.",
+    "kind": "Graph coloring games",
+    "field": "Graph theory",
+    "domain": "Mathematics",
+    "status": "Exact computation",
+    "date": "2026-12-15",
+    "method": "Daša Mesarič Štesl posed both questions and developed the crown and parity arguments for related games. Lawrence Hollom gave the earlier four-versus-five example. The added neighbors allow Alice to reserve colors before engaging the crown, while the even attachments preserve Bob’s connected replies. Sarvesh Kapre is the author. OpenAI Codex assisted with the construction, proof strategies, formalization, code, prior-work checks and writing.",
+    "links": [
+      {
+        "label": "Mesarič Štesl, Question 1",
+        "url": "https://arxiv.org/html/2610.29650v1#S4"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/2efcb065c5ff442a6e8d9b4aad894b962ae2ec58/solves/connected-coloring-game/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/4dd0054f2664a38c897c30fef845dd52d868bae0/solves/connected-coloring-game"
+      },
+      {
+        "label": "Crown and parity arguments",
+        "url": "https://arxiv.org/abs/2610.29650v1"
+      },
+      {
+        "label": "Hollom’s example",
+        "url": "https://doi.org/10.1016/j.dam.2024.01.007"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "The two traversals agree on all 28 bridges and 11 path coronas. The 50 saved candidates from the exploratory search are a sample."
+  },
+  {
     "id": "pair-count-return-interval",
     "title": "A lower barrier for 3,836 missing values",
     "problem": "How far must the sequence climb before a small missing value can appear?",

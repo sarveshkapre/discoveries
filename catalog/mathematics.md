@@ -1,6 +1,6 @@
 # Mathematics
 
-262 public records. Each title opens the statement, evidence and review history.
+264 public records. Each title opens the statement, evidence and review history.
 
 ## Alternate derivation
 
@@ -289,6 +289,11 @@
 ## General classification
 
 - [Two endings for a minimal pigeonhole conflict](<records/php-rup-staircases.md>) · Written proof with Lean lemmas · 2026-12-15
+
+## Graph coloring games
+
+- [Connected play can cost arbitrarily many colors](<records/connected-game-corona-gap.md>) · Proof and computation · 2026-12-15
+- [Two copies of Hollom’s graph joined by an edge](<records/connected-game-bridge.md>) · Exact computation · 2026-12-15
 
 ## Growth bound
 
