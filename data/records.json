@@ -1,5 +1,181 @@
 [
   {
+    "id": "partial-sums-four-unpaired",
+    "title": "At most four missing negatives",
+    "problem": "Can one remove the density restriction from the four-unpaired case?",
+    "result": "Yes. Reduce to a set of total zero without increasing either size or unpaired count. Lin’s constructions then cover every set with at most four unpaired elements.",
+    "kind": "Distinct partial sums",
+    "field": "Combinatorics",
+    "domain": "Mathematics",
+    "status": "Partial result",
+    "date": "2026-12-15",
+    "method": "The paper uses Zexin Lin’s inverse-pair and three-hole constructions and adapts his height argument to the nonempty-prefix problem. Peiru Kuang and Yan Wang cover sufficiently large sets. The estimate here depends explicitly on the number of opposite pairs. Sarvesh Kapre is the author. OpenAI ChatGPT assisted the initial study and computation. OpenAI Codex developed the projected bound and periodic extension, wrote the Lean proofs, checked the computation and drafted the paper.",
+    "links": [
+      {
+        "label": "Erdős problem 475",
+        "url": "https://www.erdosproblems.com/475"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/4f0fdaeaa3a16625184a9f5cc5a76be31fae6603/solves/prime-field-orderings/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/69443d52964e5c9a688dae9f628287b606f43c2b/solves/prime-field-orderings"
+      },
+      {
+        "label": "Lin on inverse pairs",
+        "url": "https://github.com/oscar030406/math-conjecture-blitz/blob/acd18fd8338d0d486c06b76bf417a5734298b9d5/alspach-strong-sequenceability/docs/inverse-pairs.md"
+      },
+      {
+        "label": "Lin on unpaired elements",
+        "url": "https://github.com/oscar030406/math-conjecture-blitz/blob/acd18fd8338d0d486c06b76bf417a5734298b9d5/alspach-strong-sequenceability/docs/three-unpaired.md"
+      },
+      {
+        "label": "Lin, Section 9",
+        "url": "https://aixiv.online/abs/2611.03107"
+      },
+      {
+        "label": "Kuang and Wang",
+        "url": "https://arxiv.org/abs/2612.02209"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "Only nonempty prefixes must be distinct. This leaves the unrestricted problem open here."
+  },
+  {
+    "id": "partial-sums-two-step",
+    "title": "Appending two steps to a simple cycle",
+    "problem": "When can a fixed zero-sum cycle accept two new steps?",
+    "result": "For distinct nonzero new steps with nonzero total, one order after a rotation works exactly when a step is a difference of two vertices outside the cycle.",
+    "kind": "Distinct partial sums",
+    "field": "Combinatorics",
+    "domain": "Mathematics",
+    "status": "Lean and proof",
+    "date": "2026-12-15",
+    "method": "The paper uses Zexin Lin’s inverse-pair and three-hole constructions and adapts his height argument to the nonempty-prefix problem. Peiru Kuang and Yan Wang cover sufficiently large sets. The estimate here depends explicitly on the number of opposite pairs. Sarvesh Kapre is the author. OpenAI ChatGPT assisted the initial study and computation. OpenAI Codex developed the projected bound and periodic extension, wrote the Lean proofs, checked the computation and drafted the paper.",
+    "links": [
+      {
+        "label": "Erdős problem 475",
+        "url": "https://www.erdosproblems.com/475"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/4f0fdaeaa3a16625184a9f5cc5a76be31fae6603/solves/prime-field-orderings/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/69443d52964e5c9a688dae9f628287b606f43c2b/solves/prime-field-orderings"
+      },
+      {
+        "label": "Lin on inverse pairs",
+        "url": "https://github.com/oscar030406/math-conjecture-blitz/blob/acd18fd8338d0d486c06b76bf417a5734298b9d5/alspach-strong-sequenceability/docs/inverse-pairs.md"
+      },
+      {
+        "label": "Lin on unpaired elements",
+        "url": "https://github.com/oscar030406/math-conjecture-blitz/blob/acd18fd8338d0d486c06b76bf417a5734298b9d5/alspach-strong-sequenceability/docs/three-unpaired.md"
+      },
+      {
+        "label": "Lin, Section 9",
+        "url": "https://aixiv.online/abs/2611.03107"
+      },
+      {
+        "label": "Kuang and Wang",
+        "url": "https://arxiv.org/abs/2612.02209"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "The analogous periodic criterion assumes a nonzero displacement and no zero proper cyclic interval."
+  },
+  {
+    "id": "partial-sums-minimal-rank",
+    "title": "A determinant bound with opposite pairs",
+    "problem": "How does the number of pairs restrict a smallest counterexample?",
+    "result": "Each pair eliminates one coordinate. Under a five-unpaired cap, a set of size at most 21 has a valid ordering for every prime above 600,917.",
+    "kind": "Distinct partial sums",
+    "field": "Combinatorics",
+    "domain": "Mathematics",
+    "status": "Partial result",
+    "date": "2026-12-15",
+    "method": "The paper uses Zexin Lin’s inverse-pair and three-hole constructions and adapts his height argument to the nonempty-prefix problem. Peiru Kuang and Yan Wang cover sufficiently large sets. The estimate here depends explicitly on the number of opposite pairs. Sarvesh Kapre is the author. OpenAI ChatGPT assisted the initial study and computation. OpenAI Codex developed the projected bound and periodic extension, wrote the Lean proofs, checked the computation and drafted the paper.",
+    "links": [
+      {
+        "label": "Erdős problem 475",
+        "url": "https://www.erdosproblems.com/475"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/4f0fdaeaa3a16625184a9f5cc5a76be31fae6603/solves/prime-field-orderings/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/69443d52964e5c9a688dae9f628287b606f43c2b/solves/prime-field-orderings"
+      },
+      {
+        "label": "Lin on inverse pairs",
+        "url": "https://github.com/oscar030406/math-conjecture-blitz/blob/acd18fd8338d0d486c06b76bf417a5734298b9d5/alspach-strong-sequenceability/docs/inverse-pairs.md"
+      },
+      {
+        "label": "Lin on unpaired elements",
+        "url": "https://github.com/oscar030406/math-conjecture-blitz/blob/acd18fd8338d0d486c06b76bf417a5734298b9d5/alspach-strong-sequenceability/docs/three-unpaired.md"
+      },
+      {
+        "label": "Lin, Section 9",
+        "url": "https://aixiv.online/abs/2611.03107"
+      },
+      {
+        "label": "Kuang and Wang",
+        "url": "https://arxiv.org/abs/2612.02209"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "The bound is conditional on the obstruction size. Lean checks the row estimate. The rank and determinant arguments are in the paper."
+  },
+  {
+    "id": "partial-sums-prime47",
+    "title": "A normalized family at prime 47",
+    "problem": "Can all orderings for the four-unpaired residual family be checked?",
+    "result": "A separate verifier checked a witness for each of 69,074,944 normalized sets, including the initial vertex in its comparisons. The regenerated stream matched the earlier SHA-256.",
+    "kind": "Distinct partial sums",
+    "field": "Combinatorics",
+    "domain": "Mathematics",
+    "status": "Finite verification",
+    "date": "2026-12-15",
+    "method": "The paper uses Zexin Lin’s inverse-pair and three-hole constructions and adapts his height argument to the nonempty-prefix problem. Peiru Kuang and Yan Wang cover sufficiently large sets. The estimate here depends explicitly on the number of opposite pairs. Sarvesh Kapre is the author. OpenAI ChatGPT assisted the initial study and computation. OpenAI Codex developed the projected bound and periodic extension, wrote the Lean proofs, checked the computation and drafted the paper.",
+    "links": [
+      {
+        "label": "Erdős problem 475",
+        "url": "https://www.erdosproblems.com/475"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/4f0fdaeaa3a16625184a9f5cc5a76be31fae6603/solves/prime-field-orderings/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/69443d52964e5c9a688dae9f628287b606f43c2b/solves/prime-field-orderings"
+      },
+      {
+        "label": "Lin on inverse pairs",
+        "url": "https://github.com/oscar030406/math-conjecture-blitz/blob/acd18fd8338d0d486c06b76bf417a5734298b9d5/alspach-strong-sequenceability/docs/inverse-pairs.md"
+      },
+      {
+        "label": "Lin on unpaired elements",
+        "url": "https://github.com/oscar030406/math-conjecture-blitz/blob/acd18fd8338d0d486c06b76bf417a5734298b9d5/alspach-strong-sequenceability/docs/three-unpaired.md"
+      },
+      {
+        "label": "Lin, Section 9",
+        "url": "https://aixiv.online/abs/2611.03107"
+      },
+      {
+        "label": "Kuang and Wang",
+        "url": "https://arxiv.org/abs/2612.02209"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "The sets have total one and include the prescribed symmetric core. This check covers a restricted family at 47."
+  },
+  {
     "id": "matching-blocks-seven-cycle-completion",
     "title": "Seven cycles allow a small completion",
     "problem": "Can revealed matchings alone force a circuit of size at least 4.5N?",

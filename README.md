@@ -155,6 +155,19 @@ Our [joint papers and verification notes](collaborations/README.md) include resu
 <table>
 <tr>
 <td width="50%" valign="top">
+<a href="solves/prime-field-orderings/paper.pdf"><img src="solves/prime-field-orderings/preview.png" alt="First page of Opposite pairs and distinct partial sums in a prime field" width="480"></a>
+<p><strong><a href="solves/prime-field-orderings/paper.pdf">Opposite pairs and distinct partial sums in a prime field</a></strong><br>
+Preprint v1 · <a href="solves/prime-field-orderings/README.md">Lean and verification</a></p>
+</td>
+<td width="50%" valign="top">
+<p><strong><a href="catalog/records/partial-sums-four-unpaired.md">What a missing opposite tells us</a></strong></p>
+<p>A counterexample over an odd prime field reduces to a zero-sum set without increasing its size or its number of unpaired elements. Lin’s constructions give valid orderings for at most four unpaired elements. A determinant bound that counts opposite pairs separately gives the five-unpaired case through size 21 for primes above 600,917.</p>
+<p>Six Lean modules cover the reduction, the two-step criterion, a periodic extension lemma and the projected row bound. A separate verifier checked 69,074,944 prime-47 orderings in a specified family.</p>
+<p><a href="solves/prime-field-orderings/citation.bib">BibTeX</a> · <a href="solves/prime-field-orderings/replay.txt">Lean replay</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 <a href="solves/matching-block-completions/paper.pdf"><img src="solves/matching-block-completions/preview.png" alt="First page of Seven observed cycles admit a small circuit completion" width="480"></a>
 <p><strong><a href="solves/matching-block-completions/paper.pdf">Seven observed cycles admit a small circuit completion</a></strong><br>
 Preprint v1 · <a href="solves/matching-block-completions/README.md">Lean and verification</a></p>
