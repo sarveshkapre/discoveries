@@ -1,5 +1,149 @@
 [
   {
+    "id": "kursungoz-two-components",
+    "title": "Log-concavity for any two component sizes",
+    "problem": "Can the two-part profile have a coefficient whose square is smaller than the product of its neighbors?",
+    "result": "No. Two interval factors suffice to smooth the two-step sum in the general case. Equal parts, a singleton and the pair (2,3) have direct proofs.",
+    "kind": "Partitions",
+    "field": "Combinatorics",
+    "domain": "Mathematics",
+    "status": "Proof",
+    "date": "2026-12-15",
+    "method": "Kurşungöz posed the unimodality question. Cinna Davis gives a proposed general proof of unimodality. These coefficient inequalities strengthen the conclusion for specific families. General profile log-concavity and the middle ranks of arbitrary weighted boxes remain unresolved here. Sarvesh Kapre is the author. OpenAI Codex contributed to the arguments, explored examples and generated code, Lean proofs and manuscript text.",
+    "links": [
+      {
+        "label": "Kurşungöz’s recurrence",
+        "url": "https://arxiv.org/html/2502.17117v1"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/218a0dadecfa632f64207ce47887c8ba00f79a8e/solves/kursungoz-profiles/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/67e6bd752101c4eff4e7bdc9cea71a8496726588/solves/kursungoz-profiles"
+      },
+      {
+        "label": "Davis’s proposed unimodality proof",
+        "url": "https://itsdavis.com/solved-conjectures/results/kursungoz-generalized-q-bessel/"
+      },
+      {
+        "label": "Gessel’s q-exponential formula",
+        "url": "https://doi.org/10.1016/0012-365X(82)90189-3"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "The three coefficient ranges meet at a tail where a one-unit overestimate is harmless."
+  },
+  {
+    "id": "kursungoz-sparse-log-concavity",
+    "title": "One part of size three and any number of ones",
+    "problem": "Can rectangles with growing sides explain the profile (3,1ᵐ)?",
+    "result": "The sum of the products [t+1] and [t+2] for t from zero to m is log-concave for every m. The theorem allows any two positive offsets.",
+    "kind": "Generating functions",
+    "field": "Combinatorics",
+    "domain": "Mathematics",
+    "status": "Proof",
+    "date": "2026-12-15",
+    "method": "Kurşungöz posed the unimodality question. Cinna Davis gives a proposed general proof of unimodality. These coefficient inequalities strengthen the conclusion for specific families. General profile log-concavity and the middle ranks of arbitrary weighted boxes remain unresolved here. Sarvesh Kapre is the author. OpenAI Codex contributed to the arguments, explored examples and generated code, Lean proofs and manuscript text.",
+    "links": [
+      {
+        "label": "Kurşungöz’s recurrence",
+        "url": "https://arxiv.org/html/2502.17117v1"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/218a0dadecfa632f64207ce47887c8ba00f79a8e/solves/kursungoz-profiles/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/67e6bd752101c4eff4e7bdc9cea71a8496726588/solves/kursungoz-profiles"
+      },
+      {
+        "label": "Davis’s proposed unimodality proof",
+        "url": "https://itsdavis.com/solved-conjectures/results/kursungoz-generalized-q-bessel/"
+      },
+      {
+        "label": "Gessel’s q-exponential formula",
+        "url": "https://doi.org/10.1016/0012-365X(82)90189-3"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "The two-offset argument also controls every separated minor. The pair theorem covers (r,1)."
+  },
+  {
+    "id": "kursungoz-four-singletons",
+    "title": "Strict log-concavity with one part of size four",
+    "problem": "Are all the interior inequalities strict for the profile (4,1ᵐ)?",
+    "result": "Yes. An upper bound on the second differences covers the middle. Thirty-two polynomial certificates and five small reversed minors cover the other centers.",
+    "kind": "Partitions",
+    "field": "Combinatorics",
+    "domain": "Mathematics",
+    "status": "Proof and computation",
+    "date": "2026-12-15",
+    "method": "Kurşungöz posed the unimodality question. Cinna Davis gives a proposed general proof of unimodality. These coefficient inequalities strengthen the conclusion for specific families. General profile log-concavity and the middle ranks of arbitrary weighted boxes remain unresolved here. Sarvesh Kapre is the author. OpenAI Codex contributed to the arguments, explored examples and generated code, Lean proofs and manuscript text.",
+    "links": [
+      {
+        "label": "Kurşungöz’s recurrence",
+        "url": "https://arxiv.org/html/2502.17117v1"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/218a0dadecfa632f64207ce47887c8ba00f79a8e/solves/kursungoz-profiles/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/67e6bd752101c4eff4e7bdc9cea71a8496726588/solves/kursungoz-profiles"
+      },
+      {
+        "label": "Davis’s proposed unimodality proof",
+        "url": "https://itsdavis.com/solved-conjectures/results/kursungoz-generalized-q-bessel/"
+      },
+      {
+        "label": "Gessel’s q-exponential formula",
+        "url": "https://doi.org/10.1016/0012-365X(82)90189-3"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "The Lean assembly starts from the coefficient identities and counting bound derived in the paper."
+  },
+  {
+    "id": "kursungoz-weighted-boxes",
+    "title": "Separated minor increments for growing boxes",
+    "problem": "For which pairs of indices is the log-concavity minor nondecreasing as the box grows?",
+    "result": "For any d ≥ 2 and arbitrary positive offsets, every pair with j ≥ (d−1)i has this property. The first diagonal increment also holds in all dimensions.",
+    "kind": "Combinatorics",
+    "field": "Combinatorics",
+    "domain": "Mathematics",
+    "status": "Partial result",
+    "date": "2026-12-15",
+    "method": "Kurşungöz posed the unimodality question. Cinna Davis gives a proposed general proof of unimodality. These coefficient inequalities strengthen the conclusion for specific families. General profile log-concavity and the middle ranks of arbitrary weighted boxes remain unresolved here. Sarvesh Kapre is the author. OpenAI Codex contributed to the arguments, explored examples and generated code, Lean proofs and manuscript text.",
+    "links": [
+      {
+        "label": "Kurşungöz’s recurrence",
+        "url": "https://arxiv.org/html/2502.17117v1"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/218a0dadecfa632f64207ce47887c8ba00f79a8e/solves/kursungoz-profiles/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/67e6bd752101c4eff4e7bdc9cea71a8496726588/solves/kursungoz-profiles"
+      },
+      {
+        "label": "Davis’s proposed unimodality proof",
+        "url": "https://itsdavis.com/solved-conjectures/results/kursungoz-generalized-q-bessel/"
+      },
+      {
+        "label": "Gessel’s q-exponential formula",
+        "url": "https://doi.org/10.1016/0012-365X(82)90189-3"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "The rank lemma covers ranks up to the longest side on the lower half. A compressed rectangle can fail outside that range."
+  },
+  {
     "id": "packing-4d-axis-gap",
     "title": "A quantitative gap at every fixed axis degree",
     "problem": "Can a certificate with a fixed axis degree in the Gaussian lattice program come arbitrarily close to the D₄ density?",

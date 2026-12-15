@@ -1,0 +1,280 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,hmargin=0.86in,vmargin=0.83in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={Log-concavity for component profiles and minor inequalities for growing boxes},pdfauthor={Sarvesh Kapre}}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\setlength{\emergencystretch}{1.6em}
+\begin{document}
+\begin{center}
+{\LARGE\bfseries Log-concavity for component profiles\\[2pt]and minor inequalities for growing boxes\par}
+\vspace{7pt}
+Sarvesh Kapre \quad December 15, 2026
+\end{center}
+
+\newcommand{\qi}[1]{[#1]_q}
+\newcommand{\de}{\mathop{\rm deg}}
+\newcommand{\pp}[1]{(#1)_+}
+\begin{abstract}
+For the profile polynomials in Kur\c{s}ung\"oz's recurrence we prove coefficient log-concavity for every two-part profile and for one part of size three or four with any number of singletons. The size-four inequalities are strict. For the cumulative product of $d$ growing $q$-integers with arbitrary positive offsets, we show that the minor at indices $i\le j$ is nondecreasing in the growth parameter whenever $j\ge(d-1)i$. This covers every minor for $d=2$. The argument decomposes a weighted box into rectangles and pays for unmatched boundary losses with distinct units at an endpoint.
+\end{abstract}
+
+\section{Reversing the recurrence}
+Write $\qi r=1+q+\cdots+q^{r-1}$. A profile is a partition $\lambda$ with $n_j$ parts of size $j$, total size $N$ and length $\ell$. Kur\c{s}ung\"oz [1, Theorem 3] defines $b_\varnothing=1$ and
+\[
+ b_\lambda=\sum_{j:n_j>0}q^{c_j}\left(\prod_{s=1}^{j-1}\qi{N-s}\right)
+ b_{\lambda\setminus j},\qquad c_j=\sum_{h>j}(h-j)n_h.
+\]
+Here $\lambda\setminus j$ removes one copy. Conjecture 4 asks for unimodality. Davis [2] gives a proposed computer-assisted proof of general unimodality. Our question concerns the stronger inequalities $a_k^2\ge a_{k-1}a_{k+1}$ for the coefficient sequence. The cycle framework goes back to Gessel [3]. We use only the recurrence.
+
+With $\lambda$ written in decreasing order, put
+\[
+ D_\lambda=\binom N2-\sum_i(i-1)\lambda_i-(N-\ell),\qquad
+ C_\lambda(q)=q^{D_\lambda}b_\lambda(q^{-1}).
+\]
+The sum being subtracted counts the smaller part over all unordered pairs. Removing $j$ therefore decreases it by $\sum_{h}\min(j,h)n_h-j$. Substituting gives
+$D_\lambda-D_{\lambda\setminus j}=c_j+\sum_{s=1}^{j-1}(N-s-1)$.
+Induction identifies $D_\lambda$ as the top degree of every summand. Reversal removes every shift. If $\alpha$ runs over distinct orders of the parts and $S(\alpha)$ denotes the proper positive prefix sums, then
+\begin{equation}
+ C_\lambda=\sum_{\alpha}\prod_{\substack{1\le r<N\\ r\notin S(\alpha)}}\qi r .
+ \label{parts}
+\end{equation}
+Indeed, reading the deleted parts backwards skips precisely these prefix sums. All summands start at degree zero with no gaps. Reversal preserves log-concavity. A single part $r>1$ together with $m$ ones gives
+\begin{equation}
+ C_{(r,1^m)}=\sum_{t=0}^m \prod_{h=1}^{r-1}\qi{t+h},
+ \label{singleton}
+\end{equation}
+by placing $t$ of the ones before $r$.
+
+\newpage
+\section{Every pair of parts}
+We use the following elementary closure fact. For a nonnegative sequence $f$ with interval support, extend it by zero. Adjacent log-concavity implies
+$f_i f_j\ge f_{i-1}f_{j+1}$ for $i\le j$ by comparing successive ratios. Iterating gives nonnegative two-row, two-column minors of the matrix $(f_{v-u})_{u,v\in\mathbb Z}$. Multiplication of these matrices represents convolution, so the two-by-two Cauchy--Binet formula gives the same property for a convolution. All sums used here are finite.
+
+\begin{theorem}
+For $1\le a\le b$, the coefficients of $b_{(b,a)}$ are log-concave.
+\end{theorem}
+\begin{proof}
+Equal parts give one product of intervals in \eqref{parts}. For $a<b$ it gives
+\[
+ C_{(b,a)}=(\qi a+\qi b)
+   \prod_{\substack{1\le r<a+b\\r\notin\{a,b\}}}\qi r .
+\]
+For $a=1$, combine the sum with $\qi{b-1}$ to get $2,3,\ldots,b,b-1,\ldots,1$ (for $b=2$ this reads $2,1$). This is concave on its support. The pair $(a,b)=(2,3)$ gives $2,4,5,5,3,1$, which passes directly. In all other cases select two available factors with lengths
+\[
+ (U,V)=\begin{cases}(b-1,b+1)& b\ge a+2,\\
+                       (b+1,b+2)& b=a+1,\ a\ge3 .
+        \end{cases}
+\]
+It suffices to show log-concavity for $G=\qi V F$, where $F=\qi U(\qi a+\qi b)$. Write $g_k,f_k$ for the coefficients. The rectangle counts give
+\[
+ f_k=\min(k+1,a)+\min(k+1,b)\quad (0\le k<U),
+ \qquad
+ f_k=\pp{U+a-1-k}+\pp{U+b-1-k}\quad(k\ge U),
+\]
+where $x_+=\max(x,0)$. The second formula at $U-1$ is exact or overcounts by one. In particular $f$ increases weakly through $U-1$ and decreases weakly thereafter.
+
+For $1\le k\le U-2$, write $x=g_{k-1}\le k f_k$. Concavity of the initial counts starting at $f_{-1}=0$ gives $(k+1)(f_{k+1}-f_k)\le f_k$. Hence
+$g_k^2-g_{k-1}g_{k+1}=f_k^2-x(f_{k+1}-f_k)\ge0$.
+For $U-1\le k\le V+U-2$, the difference $g_k-g_{k-1}=f_k-f_{k-V}$ is at least the next difference. Thus the triple is concave.
+
+Finally for $k\ge V+U-1$ in the support, put $x=U+V+b-2-k$, $h=b-a$, $y=(x-h)_+$. Summing the second formula gives
+$2g_k=T(x)=x(x+1)+y(y+1)$. At the one preceding index this can only overestimate $2g_{k-1}$. For $x\ge1$,
+\[
+ T(x)^2-T(x-1)T(x+1)=
+ \begin{cases}2x(x+1)&x<h,\\4(2xy+x+y)&x\ge h.\end{cases}
+\]
+Both values are positive. This covers the tail and its junction.
+\end{proof}
+
+\paragraph{Why two factors help.}
+For parts $2,6$, the bare sum of the two intervals has coefficients $2,2,1,1,1,1$. Its first entry of value one breaks log-concavity. Multiplying by the two available intervals of lengths five and seven gives
+\[
+ 2,\ 6,\ 11,\ 17,\ 24,\ 30,\ 34,\ 35,\ 33,\ 29,\ 23,\ 16,\ 10,\ 6,\ 3,\ 1 .
+\]
+The argument above explains how the second change of slope in the tail becomes harmless after this smoothing.
+
+\newpage
+\section{Nested products of intervals}
+Let $d\ge2$, $c_1,\ldots,c_d\ge1$ be integers. Define
+\[
+ P_m(q)=\sum_{t=0}^m\prod_{r=1}^d \qi{t+c_r},\qquad
+ a_{m,k}=[q^k]P_m,\qquad
+ \Delta_m(i,j)=a_{m,i}a_{m,j}-a_{m,i-1}a_{m,j+1},
+\]
+using zeros outside the support. The inequalities below use uniform summand weights. With $d=2$, $c_1=c_2=1$, changing just the first weight to four gives $4+(1+q)^2$, which fails log-concavity.
+
+\begin{theorem}\label{grow}
+For $m\ge1$ and $0\le i\le j$ with $j\ge(d-1)i$,
+$\Delta_m(i,j)\ge\Delta_{m-1}(i,j)\ge0$.
+In particular, $P_m$ is log-concave for two arbitrary positive offsets. Taking $(c_1,c_2)=(1,2)$ proves log-concavity for $(3,1^m)$.
+\end{theorem}
+
+\paragraph{Reduction to a weighted rank.}
+In the top box $0\le x_r\le L_r=m+c_r-1$, the multiplicities of $x$ in $P_m$ and $P_{m-1}$ are $1+u(x)$ and $u(x)$, where $u(x)=\min(m,\min_r(L_r-x_r))$. Thus a pair $(x,y)$ has weight $1+u(x)+u(y)$ in
+$P_m(X)P_m(Y)-P_{m-1}(X)P_{m-1}(Y)$.
+
+Fix $w=x+y$ with $\sum w_r=i+j$. The possible $x_r$ range from $\ell_r=\max(0,w_r-L_r)$ to $h_r=\min(L_r,w_r)$. Set $z_r=x_r-\ell_r$, $R_r=h_r-\ell_r$, $D_r=L_r-h_r$. Then $0\le z_r\le R_r$ and the weight is
+\begin{equation}
+ 1+\min\bigl(m,\min_r(D_r+z_r)\bigr)
+   +\min\bigl(m,\min_r(D_r+R_r-z_r)\bigr).
+ \label{weight}
+\end{equation}
+Write $H_k$ for the sum at rank $\sum z_r=k$, zero off the box.
+
+\begin{lemma}\label{box}
+For arbitrary nonnegative integer $R_r,D_r,m$, set $K=\sum R_r$ and $S=\max R_r$. Then $H_k=H_{K-k}$, and $H_k\ge H_{k-1}$ for $1\le k\le\min(S,\lfloor K/2\rfloor)$.
+\end{lemma}
+
+To deduce Theorem \ref{grow}, let $b=\sum\ell_r$. The contribution of $w$ to the minor increment is $H_{i-b}-H_{i-b-1}$. Now $2b+K=i+j$, so $2(i-b)\le K$. Also $di\le i+j=2b+K\le db+dS$. Thus $i-b\le S$. Nonpositive ranks are immediate. Sum the lemma over $w$ and apply convolution closure to $P_0$.
+
+\paragraph{Why some care is needed.}
+On the unit square with $D_1=D_2=0$ and $m=1$, the individual weights on a maximal increasing chain are $2,1,2$. Only the second point at rank one restores the flat rank sequence $2,2,2$. Our decomposition retains an entire rectangular sum at each step.
+
+\paragraph{A small margin in the interior.}
+For $m\ge1$ and $c=(1,\ldots,1,C)$ with $C-1\ge(d-1)m$, put $Z=\sum_{t=0}^m(t+1)^{d-1}$. The coefficients at $C-1,C,C+1$ are exactly $Z,Z-1,Z-2$. Indeed the last interval covers the entire product of the shorter factors at $C-1$. At $C$ only $t=0$ loses a unit. At $C+1$ it is still absent and $t=1$ loses its constant term as well. The minor at $C$ equals one even though the relative margin $1/(Z-1)^2$ can be arbitrarily small.
+
+\newpage
+\section{A rank comparison up to the longest side}
+\begin{proof}[Proof of Lemma \ref{box}]
+Reflection proves symmetry. Separate a longest coordinate $y\in[0,S]$ with offset $D$. For $0\le v\le m$, define on the other coordinates
+\[
+ b_r(v)=(v-D_r)_+,\quad B_v=\sum_{r} b_r(v),\quad T=\sum_r R_r=K-S,
+ \qquad Q_v(q)=\prod_r \qi{R_r+1-b_r(v)} .
+\]
+Interpret the product as zero if a width becomes negative. At level $v\ge1$ the upper-distance minimum in \eqref{weight} contributes $Q_v$ when $v\le D+S-y$. The lower-distance minimum contributes $q^{B_v}Q_v$ when $v\le D+y$.
+
+Each nonzero $Q_v$ is symmetric unimodal of degree $T-B_v$. Decompose it into centered intervals $q^a\qi{T-B_v-2a+1}$ with multiplicities
+$\mu_v(a)=[q^a](1-q)Q_v$ for $0\le2a\le T-B_v$, zero otherwise. This is just telescoping first differences. At a fixed $a$ these multiplicities decrease weakly with $v$. Indeed, increasing one width from $r-1$ to $r$ adds $q^r W$ with $W$ the remaining product. At a rank in the old lower half, $a-r$ is at most half the degree of $W$, so the added difference is nonnegative. Newly accessible ranks have nonnegative multiplicity.
+
+For each $a$ number its interval copies starting at one, retaining the first $\mu_v(a)$ at level $v$. A given copy survives through some $p\le m$. Set $L=T-2a$ and
+\[
+ M(x)=\max\{v:0\le v\le p,\ B_v\le x\}\quad(x\ge0).
+\]
+At level $v$ its lower-anchored interval is $0\le x\le L-B_v$ after subtracting $a$ from the rank. The reflected one is $B_v\le x\le L$. Together with its unit baseline the copy contributes a rectangle $0\le x\le L$, $0\le y\le S$ at rank $a+x+y$, of weight
+\begin{equation}
+ 1+\min(M(x),D+y)+\min(M(L-x),D+S-y).
+ \label{rect}
+\end{equation}
+Here $M$ increases weakly and
+\begin{equation}
+ M(x+z)\le M(x)+M(z)+1. \label{sub}
+\end{equation}
+Indeed $B_{r+s}\ge B_r+B_s$ term by term. If $r=M(x)+1$, $s=M(z)+1$ and $r+s\le p$, then $B_{r+s}>x+z$. Otherwise the cap suffices.
+
+For the desired comparison write $k-a=n+1$. A nonpositive local rank is immediate. We have $n+1\le S$ and $2(n+1)\le L+S$. If $n\ge L$, all $x$ occur at both ranks. Throughout $[L,S]$ the sum is symmetric by reflection and concave, since at fixed $x$ the two minima in \eqref{rect} are concave in the rank. This proves the comparison there.
+
+\newpage
+\noindent Suppose now $0\le n<L$. The two nonconstant sums at rank $r=n,n+1$ are
+\[
+ \sum_{i=0}^r A_r(i),\quad A_r(i)=\min(M(r-i),D+i),\qquad
+ \sum_{i=0}^r E_r(i),\quad E_r(i)=\min(M(L-i),D+S-r+i).
+\]
+In the first sum the index measures $y$. In the second it measures $x$. Compare $A_n(i)$ with $A_{n+1}(i+1)$ and $E_n(i+1)$ with $E_{n+1}(i+1)$ for $0\le i<n$. The former can gain one and the latter can lose one. An uncompensated loss requires
+\[
+ D+S-n+i+1\le M(L-1-i),\qquad M(n-i)\le D+i .
+\]
+Give this loss the integer $e_i=D+i-M(n-i)\ge0$. By \eqref{sub} applied to $L-1-i=(L-n-1)+(n-i)$,
+\[
+ e_i\le M(L-n-1)-(S-n)<M(L-n-1).
+\]
+The $e_i$ are strictly increasing. Thus the number of losses is at most $M(L-n-1)$ and also at most $n\le D+S$. The new endpoint $E_{n+1}(n+1)=\min(M(L-n-1),D+S)$ pays them all. The remaining terms satisfy $A_{n+1}(n+1)\ge A_n(n)$ and $A_{n+1}(0)\ge0$. The only remaining possible loss, one unit at $E_n(0)$, is paid by the increase of the baseline from $n+1$ to $n+2$. Summing over copies completes the proof.
+\end{proof}
+
+\paragraph{Limit of the comparison.}
+If $S\ge\lfloor K/2\rfloor$, this proves the full weighted inequality. When $S$ is smaller, an individual compressed rectangle can fail at the middle. Take two other widths $4,4$ with offsets zero, $S=4$, $D=0$, $m=2$. For $a=1$ the single copy survives to $p=2$ and $L=6$. With $M(x)=\min(2,\lfloor x/2\rfloor)$ its local ranks are
+\[
+ 3,\ 6,\ 9,\ 11,\ 12,\ 11,\ 12,\ 11,\ 9,\ 6,\ 3.
+\]
+This example blocks a direct extension of the proof to every individual copy. It gives no counterexample for the full box.
+
+\paragraph{One diagonal increment in every dimension.}
+Let $r,s$ count offsets at least two and at least three, respectively. For $m\ge1$ the first three coefficients are
+\[
+ m+1,\qquad md+r,\qquad m\binom{d+1}2+s+\binom{r+1}2-d.
+\]
+Indeed, at degree two the first summand contributes $s+\binom r2$, the next $r+\binom d2$, and every later one $\binom{d+1}2$. Substituting these and $\Delta_0(1,1)=\binom{r+1}2-s$ gives
+\[
+ \Delta_m(1,1)-\Delta_{m-1}(1,1)=3\binom r2+2r(d-r)+(r-s)
+  +\begin{cases}d-r&m=1,\\(m-1)d(d-1)&m\ge2.\end{cases}
+\]
+This verifies the first diagonal increment even outside the separated range.
+
+\section{One part of size four}
+\begin{theorem}\label{four}
+For every $m\ge0$, $C_m=\sum_{t=0}^m\qi{t+1}\qi{t+2}\qi{t+3}$ has strictly log-concave coefficients at every interior index. This also holds for its reversal $b_{(4,1^m)}$.
+\end{theorem}
+Write $N=3m+3$, $a_k=[q^k]C_m$, $b_j=a_{N-j}$. The last summand is positive throughout the support. The case $m=0$ gives $1,2,2,1$. Assume $m\ge1$.
+
+\newpage
+\begin{proof}[Proof of Theorem \ref{four}]
+For $d=1,2,3$ and $z\ge0$, put $T_d(z)=\sum_{t=0}^{\lfloor z/d\rfloor}\binom{z-dt+2}{2}$, and set $T_d(z)=0$ for $z<0$. With $n=\max(-1,\lfloor z/d\rfloor)$, summation gives
+\[
+ 12T_d(z)=6(n+1)(z+2)(z+1)-3d(2z+3)n(n+1)+d^2n(n+1)(2n+1).
+\]
+The first difference in the upper limit recovers twelve times the last summand. To count the coefficients, expand
+\[
+ (1-q)^3 C_m=(m+1)-\sum_{h=1}^3 q^h\sum_{t=0}^m q^t+
+   \sum_{h=3}^5 q^h\sum_{t=0}^m q^{2t}-q^6\sum_{t=0}^m q^{3t}.
+\]
+\emph{Initial segment.} Up to $k=m+1$ the cutoffs on the three sums are inactive, so
+\[
+ a_k=(m+1)\binom{k+2}2-\sum_{h=1}^3T_1(k-h)+
+              \sum_{h=3}^5T_2(k-h)-T_3(k-6).
+\]
+This gives all three entries for centers $1\le k\le m$. We certify the resulting polynomials below.
+
+\emph{Middle.} For $m+2\le k\le\lfloor N/2\rfloor+1$, divide the expansion by $1-q$ and take the coefficient of $q^k$. The first three negative sums count at least $3m+2$ terms together. The other cutoffs are inactive. Therefore
+\begin{align*}
+ a_k-2a_{k-1}+a_{k-2}
+ &\le (m+1)-(3m+2)+\sum_{h=3}^5\left(\left\lfloor\tfrac{k-h}2\right\rfloor+1\right)
+       -(\lfloor k/3\rfloor-1)\\
+ &\le (7k-12m-17)/6\le (1-3m)/12<0 .
+\end{align*}
+Here the sum over $h$ is at most $(3k-7)/2$ by parity. For $l>0$, $r-2x+l<0$ implies $x^2-lr=(x-l)^2-l(r-2x+l)>0$. This covers centers $m+1$ through $\lfloor N/2\rfloor$.
+
+\emph{Reverse segment.} On reversal the term with $t=m-s$ starts at $3s$. In its numerator a single exclusion starts at $m+h+2s$, $1\le h\le3$, and two exclusions start no earlier than $2m+3$. Thus for $0\le j\le\lceil N/2\rceil$,
+\[
+ b_j=T_3(j)-\sum_{h=1}^3 T_2(j-m-h).
+\]
+The remaining centers have $1\le j\le\lceil N/2\rceil-1$. Up to $j=m$ it suffices to certify the minor of $T_3$ alone. At $j=m$ the right neighbor drops by one, increasing the minor. For $j=m+u$ with $u\ge1$, the upper bound on $j$ is exactly $m\ge2u-2$.
+
+\newpage
+\noindent\emph{Polynomial certificates.}
+Use nonnegative free variables $v,w,x$ in the following table. In the first two rows $m=k+x$. In the last two rows $j=m+u$. Each row gives a family of identities for the minor, substituting the formulas on the preceding page.
+
+\begin{center}\small
+\begin{tabular}{lll}
+Range or parametrization & Residues & Count\\ \hline
+$1\le k\le5$ & fixed $k$ & 5\\
+$k=6v+6+r$ & $0\le r<6$ & 6\\
+$T_3$ at $j=6v+6+r$ & $0\le r<6$ & 6\\
+$u=2v+4+s,\ m=2u-2+3w+r$ & $0\le s<2,\ 0\le r<3$ & 6\\
+$1\le u\le3,\ m=\max(1,2u-2)+3w+r$ & fixed $u$, $0\le r<3$ & 9
+\end{tabular}
+\end{center}
+
+For $T_3$ at $j=1,\ldots,5$, the minors are $3,3,13,27,27$. In each row the quotients in $T_d$ are affine or constant, with $-1$ used for the empty sum. Each minor therefore has degree at most six in each variable. All 32 expansions have nonnegative coefficients and positive constants. For example at $k=6v+6$ the minor is
+\begin{align*}
+ 219v^4+84v^3x+\tfrac{2337}{2}v^3+18v^2x^2+\tfrac{693}{2}v^2x+
+ 2320v^2+45vx^2\\[-2pt]
+ {}+\tfrac{937}{2}vx+\tfrac{4061}{2}v+28x^2+208x+661 .
+\end{align*}
+The \href{https://github.com/sarveshkapre/discoveries/tree/67e6bd752101c4eff4e7bdc9cea71a8496726588/solves/kursungoz-profiles}{proof package} includes the expansions and two ways to verify them. The rational checker tests the coefficients and compares the formulas with each polynomial at $0,\ldots,6$ in each variable, 728 points in total. Repeated univariate interpolation proves the identities. Independently the Lean files scale the entries by twelve, resolve the floors, normalize the polynomials directly and prove positivity. The integer splits in the table exhaust the stated ranges. This completes the proof.
+\end{proof}
+
+\paragraph{Verification and scope.}
+The Lean theorem \texttt{Four.all\_centers} assumes positivity, both coefficient formulas and the middle counting bound derived above. Other files check the two-part minor estimates, the rectangular comparison and the higher-dimensional charge inequality. The recurrence, interval decomposition and generating function arguments are written proofs. General log-concavity for all profiles and the missing central ranks of general boxes remain outside these results.
+
+\paragraph{Authorship.}
+Sarvesh Kapre is the author. OpenAI Codex contributed to the arguments, explored examples and generated the code, Lean proofs and manuscript text.
+
+\small
+\paragraph{References.}
+[1] K. Kur\c{s}ung\"oz, \href{https://arxiv.org/html/2502.17117v1}{An alternative generating function for $k$-regular partitions}, 2025, Theorem 3 and Conjecture 4.\\
+{}[2] C. Davis, \href{https://itsdavis.com/solved-conjectures/results/kursungoz-generalized-q-bessel/}{Kur\c{s}ung\"oz's generalized $q$-Bessel unimodality conjecture}, proposed proof and verification notes, 2026.\\
+{}[3] I. M. Gessel, \href{https://doi.org/10.1016/0012-365X(82)90189-3}{A $q$-analog of the exponential formula}, Discrete Math. \textbf{40} (1982), 69--80.
+\end{document}

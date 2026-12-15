@@ -149,6 +149,19 @@ Our [joint papers and verification notes](collaborations/README.md) include resu
 <table>
 <tr>
 <td width="50%" valign="top">
+<a href="solves/kursungoz-profiles/paper.pdf"><img src="solves/kursungoz-profiles/preview.png" alt="First page of Log-concavity for component profiles and minor inequalities for growing boxes" width="480"></a>
+<p><strong><a href="solves/kursungoz-profiles/paper.pdf">Log-concavity for component profiles and minor inequalities for growing boxes</a></strong><br>
+Preprint v1 · <a href="solves/kursungoz-profiles/README.md">Lean and verification</a></p>
+</td>
+<td width="50%" valign="top">
+<p><strong><a href="catalog/records/kursungoz-two-components.md">When do growing boxes keep a smooth peak?</a></strong></p>
+<p>The coefficients are log-concave for every two-part profile and for one part of size three or four with any number of singletons. The size-four inequalities are strict. For sums of products of d growing q-integers with arbitrary positive offsets, the minor at i and j increases weakly at every growth step when j ≥ (d−1)i.</p>
+<p>Twelve Lean modules check the two-part estimates, the rectangular rank comparison, the charge bound and all 32 size-four polynomial cases. A separate rational checker verifies 728 interpolation points. The paper gives the generating function identities and higher-dimensional decomposition.</p>
+<p><a href="solves/kursungoz-profiles/citation.bib">BibTeX</a> · <a href="solves/kursungoz-profiles/replay.txt">Lean replay</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 <a href="solves/packing-4d-degree13/paper.pdf"><img src="solves/packing-4d-degree13/preview.png" alt="First page of A finite-degree gap and two certificates for lattice packing in dimension four" width="480"></a>
 <p><strong><a href="solves/packing-4d-degree13/paper.pdf">A finite-degree gap and two certificates for lattice packing in dimension four</a></strong><br>
 Preprint v1 · <a href="solves/packing-4d-degree13/README.md">Lean and verification</a></p>
