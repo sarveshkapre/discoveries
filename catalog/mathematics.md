@@ -1,6 +1,6 @@
 # Mathematics
 
-265 public records. Each title opens the statement, evidence and review history.
+267 public records. Each title opens the statement, evidence and review history.
 
 ## Alternate derivation
 
@@ -153,6 +153,7 @@
 
 ## Cyclic colorings
 
+- [Odd cycles from a few fixed differences](<records/erdos556-cyclic-nine.md>) · Proof and computation · 2026-12-15
 - [The exact period for avoiding even cycles on a circle](<records/erdos555-cyclic-even.md>) · Proof and computation · 2026-12-15
 
 ## Decimal doubling
@@ -482,6 +483,10 @@
 ## Quantitative refinement
 
 - [A narrower interval for the proportion of abundant powerful numbers](<records/powerful-abundance-law.md>) · Computer-assisted proof · 2026-12-13
+
+## Ramsey theory
+
+- [Sharp cycle counts after extending a block coloring](<records/erdos556-standard-extension.md>) · Proof and computation · 2026-12-15
 
 ## Record theorem
 

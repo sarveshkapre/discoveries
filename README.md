@@ -149,6 +149,19 @@ Our [joint papers and verification notes](collaborations/README.md) include resu
 <table>
 <tr>
 <td width="50%" valign="top">
+<a href="solves/erdos556-nine-cycle/paper.pdf"><img src="solves/erdos556-nine-cycle/preview.png" alt="First page of Odd cycles through one more vertex in a recursive coloring" width="480"></a>
+<p><strong><a href="solves/erdos556-nine-cycle/paper.pdf">Odd cycles through one more vertex in a recursive coloring</a></strong><br>
+Preprint v1 · <a href="solves/erdos556-nine-cycle/README.md">Lean and verification</a></p>
+</td>
+<td width="50%" valign="top">
+<p><strong><a href="catalog/records/erdos556-standard-extension.md">How many nine-cycles go through the new vertex?</a></strong></p>
+<p>Extend the recursive k-color construction with blocks of even size m ≥ 6 by one vertex. After d ≤ m − 2 arbitrary edge deletions, at least binom(m − d, 2) · (m − 2)! monochromatic cycles of length m + 1 pass through the new vertex. The minimum is exact. We classify the corresponding clique deletion sets and give local versions of the bound.</p>
+<p>With four blocks of eight, exactly 826,524 labeled extensions attain the minimum of 20,160 nine-cycles. Separately, the Toeplitz threshold is 2^(k − 1)(L − 1) + 1 for odd L ≥ 2^k + 1. The paper gives the graph proofs. Eight Lean modules check components and the explicit nine-cycle certificate. The unrestricted three-color problem at length nine remains open.</p>
+<p><a href="solves/erdos556-nine-cycle/citation.bib">BibTeX</a> · <a href="solves/erdos556-nine-cycle/replay.txt">Lean replay</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 <a href="solves/erdos555-even-cycles/paper.pdf"><img src="solves/erdos555-even-cycles/preview.png" alt="First page of The exact period of the largest cyclic coloring avoiding an even cycle" width="480"></a>
 <p><strong><a href="solves/erdos555-even-cycles/paper.pdf">The exact period of the largest cyclic coloring avoiding an even cycle</a></strong><br>
 Preprint v1 · <a href="solves/erdos555-even-cycles/README.md">Lean and verification</a></p>
