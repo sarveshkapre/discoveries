@@ -30,16 +30,20 @@ def joint_index():
         if not line.startswith('| ['):
             continue
         _, name, claim, status, _ = line.split('|')
-        title, path = re.fullmatch(r'\[([^]]+)\]\(([^)]+\.pdf)\)', name.strip()).groups()
-        pdf = (ROOT/JOINT/path).resolve()
-        if not pdf.is_relative_to(ROOT/JOINT) or not pdf.is_file():
-            raise ValueError(path)
+        title, path = re.fullmatch(r'\[([^]]+)\]\(([^)]+)\)', name.strip()).groups()
+        if re.fullmatch(r'https://hexagonmath\.org/pdf/\d{4}\.\d+v\d+', path):
+            url = path
+        else:
+            pdf = (ROOT/JOINT/path).resolve()
+            if not pdf.is_relative_to(ROOT/JOINT) or not pdf.is_file() or pdf.suffix != '.pdf':
+                raise ValueError(path)
+            url = f'{BASE}/blob/main/{JOINT}/'+quote(path)
         plain = lambda s: re.sub(r'\[([^]]+)\]\([^)]+\)',r'\1',s.strip()).replace('*','')
         references = []
         for label, href in re.findall(r'\[([^]]+)\]\((https://[^)]+)\)', status):
-            if re.fullmatch(r'https://(?:hexagonmath\.org/\d{4}\.\d+v\d+|palomar-registry\.org/entry\.html\?id=PALOMAR-[0-9-]+&version=\d+)', href):
+            if re.fullmatch(r'https://(?:hexagonmath\.org/\d{4}\.\d+v\d+|github\.com/sunidhiashtekar/discoveries/tree/[a-f0-9]{40}/manuscripts/[a-z0-9/-]+|palomar-registry\.org/entry\.html\?id=PALOMAR-[0-9-]+&version=\d+)', href):
                 references.append(dict(label=label, url=href))
-        rows.append(dict(title=title, url=f'{BASE}/blob/main/{JOINT}/'+quote(path),
+        rows.append(dict(title=title, url=url,
                          summary=plain(claim), status=plain(status.split(' [')[0]),
                          **({'references': references} if references else {})))
     if not rows or len({r['url'] for r in rows})!=len(rows) or f'{len(rows)} joint' not in source:
