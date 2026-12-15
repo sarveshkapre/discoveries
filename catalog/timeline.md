@@ -4,6 +4,8 @@ Dates follow the public contribution records. Pull-request opening and merge dat
 
 ## 2026-12-15
 
+- [Seven cycles allow a small completion](<records/matching-blocks-seven-cycle-completion.md>) · Proof and computation
+- [An address bound with two exceptional matchings](<records/matching-blocks-two-cycle-completion.md>) · Proof and computation
 - [A 1/38 bound for Recamán’s sequence](<records/recaman-game-growth.md>) · Lean and compiled search
 - [Conservation in a serialized budget ledger](<records/proofbox-ledger.md>) · Proof
 - [When an allowance can be safely reissued](<records/proofbox-safe-regrant.md>) · Proof

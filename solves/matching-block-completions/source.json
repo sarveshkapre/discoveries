@@ -1,0 +1,107 @@
+{
+  "slug": "matching-block-completions",
+  "title": "Seven observed cycles admit a small circuit completion",
+  "records": [
+    "matching-blocks-seven-cycle-completion",
+    "matching-blocks-two-cycle-completion"
+  ],
+  "author": "Sarvesh Kapre",
+  "source": "https://github.com/sarveshkapre/discoveries/tree/fe1ec8a2b620e5648e868ab74191194ffbda2d65/solves/matching-block-completions",
+  "source_date": "2026-12-15",
+  "category": "Monotone circuits",
+  "verification": "Four Lean modules check the exchange argument, the conditional filter, reachability and fibre assembly. Two C++ connectivity tests give the same 13 passes. The circuit library and its exhaustive truth tables are checked outside Lean.",
+  "lean": "4.36.0",
+  "mathlib": null,
+  "targets": [
+    "CutParity",
+    "CyclePivot",
+    "ExchangeFilter",
+    "FibreAssembly"
+  ],
+  "public_files": {
+    "CutParity.lean": {
+      "path": "solves/matching-block-completions/CutParity.lean",
+      "git_blob": "809a033969cda31ffd1743ed8bbeb60be4a93fdd"
+    },
+    "CyclePivot.lean": {
+      "path": "solves/matching-block-completions/CyclePivot.lean",
+      "git_blob": "fbe94e00fcd0afe1884d5ed3b573d1c9847ca64a"
+    },
+    "ExchangeFilter.lean": {
+      "path": "solves/matching-block-completions/ExchangeFilter.lean",
+      "git_blob": "f893d0861ed0aefe9e56d33e1881e4635699c124"
+    },
+    "FibreAssembly.lean": {
+      "path": "solves/matching-block-completions/FibreAssembly.lean",
+      "git_blob": "8e226baf2ff9c1a4ecf4c55b010b8e9ca515f482"
+    },
+    "LICENSE": {
+      "path": "solves/matching-block-completions/LICENSE",
+      "git_blob": "1cadab39e352e2ba42c5a550b2bcab6011e88e72"
+    },
+    "check.cjs": {
+      "path": "solves/matching-block-completions/check.cjs",
+      "git_blob": "655a938194508c966afea4821fb1065aea5774de"
+    },
+    "eliminate.cpp": {
+      "path": "solves/matching-block-completions/eliminate.cpp",
+      "git_blob": "9ea6809e3ad715643a0bd06f354f059747e54c8b"
+    },
+    "exceptions.txt": {
+      "path": "solves/matching-block-completions/exceptions.txt",
+      "git_blob": "e884e249ee6824fd1b88e8759097a25bea2fbe21"
+    },
+    "lake-manifest.json": {
+      "path": "solves/matching-block-completions/lake-manifest.json",
+      "git_blob": "abee3ba9bbd7e69c6b33aa486992fdf581588b42"
+    },
+    "lakefile.toml": {
+      "path": "solves/matching-block-completions/lakefile.toml",
+      "git_blob": "5a808c3b0c6be65eef9b87d7d076875e60d19f84"
+    },
+    "lean-toolchain": {
+      "path": "solves/matching-block-completions/lean-toolchain",
+      "git_blob": "00f848359b1cdaf7c12cd6b7acc5b4364752e154"
+    },
+    "negative.py": {
+      "path": "solves/matching-block-completions/negative.py",
+      "git_blob": "e65b851b4aeb6bdfeec15890dec9542780517031"
+    },
+    "paper.pdf": {
+      "path": "solves/matching-block-completions/paper.pdf",
+      "git_blob": "88faf2dc2c62dbb5a17a815b8cd57442ab30c9a5"
+    },
+    "paper.tex": {
+      "path": "solves/matching-block-completions/paper.tex",
+      "git_blob": "0753afbb2f0b6a376b48e52705bf0eb178c2750b"
+    },
+    "preview.png": {
+      "path": "solves/matching-block-completions/preview.png",
+      "git_blob": "1df7ff728338d3290c419bbd18bae89b09b777bf"
+    },
+    "replay.json": {
+      "path": "solves/matching-block-completions/replay.json",
+      "git_blob": "6114801fba5abdeede187f84c44d9e50449f1966"
+    },
+    "replay.txt": {
+      "path": "solves/matching-block-completions/replay.txt",
+      "git_blob": "7fc9a8a300a17a9b2565c6d8bff1484da54ddff2"
+    },
+    "templates.cpp": {
+      "path": "solves/matching-block-completions/templates.cpp",
+      "git_blob": "85b63375180ebc580b7eb42d85c908678524d54c"
+    },
+    "truth.cpp": {
+      "path": "solves/matching-block-completions/truth.cpp",
+      "git_blob": "c5587da74cd0fc8e877f3c34a151782e81840654"
+    }
+  },
+  "paper": {
+    "version": "v1",
+    "edition": "Author preprint, December 15, 2026",
+    "sha256": "4cccab48d2629d0b8b9ab906de98bb6dd49994ad485ec2404b95222368103ea9",
+    "url": "https://github.com/sarveshkapre/discoveries/blob/8a2d2e1b86c50fb921e90715d70db49734915e07/solves/matching-block-completions/paper.pdf"
+  },
+  "revision": "8a2d2e1b86c50fb921e90715d70db49734915e07",
+  "site_pending": true
+}

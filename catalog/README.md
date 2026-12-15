@@ -1,8 +1,8 @@
 # Contribution catalog
 
-499 deduplicated records from the public research portfolio. One problem can have several submissions and several distinct results. A status applies to the claim described in its record. Entries with source references alone describe author-reported checks. A formal proof, an experiment and independent review are distinct forms of evidence.
+501 deduplicated records from the public research portfolio. One problem can have several submissions and several distinct results. A status applies to the claim described in its record. Entries with source references alone describe author-reported checks. A formal proof, an experiment and independent review are distinct forms of evidence.
 
-[Complexity (126)](<complexity.md>) · [Cryptography (70)](<cryptography.md>) · [Engineering (15)](<engineering.md>) · [Mathematics (288)](<mathematics.md>)
+[Complexity (126)](<complexity.md>) · [Cryptography (70)](<cryptography.md>) · [Engineering (15)](<engineering.md>) · [Mathematics (290)](<mathematics.md>)
 
 [Lean source index](<lean.md>) · [Chronological index](<timeline.md>) · [Community submissions](<submissions.md>) · [Software contribution history](<software-history.md>) · [Core records](<../data/records.json>) · [Open PR records](<../data/open-submissions.json>)
 
@@ -31,6 +31,7 @@
 | Finite classification | 3 |
 | Restricted lower bound | 3 |
 | Exact circuit size | 3 |
+| Circuit bounds | 2 |
 | Growth bound | 2 |
 | Accounting | 2 |
 | Partitions | 2 |

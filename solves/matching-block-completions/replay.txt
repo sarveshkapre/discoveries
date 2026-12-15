@@ -1,0 +1,74 @@
+Lean 4.36.0. The only external Lean import is Std.
+lake build
+The four modules passed individual kernel replay with LeanChecker.lean.
+
+replaying CyclePivot
+'CyclePivot.exchange_independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CyclePivot.pivot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CyclePivot.reverse_path' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CyclePivot.other_path' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+replaying ExchangeFilter
+'CyclePivot.first_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CyclePivot.basic_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CyclePivot.filter_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CyclePivot.good_basis' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+replaying CutParity
+'CyclePivot.cut_joins' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CyclePivot.graphic_filter' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+replaying FibreAssembly
+'FibreAssembly.join_fibres' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FibreAssembly.other_group_false' does not depend on any axioms
+'FibreAssembly.couple' does not depend on any axioms
+'FibreAssembly.total_cost' depends on axioms: [propext, Quot.sound]
+
+The pivot and connectivity arguments, the conditional implication from an
+empty filter, the fibre assembly and gate addition are formalized. The
+pass counts and circuit truth tables use separate C++17 computations.
+
+Seven cycles
+c++ -std=c++17 -O3 templates.cpp -o templates
+c++ -std=c++17 -O3 truth.cpp -o truth
+c++ -std=c++17 -O3 eliminate.cpp -o eliminate
+./templates > witnesses.txt
+140504 witnesses from 584579 representatives
+SHA-256 of witnesses.txt (LF): 12d6fb70ec1eb9160121391b9916dfed27a3b2c8855d58e476326ab5648715f2
+./truth witnesses.txt exceptions.txt > covered.txt
+140507 gate lists and 140507 orbits
+1456776576 table entries, 106433654 satisfying the local restrictions
+31 gates: 7
+32 gates: 16
+33 gates: 312
+34 gates: 6155
+35 gates: 134017
+SHA-256 of covered.txt (LF): c7cdfd5165ff739e40164547231fb7ab87e61f2149a0cbbdf067483023a6cd9b
+./eliminate < covered.txt
+Pass columns count rounds, remaining orbits and allowable exchanges.
+18643560 seven-subsets, 140507 certified orbits, 444072 other orbits covering 14161088 sets
+1 306979 61371914
+2 241367 42901928
+3 187044 30374701
+4 141611 21094555
+5 104124 14186141
+6 73494 9144192
+7 48812 5510719
+8 28032 2873577
+9 12710 1179800
+10 3436 304812
+11 327 30891
+12 3 303
+13 0 0
+Empty family. Every observation of cycle rank seven has a covered basis.
+
+c++ -std=c++17 -O3 -DSIMPLE_BFS eliminate.cpp -o bfs
+./bfs < covered.txt
+Exactly the same output using the simpler connectivity test.
+
+python3 -IB negative.py
+Valid circuit accepted. Invalid wire, opcode, length, orientation and wrong output rejected.
+
+Two cycles
+node check.cjs
+Output agrees byte for byte with replay.json using Node 25.2.1.

@@ -155,6 +155,19 @@ Our [joint papers and verification notes](collaborations/README.md) include resu
 <table>
 <tr>
 <td width="50%" valign="top">
+<a href="solves/matching-block-completions/paper.pdf"><img src="solves/matching-block-completions/preview.png" alt="First page of Seven observed cycles admit a small circuit completion" width="480"></a>
+<p><strong><a href="solves/matching-block-completions/paper.pdf">Seven observed cycles admit a small circuit completion</a></strong><br>
+Preprint v1 · <a href="solves/matching-block-completions/README.md">Lean and verification</a></p>
+</td>
+<td width="50%" valign="top">
+<p><strong><a href="catalog/records/matching-blocks-seven-cycle-completion.md">How much can a partial graph tell us?</a></strong></p>
+<p>Each shore of a bipartite graph has eight groups of m points. Five perfect matchings leave each row group. In the cyclic family, any prescribed blocks of cycle rank at most seven admit a completion using at most 36m − 1 binary monotone gates when exactly one row and one column are selected.</p>
+<p>Four Lean modules check the exchange argument, the conditional filter, reachability and fibre assembly. Two C++ connectivity tests give the same 13 passes. The circuit library and its exhaustive truth tables are checked outside Lean.</p>
+<p><a href="solves/matching-block-completions/citation.bib">BibTeX</a> · <a href="solves/matching-block-completions/replay.txt">Lean replay</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 <a href="solves/recaman-nineteen/paper.pdf"><img src="solves/recaman-nineteen/preview.png" alt="First page of A 1/38 growth bound for Recamán’s sequence" width="480"></a>
 <p><strong><a href="solves/recaman-nineteen/paper.pdf">A 1/38 growth bound for Recamán’s sequence</a></strong><br>
 Preprint v1 · <a href="solves/recaman-nineteen/README.md">Lean and verification</a></p>
