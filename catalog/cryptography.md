@@ -1,10 +1,10 @@
 # Cryptography
 
-57 public records. Each title opens the statement, evidence and review history.
+70 public records. Each title opens the statement, evidence and review history.
 
 ## Conditional result
 
-- [From a two-key cycle to one encrypted key](<records/crypto-0054.md>) · Public fork · conditional argument · 2026-12-13
+- [Injective key encodings and efficient recovery](<records/crypto-0054.md>) · Under review · 2026-12-15
 
 ## Conditional submission
 
@@ -18,7 +18,7 @@
 
 ## Literature comparison
 
-- [Correctness in three-move blind signatures](<records/crypto-0014.md>) · Public fork · informal comparison · 2026-12-13
+- [Correctness in three-move blind signatures](<records/crypto-0014.md>) · Under review · 2026-12-15
 
 ## Literature correction
 
@@ -30,9 +30,17 @@
 
 ## Partial result
 
-- [Noisy points and quadratic images](<records/crypto-0044.md>) · Public fork · finite checks only · 2026-12-13
+- [The cost of refreshing a broadcast group](<records/crypto-0065.md>) · Under review · 2026-12-15
+- [A bound for scattered inverse arguments](<records/crypto-0052.md>) · Under review · 2026-12-15
+- [Repeated inverse rates in a two-block sponge](<records/crypto-0051.md>) · Under review · 2026-12-15
+- [Short collisions in iterated hashing](<records/crypto-0050.md>) · Under review · 2026-12-15
+- [Low-degree relations in noisy quadratic images](<records/crypto-0044.md>) · Under review · 2026-12-15
+- [Fixed and independent noise at the same cutoff](<records/crypto-0042.md>) · Under review · 2026-12-15
+- [A relativized comparison of one-way functions](<records/crypto-0029.md>) · Under review · 2026-12-15
+- [Public hints and query budgets in a garbling compiler](<records/crypto-0017.md>) · Under review · 2026-12-15
+- [Pairwise error under sparse mixing](<records/crypto-0012.md>) · Under review · 2026-12-15
+- [Three-way collisions without repeated queries](<records/crypto-0007.md>) · Lean checked · PR open · 2026-12-15
 - [A high-success parity reduction](<records/crypto-0034.md>) · Under review · 2026-12-13
-- [Three-way collisions without repeated queries](<records/crypto-0007.md>) · Public fork · restricted Lean proof · 2026-12-13
 - [Residual dependence and a 20/13 circle bound](<records/circle-residual-dependence.md>) · Public argument under review · 2026-12-05
 - [Secret leakage required near the 50/33 endpoint](<records/circle-redealing-leakage.md>) · Public argument under review · 2026-12-05
 - [Complete common information between two recovery shares](<records/circle-recovery-common-information.md>) · Public argument under review · 2026-12-05
@@ -62,6 +70,8 @@
 
 ## Proof submission
 
+- [A proposed counterexample for key agreement](<records/crypto-0020.md>) · Under review · 2026-12-15
+- [Stateless oracles and black-box hashing](<records/crypto-0019.md>) · Under review · 2026-12-15
 - [Integer recovery from mixed quadratic measurements](<records/crypto-0045.md>) · Under review · 2026-12-13
 - [A counterexample to universal source overhead](<records/crypto-0102.md>) · Under review · 2026-11-29
 - [The eventual independence range of independently keyed AES](<records/crypto-0091.md>) · Under review · 2026-11-29
@@ -75,9 +85,12 @@
 
 ## Proposed bound
 
-- [A proposed overhead bound for single-output obfuscation](<records/crypto-0101.md>) · Public fork · finite checks only · 2026-12-13
-- [Non-adaptive DDH with preprocessing](<records/crypto-0061.md>) · Public fork · finite checks only · 2026-12-13
-- [The cost of replicating VOLE keys](<records/crypto-0057.md>) · Public fork · finite checks only · 2026-12-13
+- [Oracle costs for private retrieval with preprocessing](<records/crypto-0107.md>) · Under review · 2026-12-15
+- [A proposed overhead bound for single-output obfuscation](<records/crypto-0101.md>) · Under review · 2026-12-15
+- [Absolute overlap and typical symmetric perceptron fibers](<records/crypto-0095.md>) · Under review · 2026-12-15
+- [A proposed log-free DDH bound](<records/crypto-0061.md>) · Under review · 2026-12-15
+- [The cost of replicating VOLE keys](<records/crypto-0057.md>) · Under review · 2026-12-15
+- [Joint decoding of two classical bits](<records/crypto-0039.md>) · Under review · 2026-12-15
 
 ## Qualified submission
 
@@ -93,4 +106,4 @@
 
 ## Statement comparison
 
-- [A sound challenge can still be recognizable](<records/crypto-0092.md>) · Public fork · review pending · 2026-12-13
+- [A sufficient condition for four-message proofs](<records/crypto-0092.md>) · Under review · 2026-12-15

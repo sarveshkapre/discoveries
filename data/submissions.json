@@ -799,6 +799,114 @@
   ],
   "crypto-conjura/crypto-conjura.github.io": [
     {
+      "number": 335,
+      "title": "c/0095: restore absolute overlap and count typical SBP fibers",
+      "state": "open",
+      "created": "2026-12-15"
+    },
+    {
+      "number": 334,
+      "title": "c/0017: bound the cost of a public helper in the garbling compiler",
+      "state": "open",
+      "created": "2026-12-15"
+    },
+    {
+      "number": 333,
+      "title": "c/0039: quantify joint decoding under the printed quorum rule",
+      "state": "open",
+      "created": "2026-12-15"
+    },
+    {
+      "number": 332,
+      "title": "c/0042: compare fixed and independent noise at the same search cutoff",
+      "state": "open",
+      "created": "2026-12-15"
+    },
+    {
+      "number": 331,
+      "title": "c/0012: compare pairwise errors for full MDS mixing with unequal runs",
+      "state": "open",
+      "created": "2026-12-15"
+    },
+    {
+      "number": 330,
+      "title": "c/0029: clarify Definition 8 and give an oracle separation with classical advice",
+      "state": "open",
+      "created": "2026-12-15"
+    },
+    {
+      "number": 329,
+      "title": "c/0065: bound sender and recipient work in Construction 5.10",
+      "state": "open",
+      "created": "2026-12-15"
+    },
+    {
+      "number": 328,
+      "title": "c/0014: credit the three-move DL construction and compare correctness clauses",
+      "state": "open",
+      "created": "2026-12-15"
+    },
+    {
+      "number": 327,
+      "title": "c/0092: clarify Definition 4.2 and give a four-message sufficient condition",
+      "state": "open",
+      "created": "2026-12-15"
+    },
+    {
+      "number": 326,
+      "title": "c/0054 and c/0055: separate injective key encodings from efficient decryption",
+      "state": "open",
+      "created": "2026-12-15"
+    },
+    {
+      "number": 325,
+      "title": "c/0044: test quadratic images with shared factors and bound the degree of relations",
+      "state": "open",
+      "created": "2026-12-15"
+    },
+    {
+      "number": 324,
+      "title": "c/0057 and c/0058: specialize small-field VOLE and bound adaptive key reads",
+      "state": "open",
+      "created": "2026-12-15"
+    },
+    {
+      "number": 323,
+      "title": "c/0019 and c/0020: test black-box helpfulness with stateless oracle answers",
+      "state": "open",
+      "created": "2026-12-15"
+    },
+    {
+      "number": 322,
+      "title": "c/0101: a proposed linear overhead bound for single-output obfuscation",
+      "state": "open",
+      "created": "2026-12-15"
+    },
+    {
+      "number": 321,
+      "title": "Bound oracle calls for adaptive secret-key PIR with preprocessing (c/0107)",
+      "state": "open",
+      "created": "2026-12-15"
+    },
+    {
+      "number": 320,
+      "title": "Prove the time-space lower bound for three-way collisions (c/0007)",
+      "state": "open",
+      "created": "2026-12-15"
+    },
+    {
+      "number": 319,
+      "title": "c/0061: propose a log-free upper bound for non-adaptive DDH with preprocessing",
+      "state": "open",
+      "created": "2026-12-15"
+    },
+    {
+      "number": 318,
+      "title": "Bound short collisions with preprocessing and isolate a two-block obstruction (c/0050–0052)",
+      "state": "open",
+      "created": "2026-12-15"
+    },
+    {
       "number": 317,
       "title": "c/0103: bound multi-instance extraction by the entropy threshold and error",
       "state": "open",

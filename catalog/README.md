@@ -1,18 +1,18 @@
 # Contribution catalog
 
-485 deduplicated records from the public research portfolio. One problem can have several submissions and several distinct results. A status applies to the claim described in its record. Entries with source references alone describe author-reported checks. A formal proof, an experiment and independent review are distinct forms of evidence.
+499 deduplicated records from the public research portfolio. One problem can have several submissions and several distinct results. A status applies to the claim described in its record. Entries with source references alone describe author-reported checks. A formal proof, an experiment and independent review are distinct forms of evidence.
 
-[Complexity (126)](<complexity.md>) · [Cryptography (57)](<cryptography.md>) · [Engineering (15)](<engineering.md>) · [Mathematics (287)](<mathematics.md>)
+[Complexity (126)](<complexity.md>) · [Cryptography (70)](<cryptography.md>) · [Engineering (15)](<engineering.md>) · [Mathematics (288)](<mathematics.md>)
 
 [Lean source index](<lean.md>) · [Chronological index](<timeline.md>) · [Community submissions](<submissions.md>) · [Software contribution history](<software-history.md>) · [Core records](<../data/records.json>) · [Open PR records](<../data/open-submissions.json>)
 
 | Contribution type | Records |
 | --- | ---: |
-| Partial result | 62 |
+| Partial result | 70 |
 | Research result | 58 |
 | Formalization | 44 |
+| Proof submission | 26 |
 | Closed attempt | 26 |
-| Proof submission | 24 |
 | Formal proof | 11 |
 | Computational experiment | 11 |
 | Counterexample | 10 |
@@ -21,6 +21,7 @@
 | Literature correction | 8 |
 | Computational result | 7 |
 | Partial theorem | 6 |
+| Proposed bound | 6 |
 | Alternate proof | 6 |
 | Written theorem | 5 |
 | Formal verification | 4 |
@@ -30,7 +31,7 @@
 | Finite classification | 3 |
 | Restricted lower bound | 3 |
 | Exact circuit size | 3 |
-| Proposed bound | 3 |
+| Growth bound | 2 |
 | Accounting | 2 |
 | Partitions | 2 |
 | Cyclic colorings | 2 |
@@ -163,7 +164,6 @@
 | Proposed extension | 1 |
 | Restricted optimum | 1 |
 | Literature comparison | 1 |
-| Growth bound | 1 |
 | Restricted case | 1 |
 | Finite construction | 1 |
 | Record theorem | 1 |

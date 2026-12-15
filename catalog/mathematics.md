@@ -1,6 +1,6 @@
 # Mathematics
 
-287 public records. Each title opens the statement, evidence and review history.
+288 public records. Each title opens the statement, evidence and review history.
 
 ## Accounting
 
@@ -335,6 +335,7 @@
 
 ## Growth bound
 
+- [A 1/38 bound for Recamán’s sequence](<records/recaman-game-growth.md>) · Lean and compiled search · 2026-12-15
 - [A six-fifths bound for witnessed rises](<records/recaman-witnessed-rises.md>) · Lean and compiled search · 2026-12-13
 
 ## Height bound

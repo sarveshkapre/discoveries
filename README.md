@@ -4,6 +4,9 @@ Mathematical proofs, counterexamples, exact bounds and cryptographic research by
 
 ## 1. Mathematical proofs and counterexamples
 
+- **Recamán’s sequence.** Forced moves in Chardine’s game give limsup a(N)/N² ≤ 1/38. Subquadratic growth remains open. [Preprint](solves/recaman-nineteen/paper.pdf) · [Lean and compiler assumption](solves/recaman-nineteen/README.md) · [Earlier 1/22 bound](solves/witnessed-rise-bound/)
+- **Binary Golay generators.** The preprint gives the distribution of symmetry orders 20, 60 and 660 under random column order. The community submission remains open. [Preprint](https://doi.org/10.5281/zenodo.24877689) · [Lean and enumeration](catalog/records/lts-mo-151567.md)
+
 - **Nested cycle cuts.** The supremum over finite nested rules lies strictly between 0.75884161491553714523 and 0.75884161491553714524. It is irrational. The unrestricted optimum remains open. [Lean](solves/nested-cutoff-limit/README.md)
 - **One-round upper bound.** The optimal cut fraction is below 0.761202830149. A separate reflection bound constrains any rule beating 0.758841614915536. [Upper bound](solves/cycle-variation/StrictGap.lean) · [Reflection](solves/cycle-variation/Twist.lean)
 - **Ternary discrepancy.** One word meets Tokushige’s strict target on rows 1, 2 and 24 onward for every shift. Rows 3 to 23 remain outside the guarantee. [Lean](solves/ternary-radii/Uniform.lean)
@@ -87,11 +90,14 @@ Left to Solve records a proof merge and a check against the original question se
 
 ## 4. Cryptography, coding theory and proof systems
 
-The three notes below are on a public fork. They have no upstream pull request or independent review.
+These submissions await independent review. Their Lean files cover the specific steps listed in each record.
 
 - **Three-move blind signatures (c/0014).** Compared two correctness requirements for the construction of Chairattana-Apirom, Reichle and Tessaro. The stronger reading depends on the hash interface. [Comparison](catalog/records/crypto-0014.md)
-- **Small-field VOLE (c/0057 and c/0058).** One note proposes a sparse LPN specialization and a key-count bound for replication with fixed sender projection. [Note and finite checks](catalog/records/crypto-0057.md)
+- **Small-field VOLE (c/0057 and c/0058).** The submission specializes an earlier construction and proposes key-read bounds for adaptive evaluation. [Note and finite checks](catalog/records/crypto-0057.md)
 - **Single-output obfuscation (c/0101).** A proposed conditional overhead bound uses vertex-cover recovery. The finite tests exercise the extractor. The general reduction remains unverified. [Corrected note and tests](catalog/records/crypto-0101.md)
+
+- **Joint decoding (c/0039).** If either bit can be read separately with error at most ε, a proposed bound gives joint success of at least 1 − (2 + √2)ε up to negligible synthesis error. [Submission and scope](catalog/records/crypto-0039.md)
+- **Non-adaptive DDH (c/0061).** The proposed fixed-coefficient bound removes a logarithmic factor. A matching algorithm remains open. [Proposal](catalog/records/crypto-0061.md)
 
 ### Cryptographic results and submissions
 
@@ -147,6 +153,19 @@ Our [joint papers and verification notes](collaborations/README.md) include resu
 ## Papers
 
 <table>
+<tr>
+<td width="50%" valign="top">
+<a href="solves/recaman-nineteen/paper.pdf"><img src="solves/recaman-nineteen/preview.png" alt="First page of A 1/38 growth bound for Recamán’s sequence" width="480"></a>
+<p><strong><a href="solves/recaman-nineteen/paper.pdf">A 1/38 growth bound for Recamán’s sequence</a></strong><br>
+Preprint v1 · <a href="solves/recaman-nineteen/README.md">Lean and verification</a></p>
+</td>
+<td width="50%" valign="top">
+<p><strong><a href="catalog/records/recaman-game-growth.md">A tighter bound on Recamán’s sequence</a></strong></p>
+<p>For every N ≥ 0, the terms of Recamán’s sequence satisfy 38a(N) ≤ N² + 464N(⌊√N⌋ + 3). Hence limsup a(N)/N² ≤ 1/38. The argument uses both directions of the rule in Chardine’s game. Subquadratic growth and the general witness conjecture remain open here.</p>
+<p>Lean 4.33.1 replayed 24 modules. Seven of 58 audited results, including the growth bound, rely on a native_decide computation that trusts the compiler and runtime. A separate Python check traversed all 59,922 leaves.</p>
+<p><a href="solves/recaman-nineteen/citation.bib">BibTeX</a> · <a href="solves/recaman-nineteen/replay.txt">Lean replay</a></p>
+</td>
+</tr>
 <tr>
 <td width="50%" valign="top">
 <a href="solves/proofbox-accounting/paper.pdf"><img src="solves/proofbox-accounting/preview.png" alt="First page of Comparing delayed charges under a budget for extra capacity" width="480"></a>

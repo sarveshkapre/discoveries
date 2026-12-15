@@ -1,0 +1,202 @@
+{
+  "slug": "recaman-nineteen",
+  "title": "A 1/38 growth bound for Recamán’s sequence",
+  "records": [
+    "recaman-game-growth"
+  ],
+  "author": "Sarvesh Kapre",
+  "source": "https://github.com/sarveshkapre/discoveries/tree/f31b60a14f58f76b7a84217545c4e04e9d5705fa/solves/recaman-nineteen",
+  "source_date": "2026-12-15",
+  "category": "Combinatorics",
+  "verification": "Lean 4.33.1 replayed 24 modules. Seven of 58 audited results, including the growth bound, rely on a native_decide computation that trusts the compiler and runtime. A separate Python check traversed all 59,922 leaves.",
+  "lean": "4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "targets": [
+    "Asymptotic",
+    "Audit",
+    "BoundedRecord",
+    "CheckNine",
+    "Chord",
+    "Clock",
+    "Credit",
+    "Effective",
+    "Guide",
+    "GuideProof",
+    "Joint",
+    "Nineteen",
+    "Ordering",
+    "PlayProof",
+    "PlayTree",
+    "Rank",
+    "Reverse",
+    "Sequence",
+    "Sound",
+    "SoundJoint",
+    "Subtractions",
+    "Trace",
+    "Triple",
+    "Unique",
+    "Windows"
+  ],
+  "public_files": {
+    "Asymptotic.lean": {
+      "path": "solves/recaman-nineteen/Asymptotic.lean",
+      "git_blob": "1166fa6884c0159f11b40643efe8954242771489"
+    },
+    "Audit.lean": {
+      "path": "solves/recaman-nineteen/Audit.lean",
+      "git_blob": "4392aef5d185a27d4d65d477b9aea368385761da"
+    },
+    "BoundedRecord.lean": {
+      "path": "solves/recaman-nineteen/BoundedRecord.lean",
+      "git_blob": "4190d507469b527e758f40142fa4c2ee4f56c0ca"
+    },
+    "CheckNine.lean": {
+      "path": "solves/recaman-nineteen/CheckNine.lean",
+      "git_blob": "62f698ab7fd16d8ff4ba4ae911abe2ffcca99fec"
+    },
+    "Chord.lean": {
+      "path": "solves/recaman-nineteen/Chord.lean",
+      "git_blob": "044d9403de1276074acd4b817bf502047235e64d"
+    },
+    "Clock.lean": {
+      "path": "solves/recaman-nineteen/Clock.lean",
+      "git_blob": "4657f140935ab1bb91d7fc34befe957c9683ef00"
+    },
+    "Credit.lean": {
+      "path": "solves/recaman-nineteen/Credit.lean",
+      "git_blob": "f92c985fb2443b76913e7fe373f38776d32f7d6e"
+    },
+    "Effective.lean": {
+      "path": "solves/recaman-nineteen/Effective.lean",
+      "git_blob": "c2e5f83e54abbb46c18d86d9530c2a32a70f929f"
+    },
+    "Guide.lean": {
+      "path": "solves/recaman-nineteen/Guide.lean",
+      "git_blob": "7fb55f1678b93000c8ac797eeb8572bbae441558"
+    },
+    "GuideProof.lean": {
+      "path": "solves/recaman-nineteen/GuideProof.lean",
+      "git_blob": "eba1b20ef32e247a4a060a4bcb92ad313bca4af7"
+    },
+    "Joint.lean": {
+      "path": "solves/recaman-nineteen/Joint.lean",
+      "git_blob": "12544bf9b457939e46a1b9016de6d07187aae857"
+    },
+    "Nineteen.lean": {
+      "path": "solves/recaman-nineteen/Nineteen.lean",
+      "git_blob": "e21cf0aeeb233f0e98d8013a0c8a2a0226df77a4"
+    },
+    "Ordering.lean": {
+      "path": "solves/recaman-nineteen/Ordering.lean",
+      "git_blob": "0546abc430e39233ba7d8fb8592a8ecc69f2a970"
+    },
+    "PlayProof.lean": {
+      "path": "solves/recaman-nineteen/PlayProof.lean",
+      "git_blob": "127bbd24e3fc7fb35a510989bdf3ee967f4317c8"
+    },
+    "PlayTree.lean": {
+      "path": "solves/recaman-nineteen/PlayTree.lean",
+      "git_blob": "f80840e6392a2922861e203eb6aa3625aaa05a5a"
+    },
+    "Rank.lean": {
+      "path": "solves/recaman-nineteen/Rank.lean",
+      "git_blob": "a66341093107bee2f5c5e103209773ebedd229d4"
+    },
+    "Reverse.lean": {
+      "path": "solves/recaman-nineteen/Reverse.lean",
+      "git_blob": "ec693165af3ac8343ea94699cd63480ae32ee2c3"
+    },
+    "Sequence.lean": {
+      "path": "solves/recaman-nineteen/Sequence.lean",
+      "git_blob": "2ce937cd5b22c287ea35343879f006ee26cc59ea"
+    },
+    "Sound.lean": {
+      "path": "solves/recaman-nineteen/Sound.lean",
+      "git_blob": "f3234a03bf2b4b6c17c130090f824f1c8c9fb37b"
+    },
+    "SoundJoint.lean": {
+      "path": "solves/recaman-nineteen/SoundJoint.lean",
+      "git_blob": "8c5f529b7abb52690d7254fb60c28d49797d657d"
+    },
+    "Subtractions.lean": {
+      "path": "solves/recaman-nineteen/Subtractions.lean",
+      "git_blob": "6b5cd51a1f365d3e9cb022d0a9551ff24b1b9c67"
+    },
+    "Trace.lean": {
+      "path": "solves/recaman-nineteen/Trace.lean",
+      "git_blob": "b4562cbccf261a0bdc299c9b9d3cf36c44c24c80"
+    },
+    "Triple.lean": {
+      "path": "solves/recaman-nineteen/Triple.lean",
+      "git_blob": "5c7117205eccffd35e79741feedaed2170f5f71f"
+    },
+    "Unique.lean": {
+      "path": "solves/recaman-nineteen/Unique.lean",
+      "git_blob": "3704d9de6b2b29e5e842b6814fe3c05c7f63668e"
+    },
+    "Windows.lean": {
+      "path": "solves/recaman-nineteen/Windows.lean",
+      "git_blob": "56674fbd8fffe1f4122d0dd88245d26e7c2dcffa"
+    },
+    "audit.py": {
+      "path": "solves/recaman-nineteen/audit.py",
+      "git_blob": "bd2d41bc769fdea71afff6fbc39f7185802219a7"
+    },
+    "axioms.txt": {
+      "path": "solves/recaman-nineteen/axioms.txt",
+      "git_blob": "0c05527853f6f1dbca4ff0faea4aaebba6c1f432"
+    },
+    "direct.py": {
+      "path": "solves/recaman-nineteen/direct.py",
+      "git_blob": "b93bc5f9366b392f04a97df24e0a037aa0c0d7f3"
+    },
+    "direct.txt": {
+      "path": "solves/recaman-nineteen/direct.txt",
+      "git_blob": "b73f610be2392df093932b9dfa713807838aa340"
+    },
+    "generator.txt": {
+      "path": "solves/recaman-nineteen/generator.txt",
+      "git_blob": "a841b77783430e57141964fd97e7d6c7d76ea83a"
+    },
+    "guide.cpp": {
+      "path": "solves/recaman-nineteen/guide.cpp",
+      "git_blob": "a222df1c1d5377ee9956e6317397a29917b79a00"
+    },
+    "guide.txt": {
+      "path": "solves/recaman-nineteen/guide.txt",
+      "git_blob": "9e1f3ec4202c49434837f2f84adba35f54cc638c"
+    },
+    "lean-toolchain": {
+      "path": "solves/recaman-nineteen/lean-toolchain",
+      "git_blob": "a8afa7d1b02d96f0671eba854a8dc4b416beb473"
+    },
+    "paper.pdf": {
+      "path": "solves/recaman-nineteen/paper.pdf",
+      "git_blob": "d8c5998154c6da70ec6fbd654ff09c2a5fbf79c4"
+    },
+    "paper.py": {
+      "path": "solves/recaman-nineteen/paper.py",
+      "git_blob": "266359a1479a39d85fb3e78c36236286ef93c379"
+    },
+    "preview.png": {
+      "path": "solves/recaman-nineteen/preview.png",
+      "git_blob": "456e7da5658adf61cb50ebf83779fa7550e91dc2"
+    },
+    "replay.txt": {
+      "path": "solves/recaman-nineteen/replay.txt",
+      "git_blob": "cab0e0e1ea23746af4be48ade7321d3aea557a4d"
+    },
+    "reproduce.sh": {
+      "path": "solves/recaman-nineteen/reproduce.sh",
+      "git_blob": "7a0a2d0133210009bf4aba5282c532261e2a6f64"
+    }
+  },
+  "paper": {
+    "version": "v1",
+    "edition": "Author preprint, December 15, 2026",
+    "sha256": "2489697c349d12f679290a96d799c30c2e28cd4ee8d7b75d040c12b3c309521d",
+    "url": "https://github.com/sarveshkapre/discoveries/blob/f31b60a14f58f76b7a84217545c4e04e9d5705fa/solves/recaman-nineteen/paper.pdf"
+  },
+  "revision": "f31b60a14f58f76b7a84217545c4e04e9d5705fa"
+}

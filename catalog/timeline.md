@@ -4,6 +4,7 @@ Dates follow the public contribution records. Pull-request opening and merge dat
 
 ## 2026-12-15
 
+- [A 1/38 bound for Recamán’s sequence](<records/recaman-game-growth.md>) · Lean and compiled search
 - [Conservation in a serialized budget ledger](<records/proofbox-ledger.md>) · Proof
 - [When an allowance can be safely reissued](<records/proofbox-safe-regrant.md>) · Proof
 - [Counting the old charges that can still arrive](<records/proofbox-exposure-flow.md>) · Proof and computation
@@ -166,6 +167,27 @@ Dates follow the public contribution records. Pull-request opening and merge dat
 - [The gap below the maximum near an omission star](<records/connected-functions-second-gap.md>) · Comparison and ties checked in Lean
 - [Two shapes with the maximal connected-map count](<records/connected-functions-two-witnesses.md>) · Written counting argument
 - [The top two counts through order fifteen](<records/connected-functions-through-fifteen.md>) · Orbit counts and small cases cross-checked
+- [Correctness in three-move blind signatures](<records/crypto-0014.md>) · Under review
+- [The cost of replicating VOLE keys](<records/crypto-0057.md>) · Under review
+- [A proposed overhead bound for single-output obfuscation](<records/crypto-0101.md>) · Under review
+- [Three-way collisions without repeated queries](<records/crypto-0007.md>) · Lean checked · PR open
+- [Low-degree relations in noisy quadratic images](<records/crypto-0044.md>) · Under review
+- [Injective key encodings and efficient recovery](<records/crypto-0054.md>) · Under review
+- [A proposed log-free DDH bound](<records/crypto-0061.md>) · Under review
+- [A sufficient condition for four-message proofs](<records/crypto-0092.md>) · Under review
+- [Short collisions in iterated hashing](<records/crypto-0050.md>) · Under review
+- [Repeated inverse rates in a two-block sponge](<records/crypto-0051.md>) · Under review
+- [A bound for scattered inverse arguments](<records/crypto-0052.md>) · Under review
+- [Oracle costs for private retrieval with preprocessing](<records/crypto-0107.md>) · Under review
+- [Stateless oracles and black-box hashing](<records/crypto-0019.md>) · Under review
+- [A proposed counterexample for key agreement](<records/crypto-0020.md>) · Under review
+- [The cost of refreshing a broadcast group](<records/crypto-0065.md>) · Under review
+- [A relativized comparison of one-way functions](<records/crypto-0029.md>) · Under review
+- [Pairwise error under sparse mixing](<records/crypto-0012.md>) · Under review
+- [Fixed and independent noise at the same cutoff](<records/crypto-0042.md>) · Under review
+- [Joint decoding of two classical bits](<records/crypto-0039.md>) · Under review
+- [Public hints and query budgets in a garbling compiler](<records/crypto-0017.md>) · Under review
+- [Absolute overlap and typical symmetric perceptron fibers](<records/crypto-0095.md>) · Under review
 
 ## 2026-12-13
 
@@ -179,9 +201,6 @@ Dates follow the public contribution records. Pull-request opening and merge dat
 - [Reusing witnesses in integer walks](<records/chardine-reuse-walks.md>) · Lean 4.33.1 · compiler-backed checks
 - [Two possible Möbius values for unordered factorizations](<records/factorization-word-band.md>) · Lean 4.33.1 · formal proof
 - [A column bound for the factorization recurrence](<records/factorization-reverse-columns.md>) · Lean 4.33.1 · formal proof
-- [Correctness in three-move blind signatures](<records/crypto-0014.md>) · Public fork · informal comparison
-- [The cost of replicating VOLE keys](<records/crypto-0057.md>) · Public fork · finite checks only
-- [A proposed overhead bound for single-output obfuscation](<records/crypto-0101.md>) · Public fork · finite checks only
 - [A six-fifths bound for witnessed rises](<records/recaman-witnessed-rises.md>) · Lean and compiled search
 - [One witnessed rise per distinct descent height](<records/recaman-distinct-heights.md>) · Lean checked
 - [Single-cycle position maps at orders 25 through 32](<records/debruijn-position-cycle-32.md>) · Computed and cross-checked
@@ -212,11 +231,6 @@ Dates follow the public contribution records. Pull-request opening and merge dat
 - [Periodic affine recurrences of every prescribed order from two onward](<records/oeis-a081097-recurrence.md>) · Lean-checked
 - [Exact deletion minima for a unique cycle on six-row grids](<records/six-row-unique-cycle.md>) · Lean-checked
 - [The golden-ratio limit for Hanna’s A251572](<records/composition-a251572.md>) · Lean-checked
-- [Three-way collisions without repeated queries](<records/crypto-0007.md>) · Public fork · restricted Lean proof
-- [Noisy points and quadratic images](<records/crypto-0044.md>) · Public fork · finite checks only
-- [From a two-key cycle to one encrypted key](<records/crypto-0054.md>) · Public fork · conditional argument
-- [Non-adaptive DDH with preprocessing](<records/crypto-0061.md>) · Public fork · finite checks only
-- [A sound challenge can still be recognizable](<records/crypto-0092.md>) · Public fork · review pending
 - [Integer recovery from mixed quadratic measurements](<records/crypto-0045.md>) · Under review
 - [Independent-key XOR at low noise](<records/crypto-0106.md>) · Under review
 - [A high-success parity reduction](<records/crypto-0034.md>) · Under review
