@@ -149,6 +149,19 @@ Our [joint papers and verification notes](collaborations/README.md) include resu
 <table>
 <tr>
 <td width="50%" valign="top">
+<a href="solves/path-word-supercongruences/paper.pdf"><img src="solves/path-word-supercongruences/preview.png" alt="First page of Sharp divisibility for shifted coefficients of a path determinant" width="480"></a>
+<p><strong><a href="solves/path-word-supercongruences/paper.pdf">Sharp divisibility for shifted coefficients of a path determinant</a></strong><br>
+Preprint v1 · <a href="solves/path-word-supercongruences/README.md">Lean and verification</a></p>
+</td>
+<td width="50%" valign="top">
+<p><strong><a href="catalog/records/path-words-singular-runs.md">When five neighboring pairs save a factor of five</a></strong></p>
+<p>In the reciprocal determinant of a path with loops, shift selected indices down by one. A run of length 2 modulo 3 is singular. Link successive singular runs across a single unshifted site. A chain of b such runs contributes exactly b − ⌊b/p⌋ to the minimum p-adic valuation over positive multiplicity vectors. The contributions add over chains.</p>
+<p>Lean verifies the chain estimate from local hypotheses, the forced digit and an unshifted tower. The sharp examples, matrix estimates and relative cubic congruence for each supported block are proved on paper. Exact checks cover 3,832 short witnesses and 42 longer cases.</p>
+<p><a href="solves/path-word-supercongruences/citation.bib">BibTeX</a> · <a href="solves/path-word-supercongruences/replay.txt">Lean replay</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 <a href="solves/reflected-triangle-periods/paper.pdf"><img src="solves/reflected-triangle-periods/preview.png" alt="First page of Exact dyadic periods for a normalized Euler convolution" width="480"></a>
 <p><strong><a href="solves/reflected-triangle-periods/paper.pdf">Exact dyadic periods for a normalized Euler convolution</a></strong><br>
 Preprint v1 · <a href="solves/reflected-triangle-periods/README.md">Lean and verification</a></p>

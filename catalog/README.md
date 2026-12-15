@@ -1,8 +1,8 @@
 # Contribution catalog
 
-332 deduplicated records from the public research portfolio. One problem can have several submissions and several distinct results. A status applies to the claim described in its record. Entries with source references alone describe author-reported checks. A formal proof, an experiment and independent review are distinct forms of evidence.
+340 deduplicated records from the public research portfolio. One problem can have several submissions and several distinct results. A status applies to the claim described in its record. Entries with source references alone describe author-reported checks. A formal proof, an experiment and independent review are distinct forms of evidence.
 
-[Complexity (99)](<complexity.md>) · [Cryptography (57)](<cryptography.md>) · [Engineering (15)](<engineering.md>) · [Mathematics (161)](<mathematics.md>)
+[Complexity (99)](<complexity.md>) · [Cryptography (57)](<cryptography.md>) · [Engineering (15)](<engineering.md>) · [Mathematics (169)](<mathematics.md>)
 
 [Lean source index](<lean.md>) · [Chronological index](<timeline.md>) · [Community submissions](<submissions.md>) · [Software contribution history](<software-history.md>) · [Core records](<../data/records.json>) · [Open PR records](<../data/open-submissions.json>)
 
@@ -23,8 +23,15 @@
 | Partial theorem | 6 |
 | Alternate proof | 6 |
 | Written theorem | 5 |
+| Formal verification | 3 |
 | Proposed bound | 3 |
-| Formal verification | 2 |
+| Divisibility theorem | 1 |
+| Block congruence | 1 |
+| Verification | 1 |
+| Matrix congruence | 1 |
+| Boundary estimates | 1 |
+| Local counterexample | 1 |
+| Finite certificates | 1 |
 | Period theorem | 1 |
 | Recurrence | 1 |
 | Interpolation | 1 |
