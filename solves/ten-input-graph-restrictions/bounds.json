@@ -1,0 +1,10490 @@
+{
+  "136220": [
+    {
+      "mask": 1,
+      "lower": 14,
+      "upper": 14,
+      "bits": 1646,
+      "distinct": 279,
+      "inputs": 512,
+      "singletons": 0,
+      "bicliques": [
+        [
+          4,
+          8
+        ],
+        [
+          16,
+          512
+        ],
+        [
+          18,
+          256
+        ],
+        [
+          128,
+          292
+        ],
+        [
+          64,
+          552
+        ]
+      ]
+    },
+    {
+      "mask": 2,
+      "lower": 14,
+      "upper": 14,
+      "bits": 1647,
+      "distinct": 282,
+      "inputs": 512,
+      "singletons": 0,
+      "bicliques": [
+        [
+          4,
+          8
+        ],
+        [
+          16,
+          256
+        ],
+        [
+          17,
+          512
+        ],
+        [
+          128,
+          292
+        ],
+        [
+          64,
+          552
+        ]
+      ]
+    },
+    {
+      "mask": 3,
+      "lower": 12,
+      "upper": 12,
+      "bits": 753,
+      "distinct": 151,
+      "inputs": 256,
+      "singletons": 0,
+      "bicliques": [
+        [
+          4,
+          8
+        ],
+        [
+          16,
+          768
+        ],
+        [
+          128,
+          292
+        ],
+        [
+          64,
+          552
+        ]
+      ]
+    },
+    {
+      "mask": 4,
+      "lower": 14,
+      "upper": 14,
+      "bits": 1645,
+      "distinct": 276,
+      "inputs": 512,
+      "singletons": 0,
+      "bicliques": [
+        [
+          1,
+          2
+        ],
+        [
+          32,
+          128
+        ],
+        [
+          40,
+          64
+        ],
+        [
+          81,
+          512
+        ],
+        [
+          146,
+          256
+        ]
+      ]
+    },
+    {
+      "mask": 5,
+      "lower": 11,
+      "upper": 11,
+      "bits": 920,
+      "distinct": 167,
+      "inputs": 256,
+      "singletons": 0,
+      "bicliques": [
+        [
+          16,
+          512
+        ],
+        [
+          32,
+          128
+        ],
+        [
+          146,
+          256
+        ],
+        [
+          64,
+          552
+        ]
+      ]
+    },
+    {
+      "mask": 6,
+      "lower": 11,
+      "upper": 11,
+      "bits": 885,
+      "distinct": 165,
+      "inputs": 256,
+      "singletons": 0,
+      "bicliques": [
+        [
+          16,
+          256
+        ],
+        [
+          128,
+          288
+        ],
+        [
+          17,
+          512
+        ],
+        [
+          64,
+          552
+        ]
+      ]
+    },
+    {
+      "mask": 7,
+      "lower": 9,
+      "upper": 9,
+      "bits": 421,
+      "distinct": 90,
+      "inputs": 128,
+      "singletons": 0,
+      "bicliques": [
+        [
+          16,
+          768
+        ],
+        [
+          128,
+          288
+        ],
+        [
+          64,
+          552
+        ]
+      ]
+    },
+    {
+      "mask": 8,
+      "lower": 14,
+      "upper": 14,
+      "bits": 1648,
+      "distinct": 279,
+      "inputs": 512,
+      "singletons": 0,
+      "bicliques": [
+        [
+          1,
+          2
+        ],
+        [
+          32,
+          64
+        ],
+        [
+          36,
+          128
+        ],
+        [
+          81,
+          512
+        ],
+        [
+          146,
+          256
+        ]
+      ]
+    },
+    {
+      "mask": 9,
+      "lower": 11,
+      "upper": 11,
+      "bits": 888,
+      "distinct": 167,
+      "inputs": 256,
+      "singletons": 0,
+      "bicliques": [
+        [
+          16,
+          512
+        ],
+        [
+          64,
+          544
+        ],
+        [
+          18,
+          256
+        ],
+        [
+          128,
+          292
+        ]
+      ]
+    },
+    {
+      "mask": 10,
+      "lower": 11,
+      "upper": 11,
+      "bits": 921,
+      "distinct": 169,
+      "inputs": 256,
+      "singletons": 0,
+      "bicliques": [
+        [
+          16,
+          256
+        ],
+        [
+          32,
+          64
+        ],
+        [
+          81,
+          512
+        ],
+        [
+          128,
+          292
+        ]
+      ]
+    },
+    {
+      "mask": 11,
+      "lower": 9,
+      "upper": 9,
+      "bits": 421,
+      "distinct": 90,
+      "inputs": 128,
+      "singletons": 0,
+      "bicliques": [
+        [
+          16,
+          768
+        ],
+        [
+          64,
+          544
+        ],
+        [
+          128,
+          292
+        ]
+      ]
+    },
+    {
+      "mask": 12,
+      "lower": 12,
+      "upper": 12,
+      "bits": 757,
+      "distinct": 150,
+      "inputs": 256,
+      "singletons": 0,
+      "bicliques": [
+        [
+          1,
+          2
+        ],
+        [
+          32,
+          192
+        ],
+        [
+          81,
+          512
+        ],
+        [
+          146,
+          256
+        ]
+      ]
+    },
+    {
+      "mask": 13,
+      "lower": 9,
+      "upper": 9,
+      "bits": 423,
+      "distinct": 90,
+      "inputs": 128,
+      "singletons": 0,
+      "bicliques": [
+        [
+          80,
+          512
+        ],
+        [
+          32,
+          192
+        ],
+        [
+          146,
+          256
+        ]
+      ]
+    },
+    {
+      "mask": 14,
+      "lower": 9,
+      "upper": 9,
+      "bits": 423,
+      "distinct": 91,
+      "inputs": 128,
+      "singletons": 0,
+      "bicliques": [
+        [
+          144,
+          256
+        ],
+        [
+          32,
+          192
+        ],
+        [
+          81,
+          512
+        ]
+      ]
+    },
+    {
+      "mask": 15,
+      "lower": 8,
+      "upper": 8,
+      "bits": 216,
+      "distinct": 48,
+      "inputs": 64,
+      "singletons": 0,
+      "bicliques": [
+        [
+          16,
+          768
+        ],
+        [
+          64,
+          544
+        ],
+        [
+          128,
+          288
+        ]
+      ]
+    },
+    {
+      "mask": 16,
+      "lower": 14,
+      "upper": 14,
+      "bits": 1549,
+      "distinct": 275,
+      "inputs": 512,
+      "singletons": 0,
+      "bicliques": [
+        [
+          1,
+          514
+        ],
+        [
+          2,
+          256
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          128,
+          292
+        ],
+        [
+          64,
+          552
+        ]
+      ]
+    },
+    {
+      "mask": 17,
+      "lower": 11,
+      "upper": 11,
+      "bits": 886,
+      "distinct": 164,
+      "inputs": 256,
+      "singletons": 0,
+      "bicliques": [
+        [
+          2,
+          256
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          64,
+          552
+        ],
+        [
+          128,
+          292
+        ]
+      ]
+    },
+    {
+      "mask": 18,
+      "lower": 11,
+      "upper": 11,
+      "bits": 893,
+      "distinct": 171,
+      "inputs": 256,
+      "singletons": 0,
+      "bicliques": [
+        [
+          1,
+          512
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          128,
+          292
+        ],
+        [
+          64,
+          552
+        ]
+      ]
+    },
+    {
+      "mask": 19,
+      "lower": 9,
+      "upper": 9,
+      "bits": 451,
+      "distinct": 95,
+      "inputs": 128,
+      "singletons": 0,
+      "bicliques": [
+        [
+          4,
+          8
+        ],
+        [
+          64,
+          552
+        ],
+        [
+          128,
+          292
+        ]
+      ]
+    },
+    {
+      "mask": 20,
+      "lower": 11,
+      "upper": 11,
+      "bits": 846,
+      "distinct": 160,
+      "inputs": 256,
+      "singletons": 0,
+      "bicliques": [
+        [
+          1,
+          514
+        ],
+        [
+          2,
+          256
+        ],
+        [
+          128,
+          288
+        ],
+        [
+          64,
+          552
+        ]
+      ]
+    },
+    {
+      "mask": 21,
+      "lower": 8,
+      "upper": 8,
+      "bits": 478,
+      "distinct": 98,
+      "inputs": 128,
+      "singletons": 0,
+      "bicliques": [
+        [
+          2,
+          256
+        ],
+        [
+          128,
+          288
+        ],
+        [
+          64,
+          552
+        ]
+      ]
+    },
+    {
+      "mask": 22,
+      "lower": 8,
+      "upper": 8,
+      "bits": 458,
+      "distinct": 96,
+      "inputs": 128,
+      "singletons": 0,
+      "bicliques": [
+        [
+          1,
+          512
+        ],
+        [
+          128,
+          288
+        ],
+        [
+          64,
+          552
+        ]
+      ]
+    },
+    {
+      "mask": 23,
+      "lower": 6,
+      "upper": 6,
+      "bits": 233,
+      "distinct": 55,
+      "inputs": 64,
+      "singletons": 0,
+      "bicliques": [
+        [
+          128,
+          288
+        ],
+        [
+          64,
+          552
+        ]
+      ]
+    },
+    {
+      "mask": 24,
+      "lower": 11,
+      "upper": 11,
+      "bits": 848,
+      "distinct": 162,
+      "inputs": 256,
+      "singletons": 0,
+      "bicliques": [
+        [
+          1,
+          514
+        ],
+        [
+          2,
+          256
+        ],
+        [
+          64,
+          544
+        ],
+        [
+          128,
+          292
+        ]
+      ]
+    },
+    {
+      "mask": 25,
+      "lower": 8,
+      "upper": 8,
+      "bits": 457,
+      "distinct": 96,
+      "inputs": 128,
+      "singletons": 0,
+      "bicliques": [
+        [
+          2,
+          256
+        ],
+        [
+          64,
+          544
+        ],
+        [
+          128,
+          292
+        ]
+      ]
+    },
+    {
+      "mask": 26,
+      "lower": 8,
+      "upper": 8,
+      "bits": 480,
+      "distinct": 99,
+      "inputs": 128,
+      "singletons": 0,
+      "bicliques": [
+        [
+          1,
+          512
+        ],
+        [
+          64,
+          544
+        ],
+        [
+          128,
+          292
+        ]
+      ]
+    },
+    {
+      "mask": 27,
+      "lower": 6,
+      "upper": 6,
+      "bits": 232,
+      "distinct": 54,
+      "inputs": 64,
+      "singletons": 0,
+      "bicliques": [
+        [
+          64,
+          544
+        ],
+        [
+          128,
+          292
+        ]
+      ]
+    },
+    {
+      "mask": 28,
+      "lower": 10,
+      "upper": 10,
+      "bits": 395,
+      "distinct": 86,
+      "inputs": 128,
+      "singletons": 0,
+      "bicliques": [
+        [
+          1,
+          2
+        ],
+        [
+          65,
+          512
+        ],
+        [
+          130,
+          256
+        ],
+        [
+          32,
+          192
+        ]
+      ]
+    },
+    {
+      "mask": 29,
+      "lower": 7,
+      "upper": 7,
+      "bits": 220,
+      "distinct": 51,
+      "inputs": 64,
+      "singletons": 0,
+      "bicliques": [
+        [
+          2,
+          256
+        ],
+        [
+          64,
+          544
+        ],
+        [
+          128,
+          288
+        ]
+      ]
+    },
+    {
+      "mask": 30,
+      "lower": 7,
+      "upper": 7,
+      "bits": 221,
+      "distinct": 51,
+      "inputs": 64,
+      "singletons": 0,
+      "bicliques": [
+        [
+          1,
+          512
+        ],
+        [
+          128,
+          288
+        ],
+        [
+          64,
+          544
+        ]
+      ]
+    },
+    {
+      "mask": 32,
+      "lower": 14,
+      "upper": 14,
+      "bits": 1556,
+      "distinct": 282,
+      "inputs": 512,
+      "singletons": 0,
+      "bicliques": [
+        [
+          1,
+          2
+        ],
+        [
+          4,
+          136
+        ],
+        [
+          8,
+          64
+        ],
+        [
+          81,
+          512
+        ],
+        [
+          146,
+          256
+        ]
+      ]
+    },
+    {
+      "mask": 33,
+      "lower": 11,
+      "upper": 11,
+      "bits": 851,
+      "distinct": 166,
+      "inputs": 256,
+      "singletons": 0,
+      "bicliques": [
+        [
+          4,
+          136
+        ],
+        [
+          8,
+          64
+        ],
+        [
+          80,
+          512
+        ],
+        [
+          146,
+          256
+        ]
+      ]
+    },
+    {
+      "mask": 34,
+      "lower": 11,
+      "upper": 11,
+      "bits": 850,
+      "distinct": 165,
+      "inputs": 256,
+      "singletons": 0,
+      "bicliques": [
+        [
+          4,
+          136
+        ],
+        [
+          8,
+          64
+        ],
+        [
+          144,
+          256
+        ],
+        [
+          81,
+          512
+        ]
+      ]
+    },
+    {
+      "mask": 35,
+      "lower": 10,
+      "upper": 10,
+      "bits": 393,
+      "distinct": 86,
+      "inputs": 128,
+      "singletons": 0,
+      "bicliques": [
+        [
+          4,
+          8
+        ],
+        [
+          128,
+          260
+        ],
+        [
+          64,
+          520
+        ],
+        [
+          16,
+          768
+        ]
+      ]
+    },
+    {
+      "mask": 36,
+      "lower": 11,
+      "upper": 11,
+      "bits": 892,
+      "distinct": 168,
+      "inputs": 256,
+      "singletons": 0,
+      "bicliques": [
+        [
+          8,
+          64
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          146,
+          256
+        ],
+        [
+          81,
+          512
+        ]
+      ]
+    },
+    {
+      "mask": 37,
+      "lower": 8,
+      "upper": 8,
+      "bits": 481,
+      "distinct": 100,
+      "inputs": 128,
+      "singletons": 0,
+      "bicliques": [
+        [
+          8,
+          64
+        ],
+        [
+          80,
+          512
+        ],
+        [
+          146,
+          256
+        ]
+      ]
+    },
+    {
+      "mask": 38,
+      "lower": 8,
+      "upper": 8,
+      "bits": 458,
+      "distinct": 96,
+      "inputs": 128,
+      "singletons": 0,
+      "bicliques": [
+        [
+          8,
+          64
+        ],
+        [
+          144,
+          256
+        ],
+        [
+          81,
+          512
+        ]
+      ]
+    },
+    {
+      "mask": 39,
+      "lower": 7,
+      "upper": 7,
+      "bits": 220,
+      "distinct": 51,
+      "inputs": 64,
+      "singletons": 0,
+      "bicliques": [
+        [
+          8,
+          64
+        ],
+        [
+          144,
+          256
+        ],
+        [
+          80,
+          512
+        ]
+      ]
+    },
+    {
+      "mask": 40,
+      "lower": 11,
+      "upper": 11,
+      "bits": 893,
+      "distinct": 168,
+      "inputs": 256,
+      "singletons": 0,
+      "bicliques": [
+        [
+          4,
+          128
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          81,
+          512
+        ],
+        [
+          146,
+          256
+        ]
+      ]
+    },
+    {
+      "mask": 41,
+      "lower": 8,
+      "upper": 8,
+      "bits": 461,
+      "distinct": 98,
+      "inputs": 128,
+      "singletons": 0,
+      "bicliques": [
+        [
+          4,
+          128
+        ],
+        [
+          80,
+          512
+        ],
+        [
+          146,
+          256
+        ]
+      ]
+    },
+    {
+      "mask": 42,
+      "lower": 8,
+      "upper": 8,
+      "bits": 480,
+      "distinct": 99,
+      "inputs": 128,
+      "singletons": 0,
+      "bicliques": [
+        [
+          4,
+          128
+        ],
+        [
+          144,
+          256
+        ],
+        [
+          81,
+          512
+        ]
+      ]
+    },
+    {
+      "mask": 43,
+      "lower": 7,
+      "upper": 7,
+      "bits": 220,
+      "distinct": 51,
+      "inputs": 64,
+      "singletons": 0,
+      "bicliques": [
+        [
+          4,
+          128
+        ],
+        [
+          80,
+          512
+        ],
+        [
+          144,
+          256
+        ]
+      ]
+    },
+    {
+      "mask": 44,
+      "lower": 9,
+      "upper": 9,
+      "bits": 454,
+      "distinct": 94,
+      "inputs": 128,
+      "singletons": 0,
+      "bicliques": [
+        [
+          1,
+          2
+        ],
+        [
+          81,
+          512
+        ],
+        [
+          146,
+          256
+        ]
+      ]
+    },
+    {
+      "mask": 45,
+      "lower": 6,
+      "upper": 6,
+      "bits": 235,
+      "distinct": 55,
+      "inputs": 64,
+      "singletons": 0,
+      "bicliques": [
+        [
+          80,
+          512
+        ],
+        [
+          146,
+          256
+        ]
+      ]
+    },
+    {
+      "mask": 46,
+      "lower": 6,
+      "upper": 6,
+      "bits": 233,
+      "distinct": 54,
+      "inputs": 64,
+      "singletons": 0,
+      "bicliques": [
+        [
+          144,
+          256
+        ],
+        [
+          81,
+          512
+        ]
+      ]
+    },
+    {
+      "mask": 48,
+      "lower": 11,
+      "upper": 11,
+      "bits": 781,
+      "distinct": 162,
+      "inputs": 256,
+      "singletons": 0,
+      "bicliques": [
+        [
+          1,
+          514
+        ],
+        [
+          130,
+          256
+        ],
+        [
+          4,
+          136
+        ],
+        [
+          64,
+          520
+        ]
+      ]
+    },
+    {
+      "mask": 49,
+      "lower": 8,
+      "upper": 8,
+      "bits": 434,
+      "distinct": 94,
+      "inputs": 128,
+      "singletons": 0,
+      "bicliques": [
+        [
+          130,
+          256
+        ],
+        [
+          64,
+          520
+        ],
+        [
+          4,
+          136
+        ]
+      ]
+    },
+    {
+      "mask": 50,
+      "lower": 8,
+      "upper": 8,
+      "bits": 439,
+      "distinct": 97,
+      "inputs": 128,
+      "singletons": 0,
+      "bicliques": [
+        [
+          65,
+          512
+        ],
+        [
+          128,
+          260
+        ],
+        [
+          8,
+          68
+        ]
+      ]
+    },
+    {
+      "mask": 51,
+      "lower": 7,
+      "upper": 7,
+      "bits": 221,
+      "distinct": 52,
+      "inputs": 64,
+      "singletons": 0,
+      "bicliques": [
+        [
+          64,
+          512
+        ],
+        [
+          128,
+          260
+        ],
+        [
+          8,
+          68
+        ]
+      ]
+    },
+    {
+      "mask": 52,
+      "lower": 8,
+      "upper": 8,
+      "bits": 435,
+      "distinct": 94,
+      "inputs": 128,
+      "singletons": 0,
+      "bicliques": [
+        [
+          64,
+          520
+        ],
+        [
+          130,
+          256
+        ],
+        [
+          1,
+          514
+        ]
+      ]
+    },
+    {
+      "mask": 56,
+      "lower": 8,
+      "upper": 8,
+      "bits": 437,
+      "distinct": 95,
+      "inputs": 128,
+      "singletons": 0,
+      "bicliques": [
+        [
+          128,
+          260
+        ],
+        [
+          65,
+          512
+        ],
+        [
+          2,
+          257
+        ]
+      ]
+    },
+    {
+      "mask": 60,
+      "lower": 7,
+      "upper": 7,
+      "bits": 222,
+      "distinct": 52,
+      "inputs": 64,
+      "singletons": 0,
+      "bicliques": [
+        [
+          64,
+          512
+        ],
+        [
+          130,
+          256
+        ],
+        [
+          1,
+          514
+        ]
+      ]
+    },
+    {
+      "mask": 64,
+      "lower": 13,
+      "upper": 13,
+      "bits": 1790,
+      "distinct": 293,
+      "inputs": 512,
+      "singletons": 0,
+      "bicliques": [
+        [
+          4,
+          8
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          17,
+          512
+        ],
+        [
+          36,
+          128
+        ],
+        [
+          146,
+          256
+        ]
+      ]
+    },
+    {
+      "mask": 65,
+      "lower": 10,
+      "upper": 10,
+      "bits": 996,
+      "distinct": 177,
+      "inputs": 256,
+      "singletons": 0,
+      "bicliques": [
+        [
+          4,
+          8
+        ],
+        [
+          16,
+          512
+        ],
+        [
+          18,
+          256
+        ],
+        [
+          128,
+          292
+        ]
+      ]
+    },
+    {
+      "mask": 66,
+      "lower": 10,
+      "upper": 10,
+      "bits": 958,
+      "distinct": 174,
+      "inputs": 256,
+      "singletons": 0,
+      "bicliques": [
+        [
+          1,
+          512
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          16,
+          768
+        ],
+        [
+          128,
+          292
+        ]
+      ]
+    },
+    {
+      "mask": 67,
+      "lower": 8,
+      "upper": 8,
+      "bits": 458,
+      "distinct": 97,
+      "inputs": 128,
+      "singletons": 0,
+      "bicliques": [
+        [
+          4,
+          8
+        ],
+        [
+          16,
+          768
+        ],
+        [
+          128,
+          292
+        ]
+      ]
+    },
+    {
+      "mask": 69,
+      "lower": 7,
+      "upper": 7,
+      "bits": 522,
+      "distinct": 103,
+      "inputs": 128,
+      "singletons": 0,
+      "bicliques": [
+        [
+          16,
+          512
+        ],
+        [
+          32,
+          128
+        ],
+        [
+          146,
+          256
+        ]
+      ]
+    },
+    {
+      "mask": 70,
+      "lower": 7,
+      "upper": 7,
+      "bits": 501,
+      "distinct": 102,
+      "inputs": 128,
+      "singletons": 0,
+      "bicliques": [
+        [
+          1,
+          512
+        ],
+        [
+          128,
+          288
+        ],
+        [
+          16,
+          768
+        ]
+      ]
+    },
+    {
+      "mask": 71,
+      "lower": 5,
+      "upper": 5,
+      "bits": 232,
+      "distinct": 55,
+      "inputs": 64,
+      "singletons": 0,
+      "bicliques": [
+        [
+          16,
+          768
+        ],
+        [
+          128,
+          288
+        ]
+      ]
+    },
+    {
+      "mask": 72,
+      "lower": 11,
+      "upper": 11,
+      "bits": 887,
+      "distinct": 164,
+      "inputs": 256,
+      "singletons": 0,
+      "bicliques": [
+        [
+          1,
+          2
+        ],
+        [
+          17,
+          512
+        ],
+        [
+          36,
+          128
+        ],
+        [
+          146,
+          256
+        ]
+      ]
+    },
+    {
+      "mask": 73,
+      "lower": 8,
+      "upper": 8,
+      "bits": 483,
+      "distinct": 100,
+      "inputs": 128,
+      "singletons": 0,
+      "bicliques": [
+        [
+          16,
+          512
+        ],
+        [
+          18,
+          256
+        ],
+        [
+          128,
+          292
+        ]
+      ]
+    },
+    {
+      "mask": 74,
+      "lower": 8,
+      "upper": 8,
+      "bits": 479,
+      "distinct": 99,
+      "inputs": 128,
+      "singletons": 0,
+      "bicliques": [
+        [
+          1,
+          512
+        ],
+        [
+          16,
+          768
+        ],
+        [
+          128,
+          292
+        ]
+      ]
+    },
+    {
+      "mask": 75,
+      "lower": 6,
+      "upper": 6,
+      "bits": 233,
+      "distinct": 55,
+      "inputs": 64,
+      "singletons": 0,
+      "bicliques": [
+        [
+          16,
+          768
+        ],
+        [
+          128,
+          292
+        ]
+      ]
+    },
+    {
+      "mask": 76,
+      "lower": 10,
+      "upper": 10,
+      "bits": 399,
+      "distinct": 87,
+      "inputs": 128,
+      "singletons": 0,
+      "bicliques": [
+        [
+          32,
+          128
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          17,
+          512
+        ],
+        [
+          146,
+          256
+        ]
+      ]
+    },
+    {
+      "mask": 77,
+      "lower": 7,
+      "upper": 7,
+      "bits": 221,
+      "distinct": 52,
+      "inputs": 64,
+      "singletons": 0,
+      "bicliques": [
+        [
+          16,
+          512
+        ],
+        [
+          32,
+          128
+        ],
+        [
+          146,
+          256
+        ]
+      ]
+    },
+    {
+      "mask": 78,
+      "lower": 7,
+      "upper": 7,
+      "bits": 221,
+      "distinct": 52,
+      "inputs": 64,
+      "singletons": 0,
+      "bicliques": [
+        [
+          1,
+          512
+        ],
+        [
+          128,
+          288
+        ],
+        [
+          16,
+          768
+        ]
+      ]
+    },
+    {
+      "mask": 80,
+      "lower": 10,
+      "upper": 10,
+      "bits": 961,
+      "distinct": 176,
+      "inputs": 256,
+      "singletons": 0,
+      "bicliques": [
+        [
+          1,
+          512
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          2,
+          257
+        ],
+        [
+          128,
+          292
+        ]
+      ]
+    },
+    {
+      "mask": 81,
+      "lower": 7,
+      "upper": 7,
+      "bits": 522,
+      "distinct": 104,
+      "inputs": 128,
+      "singletons": 0,
+      "bicliques": [
+        [
+          2,
+          256
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          128,
+          292
+        ]
+      ]
+    },
+    {
+      "mask": 82,
+      "lower": 7,
+      "upper": 7,
+      "bits": 503,
+      "distinct": 104,
+      "inputs": 128,
+      "singletons": 0,
+      "bicliques": [
+        [
+          1,
+          512
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          128,
+          292
+        ]
+      ]
+    },
+    {
+      "mask": 83,
+      "lower": 5,
+      "upper": 5,
+      "bits": 241,
+      "distinct": 58,
+      "inputs": 64,
+      "singletons": 0,
+      "bicliques": [
+        [
+          4,
+          8
+        ],
+        [
+          128,
+          292
+        ]
+      ]
+    },
+    {
+      "mask": 84,
+      "lower": 7,
+      "upper": 7,
+      "bits": 502,
+      "distinct": 102,
+      "inputs": 128,
+      "singletons": 0,
+      "bicliques": [
+        [
+          1,
+          512
+        ],
+        [
+          128,
+          288
+        ],
+        [
+          2,
+          257
+        ]
+      ]
+    },
+    {
+      "mask": 88,
+      "lower": 8,
+      "upper": 8,
+      "bits": 477,
+      "distinct": 97,
+      "inputs": 128,
+      "singletons": 0,
+      "bicliques": [
+        [
+          1,
+          512
+        ],
+        [
+          2,
+          257
+        ],
+        [
+          128,
+          292
+        ]
+      ]
+    },
+    {
+      "mask": 92,
+      "lower": 7,
+      "upper": 7,
+      "bits": 221,
+      "distinct": 51,
+      "inputs": 64,
+      "singletons": 0,
+      "bicliques": [
+        [
+          1,
+          512
+        ],
+        [
+          128,
+          288
+        ],
+        [
+          2,
+          257
+        ]
+      ]
+    },
+    {
+      "mask": 96,
+      "lower": 11,
+      "upper": 11,
+      "bits": 817,
+      "distinct": 162,
+      "inputs": 256,
+      "singletons": 0,
+      "bicliques": [
+        [
+          4,
+          136
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          17,
+          512
+        ],
+        [
+          146,
+          256
+        ]
+      ]
+    },
+    {
+      "mask": 97,
+      "lower": 8,
+      "upper": 8,
+      "bits": 459,
+      "distinct": 97,
+      "inputs": 128,
+      "singletons": 0,
+      "bicliques": [
+        [
+          4,
+          136
+        ],
+        [
+          16,
+          512
+        ],
+        [
+          146,
+          256
+        ]
+      ]
+    },
+    {
+      "mask": 98,
+      "lower": 8,
+      "upper": 8,
+      "bits": 434,
+      "distinct": 94,
+      "inputs": 128,
+      "singletons": 0,
+      "bicliques": [
+        [
+          17,
+          512
+        ],
+        [
+          4,
+          136
+        ],
+        [
+          144,
+          256
+        ]
+      ]
+    },
+    {
+      "mask": 99,
+      "lower": 7,
+      "upper": 7,
+      "bits": 221,
+      "distinct": 52,
+      "inputs": 64,
+      "singletons": 0,
+      "bicliques": [
+        [
+          4,
+          8
+        ],
+        [
+          16,
+          768
+        ],
+        [
+          128,
+          260
+        ]
+      ]
+    },
+    {
+      "mask": 100,
+      "lower": 8,
+      "upper": 8,
+      "bits": 482,
+      "distinct": 98,
+      "inputs": 128,
+      "singletons": 0,
+      "bicliques": [
+        [
+          1,
+          2
+        ],
+        [
+          17,
+          512
+        ],
+        [
+          146,
+          256
+        ]
+      ]
+    },
+    {
+      "mask": 104,
+      "lower": 10,
+      "upper": 10,
+      "bits": 397,
+      "distinct": 86,
+      "inputs": 128,
+      "singletons": 0,
+      "bicliques": [
+        [
+          4,
+          128
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          17,
+          512
+        ],
+        [
+          146,
+          256
+        ]
+      ]
+    },
+    {
+      "mask": 105,
+      "lower": 7,
+      "upper": 7,
+      "bits": 221,
+      "distinct": 52,
+      "inputs": 64,
+      "singletons": 0,
+      "bicliques": [
+        [
+          4,
+          128
+        ],
+        [
+          16,
+          512
+        ],
+        [
+          146,
+          256
+        ]
+      ]
+    },
+    {
+      "mask": 106,
+      "lower": 7,
+      "upper": 7,
+      "bits": 220,
+      "distinct": 51,
+      "inputs": 64,
+      "singletons": 0,
+      "bicliques": [
+        [
+          1,
+          512
+        ],
+        [
+          128,
+          260
+        ],
+        [
+          16,
+          768
+        ]
+      ]
+    },
+    {
+      "mask": 108,
+      "lower": 8,
+      "upper": 8,
+      "bits": 217,
+      "distinct": 49,
+      "inputs": 64,
+      "singletons": 0,
+      "bicliques": [
+        [
+          1,
+          2
+        ],
+        [
+          17,
+          512
+        ],
+        [
+          146,
+          256
+        ]
+      ]
+    },
+    {
+      "mask": 112,
+      "lower": 8,
+      "upper": 8,
+      "bits": 437,
+      "distinct": 97,
+      "inputs": 128,
+      "singletons": 0,
+      "bicliques": [
+        [
+          1,
+          514
+        ],
+        [
+          4,
+          136
+        ],
+        [
+          130,
+          256
+        ]
+      ]
+    },
+    {
+      "mask": 120,
+      "lower": 7,
+      "upper": 7,
+      "bits": 220,
+      "distinct": 51,
+      "inputs": 64,
+      "singletons": 0,
+      "bicliques": [
+        [
+          1,
+          512
+        ],
+        [
+          128,
+          260
+        ],
+        [
+          2,
+          257
+        ]
+      ]
+    },
+    {
+      "mask": 128,
+      "lower": 13,
+      "upper": 13,
+      "bits": 1792,
+      "distinct": 294,
+      "inputs": 512,
+      "singletons": 0,
+      "bicliques": [
+        [
+          4,
+          8
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          18,
+          256
+        ],
+        [
+          40,
+          64
+        ],
+        [
+          81,
+          512
+        ]
+      ]
+    },
+    {
+      "mask": 129,
+      "lower": 10,
+      "upper": 10,
+      "bits": 959,
+      "distinct": 172,
+      "inputs": 256,
+      "singletons": 0,
+      "bicliques": [
+        [
+          2,
+          256
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          16,
+          768
+        ],
+        [
+          64,
+          552
+        ]
+      ]
+    },
+    {
+      "mask": 130,
+      "lower": 10,
+      "upper": 10,
+      "bits": 992,
+      "distinct": 175,
+      "inputs": 256,
+      "singletons": 0,
+      "bicliques": [
+        [
+          4,
+          8
+        ],
+        [
+          16,
+          256
+        ],
+        [
+          17,
+          512
+        ],
+        [
+          64,
+          552
+        ]
+      ]
+    },
+    {
+      "mask": 131,
+      "lower": 8,
+      "upper": 8,
+      "bits": 456,
+      "distinct": 95,
+      "inputs": 128,
+      "singletons": 0,
+      "bicliques": [
+        [
+          4,
+          8
+        ],
+        [
+          16,
+          768
+        ],
+        [
+          64,
+          552
+        ]
+      ]
+    },
+    {
+      "mask": 132,
+      "lower": 11,
+      "upper": 11,
+      "bits": 887,
+      "distinct": 163,
+      "inputs": 256,
+      "singletons": 0,
+      "bicliques": [
+        [
+          1,
+          2
+        ],
+        [
+          18,
+          256
+        ],
+        [
+          40,
+          64
+        ],
+        [
+          81,
+          512
+        ]
+      ]
+    },
+    {
+      "mask": 133,
+      "lower": 8,
+      "upper": 8,
+      "bits": 480,
+      "distinct": 98,
+      "inputs": 128,
+      "singletons": 0,
+      "bicliques": [
+        [
+          2,
+          256
+        ],
+        [
+          16,
+          768
+        ],
+        [
+          64,
+          552
+        ]
+      ]
+    },
+    {
+      "mask": 134,
+      "lower": 8,
+      "upper": 8,
+      "bits": 481,
+      "distinct": 99,
+      "inputs": 128,
+      "singletons": 0,
+      "bicliques": [
+        [
+          16,
+          256
+        ],
+        [
+          17,
+          512
+        ],
+        [
+          64,
+          552
+        ]
+      ]
+    },
+    {
+      "mask": 135,
+      "lower": 6,
+      "upper": 6,
+      "bits": 232,
+      "distinct": 54,
+      "inputs": 64,
+      "singletons": 0,
+      "bicliques": [
+        [
+          16,
+          768
+        ],
+        [
+          64,
+          552
+        ]
+      ]
+    },
+    {
+      "mask": 137,
+      "lower": 7,
+      "upper": 7,
+      "bits": 501,
+      "distinct": 101,
+      "inputs": 128,
+      "singletons": 0,
+      "bicliques": [
+        [
+          2,
+          256
+        ],
+        [
+          64,
+          544
+        ],
+        [
+          16,
+          768
+        ]
+      ]
+    },
+    {
+      "mask": 138,
+      "lower": 7,
+      "upper": 7,
+      "bits": 522,
+      "distinct": 104,
+      "inputs": 128,
+      "singletons": 0,
+      "bicliques": [
+        [
+          16,
+          256
+        ],
+        [
+          32,
+          64
+        ],
+        [
+          81,
+          512
+        ]
+      ]
+    },
+    {
+      "mask": 139,
+      "lower": 5,
+      "upper": 5,
+      "bits": 232,
+      "distinct": 55,
+      "inputs": 64,
+      "singletons": 0,
+      "bicliques": [
+        [
+          16,
+          768
+        ],
+        [
+          64,
+          544
+        ]
+      ]
+    },
+    {
+      "mask": 140,
+      "lower": 10,
+      "upper": 10,
+      "bits": 399,
+      "distinct": 87,
+      "inputs": 128,
+      "singletons": 0,
+      "bicliques": [
+        [
+          32,
+          64
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          18,
+          256
+        ],
+        [
+          81,
+          512
+        ]
+      ]
+    },
+    {
+      "mask": 141,
+      "lower": 7,
+      "upper": 7,
+      "bits": 221,
+      "distinct": 51,
+      "inputs": 64,
+      "singletons": 0,
+      "bicliques": [
+        [
+          2,
+          256
+        ],
+        [
+          64,
+          544
+        ],
+        [
+          16,
+          768
+        ]
+      ]
+    },
+    {
+      "mask": 142,
+      "lower": 7,
+      "upper": 7,
+      "bits": 221,
+      "distinct": 53,
+      "inputs": 64,
+      "singletons": 0,
+      "bicliques": [
+        [
+          16,
+          256
+        ],
+        [
+          32,
+          64
+        ],
+        [
+          81,
+          512
+        ]
+      ]
+    },
+    {
+      "mask": 144,
+      "lower": 10,
+      "upper": 10,
+      "bits": 960,
+      "distinct": 174,
+      "inputs": 256,
+      "singletons": 0,
+      "bicliques": [
+        [
+          2,
+          256
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          1,
+          514
+        ],
+        [
+          64,
+          552
+        ]
+      ]
+    },
+    {
+      "mask": 145,
+      "lower": 7,
+      "upper": 7,
+      "bits": 502,
+      "distinct": 101,
+      "inputs": 128,
+      "singletons": 0,
+      "bicliques": [
+        [
+          2,
+          256
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          64,
+          552
+        ]
+      ]
+    },
+    {
+      "mask": 146,
+      "lower": 7,
+      "upper": 7,
+      "bits": 521,
+      "distinct": 104,
+      "inputs": 128,
+      "singletons": 0,
+      "bicliques": [
+        [
+          1,
+          512
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          64,
+          552
+        ]
+      ]
+    },
+    {
+      "mask": 147,
+      "lower": 5,
+      "upper": 5,
+      "bits": 240,
+      "distinct": 57,
+      "inputs": 64,
+      "singletons": 0,
+      "bicliques": [
+        [
+          4,
+          8
+        ],
+        [
+          64,
+          552
+        ]
+      ]
+    },
+    {
+      "mask": 148,
+      "lower": 8,
+      "upper": 8,
+      "bits": 478,
+      "distinct": 97,
+      "inputs": 128,
+      "singletons": 0,
+      "bicliques": [
+        [
+          2,
+          256
+        ],
+        [
+          1,
+          514
+        ],
+        [
+          64,
+          552
+        ]
+      ]
+    },
+    {
+      "mask": 152,
+      "lower": 7,
+      "upper": 7,
+      "bits": 501,
+      "distinct": 101,
+      "inputs": 128,
+      "singletons": 0,
+      "bicliques": [
+        [
+          2,
+          256
+        ],
+        [
+          64,
+          544
+        ],
+        [
+          1,
+          514
+        ]
+      ]
+    },
+    {
+      "mask": 156,
+      "lower": 7,
+      "upper": 7,
+      "bits": 221,
+      "distinct": 51,
+      "inputs": 64,
+      "singletons": 0,
+      "bicliques": [
+        [
+          2,
+          256
+        ],
+        [
+          64,
+          544
+        ],
+        [
+          1,
+          514
+        ]
+      ]
+    },
+    {
+      "mask": 160,
+      "lower": 11,
+      "upper": 11,
+      "bits": 815,
+      "distinct": 160,
+      "inputs": 256,
+      "singletons": 0,
+      "bicliques": [
+        [
+          8,
+          68
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          18,
+          256
+        ],
+        [
+          81,
+          512
+        ]
+      ]
+    },
+    {
+      "mask": 161,
+      "lower": 8,
+      "upper": 8,
+      "bits": 435,
+      "distinct": 94,
+      "inputs": 128,
+      "singletons": 0,
+      "bicliques": [
+        [
+          18,
+          256
+        ],
+        [
+          8,
+          68
+        ],
+        [
+          80,
+          512
+        ]
+      ]
+    },
+    {
+      "mask": 162,
+      "lower": 8,
+      "upper": 8,
+      "bits": 456,
+      "distinct": 95,
+      "inputs": 128,
+      "singletons": 0,
+      "bicliques": [
+        [
+          8,
+          68
+        ],
+        [
+          16,
+          256
+        ],
+        [
+          81,
+          512
+        ]
+      ]
+    },
+    {
+      "mask": 163,
+      "lower": 7,
+      "upper": 7,
+      "bits": 220,
+      "distinct": 51,
+      "inputs": 64,
+      "singletons": 0,
+      "bicliques": [
+        [
+          4,
+          8
+        ],
+        [
+          16,
+          768
+        ],
+        [
+          64,
+          520
+        ]
+      ]
+    },
+    {
+      "mask": 164,
+      "lower": 10,
+      "upper": 10,
+      "bits": 398,
+      "distinct": 87,
+      "inputs": 128,
+      "singletons": 0,
+      "bicliques": [
+        [
+          8,
+          64
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          18,
+          256
+        ],
+        [
+          81,
+          512
+        ]
+      ]
+    },
+    {
+      "mask": 165,
+      "lower": 7,
+      "upper": 7,
+      "bits": 222,
+      "distinct": 52,
+      "inputs": 64,
+      "singletons": 0,
+      "bicliques": [
+        [
+          2,
+          256
+        ],
+        [
+          64,
+          520
+        ],
+        [
+          16,
+          768
+        ]
+      ]
+    },
+    {
+      "mask": 166,
+      "lower": 7,
+      "upper": 7,
+      "bits": 220,
+      "distinct": 52,
+      "inputs": 64,
+      "singletons": 0,
+      "bicliques": [
+        [
+          8,
+          64
+        ],
+        [
+          16,
+          256
+        ],
+        [
+          81,
+          512
+        ]
+      ]
+    },
+    {
+      "mask": 168,
+      "lower": 8,
+      "upper": 8,
+      "bits": 482,
+      "distinct": 98,
+      "inputs": 128,
+      "singletons": 0,
+      "bicliques": [
+        [
+          1,
+          2
+        ],
+        [
+          18,
+          256
+        ],
+        [
+          81,
+          512
+        ]
+      ]
+    },
+    {
+      "mask": 172,
+      "lower": 8,
+      "upper": 8,
+      "bits": 217,
+      "distinct": 49,
+      "inputs": 64,
+      "singletons": 0,
+      "bicliques": [
+        [
+          1,
+          2
+        ],
+        [
+          18,
+          256
+        ],
+        [
+          81,
+          512
+        ]
+      ]
+    },
+    {
+      "mask": 176,
+      "lower": 8,
+      "upper": 8,
+      "bits": 434,
+      "distinct": 94,
+      "inputs": 128,
+      "singletons": 0,
+      "bicliques": [
+        [
+          2,
+          257
+        ],
+        [
+          8,
+          68
+        ],
+        [
+          65,
+          512
+        ]
+      ]
+    },
+    {
+      "mask": 180,
+      "lower": 7,
+      "upper": 7,
+      "bits": 220,
+      "distinct": 51,
+      "inputs": 64,
+      "singletons": 0,
+      "bicliques": [
+        [
+          2,
+          256
+        ],
+        [
+          64,
+          520
+        ],
+        [
+          1,
+          514
+        ]
+      ]
+    },
+    {
+      "mask": 193,
+      "lower": 6,
+      "upper": 6,
+      "bits": 531,
+      "distinct": 106,
+      "inputs": 128,
+      "singletons": 0,
+      "bicliques": [
+        [
+          4,
+          8
+        ],
+        [
+          2,
+          256
+        ],
+        [
+          16,
+          768
+        ]
+      ]
+    },
+    {
+      "mask": 194,
+      "lower": 6,
+      "upper": 6,
+      "bits": 529,
+      "distinct": 105,
+      "inputs": 128,
+      "singletons": 0,
+      "bicliques": [
+        [
+          4,
+          8
+        ],
+        [
+          1,
+          512
+        ],
+        [
+          16,
+          768
+        ]
+      ]
+    },
+    {
+      "mask": 196,
+      "lower": 7,
+      "upper": 7,
+      "bits": 522,
+      "distinct": 101,
+      "inputs": 128,
+      "singletons": 0,
+      "bicliques": [
+        [
+          1,
+          2
+        ],
+        [
+          17,
+          512
+        ],
+        [
+          18,
+          256
+        ]
+      ]
+    },
+    {
+      "mask": 200,
+      "lower": 7,
+      "upper": 7,
+      "bits": 523,
+      "distinct": 102,
+      "inputs": 128,
+      "singletons": 0,
+      "bicliques": [
+        [
+          1,
+          2
+        ],
+        [
+          17,
+          512
+        ],
+        [
+          18,
+          256
+        ]
+      ]
+    },
+    {
+      "mask": 204,
+      "lower": 7,
+      "upper": 7,
+      "bits": 221,
+      "distinct": 51,
+      "inputs": 64,
+      "singletons": 0,
+      "bicliques": [
+        [
+          1,
+          2
+        ],
+        [
+          17,
+          512
+        ],
+        [
+          18,
+          256
+        ]
+      ]
+    },
+    {
+      "mask": 208,
+      "lower": 6,
+      "upper": 6,
+      "bits": 532,
+      "distinct": 107,
+      "inputs": 128,
+      "singletons": 0,
+      "bicliques": [
+        [
+          4,
+          8
+        ],
+        [
+          1,
+          512
+        ],
+        [
+          2,
+          257
+        ]
+      ]
+    },
+    {
+      "mask": 224,
+      "lower": 9,
+      "upper": 9,
+      "bits": 415,
+      "distinct": 92,
+      "inputs": 128,
+      "singletons": 0,
+      "bicliques": [
+        [
+          4,
+          8
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          17,
+          512
+        ],
+        [
+          18,
+          256
+        ]
+      ]
+    },
+    {
+      "mask": 225,
+      "lower": 6,
+      "upper": 6,
+      "bits": 225,
+      "distinct": 54,
+      "inputs": 64,
+      "singletons": 0,
+      "bicliques": [
+        [
+          4,
+          8
+        ],
+        [
+          2,
+          256
+        ],
+        [
+          16,
+          768
+        ]
+      ]
+    },
+    {
+      "mask": 226,
+      "lower": 6,
+      "upper": 6,
+      "bits": 224,
+      "distinct": 53,
+      "inputs": 64,
+      "singletons": 0,
+      "bicliques": [
+        [
+          4,
+          8
+        ],
+        [
+          1,
+          512
+        ],
+        [
+          16,
+          768
+        ]
+      ]
+    },
+    {
+      "mask": 228,
+      "lower": 7,
+      "upper": 7,
+      "bits": 220,
+      "distinct": 51,
+      "inputs": 64,
+      "singletons": 0,
+      "bicliques": [
+        [
+          1,
+          2
+        ],
+        [
+          17,
+          512
+        ],
+        [
+          18,
+          256
+        ]
+      ]
+    },
+    {
+      "mask": 232,
+      "lower": 7,
+      "upper": 7,
+      "bits": 220,
+      "distinct": 51,
+      "inputs": 64,
+      "singletons": 0,
+      "bicliques": [
+        [
+          1,
+          2
+        ],
+        [
+          17,
+          512
+        ],
+        [
+          18,
+          256
+        ]
+      ]
+    },
+    {
+      "mask": 240,
+      "lower": 6,
+      "upper": 6,
+      "bits": 225,
+      "distinct": 54,
+      "inputs": 64,
+      "singletons": 0,
+      "bicliques": [
+        [
+          4,
+          8
+        ],
+        [
+          1,
+          512
+        ],
+        [
+          2,
+          257
+        ]
+      ]
+    },
+    {
+      "mask": 256,
+      "lower": 13,
+      "upper": 13,
+      "bits": 1797,
+      "distinct": 299,
+      "inputs": 512,
+      "singletons": 0,
+      "bicliques": [
+        [
+          1,
+          2
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          36,
+          128
+        ],
+        [
+          17,
+          512
+        ],
+        [
+          64,
+          552
+        ]
+      ]
+    },
+    {
+      "mask": 258,
+      "lower": 11,
+      "upper": 11,
+      "bits": 891,
+      "distinct": 169,
+      "inputs": 256,
+      "singletons": 0,
+      "bicliques": [
+        [
+          4,
+          8
+        ],
+        [
+          36,
+          128
+        ],
+        [
+          17,
+          512
+        ],
+        [
+          64,
+          552
+        ]
+      ]
+    },
+    {
+      "mask": 259,
+      "lower": 10,
+      "upper": 10,
+      "bits": 399,
+      "distinct": 89,
+      "inputs": 128,
+      "singletons": 0,
+      "bicliques": [
+        [
+          16,
+          512
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          36,
+          128
+        ],
+        [
+          64,
+          552
+        ]
+      ]
+    },
+    {
+      "mask": 260,
+      "lower": 10,
+      "upper": 10,
+      "bits": 996,
+      "distinct": 176,
+      "inputs": 256,
+      "singletons": 0,
+      "bicliques": [
+        [
+          1,
+          2
+        ],
+        [
+          32,
+          128
+        ],
+        [
+          40,
+          64
+        ],
+        [
+          81,
+          512
+        ]
+      ]
+    },
+    {
+      "mask": 261,
+      "lower": 7,
+      "upper": 7,
+      "bits": 522,
+      "distinct": 103,
+      "inputs": 128,
+      "singletons": 0,
+      "bicliques": [
+        [
+          16,
+          512
+        ],
+        [
+          32,
+          128
+        ],
+        [
+          64,
+          552
+        ]
+      ]
+    },
+    {
+      "mask": 262,
+      "lower": 8,
+      "upper": 8,
+      "bits": 482,
+      "distinct": 99,
+      "inputs": 128,
+      "singletons": 0,
+      "bicliques": [
+        [
+          32,
+          128
+        ],
+        [
+          17,
+          512
+        ],
+        [
+          64,
+          552
+        ]
+      ]
+    },
+    {
+      "mask": 263,
+      "lower": 7,
+      "upper": 7,
+      "bits": 220,
+      "distinct": 52,
+      "inputs": 64,
+      "singletons": 0,
+      "bicliques": [
+        [
+          16,
+          512
+        ],
+        [
+          32,
+          128
+        ],
+        [
+          64,
+          552
+        ]
+      ]
+    },
+    {
+      "mask": 264,
+      "lower": 10,
+      "upper": 10,
+      "bits": 965,
+      "distinct": 179,
+      "inputs": 256,
+      "singletons": 0,
+      "bicliques": [
+        [
+          1,
+          2
+        ],
+        [
+          4,
+          128
+        ],
+        [
+          32,
+          192
+        ],
+        [
+          81,
+          512
+        ]
+      ]
+    },
+    {
+      "mask": 265,
+      "lower": 7,
+      "upper": 7,
+      "bits": 503,
+      "distinct": 104,
+      "inputs": 128,
+      "singletons": 0,
+      "bicliques": [
+        [
+          4,
+          128
+        ],
+        [
+          80,
+          512
+        ],
+        [
+          32,
+          192
+        ]
+      ]
+    },
+    {
+      "mask": 266,
+      "lower": 8,
+      "upper": 8,
+      "bits": 482,
+      "distinct": 101,
+      "inputs": 128,
+      "singletons": 0,
+      "bicliques": [
+        [
+          4,
+          128
+        ],
+        [
+          32,
+          192
+        ],
+        [
+          81,
+          512
+        ]
+      ]
+    },
+    {
+      "mask": 267,
+      "lower": 7,
+      "upper": 7,
+      "bits": 221,
+      "distinct": 52,
+      "inputs": 64,
+      "singletons": 0,
+      "bicliques": [
+        [
+          4,
+          128
+        ],
+        [
+          80,
+          512
+        ],
+        [
+          32,
+          192
+        ]
+      ]
+    },
+    {
+      "mask": 268,
+      "lower": 8,
+      "upper": 8,
+      "bits": 460,
+      "distinct": 97,
+      "inputs": 128,
+      "singletons": 0,
+      "bicliques": [
+        [
+          1,
+          2
+        ],
+        [
+          32,
+          192
+        ],
+        [
+          81,
+          512
+        ]
+      ]
+    },
+    {
+      "mask": 269,
+      "lower": 5,
+      "upper": 5,
+      "bits": 232,
+      "distinct": 55,
+      "inputs": 64,
+      "singletons": 0,
+      "bicliques": [
+        [
+          80,
+          512
+        ],
+        [
+          32,
+          192
+        ]
+      ]
+    },
+    {
+      "mask": 270,
+      "lower": 6,
+      "upper": 6,
+      "bits": 234,
+      "distinct": 55,
+      "inputs": 64,
+      "singletons": 0,
+      "bicliques": [
+        [
+          32,
+          192
+        ],
+        [
+          81,
+          512
+        ]
+      ]
+    },
+    {
+      "mask": 272,
+      "lower": 11,
+      "upper": 11,
+      "bits": 820,
+      "distinct": 163,
+      "inputs": 256,
+      "singletons": 0,
+      "bicliques": [
+        [
+          1,
+          514
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          36,
+          128
+        ],
+        [
+          64,
+          552
+        ]
+      ]
+    },
+    {
+      "mask": 273,
+      "lower": 8,
+      "upper": 8,
+      "bits": 483,
+      "distinct": 98,
+      "inputs": 128,
+      "singletons": 0,
+      "bicliques": [
+        [
+          4,
+          8
+        ],
+        [
+          36,
+          128
+        ],
+        [
+          64,
+          552
+        ]
+      ]
+    },
+    {
+      "mask": 274,
+      "lower": 10,
+      "upper": 10,
+      "bits": 400,
+      "distinct": 89,
+      "inputs": 128,
+      "singletons": 0,
+      "bicliques": [
+        [
+          1,
+          512
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          36,
+          128
+        ],
+        [
+          64,
+          552
+        ]
+      ]
+    },
+    {
+      "mask": 275,
+      "lower": 8,
+      "upper": 8,
+      "bits": 217,
+      "distinct": 50,
+      "inputs": 64,
+      "singletons": 0,
+      "bicliques": [
+        [
+          4,
+          8
+        ],
+        [
+          36,
+          128
+        ],
+        [
+          64,
+          552
+        ]
+      ]
+    },
+    {
+      "mask": 276,
+      "lower": 8,
+      "upper": 8,
+      "bits": 459,
+      "distinct": 96,
+      "inputs": 128,
+      "singletons": 0,
+      "bicliques": [
+        [
+          1,
+          514
+        ],
+        [
+          32,
+          128
+        ],
+        [
+          64,
+          552
+        ]
+      ]
+    },
+    {
+      "mask": 278,
+      "lower": 7,
+      "upper": 7,
+      "bits": 221,
+      "distinct": 52,
+      "inputs": 64,
+      "singletons": 0,
+      "bicliques": [
+        [
+          1,
+          512
+        ],
+        [
+          32,
+          128
+        ],
+        [
+          64,
+          552
+        ]
+      ]
+    },
+    {
+      "mask": 280,
+      "lower": 8,
+      "upper": 8,
+      "bits": 436,
+      "distinct": 95,
+      "inputs": 128,
+      "singletons": 0,
+      "bicliques": [
+        [
+          1,
+          514
+        ],
+        [
+          36,
+          128
+        ],
+        [
+          64,
+          544
+        ]
+      ]
+    },
+    {
+      "mask": 282,
+      "lower": 7,
+      "upper": 7,
+      "bits": 222,
+      "distinct": 52,
+      "inputs": 64,
+      "singletons": 0,
+      "bicliques": [
+        [
+          1,
+          512
+        ],
+        [
+          36,
+          128
+        ],
+        [
+          64,
+          544
+        ]
+      ]
+    },
+    {
+      "mask": 284,
+      "lower": 7,
+      "upper": 7,
+      "bits": 222,
+      "distinct": 52,
+      "inputs": 64,
+      "singletons": 0,
+      "bicliques": [
+        [
+          1,
+          2
+        ],
+        [
+          32,
+          192
+        ],
+        [
+          65,
+          512
+        ]
+      ]
+    },
+    {
+      "mask": 288,
+      "lower": 10,
+      "upper": 10,
+      "bits": 966,
+      "distinct": 181,
+      "inputs": 256,
+      "singletons": 0,
+      "bicliques": [
+        [
+          1,
+          2
+        ],
+        [
+          4,
+          128
+        ],
+        [
+          8,
+          68
+        ],
+        [
+          81,
+          512
+        ]
+      ]
+    },
+    {
+      "mask": 289,
+      "lower": 7,
+      "upper": 7,
+      "bits": 502,
+      "distinct": 103,
+      "inputs": 128,
+      "singletons": 0,
+      "bicliques": [
+        [
+          4,
+          128
+        ],
+        [
+          80,
+          512
+        ],
+        [
+          8,
+          68
+        ]
+      ]
+    },
+    {
+      "mask": 290,
+      "lower": 8,
+      "upper": 8,
+      "bits": 480,
+      "distinct": 100,
+      "inputs": 128,
+      "singletons": 0,
+      "bicliques": [
+        [
+          4,
+          128
+        ],
+        [
+          8,
+          68
+        ],
+        [
+          81,
+          512
+        ]
+      ]
+    },
+    {
+      "mask": 291,
+      "lower": 7,
+      "upper": 7,
+      "bits": 220,
+      "distinct": 51,
+      "inputs": 64,
+      "singletons": 0,
+      "bicliques": [
+        [
+          4,
+          128
+        ],
+        [
+          80,
+          512
+        ],
+        [
+          8,
+          68
+        ]
+      ]
+    },
+    {
+      "mask": 292,
+      "lower": 7,
+      "upper": 7,
+      "bits": 524,
+      "distinct": 105,
+      "inputs": 128,
+      "singletons": 0,
+      "bicliques": [
+        [
+          1,
+          2
+        ],
+        [
+          8,
+          64
+        ],
+        [
+          81,
+          512
+        ]
+      ]
+    },
+    {
+      "mask": 296,
+      "lower": 7,
+      "upper": 7,
+      "bits": 507,
+      "distinct": 106,
+      "inputs": 128,
+      "singletons": 0,
+      "bicliques": [
+        [
+          4,
+          128
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          81,
+          512
+        ]
+      ]
+    },
+    {
+      "mask": 300,
+      "lower": 5,
+      "upper": 5,
+      "bits": 243,
+      "distinct": 58,
+      "inputs": 64,
+      "singletons": 0,
+      "bicliques": [
+        [
+          1,
+          2
+        ],
+        [
+          81,
+          512
+        ]
+      ]
+    },
+    {
+      "mask": 304,
+      "lower": 8,
+      "upper": 8,
+      "bits": 438,
+      "distinct": 97,
+      "inputs": 128,
+      "singletons": 0,
+      "bicliques": [
+        [
+          1,
+          514
+        ],
+        [
+          4,
+          136
+        ],
+        [
+          64,
+          520
+        ]
+      ]
+    },
+    {
+      "mask": 306,
+      "lower": 7,
+      "upper": 7,
+      "bits": 222,
+      "distinct": 52,
+      "inputs": 64,
+      "singletons": 0,
+      "bicliques": [
+        [
+          1,
+          512
+        ],
+        [
+          4,
+          136
+        ],
+        [
+          64,
+          520
+        ]
+      ]
+    },
+    {
+      "mask": 320,
+      "lower": 9,
+      "upper": 9,
+      "bits": 1016,
+      "distinct": 181,
+      "inputs": 256,
+      "singletons": 0,
+      "bicliques": [
+        [
+          1,
+          2
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          17,
+          512
+        ],
+        [
+          36,
+          128
+        ]
+      ]
+    },
+    {
+      "mask": 321,
+      "lower": 6,
+      "upper": 6,
+      "bits": 531,
+      "distinct": 106,
+      "inputs": 128,
+      "singletons": 0,
+      "bicliques": [
+        [
+          16,
+          512
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          36,
+          128
+        ]
+      ]
+    },
+    {
+      "mask": 322,
+      "lower": 7,
+      "upper": 7,
+      "bits": 482,
+      "distinct": 100,
+      "inputs": 128,
+      "singletons": 0,
+      "bicliques": [
+        [
+          17,
+          512
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          36,
+          128
+        ]
+      ]
+    },
+    {
+      "mask": 323,
+      "lower": 6,
+      "upper": 6,
+      "bits": 225,
+      "distinct": 54,
+      "inputs": 64,
+      "singletons": 0,
+      "bicliques": [
+        [
+          16,
+          512
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          36,
+          128
+        ]
+      ]
+    },
+    {
+      "mask": 324,
+      "lower": 6,
+      "upper": 6,
+      "bits": 530,
+      "distinct": 106,
+      "inputs": 128,
+      "singletons": 0,
+      "bicliques": [
+        [
+          32,
+          128
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          17,
+          512
+        ]
+      ]
+    },
+    {
+      "mask": 328,
+      "lower": 7,
+      "upper": 7,
+      "bits": 482,
+      "distinct": 100,
+      "inputs": 128,
+      "singletons": 0,
+      "bicliques": [
+        [
+          1,
+          2
+        ],
+        [
+          36,
+          128
+        ],
+        [
+          17,
+          512
+        ]
+      ]
+    },
+    {
+      "mask": 332,
+      "lower": 6,
+      "upper": 6,
+      "bits": 224,
+      "distinct": 53,
+      "inputs": 64,
+      "singletons": 0,
+      "bicliques": [
+        [
+          32,
+          128
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          17,
+          512
+        ]
+      ]
+    },
+    {
+      "mask": 336,
+      "lower": 7,
+      "upper": 7,
+      "bits": 484,
+      "distinct": 102,
+      "inputs": 128,
+      "singletons": 0,
+      "bicliques": [
+        [
+          1,
+          514
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          36,
+          128
+        ]
+      ]
+    },
+    {
+      "mask": 338,
+      "lower": 6,
+      "upper": 6,
+      "bits": 224,
+      "distinct": 53,
+      "inputs": 64,
+      "singletons": 0,
+      "bicliques": [
+        [
+          1,
+          512
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          36,
+          128
+        ]
+      ]
+    },
+    {
+      "mask": 352,
+      "lower": 7,
+      "upper": 7,
+      "bits": 482,
+      "distinct": 101,
+      "inputs": 128,
+      "singletons": 0,
+      "bicliques": [
+        [
+          1,
+          2
+        ],
+        [
+          4,
+          136
+        ],
+        [
+          17,
+          512
+        ]
+      ]
+    },
+    {
+      "mask": 360,
+      "lower": 6,
+      "upper": 6,
+      "bits": 224,
+      "distinct": 53,
+      "inputs": 64,
+      "singletons": 0,
+      "bicliques": [
+        [
+          4,
+          128
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          17,
+          512
+        ]
+      ]
+    },
+    {
+      "mask": 384,
+      "lower": 10,
+      "upper": 10,
+      "bits": 999,
+      "distinct": 179,
+      "inputs": 256,
+      "singletons": 0,
+      "bicliques": [
+        [
+          1,
+          2
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          17,
+          512
+        ],
+        [
+          64,
+          552
+        ]
+      ]
+    },
+    {
+      "mask": 385,
+      "lower": 7,
+      "upper": 7,
+      "bits": 523,
+      "distinct": 103,
+      "inputs": 128,
+      "singletons": 0,
+      "bicliques": [
+        [
+          4,
+          8
+        ],
+        [
+          16,
+          512
+        ],
+        [
+          64,
+          552
+        ]
+      ]
+    },
+    {
+      "mask": 386,
+      "lower": 8,
+      "upper": 8,
+      "bits": 483,
+      "distinct": 100,
+      "inputs": 128,
+      "singletons": 0,
+      "bicliques": [
+        [
+          4,
+          8
+        ],
+        [
+          17,
+          512
+        ],
+        [
+          64,
+          552
+        ]
+      ]
+    },
+    {
+      "mask": 387,
+      "lower": 7,
+      "upper": 7,
+      "bits": 220,
+      "distinct": 52,
+      "inputs": 64,
+      "singletons": 0,
+      "bicliques": [
+        [
+          4,
+          8
+        ],
+        [
+          16,
+          512
+        ],
+        [
+          64,
+          552
+        ]
+      ]
+    },
+    {
+      "mask": 388,
+      "lower": 8,
+      "upper": 8,
+      "bits": 483,
+      "distinct": 99,
+      "inputs": 128,
+      "singletons": 0,
+      "bicliques": [
+        [
+          1,
+          2
+        ],
+        [
+          40,
+          64
+        ],
+        [
+          81,
+          512
+        ]
+      ]
+    },
+    {
+      "mask": 392,
+      "lower": 7,
+      "upper": 7,
+      "bits": 523,
+      "distinct": 105,
+      "inputs": 128,
+      "singletons": 0,
+      "bicliques": [
+        [
+          1,
+          2
+        ],
+        [
+          32,
+          64
+        ],
+        [
+          81,
+          512
+        ]
+      ]
+    },
+    {
+      "mask": 396,
+      "lower": 7,
+      "upper": 7,
+      "bits": 221,
+      "distinct": 53,
+      "inputs": 64,
+      "singletons": 0,
+      "bicliques": [
+        [
+          1,
+          2
+        ],
+        [
+          32,
+          64
+        ],
+        [
+          81,
+          512
+        ]
+      ]
+    },
+    {
+      "mask": 400,
+      "lower": 8,
+      "upper": 8,
+      "bits": 461,
+      "distinct": 98,
+      "inputs": 128,
+      "singletons": 0,
+      "bicliques": [
+        [
+          1,
+          514
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          64,
+          552
+        ]
+      ]
+    },
+    {
+      "mask": 402,
+      "lower": 7,
+      "upper": 7,
+      "bits": 220,
+      "distinct": 52,
+      "inputs": 64,
+      "singletons": 0,
+      "bicliques": [
+        [
+          1,
+          512
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          64,
+          552
+        ]
+      ]
+    },
+    {
+      "mask": 416,
+      "lower": 8,
+      "upper": 8,
+      "bits": 459,
+      "distinct": 98,
+      "inputs": 128,
+      "singletons": 0,
+      "bicliques": [
+        [
+          1,
+          2
+        ],
+        [
+          8,
+          68
+        ],
+        [
+          81,
+          512
+        ]
+      ]
+    },
+    {
+      "mask": 420,
+      "lower": 7,
+      "upper": 7,
+      "bits": 220,
+      "distinct": 52,
+      "inputs": 64,
+      "singletons": 0,
+      "bicliques": [
+        [
+          1,
+          2
+        ],
+        [
+          8,
+          64
+        ],
+        [
+          81,
+          512
+        ]
+      ]
+    },
+    {
+      "mask": 448,
+      "lower": 6,
+      "upper": 6,
+      "bits": 533,
+      "distinct": 107,
+      "inputs": 128,
+      "singletons": 0,
+      "bicliques": [
+        [
+          4,
+          8
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          17,
+          512
+        ]
+      ]
+    },
+    {
+      "mask": 480,
+      "lower": 6,
+      "upper": 6,
+      "bits": 225,
+      "distinct": 54,
+      "inputs": 64,
+      "singletons": 0,
+      "bicliques": [
+        [
+          4,
+          8
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          17,
+          512
+        ]
+      ]
+    },
+    {
+      "mask": 512,
+      "lower": 13,
+      "upper": 13,
+      "bits": 1793,
+      "distinct": 296,
+      "inputs": 512,
+      "singletons": 0,
+      "bicliques": [
+        [
+          1,
+          2
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          40,
+          64
+        ],
+        [
+          18,
+          256
+        ],
+        [
+          128,
+          292
+        ]
+      ]
+    },
+    {
+      "mask": 513,
+      "lower": 11,
+      "upper": 11,
+      "bits": 888,
+      "distinct": 166,
+      "inputs": 256,
+      "singletons": 0,
+      "bicliques": [
+        [
+          4,
+          8
+        ],
+        [
+          40,
+          64
+        ],
+        [
+          18,
+          256
+        ],
+        [
+          128,
+          292
+        ]
+      ]
+    },
+    {
+      "mask": 515,
+      "lower": 10,
+      "upper": 10,
+      "bits": 397,
+      "distinct": 87,
+      "inputs": 128,
+      "singletons": 0,
+      "bicliques": [
+        [
+          16,
+          256
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          40,
+          64
+        ],
+        [
+          128,
+          292
+        ]
+      ]
+    },
+    {
+      "mask": 516,
+      "lower": 10,
+      "upper": 10,
+      "bits": 962,
+      "distinct": 175,
+      "inputs": 256,
+      "singletons": 0,
+      "bicliques": [
+        [
+          1,
+          2
+        ],
+        [
+          8,
+          64
+        ],
+        [
+          32,
+          192
+        ],
+        [
+          146,
+          256
+        ]
+      ]
+    },
+    {
+      "mask": 517,
+      "lower": 8,
+      "upper": 8,
+      "bits": 479,
+      "distinct": 98,
+      "inputs": 128,
+      "singletons": 0,
+      "bicliques": [
+        [
+          8,
+          64
+        ],
+        [
+          32,
+          192
+        ],
+        [
+          146,
+          256
+        ]
+      ]
+    },
+    {
+      "mask": 518,
+      "lower": 7,
+      "upper": 7,
+      "bits": 501,
+      "distinct": 102,
+      "inputs": 128,
+      "singletons": 0,
+      "bicliques": [
+        [
+          8,
+          64
+        ],
+        [
+          144,
+          256
+        ],
+        [
+          32,
+          192
+        ]
+      ]
+    },
+    {
+      "mask": 519,
+      "lower": 7,
+      "upper": 7,
+      "bits": 220,
+      "distinct": 51,
+      "inputs": 64,
+      "singletons": 0,
+      "bicliques": [
+        [
+          8,
+          64
+        ],
+        [
+          144,
+          256
+        ],
+        [
+          32,
+          192
+        ]
+      ]
+    },
+    {
+      "mask": 520,
+      "lower": 10,
+      "upper": 10,
+      "bits": 994,
+      "distinct": 173,
+      "inputs": 256,
+      "singletons": 0,
+      "bicliques": [
+        [
+          1,
+          2
+        ],
+        [
+          32,
+          64
+        ],
+        [
+          36,
+          128
+        ],
+        [
+          146,
+          256
+        ]
+      ]
+    },
+    {
+      "mask": 521,
+      "lower": 8,
+      "upper": 8,
+      "bits": 483,
+      "distinct": 99,
+      "inputs": 128,
+      "singletons": 0,
+      "bicliques": [
+        [
+          32,
+          64
+        ],
+        [
+          18,
+          256
+        ],
+        [
+          128,
+          292
+        ]
+      ]
+    },
+    {
+      "mask": 522,
+      "lower": 7,
+      "upper": 7,
+      "bits": 521,
+      "distinct": 103,
+      "inputs": 128,
+      "singletons": 0,
+      "bicliques": [
+        [
+          16,
+          256
+        ],
+        [
+          32,
+          64
+        ],
+        [
+          128,
+          292
+        ]
+      ]
+    },
+    {
+      "mask": 523,
+      "lower": 7,
+      "upper": 7,
+      "bits": 220,
+      "distinct": 52,
+      "inputs": 64,
+      "singletons": 0,
+      "bicliques": [
+        [
+          16,
+          256
+        ],
+        [
+          32,
+          64
+        ],
+        [
+          128,
+          292
+        ]
+      ]
+    },
+    {
+      "mask": 524,
+      "lower": 8,
+      "upper": 8,
+      "bits": 460,
+      "distinct": 95,
+      "inputs": 128,
+      "singletons": 0,
+      "bicliques": [
+        [
+          1,
+          2
+        ],
+        [
+          32,
+          192
+        ],
+        [
+          146,
+          256
+        ]
+      ]
+    },
+    {
+      "mask": 525,
+      "lower": 6,
+      "upper": 6,
+      "bits": 234,
+      "distinct": 54,
+      "inputs": 64,
+      "singletons": 0,
+      "bicliques": [
+        [
+          32,
+          192
+        ],
+        [
+          146,
+          256
+        ]
+      ]
+    },
+    {
+      "mask": 526,
+      "lower": 5,
+      "upper": 5,
+      "bits": 232,
+      "distinct": 55,
+      "inputs": 64,
+      "singletons": 0,
+      "bicliques": [
+        [
+          144,
+          256
+        ],
+        [
+          32,
+          192
+        ]
+      ]
+    },
+    {
+      "mask": 528,
+      "lower": 11,
+      "upper": 11,
+      "bits": 818,
+      "distinct": 162,
+      "inputs": 256,
+      "singletons": 0,
+      "bicliques": [
+        [
+          2,
+          257
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          40,
+          64
+        ],
+        [
+          128,
+          292
+        ]
+      ]
+    },
+    {
+      "mask": 529,
+      "lower": 10,
+      "upper": 10,
+      "bits": 397,
+      "distinct": 87,
+      "inputs": 128,
+      "singletons": 0,
+      "bicliques": [
+        [
+          2,
+          256
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          40,
+          64
+        ],
+        [
+          128,
+          292
+        ]
+      ]
+    },
+    {
+      "mask": 530,
+      "lower": 8,
+      "upper": 8,
+      "bits": 484,
+      "distinct": 100,
+      "inputs": 128,
+      "singletons": 0,
+      "bicliques": [
+        [
+          4,
+          8
+        ],
+        [
+          40,
+          64
+        ],
+        [
+          128,
+          292
+        ]
+      ]
+    },
+    {
+      "mask": 531,
+      "lower": 8,
+      "upper": 8,
+      "bits": 217,
+      "distinct": 50,
+      "inputs": 64,
+      "singletons": 0,
+      "bicliques": [
+        [
+          4,
+          8
+        ],
+        [
+          40,
+          64
+        ],
+        [
+          128,
+          292
+        ]
+      ]
+    },
+    {
+      "mask": 532,
+      "lower": 8,
+      "upper": 8,
+      "bits": 434,
+      "distinct": 93,
+      "inputs": 128,
+      "singletons": 0,
+      "bicliques": [
+        [
+          2,
+          257
+        ],
+        [
+          40,
+          64
+        ],
+        [
+          128,
+          288
+        ]
+      ]
+    },
+    {
+      "mask": 533,
+      "lower": 7,
+      "upper": 7,
+      "bits": 220,
+      "distinct": 51,
+      "inputs": 64,
+      "singletons": 0,
+      "bicliques": [
+        [
+          2,
+          256
+        ],
+        [
+          40,
+          64
+        ],
+        [
+          128,
+          288
+        ]
+      ]
+    },
+    {
+      "mask": 536,
+      "lower": 8,
+      "upper": 8,
+      "bits": 458,
+      "distinct": 95,
+      "inputs": 128,
+      "singletons": 0,
+      "bicliques": [
+        [
+          2,
+          257
+        ],
+        [
+          32,
+          64
+        ],
+        [
+          128,
+          292
+        ]
+      ]
+    },
+    {
+      "mask": 537,
+      "lower": 7,
+      "upper": 7,
+      "bits": 220,
+      "distinct": 52,
+      "inputs": 64,
+      "singletons": 0,
+      "bicliques": [
+        [
+          2,
+          256
+        ],
+        [
+          32,
+          64
+        ],
+        [
+          128,
+          292
+        ]
+      ]
+    },
+    {
+      "mask": 540,
+      "lower": 7,
+      "upper": 7,
+      "bits": 221,
+      "distinct": 51,
+      "inputs": 64,
+      "singletons": 0,
+      "bicliques": [
+        [
+          1,
+          2
+        ],
+        [
+          32,
+          192
+        ],
+        [
+          130,
+          256
+        ]
+      ]
+    },
+    {
+      "mask": 544,
+      "lower": 10,
+      "upper": 10,
+      "bits": 965,
+      "distinct": 178,
+      "inputs": 256,
+      "singletons": 0,
+      "bicliques": [
+        [
+          1,
+          2
+        ],
+        [
+          8,
+          64
+        ],
+        [
+          4,
+          136
+        ],
+        [
+          146,
+          256
+        ]
+      ]
+    },
+    {
+      "mask": 545,
+      "lower": 8,
+      "upper": 8,
+      "bits": 482,
+      "distinct": 101,
+      "inputs": 128,
+      "singletons": 0,
+      "bicliques": [
+        [
+          8,
+          64
+        ],
+        [
+          4,
+          136
+        ],
+        [
+          146,
+          256
+        ]
+      ]
+    },
+    {
+      "mask": 546,
+      "lower": 7,
+      "upper": 7,
+      "bits": 503,
+      "distinct": 103,
+      "inputs": 128,
+      "singletons": 0,
+      "bicliques": [
+        [
+          8,
+          64
+        ],
+        [
+          144,
+          256
+        ],
+        [
+          4,
+          136
+        ]
+      ]
+    },
+    {
+      "mask": 547,
+      "lower": 7,
+      "upper": 7,
+      "bits": 221,
+      "distinct": 52,
+      "inputs": 64,
+      "singletons": 0,
+      "bicliques": [
+        [
+          8,
+          64
+        ],
+        [
+          144,
+          256
+        ],
+        [
+          4,
+          136
+        ]
+      ]
+    },
+    {
+      "mask": 548,
+      "lower": 7,
+      "upper": 7,
+      "bits": 507,
+      "distinct": 105,
+      "inputs": 128,
+      "singletons": 0,
+      "bicliques": [
+        [
+          8,
+          64
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          146,
+          256
+        ]
+      ]
+    },
+    {
+      "mask": 552,
+      "lower": 7,
+      "upper": 7,
+      "bits": 524,
+      "distinct": 103,
+      "inputs": 128,
+      "singletons": 0,
+      "bicliques": [
+        [
+          1,
+          2
+        ],
+        [
+          4,
+          128
+        ],
+        [
+          146,
+          256
+        ]
+      ]
+    },
+    {
+      "mask": 556,
+      "lower": 5,
+      "upper": 5,
+      "bits": 243,
+      "distinct": 57,
+      "inputs": 64,
+      "singletons": 0,
+      "bicliques": [
+        [
+          1,
+          2
+        ],
+        [
+          146,
+          256
+        ]
+      ]
+    },
+    {
+      "mask": 560,
+      "lower": 8,
+      "upper": 8,
+      "bits": 437,
+      "distinct": 96,
+      "inputs": 128,
+      "singletons": 0,
+      "bicliques": [
+        [
+          2,
+          257
+        ],
+        [
+          8,
+          68
+        ],
+        [
+          128,
+          260
+        ]
+      ]
+    },
+    {
+      "mask": 561,
+      "lower": 7,
+      "upper": 7,
+      "bits": 221,
+      "distinct": 52,
+      "inputs": 64,
+      "singletons": 0,
+      "bicliques": [
+        [
+          2,
+          256
+        ],
+        [
+          8,
+          68
+        ],
+        [
+          128,
+          260
+        ]
+      ]
+    },
+    {
+      "mask": 576,
+      "lower": 10,
+      "upper": 10,
+      "bits": 999,
+      "distinct": 181,
+      "inputs": 256,
+      "singletons": 0,
+      "bicliques": [
+        [
+          1,
+          2
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          18,
+          256
+        ],
+        [
+          128,
+          292
+        ]
+      ]
+    },
+    {
+      "mask": 577,
+      "lower": 8,
+      "upper": 8,
+      "bits": 485,
+      "distinct": 102,
+      "inputs": 128,
+      "singletons": 0,
+      "bicliques": [
+        [
+          4,
+          8
+        ],
+        [
+          18,
+          256
+        ],
+        [
+          128,
+          292
+        ]
+      ]
+    },
+    {
+      "mask": 578,
+      "lower": 7,
+      "upper": 7,
+      "bits": 522,
+      "distinct": 105,
+      "inputs": 128,
+      "singletons": 0,
+      "bicliques": [
+        [
+          4,
+          8
+        ],
+        [
+          16,
+          256
+        ],
+        [
+          128,
+          292
+        ]
+      ]
+    },
+    {
+      "mask": 579,
+      "lower": 7,
+      "upper": 7,
+      "bits": 221,
+      "distinct": 53,
+      "inputs": 64,
+      "singletons": 0,
+      "bicliques": [
+        [
+          4,
+          8
+        ],
+        [
+          16,
+          256
+        ],
+        [
+          128,
+          292
+        ]
+      ]
+    },
+    {
+      "mask": 580,
+      "lower": 7,
+      "upper": 7,
+      "bits": 524,
+      "distinct": 105,
+      "inputs": 128,
+      "singletons": 0,
+      "bicliques": [
+        [
+          1,
+          2
+        ],
+        [
+          32,
+          128
+        ],
+        [
+          146,
+          256
+        ]
+      ]
+    },
+    {
+      "mask": 584,
+      "lower": 8,
+      "upper": 8,
+      "bits": 483,
+      "distinct": 99,
+      "inputs": 128,
+      "singletons": 0,
+      "bicliques": [
+        [
+          1,
+          2
+        ],
+        [
+          36,
+          128
+        ],
+        [
+          146,
+          256
+        ]
+      ]
+    },
+    {
+      "mask": 588,
+      "lower": 7,
+      "upper": 7,
+      "bits": 222,
+      "distinct": 52,
+      "inputs": 64,
+      "singletons": 0,
+      "bicliques": [
+        [
+          1,
+          2
+        ],
+        [
+          32,
+          128
+        ],
+        [
+          146,
+          256
+        ]
+      ]
+    },
+    {
+      "mask": 592,
+      "lower": 8,
+      "upper": 8,
+      "bits": 462,
+      "distinct": 100,
+      "inputs": 128,
+      "singletons": 0,
+      "bicliques": [
+        [
+          2,
+          257
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          128,
+          292
+        ]
+      ]
+    },
+    {
+      "mask": 593,
+      "lower": 7,
+      "upper": 7,
+      "bits": 221,
+      "distinct": 53,
+      "inputs": 64,
+      "singletons": 0,
+      "bicliques": [
+        [
+          2,
+          256
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          128,
+          292
+        ]
+      ]
+    },
+    {
+      "mask": 608,
+      "lower": 8,
+      "upper": 8,
+      "bits": 461,
+      "distinct": 99,
+      "inputs": 128,
+      "singletons": 0,
+      "bicliques": [
+        [
+          1,
+          2
+        ],
+        [
+          4,
+          136
+        ],
+        [
+          146,
+          256
+        ]
+      ]
+    },
+    {
+      "mask": 616,
+      "lower": 7,
+      "upper": 7,
+      "bits": 221,
+      "distinct": 52,
+      "inputs": 64,
+      "singletons": 0,
+      "bicliques": [
+        [
+          1,
+          2
+        ],
+        [
+          4,
+          128
+        ],
+        [
+          146,
+          256
+        ]
+      ]
+    },
+    {
+      "mask": 640,
+      "lower": 9,
+      "upper": 9,
+      "bits": 1020,
+      "distinct": 186,
+      "inputs": 256,
+      "singletons": 0,
+      "bicliques": [
+        [
+          1,
+          2
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          18,
+          256
+        ],
+        [
+          40,
+          64
+        ]
+      ]
+    },
+    {
+      "mask": 641,
+      "lower": 7,
+      "upper": 7,
+      "bits": 483,
+      "distinct": 101,
+      "inputs": 128,
+      "singletons": 0,
+      "bicliques": [
+        [
+          18,
+          256
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          40,
+          64
+        ]
+      ]
+    },
+    {
+      "mask": 642,
+      "lower": 6,
+      "upper": 6,
+      "bits": 529,
+      "distinct": 106,
+      "inputs": 128,
+      "singletons": 0,
+      "bicliques": [
+        [
+          16,
+          256
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          40,
+          64
+        ]
+      ]
+    },
+    {
+      "mask": 643,
+      "lower": 6,
+      "upper": 6,
+      "bits": 224,
+      "distinct": 53,
+      "inputs": 64,
+      "singletons": 0,
+      "bicliques": [
+        [
+          16,
+          256
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          40,
+          64
+        ]
+      ]
+    },
+    {
+      "mask": 644,
+      "lower": 7,
+      "upper": 7,
+      "bits": 484,
+      "distinct": 101,
+      "inputs": 128,
+      "singletons": 0,
+      "bicliques": [
+        [
+          1,
+          2
+        ],
+        [
+          40,
+          64
+        ],
+        [
+          18,
+          256
+        ]
+      ]
+    },
+    {
+      "mask": 648,
+      "lower": 6,
+      "upper": 6,
+      "bits": 530,
+      "distinct": 105,
+      "inputs": 128,
+      "singletons": 0,
+      "bicliques": [
+        [
+          32,
+          64
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          18,
+          256
+        ]
+      ]
+    },
+    {
+      "mask": 652,
+      "lower": 6,
+      "upper": 6,
+      "bits": 226,
+      "distinct": 53,
+      "inputs": 64,
+      "singletons": 0,
+      "bicliques": [
+        [
+          32,
+          64
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          18,
+          256
+        ]
+      ]
+    },
+    {
+      "mask": 656,
+      "lower": 7,
+      "upper": 7,
+      "bits": 485,
+      "distinct": 103,
+      "inputs": 128,
+      "singletons": 0,
+      "bicliques": [
+        [
+          2,
+          257
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          40,
+          64
+        ]
+      ]
+    },
+    {
+      "mask": 657,
+      "lower": 6,
+      "upper": 6,
+      "bits": 224,
+      "distinct": 53,
+      "inputs": 64,
+      "singletons": 0,
+      "bicliques": [
+        [
+          2,
+          256
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          40,
+          64
+        ]
+      ]
+    },
+    {
+      "mask": 672,
+      "lower": 7,
+      "upper": 7,
+      "bits": 485,
+      "distinct": 103,
+      "inputs": 128,
+      "singletons": 0,
+      "bicliques": [
+        [
+          1,
+          2
+        ],
+        [
+          8,
+          68
+        ],
+        [
+          18,
+          256
+        ]
+      ]
+    },
+    {
+      "mask": 676,
+      "lower": 6,
+      "upper": 6,
+      "bits": 226,
+      "distinct": 54,
+      "inputs": 64,
+      "singletons": 0,
+      "bicliques": [
+        [
+          8,
+          64
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          18,
+          256
+        ]
+      ]
+    },
+    {
+      "mask": 704,
+      "lower": 6,
+      "upper": 6,
+      "bits": 532,
+      "distinct": 108,
+      "inputs": 128,
+      "singletons": 0,
+      "bicliques": [
+        [
+          4,
+          8
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          18,
+          256
+        ]
+      ]
+    },
+    {
+      "mask": 736,
+      "lower": 6,
+      "upper": 6,
+      "bits": 226,
+      "distinct": 55,
+      "inputs": 64,
+      "singletons": 0,
+      "bicliques": [
+        [
+          4,
+          8
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          18,
+          256
+        ]
+      ]
+    },
+    {
+      "mask": 769,
+      "lower": 7,
+      "upper": 7,
+      "bits": 520,
+      "distinct": 101,
+      "inputs": 128,
+      "singletons": 0,
+      "bicliques": [
+        [
+          4,
+          8
+        ],
+        [
+          36,
+          128
+        ],
+        [
+          40,
+          64
+        ]
+      ]
+    },
+    {
+      "mask": 770,
+      "lower": 7,
+      "upper": 7,
+      "bits": 521,
+      "distinct": 102,
+      "inputs": 128,
+      "singletons": 0,
+      "bicliques": [
+        [
+          4,
+          8
+        ],
+        [
+          36,
+          128
+        ],
+        [
+          40,
+          64
+        ]
+      ]
+    },
+    {
+      "mask": 771,
+      "lower": 7,
+      "upper": 7,
+      "bits": 220,
+      "distinct": 51,
+      "inputs": 64,
+      "singletons": 0,
+      "bicliques": [
+        [
+          4,
+          8
+        ],
+        [
+          36,
+          128
+        ],
+        [
+          40,
+          64
+        ]
+      ]
+    },
+    {
+      "mask": 772,
+      "lower": 6,
+      "upper": 6,
+      "bits": 529,
+      "distinct": 105,
+      "inputs": 128,
+      "singletons": 0,
+      "bicliques": [
+        [
+          1,
+          2
+        ],
+        [
+          8,
+          64
+        ],
+        [
+          32,
+          192
+        ]
+      ]
+    },
+    {
+      "mask": 776,
+      "lower": 6,
+      "upper": 6,
+      "bits": 529,
+      "distinct": 105,
+      "inputs": 128,
+      "singletons": 0,
+      "bicliques": [
+        [
+          1,
+          2
+        ],
+        [
+          4,
+          128
+        ],
+        [
+          32,
+          192
+        ]
+      ]
+    },
+    {
+      "mask": 784,
+      "lower": 9,
+      "upper": 9,
+      "bits": 415,
+      "distinct": 92,
+      "inputs": 128,
+      "singletons": 0,
+      "bicliques": [
+        [
+          1,
+          2
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          36,
+          128
+        ],
+        [
+          40,
+          64
+        ]
+      ]
+    },
+    {
+      "mask": 785,
+      "lower": 7,
+      "upper": 7,
+      "bits": 220,
+      "distinct": 51,
+      "inputs": 64,
+      "singletons": 0,
+      "bicliques": [
+        [
+          4,
+          8
+        ],
+        [
+          36,
+          128
+        ],
+        [
+          40,
+          64
+        ]
+      ]
+    },
+    {
+      "mask": 786,
+      "lower": 7,
+      "upper": 7,
+      "bits": 220,
+      "distinct": 51,
+      "inputs": 64,
+      "singletons": 0,
+      "bicliques": [
+        [
+          4,
+          8
+        ],
+        [
+          36,
+          128
+        ],
+        [
+          40,
+          64
+        ]
+      ]
+    },
+    {
+      "mask": 788,
+      "lower": 6,
+      "upper": 6,
+      "bits": 224,
+      "distinct": 53,
+      "inputs": 64,
+      "singletons": 0,
+      "bicliques": [
+        [
+          1,
+          2
+        ],
+        [
+          8,
+          64
+        ],
+        [
+          32,
+          192
+        ]
+      ]
+    },
+    {
+      "mask": 792,
+      "lower": 6,
+      "upper": 6,
+      "bits": 224,
+      "distinct": 53,
+      "inputs": 64,
+      "singletons": 0,
+      "bicliques": [
+        [
+          1,
+          2
+        ],
+        [
+          4,
+          128
+        ],
+        [
+          32,
+          192
+        ]
+      ]
+    },
+    {
+      "mask": 800,
+      "lower": 6,
+      "upper": 6,
+      "bits": 531,
+      "distinct": 107,
+      "inputs": 128,
+      "singletons": 0,
+      "bicliques": [
+        [
+          1,
+          2
+        ],
+        [
+          4,
+          128
+        ],
+        [
+          8,
+          68
+        ]
+      ]
+    },
+    {
+      "mask": 816,
+      "lower": 6,
+      "upper": 6,
+      "bits": 226,
+      "distinct": 55,
+      "inputs": 64,
+      "singletons": 0,
+      "bicliques": [
+        [
+          1,
+          2
+        ],
+        [
+          4,
+          128
+        ],
+        [
+          8,
+          68
+        ]
+      ]
+    },
+    {
+      "mask": 832,
+      "lower": 6,
+      "upper": 6,
+      "bits": 530,
+      "distinct": 107,
+      "inputs": 128,
+      "singletons": 0,
+      "bicliques": [
+        [
+          1,
+          2
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          36,
+          128
+        ]
+      ]
+    },
+    {
+      "mask": 848,
+      "lower": 6,
+      "upper": 6,
+      "bits": 226,
+      "distinct": 55,
+      "inputs": 64,
+      "singletons": 0,
+      "bicliques": [
+        [
+          1,
+          2
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          36,
+          128
+        ]
+      ]
+    },
+    {
+      "mask": 896,
+      "lower": 6,
+      "upper": 6,
+      "bits": 533,
+      "distinct": 110,
+      "inputs": 128,
+      "singletons": 0,
+      "bicliques": [
+        [
+          1,
+          2
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          40,
+          64
+        ]
+      ]
+    },
+    {
+      "mask": 912,
+      "lower": 6,
+      "upper": 6,
+      "bits": 227,
+      "distinct": 56,
+      "inputs": 64,
+      "singletons": 0,
+      "bicliques": [
+        [
+          1,
+          2
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          40,
+          64
+        ]
+      ]
+    }
+  ],
+  "136358": [
+    {
+      "mask": 1,
+      "lower": 14,
+      "upper": 14,
+      "bits": 1654,
+      "distinct": 286,
+      "inputs": 512,
+      "singletons": 0,
+      "bicliques": [
+        [
+          4,
+          8
+        ],
+        [
+          48,
+          128
+        ],
+        [
+          80,
+          256
+        ],
+        [
+          366,
+          512
+        ]
+      ]
+    },
+    {
+      "mask": 2,
+      "lower": 14,
+      "upper": 14,
+      "bits": 1477,
+      "distinct": 274,
+      "inputs": 512,
+      "singletons": 0,
+      "bicliques": [
+        [
+          4,
+          8
+        ],
+        [
+          49,
+          128
+        ],
+        [
+          80,
+          256
+        ],
+        [
+          364,
+          512
+        ]
+      ]
+    },
+    {
+      "mask": 3,
+      "lower": 13,
+      "upper": 13,
+      "bits": 711,
+      "distinct": 144,
+      "inputs": 256,
+      "singletons": 0,
+      "bicliques": [
+        [
+          4,
+          8
+        ],
+        [
+          48,
+          128
+        ],
+        [
+          80,
+          256
+        ],
+        [
+          364,
+          512
+        ]
+      ]
+    },
+    {
+      "mask": 4,
+      "lower": 14,
+      "upper": 14,
+      "bits": 1577,
+      "distinct": 281,
+      "inputs": 512,
+      "singletons": 0,
+      "bicliques": [
+        [
+          1,
+          2
+        ],
+        [
+          49,
+          128
+        ],
+        [
+          80,
+          256
+        ],
+        [
+          362,
+          512
+        ]
+      ]
+    },
+    {
+      "mask": 7,
+      "lower": 10,
+      "upper": 10,
+      "bits": 421,
+      "distinct": 88,
+      "inputs": 128,
+      "singletons": 0,
+      "bicliques": [
+        [
+          48,
+          128
+        ],
+        [
+          80,
+          256
+        ],
+        [
+          360,
+          512
+        ]
+      ]
+    },
+    {
+      "mask": 8,
+      "lower": 14,
+      "upper": 14,
+      "bits": 1582,
+      "distinct": 286,
+      "inputs": 512,
+      "singletons": 0,
+      "bicliques": [
+        [
+          1,
+          2
+        ],
+        [
+          49,
+          128
+        ],
+        [
+          80,
+          256
+        ],
+        [
+          358,
+          512
+        ]
+      ]
+    },
+    {
+      "mask": 11,
+      "lower": 10,
+      "upper": 10,
+      "bits": 418,
+      "distinct": 86,
+      "inputs": 128,
+      "singletons": 0,
+      "bicliques": [
+        [
+          48,
+          128
+        ],
+        [
+          80,
+          256
+        ],
+        [
+          356,
+          512
+        ]
+      ]
+    },
+    {
+      "mask": 12,
+      "lower": 13,
+      "upper": 13,
+      "bits": 742,
+      "distinct": 145,
+      "inputs": 256,
+      "singletons": 0,
+      "bicliques": [
+        [
+          1,
+          2
+        ],
+        [
+          49,
+          128
+        ],
+        [
+          80,
+          256
+        ],
+        [
+          354,
+          512
+        ]
+      ]
+    },
+    {
+      "mask": 13,
+      "lower": 10,
+      "upper": 10,
+      "bits": 419,
+      "distinct": 88,
+      "inputs": 128,
+      "singletons": 0,
+      "bicliques": [
+        [
+          48,
+          128
+        ],
+        [
+          80,
+          256
+        ],
+        [
+          354,
+          512
+        ]
+      ]
+    },
+    {
+      "mask": 14,
+      "lower": 10,
+      "upper": 10,
+      "bits": 450,
+      "distinct": 86,
+      "inputs": 128,
+      "singletons": 0,
+      "bicliques": [
+        [
+          49,
+          128
+        ],
+        [
+          80,
+          256
+        ],
+        [
+          352,
+          512
+        ]
+      ]
+    },
+    {
+      "mask": 16,
+      "lower": 15,
+      "upper": 15,
+      "bits": 1641,
+      "distinct": 276,
+      "inputs": 512,
+      "singletons": 0,
+      "bicliques": [
+        [
+          1,
+          2
+        ],
+        [
+          33,
+          128
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          64,
+          256
+        ],
+        [
+          366,
+          512
+        ]
+      ]
+    },
+    {
+      "mask": 17,
+      "lower": 12,
+      "upper": 12,
+      "bits": 986,
+      "distinct": 167,
+      "inputs": 256,
+      "singletons": 0,
+      "bicliques": [
+        [
+          32,
+          128
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          64,
+          256
+        ],
+        [
+          366,
+          512
+        ]
+      ]
+    },
+    {
+      "mask": 18,
+      "lower": 12,
+      "upper": 12,
+      "bits": 814,
+      "distinct": 154,
+      "inputs": 256,
+      "singletons": 0,
+      "bicliques": [
+        [
+          33,
+          128
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          64,
+          256
+        ],
+        [
+          364,
+          512
+        ]
+      ]
+    },
+    {
+      "mask": 19,
+      "lower": 11,
+      "upper": 11,
+      "bits": 426,
+      "distinct": 84,
+      "inputs": 128,
+      "singletons": 0,
+      "bicliques": [
+        [
+          32,
+          128
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          64,
+          256
+        ],
+        [
+          364,
+          512
+        ]
+      ]
+    },
+    {
+      "mask": 20,
+      "lower": 12,
+      "upper": 12,
+      "bits": 891,
+      "distinct": 162,
+      "inputs": 256,
+      "singletons": 0,
+      "bicliques": [
+        [
+          1,
+          2
+        ],
+        [
+          33,
+          128
+        ],
+        [
+          64,
+          256
+        ],
+        [
+          362,
+          512
+        ]
+      ]
+    },
+    {
+      "mask": 21,
+      "lower": 9,
+      "upper": 9,
+      "bits": 513,
+      "distinct": 99,
+      "inputs": 128,
+      "singletons": 0,
+      "bicliques": [
+        [
+          32,
+          128
+        ],
+        [
+          64,
+          256
+        ],
+        [
+          362,
+          512
+        ]
+      ]
+    },
+    {
+      "mask": 22,
+      "lower": 9,
+      "upper": 9,
+      "bits": 455,
+      "distinct": 92,
+      "inputs": 128,
+      "singletons": 0,
+      "bicliques": [
+        [
+          33,
+          128
+        ],
+        [
+          64,
+          256
+        ],
+        [
+          360,
+          512
+        ]
+      ]
+    },
+    {
+      "mask": 23,
+      "lower": 8,
+      "upper": 8,
+      "bits": 243,
+      "distinct": 50,
+      "inputs": 64,
+      "singletons": 0,
+      "bicliques": [
+        [
+          32,
+          128
+        ],
+        [
+          64,
+          256
+        ],
+        [
+          360,
+          512
+        ]
+      ]
+    },
+    {
+      "mask": 24,
+      "lower": 12,
+      "upper": 12,
+      "bits": 896,
+      "distinct": 165,
+      "inputs": 256,
+      "singletons": 0,
+      "bicliques": [
+        [
+          1,
+          2
+        ],
+        [
+          33,
+          128
+        ],
+        [
+          64,
+          256
+        ],
+        [
+          358,
+          512
+        ]
+      ]
+    },
+    {
+      "mask": 25,
+      "lower": 9,
+      "upper": 9,
+      "bits": 512,
+      "distinct": 98,
+      "inputs": 128,
+      "singletons": 0,
+      "bicliques": [
+        [
+          32,
+          128
+        ],
+        [
+          64,
+          256
+        ],
+        [
+          358,
+          512
+        ]
+      ]
+    },
+    {
+      "mask": 26,
+      "lower": 9,
+      "upper": 9,
+      "bits": 457,
+      "distinct": 92,
+      "inputs": 128,
+      "singletons": 0,
+      "bicliques": [
+        [
+          33,
+          128
+        ],
+        [
+          64,
+          256
+        ],
+        [
+          356,
+          512
+        ]
+      ]
+    },
+    {
+      "mask": 27,
+      "lower": 8,
+      "upper": 8,
+      "bits": 242,
+      "distinct": 49,
+      "inputs": 64,
+      "singletons": 0,
+      "bicliques": [
+        [
+          32,
+          128
+        ],
+        [
+          64,
+          256
+        ],
+        [
+          356,
+          512
+        ]
+      ]
+    },
+    {
+      "mask": 28,
+      "lower": 11,
+      "upper": 11,
+      "bits": 419,
+      "distinct": 82,
+      "inputs": 128,
+      "singletons": 0,
+      "bicliques": [
+        [
+          1,
+          2
+        ],
+        [
+          33,
+          128
+        ],
+        [
+          64,
+          256
+        ],
+        [
+          354,
+          512
+        ]
+      ]
+    },
+    {
+      "mask": 29,
+      "lower": 8,
+      "upper": 8,
+      "bits": 242,
+      "distinct": 49,
+      "inputs": 64,
+      "singletons": 0,
+      "bicliques": [
+        [
+          32,
+          128
+        ],
+        [
+          64,
+          256
+        ],
+        [
+          354,
+          512
+        ]
+      ]
+    },
+    {
+      "mask": 30,
+      "lower": 8,
+      "upper": 8,
+      "bits": 245,
+      "distinct": 47,
+      "inputs": 64,
+      "singletons": 0,
+      "bicliques": [
+        [
+          33,
+          128
+        ],
+        [
+          64,
+          256
+        ],
+        [
+          352,
+          512
+        ]
+      ]
+    },
+    {
+      "mask": 31,
+      "lower": 7,
+      "upper": 7,
+      "bits": 141,
+      "distinct": 25,
+      "inputs": 32,
+      "singletons": 0,
+      "bicliques": [
+        [
+          32,
+          128
+        ],
+        [
+          64,
+          256
+        ],
+        [
+          352,
+          512
+        ]
+      ]
+    },
+    {
+      "mask": 32,
+      "lower": 15,
+      "upper": 15,
+      "bits": 1460,
+      "distinct": 262,
+      "inputs": 512,
+      "singletons": 0,
+      "bicliques": [
+        [
+          1,
+          2
+        ],
+        [
+          17,
+          128
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          80,
+          256
+        ],
+        [
+          334,
+          512
+        ]
+      ]
+    },
+    {
+      "mask": 33,
+      "lower": 12,
+      "upper": 12,
+      "bits": 892,
+      "distinct": 160,
+      "inputs": 256,
+      "singletons": 0,
+      "bicliques": [
+        [
+          16,
+          128
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          80,
+          256
+        ],
+        [
+          334,
+          512
+        ]
+      ]
+    },
+    {
+      "mask": 34,
+      "lower": 12,
+      "upper": 12,
+      "bits": 762,
+      "distinct": 146,
+      "inputs": 256,
+      "singletons": 0,
+      "bicliques": [
+        [
+          17,
+          128
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          80,
+          256
+        ],
+        [
+          332,
+          512
+        ]
+      ]
+    },
+    {
+      "mask": 35,
+      "lower": 11,
+      "upper": 11,
+      "bits": 418,
+      "distinct": 81,
+      "inputs": 128,
+      "singletons": 0,
+      "bicliques": [
+        [
+          16,
+          128
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          80,
+          256
+        ],
+        [
+          332,
+          512
+        ]
+      ]
+    },
+    {
+      "mask": 36,
+      "lower": 12,
+      "upper": 12,
+      "bits": 839,
+      "distinct": 155,
+      "inputs": 256,
+      "singletons": 0,
+      "bicliques": [
+        [
+          1,
+          2
+        ],
+        [
+          17,
+          128
+        ],
+        [
+          80,
+          256
+        ],
+        [
+          330,
+          512
+        ]
+      ]
+    },
+    {
+      "mask": 37,
+      "lower": 9,
+      "upper": 9,
+      "bits": 483,
+      "distinct": 96,
+      "inputs": 128,
+      "singletons": 0,
+      "bicliques": [
+        [
+          16,
+          128
+        ],
+        [
+          80,
+          256
+        ],
+        [
+          330,
+          512
+        ]
+      ]
+    },
+    {
+      "mask": 38,
+      "lower": 9,
+      "upper": 9,
+      "bits": 453,
+      "distinct": 88,
+      "inputs": 128,
+      "singletons": 0,
+      "bicliques": [
+        [
+          17,
+          128
+        ],
+        [
+          72,
+          512
+        ],
+        [
+          256,
+          592
+        ]
+      ]
+    },
+    {
+      "mask": 39,
+      "lower": 8,
+      "upper": 8,
+      "bits": 243,
+      "distinct": 49,
+      "inputs": 64,
+      "singletons": 0,
+      "bicliques": [
+        [
+          16,
+          128
+        ],
+        [
+          72,
+          512
+        ],
+        [
+          256,
+          592
+        ]
+      ]
+    },
+    {
+      "mask": 40,
+      "lower": 12,
+      "upper": 12,
+      "bits": 843,
+      "distinct": 158,
+      "inputs": 256,
+      "singletons": 0,
+      "bicliques": [
+        [
+          1,
+          2
+        ],
+        [
+          17,
+          128
+        ],
+        [
+          80,
+          256
+        ],
+        [
+          326,
+          512
+        ]
+      ]
+    },
+    {
+      "mask": 41,
+      "lower": 9,
+      "upper": 9,
+      "bits": 480,
+      "distinct": 95,
+      "inputs": 128,
+      "singletons": 0,
+      "bicliques": [
+        [
+          16,
+          128
+        ],
+        [
+          80,
+          256
+        ],
+        [
+          326,
+          512
+        ]
+      ]
+    },
+    {
+      "mask": 42,
+      "lower": 9,
+      "upper": 9,
+      "bits": 455,
+      "distinct": 88,
+      "inputs": 128,
+      "singletons": 0,
+      "bicliques": [
+        [
+          17,
+          128
+        ],
+        [
+          68,
+          512
+        ],
+        [
+          256,
+          592
+        ]
+      ]
+    },
+    {
+      "mask": 44,
+      "lower": 11,
+      "upper": 11,
+      "bits": 445,
+      "distinct": 81,
+      "inputs": 128,
+      "singletons": 0,
+      "bicliques": [
+        [
+          1,
+          2
+        ],
+        [
+          17,
+          128
+        ],
+        [
+          66,
+          512
+        ],
+        [
+          256,
+          592
+        ]
+      ]
+    },
+    {
+      "mask": 45,
+      "lower": 8,
+      "upper": 8,
+      "bits": 243,
+      "distinct": 49,
+      "inputs": 64,
+      "singletons": 0,
+      "bicliques": [
+        [
+          16,
+          128
+        ],
+        [
+          66,
+          512
+        ],
+        [
+          256,
+          592
+        ]
+      ]
+    },
+    {
+      "mask": 46,
+      "lower": 8,
+      "upper": 8,
+      "bits": 266,
+      "distinct": 46,
+      "inputs": 64,
+      "singletons": 0,
+      "bicliques": [
+        [
+          17,
+          128
+        ],
+        [
+          64,
+          512
+        ],
+        [
+          256,
+          592
+        ]
+      ]
+    },
+    {
+      "mask": 47,
+      "lower": 7,
+      "upper": 7,
+      "bits": 141,
+      "distinct": 25,
+      "inputs": 32,
+      "singletons": 0,
+      "bicliques": [
+        [
+          16,
+          128
+        ],
+        [
+          64,
+          512
+        ],
+        [
+          256,
+          592
+        ]
+      ]
+    },
+    {
+      "mask": 48,
+      "lower": 12,
+      "upper": 12,
+      "bits": 888,
+      "distinct": 158,
+      "inputs": 256,
+      "singletons": 0,
+      "bicliques": [
+        [
+          1,
+          130
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          64,
+          256
+        ],
+        [
+          334,
+          512
+        ]
+      ]
+    },
+    {
+      "mask": 50,
+      "lower": 10,
+      "upper": 10,
+      "bits": 430,
+      "distinct": 83,
+      "inputs": 128,
+      "singletons": 0,
+      "bicliques": [
+        [
+          1,
+          128
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          64,
+          256
+        ],
+        [
+          332,
+          512
+        ]
+      ]
+    },
+    {
+      "mask": 51,
+      "lower": 8,
+      "upper": 8,
+      "bits": 242,
+      "distinct": 47,
+      "inputs": 64,
+      "singletons": 0,
+      "bicliques": [
+        [
+          4,
+          8
+        ],
+        [
+          64,
+          256
+        ],
+        [
+          332,
+          512
+        ]
+      ]
+    },
+    {
+      "mask": 60,
+      "lower": 8,
+      "upper": 8,
+      "bits": 243,
+      "distinct": 47,
+      "inputs": 64,
+      "singletons": 0,
+      "bicliques": [
+        [
+          1,
+          130
+        ],
+        [
+          64,
+          256
+        ],
+        [
+          322,
+          512
+        ]
+      ]
+    },
+    {
+      "mask": 62,
+      "lower": 6,
+      "upper": 6,
+      "bits": 137,
+      "distinct": 25,
+      "inputs": 32,
+      "singletons": 0,
+      "bicliques": [
+        [
+          1,
+          128
+        ],
+        [
+          64,
+          256
+        ],
+        [
+          320,
+          512
+        ]
+      ]
+    },
+    {
+      "mask": 64,
+      "lower": 15,
+      "upper": 15,
+      "bits": 1567,
+      "distinct": 270,
+      "inputs": 512,
+      "singletons": 0,
+      "bicliques": [
+        [
+          1,
+          2
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          16,
+          256
+        ],
+        [
+          49,
+          128
+        ],
+        [
+          302,
+          512
+        ]
+      ]
+    },
+    {
+      "mask": 65,
+      "lower": 12,
+      "upper": 12,
+      "bits": 893,
+      "distinct": 162,
+      "inputs": 256,
+      "singletons": 0,
+      "bicliques": [
+        [
+          4,
+          8
+        ],
+        [
+          16,
+          384
+        ],
+        [
+          32,
+          128
+        ],
+        [
+          302,
+          512
+        ]
+      ]
+    },
+    {
+      "mask": 66,
+      "lower": 12,
+      "upper": 12,
+      "bits": 845,
+      "distinct": 155,
+      "inputs": 256,
+      "singletons": 0,
+      "bicliques": [
+        [
+          4,
+          8
+        ],
+        [
+          16,
+          256
+        ],
+        [
+          49,
+          128
+        ],
+        [
+          300,
+          512
+        ]
+      ]
+    },
+    {
+      "mask": 67,
+      "lower": 11,
+      "upper": 11,
+      "bits": 419,
+      "distinct": 81,
+      "inputs": 128,
+      "singletons": 0,
+      "bicliques": [
+        [
+          4,
+          8
+        ],
+        [
+          16,
+          384
+        ],
+        [
+          32,
+          128
+        ],
+        [
+          300,
+          512
+        ]
+      ]
+    },
+    {
+      "mask": 68,
+      "lower": 12,
+      "upper": 12,
+      "bits": 882,
+      "distinct": 159,
+      "inputs": 256,
+      "singletons": 0,
+      "bicliques": [
+        [
+          1,
+          2
+        ],
+        [
+          16,
+          256
+        ],
+        [
+          49,
+          128
+        ],
+        [
+          298,
+          512
+        ]
+      ]
+    },
+    {
+      "mask": 69,
+      "lower": 9,
+      "upper": 9,
+      "bits": 482,
+      "distinct": 97,
+      "inputs": 128,
+      "singletons": 0,
+      "bicliques": [
+        [
+          16,
+          384
+        ],
+        [
+          32,
+          128
+        ],
+        [
+          298,
+          512
+        ]
+      ]
+    },
+    {
+      "mask": 70,
+      "lower": 9,
+      "upper": 9,
+      "bits": 483,
+      "distinct": 93,
+      "inputs": 128,
+      "singletons": 0,
+      "bicliques": [
+        [
+          16,
+          256
+        ],
+        [
+          49,
+          128
+        ],
+        [
+          296,
+          512
+        ]
+      ]
+    },
+    {
+      "mask": 72,
+      "lower": 12,
+      "upper": 12,
+      "bits": 889,
+      "distinct": 164,
+      "inputs": 256,
+      "singletons": 0,
+      "bicliques": [
+        [
+          1,
+          2
+        ],
+        [
+          16,
+          256
+        ],
+        [
+          49,
+          128
+        ],
+        [
+          294,
+          512
+        ]
+      ]
+    },
+    {
+      "mask": 73,
+      "lower": 9,
+      "upper": 9,
+      "bits": 483,
+      "distinct": 98,
+      "inputs": 128,
+      "singletons": 0,
+      "bicliques": [
+        [
+          16,
+          384
+        ],
+        [
+          32,
+          128
+        ],
+        [
+          294,
+          512
+        ]
+      ]
+    },
+    {
+      "mask": 74,
+      "lower": 9,
+      "upper": 9,
+      "bits": 488,
+      "distinct": 95,
+      "inputs": 128,
+      "singletons": 0,
+      "bicliques": [
+        [
+          16,
+          256
+        ],
+        [
+          49,
+          128
+        ],
+        [
+          292,
+          512
+        ]
+      ]
+    },
+    {
+      "mask": 76,
+      "lower": 11,
+      "upper": 11,
+      "bits": 452,
+      "distinct": 85,
+      "inputs": 128,
+      "singletons": 0,
+      "bicliques": [
+        [
+          1,
+          2
+        ],
+        [
+          16,
+          256
+        ],
+        [
+          49,
+          128
+        ],
+        [
+          290,
+          512
+        ]
+      ]
+    },
+    {
+      "mask": 77,
+      "lower": 8,
+      "upper": 8,
+      "bits": 244,
+      "distinct": 51,
+      "inputs": 64,
+      "singletons": 0,
+      "bicliques": [
+        [
+          16,
+          384
+        ],
+        [
+          32,
+          128
+        ],
+        [
+          290,
+          512
+        ]
+      ]
+    },
+    {
+      "mask": 78,
+      "lower": 8,
+      "upper": 8,
+      "bits": 270,
+      "distinct": 50,
+      "inputs": 64,
+      "singletons": 0,
+      "bicliques": [
+        [
+          16,
+          256
+        ],
+        [
+          288,
+          512
+        ],
+        [
+          49,
+          128
+        ]
+      ]
+    },
+    {
+      "mask": 80,
+      "lower": 12,
+      "upper": 12,
+      "bits": 966,
+      "distinct": 165,
+      "inputs": 256,
+      "singletons": 0,
+      "bicliques": [
+        [
+          1,
+          2
+        ],
+        [
+          33,
+          128
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          302,
+          512
+        ]
+      ]
+    },
+    {
+      "mask": 81,
+      "lower": 9,
+      "upper": 9,
+      "bits": 540,
+      "distinct": 98,
+      "inputs": 128,
+      "singletons": 0,
+      "bicliques": [
+        [
+          32,
+          128
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          302,
+          512
+        ]
+      ]
+    },
+    {
+      "mask": 82,
+      "lower": 9,
+      "upper": 9,
+      "bits": 483,
+      "distinct": 91,
+      "inputs": 128,
+      "singletons": 0,
+      "bicliques": [
+        [
+          33,
+          128
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          300,
+          512
+        ]
+      ]
+    },
+    {
+      "mask": 83,
+      "lower": 8,
+      "upper": 8,
+      "bits": 243,
+      "distinct": 49,
+      "inputs": 64,
+      "singletons": 0,
+      "bicliques": [
+        [
+          32,
+          128
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          300,
+          512
+        ]
+      ]
+    },
+    {
+      "mask": 92,
+      "lower": 8,
+      "upper": 8,
+      "bits": 244,
+      "distinct": 50,
+      "inputs": 64,
+      "singletons": 0,
+      "bicliques": [
+        [
+          1,
+          2
+        ],
+        [
+          33,
+          128
+        ],
+        [
+          290,
+          512
+        ]
+      ]
+    },
+    {
+      "mask": 96,
+      "lower": 12,
+      "upper": 12,
+      "bits": 836,
+      "distinct": 153,
+      "inputs": 256,
+      "singletons": 0,
+      "bicliques": [
+        [
+          1,
+          130
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          16,
+          384
+        ],
+        [
+          270,
+          512
+        ]
+      ]
+    },
+    {
+      "mask": 98,
+      "lower": 10,
+      "upper": 10,
+      "bits": 456,
+      "distinct": 85,
+      "inputs": 128,
+      "singletons": 0,
+      "bicliques": [
+        [
+          1,
+          128
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          16,
+          384
+        ],
+        [
+          268,
+          512
+        ]
+      ]
+    },
+    {
+      "mask": 108,
+      "lower": 8,
+      "upper": 8,
+      "bits": 267,
+      "distinct": 49,
+      "inputs": 64,
+      "singletons": 0,
+      "bicliques": [
+        [
+          1,
+          130
+        ],
+        [
+          258,
+          512
+        ],
+        [
+          16,
+          384
+        ]
+      ]
+    },
+    {
+      "mask": 128,
+      "lower": 13,
+      "upper": 13,
+      "bits": 1714,
+      "distinct": 316,
+      "inputs": 512,
+      "singletons": 0,
+      "bicliques": [
+        [
+          1,
+          2
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          80,
+          256
+        ],
+        [
+          366,
+          512
+        ]
+      ]
+    },
+    {
+      "mask": 129,
+      "lower": 11,
+      "upper": 11,
+      "bits": 875,
+      "distinct": 183,
+      "inputs": 256,
+      "singletons": 0,
+      "bicliques": [
+        [
+          4,
+          8
+        ],
+        [
+          80,
+          256
+        ],
+        [
+          366,
+          512
+        ]
+      ]
+    },
+    {
+      "mask": 131,
+      "lower": 10,
+      "upper": 10,
+      "bits": 393,
+      "distinct": 92,
+      "inputs": 128,
+      "singletons": 0,
+      "bicliques": [
+        [
+          4,
+          8
+        ],
+        [
+          80,
+          256
+        ],
+        [
+          364,
+          512
+        ]
+      ]
+    },
+    {
+      "mask": 140,
+      "lower": 9,
+      "upper": 9,
+      "bits": 430,
+      "distinct": 94,
+      "inputs": 128,
+      "singletons": 0,
+      "bicliques": [
+        [
+          1,
+          2
+        ],
+        [
+          80,
+          256
+        ],
+        [
+          354,
+          512
+        ]
+      ]
+    },
+    {
+      "mask": 144,
+      "lower": 12,
+      "upper": 12,
+      "bits": 883,
+      "distinct": 172,
+      "inputs": 256,
+      "singletons": 0,
+      "bicliques": [
+        [
+          1,
+          2
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          64,
+          256
+        ],
+        [
+          366,
+          512
+        ]
+      ]
+    },
+    {
+      "mask": 145,
+      "lower": 10,
+      "upper": 10,
+      "bits": 457,
+      "distinct": 98,
+      "inputs": 128,
+      "singletons": 0,
+      "bicliques": [
+        [
+          4,
+          8
+        ],
+        [
+          64,
+          256
+        ],
+        [
+          366,
+          512
+        ]
+      ]
+    },
+    {
+      "mask": 147,
+      "lower": 9,
+      "upper": 9,
+      "bits": 215,
+      "distinct": 49,
+      "inputs": 64,
+      "singletons": 0,
+      "bicliques": [
+        [
+          4,
+          8
+        ],
+        [
+          64,
+          256
+        ],
+        [
+          364,
+          512
+        ]
+      ]
+    },
+    {
+      "mask": 157,
+      "lower": 6,
+      "upper": 6,
+      "bits": 113,
+      "distinct": 28,
+      "inputs": 32,
+      "singletons": 0,
+      "bicliques": [
+        [
+          64,
+          256
+        ],
+        [
+          354,
+          512
+        ]
+      ]
+    },
+    {
+      "mask": 160,
+      "lower": 12,
+      "upper": 12,
+      "bits": 753,
+      "distinct": 160,
+      "inputs": 256,
+      "singletons": 0,
+      "bicliques": [
+        [
+          1,
+          2
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          80,
+          256
+        ],
+        [
+          334,
+          512
+        ]
+      ]
+    },
+    {
+      "mask": 161,
+      "lower": 10,
+      "upper": 10,
+      "bits": 390,
+      "distinct": 91,
+      "inputs": 128,
+      "singletons": 0,
+      "bicliques": [
+        [
+          4,
+          8
+        ],
+        [
+          80,
+          256
+        ],
+        [
+          334,
+          512
+        ]
+      ]
+    },
+    {
+      "mask": 163,
+      "lower": 9,
+      "upper": 9,
+      "bits": 216,
+      "distinct": 47,
+      "inputs": 64,
+      "singletons": 0,
+      "bicliques": [
+        [
+          4,
+          8
+        ],
+        [
+          80,
+          256
+        ],
+        [
+          332,
+          512
+        ]
+      ]
+    },
+    {
+      "mask": 167,
+      "lower": 6,
+      "upper": 6,
+      "bits": 118,
+      "distinct": 28,
+      "inputs": 32,
+      "singletons": 0,
+      "bicliques": [
+        [
+          72,
+          512
+        ],
+        [
+          256,
+          592
+        ]
+      ]
+    },
+    {
+      "mask": 172,
+      "lower": 8,
+      "upper": 8,
+      "bits": 242,
+      "distinct": 49,
+      "inputs": 64,
+      "singletons": 0,
+      "bicliques": [
+        [
+          1,
+          2
+        ],
+        [
+          80,
+          256
+        ],
+        [
+          322,
+          512
+        ]
+      ]
+    },
+    {
+      "mask": 173,
+      "lower": 6,
+      "upper": 6,
+      "bits": 117,
+      "distinct": 27,
+      "inputs": 32,
+      "singletons": 0,
+      "bicliques": [
+        [
+          66,
+          512
+        ],
+        [
+          256,
+          592
+        ]
+      ]
+    },
+    {
+      "mask": 176,
+      "lower": 11,
+      "upper": 11,
+      "bits": 396,
+      "distinct": 87,
+      "inputs": 128,
+      "singletons": 0,
+      "bicliques": [
+        [
+          1,
+          2
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          64,
+          256
+        ],
+        [
+          334,
+          512
+        ]
+      ]
+    },
+    {
+      "mask": 177,
+      "lower": 9,
+      "upper": 9,
+      "bits": 214,
+      "distinct": 48,
+      "inputs": 64,
+      "singletons": 0,
+      "bicliques": [
+        [
+          4,
+          8
+        ],
+        [
+          64,
+          256
+        ],
+        [
+          334,
+          512
+        ]
+      ]
+    },
+    {
+      "mask": 178,
+      "lower": 8,
+      "upper": 8,
+      "bits": 218,
+      "distinct": 47,
+      "inputs": 64,
+      "singletons": 0,
+      "bicliques": [
+        [
+          4,
+          8
+        ],
+        [
+          64,
+          256
+        ],
+        [
+          332,
+          512
+        ]
+      ]
+    },
+    {
+      "mask": 180,
+      "lower": 8,
+      "upper": 8,
+      "bits": 219,
+      "distinct": 50,
+      "inputs": 64,
+      "singletons": 0,
+      "bicliques": [
+        [
+          1,
+          2
+        ],
+        [
+          64,
+          256
+        ],
+        [
+          330,
+          512
+        ]
+      ]
+    },
+    {
+      "mask": 184,
+      "lower": 8,
+      "upper": 8,
+      "bits": 220,
+      "distinct": 51,
+      "inputs": 64,
+      "singletons": 0,
+      "bicliques": [
+        [
+          1,
+          2
+        ],
+        [
+          64,
+          256
+        ],
+        [
+          326,
+          512
+        ]
+      ]
+    },
+    {
+      "mask": 192,
+      "lower": 11,
+      "upper": 11,
+      "bits": 918,
+      "distinct": 174,
+      "inputs": 256,
+      "singletons": 0,
+      "bicliques": [
+        [
+          1,
+          2
+        ],
+        [
+          16,
+          256
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          302,
+          512
+        ]
+      ]
+    },
+    {
+      "mask": 204,
+      "lower": 7,
+      "upper": 7,
+      "bits": 243,
+      "distinct": 54,
+      "inputs": 64,
+      "singletons": 0,
+      "bicliques": [
+        [
+          1,
+          2
+        ],
+        [
+          16,
+          256
+        ],
+        [
+          290,
+          512
+        ]
+      ]
+    },
+    {
+      "mask": 224,
+      "lower": 10,
+      "upper": 10,
+      "bits": 433,
+      "distinct": 89,
+      "inputs": 128,
+      "singletons": 0,
+      "bicliques": [
+        [
+          1,
+          2
+        ],
+        [
+          16,
+          256
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          270,
+          512
+        ]
+      ]
+    },
+    {
+      "mask": 240,
+      "lower": 8,
+      "upper": 8,
+      "bits": 220,
+      "distinct": 53,
+      "inputs": 64,
+      "singletons": 0,
+      "bicliques": [
+        [
+          1,
+          2
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          270,
+          512
+        ]
+      ]
+    },
+    {
+      "mask": 256,
+      "lower": 13,
+      "upper": 13,
+      "bits": 1625,
+      "distinct": 304,
+      "inputs": 512,
+      "singletons": 0,
+      "bicliques": [
+        [
+          1,
+          2
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          49,
+          128
+        ],
+        [
+          110,
+          512
+        ]
+      ]
+    },
+    {
+      "mask": 259,
+      "lower": 9,
+      "upper": 9,
+      "bits": 429,
+      "distinct": 91,
+      "inputs": 128,
+      "singletons": 0,
+      "bicliques": [
+        [
+          48,
+          128
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          108,
+          512
+        ]
+      ]
+    },
+    {
+      "mask": 268,
+      "lower": 9,
+      "upper": 9,
+      "bits": 453,
+      "distinct": 92,
+      "inputs": 128,
+      "singletons": 0,
+      "bicliques": [
+        [
+          1,
+          2
+        ],
+        [
+          49,
+          128
+        ],
+        [
+          98,
+          512
+        ]
+      ]
+    },
+    {
+      "mask": 272,
+      "lower": 12,
+      "upper": 12,
+      "bits": 817,
+      "distinct": 162,
+      "inputs": 256,
+      "singletons": 0,
+      "bicliques": [
+        [
+          1,
+          2
+        ],
+        [
+          33,
+          128
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          110,
+          512
+        ]
+      ]
+    },
+    {
+      "mask": 273,
+      "lower": 9,
+      "upper": 9,
+      "bits": 484,
+      "distinct": 98,
+      "inputs": 128,
+      "singletons": 0,
+      "bicliques": [
+        [
+          32,
+          128
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          110,
+          512
+        ]
+      ]
+    },
+    {
+      "mask": 274,
+      "lower": 9,
+      "upper": 9,
+      "bits": 424,
+      "distinct": 91,
+      "inputs": 128,
+      "singletons": 0,
+      "bicliques": [
+        [
+          33,
+          128
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          108,
+          512
+        ]
+      ]
+    },
+    {
+      "mask": 275,
+      "lower": 8,
+      "upper": 8,
+      "bits": 242,
+      "distinct": 49,
+      "inputs": 64,
+      "singletons": 0,
+      "bicliques": [
+        [
+          32,
+          128
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          108,
+          512
+        ]
+      ]
+    },
+    {
+      "mask": 288,
+      "lower": 11,
+      "upper": 11,
+      "bits": 862,
+      "distinct": 165,
+      "inputs": 256,
+      "singletons": 0,
+      "bicliques": [
+        [
+          16,
+          128
+        ],
+        [
+          1,
+          130
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          78,
+          512
+        ]
+      ]
+    },
+    {
+      "mask": 300,
+      "lower": 7,
+      "upper": 7,
+      "bits": 262,
+      "distinct": 51,
+      "inputs": 64,
+      "singletons": 0,
+      "bicliques": [
+        [
+          16,
+          128
+        ],
+        [
+          66,
+          512
+        ],
+        [
+          1,
+          130
+        ]
+      ]
+    },
+    {
+      "mask": 320,
+      "lower": 12,
+      "upper": 12,
+      "bits": 773,
+      "distinct": 156,
+      "inputs": 256,
+      "singletons": 0,
+      "bicliques": [
+        [
+          1,
+          2
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          49,
+          128
+        ],
+        [
+          46,
+          512
+        ]
+      ]
+    },
+    {
+      "mask": 321,
+      "lower": 9,
+      "upper": 9,
+      "bits": 428,
+      "distinct": 91,
+      "inputs": 128,
+      "singletons": 0,
+      "bicliques": [
+        [
+          48,
+          128
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          46,
+          512
+        ]
+      ]
+    },
+    {
+      "mask": 332,
+      "lower": 8,
+      "upper": 8,
+      "bits": 268,
+      "distinct": 49,
+      "inputs": 64,
+      "singletons": 0,
+      "bicliques": [
+        [
+          1,
+          2
+        ],
+        [
+          34,
+          512
+        ],
+        [
+          49,
+          128
+        ]
+      ]
+    },
+    {
+      "mask": 336,
+      "lower": 11,
+      "upper": 11,
+      "bits": 418,
+      "distinct": 83,
+      "inputs": 128,
+      "singletons": 0,
+      "bicliques": [
+        [
+          1,
+          2
+        ],
+        [
+          33,
+          128
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          46,
+          512
+        ]
+      ]
+    },
+    {
+      "mask": 337,
+      "lower": 8,
+      "upper": 8,
+      "bits": 243,
+      "distinct": 50,
+      "inputs": 64,
+      "singletons": 0,
+      "bicliques": [
+        [
+          32,
+          128
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          46,
+          512
+        ]
+      ]
+    },
+    {
+      "mask": 338,
+      "lower": 8,
+      "upper": 8,
+      "bits": 243,
+      "distinct": 46,
+      "inputs": 64,
+      "singletons": 0,
+      "bicliques": [
+        [
+          33,
+          128
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          44,
+          512
+        ]
+      ]
+    },
+    {
+      "mask": 340,
+      "lower": 8,
+      "upper": 8,
+      "bits": 242,
+      "distinct": 49,
+      "inputs": 64,
+      "singletons": 0,
+      "bicliques": [
+        [
+          1,
+          2
+        ],
+        [
+          33,
+          128
+        ],
+        [
+          42,
+          512
+        ]
+      ]
+    },
+    {
+      "mask": 352,
+      "lower": 10,
+      "upper": 10,
+      "bits": 456,
+      "distinct": 86,
+      "inputs": 128,
+      "singletons": 0,
+      "bicliques": [
+        [
+          16,
+          128
+        ],
+        [
+          1,
+          130
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          14,
+          512
+        ]
+      ]
+    },
+    {
+      "mask": 432,
+      "lower": 8,
+      "upper": 8,
+      "bits": 218,
+      "distinct": 51,
+      "inputs": 64,
+      "singletons": 0,
+      "bicliques": [
+        [
+          1,
+          2
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          78,
+          512
+        ]
+      ]
+    },
+    {
+      "mask": 515,
+      "lower": 7,
+      "upper": 7,
+      "bits": 430,
+      "distinct": 98,
+      "inputs": 128,
+      "singletons": 0,
+      "bicliques": [
+        [
+          4,
+          8
+        ],
+        [
+          48,
+          128
+        ],
+        [
+          80,
+          256
+        ]
+      ]
+    },
+    {
+      "mask": 524,
+      "lower": 8,
+      "upper": 8,
+      "bits": 414,
+      "distinct": 96,
+      "inputs": 128,
+      "singletons": 0,
+      "bicliques": [
+        [
+          1,
+          2
+        ],
+        [
+          80,
+          256
+        ],
+        [
+          49,
+          128
+        ]
+      ]
+    },
+    {
+      "mask": 528,
+      "lower": 8,
+      "upper": 8,
+      "bits": 1011,
+      "distinct": 189,
+      "inputs": 256,
+      "singletons": 0,
+      "bicliques": [
+        [
+          4,
+          8
+        ],
+        [
+          64,
+          256
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          33,
+          128
+        ]
+      ]
+    },
+    {
+      "mask": 531,
+      "lower": 5,
+      "upper": 5,
+      "bits": 232,
+      "distinct": 55,
+      "inputs": 64,
+      "singletons": 0,
+      "bicliques": [
+        [
+          4,
+          8
+        ],
+        [
+          32,
+          128
+        ],
+        [
+          64,
+          256
+        ]
+      ]
+    },
+    {
+      "mask": 544,
+      "lower": 9,
+      "upper": 9,
+      "bits": 905,
+      "distinct": 181,
+      "inputs": 256,
+      "singletons": 0,
+      "bicliques": [
+        [
+          4,
+          8
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          80,
+          256
+        ],
+        [
+          17,
+          128
+        ]
+      ]
+    },
+    {
+      "mask": 556,
+      "lower": 7,
+      "upper": 7,
+      "bits": 223,
+      "distinct": 52,
+      "inputs": 64,
+      "singletons": 0,
+      "bicliques": [
+        [
+          1,
+          2
+        ],
+        [
+          80,
+          256
+        ],
+        [
+          17,
+          128
+        ]
+      ]
+    },
+    {
+      "mask": 576,
+      "lower": 9,
+      "upper": 9,
+      "bits": 958,
+      "distinct": 185,
+      "inputs": 256,
+      "singletons": 0,
+      "bicliques": [
+        [
+          4,
+          8
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          16,
+          256
+        ],
+        [
+          49,
+          128
+        ]
+      ]
+    },
+    {
+      "mask": 588,
+      "lower": 7,
+      "upper": 7,
+      "bits": 223,
+      "distinct": 52,
+      "inputs": 64,
+      "singletons": 0,
+      "bicliques": [
+        [
+          1,
+          2
+        ],
+        [
+          16,
+          256
+        ],
+        [
+          49,
+          128
+        ]
+      ]
+    },
+    {
+      "mask": 688,
+      "lower": 5,
+      "upper": 5,
+      "bits": 232,
+      "distinct": 55,
+      "inputs": 64,
+      "singletons": 0,
+      "bicliques": [
+        [
+          1,
+          2
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          64,
+          256
+        ]
+      ]
+    },
+    {
+      "mask": 1024,
+      "lower": 12,
+      "upper": 12,
+      "bits": 686,
+      "distinct": 181,
+      "inputs": 512,
+      "singletons": 130,
+      "bicliques": [
+        [
+          4,
+          8
+        ],
+        [
+          80,
+          256
+        ],
+        [
+          364,
+          512
+        ]
+      ]
+    },
+    {
+      "mask": 1026,
+      "lower": 11,
+      "upper": 11,
+      "bits": 518,
+      "distinct": 130,
+      "inputs": 256,
+      "singletons": 128,
+      "bicliques": [
+        [
+          4,
+          8
+        ],
+        [
+          80,
+          256
+        ],
+        [
+          364,
+          512
+        ]
+      ]
+    },
+    {
+      "mask": 1040,
+      "lower": 11,
+      "upper": 11,
+      "bits": 371,
+      "distinct": 100,
+      "inputs": 256,
+      "singletons": 130,
+      "bicliques": [
+        [
+          4,
+          8
+        ],
+        [
+          64,
+          256
+        ],
+        [
+          364,
+          512
+        ]
+      ]
+    },
+    {
+      "mask": 1042,
+      "lower": 10,
+      "upper": 10,
+      "bits": 276,
+      "distinct": 70,
+      "inputs": 128,
+      "singletons": 128,
+      "bicliques": [
+        [
+          4,
+          8
+        ],
+        [
+          64,
+          256
+        ],
+        [
+          364,
+          512
+        ]
+      ]
+    },
+    {
+      "mask": 1054,
+      "lower": 6,
+      "upper": 6,
+      "bits": 80,
+      "distinct": 22,
+      "inputs": 32,
+      "singletons": 128,
+      "bicliques": [
+        [
+          64,
+          256
+        ],
+        [
+          352,
+          512
+        ]
+      ]
+    },
+    {
+      "mask": 1056,
+      "lower": 11,
+      "upper": 11,
+      "bits": 348,
+      "distinct": 93,
+      "inputs": 256,
+      "singletons": 130,
+      "bicliques": [
+        [
+          4,
+          8
+        ],
+        [
+          80,
+          256
+        ],
+        [
+          332,
+          512
+        ]
+      ]
+    },
+    {
+      "mask": 1068,
+      "lower": 7,
+      "upper": 7,
+      "bits": 114,
+      "distinct": 29,
+      "inputs": 64,
+      "singletons": 130,
+      "bicliques": [
+        [
+          64,
+          512
+        ],
+        [
+          256,
+          592
+        ]
+      ]
+    },
+    {
+      "mask": 1070,
+      "lower": 6,
+      "upper": 6,
+      "bits": 81,
+      "distinct": 21,
+      "inputs": 32,
+      "singletons": 128,
+      "bicliques": [
+        [
+          64,
+          512
+        ],
+        [
+          256,
+          592
+        ]
+      ]
+    },
+    {
+      "mask": 1084,
+      "lower": 6,
+      "upper": 6,
+      "bits": 58,
+      "distinct": 16,
+      "inputs": 32,
+      "singletons": 130,
+      "bicliques": [
+        [
+          64,
+          256
+        ],
+        [
+          320,
+          512
+        ]
+      ]
+    },
+    {
+      "mask": 1088,
+      "lower": 10,
+      "upper": 10,
+      "bits": 394,
+      "distinct": 102,
+      "inputs": 256,
+      "singletons": 130,
+      "bicliques": [
+        [
+          16,
+          256
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          300,
+          512
+        ]
+      ]
+    },
+    {
+      "mask": 1100,
+      "lower": 6,
+      "upper": 6,
+      "bits": 124,
+      "distinct": 32,
+      "inputs": 64,
+      "singletons": 130,
+      "bicliques": [
+        [
+          16,
+          256
+        ],
+        [
+          288,
+          512
+        ]
+      ]
+    },
+    {
+      "mask": 1168,
+      "lower": 10,
+      "upper": 10,
+      "bits": 278,
+      "distinct": 74,
+      "inputs": 128,
+      "singletons": 2,
+      "bicliques": [
+        [
+          4,
+          8
+        ],
+        [
+          64,
+          256
+        ],
+        [
+          364,
+          512
+        ]
+      ]
+    },
+    {
+      "mask": 1196,
+      "lower": 6,
+      "upper": 6,
+      "bits": 81,
+      "distinct": 22,
+      "inputs": 32,
+      "singletons": 2,
+      "bicliques": [
+        [
+          64,
+          512
+        ],
+        [
+          256,
+          592
+        ]
+      ]
+    },
+    {
+      "mask": 1200,
+      "lower": 9,
+      "upper": 9,
+      "bits": 142,
+      "distinct": 39,
+      "inputs": 64,
+      "singletons": 2,
+      "bicliques": [
+        [
+          4,
+          8
+        ],
+        [
+          64,
+          256
+        ],
+        [
+          332,
+          512
+        ]
+      ]
+    },
+    {
+      "mask": 2064,
+      "lower": 7,
+      "upper": 7,
+      "bits": 495,
+      "distinct": 121,
+      "inputs": 256,
+      "singletons": 513,
+      "bicliques": [
+        [
+          4,
+          8
+        ],
+        [
+          32,
+          128
+        ],
+        [
+          64,
+          256
+        ]
+      ]
+    },
+    {
+      "mask": 2080,
+      "lower": 8,
+      "upper": 8,
+      "bits": 450,
+      "distinct": 114,
+      "inputs": 256,
+      "singletons": 513,
+      "bicliques": [
+        [
+          4,
+          8
+        ],
+        [
+          16,
+          128
+        ],
+        [
+          80,
+          256
+        ]
+      ]
+    },
+    {
+      "mask": 2112,
+      "lower": 8,
+      "upper": 8,
+      "bits": 446,
+      "distinct": 113,
+      "inputs": 256,
+      "singletons": 513,
+      "bicliques": [
+        [
+          4,
+          8
+        ],
+        [
+          16,
+          256
+        ],
+        [
+          48,
+          128
+        ]
+      ]
+    },
+    {
+      "mask": 2124,
+      "lower": 6,
+      "upper": 6,
+      "bits": 114,
+      "distinct": 33,
+      "inputs": 64,
+      "singletons": 513,
+      "bicliques": [
+        [
+          16,
+          256
+        ],
+        [
+          48,
+          128
+        ]
+      ]
+    },
+    {
+      "mask": 2224,
+      "lower": 5,
+      "upper": 5,
+      "bits": 126,
+      "distinct": 38,
+      "inputs": 64,
+      "singletons": 513,
+      "bicliques": [
+        [
+          4,
+          8
+        ],
+        [
+          64,
+          256
+        ]
+      ]
+    },
+    {
+      "mask": 4099,
+      "lower": 7,
+      "upper": 7,
+      "bits": 210,
+      "distinct": 56,
+      "inputs": 128,
+      "singletons": 520,
+      "bicliques": [
+        [
+          48,
+          128
+        ],
+        [
+          80,
+          256
+        ]
+      ]
+    },
+    {
+      "mask": 4112,
+      "lower": 8,
+      "upper": 8,
+      "bits": 450,
+      "distinct": 114,
+      "inputs": 256,
+      "singletons": 520,
+      "bicliques": [
+        [
+          64,
+          256
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          33,
+          128
+        ]
+      ]
+    },
+    {
+      "mask": 4115,
+      "lower": 5,
+      "upper": 5,
+      "bits": 123,
+      "distinct": 34,
+      "inputs": 64,
+      "singletons": 520,
+      "bicliques": [
+        [
+          32,
+          128
+        ],
+        [
+          64,
+          256
+        ]
+      ]
+    },
+    {
+      "mask": 4128,
+      "lower": 9,
+      "upper": 9,
+      "bits": 405,
+      "distinct": 107,
+      "inputs": 256,
+      "singletons": 520,
+      "bicliques": [
+        [
+          1,
+          2
+        ],
+        [
+          80,
+          256
+        ],
+        [
+          17,
+          128
+        ]
+      ]
+    },
+    {
+      "mask": 4160,
+      "lower": 9,
+      "upper": 9,
+      "bits": 421,
+      "distinct": 111,
+      "inputs": 256,
+      "singletons": 520,
+      "bicliques": [
+        [
+          1,
+          2
+        ],
+        [
+          16,
+          256
+        ],
+        [
+          49,
+          128
+        ]
+      ]
+    },
+    {
+      "mask": 4272,
+      "lower": 5,
+      "upper": 5,
+      "bits": 125,
+      "distinct": 37,
+      "inputs": 64,
+      "singletons": 520,
+      "bicliques": [
+        [
+          1,
+          2
+        ],
+        [
+          64,
+          256
+        ]
+      ]
+    },
+    {
+      "mask": 8195,
+      "lower": 7,
+      "upper": 7,
+      "bits": 213,
+      "distinct": 58,
+      "inputs": 128,
+      "singletons": 516,
+      "bicliques": [
+        [
+          48,
+          128
+        ],
+        [
+          80,
+          256
+        ]
+      ]
+    },
+    {
+      "mask": 8208,
+      "lower": 8,
+      "upper": 8,
+      "bits": 445,
+      "distinct": 111,
+      "inputs": 256,
+      "singletons": 516,
+      "bicliques": [
+        [
+          64,
+          256
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          33,
+          128
+        ]
+      ]
+    },
+    {
+      "mask": 8211,
+      "lower": 5,
+      "upper": 5,
+      "bits": 124,
+      "distinct": 35,
+      "inputs": 64,
+      "singletons": 516,
+      "bicliques": [
+        [
+          32,
+          128
+        ],
+        [
+          64,
+          256
+        ]
+      ]
+    },
+    {
+      "mask": 8224,
+      "lower": 9,
+      "upper": 9,
+      "bits": 401,
+      "distinct": 104,
+      "inputs": 256,
+      "singletons": 516,
+      "bicliques": [
+        [
+          1,
+          2
+        ],
+        [
+          80,
+          256
+        ],
+        [
+          17,
+          128
+        ]
+      ]
+    },
+    {
+      "mask": 8256,
+      "lower": 9,
+      "upper": 9,
+      "bits": 414,
+      "distinct": 106,
+      "inputs": 256,
+      "singletons": 516,
+      "bicliques": [
+        [
+          1,
+          2
+        ],
+        [
+          16,
+          256
+        ],
+        [
+          49,
+          128
+        ]
+      ]
+    },
+    {
+      "mask": 8368,
+      "lower": 5,
+      "upper": 5,
+      "bits": 124,
+      "distinct": 36,
+      "inputs": 64,
+      "singletons": 516,
+      "bicliques": [
+        [
+          1,
+          2
+        ],
+        [
+          64,
+          256
+        ]
+      ]
+    },
+    {
+      "mask": 16384,
+      "lower": 11,
+      "upper": 11,
+      "bits": 747,
+      "distinct": 194,
+      "inputs": 512,
+      "singletons": 384,
+      "bicliques": [
+        [
+          1,
+          2
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          110,
+          512
+        ]
+      ]
+    },
+    {
+      "mask": 16387,
+      "lower": 8,
+      "upper": 8,
+      "bits": 205,
+      "distinct": 57,
+      "inputs": 128,
+      "singletons": 384,
+      "bicliques": [
+        [
+          4,
+          8
+        ],
+        [
+          108,
+          512
+        ]
+      ]
+    },
+    {
+      "mask": 16416,
+      "lower": 10,
+      "upper": 10,
+      "bits": 376,
+      "distinct": 98,
+      "inputs": 256,
+      "singletons": 384,
+      "bicliques": [
+        [
+          1,
+          2
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          78,
+          512
+        ]
+      ]
+    },
+    {
+      "mask": 16448,
+      "lower": 10,
+      "upper": 10,
+      "bits": 377,
+      "distinct": 99,
+      "inputs": 256,
+      "singletons": 384,
+      "bicliques": [
+        [
+          1,
+          2
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          46,
+          512
+        ]
+      ]
+    },
+    {
+      "mask": 16460,
+      "lower": 6,
+      "upper": 6,
+      "bits": 124,
+      "distinct": 33,
+      "inputs": 64,
+      "singletons": 384,
+      "bicliques": [
+        [
+          1,
+          2
+        ],
+        [
+          34,
+          512
+        ]
+      ]
+    },
+    {
+      "mask": 32771,
+      "lower": 6,
+      "upper": 6,
+      "bits": 229,
+      "distinct": 62,
+      "inputs": 128,
+      "singletons": 640,
+      "bicliques": [
+        [
+          4,
+          8
+        ],
+        [
+          80,
+          256
+        ]
+      ]
+    },
+    {
+      "mask": 32787,
+      "lower": 5,
+      "upper": 5,
+      "bits": 124,
+      "distinct": 35,
+      "inputs": 64,
+      "singletons": 640,
+      "bicliques": [
+        [
+          4,
+          8
+        ],
+        [
+          64,
+          256
+        ]
+      ]
+    },
+    {
+      "mask": 32844,
+      "lower": 5,
+      "upper": 5,
+      "bits": 125,
+      "distinct": 35,
+      "inputs": 64,
+      "singletons": 640,
+      "bicliques": [
+        [
+          1,
+          2
+        ],
+        [
+          16,
+          256
+        ]
+      ]
+    },
+    {
+      "mask": 65539,
+      "lower": 6,
+      "upper": 6,
+      "bits": 228,
+      "distinct": 63,
+      "inputs": 128,
+      "singletons": 768,
+      "bicliques": [
+        [
+          4,
+          8
+        ],
+        [
+          48,
+          128
+        ]
+      ]
+    },
+    {
+      "mask": 65552,
+      "lower": 8,
+      "upper": 8,
+      "bits": 431,
+      "distinct": 111,
+      "inputs": 256,
+      "singletons": 768,
+      "bicliques": [
+        [
+          4,
+          8
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          33,
+          128
+        ]
+      ]
+    },
+    {
+      "mask": 65555,
+      "lower": 5,
+      "upper": 5,
+      "bits": 123,
+      "distinct": 35,
+      "inputs": 64,
+      "singletons": 768,
+      "bicliques": [
+        [
+          4,
+          8
+        ],
+        [
+          32,
+          128
+        ]
+      ]
+    },
+    {
+      "mask": 65568,
+      "lower": 8,
+      "upper": 8,
+      "bits": 432,
+      "distinct": 109,
+      "inputs": 256,
+      "singletons": 768,
+      "bicliques": [
+        [
+          4,
+          8
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          17,
+          128
+        ]
+      ]
+    },
+    {
+      "mask": 65712,
+      "lower": 5,
+      "upper": 5,
+      "bits": 124,
+      "distinct": 34,
+      "inputs": 64,
+      "singletons": 768,
+      "bicliques": [
+        [
+          1,
+          2
+        ],
+        [
+          4,
+          8
+        ]
+      ]
+    },
+    {
+      "mask": 131072,
+      "lower": 12,
+      "upper": 12,
+      "bits": 502,
+      "distinct": 128,
+      "inputs": 512,
+      "singletons": 49,
+      "bicliques": [
+        [
+          4,
+          8
+        ],
+        [
+          64,
+          256
+        ],
+        [
+          334,
+          512
+        ]
+      ]
+    },
+    {
+      "mask": 131073,
+      "lower": 11,
+      "upper": 11,
+      "bits": 387,
+      "distinct": 92,
+      "inputs": 256,
+      "singletons": 48,
+      "bicliques": [
+        [
+          4,
+          8
+        ],
+        [
+          64,
+          256
+        ],
+        [
+          334,
+          512
+        ]
+      ]
+    },
+    {
+      "mask": 131074,
+      "lower": 11,
+      "upper": 11,
+      "bits": 245,
+      "distinct": 66,
+      "inputs": 256,
+      "singletons": 49,
+      "bicliques": [
+        [
+          4,
+          8
+        ],
+        [
+          64,
+          256
+        ],
+        [
+          332,
+          512
+        ]
+      ]
+    },
+    {
+      "mask": 131075,
+      "lower": 10,
+      "upper": 10,
+      "bits": 190,
+      "distinct": 47,
+      "inputs": 128,
+      "singletons": 48,
+      "bicliques": [
+        [
+          4,
+          8
+        ],
+        [
+          64,
+          256
+        ],
+        [
+          332,
+          512
+        ]
+      ]
+    },
+    {
+      "mask": 131088,
+      "lower": 11,
+      "upper": 11,
+      "bits": 390,
+      "distinct": 95,
+      "inputs": 256,
+      "singletons": 33,
+      "bicliques": [
+        [
+          4,
+          8
+        ],
+        [
+          64,
+          256
+        ],
+        [
+          334,
+          512
+        ]
+      ]
+    },
+    {
+      "mask": 131089,
+      "lower": 10,
+      "upper": 10,
+      "bits": 285,
+      "distinct": 69,
+      "inputs": 128,
+      "singletons": 32,
+      "bicliques": [
+        [
+          4,
+          8
+        ],
+        [
+          64,
+          256
+        ],
+        [
+          334,
+          512
+        ]
+      ]
+    },
+    {
+      "mask": 131091,
+      "lower": 9,
+      "upper": 9,
+      "bits": 143,
+      "distinct": 35,
+      "inputs": 64,
+      "singletons": 32,
+      "bicliques": [
+        [
+          4,
+          8
+        ],
+        [
+          64,
+          256
+        ],
+        [
+          332,
+          512
+        ]
+      ]
+    },
+    {
+      "mask": 131093,
+      "lower": 7,
+      "upper": 7,
+      "bits": 158,
+      "distinct": 42,
+      "inputs": 64,
+      "singletons": 32,
+      "bicliques": [
+        [
+          64,
+          256
+        ],
+        [
+          330,
+          512
+        ]
+      ]
+    },
+    {
+      "mask": 131095,
+      "lower": 6,
+      "upper": 6,
+      "bits": 82,
+      "distinct": 22,
+      "inputs": 32,
+      "singletons": 32,
+      "bicliques": [
+        [
+          64,
+          256
+        ],
+        [
+          328,
+          512
+        ]
+      ]
+    },
+    {
+      "mask": 131101,
+      "lower": 6,
+      "upper": 6,
+      "bits": 81,
+      "distinct": 21,
+      "inputs": 32,
+      "singletons": 32,
+      "bicliques": [
+        [
+          64,
+          256
+        ],
+        [
+          322,
+          512
+        ]
+      ]
+    },
+    {
+      "mask": 131104,
+      "lower": 11,
+      "upper": 11,
+      "bits": 391,
+      "distinct": 95,
+      "inputs": 256,
+      "singletons": 17,
+      "bicliques": [
+        [
+          4,
+          8
+        ],
+        [
+          64,
+          256
+        ],
+        [
+          334,
+          512
+        ]
+      ]
+    },
+    {
+      "mask": 131105,
+      "lower": 10,
+      "upper": 10,
+      "bits": 286,
+      "distinct": 69,
+      "inputs": 128,
+      "singletons": 16,
+      "bicliques": [
+        [
+          4,
+          8
+        ],
+        [
+          64,
+          256
+        ],
+        [
+          334,
+          512
+        ]
+      ]
+    },
+    {
+      "mask": 131107,
+      "lower": 9,
+      "upper": 9,
+      "bits": 142,
+      "distinct": 34,
+      "inputs": 64,
+      "singletons": 16,
+      "bicliques": [
+        [
+          4,
+          8
+        ],
+        [
+          64,
+          256
+        ],
+        [
+          332,
+          512
+        ]
+      ]
+    },
+    {
+      "mask": 131111,
+      "lower": 6,
+      "upper": 6,
+      "bits": 81,
+      "distinct": 21,
+      "inputs": 32,
+      "singletons": 16,
+      "bicliques": [
+        [
+          64,
+          256
+        ],
+        [
+          328,
+          512
+        ]
+      ]
+    },
+    {
+      "mask": 131117,
+      "lower": 6,
+      "upper": 6,
+      "bits": 82,
+      "distinct": 22,
+      "inputs": 32,
+      "singletons": 16,
+      "bicliques": [
+        [
+          64,
+          256
+        ],
+        [
+          322,
+          512
+        ]
+      ]
+    },
+    {
+      "mask": 131121,
+      "lower": 9,
+      "upper": 9,
+      "bits": 186,
+      "distinct": 47,
+      "inputs": 64,
+      "singletons": 0,
+      "bicliques": [
+        [
+          4,
+          8
+        ],
+        [
+          64,
+          256
+        ],
+        [
+          334,
+          512
+        ]
+      ]
+    },
+    {
+      "mask": 131125,
+      "lower": 6,
+      "upper": 6,
+      "bits": 92,
+      "distinct": 27,
+      "inputs": 32,
+      "singletons": 0,
+      "bicliques": [
+        [
+          64,
+          256
+        ],
+        [
+          330,
+          512
+        ]
+      ]
+    },
+    {
+      "mask": 131136,
+      "lower": 9,
+      "upper": 9,
+      "bits": 301,
+      "distinct": 78,
+      "inputs": 256,
+      "singletons": 49,
+      "bicliques": [
+        [
+          4,
+          8
+        ],
+        [
+          270,
+          512
+        ]
+      ]
+    },
+    {
+      "mask": 131148,
+      "lower": 5,
+      "upper": 5,
+      "bits": 97,
+      "distinct": 25,
+      "inputs": 64,
+      "singletons": 49,
+      "bicliques": [
+        [
+          258,
+          512
+        ]
+      ]
+    },
+    {
+      "mask": 262147,
+      "lower": 6,
+      "upper": 6,
+      "bits": 162,
+      "distinct": 46,
+      "inputs": 128,
+      "singletons": 592,
+      "bicliques": [
+        [
+          4,
+          8
+        ],
+        [
+          32,
+          128
+        ]
+      ]
+    },
+    {
+      "mask": 262160,
+      "lower": 8,
+      "upper": 8,
+      "bits": 468,
+      "distinct": 114,
+      "inputs": 256,
+      "singletons": 576,
+      "bicliques": [
+        [
+          4,
+          8
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          33,
+          128
+        ]
+      ]
+    },
+    {
+      "mask": 262163,
+      "lower": 5,
+      "upper": 5,
+      "bits": 124,
+      "distinct": 35,
+      "inputs": 64,
+      "singletons": 576,
+      "bicliques": [
+        [
+          4,
+          8
+        ],
+        [
+          32,
+          128
+        ]
+      ]
+    },
+    {
+      "mask": 262208,
+      "lower": 8,
+      "upper": 8,
+      "bits": 462,
+      "distinct": 112,
+      "inputs": 256,
+      "singletons": 528,
+      "bicliques": [
+        [
+          4,
+          8
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          33,
+          128
+        ]
+      ]
+    },
+    {
+      "mask": 262220,
+      "lower": 6,
+      "upper": 6,
+      "bits": 116,
+      "distinct": 34,
+      "inputs": 64,
+      "singletons": 528,
+      "bicliques": [
+        [
+          1,
+          2
+        ],
+        [
+          33,
+          128
+        ]
+      ]
+    },
+    {
+      "mask": 262320,
+      "lower": 5,
+      "upper": 5,
+      "bits": 126,
+      "distinct": 36,
+      "inputs": 64,
+      "singletons": 576,
+      "bicliques": [
+        [
+          1,
+          2
+        ],
+        [
+          4,
+          8
+        ]
+      ]
+    },
+    {
+      "mask": 524291,
+      "lower": 6,
+      "upper": 6,
+      "bits": 97,
+      "distinct": 27,
+      "inputs": 128,
+      "singletons": 364,
+      "bicliques": [
+        [
+          16,
+          128
+        ]
+      ]
+    },
+    {
+      "mask": 524307,
+      "lower": 4,
+      "upper": 4,
+      "bits": 62,
+      "distinct": 14,
+      "inputs": 64,
+      "singletons": 364,
+      "bicliques": []
+    },
+    {
+      "mask": 524364,
+      "lower": 5,
+      "upper": 5,
+      "bits": 109,
+      "distinct": 27,
+      "inputs": 64,
+      "singletons": 290,
+      "bicliques": [
+        [
+          17,
+          128
+        ]
+      ]
+    },
+    {
+      "mask": 524464,
+      "lower": 4,
+      "upper": 4,
+      "bits": 44,
+      "distinct": 16,
+      "inputs": 64,
+      "singletons": 334,
+      "bicliques": []
+    }
+  ]
+}
