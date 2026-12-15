@@ -4,6 +4,12 @@ Mathematical proofs, counterexamples, exact bounds and cryptographic research by
 
 ## 1. Mathematical proofs and counterexamples
 
+- **Nested cycle cuts.** The supremum over finite nested rules lies strictly between 0.75884161491553714523 and 0.75884161491553714524. It is irrational. The unrestricted optimum remains open. [Lean](solves/nested-cutoff-limit/README.md)
+- **One-round upper bound.** The optimal cut fraction is below 0.761202830149. A separate reflection bound constrains any rule beating 0.758841614915536. [Upper bound](solves/cycle-variation/StrictGap.lean) · [Reflection](solves/cycle-variation/Twist.lean)
+- **Ternary discrepancy.** One word meets Tokushige’s strict target on rows 1, 2 and 24 onward for every shift. Rows 3 to 23 remain outside the guarantee. [Lean](solves/ternary-radii/Uniform.lean)
+- **Witness reuse.** For Chardine’s inequality, the proof covers witnesses within 38 steps or windows needing at most three earlier starts. Any counterexample needs at least 52 steps. [Lean and finite checks](solves/witness-reuse/README.md)
+- **Unordered factorizations.** Under a square-divisor condition, the absolute Möbius value has just two possibilities. In a separate bound, four classes of terms cost at most 3445/4608 of the output weight. [Two-value law](solves/word-band/README.md) · [Column bound](solves/reverse-columns/README.md)
+
 - **Witness density in a strip.** The smallest possible fraction of unwitnessed rises decays with exponential base 3/5 as the strip widens. This answers AFTD’s rate question. Chardine’s conjecture remains open. [Preprint](solves/witness-density/paper.pdf) · [Lean proofs and verification](solves/witness-density/)
 - **One-round cycle coloring.** A rule using 24 random bits per vertex cuts more than 0.758841614915536 of the edges in expectation. A seven-bit example beats the exact supremum for the centered family. The unrestricted problem remains open. [Partial-result preprint](solves/nested-cycle-cuts/paper.pdf) · [Lean proofs and verification](solves/nested-cycle-cuts/)
 - **Colored partitions.** Proved all six parts of Ulas–Żmija Conjecture 6.6 for positive color counts, with positive indices in part (5). Four-ary partition valuations are unbounded exactly when the color count is 6 modulo 8. [Preprint](https://hexagonmath.org/2612.00392v1) · [Lean proof](solves/colored-partition-valuations/proof/UlasZmijaConjecture66.lean)
@@ -29,6 +35,10 @@ Mathematical proofs, counterexamples, exact bounds and cryptographic research by
 - **Online hypergrid contraction.** Submitted an online choice rule beating the conjectured constant at $B=1$ for every fixed aspect ratio, with a further bound at small aspect ratios. [Proof](https://github.com/sarveshkapre/crypto-conjura.github.io/blob/1d51b73e0280e19f8d08891e06b9a2438339c048/c/0094/pdf/proof.pdf) · [Submission](https://github.com/crypto-conjura/crypto-conjura.github.io/pull/269)
 
 ## 2. Integer sequences and community Lean proofs
+
+- **Greedy sequences with bounded representations.** For fixed multiplicity bound $g\ge1$, term $k+1$ starting at zero is eventually quasipolynomial in the order $h$, of degree $k$ in every residue class. [Lean](solves/greedy-bounded-representations/README.md)
+- **Records of the seventh term.** The first drop occurs from 245 to 246. The seventh terms split into two increasing lists, and the last record from the lower list occurs at 2,100. [Paper](solves/greedy-seventh-cutoffs/paper.pdf) · [Checks](solves/greedy-seventh-cutoffs/README.md)
+- **Reciprocal sums.** At 29 orders, a finite competitor beats the full greedy sum at exponent one. A proposed extension to orders $30n+28$ and exponents from 1 to 2 awaits review. [Certificates](solves/greedy-reciprocal-comparisons/README.md) · [Argument](solves/greedy-reciprocal-comparisons/finite/progression.md)
 
 Left to Solve records a proof merge and a check against the original question separately. Several merged proofs below still await that second check. [Example review record](https://lefttosolve.com/p/oeis-a107055)
 
@@ -77,7 +87,13 @@ Left to Solve records a proof merge and a check against the original question se
 
 ## 4. Cryptography, coding theory and proof systems
 
-The Crypto Conjura arguments below are public submissions. Each entry identifies the scope of the result and links to the manuscript or formal evidence.
+The three notes below are on a public fork. They have no upstream pull request or independent review.
+
+- **Three-move blind signatures (c/0014).** Compared two correctness requirements for the construction of Chairattana-Apirom, Reichle and Tessaro. The stronger reading depends on the hash interface. [Comparison](catalog/records/crypto-0014.md)
+- **Small-field VOLE (c/0057 and c/0058).** One note proposes a sparse LPN specialization and a key-count bound for replication with fixed sender projection. [Note and finite checks](catalog/records/crypto-0057.md)
+- **Single-output obfuscation (c/0101).** A proposed conditional overhead bound uses vertex-cover recovery. The finite tests exercise the extractor. The general reduction remains unverified. [Corrected note and tests](catalog/records/crypto-0101.md)
+
+### Cryptographic results and submissions
 
 - **Secret-sharing duality.** Constructed a connected 175-participant counterexample to Csirmaz’s Conjecture 1. Its information-ratio infimum is 1 and its dual’s is at least $1926/1925$. Lean-checked and submitted to *Designs, Codes and Cryptography*. [Manuscript](solves/csirmaz-duality/paper.pdf) · [Lean development](solves/csirmaz-duality/formal/src/) · [Submission status](solves/csirmaz-duality/)
 - **Parallel repetition.** At two rounds and base error $1/8$, six copies can miss the $1/512$ target. Seven are necessary and sufficient in the worst case. Aries Yuangga’s group independently obtained the example and recurrence. [Research draft](solves/parallel-repetition/paper.pdf) · [Lean bounds](solves/parallel-repetition/SevenCopies.lean) · [GitHub PR](https://github.com/crypto-conjura/crypto-conjura.github.io/pull/294)
@@ -111,6 +127,8 @@ The Crypto Conjura arguments below are public submissions. Each entry identifies
 - **Boolean-terminal martingales.** Gave a stopping argument with explicit constants for a jump bound whose asymptotic form already follows from Cleve and Impagliazzo. [Proof with constants](https://github.com/sarveshkapre/crypto-conjura.github.io/blob/e6b83a3cd0e98a0e04bb4c1386530c7760ce204d/c/0030/pdf/proof.pdf) · [Submission](https://github.com/crypto-conjura/crypto-conjura.github.io/pull/270)
 
 ## Experiments and work in progress
+
+- **Galileo’s chord theorem.** Formalized the classical result that a frictionless slider released from rest reaches the bottom in time $\sqrt{4R/g}$ along any nondegenerate chord ending there. [Lean](solves/galileo-chord-times/Galileo.lean)
 
 [Model Atlas](catalog/engineering.md) covers language-model measurements, including the gap between ranking and free generation. [Lightfold](catalog/records/lightfold-phone-prefix.md) separates camera measurements from simulation. The [research report](https://sarveshkapre.com/research-report.html) lists the individual experiments alongside the mathematical records.
 

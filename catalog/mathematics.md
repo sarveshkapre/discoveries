@@ -1,6 +1,6 @@
 # Mathematics
 
-142 public records. Each title opens the statement, evidence and review history.
+152 public records. Each title opens the statement, evidence and review history.
 
 ## Alternate proof
 
@@ -49,6 +49,10 @@
 
 - [A six-color obstruction to fixed-neighborhood recoloring](<records/cubic-boundary-six-color-local.md>) · Explicit local configuration and exact replay · 2026-11-26
 
+## Counterexamples
+
+- [Reciprocal sums of greedy Bₕ sequences](<records/greedy-reciprocal-finite.md>) · Exact finite computation · 2026-12-13
+
 ## Finite classification
 
 - [When the ten-vertex fragment requires a fifth color](<records/cubic-fragment-fifth-color.md>) · Written proof and independently enumerated extension counts · 2026-11-26
@@ -71,6 +75,10 @@
 - [Hanna’s generating series modulo three](<records/oeis-a397244-mod-three.md>) · Lean proof from the defining integer diagonal. The separate parity conjecture remains outside this claim. PR #29 is open · 2026-12-11
 - [The residue two in A397245](<records/oeis-a397245-mod-three.md>) · Lean-checked criterion for residue two. The full classification of all residues has a separate written argument and a finite check through 4,096. PR #27 is open · 2026-12-06
 - [Powers of three in A396846](<records/oeis-a396846-mod-three.md>) · Lean and kernel checks reported for all indices. Separate recurrence check through 4,096. PR #27 is open · 2026-12-06
+
+## Formal theorem
+
+- [Eventual quasipolynomials for greedy Bₕ\[g\] sequences](<records/greedy-bounded-representations.md>) · Lean 4.33.1 · formal proof · 2026-12-13
 
 ## Formal verification
 
@@ -122,6 +130,15 @@
 - [Two-homogeneous colorings of generalized Petersen graphs](<records/gp-n-2-coloring.md>) · Documented · 2026-11-26
 - [Recoloring the leaves of a cubic fragment](<records/cubic-boundary-leaf-recoloring.md>) · Written proof and exhaustive local checks · 2026-11-26
 
+## Partial theorem
+
+- [Balancing ternary words outside 21 rows](<records/tokushige-ternary-uniform.md>) · Lean 4.33.1 · formal proof · 2026-12-13
+- [Two possible Möbius values for unordered factorizations](<records/factorization-word-band.md>) · Lean 4.33.1 · formal proof · 2026-12-13
+- [A column bound for the factorization recurrence](<records/factorization-reverse-columns.md>) · Lean 4.33.1 · formal proof · 2026-12-13
+- [Limits of the local optimality test](<records/cycle-variation-reflection.md>) · Lean 4.33.1 · formal proof · 2026-12-13
+- [A strict gap for one-round cycle cuts](<records/cycle-gap-rectangles.md>) · Lean 4.33.1 · formal proof · 2026-12-13
+- [Reusing witnesses in integer walks](<records/chardine-reuse-walks.md>) · Lean 4.33.1 · compiler-backed checks · 2026-12-13
+
 ## Problem statement
 
 - [Two phase limits of the trampled carousel](<records/lts-a398367.md>) · Under review · 2026-11-29
@@ -148,6 +165,10 @@
 - [Comparing binary and larger-field dual-distance estimates](<records/crypto-0059.md>) · Under review · 2026-11-29
 - [Polynomial compatibility under low influence](<records/crypto-0023.md>) · Under review · 2026-11-29
 - [Mathar’s seven-row Hamiltonian path recurrence](<records/lts-a333603.md>) · Under review · 2026-11-28
+
+## Proposed extension
+
+- [Reciprocal sums at orders 28 modulo 30](<records/greedy-reciprocal-progression.md>) · Partial verification · argument pending review · 2026-12-13
 
 ## Quantitative refinement
 
@@ -210,6 +231,10 @@
 ## Restricted case
 
 - [One witnessed rise per distinct descent height](<records/recaman-distinct-heights.md>) · Lean checked · 2026-12-13
+
+## Restricted optimum
+
+- [The exact limit of nested cycle cutoffs](<records/cycle-cut-unequal-supremum.md>) · Lean 4.33.1 · formal proof · 2026-12-13
 
 ## Written theorem
 

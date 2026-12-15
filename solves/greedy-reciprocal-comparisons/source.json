@@ -1,0 +1,31 @@
+{
+  "slug": "greedy-reciprocal-comparisons",
+  "title": "Reciprocal sums of greedy Bₕ sequences",
+  "category": "Mathematics",
+  "records": [
+    "greedy-reciprocal-finite",
+    "greedy-reciprocal-progression"
+  ],
+  "source": "Exact arithmetic certificates, finite prefixes and a written comparison using earlier greedy identities.",
+  "sha256": {
+    "README.md": "bdb44ba56a1cbca515e7b976b0ba576adcb0aaf88a57c8688a9cad43c13cdde7",
+    "check_small.py": "b91d95ea21a2ac99001afebd1b581f40e65d4fc388c14c4604c0b261483011c7",
+    "examples.json": "68dca747db789cf6240d1fcacd3990a7f82ca65409259fedb8afa4c310539369",
+    "finite.txt": "70d71d8913dfb49e009ce1346e12f1b95cc958795d4b2769b1b81773c55ad2a0",
+    "finite/README.md": "942f4fb872780d69627c6986c930dbc490b4e6354d467cda8480f6e2044703af",
+    "finite/bits.cpp": "a10827555f7b900ad4b8dca0c9a0b6f347ede95de88a00ce2c664e6c674eea70",
+    "finite/check.py": "1ca1178549457441177ca744973b40fa763bd5e374e7f864cba308cecd516ea4",
+    "finite/cover.cpp": "d3a72ebbd0fdde00d60a0ea337c47d7889c949080fb222163ceb08f1994ec093",
+    "finite/finite.json": "fd0866d8d4151938dab09259ac68830b574eb92aa939a6fe9b1c2b9826820551",
+    "finite/fitted_digits.tsv": "9279f7f5e9305a951eddf5e4b170c03c289416ac8dce367739ff92e693169226",
+    "finite/predicted_digits.tsv": "4f12112bb415d72162486df3cf3f8d83391e74c2d50d8dc1fe5d37f812b9bbc3",
+    "finite/progression.md": "4b1c4c09bcb8ded9908337e6ee48e667a11ebf8df14ec75c046078fcc608e89a",
+    "finite/progression.py": "f8e878b0aa8c1428056b6829392c72a345e017fe5406fd9ec06a42826f2079b0",
+    "finite/regression.py": "90a09fd1cd727a568da3ee595d16d4f9c876e6fea07f3836e8fbbe4aa4f5b956",
+    "independent.mjs": "21d3a0a84c2c0a0d99b8a6791af8e154964fa96f940781d21df4cb4cf99743a1",
+    "node.txt": "3d78651aca1ebeffaf41a2047e6165a3d7c75701da4f37c845a2fb4e0c5fc72d",
+    "progression.txt": "c08975ea412f321cd08bd05d1b37bbc0a58f73a6ccc5ab360021208ff72641fd",
+    "regression.txt": "5689ea6a94e024ba2267d386a3f766fdcd9155ab680bc12ecfa87d32ef5a73d2",
+    "small.txt": "1afac2024f980d65271bee70be3134ce0d251ad4ab86fc52b877cb5bf2a29611"
+  }
+}
