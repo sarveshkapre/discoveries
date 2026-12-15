@@ -1,0 +1,321 @@
+order 1
+primal graphs 1 candidates 0 fractional 0 points 0 fallback 0 unresolved 0
+dual graphs 1 candidates 0 fractional 0 points 0 fallback 0 unresolved 0
+order 2
+primal graphs 2 candidates 0 fractional 0 points 0 fallback 0 unresolved 0
+dual graphs 2 candidates 0 fractional 0 points 0 fallback 0 unresolved 0
+order 3
+primal graphs 4 candidates 0 fractional 0 points 0 fallback 0 unresolved 0
+dual graphs 4 candidates 0 fractional 0 points 0 fallback 0 unresolved 0
+order 4
+primal graphs 11 candidates 1 fractional 0 points 0 fallback 0 unresolved 0
+dual graphs 11 candidates 1 fractional 0 points 0 fallback 0 unresolved 0
+order 5
+primal graphs 34 candidates 8 fractional 1 points 1 fallback 0 unresolved 0
+pattern 1 1 1 1 1 2 multiplicity 1
+dual graphs 34 candidates 9 fractional 1 points 1 fallback 0 unresolved 0
+pattern 1 1 1 1 1 3 multiplicity 1
+order 6
+primal graphs 156 candidates 102 fractional 9 points 9 fallback 0 unresolved 0
+pattern 1 1 1 1 1 1 2 multiplicity 2
+pattern 1 1 1 1 1 2 multiplicity 6
+pattern 1 1 1 2 multiplicity 1
+dual graphs 156 candidates 141 fractional 9 points 9 fallback 0 unresolved 0
+pattern 1 1 1 1 1 1 2 multiplicity 1
+pattern 1 1 1 1 1 1 3 multiplicity 2
+pattern 1 1 1 1 1 2 3 multiplicity 1
+pattern 1 1 1 1 1 3 multiplicity 5
+order 7
+primal graphs 1044 candidates 1730 fractional 178 points 178 fallback 0 unresolved 0
+pattern 1 1 1 1 1 1 1 2 multiplicity 16
+pattern 1 1 1 1 1 1 1 3 multiplicity 1
+pattern 1 1 1 1 1 1 2 multiplicity 50
+pattern 1 1 1 1 1 1 2 3 multiplicity 1
+pattern 1 1 1 1 1 2 multiplicity 88
+pattern 1 1 1 1 2 multiplicity 6
+pattern 1 1 1 1 2 2 2 3 multiplicity 1
+pattern 1 1 1 2 multiplicity 15
+dual graphs 1044 candidates 2848 fractional 175 points 176 fallback 0 unresolved 0
+pattern 1 1 1 1 1 1 1 2 multiplicity 3
+pattern 1 1 1 1 1 1 1 3 multiplicity 17
+pattern 1 1 1 1 1 1 1 4 multiplicity 2
+pattern 1 1 1 1 1 1 2 multiplicity 19
+pattern 1 1 1 1 1 1 2 3 multiplicity 12
+pattern 1 1 1 1 1 1 2 4 multiplicity 1
+pattern 1 1 1 1 1 1 3 multiplicity 41
+pattern 1 1 1 1 1 2 2 3 multiplicity 2
+pattern 1 1 1 1 1 2 3 multiplicity 27
+pattern 1 1 1 1 1 3 multiplicity 52
+order 8
+primal graphs 12346 candidates 50213 fractional 5286 points 5289 fallback 0 unresolved 0
+pattern 1 1 1 1 1 1 1 1 2 multiplicity 109
+pattern 1 1 1 1 1 1 1 1 3 multiplicity 18
+pattern 1 1 1 1 1 1 1 2 multiplicity 762
+pattern 1 1 1 1 1 1 1 2 3 multiplicity 16
+pattern 1 1 1 1 1 1 1 3 multiplicity 6
+pattern 1 1 1 1 1 1 2 multiplicity 1818
+pattern 1 1 1 1 1 1 2 2 3 multiplicity 14
+pattern 1 1 1 1 1 1 2 3 multiplicity 18
+pattern 1 1 1 1 1 2 multiplicity 1750
+pattern 1 1 1 1 1 2 2 2 3 multiplicity 7
+pattern 1 1 1 1 1 2 2 2 4 multiplicity 2
+pattern 1 1 1 1 1 2 3 multiplicity 2
+pattern 1 1 1 1 2 multiplicity 340
+pattern 1 1 1 1 2 2 2 2 3 multiplicity 6
+pattern 1 1 1 1 2 2 2 3 multiplicity 24
+pattern 1 1 1 1 2 2 2 3 4 multiplicity 1
+pattern 1 1 1 1 2 2 3 multiplicity 13
+pattern 1 1 1 1 3 multiplicity 1
+pattern 1 1 1 2 multiplicity 379
+pattern 1 1 1 2 2 3 multiplicity 2
+pattern 1 1 1 2 3 multiplicity 1
+dual graphs 12346 candidates 98807 fractional 5521 points 5621 fallback 0 unresolved 0
+pattern 1 1 1 1 1 1 1 1 2 multiplicity 18
+pattern 1 1 1 1 1 1 1 1 3 multiplicity 154
+pattern 1 1 1 1 1 1 1 1 4 multiplicity 26
+pattern 1 1 1 1 1 1 1 1 5 multiplicity 3
+pattern 1 1 1 1 1 1 1 2 multiplicity 201
+pattern 1 1 1 1 1 1 1 2 3 multiplicity 123
+pattern 1 1 1 1 1 1 1 2 4 multiplicity 32
+pattern 1 1 1 1 1 1 1 2 5 multiplicity 2
+pattern 1 1 1 1 1 1 1 3 multiplicity 755
+pattern 1 1 1 1 1 1 1 3 4 multiplicity 4
+pattern 1 1 1 1 1 1 1 4 multiplicity 25
+pattern 1 1 1 1 1 1 2 multiplicity 687
+pattern 1 1 1 1 1 1 2 2 3 multiplicity 30
+pattern 1 1 1 1 1 1 2 2 4 multiplicity 23
+pattern 1 1 1 1 1 1 2 2 5 multiplicity 1
+pattern 1 1 1 1 1 1 2 3 multiplicity 848
+pattern 1 1 1 1 1 1 2 3 4 multiplicity 1
+pattern 1 1 1 1 1 1 2 4 multiplicity 20
+pattern 1 1 1 1 1 1 3 multiplicity 1006
+pattern 1 1 1 1 1 2 2 2 3 multiplicity 2
+pattern 1 1 1 1 1 2 2 2 4 multiplicity 4
+pattern 1 1 1 1 1 2 2 2 5 multiplicity 1
+pattern 1 1 1 1 1 2 2 3 multiplicity 92
+pattern 1 1 1 1 1 2 3 multiplicity 778
+pattern 1 1 1 1 1 3 multiplicity 763
+pattern 1 1 1 1 2 2 2 2 6 multiplicity 1
+pattern 1 1 1 2 2 2 2 2 5 multiplicity 4
+pattern 1 1 1 2 2 2 2 2 6 multiplicity 6
+pattern 1 1 1 2 2 2 2 4 6 multiplicity 8
+pattern 1 1 2 2 2 2 2 3 6 multiplicity 3
+order 9
+primal graphs 274668 candidates 2677721 fractional 297023 points 297961 fallback 16 unresolved 0
+pattern 1 1 1 1 1 1 1 1 1 2 multiplicity 1274
+pattern 1 1 1 1 1 1 1 1 1 3 multiplicity 720
+pattern 1 1 1 1 1 1 1 1 2 multiplicity 15421
+pattern 1 1 1 1 1 1 1 1 2 3 multiplicity 907
+pattern 1 1 1 1 1 1 1 1 3 multiplicity 623
+pattern 1 1 1 1 1 1 1 1 3 4 multiplicity 1
+pattern 1 1 1 1 1 1 1 2 multiplicity 61934
+pattern 1 1 1 1 1 1 1 2 2 3 multiplicity 699
+pattern 1 1 1 1 1 1 1 2 2 4 multiplicity 3
+pattern 1 1 1 1 1 1 1 2 3 multiplicity 1063
+pattern 1 1 1 1 1 1 1 3 multiplicity 114
+pattern 1 1 1 1 1 1 2 multiplicity 96513
+pattern 1 1 1 1 1 1 2 2 2 3 multiplicity 326
+pattern 1 1 1 1 1 1 2 2 2 4 multiplicity 51
+pattern 1 1 1 1 1 1 2 2 3 multiplicity 1080
+pattern 1 1 1 1 1 1 2 2 3 4 multiplicity 3
+pattern 1 1 1 1 1 1 2 3 multiplicity 658
+pattern 1 1 1 1 1 1 2 3 3 4 multiplicity 2
+pattern 1 1 1 1 1 1 3 multiplicity 11
+pattern 1 1 1 1 1 2 multiplicity 72113
+pattern 1 1 1 1 1 2 2 2 2 3 multiplicity 185
+pattern 1 1 1 1 1 2 2 2 2 4 multiplicity 103
+pattern 1 1 1 1 1 2 2 2 3 multiplicity 692
+pattern 1 1 1 1 1 2 2 2 3 4 multiplicity 68
+pattern 1 1 1 1 1 2 2 2 4 multiplicity 146
+pattern 1 1 1 1 1 2 2 3 multiplicity 582
+pattern 1 1 1 1 1 2 2 3 3 4 multiplicity 1
+pattern 1 1 1 1 1 2 2 3 4 multiplicity 7
+pattern 1 1 1 1 1 2 3 multiplicity 172
+pattern 1 1 1 1 1 2 3 3 3 5 multiplicity 1
+pattern 1 1 1 1 1 3 multiplicity 8
+pattern 1 1 1 1 1 3 3 3 3 4 multiplicity 1
+pattern 1 1 1 1 2 multiplicity 22152
+pattern 1 1 1 1 2 2 2 2 2 3 multiplicity 62
+pattern 1 1 1 1 2 2 2 2 2 4 multiplicity 1
+pattern 1 1 1 1 2 2 2 2 2 5 multiplicity 4
+pattern 1 1 1 1 2 2 2 2 3 multiplicity 599
+pattern 1 1 1 1 2 2 2 2 3 4 multiplicity 39
+pattern 1 1 1 1 2 2 2 2 4 multiplicity 7
+pattern 1 1 1 1 2 2 2 2 4 5 multiplicity 1
+pattern 1 1 1 1 2 2 2 3 multiplicity 1988
+pattern 1 1 1 1 2 2 2 3 3 4 multiplicity 15
+pattern 1 1 1 1 2 2 2 3 4 multiplicity 76
+pattern 1 1 1 1 2 2 3 multiplicity 1422
+pattern 1 1 1 1 2 2 3 3 3 4 multiplicity 2
+pattern 1 1 1 1 2 2 3 3 3 5 multiplicity 2
+pattern 1 1 1 1 2 2 3 3 4 multiplicity 12
+pattern 1 1 1 1 2 2 3 3 5 multiplicity 3
+pattern 1 1 1 1 2 2 3 4 multiplicity 4
+pattern 1 1 1 1 2 3 multiplicity 38
+pattern 1 1 1 1 3 multiplicity 17
+pattern 1 1 1 2 multiplicity 15624
+pattern 1 1 1 2 2 2 2 2 3 5 multiplicity 5
+pattern 1 1 1 2 2 2 2 3 3 4 multiplicity 4
+pattern 1 1 1 2 2 2 2 3 4 5 multiplicity 1
+pattern 1 1 1 2 2 2 2 3 5 multiplicity 6
+pattern 1 1 1 2 2 2 2 4 multiplicity 1
+pattern 1 1 1 2 2 2 3 multiplicity 75
+pattern 1 1 1 2 2 3 multiplicity 239
+pattern 1 1 1 2 2 3 3 3 3 5 multiplicity 1
+pattern 1 1 1 2 2 3 3 4 4 5 multiplicity 1
+pattern 1 1 1 2 2 3 3 4 5 multiplicity 2
+pattern 1 1 1 2 2 3 4 multiplicity 3
+pattern 1 1 1 2 3 multiplicity 61
+pattern 1 1 2 2 2 2 3 4 multiplicity 12
+dual graphs 274668 candidates 6024086 fractional 317224 points 330191 fallback 0 unresolved 0
+pattern 1 1 1 1 1 1 1 1 1 2 multiplicity 86
+pattern 1 1 1 1 1 1 1 1 1 3 multiplicity 2098
+pattern 1 1 1 1 1 1 1 1 1 4 multiplicity 1004
+pattern 1 1 1 1 1 1 1 1 1 5 multiplicity 71
+pattern 1 1 1 1 1 1 1 1 2 multiplicity 2332
+pattern 1 1 1 1 1 1 1 1 2 3 multiplicity 1544
+pattern 1 1 1 1 1 1 1 1 2 4 multiplicity 1869
+pattern 1 1 1 1 1 1 1 1 2 5 multiplicity 149
+pattern 1 1 1 1 1 1 1 1 2 6 multiplicity 2
+pattern 1 1 1 1 1 1 1 1 3 multiplicity 21379
+pattern 1 1 1 1 1 1 1 1 3 4 multiplicity 165
+pattern 1 1 1 1 1 1 1 1 3 5 multiplicity 30
+pattern 1 1 1 1 1 1 1 1 4 multiplicity 1608
+pattern 1 1 1 1 1 1 1 1 4 5 multiplicity 7
+pattern 1 1 1 1 1 1 1 1 5 multiplicity 44
+pattern 1 1 1 1 1 1 1 2 multiplicity 17959
+pattern 1 1 1 1 1 1 1 2 2 3 multiplicity 491
+pattern 1 1 1 1 1 1 1 2 2 4 multiplicity 1257
+pattern 1 1 1 1 1 1 1 2 2 5 multiplicity 196
+pattern 1 1 1 1 1 1 1 2 2 6 multiplicity 18
+pattern 1 1 1 1 1 1 1 2 2 7 multiplicity 2
+pattern 1 1 1 1 1 1 1 2 3 multiplicity 20638
+pattern 1 1 1 1 1 1 1 2 3 4 multiplicity 153
+pattern 1 1 1 1 1 1 1 2 3 5 multiplicity 59
+pattern 1 1 1 1 1 1 1 2 4 multiplicity 2863
+pattern 1 1 1 1 1 1 1 2 4 5 multiplicity 6
+pattern 1 1 1 1 1 1 1 2 5 multiplicity 99
+pattern 1 1 1 1 1 1 1 3 multiplicity 44396
+pattern 1 1 1 1 1 1 1 3 3 4 multiplicity 12
+pattern 1 1 1 1 1 1 1 3 3 5 multiplicity 4
+pattern 1 1 1 1 1 1 1 3 4 multiplicity 287
+pattern 1 1 1 1 1 1 1 4 multiplicity 631
+pattern 1 1 1 1 1 1 2 multiplicity 38729
+pattern 1 1 1 1 1 1 2 2 2 3 multiplicity 61
+pattern 1 1 1 1 1 1 2 2 2 4 multiplicity 455
+pattern 1 1 1 1 1 1 2 2 2 5 multiplicity 177
+pattern 1 1 1 1 1 1 2 2 2 6 multiplicity 56
+pattern 1 1 1 1 1 1 2 2 2 7 multiplicity 3
+pattern 1 1 1 1 1 1 2 2 3 multiplicity 4861
+pattern 1 1 1 1 1 1 2 2 3 4 multiplicity 91
+pattern 1 1 1 1 1 1 2 2 3 5 multiplicity 74
+pattern 1 1 1 1 1 1 2 2 3 6 multiplicity 7
+pattern 1 1 1 1 1 1 2 2 3 7 multiplicity 1
+pattern 1 1 1 1 1 1 2 2 3 8 multiplicity 2
+pattern 1 1 1 1 1 1 2 2 4 multiplicity 2580
+pattern 1 1 1 1 1 1 2 2 4 5 multiplicity 5
+pattern 1 1 1 1 1 1 2 2 5 multiplicity 70
+pattern 1 1 1 1 1 1 2 3 multiplicity 60156
+pattern 1 1 1 1 1 1 2 3 3 4 multiplicity 7
+pattern 1 1 1 1 1 1 2 3 4 multiplicity 124
+pattern 1 1 1 1 1 1 2 4 multiplicity 712
+pattern 1 1 1 1 1 1 3 multiplicity 34962
+pattern 1 1 1 1 1 2 2 2 2 3 multiplicity 3
+pattern 1 1 1 1 1 2 2 2 2 4 multiplicity 65
+pattern 1 1 1 1 1 2 2 2 2 5 multiplicity 194
+pattern 1 1 1 1 1 2 2 2 2 6 multiplicity 175
+pattern 1 1 1 1 1 2 2 2 2 7 multiplicity 12
+pattern 1 1 1 1 1 2 2 2 3 multiplicity 198
+pattern 1 1 1 1 1 2 2 2 3 4 multiplicity 13
+pattern 1 1 1 1 1 2 2 2 3 5 multiplicity 46
+pattern 1 1 1 1 1 2 2 2 3 6 multiplicity 120
+pattern 1 1 1 1 1 2 2 2 3 7 multiplicity 5
+pattern 1 1 1 1 1 2 2 2 4 multiplicity 477
+pattern 1 1 1 1 1 2 2 2 4 5 multiplicity 4
+pattern 1 1 1 1 1 2 2 2 4 6 multiplicity 67
+pattern 1 1 1 1 1 2 2 2 5 multiplicity 70
+pattern 1 1 1 1 1 2 2 2 5 6 multiplicity 1
+pattern 1 1 1 1 1 2 2 3 multiplicity 6062
+pattern 1 1 1 1 1 2 2 3 3 5 multiplicity 11
+pattern 1 1 1 1 1 2 2 3 3 6 multiplicity 7
+pattern 1 1 1 1 1 2 2 3 3 7 multiplicity 1
+pattern 1 1 1 1 1 2 2 3 4 multiplicity 12
+pattern 1 1 1 1 1 2 3 multiplicity 31593
+pattern 1 1 1 1 1 2 3 3 4 multiplicity 9
+pattern 1 1 1 1 1 3 multiplicity 22054
+pattern 1 1 1 1 1 3 3 3 3 9 multiplicity 1
+pattern 1 1 1 1 2 2 2 2 2 4 multiplicity 10
+pattern 1 1 1 1 2 2 2 2 2 5 multiplicity 122
+pattern 1 1 1 1 2 2 2 2 2 6 multiplicity 206
+pattern 1 1 1 1 2 2 2 2 2 7 multiplicity 8
+pattern 1 1 1 1 2 2 2 2 3 multiplicity 2
+pattern 1 1 1 1 2 2 2 2 3 5 multiplicity 3
+pattern 1 1 1 1 2 2 2 2 3 6 multiplicity 154
+pattern 1 1 1 1 2 2 2 2 3 7 multiplicity 17
+pattern 1 1 1 1 2 2 2 2 4 6 multiplicity 107
+pattern 1 1 1 1 2 2 2 2 4 7 multiplicity 6
+pattern 1 1 1 1 2 2 2 2 5 multiplicity 8
+pattern 1 1 1 1 2 2 2 2 5 6 multiplicity 3
+pattern 1 1 1 1 2 2 2 2 5 7 multiplicity 4
+pattern 1 1 1 1 2 2 2 2 6 multiplicity 81
+pattern 1 1 1 1 2 2 2 3 3 6 multiplicity 5
+pattern 1 1 1 1 2 2 2 3 3 7 multiplicity 15
+pattern 1 1 1 1 2 2 2 3 4 7 multiplicity 2
+pattern 1 1 1 1 2 2 2 3 5 7 multiplicity 4
+pattern 1 1 1 1 2 2 2 4 4 6 multiplicity 1
+pattern 1 1 1 1 2 2 3 3 3 6 multiplicity 2
+pattern 1 1 1 1 3 3 3 3 4 9 multiplicity 1
+pattern 1 1 1 1 3 3 3 3 7 9 multiplicity 1
+pattern 1 1 1 2 2 2 2 2 2 4 multiplicity 13
+pattern 1 1 1 2 2 2 2 2 2 5 multiplicity 146
+pattern 1 1 1 2 2 2 2 2 2 6 multiplicity 377
+pattern 1 1 1 2 2 2 2 2 2 7 multiplicity 28
+pattern 1 1 1 2 2 2 2 2 3 5 multiplicity 39
+pattern 1 1 1 2 2 2 2 2 3 6 multiplicity 185
+pattern 1 1 1 2 2 2 2 2 3 7 multiplicity 9
+pattern 1 1 1 2 2 2 2 2 4 5 multiplicity 9
+pattern 1 1 1 2 2 2 2 2 4 6 multiplicity 140
+pattern 1 1 1 2 2 2 2 2 4 7 multiplicity 40
+pattern 1 1 1 2 2 2 2 2 5 multiplicity 639
+pattern 1 1 1 2 2 2 2 2 5 6 multiplicity 13
+pattern 1 1 1 2 2 2 2 2 6 multiplicity 556
+pattern 1 1 1 2 2 2 2 3 3 5 multiplicity 1
+pattern 1 1 1 2 2 2 2 3 3 6 multiplicity 3
+pattern 1 1 1 2 2 2 2 3 3 7 multiplicity 12
+pattern 1 1 1 2 2 2 2 3 4 6 multiplicity 36
+pattern 1 1 1 2 2 2 2 3 5 multiplicity 6
+pattern 1 1 1 2 2 2 2 4 4 6 multiplicity 33
+pattern 1 1 1 2 2 2 2 4 5 6 multiplicity 12
+pattern 1 1 1 2 2 2 2 4 6 multiplicity 605
+pattern 1 1 1 2 2 2 3 3 3 7 multiplicity 10
+pattern 1 1 1 2 2 2 3 3 3 8 multiplicity 6
+pattern 1 1 1 2 2 2 3 3 3 9 multiplicity 1
+pattern 1 1 1 2 2 2 3 3 5 8 multiplicity 18
+pattern 1 1 1 2 2 3 3 3 3 7 multiplicity 7
+pattern 1 1 1 2 2 3 3 3 3 9 multiplicity 3
+pattern 1 1 1 2 2 3 3 3 4 7 multiplicity 1
+pattern 1 1 1 2 3 3 3 3 3 8 multiplicity 2
+pattern 1 1 1 2 3 3 3 3 3 9 multiplicity 1
+pattern 1 1 1 2 3 3 3 3 6 9 multiplicity 4
+pattern 1 1 2 2 2 2 2 2 3 6 multiplicity 97
+pattern 1 1 2 2 2 2 2 2 3 7 multiplicity 34
+pattern 1 1 2 2 2 2 2 3 3 6 multiplicity 25
+pattern 1 1 2 2 2 2 2 3 3 7 multiplicity 9
+pattern 1 1 2 2 2 2 2 3 4 6 multiplicity 9
+pattern 1 1 2 2 2 2 2 3 4 7 multiplicity 2
+pattern 1 1 2 2 2 2 2 3 5 6 multiplicity 3
+pattern 1 1 2 2 2 2 2 3 5 7 multiplicity 2
+pattern 1 1 2 2 2 2 2 3 6 multiplicity 402
+pattern 1 1 2 2 2 2 3 3 3 9 multiplicity 8
+pattern 1 1 2 2 2 3 3 3 3 7 multiplicity 1
+pattern 1 1 2 2 2 3 3 3 3 8 multiplicity 19
+pattern 1 1 2 2 2 3 3 3 3 9 multiplicity 10
+pattern 1 1 2 2 2 3 3 3 5 9 multiplicity 34
+pattern 1 1 2 2 3 3 3 3 3 8 multiplicity 4
+pattern 1 1 2 2 3 3 3 3 4 9 multiplicity 8
+pattern 1 2 2 2 2 2 3 3 3 7 multiplicity 1
+pattern 1 2 2 2 2 3 3 3 3 10 multiplicity 1
+pattern 1 2 2 2 3 3 3 3 3 9 multiplicity 1
+pattern 1 2 2 2 3 3 3 3 5 10 multiplicity 5
+pattern 1 2 2 2 3 3 4 4 4 10 multiplicity 1
+pattern 1 2 2 3 3 4 4 4 6 12 multiplicity 6

@@ -1,0 +1,530 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,hmargin=0.86in,vmargin=0.83in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={Sharp power rounding and transversals in graphs of bounded modular width},pdfauthor={Sarvesh Kapre}}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\setlength{\emergencystretch}{1.6em}
+\begin{document}
+\begin{center}
+{\LARGE\bfseries Sharp power rounding and transversals\\[2pt]in graphs of bounded modular width\par}
+\vspace{7pt}
+Sarvesh Kapre \quad December 15, 2026
+\end{center}
+\begin{abstract}
+How often can each item be chosen if every selected set must have weight
+strictly less than one? For $r\ge2$ items with weights $w_j\in[0,1)$ the
+largest uniform exponent guaranteeing selection probabilities at least
+$1-w_j^p$ is $p=\log_2(r/(r-1))$. We give a finite construction, an
+equivalent sharp inequality for partitions and a Lean proof. Applied at
+each substitution in a graph of modular width at most $r$, it bounds the
+minimum size $\tau$ of a set meeting all maximal independent sets in
+terms of their minimum size $i$ and the graph order $N$ by
+\[
+  \tau i^p\le N,\qquad i\tau^p\le N.
+\]
+The first exponent is asymptotically best possible even for graphs.
+The optimal exponent in the second inequality lies between $p$ and
+$(2+o(1))p$. Exact finite computations and matching constructions give
+both optimal graph exponents through width nine.
+\end{abstract}
+
+\section{A partition inequality}
+
+Let $V$ have $r\ge2$ elements. Write $w(S)=\sum_{j\in S}w_j$ and
+\[
+                 d_r=\log_2\frac r{r-1}.
+\]
+The distinction between weight below one and weight at most one
+matters even for two items.
+
+\begin{theorem}[Packing]\label{thm:pack}
+For $0\le w_j<1$ there is a random subset $S\subseteq V$, with a
+finite distribution, such that
+\[
+       w(S)<1\quad\hbox{always}, \qquad
+       \Pr(j\in S)\ge 1-w_j^{d_r}\quad(j\in V).
+\]
+The exponent cannot be increased.
+\end{theorem}
+
+\begin{theorem}[Partitions]\label{thm:cross}
+Let $a_j,b_j\ge0$ and $I,T>0$. Suppose each $S\subseteq V$ satisfies
+\[
+          a(S)\ge I \quad\hbox{or}\quad b(V\setminus S)\ge T.
+          \tag{1}
+\]
+Then with $p=d_r$,
+\[
+     I^p T\le\sum_j a_j^p b_j,\qquad
+     I T^p\le\sum_j a_j b_j^p.                         \tag{2}
+\]
+Each exponent is optimal for (1).
+\end{theorem}
+
+\begin{proof}[Derivation of Theorem \ref{thm:cross} from Theorem \ref{thm:pack}]
+Use $w_j=a_j/I$ when $a_j<I$ and $w_j=0$ otherwise. After drawing $S$,
+remove every item with $a_j\ge I$. Now $a(S)<I$ and each item is
+omitted with probability at most $(a_j/I)^p$. Taking expectations in the
+second alternative of (1) proves the first bound. Interchange $a,I$ and
+$b,T$ and complement the test set for the second.
+
+For sharpness take $a_j=b_j=1$, $I=2$, $T=r-1$. Condition (1) holds,
+so we must have $2^p(r-1)\le r$. Interchange the data for the other
+bound. In the packing problem take all weights equal to $1/2$.
+At most one item can be chosen, hence $r(1-2^{-p})\le1$.
+\end{proof}
+
+Conversely take the convex hull of indicators of complements of
+feasible packed sets, plus the nonnegative orthant. If $(w_j^p)_j$
+were outside it, strict separation would give a nonnegative cost
+vector $b$ with $\sum_j w_j^p b_j<T=\min_{w(S)<1} b(V\setminus S)$.
+This contradicts (2) with $a=w$ and $I=1$. Thus the first bound in
+(2) alone implies the packing statement.
+
+For a hypergraph on $V$, a fractional cover $x$ has nonnegative
+coordinates and $x(e)\ge1$ on each edge. A transversal meets every
+edge. When $0\le x_j\le1$, the vector $(x_j^{d_r})_j$ is in the convex
+hull of transversal indicators. Indeed, use the packing theorem and
+remove the unit coordinates as above. The complement of the resulting
+set is a transversal, and its marginals are at most the required
+ones. Increase each marginal separately by adding that vertex with
+the appropriate conditional probability when absent. All pairs as
+edges give the sharp example.
+
+\paragraph{Context.}
+The question about large maximal independent sets is the complementary
+form of the Bollob\'as--Erd\H os--Tuza question about cliques
+\cite{CH}. Davis \cite{Dold} gives a packing lemma with exponent $1/(4r)$
+and a bound $\tau\le(N/i)^{4r+1}$ at bounded modular width. The proof
+below retains the idea of reserving sets of small total weight. We
+optimize the exponent and use both directions of (1). Davis also reports
+linear lower bounds for unrestricted graphs \cite{Dnew}, in a separate
+manuscript described there as awaiting independent review. Our claims
+concern bounded arity and the quantitative cost of increasing it.
+No step assumes the unrestricted result.
+
+\section{The sharp packing argument}
+
+In this section $p=d_r$, $L(z)=1-z^p$, $F(z)=zL(z)$ and
+$G(z)=(1-z)z^p$. Put
+\[
+ a=\begin{cases}
+      1/2&r=2,\\
+      1/(2r-3)&3\le r\le9,\\
+      1/(2r)&r\ge10 .
+    \end{cases}
+\]
+In particular $ra\le1$, $(2r-3)a\le1$ and $r(1/2)^p=r-1$.
+
+\begin{lemma}\label{lem:anchor}
+For $z\in[0,1]$ we have $(r-1)F(z)\le G(a)$.
+\end{lemma}
+\begin{proof}
+For $r\le9$, let $q=u/v$ and read $c$ from the table. Define
+$b=(1-a)c/(r-1)$ and $s=b(1+q)/q$.
+\[
+\begin{array}{c|rrrrrrrr}
+ r&2&3&4&5&6&7&8&9\\ \hline
+ u&1&10&5&13&4&9&1&7\\
+ v&1&17&12&40&15&40&5&40\\
+ 100c&50&52&51&53&55&58&59&62
+\end{array}
+\]
+The three exact rational comparisons in each column are
+\[
+ (r/(r-1))^v\le2^u,\qquad c^v\le a^u,\qquad
+             (1/(1+q))^v\le s^u.
+\]
+Thus $p\le q$, $c\le a^p$ and $(1+q)s^q\ge1$. If $z>b$,
+the tangent to $z^{1+q}$ at $s$ gives
+\[
+ z^{1+q}\ge s^q((1+q)z-qs)=(1+q)s^q(z-b)\ge z-b.
+\]
+For $z\le b$ the last comparison $z^{1+q}\ge z-b$ is immediate.
+Consequently $F(z)\le z-z^{1+q}\le b$.
+
+For $r\ge10$, $(r-1)p\le1/\log 2<3/2$, with natural logarithms
+unless a base is shown. Since $1-z^p\le-p\log z$ for $z>0$ and
+$-z\log z\le1/e$, the left side is at most $5/9$. The case $z=0$
+is immediate. The inequality $\log(r/10)\le r/10-1$ gives
+$9\log(2r)\le(r-1)\log20$. Hence
+$a^p\ge20^{-1/6}\ge3/5$, so $G(a)\ge(19/20)(3/5)>5/9$.
+\end{proof}
+
+\begin{lemma}\label{lem:shape}
+If $a\le x\le1/2$ and $x\le z\le1$, then $(r-1)F(z)\le G(x)$.
+\end{lemma}
+\begin{proof}
+The function $G(x)=x^p-x^{1+p}$ is concave. It suffices to check
+$x=a$ and $x=\min(z,1/2)$. The first is Lemma \ref{lem:anchor}.
+For $z\le1/2$, concavity of $t^{1-p}$ on the positive half-line puts
+its graph below the extension to the left of the chord between $1/2$
+and $1$. Explicitly,
+\[
+          (r-1)z^{1-p}\le 1+(r-2)z.
+\]
+Multiplying by $z^p$ gives the desired bound. For $z\ge1/2$ take
+the lower chord of $t^p$ on $[1/2,1]$. It gives
+$rL(z)\le2(1-z)$, whence $r F(z)\le1/2$.
+\end{proof}
+
+\begin{proof}[Proof of Theorem \ref{thm:pack}]
+Call the $k$ items below $a$ small and the remaining $m=r-k$ items
+large. If $m=0$, take them all. Otherwise set $R=1-ka>0$.
+
+First process the large items in nonincreasing order of weight. Maintain
+a finite distribution of sets, initially concentrated on the empty set.
+For a new item of weight $x$, call a set eligible when its weight is
+strictly below $D=\max(x,R-x)$. We add the item on a submass of size
+$L(x)$ of the eligible sets. A mass can always be split. This leaves
+every earlier marginal unchanged. Each resulting set either has load
+strictly below $R$ or is a singleton. Indeed if $D=x$ the only
+eligible set is empty, since earlier items weigh at least $x$.
+If $D=R-x$ the new load is strictly below $R$.
+
+To check eligibility, the first item is immediate. For $m\ge2$ put
+$t=\min(x,R/2)$. Then $t\ge a$ since $(k+2)a\le1$. Also
+\[
+         (m-1)(1-t)\le(r-1)(R-t).
+\]
+This is equality for $k=0$. Otherwise $(r-1)a\le(1+a)/2\le1-t$,
+which gives the comparison after expansion. For each preceding weight
+$z\ge x$, Lemma \ref{lem:shape} gives
+\[
+       (m-1)F(z)\le (R-t)t^p\le D x^p .
+\]
+The expected previous load is a sum of at most $m-1$ such contributions
+$F(z)$. Therefore the mass with load at least $D$ is at most $x^p$.
+
+Finally suppose $k\ge1$. The identity
+\[
+    (r-1)(1-ka)-m(1-a)=(k-1)(1-ra)\ge0
+\]
+and Lemma \ref{lem:anchor} at $z=1-ka$ imply $mL(1-ka)\le a^p$.
+By convexity of $L(1-ku)$ and concavity of $u^p$, both zero at
+$u=0$, this yields
+\[
+                 mL(1-ku)\le u^p\qquad(0\le u\le a).
+\]
+For each small weight $u$, add its item wherever the load from large
+items alone is strictly below $1-ku$. Each excluded set is a singleton
+with weight at least $1-ku\ge R$. The total excluded mass is at most
+$mL(1-ku)$. If any small items were added to a set, take the largest
+of their weights $u$. They added at most $ku$ to a load strictly
+below $1-ku$. With no additions the load was already below one, even
+in the singleton case. This proves feasibility and all marginals.
+\end{proof}
+
+\section{Graph substitution}
+
+All graphs are finite, simple and nonempty. An independent set is
+maximal if no vertex can be added to it. Write $\mathcal I(Q)$ for
+the family of these sets, $i(Q)$ for their minimum size and $\tau(Q)$
+for the minimum size of a transversal of this family.
+
+A substitution $G=Q[G_1,\ldots,G_s]$ replaces vertex $j$ of $Q$ by
+$G_j$. Two distinct modules are joined completely exactly when
+their indices are adjacent. We consider graphs generated from vertices
+by substitutions of arity at most $r$, with unrestricted depth. This
+is the bounded modular width convention of \cite{Dold}. Disjoint unions
+and joins of any number of graphs are possible by binary operations.
+
+\begin{proposition}\label{prop:subst}
+Put $a_j=i(G_j)$ and $b_j=\tau(G_j)$. Then
+\[
+ i(G)=\min_{e\in\mathcal I(Q)}a(e),\qquad
+ \tau(G)=\min\{b(t): t\ \hbox{meets every member of }\mathcal I(Q)\}.
+                                                        \tag{3}
+\]
+\end{proposition}
+\begin{proof}
+An independent set in $G$ is maximal exactly when its nonempty
+traces are maximal inside their modules and their indices form a
+maximal independent set in $Q$. This gives the first formula. For
+the second, choose a hitting set of indices and take one minimum
+transversal in each selected module. Conversely, given a transversal in
+$G$, mark the modules it hits in every internal maximal independent set.
+If a member of $\mathcal I(Q)$ avoided the marked indices, one could
+choose a disjoint trace in each of its modules and obtain a missed
+maximal independent set of $G$. The marked indices thus give a
+transversal of cost at most the original size.
+\end{proof}
+
+\begin{theorem}\label{thm:graphs}
+For a graph of order $N$ and modular width at most $r\ge2$,
+\[
+       \tau(G)i(G)^{d_r}\le N,\qquad i(G)\tau(G)^{d_r}\le N.
+\]
+In particular, $i(G)\ge cN$ implies $\tau(G)\le c^{-1/d_r}$.
+\end{theorem}
+\begin{proof}
+In any partition of the quotient indices, the first part contains a
+member of $\mathcal I(Q)$ or its complement meets them all. Thus (3)
+gives (1) with $I=i(G)$ and $T=\tau(G)$. Pad with zero coordinates
+if $s<r$. Both bounds follow by applying (2), using induction in
+each module, and summing their orders. A single vertex gives equality.
+\end{proof}
+
+Since $1/d_r\sim r\log 2$, the conclusion remains $N^{o(1)}$ for
+fixed $c>0$ and $r=o(\log N)$. The same proof applies to hitting all
+\emph{maximum} independent sets with $i$ replaced by $\alpha$ and
+$\tau$ by the corresponding transversal number. For that argument use
+as supports precisely the independent sets of the quotient maximizing
+$\sum_{j\in e}\alpha(G_j)$. Each possible trace on such a support is
+a maximum independent set of its module, and the two constructions
+for the second formula of (3) still apply.
+
+\section{How much do graphs improve the powers?}
+
+Let $P_r$ and $Q_r$ be the largest exponents for which
+$\tau i^{P_r}\le N$ and $i\tau^{Q_r}\le N$, respectively, hold on the
+whole class. They are at most one by the empty-edge and complete
+graphs, and at least $d_r$ by Theorem \ref{thm:graphs}.
+
+\begin{theorem}\label{thm:finite}
+With the exact finite checks in Section \ref{sec:check},
+\[
+\begin{array}{c|cc}
+ r & P_r & Q_r\\ \hline
+ 2,3,4 & 1 & 1\\
+ 5 & \log_2(5/3) & \log_3(5/2)\\
+ 6,7 & \log_2(3/2)&\log_2(3/2)\\
+ 8,9 & \log_2(3/2)&\log_2(4/3)
+\end{array}
+\]
+Moreover $P_r\sim d_r$ and $d_r\le Q_r\le d_{\lfloor r/2\rfloor}$ for
+$r\ge6$.
+\end{theorem}
+
+\paragraph{The cycle.}
+Every maximal independent set of $C_5$ is a pair, and these pairs
+themselves form a cycle. Thus $i=2$ and $\tau=3$. Substituting the
+previous graph at all five vertices, starting from one vertex, gives
+$(N,i,\tau)=(5^l,2^l,3^l)$ at level $l$. This gives both upper bounds
+at width five.
+
+\paragraph{A split graph and the importance of the module costs.}
+For $s\ge3$ take $s$ independent centers and $s$ mutually adjacent
+satellites. Satellite $j$ is joined to center $j$ alone among the
+centers. The maximal independent sets are all centers, or one
+satellite and all centers except its neighbor. The minimal
+transversals are two centers or a center together with its satellite.
+
+For $s=3$ this is the six-vertex graph with graph6 code
+\texttt{E@dW}. In its given labeling the four supports are
+$012,013,124,025$. Replacing each center by an edgeless graph of
+order $L$ and leaving the satellites unchanged gives
+$N=3L+3$, $i=2L+1$, $\tau=2$. The ratio $\tau i/N$ rises from
+$1$ to a limit of $4/3$. Also $(1/2,1/2,1/2,0,0,0)$ covers these
+supports fractionally. Its powered coordinates cannot dominate a
+mixture of transversals for any exponent above $\log_2(3/2)$.
+A fractional obstruction alone would not prove the corresponding
+bound on the graph class.
+
+For the graph bound, start with one vertex. At every center put a
+copy of the previous graph. At every satellite put a clique of order
+$T$, the previous transversal number. Writing $I$ for the previous
+minimum size, (3) now gives
+\[
+           N'=s(N+T),\quad I'=(s-1)I+1,\quad T'=2T.
+\]
+Indeed every module has transversal cost $T$, and the satellite
+cliques have minimum size one. Thus $N_l=\Theta_s(s^l)$,
+$I_l=\Theta_s((s-1)^l)$ and $T_l=2^l$. With $s=3$ we obtain
+$P_6,Q_6\le\log_2(3/2)$. In general $Q_{2s}\le d_s$.
+The exponents are nonincreasing in the width, giving all remaining
+finite upper bounds.
+
+\paragraph{Coding all pairs with few extra vertices.}
+Fix $s\ge3$, and put $b=\lceil\log_2 s\rceil$. We construct a
+quotient with $s$ independent centers and $h\le4b^2$ other vertices.
+Every maximal independent set will contain at least two centers,
+and each pair will occur as the exact set of centers of some such set.
+
+Give the centers distinct $b$-bit names, for instance the numbers
+$0,\ldots,s-1$. For each bit form a branch with two nonempty sides
+according to that bit. Join every two distinct branches completely
+on their auxiliary vertices. Independently on each side assign the
+centers of that side the leaves of a full binary tree of depth at
+most $b$, with left and right edges labeled zero and one. Such a
+tree exists by splitting the list into nearly equal halves recursively.
+The path to a leaf is a prefix specifying that center.
+
+For a fixed branch and side introduce $b$ disjoint edges, one per
+position, whose ends are labeled zero and one. Add no other edges
+among the auxiliaries of this branch. Join an end to a center of
+its side precisely if the prefix specifies the opposite bit in that
+position. In particular no unspecified trailing bit forbids a choice.
+
+An independent selection of auxiliaries is confined to one branch
+and fixes some bits on each side. Complete those bits arbitrarily.
+Each completion follows a path to a leaf, so at least one center on
+each side is compatible. Maximality includes every compatible center.
+If there is no auxiliary, maximality includes all centers. Conversely,
+for a specified pair choose a bit separating it and use its branch.
+On each side fix every position by a word extending the desired
+prefix. Exactly the two specified centers remain compatible. With
+these centers the set is maximal, since all other branches are
+blocked and every selector edge has one end chosen.
+
+Substitute as before at the centers but put a clique of order
+$(s-1)T$ at each auxiliary. A transversal using only centers must
+meet every pair, and $s-1$ centers suffice. Any auxiliary already
+costs $(s-1)T$. Consequently
+\[
+       T'=(s-1)T,\qquad I'\ge 2I,\qquad N'=sN+h(s-1)T .
+\]
+Starting at one vertex gives $N_l=O_s(s^l)$ by the geometric series.
+It follows that $P_r\le d_s$ whenever $r\ge s+4\lceil\log_2 s\rceil^2$.
+We can take $s=r-O((\log r)^2)$, proving the assertion on $P_r$.
+
+\section{Certifying the finite lower bounds}\label{sec:check}
+
+Let $H=\mathcal I(Q)$ and let $B$ consist of its inclusion-minimal
+transversals. The minimal transversals of $B$ are exactly $H$. Indeed,
+a set contains an edge of $H$ if and only if its complement contains
+no member of $B$. Denote by $C(H)$ the polyhedron of nonnegative
+fractional covers of $H$.
+
+With $a,b,I,T$ as in (3), $x=a/I$ is in $C(H)$ and $y=b/T$ is in
+$C(B)$. For the two entries $p,q$ in a row of Theorem \ref{thm:finite}
+we need
+\[
+              \sum_j x_j^p y_j\ge1,\qquad
+              \sum_j x_j y_j^q\ge1.                        \tag{4}
+\]
+These give the two induction steps as before. It suffices to check
+vertices of both polyhedra. Each point dominates a convex combination
+of vertices, since the recession cone is the nonnegative orthant.
+The expressions are increasing and separately concave for exponents
+in $(0,1]$. Integral vertices are transversal indicators and satisfy
+(4) whenever the powered vector is integral. Smaller arities retain
+their guarantees at smaller exponents since vertex coordinates are
+in $[0,1]$.
+
+\paragraph{Smallest obstruction.}
+Through order four there are no fractional vertices on either side.
+At order five the only exception is the cycle, with one fractional
+vertex on each side, respectively all halves and all thirds. At the
+stated exponents these become all $3/5$ and all $2/5$, respectively.
+The first is the average of the five minimum transversals and the
+second the average of the five support pairs. A separate rational
+enumeration also finds that adding $\sum x_j\ge3$ to the fractional
+cover constraints of this cycle in the unit cube leaves exactly eleven
+vertices, all integral.
+
+\paragraph{Rational certificates.}
+For $p=\log_2(3/2)$ a piecewise linear lower bound for $t^p$ on
+$[0,1]$ is
+\[
+        f(t)=\min\{3t/2,\ t+1/6,\ (1+2t)/3\}.
+\]
+This interpolates the endpoints and the values $1/2$ at $1/3$ and
+$2/3$ at $1/2$. The first interior bound follows from $p\le3/5$ and
+$3^3\le2^5$. For $q=\log_2(4/3)$ use
+$g(t)=\min\{3t/2,(1+t)/2\}$, with value $3/4$ at $1/2$.
+Concavity proves both comparisons.
+
+The table counts graph isomorphism classes and fractional vertices
+summed over one labeled representative per class, without dividing
+vertices by automorphisms. A graph is extended by a new vertex with
+every neighborhood. Refinement by neighbor counts followed by
+minimization of the full adjacency word within cells identifies
+isomorphic children. Swapping two twins gives the same word, so
+only one such next choice is needed. Every graph has a parent by
+deletion.
+\[
+\begin{array}{c|r|rr}
+ |V(Q)|&\text{graphs}& C(H)& C(B)\\ \hline
+ 1&1&0&0\\
+ 2&2&0&0\\
+ 3&4&0&0\\
+ 4&11&0&0\\
+ 5&34&1&1\\
+ 6&156&9&9\\
+ 7&1\,044&178&176\\
+ 8&12\,346&5\,289&5\,621\\
+ 9&274\,668&297\,961&330\,191
+\end{array}
+\]
+
+\paragraph{Two checks.}
+The first algorithm chooses the positive support of a vertex,
+intersects the edges with it and discards infeasible supports.
+Projected singleton edges force coordinates equal to one. Conversely
+a positive coordinate at least one must be in a tight row and that
+row can contain no other positive coordinate, so these account for
+all such coordinates. Remove the edges already hit, repetitions
+and supersets. On $l$ remaining coordinates every vertex must have
+$l$ independent tight rows. Enumerate all such row choices, solve
+by fraction-free elimination, check the other inequalities and retain
+distinct strictly fractional solutions. For each reduced point a
+search constructs a multiset of integral covers with average
+coordinates at most the chosen lower bounds. A coarser chord through
+$1/2$ can be tried first. Every accepted multiset is checked by
+counting hits and coordinate loads. At order nine the bounded search
+leaves sixteen distinct reduced points on the $H$ side. For those we
+instead enumerate the vertices for the blocker of the reduced family
+by the same active-row method and check their scalar products directly.
+This suffices because a nonnegative vector dominates a mixture of
+covers exactly when its product with every fractional cover of the
+blocker is at least one. Indeed, for a separating nonnegative cost
+vector divide by the minimum cost of a cover to obtain such a
+fractional cover. The converse follows by averaging.
+Restore forced ones to lift the covers back to the original family.
+
+The second algorithm only needs extensions in which the new vertex
+has minimum degree, since such a vertex can always be deleted. It
+uses integers and intersects the nonnegative cone on $(d,u)$ with $\sum_{i\in e}u_i\ge d$ one edge at a time.
+Each cut retains feasible rays and introduces an intersection on
+every adjacent pair strictly straddling the cut. Two rays are adjacent
+exactly when their common tight constraints cut out a face containing
+no third extreme ray. A common face of dimension two requires at
+least $|V(Q)|-1$ tight rows. Keep primitive integer generators and
+set $x=u/d$ for rays with $d>0$. Apply this separately to $H$ and $B$.
+For each fractional vertex check the dot product with every opposite
+vertex directly using the appropriate chord. The two vertex counts
+agree at every order. All comparisons use integers or rational numbers.
+This completes the finite part of Theorem \ref{thm:finite}.
+
+\section{Scope and reproducibility}
+
+The \href{https://github.com/sarveshkapre/discoveries/tree/8bfe58d0686a1b75b893f904f10e0abe272de29b/solves/erdos611-modular-width}{proof package} includes sixteen Lean modules.
+\texttt{SharpTransfer} proves the finite packing result, the partition
+inequality and its optimality. \texttt{PowerTree} verifies both
+inductive bounds for trees satisfying the partition hypothesis and
+the obstruction for packing. The identification with graphs in (3),
+the extremal graph constructions and the finite polyhedral census are
+separate mathematical arguments and computations. The package also
+checks eighteen graph certificates of orders five through sixteen,
+including all minimum clique transversals and matching fractional
+primal and dual values. These examples are supplementary.
+
+The earlier project considered existence of an exponent for each
+fixed width, the cycle computation and the six-vertex obstruction.
+This revision develops the sharp packing argument and extends the
+finite analysis. OpenAI Codex assisted with discovery, proof
+development, formalization, computation and drafting. This is an
+author preprint. The computational checks do not establish priority.
+
+\begin{thebibliography}{9}
+\bibitem{CH}
+J. Cooper and I. Hollars.
+\href{https://arxiv.org/abs/2607.15486}{Hitting all maximal independent sets
+in $c$-hollow graphs}. arXiv 2607.15486, 2026.
+\bibitem{Dold}
+C. Davis.
+\href{https://itsdavis.com/solved-conjectures/docs/bollobas-erdos-tuza-research/}{Earlier
+transversal bounds for the Bollob\'as--Erd\H os--Tuza conjecture}.
+Section on bounded modular width. Accessed December 15, 2026.
+\bibitem{Dnew}
+C. Davis.
+\href{https://itsdavis.com/solved-conjectures/results/erdos-611-clique-transversals/linear-transversals/}{Linear
+transversals for graphs with no small maximal independent set}.
+Online manuscript, accessed December 15, 2026.
+\end{thebibliography}
+\end{document}
