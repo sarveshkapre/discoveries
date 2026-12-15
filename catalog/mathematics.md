@@ -1,6 +1,6 @@
 # Mathematics
 
-161 public records. Each title opens the statement, evidence and review history.
+169 public records. Each title opens the statement, evidence and review history.
 
 ## Alternate derivation
 
@@ -18,6 +18,14 @@
 ## Alternative proof
 
 - [The opening block in self-banning rows](<records/oeis-a398589-preperiod.md>) · Direct Lean proof and bridge to the catalog definition. The preperiod conclusion follows from prior work by Tyler B. Hughes. The eventual-periodicity proof is separate. PR #28 is open · 2026-12-07
+
+## Block congruence
+
+- [A relative congruence before the cut sums are combined](<records/path-words-first-scale.md>) · Written proof and exact tests · 2026-12-15
+
+## Boundary estimates
+
+- [Ten boundary projections at higher levels](<records/path-words-ten-boundaries.md>) · Written proof and exact tests · 2026-12-15
 
 ## Closed attempt
 
@@ -65,9 +73,17 @@
 
 - [Reciprocal sums of greedy Bₕ sequences](<records/greedy-reciprocal-finite.md>) · Exact finite computation · 2026-12-13
 
+## Divisibility theorem
+
+- [Sharp minimum for singular runs](<records/path-words-singular-runs.md>) · Chain bound verified in Lean · 2026-12-15
+
 ## Extremal classification
 
 - [The gap below the maximum near an omission star](<records/connected-functions-second-gap.md>) · Comparison and ties checked in Lean · 2026-12-15
+
+## Finite certificates
+
+- [Selected transfer certificates for the word count](<records/path-words-finite-box.md>) · Box reduction verified in Lean · 2026-12-15
 
 ## Finite classification
 
@@ -102,6 +118,7 @@
 
 ## Formal verification
 
+- [Prime-power scaling of the unshifted cut sum](<records/path-words-denominator-tower.md>) · Cut sum verified in Lean · 2026-12-15
 - [The inverse conditions for well-mixing permutations](<records/well-mixing-latin-equivalence.md>) · Lean and finite checks · 2026-12-13
 - [A cubic from adjacent trees in an ordered forest](<records/dyck-uduudu-cubic.md>) · Lean and finite checks · 2026-12-13
 
@@ -131,6 +148,14 @@
 
 - [A prior refutation of the Reed–Solomon proximity gap](<records/crypto-0081.md>) · Under review · 2026-11-29
 - [Circles determined by a two-row grid](<records/lts-a359859.md>) · Statement merged · 2026-11-28
+
+## Local counterexample
+
+- [A limit on local scaling at unequal depths](<records/path-words-adjacent-obstruction.md>) · Exact integer calculation · 2026-12-15
+
+## Matrix congruence
+
+- [Cubic scaling without commuting matrices](<records/path-words-ordered-products.md>) · Written proof and exact tests · 2026-12-15
 
 ## Partial result
 
@@ -271,6 +296,10 @@
 ## Restricted optimum
 
 - [The exact limit of nested cycle cutoffs](<records/cycle-cut-unequal-supremum.md>) · Lean 4.33.1 · formal proof · 2026-12-13
+
+## Verification
+
+- [Separated shifts in the path coefficient](<records/path-words-isolated-shifts.md>) · Corollary and finite checks · 2026-12-15
 
 ## Written theorem
 

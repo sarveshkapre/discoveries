@@ -1,0 +1,459 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,hmargin=0.88in,vmargin=0.84in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={Sharp divisibility for shifted coefficients of a path determinant},pdfauthor={Sarvesh Kapre}}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newcommand{\vP}{v_p}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\tr}{\top}
+\newcommand{\ep}{\varepsilon}
+\newcommand{\mult}[3]{T(#1;#2,#3)}
+\setlength{\emergencystretch}{1.6em}
+\begin{document}
+\begin{center}
+{\LARGE\bfseries Sharp divisibility for shifted coefficients\\[2pt] of a path determinant\par}
+\vspace{7pt}
+Sarvesh Kapre \quad December 15, 2026
+\end{center}
+\begin{abstract}
+Fix a squarefree numerator over the reciprocal determinant of a path with loops.
+Which power of a prime divides every coefficient with all indices divisible by that
+prime? For each chain of $b$ singular runs of the numerator the answer gains
+$b-\lfloor b/p\rfloor$ powers. We prove this for every prime, realize the minimum
+with positive indices, and give a refinement for each fixed tuple of cut quotients.
+For a supported numerator we prove a relative cubic congruence within each such
+block when $p\ge5$. The global supercongruence for supported numerators already
+follows from a more general public theorem.
+\end{abstract}
+
+\section{The minimum for a fixed pattern}
+Let $A_{ij}=[|i-j|\le1]$ for $1\le i,j\le d$, $X=\operatorname{diag}(x_1,\ldots,x_d)$,
+$D=\det(I-XA)$, and $G(N)=[x^N]D^{-1}$, with value zero at any negative index.
+For a mask $\ep\in\{0,1\}^d$ write
+\[
+ C_p(n,\ep)=[x^{pn}]\frac{x^\ep}{D}=G(pn-\ep).
+\]
+A run is a maximal interval of ones. Call it \emph{singular} if its length is $2$
+modulo $3$. Join two successive singular runs precisely when separated by a single
+zero. Let $b_1,\ldots,b_s$ be the sizes of the resulting chains, counting isolated
+singular runs as chains of size one. Put
+\[
+ h_p(\ep)=\sum_{\alpha=1}^s (b_\alpha-\lfloor b_\alpha/p\rfloor).
+\]
+\begin{theorem}\label{sharp}
+For every prime $p$ and every mask,
+$\min_{n\in\Z_{>0}^d}\vP C_p(n,\ep)=h_p(\ep)$.
+The lower bound also holds for nonnegative indices, with $\vP(0)=+\infty$.
+\end{theorem}
+For example, $11011011011011$ has five singular runs in one chain.
+At $p=5$ its minimum valuation is four. Doubling the middle separating zero
+makes two chains, each shorter than five, raising the minimum to five.
+For the unsplit chain take $n=(1,\ldots,1)$. The coefficient with
+indices $5n-\ep$ has residue $4\cdot5^4$ modulo $5^5$. The interior low
+digits forced at minimum valuation have the following pattern:
+\[
+\begin{array}{c|ccccc}
+\text{run number}&1&2&3&4&5\\ \hline
+\text{incoming digit}&0&1&2&3&4\\
+\text{outgoing digit}&4&3&2&1&0
+\end{array}
+\]
+Each run's digits sum to four. Across a separating zero, the outgoing digit
+and the next incoming digit sum to five. Section 3 explains why this is the
+only possibility at cost four.
+
+The distinction comes from principal minors. An interval of length $\ell$ has
+determinant $a_\ell$ with $a_0=a_1=1$ and $a_\ell=a_{\ell-1}-a_{\ell-2}$.
+The principal minor for a mask is the product of these numbers over its runs.
+Thus $x^\ep$ occurs in $D$ exactly when there is no singular run.
+In particular Theorem~\ref{sharp} addresses patterns outside the support
+condition of the totally unimodular congruence in [1].
+
+\newpage
+\section{Blocks of cut variables}
+Set $\mult{L}{i}{j}=\binom Li\binom{L-i}j$, zero for infeasible parts.
+MacMahon's master theorem gives
+\[
+ G(N)=\sum_{a_1,\ldots,a_{d-1}\ge0}
+ \prod_{t=1}^d \mult{N_t}{a_{t-1}}{a_t},\qquad a_0=a_d=0.
+\]
+Indeed the coefficient counts choices from the row linear forms with row
+and column sums both $N$. Across each cut, the counts going in opposite
+directions must agree. The common count is $a_t$. The diagonal fills the rest.
+
+Take $L=n-\ep\ge0$, put $m=p-1$, and group terms of $G(pL+m\ep)$ by
+$a_t=p i_t+u_t$ with $0\le u_t<p$. Write $W$ for the product of the coarse
+weights $\mult{L_t}{i_{t-1}}{i_t}$. If $W=0$, the whole block vanishes.
+Otherwise write $F$ for the block sum divided by $W$, in the localization at $p$.
+At a vertex abbreviate $i=i_{t-1}$, $j=i_t$, $k=L_t-i-j$, $L_t=i+j+k$.
+The vertex matrix is
+\[
+ (F_z)_{uv}=\frac{\mult{pL_t+z}{pi+u}{pj+v}}{\mult{L_t}{i}{j}},
+ \qquad O=F_0,\quad S=F_m .
+\]
+The normalized block $F$ is entry $00$ of the ordered product with $S$ on
+ones and $O$ on zeros, allowing different parameters at each position.
+
+\begin{lemma}\label{cost}
+The entries are $p$-integral. Put $h=\lceil(u+v-z)/p\rceil$.
+The entry vanishes if $k<h$. Otherwise its valuation is
+$h+\vP(k(k-1)\cdots(k-h+1))$. Further,
+\[
+ O\equiv P=e_0 e_0^{\tr},\qquad
+ S\equiv B,\quad B_{uv}=(-1)^u\binom{m-u}v\pmod p.
+\]
+\end{lemma}
+\begin{proof}
+The last part is $p(k-h)+w$ with $w=z-u-v+ph$ a digit. Separating the
+multiples of $p$ in the factorials leaves precisely $p^h$ times the falling
+factorial after coarse division. All remaining factors are units. For $h=0$,
+complete blocks of units cancel modulo $p$, leaving $\mult{z}{u}{v}$.
+Use $\binom{p-1}u\equiv(-1)^u$.
+\end{proof}
+On row polynomials $B$ acts by
+$f(x)\mapsto(1+x)^m f(-1/(1+x))$. Squaring sends $x^u$ to
+$(-1)^u x^{m-u}(1+x)^u$, and cubing gives $(-1)^m I$, equal to $I$ modulo
+$p$ even at $p=2$. Thus a singular run matrix $R$ reduces to $B^2$, so
+$R_{uv}$ is divisible by $p$ if $u+v<m$ and is $(-1)^u$ modulo $p$ on
+the anti-diagonal.
+
+\begin{theorem}\label{blocks}
+For every feasible block, $\vP(F)\ge h_p(\ep)$. When $h_p(\ep)=0$ and
+$p\ge5$, the stronger conclusion is $F\equiv1\pmod{p^3}$.
+\end{theorem}
+
+\newpage
+\section{Proof of the lower bound and sharpness}
+Include a fictitious $P$ at either end. For one chain of $b$ singular runs,
+take the runs and all $b+1$ ordinary matrices immediately before, between
+and after them. Distinct chains use disjoint sets of these matrices.
+Expand this portion entry by entry, leaving each run already multiplied.
+Write $u,v$ for its two incident digits and $r$ for the valuation of its
+entry. For a nonzero summand we have
+\[
+ m\le u+v+pr \quad\hbox{at a singular run},\qquad
+ u+v\le pr \quad\hbox{at an ordinary matrix}.
+\]
+Adding cancels the interior digits. The ordinary matrices also pay for
+the two outside digits, so the sum of valuations is at least
+$\lceil bm/p\rceil=b-\lfloor b/p\rfloor$. All other entries are integral.
+This proves the first part of Theorem~\ref{blocks}, including $p=2,3$.
+Multiplying by $W$ and summing gives the lower bound in Theorem~\ref{sharp}.
+
+\paragraph{A group of exactly $p$ singular runs.}
+Take zero coarse cuts and $L_t=0$ on the shifted vertices. Use $L_t=1$
+at the $p-1$ separating ordinary vertices. Put zero digits at the two outside
+ends. Attaining cost $p-1$ forces equality in every displayed inequality.
+The run digits then add to $m$ (a positive $r$ is impossible). Neighboring
+digits across an ordinary vertex add to a multiple of $p$. Consequently the
+run inputs, starting at zero, increase by one modulo $p$. They are precisely
+$0,1,\ldots,m$ in order, with outputs $m,m-1,\ldots,0$. This unique sequence
+attains the bound: every anti-diagonal run entry is a unit and every interior
+ordinary entry is $\binom pt$ for $1\le t<p$. The leading term cannot cancel.
+
+\paragraph{A single run.}
+For length $\ell\equiv2\pmod3$, start with all $L_t=0$, so the matrix is
+$K^\ell$, $K_{uv}=\mult{m}{u}{v}$. If its $00$ entry is zero modulo $p^2$,
+increase the first $L_t$ to one. The change of the first row is divisible by
+$p$. Since $K^{\ell-1}e_0\equiv Be_0=((-1)^v)_v\bmod p$, the change of
+the entry modulo $p^2$ is
+\[
+ \sum_{v=0}^m(-1)^v\left(\binom{2p-1}v-\binom mv\right)
+ =(-1)^m\binom{2p-2}{p-1}.
+\]
+Its valuation is exactly one. This works also at $p=2$.
+
+\paragraph{Putting the pieces together.}
+Split each chain into groups of $p$ from the left and single remaining runs.
+Use the constructions above. Give other shifted vertices $L_t=0$.
+For each unused ordinary vertex put $L_t=p$ or $p^2$ according to the parity of
+its position. At zero coarse cuts this last matrix has $00$ entry one. Every
+other entry gains at least one extra power beyond its carry cost by
+Lemma~\ref{cost}. A summand using such an entry therefore exceeds $h_p(\ep)$.
+To leading order these vertices impose $P$. Each group and singleton now has
+the stated valuation, and nonsingular runs contribute units.
+
+\paragraph{Other blocks.}
+Every positive coarse cut has an endpoint whose $L_t$ is $p$ or $p^2$
+and whose other endpoint has smaller $L$. In fact consecutive unused ordinary
+vertices alternate these two values. A separating vertex inside a group of $p$
+meets only zeros in $L$, as does the next shifted vertex after an adjusted first
+vertex. Hence the positive cut is strictly smaller than a pure power of $p$ at
+one end. Its binomial factor, taken first at that end, is divisible by $p$.
+All such blocks therefore vanish modulo $p^{h_p(\ep)+1}$.
+The zero-quotient block attains the minimum, with $n=L+\ep>0$
+coordinatewise. This finishes Theorem~\ref{sharp}.
+
+\newpage
+
+\section{Supported masks at the first scale}
+Assume $p\ge5$ and no singular runs. Work modulo $p^3$. Here $B^3=I$
+exactly. Let $c_u=\binom mu$, $s_u=(-1)^u$ and $w_0=0$,
+$w_u=s_u/u$ for $u>0$. A run of length $\ell$ has baseline $B^\ell$ with
+$00$ entry one. Define $E=(S-B)/p$ and $J=(O-P)/p$.
+Expansion of the full product around its baselines leaves only terms
+with at most two errors. The baseline contribution is one.
+
+\paragraph{One error.}
+A single $S-B$ appears between $e_0^\tr B^a$ and $B^b e_0$, with
+$a+b\equiv0,2\pmod3$. The three possible left vectors are
+$e_0^\tr,c^\tr,e_m^\tr$ and the right vectors are $e_0,s,e_m$.
+For $O-P$ one can use only the first two on each side. Precisely these six
+shifted and four ordinary projections agree with the baseline modulo
+$p^3$ by Lemma~\ref{projection} below.
+
+\paragraph{Why individual cuts matter.}
+A congruence for the coefficient sums over all $i_t$. Here the $i_t$ stay fixed.
+If $p^a$ divides $W$, then $p^{a+3}$ divides the difference between the fine
+block and $W$. For instance, for two unshifted vertices, $n=(5,5)$,
+$p=5$ and $i_1=1$, the assertion is
+$\sum_{j=5}^9\binom{25}j^2\equiv25\bmod 5^5$.
+
+\paragraph{First variations.}
+All statements for the rest of this section about $E,J,B$ are over
+$\mathbb F_p$. Then $c=s$, $B$ is symmetric since
+$B_{uv}\equiv\mult m u v$, and
+\[
+ e_0^\tr B^a E\in\operatorname{span}(w^\tr B^{a+1}),\qquad
+ E B^a e_0\in\operatorname{span}(B^{a+1} w),\quad a=0,1,2.
+ \tag{1}
+\]
+Here are details. Put $H_u=\sum_{t=1}^u 1/t$. Reflection gives
+$H_{m-u}=H_u$ in the field. The elementary alternating binomial sum
+$\sum_{j=1}^n(-1)^j\binom nj/j=-H_n$ follows by integrating
+$((1-x)^n-1)/x$. Consequently
+\[
+ (Bw)_u=-s_u H_u,\qquad (B^2w)_u=
+ \begin{cases}-s_u/(u+1)&u<m,\\0&u=m.\end{cases}
+\]
+For the latter use the square substitution and
+$\sum_{j=0}^u(-1)^j\binom uj/(j+1)=1/(u+1)$ for $u<m$.
+At $u=m$ the answer is $H_m=0$.
+
+\newpage
+Splitting complete unit blocks and expanding the remaining factorials gives
+\[
+ S_{u0}\equiv c_u(1-piH_u-pkH_{m-u})\pmod{p^2}.
+\]
+Indeed a complete block $\prod_{t=1}^m(pz+t)$ is $m!$ modulo
+$p^2$, since $H_m\equiv0\bmod p$, and a partial block of length $u$
+has unit product $u!(1+pzH_u)$ to this precision. Since
+$c_u\equiv s_u(1-pH_u)$, we get $Ee_0=(1+i+k)Bw$.
+For $u>0$ the single carry gives
+$S_{um}/p\equiv O_{u0}/p\equiv k\,m!/(u!(p-u)!)=-kw_u$
+in the field. Thus $Ee_m=Je_0=-kw$, using the corners of
+Lemma~\ref{projection} at zero.
+
+The alternating identity (3) below for $q=p$ gives
+$(Ss)_u/p\equiv-(j+k)s_u/(u+1)$ for $u<m$.
+Since $Bs=e_m$ over the integers, the endpoint projection gives
+$Es=(j+k)B^2w$. Likewise $Js=0$: at positive $u$ the right side
+of (3) has an extra carry, or the row is zero. For the left projections
+transpose and interchange $i,j$. Account for the baseline by
+\[
+ (B-B^\tr)/p\equiv H B-BH,\qquad H=\operatorname{diag}(H_u),
+\]
+which follows from the symmetry of $\operatorname{diag}(c_u/s_u)B$.
+As $He_0=He_m=0$ and $Hs=-Bw$, this correction preserves the three
+spans in (1). Transposition for $J$ is exact.
+
+\paragraph{Two errors.}
+An intervening $P$ separates the projections and the single-error result
+applies on each side. Otherwise both errors are in one run or at its two
+ordinary boundaries. By (1) each shifted error advances the exponent
+on $w$ by one in place of its own baseline $B$. An ordinary error
+contributes a multiple of $w$ with no advance, since its outside vector
+is $e_0$ or $s$ modulo $p$. The contraction is thus a multiple of
+$w^\tr B^\ell w$ for the intervening run of length $\ell$, including zero.
+Both possible values vanish. We have
+\[
+ w^\tr w=\sum_{u=1}^m u^{-2}=0,\qquad
+ w^\tr B w=-\sum_{u=1}^m H_u/u
+ =-\tfrac12\left(H_m^2+\sum_{u=1}^m u^{-2}\right)=0 .
+\]
+The square sum vanishes by multiplying by a unit other than $\pm1$.
+This proves the second part of Theorem~\ref{blocks} subject to the lemmas below.
+
+\paragraph{Application to words.}
+The generating function for words with successive letters equal or adjacent,
+including the empty word, is
+$\det(I-X(A-\mathrm{1}\mathrm{1}^\tr))/D$ by the matrix determinant lemma.
+A singular interval has a null vector repeating $(1,-1,0)$ and ending in
+$(1,-1)$, of sum zero. Extended by zeros within the selected minor,
+it survives the rank-one change. Thus only supported masks occur.
+Summing the first-scale blocks proves cubic scaling of the word count,
+a consequence already covered globally at every level by [1].
+
+\newpage
+\section{An ordered product and ten local projections}
+Let $q=p^r$, $p\ge5$, $r\ge1$. Say a family scales if the values at $q$
+and $q/p$ agree modulo $q^3$.
+\begin{lemma}\label{ordered}
+For any square matrix $M(X)=I+AX+CX^2+\cdots$ over $\Z_p[[X]]$,
+$\prod_{a=1}^{q-1} M(q/a)$ in increasing order scales. In particular so does
+$\sum_{a=1}^{q-1}g(q/a)\prod_{t<a} f(q/t)$ if $f(0)=1$, $g(0)=0$,
+by taking top row $(f,g)$ and bottom row $(0,1)$.
+\end{lemma}
+\begin{proof}
+Write $H_j^*(b)=\sum_{1\le a<b,\,p\nmid a} a^{-j}$.
+If $p^h\mid b$ with $h>0$, the sum for $j=2$ is zero modulo $p^h$ by
+unit permutation in each complete block. Reflection $a\mapsto b-a$ then
+gives $2H_1^*(b)\equiv-bH_2^*(b)\equiv0\bmod p^{2h}$.
+
+The subproduct over multiples of $p$ is the lower-scale product. Move it
+to the right. Each remaining factor is conjugated by the preceding
+subproduct of the moved factors. Write $A_a,C_a$ for the resulting
+conjugates. At an index $t$ divisible by $p$ with $h=\vP(t)$ their jumps
+have valuations at least $2(r-h)$ and $r-h$ respectively, since
+$[M(X),A]$ starts at order two and $[M(X),C]$ at order one.
+All matrices used for conjugation are invertible over $\Z_p$.
+
+Below, sums use only indices prime to $p$. Summation by parts, pairing
+each jump at $t$ with $H_j^*(t)$, gives
+\[
+ U=\sum_{a<q} A_a/a\equiv0\bmod q^2,\qquad
+ \sum_{a<q} C_a/a^2\equiv\sum_{a<q} A_a^2/a^2\equiv0\bmod q .
+\]
+For a unit $b<q$ the partial sum up to $b-1$ equals
+$H_1^*(b)A_b$ modulo $q^2$ by the same jump estimate. Hence
+$\sum_{a<b<q}[A_a,A_b]/(ab)\equiv0\bmod q^2$ by taking commutators
+with $A_b/b$. Twice the ordered quadratic cross term before multiplying
+by $q^2$ equals
+$U^2-\sum A_a^2/a^2+\sum_{a<b}[A_a,A_b]/(ab)$.
+It vanishes modulo $q$. Higher terms already contain $q^3$.
+\end{proof}
+
+Use the vertex matrices defined above with $q$ in place of $p$ and
+$m=q-1$, with the same change for $c,s$. Write $L=i+j+k$.
+\begin{lemma}\label{projection}
+All ten of the following projections scale and equal one at $q=1$:
+\[
+ S_{00}, S_{m0}, S_{0m}, c^\tr S e_m, e_m^\tr S s, c^\tr S s,\qquad
+ O_{00}, c^\tr O e_0, e_0^\tr O s, c^\tr O s .
+\]
+\end{lemma}
+\begin{proof}
+Write $D_0=\mult L i j$. Corners follow by dividing a product of two
+binomials by $D_0$. For the additional left binomial boundary, Vandermonde
+gives, for $z=0,m$,
+\[
+ D_0 c^\tr F_z e_z =
+ \binom{qL+z}{qj+z}\binom{q(i+k+1)-1}{q(i+1)-1}. \tag{2}
+\]
+\newpage
+In each of these products the binomials are $\binom{qa}{qb}$ times
+factors independent of $q$, using
+$\binom{qa-1}{qb}=(a-b)\binom{qa}{qb}/a$
+or $\binom{qa-1}{qb-1}=b\binom{qa}{qb}/a$ when needed.
+The relative Jacobsthal congruence [2, Lemma 5.1] makes the ratio
+between scales one modulo $q^3$, with exact endpoint identities.
+Each projection is one at $q=1$, so division by $D_0$ loses no precision.
+
+For $N=q(j+k)+z-u>0$ the alternating binomial prefix formula gives
+\[
+ (F_zs)_u=\frac qN
+ \left(j F_z(i,j,k)_{u0}+ k F_z(i,j+1,k-1)_{u0}\right). \tag{3}
+\]
+Omit the second term when $k=0$. Indeed the second binomial summed
+over its digit becomes $\binom{N-1}{qj-1}+\binom{N-1}{q(j+1)-1}$,
+using zero for negative lower indices. The ratio of coarse weights for
+the second term is $k/(j+1)$.
+At $u=z$, factor out the first normalized binomial. The other factor is
+\[
+ \frac{j R_q(j)+k R_q(j+1)}{j+k},\qquad
+ R_q(b)=\binom{q(j+k)}{qb}/\binom{j+k}b .
+\]
+If $j+k=0$ it is simply one. Otherwise relative Jacobsthal gives an
+extra $\vP(j+k)$ powers beyond $3r$ for the differences of $R_q$
+(the ratios are units by induction), absorbing the division.
+
+It remains to sum (3) against $c_u$ away from $u=z$. For either branch put
+$J=j$ or $j+1$, $T=j+k+[z=m]$ for $q>1$, $K=T-J$.
+With its integer prefactor $j$ or $k$ and its $00$ corner removed, the
+summand has the form $g(q/a)\prod_{t<a}f(q/t)$ with
+\[
+ f(X)=\frac{(1-X)(1-KX)}{1+iX},\qquad
+ g(X)=\begin{cases}
+ -X/(1-TX)&z=m,\ a=u+1,\\
+ KX^2(1-X)/((1-TX)(1+iX))&z=0,\ a=u .
+ \end{cases}
+\]
+To see this, increasing the left digit by one at fixed right digit zero
+changes $F_{u0}$ by the ratio of the remaining third part to $qi+u+1$.
+Multiply these ratios up to $u$, insert $c_u$, then $q/N$.
+For $z=0$ and $K=0$ the terms are zero (including empty rows).
+For $z=m$ every retained branch has $K\ge1$.
+The two formulas use $1\le a<q$, empty at $q=1$.
+Lemma~\ref{ordered} and the corner congruences finish the proof.
+\end{proof}
+
+\section{Scope, checks and sources}
+The projection lemma relates exact boundary sums. It does not imply
+the same estimate for an arbitrary subblock. For example if
+$U(a,b)=G(b,a,a,a,b)$, then $U(24,5)$ and $U(4,1)$ reduce to
+$277$ and $27$ modulo $625$, respectively: the difference has valuation
+three. Here the exterior multiplicities scale only from one to five.
+This tests a stronger local estimate with unequal depths.
+
+\newpage
+\paragraph{How to test the sharp bound.}
+The \href{https://github.com/sarveshkapre/discoveries/tree/24e49f9cb80453fe7d2f4c9a442fe85c9df0dc7e/solves/path-word-supercongruences}{proof package} provides the Lean sources, integer
+calculations and run logs. The script \texttt{singular.py} constructs positive
+witnesses, computes the complete sum without any digit restrictions, then
+compares with the independently restricted zero-quotient sum. It checks every
+nonempty mask width through 10, 9, 8 and 7 at $p=2,3,5,7$, respectively
+(3,832 examples, including all-zero masks). It checks 42 longer configurations
+and 1,250 additional quotient blocks, 968 with a nonunit coarse weight.
+The following are the first chains in which joining runs saves a factor.
+\[
+\begin{array}{c|rrrrrr}
+p&2&3&5&7&11&13\\ \hline
+\text{runs of length two}&2&3&5&7&11&13\\
+\text{valuation}&1&2&4&6&10&12\\
+\text{unit modulo }p&1&2&4&6&10&12
+\end{array}
+\]
+The last line also follows from the unique digit sequence, the
+anti-diagonal signs and $\binom pt/p\equiv(-1)^{t-1}/t\bmod p$.
+The script \texttt{verify\_shifts.py} checks the ten projections and
+ordered products, and \texttt{check.py} verifies the local obstruction
+by summing over the two interior cuts after Vandermonde contraction.
+
+\paragraph{Formal scope.}
+In Lean 4.33.1, \texttt{SingularRuns.lean} verifies the valuation bound for
+a chain given the local estimates, its version with a leading ordinary
+vertex, addition under matrix multiplication, and the forced digit
+in the equality case. The realization, local estimates, ordered products
+and cubic block argument are written proofs.
+\texttt{PathDenominator.lean} verifies the full cubic tower for the
+unshifted finite cut sum. The identification of that sum with a coefficient
+is the written MacMahon step above. The separate finite checks and formal
+reductions in the archive concern the original word problem.
+They are not inputs to the proof of Theorem~\ref{sharp}.
+
+\paragraph{Context and credit.}
+Peter Bala posed the word problem in \href{https://oeis.org/A331562}{OEIS A331562}.
+See \href{https://github.com/rbajaj5/a183068-supercongruence/blob/main/related-results/A331562UniformRationalDiagonal.md}{Bajaj's determinant reduction}
+and \href{https://github.com/lefttosolve2/open-math-agents/issues/82750}{Olivier Roland's fixed-modulus result}
+with an order-three operator. Sudharsan Rajendiran supplied the
+\href{https://github.com/lefttosolve2/open-math-agents/pull/59311}{formal statement}
+and Incrediblez7 a \href{https://github.com/lefttosolve2/open-math-agents/pull/178092}{last-departure reduction}.
+No priority is claimed for global word congruences.
+
+\smallskip
+\noindent [1] \href{https://github.com/lefttosolve2/open-math-agents/blob/a927c766fca0c4eb0cf215e133b25ef7815a20d9/proofs/oeis-a331562.lean}{@antanairesis, Lean proof for A331562}, Left to Solve (2026).
+The theorem \texttt{totally\_unimodular\_\allowbreak supercongruence} treats arbitrary multiplicities
+and supported numerators at all levels.
+
+\smallskip
+\noindent [2] A. Straub, \href{https://arminstraub.com/downloads/pub/multivariateapery.pdf}{Multivariate Ap\'ery numbers and supercongruences of rational
+functions}, Algebra \& Number Theory 8 (2014), 1985--2008.
+
+\paragraph{Disclosure.}
+Sarvesh Kapre directed the project. OpenAI Codex developed the arguments
+including the singular-run bound and witnesses, wrote verification code and
+Lean proofs, checked related results and drafted this preprint.
+\end{document}

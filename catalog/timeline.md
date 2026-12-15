@@ -4,6 +4,14 @@ Dates follow the public contribution records. Pull-request opening and merge dat
 
 ## 2026-12-15
 
+- [Sharp minimum for singular runs](<records/path-words-singular-runs.md>) · Chain bound verified in Lean
+- [A relative congruence before the cut sums are combined](<records/path-words-first-scale.md>) · Written proof and exact tests
+- [Prime-power scaling of the unshifted cut sum](<records/path-words-denominator-tower.md>) · Cut sum verified in Lean
+- [Separated shifts in the path coefficient](<records/path-words-isolated-shifts.md>) · Corollary and finite checks
+- [Cubic scaling without commuting matrices](<records/path-words-ordered-products.md>) · Written proof and exact tests
+- [Ten boundary projections at higher levels](<records/path-words-ten-boundaries.md>) · Written proof and exact tests
+- [A limit on local scaling at unequal depths](<records/path-words-adjacent-obstruction.md>) · Exact integer calculation
+- [Selected transfer certificates for the word count](<records/path-words-finite-box.md>) · Box reduction verified in Lean
 - [The least period of the normalized even terms of A386381](<records/reflected-triangle-dyadic-periods.md>) · Lifting verified in Lean
 - [Two recurrences among the even terms of A386381](<records/reflected-triangle-even-recurrence.md>) · Written proof and exact checks
 - [Two isometric residue classes in A386381](<records/reflected-triangle-dyadic-slopes.md>) · Slope stability verified in Lean
