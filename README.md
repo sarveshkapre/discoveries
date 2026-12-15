@@ -149,6 +149,19 @@ Our [joint papers and verification notes](collaborations/README.md) include resu
 <table>
 <tr>
 <td width="50%" valign="top">
+<a href="solves/three-binomial-cube-multiplicities/paper.pdf"><img src="solves/three-binomial-cube-multiplicities/preview.png" alt="First page of High multiplicity in sums of three cubed binomials" width="480"></a>
+<p><strong><a href="solves/three-binomial-cube-multiplicities/paper.pdf">High multiplicity in sums of three cubed binomials</a></strong><br>
+Preprint v1 · <a href="solves/three-binomial-cube-multiplicities/README.md">Lean and verification</a></p>
+</td>
+<td width="50%" valign="top">
+<p><strong><a href="catalog/records/binomial-cubes-one-vanishing.md">How flat can three cubes be?</a></strong></p>
+<p>A sum of three cubed binomials can vanish to order seven at one positive root. I study what an order-eight example would require. In the five-exponent case only finitely many normalized shapes can work, and the span must exceed one million.</p>
+<p>Lean proves that order eight or higher requires three nonzero input values with distinct normalized derivatives. Exact computations give the sharp bound seven through span 65. The general polynomial question remains open.</p>
+<p><a href="solves/three-binomial-cube-multiplicities/citation.bib">BibTeX</a> · <a href="solves/three-binomial-cube-multiplicities/replay.txt">Lean replay</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 <a href="solves/riffle-width-restrictions/paper.pdf"><img src="solves/riffle-width-restrictions/preview.png" alt="First page of A quadratic lower bound for polynomial reads in two-block riffle rank" width="480"></a>
 <p><strong><a href="solves/riffle-width-restrictions/paper.pdf">A quadratic lower bound for polynomial reads in two-block riffle rank</a></strong><br>
 Preprint v1 · <a href="solves/riffle-width-restrictions/README.md">Lean and verification</a></p>

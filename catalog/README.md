@@ -1,8 +1,8 @@
 # Contribution catalog
 
-413 deduplicated records from the public research portfolio. One problem can have several submissions and several distinct results. A status applies to the claim described in its record. Entries with source references alone describe author-reported checks. A formal proof, an experiment and independent review are distinct forms of evidence.
+427 deduplicated records from the public research portfolio. One problem can have several submissions and several distinct results. A status applies to the claim described in its record. Entries with source references alone describe author-reported checks. A formal proof, an experiment and independent review are distinct forms of evidence.
 
-[Complexity (126)](<complexity.md>) · [Cryptography (57)](<cryptography.md>) · [Engineering (15)](<engineering.md>) · [Mathematics (215)](<mathematics.md>)
+[Complexity (126)](<complexity.md>) · [Cryptography (57)](<cryptography.md>) · [Engineering (15)](<engineering.md>) · [Mathematics (229)](<mathematics.md>)
 
 [Lean source index](<lean.md>) · [Chronological index](<timeline.md>) · [Community submissions](<submissions.md>) · [Software contribution history](<software-history.md>) · [Core records](<../data/records.json>) · [Open PR records](<../data/open-submissions.json>)
 
@@ -25,17 +25,26 @@
 | Written theorem | 5 |
 | Formal verification | 4 |
 | Restricted computation | 4 |
+| Support obstruction | 3 |
+| Finite classification | 3 |
 | Restricted lower bound | 3 |
 | Exact circuit size | 3 |
 | Proposed bound | 3 |
+| Multiplicity bound | 2 |
+| Symmetry case | 2 |
 | Asymptotic bound | 2 |
 | Exact rank | 2 |
 | Construction | 2 |
 | Verifier reduction | 2 |
 | Enumeration | 2 |
-| Finite classification | 2 |
 | Conditional construction | 2 |
 | Verification | 2 |
+| Exact construction | 1 |
+| Congruence obstruction | 1 |
+| Equivalence | 1 |
+| Finiteness theorem | 1 |
+| Height bound | 1 |
+| Existence over algebraic numbers | 1 |
 | Exact width | 1 |
 | Exact limiting width | 1 |
 | Historical estimate | 1 |
