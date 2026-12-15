@@ -1,5 +1,168 @@
 [
   {
+    "id": "erdos611-bounded-modular-width",
+    "title": "A sharp packing power for graph substitution",
+    "problem": "If each maximal independent set has at least cN vertices, how many points suffice to meet them all at width r?",
+    "result": "At most c raised to −1/log₂(r/(r−1)), regardless of depth. The underlying packing exponent is sharp for arbitrary r-item weights. The exponent on i in τiᵖ ≤ N is asymptotically optimal for graphs.",
+    "kind": "Graph transversals",
+    "field": "Combinatorics",
+    "domain": "Mathematics",
+    "status": "Lean and proof",
+    "date": "2026-12-15",
+    "method": "Cinna Davis gives a small-weight packing lemma and earlier bounds for bounded modular width. The proof here sharpens the packing exponent and uses the partition condition in both directions. Davis’s separate unrestricted result and the work of Cooper and Hollars give context for the graph question. Sarvesh Kapre is the author. OpenAI ChatGPT assisted the original study. OpenAI Codex developed the sharp packing argument, the graph constructions and the enlarged census, formalized the proofs and drafted the paper.",
+    "links": [
+      {
+        "label": "Erdős problem 611",
+        "url": "https://www.erdosproblems.com/611"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/b70f669a93d3e130b5e4592bcbc7e3aecdff7bfa/solves/erdos611-modular-width/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/8bfe58d0686a1b75b893f904f10e0abe272de29b/solves/erdos611-modular-width"
+      },
+      {
+        "label": "Davis on bounded width",
+        "url": "https://itsdavis.com/solved-conjectures/docs/bollobas-erdos-tuza-research/"
+      },
+      {
+        "label": "Davis on unrestricted graphs",
+        "url": "https://itsdavis.com/solved-conjectures/results/erdos-611-clique-transversals/linear-transversals/"
+      },
+      {
+        "label": "Cooper and Hollars",
+        "url": "https://arxiv.org/abs/2607.15486"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "This treats bounded modular width. The optimal two graph exponents can exceed the general packing exponent."
+  },
+  {
+    "id": "erdos611-sharp-order-five",
+    "title": "Optimal exponents through width nine",
+    "problem": "What are the largest powers in τiᵖ ≤ N and iτᑫ ≤ N at small modular widths?",
+    "result": "Both equal one through four. At five they are log₂(5/3) and log₃(5/2). Both equal log₂(3/2) at six and seven. At eight and nine the second drops to log₂(4/3).",
+    "kind": "Graph transversals",
+    "field": "Combinatorics",
+    "domain": "Mathematics",
+    "status": "Finite verification",
+    "date": "2026-12-15",
+    "method": "Cinna Davis gives a small-weight packing lemma and earlier bounds for bounded modular width. The proof here sharpens the packing exponent and uses the partition condition in both directions. Davis’s separate unrestricted result and the work of Cooper and Hollars give context for the graph question. Sarvesh Kapre is the author. OpenAI ChatGPT assisted the original study. OpenAI Codex developed the sharp packing argument, the graph constructions and the enlarged census, formalized the proofs and drafted the paper.",
+    "links": [
+      {
+        "label": "Erdős problem 611",
+        "url": "https://www.erdosproblems.com/611"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/b70f669a93d3e130b5e4592bcbc7e3aecdff7bfa/solves/erdos611-modular-width/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/8bfe58d0686a1b75b893f904f10e0abe272de29b/solves/erdos611-modular-width"
+      },
+      {
+        "label": "Davis on bounded width",
+        "url": "https://itsdavis.com/solved-conjectures/docs/bollobas-erdos-tuza-research/"
+      },
+      {
+        "label": "Davis on unrestricted graphs",
+        "url": "https://itsdavis.com/solved-conjectures/results/erdos-611-clique-transversals/linear-transversals/"
+      },
+      {
+        "label": "Cooper and Hollars",
+        "url": "https://arxiv.org/abs/2607.15486"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "The argument combines explicit graph constructions with two exact vertex computations over all quotients through nine vertices.",
+    "aliases": [
+      "erdos-611-order-five"
+    ]
+  },
+  {
+    "id": "erdos611-six-vertex-obstruction",
+    "title": "Why module costs matter",
+    "problem": "Can graph substitution make the ratio τi/N rise even if it starts at one?",
+    "result": "In the split graph E@dW replace each center by L independent vertices. The ratio becomes 2(2L+1)/(3L+3) and tends to 4/3. A recursive construction with satellite cliques bounds both exponents at width six.",
+    "kind": "Graph transversals",
+    "field": "Combinatorics",
+    "domain": "Mathematics",
+    "status": "Proof",
+    "date": "2026-12-15",
+    "method": "Cinna Davis gives a small-weight packing lemma and earlier bounds for bounded modular width. The proof here sharpens the packing exponent and uses the partition condition in both directions. Davis’s separate unrestricted result and the work of Cooper and Hollars give context for the graph question. Sarvesh Kapre is the author. OpenAI ChatGPT assisted the original study. OpenAI Codex developed the sharp packing argument, the graph constructions and the enlarged census, formalized the proofs and drafted the paper.",
+    "links": [
+      {
+        "label": "Erdős problem 611",
+        "url": "https://www.erdosproblems.com/611"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/b70f669a93d3e130b5e4592bcbc7e3aecdff7bfa/solves/erdos611-modular-width/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/8bfe58d0686a1b75b893f904f10e0abe272de29b/solves/erdos611-modular-width"
+      },
+      {
+        "label": "Davis on bounded width",
+        "url": "https://itsdavis.com/solved-conjectures/docs/bollobas-erdos-tuza-research/"
+      },
+      {
+        "label": "Davis on unrestricted graphs",
+        "url": "https://itsdavis.com/solved-conjectures/results/erdos-611-clique-transversals/linear-transversals/"
+      },
+      {
+        "label": "Cooper and Hollars",
+        "url": "https://arxiv.org/abs/2607.15486"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "A fractional obstruction alone would limit the proof method. The recursive construction also bounds the graph inequalities."
+  },
+  {
+    "id": "erdos611-finite-transversal-witnesses",
+    "title": "Eighteen finite transversal certificates",
+    "problem": "Can the finite clique and fractional optima be reconstructed from the labeled graphs?",
+    "result": "All eighteen graphs of orders five through sixteen reproduce their maximal cliques and minimum transversals. Feasible primal and dual solutions give the same rational optimum in each case.",
+    "kind": "Graph transversals",
+    "field": "Combinatorics",
+    "domain": "Mathematics",
+    "status": "Finite verification",
+    "date": "2026-12-15",
+    "method": "Cinna Davis gives a small-weight packing lemma and earlier bounds for bounded modular width. The proof here sharpens the packing exponent and uses the partition condition in both directions. Davis’s separate unrestricted result and the work of Cooper and Hollars give context for the graph question. Sarvesh Kapre is the author. OpenAI ChatGPT assisted the original study. OpenAI Codex developed the sharp packing argument, the graph constructions and the enlarged census, formalized the proofs and drafted the paper.",
+    "links": [
+      {
+        "label": "Erdős problem 611",
+        "url": "https://www.erdosproblems.com/611"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/b70f669a93d3e130b5e4592bcbc7e3aecdff7bfa/solves/erdos611-modular-width/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/8bfe58d0686a1b75b893f904f10e0abe272de29b/solves/erdos611-modular-width"
+      },
+      {
+        "label": "Davis on bounded width",
+        "url": "https://itsdavis.com/solved-conjectures/docs/bollobas-erdos-tuza-research/"
+      },
+      {
+        "label": "Davis on unrestricted graphs",
+        "url": "https://itsdavis.com/solved-conjectures/results/erdos-611-clique-transversals/linear-transversals/"
+      },
+      {
+        "label": "Cooper and Hollars",
+        "url": "https://arxiv.org/abs/2607.15486"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "These are selected examples. The census through order nine separately enumerates the fractional cover vertices."
+  },
+  {
     "id": "partial-sums-four-unpaired",
     "title": "At most four missing negatives",
     "problem": "Can one remove the density restriction from the four-unpaired case?",

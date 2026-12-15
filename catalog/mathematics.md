@@ -1,6 +1,6 @@
 # Mathematics
 
-294 public records. Each title opens the statement, evidence and review history.
+298 public records. Each title opens the statement, evidence and review history.
 
 ## Accounting
 
@@ -344,6 +344,13 @@
 ## Graph flows
 
 - [Shortest modular flow steps without a direct integer lift](<records/flow-shortest-direct-obstruction.md>) · Proof and computation · 2026-12-15
+
+## Graph transversals
+
+- [Why module costs matter](<records/erdos611-six-vertex-obstruction.md>) · Proof · 2026-12-15
+- [Optimal exponents through width nine](<records/erdos611-sharp-order-five.md>) · Finite verification · 2026-12-15
+- [Eighteen finite transversal certificates](<records/erdos611-finite-transversal-witnesses.md>) · Finite verification · 2026-12-15
+- [A sharp packing power for graph substitution](<records/erdos611-bounded-modular-width.md>) · Lean and proof · 2026-12-15
 
 ## Growth bound
 

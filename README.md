@@ -155,6 +155,19 @@ Our [joint papers and verification notes](collaborations/README.md) include resu
 <table>
 <tr>
 <td width="50%" valign="top">
+<a href="solves/erdos611-modular-width/paper.pdf"><img src="solves/erdos611-modular-width/preview.png" alt="First page of Sharp power rounding and transversals in graphs of bounded modular width" width="480"></a>
+<p><strong><a href="solves/erdos611-modular-width/paper.pdf">Sharp power rounding and transversals in graphs of bounded modular width</a></strong><br>
+Preprint v1 · <a href="solves/erdos611-modular-width/README.md">Lean and verification</a></p>
+</td>
+<td width="50%" valign="top">
+<p><strong><a href="catalog/records/erdos611-bounded-modular-width.md">Why the five-cycle changes the answer</a></strong></p>
+<p>Among r items of weights below one, a random set can always stay strictly below unit weight and include item j with probability at least 1 − wⱼᵖ for p = log₂(r/(r−1)). This exponent is sharp. For graphs of modular width at most r, both τiᵖ and iτᵖ are at most the graph order, where i is the size of a smallest maximal independent set and τ the minimum number of vertices meeting them all.</p>
+<p>Sixteen Lean modules check the packing argument, the sharp exponent and the induction for abstract trees. Two exact computations and matching constructions determine both optimal graph exponents through width nine.</p>
+<p><a href="solves/erdos611-modular-width/citation.bib">BibTeX</a> · <a href="solves/erdos611-modular-width/replay.txt">Lean replay</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 <a href="solves/prime-field-orderings/paper.pdf"><img src="solves/prime-field-orderings/preview.png" alt="First page of Opposite pairs and distinct partial sums in a prime field" width="480"></a>
 <p><strong><a href="solves/prime-field-orderings/paper.pdf">Opposite pairs and distinct partial sums in a prime field</a></strong><br>
 Preprint v1 · <a href="solves/prime-field-orderings/README.md">Lean and verification</a></p>

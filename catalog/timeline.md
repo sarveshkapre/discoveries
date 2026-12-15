@@ -4,6 +4,10 @@ Dates follow the public contribution records. Pull-request opening and merge dat
 
 ## 2026-12-15
 
+- [A sharp packing power for graph substitution](<records/erdos611-bounded-modular-width.md>) · Lean and proof
+- [Optimal exponents through width nine](<records/erdos611-sharp-order-five.md>) · Finite verification
+- [Why module costs matter](<records/erdos611-six-vertex-obstruction.md>) · Proof
+- [Eighteen finite transversal certificates](<records/erdos611-finite-transversal-witnesses.md>) · Finite verification
 - [At most four missing negatives](<records/partial-sums-four-unpaired.md>) · Partial result
 - [Appending two steps to a simple cycle](<records/partial-sums-two-step.md>) · Lean and proof
 - [A determinant bound with opposite pairs](<records/partial-sums-minimal-rank.md>) · Partial result
