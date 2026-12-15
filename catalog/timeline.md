@@ -4,6 +4,12 @@ Dates follow the public contribution records. Pull-request opening and merge dat
 
 ## 2026-12-15
 
+- [Two bounded lists of equal LCMs](<records/interval-lcm-height.md>) · Finite verification
+- [A distance bound for disjoint blocks](<records/interval-lcm-separation.md>) · Lean and computation
+- [An interval avoiding small fractions](<records/interval-lcm-rational.md>) · Lean and computation
+- [Prime powers in every cell](<records/interval-lcm-transport.md>) · Proof
+- [Exact certificates for cross-block divisibility](<records/interval-lcm-gcds.md>) · Finite verification
+- [Five product ratios ruled out](<records/interval-lcm-runge.md>) · Proof and computation
 - [Cyclic pair colorings at order thirteen](<records/efl-thirteen-cyclic.md>) · Finite verification
 - [Counting designs by adding two points](<records/efl-thirteen-counts.md>) · Lean and computation
 - [Coloring the sparse designs](<records/efl-thirteen-sparse.md>) · Finite verification

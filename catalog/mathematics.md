@@ -1,6 +1,6 @@
 # Mathematics
 
-303 public records. Each title opens the statement, evidence and review history.
+309 public records. Each title opens the statement, evidence and review history.
 
 ## Accounting
 
@@ -395,6 +395,15 @@
 ## Interpolation
 
 - [Two isometric residue classes in A386381](<records/reflected-triangle-dyadic-slopes.md>) · Slope stability verified in Lean · 2026-12-15
+
+## Interval LCMs
+
+- [Prime powers in every cell](<records/interval-lcm-transport.md>) · Proof · 2026-12-15
+- [A distance bound for disjoint blocks](<records/interval-lcm-separation.md>) · Lean and computation · 2026-12-15
+- [Five product ratios ruled out](<records/interval-lcm-runge.md>) · Proof and computation · 2026-12-15
+- [An interval avoiding small fractions](<records/interval-lcm-rational.md>) · Lean and computation · 2026-12-15
+- [Two bounded lists of equal LCMs](<records/interval-lcm-height.md>) · Finite verification · 2026-12-15
+- [Exact certificates for cross-block divisibility](<records/interval-lcm-gcds.md>) · Finite verification · 2026-12-15
 
 ## Inverse construction
 

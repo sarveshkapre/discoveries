@@ -1,0 +1,173 @@
+{
+  "slug": "consecutive-interval-lcms",
+  "title": "Separation and prime powers in disjoint blocks with equal least common multiples",
+  "records": [
+    "interval-lcm-height",
+    "interval-lcm-separation",
+    "interval-lcm-rational",
+    "interval-lcm-transport",
+    "interval-lcm-gcds",
+    "interval-lcm-runge"
+  ],
+  "author": "Sarvesh Kapre",
+  "source": "https://github.com/sarveshkapre/discoveries/tree/1202c9a89464ea0ac358c9cff6cd02ddbecec596/solves/consecutive-interval-lcms",
+  "source_date": "2026-12-15",
+  "category": "Elementary number theory",
+  "verification": "The key step removes the terms that match exactly after scaling. The remaining product retains a factorial bound. Fourteen Lean modules check the arithmetic reduction. Two finite implementations agree. The estimates about primes and the executable computations are external inputs. The general conjecture remains open.",
+  "lean": "4.36.0",
+  "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "targets": [
+    "AlignedRun",
+    "Cofactors",
+    "EndpointSpan",
+    "IntervalCount",
+    "IntervalDefect",
+    "NumericTail",
+    "PowerAlignment",
+    "ProductStrip",
+    "RationalExclusion",
+    "ReflectedBlock",
+    "ResidualLayers",
+    "SearchTransfer",
+    "SieveReduction",
+    "SpanBound"
+  ],
+  "public_files": {
+    "AlignedRun.lean": {
+      "path": "solves/consecutive-interval-lcms/AlignedRun.lean",
+      "git_blob": "a6b79c3785be814d127493b9427213970c09d04f"
+    },
+    "Cofactors.lean": {
+      "path": "solves/consecutive-interval-lcms/Cofactors.lean",
+      "git_blob": "bf0b9a83640475895bc336552996ec1ebee66e57"
+    },
+    "EndpointSpan.lean": {
+      "path": "solves/consecutive-interval-lcms/EndpointSpan.lean",
+      "git_blob": "73418f8edc14cc62d9f740bc55ce482ecc065efb"
+    },
+    "IntervalCount.lean": {
+      "path": "solves/consecutive-interval-lcms/IntervalCount.lean",
+      "git_blob": "bca441b9ff63ad3f92285155f5037ffc6f9ac43f"
+    },
+    "IntervalDefect.lean": {
+      "path": "solves/consecutive-interval-lcms/IntervalDefect.lean",
+      "git_blob": "775df333461fba147e3a765678ed8a5a58c63c13"
+    },
+    "LICENSE": {
+      "path": "solves/consecutive-interval-lcms/LICENSE",
+      "git_blob": "1cadab39e352e2ba42c5a550b2bcab6011e88e72"
+    },
+    "NumericTail.lean": {
+      "path": "solves/consecutive-interval-lcms/NumericTail.lean",
+      "git_blob": "57332fa29f6ec7a49e3295580c09608c8137957b"
+    },
+    "PowerAlignment.lean": {
+      "path": "solves/consecutive-interval-lcms/PowerAlignment.lean",
+      "git_blob": "1b7bded7d6de5c00c841bb9b9244ee6ca94e0497"
+    },
+    "ProductStrip.lean": {
+      "path": "solves/consecutive-interval-lcms/ProductStrip.lean",
+      "git_blob": "588238dbb48561432aa1c56b4a29665a8a1cdb0d"
+    },
+    "RationalExclusion.lean": {
+      "path": "solves/consecutive-interval-lcms/RationalExclusion.lean",
+      "git_blob": "80f30249c81fab11b1b7ed998057985867ff7368"
+    },
+    "ReflectedBlock.lean": {
+      "path": "solves/consecutive-interval-lcms/ReflectedBlock.lean",
+      "git_blob": "85c7b641052c971cb14558bc203cdf7edb9b8e09"
+    },
+    "ResidualLayers.lean": {
+      "path": "solves/consecutive-interval-lcms/ResidualLayers.lean",
+      "git_blob": "fdc61c4360fcfbd4a7ac2496ecb2418e09735323"
+    },
+    "SearchTransfer.lean": {
+      "path": "solves/consecutive-interval-lcms/SearchTransfer.lean",
+      "git_blob": "7aecf4a8c6724b6cff30a6c7d00631f28debb965"
+    },
+    "SieveReduction.lean": {
+      "path": "solves/consecutive-interval-lcms/SieveReduction.lean",
+      "git_blob": "8882fb1415b4380bdd8eda04dfaaeb82720aa22e"
+    },
+    "SpanBound.lean": {
+      "path": "solves/consecutive-interval-lcms/SpanBound.lean",
+      "git_blob": "7ed66e941dc6597aad4600530ac5f55c733aeedd"
+    },
+    "grid49.cpp": {
+      "path": "solves/consecutive-interval-lcms/grid49.cpp",
+      "git_blob": "41066cda97c4505eee3a2833abf4373540c609ce"
+    },
+    "heights.py": {
+      "path": "solves/consecutive-interval-lcms/heights.py",
+      "git_blob": "c656c89fb1e3ea731ba4014f701f34f2a11cec87"
+    },
+    "lake-manifest.json": {
+      "path": "solves/consecutive-interval-lcms/lake-manifest.json",
+      "git_blob": "b30f2a64959ac59b5a8b017508ce8bd24ac76a26"
+    },
+    "lakefile.toml": {
+      "path": "solves/consecutive-interval-lcms/lakefile.toml",
+      "git_blob": "2cea4d620641ec1e8485524738922d77c71f43d7"
+    },
+    "lean-toolchain": {
+      "path": "solves/consecutive-interval-lcms/lean-toolchain",
+      "git_blob": "00f848359b1cdaf7c12cd6b7acc5b4364752e154"
+    },
+    "make_proof.py": {
+      "path": "solves/consecutive-interval-lcms/make_proof.py",
+      "git_blob": "b7a0d5af93ef59bceaaca22254130d28f6417343"
+    },
+    "negative49.cpp": {
+      "path": "solves/consecutive-interval-lcms/negative49.cpp",
+      "git_blob": "b426bd5ee2469d8d91e8a2f7768413633d21d751"
+    },
+    "paper.pdf": {
+      "path": "solves/consecutive-interval-lcms/paper.pdf",
+      "git_blob": "94379e9f804e917287549972c993d94527fcfe5e"
+    },
+    "paper.tex": {
+      "path": "solves/consecutive-interval-lcms/paper.tex",
+      "git_blob": "90a7beae30d7d6be21a794fb52d8d1b09b2b59cc"
+    },
+    "preview.png": {
+      "path": "solves/consecutive-interval-lcms/preview.png",
+      "git_blob": "ca048da212d662c44a6c4e37ea776b9f791301e1"
+    },
+    "radii49.py": {
+      "path": "solves/consecutive-interval-lcms/radii49.py",
+      "git_blob": "ab8a6cda853cfac5fd592765e8ccdf682722b4f2"
+    },
+    "replay.txt": {
+      "path": "solves/consecutive-interval-lcms/replay.txt",
+      "git_blob": "bc61deb61568ff67a2714ace38a8c7d68cad7804"
+    },
+    "runge_certificate.json": {
+      "path": "solves/consecutive-interval-lcms/runge_certificate.json",
+      "git_blob": "b730171ab2e1338d91fe6645936ae79253bcf9fa"
+    },
+    "second49.cpp": {
+      "path": "solves/consecutive-interval-lcms/second49.cpp",
+      "git_blob": "c558ff956d8574f08cbed7c5cbf8bec2fbe85252"
+    },
+    "tests49.py": {
+      "path": "solves/consecutive-interval-lcms/tests49.py",
+      "git_blob": "d0c60bca3cd3c522dbf51ac9c06f81462c928dcc"
+    },
+    "verify_runge.py": {
+      "path": "solves/consecutive-interval-lcms/verify_runge.py",
+      "git_blob": "4b468f621233aa7566ace352b1ed93d7a1a8849a"
+    },
+    "verify_transport.py": {
+      "path": "solves/consecutive-interval-lcms/verify_transport.py",
+      "git_blob": "1dd00a90c4bb7a732eaf16cb261a3d55bbbbf6c4"
+    }
+  },
+  "paper": {
+    "version": "v1",
+    "edition": "Author preprint, December 15, 2026",
+    "sha256": "e016984c6e469e1e5fc28bc61f74201651102151e47fba2b5b5ef93eae285896",
+    "url": "https://github.com/sarveshkapre/discoveries/blob/71b08276c6c0fc762212f20706c65e92bbd787c2/solves/consecutive-interval-lcms/paper.pdf"
+  },
+  "revision": "71b08276c6c0fc762212f20706c65e92bbd787c2",
+  "site_pending": true
+}
