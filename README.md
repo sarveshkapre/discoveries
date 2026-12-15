@@ -149,6 +149,19 @@ Our [joint papers and verification notes](collaborations/README.md) include resu
 <table>
 <tr>
 <td width="50%" valign="top">
+<a href="solves/packing-4d-degree13/paper.pdf"><img src="solves/packing-4d-degree13/preview.png" alt="First page of A finite-degree gap and two certificates for lattice packing in dimension four" width="480"></a>
+<p><strong><a href="solves/packing-4d-degree13/paper.pdf">A finite-degree gap and two certificates for lattice packing in dimension four</a></strong><br>
+Preprint v1 · <a href="solves/packing-4d-degree13/README.md">Lean and verification</a></p>
+</td>
+<td width="50%" valign="top">
+<p><strong><a href="catalog/records/packing-4d-axis-gap.md">How close can one degree get to the lattice density?</a></strong></p>
+<p>A finite set of lattice shells gives a uniform positive gap above π²/16 for the Gaussian lattice three-point certificates with a fixed sum-of-squares degree on the coordinate axes. At level 13 the density gap exceeds 1.5 × 10⁻²⁰. At that same level, revised feasible points give the upper bounds 0.616858174837933 and 0.616858081527365, rounded upward.</p>
+<p>Six Lean modules check the shell convolution, interpolation, arithmetic and the gap from the retained-shell inequality. Arb verifies 964 and 990 equations with 20 and 25 positive-definite blocks at 768, 896 and 1,024 bits. Both changes are smaller than the paper’s printed precision.</p>
+<p><a href="solves/packing-4d-degree13/citation.bib">BibTeX</a> · <a href="solves/packing-4d-degree13/replay.txt">Lean replay</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 <a href="solves/flow-direct-lift-threshold/paper.pdf"><img src="solves/flow-direct-lift-threshold/preview.png" alt="First page of Sharp length thresholds for lifting modular flow steps" width="480"></a>
 <p><strong><a href="solves/flow-direct-lift-threshold/paper.pdf">Sharp length thresholds for lifting modular flow steps</a></strong><br>
 Preprint v1 · <a href="solves/flow-direct-lift-threshold/README.md">Lean and verification</a></p>

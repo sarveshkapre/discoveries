@@ -4,6 +4,9 @@ Dates follow the public contribution records. Pull-request opening and merge dat
 
 ## 2026-12-15
 
+- [A quantitative gap at every fixed axis degree](<records/packing-4d-axis-gap.md>) · Proof and computation
+- [A tighter ordinary degree-13 lattice certificate](<records/packing-4d-degree13-ordinary.md>) · Computational certificate
+- [A tighter strengthened degree-13 lattice certificate](<records/packing-4d-degree13-strengthened.md>) · Computational certificate
 - [Shortest modular flow steps without a direct integer lift](<records/flow-shortest-direct-obstruction.md>) · Proof and computation
 - [A period index of at least 846 at 211](<records/arithmetic211-equivariant-exclusion.md>) · Proof and computation
 - [A binary family with a linear excess over half](<records/fang-shortening.md>) · Proof and computation
