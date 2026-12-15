@@ -1,0 +1,35 @@
+Lean 4.36.0 with Mathlib at fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+All 2 modules compiled and passed individual kernel replay.
+Used the LeanChecker.lean entry point with --tstack=65536 and -j1.
+
+'SharedNeighbor.insert_vertex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharedNeighbor.restore' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharedNeighbor.forced_disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TreeCapacity.disjoint_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TreeCapacity.common_choices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TreeCapacity.representatives' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TreeCapacity.place_color' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+replaying SharedNeighbor
+replaying TreeCapacity
+
+Finite enumeration
+Python 3 with the standard library. C++17 with unsigned __int128.
+Both generators agree on all tree codes. Counts 3159, 7741, 19320.
+All four test groups passed, including the rejection of a truncated run.
+Every input row was matched to a closed search with the same index and interval.
+Compiled at -O3 and separately at -O2 -fsanitize=undefined -fno-sanitize-recover=all.
+The two builds produced identical output bytes at each order.
+
+target 14
+{"by_length": {"10": 187, "11": 187, "12": 187, "13": 187, "14": 187, "8": 171, "9": 187}, "cycle_cases": 1293, "input_sha256": "576e35c7bb5c03d1fc184b72789199d739088edad3362d15d4ce3dfb6caa5ec6", "maximum_nodes": 20088, "residual": 187, "search_nodes": 287571, "split_on_exterior_path": 11, "target": 14, "trace_sha256": "08e6e427197152ad99b428f7cc0d8073c12fd7da098b3a11e72f0a39c06d64c0"}
+
+target 15
+{"by_length": {"10": 683, "11": 683, "12": 683, "13": 683, "14": 683, "15": 683, "8": 394, "9": 683}, "cycle_cases": 5175, "input_sha256": "60eb05c4961c60477a6faa6d521e6135c6a03e7fa8cf1c57daf6a9539ac9fd55", "maximum_nodes": 34597, "residual": 683, "search_nodes": 3452466, "split_on_exterior_path": 142, "target": 15, "trace_sha256": "7dd7b99ab3ae471377dbf2670788ac47fbbd4eb408c3e7c012637341de2173da"}
+
+target 16
+{"by_length": {"10": 1831, "11": 1831, "12": 1831, "13": 1831, "14": 1831, "15": 1831, "16": 1831, "8": 793, "9": 1727}, "cycle_cases": 15337, "input_sha256": "4c35b748f5c713d2201a44e382d12175218cb75a2a4dc7408bd0defeca05e5b7", "maximum_nodes": 381031, "residual": 1831, "search_nodes": 38214389, "split_on_exterior_path": 1089, "target": 16, "trace_sha256": "05d0fae9d870025b460e41b181afc6cef334c62f53b05ebc2c595045554535dd"}
+
+The search, the inductive coverage argument and the profile enumeration are separate
+from the two Lean modules. The ordinary proof through 21 is in through21.md.
+The range through 27 is prior work. This replay covers orders 28 to 33.
