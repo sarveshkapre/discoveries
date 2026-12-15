@@ -1,5 +1,165 @@
 [
   {
+    "id": "permutation-adaptive-kl",
+    "title": "A sharp entropy bound for two adaptive reads",
+    "problem": "How large can the sum of transcript relative entropies be relative to the divergence of the full permutation law from uniform?",
+    "result": "The translation rule and the worst permutation selector both give log n / log log n up to an additive O(log log n). The argument uses a random cut and a count of disjoint stars.",
+    "kind": "Entropy inequality",
+    "field": "Information theory",
+    "domain": "Mathematics",
+    "status": "Written proof and Lean",
+    "date": "2026-12-15",
+    "method": "Dinur, Keller and Marmor identified the adaptive composition. Czumaj, Kontogeorgiou and Paterson established the maximum-shift strategy and load asymptotic. The estimates concern information in these specific channels. The general cryptographic conjecture remains outside their scope. Sarvesh Kapre used ChatGPT and OpenAI Codex to develop the arguments, prepare and check the programs and Lean proofs, and draft and revise the paper.",
+    "links": [
+      {
+        "label": "Dinur, Keller and Marmor",
+        "url": "https://arxiv.org/abs/2505.00894v3"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/c84c0a4074ad9fc6c5a8d8af33446921af90c492/solves/two-query-permutation-channels/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/fe24ef5eb7e7d8dec16bdeb81d30d95142ba6918/solves/two-query-permutation-channels"
+      },
+      {
+        "label": "Carlen, Lieb and Loss",
+        "url": "https://arxiv.org/abs/math/0508096"
+      },
+      {
+        "label": "Czumaj, Kontogeorgiou and Paterson",
+        "url": "https://doi.org/10.1002/rsa.21114"
+      },
+      {
+        "label": "Anantharam and coauthors",
+        "url": "https://arxiv.org/abs/1304.6133"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "Each first answer selects a fixed permutation of addresses. Lean checks the graph step and the factorial cancellation. The full entropy estimate has a written proof."
+  },
+  {
+    "id": "permutation-shift-advice",
+    "title": "Information in a maximizing shift and its stored value",
+    "problem": "Can the sum of transcript mutual informations grow faster than the number of stored bits?",
+    "result": "Yes. Storing a maximizing shift and the value there takes at most twice the ceiling of log base 2 of n in bits. Summed information is at least (1 − o(1))(log n)² / log log n nats.",
+    "kind": "Information bound",
+    "field": "Information theory",
+    "domain": "Mathematics",
+    "status": "Proof and enumeration",
+    "date": "2026-12-15",
+    "method": "Dinur, Keller and Marmor identified the adaptive composition. Czumaj, Kontogeorgiou and Paterson established the maximum-shift strategy and load asymptotic. The estimates concern information in these specific channels. The general cryptographic conjecture remains outside their scope. Sarvesh Kapre used ChatGPT and OpenAI Codex to develop the arguments, prepare and check the programs and Lean proofs, and draft and revise the paper.",
+    "links": [
+      {
+        "label": "Dinur, Keller and Marmor",
+        "url": "https://arxiv.org/abs/2505.00894v3"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/c84c0a4074ad9fc6c5a8d8af33446921af90c492/solves/two-query-permutation-channels/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/fe24ef5eb7e7d8dec16bdeb81d30d95142ba6918/solves/two-query-permutation-channels"
+      },
+      {
+        "label": "Carlen, Lieb and Loss",
+        "url": "https://arxiv.org/abs/math/0508096"
+      },
+      {
+        "label": "Czumaj, Kontogeorgiou and Paterson",
+        "url": "https://doi.org/10.1002/rsa.21114"
+      },
+      {
+        "label": "Anantharam and coauthors",
+        "url": "https://arxiv.org/abs/1304.6133"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "The maximum-shift facts are due to Czumaj, Kontogeorgiou and Paterson. Different starts may reveal the same information."
+  },
+  {
+    "id": "permutation-selector-chi-square",
+    "title": "Quadratic information under permutation selectors",
+    "problem": "Does the same amplification occur for chi-square divergence?",
+    "result": "The sum is at most five times the global divergence from uniform for all sizes, with asymptotic upper bound three. For cyclic translations the ratio optimized over input laws tends to (3 + √5)/2.",
+    "kind": "Projection inequality",
+    "field": "Information theory",
+    "domain": "Mathematics",
+    "status": "Proof and Lean algebra",
+    "date": "2026-12-15",
+    "method": "Dinur, Keller and Marmor identified the adaptive composition. Czumaj, Kontogeorgiou and Paterson established the maximum-shift strategy and load asymptotic. The estimates concern information in these specific channels. The general cryptographic conjecture remains outside their scope. Sarvesh Kapre used ChatGPT and OpenAI Codex to develop the arguments, prepare and check the programs and Lean proofs, and draft and revise the paper.",
+    "links": [
+      {
+        "label": "Dinur, Keller and Marmor",
+        "url": "https://arxiv.org/abs/2505.00894v3"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/c84c0a4074ad9fc6c5a8d8af33446921af90c492/solves/two-query-permutation-channels/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/fe24ef5eb7e7d8dec16bdeb81d30d95142ba6918/solves/two-query-permutation-channels"
+      },
+      {
+        "label": "Carlen, Lieb and Loss",
+        "url": "https://arxiv.org/abs/math/0508096"
+      },
+      {
+        "label": "Czumaj, Kontogeorgiou and Paterson",
+        "url": "https://doi.org/10.1002/rsa.21114"
+      },
+      {
+        "label": "Anantharam and coauthors",
+        "url": "https://arxiv.org/abs/1304.6133"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "This replaces the 64/3 upper bound in the earlier draft. The optimal finite universal constant remains undetermined."
+  },
+  {
+    "id": "permutation-translation-spectrum",
+    "title": "Repeated leading eigenvalues for cyclic translations",
+    "problem": "Why did the earlier numerical table give different leading pairs?",
+    "result": "The iterative estimates missed a copy of the top eigenvalue at orders 5 through 8. The dense Gram calculation finds multiplicities 4, 2, 6 and 2 at tolerance 10⁻⁸.",
+    "kind": "Numerical correction",
+    "field": "Information theory",
+    "domain": "Mathematics",
+    "status": "Spectral computation",
+    "date": "2026-12-15",
+    "method": "Dinur, Keller and Marmor identified the adaptive composition. Czumaj, Kontogeorgiou and Paterson established the maximum-shift strategy and load asymptotic. The estimates concern information in these specific channels. The general cryptographic conjecture remains outside their scope. Sarvesh Kapre used ChatGPT and OpenAI Codex to develop the arguments, prepare and check the programs and Lean proofs, and draft and revise the paper.",
+    "links": [
+      {
+        "label": "Dinur, Keller and Marmor",
+        "url": "https://arxiv.org/abs/2505.00894v3"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/c84c0a4074ad9fc6c5a8d8af33446921af90c492/solves/two-query-permutation-channels/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/fe24ef5eb7e7d8dec16bdeb81d30d95142ba6918/solves/two-query-permutation-channels"
+      },
+      {
+        "label": "Carlen, Lieb and Loss",
+        "url": "https://arxiv.org/abs/math/0508096"
+      },
+      {
+        "label": "Czumaj, Kontogeorgiou and Paterson",
+        "url": "https://doi.org/10.1002/rsa.21114"
+      },
+      {
+        "label": "Anantharam and coauthors",
+        "url": "https://arxiv.org/abs/1304.6133"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "All fourteen largest values agree within 10⁻¹⁰. A second matrix in permutation coordinates checks both leading values in every order-five example."
+  },
+  {
     "id": "bruhat-poset-completion",
     "title": "The sharp cost of simultaneous Bruhat comparisons",
     "problem": "How many new largest letters can be necessary per word to realize a fixed partial order?",

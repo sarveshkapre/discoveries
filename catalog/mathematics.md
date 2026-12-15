@@ -1,6 +1,6 @@
 # Mathematics
 
-254 public records. Each title opens the statement, evidence and review history.
+258 public records. Each title opens the statement, evidence and review history.
 
 ## Alternate derivation
 
@@ -163,6 +163,10 @@
 
 - [Sharp minimum for singular runs](<records/path-words-singular-runs.md>) · Chain bound verified in Lean · 2026-12-15
 
+## Entropy inequality
+
+- [A sharp entropy bound for two adaptive reads](<records/permutation-adaptive-kl.md>) · Written proof and Lean · 2026-12-15
+
 ## Enumeration
 
 - [Factorial growth in the number of starting clauses](<records/php-rup-asymptotic.md>) · Written proof and exact checks · 2026-12-15
@@ -290,6 +294,10 @@
 
 - [Plane orders excluded by two incidence inequalities](<records/packing-six-plane-obstructions.md>) · Verified in Lean · 2026-12-15
 
+## Information bound
+
+- [Information in a maximizing shift and its stored value](<records/permutation-shift-advice.md>) · Proof and enumeration · 2026-12-15
+
 ## Insertion schedules
 
 - [Earliest placements with a matching lower bound](<records/bruhat-earliest-placements.md>) · Written proof and checks · 2026-12-15
@@ -343,6 +351,10 @@
 ## Negative control
 
 - [Validating two sample families](<records/packing-six-repair-controls.md>) · Direct checks on saved samples · 2026-12-15
+
+## Numerical correction
+
+- [Repeated leading eigenvalues for cyclic translations](<records/permutation-translation-spectrum.md>) · Spectral computation · 2026-12-15
 
 ## Optimal cuts
 
@@ -418,6 +430,10 @@
 ## Product inequality
 
 - [A product bound at equal query budgets](<records/verifier-fractional-local-product.md>) · Written proof and Lean estimates · 2026-12-15
+
+## Projection inequality
+
+- [Quadratic information under permutation selectors](<records/permutation-selector-chi-square.md>) · Proof and Lean algebra · 2026-12-15
 
 ## Proof submission
 
