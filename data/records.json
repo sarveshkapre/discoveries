@@ -1,5 +1,405 @@
 [
   {
+    "id": "hybrid-seeded-field-selection",
+    "title": "Selecting ciphertext fields under seed exposure",
+    "problem": "Which fixed selections guarantee key-to-ciphertext binding from standalone assumptions when honest generation reveals the master seed?",
+    "result": "For n ≥ 2, including all ciphertexts injectively gives collision extraction with coefficient one. For each proper selection there exist jointly designed ingredients that preserve standalone security under the stated assumptions and fail same-key binding with probability one.",
+    "kind": "Conditional separation",
+    "field": "Cryptography",
+    "domain": "Mathematics",
+    "status": "Written proof and finite models",
+    "date": "2026-12-15",
+    "method": "Krämer, Struck and Weishäupl study field selection. Connolly and coauthors, Stebila and Steckel, and the CFRG editors analyze binding and the distinction between expanded and seed formats. The example here uses abstract, jointly designed ingredients. Sarvesh Kapre directed the work. OpenAI Codex developed arguments, wrote code, ran checks and drafted the preprint.",
+    "links": [
+      {
+        "label": "Krämer, Struck and Weishäupl on combined KEMs",
+        "url": "https://eprint.iacr.org/2025/1416"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/db8b843c1b6868b3ad178a65184fd56422feec9a/solves/hybrid-binding-composition/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/31149437731714de308924ff0d0a117ea309107b/solves/hybrid-binding-composition"
+      },
+      {
+        "label": "Connolly et al. on binding",
+        "url": "https://eprint.iacr.org/2025/1397"
+      },
+      {
+        "label": "CFRG editor draft, Section 6.4.2",
+        "url": "https://cfrg.github.io/draft-irtf-cfrg-hybrid-kems/rglc-fixes/draft-irtf-cfrg-hybrid-kems.html"
+      },
+      {
+        "label": "Analysis by Stebila and Steckel",
+        "url": "https://github.com/ProofFrog/examples/blob/main/applications/cfrg-hybrid-kems/REPORT-CFRG-20260722.md"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "The class permits component algorithms to use the public expander. An additional commitment to the missing fields changes the question."
+  },
+  {
+    "id": "hybrid-acceptance-product",
+    "title": "Acceptance under two public keys",
+    "problem": "What is the probability that a Cartesian product accepts one ciphertext under two different public keys drawn without conditioning?",
+    "result": "For mutually independent component keypair pairs the probability of existence is ∏oᵢ − ∏eᵢ. Here oᵢ measures acceptance overlap and eᵢ measures overlap with coincident public keys.",
+    "kind": "Exact probability",
+    "field": "Cryptography",
+    "domain": "Mathematics",
+    "status": "Finite models and counting proof",
+    "date": "2026-12-15",
+    "method": "Krämer, Struck and Weishäupl study field selection. Connolly and coauthors, Stebila and Steckel, and the CFRG editors analyze binding and the distinction between expanded and seed formats. The example here uses abstract, jointly designed ingredients. Sarvesh Kapre directed the work. OpenAI Codex developed arguments, wrote code, ran checks and drafted the preprint.",
+    "links": [
+      {
+        "label": "Krämer, Struck and Weishäupl on combined KEMs",
+        "url": "https://eprint.iacr.org/2025/1416"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/db8b843c1b6868b3ad178a65184fd56422feec9a/solves/hybrid-binding-composition/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/31149437731714de308924ff0d0a117ea309107b/solves/hybrid-binding-composition"
+      },
+      {
+        "label": "Connolly et al. on binding",
+        "url": "https://eprint.iacr.org/2025/1397"
+      },
+      {
+        "label": "CFRG editor draft, Section 6.4.2",
+        "url": "https://cfrg.github.io/draft-irtf-cfrg-hybrid-kems/rglc-fixes/draft-irtf-cfrg-hybrid-kems.html"
+      },
+      {
+        "label": "Analysis by Stebila and Steckel",
+        "url": "https://github.com/ProofFrog/examples/blob/main/applications/cfrg-hybrid-kems/REPORT-CFRG-20260722.md"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "Efficient attainment needs complete witnesses in the actual interface. For tags (a,b,a XOR b) with independent fair bits the tag collision probability is 1/4, even though every pair is independent."
+  },
+  {
+    "id": "hybrid-event-cover",
+    "title": "Three overlapping pair commitments",
+    "problem": "How often can two different triples have the same three pair commitments?",
+    "result": "At least two of the three pair functions must collide. Half the sum of their collision bounds suffices and is sharp for abstract events with equal budgets at most 2/3.",
+    "kind": "Event inequality",
+    "field": "Cryptography",
+    "domain": "Mathematics",
+    "status": "Lean and indicator proof",
+    "date": "2026-12-15",
+    "method": "Krämer, Struck and Weishäupl study field selection. Connolly and coauthors, Stebila and Steckel, and the CFRG editors analyze binding and the distinction between expanded and seed formats. The example here uses abstract, jointly designed ingredients. Sarvesh Kapre directed the work. OpenAI Codex developed arguments, wrote code, ran checks and drafted the preprint.",
+    "links": [
+      {
+        "label": "Krämer, Struck and Weishäupl on combined KEMs",
+        "url": "https://eprint.iacr.org/2025/1416"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/db8b843c1b6868b3ad178a65184fd56422feec9a/solves/hybrid-binding-composition/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/31149437731714de308924ff0d0a117ea309107b/solves/hybrid-binding-composition"
+      },
+      {
+        "label": "Connolly et al. on binding",
+        "url": "https://eprint.iacr.org/2025/1397"
+      },
+      {
+        "label": "CFRG editor draft, Section 6.4.2",
+        "url": "https://cfrg.github.io/draft-irtf-cfrg-hybrid-kems/rglc-fixes/draft-irtf-cfrg-hybrid-kems.html"
+      },
+      {
+        "label": "Analysis by Stebila and Steckel",
+        "url": "https://github.com/ProofFrog/examples/blob/main/applications/cfrg-hybrid-kems/REPORT-CFRG-20260722.md"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "This uses classical marginal probability bounds. Sharpness over events alone gives no efficient realization in a cryptographic game."
+  },
+  {
+    "id": "hybrid-equality-closure",
+    "title": "An equality check with two Boolean rows",
+    "problem": "When does a collection of rules forcing equality of fields imply equality of one more field?",
+    "result": "The target must belong to the least closed set containing the initial equalities. Otherwise the all-zero row and a row marking just the complement of the closure form a counterexample.",
+    "kind": "Classical implication",
+    "field": "Cryptography",
+    "domain": "Mathematics",
+    "status": "Lean and written proof",
+    "date": "2026-12-15",
+    "method": "Krämer, Struck and Weishäupl study field selection. Connolly and coauthors, Stebila and Steckel, and the CFRG editors analyze binding and the distinction between expanded and seed formats. The example here uses abstract, jointly designed ingredients. Sarvesh Kapre directed the work. OpenAI Codex developed arguments, wrote code, ran checks and drafted the preprint.",
+    "links": [
+      {
+        "label": "Krämer, Struck and Weishäupl on combined KEMs",
+        "url": "https://eprint.iacr.org/2025/1416"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/db8b843c1b6868b3ad178a65184fd56422feec9a/solves/hybrid-binding-composition/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/31149437731714de308924ff0d0a117ea309107b/solves/hybrid-binding-composition"
+      },
+      {
+        "label": "Connolly et al. on binding",
+        "url": "https://eprint.iacr.org/2025/1397"
+      },
+      {
+        "label": "CFRG editor draft, Section 6.4.2",
+        "url": "https://cfrg.github.io/draft-irtf-cfrg-hybrid-kems/rglc-fixes/draft-irtf-cfrg-hybrid-kems.html"
+      },
+      {
+        "label": "Analysis by Stebila and Steckel",
+        "url": "https://github.com/ProofFrog/examples/blob/main/applications/cfrg-hybrid-kems/REPORT-CFRG-20260722.md"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "This is functional-dependency reasoning. The two rows need only satisfy the specified rules."
+  },
+  {
+    "id": "verifier-fractional-local-product",
+    "title": "A product bound at equal query budgets",
+    "problem": "After Q classical queries to a finite product oracle, how large can the expected weighted product of selected local scores be?",
+    "result": "With positive fixed weights and loads at most one, the bound is exp(C) times the weighted product of the Q-query single-score bounds. One can take C as the sum bound for c + (1−c) log(1−c) over queried loads, or charge P/e before a compatible final batch.",
+    "kind": "Product inequality",
+    "field": "Query complexity",
+    "domain": "Mathematics",
+    "status": "Written proof and Lean estimates",
+    "date": "2026-12-15",
+    "method": "The proof builds on the tilted search tree of Christ, Korten, Malkin, Mazor and Patel. It uses Finner’s inequality and the functional disjoint-occurrence bound of Goldstein and Rinott. Sarvesh Kapre directed the work. OpenAI Codex developed arguments, wrote code, ran checks and drafted the preprint.",
+    "links": [
+      {
+        "label": "Christ, Korten, Malkin, Mazor and Patel, Lemma 6.1",
+        "url": "https://arxiv.org/abs/2611.33508v1"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/db8b843c1b6868b3ad178a65184fd56422feec9a/solves/verifier-local-products/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/31149437731714de308924ff0d0a117ea309107b/solves/verifier-local-products"
+      },
+      {
+        "label": "Finner on generalized Hölder inequalities",
+        "url": "https://doi.org/10.1214/aop/1176989534"
+      },
+      {
+        "label": "Goldstein and Rinott, Theorem 1.3",
+        "url": "https://arxiv.org/abs/1508.07267"
+      },
+      {
+        "label": "Small-error quantum search",
+        "url": "https://arxiv.org/abs/cs/9904019"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "In the disjoint case every fixed final batch is compatible. The fractional case uses the mixture condition of Theorem 1 or an empty batch. This removes the extra support reads in the earlier argument."
+  },
+  {
+    "id": "verifier-optimized-local-product",
+    "title": "A support bound for local tests",
+    "problem": "Can the penalty be reduced when each test uses at most k coordinates and individual success is bounded by η?",
+    "result": "For t disjoint tests the upper bound is [η exp(k(1−η^(1/k)))]ᵗ. With maximum overlap d, the heterogeneous product has outer exponent 1/d.",
+    "kind": "Optimized bound",
+    "field": "Query complexity",
+    "domain": "Mathematics",
+    "status": "Calculus and Lean estimates",
+    "date": "2026-12-15",
+    "method": "The proof builds on the tilted search tree of Christ, Korten, Malkin, Mazor and Patel. It uses Finner’s inequality and the functional disjoint-occurrence bound of Goldstein and Rinott. Sarvesh Kapre directed the work. OpenAI Codex developed arguments, wrote code, ran checks and drafted the preprint.",
+    "links": [
+      {
+        "label": "Christ, Korten, Malkin, Mazor and Patel, Lemma 6.1",
+        "url": "https://arxiv.org/abs/2611.33508v1"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/db8b843c1b6868b3ad178a65184fd56422feec9a/solves/verifier-local-products/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/31149437731714de308924ff0d0a117ea309107b/solves/verifier-local-products"
+      },
+      {
+        "label": "Finner on generalized Hölder inequalities",
+        "url": "https://doi.org/10.1214/aop/1176989534"
+      },
+      {
+        "label": "Goldstein and Rinott, Theorem 1.3",
+        "url": "https://arxiv.org/abs/1508.07267"
+      },
+      {
+        "label": "Small-error quantum search",
+        "url": "https://arxiv.org/abs/cs/9904019"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "The support describes the full score for a fixed candidate. A randomized test may read fewer coordinates per execution. The joint acceptance interpretation uses independent tapes."
+  },
+  {
+    "id": "verifier-total-support-transfer",
+    "title": "Thresholding on known total support",
+    "problem": "When can private verification coins be eliminated by computing a score?",
+    "result": "With a known support of at most k queries and exactly computable acceptance, a threshold of one half loses at most a factor two in joint completeness error and four in binding error.",
+    "kind": "Verifier reduction",
+    "field": "Query complexity",
+    "domain": "Mathematics",
+    "status": "Written reduction and Lean",
+    "date": "2026-12-15",
+    "method": "The proof builds on the tilted search tree of Christ, Korten, Malkin, Mazor and Patel. It uses Finner’s inequality and the functional disjoint-occurrence bound of Goldstein and Rinott. Sarvesh Kapre directed the work. OpenAI Codex developed arguments, wrote code, ran checks and drafted the preprint.",
+    "links": [
+      {
+        "label": "Christ, Korten, Malkin, Mazor and Patel, Lemma 6.1",
+        "url": "https://arxiv.org/abs/2611.33508v1"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/db8b843c1b6868b3ad178a65184fd56422feec9a/solves/verifier-local-products/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/31149437731714de308924ff0d0a117ea309107b/solves/verifier-local-products"
+      },
+      {
+        "label": "Finner on generalized Hölder inequalities",
+        "url": "https://doi.org/10.1214/aop/1176989534"
+      },
+      {
+        "label": "Goldstein and Rinott, Theorem 1.3",
+        "url": "https://arxiv.org/abs/1508.07267"
+      },
+      {
+        "label": "Small-error quantum search",
+        "url": "https://arxiv.org/abs/cs/9904019"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "The deterministic lower bound transfers only under its other hypotheses. General private-coin verification is outside this result."
+  },
+  {
+    "id": "verifier-finite-tape-transfer",
+    "title": "Appending a finite random tape",
+    "problem": "Can a verifier be made deterministic if every execution draws from M equiprobable tapes?",
+    "result": "Appending independent honest tapes preserves joint completeness and the query cap. Binding error grows by at most M², preserving negligible errors for polynomial M.",
+    "kind": "Verifier reduction",
+    "field": "Query complexity",
+    "domain": "Mathematics",
+    "status": "Written reduction and Lean",
+    "date": "2026-12-15",
+    "method": "The proof builds on the tilted search tree of Christ, Korten, Malkin, Mazor and Patel. It uses Finner’s inequality and the functional disjoint-occurrence bound of Goldstein and Rinott. Sarvesh Kapre directed the work. OpenAI Codex developed arguments, wrote code, ran checks and drafted the preprint.",
+    "links": [
+      {
+        "label": "Christ, Korten, Malkin, Mazor and Patel, Lemma 6.1",
+        "url": "https://arxiv.org/abs/2611.33508v1"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/db8b843c1b6868b3ad178a65184fd56422feec9a/solves/verifier-local-products/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/31149437731714de308924ff0d0a117ea309107b/solves/verifier-local-products"
+      },
+      {
+        "label": "Finner on generalized Hölder inequalities",
+        "url": "https://doi.org/10.1214/aop/1176989534"
+      },
+      {
+        "label": "Goldstein and Rinott, Theorem 1.3",
+        "url": "https://arxiv.org/abs/1508.07267"
+      },
+      {
+        "label": "Small-error quantum search",
+        "url": "https://arxiv.org/abs/cs/9904019"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "Every accepted opening contains a valid tape. Stripping two tapes leaves acceptance probabilities of at least 1/M each."
+  },
+  {
+    "id": "verifier-cube-obstruction",
+    "title": "A finite difference on the Boolean cube",
+    "problem": "How accurately can a quantum checker distinguish the zero vector from every nonzero L-bit vector with fewer than L queries?",
+    "result": "If completeness error is c and pointwise soundness error is s, then 1−c ≤ (2ᴸ−1)²s. At logarithmic length, vanishing c and negligible s eventually require L queries.",
+    "kind": "Classical method",
+    "field": "Query complexity",
+    "domain": "Mathematics",
+    "status": "Lean cancellation and proof",
+    "date": "2026-12-15",
+    "method": "The proof builds on the tilted search tree of Christ, Korten, Malkin, Mazor and Patel. It uses Finner’s inequality and the functional disjoint-occurrence bound of Goldstein and Rinott. Sarvesh Kapre directed the work. OpenAI Codex developed arguments, wrote code, ran checks and drafted the preprint.",
+    "links": [
+      {
+        "label": "Christ, Korten, Malkin, Mazor and Patel, Lemma 6.1",
+        "url": "https://arxiv.org/abs/2611.33508v1"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/db8b843c1b6868b3ad178a65184fd56422feec9a/solves/verifier-local-products/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/31149437731714de308924ff0d0a117ea309107b/solves/verifier-local-products"
+      },
+      {
+        "label": "Finner on generalized Hölder inequalities",
+        "url": "https://doi.org/10.1214/aop/1176989534"
+      },
+      {
+        "label": "Goldstein and Rinott, Theorem 1.3",
+        "url": "https://arxiv.org/abs/1508.07267"
+      },
+      {
+        "label": "Small-error quantum search",
+        "url": "https://arxiv.org/abs/cs/9904019"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "This uses the polynomial method for a fixed Boolean input. An average binding guarantee does not supply the pointwise premise."
+  },
+  {
+    "id": "verifier-annotated-quantum-path",
+    "title": "Checking an annotated Merkle path",
+    "problem": "What does small-error quantum search give for a classical path with L specified hash equations?",
+    "result": "The query count is O(min{L, √(L log(1/ε))}) with perfect completeness. Binding success is at most ε + (1−ε)Col(Q), where Col(Q) is optimal collision probability at the adversary’s budget.",
+    "kind": "Restricted application",
+    "field": "Query complexity",
+    "domain": "Mathematics",
+    "status": "Written proof",
+    "date": "2026-12-15",
+    "method": "The proof builds on the tilted search tree of Christ, Korten, Malkin, Mazor and Patel. It uses Finner’s inequality and the functional disjoint-occurrence bound of Goldstein and Rinott. Sarvesh Kapre directed the work. OpenAI Codex developed arguments, wrote code, ran checks and drafted the preprint.",
+    "links": [
+      {
+        "label": "Christ, Korten, Malkin, Mazor and Patel, Lemma 6.1",
+        "url": "https://arxiv.org/abs/2611.33508v1"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/db8b843c1b6868b3ad178a65184fd56422feec9a/solves/verifier-local-products/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/31149437731714de308924ff0d0a117ea309107b/solves/verifier-local-products"
+      },
+      {
+        "label": "Finner on generalized Hölder inequalities",
+        "url": "https://doi.org/10.1214/aop/1176989534"
+      },
+      {
+        "label": "Goldstein and Rinott, Theorem 1.3",
+        "url": "https://arxiv.org/abs/1508.07267"
+      },
+      {
+        "label": "Small-error quantum search",
+        "url": "https://arxiv.org/abs/cs/9904019"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "Label comparison needs no extra queries. The construction uses classical proofs and fresh verification registers."
+  },
+  {
     "id": "six-term-sharp-three-roots",
     "title": "Three roots for every positive offset",
     "problem": "How many positive roots can the six-term reduction have when the second gap is at least 2 + 11(a − 2)/12?",

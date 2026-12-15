@@ -149,6 +149,32 @@ Our [joint papers and verification notes](collaborations/README.md) include resu
 <table>
 <tr>
 <td width="50%" valign="top">
+<a href="solves/hybrid-binding-composition/paper.pdf"><img src="solves/hybrid-binding-composition/preview.png" alt="First page of Binding in hybrid key encapsulation with an exposed seed" width="480"></a>
+<p><strong><a href="solves/hybrid-binding-composition/paper.pdf">Binding in hybrid key encapsulation with an exposed seed</a></strong><br>
+Preprint v1 · <a href="solves/hybrid-binding-composition/README.md">Lean and verification</a></p>
+</td>
+<td width="50%" valign="top">
+<p><strong><a href="catalog/records/hybrid-seeded-field-selection.md">What a generation seed reveals</a></strong></p>
+<p>For a fixed choice of ciphertext fields and an exposed master seed, full inclusion gives a universal binding guarantee in a specified class of combiners. Every proper choice has a counterexample when the ingredients may be designed together. A separate calculation gives the exact overlap probability for independent components.</p>
+<p>Eight Lean files check finite steps and an enumerator checks nine examples. The computational reductions are written arguments. The counterexample concerns a class of models and makes no finding about a deployed system.</p>
+<p><a href="solves/hybrid-binding-composition/citation.bib">BibTeX</a> · <a href="solves/hybrid-binding-composition/replay.txt">Lean replay</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="solves/verifier-local-products/paper.pdf"><img src="solves/verifier-local-products/preview.png" alt="First page of Adaptive search for local witnesses at equal query budgets" width="480"></a>
+<p><strong><a href="solves/verifier-local-products/paper.pdf">Adaptive search for local witnesses at equal query budgets</a></strong><br>
+Preprint v1 · <a href="solves/verifier-local-products/README.md">Lean and verification</a></p>
+</td>
+<td width="50%" valign="top">
+<p><strong><a href="catalog/records/verifier-fractional-local-product.md">What does it cost to choose the next question?</a></strong></p>
+<p>A classical search reads independent coordinates and chooses local tests with disjoint supports. Their expected product is at most exp(P/e) times the product of the best individual expectations at the same query budget. Only the P adaptive queries before the final fixed batch count toward the loss.</p>
+<p>Seven Lean files check parts of the inequalities and reductions. The two scripts test 300 extended trees, 12 couplings and 120 cases at equal budgets. The oracle simulation and the applications are written proofs.</p>
+<p><a href="solves/verifier-local-products/citation.bib">BibTeX</a> · <a href="solves/verifier-local-products/replay.txt">Lean replay</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 <a href="solves/reduced-six-term-roots/paper.pdf"><img src="solves/reduced-six-term-roots/preview.png" alt="First page of Three positive roots in a six-term reduction" width="480"></a>
 <p><strong><a href="solves/reduced-six-term-roots/paper.pdf">Three positive roots in a six-term reduction</a></strong><br>
 Preprint v1 · <a href="solves/reduced-six-term-roots/README.md">Lean and verification</a></p>
