@@ -63,6 +63,9 @@ def prob (F : RealRule) : ℝ :=
 /-- Supremum of the directed transition probability over Borel rules. -/
 def lambda3 : ℝ := sSup {v : ℝ | ∃ F : RealRule, BorelRule F ∧ prob F = v}
 
+/-- Cubic for the centered optimum, declared in the same order as in Envelope. -/
+def rootPoly (r : ℝ) := 3*r^3 + 3*r^2 + 3*r - 1
+
 /-- Undirected cut rates for nonempty centered constructions. -/
 def rates : Set ℝ := {x | ∃ ls : List ℕ, 0 < size ls ∧
     x = (evaluate3 ls:ℝ) / (3 * (size ls:ℝ)^4)}
