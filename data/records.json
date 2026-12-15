@@ -1,5 +1,446 @@
 [
   {
+    "id": "greedy-bounded-representations",
+    "title": "Eventual quasipolynomials for greedy Bₕ[g] sequences",
+    "problem": "How does a fixed term grow with the order h when each sum may have several representations?",
+    "field": "Additive combinatorics",
+    "domain": "Mathematics",
+    "result": "For each fixed g ≥ 1 and k ≥ 0, wₖ₊₁(h,g) is eventually quasipolynomial in h with exact degree k on every residue class. Start at zero and count unordered multisets of h terms with repetition, allowing at most g representations of each sum.",
+    "kind": "Formal theorem",
+    "status": "Lean 4.33.1 · formal proof",
+    "displayStatus": "Lean checked",
+    "date": "2026-12-13",
+    "method": "Sarvesh Kapre directed the research. OpenAI Codex assisted with the mathematical arguments, Lean code and verification.",
+    "links": [
+      {
+        "label": "Lean proof and scope",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/main/solves/greedy-bounded-representations/README.md"
+      },
+      {
+        "label": "Earlier g = 1 paper",
+        "url": "https://hexagonmath.org/2612.01603v1"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "On December 13 all 24 modules recompiled. The literal theorem and the identification at multiplicity one depend only on standard Lean axioms. No priority claim is made."
+  },
+  {
+    "id": "greedy-reciprocal-finite",
+    "title": "Reciprocal sums of greedy Bₕ sequences",
+    "problem": "Does greedily selecting the least allowable next term maximize the reciprocal sum at exponent one?",
+    "field": "Additive combinatorics",
+    "domain": "Mathematics",
+    "result": "A competing Bₕ prefix starting at zero exceeds the upper bound on the full greedy sum of 1/(a+1) at each of 29 orders h = 3–16, 19–21, 23–29, 33, 34, 36, 58 and 88.",
+    "kind": "Counterexamples",
+    "status": "Exact finite computation",
+    "displayStatus": "Computation checked",
+    "date": "2026-12-13",
+    "method": "Sarvesh Kapre directed the study. OpenAI Codex assisted with the mathematical arguments and exact arithmetic checks.",
+    "links": [
+      {
+        "label": "Certificates",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/main/solves/greedy-reciprocal-comparisons/README.md"
+      },
+      {
+        "label": "Original question",
+        "url": "https://arxiv.org/pdf/2312.10910#page=12"
+      },
+      {
+        "label": "Finite proof",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/main/solves/greedy-reciprocal-comparisons/finite/README.md"
+      },
+      {
+        "label": "Coverage log",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/main/solves/greedy-reciprocal-comparisons/finite.txt"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "Two implementations agree at orders 3 through 6. Exhaustive coverage verifies 25 further orders. These are cases of one comparison, without external review."
+  },
+  {
+    "id": "greedy-reciprocal-progression",
+    "title": "Reciprocal sums at orders 28 modulo 30",
+    "problem": "Can one alternative work throughout an interval of exponents for infinitely many orders?",
+    "field": "Additive combinatorics",
+    "domain": "Mathematics",
+    "result": "The proposed argument gives one competing prefix at each h = 30n + 28, n ≥ 0, whose sum of (a+1)⁻ˢ beats the full greedy sum simultaneously for 1 ≤ s ≤ 2.",
+    "kind": "Proposed extension",
+    "status": "Partial verification · argument pending review",
+    "displayStatus": "Partially checked",
+    "date": "2026-12-13",
+    "method": "Sarvesh Kapre directed the study. OpenAI Codex assisted with the mathematical arguments and exact arithmetic checks.",
+    "links": [
+      {
+        "label": "Checks and scope",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/main/solves/greedy-reciprocal-comparisons/README.md"
+      },
+      {
+        "label": "Original question",
+        "url": "https://arxiv.org/pdf/2312.10910#page=12"
+      },
+      {
+        "label": "Progression proof",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/main/solves/greedy-reciprocal-comparisons/finite/progression.md"
+      },
+      {
+        "label": "Polynomial checks",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/main/solves/greedy-reciprocal-comparisons/progression.txt"
+      },
+      {
+        "label": "Greedy identities",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/main/solves/greedy-bh-sequences/README.md"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "Exact polynomial and endpoint checks passed, with finite coverage at h = 28, 58 and 88. The argument for every real exponent uses earlier greedy identities and awaits independent review."
+  },
+  {
+    "id": "cycle-cut-unequal-supremum",
+    "title": "The exact limit of nested cycle cutoffs",
+    "problem": "How well can the nested construction do when widths and inversions vary?",
+    "field": "Graph theory",
+    "domain": "Mathematics",
+    "result": "The supremum P over finite nested rules satisfies 0.75884161491553714523 < P < 0.75884161491553714524. It is irrational and is never attained by a finite uniform rule. This gives a lower bound on 2λ₃.",
+    "kind": "Restricted optimum",
+    "status": "Lean 4.33.1 · formal proof",
+    "displayStatus": "Lean checked",
+    "date": "2026-12-13",
+    "method": "Sarvesh Kapre directed the research. OpenAI Codex assisted with the mathematical arguments, Lean code and verification.",
+    "links": [
+      {
+        "label": "Lean proof and scope",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/main/solves/nested-cutoff-limit/README.md"
+      },
+      {
+        "label": "Original question",
+        "url": "https://arxiv.org/pdf/2604.14671v2#page=3"
+      },
+      {
+        "label": "Earlier bounds of Flin et al.",
+        "url": "https://arxiv.org/abs/2603.04235v2"
+      },
+      {
+        "label": "Earlier construction",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/main/solves/nested-cycle-cuts/README.md"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "The archived replay covers all 23 modules under Lean 4.33.1. The recorded axiom reports use only standard Lean axioms. No claim of peer review is made."
+  },
+  {
+    "id": "cycle-gap-rectangles",
+    "title": "A strict gap for one-round cycle cuts",
+    "problem": "What fraction of edges can a binary rule on three consecutive independent uniform seeds cut?",
+    "field": "Graph theory",
+    "domain": "Mathematics",
+    "result": "For one-round Borel rules on three consecutive independent seeds, the optimal cut fraction satisfies 2λ₃ < 0.761202830149, below (5 + 4√2)/14. The exact value remains open.",
+    "kind": "Partial theorem",
+    "status": "Lean 4.33.1 · formal proof",
+    "displayStatus": "Lean checked",
+    "date": "2026-12-13",
+    "method": "Sarvesh Kapre directed the research. OpenAI Codex assisted with the mathematical arguments, Lean code and verification.",
+    "links": [
+      {
+        "label": "Lean proof and scope",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/main/solves/cycle-variation/README.md"
+      },
+      {
+        "label": "Original question",
+        "url": "https://arxiv.org/pdf/2604.14671v2#page=3"
+      },
+      {
+        "label": "Earlier bounds of Flin et al.",
+        "url": "https://arxiv.org/abs/2603.04235v2"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "The archived replay covers all 44 modules under Lean 4.33.1. The recorded axiom reports use only standard Lean axioms. No claim of peer review is made."
+  },
+  {
+    "id": "cycle-variation-reflection",
+    "title": "Limits of the local optimality test",
+    "problem": "Can a local best response certify a globally optimal one-round cycle rule?",
+    "field": "Graph theory",
+    "domain": "Mathematics",
+    "result": "A tie-resolved best response cuts exactly 3/4, below a four-letter example. Any rule above 0.758841614915536 must agree with its simultaneous reflection on more than 0.035366459662144 of triples.",
+    "kind": "Partial theorem",
+    "status": "Lean 4.33.1 · formal proof",
+    "displayStatus": "Lean checked",
+    "date": "2026-12-13",
+    "method": "Sarvesh Kapre directed the research. OpenAI Codex assisted with the mathematical arguments, Lean code and verification.",
+    "links": [
+      {
+        "label": "Lean proof and scope",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/main/solves/cycle-variation/README.md"
+      },
+      {
+        "label": "Original question",
+        "url": "https://arxiv.org/pdf/2604.14671v2#page=3"
+      },
+      {
+        "label": "Earlier bounds of Flin et al.",
+        "url": "https://arxiv.org/abs/2603.04235v2"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "The archived replay covers all 44 modules under Lean 4.33.1. The recorded axiom reports use only standard Lean axioms. No claim of peer review is made."
+  },
+  {
+    "id": "tokushige-ternary-uniform",
+    "title": "Balancing ternary words outside 21 rows",
+    "problem": "Can a single word meet Tokushige’s strict discrepancy target on every row of an ordered ternary square of size n = 3k + 1?",
+    "field": "Combinatorics",
+    "domain": "Mathematics",
+    "result": "For any ordered ternary square of size n = 3k + 1, one word achieves |Mᵢ(c,w) − n/3| < i for every shift c on rows 1, 2 and all rows from 24 onward. The guarantee excludes rows 3 to 23.",
+    "kind": "Partial theorem",
+    "status": "Lean 4.33.1 · formal proof",
+    "displayStatus": "Lean checked",
+    "date": "2026-12-13",
+    "method": "Sarvesh Kapre directed the research. OpenAI Codex assisted with the mathematical arguments, Lean code and verification.",
+    "links": [
+      {
+        "label": "Lean proof and scope",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/main/solves/ternary-radii/README.md"
+      },
+      {
+        "label": "Original question",
+        "url": "https://arxiv.org/pdf/2406.19945#page=7"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "The archived replay covers all 46 modules under Lean 4.33.1. The recorded axiom reports use only standard Lean axioms. No claim of peer review is made."
+  },
+  {
+    "id": "chardine-reuse-walks",
+    "title": "Reusing witnesses in integer walks",
+    "problem": "Does the number W of witnessed rises in a unit walk always stay below or equal to its number D of descents?",
+    "field": "Combinatorics",
+    "domain": "Mathematics",
+    "result": "W ≤ D if each witnessed rise has a witness at distance ≤ 38 or a window requiring at most three earlier starts. A counterexample needs at least 52 steps and a prefix of height gain at least 12.",
+    "kind": "Partial theorem",
+    "status": "Lean 4.33.1 · compiler-backed checks",
+    "displayStatus": "Lean + native checks",
+    "date": "2026-12-13",
+    "method": "Sarvesh Kapre directed the research. OpenAI Codex assisted with the mathematical arguments, Lean code and verification.",
+    "links": [
+      {
+        "label": "Lean proof and scope",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/main/solves/witness-reuse/README.md"
+      },
+      {
+        "label": "Original question",
+        "url": "https://arxiv.org/pdf/2612.03291#page=9"
+      },
+      {
+        "label": "Earlier shallow equality result",
+        "url": "https://rainwangphy.github.io/aftd-platform/blog/2026-12-08-op-2872-2/"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "The archived replay covers all 48 modules under Lean 4.33.1. The development includes compiler-backed computation. No claim of peer review is made."
+  },
+  {
+    "id": "factorization-word-band",
+    "title": "Two possible Möbius values for unordered factorizations",
+    "problem": "How large can the Möbius function be on the interval from a factorization T to the single-factor top?",
+    "field": "Number theory",
+    "domain": "Mathematics",
+    "result": "For k integers greater than one of product n = w²d with an entry divisible by w > 1, if d is squarefree or Ω(d) ≤ 3 then |μ(T)| is ⌊M(T)/k⌋ or one more and is less than n. M counts distinct words. At d = 16 the two-value law can fail.",
+    "kind": "Partial theorem",
+    "status": "Lean 4.33.1 · formal proof",
+    "displayStatus": "Lean checked",
+    "date": "2026-12-13",
+    "method": "Sarvesh Kapre directed the research. OpenAI Codex assisted with the mathematical arguments, Lean code and verification.",
+    "links": [
+      {
+        "label": "Lean proof and scope",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/main/solves/word-band/README.md"
+      },
+      {
+        "label": "Original question",
+        "url": "https://mathoverflow.net/questions/463087"
+      },
+      {
+        "label": "Prior theorem of Mirzavaziri and Yaqubi",
+        "url": "https://arxiv.org/abs/2611.18194"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "The archived replay covers all 72 modules under Lean 4.33.1. The recorded axiom reports use only standard Lean axioms. No claim of peer review is made."
+  },
+  {
+    "id": "factorization-reverse-columns",
+    "title": "A column bound for the factorization recurrence",
+    "problem": "Can the absolute cost of merging factors be bounded by summing over inputs for a fixed output?",
+    "field": "Number theory",
+    "domain": "Mathematics",
+    "result": "Four specified classes together cost at most 3445/4608 of the output weight τ(T), less than 3/4. They cover all nonzero terms of loss at most three. Higher losses remain open.",
+    "kind": "Partial theorem",
+    "status": "Lean 4.33.1 · formal proof",
+    "displayStatus": "Lean checked",
+    "date": "2026-12-13",
+    "method": "Sarvesh Kapre directed the research. OpenAI Codex assisted with the mathematical arguments, Lean code and verification.",
+    "links": [
+      {
+        "label": "Lean proof and scope",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/main/solves/reverse-columns/README.md"
+      },
+      {
+        "label": "Original question",
+        "url": "https://mathoverflow.net/questions/463087"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "The archived replay covers all 77 modules under Lean 4.33.1. The recorded axiom reports use only standard Lean axioms. No claim of peer review is made."
+  },
+  {
+    "id": "galileo-chord-times",
+    "title": "Equal travel times along chords",
+    "problem": "Why do frictionless sliders released from rest along straight chords ending at the lowest point of a vertical circle arrive together?",
+    "field": "Mechanics",
+    "domain": "Engineering",
+    "result": "For R > 0 and g > 0, every nondegenerate chord ending at the bottom of the circle gives the same first arrival time √(4R/g) for a frictionless slider released from rest.",
+    "kind": "Formalization",
+    "status": "Classical formalization · Lean 4.15.0",
+    "displayStatus": "Formalization",
+    "date": "2026-12-12",
+    "method": "Sarvesh Kapre directed the formalization of Galileo’s classical theorem with assistance from OpenAI Codex.",
+    "links": [
+      {
+        "label": "Lean proof and checks",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/main/solves/galileo-chord-times/README.md"
+      }
+    ],
+    "prs": []
+  },
+  {
+    "id": "crypto-0014",
+    "title": "Correctness in three-move blind signatures",
+    "problem": "Does the three-move discrete-log construction meet both versions of c/0014 in the random oracle model?",
+    "result": "Chairattana-Apirom, Reichle and Tessaro give the three-move construction with negligible error. The note compares that guarantee with probability-one correctness and proposes applying the witness fallback of Bobolz et al.",
+    "domain": "Cryptography",
+    "field": "Blind signatures",
+    "kind": "Literature comparison",
+    "date": "2026-12-13",
+    "status": "Public fork · informal comparison",
+    "displayStatus": "Public fork · comparison",
+    "method": "OpenAI Codex prepared the comparison under Sarvesh Kapre’s direction. The construction and fallback are prior work.",
+    "links": [
+      {
+        "label": "Original question",
+        "url": "https://aicr.info/c/0014/"
+      },
+      {
+        "label": "Research note",
+        "url": "https://github.com/sarveshkapre/crypto-conjura.github.io/blob/3d678160b18cdfaa07a286aa0facb3110c1df426/c/0014/pdf/proof.pdf"
+      },
+      {
+        "label": "Source",
+        "url": "https://github.com/sarveshkapre/crypto-conjura.github.io/blob/3d678160b18cdfaa07a286aa0facb3110c1df426/c/0014/latex/proof.tex"
+      },
+      {
+        "label": "Chairattana-Apirom, Reichle and Tessaro",
+        "url": "https://eprint.iacr.org/2026/2309"
+      },
+      {
+        "label": "Bobolz et al.",
+        "url": "https://opencryptology.org/2025/2156/versions/20260428T172000Z.pdf#page=38"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "The comparison assumes opaque group elements can be passed to the hash oracle. The adaptive argument awaits independent review. It does not address the two-move question c/0013."
+  },
+  {
+    "id": "crypto-0057",
+    "title": "The cost of replicating VOLE keys",
+    "problem": "Can a sparse LPN assumption yield pseudorandom correlation functions under the two query models in c/0057 and c/0058? How many independent keys does the replication method require?",
+    "result": "With one scalar per key pair and consistent answers on repeated labels, the note proposes a four-key specialization over F₄/F₂. For q scalar choices it argues that replication with a fixed sender projection needs at least q independent keys.",
+    "domain": "Cryptography",
+    "field": "Pseudorandom correlations",
+    "kind": "Proposed bound",
+    "date": "2026-12-13",
+    "status": "Public fork · finite checks only",
+    "displayStatus": "Proposed bound · public fork",
+    "method": "Lawrence Roy introduced the construction. Ishai, Krawczyk and Rabin give the replication formulation. Sarvesh Kapre directed the investigation. OpenAI Codex developed the sparse LPN specialization and lower bound arguments.",
+    "links": [
+      {
+        "label": "Original question",
+        "url": "https://aicr.info/c/0057/"
+      },
+      {
+        "label": "Research note",
+        "url": "https://github.com/sarveshkapre/crypto-conjura.github.io/blob/222736026accd6aff16b487ef5f7dd6b69456840/c/0057/pdf/proof.pdf"
+      },
+      {
+        "label": "Checks",
+        "url": "https://github.com/sarveshkapre/crypto-conjura.github.io/blob/222736026accd6aff16b487ef5f7dd6b69456840/c/0057/check.py"
+      },
+      {
+        "label": "Question 0058",
+        "url": "https://aicr.info/c/0058/"
+      },
+      {
+        "label": "Braun et al.",
+        "url": "https://eprint.iacr.org/2025/1644"
+      },
+      {
+        "label": "Roy",
+        "url": "https://eprint.iacr.org/2022/192"
+      },
+      {
+        "label": "Ishai, Krawczyk and Rabin",
+        "url": "https://eprint.iacr.org/2026/1355"
+      },
+      {
+        "label": "Source",
+        "url": "https://github.com/sarveshkapre/crypto-conjura.github.io/blob/222736026accd6aff16b487ef5f7dd6b69456840/c/0057/latex/proof.tex"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "The finite examples check the four-key identities, small projections, resampling and conditional agreement. Both questions remain open. The setup convention, general reduction, lower bounds and priority await independent review."
+  },
+  {
+    "id": "crypto-0101",
+    "title": "A proposed overhead bound for single-output obfuscation",
+    "problem": "Can a single-output obfuscator meeting the security and correctness conditions in c/0101 use arbitrarily small linear overhead?",
+    "result": "Assuming NP ⊈ BPP, the note proposes ruling out a uniform bound of (1 + ε)s + λᶜ gates for some ε > 0 and every fixed c > 0. It uses a proposed vertex-cover recovery algorithm on subdivided graphs.",
+    "domain": "Cryptography",
+    "field": "Obfuscation",
+    "kind": "Proposed bound",
+    "date": "2026-12-13",
+    "status": "Public fork · finite checks only",
+    "displayStatus": "Public fork · proposal",
+    "method": "OpenGoat / PEqualNP supplied the circuit bound and local moves. The witness argument is due to Lu, Mazor, Oliveira and Pass. OpenAI Codex developed the algorithmic adaptation and reduction under Sarvesh Kapre’s direction.",
+    "links": [
+      {
+        "label": "Original question",
+        "url": "https://aicr.info/c/0101/"
+      },
+      {
+        "label": "Research note",
+        "url": "https://github.com/sarveshkapre/crypto-conjura.github.io/blob/9b64cb7e6f0b1b7defa780c4bc2716ace219434d/c/0101/pdf/proof.pdf"
+      },
+      {
+        "label": "Checks",
+        "url": "https://github.com/sarveshkapre/crypto-conjura.github.io/blob/9b64cb7e6f0b1b7defa780c4bc2716ace219434d/c/0101/check.py"
+      },
+      {
+        "label": "Source",
+        "url": "https://github.com/sarveshkapre/crypto-conjura.github.io/blob/9b64cb7e6f0b1b7defa780c4bc2716ace219434d/c/0101/latex/proof.tex"
+      },
+      {
+        "label": "OpenGoat / PEqualNP, §5",
+        "url": "https://pequalnp.com/papers/note-1.pdf"
+      },
+      {
+        "label": "Lu, Mazor, Oliveira and Pass",
+        "url": "https://eprint.iacr.org/2024/1524"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "The corrected checker passed 529 subdivision cases and 313 De Morgan rewrites. These examples do not verify the general extraction or security argument. The equal-size moves and infinitely-often implications await review. Ordinary truth-table MCSP remains open."
+  },
+  {
     "id": "recaman-witnessed-rises",
     "title": "A six-fifths bound for witnessed rises",
     "problem": "How often can an earlier stretch of an arbitrary integer walk witness a rise, compared with the number of descents?",

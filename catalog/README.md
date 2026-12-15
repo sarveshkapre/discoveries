@@ -1,8 +1,8 @@
 # Contribution catalog
 
-309 deduplicated records from the public research portfolio. One problem can have several submissions and several distinct results. A status applies to the claim described in its record. Entries with source references alone describe author-reported checks. A formal proof, an experiment and independent review are distinct forms of evidence.
+323 deduplicated records from the public research portfolio. One problem can have several submissions and several distinct results. A status applies to the claim described in its record. Entries with source references alone describe author-reported checks. A formal proof, an experiment and independent review are distinct forms of evidence.
 
-[Complexity (99)](<complexity.md>) · [Cryptography (54)](<cryptography.md>) · [Engineering (14)](<engineering.md>) · [Mathematics (142)](<mathematics.md>)
+[Complexity (99)](<complexity.md>) · [Cryptography (57)](<cryptography.md>) · [Engineering (15)](<engineering.md>) · [Mathematics (152)](<mathematics.md>)
 
 [Lean source index](<lean.md>) · [Chronological index](<timeline.md>) · [Community submissions](<submissions.md>) · [Software contribution history](<software-history.md>) · [Core records](<../data/records.json>) · [Open PR records](<../data/open-submissions.json>)
 
@@ -10,7 +10,7 @@
 | --- | ---: |
 | Partial result | 62 |
 | Research result | 58 |
-| Formalization | 43 |
+| Formalization | 44 |
 | Closed attempt | 26 |
 | Proof submission | 24 |
 | Formal proof | 11 |
@@ -20,9 +20,16 @@
 | Literature correction | 8 |
 | Replication | 7 |
 | Computational result | 7 |
+| Partial theorem | 6 |
 | Alternate proof | 6 |
 | Written theorem | 5 |
+| Proposed bound | 3 |
 | Formal verification | 2 |
+| Formal theorem | 1 |
+| Counterexamples | 1 |
+| Proposed extension | 1 |
+| Restricted optimum | 1 |
+| Literature comparison | 1 |
 | Growth bound | 1 |
 | Restricted case | 1 |
 | Finite construction | 1 |
@@ -39,7 +46,6 @@
 | Computer-assisted lower bound | 1 |
 | Construction | 1 |
 | Conditional result | 1 |
-| Proposed bound | 1 |
 | Statement comparison | 1 |
 | Alternative proof | 1 |
 | Formal bound | 1 |

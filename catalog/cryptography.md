@@ -1,6 +1,6 @@
 # Cryptography
 
-54 public records. Each title opens the statement, evidence and review history.
+57 public records. Each title opens the statement, evidence and review history.
 
 ## Conditional result
 
@@ -15,6 +15,10 @@
 - [Eight-for-five circle encoders over two fields](<records/crypto-0110.md>) · Under review · 2026-11-29
 - [An anonymous three-out-of-five scheme in Lean](<records/crypto-0076.md>) · Under review · 2026-11-29
 - [The public-seed leftover hash lemma in Lean](<records/crypto-0004.md>) · Under review · 2026-11-29
+
+## Literature comparison
+
+- [Correctness in three-move blind signatures](<records/crypto-0014.md>) · Public fork · informal comparison · 2026-12-13
 
 ## Literature correction
 
@@ -71,7 +75,9 @@
 
 ## Proposed bound
 
+- [A proposed overhead bound for single-output obfuscation](<records/crypto-0101.md>) · Public fork · finite checks only · 2026-12-13
 - [Non-adaptive DDH with preprocessing](<records/crypto-0061.md>) · Public fork · finite checks only · 2026-12-13
+- [The cost of replicating VOLE keys](<records/crypto-0057.md>) · Public fork · finite checks only · 2026-12-13
 
 ## Qualified submission
 

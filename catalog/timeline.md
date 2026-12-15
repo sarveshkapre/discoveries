@@ -4,6 +4,19 @@ Dates follow the public contribution records. Pull-request opening and merge dat
 
 ## 2026-12-13
 
+- [Eventual quasipolynomials for greedy Bₕ\[g\] sequences](<records/greedy-bounded-representations.md>) · Lean 4.33.1 · formal proof
+- [Reciprocal sums of greedy Bₕ sequences](<records/greedy-reciprocal-finite.md>) · Exact finite computation
+- [Reciprocal sums at orders 28 modulo 30](<records/greedy-reciprocal-progression.md>) · Partial verification · argument pending review
+- [The exact limit of nested cycle cutoffs](<records/cycle-cut-unequal-supremum.md>) · Lean 4.33.1 · formal proof
+- [A strict gap for one-round cycle cuts](<records/cycle-gap-rectangles.md>) · Lean 4.33.1 · formal proof
+- [Limits of the local optimality test](<records/cycle-variation-reflection.md>) · Lean 4.33.1 · formal proof
+- [Balancing ternary words outside 21 rows](<records/tokushige-ternary-uniform.md>) · Lean 4.33.1 · formal proof
+- [Reusing witnesses in integer walks](<records/chardine-reuse-walks.md>) · Lean 4.33.1 · compiler-backed checks
+- [Two possible Möbius values for unordered factorizations](<records/factorization-word-band.md>) · Lean 4.33.1 · formal proof
+- [A column bound for the factorization recurrence](<records/factorization-reverse-columns.md>) · Lean 4.33.1 · formal proof
+- [Correctness in three-move blind signatures](<records/crypto-0014.md>) · Public fork · informal comparison
+- [The cost of replicating VOLE keys](<records/crypto-0057.md>) · Public fork · finite checks only
+- [A proposed overhead bound for single-output obfuscation](<records/crypto-0101.md>) · Public fork · finite checks only
 - [A six-fifths bound for witnessed rises](<records/recaman-witnessed-rises.md>) · Lean and compiled search
 - [One witnessed rise per distinct descent height](<records/recaman-distinct-heights.md>) · Lean checked
 - [Single-cycle position maps at orders 25 through 32](<records/debruijn-position-cycle-32.md>) · Computed and cross-checked
@@ -46,6 +59,7 @@ Dates follow the public contribution records. Pull-request opening and merge dat
 
 ## 2026-12-12
 
+- [Equal travel times along chords](<records/galileo-chord-times.md>) · Classical formalization · Lean 4.15.0
 - [The prescribed extremal steps for even three-sector diameter](<records/three-sector-even-steps.md>) · Lean-checked
 - [Maximum order at every positive three-sector diameter](<records/three-sector-all-radii.md>) · Lean-checked
 - [Classification of maximizing three-sector step pairs](<records/three-sector-step-classification.md>) · Written proof
