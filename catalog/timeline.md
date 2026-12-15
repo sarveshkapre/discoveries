@@ -4,6 +4,21 @@ Dates follow the public contribution records. Pull-request opening and merge dat
 
 ## 2026-12-15
 
+- [A quadratic lower bound after every change of basis](<records/riffle-univariate-arbitrary-basis.md>) · Written proof and Lean
+- [The exact cost of recovering evaluation targets](<records/riffle-univariate-evaluation-width.md>) · Lean and written proof
+- [Fixed block count over arbitrary fields](<records/riffle-fixed-block-all-fields.md>) · Written proof and examples
+- [The width of a rational one-parameter limit](<records/riffle-rational-degeneration-width.md>) · Written proof and examples
+- [Five in a limit and six for exact equality](<records/riffle-three-symbol-exact.md>) · Lean and written proof
+- [The cost of disjoint recoveries](<records/riffle-disjoint-recovery-width.md>) · Sampling and enumeration
+- [A group-size obstruction for coefficient selection](<records/riffle-unique-coefficient-group.md>) · Written deduction
+- [An early shortening calculation](<records/riffle-shortening-rational-early.md>) · Lean and written proof
+- [Exact decoder capacity on a plane](<records/riffle-pencil-capacity.md>) · Lean and enumeration
+- [Passing all planes and failing on five inputs](<records/riffle-two-planes-five-input-failure.md>) · Written and exact checks
+- [A threshold for polynomial restrictions](<records/riffle-polynomial-projection-threshold.md>) · Lean and written proof
+- [The cost of all target permutations](<records/riffle-symmetry-width.md>) · Written proof and examples
+- [Counting Walsh spectral profiles](<records/riffle-walsh-spectrum-obstructions.md>) · Written proof and examples
+- [Generic triples of translation masks](<records/riffle-generic-translation-triples.md>) · Lean and exact checks
+- [Exclusions for separated binary masks](<records/riffle-separated-translation-masks.md>) · Written proof and examples
 - [Exact gate counts for three restricted graph functions](<records/edge-function-all-restrictions.md>) · Lean and enumeration
 - [From twelve masks to 190](<records/side-graph-136358-restrictions.md>) · Lean and formulas
 - [Sixty-six choices for a first gate](<records/side-graph-136358-first-gates.md>) · Lean verification

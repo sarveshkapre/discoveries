@@ -1,5 +1,665 @@
 [
   {
+    "id": "riffle-univariate-arbitrary-basis",
+    "title": "A quadratic lower bound after every change of basis",
+    "problem": "Can an arbitrary message basis make univariate evaluation reads cheap?",
+    "result": "Over every field, n independent targets of output size n require at least n(n+1)/2 evaluations of binary forms of degree n−1. This is sharp over the rationals for even n and n = 1, 3.",
+    "kind": "Restricted lower bound",
+    "field": "Algebraic complexity",
+    "domain": "Complexity",
+    "status": "Written proof and Lean",
+    "date": "2026-12-15",
+    "method": "Benjamin Rossman posed the identity problem. The proof uses classical binary apolarity. The supplementary notes credit the disjoint recovery proposal by tomatotomata, the interpolation method of Bini and the earlier proofs for unrestricted reads. Sarvesh Kapre used OpenAI Codex to develop the arguments, implement the checks, prepare the Lean proofs and write the paper.",
+    "links": [
+      {
+        "label": "Rossman, Appendix C",
+        "url": "https://users.cs.duke.edu/~br148/riffle-rank.pdf"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/e01e72a2aaa70f3d2efdff09a69eacda68ebcbc5/solves/riffle-width-restrictions/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/b757cc72878498d25dacdee6566ac47742571c5e/solves/riffle-width-restrictions"
+      },
+      {
+        "label": "Binary apolarity, Section 2.5.3",
+        "url": "https://arxiv.org/abs/1810.07679"
+      },
+      {
+        "label": "Disjoint recoveries",
+        "url": "https://github.com/open-goat/pequalnp-proofs/discussions/26249"
+      },
+      {
+        "label": "Earlier interpolation result",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/b8dfbceb8910c1194aeacd20a2365a26d48769d7/solves/riffle-rank-interpolation"
+      },
+      {
+        "label": "Separate all-field lower bound",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/b8dfbceb8910c1194aeacd20a2365a26d48769d7/solves/riffle-rank-lower-bound"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "The common polynomial factor is justified in writing. The estimate strengthens the earlier order n^(3/2) estimate. The exact odd minimum for n ≥ 5 is left open here."
+  },
+  {
+    "id": "riffle-univariate-evaluation-width",
+    "title": "The exact cost of recovering evaluation targets",
+    "problem": "How much is required when the targets are themselves n distinct rational evaluations?",
+    "result": "With finite rational nodes the exact width is n⌈n/2⌉ + ⌊n/2⌋. A change of basis can lower the cost from seven to six at n = 3.",
+    "kind": "Exact width",
+    "field": "Algebraic complexity",
+    "domain": "Complexity",
+    "status": "Lean and written proof",
+    "date": "2026-12-15",
+    "method": "Benjamin Rossman posed the identity problem. The proof uses classical binary apolarity. The supplementary notes credit the disjoint recovery proposal by tomatotomata, the interpolation method of Bini and the earlier proofs for unrestricted reads. Sarvesh Kapre used OpenAI Codex to develop the arguments, implement the checks, prepare the Lean proofs and write the paper.",
+    "links": [
+      {
+        "label": "Rossman, Appendix C",
+        "url": "https://users.cs.duke.edu/~br148/riffle-rank.pdf"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/e01e72a2aaa70f3d2efdff09a69eacda68ebcbc5/solves/riffle-width-restrictions/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/b757cc72878498d25dacdee6566ac47742571c5e/solves/riffle-width-restrictions"
+      },
+      {
+        "label": "Binary apolarity, Section 2.5.3",
+        "url": "https://arxiv.org/abs/1810.07679"
+      },
+      {
+        "label": "Disjoint recoveries",
+        "url": "https://github.com/open-goat/pequalnp-proofs/discussions/26249"
+      },
+      {
+        "label": "Earlier interpolation result",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/b8dfbceb8910c1194aeacd20a2365a26d48769d7/solves/riffle-rank-interpolation"
+      },
+      {
+        "label": "Separate all-field lower bound",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/b8dfbceb8910c1194aeacd20a2365a26d48769d7/solves/riffle-rank-lower-bound"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "Samples may repeat. The bound holds even for overlapping matrix decoders."
+  },
+  {
+    "id": "riffle-fixed-block-all-fields",
+    "title": "Fixed block count over arbitrary fields",
+    "problem": "How does extension-field descent affect the interpolation exponent?",
+    "result": "For each fixed k ≥ 2 the exact k-block width is n^(1+o(1)) over every field. A single field descent after packing all digits suffices.",
+    "kind": "Asymptotic bound",
+    "field": "Algebraic complexity",
+    "domain": "Complexity",
+    "status": "Written proof and examples",
+    "date": "2026-12-15",
+    "method": "Benjamin Rossman posed the identity problem. The proof uses classical binary apolarity. The supplementary notes credit the disjoint recovery proposal by tomatotomata, the interpolation method of Bini and the earlier proofs for unrestricted reads. Sarvesh Kapre used OpenAI Codex to develop the arguments, implement the checks, prepare the Lean proofs and write the paper.",
+    "links": [
+      {
+        "label": "Rossman, Appendix C",
+        "url": "https://users.cs.duke.edu/~br148/riffle-rank.pdf"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/e01e72a2aaa70f3d2efdff09a69eacda68ebcbc5/solves/riffle-width-restrictions/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/b757cc72878498d25dacdee6566ac47742571c5e/solves/riffle-width-restrictions"
+      },
+      {
+        "label": "Binary apolarity, Section 2.5.3",
+        "url": "https://arxiv.org/abs/1810.07679"
+      },
+      {
+        "label": "Disjoint recoveries",
+        "url": "https://github.com/open-goat/pequalnp-proofs/discussions/26249"
+      },
+      {
+        "label": "Earlier interpolation result",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/b8dfbceb8910c1194aeacd20a2365a26d48769d7/solves/riffle-rank-interpolation"
+      },
+      {
+        "label": "Separate all-field lower bound",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/b8dfbceb8910c1194aeacd20a2365a26d48769d7/solves/riffle-rank-lower-bound"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "The previous package proves the interpolation identity formally. The field descent and optimization are written arguments."
+  },
+  {
+    "id": "riffle-rational-degeneration-width",
+    "title": "The width of a rational one-parameter limit",
+    "problem": "How many terms are needed when the entire sum may specialize to equality?",
+    "result": "Over any field the minimum is 1 + k(n−1) for n,k ≥ 1, allowing individual poles.",
+    "kind": "Exact limiting width",
+    "field": "Algebraic complexity",
+    "domain": "Complexity",
+    "status": "Written proof and examples",
+    "date": "2026-12-15",
+    "method": "Benjamin Rossman posed the identity problem. The proof uses classical binary apolarity. The supplementary notes credit the disjoint recovery proposal by tomatotomata, the interpolation method of Bini and the earlier proofs for unrestricted reads. Sarvesh Kapre used OpenAI Codex to develop the arguments, implement the checks, prepare the Lean proofs and write the paper.",
+    "links": [
+      {
+        "label": "Rossman, Appendix C",
+        "url": "https://users.cs.duke.edu/~br148/riffle-rank.pdf"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/e01e72a2aaa70f3d2efdff09a69eacda68ebcbc5/solves/riffle-width-restrictions/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/b757cc72878498d25dacdee6566ac47742571c5e/solves/riffle-width-restrictions"
+      },
+      {
+        "label": "Binary apolarity, Section 2.5.3",
+        "url": "https://arxiv.org/abs/1810.07679"
+      },
+      {
+        "label": "Disjoint recoveries",
+        "url": "https://github.com/open-goat/pequalnp-proofs/discussions/26249"
+      },
+      {
+        "label": "Earlier interpolation result",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/b8dfbceb8910c1194aeacd20a2365a26d48769d7/solves/riffle-rank-interpolation"
+      },
+      {
+        "label": "Separate all-field lower bound",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/b8dfbceb8910c1194aeacd20a2365a26d48769d7/solves/riffle-rank-lower-bound"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "The binary rational function checker tests 1,066 entries and a failing choice of spacing."
+  },
+  {
+    "id": "riffle-three-symbol-exact",
+    "title": "Five in a limit and six for exact equality",
+    "problem": "Can a limiting decomposition always be evaluated term by term?",
+    "result": "For two blocks and three symbols the exact rank is six over every field, versus limiting width five. For k ≥ 2 and n ≥ 3, exact width is at least k(n−1)+2.",
+    "kind": "Exact rank",
+    "field": "Algebraic complexity",
+    "domain": "Complexity",
+    "status": "Lean and written proof",
+    "date": "2026-12-15",
+    "method": "Benjamin Rossman posed the identity problem. The proof uses classical binary apolarity. The supplementary notes credit the disjoint recovery proposal by tomatotomata, the interpolation method of Bini and the earlier proofs for unrestricted reads. Sarvesh Kapre used OpenAI Codex to develop the arguments, implement the checks, prepare the Lean proofs and write the paper.",
+    "links": [
+      {
+        "label": "Rossman, Appendix C",
+        "url": "https://users.cs.duke.edu/~br148/riffle-rank.pdf"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/e01e72a2aaa70f3d2efdff09a69eacda68ebcbc5/solves/riffle-width-restrictions/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/b757cc72878498d25dacdee6566ac47742571c5e/solves/riffle-width-restrictions"
+      },
+      {
+        "label": "Binary apolarity, Section 2.5.3",
+        "url": "https://arxiv.org/abs/1810.07679"
+      },
+      {
+        "label": "Disjoint recoveries",
+        "url": "https://github.com/open-goat/pequalnp-proofs/discussions/26249"
+      },
+      {
+        "label": "Earlier interpolation result",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/b8dfbceb8910c1194aeacd20a2365a26d48769d7/solves/riffle-rank-interpolation"
+      },
+      {
+        "label": "Separate all-field lower bound",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/b8dfbceb8910c1194aeacd20a2365a26d48769d7/solves/riffle-rank-lower-bound"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "Lean verifies the six-term construction. The lower bound uses a written diagonal-invariance argument."
+  },
+  {
+    "id": "riffle-disjoint-recovery-width",
+    "title": "The cost of disjoint recoveries",
+    "problem": "What if each target is recovered by n disjoint sets?",
+    "result": "A width cn requires (2c)^c ≥ n/log(2) over every field. A separate seven-read example works for a single matrix target without three disjoint recovery sets.",
+    "kind": "Restricted lower bound",
+    "field": "Algebraic complexity",
+    "domain": "Complexity",
+    "status": "Sampling and enumeration",
+    "date": "2026-12-15",
+    "method": "Benjamin Rossman posed the identity problem. The proof uses classical binary apolarity. The supplementary notes credit the disjoint recovery proposal by tomatotomata, the interpolation method of Bini and the earlier proofs for unrestricted reads. Sarvesh Kapre used OpenAI Codex to develop the arguments, implement the checks, prepare the Lean proofs and write the paper.",
+    "links": [
+      {
+        "label": "Rossman, Appendix C",
+        "url": "https://users.cs.duke.edu/~br148/riffle-rank.pdf"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/e01e72a2aaa70f3d2efdff09a69eacda68ebcbc5/solves/riffle-width-restrictions/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/b757cc72878498d25dacdee6566ac47742571c5e/solves/riffle-width-restrictions"
+      },
+      {
+        "label": "Binary apolarity, Section 2.5.3",
+        "url": "https://arxiv.org/abs/1810.07679"
+      },
+      {
+        "label": "Disjoint recoveries",
+        "url": "https://github.com/open-goat/pequalnp-proofs/discussions/26249"
+      },
+      {
+        "label": "Earlier interpolation result",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/b8dfbceb8910c1194aeacd20a2365a26d48769d7/solves/riffle-rank-interpolation"
+      },
+      {
+        "label": "Separate all-field lower bound",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/b8dfbceb8910c1194aeacd20a2365a26d48769d7/solves/riffle-rank-lower-bound"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "This sampling argument does not extend to unrestricted decoders without an additional step."
+  },
+  {
+    "id": "riffle-unique-coefficient-group",
+    "title": "A group-size obstruction for coefficient selection",
+    "problem": "Can target-dependent unique sums in a finite abelian group use linear ambient size?",
+    "result": "With n symbols and n permitted shifts per target, the uniqueness condition forces the group order divided by n to grow without bound.",
+    "kind": "Restricted lower bound",
+    "field": "Algebraic complexity",
+    "domain": "Complexity",
+    "status": "Written deduction",
+    "date": "2026-12-15",
+    "method": "Benjamin Rossman posed the identity problem. The proof uses classical binary apolarity. The supplementary notes credit the disjoint recovery proposal by tomatotomata, the interpolation method of Bini and the earlier proofs for unrestricted reads. Sarvesh Kapre used OpenAI Codex to develop the arguments, implement the checks, prepare the Lean proofs and write the paper.",
+    "links": [
+      {
+        "label": "Rossman, Appendix C",
+        "url": "https://users.cs.duke.edu/~br148/riffle-rank.pdf"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/e01e72a2aaa70f3d2efdff09a69eacda68ebcbc5/solves/riffle-width-restrictions/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/b757cc72878498d25dacdee6566ac47742571c5e/solves/riffle-width-restrictions"
+      },
+      {
+        "label": "Binary apolarity, Section 2.5.3",
+        "url": "https://arxiv.org/abs/1810.07679"
+      },
+      {
+        "label": "Disjoint recoveries",
+        "url": "https://github.com/open-goat/pequalnp-proofs/discussions/26249"
+      },
+      {
+        "label": "Earlier interpolation result",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/b8dfbceb8910c1194aeacd20a2365a26d48769d7/solves/riffle-rank-interpolation"
+      },
+      {
+        "label": "Separate all-field lower bound",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/b8dfbceb8910c1194aeacd20a2365a26d48769d7/solves/riffle-rank-lower-bound"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "This is an application of the Ruzsa–Szemerédi induced-matching theorem."
+  },
+  {
+    "id": "riffle-shortening-rational-early",
+    "title": "An early shortening calculation",
+    "problem": "How many reads survive a quotient that preserves one target?",
+    "result": "The rational two-block model needs at least ⌈(20n−8)/9⌉ reads for n ≥ 5 by the elementary shortening argument.",
+    "kind": "Historical estimate",
+    "field": "Algebraic complexity",
+    "domain": "Complexity",
+    "status": "Lean and written proof",
+    "date": "2026-12-15",
+    "method": "Benjamin Rossman posed the identity problem. The proof uses classical binary apolarity. The supplementary notes credit the disjoint recovery proposal by tomatotomata, the interpolation method of Bini and the earlier proofs for unrestricted reads. Sarvesh Kapre used OpenAI Codex to develop the arguments, implement the checks, prepare the Lean proofs and write the paper.",
+    "links": [
+      {
+        "label": "Rossman, Appendix C",
+        "url": "https://users.cs.duke.edu/~br148/riffle-rank.pdf"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/e01e72a2aaa70f3d2efdff09a69eacda68ebcbc5/solves/riffle-width-restrictions/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/b757cc72878498d25dacdee6566ac47742571c5e/solves/riffle-width-restrictions"
+      },
+      {
+        "label": "Binary apolarity, Section 2.5.3",
+        "url": "https://arxiv.org/abs/1810.07679"
+      },
+      {
+        "label": "Disjoint recoveries",
+        "url": "https://github.com/open-goat/pequalnp-proofs/discussions/26249"
+      },
+      {
+        "label": "Earlier interpolation result",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/b8dfbceb8910c1194aeacd20a2365a26d48769d7/solves/riffle-rank-interpolation"
+      },
+      {
+        "label": "Separate all-field lower bound",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/b8dfbceb8910c1194aeacd20a2365a26d48769d7/solves/riffle-rank-lower-bound"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "See the later all-field argument for stronger asymptotic bounds."
+  },
+  {
+    "id": "riffle-pencil-capacity",
+    "title": "Exact decoder capacity on a plane",
+    "problem": "What identity size is recoverable on a fixed plane for a nonzero target?",
+    "result": "With R live positions, M in the target direction and largest other class B, capacity is min(⌊(R+M)/2⌋, R−B).",
+    "kind": "Exact capacity",
+    "field": "Algebraic complexity",
+    "domain": "Complexity",
+    "status": "Lean and enumeration",
+    "date": "2026-12-15",
+    "method": "Benjamin Rossman posed the identity problem. The proof uses classical binary apolarity. The supplementary notes credit the disjoint recovery proposal by tomatotomata, the interpolation method of Bini and the earlier proofs for unrestricted reads. Sarvesh Kapre used OpenAI Codex to develop the arguments, implement the checks, prepare the Lean proofs and write the paper.",
+    "links": [
+      {
+        "label": "Rossman, Appendix C",
+        "url": "https://users.cs.duke.edu/~br148/riffle-rank.pdf"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/e01e72a2aaa70f3d2efdff09a69eacda68ebcbc5/solves/riffle-width-restrictions/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/b757cc72878498d25dacdee6566ac47742571c5e/solves/riffle-width-restrictions"
+      },
+      {
+        "label": "Binary apolarity, Section 2.5.3",
+        "url": "https://arxiv.org/abs/1810.07679"
+      },
+      {
+        "label": "Disjoint recoveries",
+        "url": "https://github.com/open-goat/pequalnp-proofs/discussions/26249"
+      },
+      {
+        "label": "Earlier interpolation result",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/b8dfbceb8910c1194aeacd20a2365a26d48769d7/solves/riffle-rank-interpolation"
+      },
+      {
+        "label": "Separate all-field lower bound",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/b8dfbceb8910c1194aeacd20a2365a26d48769d7/solves/riffle-rank-lower-bound"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "The pairing formula was checked on 8,008 direction profiles in a separate exhaustive test."
+  },
+  {
+    "id": "riffle-two-planes-five-input-failure",
+    "title": "Passing all planes and failing on five inputs",
+    "problem": "Do separate two-dimensional tests guarantee a common decoder?",
+    "result": "At size 32 a single 96-column integer dictionary works for every rational plane and every target. On one five-dimensional restriction it fails for target 31.",
+    "kind": "Counterexample",
+    "field": "Algebraic complexity",
+    "domain": "Complexity",
+    "status": "Written and exact checks",
+    "date": "2026-12-15",
+    "method": "Benjamin Rossman posed the identity problem. The proof uses classical binary apolarity. The supplementary notes credit the disjoint recovery proposal by tomatotomata, the interpolation method of Bini and the earlier proofs for unrestricted reads. Sarvesh Kapre used OpenAI Codex to develop the arguments, implement the checks, prepare the Lean proofs and write the paper.",
+    "links": [
+      {
+        "label": "Rossman, Appendix C",
+        "url": "https://users.cs.duke.edu/~br148/riffle-rank.pdf"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/e01e72a2aaa70f3d2efdff09a69eacda68ebcbc5/solves/riffle-width-restrictions/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/b757cc72878498d25dacdee6566ac47742571c5e/solves/riffle-width-restrictions"
+      },
+      {
+        "label": "Binary apolarity, Section 2.5.3",
+        "url": "https://arxiv.org/abs/1810.07679"
+      },
+      {
+        "label": "Disjoint recoveries",
+        "url": "https://github.com/open-goat/pequalnp-proofs/discussions/26249"
+      },
+      {
+        "label": "Earlier interpolation result",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/b8dfbceb8910c1194aeacd20a2365a26d48769d7/solves/riffle-rank-interpolation"
+      },
+      {
+        "label": "Separate all-field lower bound",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/b8dfbceb8910c1194aeacd20a2365a26d48769d7/solves/riffle-rank-lower-bound"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "The least failing dimension of this example is between three and five. The proof checks modular determinants and a coefficient height bound."
+  },
+  {
+    "id": "riffle-polynomial-projection-threshold",
+    "title": "A threshold for polynomial restrictions",
+    "problem": "How many distinct samples make every s-dimensional restriction decodable?",
+    "result": "For degree below k and a target outside the sample nodes, the threshold is k+s(n−1) for an n-dimensional output, with 1 ≤ s ≤ k.",
+    "kind": "Exact threshold",
+    "field": "Algebraic complexity",
+    "domain": "Complexity",
+    "status": "Lean and written proof",
+    "date": "2026-12-15",
+    "method": "Benjamin Rossman posed the identity problem. The proof uses classical binary apolarity. The supplementary notes credit the disjoint recovery proposal by tomatotomata, the interpolation method of Bini and the earlier proofs for unrestricted reads. Sarvesh Kapre used OpenAI Codex to develop the arguments, implement the checks, prepare the Lean proofs and write the paper.",
+    "links": [
+      {
+        "label": "Rossman, Appendix C",
+        "url": "https://users.cs.duke.edu/~br148/riffle-rank.pdf"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/e01e72a2aaa70f3d2efdff09a69eacda68ebcbc5/solves/riffle-width-restrictions/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/b757cc72878498d25dacdee6566ac47742571c5e/solves/riffle-width-restrictions"
+      },
+      {
+        "label": "Binary apolarity, Section 2.5.3",
+        "url": "https://arxiv.org/abs/1810.07679"
+      },
+      {
+        "label": "Disjoint recoveries",
+        "url": "https://github.com/open-goat/pequalnp-proofs/discussions/26249"
+      },
+      {
+        "label": "Earlier interpolation result",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/b8dfbceb8910c1194aeacd20a2365a26d48769d7/solves/riffle-rank-interpolation"
+      },
+      {
+        "label": "Separate all-field lower bound",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/b8dfbceb8910c1194aeacd20a2365a26d48769d7/solves/riffle-rank-lower-bound"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "At k = n = 32 and 94 nodes, two individually decodable planes can have incompatible decoders."
+  },
+  {
+    "id": "riffle-symmetry-width",
+    "title": "The cost of all target permutations",
+    "problem": "How narrow can a rational dictionary invariant under every target permutation be?",
+    "result": "For n ≥ 8 the width lies between n(n−1)/2 and n⌈n/2⌉+⌊n/2⌋. Both have leading coefficient one half.",
+    "kind": "Asymptotic bound",
+    "field": "Algebraic complexity",
+    "domain": "Complexity",
+    "status": "Written proof and examples",
+    "date": "2026-12-15",
+    "method": "Benjamin Rossman posed the identity problem. The proof uses classical binary apolarity. The supplementary notes credit the disjoint recovery proposal by tomatotomata, the interpolation method of Bini and the earlier proofs for unrestricted reads. Sarvesh Kapre used OpenAI Codex to develop the arguments, implement the checks, prepare the Lean proofs and write the paper.",
+    "links": [
+      {
+        "label": "Rossman, Appendix C",
+        "url": "https://users.cs.duke.edu/~br148/riffle-rank.pdf"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/e01e72a2aaa70f3d2efdff09a69eacda68ebcbc5/solves/riffle-width-restrictions/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/b757cc72878498d25dacdee6566ac47742571c5e/solves/riffle-width-restrictions"
+      },
+      {
+        "label": "Binary apolarity, Section 2.5.3",
+        "url": "https://arxiv.org/abs/1810.07679"
+      },
+      {
+        "label": "Disjoint recoveries",
+        "url": "https://github.com/open-goat/pequalnp-proofs/discussions/26249"
+      },
+      {
+        "label": "Earlier interpolation result",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/b8dfbceb8910c1194aeacd20a2365a26d48769d7/solves/riffle-rank-interpolation"
+      },
+      {
+        "label": "Separate all-field lower bound",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/b8dfbceb8910c1194aeacd20a2365a26d48769d7/solves/riffle-rank-lower-bound"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "The hypothesis concerns the multiset of projective columns. Decoders may vary with the target."
+  },
+  {
+    "id": "riffle-walsh-spectrum-obstructions",
+    "title": "Counting Walsh spectral profiles",
+    "problem": "What does translation symmetry require at n = 2ᵈ?",
+    "result": "For k masks with L nonzero projective profiles, n ≤ (h−1)Lʰ for the first power of two h above k. Quadratic relative signs require d ≤ k⌊log₂ k⌋.",
+    "kind": "Necessary conditions",
+    "field": "Algebraic complexity",
+    "domain": "Complexity",
+    "status": "Written proof and examples",
+    "date": "2026-12-15",
+    "method": "Benjamin Rossman posed the identity problem. The proof uses classical binary apolarity. The supplementary notes credit the disjoint recovery proposal by tomatotomata, the interpolation method of Bini and the earlier proofs for unrestricted reads. Sarvesh Kapre used OpenAI Codex to develop the arguments, implement the checks, prepare the Lean proofs and write the paper.",
+    "links": [
+      {
+        "label": "Rossman, Appendix C",
+        "url": "https://users.cs.duke.edu/~br148/riffle-rank.pdf"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/e01e72a2aaa70f3d2efdff09a69eacda68ebcbc5/solves/riffle-width-restrictions/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/b757cc72878498d25dacdee6566ac47742571c5e/solves/riffle-width-restrictions"
+      },
+      {
+        "label": "Binary apolarity, Section 2.5.3",
+        "url": "https://arxiv.org/abs/1810.07679"
+      },
+      {
+        "label": "Disjoint recoveries",
+        "url": "https://github.com/open-goat/pequalnp-proofs/discussions/26249"
+      },
+      {
+        "label": "Earlier interpolation result",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/b8dfbceb8910c1194aeacd20a2365a26d48769d7/solves/riffle-rank-interpolation"
+      },
+      {
+        "label": "Separate all-field lower bound",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/b8dfbceb8910c1194aeacd20a2365a26d48769d7/solves/riffle-rank-lower-bound"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "Flat signed spectra require width of order at least n√log n."
+  },
+  {
+    "id": "riffle-generic-translation-triples",
+    "title": "Generic triples of translation masks",
+    "problem": "Which dense dictionaries can pass the product-space test?",
+    "result": "For binary sizes n ≥ 32 successful rational triples lie in a proper polynomial zero set. Generic unrestricted dictionaries of width ⌊Cn⌋ also fail for fixed 2 < C < 2+√2 at sufficiently large n.",
+    "kind": "Generic exclusion",
+    "field": "Algebraic complexity",
+    "domain": "Complexity",
+    "status": "Lean and exact checks",
+    "date": "2026-12-15",
+    "method": "Benjamin Rossman posed the identity problem. The proof uses classical binary apolarity. The supplementary notes credit the disjoint recovery proposal by tomatotomata, the interpolation method of Bini and the earlier proofs for unrestricted reads. Sarvesh Kapre used OpenAI Codex to develop the arguments, implement the checks, prepare the Lean proofs and write the paper.",
+    "links": [
+      {
+        "label": "Rossman, Appendix C",
+        "url": "https://users.cs.duke.edu/~br148/riffle-rank.pdf"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/e01e72a2aaa70f3d2efdff09a69eacda68ebcbc5/solves/riffle-width-restrictions/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/b757cc72878498d25dacdee6566ac47742571c5e/solves/riffle-width-restrictions"
+      },
+      {
+        "label": "Binary apolarity, Section 2.5.3",
+        "url": "https://arxiv.org/abs/1810.07679"
+      },
+      {
+        "label": "Disjoint recoveries",
+        "url": "https://github.com/open-goat/pequalnp-proofs/discussions/26249"
+      },
+      {
+        "label": "Earlier interpolation result",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/b8dfbceb8910c1194aeacd20a2365a26d48769d7/solves/riffle-rank-interpolation"
+      },
+      {
+        "label": "Separate all-field lower bound",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/b8dfbceb8910c1194aeacd20a2365a26d48769d7/solves/riffle-rank-lower-bound"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "The statements leave exceptional dictionaries undecided. Growth arguments and their application are in the supplementary notes."
+  },
+  {
+    "id": "riffle-separated-translation-masks",
+    "title": "Exclusions for separated binary masks",
+    "problem": "Can a fixed number of masks with bounded conditional segment rank work in one bit order?",
+    "result": "Such families fail in sufficiently high dimension. At size 32 the 2,4,4 packet family fails. Three affine moment masks may differ at fewer than n/16 frequencies and still fail for binary n ≥ 32.",
+    "kind": "Family exclusions",
+    "field": "Algebraic complexity",
+    "domain": "Complexity",
+    "status": "Written proof and examples",
+    "date": "2026-12-15",
+    "method": "Benjamin Rossman posed the identity problem. The proof uses classical binary apolarity. The supplementary notes credit the disjoint recovery proposal by tomatotomata, the interpolation method of Bini and the earlier proofs for unrestricted reads. Sarvesh Kapre used OpenAI Codex to develop the arguments, implement the checks, prepare the Lean proofs and write the paper.",
+    "links": [
+      {
+        "label": "Rossman, Appendix C",
+        "url": "https://users.cs.duke.edu/~br148/riffle-rank.pdf"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/e01e72a2aaa70f3d2efdff09a69eacda68ebcbc5/solves/riffle-width-restrictions/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/b757cc72878498d25dacdee6566ac47742571c5e/solves/riffle-width-restrictions"
+      },
+      {
+        "label": "Binary apolarity, Section 2.5.3",
+        "url": "https://arxiv.org/abs/1810.07679"
+      },
+      {
+        "label": "Disjoint recoveries",
+        "url": "https://github.com/open-goat/pequalnp-proofs/discussions/26249"
+      },
+      {
+        "label": "Earlier interpolation result",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/b8dfbceb8910c1194aeacd20a2365a26d48769d7/solves/riffle-rank-interpolation"
+      },
+      {
+        "label": "Separate all-field lower bound",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/b8dfbceb8910c1194aeacd20a2365a26d48769d7/solves/riffle-rank-lower-bound"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "The exclusions allow a common nowhere-zero spectral factor. They concern binary translations over the rationals."
+  },
+  {
     "id": "edge-function-all-restrictions",
     "title": "Exact gate counts for three restricted graph functions",
     "problem": "What is the fewest gates needed after any set of input bits has been fixed?",

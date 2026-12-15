@@ -1,0 +1,107 @@
+Lean 4.36.0 with Mathlib at fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+All 9 modules compiled and passed individual kernel replay.
+Used the LeanChecker.lean entry point with --tstack=65536 and -j1.
+
+'RiffleGrowth.expansion_submodular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RiffleGrowth.join_deficit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RiffleGrowth.iterated_growth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RiffleDictionary.blocks_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RiffleDictionary.shell_separates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RifflePencil.annihilator_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RiffleProjection.pack_projected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RiffleProjection.moment_width' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RiffleProjection.multiplier_doubles' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RiffleProjection.incompatible_32' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PackedRiffle.three_symbol_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RiffleDictionary.identity_needs_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RiffleDictionary.shortened_width' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RiffleDictionary.quotient_count' depends on axioms: [propext, Quot.sound]
+'RiffleKernel.root_detection' depends on axioms: [propext, Quot.sound]
+'RiffleKernel.no_double_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RiffleKernel.heavy_multiplicity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RiffleSix.separate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RiffleSix.disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RiffleSix.distinct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RiffleSix.basis_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+replaying RiffleRank
+replaying DecoderGrowth
+replaying ExactDictionary
+replaying PencilRank
+replaying ProjectionHierarchy
+replaying ThreeSymbols
+replaying WalshSupport
+replaying KernelWidth
+replaying RationalSix
+
+$ python3 -IB verify.py
+Q: s=2 k=3 t=1, width=16, 8 positive and 56 zero entries verified
+Q: s=3 k=2 t=1, width=15, 9 positive and 72 zero entries verified
+Q: s=2 k=2 t=2, width=27, 16 positive and 240 zero entries verified
+F4 -> F2: s=2 k=2 t=1, width=24, 4 positive and 12 zero entries verified
+F8 -> F2: s=2 k=3 t=1, width=432, 8 positive and 56 zero entries verified
+F8 -> F2: s=2 k=2 t=2, width=243, 16 positive and 240 zero entries verified
+Removing the last interpolation weight changes a diagonal entry from 1 to 2.
+Written bound at n=2, k=10: 506 terms versus 1024 independent indices.
+Two-block bound at n=2^24: 65,816,594,173 versus the prior upper bound of 282,429,536,481.
+
+$ python3 -IB check_dictionaries.py
+n=2: width 3, 16 rational tensor entries agree
+n=3: width 7, 81 rational tensor entries agree
+n=4: width 10, 256 rational tensor entries agree
+n=5: width 17, 625 rational tensor entries agree
+n=6: width 21, 1296 rational tensor entries agree
+n=7: width 31, 2401 rational tensor entries agree
+n=8: width 36, 4096 rational tensor entries agree
+One-target n=3: 27 entries, 127 subsets, 99 recovering subsets, maximum disjoint count 2
+Sphere s=2, d=3, n=3: 27 terms, 81 actual rational sums agree
+Sphere s=2, d=4, n=6: 81 terms, 1296 actual rational sums agree
+Sphere s=3, d=2, n=2: 25 terms, 16 actual rational sums agree
+
+$ python3 -IB check_limit.py
+F2(z), n=3, k=2: 81 entries, width 5, 81 term occurrences with poles, every sum specializes correctly.
+F2(z), n=3, k=3: 729 entries, width 7, 2237 term occurrences with poles, every sum specializes correctly.
+F2(z), n=4, k=2: 256 entries, width 7, 412 term occurrences with poles, every sum specializes correctly.
+Insufficient spacing at n=3, k=2: 6 incorrect or nonregular entries.
+
+$ python3 -IB check_pencils.py
+1024 pencil multiplicity patterns agree with exhaustive disjoint matching.
+n=4: positive control passed all 3240 input pairs.
+n=32: dense one-error moment example, (live x, live y, union, aligned, capacity) (34, 34, 41, 7, 24)
+n=32: signed coefficient controls {'pencil': 124, 'plane': 16, 'support': 490}
+n=32: all six packet inputs have 32 live reads; rejecting translated pair (target, union, aligned, capacity) (0, 40, 8, 24)
+
+$ python3 -IB check_projection.py
+32 symbols, 96 integer reads. All 3072 polynomial entries match the Cauchy certificate.
+Every one of 29701747773016666409906415 maximal minors survives the height bound (526 bits).
+First-block determinant 33, normalized quartic determinant 252 modulo 1009.
+SHA-256 of 96 decimal integers, one per line: 2abf744096eee6241a4a20089af1286304dea41ac86e8071ff1f3c8ad7e3288f
+Five-input obstruction on 69 reads. Free column, determinant and unit product modulo 1009: (68, 551, 870).
+All 57 planes over F_7: disjoint-basis decoders verified for 456 plane/target choices.
+94 samples: each pencil has 32 exact diagonal recoveries. Their span has only 65 of the 96 reads it needs.
+Positive control: a 69-read decoder with 32 disjoint recoveries has a nonzero quartic multiplier, but no unit multiplier.
+
+$ python3 -IB check_three_blocks.py
+n=4: dense three-block positive control verified on all 256 entries.
+n=32: 70 x 70 quartic determinant = 252 mod 1009; exact integer determinant agrees.
+n=64: degree 3, full 144 x 144 minor = 939507660 mod 1000000007.
+n=128: degree 2, full 288 x 288 minor = 121912904 mod 1000000007.
+n=64: 64 distinct projective profiles, product-mask live reads [16, 16, 16] of 192.
+n=16777216: two-component mask control, at most 15925248 live reads across three blocks (exact factor-space calculation).
+
+$ python3 -IB check_walsh.py
+Q, n=64: live translates [16, 16, 16] of 192; required 64.
+F_3, n=1024: live translates [256, 256] of 2048; required 1024.
+Q, n=8: all 12870 maximal minors nonzero; distance 9.
+All 10 projected directions pass the independence test; width 16 cannot decode.
+Independence inequality checked on 33867 labeled graphs up to six vertices.
+Dense permutation construction: verified 6075 diagonal-lane coefficients.
+
+$ python3 -IB check_capacity.py
+8008 multiplicity profiles across six rational directions: exhaustive matching agrees with both capacity bounds.
+
+$ python3 -IB check_apolar.py
+Three independent targets, 6 rational reads, all 81 coefficient equations.
+F_2, 2 <= n <= 10, 2035 projective targets, 1695 kernel comparisons.
+F_3, 2 <= n <= 8, 4915 projective targets, 4096 kernel comparisons.
+F_5, 2 <= n <= 7, 24411 projective targets, 8136 kernel comparisons.
