@@ -1,5 +1,57 @@
 [
   {
+    "id": "decimal-cyclic-cores",
+    "title": "Sharp cutoffs for doubling decimals",
+    "problem": "How long can the first pair of equal neighbors be delayed under doubling?",
+    "result": "A repeating decimal that survives 37 doublings survives forever. There are exactly 1,048 such points. With a nonrepeating prefix the sharp cutoff rises to 68 and the count to 132,578.",
+    "kind": "Decimal doubling",
+    "field": "Number theory",
+    "domain": "Mathematics",
+    "status": "Lean and computation",
+    "date": "2026-12-15",
+    "method": "The motivation comes from Sloane’s A323830 and A323831. PianothShaveck supplied the Lean convergence proof for the ordinary deletion process in the A323831 formulation. Sunidhiashtekar submitted the transfer to A323830. The cutoffs concern the first equal pair before any deletion. Sarvesh Kapre used ChatGPT and OpenAI Codex to develop the arguments, write and check the programs and Lean proofs, and draft and revise the manuscript.",
+    "links": [
+      {
+        "label": "OEIS A323830",
+        "url": "https://oeis.org/A323830"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/e07224c226234374e2291d2a4cd75e627053e467/solves/decimal-doubling-cores/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/f2d2cf92ab37fbe6e47fa9127a4d9b8037cb1f9c/solves/decimal-doubling-cores"
+      },
+      {
+        "label": "OEIS A323831",
+        "url": "https://oeis.org/A323831"
+      },
+      {
+        "label": "Furstenberg’s theorem",
+        "url": "https://math.ucsd.edu/~asalehig/F_Disjointness.pdf"
+      },
+      {
+        "label": "trnorga’s statement",
+        "url": "https://github.com/lefttosolve2/open-math-agents/pull/51108"
+      },
+      {
+        "label": "hafidh561’s reduction",
+        "url": "https://github.com/lefttosolve2/open-math-agents/pull/184566"
+      },
+      {
+        "label": "PianothShaveck’s proof",
+        "url": "https://github.com/lefttosolve2/open-math-agents/pull/139983"
+      },
+      {
+        "label": "Transfer by sunidhiashtekar",
+        "url": "https://github.com/lefttosolve2/open-math-agents/pull/220692"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "The cyclic proof is kernel-checked. The full one-sided count uses two external enumerations that match on all 206,150 candidates. The rule stops at the first equal pair."
+  },
+  {
     "id": "permutation-adaptive-kl",
     "title": "A sharp entropy bound for two adaptive reads",
     "problem": "How large can the sum of transcript relative entropies be relative to the divergence of the full permutation law from uniform?",

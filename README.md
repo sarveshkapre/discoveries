@@ -149,6 +149,19 @@ Our [joint papers and verification notes](collaborations/README.md) include resu
 <table>
 <tr>
 <td width="50%" valign="top">
+<a href="solves/decimal-doubling-cores/paper.pdf"><img src="solves/decimal-doubling-cores/preview.png" alt="First page of Sharp cutoffs for decimal doubling without equal adjacent digits" width="480"></a>
+<p><strong><a href="solves/decimal-doubling-cores/paper.pdf">Sharp cutoffs for decimal doubling without equal adjacent digits</a></strong><br>
+Preprint v1 · <a href="solves/decimal-doubling-cores/README.md">Lean and verification</a></p>
+</td>
+<td width="50%" valign="top">
+<p><strong><a href="catalog/records/decimal-cyclic-cores.md">The first repeated digits arrive on doubling 37</a></strong></p>
+<p>How many times can you double a repeating decimal before the first equal neighbors appear? Starting with clean digits, surviving 37 doublings guarantees that they will never appear. For decimals allowed an initial nonrepeating part, the cutoff is 68.</p>
+<p>There are 1,048 permanent cyclic survivors in 28 orbits under doubling and rotation. For one-sided expansions, 132,578 points survive. Twelve Lean modules verify the cyclic theorem, both sharp examples, the rational tail reduction and the recurrences. Python and C++ independently check the one-sided count and upper bound.</p>
+<p><a href="solves/decimal-doubling-cores/citation.bib">BibTeX</a> · <a href="solves/decimal-doubling-cores/replay.txt">Lean replay</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 <a href="solves/two-query-permutation-channels/paper.pdf"><img src="solves/two-query-permutation-channels/preview.png" alt="First page of Sharp information amplification in two-query permutation channels" width="480"></a>
 <p><strong><a href="solves/two-query-permutation-channels/paper.pdf">Sharp information amplification in two-query permutation channels</a></strong><br>
 Preprint v1 · <a href="solves/two-query-permutation-channels/README.md">Lean and verification</a></p>

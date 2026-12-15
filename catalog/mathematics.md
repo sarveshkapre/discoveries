@@ -1,6 +1,6 @@
 # Mathematics
 
-258 public records. Each title opens the statement, evidence and review history.
+259 public records. Each title opens the statement, evidence and review history.
 
 ## Alternate derivation
 
@@ -146,6 +146,10 @@
 ## Cyclic classification
 
 - [The cyclic five- and seven-sheet exceptions](<records/markstrom-five-sheets.md>) · Computer-assisted proof · 2026-12-15
+
+## Decimal doubling
+
+- [Sharp cutoffs for doubling decimals](<records/decimal-cyclic-cores.md>) · Lean and computation · 2026-12-15
 
 ## Degree restrictions
 
