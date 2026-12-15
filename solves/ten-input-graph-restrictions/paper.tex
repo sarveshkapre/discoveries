@@ -1,0 +1,192 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,hmargin=0.86in,vmargin=0.83in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={Exact circuit sizes on every restriction of three graph functions},pdfauthor={Sarvesh Kapre}}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\setlength{\emergencystretch}{1.6em}
+\begin{document}
+\begin{center}
+{\LARGE\bfseries Exact circuit sizes on every restriction\\[1pt] of three graph functions\par}
+\vspace{7pt}
+Sarvesh Kapre \quad December 15, 2026
+\end{center}
+
+\begin{abstract}
+A circuit on ten Boolean inputs should detect whether the selected vertices
+contain an edge. For three graphs whose unrestricted minimum is known to be
+17 gates, we determine the minimum after every partial assignment. For a
+nonconstant restriction, write the surviving function as the OR of $s$
+individual variables and the edge function of $H$, with those $s$ variables
+absent from $H$. The exact size is $s+|E(H)|+\tau(H)-1$, where $\tau$ is
+minimum vertex cover size. The largest proper restrictions cost 14, 15 and
+15 gates respectively. The proof combines Lean lower bounds, including 446
+restricted cases, with a finite certificate on induced subgraphs. The
+unrestricted results are due to Henri-Mertens and Sheep12358.
+\end{abstract}
+
+\section{The three graphs}
+Number the inputs from 0 through 9. Write $ij$ for the edge $\{i,j\}$ and
+$f_G(x)=\bigvee_{ij\in E(G)}(x_i\land x_j)$. Our examples come from the
+OpenGoat proof archive. We abbreviate their L-meta numbers as follows.
+\[
+\begin{array}{c@{\quad}r@{\quad}l}
+ A&136220&01\ 09\ 18\ 23\ 27\ 36\ 48\ 49\ 56\ 57\ 69\ 78\\
+ B&136358&01\ 07\ 19\ 23\ 29\ 39\ 47\ 48\ 57\ 59\ 68\ 69\ 89\\
+ C&136418&01\ 02\ 16\ 29\ 36\ 37\ 47\ 49\ 58\ 59\ 68\ 79\ 89
+\end{array}
+\]
+Count binary AND and OR and unary NOT, with free inputs, reuse and
+constants. Allowing free constants does not affect a nonconstant minimum,
+since they propagate away. The archived convention also counts every gate,
+but a constant true output there costs one gate. Both conventions give
+constant false cost zero.
+
+\begin{theorem}
+Fix any disjoint sets $Z,U$ of vertices to zero and one respectively.
+If $U$ contains an edge, the answer is constantly true. Otherwise put
+\[
+ S=N_G(U)\setminus (Z\cup U),\qquad
+ H=G-(Z\cup U\cup S),\qquad w(H)=|E(H)|+\tau(H).
+\]
+For $G$ equal to $A,B$ or $C$, the exact restricted circuit size is
+$\max\{0,|S|+w(H)-1\}$ in this second case.
+\end{theorem}
+
+For example, on $C$ setting $x_4=0$ leaves eleven edges and cover number
+five. Setting $x_4=1$ instead makes $x_7,x_9$ sufficient by themselves and
+leaves a smaller graph. The respective minima are 15 and 10.
+Here are all the one-input minima, in vertex order.
+\[
+\begin{array}{c|rrrrrrrrrr|rrrrrrrrrr}
+ &\multicolumn{10}{c|}{\text{set to zero}}&\multicolumn{10}{c}{\text{set to one}}\\
+ A&14&14&14&14&14&14&13&13&13&13&12&12&12&12&11&11&10&10&10&10\\
+ B&14&14&14&14&15&15&15&13&13&10&12&9&10&10&11&8&9&12&9&8\\
+ C&14&15&15&15&15&14&13&13&13&11&14&12&10&11&10&10&11&10&8&9
+\end{array}
+\]
+Further restriction cannot increase the minimum, proving the claimed maxima
+once the theorem is established.
+
+\newpage
+\section{Reducing the problem to a finite certificate}
+
+Write $c(G)$ for the circuit size of $f_G$. Isolated vertices can be
+removed, since a circuit can fix unused inputs without increasing its size.
+When $U$ is independent, substitution gives exactly
+$(\bigvee_{i\in S}x_i)\lor f_H$. Indeed, each edge incident to $U$ that
+survives contributes its other endpoint, absorbing every quadratic term
+containing that endpoint.
+
+\begin{lemma}
+If $H$ has an edge, adjoining $s$ new singleton disjuncts costs exactly
+$s$ more gates. If $H$ has no edge, the cost is $\max(0,s-1)$.
+\end{lemma}
+\begin{proof}
+The successive ORs suffice. In the first case, set one new variable to zero.
+It was essential and the output still depends on another variable. A gate
+reading it disappears by constant propagation, so iteration saves at least
+$s$ gates. In the second case, a circuit depending on $s>0$ inputs has at
+least $s-1$ gates. Indeed its output cone is connected, and $g$ gates have
+at most $2g$ incoming edges, at least $g+s-1$ by connectivity.
+\end{proof}
+
+For every nonempty edge set, $c(G)\le w(G)-1$. Assign each edge to one
+endpoint in a minimum cover. For each cover vertex compute the AND of its
+variable with the OR of its assigned neighbors. Every cover vertex receives
+an edge by minimality. The stars cost $|E|$ gates in total and their final
+OR costs $\tau-1$. This construction appears in OpenGoat Note 1.
+For $C_4$ the two opposite-pair ORs followed by one AND use only three
+gates, so equality needs justification.
+
+\paragraph{Rules for the lower bound.}
+Call a nonempty graph tight if $c(G)=w(G)-1$. The following implications
+will be applied to a finite list. Their hypotheses are checked directly.
+\begin{enumerate}
+\item If $w(G)$ equals the number of nonisolated vertices, the output cone
+bound proves tightness. Each such vertex is essential by setting just one
+neighbor to one.
+\item Suppose $G$ is tight, $\varnothing\ne E(H)\subsetneq E(G)$ and
+$w(G)=w(H)+w(G\setminus E(H))$. Then $H$ is tight. Append the star
+formula for the remaining edges and one OR to an optimal circuit for $H$.
+The cost added is at most $w(G)-w(H)$.
+\item If identifying two nonadjacent vertices preserves $w$ and gives a
+tight graph, the original is tight. Wiring both inputs to one variable
+performs the identification for free.
+\item If deleting a nonisolated vertex leaves a tight graph with an edge
+and decreases $w$ by one, setting its variable to zero removes at least one
+gate. This proves tightness before deletion.
+\item Suppose both cofactors of an essential variable are nonconstant and
+each costs at least $w(G)-3$. Choose a gate reading the variable in the
+output cone of a reduced circuit. A setting makes the gate constant, so
+it cannot be the output. That gate and at least one consumer disappear.
+The chosen cofactor thus costs at most $c(G)-2$, proving tightness.
+\end{enumerate}
+
+\newpage
+\section{Checking all cases}
+The \href{https://github.com/sarveshkapre/discoveries/tree/d7b272a1343b091a56d3b7857a3e973de2f1a286/solves/ten-input-graph-restrictions}{proof package} supplies the following finite part
+of the proof. The recorded witnesses allow verification without finding
+isomorphisms or repeating the search for a derivation.
+
+\paragraph{Starting bounds.}
+Each selected face uses a list of input rows encoded as bit columns.
+The low ten bits of a mask fix variables to zero and the next ten fix them
+to one. A lower bound on these rows suffices for the whole face.
+The Lean module FaceBridge verifies that the retained columns obey all
+fixed bits and that the packed target agrees with the edge expression.
+It simulates a circuit by evaluating each gate on the columns. A circuit
+correct on the full face would therefore give a solution on the sample
+with at most the same gate count. This yields 256 bounds for $A$ and 190
+for $B$, including 178 intermediate bounds beyond the twelve originally
+selected for $B$. All 446 meet the upper bound. Subtracting the singleton
+cost gives 92 distinct starting graphs used in the derivation.
+A separate check for $B$ treats 42 AND and 24 OR first gates. It
+assumes the lower bound at the root at the given level $L\le16$, so it
+cannot establish the unrestricted bound by itself.
+
+For $C$, a further search after deleting vertex 4 gives a lower bound of
+15 (NineBound). The search uses 26 subsidiary restrictions and divides the
+last check according to the number of NOT gates. Deleting vertices 0 and 2
+as well leaves a graph of cost 11 (FaceBridge). Other inputs are a
+seven-vertex core and the reconstructed bound for $C$ from Henri-Mertens,
+and the auxiliary eight-vertex bound of tmuniz1901-code. For example,
+deleting vertices 5 and 8 from $C$ gives a graph of weight 13.
+It embeds in the auxiliary graph of weight 16 with the two remaining
+edges forming a star of weight 3. Rule 2 proves cost 12.
+
+\paragraph{Exhaustion.}
+The file derivations.json gives a label map for every one of the $3\cdot
+2^{10}$ vertex deletion cases, along with the following proof counts.
+\[
+\begin{array}{l|r@{\qquad}l|r}
+\text{Source or rule}&\#&\text{Source or rule}&\#\\\hline
+\text{Support, including empty}&13&\text{Edge subset}&44\\
+\text{Samples on }A,B&92&\text{Identify vertices}&5\\
+\text{New cases on }C&2&\text{Delete one vertex}&2\\
+\text{Seven-vertex core}&1&\text{Two cofactors}&6\\
+\text{Three roots and one auxiliary}&4&\text{Total}&169
+\end{array}
+\]
+The Python verifier checks each rule against earlier entries, recomputing
+cover numbers by independent sets. Removing the auxiliary graph leaves
+168 pairwise nonisomorphic types. The lemma now gives the answer for every
+restriction. An additional truth-table test covers $3\cdot 3^{10}=177147$
+partial assignments and $3\cdot 4^{10}=3145728$ completions. This checks the reduction. The two unrestricted citations for $A$ and $B$ come last, so all 177144 proper restrictions are independent of those citations.
+
+\paragraph{Sources and scope.}
+\href{https://opengoat.com/papers/note-1}{OpenGoat Note 1} discusses
+long threads, forests and cycles.
+\href{https://github.com/open-goat/pequalnp-proofs/pull/177985}{Henri-Mertens on $A$}
+and \href{https://github.com/open-goat/pequalnp-proofs/pull/180038}{Sheep12358 on $B$}
+are cited only for the two unrestricted cases.
+The package replays the cores from
+\href{https://github.com/open-goat/pequalnp-proofs/pull/172323}{Henri-Mertens on $C$}
+and \href{https://github.com/open-goat/pequalnp-proofs/pull/16459}{L-meta-8401}.
+It credits the search engines of Trey Kind, Sheep12358 and their predecessors.
+OpenAI Codex assisted with the arguments, code, verification and writing.
+The finite derivation outside Lean is part of the proof.
+\end{document}
