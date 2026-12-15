@@ -1,0 +1,77 @@
+'WitnessDescent.area' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WitnessDescent.Reverse.front' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WitnessDescent.Reverse.credit_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WitnessDescent.Reverse.envelope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WitnessDescent.Reverse.want_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WitnessDescent.Reverse.want_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WitnessDescent.Reverse.shift_fits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WitnessDescent.Reverse.shift_credit' does not depend on any axioms
+'WitnessDescent.Reverse.move' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WitnessDescent.Reverse.prepend_up' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WitnessDescent.Reverse.prepend_down' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WitnessDescent.Reverse.Joint.mass_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WitnessDescent.Reverse.Joint.mass_mod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WitnessDescent.Reverse.Joint.diff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WitnessDescent.Reverse.Joint.virtual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WitnessDescent.Reverse.Joint.rank_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WitnessDescent.Reverse.Joint.seek_hit' depends on axioms: [propext, Quot.sound]
+'WitnessDescent.Reverse.Joint.arrives' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WitnessDescent.Reverse.Joint.count_both' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WitnessDescent.Reverse.Joint.hits_keep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WitnessDescent.Reverse.Joint.latest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WitnessDescent.Reverse.Joint.feasible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WitnessDescent.Reverse.Joint.home' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WitnessDescent.Reverse.Joint.start' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WitnessDescent.Reverse.Joint.forbid_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WitnessDescent.Reverse.Joint.forbid_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WitnessDescent.Reverse.Joint.need_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WitnessDescent.Reverse.Joint.chosen' depends on axioms: [propext, Quot.sound]
+'WitnessDescent.Reverse.Joint.valid_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WitnessDescent.Reverse.Joint.right_none' depends on axioms: [propext]
+'WitnessDescent.Reverse.Joint.cannot_close' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WitnessDescent.Reverse.Joint.bounded_record' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WitnessDescent.Reverse.Joint.nine_cert' depends on axioms: [propext,
+ WitnessDescent.Reverse.Joint.nine_cert._native.native_decide.ax_1_1]
+'WitnessDescent.displacement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WitnessDescent.reach_nineteen' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ WitnessDescent.Reverse.Joint.nine_cert._native.native_decide.ax_1_1]
+'WitnessDescent.Sequence.step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WitnessDescent.Sequence.units' depends on axioms: [propext, Quot.sound]
+'WitnessDescent.Sequence.weighted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WitnessDescent.Sequence.abel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WitnessDescent.Sequence.lipschitz' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WitnessDescent.Sequence.area_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WitnessDescent.Sequence.variation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WitnessDescent.Sequence.collision' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WitnessDescent.Sequence.clear_old' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WitnessDescent.Sequence.forced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WitnessDescent.Sequence.block' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WitnessDescent.Sequence.elementary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WitnessDescent.Sequence.increasing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WitnessDescent.Sequence.smooth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WitnessDescent.Sequence.finite_growth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ WitnessDescent.Reverse.Joint.nine_cert._native.native_decide.ax_1_1]
+'WitnessDescent.Sequence.nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WitnessDescent.Sequence.eventual' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ WitnessDescent.Reverse.Joint.nine_cert._native.native_decide.ax_1_1]
+'WitnessDescent.Sequence.growth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ WitnessDescent.Reverse.Joint.nine_cert._native.native_decide.ax_1_1]
+'WitnessDescent.Sequence.next' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WitnessDescent.Sequence.half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WitnessDescent.Sequence.smoothed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ WitnessDescent.Reverse.Joint.nine_cert._native.native_decide.ax_1_1]
+'WitnessDescent.Sequence.lower_density' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ WitnessDescent.Reverse.Joint.nine_cert._native.native_decide.ax_1_1]
+'WitnessDescent.Reverse.Joint.three_requests' does not depend on any axioms
