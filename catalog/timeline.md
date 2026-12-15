@@ -4,6 +4,11 @@ Dates follow the public contribution records. Pull-request opening and merge dat
 
 ## 2026-12-15
 
+- [The triangle-free cut maxima through 21 vertices](<records/triangle-free-census-ten.md>) · Computer-assisted proof
+- [A third color repairs three uncut edges](<records/triangle-free-three-defects.md>) · Written proof
+- [The marked Wagner obstruction to recoloring](<records/triangle-free-wagner-cover.md>) · Written proof
+- [Optimal cuts in the Mycielskian of a cycle](<records/mycielski-cycle-bipartization.md>) · Written proof
+- [Why the proposed square-root blocks cannot work](<records/hereditary-defect-square-root.md>) · Lean-checked correction
 - [The vertex formulation of Erdős 580 at orders 32 and 33](<records/tree-vertex-32-33.md>) · Computer-assisted proof
 - [The vertex formulation of Erdős 580 at orders 30 and 31](<records/tree-vertex-30-31.md>) · Computer-assisted proof
 - [The vertex formulation of Erdős 580 at orders 28 and 29](<records/tree-vertex-28-29.md>) · Computer-assisted proof

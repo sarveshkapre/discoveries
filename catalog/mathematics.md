@@ -1,6 +1,6 @@
 # Mathematics
 
-239 public records. Each title opens the statement, evidence and review history.
+244 public records. Each title opens the statement, evidence and review history.
 
 ## Alternate derivation
 
@@ -62,6 +62,10 @@
 ## Closed form
 
 - [Sink polynomials for equal-size clique paths](<records/ordinary-ladder-sink-polynomials.md>) · Written proof and direct enumeration · 2026-12-15
+
+## Coloring threshold
+
+- [A third color repairs three uncut edges](<records/triangle-free-three-defects.md>) · Written proof · 2026-12-15
 
 ## Comparison
 
@@ -176,6 +180,10 @@
 
 - [Extending a small leave](<records/packing-six-leave-extension.md>) · Verified in Lean · 2026-12-15
 
+## Extremal census
+
+- [The triangle-free cut maxima through 21 vertices](<records/triangle-free-census-ten.md>) · Computer-assisted proof · 2026-12-15
+
 ## Extremal classification
 
 - [The gap below the maximum near an omission star](<records/connected-functions-second-gap.md>) · Comparison and ties checked in Lean · 2026-12-15
@@ -254,6 +262,10 @@
 
 - [A million-height exclusion for five endpoints](<records/binomial-cubes-height10000.md>) · Two counters and algebra · 2026-12-15
 
+## Hereditary costs
+
+- [Why the proposed square-root blocks cannot work](<records/hereditary-defect-square-root.md>) · Lean-checked correction · 2026-12-15
+
 ## Incidence bound
 
 - [Plane orders excluded by two incidence inequalities](<records/packing-six-plane-obstructions.md>) · Verified in Lean · 2026-12-15
@@ -283,6 +295,10 @@
 
 - [Every five-by-four rectangle needs a repeated input](<records/php-resolution-rectangle.md>) · Local implication in Lean · 2026-12-15
 
+## Marked endpoints
+
+- [The marked Wagner obstruction to recoloring](<records/triangle-free-wagner-cover.md>) · Written proof · 2026-12-15
+
 ## Matrix congruence
 
 - [Cubic scaling without commuting matrices](<records/path-words-ordered-products.md>) · Written proof and exact tests · 2026-12-15
@@ -303,6 +319,10 @@
 ## Negative control
 
 - [Validating two sample families](<records/packing-six-repair-controls.md>) · Direct checks on saved samples · 2026-12-15
+
+## Optimal cuts
+
+- [Optimal cuts in the Mycielskian of a cycle](<records/mycielski-cycle-bipartization.md>) · Written proof · 2026-12-15
 
 ## Optimized bound
 
