@@ -2,6 +2,18 @@
 
 Dates follow the public contribution records. Pull-request opening and merge dates are available in the [submission index](submissions.md).
 
+## 2026-12-15
+
+- [The least period of the normalized even terms of A386381](<records/reflected-triangle-dyadic-periods.md>) · Lifting verified in Lean
+- [Two recurrences among the even terms of A386381](<records/reflected-triangle-even-recurrence.md>) · Written proof and exact checks
+- [Two isometric residue classes in A386381](<records/reflected-triangle-dyadic-slopes.md>) · Slope stability verified in Lean
+- [Reconstructing integer clique sizes from a sink law](<records/clique-path-inverse-sink-law.md>) · Reconstruction identities checked in Lean
+- [A composition identity for the ordinary ladder](<records/ordinary-ladder-positivity.md>) · Weighted transfer checked in Lean
+- [Sink polynomials for equal-size clique paths](<records/ordinary-ladder-sink-polynomials.md>) · Written proof and direct enumeration
+- [The gap below the maximum near an omission star](<records/connected-functions-second-gap.md>) · Comparison and ties checked in Lean
+- [Two shapes with the maximal connected-map count](<records/connected-functions-two-witnesses.md>) · Written counting argument
+- [The top two counts through order fifteen](<records/connected-functions-through-fifteen.md>) · Orbit counts and small cases cross-checked
+
 ## 2026-12-13
 
 - [Eventual quasipolynomials for greedy Bₕ\[g\] sequences](<records/greedy-bounded-representations.md>) · Lean 4.33.1 · formal proof

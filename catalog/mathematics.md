@@ -1,6 +1,10 @@
 # Mathematics
 
-152 public records. Each title opens the statement, evidence and review history.
+161 public records. Each title opens the statement, evidence and review history.
+
+## Alternate derivation
+
+- [A composition identity for the ordinary ladder](<records/ordinary-ladder-positivity.md>) · Weighted transfer checked in Lean · 2026-12-15
 
 ## Alternate proof
 
@@ -19,6 +23,10 @@
 
 - [Hohn’s shortest diagonal walks](<records/lts-a386251.md>) · Closed without merge · 2026-11-28
 
+## Closed form
+
+- [Sink polynomials for equal-size clique paths](<records/ordinary-ladder-sink-polynomials.md>) · Written proof and direct enumeration · 2026-12-15
+
 ## Computational result
 
 - [Independent sets in the length-20 de Bruijn graph](<records/lts-a006946.md>) · Under review · 2026-12-04
@@ -33,6 +41,10 @@
 ## Computer-assisted proof
 
 - [Sharp cutoffs for the seventh greedy term](<records/greedy-bh-seventh-period.md>) · Exact arithmetic and Lean · 2026-12-13
+
+## Construction check
+
+- [Two shapes with the maximal connected-map count](<records/connected-functions-two-witnesses.md>) · Written counting argument · 2026-12-15
 
 ## Counterexample
 
@@ -53,6 +65,10 @@
 
 - [Reciprocal sums of greedy Bₕ sequences](<records/greedy-reciprocal-finite.md>) · Exact finite computation · 2026-12-13
 
+## Extremal classification
+
+- [The gap below the maximum near an omission star](<records/connected-functions-second-gap.md>) · Comparison and ties checked in Lean · 2026-12-15
+
 ## Finite classification
 
 - [When the ten-vertex fragment requires a fifth color](<records/cubic-fragment-fifth-color.md>) · Written proof and independently enumerated extension counts · 2026-11-26
@@ -60,6 +76,10 @@
 ## Finite construction
 
 - [Single-cycle position maps at orders 25 through 32](<records/debruijn-position-cycle-32.md>) · Computed and cross-checked · 2026-12-13
+
+## Finite enumeration
+
+- [The top two counts through order fifteen](<records/connected-functions-through-fifteen.md>) · Orbit counts and small cases cross-checked · 2026-12-15
 
 ## Formal bound
 
@@ -98,6 +118,14 @@
 ## Growth bound
 
 - [A six-fifths bound for witnessed rises](<records/recaman-witnessed-rises.md>) · Lean and compiled search · 2026-12-13
+
+## Interpolation
+
+- [Two isometric residue classes in A386381](<records/reflected-triangle-dyadic-slopes.md>) · Slope stability verified in Lean · 2026-12-15
+
+## Inverse construction
+
+- [Reconstructing integer clique sizes from a sink law](<records/clique-path-inverse-sink-law.md>) · Reconstruction identities checked in Lean · 2026-12-15
 
 ## Literature correction
 
@@ -139,6 +167,10 @@
 - [A strict gap for one-round cycle cuts](<records/cycle-gap-rectangles.md>) · Lean 4.33.1 · formal proof · 2026-12-13
 - [Reusing witnesses in integer walks](<records/chardine-reuse-walks.md>) · Lean 4.33.1 · compiler-backed checks · 2026-12-13
 
+## Period theorem
+
+- [The least period of the normalized even terms of A386381](<records/reflected-triangle-dyadic-periods.md>) · Lifting verified in Lean · 2026-12-15
+
 ## Problem statement
 
 - [Two phase limits of the trampled carousel](<records/lts-a398367.md>) · Under review · 2026-11-29
@@ -177,6 +209,10 @@
 ## Record theorem
 
 - [Records of the seventh greedy term](<records/greedy-seventh-records.md>) · Lean checks the table · 2026-12-13
+
+## Recurrence
+
+- [Two recurrences among the even terms of A386381](<records/reflected-triangle-even-recurrence.md>) · Written proof and exact checks · 2026-12-15
 
 ## Replication
 

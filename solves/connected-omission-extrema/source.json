@@ -1,0 +1,85 @@
+{
+  "slug": "connected-omission-extrema",
+  "title": "The second connected-map count near a star of omitted arcs",
+  "records": [
+    "connected-functions-second-gap",
+    "connected-functions-two-witnesses",
+    "connected-functions-through-fifteen"
+  ],
+  "author": "Sarvesh Kapre",
+  "source": "https://github.com/sarveshkapre/discoveries/tree/fd03fd4f158c8385f4acf09ffa57b96dbd5d848c/solves/connected-omission-extrema",
+  "source_date": "2026-12-15",
+  "category": "Connected endofunctions",
+  "verification": "Lean verifies the comparison and tie cases from the counting formulas. An independent enumeration covers 654,286 shapes over orders 3 to 15. The unrestricted second value at orders 16 through 10¹⁴ − 1 is left open.",
+  "lean": "4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "targets": [
+    "SecondGap"
+  ],
+  "public_files": {
+    "LICENSE": {
+      "path": "solves/connected-omission-extrema/LICENSE",
+      "git_blob": "1cadab39e352e2ba42c5a550b2bcab6011e88e72"
+    },
+    "SecondGap.lean": {
+      "path": "solves/connected-omission-extrema/SecondGap.lean",
+      "git_blob": "a0320ea809d0ffb49baeb8f0997a62a733947199"
+    },
+    "gap39.py": {
+      "path": "solves/connected-omission-extrema/gap39.py",
+      "git_blob": "979f35303dfe3f1a6be21819d0f9e32a33f3eeae"
+    },
+    "lake-manifest.json": {
+      "path": "solves/connected-omission-extrema/lake-manifest.json",
+      "git_blob": "2e89d16280f43c3a0b6c2a8f73ae6c5ad47dd8d3"
+    },
+    "lakefile.toml": {
+      "path": "solves/connected-omission-extrema/lakefile.toml",
+      "git_blob": "c44b486921f6be56f5405c2d02321b6812a54c83"
+    },
+    "lean-toolchain": {
+      "path": "solves/connected-omission-extrema/lean-toolchain",
+      "git_blob": "a8afa7d1b02d96f0671eba854a8dc4b416beb473"
+    },
+    "paper.pdf": {
+      "path": "solves/connected-omission-extrema/paper.pdf",
+      "git_blob": "e81b711075b4c293cc3ff5a172b2a82768bfc955"
+    },
+    "paper.tex": {
+      "path": "solves/connected-omission-extrema/paper.tex",
+      "git_blob": "3a01e3d945834b780cc5fccddc3329a1afc5e839"
+    },
+    "preview.png": {
+      "path": "solves/connected-omission-extrema/preview.png",
+      "git_blob": "38ee1d6fd2573a4bfd2bd1bc047ee0f6d909f976"
+    },
+    "rank.cpp": {
+      "path": "solves/connected-omission-extrema/rank.cpp",
+      "git_blob": "32e39118b026d181f7a4017eec5fef8b16e0ab13"
+    },
+    "ranking.txt": {
+      "path": "solves/connected-omission-extrema/ranking.txt",
+      "git_blob": "ccc8f958f28c3ed5340985b2451c93fa9ccf7070"
+    },
+    "replay.txt": {
+      "path": "solves/connected-omission-extrema/replay.txt",
+      "git_blob": "dad64da6670c39514c99980f31096f5fb3b80628"
+    },
+    "shapes.py": {
+      "path": "solves/connected-omission-extrema/shapes.py",
+      "git_blob": "4f5d95b07372f5c03882d7896c79d2ea976ad1a6"
+    },
+    "verify.py": {
+      "path": "solves/connected-omission-extrema/verify.py",
+      "git_blob": "b5b140394cc7f3d181ec64952aa7030ee5ac6d5a"
+    }
+  },
+  "paper": {
+    "version": "v1",
+    "edition": "Author preprint, December 15, 2026",
+    "sha256": "fa18469844bf8977b406154506f9154ae88ff580678417b760de5d4ce4602de9",
+    "url": "https://github.com/sarveshkapre/discoveries/blob/8c77640e6303b119649dea99e224f82d8cf22f7b/solves/connected-omission-extrema/paper.pdf"
+  },
+  "revision": "8c77640e6303b119649dea99e224f82d8cf22f7b",
+  "site_pending": true
+}
