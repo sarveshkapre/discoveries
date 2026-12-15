@@ -1,6 +1,6 @@
 # Mathematics
 
-275 public records. Each title opens the statement, evidence and review history.
+276 public records. Each title opens the statement, evidence and review history.
 
 ## Alternate derivation
 
@@ -315,6 +315,10 @@
 
 - [Connected play can cost arbitrarily many colors](<records/connected-game-corona-gap.md>) · Proof and computation · 2026-12-15
 - [Two copies of Hollom’s graph joined by an edge](<records/connected-game-bridge.md>) · Exact computation · 2026-12-15
+
+## Graph flows
+
+- [Shortest modular flow steps without a direct integer lift](<records/flow-shortest-direct-obstruction.md>) · Proof and computation · 2026-12-15
 
 ## Growth bound
 

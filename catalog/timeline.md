@@ -4,6 +4,7 @@ Dates follow the public contribution records. Pull-request opening and merge dat
 
 ## 2026-12-15
 
+- [Shortest modular flow steps without a direct integer lift](<records/flow-shortest-direct-obstruction.md>) · Proof and computation
 - [A period index of at least 846 at 211](<records/arithmetic211-equivariant-exclusion.md>) · Proof and computation
 - [A binary family with a linear excess over half](<records/fang-shortening.md>) · Proof and computation
 - [How many copies of each letter must a shortest maximizer leave unused?](<records/fang-shortest-maximizer.md>) · Formal proof

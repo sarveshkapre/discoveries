@@ -1,5 +1,45 @@
 [
   {
+    "id": "flow-shortest-direct-obstruction",
+    "title": "Shortest modular flow steps without a direct integer lift",
+    "problem": "How short can a modular cycle move be if it has no pair of adjacent integer lifts?",
+    "result": "For 3 ≤ c ≤ k − 3 the minimum is 2⌈k/(c − 2)⌉ + 2⌈k/(k − c − 2)⌉. Simple planar cubic graphs attain the bound with an induced cycle. The paper gives a sharp extension when cuts must retain extra edges.",
+    "kind": "Graph flows",
+    "field": "Graph theory",
+    "domain": "Mathematics",
+    "status": "Proof and computation",
+    "date": "2026-12-15",
+    "method": "Dave Goel proved the ordinary lower bound, the lifting criterion and the direct lifts for increments of magnitude one and two. The examples attain that bound. The paper also accounts for two connectivity requirements. Sarvesh Kapre is the author. OpenAI Codex developed the connectivity refinement and cubic construction and assisted with the original examples, formalization, programs, proof and manuscript.",
+    "links": [
+      {
+        "label": "Goel’s lower bound, inequality (5)",
+        "url": "https://hexagonmath.org/pdf/2611.00521v1#page=9"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/bd350501f3406a7ffae4c973a38d744ac1211870/solves/flow-direct-lift-threshold/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/2cd6b0deedbf6feb90803b14f62f8ab0ca7b8957/solves/flow-direct-lift-threshold"
+      },
+      {
+        "label": "Esperet et al., Problem 2.6",
+        "url": "https://arxiv.org/pdf/2512.17342v4#page=6"
+      },
+      {
+        "label": "Goel’s cut criterion and bound",
+        "url": "https://hexagonmath.org/2611.00521v1"
+      },
+      {
+        "label": "Goel’s uniform connectivity results",
+        "url": "https://hexagonmath.org/2611.01084v2"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "The original lower bound is Goel’s. The cut certificates and the extension address direct adjacency. A path through intermediate flows may exist."
+  },
+  {
     "id": "arithmetic211-equivariant-exclusion",
     "title": "A period index of at least 846 at 211",
     "problem": "How small can the exponent quotient of a periodic 212-coloring be?",
