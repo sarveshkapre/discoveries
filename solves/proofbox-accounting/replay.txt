@@ -1,0 +1,35 @@
+Lean 4.33.1 with Mathlib at 0df444a360eaa60ab8c11dca51a86af692955474
+All 4 source modules compiled and passed individual kernel replay.
+
+'ProofBox.step_conserves' depends on axioms: [propext, Quot.sound]
+'ProofBox.reachable_spent_le_budget' depends on axioms: [propext, Quot.sound]
+'ProofBox.acceptedFor_at_most_once' depends on axioms: [propext, Quot.sound]
+'ProofBox.safe_regrant_iff' depends on axioms: [propext, Quot.sound]
+'ProofBox.maximal_safe_regrant' depends on axioms: [propext, Quot.sound]
+'ProofBox.Reclamation.finite_joint_max_iff' depends on axioms: [propext, Quot.sound]
+'ProofBox.Reclamation.executable_charge_assignment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ProofBox.Reclamation.executable_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LossComparison.uniform_iff' depends on axioms: [propext, Quot.sound]
+'LossComparison.witness' depends on axioms: [propext, Quot.sound]
+'LossComparison.limit' depends on axioms: [propext, Quot.sound]
+'LossComparison.from_cuts' depends on axioms: [propext, Quot.sound]
+'LossComparison.price_limit' depends on axioms: [propext, Quot.sound]
+
+replaying ProofBox
+replaying Reclamation
+replaying LossComparison
+replaying GateCuts
+
+ProofBox and Reclamation formalize the two accounting models.
+The remaining modules prove the comparison from the cut hypotheses,
+the joint witness, the unit limit and the summation of price bounds.
+The report supplies the matching and minimum cut arguments.
+
+python3 -IB matching.py
+31616 matching optima equal the gate-cut minima. Two manuscript examples give 4 and 7.
+200878 weighted coverage identities on 1099 labeled graphs through five vertices.
+
+python3 -IB compare.py
+Two gates. Instances, supported subproblems and direct choices: 60000 240000 224800
+Three or four gates. Instances, supported subproblems and direct choices: 1000 12000 12063
+Two-gate example, increase in exposure for budgets 0 through 8: 0 1 1 1 2 2 2 2 3
