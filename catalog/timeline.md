@@ -4,6 +4,11 @@ Dates follow the public contribution records. Pull-request opening and merge dat
 
 ## 2026-12-15
 
+- [Cyclic pair colorings at order thirteen](<records/efl-thirteen-cyclic.md>) · Finite verification
+- [Counting designs by adding two points](<records/efl-thirteen-counts.md>) · Lean and computation
+- [Coloring the sparse designs](<records/efl-thirteen-sparse.md>) · Finite verification
+- [All 53-block designs](<records/efl-thirteen-53.md>) · Finite verification
+- [Two four-point blocks and eight triples](<records/efl-thirteen-52-two-quads.md>) · Finite verification
 - [A sharp packing power for graph substitution](<records/erdos611-bounded-modular-width.md>) · Lean and proof
 - [Optimal exponents through width nine](<records/erdos611-sharp-order-five.md>) · Finite verification
 - [Why module costs matter](<records/erdos611-six-vertex-obstruction.md>) · Proof

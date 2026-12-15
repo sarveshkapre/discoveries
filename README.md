@@ -155,6 +155,19 @@ Our [joint papers and verification notes](collaborations/README.md) include resu
 <table>
 <tr>
 <td width="50%" valign="top">
+<a href="solves/efl-thirteen-points/paper.pdf"><img src="solves/efl-thirteen-points/preview.png" alt="First page of A cyclic pair coloring for every linear space on thirteen points" width="480"></a>
+<p><strong><a href="solves/efl-thirteen-points/paper.pdf">A cyclic pair coloring for every linear space on thirteen points</a></strong><br>
+Preprint v1 · <a href="solves/efl-thirteen-points/README.md">Lean and verification</a></p>
+</td>
+<td width="50%" valign="top">
+<p><strong><a href="catalog/records/efl-thirteen-cyclic.md">Thirteen colors for thirteen points</a></strong></p>
+<p>Every pairwise balanced design on thirteen points admits a numbering modulo thirteen such that each two-point block can be colored by the sum of its labels. The larger blocks can use the same thirteen colors without any repeated color at a point. This gives a computational proof of the thirteen-point case of Erdős–Faber–Lovász.</p>
+<p>The program checked a coloring on all 8,764,098,353 design classes and balanced extension and deletion counts in 482 cells. A separate two-point extension calculation reproduced the labeled total. Twelve Lean modules verify the reduction, conditional transfer and a signed matching identity. The enumerations run outside Lean.</p>
+<p><a href="solves/efl-thirteen-points/citation.bib">BibTeX</a> · <a href="solves/efl-thirteen-points/replay.txt">Lean replay</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 <a href="solves/erdos611-modular-width/paper.pdf"><img src="solves/erdos611-modular-width/preview.png" alt="First page of Sharp power rounding and transversals in graphs of bounded modular width" width="480"></a>
 <p><strong><a href="solves/erdos611-modular-width/paper.pdf">Sharp power rounding and transversals in graphs of bounded modular width</a></strong><br>
 Preprint v1 · <a href="solves/erdos611-modular-width/README.md">Lean and verification</a></p>

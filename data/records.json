@@ -1,5 +1,265 @@
 [
   {
+    "id": "efl-thirteen-cyclic",
+    "title": "Cyclic pair colorings at order thirteen",
+    "problem": "Can the colors of all two-point blocks come from a single labeling, even when larger blocks must be colored too?",
+    "result": "Yes. On every design with thirteen points one can number the points modulo thirteen, color each pair block by addition and extend to all large blocks. This implies both the linear hypergraph and clique statements at order thirteen.",
+    "kind": "Hypergraph coloring",
+    "field": "Combinatorics",
+    "domain": "Mathematics",
+    "status": "Finite verification",
+    "date": "2026-12-15",
+    "method": "Kang, Kelly, Kühn, Methuku and Osthus proved the result at sufficiently large orders. Kirchweger, Peitl and Szeider covered orders through twelve and two ranges at thirteen. The construction uses McKay’s canonical construction path method. The number of classes agrees with Mousa’s simple rank-three matroid count after adding the single line. Sarvesh Kapre is the author. The earlier study used AI assistance. OpenAI Codex developed the full enumeration, two-point extension calculation, checks and formalization and assisted with the argument and drafting.",
+    "links": [
+      {
+        "label": "Erdős problem 19",
+        "url": "https://www.erdosproblems.com/19"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/6a6bd28e3dc3e9dba568db43dd05d7b0f53dcead/solves/efl-thirteen-points/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/ab734e69f86c7f07f2a6d3963dc36871cec6a238/solves/efl-thirteen-points"
+      },
+      {
+        "label": "Large-order theorem",
+        "url": "https://doi.org/10.4007/annals.2023.198.2.2"
+      },
+      {
+        "label": "SAT 2023",
+        "url": "https://doi.org/10.4230/LIPIcs.SAT.2023.13"
+      },
+      {
+        "label": "3-uniform case",
+        "url": "https://mathdiscoveries.org/results/erdos-faber-lovasz-small-n"
+      },
+      {
+        "label": "McKay",
+        "url": "https://doi.org/10.1006/jagm.1997.0898"
+      },
+      {
+        "label": "Mousa",
+        "url": "https://arxiv.org/abs/2612.14521"
+      },
+      {
+        "label": "Labeled spaces",
+        "url": "https://oeis.org/A056642"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "A coloring was directly verified for each of 8,764,098,353 representatives. The Lean theorem assumes the census conditions. The general conjecture remains outside this result."
+  },
+  {
+    "id": "efl-thirteen-counts",
+    "title": "Counting designs by adding two points",
+    "problem": "Can the labeled total on thirteen points be checked using only representatives through eleven?",
+    "result": "Yes. The two-point extension formula on 232,929 eleven-point classes gives 54,512,038,382,322,475,838 labeled designs on thirteen points, matching the orbit weights in the full census.",
+    "kind": "Design enumeration",
+    "field": "Combinatorics",
+    "domain": "Mathematics",
+    "status": "Lean and computation",
+    "date": "2026-12-15",
+    "method": "Kang, Kelly, Kühn, Methuku and Osthus proved the result at sufficiently large orders. Kirchweger, Peitl and Szeider covered orders through twelve and two ranges at thirteen. The construction uses McKay’s canonical construction path method. The number of classes agrees with Mousa’s simple rank-three matroid count after adding the single line. Sarvesh Kapre is the author. The earlier study used AI assistance. OpenAI Codex developed the full enumeration, two-point extension calculation, checks and formalization and assisted with the argument and drafting.",
+    "links": [
+      {
+        "label": "Erdős problem 19",
+        "url": "https://www.erdosproblems.com/19"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/6a6bd28e3dc3e9dba568db43dd05d7b0f53dcead/solves/efl-thirteen-points/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/ab734e69f86c7f07f2a6d3963dc36871cec6a238/solves/efl-thirteen-points"
+      },
+      {
+        "label": "Large-order theorem",
+        "url": "https://doi.org/10.4007/annals.2023.198.2.2"
+      },
+      {
+        "label": "SAT 2023",
+        "url": "https://doi.org/10.4230/LIPIcs.SAT.2023.13"
+      },
+      {
+        "label": "3-uniform case",
+        "url": "https://mathdiscoveries.org/results/erdos-faber-lovasz-small-n"
+      },
+      {
+        "label": "McKay",
+        "url": "https://doi.org/10.1006/jagm.1997.0898"
+      },
+      {
+        "label": "Mousa",
+        "url": "https://arxiv.org/abs/2612.14521"
+      },
+      {
+        "label": "Labeled spaces",
+        "url": "https://oeis.org/A056642"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "The matching sum is formalized. The extension correspondence and both programs are separate. This second enumeration checks the labeled total."
+  },
+  {
+    "id": "efl-thirteen-sparse",
+    "title": "Coloring the sparse designs",
+    "problem": "How many classes have up to seven large blocks or eight with 33 to 54 blocks in total?",
+    "result": "The full census recovers all 1,078,588 classes in this range and checks a coloring on each, including all the pairs.",
+    "kind": "Hypergraph coloring",
+    "field": "Combinatorics",
+    "domain": "Mathematics",
+    "status": "Finite verification",
+    "date": "2026-12-15",
+    "method": "Kang, Kelly, Kühn, Methuku and Osthus proved the result at sufficiently large orders. Kirchweger, Peitl and Szeider covered orders through twelve and two ranges at thirteen. The construction uses McKay’s canonical construction path method. The number of classes agrees with Mousa’s simple rank-three matroid count after adding the single line. Sarvesh Kapre is the author. The earlier study used AI assistance. OpenAI Codex developed the full enumeration, two-point extension calculation, checks and formalization and assisted with the argument and drafting.",
+    "links": [
+      {
+        "label": "Erdős problem 19",
+        "url": "https://www.erdosproblems.com/19"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/6a6bd28e3dc3e9dba568db43dd05d7b0f53dcead/solves/efl-thirteen-points/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/ab734e69f86c7f07f2a6d3963dc36871cec6a238/solves/efl-thirteen-points"
+      },
+      {
+        "label": "Large-order theorem",
+        "url": "https://doi.org/10.4007/annals.2023.198.2.2"
+      },
+      {
+        "label": "SAT 2023",
+        "url": "https://doi.org/10.4230/LIPIcs.SAT.2023.13"
+      },
+      {
+        "label": "3-uniform case",
+        "url": "https://mathdiscoveries.org/results/erdos-faber-lovasz-small-n"
+      },
+      {
+        "label": "McKay",
+        "url": "https://doi.org/10.1006/jagm.1997.0898"
+      },
+      {
+        "label": "Mousa",
+        "url": "https://arxiv.org/abs/2612.14521"
+      },
+      {
+        "label": "Labeled spaces",
+        "url": "https://oeis.org/A056642"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "The sparse count is part of the full calculation."
+  },
+  {
+    "id": "efl-thirteen-53",
+    "title": "All 53-block designs",
+    "problem": "How many thirteen-point designs with 53 blocks admit thirteen colors?",
+    "result": "All 16,932,272 classes. The last profile, one four-point block and ten triples, contributes 16,546,837 classes.",
+    "kind": "Hypergraph coloring",
+    "field": "Combinatorics",
+    "domain": "Mathematics",
+    "status": "Finite verification",
+    "date": "2026-12-15",
+    "method": "Kang, Kelly, Kühn, Methuku and Osthus proved the result at sufficiently large orders. Kirchweger, Peitl and Szeider covered orders through twelve and two ranges at thirteen. The construction uses McKay’s canonical construction path method. The number of classes agrees with Mousa’s simple rank-three matroid count after adding the single line. Sarvesh Kapre is the author. The earlier study used AI assistance. OpenAI Codex developed the full enumeration, two-point extension calculation, checks and formalization and assisted with the argument and drafting.",
+    "links": [
+      {
+        "label": "Erdős problem 19",
+        "url": "https://www.erdosproblems.com/19"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/6a6bd28e3dc3e9dba568db43dd05d7b0f53dcead/solves/efl-thirteen-points/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/ab734e69f86c7f07f2a6d3963dc36871cec6a238/solves/efl-thirteen-points"
+      },
+      {
+        "label": "Large-order theorem",
+        "url": "https://doi.org/10.4007/annals.2023.198.2.2"
+      },
+      {
+        "label": "SAT 2023",
+        "url": "https://doi.org/10.4230/LIPIcs.SAT.2023.13"
+      },
+      {
+        "label": "3-uniform case",
+        "url": "https://mathdiscoveries.org/results/erdos-faber-lovasz-small-n"
+      },
+      {
+        "label": "McKay",
+        "url": "https://doi.org/10.1006/jagm.1997.0898"
+      },
+      {
+        "label": "Mousa",
+        "url": "https://arxiv.org/abs/2612.14521"
+      },
+      {
+        "label": "Labeled spaces",
+        "url": "https://oeis.org/A056642"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "The earlier 173,372,711 one-block extensions included repeated isomorphism classes."
+  },
+  {
+    "id": "efl-thirteen-52-two-quads",
+    "title": "Two four-point blocks and eight triples",
+    "problem": "Can the larger blocks and the remaining 42 pairs all be colored with thirteen colors?",
+    "result": "Yes, for each of 7,757,524 representatives. The full 52-block count across all profiles is 48,917,119.",
+    "kind": "Hypergraph coloring",
+    "field": "Combinatorics",
+    "domain": "Mathematics",
+    "status": "Finite verification",
+    "date": "2026-12-15",
+    "method": "Kang, Kelly, Kühn, Methuku and Osthus proved the result at sufficiently large orders. Kirchweger, Peitl and Szeider covered orders through twelve and two ranges at thirteen. The construction uses McKay’s canonical construction path method. The number of classes agrees with Mousa’s simple rank-three matroid count after adding the single line. Sarvesh Kapre is the author. The earlier study used AI assistance. OpenAI Codex developed the full enumeration, two-point extension calculation, checks and formalization and assisted with the argument and drafting.",
+    "links": [
+      {
+        "label": "Erdős problem 19",
+        "url": "https://www.erdosproblems.com/19"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/6a6bd28e3dc3e9dba568db43dd05d7b0f53dcead/solves/efl-thirteen-points/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/ab734e69f86c7f07f2a6d3963dc36871cec6a238/solves/efl-thirteen-points"
+      },
+      {
+        "label": "Large-order theorem",
+        "url": "https://doi.org/10.4007/annals.2023.198.2.2"
+      },
+      {
+        "label": "SAT 2023",
+        "url": "https://doi.org/10.4230/LIPIcs.SAT.2023.13"
+      },
+      {
+        "label": "3-uniform case",
+        "url": "https://mathdiscoveries.org/results/erdos-faber-lovasz-small-n"
+      },
+      {
+        "label": "McKay",
+        "url": "https://doi.org/10.1006/jagm.1997.0898"
+      },
+      {
+        "label": "Mousa",
+        "url": "https://arxiv.org/abs/2612.14521"
+      },
+      {
+        "label": "Labeled spaces",
+        "url": "https://oeis.org/A056642"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "This profile and the other cases with 52 blocks are contained in the full census."
+  },
+  {
     "id": "erdos611-bounded-modular-width",
     "title": "A sharp packing power for graph substitution",
     "problem": "If each maximal independent set has at least cN vertices, how many points suffice to meet them all at width r?",

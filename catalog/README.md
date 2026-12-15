@@ -1,8 +1,8 @@
 # Contribution catalog
 
-509 deduplicated records from the public research portfolio. One problem can have several submissions and several distinct results. A status applies to the claim described in its record. Entries with source references alone describe author-reported checks. A formal proof, an experiment and independent review are distinct forms of evidence.
+514 deduplicated records from the public research portfolio. One problem can have several submissions and several distinct results. A status applies to the claim described in its record. Entries with source references alone describe author-reported checks. A formal proof, an experiment and independent review are distinct forms of evidence.
 
-[Complexity (126)](<complexity.md>) · [Cryptography (70)](<cryptography.md>) · [Engineering (15)](<engineering.md>) · [Mathematics (298)](<mathematics.md>)
+[Complexity (126)](<complexity.md>) · [Cryptography (70)](<cryptography.md>) · [Engineering (15)](<engineering.md>) · [Mathematics (303)](<mathematics.md>)
 
 [Lean source index](<lean.md>) · [Chronological index](<timeline.md>) · [Community submissions](<submissions.md>) · [Software contribution history](<software-history.md>) · [Core records](<../data/records.json>) · [Open PR records](<../data/open-submissions.json>)
 
@@ -24,6 +24,7 @@
 | Proposed bound | 6 |
 | Alternate proof | 6 |
 | Written theorem | 5 |
+| Hypergraph coloring | 4 |
 | Graph transversals | 4 |
 | Distinct partial sums | 4 |
 | Formal verification | 4 |
@@ -48,6 +49,7 @@
 | Enumeration | 2 |
 | Conditional construction | 2 |
 | Verification | 2 |
+| Design enumeration | 1 |
 | Network flow | 1 |
 | Optimization | 1 |
 | Generating functions | 1 |
