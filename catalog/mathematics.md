@@ -1,6 +1,6 @@
 # Mathematics
 
-272 public records. Each title opens the statement, evidence and review history.
+274 public records. Each title opens the statement, evidence and review history.
 
 ## Alternate derivation
 
@@ -38,6 +38,10 @@
 ## Binary descent
 
 - [Binary supports in cubic bipartite graphs](<records/markstrom-binary-descent.md>) · Written proof · 2026-12-15
+
+## Binary words
+
+- [A binary family with a linear excess over half](<records/fang-shortening.md>) · Proof and computation · 2026-12-15
 
 ## Block congruence
 
@@ -593,6 +597,10 @@
 ## Rooted cycle bound
 
 - [Rooted cycles in every abelian Markström cover](<records/markstrom-abelian-sharp.md>) · Lean and graph checks · 2026-12-15
+
+## Run lengths
+
+- [How many copies of each letter must a shortest maximizer leave unused?](<records/fang-shortest-maximizer.md>) · Formal proof · 2026-12-15
 
 ## Sample verification
 

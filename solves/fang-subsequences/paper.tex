@@ -1,0 +1,289 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,hmargin=0.86in,vmargin=0.83in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={A linear excess over half for the shortest most frequent binary subsequence},pdfauthor={Sarvesh Kapre}}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\setlength{\emergencystretch}{1.6em}
+\begin{document}
+\begin{center}
+{\LARGE\bfseries A linear excess over half for the shortest\\[2pt]most frequent binary subsequence\par}
+\vspace{7pt}
+Sarvesh Kapre \quad December 15, 2026
+\end{center}
+
+\begin{abstract}
+Can every most frequent subsequence be substantially longer than
+half the input, even over a fixed binary alphabet? We exhibit a
+word $B$ of length $87$ such that every most frequent subsequence
+of $B^m$ has length greater than $2199m/50$ for every $m\ge1$.
+The fraction is $733/1450>0.5055$. Padding gives a linear excess
+for every sufficiently large input length. The proof counts how
+often one specified output can arise across block boundaries. It
+also gives a deletion bound for runs of any shortest maximizer.
+\end{abstract}
+
+\section{The question after the finite counterexamples}
+For words $w,v$, write $f_w(v)$ for the number of increasing sets of
+positions in $w$ spelling $v$. Positions need not be consecutive.
+Thus $f_w(\varnothing)=1$. Call a maximizing word a \emph{mode}. Let
+\[
+ \ell(w)=\min\{|v|: f_w(v)=\max_u f_w(u)\},
+ \qquad L_2(n)=\max_{w\in\{a,b\}^n}\ell(w).
+\]
+Fang \cite[Conjecture 5.7]{fang} proposed that some maximizer
+always has length at most $\lceil |w|/2\rceil$ for $|w|\ge2$.
+The minimum in $\ell$ matters whenever two maximizers have different
+lengths. Bukh and Saatashvili \cite{bs} study the related extremal
+question for the frequency itself.
+
+Romman \cite{rom} disproved the length conjecture. His construction
+concatenates copies of $ababa$ on disjoint letter pairs.
+Each adds five letters to the input and three to its unique mode,
+so the excess can grow when the alphabet grows. He also gave the
+binary word $ababaaabbbabab$ with unique mode $abaabbab$, of
+frequency $144$ against at most $136$ at lengths up to seven.
+Both counterexamples are prior work.
+
+We ask whether the excess can grow linearly while the alphabet
+stays binary. Simply repeating a finite example need not multiply
+its maximum frequency. The same output can be cut into the
+contributions of the copies in many different ways.
+
+\begin{theorem}\label{thm:main}
+Let
+\[
+ U=a^5 b^3 a b^3,\qquad B=b^{26}U a^{49}.
+\]
+For every $m\ge1$ one has $50\ell(B^m)>2199m$.
+Consequently
+\[
+ \liminf_{n\to\infty} \frac{L_2(n)}{n}\ \ge\
+ \frac{2199}{50\cdot87}=\frac{733}{1450}.
+\]
+\end{theorem}
+
+The proof uses a parameter $q=997/1000$. Give an output $x$ of one
+block weight $q^{|x|}$ for each choice of positions producing it.
+The discount is small enough to preserve a long preferred output
+and large enough to bound the total contribution of ambiguous cuts.
+
+\section{Reading the block boundaries}
+Call a choice of positions in $B$ \emph{regular} if it selects at
+least one of the first $26$ letters and at least seven of the final
+$49$. A regular output starts with $b$ and ends with a run of
+at least seven $a$'s. There are at most six other $a$'s, all from
+$U$. The same word can result from both regular and exceptional
+choices. We classify the choices themselves.
+
+\begin{lemma}\label{lem:read}
+Fix the concatenated output, the indices of the exceptional blocks
+and the choice of positions within each exceptional block. There is
+at most one list of regular output words compatible with these data.
+\end{lemma}
+\begin{proof}
+The number of initial $a$'s in the output of any suffix of blocks
+is determined by the exceptional choices in that suffix. Read those
+exceptional outputs until a $b$ appears or a regular block begins,
+or the suffix ends. Every regular block begins with $b$.
+
+Suppose two compatible lists first differ at a regular block.
+Cancel the earlier words. The two candidates $x,y$ for this block
+are prefixes of the same remaining word. Say $x$ is shorter.
+It contains at least seven $a$'s, so its end is already in the final
+$a$-run of $y$. Hence $y=xa^j$ with $j>0$. The two remaining suffixes
+of blocks must then have different numbers of initial $a$'s, a
+contradiction. This includes empty exceptional outputs.
+\end{proof}
+
+Let $G$ bound the total regular weight giving any \emph{one} specified
+word, and let $E$ bound the number of exceptional choices. For every
+$v$ the lemma gives
+\begin{equation}\label{eq:bound}
+ f_{B^m}(v)q^{|v|}\le (G+E)^m .
+\end{equation}
+Indeed, with $s$ exceptional blocks there are at most
+$\binom ms E^s$ choices of the data in the lemma, each contributing
+at most $G^{m-s}$ since the exceptional factors are at most one.
+Weights multiply because the lengths add. We may take
+\[
+ E=2^{12}\left(2^{49}+2^{26}\sum_{j=0}^{6}\binom{49}j\right)
+ =6\,737\,486\,747\,371\,831\,296 .
+\]
+The union bound counts all choices with no initial $b$ selected
+and all choices with at most six final $a$'s selected.
+
+\section{A count on twelve letters}
+For a subsequence of $U$ remove its initial $b$'s and final $a$'s.
+Call the remaining word $z$ its core. Write $H(z)$ for the number
+of choices of positions of $U$ with that core. We use the convention
+$\binom nk=0$ for $k$ outside $[0,n]$.
+
+\begin{lemma}\label{lem:core}
+The largest $H$ is $220$, attained at $z=a^3 b^3$. Exactly $210$
+choices give $z$ itself and $10$ give $za$. All other cores have
+mass at most $215$.
+\end{lemma}
+\begin{proof}
+For $1\le i,s\le6$,
+\[
+ H(a^i b^s)=\binom5i\binom6s+
+ \left(\binom6i+7[i=1]\right)\binom3s.
+\]
+Omitting the isolated $a$ gives the first term. When using it,
+one may take no $b$ from the first triple, or take $b$'s only
+from the first triple and trim the isolated $a$. These give
+$\binom5{i-1}\binom3s$ and $\binom5i\binom3s$ choices respectively.
+If both triples contribute and no initial $a$ was selected,
+the first triple is trimmed. Its seven nonempty choices give the
+indicator term. If both triples and an initial $a$ contribute, the
+core has four runs. Each such core has mass at most $10\cdot3^2=90$.
+The empty core has $64+8+62=134$ choices, according as no initial
+or isolated $a$ was taken, only the isolated $a$ was taken among
+the $a$'s, or some initial $a$ was taken and all $b$'s omitted.
+
+For $s\ne3$ the formula is at most $10\cdot15+20\cdot3=210$.
+For $s=3$, in order of increasing $i$, it gives
+$113,215,220,115,26,1$. At $i=s=3$ the ten choices taking
+all three $b$ symbols from the first triple and keeping the isolated
+$a$ give $za$.
+The other $210$ give $z$.
+\end{proof}
+\section{The weighted maximum}
+Put $P=\binom{26}{13}$, $R=\binom{49}{24}=\binom{49}{25}$ and
+\[
+ M=220PR=144\,622\,076\,864\,813\,179\,632\,000 .
+\]
+The word $x_*=b^{13}a^3 b^3 a^{25}$ has length $44$. It has $M$
+regular embeddings, since the two outputs in Lemma~\ref{lem:core}
+use $25$ and $24$ letters of the last run respectively.
+
+\begin{lemma}\label{lem:cap}
+We can take $G=M q^{44}$ in \eqref{eq:bound}.
+\end{lemma}
+\begin{proof}
+Set $C_n(j)=\binom nj q^j$ for $0\le j\le n$, and zero outside.
+The ratio $q(n-j)/(j+1)$ shows that $C_{26}$ is largest at $13$
+and $C_{49}$ at $24$.
+
+Consider a specified regular output $b^p z a^h$, with all its
+leading $b$'s and trailing $a$'s separated off. This gives exactly
+the core of the selected part of $U$. For a choice inside $U$ that
+produces $b^i z a^j$, the weighted contribution is bounded by
+\[
+ q^{i+|z|+j} C_{26}(p-i) C_{49}(h-j).
+\]
+Here the only relaxation is to allow fewer than the required
+selections at either end. Thus for $z\ne a^3 b^3$ the total is at most
+$215 PR q^{37}< M q^{44}$ since $215<220 q^7$.
+
+For $z=a^3 b^3$ the total is at most
+\[
+ C_{26}(p)q^6\left(210 C_{49}(h)+10 q C_{49}(h-1)\right).
+\]
+For $h\ge25$ the parenthesis is at most $220 R q^{25}$ because
+$C_{49}$ decreases from index $24$ on. For $h\le24$, monotonicity
+up to $24$ bounds it by
+\[
+ 210 C_{49}(24)+10q C_{49}(23)
+ =\left(210+10\frac{24}{26}\right)R q^{24}
+ <220 R q^{25}.
+\]
+Using $C_{26}(p)\le Pq^{13}$ proves the assertion.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:main}]
+Concatenating the known embeddings of $x_*$ gives at least $M^m$
+occurrences of $x_*^m$. For any maximizer $v$,
+\[
+ M^m q^{|v|}\le f_{B^m}(v)q^{|v|}
+       \le (M q^{44}+E)^m.
+\]
+Write $d=49997/50000$. The displayed integers give by multiplication
+\[
+ Mq^{44}+E<Mq^{44}/d,\qquad d^{50}\ge 1-50(1-d)=q.
+\]
+Thus $q^{50|v|}<(q^{44}/d)^{50m}\le q^{2199m}$. Since $0<q<1$,
+this proves the strict length bound.
+
+For $n=87m+j$, $0\le j<87$, use $B^m b^j$. The same lower
+bound $M^m$ holds. Fixing the subset selected in the last $j$
+positions forces the preceding output. This costs a factor at most
+$2^j$ in the weighted upper bound. Hence for $m\ge1$ every mode
+has length greater than
+\[
+ \frac{2199m}{50}-\frac{j\log 2}{\log(1/q)}.
+\]
+Division by $n$ gives the stated limit inferior.
+\end{proof}
+
+In particular, for $m\ge2$ the shortest mode exceeds
+$\lceil87m/2\rceil$. The proof neither identifies an exact mode
+of every power nor asserts that the fraction is optimal.
+
+\section{What a local shortening can certify}
+There is a useful restriction on long modes even though the
+half-length cutoff fails. Denote by $|w|_a$ the number of letters
+$a$ in a word over any alphabet.
+
+\begin{proposition}
+If a shortest maximizer $v$ has a run of $r$ letters $a$, then
+$|v|_a+r\le |w|_a$.
+\end{proposition}
+\begin{proof}
+Shorten the run by one letter to obtain $u$. Count embeddings of
+$v$ together with a distinguished position in this run. Deleting
+the position gives an embedding of $u$ and an unused host position
+spelling $a$. These data recover the original pair. Therefore
+\[
+ r f_w(v)\le (|w|_a-|u|_a) f_w(u).
+\]
+Since $f_w(u)< f_w(v)$, we get
+$r<|w|_a-|u|_a=|w|_a-|v|_a+1$.
+\end{proof}
+
+If each used letter has a single run in $v$, summing gives
+$2|v|\le |w|$. For interleaved letters even one improving deletion
+may be unavailable. In $010101$, the word $0101$ occurs five times,
+each one-letter deletion four times, and $01$ six times. Reflection
+of the maximum frequency at complementary lengths fails too. In
+$01110101$ the maxima at lengths five and three are $12$ and $11$,
+while length four ties the overall maximum of $12$.
+
+\paragraph{Verification.}
+The \href{https://github.com/sarveshkapre/discoveries/tree/e690bbe599a6c9619faa4dda5f70a77f6d8e3d67/solves/fang-subsequences}{proof package} includes a hand-count check on
+the $4096$ subsets of $U$ and two complete counts for $B$. One
+uses the $259\,200$ possible vectors of numbers chosen from the six
+runs, weighted by products of binomial coefficients. The other
+extends all distinct subsequences by one source letter at a time.
+They agree on all $107\,970$ outputs. These checks use integers
+and rational numbers.
+
+Six Lean modules cover the boundary lemma, weighted concatenation,
+the strict inequality for arbitrary powers under the single-block
+hypotheses, numerical estimates and the general deletion result.
+The identification and enumeration of the single-block cases, and
+the padding step, are proved above. The programs run outside Lean.
+The earlier sample of $298$ binary words included $94$ ties across
+the cutoff. It did not settle the question.
+
+\paragraph{Authorship.}
+Sarvesh Kapre is the author. OpenAI Codex developed the repeated-block
+construction and assisted with the arguments, source comparison,
+exhaustive checks, Lean formalization and writing.
+
+\begin{thebibliography}{9}
+\bibitem{fang} W. Fang,
+\href{https://doi.org/10.56994/JXM.001.002.002}{Maximal number of subword occurrences in a word},
+\emph{Journal of Experimental Mathematics} \textbf{1} (2025), 218--238.
+\bibitem{rom} A. Romman,
+\href{https://github.com/aliromman/math/pull/42}{Disproof of Fang's Conjecture 5.7 on the length of a most frequent subsequence},
+November 2026, including the binary witness and the disjoint-alphabet family.
+\bibitem{bs} B. Bukh and A. Saatashvili,
+\href{https://arxiv.org/abs/2509.22619}{Most frequent subsequences in a word},
+arXiv:2509.22619 (2025).
+\end{thebibliography}
+\end{document}
