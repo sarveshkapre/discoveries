@@ -1,6 +1,6 @@
 # Mathematics
 
-298 public records. Each title opens the statement, evidence and review history.
+303 public records. Each title opens the statement, evidence and review history.
 
 ## Accounting
 
@@ -190,6 +190,10 @@
 
 - [A single threshold for paired suffix swaps](<records/parity-bruhat-lifting.md>) · Lean rank criterion · 2026-12-15
 
+## Design enumeration
+
+- [Counting designs by adding two points](<records/efl-thirteen-counts.md>) · Lean and computation · 2026-12-15
+
 ## Dimension bound
 
 - [All ternary linear blocks through rank four](<records/trifferent-block-dimension-four.md>) · Two exact enumerations · 2026-12-15
@@ -364,6 +368,13 @@
 ## Hereditary costs
 
 - [Why the proposed square-root blocks cannot work](<records/hereditary-defect-square-root.md>) · Lean-checked correction · 2026-12-15
+
+## Hypergraph coloring
+
+- [Coloring the sparse designs](<records/efl-thirteen-sparse.md>) · Finite verification · 2026-12-15
+- [Cyclic pair colorings at order thirteen](<records/efl-thirteen-cyclic.md>) · Finite verification · 2026-12-15
+- [All 53-block designs](<records/efl-thirteen-53.md>) · Finite verification · 2026-12-15
+- [Two four-point blocks and eight triples](<records/efl-thirteen-52-two-quads.md>) · Finite verification · 2026-12-15
 
 ## Incidence bound
 
