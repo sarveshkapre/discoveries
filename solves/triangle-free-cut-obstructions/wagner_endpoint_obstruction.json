@@ -1,0 +1,147 @@
+{
+  "automorphism_group_order": 16,
+  "beta": 2,
+  "bipartization_edges": [
+    [
+      3,
+      6
+    ],
+    [
+      4,
+      7
+    ]
+  ],
+  "chromatic_number": 3,
+  "chromatic_proof_metadata": {
+    "clique_lower_bound": 2,
+    "lower_unsat_k": 2
+  },
+  "coloring": [
+    0,
+    1,
+    0,
+    1,
+    0,
+    2,
+    2,
+    1
+  ],
+  "connected": true,
+  "contains_K4_minor": true,
+  "contains_K5_minor": false,
+  "cycle_counts": {
+    "4": 4,
+    "5": 8,
+    "6": 4,
+    "7": 8,
+    "8": 5
+  },
+  "degree_sequence": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+  ],
+  "edges": [
+    [
+      0,
+      1
+    ],
+    [
+      0,
+      3
+    ],
+    [
+      0,
+      5
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      1,
+      4
+    ],
+    [
+      2,
+      5
+    ],
+    [
+      2,
+      6
+    ],
+    [
+      3,
+      4
+    ],
+    [
+      3,
+      6
+    ],
+    [
+      4,
+      7
+    ],
+    [
+      5,
+      7
+    ],
+    [
+      6,
+      7
+    ]
+  ],
+  "graph6": "GkU`_[",
+  "hadwiger_number_up_to_5": 4,
+  "has_independent_vertex_cover_of_marked_defects": false,
+  "independent_vertex_cover_mask": null,
+  "m": 12,
+  "marked_defect_edges": [
+    [
+      0,
+      1
+    ],
+    [
+      2,
+      5
+    ],
+    [
+      3,
+      4
+    ],
+    [
+      6,
+      7
+    ]
+  ],
+  "mathematical_role": "obstruction to recoloring one independent vertex cover of the four deleted edges; not an obstruction to 3-colorability of the Wagner graph itself",
+  "maxcut": 10,
+  "maxcut_side_mask": 106,
+  "motifs": {
+    "K4": 0,
+    "diamonds": 0,
+    "induced_C4": 4,
+    "induced_claws": 8,
+    "triangles": 0
+  },
+  "n": 8,
+  "name": "Wagner endpoint obstruction induced by a minimum Grotzsch bipartization",
+  "odd_girth": 5,
+  "original_Grotzsch_vertices": [
+    0,
+    1,
+    2,
+    4,
+    5,
+    6,
+    8,
+    10
+  ],
+  "schema": "erdos74.small-graph-certificate.v1",
+  "sha256_graph6": "ff94f98bd8d7ae7584df347004d00e8698d3e6679c5af63ceb18886502f859b7"
+}

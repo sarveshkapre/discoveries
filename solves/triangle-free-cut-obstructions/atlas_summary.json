@@ -1,0 +1,287 @@
+{
+  "count": 996,
+  "counts_by_chromatic": {
+    "1": 1,
+    "2": 71,
+    "3": 554,
+    "4": 312,
+    "5": 51,
+    "6": 6,
+    "7": 1
+  },
+  "counts_by_n": {
+    "1": 1,
+    "2": 1,
+    "3": 2,
+    "4": 6,
+    "5": 21,
+    "6": 112,
+    "7": 853
+  },
+  "elapsed_seconds": 7.239537477493286,
+  "extrema": {
+    "chi3_oddgirth3_minbeta1": {
+      "automorphism_group_order": 6,
+      "beta": 1,
+      "chromatic_number": 3,
+      "cycle_counts": {
+        "3": 1
+      },
+      "degree_sequence": [
+        2,
+        2,
+        2
+      ],
+      "graph6": "Bw",
+      "hadwiger_number_up_to_5": 3,
+      "m": 3,
+      "motifs": {
+        "K4": 0,
+        "diamonds": 0,
+        "induced_C4": 0,
+        "induced_claws": 0,
+        "triangles": 1
+      },
+      "n": 3,
+      "odd_girth": 3
+    },
+    "chi3_oddgirth5_minbeta1": {
+      "automorphism_group_order": 10,
+      "beta": 1,
+      "chromatic_number": 3,
+      "cycle_counts": {
+        "5": 1
+      },
+      "degree_sequence": [
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "graph6": "Dhc",
+      "hadwiger_number_up_to_5": 3,
+      "m": 5,
+      "motifs": {
+        "K4": 0,
+        "diamonds": 0,
+        "induced_C4": 0,
+        "induced_claws": 0,
+        "triangles": 0
+      },
+      "n": 5,
+      "odd_girth": 5
+    },
+    "chi3_oddgirth7_minbeta1": {
+      "automorphism_group_order": 14,
+      "beta": 1,
+      "chromatic_number": 3,
+      "cycle_counts": {
+        "7": 1
+      },
+      "degree_sequence": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "graph6": "FhCKG",
+      "hadwiger_number_up_to_5": 3,
+      "m": 7,
+      "motifs": {
+        "K4": 0,
+        "diamonds": 0,
+        "induced_C4": 0,
+        "induced_claws": 0,
+        "triangles": 0
+      },
+      "n": 7,
+      "odd_girth": 7
+    },
+    "chi4_oddgirth3_minbeta2": {
+      "automorphism_group_order": 24,
+      "beta": 2,
+      "chromatic_number": 4,
+      "cycle_counts": {
+        "3": 4,
+        "4": 3
+      },
+      "degree_sequence": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "graph6": "C~",
+      "hadwiger_number_up_to_5": 4,
+      "m": 6,
+      "motifs": {
+        "K4": 1,
+        "diamonds": 0,
+        "induced_C4": 0,
+        "induced_claws": 0,
+        "triangles": 4
+      },
+      "n": 4,
+      "odd_girth": 3
+    },
+    "chi5_oddgirth3_minbeta4": {
+      "automorphism_group_order": 120,
+      "beta": 4,
+      "chromatic_number": 5,
+      "cycle_counts": {
+        "3": 10,
+        "4": 15,
+        "5": 12
+      },
+      "degree_sequence": [
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "graph6": "D~{",
+      "hadwiger_number_up_to_5": 5,
+      "m": 10,
+      "motifs": {
+        "K4": 5,
+        "diamonds": 0,
+        "induced_C4": 0,
+        "induced_claws": 0,
+        "triangles": 10
+      },
+      "n": 5,
+      "odd_girth": 3
+    },
+    "chi6_oddgirth3_minbeta6": {
+      "automorphism_group_order": 720,
+      "beta": 6,
+      "chromatic_number": 6,
+      "cycle_counts": {
+        "3": 20,
+        "4": 45,
+        "5": 72,
+        "6": 60
+      },
+      "degree_sequence": [
+        5,
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      "graph6": "E~~w",
+      "hadwiger_number_up_to_5": 5,
+      "m": 15,
+      "motifs": {
+        "K4": 15,
+        "diamonds": 0,
+        "induced_C4": 0,
+        "induced_claws": 0,
+        "triangles": 20
+      },
+      "n": 6,
+      "odd_girth": 3
+    },
+    "chi7_oddgirth3_minbeta9": {
+      "automorphism_group_order": 5040,
+      "beta": 9,
+      "chromatic_number": 7,
+      "cycle_counts": {
+        "3": 35,
+        "4": 105,
+        "5": 252,
+        "6": 420,
+        "7": 360
+      },
+      "degree_sequence": [
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6
+      ],
+      "graph6": "F~~~w",
+      "hadwiger_number_up_to_5": 5,
+      "m": 21,
+      "motifs": {
+        "K4": 35,
+        "diamonds": 0,
+        "induced_C4": 0,
+        "induced_claws": 0,
+        "triangles": 35
+      },
+      "n": 7,
+      "odd_girth": 3
+    },
+    "smallest_4chromatic": {
+      "automorphism_group_order": 24,
+      "beta": 2,
+      "chromatic_number": 4,
+      "cycle_counts": {
+        "3": 4,
+        "4": 3
+      },
+      "degree_sequence": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "graph6": "C~",
+      "hadwiger_number_up_to_5": 4,
+      "m": 6,
+      "motifs": {
+        "K4": 1,
+        "diamonds": 0,
+        "induced_C4": 0,
+        "induced_claws": 0,
+        "triangles": 4
+      },
+      "n": 4,
+      "odd_girth": 3
+    },
+    "smallest_4chromatic_beta2": {
+      "automorphism_group_order": 24,
+      "beta": 2,
+      "chromatic_number": 4,
+      "cycle_counts": {
+        "3": 4,
+        "4": 3
+      },
+      "degree_sequence": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "graph6": "C~",
+      "hadwiger_number_up_to_5": 4,
+      "m": 6,
+      "motifs": {
+        "K4": 1,
+        "diamonds": 0,
+        "induced_C4": 0,
+        "induced_claws": 0,
+        "triangles": 4
+      },
+      "n": 4,
+      "odd_girth": 3
+    }
+  },
+  "graph_source": "NetworkX graph_atlas_g: all unlabeled graphs with at most 7 vertices; filtered to connected, nonempty",
+  "networkx_version": "3.6.1",
+  "schema": "erdos74.atlas-experiment-summary.v2",
+  "sha256_jsonl": "af824a0f16a3aec69a59ba0cab12f18eebd5f5535d4fba774142b43ab24c7a06",
+  "violations": {
+    "trianglefree_beta_le_3_implies_3colorable": [],
+    "universal_quadratic_beta_bound": []
+  }
+}

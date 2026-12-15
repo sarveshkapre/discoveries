@@ -1,0 +1,80 @@
+Lean 4.36.0 with Mathlib at fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+All 4 modules compiled and passed individual kernel replay.
+Used the LeanChecker.lean entry point with --tstack=65536 and -j1.
+
+'HereditaryPeeling.below_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HereditaryPeeling.small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HereditaryPeeling.no_triangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HereditaryPeeling.split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HereditaryPeeling.combine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HereditaryPeeling.polynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HereditaryPeeling.square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CutExtension.monotone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CutExtension.extension' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CutExtension.parent_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CutExtension.two_generations' depends on axioms: [propext, Quot.sound]
+'MatchingParity.path' depends on axioms: [propext]
+'MatchingParity.one_partial' depends on axioms: [propext]
+'MatchingParity.rigid' depends on axioms: [propext, Quot.sound]
+'MatchingParity.cycle' depends on axioms: [propext, Quot.sound]
+'ShadowCost.two_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShadowCost.even_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShadowCost.odd_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+replaying HereditaryPeeling
+replaying CutExtension
+replaying MatchingParity
+replaying ShadowCost
+
+The cut and graph calculations use Python 3 and C++17, outside Lean.
+Retained maximal classes through 18 agree with the House of Graphs counts.
+The last three layers use the stated degree and cut filters.
+The two local runs with different cut searches agreed on all 332 extremizers.
+Orders 1 through 20 agree with an earlier run using a shorter lookahead.
+The connected census through 12 agrees with OEIS A024607.
+
+all: 996 graphs; all order and chromatic totals match.
+triangle-free: 11569 graphs; all order and chromatic totals match.
+Unique maximal defect: 4, on the five-cycle with each vertex doubled.
+
+Cycle 3, vertices 7, cuts 64, minimum monochromatic edges 3, minimizers 4
+Cycle 4, vertices 9, cuts 256, minimum monochromatic edges 2, minimizers 2
+Cycle 5, vertices 11, cuts 1024, minimum monochromatic edges 4, minimizers 5
+Cycle 6, vertices 13, cuts 4096, minimum monochromatic edges 3, minimizers 2
+Cycle 7, vertices 15, cuts 16384, minimum monochromatic edges 5, minimizers 7
+Cycle 8, vertices 17, cuts 65536, minimum monochromatic edges 4, minimizers 2
+Cycle 9, vertices 19, cuts 262144, minimum monochromatic edges 6, minimizers 9
+Cycle 10, vertices 21, cuts 1048576, minimum monochromatic edges 5, minimizers 2
+Cycle 11, vertices 23, cuts 4194304, minimum monochromatic edges 7, minimizers 11
+
+The five distinct minimum Grötzsch deletion sets each induce the marked Wagner graph.
+Grötzsch and Wagner have 10 and 16 automorphisms, respectively. Both have a K4 minor.
+The Grötzsch K5 model is valid. No partition of Wagner into five connected branches gives K5.
+
+{"schema":"erdos74.wagner-obstruction-enumeration-B.v1","verified":true,"method":"direct labeled exhaustive enumeration in C++","defect_sets":1914,"trianglefree_endpoint_configurations":47892,"no_independent_cover":72,"classified_as_Wagner_structure":72,"obstruction_split_2_2":72}
+
+Order, maximum cost, maximal ties, total ties, counts by chromatic number
+1 0 1 1 {1: 1}
+2 0 1 2 {1: 1, 2: 1}
+3 0 1 3 {1: 1, 2: 2}
+4 0 2 7 {1: 1, 2: 6}
+5 1 1 1 {3: 1}
+6 1 1 3 {3: 3}
+7 1 3 19 {3: 19}
+8 2 2 7 {3: 7}
+9 2 5 86 {3: 86}
+10 4 1 1 {3: 1}
+11 4 4 14 {3: 13, 4: 1}
+12 5 2 2 {3: 1, 4: 1}
+13 6 3 8 {3: 6, 4: 2}
+14 7 1 1 {4: 1}
+15 9 1 1 {3: 1}
+16 9 6 34 {3: 30, 4: 4}
+17 10 17 44 {3: 12, 4: 32}
+18 12 2 7 {3: 5, 4: 2}
+19 13 4 5 {4: 5}
+20 16 1 1 {3: 1}
+21 16 6 85 {3: 82, 4: 3}
+All advertised extrema checked. The four-color model at 12 duplicates the apex.
+
+The complete tables rely on the coverage argument and programs, not on the Lean inequalities alone.
