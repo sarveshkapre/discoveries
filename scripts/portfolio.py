@@ -35,8 +35,13 @@ def joint_index():
         if not pdf.is_relative_to(ROOT/JOINT) or not pdf.is_file():
             raise ValueError(path)
         plain = lambda s: re.sub(r'\[([^]]+)\]\([^)]+\)',r'\1',s.strip()).replace('*','')
+        references = []
+        for label, href in re.findall(r'\[([^]]+)\]\((https://[^)]+)\)', status):
+            if re.fullmatch(r'https://(?:hexagonmath\.org/\d{4}\.\d+v\d+|palomar-registry\.org/entry\.html\?id=PALOMAR-[0-9-]+&version=\d+)', href):
+                references.append(dict(label=label, url=href))
         rows.append(dict(title=title, url=f'{BASE}/blob/main/{JOINT}/'+quote(path),
-                         summary=plain(claim), status=plain(status.split(' [')[0])))
+                         summary=plain(claim), status=plain(status.split(' [')[0]),
+                         **({'references': references} if references else {})))
     if not rows or len({r['url'] for r in rows})!=len(rows) or f'{len(rows)} joint' not in source:
         raise ValueError('Review joint manuscript inventory')
     return rows
@@ -95,6 +100,7 @@ small{font-size:.82rem}button{font:inherit;color:var(--link);background:none;bor
             output.append(f'<li id="{rid}"><a href="{BASE}/blob/main/catalog/records/{rid}.md">{e(r["title"])}</a> — {e(r["result"])} <small>{meta}</small></li>')
         output.append('</ul></section>')
     output.append('<h2 id="papers">Papers and research notes</h2><ul>')
+    preprints = read('data/preprints.json')
     for slug,title in papers.items():
         url = f'https://sarveshkapre.com/papers/{slug}/'
         source = ROOT / 'solves' / slug / 'source.json'
@@ -102,11 +108,14 @@ small{font-size:.82rem}button{font:inherit;color:var(--link);background:none;bor
             url = f'{BASE}/tree/main/solves/{slug}/'
         proof = (f' · <a href="https://doi.org/{software[slug]}">Lean archive</a>'
                  if slug in software else '')
+        if slug in preprints:
+            proof += f' · <a href="{e(preprints[slug])}">Hexagon</a>'
         output.append(f'<li><a href="{url}">{e(title)}</a> · <a href="{BASE}/blob/main/solves/{slug}/paper.pdf">PDF</a>{proof}</li>')
     output.append('<li><a href="https://doi.org/10.5281/zenodo.22922">Advanced Security Guard with PIR Sensor for Commercial and Residential Use</a> · Coauthored journal article, 2014</li></ul>')
     output.append(f'<h2 id="joint">Joint manuscripts and verification notes</h2><p>Sunidhi Ashtekar and Sarvesh Kapre · {len(joint)} works listed separately. <a href="{BASE}/blob/main/{JOINT}/README.md">Prior work, proofs and editorial history</a></p><ul>')
     for r in joint:
-        output.append(f'<li><a href="{e(r["url"])}">{e(r["title"])}</a> — {e(r["summary"])} <small>{e(r["status"])}</small></li>')
+        refs = ''.join(f' · <a href="{e(link["url"])}">{e(link["label"])}</a>' for link in r.get('references', []))
+        output.append(f'<li><a href="{e(r["url"])}">{e(r["title"])}</a> — {e(r["summary"])} <small>{e(r["status"])}{refs}</small></li>')
     output.append(f'</ul><nav><a href="#top">Back to top</a><a href="{BASE}/blob/main/catalog/submissions.md">PR register</a><a href="{BASE}/blob/main/catalog/lean.md">Lean sources</a><a href="{BASE}/blob/main/catalog/software-history.md">Software history</a></nav></main></html>')
     return '\n'.join(output)+'\n'
 
@@ -142,6 +151,8 @@ def main():
         editions = read(site/'content/papers.json')
         if len(editions)!=len(papers) or set(papers)!={p['slug'] for p in editions}:
             raise ValueError('Reconcile site publication list')
+        if {r['slug']: r['hexagon'] for r in editions if r.get('hexagon')} != read('data/preprints.json'):
+            raise ValueError('Reconcile public preprints with the paper index')
         for paper in editions:
             slug=paper['slug']
             doi = software.get(slug)
