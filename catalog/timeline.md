@@ -4,6 +4,8 @@ Dates follow the public contribution records. Pull-request opening and merge dat
 
 ## 2026-12-15
 
+- [Strict interlacing of the squared Eulerian triangle through row 1,024](<records/eulerian-square-interlacing-100.md>) · Proof and computation
+- [A missing plateau midpoint at row 352](<records/eulerian-square-tie-obstruction.md>) · Formal proof
 - [A quadratic local threshold for balanced colorings](<records/erdos617-quartic.md>) · Proof and computation
 - [A prime orbit forces too many colors](<records/erdos617-two-layer.md>) · Proof and computation
 - [The one-color edge floor on 26 vertices](<records/erdos617-color-edges.md>) · Proof and computation

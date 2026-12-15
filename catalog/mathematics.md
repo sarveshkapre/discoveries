@@ -1,6 +1,6 @@
 # Mathematics
 
-270 public records. Each title opens the statement, evidence and review history.
+272 public records. Each title opens the statement, evidence and review history.
 
 ## Alternate derivation
 
@@ -332,6 +332,10 @@
 
 - [Earliest placements with a matching lower bound](<records/bruhat-earliest-placements.md>) · Written proof and checks · 2026-12-15
 
+## Interlacing
+
+- [Strict interlacing of the squared Eulerian triangle through row 1,024](<records/eulerian-square-interlacing-100.md>) · Proof and computation · 2026-12-15
+
 ## Interpolation
 
 - [Two isometric residue classes in A386381](<records/reflected-triangle-dyadic-slopes.md>) · Slope stability verified in Lean · 2026-12-15
@@ -468,6 +472,10 @@
 ## Projection inequality
 
 - [Quadratic information under permutation selectors](<records/permutation-selector-chi-square.md>) · Proof and Lean algebra · 2026-12-15
+
+## Proof check
+
+- [A missing plateau midpoint at row 352](<records/eulerian-square-tie-obstruction.md>) · Formal proof · 2026-12-15
 
 ## Proof submission
 
