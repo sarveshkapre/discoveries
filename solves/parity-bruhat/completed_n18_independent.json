@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "n": 18,
+  "implementation": "independent",
+  "source": "coverage/coverage_n18_independent.csv",
+  "source_sha256": "8f8d0e8aa923ed5d98c981fd2789ed22b4f5fce421a90b88983ca6d8dc7724c0",
+  "coverage_rows": 5040,
+  "base_interval": [
+    0,
+    14631321600
+  ],
+  "base_checked": 14631321600,
+  "target_cases_certified": 131681894400,
+  "expected_base": 14631321600,
+  "expected_target": 131681894400,
+  "no_gaps_or_overlaps": true,
+  "complete": true
+}
