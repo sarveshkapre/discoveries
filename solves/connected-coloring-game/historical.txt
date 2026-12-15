@@ -1,0 +1,56 @@
+Independent seven-vertex control [(1, False, False), (2, False, False), (3, False, False), (4, True, False), (5, True, True)]
+Hollom k=3 connected=0: 0 0 0 0 0 0 0
+Hollom k=3 connected=1: 0 0 0 0 0 0 0
+Hollom k=4 connected=0: 1 1 0 0 0 1 0
+Hollom k=4 connected=1: 0 0 0 0 0 0 0
+Hollom k=5 connected=0: 1 1 1 1 1 1 1
+Hollom k=5 connected=1: 1 1 1 1 1 1 1
+0 0 : -1 0 1
+0 1 : -1 0 1
+0 2 : -1 0 1
+0 3 : -1 0 1
+0 4 : -1 0 1
+0 5 : -1 0 1
+0 6 : -1 0 1
+1 1 : -1 0 1
+1 2 : -1 0 1
+1 3 : -1 0 1
+1 4 : -1 0 1
+1 5 : -1 0 1
+1 6 : -1 0 1
+2 2 : -1 0 1
+2 3 : -1 0 1
+2 4 : -1 0 1
+2 5 : -1 0 1
+2 6 : -1 0 1
+3 3 : -1 0 1
+3 4 : -1 0 1
+3 5 : -1 0 1
+3 6 : -1 0 1
+4 4 : -1 0 1
+4 5 : -1 0 1
+4 6 : -1 0 1
+5 5 : -1 0 1
+5 6 : -1 0 1
+6 6 : -1 0 1
+
+P2 corona P2 k3:1,1 k4:1,1 k5:1,1
+P3 corona P2 k3:1,1 k4:1,1 k5:1,1
+P2 corona P3 k3:0,1 k4:1,1 k5:1,1
+P3 corona P3 k3:0,1 k4:1,1 k5:1,1
+P2 corona P4 k3:0,0 k4:1,1 k5:1,1
+P3 corona P4 k3:0,1 k4:1,1 k5:1,1
+P2 corona P5 k3:0,0 k4:1,1 k5:1,1
+P3 corona P5 k3:-1,-1 k4:1,1 k5:1,1
+P2 corona P6 k3:0,0 k4:1,1 k5:1,1
+P2 corona P7 k3:0,0 k4:1,1 k5:1,1
+P2 corona P8 k3:-1,-1 k4:1,1 k5:1,1
+
+Logged graph candidates 50 on orders [8, 9, 10, 11, 12]
+ordinary 5 connected 5 graphs 6
+ordinary 4 connected 5 graphs 8
+ordinary 5 connected 6 graphs 1
+ordinary 4 connected 4 graphs 15
+ordinary 6 connected 6 graphs 3
+ordinary 3 connected 3 graphs 16
+ordinary 7 connected 7 graphs 1
