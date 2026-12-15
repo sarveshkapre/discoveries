@@ -35,8 +35,13 @@ def joint_index():
         if not pdf.is_relative_to(ROOT/JOINT) or not pdf.is_file():
             raise ValueError(path)
         plain = lambda s: re.sub(r'\[([^]]+)\]\([^)]+\)',r'\1',s.strip()).replace('*','')
-        rows.append(dict(title=title, url=f'{BASE}/blob/main/{JOINT}/'+quote(path),
-                         summary=plain(claim), status=plain(status.split(' [')[0])))
+        entry = dict(title=title, url=f'{BASE}/blob/main/{JOINT}/'+quote(path),
+                     summary=plain(claim), status=plain(status.split(' [')[0]))
+        # Two published preprints start the field with a link, before any text.
+        preprint = re.match(r'\[(Hexagon v\d+)\]\((https://hexagonmath\.org/\d{4}\.\d+v\d+)\)', status.strip())
+        if preprint:
+            entry['status'], entry['preprint'] = preprint.groups()
+        rows.append(entry)
     if not rows or len({r['url'] for r in rows})!=len(rows) or f'{len(rows)} joint' not in source:
         raise ValueError('Review joint manuscript inventory')
     return rows
@@ -106,7 +111,10 @@ small{font-size:.82rem}button{font:inherit;color:var(--link);background:none;bor
     output.append('<li><a href="https://doi.org/10.5281/zenodo.22922">Advanced Security Guard with PIR Sensor for Commercial and Residential Use</a> · Coauthored journal article, 2014</li></ul>')
     output.append(f'<h2 id="joint">Joint manuscripts and verification notes</h2><p>Sunidhi Ashtekar and Sarvesh Kapre · {len(joint)} works listed separately. <a href="{BASE}/blob/main/{JOINT}/README.md">Prior work, proofs and editorial history</a></p><ul>')
     for r in joint:
-        output.append(f'<li><a href="{e(r["url"])}">{e(r["title"])}</a> — {e(r["summary"])} <small>{e(r["status"])}</small></li>')
+        status = e(r['status'])
+        if 'preprint' in r:
+            status = f'<a href="{e(r["preprint"])}">{status}</a>'
+        output.append(f'<li><a href="{e(r["url"])}">{e(r["title"])}</a> — {e(r["summary"])} <small>{status}</small></li>')
     output.append(f'</ul><nav><a href="#top">Back to top</a><a href="{BASE}/blob/main/catalog/submissions.md">PR register</a><a href="{BASE}/blob/main/catalog/lean.md">Lean sources</a><a href="{BASE}/blob/main/catalog/software-history.md">Software history</a></nav></main></html>')
     return '\n'.join(output)+'\n'
 

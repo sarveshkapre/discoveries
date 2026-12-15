@@ -8,7 +8,7 @@ The [joint manuscript index](sunidhiashtekar/manuscripts/README.md) collects 41 
 
 | Start here | What to inspect |
 | --- | --- |
-| [Squared totients](sunidhiashtekar/manuscripts/squared-totients/minimum/README.md) | The first two exceptions to the proposed quadratic bound in [A248035](https://oeis.org/A248035) are 33 and 482,254. The [revised paper](sunidhiashtekar/manuscripts/squared-totients/minimum/minimum.pdf) gives the exact minimum 249,278,581,071 at the second exception. Its [earlier version](sunidhiashtekar/manuscripts/squared-totients/bound.pdf) gave bounds. Existence for every input remains open. |
+| [Squared totients](sunidhiashtekar/manuscripts/squared-totients/minimum/README.md) | The first two exceptions to the proposed quadratic bound in [A248035](https://oeis.org/A248035) are 33 and 482,254. Our [Hexagon preprint](https://hexagonmath.org/2612.02248v1) gives the exact minimum 249,278,581,071 at the second exception. [Three-page PDF](sunidhiashtekar/manuscripts/squared-totients/minimum/minimum.pdf). Its [earlier version](sunidhiashtekar/manuscripts/squared-totients/bound.pdf) gave bounds. Existence for every input remains open. |
 | [Large character degrees](sunidhiashtekar/manuscripts/solvable-sylow/README.md) | The [Hexagon preprint](https://hexagonmath.org/2612.01835v1) proves a sharp 1/p threshold for a normal abelian Sylow subgroup at derived length at most three. At length four, counterexamples have ratios arbitrarily close to one. [Six programs](sunidhiashtekar/evidence/sylow-orders/README.md) check examples for the related question about minimum Sylow orders. |
 | [Coprime square-successor permutations](sunidhiashtekar/manuscripts/coprime-successor-permutations/permutations.pdf) | The positive-sign existence assertion of A229130, including the finite cases left by an earlier asymptotic argument. [Lean source](sunidhiashtekar/solves/left-to-solve/proofs/oeis-a229130.lean) |
 | [Three simultaneous divisor identities](sunidhiashtekar/manuscripts/divisor-commutation/README.md) | Two multipliers turn a form of Chen’s theorem into three equalities on the same infinite family. The supplement checks the arithmetic. |
@@ -18,13 +18,13 @@ The [joint manuscript index](sunidhiashtekar/manuscripts/README.md) collects 41 
 
 ## Contributed archive
 
-[Sunidhi Ashtekar’s complete archive](sunidhiashtekar/README.md) is a snapshot of [her public repository](https://github.com/sunidhiashtekar/discoveries/tree/7f039bbd1cdbdb0b806708012c57a2e62203090e) on December 14, 2026. It also contains independent work by Sunidhi, papers with other coauthors, and community contributions. The author lists, citations, license notices and attribution in each item apply to that item. The two archives keep separate catalogs so overlapping results do not inflate either set of totals.
+[Sunidhi Ashtekar’s complete archive](sunidhiashtekar/README.md) is a snapshot of [her public repository](https://github.com/sunidhiashtekar/discoveries/tree/c13eb92911c2f15a3a3a1073fb3122941512dfd7) on December 14, 2026. It also contains independent work by Sunidhi, papers with other coauthors, and community contributions. The author lists, citations, license notices and attribution in each item apply to that item. The two archives keep separate catalogs so overlapping results do not inflate either set of totals.
 
 The snapshot includes Sunidhi’s independent [Class 110 preprint](https://hexagonmath.org/2612.01523v1), its [Lean proof](sunidhiashtekar/solves/inversion-gap-count/REPLAY.md), [Lean replay archive](sunidhiashtekar/solves/left-to-solve/README.md), [research catalog](sunidhiashtekar/catalog/README.md) and [citation metadata](sunidhiashtekar/CITATION.cff). The existing Zenodo DOI refers specifically to the [December 6 v1.0.0 release](https://doi.org/10.5281/zenodo.24908767).
 
 ## Verify the snapshot
 
-From the root of the repository, check that the first command prints `e3f98f5c16865a8179aff7cc07d7bf236172ce21`, the Git tree of the pinned source. The two scripts check the separate catalogs and evidence. Individual mathematical packages have their own replay instructions.
+From the root of the repository, check that the first command prints `2c434c5b55606f347f6a73cdac4978e3e9a2200f`, the Git tree of the pinned source. The two scripts check the separate catalogs and evidence. Individual mathematical packages have their own replay instructions.
 
 ```sh
 git rev-parse HEAD:collaborations/sunidhiashtekar
