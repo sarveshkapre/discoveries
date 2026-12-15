@@ -1,0 +1,94 @@
+Lean 4.33.1 with Mathlib at 0df444a360eaa60ab8c11dca51a86af692955474
+The large evaluations are compiler-backed. The general transfer from a closed search is a kernel theorem.
+The end-to-end bound relies on the compiled evaluation at q=5.
+
+'WitnessDescent.chord_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WitnessDescent.odd_down_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WitnessDescent.no_repeat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WitnessDescent.local_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WitnessDescent.distinct_descent_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WitnessDescent.Reverse.sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'two_complete' does not depend on any axioms
+'WitnessDescent.Reverse.search_four' depends on axioms: [search_four._native.native_decide.ax_1_1]
+'WitnessDescent.five_fourths' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Reverse.search_four._native.native_decide.ax_1_1]
+'WitnessDescent.Reverse.search_five' depends on axioms: [propext, search_five._native.native_decide.ax_1_1]
+'WitnessDescent.Reverse.run_eq' depends on axioms: [propext]
+'WitnessDescent.Reverse.sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WitnessDescent.six_fifths' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Reverse.search_five._native.native_decide.ax_1_1]
+'two_complete' does not depend on any axioms
+'WitnessDescent.Reverse.first_bad' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WitnessDescent.Reverse.envelope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WitnessDescent.Reverse.necessary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WitnessDescent.Reverse.no_prune' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WitnessDescent.Reverse.run_eq' depends on axioms: [propext]
+'WitnessDescent.Reverse.sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WitnessDescent.Reverse.search_four' depends on axioms: [Reverse.search_four._native.native_decide.ax_1_1]
+'WitnessDescent.Reverse.search_five' depends on axioms: [propext, Reverse.search_five._native.native_decide.ax_1_1]
+'WitnessDescent.five_fourths' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Reverse.search_four._native.native_decide.ax_1_1]
+'WitnessDescent.six_fifths' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Reverse.search_five._native.native_decide.ax_1_1]
+
+replaying Reverse
+replaying Chord
+replaying Unique
+replaying Credit
+replaying Trace
+replaying Sound
+replaying Controls
+replaying Sweep
+replaying FiveFourths
+replaying SixFifthsCheck
+replaying SixFifths
+replaying Audit
+
+Transfer to the sequence
+Chardine revision a4ead171af5be0f5cc199d4d7eadb16b3afcb75f
+Module digests in prepare_chardine.py
+Compatibility changes to two conditional rewrite names
+
+replaying Recaman.Sequence
+replaying Recaman.Game
+replaying Recaman.Window
+replaying Recaman.Growth
+replaying Recaman.Balance
+replaying Recaman.Dial
+'WitnessDescent.from_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WitnessDescent.bounds_from_dial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WitnessDescent.proportion_from_growth' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Transfer
+'WitnessDescent.six_fifths_dial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Reverse.search_five._native.native_decide.ax_1_1]
+'WitnessDescent.reach_eleven' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Reverse.search_five._native.native_decide.ax_1_1]
+'WitnessDescent.growth_twenty_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Reverse.search_five._native.native_decide.ax_1_1]
+'WitnessDescent.subtraction_frequency' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Reverse.search_five._native.native_decide.ax_1_1]
+replaying Endpoint
+
+q=4 kept=1148549 rejected=1148550 deepest=56
+
+q=5 kept=463131062 rejected=463131063 deepest=77
+
+words=32767 words_with_multiple_witnesses_for_one_step=1674
+q=4 kept=1148549 rejected=1148550 deepest=56
+q=5 kept=463131062 rejected=463131063 deepest=77

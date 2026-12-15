@@ -1,0 +1,221 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,hmargin=0.87in,vmargin=0.78in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={A six-fifths bound for witnessed rises and the growth of Recam\'an's sequence},pdfauthor={Sarvesh Kapre}}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\setlength{\emergencystretch}{1.5em}
+\setlength{\parindent}{1em}
+\linespread{0.97}
+\begin{document}
+\begin{center}
+{\LARGE\bfseries A six-fifths bound for witnessed rises\\[3pt] and the growth of Recam\'an's sequence\par}
+\vspace{7pt}
+Sarvesh Kapre \quad December 13, 2026
+\end{center}
+
+\noindent
+Recam\'an's sequence starts at $a(0)=0$. At step $n$ it subtracts $n$
+if that gives a nonnegative value it has never visited, and adds $n$
+otherwise. What prevents the additions from dominating? Chardine [1]
+reduced an upper bound on growth to a counting problem on walks of unit
+steps. We obtain
+\[
+  \limsup_{N\to\infty}\frac{a(N)}{N^2}\le\frac{1}{22},
+  \qquad
+  \liminf_{N\to\infty}\frac{S(N)}N\ge\frac5{11},
+\]
+where $S(N)$ counts subtractions in the first $N$ steps. The main input
+is a computer-assisted inequality for \emph{arbitrary} finite unit walks.
+The proof searches backwards from a first violation. In that direction
+it is possible to limit how much signed area an unknown past can supply.
+
+\section{The walk inequality}
+Write $u_0,\ldots,u_N$ for integers with $|u_{i+1}-u_i|=1$. A rise
+at time $t$ has a witness if some $a<t$ satisfies
+\begin{equation}\label{wit}
+   u_t=u_a+1,\qquad \sum_{i=a}^{t-1}(u_i-u_a)=-1 .
+\end{equation}
+Let $W$ count the rises having at least one witness and let $D$ count
+the descents. We count each rise only once. For example the word
+$-+++$ visits $0,-1,0,1,2$. Time $0$ witnesses the last rise. Here
+$W=D=1$.
+
+\begin{theorem}\label{bound}
+Every such walk satisfies $5W\le6D$. If the descents have distinct
+departure heights, then $W\le D$.
+\end{theorem}
+
+Chardine conjectured $W\le D$ in general [1, Conjecture 7.3] and
+proved $W\le2D$. AFTD [2] obtained $3W\le4D$ by counting in bands of
+six heights. Our first inequality imposes no restriction on height,
+length or number of visits to a level. It leaves a gap of $1/5$ in
+the factor. Section~4 proves the second inequality directly.
+
+For $c\ge1$, a universal inequality $W\le cD$ bounds Chardine's game
+reach rate $\rho$ by $(c-1)/(c+1)$, and the upper quadratic coefficient
+of the sequence by half that [1, Theorem 7.1]. With $c=6/5$ these are
+$1/11$ and $1/22$. The previous coefficient $1/14$ follows from either
+the length-28 game bound in [1] or the walk estimate in [2].
+The balance estimate of [1, 4] gives
+$\limsup (N-2S(N))/N\le 2/22$. Subtracting and dividing by two yields
+the lower frequency bound above. In particular this argument does
+not establish a limiting frequency or subquadratic growth.
+
+\newpage
+\section{What a suffix can demand of its past}
+Fix an integer $q\ge1$. Stop a putative counterexample to
+$qW\le(q+1)D$ at the \emph{first} time $N$ when the inequality fails.
+For $s\le t$ let $D(s,t)$ and $L(s,t)$ count descents and unwitnessed
+rises in $[s,t)$. Witnesses are always drawn from the entire preceding
+walk, including times before $s$. Put
+\[
+   G(s)=q(u_N-u_s)-D(s,N).
+\]
+The total gain $qW-(q+1)D$ equals $G(0)-qL(0,N)$. Since a rise
+cannot acquire any more witnesses from steps after it, the gain on a
+prefix has the same summands as in the full walk. Subtracting each
+proper prefix from the first violation gives
+\begin{equation}\label{strict}
+   G(s)>qL(s,N) \quad (0\le s<N).
+\end{equation}
+
+Suppose we have read just the suffix $[s,N)$, from right to left.
+For a rise $t\ge s$ with no witness found in this suffix set
+\[
+   r=u_t-1,\quad z=r-u_s,\qquad A=\sum_{i=s}^{t}(r-u_i).
+\]
+A new rise has $(z,A)=(-1,-1)$. Prepending a step of sign $\delta$
+changes this pair to $(z+\delta,A+z+\delta)$. If both entries are zero,
+the new left endpoint witnesses the rise by \eqref{wit}. Otherwise,
+any actual witness $a$ is earlier than the new left endpoint.
+The pair is all we need to remember about this missing interval.
+
+\begin{lemma}\label{area}
+Suppose a rise still pending at $s$ has an actual witness $a<s$.
+If $\ell\le L(t+1,N)$, let $B=G(s)-q(z+\ell)-1$. Necessarily
+\begin{align}
+ B&\ge \max(0,z),\label{budget}\\
+ z(z+1)-2A&\le2B^2,\qquad 2A+z(z-1)\le2(B-z)^2.\label{envelope}
+\end{align}
+\end{lemma}
+\begin{proof}
+Write $b=D(a,s)$. The segment from $a$ to $s$ has $b-z$ rises.
+As $u_a=r$, we have $G(a)=G(s)-qz-b$. Applying \eqref{strict} at $a$
+gives $b\le B$, proving \eqref{budget}. By \eqref{wit},
+$\sum_{i=a}^{s-1}(u_i-r)=A$ because the term at $t$ in the definition
+of $A$ contributes $-1$. With fixed numbers of rises and descents,
+swapping adjacent $-+$ into $+-$ increases this area by two.
+Putting the descents first minimizes it and putting them last
+maximizes it. Summing the two arithmetic progressions at each extreme
+gives
+\[
+ \tfrac12 z(z+1)-b^2 \le A\le (b-z)^2-\tfrac12 z(z-1).
+\]
+Both outer bounds weaken when $b$ is replaced by $B\ge b$.
+\end{proof}
+
+\newpage
+\section{A finite certificate for every length}
+Each node of the tree is a suffix, starting with the empty one.
+Store $G(t)$ at every position $t$ already read and a pair $(z,A)$
+for each pending rise. Here is the complete decision rule.
+
+\begin{enumerate}
+\item Set $\ell=0$ and scan the positions $t=N-1,\ldots,s$. For a
+pending rise, compute $B$ in Lemma~\ref{area}. If any necessary
+inequality fails, increase $\ell$ by one. After handling each position,
+including a descent, close the node if $G(t)\le q\ell$.
+\item Let $p$ be the total number of pending rises, including the ones
+that failed the tests. If $G(s)>qp$, report failure of the certificate.
+\item Otherwise try both earlier steps. Prepending a rise changes the
+credit to $G(s)+q$ and a descent to $G(s)-q-1$. Update the pairs as
+in Section~2, retaining the old position credits. Both children must
+close. An exhausted depth allowance returns failure.
+\end{enumerate}
+
+\begin{proof}[Proof of the universal part of Theorem~\ref{bound}]
+On the suffix of any first violation, $\ell\le L(t+1,N)$ just before
+handling position $t$, initially by equality. Lemma~\ref{area} shows
+that each increment charges an actually unwitnessed rise, so the
+updated count is at most $L(t,N)$. By \eqref{strict} no such suffix
+can close at step 1. If the word starts here, all pending rises
+are unwitnessed and step 2 detects the violation. Otherwise step 3
+examines the actual earlier step. Thus any first violation, even one
+longer than the depth allowance, prevents the tree from closing.
+
+The \href{https://github.com/sarveshkapre/discoveries/tree/ee4fab56179b8a9608046deba53344b207512499/solves/witnessed-rise-bound}{proof package} evaluates this rule for $q=5$.
+The tree closes with allowance 82. A separate implementation gives
+the counts below, with the root at depth zero.
+\begin{center}
+\begin{tabular}{rrrrr}\hline
+$q$ & Allowance & Expanded & Closed at step 1 & Last depth visited\\ \hline
+4 & 60 & 1,148,549 & 1,148,550 & 57\\
+5 & 82 & 463,131,062 & 463,131,063 & 78\\ \hline
+\end{tabular}
+\end{center}
+The first row is a smaller comparison. The second excludes a first
+violation for $q=5$ and proves $5W\le6D$.
+\end{proof}
+
+\paragraph{An endpoint check.}
+A one-step suffix consisting of a rise has $G(s)=q$ and $p=1$.
+It is safe to stop there, even though that rise may later find a
+witness as the suffix is extended to the left. Charging every pending
+rise as a forced loss in step 1 would wrongly close this branch.
+Keeping $\ell$ and $p$ separate is essential.
+
+\newpage
+\section{The local distinctness criterion}
+Let $d(r)$ count all descents leaving height $r$. If $d(r),d(r+1)$
+and $d(r+2)$ are at most one, at most one witnessed rise leaves $r+1$.
+There is no restriction on the descent counts elsewhere.
+
+\begin{proof}
+For a witness interval $[s,t)$ starting at $r$, Chardine's descent
+identity [4] reads
+\[
+    \sum_{s\le i<t,\ u_{i+1}=u_i-1}\bigl(2(u_i-r)-1\bigr)=-1 .
+\]
+It follows by telescoping $(u_i-r)(u_i-r-1)$ along the walk and using
+\eqref{wit}. The interval contains a descent from $r$, since the
+signed area is negative.
+
+Suppose $t<v$ are two witnessed rises from $r+1$. Getting back to
+$r+1$ after $t$ consumes the only descent from $r+2$. Thus no height
+above $r+1$ occurred before $t$. If a witness $s$ for $t$ starts with
+a rise, there must be descents from $r+1$ and $r$ before $t$.
+These contribute $1$ and $-1$ to the identity and all other terms are
+at most $-3$, which is impossible. Hence $s$ is the unique descent
+from $r$. A witness for $v$ must include it and start no later than
+$s$. The area from that start to $s$ is nonnegative. From $t$ to $v$
+it is positive, as a second descent from $r$ is impossible and the
+walk starts this interval above $r$. Adding these areas to the $-1$
+on $[s,t)$ contradicts \eqref{wit} for $v$.
+
+When every $d(r)\le1$, assign a witnessed rise from $r+1$ to the
+descent from $r$. The local criterion makes the assignment injective,
+proving the second part of Theorem~\ref{bound}.
+\end{proof}
+
+\paragraph{Verification.}
+Lean 4.33.1 verifies the area estimates, the search invariant, the
+distinctness criterion and the transfer to the sequence. The
+evaluation at $q=5$ uses \texttt{native\_decide} and trusts the Lean
+compiler. The conclusion about the sequence inherits this dependence.
+The C++ program recomputes the areas from prefix sums. A Python test
+checks $32\,767$ short words against literal witness lists.
+The code includes the hashes and the two name substitutions needed to
+use six modules of [4] with this Lean version.
+
+\small
+\paragraph{Sources and authorship.}
+[1] C.~Chardine, \href{https://arxiv.org/abs/2612.03291}{\emph{Recam\'an's sequence at high altitude}}, 2026.
+[2] AFTD, \href{https://rainwangphy.github.io/aftd-platform/blog/2026-12-09-arxiv-2612-03291-3/}{\emph{The four-thirds bound}}, Dec.~9, 2026.
+[3] AFTD, \href{https://rainwangphy.github.io/aftd-platform/blog/2026-12-08-op-2872/}{\emph{The drawdown-two case}}, Dec.~8, 2026.
+[4] C.~Chardine, \href{https://github.com/eyusd/recaman-growth/tree/a4ead171af5be0f5cc199d4d7eadb16b3afcb75f}{\emph{recaman-growth}}, revision \texttt{a4ead17}.
+Section~4 permits unbounded drawdown. See [3] for a separate restriction on height.
+Sarvesh Kapre directed the study. OpenAI Codex developed the arguments,
+wrote the new programs and formal proofs, and drafted the manuscript.
+\end{document}

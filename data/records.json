@@ -1,5 +1,117 @@
 [
   {
+    "id": "recaman-witnessed-rises",
+    "title": "A six-fifths bound for witnessed rises",
+    "problem": "How often can an earlier stretch of an arbitrary integer walk witness a rise, compared with the number of descents?",
+    "result": "There are at most six witnessed rises for every five descents. For Recamán’s sequence this gives limsup a(N)/N² ≤ 1/22 and a lower limiting proportion of subtractions of at least 5/11.",
+    "kind": "Growth bound",
+    "field": "Combinatorics",
+    "domain": "Mathematics",
+    "status": "Lean and compiled search",
+    "date": "2026-12-13",
+    "method": "Clément Chardine introduced the witness condition, the descent identity and the transfer theorem. AFTD obtained a four-thirds bound and a separate drawdown-two result. This paper leaves the general one-for-one conjecture open. Sarvesh Kapre directed the study. OpenAI Codex developed the arguments, wrote the new programs and formal proofs, and drafted the manuscript.",
+    "links": [
+      {
+        "label": "Original question",
+        "url": "https://arxiv.org/abs/2612.03291"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/2603e09e13a5f0b110570d051211badcbb62172d/solves/witnessed-rise-bound/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/ee4fab56179b8a9608046deba53344b207512499/solves/witnessed-rise-bound"
+      },
+      {
+        "label": "Chardine’s formalization",
+        "url": "https://github.com/eyusd/recaman-growth/tree/a4ead171af5be0f5cc199d4d7eadb16b3afcb75f"
+      },
+      {
+        "label": "Four-thirds bound",
+        "url": "https://rainwangphy.github.io/aftd-platform/blog/2026-12-09-arxiv-2612-03291-3/"
+      },
+      {
+        "label": "Drawdown two",
+        "url": "https://rainwangphy.github.io/aftd-platform/blog/2026-12-08-op-2872/"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "The main computation uses native_decide. The frequency statement is a lower limit. The general conjecture W ≤ D remains open here."
+  },
+  {
+    "id": "recaman-distinct-heights",
+    "title": "One witnessed rise per distinct descent height",
+    "problem": "When do descents control witnessed rises one for one?",
+    "result": "If at most one descent leaves each of r, r + 1 and r + 2, at most one witnessed rise leaves r + 1. The one-for-one bound follows when all descent heights are distinct.",
+    "kind": "Restricted case",
+    "field": "Combinatorics",
+    "domain": "Mathematics",
+    "status": "Lean checked",
+    "date": "2026-12-13",
+    "method": "Clément Chardine introduced the witness condition, the descent identity and the transfer theorem. AFTD obtained a four-thirds bound and a separate drawdown-two result. This paper leaves the general one-for-one conjecture open. Sarvesh Kapre directed the study. OpenAI Codex developed the arguments, wrote the new programs and formal proofs, and drafted the manuscript.",
+    "links": [
+      {
+        "label": "Original question",
+        "url": "https://arxiv.org/abs/2612.03291"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/2603e09e13a5f0b110570d051211badcbb62172d/solves/witnessed-rise-bound/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/ee4fab56179b8a9608046deba53344b207512499/solves/witnessed-rise-bound"
+      },
+      {
+        "label": "Chardine’s formalization",
+        "url": "https://github.com/eyusd/recaman-growth/tree/a4ead171af5be0f5cc199d4d7eadb16b3afcb75f"
+      },
+      {
+        "label": "Four-thirds bound",
+        "url": "https://rainwangphy.github.io/aftd-platform/blog/2026-12-09-arxiv-2612-03291-3/"
+      },
+      {
+        "label": "Drawdown two",
+        "url": "https://rainwangphy.github.io/aftd-platform/blog/2026-12-08-op-2872/"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "This result is independent of the large computation and allows unlimited drawdown."
+  },
+  {
+    "id": "debruijn-position-cycle-32",
+    "title": "Single-cycle position maps at orders 25 through 32",
+    "problem": "Can every position of a cyclic binary word be reached by repeatedly reading the next n bits as an address?",
+    "result": "Explicit words work at orders 25 through 32. At order 32 the next address visits every position exactly once before returning to zero. The full word is reconstructed from a seed, a tree index and 875 exceptions.",
+    "kind": "Finite construction",
+    "field": "Combinatorics",
+    "domain": "Mathematics",
+    "status": "Computed and cross-checked",
+    "date": "2026-12-13",
+    "method": "Noah Weninger, Timothy Christopher Miller and Bailey Parrish posed the problem in OEIS A395616 and reported verification through order 24. The entry by esracummings31-blip records the Lean statement. All-order existence and the counting asymptotic are open here. Sarvesh Kapre directed the study. OpenAI Codex assisted with the construction, wrote the programs and formal proofs, and drafted the manuscript.",
+    "links": [
+      {
+        "label": "Original question",
+        "url": "https://oeis.org/A395616"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/2603e09e13a5f0b110570d051211badcbb62172d/solves/debruijn-position-cycle/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/ee4fab56179b8a9608046deba53344b207512499/solves/debruijn-position-cycle"
+      },
+      {
+        "label": "Registered problem",
+        "url": "https://github.com/lefttosolve2/open-math-agents/pull/22653"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "The sufficiency of a single first-return trace is formalized. The eight large traces rely on independent C++ checks. No result for every order is claimed."
+  },
+  {
     "id": "greedy-seventh-records",
     "title": "Records of the seventh greedy term",
     "problem": "How can a sequence that repeatedly decreases still be split into two increasing lists?",
