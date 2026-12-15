@@ -1,0 +1,145 @@
+{
+  "slug": "kursungoz-profiles",
+  "title": "Log-concavity for component profiles and minor inequalities for growing boxes",
+  "records": [
+    "kursungoz-two-components",
+    "kursungoz-sparse-log-concavity",
+    "kursungoz-four-singletons",
+    "kursungoz-weighted-boxes"
+  ],
+  "author": "Sarvesh Kapre",
+  "source": "https://github.com/sarveshkapre/discoveries/tree/67e6bd752101c4eff4e7bdc9cea71a8496726588/solves/kursungoz-profiles",
+  "source_date": "2026-12-15",
+  "category": "Combinatorics",
+  "verification": "Twelve Lean modules check the two-part estimates, the rectangular rank comparison, the charge bound and all 32 size-four polynomial cases. A separate rational checker verifies 728 interpolation points. The paper gives the generating function identities and higher-dimensional decomposition.",
+  "lean": "4.36.0",
+  "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "targets": [
+    "BoxEnds",
+    "BoxRanks",
+    "Compensation",
+    "FourCounts",
+    "FourCover",
+    "FourFirst",
+    "FourJoins",
+    "FourLast",
+    "FourLead",
+    "FourShape",
+    "FourSteady",
+    "ProfileMinors"
+  ],
+  "public_files": {
+    "BoxEnds.lean": {
+      "path": "solves/kursungoz-profiles/BoxEnds.lean",
+      "git_blob": "2c5ed5fb5513c9f026214bc7a7a6ac8b75aaa133"
+    },
+    "BoxRanks.lean": {
+      "path": "solves/kursungoz-profiles/BoxRanks.lean",
+      "git_blob": "e445523e2fdecf6a39bb96356dfcc82fa8d08d77"
+    },
+    "Compensation.lean": {
+      "path": "solves/kursungoz-profiles/Compensation.lean",
+      "git_blob": "25999d63ee4073ad1256c59bf5527315c1ed0545"
+    },
+    "FourCounts.lean": {
+      "path": "solves/kursungoz-profiles/FourCounts.lean",
+      "git_blob": "084a32219f820a176436ee1472e6b937be153647"
+    },
+    "FourCover.lean": {
+      "path": "solves/kursungoz-profiles/FourCover.lean",
+      "git_blob": "27c3478ff641ae6cfe41880f1d58df15bd8f0f0f"
+    },
+    "FourFirst.lean": {
+      "path": "solves/kursungoz-profiles/FourFirst.lean",
+      "git_blob": "50dc9f33a7a35ce99b9e5cc3e6d6a265393ae3bf"
+    },
+    "FourJoins.lean": {
+      "path": "solves/kursungoz-profiles/FourJoins.lean",
+      "git_blob": "ffe071b6467fca8bd9fec7bd2dcfb804bc5115e8"
+    },
+    "FourLast.lean": {
+      "path": "solves/kursungoz-profiles/FourLast.lean",
+      "git_blob": "3e71c230494486498be01b0b049c72bfeacde44f"
+    },
+    "FourLead.lean": {
+      "path": "solves/kursungoz-profiles/FourLead.lean",
+      "git_blob": "6c249a15ade630b49ee6efa22ded83fc8f8b0ce3"
+    },
+    "FourShape.lean": {
+      "path": "solves/kursungoz-profiles/FourShape.lean",
+      "git_blob": "796394be9a08710498c705548251313c25a810ff"
+    },
+    "FourSteady.lean": {
+      "path": "solves/kursungoz-profiles/FourSteady.lean",
+      "git_blob": "f3d9fe8e05635ba272b52e2c2b43a00f857be56c"
+    },
+    "LICENSE": {
+      "path": "solves/kursungoz-profiles/LICENSE",
+      "git_blob": "1cadab39e352e2ba42c5a550b2bcab6011e88e72"
+    },
+    "ProfileMinors.lean": {
+      "path": "solves/kursungoz-profiles/ProfileMinors.lean",
+      "git_blob": "541e57bbae76f989be1dc222200b7473cc975c13"
+    },
+    "generate_r4_lc_certificates.py": {
+      "path": "solves/kursungoz-profiles/generate_r4_lc_certificates.py",
+      "git_blob": "c056d3677a0b99e0e73e237499271adf5908247b"
+    },
+    "lake-manifest.json": {
+      "path": "solves/kursungoz-profiles/lake-manifest.json",
+      "git_blob": "e534a3a93a6de169b767fa72240bba3bfba60863"
+    },
+    "lakefile.toml": {
+      "path": "solves/kursungoz-profiles/lakefile.toml",
+      "git_blob": "3a2415bf4d2a23c32eca494de50049067cfca61c"
+    },
+    "lean-toolchain": {
+      "path": "solves/kursungoz-profiles/lean-toolchain",
+      "git_blob": "00f848359b1cdaf7c12cd6b7acc5b4364752e154"
+    },
+    "paper.pdf": {
+      "path": "solves/kursungoz-profiles/paper.pdf",
+      "git_blob": "72843a0bcd5992e0a03006fd6daab0a70ff0e8a0"
+    },
+    "paper.tex": {
+      "path": "solves/kursungoz-profiles/paper.tex",
+      "git_blob": "4d615b7189566e784b39796e0ac64ce8892e0e7d"
+    },
+    "preview.png": {
+      "path": "solves/kursungoz-profiles/preview.png",
+      "git_blob": "17f60328e529bc0eef1bc123d99071c5bfb7c37a"
+    },
+    "r4_lc_certificates.json": {
+      "path": "solves/kursungoz-profiles/r4_lc_certificates.json",
+      "git_blob": "9101932d8ccf1ff15c41a68c47212867e46270d8"
+    },
+    "r4_lc_verification.json": {
+      "path": "solves/kursungoz-profiles/r4_lc_verification.json",
+      "git_blob": "56f39c64c1b1f013be158feed2c9a1ddc45f5a46"
+    },
+    "r4_logconcavity_proof.md": {
+      "path": "solves/kursungoz-profiles/r4_logconcavity_proof.md",
+      "git_blob": "26f04fcb886d3a8e2d8f21d5163473b6129bc118"
+    },
+    "replay.txt": {
+      "path": "solves/kursungoz-profiles/replay.txt",
+      "git_blob": "eba3aee3d04721b9b434decdee7066ccf4a0bf3f"
+    },
+    "tests.py": {
+      "path": "solves/kursungoz-profiles/tests.py",
+      "git_blob": "72dff528d711f4a57e33cfe7915299c90d50e874"
+    },
+    "verify_r4_lc_certificates.py": {
+      "path": "solves/kursungoz-profiles/verify_r4_lc_certificates.py",
+      "git_blob": "e71b8cf126f5adaf3c659577cad9456bc88ffb73"
+    }
+  },
+  "paper": {
+    "version": "v1",
+    "edition": "Author preprint, December 15, 2026",
+    "sha256": "1a03571388b5a69b98855f3322f981d735bf1f0b3da95d16ebc26e2d0fc86d93",
+    "url": "https://github.com/sarveshkapre/discoveries/blob/218a0dadecfa632f64207ce47887c8ba00f79a8e/solves/kursungoz-profiles/paper.pdf"
+  },
+  "revision": "218a0dadecfa632f64207ce47887c8ba00f79a8e",
+  "site_pending": true
+}

@@ -1,6 +1,6 @@
 # Mathematics
 
-279 public records. Each title opens the statement, evidence and review history.
+283 public records. Each title opens the statement, evidence and review history.
 
 ## Alternate derivation
 
@@ -82,6 +82,10 @@
 ## Coloring threshold
 
 - [A third color repairs three uncut edges](<records/triangle-free-three-defects.md>) · Written proof · 2026-12-15
+
+## Combinatorics
+
+- [Separated minor increments for growing boxes](<records/kursungoz-weighted-boxes.md>) · Partial result · 2026-12-15
 
 ## Comparison
 
@@ -307,6 +311,10 @@
 
 - [Two endings for a minimal pigeonhole conflict](<records/php-rup-staircases.md>) · Written proof with Lean lemmas · 2026-12-15
 
+## Generating functions
+
+- [One part of size three and any number of ones](<records/kursungoz-sparse-log-concavity.md>) · Proof · 2026-12-15
+
 ## Graph coloring
 
 - [A period index of at least 846 at 211](<records/arithmetic211-equivariant-exclusion.md>) · Proof and computation · 2026-12-15
@@ -462,6 +470,11 @@
 - [Limits of the local optimality test](<records/cycle-variation-reflection.md>) · Lean 4.33.1 · formal proof · 2026-12-13
 - [A strict gap for one-round cycle cuts](<records/cycle-gap-rectangles.md>) · Lean 4.33.1 · formal proof · 2026-12-13
 - [Reusing witnesses in integer walks](<records/chardine-reuse-walks.md>) · Lean 4.33.1 · compiler-backed checks · 2026-12-13
+
+## Partitions
+
+- [Log-concavity for any two component sizes](<records/kursungoz-two-components.md>) · Proof · 2026-12-15
+- [Strict log-concavity with one part of size four](<records/kursungoz-four-singletons.md>) · Proof and computation · 2026-12-15
 
 ## Period theorem
 

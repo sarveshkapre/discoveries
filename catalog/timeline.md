@@ -4,6 +4,10 @@ Dates follow the public contribution records. Pull-request opening and merge dat
 
 ## 2026-12-15
 
+- [Log-concavity for any two component sizes](<records/kursungoz-two-components.md>) · Proof
+- [One part of size three and any number of ones](<records/kursungoz-sparse-log-concavity.md>) · Proof
+- [Strict log-concavity with one part of size four](<records/kursungoz-four-singletons.md>) · Proof and computation
+- [Separated minor increments for growing boxes](<records/kursungoz-weighted-boxes.md>) · Partial result
 - [A quantitative gap at every fixed axis degree](<records/packing-4d-axis-gap.md>) · Proof and computation
 - [A tighter ordinary degree-13 lattice certificate](<records/packing-4d-degree13-ordinary.md>) · Computational certificate
 - [A tighter strengthened degree-13 lattice certificate](<records/packing-4d-degree13-strengthened.md>) · Computational certificate
