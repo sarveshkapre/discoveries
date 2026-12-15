@@ -149,6 +149,19 @@ Our [joint papers and verification notes](collaborations/README.md) include resu
 <table>
 <tr>
 <td width="50%" valign="top">
+<a href="solves/triangle-free-cut-obstructions/paper.pdf"><img src="solves/triangle-free-cut-obstructions/preview.png" alt="First page of Edge bipartization in small triangle-free graphs and in Mycielski cycles" width="480"></a>
+<p><strong><a href="solves/triangle-free-cut-obstructions/paper.pdf">Edge bipartization in small triangle-free graphs and in Mycielski cycles</a></strong><br>
+Preprint v1 · <a href="solves/triangle-free-cut-obstructions/README.md">Lean and verification</a></p>
+</td>
+<td width="50%" valign="top">
+<p><strong><a href="catalog/records/triangle-free-census-ten.md">When the hardest cut needs a fourth color</a></strong></p>
+<p>How many edges must you remove from a triangle-free graph so that two colors suffice? I classified all maximizers up to relabeling through 21 vertices and proved when a third color can repair a nearly perfect cut.</p>
+<p>At orders 14 and 19 the maxima are 7 and 13. All six extremizers at these orders need four colors. At 15 and 20 the unique maximizers are balanced blow-ups of a pentagon. The C++ search and Python checks are separate from the four Lean modules. A proposed route to the square-root case of Erdős 74 fails because its blocks would be four-colorable.</p>
+<p><a href="solves/triangle-free-cut-obstructions/citation.bib">BibTeX</a> · <a href="solves/triangle-free-cut-obstructions/replay.txt">Lean replay</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 <a href="solves/erdos-tree-orders/paper.pdf"><img src="solves/erdos-tree-orders/preview.png" alt="First page of The vertex formulation of Erdős problem 580 at orders 28 through 33" width="480"></a>
 <p><strong><a href="solves/erdos-tree-orders/paper.pdf">The vertex formulation of Erdős problem 580 at orders 28 through 33</a></strong><br>
 Preprint v1 · <a href="solves/erdos-tree-orders/README.md">Lean and verification</a></p>

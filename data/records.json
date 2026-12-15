@@ -1,5 +1,285 @@
 [
   {
+    "id": "triangle-free-census-ten",
+    "title": "The triangle-free cut maxima through 21 vertices",
+    "problem": "Which triangle-free graphs need the most edges removed to admit two colors?",
+    "result": "Through ten vertices the only graph needing four deletions is the doubled pentagon. At 14 and 19 every maximizer requires four colors. At 21 there are 85 ties, each of cost 16.",
+    "kind": "Extremal census",
+    "field": "Graph theory",
+    "domain": "Mathematics",
+    "status": "Computer-assisted proof",
+    "date": "2026-12-15",
+    "method": "The generation uses the method of Brandt, Brinkmann and Harmuth. The tables are finite. GPT-6 Astra exhibited a diverging rate that refutes the universal statement in Erdős 74. The proof here addresses a different finite hypothesis. Sarvesh Kapre used OpenAI Codex to develop and check arguments, write and run the enumerations, formalize supporting results and draft the paper.",
+    "links": [
+      {
+        "label": "Erdős 23",
+        "url": "https://www.erdosproblems.com/23"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/b067e4e49ab963ab3adc8597b0b9f63a414bfe2d/solves/triangle-free-cut-obstructions/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/1b0e5135b28e9dccb2f949441916f468ad19a05c/solves/triangle-free-cut-obstructions"
+      },
+      {
+        "label": "Maximal triangle-free graphs",
+        "url": "https://caagt.ugent.be/mtf/"
+      },
+      {
+        "label": "House of Graphs counts",
+        "url": "https://houseofgraphs.org/MTF"
+      },
+      {
+        "label": "Connected graph counts",
+        "url": "https://oeis.org/A024607"
+      },
+      {
+        "label": "Balogh, Clemen and Lidický",
+        "url": "https://arxiv.org/abs/2103.14179"
+      },
+      {
+        "label": "Rödl and Tuza",
+        "url": "https://doi.org/10.1016/0095-8956(85)90066-8"
+      },
+      {
+        "label": "Erdős 74",
+        "url": "https://www.erdosproblems.com/74"
+      },
+      {
+        "label": "External disproof",
+        "url": "https://github.com/tadamcz/erdos74/tree/e127ee587c7c91267eecdb3569443d2b0ad64b52"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "All 332 maximizers across orders 1 to 21 were checked separately. The arbitrary-order conjecture lies outside this enumeration."
+  },
+  {
+    "id": "triangle-free-three-defects",
+    "title": "A third color repairs three uncut edges",
+    "problem": "Is every triangle-free graph three-colorable when at most three edge deletions make it bipartite?",
+    "result": "Yes. An independent set can meet all the internal edges. The Grötzsch graph shows that four deletions can be necessary for a four-chromatic graph.",
+    "kind": "Coloring threshold",
+    "field": "Graph theory",
+    "domain": "Mathematics",
+    "status": "Written proof",
+    "date": "2026-12-15",
+    "method": "The generation uses the method of Brandt, Brinkmann and Harmuth. The tables are finite. GPT-6 Astra exhibited a diverging rate that refutes the universal statement in Erdős 74. The proof here addresses a different finite hypothesis. Sarvesh Kapre used OpenAI Codex to develop and check arguments, write and run the enumerations, formalize supporting results and draft the paper.",
+    "links": [
+      {
+        "label": "Erdős 23",
+        "url": "https://www.erdosproblems.com/23"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/b067e4e49ab963ab3adc8597b0b9f63a414bfe2d/solves/triangle-free-cut-obstructions/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/1b0e5135b28e9dccb2f949441916f468ad19a05c/solves/triangle-free-cut-obstructions"
+      },
+      {
+        "label": "Maximal triangle-free graphs",
+        "url": "https://caagt.ugent.be/mtf/"
+      },
+      {
+        "label": "House of Graphs counts",
+        "url": "https://houseofgraphs.org/MTF"
+      },
+      {
+        "label": "Connected graph counts",
+        "url": "https://oeis.org/A024607"
+      },
+      {
+        "label": "Balogh, Clemen and Lidický",
+        "url": "https://arxiv.org/abs/2103.14179"
+      },
+      {
+        "label": "Rödl and Tuza",
+        "url": "https://doi.org/10.1016/0095-8956(85)90066-8"
+      },
+      {
+        "label": "Erdős 74",
+        "url": "https://www.erdosproblems.com/74"
+      },
+      {
+        "label": "External disproof",
+        "url": "https://github.com/tadamcz/erdos74/tree/e127ee587c7c91267eecdb3569443d2b0ad64b52"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "The result uses triangle-freeness. It makes no claim about optimal cuts in general graphs."
+  },
+  {
+    "id": "triangle-free-wagner-cover",
+    "title": "The marked Wagner obstruction to recoloring",
+    "problem": "What can prevent a single independent set from meeting four uncut edges?",
+    "result": "Exactly one marked pattern, the eight-cycle with all four opposite pairs joined and marked. It occurs at all five optimal cuts of the Grötzsch graph.",
+    "kind": "Marked endpoints",
+    "field": "Graph theory",
+    "domain": "Mathematics",
+    "status": "Written proof",
+    "date": "2026-12-15",
+    "method": "The generation uses the method of Brandt, Brinkmann and Harmuth. The tables are finite. GPT-6 Astra exhibited a diverging rate that refutes the universal statement in Erdős 74. The proof here addresses a different finite hypothesis. Sarvesh Kapre used OpenAI Codex to develop and check arguments, write and run the enumerations, formalize supporting results and draft the paper.",
+    "links": [
+      {
+        "label": "Erdős 23",
+        "url": "https://www.erdosproblems.com/23"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/b067e4e49ab963ab3adc8597b0b9f63a414bfe2d/solves/triangle-free-cut-obstructions/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/1b0e5135b28e9dccb2f949441916f468ad19a05c/solves/triangle-free-cut-obstructions"
+      },
+      {
+        "label": "Maximal triangle-free graphs",
+        "url": "https://caagt.ugent.be/mtf/"
+      },
+      {
+        "label": "House of Graphs counts",
+        "url": "https://houseofgraphs.org/MTF"
+      },
+      {
+        "label": "Connected graph counts",
+        "url": "https://oeis.org/A024607"
+      },
+      {
+        "label": "Balogh, Clemen and Lidický",
+        "url": "https://arxiv.org/abs/2103.14179"
+      },
+      {
+        "label": "Rödl and Tuza",
+        "url": "https://doi.org/10.1016/0095-8956(85)90066-8"
+      },
+      {
+        "label": "Erdős 74",
+        "url": "https://www.erdosproblems.com/74"
+      },
+      {
+        "label": "External disproof",
+        "url": "https://github.com/tadamcz/erdos74/tree/e127ee587c7c91267eecdb3569443d2b0ad64b52"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "The Wagner graph is itself three-colorable. Only the specified recoloring step fails. The parity calculation extends to tree and single-cycle components."
+  },
+  {
+    "id": "mycielski-cycle-bipartization",
+    "title": "Optimal cuts in the Mycielskian of a cycle",
+    "problem": "How many edges must be removed after adding a shadow for each cycle vertex and an apex?",
+    "result": "The minimum is r for length 2r and r + 2 for length 2r + 1. Up to complement there are two optimal cuts for even length, n at odd length n ≥ 5 and four at length three.",
+    "kind": "Optimal cuts",
+    "field": "Graph theory",
+    "domain": "Mathematics",
+    "status": "Written proof",
+    "date": "2026-12-15",
+    "method": "The generation uses the method of Brandt, Brinkmann and Harmuth. The tables are finite. GPT-6 Astra exhibited a diverging rate that refutes the universal statement in Erdős 74. The proof here addresses a different finite hypothesis. Sarvesh Kapre used OpenAI Codex to develop and check arguments, write and run the enumerations, formalize supporting results and draft the paper.",
+    "links": [
+      {
+        "label": "Erdős 23",
+        "url": "https://www.erdosproblems.com/23"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/b067e4e49ab963ab3adc8597b0b9f63a414bfe2d/solves/triangle-free-cut-obstructions/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/1b0e5135b28e9dccb2f949441916f468ad19a05c/solves/triangle-free-cut-obstructions"
+      },
+      {
+        "label": "Maximal triangle-free graphs",
+        "url": "https://caagt.ugent.be/mtf/"
+      },
+      {
+        "label": "House of Graphs counts",
+        "url": "https://houseofgraphs.org/MTF"
+      },
+      {
+        "label": "Connected graph counts",
+        "url": "https://oeis.org/A024607"
+      },
+      {
+        "label": "Balogh, Clemen and Lidický",
+        "url": "https://arxiv.org/abs/2103.14179"
+      },
+      {
+        "label": "Rödl and Tuza",
+        "url": "https://doi.org/10.1016/0095-8956(85)90066-8"
+      },
+      {
+        "label": "Erdős 74",
+        "url": "https://www.erdosproblems.com/74"
+      },
+      {
+        "label": "External disproof",
+        "url": "https://github.com/tadamcz/erdos74/tree/e127ee587c7c91267eecdb3569443d2b0ad64b52"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "Lean proves inequalities for the reduced cost. Independent enumeration checks the minima and multiplicities for cycle lengths 3 through 11."
+  },
+  {
+    "id": "hereditary-defect-square-root",
+    "title": "Why the proposed square-root blocks cannot work",
+    "problem": "Can arbitrarily high chromatic numbers occur in blocks of order at most t² when every induced subgraph on s vertices costs at most s/t?",
+    "result": "No. For t ≥ 4 these blocks need at most four colors. Order at most tʳ gives at most 2r colors for integer r ≥ 2. Below t²/2 three colors suffice.",
+    "kind": "Hereditary costs",
+    "field": "Graph theory",
+    "domain": "Mathematics",
+    "status": "Lean-checked correction",
+    "date": "2026-12-15",
+    "method": "The generation uses the method of Brandt, Brinkmann and Harmuth. The tables are finite. GPT-6 Astra exhibited a diverging rate that refutes the universal statement in Erdős 74. The proof here addresses a different finite hypothesis. Sarvesh Kapre used OpenAI Codex to develop and check arguments, write and run the enumerations, formalize supporting results and draft the paper.",
+    "links": [
+      {
+        "label": "Erdős 23",
+        "url": "https://www.erdosproblems.com/23"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/b067e4e49ab963ab3adc8597b0b9f63a414bfe2d/solves/triangle-free-cut-obstructions/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/1b0e5135b28e9dccb2f949441916f468ad19a05c/solves/triangle-free-cut-obstructions"
+      },
+      {
+        "label": "Maximal triangle-free graphs",
+        "url": "https://caagt.ugent.be/mtf/"
+      },
+      {
+        "label": "House of Graphs counts",
+        "url": "https://houseofgraphs.org/MTF"
+      },
+      {
+        "label": "Connected graph counts",
+        "url": "https://oeis.org/A024607"
+      },
+      {
+        "label": "Balogh, Clemen and Lidický",
+        "url": "https://arxiv.org/abs/2103.14179"
+      },
+      {
+        "label": "Rödl and Tuza",
+        "url": "https://doi.org/10.1016/0095-8956(85)90066-8"
+      },
+      {
+        "label": "Erdős 74",
+        "url": "https://www.erdosproblems.com/74"
+      },
+      {
+        "label": "External disproof",
+        "url": "https://github.com/tadamcz/erdos74/tree/e127ee587c7c91267eecdb3569443d2b0ad64b52"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "The earlier sufficient condition is impossible. This does not settle the square-root rate by itself. The assertion for every divergent rate has a separate disproof."
+  },
+  {
     "id": "tree-vertex-32-33",
     "title": "The vertex formulation of Erdős 580 at orders 32 and 33",
     "problem": "Does every qualifying 32- or 33-vertex graph contain all trees on at most 16 vertices?",
