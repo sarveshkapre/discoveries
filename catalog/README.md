@@ -1,8 +1,8 @@
 # Contribution catalog
 
-433 deduplicated records from the public research portfolio. One problem can have several submissions and several distinct results. A status applies to the claim described in its record. Entries with source references alone describe author-reported checks. A formal proof, an experiment and independent review are distinct forms of evidence.
+437 deduplicated records from the public research portfolio. One problem can have several submissions and several distinct results. A status applies to the claim described in its record. Entries with source references alone describe author-reported checks. A formal proof, an experiment and independent review are distinct forms of evidence.
 
-[Complexity (126)](<complexity.md>) · [Cryptography (57)](<cryptography.md>) · [Engineering (15)](<engineering.md>) · [Mathematics (235)](<mathematics.md>)
+[Complexity (126)](<complexity.md>) · [Cryptography (57)](<cryptography.md>) · [Engineering (15)](<engineering.md>) · [Mathematics (239)](<mathematics.md>)
 
 [Lean source index](<lean.md>) · [Chronological index](<timeline.md>) · [Community submissions](<submissions.md>) · [Software contribution history](<software-history.md>) · [Core records](<../data/records.json>) · [Open PR records](<../data/open-submissions.json>)
 
@@ -39,6 +39,10 @@
 | Enumeration | 2 |
 | Conditional construction | 2 |
 | Verification | 2 |
+| Orders 32 and 33 | 1 |
+| Orders 30 and 31 | 1 |
+| Orders 28 and 29 | 1 |
+| Through order 21 | 1 |
 | Sampling inequality | 1 |
 | Exact count | 1 |
 | Dimension bound | 1 |

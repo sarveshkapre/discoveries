@@ -1,5 +1,197 @@
 [
   {
+    "id": "tree-vertex-32-33",
+    "title": "The vertex formulation of Erdős 580 at orders 32 and 33",
+    "problem": "Does every qualifying 32- or 33-vertex graph contain all trees on at most 16 vertices?",
+    "result": "Yes. Of 19,320 types, 1,831 reach the high-vertex search. All 15,337 tree and cycle cases close.",
+    "kind": "Orders 32 and 33",
+    "field": "Graph theory",
+    "domain": "Mathematics",
+    "status": "Computer-assisted proof",
+    "date": "2026-12-15",
+    "method": "This proof builds on Bruno Marquez Rivera’s reductions and the Erdős–Sós theorem. Zeraoulia, Marshall, Jain and Marquez Rivera had already reported finite results through 19, 21, 25 and 27, respectively. The separate note through 21 is a reconstruction. Sarvesh Kapre used OpenAI Codex to develop the argument, implement and replay the searches, formalize the supporting lemmas and draft the manuscript.",
+    "links": [
+      {
+        "label": "Erdős 580",
+        "url": "https://www.erdosproblems.com/580"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/1476199e200714f06ade60756a5801f1e922d593/solves/erdos-tree-orders/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/7b828ca48b79d3bcec9910a2145bc0064c4ba86f/solves/erdos-tree-orders"
+      },
+      {
+        "label": "Marquez Rivera through 27",
+        "url": "https://github.com/bmr3/Erdos580Public/tree/77e1c7857e60249344d0968e4852c96af2d2acd6"
+      },
+      {
+        "label": "Earlier finite results",
+        "url": "https://www.erdosproblemaday.com/day/580-trees-in-half-dense-graphs-every-n-up-to-27-lean-proof-rebuilt"
+      },
+      {
+        "label": "Riordan and Scott",
+        "url": "https://arxiv.org/abs/2609.15893v3"
+      },
+      {
+        "label": "Piguet and Stein",
+        "url": "https://arxiv.org/abs/0712.3382"
+      },
+      {
+        "label": "Erdős–Gallai bound",
+        "url": "https://arxiv.org/abs/1704.02866"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "The bound counts tree vertices. The search uses sorted degrees, shared neighbors and a longest exterior path."
+  },
+  {
+    "id": "tree-vertex-30-31",
+    "title": "The vertex formulation of Erdős 580 at orders 30 and 31",
+    "problem": "What becomes of the 128 tree types left at order 30 in the earlier calculation?",
+    "result": "The new census covers all 7,741 types, including the 128. All 5,175 cases in the final search close. The odd order follows by deletion.",
+    "kind": "Orders 30 and 31",
+    "field": "Graph theory",
+    "domain": "Mathematics",
+    "status": "Computer-assisted proof",
+    "date": "2026-12-15",
+    "method": "This proof builds on Bruno Marquez Rivera’s reductions and the Erdős–Sós theorem. Zeraoulia, Marshall, Jain and Marquez Rivera had already reported finite results through 19, 21, 25 and 27, respectively. The separate note through 21 is a reconstruction. Sarvesh Kapre used OpenAI Codex to develop the argument, implement and replay the searches, formalize the supporting lemmas and draft the manuscript.",
+    "links": [
+      {
+        "label": "Erdős 580",
+        "url": "https://www.erdosproblems.com/580"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/1476199e200714f06ade60756a5801f1e922d593/solves/erdos-tree-orders/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/7b828ca48b79d3bcec9910a2145bc0064c4ba86f/solves/erdos-tree-orders"
+      },
+      {
+        "label": "Marquez Rivera through 27",
+        "url": "https://github.com/bmr3/Erdos580Public/tree/77e1c7857e60249344d0968e4852c96af2d2acd6"
+      },
+      {
+        "label": "Earlier finite results",
+        "url": "https://www.erdosproblemaday.com/day/580-trees-in-half-dense-graphs-every-n-up-to-27-lean-proof-rebuilt"
+      },
+      {
+        "label": "Riordan and Scott",
+        "url": "https://arxiv.org/abs/2609.15893v3"
+      },
+      {
+        "label": "Piguet and Stein",
+        "url": "https://arxiv.org/abs/0712.3382"
+      },
+      {
+        "label": "Erdős–Gallai bound",
+        "url": "https://arxiv.org/abs/1704.02866"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "The December 5 calculation reached 7,613 of 7,741 at order 30. The new argument reruns the full census independently of the earlier inputs."
+  },
+  {
+    "id": "tree-vertex-28-29",
+    "title": "The vertex formulation of Erdős 580 at orders 28 and 29",
+    "problem": "Must each qualifying host contain every tree on up to 14 vertices?",
+    "result": "Yes. The degree bounds leave 187 of 3,159 types. All 1,293 tree and cycle cases close.",
+    "kind": "Orders 28 and 29",
+    "field": "Graph theory",
+    "domain": "Mathematics",
+    "status": "Computer-assisted proof",
+    "date": "2026-12-15",
+    "method": "This proof builds on Bruno Marquez Rivera’s reductions and the Erdős–Sós theorem. Zeraoulia, Marshall, Jain and Marquez Rivera had already reported finite results through 19, 21, 25 and 27, respectively. The separate note through 21 is a reconstruction. Sarvesh Kapre used OpenAI Codex to develop the argument, implement and replay the searches, formalize the supporting lemmas and draft the manuscript.",
+    "links": [
+      {
+        "label": "Erdős 580",
+        "url": "https://www.erdosproblems.com/580"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/1476199e200714f06ade60756a5801f1e922d593/solves/erdos-tree-orders/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/7b828ca48b79d3bcec9910a2145bc0064c4ba86f/solves/erdos-tree-orders"
+      },
+      {
+        "label": "Marquez Rivera through 27",
+        "url": "https://github.com/bmr3/Erdos580Public/tree/77e1c7857e60249344d0968e4852c96af2d2acd6"
+      },
+      {
+        "label": "Earlier finite results",
+        "url": "https://www.erdosproblemaday.com/day/580-trees-in-half-dense-graphs-every-n-up-to-27-lean-proof-rebuilt"
+      },
+      {
+        "label": "Riordan and Scott",
+        "url": "https://arxiv.org/abs/2609.15893v3"
+      },
+      {
+        "label": "Piguet and Stein",
+        "url": "https://arxiv.org/abs/0712.3382"
+      },
+      {
+        "label": "Erdős–Gallai bound",
+        "url": "https://arxiv.org/abs/1704.02866"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "The search regenerates the inputs directly. It uses no external certificate archive."
+  },
+  {
+    "id": "tree-vertex-through21",
+    "title": "A written reconstruction of Erdős 580 through order 21",
+    "problem": "Can this previously checked range be recovered without an enumeration of all tree types?",
+    "result": "Yes. A path closure and the parity of the legs of a three-leaf tree reduce the last case to bipartite edge bounds.",
+    "kind": "Through order 21",
+    "field": "Graph theory",
+    "domain": "Mathematics",
+    "status": "Written reconstruction",
+    "date": "2026-12-15",
+    "method": "This proof builds on Bruno Marquez Rivera’s reductions and the Erdős–Sós theorem. Zeraoulia, Marshall, Jain and Marquez Rivera had already reported finite results through 19, 21, 25 and 27, respectively. The separate note through 21 is a reconstruction. Sarvesh Kapre used OpenAI Codex to develop the argument, implement and replay the searches, formalize the supporting lemmas and draft the manuscript.",
+    "links": [
+      {
+        "label": "Erdős 580",
+        "url": "https://www.erdosproblems.com/580"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/1476199e200714f06ade60756a5801f1e922d593/solves/erdos-tree-orders/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/7b828ca48b79d3bcec9910a2145bc0064c4ba86f/solves/erdos-tree-orders"
+      },
+      {
+        "label": "Marquez Rivera through 27",
+        "url": "https://github.com/bmr3/Erdos580Public/tree/77e1c7857e60249344d0968e4852c96af2d2acd6"
+      },
+      {
+        "label": "Earlier finite results",
+        "url": "https://www.erdosproblemaday.com/day/580-trees-in-half-dense-graphs-every-n-up-to-27-lean-proof-rebuilt"
+      },
+      {
+        "label": "Riordan and Scott",
+        "url": "https://arxiv.org/abs/2609.15893v3"
+      },
+      {
+        "label": "Piguet and Stein",
+        "url": "https://arxiv.org/abs/0712.3382"
+      },
+      {
+        "label": "Erdős–Gallai bound",
+        "url": "https://arxiv.org/abs/1704.02866"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "Marshall had already reported this range. The note also uses the Riordan–Scott equality cases."
+  },
+  {
     "id": "trifferent-graph-sampling",
     "title": "A sharp sampling bound for signed ternary blocks",
     "problem": "Can a block with basis columns and signed two-coordinate columns improve the tetracode sampling calculation?",

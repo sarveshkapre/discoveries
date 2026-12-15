@@ -149,6 +149,19 @@ Our [joint papers and verification notes](collaborations/README.md) include resu
 <table>
 <tr>
 <td width="50%" valign="top">
+<a href="solves/erdos-tree-orders/paper.pdf"><img src="solves/erdos-tree-orders/preview.png" alt="First page of The vertex formulation of Erdős problem 580 at orders 28 through 33" width="480"></a>
+<p><strong><a href="solves/erdos-tree-orders/paper.pdf">The vertex formulation of Erdős problem 580 at orders 28 through 33</a></strong><br>
+Preprint v1 · <a href="solves/erdos-tree-orders/README.md">Lean and verification</a></p>
+</td>
+<td width="50%" valign="top">
+<p><strong><a href="catalog/records/tree-vertex-32-33.md">Fitting a tree by leaving out one vertex</a></strong></p>
+<p>If at least half the vertices of a graph have degree at least half its order, must it contain every tree on at most half as many vertices? I give a computer-assisted proof for graphs on 28 through 33 vertices. Copies may have extra edges.</p>
+<p>Two generators agree on 30,220 tree types. All 21,805 remaining tree and cycle cases close. Lean checks the extension and counting lemmas. The finite search runs in Python and C++. The unrestricted problem and the stronger bound on tree edges are outside this result.</p>
+<p><a href="solves/erdos-tree-orders/citation.bib">BibTeX</a> · <a href="solves/erdos-tree-orders/replay.txt">Lean replay</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 <a href="solves/trifferent-asymptotic-estimates/paper.pdf"><img src="solves/trifferent-asymptotic-estimates/preview.png" alt="First page of Independent sampling from sparse ternary linear blocks" width="480"></a>
 <p><strong><a href="solves/trifferent-asymptotic-estimates/paper.pdf">Independent sampling from sparse ternary linear blocks</a></strong><br>
 Preprint v1 · <a href="solves/trifferent-asymptotic-estimates/README.md">Lean and verification</a></p>
