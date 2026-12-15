@@ -1,0 +1,23 @@
+name = "markstrom_covers"
+version = "1.0.0"
+defaultTargets = ["Proofs"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
+
+[[lean_lib]]
+name = "Proofs"
+roots = [
+  "IntegralVoltages",
+  "Root0",
+  "Root1",
+  "Root2",
+  "Root9",
+  "Root10",
+  "Root11",
+  "Root18",
+  "Root21",
+  "DescentBounds",
+]
