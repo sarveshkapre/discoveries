@@ -1,0 +1,322 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,hmargin=0.86in,vmargin=0.83in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={Separation and prime powers in disjoint blocks with equal least common multiples},pdfauthor={Sarvesh Kapre}}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\setlength{\emergencystretch}{1.6em}
+\begin{document}
+\begin{center}
+{\LARGE\bfseries Separation and prime powers in disjoint blocks\\[3pt]with equal least common multiples\par}
+\vspace{7pt}
+Sarvesh Kapre \quad December 15, 2026
+\end{center}
+
+\newcommand{\Lam}{\Lambda}
+\newcommand{\lcm}{\operatorname{lcm}}
+\newcommand{\Z}{\mathbb Z}
+\begin{abstract}
+Suppose two disjoint blocks of $k$ consecutive positive integers have the same least common multiple. I give a computational argument that the distance between their starts is at least $17k+2$. The interval of possible later-to-earlier term ratios avoids every reduced $s/t>1$ with $s+t\le18$. The key step removes exact alignments from the later block and keeps the factorial saved by those deletions. I give two finite searches and a Lean reduction with the analytic and finite inputs specified. Additional calculations describe how prime powers would have to be shared, check bounded cases at lengths five and six, and eliminate five product ratios at lengths nine and ten. The general question remains open.
+\end{abstract}
+
+\section{The obstruction}
+
+Write $I_n=\{n+1,\ldots,n+k\}$, $M(n,k)=\lcm I_n$ and $\Lam_j=M(0,j)$, with $\Lam_0=1$. Erd\H{o}s problem 677 asks whether the conditions
+\begin{equation}\label{eq:collision}
+ k\ge2,\qquad n\ge0,\qquad m\ge n+k,\qquad M(n,k)=M(m,k)
+\end{equation}
+can hold together. Length one is immediate. For a candidate pair compare $sI_n$ and $tI_m$, where $s,t$ are coprime positive integers and $s\ge2$. Define
+\[
+ H=\max\{s(n+k)-t(m+1),\ t(m+k)-s(n+1)\},\qquad
+ a=\#\{y\in I_m:\exists x\in I_n,\ sx=ty\}.
+\]
+Thus $H$ is the largest $|sx-ty|$. A later term counted by $a$ is called aligned.
+
+\begin{theorem}\label{th:main}
+Under \eqref{eq:collision} some prime power dividing the common LCM exceeds $18k$. For every $s,t$ as above,
+\[
+                              H>18(k-a).
+\]
+\end{theorem}
+
+\begin{corollary}\label{cor:main}
+Under \eqref{eq:collision}, $m-n\ge17k+2$. Every reduced fraction $s/t$ in
+\[
+                 J=\left[\frac{m+1}{n+k},\frac{m+k}{n+1}\right]
+\]
+satisfies $s+t\ge19$, $s\ge10$ and $t\ge5$. If a prime power divides a term of $I_n$ or $I_m$, its cofactor in that term is at least $5$ or $10$, respectively. Moreover
+\[
+ n\ge89k+5,\qquad m\ge179k+10,\qquad n+m\ge340k+19.
+\]
+\end{corollary}
+
+The argument below proves the two statements together with the finite computations in Sections~\ref{sec:tail} and \ref{sec:finite}. It does not assume any classification at small $k$.
+
+\section{Retaining the factorial after deleting matches}
+
+Put $w=k-1$, $\ell=k-a$ and $U=\{y\in I_m:y\text{ is unaligned}\}$. The aligned terms are exactly $sz$ with $z$ running through the integers in
+\[
+ \left(\max(n/t,m/s),\ \min((n+k)/t,(m+k)/s)\right].
+\]
+In particular $a\le1+\lfloor w/s\rfloor$, $2a\le k+1$ and $\ell\ge1$.
+
+\begin{lemma}\label{lem:retained}
+If \eqref{eq:collision} holds, then
+\[
+               a!\prod_{y\in U} y\ \mid\ w!\,\Lam_H.
+\]
+The same conclusion holds with $U=I_m$, $a=0$ and $H$ replaced by $h$ if every term in $I_m$ divides $\Lam_h$.
+\end{lemma}
+\begin{proof}
+If $q=p^j$ divides $y\in U$, equality of the LCMs supplies $x\in I_n$ divisible by $q$. Hence $q$ divides $sx-ty\ne0$ and $q\le H$. At most $1+\lfloor w/q\rfloor$ later terms are multiples of $q$. At least $\lfloor a/q\rfloor$ of the deleted terms are multiples, since the corresponding $z$ are consecutive. Thus
+\[
+ \#\{y\in U:q\mid y\}+\lfloor a/q\rfloor
+ \ \le\ [q\le H]+\lfloor w/q\rfloor .
+\]
+For $q>H$ this uses $a\le w$. Here brackets denote indicators. Summing over $j\ge1$ proves the divisibility for every prime $p$. The same count works without deletion under the stated smoothness hypothesis.
+\end{proof}
+
+Say the two scaled \emph{closed real intervals} meet when $[s(n+1),s(n+k)]$ and $[t(m+1),t(m+k)]$ intersect. This is equivalent to $s/t\in J$ and implies $s>t$.
+
+\begin{lemma}\label{lem:meet}
+When they meet, $H\le(s+t)\ell$ for $t\ge2$ and $H\le(s+2)\ell$ for $t=1$.
+\end{lemma}
+\begin{proof}
+The sum of the lengths is $(s+t)w$. If $a=0$ this already suffices. Otherwise their intersection has length at least $st(a-1)$, since it contains $a$ distinct multiples of $st$. Their union has length at least $H$, so
+\[
+        H\le(s+t)\ell+(s+t-st)(a-1).
+\]
+For $t\ge2$ the last term is nonpositive. For $t=1$ use $a-1\le\ell$.
+\end{proof}
+
+Suppose either assertion of Theorem~\ref{th:main} fails. In the case of no large prime power take $a=0$. In the other case $H\le18\ell$. In both cases one has
+\begin{equation}\label{eq:reduced}
+ (m+1)^\ell a!\le w!\,\Lam_{r\ell},\qquad
+ r=\begin{cases}
+ 18 & a\le1+\lfloor w/10\rfloor,\\
+ 17 & 1+\lfloor w/10\rfloor<a\le1+\lfloor w/9\rfloor,\\
+ 15 & a>1+\lfloor w/9\rfloor.
+ \end{cases}
+\end{equation}
+Indeed, the last two cases have a match, hence meeting intervals. They force $s\le9$ and $s\le8$, respectively. Apply Lemma~\ref{lem:meet} with $t<s$, then Lemma~\ref{lem:retained}.
+
+\section{Bounding both search parameters}\label{sec:tail}
+
+No prime can occur in the later block, since it would be larger than every earlier term. The following reduction uses only this fact, $2\le k\le m$, $0\le2a\le k+1$ and \eqref{eq:reduced}. All inputs about primes are identified here.
+
+\paragraph{Chebyshev bounds.}
+Write $\psi(u)=\log\Lam_{\lfloor u\rfloor}$. Rosser and Schoenfeld \cite[Theorem 12]{rs62} give $\psi(u)<1.04u$ for $u>0$. For $u\ge10^8$, their later bound \cite[Theorem 7]{rs75} gives
+\[
+ \frac{\psi(u)}u < 1+\frac{0.0242269}{\log u}<1.002.
+\]
+Consequently $\Lam_{r\ell}^{1/\ell}$ is at most $135\,000\,000$ for $r=18$ and $48\,000\,000$ for $r\le17$. When $18\ell$ or $17\ell$, respectively, is at least $10^8$, use $69\,000\,000$ or $26\,000\,000$. In the second case enlarge $r$ to $17$ before applying the estimate. The script \texttt{radii49.py} checks the exponential comparisons over the rationals by bounding the Taylor remainder from term 90 by a geometric series.
+
+\paragraph{Factorial bounds.}
+Let $V=(w!/a!)^{1/\ell}$. The $\ell-1$ factors have arithmetic mean $(k+a)/2$ if nonempty. Thus $V\le(k+a)/2\le k$, including $\ell=1$. When $k\ge10^9$ and $r=18$, a better bound is $V\le0.51k$. To see this, set $d=\lfloor\ell/2\rfloor$ and bound $w!/a!$ by $(a+2d)!/a!$, adjoining the factor $k$ if necessary. The two halves have respective means
+\[
+ (2a+d+1)/2\le0.33k,\qquad (2a+3d+1)/2\le0.78k,
+\]
+using $a\le1+(k-1)/10$. Their product is at most $(0.51k)^2$. Apply the arithmetic--geometric mean inequality on each half and use $2d\le\ell$. In the formal proof each arithmetic mean bound follows just by pairing a block with its reflection.
+
+\paragraph{Large starts.}
+If $x=m+k\ge4\cdot10^{18}$, then $m\ge2\cdot10^{18}$ and \eqref{eq:reduced} gives $m+1\le135\,000\,000k$. In particular $k>10^9$ and $\ell\ge(k-1)/2$. Using the improved bounds,
+\[
+ m+1\le \max\{0.51\cdot69\,000\,000,\ 26\,000\,000\}k<36\,000\,000k.
+\]
+Kadiri and Lumley \cite[Table 2]{kl} give a prime between $x(1-1/36\,082\,898)$ and $x$. Since $x<36\,082\,898k$, this prime belongs to $I_m$, a contradiction.
+
+\paragraph{The remaining range.}
+By the maximal prime gaps through $4\cdot10^{18}$ in \cite[Table 8]{ohp}, the prime-free interval has $k\le1475$ (a gap of $1476$ contains $1475$ intervening integers). For $r=18$ we have $a\le148$, and otherwise the coarser factorial bound suffices. Thus
+\[
+ m+1\le\max\{(1475+148)\cdot135\,000\,000/2,\ 1475\cdot48\,000\,000\}
+       <110\,000\,000\,000.
+\]
+The next record gap after $464$ starts at $127\,976\,334\,671$, so $k\le464$. For all $54\,518$ pairs $2\le k\le464$, $0\le a\le1+\lfloor(k-1)/2\rfloor$, \texttt{radii49.py} verifies
+\[
+          w!\,\Lam_{r\ell} < (15\,000\,000\,000)^\ell a!.
+\]
+It tabulates $\Lam_j=\lcm(j,\Lam_{j-1})$ up to $18\cdot464$ and compares integers without logarithms. We obtain $m<15\,000\,000\,000$. The first gap exceeding $382$ starts at $20\,678\,048\,297$, so $k\le382$.
+
+\section{Two finite checks}\label{sec:finite}
+
+For each $2\le m<15\,000\,000\,000$ and $2\le k\le\min(m,382)$ put
+\[
+             T=\{y\in I_m:y\nmid\Lam_{18k}\},\qquad G=\gcd T
+\]
+with $G=0$ for $T=\varnothing$. Call $T$ the set of rough terms. For $m<200\,000$ first skip any later block containing a prime. The following procedure tests a superset of all candidates.
+
+\begin{enumerate}
+\item If $T=\varnothing$, test for equal LCMs over $0\le n\le m-k$. For instance, any maximal prime power of the later LCM must occur earlier, so one can enumerate earlier windows containing a multiple of it.
+\item If $T\ne\varnothing$, only a violation of the width statement is at issue. Every member of $T$ must be aligned by the first step in Lemma~\ref{lem:retained}. Consequently $s\mid G$, $t<s$, $a\ge1$, and $H\le18(k-1)$. The two endpoint differences add to $(s+t)(k-1)$, so $s(k-1)\le36k$ and $s\le72$. Ignore $G=1$.
+\item For each divisor $2\le s\le72$ of $G$ and each $1\le t<s$ coprime to $s$, choose one $y\in T$. The earlier block must contain $x=ty/s$. Try each $n=x-i$ for $1\le i\le k$ with $0\le n\le m-k$ and $H\le18(k-1)$. Test the LCMs. Requiring just one aligned term here permits extra candidates.
+\end{enumerate}
+
+\paragraph{First implementation.}
+For each $y$, sieve prime powers $p^e\le18\cdot382$ in increasing order, multiplying a running product by $p$ at every multiple of $p^e$. The first power $q$ at which this product equals $y$ gives the threshold $\lceil q/18\rceil$ at which $y$ stops being rough. Use $383$ if the product never reaches $y$. Two consecutive rough terms have gcd one. More generally, once a set of rough terms in the current prefix has gcd one, the same obstruction persists up to its first threshold. This justifies jumping over lengths in \texttt{grid49.cpp}. To test $z\mid M(n,k)$, accumulate the LCM of $\gcd(z,n+i)$ over the block. The result is $\gcd(z,M(n,k))$ by prime valuations. Check all terms in both directions. The accumulator divides $z$.
+
+\paragraph{Second implementation.}
+The program \texttt{second49.cpp} divides out primes, capping a prime power above the sieve limit at one beyond it. In a band $u\le k\le v$ with $v\le2u-1$, terms among the first $u$ that are rough even at $v$ are rough throughout. A gcd of one among them excludes that band. For a smooth block this program takes all earlier starts, filtering first on divisibility of the last earlier term. For alignment it selects the first rough term where the first implementation selects the last. It tests divisibility separately for each exact prime power by comparing the two endpoint quotients. Trial primes through $123\,000$ suffice since $123\,000^2>15\,000\,000\,000+382$. The data fit signed 64-bit integers. In particular no implementation forms a full long-block LCM.
+
+\begin{center}
+\begin{tabular}{lr}
+\hline
+Quantity & Count\\
+\hline
+Pairs $(m,k)$ before any filtering & $5\,714\,999\,926\,848$\\
+Empty $T$ after the optional prime test & $563$\\
+Largest $m$ and largest $k$ with empty $T$ after that test & $122\,263,\ 13$\\
+Nonempty $T$ with $G>1$ after that test & $95\,396$\\
+Aligned candidates retained in step 3, with multiplicity & $450\,868$\\
+Disjoint equalities found & $0$\\
+\hline
+\end{tabular}
+\end{center}
+The first total is $\sum_{k=2}^{382}(15\,000\,000\,000-k)$. The two implementations agree on the remaining counts. They implement the same mathematical reduction. Agreement does not rule out a shared error in that reduction. This completes the computational argument for Theorem~\ref{th:main}.
+
+\section{Separation, denominators and cofactors}
+
+Write $P(X)=\prod_{i=1}^k(X+i)$, $D_n=P(n)/M(n,k)$ and $K=(k-1)!$. The contribution at level $q=p^j$ to the valuation of $D_n$ is the excess number of multiples beyond the first, or zero. This lies between $\lfloor k/q\rfloor-[q\le k]$ and $\lfloor(k-1)/q\rfloor$. Thus, as in \cite{db},
+\begin{equation}\label{eq:defect}
+                     k!/\Lam_k\ \mid\ D_n\ \mid\ K.
+\end{equation}
+If \eqref{eq:collision} holds, $P(m)/P(n)=D_m/D_n$ and
+\[
+               \left(\frac{m+1}{n+k}\right)^k
+               \le D_m/D_n\le \Lam_k/k<3^k
+\]
+by the first Chebyshev bound. Therefore $J$ starts below $3$. Lemma~\ref{lem:meet} and Theorem~\ref{th:main} exclude $3$ and $2$ themselves. Thus $J\subset(1,3)$ contains no integer. For $s/t\in J$ in lowest terms we now have $t\ge2$, so $s+t>18$, $s>t$ and $s<3t$. These imply $s\ge10$ and $t\ge5$.
+
+Take any $x\in I_n$, $y\in I_m$. With $g=\gcd(x,y)$, the reduced ratio $(y/g)/(x/g)$ belongs to $J$, giving
+\[
+                 5g\le x,\qquad 10g\le y,\qquad 19g\le x+y.
+\]
+Any prime power dividing one term occurs in some term across the gap, proving the cofactor claim. In particular take $q>18k$ supplied by Theorem~\ref{th:main} and such a pair with $q\mid g$. Then $m-n+k-1\ge y-x\ge q\ge18k+1$, $n+k\ge5q$, $m+k\ge10q$ and $n+m+2k\ge19q$. These inequalities give Corollary~\ref{cor:main}.
+
+\section{A second condition from the distribution of prime powers}\label{sec:aux}
+
+The next arguments are independent of the finite search in Section~\ref{sec:finite}. Write $D_m/D_n=B/A$ with $A<B$ coprime and set $\alpha=(B/A)^{1/k}$. By \eqref{eq:defect}, $AB\mid\Lam_k/k$. The collision lies on $F(X,Y)=A P(Y)-B P(X)=0$. For each prime dividing the common LCM $L$, assign its full power in $L$ to one pair $(i,j)$ where it divides both $n+i$ and $m+j$. Let $W_{ij}$ be the product in that cell, allowing empty products. The $W_{ij}$ are pairwise coprime and multiply to $L$. The row products divide $n+i$, and their residual cofactors multiply to $D_n$. The column analogue uses $D_m$. In particular each residual cofactor is at most $K$. This is the transport framework of Danesh and Bianchetti \cite{db}.
+
+\begin{proposition}\label{prop:packets}
+Suppose $[\mathbb Q(\alpha):\mathbb Q]=k$. Put $r=k(k-1)/2+1$. There is an effectively computable $C_*$ for which $n\le C_* W_{ij}^r$ in every cell, for every assignment. Also, given $\epsilon>0$ rational, there are effective $C_0,N$ such that for $n\ge N$,
+\[
+ C_0^{-1}n^{1/k-\epsilon}\le W_{ij}\le C_0 n^{1/k+\epsilon}.
+\]
+\end{proposition}
+\begin{proof}
+At $(-i,-j)$ take series $X_i(z)$ and $Y_j(z)$ with those constants, $P(X_i)=z$ and $P(Y_j)=(B/A)z$. Their coefficients are rational since the roots are simple. If an integer polynomial $G$ vanishes along this branch to order at least $r$, then
+\begin{equation}\label{eq:jet}
+ W_{ij}^r\mid C G(n,m),\qquad C=(AK)^{r(r-1)/2}.
+\end{equation}
+Indeed put $u=X+i$, $v=Y+j$. The linear part of $F$ is $c v-d u$ with $c=AP'(-j)$ dividing $AK$ up to sign. The constant term of $G$ vanishes. At step $h=1,\ldots,r-1$, the degree-$h$ part of the remainder vanishes on $v=(d/c)u$ because the branch parameter has nonzero linear coefficient in $u$. Homogeneous division by $cv-du$ needs at most $h$ factors of $c$ in the denominator. Multiply the current remainder by $(AK)^h$ and subtract an integer multiple of $F$ with homogeneous multiplier of degree $h-1$ to remove that part. This preserves the required order on the branch. At the end $CG$ modulo $F$ has only terms in $(u,v)^r$. Evaluation proves \eqref{eq:jet}.
+
+Omit a specified cell. Polynomials of total degree at most $kr-1$ and $Y$-degree below $k$ have dimension $k^2r-k(k-1)/2$. Requiring order $r$ on every other cell imposes at most $(k^2-1)r$ conditions, leaving a nonzero $G$ after clearing denominators. Let $d_G$ be its actual degree and $g(Z)$ its top homogeneous part evaluated at $(1,Z)$. Then $g(\alpha)\ne0$ by the degree assumption. Let $E$ bound the sum of the absolute coefficients of $G$ and choose a rational $0<\lambda\le |g(\alpha)|$ by root enclosure.
+
+Since $\alpha\in J$, for $n\ge k$ one has $m/n\le2B$ and $|m-\alpha n|\le Bk$. The lower terms contribute at most $E(2B)^{k-1}/n$ to $G(n,m)/n^{d_G}$. For the top terms use the mean value theorem for powers of degree at most $k-1$ on $[0,2B]$. This gives
+\[
+ \left|G(n,m)/n^{d_G}-g(\alpha)\right|
+       \le E(2B)^{k-1}(1+k(k-1))/n .
+\]
+Beyond the resulting nonvanishing threshold, $(L/W_{ij})^r$ divides the nonzero $CG(n,m)$ by coprimality. Use $L\ge n^k/K$ and $|G(n,m)|\le E(2B)^{k-1}n^{kr-1}$. One may take the maximum over the omitted cells of
+\[
+ \max\left\{ k,\ \left\lfloor\frac{E(2B)^{k-1}(1+k(k-1))}{\lambda}\right\rfloor+1,\
+                     CE(2B)^{k-1}K^r\right\}.
+\]
+
+For the two-sided statement, impose order $r_0$ only in the specified cell. Choose $D\ge k-1$ with $k(D+1)-k(k-1)/2>r_0$ and $D/r_0\le1/k+\epsilon/k$, possible for large $r_0$. The same argument with \eqref{eq:jet} at that cell gives $W_{ij}\le C_1 n^{D/r_0}$. Each row product is at least $n/K$. Divide by the bounds for the other $k-1$ cells and take common constants over the finite grid.
+\end{proof}
+
+\section{Small lengths and independent certificates}
+
+\subsection{Length five and length six}
+The defect is periodic modulo $\Lam_{k-1}$ by its prime-power count. Enumerating one period gives the following complete lists of $B/A>1$.
+\[
+ \begin{array}{c|l|c|c}
+ k & B/A & X & F_k(X)\\ \hline
+ 5 & 4/3,\ 3/2,\ 2,\ 3,\ 4,\ 6,\ 12 & n+3 & X(X^2-1)(X^2-4)\\
+ 6 & 2,\ 5/2,\ 5,\ 10 & 2n+7 & (X^2-1)(X^2-9)(X^2-25)
+ \end{array}
+\]
+Write $Y$ for the corresponding later centre. Then $F_k(Y)/F_k(X)=B/A$. In every case $\alpha$ has degree $k$. Indeed, taking norms in $\alpha^k=B/A$ shows that $k$ divides $[\mathbb Q(\alpha):\mathbb Q]\,v_p(B/A)$ for every prime $p$, and the gcd of $k$ and all the valuations is $1$.
+
+Here is the bounded search used in this note, given for reproducibility in view of stronger reported results \cite{juls,wang}. Let $Q=10^{1000}$. We allow all $m>n$ and impose only $X\le Q$. For $g(X)=F_k(X)/X^k$ one has $0<g(X)<1$, increasing for the centres in question, and $1-g(X)\le T/X^2$ with $T=5,35$ respectively. Thus
+\[
+ \alpha g(X)^{1/k}<Y/X<\alpha,\qquad
+ 0<\alpha-Y/X<\frac{\alpha T}{1+(k-1)g(X)}\frac1{X^2}.
+\]
+The second inequality follows by factoring $1-g(X)$ as a difference of $k$th powers. For $X\ge20$ the coefficients are below $2,10$ respectively, using $\alpha<5/3,3/2$. Check smaller $X$ directly with $X<Y<2X$.
+
+Set $D=100Q^2$ and $\beta=\lfloor D\alpha\rfloor/D$. Exact powers certify both neighbours and the reduced denominator of $\beta$ exceeds $Q$ in all eleven cases. Write $Y/X=p/q$ in lowest terms. Then
+\[
+    q\le Q,\qquad 1<p/q<2,\qquad
+            |\beta-p/q|<b_0/q^2,\quad b_0=3\ \text{or}\ 11.
+\]
+To enumerate this list, take the last convergent $u/v$ of $\beta$ with $v\le q$, its predecessor $x/w$ (initially $1/0$) and next denominator $v'>q$. These columns form a unimodular basis, so $(p,q)=i(u,v)+j(x,w)$ with $\gcd(i,j)=1$. By the convergent estimate $|\beta v-u|\le1/v'$,
+\[
+             |j|=|pv-qu|< b_0v/q+q/v'.
+\]
+Hence $|j|\le b_0$. At zero take the convergent. For $|j|\ge2$, $q<b_0v/(|j|-1)$. For $|j|=1$, either $q\le2b_0v$ or $q/v'>1/2$ and $v'-q<2b_0v$. Enumerate the integer $i$ in these bands and test the actual approximation by integer arithmetic. This avoids a loop proportional to a large partial quotient.
+
+Recover the scale $h=\gcd(X,Y)$ rather than imposing coprimality on the centres. At length five the positive square $z=h^2$ satisfies
+\[
+       (Ap^5-Bq^5)z^2-5(Ap^3-Bq^3)z+4(Ap-Bq)=0 .
+\]
+At length six, reduction modulo $h^2$ gives $h^2\mid225(B-A)$, with $h,p,q$ odd. The program \texttt{heights.py} tests the exact products and LCMs for the resulting centres. The six and three product hits give precisely these equal-LCM pairs:
+\[
+ \begin{array}{c|l}
+ k=5 &(0,1),\ (4,5),\ (9,10),\ (14,15)\\
+ k=6 &(3,4),\ (5,6),\ (13,15).
+ \end{array}
+\]
+All overlap. These lists match the two earlier local searches, one of which adapted the Farey iteration of \cite{solitude}.
+
+\subsection{Making the cell bounds numerical}
+For each omitted cell the constructor \texttt{make\_proof.py} works in the basis $P(X)^u X^vY^w$ with $0\le u<r$ and $0\le v,w<k$. Over truncated series in $z$ form the Lagrange interpolation polynomials for the roots of $P(X)-z$ and $P(Y)-(B/A)z$. Multiply the two basis functions for the desired cell. Their product is one there and zero on every other branch. Multiply by a nonzero polynomial $h(z)$ of degree below $r$ and require the $z^{r-1}X^vY^w$ coefficients for $v+w\ge k$ to vanish. There are $r$ unknowns and $r-1$ homogeneous equations. Truncate modulo $z^r$ and put $z=P(X)$. Distinct leading monomials in the indicated basis preserve nonvanishing. The cancellations give total degree below $kr$.
+
+After clearing denominators let $c_{uvw}$ be the resulting integers. One may use $E=\sum |c_{uvw}|((k+1)!)^u$, since $P$ has nonnegative coefficients. An independent program \texttt{verify\_transport.py} lifts each branch by solving for its coefficients one at a time in the scaled variable $z=(AK)^2 z'$, checking every division and evaluating each polynomial directly. It checks the degree, the leading form at a rational enclosure of $\alpha$, and the constant in Proposition~\ref{prop:packets}. The $319$ polynomials give $9240$ zero jets and the bounds
+\[
+ n\le10^{204} W_{ij}^{11}\ (k=5),\qquad n\le10^{546} W_{ij}^{16}\ (k=6).
+\]
+Together with $X>10^{1000}$ for any disjoint equality, these would require every cross-block gcd to exceed $10^{72}$ and $10^{28}$, respectively. All packets would be nonempty, hence at least $25$ and $36$ distinct prime bases would be needed.
+
+\section{Five product ratios without a height cutoff}
+
+If $\alpha$ has degree less than $k$, the norm argument implies some prime divisor $h$ of $k$ divides every valuation of $B/A$. Conversely, if $B/A=(p/q)^h$ for such $h$, then $\alpha$ has degree at most $k/h$. The constraint $AB\mid\Lam_k/k$ leaves only $8$ for $k=9$ and $9/4,4,9,36$ for $k=10$. The verifier derives this list from $280$ and $252$, respectively.
+
+Here one can use a Runge-type argument. For length nine put $X=n+5$,
+\[
+ F_9(X)=X\prod_{r=1}^4(X^2-r^2),\qquad H_9(X)=X^3-10X.
+\]
+For $X\ge20$, one has $9/X<H_9(X)-F_9(X)^{1/3}<10/X$. In fact compare $X^3F_9(X)$ to the cubes of $XH_9(X)-10$ and $XH_9(X)-9$. Both bases are positive and the two positive differences have strictly positive coefficients in $X^2-400$. At ratio $8$, $H_9(Y)-2H_9(X)$ would be a strictly negative integer with magnitude below $20/X\le1$. This leaves $n\le14$.
+
+For length ten use $X=2n+11$ and
+\[
+ F_{10}(X)=\prod_{r\in\{1,3,5,7,9\}}(X^2-r^2),\qquad
+ H_{10}(X)=\frac{8X^5-660X^3+7887X}{8}.
+\]
+For $X\ge1000$, one has $5000/X<H_{10}(X)-\sqrt{F_{10}(X)}<5100/X$. Compare $64X^2F_{10}(X)$ to the squares of $8XH_{10}(X)-40800$ and $8XH_{10}(X)-40000$ using the shift $X^2-10^6$. For $p/q=\sqrt{B/A}\in\{3/2,2,3,6\}$, the quantity $8(qH_{10}(Y)-pH_{10}(X))$ is a negative integer of magnitude below $244800/X$. Hence $X<244800$, or $n\le122394$.
+
+Again $Y<2X$ by monotonicity of $F_k(X)/X^k$. The rolling product $P(n+1)=P(n)(n+k+1)/(n+1)$ supplies the target table up to $m=38$ and $244799$, respectively. The program \texttt{verify\_runge.py} recomputes all four polynomial comparisons and tests $489\,595$ integer targets. Only $(n,m)=(7,8)$ at length ten and ratio $9/4$ occurs. Its LCMs agree but the blocks overlap. This eliminates the five ratios, leaving full-degree ratios untreated at those lengths.
+
+\section{Scope and reproducibility}
+Danesh and Bianchetti \cite{db} developed the defect and packet method and excluded adjacent blocks. Wu \cite{wu} treated restricted witnesses including doubled pairs. Earlier versions of the present calculations gave a distance of $\lfloor171k/50\rfloor+2$ and excluded $s+t\le11$. The argument here replaces those computations. I make no priority claim. Julsgaard \cite{juls} reports unrestricted proofs for five and six and discusses earlier work of MaxwellLaw and k4its1t. Wang \cite{wang} reports much larger bounded searches at five and seven. No assertion here depends on checking those proofs.
+
+The \href{https://github.com/sarveshkapre/discoveries/tree/1202c9a89464ea0ac358c9cff6cd02ddbecec596/solves/consecutive-interval-lcms}{proof package} contains the exact scripts, both C++17 searches and the replay log. Fourteen Lean modules cover the arithmetic through the conditional conclusions. In particular \texttt{NumericTail} derives the search range from the stated prime inequalities and the finite factorial comparisons. \texttt{Cofactors} makes the cofactor and start bounds explicit. The cited prime estimates, finite search and factorial table are external inputs. The continued fractions, auxiliary polynomials and exceptional curves are arguments and executable checks outside Lean.
+
+\paragraph{Assistance.}
+Sarvesh Kapre is the author. OpenAI ChatGPT assisted the earlier investigations. OpenAI Codex developed the strengthened separation argument, wrote the Lean proofs and new search programs, adapted the certificate checks and drafted this manuscript. Independent implementations provide computational cross-checks. This work has not been peer reviewed.
+
+\begin{thebibliography}{9}
+\bibitem{db} P. Danesh and R. Bianchetti, \href{https://doi.org/10.14445/22315373/IJMTT-V72I9P101}{Prime-Power Transport and a Three-Site Reduction}, Int. J. Math. Trends Technol. 72 (9), 1--33 (2026).
+\bibitem{wu} D. Wu, \href{https://open-research-index.vercel.app/r/palomar/PALOMAR-2026-11-29-000011}{Partial LCM collision exclusions for Erd\H{o}s \#677}, Palomar research record (2026).
+\bibitem{solitude} Solitude1312, \href{https://github.com/Solitude1312/open-math-agents/blob/14746001da4bb7e1cb0ea836cab14216a8872676/research/erdos-2026-12-02/677/LCMApproximants.md}{LCM approximants}, computational note (2026).
+\bibitem{juls} T. Julsgaard, \href{https://aixiv.online/abs/2612.03214}{Erd\H{o}s's least common multiple problem for block lengths five and six}, aiXiv 2612.03214 (2026).
+\bibitem{wang} E. Cheung Wang, \href{https://isitsolved.com/journal/2612.01470/erdos-677-theorem-g-exclusions-to-2176-000-000-k-7-and-220}{Theorem G exclusions at lengths seven and five}, iis 2612.01470 (2026).
+\bibitem{rs62} J. B. Rosser and L. Schoenfeld, \href{https://doi.org/10.1215/ijm/1255631807}{Approximate formulas for some functions of prime numbers}, Illinois J. Math. 6, 64--94 (1962).
+\bibitem{rs75} J. B. Rosser and L. Schoenfeld, \href{https://www.ams.org/journals/mcom/1975-29-129/S0025-5718-1975-0457373-7/S0025-5718-1975-0457373-7.pdf}{Sharper bounds for the Chebyshev functions $\theta(x)$ and $\psi(x)$}, Math. Comp. 29, 243--269 (1975).
+\bibitem{kl} H. Kadiri and A. Lumley, \href{https://www.cs.uleth.ca/~lumley/shortintervals.pdf}{Short effective intervals containing primes}, Table 2.
+\bibitem{ohp} T. Oliveira e Silva, S. Herzog and S. Pardi, \href{https://www.ams.org/mcom/2014-83-288/S0025-5718-2013-02787-1/S0025-5718-2013-02787-1.pdf}{Empirical verification of the even Goldbach conjecture and computation of prime gaps up to $4\cdot10^{18}$}, Math. Comp. 83, 2033--2060 (2014).
+\end{thebibliography}
+\end{document}
