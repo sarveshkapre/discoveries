@@ -1,0 +1,12 @@
+group 0 covered 522 cases
+last primes Counter({17: 296, 59: 55, 19: 47, 2: 46, 23: 34, 37: 28, 13: 11, 11: 5})
+nodes 316950373
+group 1 covered 435 cases
+last primes Counter({17: 134, 23: 55, 37: 55, 59: 54, 2: 44, 13: 43, 31: 29, 19: 11, 11: 10})
+nodes 409132833
+group 2 covered 87 cases
+last primes Counter({19: 28, 31: 27, 13: 17, 2: 10, 11: 5})
+nodes 98050186
+factor 0 matched all 522 representatives including ordered multiplicities
+factor 1 matched all 435 representatives including ordered multiplicities
+factor 2 matched all 87 representatives including ordered multiplicities

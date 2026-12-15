@@ -1,0 +1,72 @@
+Lean 4.36.0 with Mathlib at fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+All 6 modules compiled and passed individual kernel replay.
+Used the LeanChecker.lean entry point with --tstack=65536 and -j1.
+
+'RainbowPacking.forbidden' depends on axioms: [propext]
+'RainbowPacking.separates' depends on axioms: [propext]
+'RainbowPacking.large_class' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RainbowPacking.short_list' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TilingProjection.projects' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GapCompression.rank_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallDefect.two_holes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallDefect.odd_cancel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallDefect.hole_symmetry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FourTranslates.pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FourTranslates.rectangle' depends on axioms: [propext]
+'FourTranslates.compressed' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+replaying RainbowPacking
+replaying TilingProjection
+replaying GapCompression
+replaying SmallDefect
+replaying ArithmeticControls
+replaying FourTranslates
+
+
+Order 211 and order 212, by increasing largest prime factor.
+Last nonempty level and first empty level below each heading.
+order 211 group cyclic w 1
+37 150 8
+41 155 0
+order 212 group cyclic w 1
+59 169 32
+61 172 0
+order 212 group cyclic w 2
+37 150 2
+41 155 0
+order 212 group cyclic w 4
+23 132 14
+29 139 0
+order 212 group split w 4
+19 123 72
+23 132 0
+order 212 group split w 5
+31 145 2
+37 150 0
+
+Order 424
+group 0 covered 522 cases
+last primes Counter({17: 296, 59: 55, 19: 47, 2: 46, 23: 34, 37: 28, 13: 11, 11: 5})
+nodes 316950373
+group 1 covered 435 cases
+last primes Counter({17: 134, 23: 55, 37: 55, 59: 54, 2: 44, 13: 43, 31: 29, 19: 11, 11: 10})
+nodes 409132833
+group 2 covered 87 cases
+last primes Counter({19: 28, 31: 27, 13: 17, 2: 10, 11: 5})
+nodes 98050186
+factor 0 matched all 522 representatives including ordered multiplicities
+factor 1 matched all 435 representatives including ordered multiplicities
+factor 2 matched all 87 representatives including ordered multiplicities
+
+Order 636
+type 0 representatives 141450 expanded pairs 3022068
+type 1 representatives 45094 expanded pairs 2258292
+first [(0, 141450), (1, 45094)] CRT matched [(0, 141450), (1, 45094)]
+max nonzero layers by group [(0, 16), (1, 10)]
+No branch survives the prime 61 in either group at order 636.
+At both orders all counts match through 61 after restoring permutations.
+Order 636 also includes the zero counts through 67 in both tables.
+
+The original programs, a dynamically anchored matching traversal and the
+positive control reproduce historical.txt. The restricted lift test matches
+lift-replay.txt. The prefix enumeration does not depend on any matching cut.

@@ -1,6 +1,6 @@
 # Mathematics
 
-274 public records. Each title opens the statement, evidence and review history.
+275 public records. Each title opens the statement, evidence and review history.
 
 ## Alternate derivation
 
@@ -306,6 +306,10 @@
 ## General classification
 
 - [Two endings for a minimal pigeonhole conflict](<records/php-rup-staircases.md>) · Written proof with Lean lemmas · 2026-12-15
+
+## Graph coloring
+
+- [A period index of at least 846 at 211](<records/arithmetic211-equivariant-exclusion.md>) · Proof and computation · 2026-12-15
 
 ## Graph coloring games
 

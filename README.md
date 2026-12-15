@@ -149,6 +149,19 @@ Our [joint papers and verification notes](collaborations/README.md) include resu
 <table>
 <tr>
 <td width="50%" valign="top">
+<a href="solves/arithmetic-graph-211/paper.pdf"><img src="solves/arithmetic-graph-211/preview.png" alt="First page of A period bound for 212-colorings of the arithmetic graph at 211" width="480"></a>
+<p><strong><a href="solves/arithmetic-graph-211/paper.pdf">A period bound for 212-colorings of the arithmetic graph at 211</a></strong><br>
+Preprint v1 · <a href="solves/arithmetic-graph-211/README.md">Lean and verification</a></p>
+</td>
+<td width="50%" valign="top">
+<p><strong><a href="catalog/records/arithmetic211-equivariant-exclusion.md">How big would a repeating coloring have to be?</a></strong></p>
+<p>Any 212-coloring of the arithmetic graph at 211 that is periodic in the prime exponents has period index at least 846. The color assigned to each residue class is unrestricted. The proof combines packing, projection, a rank map for small gaps and two independent finite searches.</p>
+<p>The threshold excludes translation-equivariant colorings and more general periodic assignments with at most 845 residue classes. At order 212 the 169 labels with no prime factor above 59 still fit. The three additional labels with largest prime factor 61 make the assignment impossible. The unrestricted choice between 212 and 213 colors is outside this result.</p>
+<p><a href="solves/arithmetic-graph-211/citation.bib">BibTeX</a> · <a href="solves/arithmetic-graph-211/replay.txt">Lean replay</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 <a href="solves/fang-subsequences/paper.pdf"><img src="solves/fang-subsequences/preview.png" alt="First page of A linear excess over half for the shortest most frequent binary subsequence" width="480"></a>
 <p><strong><a href="solves/fang-subsequences/paper.pdf">A linear excess over half for the shortest most frequent binary subsequence</a></strong><br>
 Preprint v1 · <a href="solves/fang-subsequences/README.md">Lean and verification</a></p>

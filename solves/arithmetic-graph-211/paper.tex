@@ -1,0 +1,364 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,hmargin=0.84in,vmargin=0.80in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={A period bound for 212-colorings of the arithmetic graph at 211},pdfauthor={Sarvesh Kapre}}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\setlength{\emergencystretch}{1.6em}
+\begin{document}
+\begin{center}
+{\LARGE\bfseries A period bound for 212-colorings of the\\[2pt]arithmetic graph at 211\par}
+\vspace{7pt}
+Sarvesh Kapre \quad December 15, 2026
+\end{center}
+
+\begin{abstract}
+Wang and Wang proved that the arithmetic graph at 211 needs either
+212 or 213 colors. We show that any 212-coloring periodic in the prime
+exponents has period index at least 846. Each class of a finite quotient
+may receive an arbitrary color. A largest color class gives a packing by disjoint
+translates of 211 points. Projection handles exact tilings. With one or
+two holes, a symmetry argument and a rank map recover a forbidden
+cyclic logarithm. A four-point fiber with one hole reduces to an exact tiling after ranking. For the remaining orders 212, 424 and 636, we use
+finite searches with independently checked counts. At order 212 the
+obstruction already appears on the 172 labels with prime factors at
+most 61, and the preceding 169-label prefix is feasible. These results
+leave the chromatic number undecided.
+\end{abstract}
+
+\section{The period being measured}
+For positive integers $x\ne y$ let $x\sim y$ if
+$\max(x,y)/\gcd(x,y)\le 211$. Equivalently, a coloring of this graph
+$B_{211}$ is proper precisely when
+\[
+             a,2a,\ldots,211a
+\]
+receive distinct colors for every positive integer $a$. Indeed any
+such list is a clique and every edge occurs in the list based at the
+greatest common divisor.
+
+Write $P$ for the primes up to $211$ and $v(i)=(v_p(i))_{p\in P}$.
+It suffices to color the lattice of nonnegative exponent vectors. Larger
+primes are constant along each edge, and the component with none of them
+already contains all the required patterns. Consider a finite-index
+subgroup $L$ of $\mathbb Z^P$, and write $G=\mathbb Z^P/L$,
+$m=|G|$. A periodic coloring assigns a color $c(g)$ to each coset. Put
+\[
+             s(i)=\sum_{p\in P}v_p(i)w_p,\qquad
+             w_p=e_p+L,\qquad S=\{s(1),\ldots,s(211)\}.
+\]
+Every coset has a nonnegative representative, since each $w_p$ has
+finite order. We therefore require the colors $c(g+s(i))$, $1\le i\le
+211$, to be distinct for \emph{every} $g\in G$. In particular $|S|=211$.
+
+\begin{theorem}\label{thm:main}
+If $c$ uses at most $212$ colors, then $[\,\mathbb Z^P:L\,]\ge846$.
+\end{theorem}
+
+The claim concerns the number of residue classes before assigning
+colors. It allows a nonlinear assignment and places no restriction on
+the dimensions or invariant factors of the quotient. In particular it
+rules out translation-equivariant colorings in which every lattice
+translation permutes the used colors. The commuting permutations in
+such an action are transitive because the colors form the orbit of the
+origin. Its stabilizer thus gives a period subgroup of index at most
+212. This argument also applies if only the forward prime steps are
+given by permutations, since finite permutations have inverses among
+their positive powers.
+
+Wang and Wang~\cite{wang} give the bounds $212\le\chi(B_{211})\le213$.
+Their lower bound invokes the obstruction of Blackburn and
+McKee~\cite{bm} to a cyclic logarithm of length 211. Such a logarithm
+is a bijection $\ell:[211]\to C_{211}$ satisfying
+$\ell(ab)=\ell(a)+\ell(b)$ whenever $ab\le211$, where $C_j$ is the
+additive cyclic group of order $j$. An earlier Lean development for
+the 211-color obstruction is credited in~\cite{oma}. We use the known
+logarithm obstruction, also rechecked below, and study the extra color.
+
+\section{A large color class and a short list}
+Take $T$ to be a largest fiber of $c$ and set $r=|T|$. Addition
+$S\times T\to G$ is injective. In fact if $s(i)+t=s(j)+u$, then
+$t-s(j)=u-s(i)$, and translating by that common value puts $t,u$ in the
+same rainbow list. Hence $t=u$ and $i=j$. Conversely, for a subset $T$
+the condition for this packing is exactly
+\begin{equation}\label{diff}
+             (S-S)\cap(T-T)=\{0\}.
+\end{equation}
+We will only need one such $T$, even though every color gives a packing.
+Counting the sums and then the colors gives
+\[
+             211r\le m\le212r.
+\]
+If $m<846$, then $r\le4$ and the following table is exhaustive.
+The column labels refer to the number $m-211r$ of uncovered positions.
+\[
+\begin{array}{c|rrrr}
+ r&0&1&2&3\\ \hline
+ 1&211&212&&\\
+ 2&422&423&424&\\
+ 3&633&634&635&636\\
+ 4&844&845&&
+\end{array}
+\]
+
+\begin{lemma}\label{exact}
+The zero-hole column is impossible.
+\end{lemma}
+\begin{proof}
+Write $p=211$. Since $p$ occurs just once in $|G|=pr$, project $G$
+onto its $C_p$ factor. In $\mathbb F_p[C_p]$ let $A,B$ be the sums of
+the monomials of the projected $S,T$ respectively, with multiplicity.
+For $J=\sum_{i\in C_p} X^i$, unique coverage implies $AB=rJ=JB$.
+Frobenius gives $B^p=r\cdot1$, which is a unit. Hence $A=J$. All $p$
+projected multiplicities are positive integers since each is $1$
+modulo $p$. They sum to $p$. This gives a cyclic logarithm by projection
+of $s$, a contradiction.
+\end{proof}
+
+\section{What two missing positions imply}
+For the next argument identify a finite set with its indicator in
+$\mathbb Q[G]$, write $U^*$ for reflection by $x\mapsto-x$, and
+let $J$ denote the sum over $G$. A one-hole packing is a near-factorization.
+The inversion symmetry in that case is classical~\cite{dg}.
+
+\begin{lemma}\label{sym}
+Suppose $S+T$ is a direct sum in a finite abelian group and covers all
+but one or two points. In the two-point case assume their difference
+has odd order. Then $-T$ is a translate of $T$.
+\end{lemma}
+\begin{proof}
+By~\eqref{diff}, $S-T$ is also direct. Its holes and those of $S+T$
+have indicators $H'=J-ST^*$ and $H=J-ST$. They have identical
+difference counts, since
+\[
+ (J-ST)(J-S^*T^*)=(J-ST^*)(J-S^*T).
+\]
+Here the mixed terms agree by $JT=JT^*$. Two singletons are translates.
+For pairs, the two nonzero ordered differences agree as a multiset,
+so ordering the endpoints suitably again gives $H'=X^gH$.
+Consequently $S(T^*-X^gT)=0$. Put $Z=T^*-X^gT$. Its coefficient
+sum is zero, so $JZ=0$ and $HZ=(J-ST)Z=0$. For one hole $H$ is a
+unit. For holes $a,b$ we have $X^{b-a}Z=-Z$. Iterating an odd number
+of times gives $Z=-Z$ over $\mathbb Q$, hence $Z=0$.
+\end{proof}
+
+\begin{lemma}\label{rank}
+Let $S$ be an $n$-element subset of $C_{kn+t}$ containing $0$ with
+all its circular gaps at least $k$, where $0\le t<k$. Rank in increasing
+order starting at $0$ preserves every relation $x+y=z$ in $S$ as a
+relation in $C_n$.
+\end{lemma}
+\begin{proof}
+Write the ordered representatives $x_i=ki+u_i$ for $0\le i<n$.
+The gap condition including the final gap says
+$0=u_0\le u_1\le\cdots\le u_{n-1}\le t$. If $x_i+x_j=x_h$ as integers,
+$h\ge i,j$ and $k(i+j-h)=u_h-u_i-u_j$ belongs to $[-t,t]$.
+If instead $x_i+x_j=x_h+kn+t$, then $h\le i,j$ and
+$k(i+j-h-n)=t+u_h-u_i-u_j$ belongs to the same interval.
+The only multiple of $k$ in it is zero.
+\end{proof}
+
+\begin{proposition}\label{almost}
+The orders $423,634,635$ are impossible.
+\end{proposition}
+\begin{proof}
+For 423, $T$ is a pair. For 634 and 635, $T$ is a triple. These two
+group orders are square-free ($2\cdot317$ and $5\cdot127$), so the
+groups are cyclic. Lemma~\ref{sym} applies, using odd order for 635.
+The involution $x\mapsto b-x$ preserving $T$ has at most two fixed
+points in a cyclic group. Exactly one member of the triple is fixed,
+and the other two have it as midpoint. Thus in all three cases $T$ is
+a translate of $\{0,d,\ldots,(r-1)d\}$.
+
+Each coset of $\langle d\rangle$ is covered in blocks of $r$.
+Its length is coprime to $r$, since $m$ is. Each coset therefore
+has at least one hole. For 423 and 634 there is just one hole. For 635
+the number of cosets is at most two and divides an odd number.
+In every case $d$ generates $G$, including when cyclicity was not
+assumed at order 423. Use $d$ as unit and translate $T$ to start at
+zero. The circular gaps of $S$ are at least $r$, and $m-211r<r$.
+Since $s(1)=0$, Lemma~\ref{rank} maps $s$ to a cyclic logarithm
+of length 211. This contradicts~\cite{bm}.
+\end{proof}
+
+\begin{proposition}\label{four}
+Order $845$ is impossible.
+\end{proposition}
+\begin{proof}
+There is one hole. By Lemma~\ref{sym}, the four-element fiber
+$T$ is preserved by some involution $x\mapsto b-x$. Doubling is
+bijective on this odd-order group, so this involution has one fixed
+point in the group and none in $T$, by parity. The two pairs sum to
+the same element. Translating one point to zero therefore gives
+\[
+                 T=\{0,u,v,u+v\}.
+\]
+Set $A=S+\{0,u\}$. Then $|A|=422$ and $A+\{0,v\}$ covers all
+but one position without repetition. Every coset of $\langle v\rangle$
+has odd size and needs a hole, so $v$ generates $G$.
+
+Measure positions in units of $v$. The circular gaps of $A$ are
+at least two, and $845=2\cdot422+1$. Lemma~\ref{rank} gives a
+bijection $\rho:A\to C_{422}$ preserving sums within $A$. In particular
+$0,u\in A$ and $\rho(s+u)=\rho(s)+\rho(u)$ for all $s\in S$. Hence
+\[
+             \rho(S)+\{0,\rho(u)\}=C_{422}
+\]
+is an exact tiling. The projection argument of Lemma~\ref{exact}
+applies to this tiling. Composing $s$, $\rho$ and the projection
+onto $C_{211}$ preserves the product relations on the labels and is
+bijective, again giving a forbidden logarithm.
+\end{proof}
+
+\section{The three searches}
+It remains to exclude $m=212r$ for $r=1,2,3$. In each case we look
+only for weights and one possible set $T$ of size $r$ satisfying the
+packing condition. We need no assumption on how the other color
+classes are arranged.
+
+\subsection{Prime blocks}
+Begin with $s(1)=0$. Visit primes in increasing order. At prime $q$
+the new labels are precisely
+\[
+    x=q^j b\le211,\qquad j\ge1,\quad
+    b=1\ \text{or every prime divisor of } b \text{ is less than } q.
+\]
+Try every weight $z$ for $q$ consistent with the chosen normalization
+and set $s(x)=jz+s(b)$. Accept a block exactly when adding all its
+points leaves the translated copies disjoint, including within each
+copy. Equivalently each previously assigned $u$ prohibits all points
+of $u+(T-T)$. These tests are necessary and sufficient for a valid
+partial packing. Induction over primes now gives an exhaustive test.
+Once a level is empty, there is no need to assign the remaining primes.
+
+\subsection{One copy}
+For $m=212$, $G$ is $C_{212}$ or $C_{53}\times C_2^2$. The eight
+powers of two from 1 to 128 must be distinguished. In the cyclic group
+this forces a nonzero component modulo 53, and scaling by a unit gives
+$w_2=1,2$ or $4$ according to its gcd with 212. In the other group we
+can take $w_2=(1,0)$ or $(1,e)$ for a fixed $e\ne0$ in $C_2^2$.
+For comparison we include the single normalized case at 211.
+The prefix enumerator counts assignments without permuting blocks.
+Here $q$ is the first prime that leaves no choices. The middle column
+counts assignments for the primes \emph{before} $q$.
+\[
+\begin{array}{l|r|r|r}
+ (G,w_2) & \text{assignments} & q & \text{labels through }q\\ \hline
+ (C_{211},1)&8&41&155\\
+ (C_{212},1)&32&61&172\\
+ (C_{212},2)&2&41&155\\
+ (C_{212},4)&14&29&139\\
+ (C_{53}\times C_2^2,(1,0))&72&23&132\\
+ (C_{53}\times C_2^2,(1,e))&2&37&150
+\end{array}
+\]
+In the longest case one witness through $59$, indexed by successive
+primes starting with 2, is
+\[
+ (1,187,37,147,117,58,131,195,207,89,43,103,202,54,178,127,135).
+\]
+This separates 169 labels. Adding $61,122,183$ gives the first
+impossible smooth prefix across all groups of order 212. We make no
+minimality claim for arbitrary subsets of labels.
+
+\subsection{Two copies}
+Write $G=C_{53}\times H$, where $H$ is $C_8$, $C_4\times C_2$
+or $C_2^3$. Translate $T$ to $\{0,d\}$, with $d=(x,a)$, and write
+$w_2=(y,c)$. If $a=0$, the nonzero $d$ has eight odd cycles of length
+53. Packing in pairs leaves at least eight holes, but only two are
+available. Thus $a\ne0$. For $y\ne0$, scale to $y=1$ and use negation
+of $d$ to take $0\le x\le26$ (negating its second component as well).
+For $y=0$, scale $x$ to 0 or 1. Finally take a representative of $(a,c)$
+under the automorphisms of $H$, enumerated by testing addition on
+permutations fixing zero. The numbers of automorphisms are 4, 8 and
+168. The resulting 522, 435 and 87 cases all fail by prime 61.
+The checker also normalizes the unshortened parameter list and compares
+the resulting sets of cases.
+
+\subsection{Three copies}
+Now $G=C_{53}\times H$ with $H=C_{12}$ or $C_3\times C_2^2$.
+Scale the first coordinate of $w_2$ to 0 or 1. All choices for the
+second coordinate are allowed initially. For $T=\{0,d,e\}$ remove pairs
+whose six ordered differences (counted with repetitions) meet the
+difference set of the eight fixed powers of two. Discard weights
+that already identify powers. Translate any of the three points of
+$T$ to zero, interchange the two remaining points, or negate $T$.
+These operations preserve the forbidden set. Automorphisms of $H$
+act on the weight and both gaps simultaneously.
+\[
+\begin{array}{l|r|r|r}
+H & |\mathrm{Aut}(H)| & \text{surviving pairs before reduction}
+                       & \text{representatives}\\ \hline
+C_{12}&4&3\,022\,068&141\,450\\
+C_3\times C_2^2&12&2\,258\,292&45\,094
+\end{array}
+\]
+The third column counts unordered pairs per normalized first coordinate
+and per second coordinate, summed over these weights. A separate
+check expands each representative under all allowed operations and
+compares the resulting indicator array with the full list obtained
+directly at each weight. There is no surviving assignment in any of
+the 186,544 cases through prime 61. The additional column for 67 is also zero.
+
+\subsection{Independent counts}
+For two or three copies one program encodes the free positions over
+each $H$-coordinate as a 53-bit word. Intersecting shifted words tests
+the labels $qb$ at once. Their differences within this collection are
+those of the already packed $b$'s. Higher powers are inserted one at
+a time. For $q\ge17$, the whole block is a translate of the labels
+$1,\ldots,\lfloor211/q\rfloor$. Primes with equal block lengths may
+be assigned increasing weights in a fixed ordering. Indeed no two
+such primes occur together in a label, and their weights must be distinct.
+
+A second implementation uses cyclic coordinates of lengths
+$424,212,106$ with respectively $0,1,2$ extra binary coordinates,
+and lengths $636,318$ with $0,1$ extra binary coordinates. It checks
+each new value as $s(x/q)+w_q$ in increasing order of $x$ and retains
+all permutations of blocks. At every representative and every prime tested by both implementations,
+its counts equal the first counts multiplied by $\prod_b n_b!$, where
+$n_b$ counts the primes at least 17 of length $b$ already assigned.
+The test for absence of a branch depends on the availability of
+positions, independently of the counters.
+
+\begin{proof}[Conclusion of Theorem~\ref{thm:main}]
+Lemma~\ref{exact} and Propositions~\ref{almost} and~\ref{four} eliminate the exact
+and nearly full cases. The prime-block searches eliminate the other
+three entries of the table. This exhausts the possible indices below
+846.
+\end{proof}
+
+\section{Scope and verification}
+The \href{https://github.com/sarveshkapre/discoveries/tree/008d30e60a6082fc36aa270de1487864a77bcc34/solves/arithmetic-graph-211}{proof package} includes six Lean modules covering
+the packing reduction and index list, prime projection, two-hole algebra,
+the rank lemma and the four-translate pairing and projection steps.
+Lean also checks the 169-label witness and a feasible assignment of
+211 distinct residues modulo 213. The separate restricted lift test
+uses Wang and Wang's Appendix A table. The finite exclusions run in
+C++ and Python. The group classification and assembly are written
+arguments. We have no reduction from arbitrary colorings to small quotients.
+
+\paragraph{Assistance.}
+Sarvesh Kapre is the author. OpenAI Codex assisted with the arguments, programming, Lean proofs,
+literature checks and drafting.
+
+\small
+\begin{thebibliography}{9}
+\bibitem{bm} S.~R. Blackburn and J.~F. McKee.
+\href{https://doi.org/10.1090/S0025-5718-2011-02510-X}{Constructing
+$k$-radius sequences}. \emph{Mathematics of Computation} 81 (2012),
+2439--2459, \S9.3.
+\bibitem{dg} D.~de Caen, D.~A. Gregory, I.~G. Hughes and D.~L. Kreher.
+\href{https://combinatorialpress.com/ars-articles/volume-029-ars-articles/near-factors-of-finite-groups/}{Near-factors of finite groups}.
+\emph{Ars Combinatoria} 29 (1990), 53--63.
+\bibitem{wang} L.~Wang and R.~Wang.
+\href{https://arxiv.org/abs/2609.15081v1}{Obstructions to coloring
+arithmetic graphs}. arXiv:2609.15081v1 (2026), \S\S3, 7 and Appendix A.
+\bibitem{oma} Open Math Agents. Lean development of the 211-color
+obstruction by \href{https://github.com/lefttosolve2/open-math-agents/pull/21635}{wtho704, PR 21635},
+with the graph formulation in
+\href{https://github.com/lefttosolve2/open-math-agents/pull/56748}{marcusbuffett, PR 56748}.
+\end{thebibliography}
+\end{document}
