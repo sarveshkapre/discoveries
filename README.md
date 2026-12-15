@@ -149,6 +149,19 @@ Our [joint papers and verification notes](collaborations/README.md) include resu
 <table>
 <tr>
 <td width="50%" valign="top">
+<a href="solves/balanced-coloring-rows/paper.pdf"><img src="solves/balanced-coloring-rows/preview.png" alt="First page of A quadratic local bound for balanced edge colorings" width="480"></a>
+<p><strong><a href="solves/balanced-coloring-rows/paper.pdf">A quadratic local bound for balanced edge colorings</a></strong><br>
+Preprint v1 · <a href="solves/balanced-coloring-rows/README.md">Lean and verification</a></p>
+</td>
+<td width="50%" valign="top">
+<p><strong><a href="catalog/records/erdos617-quartic.md">What one extra point forces in a balanced coloring</a></strong></p>
+<p>In a balanced r-coloring every r + 1 vertices see all r colors. Fix one color. If s ≥ 5 and r ≥ 7s(s − 3) + 2, then every sr + 1 vertices contain s + 1 vertices avoiding it. A separate count allows r ≥ 56 at s = 5. The size sr + 1 is sharp for prime powers r in this range.</p>
+<p>The sufficient threshold is quadratic in s. The local argument uses a minimum partition and independently enlarges its rows. A separate theorem excludes translation-invariant balanced colorings on a prime layer of size 2r + 1 &lt; p &lt; (r + 1)². The main theorem gives no new global cutoff for Erdős 617.</p>
+<p><a href="solves/balanced-coloring-rows/citation.bib">BibTeX</a> · <a href="solves/balanced-coloring-rows/replay.txt">Lean replay</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 <a href="solves/erdos556-nine-cycle/paper.pdf"><img src="solves/erdos556-nine-cycle/preview.png" alt="First page of Odd cycles through one more vertex in a recursive coloring" width="480"></a>
 <p><strong><a href="solves/erdos556-nine-cycle/paper.pdf">Odd cycles through one more vertex in a recursive coloring</a></strong><br>
 Preprint v1 · <a href="solves/erdos556-nine-cycle/README.md">Lean and verification</a></p>

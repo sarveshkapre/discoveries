@@ -1,6 +1,6 @@
 # Mathematics
 
-267 public records. Each title opens the statement, evidence and review history.
+270 public records. Each title opens the statement, evidence and review history.
 
 ## Alternate derivation
 
@@ -30,6 +30,10 @@
 ## Asymptotic lower bound
 
 - [A quarter of the collision rules in the large-grid limit](<records/php-resolution-reuse-density.md>) · Written proof with Lean lemmas · 2026-12-15
+
+## Balanced colorings
+
+- [A quadratic local threshold for balanced colorings](<records/erdos617-quartic.md>) · Proof and computation · 2026-12-15
 
 ## Binary descent
 
@@ -224,6 +228,10 @@
 ## Extremal classification
 
 - [The gap below the maximum near an omission star](<records/connected-functions-second-gap.md>) · Comparison and ties checked in Lean · 2026-12-15
+
+## Extremal graphs
+
+- [The one-color edge floor on 26 vertices](<records/erdos617-color-edges.md>) · Proof and computation · 2026-12-15
 
 ## Finite audit
 
@@ -603,6 +611,10 @@
 - [Five endpoints in a short progression](<records/binomial-cubes-six-progression.md>) · Two exact projections · 2026-12-15
 - [Four input exponents do not suffice](<records/binomial-cubes-four-input-exponents.md>) · Algebra and enumeration · 2026-12-15
 - [Five endpoints require eleven powers](<records/binomial-cubes-five-layout.md>) · Exact case analysis · 2026-12-15
+
+## Symmetry
+
+- [A prime orbit forces too many colors](<records/erdos617-two-layer.md>) · Proof and computation · 2026-12-15
 
 ## Symmetry case
 
