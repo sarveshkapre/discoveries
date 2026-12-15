@@ -1,0 +1,83 @@
+Lean 4.33.1 with Mathlib at 0df444a360eaa60ab8c11dca51a86af692955474
+All 7 source modules compiled and passed individual kernel replay.
+
+'MerkleROM.sharp_coupling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MerkleROM.fractional_log_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MerkleROM.finite_transcript_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MerkleROM.fractional_exp_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MerkleROM.optimized_factor_lt_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MerkleROM.optimized_cost_minimizes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MerkleROM.CubeCancellation.low_degree_alternatingSum_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MerkleROM.CubeCancellation.low_degree_probability_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MerkleROM.QuantumFiniteDifference.cube_probability_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MerkleROM.QuantumFiniteDifference.cube_perfect_completeness_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MerkleROM.sharp_log_coupling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MerkleROM.sharp_coupling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MerkleROM.finite_transcript_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MerkleROM.optimized_cost_minimizes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MerkleROM.ReductionAccounting.threshold_completeness_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MerkleROM.ReductionAccounting.threshold_binding_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MerkleROM.ReductionAccounting.sampled_tapes_joint_acceptance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MerkleROM.ReductionAccounting.finite_tape_binding_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MerkleROM.QuantumFiniteDifference.cube_probability_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MerkleROM.CubeCancellation.low_degree_probability_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MerkleROM.debit_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MerkleROM.debit_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MerkleROM.priced_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MerkleROM.priced_path' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MerkleROM.prefix_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MerkleROM.normalised_am' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MerkleROM.batch_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+replaying AnalyticCore
+replaying CubeCancellation
+replaying QuantumFiniteDifference
+replaying ReductionAccounting
+replaying AxiomAudit
+replaying PrefixCost
+replaying FinalBatch
+
+
+$ python3 -IB check_finite_models.py
+{
+  "status": "all checks passed",
+  "finite_tree_cases": 300,
+  "nonzero_tilts": 293,
+  "explicit_joint_coupling_cases": 12,
+  "explicit_joint_coupling_nonzero_tilts": 12,
+  "exact_arithmetic_checks": [
+    "full-oracle enumeration equals decision-tree prior",
+    "tilted leaf law and likelihood-ratio telescoping",
+    "maximal-coupling marginals and conditional diagonal",
+    "nonpositive expected likelihood-ratio drift",
+    "actual coupled local score dominates agreement score",
+    "shared-coin counterexample with rational upper bound e^2 < 9"
+  ],
+  "decimal_checks": [
+    "fractional overlap inequality",
+    "optimized binary overlap bound"
+  ],
+  "decimal_precision": 70,
+  "minimum_fractional_log_margin": 1.1717462583716425,
+  "minimum_optimized_log_margin": 0.6735569107841424,
+  "caveat": "Finite sanity checks, not a universal certificate or a Lean proof."
+}
+
+$ python3 -IB query_cost.py
+load denominator 1 prefix 0 batch 0 positive cases 12 of 12
+load denominator 1 prefix 0 batch 2 positive cases 12 of 12
+load denominator 1 prefix 1 batch 2 positive cases 12 of 12
+load denominator 1 prefix 2 batch 1 positive cases 12 of 12
+load denominator 1 prefix 3 batch 0 positive cases 12 of 12
+load denominator 2 prefix 0 batch 0 positive cases 12 of 12
+load denominator 2 prefix 0 batch 2 positive cases 12 of 12
+load denominator 2 prefix 1 batch 2 positive cases 12 of 12
+load denominator 2 prefix 2 batch 1 positive cases 12 of 12
+load denominator 2 prefix 3 batch 0 positive cases 12 of 12
+
+The first script writes finite_checks.json to its own directory.
+The earlier checks use the extended tree. The 120 additional cases use only the
+search budget. The last-batch checks in that script are for disjoint supports.
+Computations involving logarithms use Decimal. All oracle averages in query_cost.py are rational.
+The simulation, functional inequalities, query-to-degree step and game applications
+are written arguments. Lean checks the indicated algebraic and analytic implications.

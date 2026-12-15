@@ -1,0 +1,507 @@
+{
+  "arithmetic": "exact integers and fractions; no floating point",
+  "case_count": 9,
+  "cases": [
+    {
+      "advantage": {
+        "denominator": 64,
+        "fraction": "7/64",
+        "numerator": 7
+      },
+      "base_token_alphabet_sizes": [
+        2,
+        2,
+        2
+      ],
+      "base_tuple_collision_probability": "1/8",
+      "case": "independent uniform heterogeneous tags",
+      "ciphertext_mode": "all complete transcripts",
+      "complete_ciphertext_count": 216,
+      "coordinates": 3,
+      "distinct_tag_vectors": 8,
+      "entropy_formula": "7/64",
+      "independent_formula": "7/64",
+      "key_sample_count": 64,
+      "ordered_key_pair_count": 4096,
+      "overlap_pair_count": 512,
+      "public_sentinel_success_count": 448,
+      "status": "PASS",
+      "successful_distinct_public_key_pair_count": 448,
+      "tag_alphabet_sizes": [
+        2,
+        2,
+        2
+      ],
+      "tag_collision_probability": "1/8",
+      "tag_sample_count": 8
+    },
+    {
+      "advantage": {
+        "denominator": 360,
+        "fraction": "11/360",
+        "numerator": 11
+      },
+      "base_token_alphabet_sizes": [
+        2,
+        3,
+        2
+      ],
+      "base_tuple_collision_probability": "1/12",
+      "case": "independent uniform heterogeneous tags",
+      "ciphertext_mode": "all complete transcripts",
+      "complete_ciphertext_count": 1080,
+      "coordinates": 3,
+      "distinct_tag_vectors": 30,
+      "entropy_formula": "11/360",
+      "independent_formula": "11/360",
+      "key_sample_count": 360,
+      "ordered_key_pair_count": 129600,
+      "overlap_pair_count": 4320,
+      "public_sentinel_success_count": 3960,
+      "status": "PASS",
+      "successful_distinct_public_key_pair_count": 3960,
+      "tag_alphabet_sizes": [
+        2,
+        3,
+        5
+      ],
+      "tag_collision_probability": "1/30",
+      "tag_sample_count": 30
+    },
+    {
+      "advantage": {
+        "denominator": 64,
+        "fraction": "1/64",
+        "numerator": 1
+      },
+      "base_token_alphabet_sizes": [
+        2,
+        2,
+        1,
+        1
+      ],
+      "base_tuple_collision_probability": "1/4",
+      "case": "independent uniform heterogeneous tags",
+      "ciphertext_mode": "all complete transcripts",
+      "complete_ciphertext_count": 1728,
+      "coordinates": 4,
+      "distinct_tag_vectors": 48,
+      "entropy_formula": "1/64",
+      "independent_formula": "1/64",
+      "key_sample_count": 192,
+      "ordered_key_pair_count": 36864,
+      "overlap_pair_count": 768,
+      "public_sentinel_success_count": 576,
+      "status": "PASS",
+      "successful_distinct_public_key_pair_count": 576,
+      "tag_alphabet_sizes": [
+        2,
+        3,
+        4,
+        2
+      ],
+      "tag_collision_probability": "1/48",
+      "tag_sample_count": 48
+    },
+    {
+      "advantage": {
+        "denominator": 8,
+        "fraction": "1/8",
+        "numerator": 1
+      },
+      "base_tuple_collision_probability": "1/2",
+      "case": "pairwise independent binary linear tags",
+      "ciphertext_mode": "all complete transcripts",
+      "complete_ciphertext_count": 96,
+      "coordinates": 3,
+      "distinct_tag_vectors": 4,
+      "entropy_formula": "1/8",
+      "invalid_product_of_marginals": "1/16",
+      "key_sample_count": 8,
+      "ordered_key_pair_count": 64,
+      "overlap_pair_count": 16,
+      "pairwise_coordinate_distributions_checked": 3,
+      "public_sentinel_success_count": 8,
+      "rank_formula_advantage": "1/8",
+      "row_vectors_as_binary_integers": [
+        1,
+        2,
+        3
+      ],
+      "seed_dimension": 2,
+      "status": "PASS",
+      "successful_distinct_public_key_pair_count": 8,
+      "tag_collision_probability": "1/4",
+      "tag_sample_count": 4
+    },
+    {
+      "advantage": {
+        "denominator": 16,
+        "fraction": "1/16",
+        "numerator": 1
+      },
+      "base_tuple_collision_probability": "1/2",
+      "case": "pairwise independent binary linear tags",
+      "ciphertext_mode": "all local transcripts",
+      "complete_ciphertext_count": null,
+      "coordinates": 7,
+      "distinct_tag_vectors": 8,
+      "entropy_formula": "1/16",
+      "invalid_product_of_marginals": "1/256",
+      "key_sample_count": 16,
+      "ordered_key_pair_count": 256,
+      "overlap_pair_count": 32,
+      "pairwise_coordinate_distributions_checked": 21,
+      "public_sentinel_success_count": 16,
+      "rank_formula_advantage": "1/16",
+      "row_vectors_as_binary_integers": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "seed_dimension": 3,
+      "status": "PASS",
+      "successful_distinct_public_key_pair_count": 16,
+      "tag_collision_probability": "1/8",
+      "tag_sample_count": 8
+    },
+    {
+      "advantage": {
+        "denominator": 32,
+        "fraction": "1/32",
+        "numerator": 1
+      },
+      "base_tuple_collision_probability": "1/2",
+      "case": "pairwise independent binary linear tags",
+      "ciphertext_mode": "all local transcripts",
+      "complete_ciphertext_count": null,
+      "coordinates": 15,
+      "distinct_tag_vectors": 16,
+      "entropy_formula": "1/32",
+      "invalid_product_of_marginals": "1/65536",
+      "key_sample_count": 32,
+      "ordered_key_pair_count": 1024,
+      "overlap_pair_count": 64,
+      "pairwise_coordinate_distributions_checked": 105,
+      "public_sentinel_success_count": 32,
+      "rank_formula_advantage": "1/32",
+      "row_vectors_as_binary_integers": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "seed_dimension": 4,
+      "status": "PASS",
+      "successful_distinct_public_key_pair_count": 32,
+      "tag_collision_probability": "1/16",
+      "tag_sample_count": 16
+    },
+    {
+      "advantage": {
+        "denominator": 16,
+        "fraction": "5/16",
+        "numerator": 5
+      },
+      "base_tuple_collision_probability": "1/2",
+      "case": "nonuniform correlated tag distribution",
+      "ciphertext_mode": "all complete transcripts",
+      "complete_ciphertext_count": 96,
+      "coordinates": 3,
+      "distinct_tag_vectors": 2,
+      "entropy_formula": "5/16",
+      "key_sample_count": 8,
+      "ordered_key_pair_count": 64,
+      "overlap_pair_count": 40,
+      "public_sentinel_success_count": 20,
+      "status": "PASS",
+      "successful_distinct_public_key_pair_count": 20,
+      "tag_collision_probability": "5/8",
+      "tag_sample_count": 4
+    },
+    {
+      "G0_output_bits": 14,
+      "active_seed_bits": 2,
+      "all_literal_masks": [
+        {
+          "changed_index": 0,
+          "distinct_ciphertext_same_combiner_input_count": 64,
+          "master_seeds_checked": 64,
+          "selected_ciphertext_indices": []
+        },
+        {
+          "changed_index": 1,
+          "distinct_ciphertext_same_combiner_input_count": 64,
+          "master_seeds_checked": 64,
+          "selected_ciphertext_indices": [
+            0
+          ]
+        },
+        {
+          "changed_index": 0,
+          "distinct_ciphertext_same_combiner_input_count": 64,
+          "master_seeds_checked": 64,
+          "selected_ciphertext_indices": [
+            1
+          ]
+        },
+        {
+          "changed_index": 2,
+          "distinct_ciphertext_same_combiner_input_count": 64,
+          "master_seeds_checked": 64,
+          "selected_ciphertext_indices": [
+            0,
+            1
+          ]
+        },
+        {
+          "changed_index": 0,
+          "distinct_ciphertext_same_combiner_input_count": 64,
+          "master_seeds_checked": 64,
+          "selected_ciphertext_indices": [
+            2
+          ]
+        },
+        {
+          "changed_index": 1,
+          "distinct_ciphertext_same_combiner_input_count": 64,
+          "master_seeds_checked": 64,
+          "selected_ciphertext_indices": [
+            0,
+            2
+          ]
+        },
+        {
+          "changed_index": 0,
+          "distinct_ciphertext_same_combiner_input_count": 64,
+          "master_seeds_checked": 64,
+          "selected_ciphertext_indices": [
+            1,
+            2
+          ]
+        },
+        {
+          "changed_index": 0,
+          "distinct_ciphertext_same_combiner_input_count": 0,
+          "master_seeds_checked": 64,
+          "selected_ciphertext_indices": [
+            0,
+            1,
+            2
+          ]
+        }
+      ],
+      "case": "sparse-label seeded binding separation",
+      "component_seed_bits": 6,
+      "coordinates": 3,
+      "cryptographic_PRG_security_tested": false,
+      "full_generator_output_bits": 18,
+      "independent_label_sample_count": 16,
+      "independent_same_key_successes_per_coordinate": [
+        4,
+        4,
+        4
+      ],
+      "label_bits": 4,
+      "label_range_sizes": [
+        4,
+        4,
+        4
+      ],
+      "master_seed_bits": 6,
+      "raw_tail_bits": 4,
+      "status": "PASS",
+      "toy_security_bits": 2
+    },
+    {
+      "G0_output_bits": 20,
+      "active_seed_bits": 2,
+      "all_literal_masks": [
+        {
+          "changed_index": 0,
+          "distinct_ciphertext_same_combiner_input_count": 64,
+          "master_seeds_checked": 64,
+          "selected_ciphertext_indices": []
+        },
+        {
+          "changed_index": 1,
+          "distinct_ciphertext_same_combiner_input_count": 64,
+          "master_seeds_checked": 64,
+          "selected_ciphertext_indices": [
+            0
+          ]
+        },
+        {
+          "changed_index": 0,
+          "distinct_ciphertext_same_combiner_input_count": 64,
+          "master_seeds_checked": 64,
+          "selected_ciphertext_indices": [
+            1
+          ]
+        },
+        {
+          "changed_index": 2,
+          "distinct_ciphertext_same_combiner_input_count": 64,
+          "master_seeds_checked": 64,
+          "selected_ciphertext_indices": [
+            0,
+            1
+          ]
+        },
+        {
+          "changed_index": 0,
+          "distinct_ciphertext_same_combiner_input_count": 64,
+          "master_seeds_checked": 64,
+          "selected_ciphertext_indices": [
+            2
+          ]
+        },
+        {
+          "changed_index": 1,
+          "distinct_ciphertext_same_combiner_input_count": 64,
+          "master_seeds_checked": 64,
+          "selected_ciphertext_indices": [
+            0,
+            2
+          ]
+        },
+        {
+          "changed_index": 0,
+          "distinct_ciphertext_same_combiner_input_count": 64,
+          "master_seeds_checked": 64,
+          "selected_ciphertext_indices": [
+            1,
+            2
+          ]
+        },
+        {
+          "changed_index": 3,
+          "distinct_ciphertext_same_combiner_input_count": 64,
+          "master_seeds_checked": 64,
+          "selected_ciphertext_indices": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "changed_index": 0,
+          "distinct_ciphertext_same_combiner_input_count": 64,
+          "master_seeds_checked": 64,
+          "selected_ciphertext_indices": [
+            3
+          ]
+        },
+        {
+          "changed_index": 1,
+          "distinct_ciphertext_same_combiner_input_count": 64,
+          "master_seeds_checked": 64,
+          "selected_ciphertext_indices": [
+            0,
+            3
+          ]
+        },
+        {
+          "changed_index": 0,
+          "distinct_ciphertext_same_combiner_input_count": 64,
+          "master_seeds_checked": 64,
+          "selected_ciphertext_indices": [
+            1,
+            3
+          ]
+        },
+        {
+          "changed_index": 2,
+          "distinct_ciphertext_same_combiner_input_count": 64,
+          "master_seeds_checked": 64,
+          "selected_ciphertext_indices": [
+            0,
+            1,
+            3
+          ]
+        },
+        {
+          "changed_index": 0,
+          "distinct_ciphertext_same_combiner_input_count": 64,
+          "master_seeds_checked": 64,
+          "selected_ciphertext_indices": [
+            2,
+            3
+          ]
+        },
+        {
+          "changed_index": 1,
+          "distinct_ciphertext_same_combiner_input_count": 64,
+          "master_seeds_checked": 64,
+          "selected_ciphertext_indices": [
+            0,
+            2,
+            3
+          ]
+        },
+        {
+          "changed_index": 0,
+          "distinct_ciphertext_same_combiner_input_count": 64,
+          "master_seeds_checked": 64,
+          "selected_ciphertext_indices": [
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "changed_index": 0,
+          "distinct_ciphertext_same_combiner_input_count": 0,
+          "master_seeds_checked": 64,
+          "selected_ciphertext_indices": [
+            0,
+            1,
+            2,
+            3
+          ]
+        }
+      ],
+      "case": "sparse-label seeded binding separation",
+      "component_seed_bits": 6,
+      "coordinates": 4,
+      "cryptographic_PRG_security_tested": false,
+      "full_generator_output_bits": 24,
+      "independent_label_sample_count": 16,
+      "independent_same_key_successes_per_coordinate": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "label_bits": 4,
+      "label_range_sizes": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "master_seed_bits": 6,
+      "raw_tail_bits": 4,
+      "status": "PASS",
+      "toy_security_bits": 2
+    }
+  ],
+  "scope": "finite acceptance and probability models; not a cryptographic implementation audit",
+  "status": "PASS",
+  "verifier": "independent_verifier.py"
+}
