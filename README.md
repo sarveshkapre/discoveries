@@ -149,6 +149,19 @@ Our [joint papers and verification notes](collaborations/README.md) include resu
 <table>
 <tr>
 <td width="50%" valign="top">
+<a href="solves/sharing-and-feedback-rank/paper.pdf"><img src="solves/sharing-and-feedback-rank/preview.png" alt="First page of Two ranks from the wiring of a circuit with feedback" width="480"></a>
+<p><strong><a href="solves/sharing-and-feedback-rank/paper.pdf">Two ranks from the wiring of a circuit with feedback</a></strong><br>
+Preprint v1 · <a href="solves/sharing-and-feedback-rank/README.md">Lean and verification</a></p>
+</td>
+<td width="50%" valign="top">
+<p><strong><a href="catalog/records/sharing-rank-orientations.md">Two ways to trace a circuit backwards</a></strong></p>
+<p>The zero entries of a circuit’s universal matrix can be covered optimally by tracing one arm of each gate. Allowing both arms gives its zero-indicator rank over any field. The two counts also give exact maxima for formulas with a fixed number of roots.</p>
+<p>At a feedback cost of k ≥ 3, the largest field rank requiring more than k ordinary gates is 3ᵏ − 4. Lean checks the rank and threshold results. The exact cost comparison and the forest argument have written proofs.</p>
+<p><a href="solves/sharing-and-feedback-rank/citation.bib">BibTeX</a> · <a href="solves/sharing-and-feedback-rank/replay.txt">Lean replay</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 <a href="solves/erdos307-reciprocal-primes/paper.pdf"><img src="solves/erdos307-reciprocal-primes/preview.png" alt="First page of Two restrictions on products of prime reciprocal sums" width="480"></a>
 <p><strong><a href="solves/erdos307-reciprocal-primes/paper.pdf">Two restrictions on products of prime reciprocal sums</a></strong><br>
 Preprint v1 · <a href="solves/erdos307-reciprocal-primes/README.md">Lean and verification</a></p>

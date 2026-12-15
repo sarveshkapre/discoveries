@@ -1,0 +1,95 @@
+Lean 4.33.1 with Mathlib at 0df444a360eaa60ab8c11dca51a86af692955474
+All 12 source modules compiled and passed individual kernel replay.
+
+'OrientationRectangles.flat_of_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrientationRectangles.false_iff_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrientationRectangles.negative_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrientationRectangles.cover_injection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrientationRectangles.flat_of_injective_masks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ZetaRank.integral_congruence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ZetaRank.rank_over_every_field' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ZetaRank.signed_inertia' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrientationRectangles.Deletion.delete_output' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrientationRectangles.Deletion.signed_deletion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrientationRectangles.choicesOutside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrientationRectangles.flat_and_short' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrientationRectangles.fiber_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrientationRectangles.defect_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrientationRectangles.Deletion.Expansion.signed_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrientationRectangles.near_full_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrientationRectangles.near_full_of_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrientationRectangles.Deletion.Expansion.ternary_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrientationRectangles.Deletion.Expansion.exact_ternary_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrientationRectangles.Deletion.Expansion.ternaryOutside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrientationRectangles.Deletion.Expansion.ternary_fiber_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrientationRectangles.Deletion.Expansion.rank_defect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrientationRectangles.Deletion.Expansion.high_restriction_rank_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrientationRectangles.Deletion.Expansion.TwoWires.exact_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FormulaCounts.binary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FormulaCounts.ternary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FormulaCounts.forest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FormulaCounts.evaluate' depends on axioms: [propext]
+
+replaying OrientationRectangles
+replaying ZetaRank
+replaying FeedbackDeletion
+replaying MaskFibers
+replaying FeedbackExpansion
+replaying OneShortMask
+replaying TernaryCuts
+replaying UniversalFeedbackRank
+replaying TernaryFibers
+replaying FieldRankThreshold
+replaying FeedbackExtremalRank
+replaying FormulaCounts
+
+$ python3 -IB check_boolean_rank.py
+cut fibers and exact maximal false masks: 28721 tiny cases and 160 larger random feedback diagrams
+budget 2 fanout and formula-root bounds attained; extremal rank 3
+budget 3 fanout and formula-root bounds attained; extremal rank 7
+budget 4 fanout and formula-root bounds attained; extremal rank 15
+budget 5 fanout and formula-root bounds attained; extremal rank 31
+budget 6 fanout and formula-root bounds attained; extremal rank 63
+budget 7 fanout and formula-root bounds attained; extremal rank 127
+
+$ python3 -IB check_cyclic_rank_parallel.py
+budgets 3 through 11, oriented minimal splits 738 positive witnesses 162 incompatible pairs 1497
+full universal cells directly evaluated at budgets 3 through 5 1118208
+ten by ten symmetric restriction [448, 544, 352, 128, 896, 966, 933, 889, 757, 498] positive fooling 10 negative fooling 6
+
+$ python3 -IB check_feedback_defect.py
+all 1 mixed classes at k= 3 passed independent LFP, ordinary, rank, fooling and cover checks
+all 2 mixed classes at k= 4 passed independent LFP, ordinary, rank, fooling and cover checks
+all 3 mixed classes at k= 5 passed independent LFP, ordinary, rank, fooling and cover checks
+all 4 mixed classes at k= 6 passed independent LFP, ordinary, rank, fooling and cover checks
+all 5 mixed classes at k= 7 passed independent LFP, ordinary, rank, fooling and cover checks
+all ordered acyclic templates k= 1 defects zero/one/two: [1, 0, 0]
+all ordered acyclic templates k= 2 defects zero/one/two: [5, 2, 5]
+all ordered acyclic templates k= 3 defects zero/one/two: [115, 20, 62]
+all ordered acyclic templates k= 4 defects zero/one/two: [11615, 920, 3320]
+
+$ python3 -IB check_feedback_field_rank.py
+Ten-by-ten full/ordinary/parallel = 3/4/5 witness: zero determinant +1.
+Wildcard restriction: rational determinants 1-n and all ranks match in characteristics 2,3,5,7.
+Two independent four-label restrictions: rank 25 over Q and 16 over F3.
+k=1 labelled no-self-read diagrams by largest omitted set: [1, 0]
+k=2 labelled no-self-read diagrams by largest omitted set: [24, 24, 0]
+k=3 labelled no-self-read diagrams by largest omitted set: [11488, 11808, 5376, 0]
+k=4 random feedback controls: 60
+k=5 random feedback controls: 60
+k=3 mutual-source exact rank over Q,F2,F3,F5,F7: (23, 23, 23, 23, 23)
+k=4 mutual-source exact rank over Q,F2,F3,F5,F7: (77, 77, 77, 77, 77)
+k=5 mutual-source exact rank over Q,F2,F3,F5,F7: (239, 239, 239, 239, 239)
+k=6 mutual-source exact rank over Q,F2,F3,F5,F7: (725, 725, 725, 725, 725)
+k=7 mutual-source exact rank over Q,F2,F3,F5,F7: (2183, 2183, 2183, 2183, 2183)
+No non-unit nonzero coefficients. Ternary masks and their signs match all certified polynomials.
+Every checked field satisfies the general bounds and the sharp equality test.
+
+$ python3 -Bs formula_extrema.py
+Formula maxima for 1,830 size and root counts through 60 gates.
+Binary and ternary extremal diagrams checked directly through 8 gates.
+
+The four initial scripts independently count examples, cuts, coefficients and ranks.
+The last script evaluates the two recurrences, then uses the earlier mask code.
+The general combinatorial proof of the formula counts and the circuit cost
+comparisons is in the accompanying paper.

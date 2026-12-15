@@ -4,6 +4,13 @@ Dates follow the public contribution records. Pull-request opening and merge dat
 
 ## 2026-12-15
 
+- [Tracing one or both gate inputs](<records/sharing-rank-orientations.md>) · Lean and enumeration
+- [The signs in the universal zero matrix](<records/sharing-rank-integral.md>) · Integral congruence
+- [How far feedback must fall below maximum rank](<records/sharing-rank-defect.md>) · Lean and written proof
+- [How reader counts determine both ranks](<records/sharing-rank-single-omissions.md>) · Written proof and checks
+- [Maximum ranks of a forest of formulas](<records/sharing-rank-formula-roots.md>) · Recurrences and Lean lemmas
+- [Parallel cost near the rectangle maximum](<records/sharing-rank-near-parallel.md>) · Written proof and controls
+- [A restriction that distinguishes fields](<records/sharing-rank-restrictions.md>) · Determinant and products
 - [A restriction on the largest two primes in a 60-prime solution](<records/erdos307-bounded-pair-sector.md>) · Two complete enumerations
 - [The all-odd reciprocal-product certificate](<records/erdos307-odd-support.md>) · Lean and exact certificate
 - [Selecting ciphertext fields under seed exposure](<records/hybrid-seeded-field-selection.md>) · Written proof and finite models
