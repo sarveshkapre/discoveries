@@ -1,0 +1,89 @@
+Lean 4.36.0 with Mathlib at fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+All 6 modules compiled and passed individual kernel replay.
+Used the LeanChecker.lean entry point with --tstack=65536 and -j1.
+
+'LatticeBound.final_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LatticeBound.size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LatticeBound.scaled' depends on axioms: [propext]
+'LatticeBound.moments' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LatticeBound.weight_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LatticeBound.positive_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LatticeBound.density_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LatticeBound.four_count' depends on axioms: [propext]
+
+replaying DensityRounding
+replaying AxisTable
+replaying AxisGaussian
+replaying AxisGap
+replaying DensityGap
+replaying ShellCount
+
+The Lean gap theorem starts from the retained-shell inequality in the paper.
+The Gram certificates use interval arithmetic outside Lean.
+Python 3.12.16, python-flint 0.8.0, FLINT 3.3.1. Six data members with hashes in replay/verify.py.
+The optional five-step searches with NumPy 2.3.5 reproduced both JSON files byte for byte.
+
+python3 -IB certify.py ThreePointSpherePacking.tar --bits 768 896 1024
+The local replay used a smaller tar containing the six original data members.
+
+All 13 moments and multiplicities verified. Cap 18452926500469370242
+Checking ordinary 768
+Archived objective, Gram signs and transform checks passed.
+radial (1, 1, 0) [-3.05848292589920482000000e-8 +/- 1e-36]
+angular (0, 2, 1) [-1.78004545131431166960000e-8 +/- 3e-36]
+angular difference from single pivot ray at same objective (0, 2, 1) [-1.78004545131431166960000e-8 +/- 3e-36]
+constraints 964 positive blocks 20 least Cholesky factor 9.799837381243085e-14
+objective 4.000102453652066980315475 density [0.61685817483793262645932589810321972010690575648532416330083513 +/- 9.61e-64]
+Archive density [0.6168581749418654021682571876327846078652 +/- 3.31e-41]
+Improvement [1.03932775708931289529564887758e-10 +/- 2.62e-40]
+PASS ordinary 768 0.616858174837933
+Checking strengthened 768
+Archived objective, Gram signs and transform checks passed.
+radial (1, 1, 0) [-4.14208733305043718308000e-11 +/- 3e-39]
+angular (0, 2, 1) [-5.32261814597373165217532e-11 +/- 3e-39]
+angular difference from single pivot ray at same objective (0, 2, 1) [-5.32261814597373165217532e-11 +/- 3e-39]
+constraints 990 positive blocks 25 least Cholesky factor 2.669395319917316e-15
+objective 4.000101243481501580246007584 density [0.61685808152736479405561706331802227670095991512123252379828661 +/- 2.97e-63]
+Archive density [0.6168580815275075160044826430903163182768 +/- 3.15e-41]
+Improvement [1.42721948865579772294041575872e-13 +/- 4.24e-43]
+PASS strengthened 768 0.616858081527365
+Checking ordinary 896
+Archived objective, Gram signs and transform checks passed.
+radial (1, 1, 0) [-3.05848292589920482000000e-8 +/- 1e-36]
+angular (0, 2, 1) [-1.78004545131431166960000e-8 +/- 3e-36]
+angular difference from single pivot ray at same objective (0, 2, 1) [-1.78004545131431166960000e-8 +/- 3e-36]
+constraints 964 positive blocks 20 least Cholesky factor 9.799837381243085e-14
+objective 4.000102453652066980315475 density [0.61685817483793262645932589810321972010690575648532416330083513 +/- 9.61e-64]
+Archive density [0.6168581749418654021682571876327846078652 +/- 3.31e-41]
+Improvement [1.03932775708931289529564887758e-10 +/- 2.62e-40]
+PASS ordinary 896 0.616858174837933
+Checking strengthened 896
+Archived objective, Gram signs and transform checks passed.
+radial (1, 1, 0) [-4.14208733305043718308000e-11 +/- 3e-39]
+angular (0, 2, 1) [-5.32261814597373165217532e-11 +/- 3e-39]
+angular difference from single pivot ray at same objective (0, 2, 1) [-5.32261814597373165217532e-11 +/- 3e-39]
+constraints 990 positive blocks 25 least Cholesky factor 2.669395319917316e-15
+objective 4.000101243481501580246007584 density [0.61685808152736479405561706331802227670095991512123252379828661 +/- 2.97e-63]
+Archive density [0.6168580815275075160044826430903163182768 +/- 3.15e-41]
+Improvement [1.42721948865579772294041575872e-13 +/- 4.24e-43]
+PASS strengthened 896 0.616858081527365
+Checking ordinary 1024
+Archived objective, Gram signs and transform checks passed.
+radial (1, 1, 0) [-3.05848292589920482000000e-8 +/- 1e-36]
+angular (0, 2, 1) [-1.78004545131431166960000e-8 +/- 3e-36]
+angular difference from single pivot ray at same objective (0, 2, 1) [-1.78004545131431166960000e-8 +/- 3e-36]
+constraints 964 positive blocks 20 least Cholesky factor 9.799837381243085e-14
+objective 4.000102453652066980315475 density [0.61685817483793262645932589810321972010690575648532416330083513 +/- 9.61e-64]
+Archive density [0.6168581749418654021682571876327846078652 +/- 3.31e-41]
+Improvement [1.03932775708931289529564887758e-10 +/- 2.62e-40]
+PASS ordinary 1024 0.616858174837933
+Checking strengthened 1024
+Archived objective, Gram signs and transform checks passed.
+radial (1, 1, 0) [-4.14208733305043718308000e-11 +/- 3e-39]
+angular (0, 2, 1) [-5.32261814597373165217532e-11 +/- 3e-39]
+angular difference from single pivot ray at same objective (0, 2, 1) [-5.32261814597373165217532e-11 +/- 3e-39]
+constraints 990 positive blocks 25 least Cholesky factor 2.669395319917316e-15
+objective 4.000101243481501580246007584 density [0.61685808152736479405561706331802227670095991512123252379828661 +/- 2.97e-63]
+Archive density [0.6168580815275075160044826430903163182768 +/- 3.15e-41]
+Improvement [1.42721948865579772294041575872e-13 +/- 4.24e-43]
+PASS strengthened 1024 0.616858081527365

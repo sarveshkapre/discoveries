@@ -1,0 +1,114 @@
+{
+  "slug": "packing-4d-degree13",
+  "title": "A finite-degree gap and two certificates for lattice packing in dimension four",
+  "records": [
+    "packing-4d-axis-gap",
+    "packing-4d-degree13-ordinary",
+    "packing-4d-degree13-strengthened"
+  ],
+  "author": "Sarvesh Kapre",
+  "source": "https://github.com/sarveshkapre/discoveries/tree/2eaa1697f3b8bfcb34c8d936cbcd9b436707047d/solves/packing-4d-degree13",
+  "source_date": "2026-12-15",
+  "category": "Discrete geometry",
+  "verification": "Six Lean modules check the shell convolution, interpolation, arithmetic and the gap from the retained-shell inequality. Arb verifies 964 and 990 equations with 20 and 25 positive-definite blocks at 768, 896 and 1,024 bits. Both changes are smaller than the paper’s printed precision.",
+  "lean": "4.36.0",
+  "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "targets": [
+    "AxisGap",
+    "AxisGaussian",
+    "AxisTable",
+    "DensityGap",
+    "DensityRounding",
+    "ShellCount"
+  ],
+  "public_files": {
+    "AxisGap.lean": {
+      "path": "solves/packing-4d-degree13/AxisGap.lean",
+      "git_blob": "3ae317a54d758abbc063471818ffc4eedd7ec2d4"
+    },
+    "AxisGaussian.lean": {
+      "path": "solves/packing-4d-degree13/AxisGaussian.lean",
+      "git_blob": "46622f373e853e863f916d22598ea6e74dbbb526"
+    },
+    "AxisTable.lean": {
+      "path": "solves/packing-4d-degree13/AxisTable.lean",
+      "git_blob": "d39f5b03967cfa3fbd418b017edda94e4adf0b75"
+    },
+    "DensityGap.lean": {
+      "path": "solves/packing-4d-degree13/DensityGap.lean",
+      "git_blob": "c1daa378d3011d1d373536cc50811ed0ab12df19"
+    },
+    "DensityRounding.lean": {
+      "path": "solves/packing-4d-degree13/DensityRounding.lean",
+      "git_blob": "ad574bdd8293391962d664c1e6c6cc9e1ace29ff"
+    },
+    "LICENSE": {
+      "path": "solves/packing-4d-degree13/LICENSE",
+      "git_blob": "1cadab39e352e2ba42c5a550b2bcab6011e88e72"
+    },
+    "ShellCount.lean": {
+      "path": "solves/packing-4d-degree13/ShellCount.lean",
+      "git_blob": "48108187a199fbc967605a5b6a79cb840c37efaf"
+    },
+    "certify.py": {
+      "path": "solves/packing-4d-degree13/certify.py",
+      "git_blob": "2c3afeb05bbe1e42cd919c294ddda28c459c0fcf"
+    },
+    "joint/numerical/coupled.py": {
+      "path": "solves/packing-4d-degree13/joint/numerical/coupled.py",
+      "git_blob": "2015de753c332ea0e724fb7ac586e428c257ea63"
+    },
+    "joint/numerical/ordinary-final.json": {
+      "path": "solves/packing-4d-degree13/joint/numerical/ordinary-final.json",
+      "git_blob": "5d33bd2dd36e5388f1fe1fd8e0b9f91cfb4a22eb"
+    },
+    "joint/numerical/search.py": {
+      "path": "solves/packing-4d-degree13/joint/numerical/search.py",
+      "git_blob": "4fac7ae7f5db3f6f6d5cd5fffbc4c985e79d76a2"
+    },
+    "joint/numerical/strengthened-final.json": {
+      "path": "solves/packing-4d-degree13/joint/numerical/strengthened-final.json",
+      "git_blob": "78d134d210c01b78acf4b276e1178f6e052e27b2"
+    },
+    "lake-manifest.json": {
+      "path": "solves/packing-4d-degree13/lake-manifest.json",
+      "git_blob": "f4509de788f715aa06eb9f590110bc8103012090"
+    },
+    "lakefile.toml": {
+      "path": "solves/packing-4d-degree13/lakefile.toml",
+      "git_blob": "4794256f78db41c7ccd95c48bb1413fc1f45ecb7"
+    },
+    "lean-toolchain": {
+      "path": "solves/packing-4d-degree13/lean-toolchain",
+      "git_blob": "00f848359b1cdaf7c12cd6b7acc5b4364752e154"
+    },
+    "paper.pdf": {
+      "path": "solves/packing-4d-degree13/paper.pdf",
+      "git_blob": "d02ad1eac1ebd3ad20ec739b9042ccf3ad825fac"
+    },
+    "paper.tex": {
+      "path": "solves/packing-4d-degree13/paper.tex",
+      "git_blob": "bf1dc7eb38bfa6136e28fe19a9352a7d7dffac7d"
+    },
+    "preview.png": {
+      "path": "solves/packing-4d-degree13/preview.png",
+      "git_blob": "c11e806f549758f58b757e6ab727b5168e68e172"
+    },
+    "replay/verify.py": {
+      "path": "solves/packing-4d-degree13/replay/verify.py",
+      "git_blob": "67339d5bda0a6dd91b421530d1ba371969d6f468"
+    },
+    "replay.txt": {
+      "path": "solves/packing-4d-degree13/replay.txt",
+      "git_blob": "c03d797a706fd5001ad7f3e33241e1cd3b4b2eca"
+    }
+  },
+  "paper": {
+    "version": "v1",
+    "edition": "Author preprint, December 15, 2026",
+    "sha256": "3d01d45256f263c2adaf1062f9b8d7f7817b92387687ce50a55beba22b524cfb",
+    "url": "https://github.com/sarveshkapre/discoveries/blob/57845b83db17620b0395093614522ea7a5bc51d4/solves/packing-4d-degree13/paper.pdf"
+  },
+  "revision": "57845b83db17620b0395093614522ea7a5bc51d4",
+  "site_pending": true
+}

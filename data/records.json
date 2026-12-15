@@ -1,5 +1,113 @@
 [
   {
+    "id": "packing-4d-axis-gap",
+    "title": "A quantitative gap at every fixed axis degree",
+    "problem": "Can a certificate with a fixed axis degree in the Gaussian lattice program come arbitrarily close to the D₄ density?",
+    "result": "No. Weighted interpolation gives an explicit positive lower bound on the excess. With an axis basis of size 13 the density bound exceeds π²/16 by more than 1.5 × 10⁻²⁰.",
+    "kind": "Lattice packing",
+    "field": "Discrete geometry",
+    "domain": "Mathematics",
+    "status": "Proof and computation",
+    "date": "2026-12-15",
+    "method": "Henry Cohn, David de Laat and Andrew Salmon supplied the two programs and archived inputs. The new comparison is with those two specific feasible points. It does not improve the known optimal lattice density or resolve their unrestricted sharpness conjecture. Sarvesh Kapre is the author. OpenAI Codex assisted with the search and certification, developed the quantitative interpolation argument, and generated code, formal proofs and manuscript text.",
+    "links": [
+      {
+        "label": "Three-point bounds for sphere packing",
+        "url": "https://arxiv.org/abs/2206.15373"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/57845b83db17620b0395093614522ea7a5bc51d4/solves/packing-4d-degree13/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/2eaa1697f3b8bfcb34c8d936cbcd9b436707047d/solves/packing-4d-degree13"
+      },
+      {
+        "label": "Numerical data at MIT",
+        "url": "https://hdl.handle.net/1721.1/143590"
+      },
+      {
+        "label": "Original axis constraints",
+        "url": "https://arxiv.org/pdf/2206.15373#page=28"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "The bound applies with the stated axis sum of squares. The paper derives the retained-shell inequality by Poisson summation. Lean verifies the finite estimate."
+  },
+  {
+    "id": "packing-4d-degree13-ordinary",
+    "title": "A tighter ordinary degree-13 lattice certificate",
+    "problem": "Can the ordinary point from the numerical archive be improved at the same degree?",
+    "result": "The revised certificate gives at most 0.616858174837933. The original objective corresponds to about 0.616858174941865402.",
+    "kind": "Lattice packing",
+    "field": "Discrete geometry",
+    "domain": "Mathematics",
+    "status": "Computational certificate",
+    "date": "2026-12-15",
+    "method": "Henry Cohn, David de Laat and Andrew Salmon supplied the two programs and archived inputs. The new comparison is with those two specific feasible points. It does not improve the known optimal lattice density or resolve their unrestricted sharpness conjecture. Sarvesh Kapre is the author. OpenAI Codex assisted with the search and certification, developed the quantitative interpolation argument, and generated code, formal proofs and manuscript text.",
+    "links": [
+      {
+        "label": "Three-point bounds for sphere packing",
+        "url": "https://arxiv.org/abs/2206.15373"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/57845b83db17620b0395093614522ea7a5bc51d4/solves/packing-4d-degree13/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/2eaa1697f3b8bfcb34c8d936cbcd9b436707047d/solves/packing-4d-degree13"
+      },
+      {
+        "label": "Numerical data at MIT",
+        "url": "https://hdl.handle.net/1721.1/143590"
+      },
+      {
+        "label": "Original axis constraints",
+        "url": "https://arxiv.org/pdf/2206.15373#page=28"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "The 147 free changes and the solved pivot corrections pass all 964 coefficient checks and the positivity tests for 20 blocks."
+  },
+  {
+    "id": "packing-4d-degree13-strengthened",
+    "title": "A tighter strengthened degree-13 lattice certificate",
+    "problem": "Can the strengthened point in the numerical archive also be improved?",
+    "result": "The revised certificate gives at most 0.616858081527365. The original objective corresponds to about 0.616858081527507516.",
+    "kind": "Lattice packing",
+    "field": "Discrete geometry",
+    "domain": "Mathematics",
+    "status": "Computational certificate",
+    "date": "2026-12-15",
+    "method": "Henry Cohn, David de Laat and Andrew Salmon supplied the two programs and archived inputs. The new comparison is with those two specific feasible points. It does not improve the known optimal lattice density or resolve their unrestricted sharpness conjecture. Sarvesh Kapre is the author. OpenAI Codex assisted with the search and certification, developed the quantitative interpolation argument, and generated code, formal proofs and manuscript text.",
+    "links": [
+      {
+        "label": "Three-point bounds for sphere packing",
+        "url": "https://arxiv.org/abs/2206.15373"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/57845b83db17620b0395093614522ea7a5bc51d4/solves/packing-4d-degree13/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/2eaa1697f3b8bfcb34c8d936cbcd9b436707047d/solves/packing-4d-degree13"
+      },
+      {
+        "label": "Numerical data at MIT",
+        "url": "https://hdl.handle.net/1721.1/143590"
+      },
+      {
+        "label": "Original axis constraints",
+        "url": "https://arxiv.org/pdf/2206.15373#page=28"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "The 184 free changes and the solved pivot corrections pass all 990 coefficient checks and the positivity tests for 25 blocks."
+  },
+  {
     "id": "flow-shortest-direct-obstruction",
     "title": "Shortest modular flow steps without a direct integer lift",
     "problem": "How short can a modular cycle move be if it has no pair of adjacent integer lifts?",

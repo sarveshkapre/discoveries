@@ -1,6 +1,6 @@
 # Mathematics
 
-276 public records. Each title opens the statement, evidence and review history.
+279 public records. Each title opens the statement, evidence and review history.
 
 ## Alternate derivation
 
@@ -355,6 +355,12 @@
 ## Inverse construction
 
 - [Reconstructing integer clique sizes from a sink law](<records/clique-path-inverse-sink-law.md>) · Reconstruction identities checked in Lean · 2026-12-15
+
+## Lattice packing
+
+- [A tighter strengthened degree-13 lattice certificate](<records/packing-4d-degree13-strengthened.md>) · Computational certificate · 2026-12-15
+- [A tighter ordinary degree-13 lattice certificate](<records/packing-4d-degree13-ordinary.md>) · Computational certificate · 2026-12-15
+- [A quantitative gap at every fixed axis degree](<records/packing-4d-axis-gap.md>) · Proof and computation · 2026-12-15
 
 ## Literature correction
 
