@@ -1,6 +1,6 @@
 # Mathematics
 
-169 public records. Each title opens the statement, evidence and review history.
+185 public records. Each title opens the statement, evidence and review history.
 
 ## Alternate derivation
 
@@ -27,6 +27,10 @@
 
 - [Ten boundary projections at higher levels](<records/path-words-ten-boundaries.md>) · Written proof and exact tests · 2026-12-15
 
+## Catalogue calculation
+
+- [A pentad extension test](<records/packing-six-steiner-extensions.md>) · Two exact searches agree · 2026-12-15
+
 ## Closed attempt
 
 - [Hohn’s shortest diagonal walks](<records/lts-a386251.md>) · Closed without merge · 2026-11-28
@@ -49,6 +53,11 @@
 ## Computer-assisted proof
 
 - [Sharp cutoffs for the seventh greedy term](<records/greedy-bh-seventh-period.md>) · Exact arithmetic and Lean · 2026-12-13
+
+## Conditional construction
+
+- [The 56-point transversal case](<records/packing-six-group-resolution.md>) · Group type, resolution and filling verified in Lean · 2026-12-15
+- [The unique candidate type at 57 points](<records/packing-six-group-filling.md>) · Verified in Lean · 2026-12-15
 
 ## Construction check
 
@@ -76,6 +85,10 @@
 ## Divisibility theorem
 
 - [Sharp minimum for singular runs](<records/path-words-singular-runs.md>) · Chain bound verified in Lean · 2026-12-15
+
+## Extension
+
+- [Extending a small leave](<records/packing-six-leave-extension.md>) · Verified in Lean · 2026-12-15
 
 ## Extremal classification
 
@@ -136,6 +149,10 @@
 
 - [A six-fifths bound for witnessed rises](<records/recaman-witnessed-rises.md>) · Lean and compiled search · 2026-12-13
 
+## Incidence bound
+
+- [Plane orders excluded by two incidence inequalities](<records/packing-six-plane-obstructions.md>) · Verified in Lean · 2026-12-15
+
 ## Interpolation
 
 - [Two isometric residue classes in A386381](<records/reflected-triangle-dyadic-slopes.md>) · Slope stability verified in Lean · 2026-12-15
@@ -153,9 +170,21 @@
 
 - [A limit on local scaling at unequal depths](<records/path-words-adjacent-obstruction.md>) · Exact integer calculation · 2026-12-15
 
+## Local exclusion
+
+- [Ten-block stability on 58 points](<records/packing-six-exchanges.md>) · Exhaustive through ten removals · 2026-12-15
+
 ## Matrix congruence
 
 - [Cubic scaling without commuting matrices](<records/path-words-ordered-products.md>) · Written proof and exact tests · 2026-12-15
+
+## Necessary condition
+
+- [Uncovered pairs on 56 points](<records/packing-six-leave-degrees.md>) · Verified in Lean · 2026-12-15
+
+## Negative control
+
+- [Validating two sample families](<records/packing-six-repair-controls.md>) · Direct checks on saved samples · 2026-12-15
 
 ## Partial result
 
@@ -293,13 +322,33 @@
 
 - [One witnessed rise per distinct descent height](<records/recaman-distinct-heights.md>) · Lean checked · 2026-12-13
 
+## Restricted computation
+
+- [Shortening the 59-point example](<records/packing-six-shortening.md>) · All 59 deletions checked · 2026-12-15
+- [Opening eight whole block orbits](<records/packing-six-orbit-exchanges.md>) · Exhaustive for this action and budget · 2026-12-15
+- [Collinear blocks on invariant point sets](<records/packing-six-homothety.md>) · Exact for these point sets · 2026-12-15
+- [Freeing any two coordinates of the 58-point example](<records/packing-six-coordinate-exchanges.md>) · Exhaustive for this seed · 2026-12-15
+
+## Restricted impossibility
+
+- [No full transversal design on 58 points](<records/packing-six-group-impossibility.md>) · Verified in Lean · 2026-12-15
+
 ## Restricted optimum
 
 - [The exact limit of nested cycle cutoffs](<records/cycle-cut-unequal-supremum.md>) · Lean 4.33.1 · formal proof · 2026-12-13
 
+## Sample verification
+
+- [Cyclic layer samples on 57 points](<records/packing-six-phase-samples.md>) · Exhaustive only within the two samples · 2026-12-15
+
+## Symmetry obstruction
+
+- [Large prime symmetries](<records/packing-six-prime-symmetry.md>) · Numerical implication verified in Lean · 2026-12-15
+
 ## Verification
 
 - [Separated shifts in the path coefficient](<records/path-words-isolated-shifts.md>) · Corollary and finite checks · 2026-12-15
+- [Checking both ends of the known interval](<records/packing-six-known-interval.md>) · Bound and example verified in Lean · 2026-12-15
 
 ## Written theorem
 

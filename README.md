@@ -149,6 +149,19 @@ Our [joint papers and verification notes](collaborations/README.md) include resu
 <table>
 <tr>
 <td width="50%" valign="top">
+<a href="solves/six-set-packings/paper.pdf"><img src="solves/six-set-packings/preview.png" alt="First page of Ten-block stability of a six-set packing on 58 points" width="480"></a>
+<p><strong><a href="solves/six-set-packings/paper.pdf">Ten-block stability of a six-set packing on 58 points</a></strong><br>
+Preprint v1 · <a href="solves/six-set-packings/README.md">Lean and verification</a></p>
+</td>
+<td width="50%" valign="top">
+<p><strong><a href="catalog/records/packing-six-exchanges.md">How much of a 99-block packing must change?</a></strong></p>
+<p>Two exhaustive searches show that every packing of at least 99 six-sets on the same 58 points sharing 89 or more blocks with Boisclair’s example equals the original. The search uses its symmetries to fix one new block. The replacements may break every symmetry.</p>
+<p>The exchange bound is computational. Lean verifies the reduction and structural restrictions on 56 to 58 points. The minimum order for 100 blocks remains between 56 and 59 in this work.</p>
+<p><a href="solves/six-set-packings/citation.bib">BibTeX</a> · <a href="solves/six-set-packings/replay.txt">Lean replay</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 <a href="solves/path-word-supercongruences/paper.pdf"><img src="solves/path-word-supercongruences/preview.png" alt="First page of Sharp divisibility for shifted coefficients of a path determinant" width="480"></a>
 <p><strong><a href="solves/path-word-supercongruences/paper.pdf">Sharp divisibility for shifted coefficients of a path determinant</a></strong><br>
 Preprint v1 · <a href="solves/path-word-supercongruences/README.md">Lean and verification</a></p>
