@@ -1,5 +1,5 @@
 Lean 4.36.0 with Mathlib at fc4f59e577feb1a4956671bc04ac18aaaf8cd842
-All 11 modules compiled and passed individual kernel replay.
+All 12 modules compiled and passed individual kernel replay.
 Used the LeanChecker.lean entry point with --tstack=65536 and -j1.
 
 'DecimalGrid.rows_ok' depends on axioms: [propext]
@@ -32,6 +32,10 @@ Used the LeanChecker.lean entry point with --tstack=65536 and -j1.
 'DecimalGrid.orbit_table' depends on axioms: [propext]
 'DecimalGrid.orbit_distinct' depends on axioms: [propext, Classical.choice, Quot.sound]
 'DecimalGrid.realized' depends on axioms: [propext, Quot.sound]
+'DecimalGrid.through_next' depends on axioms: [propext, Quot.sound]
+'DecimalGrid.through_tail' depends on axioms: [propext]
+'DecimalGrid.tail_lower_bound' depends on axioms: [propext, Quot.sound]
+'DecimalGrid.rational_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
 
 replaying GridKernel
 replaying GridShifts
@@ -44,6 +48,7 @@ replaying GridLayers
 replaying GridMiddle
 replaying CyclicDecimal
 replaying CyclicCounts
+replaying TailTransfer
 
 Independent Python reconstruction and comparison with the C++ grid.
 The C++ final cell list was produced with undefined-behavior checking enabled.
@@ -130,3 +135,41 @@ Width 5 safe cycles by length [(20, 2)]
 Check with leading zeros retained during deletion.
 360 starts, 84704 matching steps, maximum 606, first arrivals at (0, 1, 5) = (0, 194, 166)
 4000 starts, 512632 matching steps, maximum 211, first arrivals at (0, 1, 5) = (375, 1839, 1786)
+
+One-sided tails, independent of the kernel checks on the cyclic theorem.
+Python and C++ agreed byte for byte on the complete table of reduced fractions.
+The C++ output also matched under undefined-behavior and unsigned-overflow checks.
+preperiod,through_37,permanent
+0,1048,1048
+1,1872,1810
+2,3378,3148
+3,4582,4122
+4,6818,5930
+5,9086,7884
+6,11382,9436
+7,12832,10012
+8,14016,10758
+9,14552,11200
+10,14574,11122
+11,14288,10544
+12,13614,9524
+13,13178,8178
+14,12714,7106
+15,11988,6318
+16,11294,5166
+17,9492,3948
+18,7638,2756
+19,6214,1660
+20,4578,730
+21,2914,178
+22,1750,0
+23,1088,0
+24,650,0
+25,186,0
+26,230,0
+27,118,0
+28,76,0
+Through 37: 206150 Permanent: 132578
+First failures: [(38, 12940), (39, 11340), (40, 10394), (41, 7346), (42, 6454), (43, 5792), (44, 5064), (45, 4208), (46, 2772), (47, 1718), (48, 1600), (49, 1446), (50, 530), (51, 352), (52, 214), (53, 184), (54, 156), (55, 218), (56, 170), (57, 100), (58, 128), (59, 84), (60, 84), (61, 32), (62, 24), (63, 38), (64, 36), (65, 28), (66, 20), (67, 40), (68, 60)]
+Last first failure: 68 including 106241/6451200
+SHA-256 of canonical rows: d229d61d382d9ad0c521c28736c6425ebf4badb57bb28a8b767f4b418f853734

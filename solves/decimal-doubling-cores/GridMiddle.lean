@@ -75,7 +75,8 @@ theorem cross_digits {a q b r : Nat} (hq : 0 < q) (hr : 0 < r) (e : a*r = b*q) :
     _ = 100*b*q/(r*q) := by rw [Nat.mul_assoc, Nat.mul_assoc,e,Nat.mul_comm q r]
     _ = _ := Nat.mul_div_mul_right _ _ hq
 
-theorem middle {a q : Nat} (pos : 0 < q) (dec : Decimal q) (h : Through a q 37) :
+theorem middle_from {a q : Nat} (pos : 0 < q) (h : Through a q 37)
+    (win : Holds a q 15 (encode candidates)) :
     Represented (2^15*a%q) q := by
   let y := 2^15*a%q
   have hy : y < q := Nat.mod_lt _ pos
@@ -83,7 +84,7 @@ theorem middle {a q : Nat} (pos : 0 < q) (dec : Decimal q) (h : Through a q 37) 
     intro j
     unfold y
     rw [Nat.mul_mod_mod]
-    exact window_bound pos dec h _ ⟨j,rfl⟩
+    exact win _ ⟨j,rfl⟩
   obtain ⟨b,r,hb,eg⟩ := bit_entry candidates (traced_here hy p)
   have br := (candidate_data hb).1
   have e := traced_equal candidate_thin hy br p (tracked hb) eg.symm
@@ -99,6 +100,10 @@ theorem middle {a q : Nat} (pos : 0 < q) (dec : Decimal q) (h : Through a q 37) 
     unfold Clear at bad
     rw [z] at bad
     exact False.elim (bad hj)
+
+theorem middle {a q : Nat} (pos : 0 < q) (dec : Decimal q) (h : Through a q 37) :
+    Represented (2^15*a%q) q :=
+  middle_from pos h (window_bound pos dec h)
 
 end DecimalGrid
 #print axioms DecimalGrid.candidate_thin
