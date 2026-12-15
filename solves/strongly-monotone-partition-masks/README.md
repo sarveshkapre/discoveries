@@ -4,6 +4,8 @@ Sarvesh Kapre · December 13, 2026 · v1.0.0
 
 [Paper](paper.pdf) · [TeX](paper.tex) · [BibTeX](citation.bib) · [Proof files at a pinned revision](https://github.com/sarveshkapre/discoveries/tree/df64222aeef8b3ac95a1e6ee547f3582fc339426/solves/strongly-monotone-partition-masks) · [Verification](replay.txt)
 
+Archived software DOI [10.5281/zenodo.25228198](https://doi.org/10.5281/zenodo.25228198) · [Download the proof ZIP](https://zenodo.org/records/25228198/files/strongly-monotone-partition-masks-lean-v1.0.0.zip?download=1)
+
 Mark the minima of the blocks of a strongly monotone partition, leaving out the first minimum. Every binary mask k occurs in exactly b(k) partitions at each size where it fits, with b given by Kurkov’s recurrence.
 
 Three Lean modules verify the deletion bijection, mask recurrence and total count. Exhaustive enumeration agrees on all 1,024 masks at size 11 and gives 20,075 partitions.

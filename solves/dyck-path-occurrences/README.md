@@ -4,6 +4,8 @@ Sarvesh Kapre · December 13, 2026 · v1.0.0
 
 [Paper](paper.pdf) · [TeX](paper.tex) · [BibTeX](citation.bib) · [Proof files at a pinned revision](https://github.com/sarveshkapre/discoveries/tree/5ae691366a525e9784149cd5d404ad72cecd915e/solves/dyck-path-occurrences) · [Verification](replay.txt)
 
+Archived software DOI [10.5281/zenodo.25227823](https://doi.org/10.5281/zenodo.25227823) · [Download the proof ZIP](https://zenodo.org/records/25227823/files/dyck-path-occurrences-lean-v1.0.0.zip?download=1)
+
 For every fixed k, the number of Dyck paths of semilength n containing exactly k occurrences of UDUUDU grows like c₀ λᵏ dⁿ n^(k−3/2) / k!, where d is about 3.882159. A pair of adjacent trees detects each occurrence.
 
 Lean verifies that the two counting equations agree after a change of variable. Two independent calculations give identical counts through semilength 60. The analytic argument for all fixed k is a written proof.

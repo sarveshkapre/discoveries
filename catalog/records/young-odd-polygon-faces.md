@@ -21,3 +21,4 @@ Discrete geometry · 2026-12-13 · Partial result
 - [Formal statement](<https://github.com/lefttosolve2/open-math-agents/pull/116426>)
 - [Ordinary diagonals](<https://arxiv.org/abs/math/9508209>)
 - [Vanishing sums](<https://arxiv.org/abs/math/9511209>)
+- [Archived proof supplement v1.0.0](<https://doi.org/10.5281/zenodo.25227674>)

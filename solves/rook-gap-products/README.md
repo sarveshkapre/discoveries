@@ -4,6 +4,8 @@ Sarvesh Kapre · December 13, 2026 · v1.0.0
 
 [Paper](paper.pdf) · [TeX](paper.tex) · [BibTeX](citation.bib) · [Proof files at a pinned revision](https://github.com/sarveshkapre/discoveries/tree/5ae691366a525e9784149cd5d404ad72cecd915e/solves/rook-gap-products) · [Verification](replay.txt)
 
+Archived software DOI [10.5281/zenodo.25227894](https://doi.org/10.5281/zenodo.25227894) · [Download the proof ZIP](https://zenodo.org/records/25227894/files/rook-gap-products-lean-v1.0.0.zip?download=1)
+
 A binary recurrence and a triangular rook board give two counts by weighted gaps. The discrepancy at an odd number of marks cancels the discrepancy at the next even number. The same gap weights give a factorial cube on alternating binary words.
 
 Lean verifies uniqueness of the recurrence, the factorial cube and the formal series cancellation. A separate program checks 16,384 inputs and directly counts maximal placements through side nine. The board correspondence is proved in writing.
