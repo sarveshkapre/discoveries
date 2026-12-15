@@ -4,6 +4,7 @@ Dates follow the public contribution records. Pull-request opening and merge dat
 
 ## 2026-12-15
 
+- [Sharp cutoffs for doubling decimals](<records/decimal-cyclic-cores.md>) · Lean and computation
 - [A sharp entropy bound for two adaptive reads](<records/permutation-adaptive-kl.md>) · Written proof and Lean
 - [Information in a maximizing shift and its stored value](<records/permutation-shift-advice.md>) · Proof and enumeration
 - [Quadratic information under permutation selectors](<records/permutation-selector-chi-square.md>) · Proof and Lean algebra

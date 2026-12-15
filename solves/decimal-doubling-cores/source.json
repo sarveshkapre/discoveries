@@ -1,0 +1,150 @@
+{
+  "slug": "decimal-doubling-cores",
+  "title": "Sharp cutoffs for decimal doubling without equal adjacent digits",
+  "records": [
+    "decimal-cyclic-cores"
+  ],
+  "author": "Sarvesh Kapre",
+  "source": "https://github.com/sarveshkapre/discoveries/tree/f2d2cf92ab37fbe6e47fa9127a4d9b8037cb1f9c/solves/decimal-doubling-cores",
+  "source_date": "2026-12-15",
+  "category": "Number theory",
+  "verification": "There are 1,048 permanent cyclic survivors in 28 orbits under doubling and rotation. For one-sided expansions, 132,578 points survive. Twelve Lean modules verify the cyclic theorem, both sharp examples, the rational tail reduction and the recurrences. Python and C++ independently check the one-sided count and upper bound.",
+  "lean": "4.36.0",
+  "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "targets": [
+    "CyclicCounts",
+    "CyclicDecimal",
+    "GridClass",
+    "GridCollect",
+    "GridKernel",
+    "GridLayers",
+    "GridList",
+    "GridMiddle",
+    "GridOrbit",
+    "GridShifts",
+    "GridWindow",
+    "TailTransfer"
+  ],
+  "public_files": {
+    "CyclicCounts.lean": {
+      "path": "solves/decimal-doubling-cores/CyclicCounts.lean",
+      "git_blob": "5daf7ef5e6e6098347b2ec9e28791155d7ec9283"
+    },
+    "CyclicDecimal.lean": {
+      "path": "solves/decimal-doubling-cores/CyclicDecimal.lean",
+      "git_blob": "eee300d2dcffc1153114f4491abde3370cb94f8b"
+    },
+    "GridClass.lean": {
+      "path": "solves/decimal-doubling-cores/GridClass.lean",
+      "git_blob": "2215cf3f3a3826758d4ee5cba3bc49b5808dd4e6"
+    },
+    "GridCollect.lean": {
+      "path": "solves/decimal-doubling-cores/GridCollect.lean",
+      "git_blob": "b3decba19c626a6267c234d9f454d68275d6c723"
+    },
+    "GridKernel.lean": {
+      "path": "solves/decimal-doubling-cores/GridKernel.lean",
+      "git_blob": "1884d0ab65368bdd4e16ecf58e7b3f787400af0f"
+    },
+    "GridLayers.lean": {
+      "path": "solves/decimal-doubling-cores/GridLayers.lean",
+      "git_blob": "25cd4e4cabdf67d6c43f2c57e434248c8c3665f7"
+    },
+    "GridList.lean": {
+      "path": "solves/decimal-doubling-cores/GridList.lean",
+      "git_blob": "6198428797dd1f784756885b2b5a0ddbef847b2f"
+    },
+    "GridMiddle.lean": {
+      "path": "solves/decimal-doubling-cores/GridMiddle.lean",
+      "git_blob": "c0b6cbb662ec77514066d559bbb81afdc2dc02f6"
+    },
+    "GridOrbit.lean": {
+      "path": "solves/decimal-doubling-cores/GridOrbit.lean",
+      "git_blob": "71c3a2cc3a48353dbfb8851fb22311be2a11da61"
+    },
+    "GridShifts.lean": {
+      "path": "solves/decimal-doubling-cores/GridShifts.lean",
+      "git_blob": "542e4a3d66ba6bf111d32d69899cd4c5acba57e8"
+    },
+    "GridWindow.lean": {
+      "path": "solves/decimal-doubling-cores/GridWindow.lean",
+      "git_blob": "7a30309b327c8c0d3e11cd684eddf3a04dd2fac2"
+    },
+    "LICENSE": {
+      "path": "solves/decimal-doubling-cores/LICENSE",
+      "git_blob": "1cadab39e352e2ba42c5a550b2bcab6011e88e72"
+    },
+    "TailTransfer.lean": {
+      "path": "solves/decimal-doubling-cores/TailTransfer.lean",
+      "git_blob": "88309f6d76ecf25ea6ec873bb013cf1052b896df"
+    },
+    "check.py": {
+      "path": "solves/decimal-doubling-cores/check.py",
+      "git_blob": "a4a3baff2d13f93a786dae804ccc7599bb67c907"
+    },
+    "classify.py": {
+      "path": "solves/decimal-doubling-cores/classify.py",
+      "git_blob": "135309475932df34070087992770ff5aa755603f"
+    },
+    "endpoints.py": {
+      "path": "solves/decimal-doubling-cores/endpoints.py",
+      "git_blob": "1a7347ebd6bcdd983ef8ab21d2f25aa03479ddaa"
+    },
+    "lake-manifest.json": {
+      "path": "solves/decimal-doubling-cores/lake-manifest.json",
+      "git_blob": "b55547f4b0d3aad395c3c98b36867e6326191259"
+    },
+    "lakefile.toml": {
+      "path": "solves/decimal-doubling-cores/lakefile.toml",
+      "git_blob": "0a2e2b3ec6d7d83474b1b11da407024a41447946"
+    },
+    "lean-toolchain": {
+      "path": "solves/decimal-doubling-cores/lean-toolchain",
+      "git_blob": "00f848359b1cdaf7c12cd6b7acc5b4364752e154"
+    },
+    "orbits.csv": {
+      "path": "solves/decimal-doubling-cores/orbits.csv",
+      "git_blob": "0fd753176f1a9abc6d912c1d72a0e266919242b7"
+    },
+    "paper.pdf": {
+      "path": "solves/decimal-doubling-cores/paper.pdf",
+      "git_blob": "f522dcd7b0517e2e89fcea52ce2fa03f66b3cf29"
+    },
+    "paper.tex": {
+      "path": "solves/decimal-doubling-cores/paper.tex",
+      "git_blob": "e4537a2d08562b5096ac50e11d3a1c5a241cc06d"
+    },
+    "periodic_search.py": {
+      "path": "solves/decimal-doubling-cores/periodic_search.py",
+      "git_blob": "8d46bd15e95daf5118a1d4f8e622de8eed86bef8"
+    },
+    "preview.png": {
+      "path": "solves/decimal-doubling-cores/preview.png",
+      "git_blob": "caebe56bbcb7c2a3b62f369fa1dae7ffa8502009"
+    },
+    "refine.cpp": {
+      "path": "solves/decimal-doubling-cores/refine.cpp",
+      "git_blob": "09128e06915c793408424765225e4c454dccffa1"
+    },
+    "replay.txt": {
+      "path": "solves/decimal-doubling-cores/replay.txt",
+      "git_blob": "9897fca2794313ee0e787ac2be382a151014fc1b"
+    },
+    "suffix.cpp": {
+      "path": "solves/decimal-doubling-cores/suffix.cpp",
+      "git_blob": "a60d1babcb642e065303d83138b6af9ef6c518d8"
+    },
+    "tails.py": {
+      "path": "solves/decimal-doubling-cores/tails.py",
+      "git_blob": "3d6541c144b89781bc03da9c475d53819edad025"
+    }
+  },
+  "paper": {
+    "version": "v1",
+    "edition": "Author preprint, December 15, 2026",
+    "sha256": "dc607feacf031624301825eb27a8ae7075f36232e06a6c68708499bfc8d0d10d",
+    "url": "https://github.com/sarveshkapre/discoveries/blob/e07224c226234374e2291d2a4cd75e627053e467/solves/decimal-doubling-cores/paper.pdf"
+  },
+  "revision": "e07224c226234374e2291d2a4cd75e627053e467",
+  "site_pending": true
+}
