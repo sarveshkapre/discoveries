@@ -1,0 +1,18 @@
+Lean 4.33.1 with Mathlib at 0df444a360eaa60ab8c11dca51a86af692955474
+All 2 source modules compiled and passed individual kernel replay.
+
+'SinkPaths.start' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SinkPaths.finish' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SinkPaths.recover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SinkPaths.size_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SinkPaths.recover_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SinkPaths.evaluate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SinkPaths.reconstruct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrdinaryLadder.ladderColoringSum_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrdinaryLadder.chainSum_first_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrdinaryLadder.ladder_closed_of_blowups' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+replaying SinkPaths
+replaying LadderIdentity
+
+Finite checks in ladder.txt (column count, support sizes, total, negative entries), path-checks.txt and sink-inverse.txt.
