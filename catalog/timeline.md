@@ -4,6 +4,10 @@ Dates follow the public contribution records. Pull-request opening and merge dat
 
 ## 2026-12-15
 
+- [A sharp entropy bound for two adaptive reads](<records/permutation-adaptive-kl.md>) · Written proof and Lean
+- [Information in a maximizing shift and its stored value](<records/permutation-shift-advice.md>) · Proof and enumeration
+- [Quadratic information under permutation selectors](<records/permutation-selector-chi-square.md>) · Proof and Lean algebra
+- [Repeated leading eigenvalues for cyclic translations](<records/permutation-translation-spectrum.md>) · Spectral computation
 - [The sharp cost of simultaneous Bruhat comparisons](<records/bruhat-poset-completion.md>) · Proof with Lean checks
 - [Earliest placements with a matching lower bound](<records/bruhat-earliest-placements.md>) · Written proof and checks
 - [A single threshold for paired suffix swaps](<records/parity-bruhat-lifting.md>) · Lean rank criterion

@@ -149,6 +149,19 @@ Our [joint papers and verification notes](collaborations/README.md) include resu
 <table>
 <tr>
 <td width="50%" valign="top">
+<a href="solves/two-query-permutation-channels/paper.pdf"><img src="solves/two-query-permutation-channels/preview.png" alt="First page of Sharp information amplification in two-query permutation channels" width="480"></a>
+<p><strong><a href="solves/two-query-permutation-channels/paper.pdf">Sharp information amplification in two-query permutation channels</a></strong><br>
+Preprint v1 · <a href="solves/two-query-permutation-channels/README.md">Lean and verification</a></p>
+</td>
+<td width="50%" valign="top">
+<p><strong><a href="catalog/records/permutation-adaptive-kl.md">When four lookups all lead to zero</a></strong></p>
+<p>Read a permutation at a starting address. Use that answer to choose a permutation of addresses and read again. How much information can the separate two-read transcripts carry in total, compared with observing the full permutation once?</p>
+<p>The worst relative entropy ratio grows as log n / log log n, with leading constant one. The cyclic rule attains that scale. Its chi-square ratio tends to (3 + √5)/2. Four Lean modules check the star packing, counting and scalar steps of the written proof.</p>
+<p><a href="solves/two-query-permutation-channels/citation.bib">BibTeX</a> · <a href="solves/two-query-permutation-channels/replay.txt">Lean replay</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 <a href="solves/parity-bruhat/paper.pdf"><img src="solves/parity-bruhat/preview.png" alt="First page of Simultaneous Bruhat comparisons by inserting large letters" width="480"></a>
 <p><strong><a href="solves/parity-bruhat/paper.pdf">Simultaneous Bruhat comparisons by inserting large letters</a></strong><br>
 Preprint v1 · <a href="solves/parity-bruhat/README.md">Lean and verification</a></p>
