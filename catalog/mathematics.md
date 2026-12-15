@@ -1,6 +1,6 @@
 # Mathematics
 
-139 public records. Each title opens the statement, evidence and review history.
+142 public records. Each title opens the statement, evidence and review history.
 
 ## Alternate proof
 
@@ -53,6 +53,10 @@
 
 - [When the ten-vertex fragment requires a fifth color](<records/cubic-fragment-fifth-color.md>) · Written proof and independently enumerated extension counts · 2026-11-26
 
+## Finite construction
+
+- [Single-cycle position maps at orders 25 through 32](<records/debruijn-position-cycle-32.md>) · Computed and cross-checked · 2026-12-13
+
 ## Formal bound
 
 - [Sharp imbalance in ternary blocks](<records/oeis-a397244-aligned-block-discrepancy.md>) · Draft PR #30 depends on #29. Lean CI passed for the aligned-block bound and attainment. The arbitrary-interval asymptotics remain a written deduction only · 2026-12-12
@@ -82,6 +86,10 @@
 - [The crossing–nesting statement for ordered digraphs](<records/lts-a326251.md>) · Merged proof · 2026-11-28
 - [Kimberling’s inverse Thue–Morse ratio](<records/lts-a225132.md>) · Merged proof · 2026-11-28
 - [Bala’s two Catalan valuation formulas](<records/lts-a186997.md>) · Merged proof · 2026-11-28
+
+## Growth bound
+
+- [A six-fifths bound for witnessed rises](<records/recaman-witnessed-rises.md>) · Lean and compiled search · 2026-12-13
 
 ## Literature correction
 
@@ -198,6 +206,10 @@
 - [A coefficient ratio for an iterated substitution](<records/lts-a251582.md>) · Merged proof · 2026-11-28
 - [Mathar’s recurrence for noncrossing graph distances](<records/lts-a143020.md>) · Merged proof · 2026-11-28
 - [Exley’s 23-cell trihexagonal boundary](<records/a395802-trihexagonal-shell.md>) · Lean checks the size-23 witness and its infinite exterior. The radius family and the asymptotic bound have written proofs. · 2026-11-28
+
+## Restricted case
+
+- [One witnessed rise per distinct descent height](<records/recaman-distinct-heights.md>) · Lean checked · 2026-12-13
 
 ## Written theorem
 

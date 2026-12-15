@@ -4,6 +4,9 @@ Dates follow the public contribution records. Pull-request opening and merge dat
 
 ## 2026-12-13
 
+- [A six-fifths bound for witnessed rises](<records/recaman-witnessed-rises.md>) · Lean and compiled search
+- [One witnessed rise per distinct descent height](<records/recaman-distinct-heights.md>) · Lean checked
+- [Single-cycle position maps at orders 25 through 32](<records/debruijn-position-cycle-32.md>) · Computed and cross-checked
 - [Records of the seventh greedy term](<records/greedy-seventh-records.md>) · Lean checks the table
 - [Sharp cutoffs for the seventh greedy term](<records/greedy-bh-seventh-period.md>) · Exact arithmetic and Lean
 - [An irrational density of inverted pairs](<records/greedy-seventh-inversions.md>) · Two counting checks
