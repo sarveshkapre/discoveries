@@ -1,0 +1,128 @@
+Lean 4.36.0 with Mathlib at fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+All 4 modules compiled and passed individual kernel replay.
+Used the LeanChecker.lean entry point with --tstack=65536 and -j1.
+
+'TernaryBlocks.bad_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TernaryExtensions.marginal_caps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TernaryExtensions.two_bound' depends on axioms: [propext, Quot.sound]
+'TernaryExtensions.three_bound' depends on axioms: [propext, Quot.sound]
+'TernaryExtensions.ordinary_cases' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TernaryExtensions.large_degree' depends on axioms: [propext, Quot.sound]
+'TrifferentRefinement.period_ports' depends on axioms: [propext, Quot.sound]
+'TrifferentRefinement.period_constraints' depends on axioms: [propext, Quot.sound]
+'TrifferentRefinement.period_variables' depends on axioms: [propext, Quot.sound]
+'TrifferentRefinement.period_ternary_length' depends on axioms: [propext, Quot.sound]
+'TrifferentRefinement.degree_three_port_fraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TrifferentRefinement.degree_two_port_fraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TrifferentRefinement.variables_per_port' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TrifferentRefinement.average_degree_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TrifferentRefinement.ternary_length_per_port' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TrifferentRefinement.relative_distance_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TrifferentRefinement.improved_base' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TrifferentRefinement.improved_distance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TrifferentRefinement.valid_parameters' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TrifferentRefinement.ports_at_least_twice' depends on axioms: [propext, Quot.sound]
+'TrifferentRefinement.ports_at_most_thrice' depends on axioms: [propext, Quot.sound]
+'TrifferentRefinement.ports_lower_using_degree_two_budget' depends on axioms: [propext, Quot.sound]
+'TrifferentRefinement.ports_upper_using_degree_three_budget' depends on axioms: [propext, Quot.sound]
+'TrifferentRefinement.pair_lower_cuts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TrifferentRefinement.pair_upper_cuts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TrifferentRefinement.non_all_equal_variables' depends on axioms: [propext, Quot.sound]
+'TrifferentRefinement.non_all_equal_port_cut' depends on axioms: [propext, Quot.sound]
+'TrifferentRefinement.two_distance_cut' depends on axioms: [propext, Quot.sound]
+'TrifferentRefinement.asymmetric_port_cut' depends on axioms: [propext, Quot.sound]
+'TrifferentRefinement.scaled_pair_lower_cuts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TrifferentRefinement.scaled_non_all_equal_port_cut' depends on axioms: [propext, Quot.sound]
+'TrifferentRefinement.scaled_asymmetric_port_cut' depends on axioms: [propext, Quot.sound]
+'TrifferentUpper.moment_data_certificate' depends on axioms: [propext, Quot.sound]
+'TrifferentUpper.local_degree_charge' depends on axioms: [propext, Quot.sound]
+'TrifferentUpper.aggregate_degree_charge' depends on axioms: [propext, Quot.sound]
+'TrifferentUpper.hole_charge' depends on axioms: [propext, Quot.sound]
+'TrifferentUpper.hole_charge_weak' depends on axioms: [propext, Quot.sound]
+
+replaying TernaryRanks
+replaying ExtensionBounds
+replaying ParameterCuts
+replaying UpperConstant
+
+Computations on 15 December 2026 with assertions enabled.
+Compilers supporting unsigned __int128 and the popcount builtin are required.
+The rank enumerator also displays decimal diagnostics. The check uses integers.
+
+c++ -O3 -std=c++17 verify_blocks.cpp -o verify_blocks
+c++ -O3 -std=c++17 linear_blocks.cpp -o linear_blocks
+./verify_blocks > bitsets.out
+./linear_blocks 3 13 > ranks.out
+./linear_blocks 4 11 >> ranks.out
+bitsets.out matched verified_blocks.txt.
+ranks.out matched rank_enum.txt.
+python3 -IB check.py bitsets.out ranks.out
+Exact enumeration verified: 10740205 projective subsets
+Graph formula verified directly on 75 labeled graphs
+All exact integer comparisons passed
+
+c++ -O3 -std=c++17 signed.cpp -o signed
+./signed
+dimension 1: 1 signed graphs, 0 tight
+dimension 2: 4 signed graphs, 1 tight
+dimension 3: 64 signed graphs, 0 tight
+dimension 4: 4096 signed graphs, 3 tight
+dimension 5: 1048576 signed graphs, 0 tight
+
+python3 -IB local_crosscheck.py
+2 single neighbors, 51 boundary patterns, minimum 199/49
+3 single neighbors, 11720 boundary patterns, minimum 22/7
+This auxiliary test treats simple neighborhoods with one sign per edge.
+The proof in the paper uses first-zero events and also handles double edges.
+
+c++ -O3 -std=c++17 recount.cpp -o recount
+python3 -IB products.py
+degree 12, 9 profiles, 5 classes, 2275 coefficients, sha256 0b521d66919407b69fcf4acdd1a1d686675f538b04158ed814e61c4486d34764
+degree 14, 72 profiles, 87 classes, 59160 coefficients, sha256 037783b9cfe3b817c59541453a263048040a67b3641879bc02f71f8f8456821b
+{
+  "passed": true,
+  "method": "integer rational products; upward dyadic rounding; no logarithms",
+  "precision_bits": 256,
+  "kind": "pair",
+  "g": "1162583/1000000",
+  "alpha": "106/135",
+  "delta": "5671/15120",
+  "leaves": 16,
+  "excluded": 1,
+  "vertices": 30,
+  "period": {
+    "ports": 5670,
+    "constraints": 405,
+    "degree2": 609,
+    "degree3": 1484,
+    "ternary_length": 8372
+  },
+  "input_sha256": "4d071dd5bb2fdfed4d5b6d6ddbe1efcfbc55b8e8fffbe159da2b77f625d0b0fe",
+  "margin": "1/1000000000"
+}
+{
+  "passed": true,
+  "method": "integer rational products; upward dyadic rounding; no logarithms",
+  "precision_bits": 256,
+  "kind": "triple",
+  "g": "1162583/1000000",
+  "alpha": "106/135",
+  "delta": "5671/15120",
+  "leaves": 12792,
+  "excluded": 300,
+  "vertices": 49968,
+  "period": {
+    "ports": 5670,
+    "constraints": 405,
+    "degree2": 609,
+    "degree3": 1484,
+    "ternary_length": 8372
+  },
+  "input_sha256": "13d3d3933ccd1ea6df5241e179a20fd7162c0ab5af76be500c28b52c2733a4c0",
+  "margin": "1/1000000000"
+}
+
+python3 -IB audit_upper.py > upper.out
+The output matched audit_upper.json (SHA-256 d1f1c22d2ae379a42aede4c2f615a58c07050f9e6cf895bc1781dbebc41d9dc7).
+These programs and the geometric and counting arguments are outside Lean.
+See the paper and the three accompanying notes for scope and credit.

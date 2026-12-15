@@ -4,6 +4,12 @@ Dates follow the public contribution records. Pull-request opening and merge dat
 
 ## 2026-12-15
 
+- [A sharp sampling bound for signed ternary blocks](<records/trifferent-graph-sampling.md>) · Proof and Lean arithmetic
+- [Counting failed triples by rank](<records/trifferent-block-rank-formula.md>) · Lean kernel checked
+- [All ternary linear blocks through rank four](<records/trifferent-block-dimension-four.md>) · Two exact enumerations
+- [The distance cost of changing the port counts](<records/trifferent-refined-base.md>) · Rational certificates
+- [An optimal coefficient for two hole-count identities](<records/trifferent-optimal-moment-charge.md>) · Lean kernel checked
+- [Weighted projections in a box count](<records/trifferent-upper-leading-constant.md>) · Finite inequality and proof
 - [One vanishing input bounds the order by seven](<records/binomial-cubes-one-vanishing.md>) · Lean kernel checked
 - [A collision of means bounds the order by six](<records/binomial-cubes-equal-means.md>) · Lean kernel checked
 - [A shared midpoint allows at most seven](<records/binomial-cubes-common-midpoint.md>) · Written proof and algebra

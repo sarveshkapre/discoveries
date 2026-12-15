@@ -1,6 +1,6 @@
 # Mathematics
 
-229 public records. Each title opens the statement, evidence and review history.
+235 public records. Each title opens the statement, evidence and review history.
 
 ## Alternate derivation
 
@@ -87,6 +87,10 @@
 - [The 56-point transversal case](<records/packing-six-group-resolution.md>) · Group type, resolution and filling verified in Lean · 2026-12-15
 - [The unique candidate type at 57 points](<records/packing-six-group-filling.md>) · Verified in Lean · 2026-12-15
 
+## Conditional inequality
+
+- [An optimal coefficient for two hole-count identities](<records/trifferent-optimal-moment-charge.md>) · Lean kernel checked · 2026-12-15
+
 ## Conditional separation
 
 - [Selecting ciphertext fields under seed exposure](<records/hybrid-seeded-field-selection.md>) · Written proof and finite models · 2026-12-15
@@ -98,6 +102,10 @@
 ## Construction check
 
 - [Two shapes with the maximal connected-map count](<records/connected-functions-two-witnesses.md>) · Written counting argument · 2026-12-15
+
+## Construction estimate
+
+- [The distance cost of changing the port counts](<records/trifferent-refined-base.md>) · Rational certificates · 2026-12-15
 
 ## Counterexample
 
@@ -127,6 +135,10 @@
 
 - [The smallest rank-k covolume in the root lattice](<records/lattice-root-minors.md>) · Cauchy–Binet proof · 2026-12-15
 
+## Dimension bound
+
+- [All ternary linear blocks through rank four](<records/trifferent-block-dimension-four.md>) · Two exact enumerations · 2026-12-15
+
 ## Divisibility theorem
 
 - [Sharp minimum for singular runs](<records/path-words-singular-runs.md>) · Chain bound verified in Lean · 2026-12-15
@@ -147,6 +159,10 @@
 ## Exact construction
 
 - [A reflected example of order eight](<records/binomial-cubes-reflected-real.md>) · Two algebraic checks · 2026-12-15
+
+## Exact count
+
+- [Counting failed triples by rank](<records/trifferent-block-rank-formula.md>) · Lean kernel checked · 2026-12-15
 
 ## Exact probability
 
@@ -270,6 +286,10 @@
 ## Matrix congruence
 
 - [Cubic scaling without commuting matrices](<records/path-words-ordered-products.md>) · Written proof and exact tests · 2026-12-15
+
+## Method comparison
+
+- [Weighted projections in a box count](<records/trifferent-upper-leading-constant.md>) · Finite inequality and proof · 2026-12-15
 
 ## Multiplicity bound
 
@@ -455,6 +475,10 @@
 ## Sample verification
 
 - [Cyclic layer samples on 57 points](<records/packing-six-phase-samples.md>) · Exhaustive only within the two samples · 2026-12-15
+
+## Sampling inequality
+
+- [A sharp sampling bound for signed ternary blocks](<records/trifferent-graph-sampling.md>) · Proof and Lean arithmetic · 2026-12-15
 
 ## Sharp upper bound
 

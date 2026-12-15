@@ -1,0 +1,389 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,hmargin=0.86in,vmargin=0.83in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={Independent sampling from sparse ternary linear blocks},pdfauthor={Sarvesh Kapre}}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\setlength{\emergencystretch}{1.6em}
+\begin{document}
+\begin{center}
+{\LARGE\bfseries Independent sampling from\\[2pt]sparse ternary linear blocks\par}
+\vspace{7pt}
+Sarvesh Kapre \quad December 15, 2026
+\end{center}
+
+\begin{abstract}
+Choose three independent uniform words of a ternary linear code. How
+small can the probability be that no coordinate separates them?
+I give a sharp lower bound of $(5/9)^{n/2}$ when the generator contains
+a basis in which each column has at most two nonzero entries. Equality
+requires a direct sum of tetracodes, up to the usual equivalences.
+The proof counts extensions of a signed graph one vertex at a time.
+A separate exhaustive calculation proves the same inequality for
+arbitrary generators of rank at most four. The final section records
+two estimates within the construction and counting methods of Bhandari
+and Khetan, and puts them in the context of subsequent bounds.
+\end{abstract}
+
+\section{The sampling question}
+
+Call three ternary symbols \emph{rainbow} if they are all different.
+A trifferent code separates each three distinct words by at least one
+rainbow coordinate. For a full row rank $k\times n$ matrix $G$ over
+$\mathbb F_3$, write $p(G)$ for the probability that three independent
+uniform words in its row space have \emph{no} rainbow coordinate.
+Repetitions are allowed in the sampling. In particular, even a
+trifferent row space has positive $p(G)$.
+
+Following the error formulation of Bhandari and Khetan, sample $M$
+words, each built of $t$ independent such blocks.
+The expected number of bad triples of distinct indices is
+$\binom{M}{3}p(G)^t$. Deleting one index from every bad triple leaves
+at least $M-\binom M3p(G)^t$ indices for some outcome. When three
+or more indices remain the words are necessarily distinct. Thus the
+ordinary first-moment calculation for this fixed block uses the base
+$p(G)^{-1/(2n)}$ per ternary coordinate. This is a statement about
+that calculation alone. It does not upper-bound the number of trifferent
+words in a code.
+
+The tetracode has words $(x,y,x+y,x-y)$. Three distinct points of
+$\mathbb F_3^2$ have at most three directions among their pairwise
+differences. One of the four linear forms therefore separates them.
+Exactly $9^3-9\cdot8\cdot7$ ordered triples fail, so $p=25/81$.
+The resulting base $(9/5)^{1/4}$ is the classical K\"orner--Marton
+value. Other distributions can do better. Examples include the blocks
+of Yuan and Zhu and the overlapping construction of Bhandari and Khetan.
+Sun and Ge subsequently obtained a still larger lower bound using
+perfect matchings. The question here is which linear blocks cannot
+improve the original calculation.
+
+\begin{theorem}\label{thm:main}
+Suppose $G$ contains a basis of columns relative to which each
+column has support of size at most two. Then
+\[
+                 p(G)\ \ge\ (5/9)^{n/2}.
+\]
+For $n>0$, equality holds exactly for direct sums of tetracodes,
+up to row operations, coordinate permutations and nonzero coordinate
+scalings.
+\end{theorem}
+
+\section{Counting bad differences}
+
+Translate the first of the three messages to zero. The two remaining
+differences $a,b\in\mathbb F_3^k$ are independent uniform vectors.
+Set $c=a+b$ and write $g_j$ for column $j$. This coordinate is
+rainbow exactly when $c\cdot g_j=0$ and $a\cdot g_j\ne0$. For fixed
+$c$ the allowed $a$ form a subspace, and $b$ is then determined. Hence
+\begin{equation}\label{eq:rank}
+ r(c)=\dim\langle g_j:c\cdot g_j=0\rangle,\qquad
+ p(G)=3^{-k}\sum_{c\in\mathbb F_3^k}3^{-r(c)} .
+\end{equation}
+The identity holds in every dimension and needs no sparsity assumption.
+
+For the theorem, remove zero columns and retain one representative
+of each projective class. This preserves $p$ and makes the required
+inequality strictly stronger whenever a column is removed. Keep the
+chosen basis, normalize it to $e_1,\dots,e_k$, and rescale the
+remaining columns. On each pair $i,j$ there can be a single column
+$e_i+e_j$ or $e_i-e_j$, both, or neither. Think of these as signed
+edges. A double edge has both signs and counts twice toward the
+degree. Each vertex also supplies its basis column.
+
+The basis condition leaves seven possibilities for $(a_i,b_i)$.
+The zero state is called vacant. At an occupied vertex put
+\[
+       z_i=a_i+b_i\in\{1,-1\},\qquad
+       t_i=a_i/z_i\in\mathbb F_3.
+\]
+Call these the sign and color. For an edge $e_i+\epsilon e_j$
+with both ends occupied the only possible failure occurs when
+$z_i=-\epsilon z_j$. In that case we must have $t_i=t_j$.
+Vacant vertices create no restrictions. Thus for a fixed occupied
+set and signs the constraints simply identify colors. The colors on
+the resulting connected components are independent uniform elements
+of $\mathbb F_3$ under the uniform distribution on allowed assignments.
+
+Let $Z$ count these assignments, so that $p=Z/9^k$. For example,
+if all edges are double and $H$ is the underlying simple graph,
+\[
+             Z=\sum_{S\subseteq V(H)}2^{|S|}3^{c(H[S])},
+\]
+where $c$ counts connected components and is zero on the empty graph.
+The proof below also allows edges carrying just one sign.
+
+\section{Adding one vertex}
+
+Remove a vertex $v$ incident to $s$ single and $d$ double edges,
+and let $Z'$ count assignments on the remaining graph. There are
+$h=s+2d$ incident edge columns. When we put $v$ back, the length
+increases by $h+1$, so the desired comparison is
+\begin{equation}\label{eq:target}
+                 Z/Z'\ \ge\ 9(5/9)^{(h+1)/2}.
+\end{equation}
+We shall make it strict at a suitable vertex, unless removing an
+isolated double edge instead. Take the old assignment uniformly.
+The ratio on the left is the expected number of ways to extend it.
+
+\begin{lemma}\label{lem:extension}
+Write $I,J$ for the numbers of occupied neighbors across single and
+double edges, respectively. Then
+\[
+ \frac Z{Z'}\ge {\mathbb E}f(I,J),\quad
+ f(i,j)=1+3\left(3^{-j-\lfloor i/2\rfloor}
+                       +3^{-j-\lceil i/2\rceil}\right).
+\]
+Conditioned on the states of any subset of the other old vertices,
+a given old vertex is occupied with probability at most $6/7$,
+whenever the conditioning event has positive probability.
+\end{lemma}
+\begin{proof}
+Fix the old occupied set and signs. For one of the two signs at $v$,
+suppose $m$ old color components must match its color. A fixed color
+works with probability $3^{-m}$, so the expected number of choices
+is $3\cdot3^{-m}$. The two values of $m$ sum to at most $I+2J$.
+The sum of their negative powers of three is smallest at the largest
+allowed total, split as equally as possible. Add one for the vacant
+state. For the conditional estimate, fix all other old states. The
+vacant state always works and at most six occupied choices work.
+Averaging over completions gives the assertion for partial information.
+\end{proof}
+
+The function $f$ decreases in each argument. Consequently a lower
+bound $F(s,d)$ on its expectation is obtained by replacing the neighbors
+with independent indicators of probability $\rho=6/7$. One can reveal
+the actual indicators in any order using fresh independent uniforms
+and the successive conditional probabilities. Using threshold $\rho$
+with the same uniforms gives a coordinatewise upper bound on them.
+Explicitly,
+\[
+ F(s,d)=7^{-s-d}\sum_{i=0}^s\sum_{j=0}^d
+              \binom{s}{i}\binom{d}{j}6^{i+j}f(i,j).
+\]
+If $h\ge7$, the vacant choice alone is strictly enough since
+$9(5/9)^4<1$. When $h\le6$, direct substitution gives
+$9^{h+1}F(s,d)^2>81\cdot5^{h+1}$ for the pairs in this table.
+\[
+\begin{array}{c|l}
+ h &(s,d)\\ \hline
+ 0,1 &(0,0),(1,0)\\
+ 3,4 &(1,1),(2,1),(0,2)\\
+ 5 &(5,0),(3,1),(1,2)\\
+ 6 &(6,0),(4,1),(2,2),(0,3).
+\end{array}
+\]
+The inequalities use just integers after multiplication by
+$(729\cdot7^{s+d})^2$. They are also checked in Lean.
+
+\section{Two, three or four single neighbors}
+
+It suffices to treat graphs of minimum degree at least two, since
+otherwise we can remove a vertex of degree zero or one. Choose $v$
+of maximum weighted degree $h$. If $h=2$ and $v$ has a double edge,
+that edge is an entire component. The remaining cases have $s=h$
+and $h\in\{2,3,4\}$.
+
+\begin{lemma}\label{lem:occup}
+For a single neighbor $w$ of $v$ in these cases, its occupation
+probability in the old graph is at most
+$22/27,\,14/17,\,5/6$ for $h=2,3,4$, respectively.
+\end{lemma}
+\begin{proof}
+There is an old edge from $w$ to some $y$, since $v$ and $w$
+are joined by only one column. Fix all old states except $w,y$.
+When $w$ is vacant, let $b$ be the number of allowed occupied
+states at $y$. There are at most $h-1$ other edge columns at $y$.
+Each can exclude only two colors for one sign. Hence $b\ge4$ for
+$h=2$ and $b\ge2$ for $h=3$. For $h=4$ there are at most three
+columns. At least one sign is affected by at most one of them, so
+$b\ge1$. An edge to an occupied $y$ allows at most four occupied
+states at $w$. Also a state of $y$ allowed for occupied $w$ is
+allowed when $w$ is vacant. There are therefore at most $6+4b$
+assignments with $w$ occupied and exactly $1+b$ with $w$ vacant.
+The fraction $(6+4b)/(7+5b)$ is decreasing. Its values at $4,2,1$
+give the three bounds, which survive averaging.
+\end{proof}
+
+For $h=2$, $f(i,0)=7-2i$ on the relevant range. Lemma~\ref{lem:occup}
+gives
+\[
+ {\mathbb E} f(I,0)\ \ge\ 7-4(22/27)=101/27 > 9(5/9)^{3/2}.
+\]
+For $h=4$, reveal one neighbor first using its improved bound of
+$5/6$, then the others using the conditional bound $\rho$. This gives
+\[
+ {\mathbb E} f(I,0)\ \ge\
+ \frac{\sum_{i=0}^3\binom{3}{i}6^i(f(i,0)+5f(i+1,0))}{6\cdot7^3}
+       =\frac{2140}{1029}>9(5/9)^{5/2}.
+\]
+We cannot simply use the improved marginal estimate at every step.
+Conditioning on a neighbor may change the available states.
+
+For $h=3$, label the neighbors $1,2,3$, with occupation probabilities
+$p_1,p_2,p_3$. To bound $q=\Pr[I=3]$, partition its complementary
+event according to the first vacant neighbor. If $j$ is vacant, the
+conditional probability that all earlier neighbors are occupied is
+at most $\rho^{j-1}$ by Lemma~\ref{lem:extension}. Therefore
+\[
+ q\ge 1-(1-p_1)-\rho(1-p_2)-\rho^2(1-p_3).
+\]
+Here $f(i,0)=7-2i+(4/3)\delta_{i,3}$. Substitution yields
+\[
+ 147\,{\mathbb E}f(I,0)
+ \ge717-98p_1-126p_2-150p_3
+ \ge717-374(14/17)=409.
+\]
+This is enough, since $409/147-25/9=2/441>0$.
+
+\begin{proof}[Conclusion of Theorem~\ref{thm:main}]
+Induct on the vertex count, starting with $Z=1$ on the empty graph.
+If the minimum degree is at most one, use that vertex. Otherwise take
+a maximum degree vertex. The estimates above give strict inequality
+in~\eqref{eq:target} in every case except a component consisting of
+one double edge. Such a component has two vertices, four columns and
+25 assignments, and factors out because it has no neighbors elsewhere.
+Only a union of these components can give equality. The initial
+column reduction shows that no removed columns can occur in the
+equality case.
+\end{proof}
+
+\section{Small ranks without sparsity}
+
+\begin{proposition}
+Every full row rank ternary generator with $1\le k\le4$ satisfies
+$p(G)\ge(5/9)^{n/2}$.
+\end{proposition}
+\begin{proof}
+Normalize a basis and discard redundant columns as before. The
+total number of projective points is $(3^k-1)/2$. At length $n$,
+take every $(n-k)$-subset of the other points. For large $n$ the
+three kinds of repeated words alone give $Z\ge3^{k+1}-2$. This meets
+the target from lengths $2,5,14,12$ onward in dimensions $1,2,3,4$
+respectively. The following table records, in order of increasing
+length, the minima of $Z$ for the remaining ranges.
+\[
+\begin{array}{c|c|l}
+ k & n & \min Z\\\hline
+ 1&1&7\\
+ 2&2\text{--}4&49,\ 37,\ 25\\
+ 3&3\text{--}13&343,\ 259,\ 175,\ 139,\ 103,\ 91,\ 79,\ 79,\ 79,\ 79,\ 79\\
+ 4&4\text{--}11&2401,\ 1813,\ 1225,\ 925,\ 625,\ 517,\ 409,\ 349
+\end{array}
+\]
+The exact comparison is $Z^2 9^n\ge 9^{2k}5^n$.
+
+Here is how the enumeration works. When
+$c=0$, the only bad pair is $a=b=0$ since $G$ has full row rank.
+For $c\ne0$, the three lifts with $a\in\langle c\rangle$ all have
+a repeated word.
+For each projective $c\ne0$, use for $a$ a nonzero projective class
+modulo $\langle c\rangle$, represented with zero in a chosen pivot
+coordinate of $c$. Such a class gives twelve pairs, with two choices
+of scale for each of $c$ and the quotient representative, and three
+lifts. A column covers this class precisely when $c\cdot g=0$
+and $a\cdot g\ne0$. The uncovered classes give the bad pairs
+in addition to the $3^{k+1}-2$ repeated ones. A bitset union over
+the selected columns evaluates this count over 10,740,205 subsets.
+A second implementation in ranks three and four uses~\eqref{eq:rank}.
+The package compares the tables and checks a minimizing set for
+each such length directly over difference pairs.
+\end{proof}
+
+As a separate check of Theorem~\ref{thm:main}, one can mark the
+signed columns compatible with each assignment at the vertices.
+Summing the counts over supersets of a prescribed edge set gives
+its exact $Z$. This checks all 1,052,741 signed graphs on one to
+five labeled vertices, including the equality condition. It is
+unnecessary for the inductive proof. The argument leaves arbitrary
+higher-rank generators with no such sparse basis unresolved.
+
+\section{Two companion calculations}
+
+For context, let $T(n)$ be the maximum size of any trifferent code.
+These two calculations concern methods of Bhandari and Khetan.
+They were developed before the December results of Sun and Ge
+and of Girardi, Della Fiore, Lami and Dalai. The latter results
+give stronger general asymptotic bounds in the respective directions.
+
+\paragraph{Overlapping constraints.}
+Keep the local rule on fourteen labels from an alphabet of size
+nine, with multiplicities $4,3,1^7$. Use $609r$ variables of
+degree two and $1484r$ of degree three with $405r$ constraints.
+Delete close pairs at relative label distance below $5671/15120$
+before removing bad triples. The accompanying parameter note derives
+the port inequalities and the type estimate. The resulting ternary
+codes at length $8372r$ have size at least
+$(1-o(1))1.162583^{8372r}$ and relative distance at least
+$5671/20160$. Against the earlier $1.162579$ and $9/32$ this
+increases the base slightly at a small cost in distance. The
+numerical certificate uses 16 pair and 12,792 triple cells.
+It regenerates the local coefficients, reconstructs the subdivisions
+and checks strict inequalities at 49,998 retained vertices using
+integer products rounded upward. For unrestricted growth, Sun and
+Ge obtain a growth lower bound of approximately $1.16984356$.
+
+\paragraph{The hole count.}
+In the notation of the companion upper-bound note let $Z_0$ count
+empty binary boxes, $H,H_0$ count completed and isolated objects and
+$A=\sum d$ sum the numbers of directions with paired contacts at
+the holes. For a hole of degree $d$ let $i$ count isolated triples
+in its local graph. The geometric lemmas of Bhandari and Khetan
+give $\sum\binom d3=3H$, $\sum i=2H+H_0$ and
+$i\le\lfloor d/3\rfloor$ for $d\ge5$. For lower degrees use
+$i\le\binom d3$. These imply
+\[
+ 19d+3i\le80+2\binom d3,\qquad 19A+3H_0\le80Z_0.
+\]
+The first inequality follows by checking $d\le5$ and using
+$2\binom d3-20d+80=(d-6)(d-5)(d+8)/3$ thereafter.
+For the stated moment constraints the coefficient $80/19$ is
+optimal. Seventeen holes with $(d,i)=(4,4)$ and two with
+$(6,2)$ have $H=36$, $H_0=0$ at equality. These are formal
+moments only. Realizability as a code is not asserted.
+
+For $M$ words, count agreeing projected pairs on every coordinate
+subset $I$ with weight $|I|$. Each pair agreeing on $k$ coordinates
+contributes $k2^{k-1}$, with a zero contribution at $k=0$. Thus
+the pair identity of Bhandari and Khetan gives the sum as $A$.
+Applying Cauchy--Schwarz for $|I|\le K$ yields
+\[
+ 19\sum_{j=0}^K j\binom nj(M^2 3^{-j}-M)+6H_0\le160Z_0 .
+\]
+The note evaluates this at $K=\lfloor n/3\rfloor$, lowering the
+constant from $8$ to $\sqrt{640/19}$ in the estimate at scale
+$(3/2)^n/\sqrt n$. The strictly smaller exponential upper base of
+Girardi and coauthors implies that the normalized limit is in fact
+zero. The finite inequality and the sharp moment comparison describe
+what can be obtained within the older method.
+
+\paragraph{Verification and assistance.}
+The \href{https://github.com/sarveshkapre/discoveries/tree/88e7ed70535f4c5e4044291784a97957db27a374/solves/trifferent-asymptotic-estimates}{proof package and companion notes}
+contain four Lean modules with kernel replay logs. They prove the
+rank count, vertex-extension arithmetic given the counting inequalities,
+parameter and port lemmas, and the conditional moment bound.
+The graph and probability arguments, original geometric inputs and
+finite programs have separate justifications. I used OpenAI Codex
+to develop the arguments, formalize lemmas, implement calculations,
+adapt the subdivision data, run checks and draft the manuscript.
+The data guide describes the adaptation and credits the source.
+
+\paragraph{Sources.}
+\begin{itemize}
+\item Yuan and Zhu, \href{https://arxiv.org/abs/2611.11262}{Beating the
+Probabilistic Bound for Hashing and Improving Lower Bounds for
+Trifferent Codes}.
+\item S. Bhandari and A. Khetan,
+\href{https://arxiv.org/abs/2611.33212v1}{Constructions and Upper
+Bounds for Trifferent Codes}, version 1, Sections 2--3 and Appendix A.
+Section 2 discusses the K\"orner--Marton tetracode and the independent
+sampling calculation.
+\item F. Girardi, S. Della Fiore, L. Lami and M. Dalai,
+\href{https://arxiv.org/abs/2612.20309}{Trifferent codes have exponential
+growth strictly below $3/2$}.
+\item Y. Sun and G. Ge, \href{https://arxiv.org/abs/2612.20852}{Perfect
+Matchings and Trifferent Codes}.
+\end{itemize}
+\end{document}
