@@ -149,6 +149,45 @@ Our [joint papers and verification notes](collaborations/README.md) include resu
 <table>
 <tr>
 <td width="50%" valign="top">
+<a href="solves/reflected-triangle-periods/paper.pdf"><img src="solves/reflected-triangle-periods/preview.png" alt="First page of Exact dyadic periods for a normalized Euler convolution" width="480"></a>
+<p><strong><a href="solves/reflected-triangle-periods/paper.pdf">Exact dyadic periods for a normalized Euler convolution</a></strong><br>
+Preprint v1 · <a href="solves/reflected-triangle-periods/README.md">Lean and verification</a></p>
+</td>
+<td width="50%" valign="top">
+<p><strong><a href="catalog/records/reflected-triangle-dyadic-periods.md">When each extra bit doubles the period</a></strong></p>
+<p>For A386381, put B(m) = a(2m + 2)/4ᵐ. Its least period modulo 2ᵏ is 2^max(2,k) for every k ≥ 1. The sequence extends to a continuously differentiable function on the 2-adic integers, with two residue classes on which it preserves distances.</p>
+<p>Lean proves the period and slope estimates from the initial terms and coefficient congruences. The recurrence, coefficient analysis and interpolation are written proofs. Direct checks run through m = 2,048.</p>
+<p><a href="solves/reflected-triangle-periods/citation.bib">BibTeX</a> · <a href="solves/reflected-triangle-periods/replay.txt">Lean replay</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="solves/ordinary-ladder-positivity/paper.pdf"><img src="solves/ordinary-ladder-positivity/preview.png" alt="First page of Realizing sink distributions by paths of cliques" width="480"></a>
+<p><strong><a href="solves/ordinary-ladder-positivity/paper.pdf">Realizing sink distributions by paths of cliques</a></strong><br>
+Preprint v1 · <a href="solves/ordinary-ladder-positivity/README.md">Lean and verification</a></p>
+</td>
+<td width="50%" valign="top">
+<p><strong><a href="catalog/records/clique-path-inverse-sink-law.md">Building a graph from its sink probabilities</a></strong></p>
+<p>Replace each point of a path by a clique and join neighboring cliques completely. A rational probability polynomial of degree k occurs as the sink law of a uniform acyclic orientation exactly when its roots are simple, one is zero and the rest are negative. Both 2k − 1 and 2k columns work.</p>
+<p>Lean checks the rational reconstruction identities and a coloring transfer. The interlacing and graph arguments are written proofs. Direct counts cover 97,629 orientations and the inverse construction passes 3,279 round-trip tests.</p>
+<p><a href="solves/ordinary-ladder-positivity/citation.bib">BibTeX</a> · <a href="solves/ordinary-ladder-positivity/replay.txt">Lean replay</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="solves/connected-omission-extrema/paper.pdf"><img src="solves/connected-omission-extrema/preview.png" alt="First page of The second connected-map count near a star of omitted arcs" width="480"></a>
+<p><strong><a href="solves/connected-omission-extrema/paper.pdf">The second connected-map count near a star of omitted arcs</a></strong><br>
+Preprint v1 · <a href="solves/connected-omission-extrema/README.md">Lean and verification</a></p>
+</td>
+<td width="50%" valign="top">
+<p><strong><a href="catalog/records/connected-functions-second-gap.md">Which forbidden arrows cost the fewest connected maps?</a></strong></p>
+<p>Each vertex forbids itself and one more target. When at least n − 3 vertices forbid the same target, the paper gives the exact second connected-map count and all shapes attaining it. The same shapes come second without that restriction for 5 ≤ n ≤ 15 and, using Mapika’s estimate, for n ≥ 10¹⁴.</p>
+<p>Lean verifies the comparison and tie cases from the counting formulas. An independent enumeration covers 654,286 shapes over orders 3 to 15. The unrestricted second value at orders 16 through 10¹⁴ − 1 is left open.</p>
+<p><a href="solves/connected-omission-extrema/citation.bib">BibTeX</a> · <a href="solves/connected-omission-extrema/replay.txt">Lean replay</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 <a href="solves/witnessed-rise-bound/paper.pdf"><img src="solves/witnessed-rise-bound/preview.png" alt="First page of A six-fifths bound for witnessed rises and the growth of Recamán’s sequence" width="480"></a>
 <p><strong><a href="solves/witnessed-rise-bound/paper.pdf">A six-fifths bound for witnessed rises and the growth of Recamán’s sequence</a></strong><br>
 Preprint v1 · <a href="solves/witnessed-rise-bound/README.md">Lean and verification</a></p>

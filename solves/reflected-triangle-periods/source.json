@@ -1,0 +1,78 @@
+{
+  "slug": "reflected-triangle-periods",
+  "title": "Exact dyadic periods for a normalized Euler convolution",
+  "records": [
+    "reflected-triangle-dyadic-periods",
+    "reflected-triangle-even-recurrence",
+    "reflected-triangle-dyadic-slopes"
+  ],
+  "author": "Sarvesh Kapre",
+  "source": "https://github.com/sarveshkapre/discoveries/tree/fd03fd4f158c8385f4acf09ffa57b96dbd5d848c/solves/reflected-triangle-periods",
+  "source_date": "2026-12-15",
+  "category": "Integer sequences and 2-adic interpolation",
+  "verification": "Lean proves the period and slope estimates from the initial terms and coefficient congruences. The recurrence, coefficient analysis and interpolation are written proofs. Direct checks run through m = 2,048.",
+  "lean": "4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "targets": [
+    "CoefficientLift",
+    "PeriodLift"
+  ],
+  "public_files": {
+    "CoefficientLift.lean": {
+      "path": "solves/reflected-triangle-periods/CoefficientLift.lean",
+      "git_blob": "3575cf605a0be9003be346d9f0002727bc0c9c87"
+    },
+    "LICENSE": {
+      "path": "solves/reflected-triangle-periods/LICENSE",
+      "git_blob": "1cadab39e352e2ba42c5a550b2bcab6011e88e72"
+    },
+    "PeriodLift.lean": {
+      "path": "solves/reflected-triangle-periods/PeriodLift.lean",
+      "git_blob": "443e9b60ac009c153c1d0fbb10f1943ccc849825"
+    },
+    "check_periods.py": {
+      "path": "solves/reflected-triangle-periods/check_periods.py",
+      "git_blob": "dfea0dcba5dcd869dc315346433e1d8d6bd55217"
+    },
+    "earlier.py": {
+      "path": "solves/reflected-triangle-periods/earlier.py",
+      "git_blob": "fff8365b94426e1de8d7244419608b0b5981301d"
+    },
+    "lake-manifest.json": {
+      "path": "solves/reflected-triangle-periods/lake-manifest.json",
+      "git_blob": "0b513c7083843f6821e9627c89788263aa8a5288"
+    },
+    "lakefile.toml": {
+      "path": "solves/reflected-triangle-periods/lakefile.toml",
+      "git_blob": "0829f48fd37cb8e51dcbb552e5d032a4660418d2"
+    },
+    "lean-toolchain": {
+      "path": "solves/reflected-triangle-periods/lean-toolchain",
+      "git_blob": "a8afa7d1b02d96f0671eba854a8dc4b416beb473"
+    },
+    "paper.pdf": {
+      "path": "solves/reflected-triangle-periods/paper.pdf",
+      "git_blob": "c2a0b91567594e41367ece82a0590766f1197b84"
+    },
+    "paper.tex": {
+      "path": "solves/reflected-triangle-periods/paper.tex",
+      "git_blob": "a89b293018094361dea2eea430553e58329fbfe2"
+    },
+    "preview.png": {
+      "path": "solves/reflected-triangle-periods/preview.png",
+      "git_blob": "27a206ddc43653ff9fc152640997d1e5fed8c3ed"
+    },
+    "replay.txt": {
+      "path": "solves/reflected-triangle-periods/replay.txt",
+      "git_blob": "f8e5e4a4eac5c926f5777f5103d9077db15e6687"
+    }
+  },
+  "paper": {
+    "version": "v1",
+    "edition": "Author preprint, December 15, 2026",
+    "sha256": "7d32c7186eaea1c0ea66118d3565932096105d4440e0c913097ef71c59c4849c",
+    "url": "https://github.com/sarveshkapre/discoveries/blob/8c77640e6303b119649dea99e224f82d8cf22f7b/solves/reflected-triangle-periods/paper.pdf"
+  },
+  "revision": "8c77640e6303b119649dea99e224f82d8cf22f7b",
+  "site_pending": true
+}
