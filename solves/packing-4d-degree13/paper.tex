@@ -1,0 +1,165 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,hmargin=0.86in,vmargin=0.83in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={A finite-degree gap and two certificates for lattice packing in dimension four},pdfauthor={Sarvesh Kapre}}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\setlength{\emergencystretch}{1.6em}
+\begin{document}
+\begin{center}
+{\LARGE\bfseries A finite-degree gap and two certificates\\[2pt]for lattice packing in dimension four\par}
+\vspace{7pt}
+Sarvesh Kapre \quad December 15, 2026
+\end{center}
+\begin{abstract}
+The Gaussian lattice three-point programs of Cohn, de Laat and Salmon come close to the density of $D_4$. We show that a fixed axis degree leaves a uniform positive gap. The proof retains finitely many terms in Poisson summation and interpolates the polynomials in a sum of squares. At their level $13$, the resulting density gap exceeds $1.5\cdot 10^{-20}$. We also give small improvements to their two archived feasible solutions at that level. The ordinary and strengthened bounds, rounded upward, are $0.616858174837933$ and $0.616858081527365$.
+\end{abstract}
+
+\section{Normalization and scope}
+The densest lattice packing in dimension four is known \cite{cls}. The problem here is how closely a particular certificate can approach its density. Use minimum distance one and put
+\[
+ \Lambda=2^{-1/2}D_4,\qquad D_4=\{z\in\mathbb Z^4:\textstyle\sum z_i\ \text{is even}\}.
+\]
+Its covolume is $1/2$, and the volume of a ball of radius $1/2$ is $\pi^2/32$. Thus the density is $\pi^2/16$.
+
+In the lattice three-point bound of \cite[Theorem 1.4]{cls} a Schwartz function $f$ on pairs of four-dimensional vectors has $\widehat f\ge0$, $\widehat f(0,0)=1$, and $f(x,y)\le0$ on nonzero pairs where each of $|x|,|y|,|x+y|,|x-y|$ is zero or at least one. The strengthened program also tests the lengths of $x\pm2y$ and $2x\pm y$ in defining this domain. Both tests include all nonzero pairs in $\Lambda^2$. Put $P=f(0,0)$. The density bound is
+\[
+                   B(P)=\frac{\pi^2}{32}\sqrt P.
+\]
+The lattice target corresponds to $P=4$.
+
+For the lower estimate we only need the signs on $\Lambda^2$, the Fourier conditions, and this common axis restriction, with $u=|x|^2$ and $d\ge1$:
+\begin{equation}\label{axis}
+ f(x,0)=f(0,x)=e^{-\pi u}(1-u)S(u),\qquad
+ S(u)=\sum_\ell h_\ell(u)^2,\quad \deg h_\ell\le d-1 .
+\end{equation}
+Here $S(0)=P$. This is the axis sum of squares in the archived programs \cite[Section 5.2]{cls}, with $d$ the number of monomials in the axis Gram basis \cite{data}. The result does not constrain arbitrary Schwartz functions as in \cite[Conjecture 6.1]{cls}, or programs of unbounded degree.
+
+\newpage
+\section{A gap from finitely many shells}
+Let $N_j$ be the number of vectors of squared length $j$ in $\Lambda$. It is positive at each positive integer by the four-square theorem applied to $2j$, since the parity of a sum of squares is the parity of the sum of the coordinates. Define
+\[
+ W_j=2N_j(j-1)e^{-\pi j},\qquad
+ K_d=\sum_{j=2}^{d+1}\frac{(j-1)\binom{d+1}{j}^{\!2} e^{\pi j}}{2N_j}.
+\]
+\begin{theorem}\label{gap}
+Under the conditions above, $K_d>1$ and $P-4\ge 4/(K_d-1)$.
+\end{theorem}
+\begin{proof}
+Apply Poisson summation to $\Lambda\times\Lambda$ with the Fourier convention $e^{-2\pi i\langle x,\xi\rangle}$. The product lattice has covolume $1/4$. Separating the origin gives
+\[
+ P-4=\sum_{z\in\Lambda^2\setminus\{0\}} -f(z)
+       +4\!\!\!\sum_{\xi\in(\Lambda^*)^2\setminus\{0\}}\!\!\widehat f(\xi)
+       \ \ge\ \sum_{j=2}^{d+1} W_j S(j).
+\]
+The last step keeps only the two disjoint nonzero axes and uses \eqref{axis}. Interpolation at $2,\ldots,d+1$ gives, for every polynomial $h$ of degree at most $d-1$,
+\[
+ h(0)=\sum_{j=2}^{d+1}c_j h(j),\qquad
+ c_j=\prod_{\substack{2\le m\le d+1\\m\ne j}}\frac{-m}{j-m}
+     =(-1)^j(j-1)\binom{d+1}{j}.
+\]
+By Cauchy--Schwarz applied to $c_j/\sqrt{W_j}$ and $\sqrt{W_j}h(j)$,
+\[
+ h(0)^2\le K_d\sum_j W_j h(j)^2 .
+\]
+Sum this over the squares in \eqref{axis}. It follows that $4\le P\le K_d(P-4)$. This forces $P>4$, $K_d>1$ and the stated bound.
+\end{proof}
+
+A polynomial with nonzero value at zero cannot vanish on infinitely many shells. That observation excludes attainment by any one polynomial. The theorem also rules out approaching equality along a sequence of different polynomials with a common degree limit.
+
+The dependence on degree can be bounded without counting the shells. For example, $2K_d\le d(1+e^{\pi/2})^{2d+2}$ follows by dropping the multiplicities, bounding $j-1$ by $d$, and bounding the sum of squares by the square of the sum in the binomial expansion.
+
+\newpage
+\section{An explicit obstruction at level thirteen}
+For $j=2,\ldots,14$ the multiplicities are
+\[
+ 24,\ 96,\ 24,\ 144,\ 96,\ 192,\ 24,\ 312,\ 144,\ 288,\ 96,\ 336,\ 192.
+\]
+To recover these counts, form the histogram of $a^2+b^2$ for $-5\le a,b\le5$ and convolve it with itself at $2j$. No omitted coordinate can have square at most $28$.
+
+For a rational bound use $e^\pi<93/4$, obtained by raising to the seventh power and using $7\pi<22$ and $e<2.7182818286$. Put
+\[
+ D_j=\left\lceil\frac{93^j}{4^j\,2N_j(j-1)}\right\rceil .
+\]
+Since $W_j>1/D_j$, integer arithmetic gives
+\[
+ K_{13}<\sum_{j=2}^{14} c_j^2D_j
+        =18\,452\,926\,500\,469\,370\,242 < 2\cdot10^{19}.
+\]
+Consequently $P>4+2\cdot10^{-19}$. By squaring the proposed lower bound, we obtain $\sqrt P>2+49\cdot10^{-21}$. Using $\pi>3.14$ gives
+\[
+                 B(P)-\frac{\pi^2}{16}>1.5\cdot 10^{-20}.
+\]
+The actual residual in the stronger certificate below is about $7.81\cdot10^{-6}$. This lower bound leaves substantial room for further improvement.
+
+\section{Two feasible points}
+We give the objectives as exact decimals. The archived values are the targets of the original numerical files \cite{data}. The two revisions use the same bases, degree and normalization.
+\[
+\begin{array}{lrr}
+ &\mathrm{Archived}\ P&\mathrm{Revised}\ P\\ \hline
+ \mathrm{Ordinary}&4.000102455&4.000102453652066980315475\\
+ \mathrm{Strengthened}&4.00010124348335258054&4.000101243481501580246007584
+\end{array}
+\]
+The following bounds on $B$ round the new values up. The decreases compare the underlying values before rounding.
+\[
+\begin{array}{lrr}
+ &\mathrm{Revised\ upper\ bound}&\mathrm{Decrease\ (approx.)}\\ \hline
+ \mathrm{Ordinary}&0.616858174837933&1.03933\cdot10^{-10}\\
+ \mathrm{Strengthened}&0.616858081527365&1.42722\cdot10^{-13}
+\end{array}
+\]
+Neither change affects the nine decimal places printed in \cite[Tables 6.2 and 6.3]{cls}. These comparisons concern the archived feasible points. We do not assert optimality within either program.
+
+\newpage
+\section{How to check the two revisions}
+Write $u=|x|^2$, $v=|y|^2$, $s=u+v$, $w=uv$, $t=\langle x,y\rangle^2$. In the coordinates $(s,w,t)$ write $f=p e^{-\pi s}$ and $\widehat f=q e^{-\pi s}$. The verification follows the sum-of-squares model of \cite{cls}. Each multiplier below has a separate sum of squares. A symmetric block and a block with an additional factor $s^2-4w=(u-v)^2$ provide that sum.
+
+For $-p$ the ordinary multipliers are
+\[
+    1,\quad w-s+1,\quad s-2,\quad (s-1)^2-4t,\quad t(w-t).
+\]
+They are nonnegative when $u,v\ge1$ and $|x\pm y|\ge1$. For example, the fourth is $(|x+y|^2-1)(|x-y|^2-1)$. For the exceptional axis and diagonal use \eqref{axis} and the analogous identity at $(x,x)$. Sign and swap symmetries also cover $(0,y)$ and $(x,-x)$.
+
+Set $A=(u+4v-1)^2-16t$ and $B=(4u+v-1)^2-16t$. The strengthened case adds $A+B$ and $AB$ as multipliers for $-p$. Here $A$ and $B$ are products of the analogous two factors for the additional lengths. The extra identity at $(x,2x)$ covers the new exceptional cases. For $q$ the multipliers in both models are $1,s,w,t(w-t)$, all nonnegative by Cauchy--Schwarz.
+
+\paragraph{Transform.}
+For a polynomial times the standard Gaussian, the transformed polynomial is obtained by applying $\exp(\Delta/(4\pi))$ and then substituting $-i(x,y)$. This follows by differentiating the Gaussian transform with linear sources. The calculation terminates, since the Laplacian reduces degree. For $m_{abh}=s^a w^b t^h$ in eight real coordinates the recurrence is
+\begin{align*}
+ \Delta m_{abh}={}&4a(3+a+4b+4h)m_{a-1,b,h}\\
+ &+2b(2+2b+4h)m_{a+1,b-1,h}
+      +2h(2h-1)m_{a+1,b,h-1}.
+\end{align*}
+Omit terms whose multiplying index is zero. Substitution multiplies each resulting monomial by $(-1)^{a+2b+2h}$ using its own indices.
+
+\paragraph{Search.}
+Starting at the archived Gram matrices, choose 147 ordinary or 184 strengthened free entries. Compute the compensating pivot directions, rescale each block using the inverse Cholesky factor, and fit a combination of free directions by least squares to reduce the matrix change for a unit objective decrease. Take five steps limited by the first loss of positive definiteness, rescaling after each nonfinal step. The search supplies input decimals only. Its floating-point estimates play no role in the proof of feasibility.
+
+\newpage
+\paragraph{Certification.}
+The \href{https://github.com/sarveshkapre/discoveries/tree/2eaa1697f3b8bfcb34c8d936cbcd9b436707047d/solves/packing-4d-degree13}{proof package} gives the free changes as decimal strings and checks the hashes of six data files from \cite{data}. At each working precision, choose dyadic midpoints of the archived entries and add the prescribed decimal changes to the chosen nonpivot coordinates. The coefficient identities, Fourier normalization and prescribed objective form a square system in the pivot corrections. For the ordinary system there are 964 rows, and for the strengthened system there are 990.
+
+The verifier uses outward-rounded Arb arithmetic to enclose the pivot solution by interval LU. Invertibility and this solve give existence of exact coefficients. It then re-expands the corrected matrices. Every residual enclosure contains zero and has absolute upper bound below $10^{-45}$. This second test checks the assembly of the system. Small residuals alone would not establish feasibility.
+
+Finally, interval Cholesky gives strictly positive pivots for all 20 ordinary and all 25 strengthened blocks, including the univariate ones. This proves the sign constraints for the exact solution inside the enclosures. The calculation succeeds at 768, 896 and 1,024 bits. The corrected archived solutions at their original objectives pass the same checks.
+
+The change is not solely an adjustment along the old objective direction. Relative to the corrected archive, the ordinary $sw$ and $w^2t$ coefficients change by approximately $-3.06\cdot10^{-8}$ and $-1.78\cdot10^{-8}$. The strengthened changes are about $-4.14\cdot10^{-11}$ and $-5.32\cdot10^{-11}$. In both cases the change in $w^2t$ relative to the pivot-only direction at the same objective also excludes zero.
+
+\paragraph{Formal scope.}
+Lean verifies the shell convolution, the thirteen interpolation moments, the exponential and rational estimates and the implication from the retained-shell inequality to the objective and density gaps. It also checks the conversions of all four objectives. The Poisson argument, the identification of the axis basis and the analytic reduction to matrix feasibility are given in the text. The large matrix computations use Python and Arb separately.
+
+\paragraph{Disclosure.}
+OpenAI Codex assisted with the certificate search and verification, developed the quantitative interpolation argument, and generated code, formal proofs and manuscript text. This is an author preprint.
+
+\begin{thebibliography}{2}
+\bibitem{cls} H. Cohn, D. de Laat and A. Salmon.
+\emph{Three-point bounds for sphere packing}.
+\href{https://arxiv.org/abs/2206.15373}{arXiv:2206.15373}.
+\bibitem{data} H. Cohn, D. de Laat and A. Salmon.
+\emph{Data for “Three-point bounds for sphere packing”}.
+\href{https://hdl.handle.net/1721.1/143590}{MIT DSpace, 1721.1/143590}.
+\end{thebibliography}
+\end{document}
