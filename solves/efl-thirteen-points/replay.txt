@@ -1,5 +1,5 @@
 Lean 4.36.0 with Mathlib at fc4f59e577feb1a4956671bc04ac18aaaf8cd842
-All 10 modules compiled and passed individual kernel replay.
+All 12 modules compiled and passed individual kernel replay.
 Used the LeanChecker.lean entry point with --tstack=65536 and -j1.
 
 'Thirteen.core_subset' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -27,6 +27,9 @@ Used the LeanChecker.lean entry point with --tstack=65536 and -j1.
 'Thirteen.weighted_count' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Thirteen.weighted_color' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Thirteen.weighted_cliques' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PointExtension.signed_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PointExtension.extensions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PointExtension.matching_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
 
 replaying PairCompletion
 replaying CoreReduction
@@ -38,8 +41,11 @@ replaying CliqueForm
 replaying OrbitWeight
 replaying LinkInvariant
 replaying WeightedCensus
+replaying MatchedPairs
+replaying SignedSupport
 
-The ten modules prove the reduction and conditional transfer.
+Ten modules prove the reduction and conditional transfer.
+MatchedPairs and SignedSupport prove the signed matching formula.
 Generation and checking every witness are separate C++ computations.
 
 c++ -O3 -std=c++17 tests.cpp -o tests
@@ -79,3 +85,8 @@ Partial replay only. Resume without --shard for a complete comparison.
 Starter list and prefix match.
 1/1  shard 0 matches.
 Partial replay only. Resume without --shard for a complete comparison.
+
+c++ -O3 -std=c++17 addpoints.cpp -o addpoints
+./addpoints > observed.txt
+cmp observed.txt addpoints.txt
+All one-point and two-point predictions agree with the primary counts through order 13.

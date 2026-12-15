@@ -20,4 +20,6 @@ roots = [
   "OrbitWeight",
   "LinkInvariant",
   "WeightedCensus",
+  "MatchedPairs",
+  "SignedSupport",
 ]
