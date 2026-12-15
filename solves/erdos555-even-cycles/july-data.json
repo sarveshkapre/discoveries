@@ -1,0 +1,4129 @@
+{
+  "archive_sha256": "17af76415fe57fc8eec78b851e802dd999580b56a2d2fed13a27df65d78f0a29",
+  "counts": [
+    {
+      "n_vertices": 1,
+      "n_colors": 2,
+      "cycle_length": 4,
+      "valid_labelled_colorings": "1",
+      "search_nodes_after_symmetry_fix": "1",
+      "seconds": 9e-08
+    },
+    {
+      "n_vertices": 2,
+      "n_colors": 2,
+      "cycle_length": 4,
+      "valid_labelled_colorings": "2",
+      "search_nodes_after_symmetry_fix": "1",
+      "seconds": 1e-07
+    },
+    {
+      "n_vertices": 3,
+      "n_colors": 2,
+      "cycle_length": 4,
+      "valid_labelled_colorings": "8",
+      "search_nodes_after_symmetry_fix": "7",
+      "seconds": 2.3e-07
+    },
+    {
+      "n_vertices": 4,
+      "n_colors": 2,
+      "cycle_length": 4,
+      "valid_labelled_colorings": "44",
+      "search_nodes_after_symmetry_fix": "51",
+      "seconds": 1.362e-06
+    },
+    {
+      "n_vertices": 5,
+      "n_colors": 2,
+      "cycle_length": 4,
+      "valid_labelled_colorings": "72",
+      "search_nodes_after_symmetry_fix": "285",
+      "seconds": 1.0206e-05
+    },
+    {
+      "n_vertices": 6,
+      "n_colors": 2,
+      "cycle_length": 4,
+      "valid_labelled_colorings": "0",
+      "search_nodes_after_symmetry_fix": "1041",
+      "seconds": 3.9549e-05
+    },
+    {
+      "n_vertices": 1,
+      "n_colors": 3,
+      "cycle_length": 4,
+      "valid_labelled_colorings": "1",
+      "search_nodes_after_symmetry_fix": "1",
+      "seconds": 6e-08
+    },
+    {
+      "n_vertices": 2,
+      "n_colors": 3,
+      "cycle_length": 4,
+      "valid_labelled_colorings": "3",
+      "search_nodes_after_symmetry_fix": "1",
+      "seconds": 9e-08
+    },
+    {
+      "n_vertices": 3,
+      "n_colors": 3,
+      "cycle_length": 4,
+      "valid_labelled_colorings": "27",
+      "search_nodes_after_symmetry_fix": "13",
+      "seconds": 2.8e-07
+    },
+    {
+      "n_vertices": 4,
+      "n_colors": 3,
+      "cycle_length": 4,
+      "valid_labelled_colorings": "654",
+      "search_nodes_after_symmetry_fix": "336",
+      "seconds": 4.627e-06
+    },
+    {
+      "n_vertices": 5,
+      "n_colors": 3,
+      "cycle_length": 4,
+      "valid_labelled_colorings": "34686",
+      "search_nodes_after_symmetry_fix": "19163",
+      "seconds": 0.000246898
+    },
+    {
+      "n_vertices": 6,
+      "n_colors": 3,
+      "cycle_length": 4,
+      "valid_labelled_colorings": "2858616",
+      "search_nodes_after_symmetry_fix": "1833804",
+      "seconds": 0.0467094
+    },
+    {
+      "n_vertices": 1,
+      "n_colors": 2,
+      "cycle_length": 6,
+      "valid_labelled_colorings": "1",
+      "search_nodes_after_symmetry_fix": "1",
+      "seconds": 1.1e-07
+    },
+    {
+      "n_vertices": 2,
+      "n_colors": 2,
+      "cycle_length": 6,
+      "valid_labelled_colorings": "2",
+      "search_nodes_after_symmetry_fix": "1",
+      "seconds": 1e-07
+    },
+    {
+      "n_vertices": 3,
+      "n_colors": 2,
+      "cycle_length": 6,
+      "valid_labelled_colorings": "8",
+      "search_nodes_after_symmetry_fix": "7",
+      "seconds": 2.3e-07
+    },
+    {
+      "n_vertices": 4,
+      "n_colors": 2,
+      "cycle_length": 6,
+      "valid_labelled_colorings": "64",
+      "search_nodes_after_symmetry_fix": "63",
+      "seconds": 1.202e-06
+    },
+    {
+      "n_vertices": 5,
+      "n_colors": 2,
+      "cycle_length": 6,
+      "valid_labelled_colorings": "1024",
+      "search_nodes_after_symmetry_fix": "1023",
+      "seconds": 1.989e-05
+    },
+    {
+      "n_vertices": 6,
+      "n_colors": 2,
+      "cycle_length": 6,
+      "valid_labelled_colorings": "13812",
+      "search_nodes_after_symmetry_fix": "18070",
+      "seconds": 0.000695015
+    },
+    {
+      "n_vertices": 7,
+      "n_colors": 2,
+      "cycle_length": 6,
+      "valid_labelled_colorings": "34104",
+      "search_nodes_after_symmetry_fix": "130250",
+      "seconds": 0.0100848
+    },
+    {
+      "n_vertices": 1,
+      "n_colors": 3,
+      "cycle_length": 6,
+      "valid_labelled_colorings": "1",
+      "search_nodes_after_symmetry_fix": "1",
+      "seconds": 7e-08
+    },
+    {
+      "n_vertices": 2,
+      "n_colors": 3,
+      "cycle_length": 6,
+      "valid_labelled_colorings": "3",
+      "search_nodes_after_symmetry_fix": "1",
+      "seconds": 1e-07
+    },
+    {
+      "n_vertices": 3,
+      "n_colors": 3,
+      "cycle_length": 6,
+      "valid_labelled_colorings": "27",
+      "search_nodes_after_symmetry_fix": "13",
+      "seconds": 3.01e-07
+    },
+    {
+      "n_vertices": 4,
+      "n_colors": 3,
+      "cycle_length": 6,
+      "valid_labelled_colorings": "729",
+      "search_nodes_after_symmetry_fix": "364",
+      "seconds": 3.535e-06
+    },
+    {
+      "n_vertices": 5,
+      "n_colors": 3,
+      "cycle_length": 6,
+      "valid_labelled_colorings": "59049",
+      "search_nodes_after_symmetry_fix": "29524",
+      "seconds": 0.00029546
+    },
+    {
+      "n_vertices": 6,
+      "n_colors": 3,
+      "cycle_length": 6,
+      "valid_labelled_colorings": "12214062",
+      "search_nodes_after_symmetry_fix": "6270398",
+      "seconds": 0.0981898
+    },
+    {
+      "n_vertices": 8,
+      "n_colors": 2,
+      "cycle_length": 6,
+      "valid_labelled_colorings": "0",
+      "search_nodes_after_symmetry_fix": "381711",
+      "seconds": 0.0421989
+    },
+    {
+      "n_vertices": 7,
+      "n_colors": 3,
+      "cycle_length": 4,
+      "valid_labelled_colorings": "224225280",
+      "search_nodes_after_symmetry_fix": "195733069",
+      "seconds": 5.45338
+    },
+    {
+      "n_vertices": 1,
+      "n_colors": 2,
+      "cycle_length": 8,
+      "valid_labelled_colorings": "1",
+      "search_nodes_after_symmetry_fix": "1",
+      "seconds": 6e-08
+    },
+    {
+      "n_vertices": 2,
+      "n_colors": 2,
+      "cycle_length": 8,
+      "valid_labelled_colorings": "2",
+      "search_nodes_after_symmetry_fix": "1",
+      "seconds": 9e-08
+    },
+    {
+      "n_vertices": 3,
+      "n_colors": 2,
+      "cycle_length": 8,
+      "valid_labelled_colorings": "8",
+      "search_nodes_after_symmetry_fix": "7",
+      "seconds": 3.51e-07
+    },
+    {
+      "n_vertices": 4,
+      "n_colors": 2,
+      "cycle_length": 8,
+      "valid_labelled_colorings": "64",
+      "search_nodes_after_symmetry_fix": "63",
+      "seconds": 1.181e-06
+    },
+    {
+      "n_vertices": 5,
+      "n_colors": 2,
+      "cycle_length": 8,
+      "valid_labelled_colorings": "1024",
+      "search_nodes_after_symmetry_fix": "1023",
+      "seconds": 1.968e-05
+    },
+    {
+      "n_vertices": 6,
+      "n_colors": 2,
+      "cycle_length": 8,
+      "valid_labelled_colorings": "32768",
+      "search_nodes_after_symmetry_fix": "32767",
+      "seconds": 0.000955213
+    },
+    {
+      "n_vertices": 7,
+      "n_colors": 2,
+      "cycle_length": 8,
+      "valid_labelled_colorings": "2097152",
+      "search_nodes_after_symmetry_fix": "2097151",
+      "seconds": 0.123743
+    },
+    {
+      "n_vertices": 8,
+      "n_colors": 2,
+      "cycle_length": 8,
+      "valid_labelled_colorings": "34885132",
+      "search_nodes_after_symmetry_fix": "53915966",
+      "seconds": 7.12618
+    }
+  ],
+  "cyclic": [
+    {
+      "cycle_length": 4,
+      "difference_classes": 2,
+      "first_assignment": [
+        0,
+        1
+      ],
+      "n_colors": 2,
+      "n_vertices": 5,
+      "seconds": 2.8912999937347195e-05,
+      "tested_after_color_fix": 2,
+      "valid_after_color_fix": 1,
+      "valid_labelled_color_assignments": 2
+    },
+    {
+      "cycle_length": 4,
+      "difference_classes": 3,
+      "first_assignment": null,
+      "n_colors": 2,
+      "n_vertices": 6,
+      "seconds": 4.2201999917779176e-05,
+      "tested_after_color_fix": 4,
+      "valid_after_color_fix": 0,
+      "valid_labelled_color_assignments": 0
+    },
+    {
+      "cycle_length": 4,
+      "difference_classes": 4,
+      "first_assignment": null,
+      "n_colors": 3,
+      "n_vertices": 9,
+      "seconds": 0.00030598499995448947,
+      "tested_after_color_fix": 27,
+      "valid_after_color_fix": 0,
+      "valid_labelled_color_assignments": 0
+    },
+    {
+      "cycle_length": 4,
+      "difference_classes": 5,
+      "first_assignment": null,
+      "n_colors": 3,
+      "n_vertices": 10,
+      "seconds": 0.0010826120000047013,
+      "tested_after_color_fix": 81,
+      "valid_after_color_fix": 0,
+      "valid_labelled_color_assignments": 0
+    },
+    {
+      "cycle_length": 6,
+      "difference_classes": 5,
+      "first_assignment": null,
+      "n_colors": 3,
+      "n_vertices": 11,
+      "seconds": 0.03853872100000899,
+      "tested_after_color_fix": 81,
+      "valid_after_color_fix": 0,
+      "valid_labelled_color_assignments": 0
+    },
+    {
+      "cycle_length": 8,
+      "difference_classes": 7,
+      "first_assignment": null,
+      "n_colors": 3,
+      "n_vertices": 15,
+      "seconds": 10.298738380000032,
+      "tested_after_color_fix": 729,
+      "valid_after_color_fix": 0,
+      "valid_labelled_color_assignments": 0
+    },
+    {
+      "cycle_length": 4,
+      "difference_classes": 8,
+      "first_assignment": null,
+      "n_colors": 4,
+      "n_vertices": 17,
+      "seconds": 0.5869667839999693,
+      "tested_after_color_fix": 16384,
+      "valid_after_color_fix": 0,
+      "valid_labelled_color_assignments": 0
+    },
+    {
+      "cycle_length": 4,
+      "difference_classes": 9,
+      "first_assignment": null,
+      "n_colors": 4,
+      "n_vertices": 18,
+      "seconds": 2.6405880419999903,
+      "tested_after_color_fix": 65536,
+      "valid_after_color_fix": 0,
+      "valid_labelled_color_assignments": 0
+    }
+  ],
+  "certificates": {
+    "circulant_k2_K5_C4.json": {
+      "claim": "A 2-edge-colouring of K_5 with no monochromatic C_4",
+      "construction": "exhaustive circulant difference-class search",
+      "edges": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          0,
+          3,
+          1
+        ],
+        [
+          0,
+          4,
+          0
+        ],
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          1,
+          3,
+          1
+        ],
+        [
+          1,
+          4,
+          1
+        ],
+        [
+          2,
+          3,
+          0
+        ],
+        [
+          2,
+          4,
+          1
+        ],
+        [
+          3,
+          4,
+          0
+        ]
+      ],
+      "format": "erdos555-edge-coloring-v1",
+      "metadata": {
+        "difference_colors": [
+          0,
+          1
+        ],
+        "group": "Z/5Z"
+      },
+      "n_colors": 2,
+      "n_vertices": 5,
+      "sha256_without_hash_field": "23830db9d2e72581b22655a921d2760b26b8a30464b6fae1256b0b3b609330e6",
+      "target_cycle_length": 4
+    },
+    "dzido_k2_C4.json": {
+      "claim": "A 2-edge-colouring of K_4 with no monochromatic C_4",
+      "construction": "Dzido--Nowik--Szuca (2005)",
+      "edges": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          3,
+          1
+        ],
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          1,
+          3,
+          1
+        ],
+        [
+          2,
+          3,
+          1
+        ]
+      ],
+      "format": "erdos555-edge-coloring-v1",
+      "metadata": {
+        "new_block": [
+          3
+        ],
+        "old": {
+          "groups": [
+            [
+              0,
+              1,
+              2
+            ]
+          ],
+          "special": [],
+          "type": "odd"
+        },
+        "type": "even-extension"
+      },
+      "n_colors": 2,
+      "n_vertices": 4,
+      "sha256_without_hash_field": "70b3da5be431eceb826dc3f53b2dd7021b098254a481a6287f7e0a36d7b5491d",
+      "target_cycle_length": 4
+    },
+    "dzido_k2_C6.json": {
+      "claim": "A 2-edge-colouring of K_7 with no monochromatic C_6",
+      "construction": "Dzido--Nowik--Szuca (2005)",
+      "edges": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          3,
+          0
+        ],
+        [
+          0,
+          4,
+          0
+        ],
+        [
+          0,
+          5,
+          1
+        ],
+        [
+          0,
+          6,
+          1
+        ],
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          1,
+          3,
+          0
+        ],
+        [
+          1,
+          4,
+          0
+        ],
+        [
+          1,
+          5,
+          1
+        ],
+        [
+          1,
+          6,
+          1
+        ],
+        [
+          2,
+          3,
+          0
+        ],
+        [
+          2,
+          4,
+          0
+        ],
+        [
+          2,
+          5,
+          1
+        ],
+        [
+          2,
+          6,
+          1
+        ],
+        [
+          3,
+          4,
+          0
+        ],
+        [
+          3,
+          5,
+          1
+        ],
+        [
+          3,
+          6,
+          1
+        ],
+        [
+          4,
+          5,
+          1
+        ],
+        [
+          4,
+          6,
+          1
+        ],
+        [
+          5,
+          6,
+          1
+        ]
+      ],
+      "format": "erdos555-edge-coloring-v1",
+      "metadata": {
+        "new_block": [
+          5,
+          6
+        ],
+        "old": {
+          "groups": [
+            [
+              0,
+              1,
+              2,
+              3,
+              4
+            ]
+          ],
+          "special": [],
+          "type": "odd"
+        },
+        "type": "even-extension"
+      },
+      "n_colors": 2,
+      "n_vertices": 7,
+      "sha256_without_hash_field": "94e1dc82320c0f099e01e80b3b81020cff5de5cdf31e227d756a4baa5ed90700",
+      "target_cycle_length": 6
+    },
+    "dzido_k2_C8.json": {
+      "claim": "A 2-edge-colouring of K_10 with no monochromatic C_8",
+      "construction": "Dzido--Nowik--Szuca (2005)",
+      "edges": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          3,
+          0
+        ],
+        [
+          0,
+          4,
+          0
+        ],
+        [
+          0,
+          5,
+          0
+        ],
+        [
+          0,
+          6,
+          0
+        ],
+        [
+          0,
+          7,
+          1
+        ],
+        [
+          0,
+          8,
+          1
+        ],
+        [
+          0,
+          9,
+          1
+        ],
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          1,
+          3,
+          0
+        ],
+        [
+          1,
+          4,
+          0
+        ],
+        [
+          1,
+          5,
+          0
+        ],
+        [
+          1,
+          6,
+          0
+        ],
+        [
+          1,
+          7,
+          1
+        ],
+        [
+          1,
+          8,
+          1
+        ],
+        [
+          1,
+          9,
+          1
+        ],
+        [
+          2,
+          3,
+          0
+        ],
+        [
+          2,
+          4,
+          0
+        ],
+        [
+          2,
+          5,
+          0
+        ],
+        [
+          2,
+          6,
+          0
+        ],
+        [
+          2,
+          7,
+          1
+        ],
+        [
+          2,
+          8,
+          1
+        ],
+        [
+          2,
+          9,
+          1
+        ],
+        [
+          3,
+          4,
+          0
+        ],
+        [
+          3,
+          5,
+          0
+        ],
+        [
+          3,
+          6,
+          0
+        ],
+        [
+          3,
+          7,
+          1
+        ],
+        [
+          3,
+          8,
+          1
+        ],
+        [
+          3,
+          9,
+          1
+        ],
+        [
+          4,
+          5,
+          0
+        ],
+        [
+          4,
+          6,
+          0
+        ],
+        [
+          4,
+          7,
+          1
+        ],
+        [
+          4,
+          8,
+          1
+        ],
+        [
+          4,
+          9,
+          1
+        ],
+        [
+          5,
+          6,
+          0
+        ],
+        [
+          5,
+          7,
+          1
+        ],
+        [
+          5,
+          8,
+          1
+        ],
+        [
+          5,
+          9,
+          1
+        ],
+        [
+          6,
+          7,
+          1
+        ],
+        [
+          6,
+          8,
+          1
+        ],
+        [
+          6,
+          9,
+          1
+        ],
+        [
+          7,
+          8,
+          1
+        ],
+        [
+          7,
+          9,
+          1
+        ],
+        [
+          8,
+          9,
+          1
+        ]
+      ],
+      "format": "erdos555-edge-coloring-v1",
+      "metadata": {
+        "new_block": [
+          7,
+          8,
+          9
+        ],
+        "old": {
+          "groups": [
+            [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ]
+          ],
+          "special": [],
+          "type": "odd"
+        },
+        "type": "even-extension"
+      },
+      "n_colors": 2,
+      "n_vertices": 10,
+      "sha256_without_hash_field": "3bb0d35a1561fa094d4b0f8a2ded2dd5255bf3e641544e57d337270d5a378d0e",
+      "target_cycle_length": 8
+    },
+    "dzido_k3_C4.json": {
+      "claim": "A 3-edge-colouring of K_7 with no monochromatic C_4",
+      "construction": "Dzido--Nowik--Szuca (2005)",
+      "edges": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          0,
+          3,
+          0
+        ],
+        [
+          0,
+          4,
+          0
+        ],
+        [
+          0,
+          5,
+          1
+        ],
+        [
+          0,
+          6,
+          2
+        ],
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          1,
+          3,
+          1
+        ],
+        [
+          1,
+          4,
+          0
+        ],
+        [
+          1,
+          5,
+          1
+        ],
+        [
+          1,
+          6,
+          2
+        ],
+        [
+          2,
+          3,
+          2
+        ],
+        [
+          2,
+          4,
+          0
+        ],
+        [
+          2,
+          5,
+          1
+        ],
+        [
+          2,
+          6,
+          2
+        ],
+        [
+          3,
+          4,
+          0
+        ],
+        [
+          3,
+          5,
+          1
+        ],
+        [
+          3,
+          6,
+          2
+        ],
+        [
+          4,
+          5,
+          0
+        ],
+        [
+          4,
+          6,
+          0
+        ],
+        [
+          5,
+          6,
+          1
+        ]
+      ],
+      "format": "erdos555-edge-coloring-v1",
+      "metadata": {
+        "groups": [
+          [
+            0
+          ],
+          [
+            1
+          ],
+          [
+            2
+          ],
+          [
+            3
+          ]
+        ],
+        "special": [
+          4,
+          5,
+          6
+        ],
+        "type": "odd"
+      },
+      "n_colors": 3,
+      "n_vertices": 7,
+      "sha256_without_hash_field": "73065c851e6f172eb862059ae47c2ed9784ce02c1ee9d39d4eeaf69a9dbd5b09",
+      "target_cycle_length": 4
+    },
+    "dzido_k3_C6.json": {
+      "claim": "A 3-edge-colouring of K_11 with no monochromatic C_6",
+      "construction": "Dzido--Nowik--Szuca (2005)",
+      "edges": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          2,
+          2
+        ],
+        [
+          0,
+          3,
+          2
+        ],
+        [
+          0,
+          4,
+          1
+        ],
+        [
+          0,
+          5,
+          1
+        ],
+        [
+          0,
+          6,
+          0
+        ],
+        [
+          0,
+          7,
+          0
+        ],
+        [
+          0,
+          8,
+          0
+        ],
+        [
+          0,
+          9,
+          1
+        ],
+        [
+          0,
+          10,
+          2
+        ],
+        [
+          1,
+          2,
+          2
+        ],
+        [
+          1,
+          3,
+          2
+        ],
+        [
+          1,
+          4,
+          1
+        ],
+        [
+          1,
+          5,
+          1
+        ],
+        [
+          1,
+          6,
+          0
+        ],
+        [
+          1,
+          7,
+          0
+        ],
+        [
+          1,
+          8,
+          0
+        ],
+        [
+          1,
+          9,
+          1
+        ],
+        [
+          1,
+          10,
+          2
+        ],
+        [
+          2,
+          3,
+          0
+        ],
+        [
+          2,
+          4,
+          0
+        ],
+        [
+          2,
+          5,
+          0
+        ],
+        [
+          2,
+          6,
+          1
+        ],
+        [
+          2,
+          7,
+          1
+        ],
+        [
+          2,
+          8,
+          0
+        ],
+        [
+          2,
+          9,
+          1
+        ],
+        [
+          2,
+          10,
+          2
+        ],
+        [
+          3,
+          4,
+          0
+        ],
+        [
+          3,
+          5,
+          0
+        ],
+        [
+          3,
+          6,
+          1
+        ],
+        [
+          3,
+          7,
+          1
+        ],
+        [
+          3,
+          8,
+          0
+        ],
+        [
+          3,
+          9,
+          1
+        ],
+        [
+          3,
+          10,
+          2
+        ],
+        [
+          4,
+          5,
+          0
+        ],
+        [
+          4,
+          6,
+          2
+        ],
+        [
+          4,
+          7,
+          2
+        ],
+        [
+          4,
+          8,
+          0
+        ],
+        [
+          4,
+          9,
+          1
+        ],
+        [
+          4,
+          10,
+          2
+        ],
+        [
+          5,
+          6,
+          2
+        ],
+        [
+          5,
+          7,
+          2
+        ],
+        [
+          5,
+          8,
+          0
+        ],
+        [
+          5,
+          9,
+          1
+        ],
+        [
+          5,
+          10,
+          2
+        ],
+        [
+          6,
+          7,
+          0
+        ],
+        [
+          6,
+          8,
+          0
+        ],
+        [
+          6,
+          9,
+          1
+        ],
+        [
+          6,
+          10,
+          2
+        ],
+        [
+          7,
+          8,
+          0
+        ],
+        [
+          7,
+          9,
+          1
+        ],
+        [
+          7,
+          10,
+          2
+        ],
+        [
+          8,
+          9,
+          0
+        ],
+        [
+          8,
+          10,
+          0
+        ],
+        [
+          9,
+          10,
+          1
+        ]
+      ],
+      "format": "erdos555-edge-coloring-v1",
+      "metadata": {
+        "groups": [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            6,
+            7
+          ]
+        ],
+        "special": [
+          8,
+          9,
+          10
+        ],
+        "type": "odd"
+      },
+      "n_colors": 3,
+      "n_vertices": 11,
+      "sha256_without_hash_field": "cb701cbdb543cb360185ff558336a50e0054151e18a6f09c765a7d7c1a6af10d",
+      "target_cycle_length": 6
+    },
+    "dzido_k3_C8.json": {
+      "claim": "A 3-edge-colouring of K_15 with no monochromatic C_8",
+      "construction": "Dzido--Nowik--Szuca (2005)",
+      "edges": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          3,
+          2
+        ],
+        [
+          0,
+          4,
+          2
+        ],
+        [
+          0,
+          5,
+          2
+        ],
+        [
+          0,
+          6,
+          1
+        ],
+        [
+          0,
+          7,
+          1
+        ],
+        [
+          0,
+          8,
+          1
+        ],
+        [
+          0,
+          9,
+          0
+        ],
+        [
+          0,
+          10,
+          0
+        ],
+        [
+          0,
+          11,
+          0
+        ],
+        [
+          0,
+          12,
+          0
+        ],
+        [
+          0,
+          13,
+          1
+        ],
+        [
+          0,
+          14,
+          2
+        ],
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          1,
+          3,
+          2
+        ],
+        [
+          1,
+          4,
+          2
+        ],
+        [
+          1,
+          5,
+          2
+        ],
+        [
+          1,
+          6,
+          1
+        ],
+        [
+          1,
+          7,
+          1
+        ],
+        [
+          1,
+          8,
+          1
+        ],
+        [
+          1,
+          9,
+          0
+        ],
+        [
+          1,
+          10,
+          0
+        ],
+        [
+          1,
+          11,
+          0
+        ],
+        [
+          1,
+          12,
+          0
+        ],
+        [
+          1,
+          13,
+          1
+        ],
+        [
+          1,
+          14,
+          2
+        ],
+        [
+          2,
+          3,
+          2
+        ],
+        [
+          2,
+          4,
+          2
+        ],
+        [
+          2,
+          5,
+          2
+        ],
+        [
+          2,
+          6,
+          1
+        ],
+        [
+          2,
+          7,
+          1
+        ],
+        [
+          2,
+          8,
+          1
+        ],
+        [
+          2,
+          9,
+          0
+        ],
+        [
+          2,
+          10,
+          0
+        ],
+        [
+          2,
+          11,
+          0
+        ],
+        [
+          2,
+          12,
+          0
+        ],
+        [
+          2,
+          13,
+          1
+        ],
+        [
+          2,
+          14,
+          2
+        ],
+        [
+          3,
+          4,
+          0
+        ],
+        [
+          3,
+          5,
+          0
+        ],
+        [
+          3,
+          6,
+          0
+        ],
+        [
+          3,
+          7,
+          0
+        ],
+        [
+          3,
+          8,
+          0
+        ],
+        [
+          3,
+          9,
+          1
+        ],
+        [
+          3,
+          10,
+          1
+        ],
+        [
+          3,
+          11,
+          1
+        ],
+        [
+          3,
+          12,
+          0
+        ],
+        [
+          3,
+          13,
+          1
+        ],
+        [
+          3,
+          14,
+          2
+        ],
+        [
+          4,
+          5,
+          0
+        ],
+        [
+          4,
+          6,
+          0
+        ],
+        [
+          4,
+          7,
+          0
+        ],
+        [
+          4,
+          8,
+          0
+        ],
+        [
+          4,
+          9,
+          1
+        ],
+        [
+          4,
+          10,
+          1
+        ],
+        [
+          4,
+          11,
+          1
+        ],
+        [
+          4,
+          12,
+          0
+        ],
+        [
+          4,
+          13,
+          1
+        ],
+        [
+          4,
+          14,
+          2
+        ],
+        [
+          5,
+          6,
+          0
+        ],
+        [
+          5,
+          7,
+          0
+        ],
+        [
+          5,
+          8,
+          0
+        ],
+        [
+          5,
+          9,
+          1
+        ],
+        [
+          5,
+          10,
+          1
+        ],
+        [
+          5,
+          11,
+          1
+        ],
+        [
+          5,
+          12,
+          0
+        ],
+        [
+          5,
+          13,
+          1
+        ],
+        [
+          5,
+          14,
+          2
+        ],
+        [
+          6,
+          7,
+          0
+        ],
+        [
+          6,
+          8,
+          0
+        ],
+        [
+          6,
+          9,
+          2
+        ],
+        [
+          6,
+          10,
+          2
+        ],
+        [
+          6,
+          11,
+          2
+        ],
+        [
+          6,
+          12,
+          0
+        ],
+        [
+          6,
+          13,
+          1
+        ],
+        [
+          6,
+          14,
+          2
+        ],
+        [
+          7,
+          8,
+          0
+        ],
+        [
+          7,
+          9,
+          2
+        ],
+        [
+          7,
+          10,
+          2
+        ],
+        [
+          7,
+          11,
+          2
+        ],
+        [
+          7,
+          12,
+          0
+        ],
+        [
+          7,
+          13,
+          1
+        ],
+        [
+          7,
+          14,
+          2
+        ],
+        [
+          8,
+          9,
+          2
+        ],
+        [
+          8,
+          10,
+          2
+        ],
+        [
+          8,
+          11,
+          2
+        ],
+        [
+          8,
+          12,
+          0
+        ],
+        [
+          8,
+          13,
+          1
+        ],
+        [
+          8,
+          14,
+          2
+        ],
+        [
+          9,
+          10,
+          0
+        ],
+        [
+          9,
+          11,
+          0
+        ],
+        [
+          9,
+          12,
+          0
+        ],
+        [
+          9,
+          13,
+          1
+        ],
+        [
+          9,
+          14,
+          2
+        ],
+        [
+          10,
+          11,
+          0
+        ],
+        [
+          10,
+          12,
+          0
+        ],
+        [
+          10,
+          13,
+          1
+        ],
+        [
+          10,
+          14,
+          2
+        ],
+        [
+          11,
+          12,
+          0
+        ],
+        [
+          11,
+          13,
+          1
+        ],
+        [
+          11,
+          14,
+          2
+        ],
+        [
+          12,
+          13,
+          0
+        ],
+        [
+          12,
+          14,
+          0
+        ],
+        [
+          13,
+          14,
+          1
+        ]
+      ],
+      "format": "erdos555-edge-coloring-v1",
+      "metadata": {
+        "groups": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            3,
+            4,
+            5
+          ],
+          [
+            6,
+            7,
+            8
+          ],
+          [
+            9,
+            10,
+            11
+          ]
+        ],
+        "special": [
+          12,
+          13,
+          14
+        ],
+        "type": "odd"
+      },
+      "n_colors": 3,
+      "n_vertices": 15,
+      "sha256_without_hash_field": "5528fa4ef61d0e85be34e49392018ea52ebc61b52fdb0b89f537280c1a7b606e",
+      "target_cycle_length": 8
+    },
+    "dzido_k4_C4.json": {
+      "claim": "A 4-edge-colouring of K_8 with no monochromatic C_4",
+      "construction": "Dzido--Nowik--Szuca (2005)",
+      "edges": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          0,
+          3,
+          0
+        ],
+        [
+          0,
+          4,
+          0
+        ],
+        [
+          0,
+          5,
+          1
+        ],
+        [
+          0,
+          6,
+          2
+        ],
+        [
+          0,
+          7,
+          3
+        ],
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          1,
+          3,
+          1
+        ],
+        [
+          1,
+          4,
+          0
+        ],
+        [
+          1,
+          5,
+          1
+        ],
+        [
+          1,
+          6,
+          2
+        ],
+        [
+          1,
+          7,
+          3
+        ],
+        [
+          2,
+          3,
+          2
+        ],
+        [
+          2,
+          4,
+          0
+        ],
+        [
+          2,
+          5,
+          1
+        ],
+        [
+          2,
+          6,
+          2
+        ],
+        [
+          2,
+          7,
+          3
+        ],
+        [
+          3,
+          4,
+          0
+        ],
+        [
+          3,
+          5,
+          1
+        ],
+        [
+          3,
+          6,
+          2
+        ],
+        [
+          3,
+          7,
+          3
+        ],
+        [
+          4,
+          5,
+          0
+        ],
+        [
+          4,
+          6,
+          0
+        ],
+        [
+          4,
+          7,
+          3
+        ],
+        [
+          5,
+          6,
+          1
+        ],
+        [
+          5,
+          7,
+          3
+        ],
+        [
+          6,
+          7,
+          3
+        ]
+      ],
+      "format": "erdos555-edge-coloring-v1",
+      "metadata": {
+        "new_block": [
+          7
+        ],
+        "old": {
+          "groups": [
+            [
+              0
+            ],
+            [
+              1
+            ],
+            [
+              2
+            ],
+            [
+              3
+            ]
+          ],
+          "special": [
+            4,
+            5,
+            6
+          ],
+          "type": "odd"
+        },
+        "type": "even-extension"
+      },
+      "n_colors": 4,
+      "n_vertices": 8,
+      "sha256_without_hash_field": "ef9ad06eb07082ff7bf8dee631354741b1ea999cd96a91bfbd34d4c8ec5f9d1b",
+      "target_cycle_length": 4
+    },
+    "dzido_k4_C6.json": {
+      "claim": "A 4-edge-colouring of K_13 with no monochromatic C_6",
+      "construction": "Dzido--Nowik--Szuca (2005)",
+      "edges": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          2,
+          2
+        ],
+        [
+          0,
+          3,
+          2
+        ],
+        [
+          0,
+          4,
+          1
+        ],
+        [
+          0,
+          5,
+          1
+        ],
+        [
+          0,
+          6,
+          0
+        ],
+        [
+          0,
+          7,
+          0
+        ],
+        [
+          0,
+          8,
+          0
+        ],
+        [
+          0,
+          9,
+          1
+        ],
+        [
+          0,
+          10,
+          2
+        ],
+        [
+          0,
+          11,
+          3
+        ],
+        [
+          0,
+          12,
+          3
+        ],
+        [
+          1,
+          2,
+          2
+        ],
+        [
+          1,
+          3,
+          2
+        ],
+        [
+          1,
+          4,
+          1
+        ],
+        [
+          1,
+          5,
+          1
+        ],
+        [
+          1,
+          6,
+          0
+        ],
+        [
+          1,
+          7,
+          0
+        ],
+        [
+          1,
+          8,
+          0
+        ],
+        [
+          1,
+          9,
+          1
+        ],
+        [
+          1,
+          10,
+          2
+        ],
+        [
+          1,
+          11,
+          3
+        ],
+        [
+          1,
+          12,
+          3
+        ],
+        [
+          2,
+          3,
+          0
+        ],
+        [
+          2,
+          4,
+          0
+        ],
+        [
+          2,
+          5,
+          0
+        ],
+        [
+          2,
+          6,
+          1
+        ],
+        [
+          2,
+          7,
+          1
+        ],
+        [
+          2,
+          8,
+          0
+        ],
+        [
+          2,
+          9,
+          1
+        ],
+        [
+          2,
+          10,
+          2
+        ],
+        [
+          2,
+          11,
+          3
+        ],
+        [
+          2,
+          12,
+          3
+        ],
+        [
+          3,
+          4,
+          0
+        ],
+        [
+          3,
+          5,
+          0
+        ],
+        [
+          3,
+          6,
+          1
+        ],
+        [
+          3,
+          7,
+          1
+        ],
+        [
+          3,
+          8,
+          0
+        ],
+        [
+          3,
+          9,
+          1
+        ],
+        [
+          3,
+          10,
+          2
+        ],
+        [
+          3,
+          11,
+          3
+        ],
+        [
+          3,
+          12,
+          3
+        ],
+        [
+          4,
+          5,
+          0
+        ],
+        [
+          4,
+          6,
+          2
+        ],
+        [
+          4,
+          7,
+          2
+        ],
+        [
+          4,
+          8,
+          0
+        ],
+        [
+          4,
+          9,
+          1
+        ],
+        [
+          4,
+          10,
+          2
+        ],
+        [
+          4,
+          11,
+          3
+        ],
+        [
+          4,
+          12,
+          3
+        ],
+        [
+          5,
+          6,
+          2
+        ],
+        [
+          5,
+          7,
+          2
+        ],
+        [
+          5,
+          8,
+          0
+        ],
+        [
+          5,
+          9,
+          1
+        ],
+        [
+          5,
+          10,
+          2
+        ],
+        [
+          5,
+          11,
+          3
+        ],
+        [
+          5,
+          12,
+          3
+        ],
+        [
+          6,
+          7,
+          0
+        ],
+        [
+          6,
+          8,
+          0
+        ],
+        [
+          6,
+          9,
+          1
+        ],
+        [
+          6,
+          10,
+          2
+        ],
+        [
+          6,
+          11,
+          3
+        ],
+        [
+          6,
+          12,
+          3
+        ],
+        [
+          7,
+          8,
+          0
+        ],
+        [
+          7,
+          9,
+          1
+        ],
+        [
+          7,
+          10,
+          2
+        ],
+        [
+          7,
+          11,
+          3
+        ],
+        [
+          7,
+          12,
+          3
+        ],
+        [
+          8,
+          9,
+          0
+        ],
+        [
+          8,
+          10,
+          0
+        ],
+        [
+          8,
+          11,
+          3
+        ],
+        [
+          8,
+          12,
+          3
+        ],
+        [
+          9,
+          10,
+          1
+        ],
+        [
+          9,
+          11,
+          3
+        ],
+        [
+          9,
+          12,
+          3
+        ],
+        [
+          10,
+          11,
+          3
+        ],
+        [
+          10,
+          12,
+          3
+        ],
+        [
+          11,
+          12,
+          3
+        ]
+      ],
+      "format": "erdos555-edge-coloring-v1",
+      "metadata": {
+        "new_block": [
+          11,
+          12
+        ],
+        "old": {
+          "groups": [
+            [
+              0,
+              1
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              4,
+              5
+            ],
+            [
+              6,
+              7
+            ]
+          ],
+          "special": [
+            8,
+            9,
+            10
+          ],
+          "type": "odd"
+        },
+        "type": "even-extension"
+      },
+      "n_colors": 4,
+      "n_vertices": 13,
+      "sha256_without_hash_field": "597d5020b58ccfd08122f98e37f411c2bf78c04b9d5b90f346307f7815bc277c",
+      "target_cycle_length": 6
+    },
+    "dzido_k5_C4.json": {
+      "claim": "A 5-edge-colouring of K_11 with no monochromatic C_4",
+      "construction": "Dzido--Nowik--Szuca (2005)",
+      "edges": [
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          0,
+          4,
+          2
+        ],
+        [
+          0,
+          5,
+          0
+        ],
+        [
+          0,
+          6,
+          0
+        ],
+        [
+          0,
+          7,
+          1
+        ],
+        [
+          0,
+          8,
+          2
+        ],
+        [
+          0,
+          9,
+          3
+        ],
+        [
+          0,
+          10,
+          4
+        ],
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          1,
+          3,
+          2
+        ],
+        [
+          1,
+          4,
+          0
+        ],
+        [
+          1,
+          5,
+          1
+        ],
+        [
+          1,
+          6,
+          0
+        ],
+        [
+          1,
+          7,
+          1
+        ],
+        [
+          1,
+          8,
+          2
+        ],
+        [
+          1,
+          9,
+          3
+        ],
+        [
+          1,
+          10,
+          4
+        ],
+        [
+          2,
+          3,
+          0
+        ],
+        [
+          2,
+          4,
+          3
+        ],
+        [
+          2,
+          5,
+          2
+        ],
+        [
+          2,
+          6,
+          0
+        ],
+        [
+          2,
+          7,
+          1
+        ],
+        [
+          2,
+          8,
+          2
+        ],
+        [
+          2,
+          9,
+          3
+        ],
+        [
+          2,
+          10,
+          4
+        ],
+        [
+          3,
+          4,
+          1
+        ],
+        [
+          3,
+          5,
+          3
+        ],
+        [
+          3,
+          6,
+          0
+        ],
+        [
+          3,
+          7,
+          1
+        ],
+        [
+          3,
+          8,
+          2
+        ],
+        [
+          3,
+          9,
+          3
+        ],
+        [
+          3,
+          10,
+          4
+        ],
+        [
+          4,
+          5,
+          4
+        ],
+        [
+          4,
+          6,
+          0
+        ],
+        [
+          4,
+          7,
+          1
+        ],
+        [
+          4,
+          8,
+          2
+        ],
+        [
+          4,
+          9,
+          3
+        ],
+        [
+          4,
+          10,
+          4
+        ],
+        [
+          5,
+          6,
+          0
+        ],
+        [
+          5,
+          7,
+          1
+        ],
+        [
+          5,
+          8,
+          2
+        ],
+        [
+          5,
+          9,
+          3
+        ],
+        [
+          5,
+          10,
+          4
+        ],
+        [
+          6,
+          7,
+          0
+        ],
+        [
+          6,
+          8,
+          0
+        ],
+        [
+          6,
+          9,
+          0
+        ],
+        [
+          6,
+          10,
+          0
+        ],
+        [
+          7,
+          8,
+          1
+        ],
+        [
+          7,
+          9,
+          1
+        ],
+        [
+          7,
+          10,
+          1
+        ],
+        [
+          8,
+          9,
+          2
+        ],
+        [
+          8,
+          10,
+          2
+        ],
+        [
+          9,
+          10,
+          3
+        ]
+      ],
+      "format": "erdos555-edge-coloring-v1",
+      "metadata": {
+        "groups": [
+          [
+            0
+          ],
+          [
+            1
+          ],
+          [
+            2
+          ],
+          [
+            3
+          ],
+          [
+            4
+          ],
+          [
+            5
+          ]
+        ],
+        "special": [
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "type": "odd"
+      },
+      "n_colors": 5,
+      "n_vertices": 11,
+      "sha256_without_hash_field": "dfbe302342152a4903b625eeee19bc25773b2b1e469d225e07a0244e8cc42afd",
+      "target_cycle_length": 4
+    },
+    "dzido_k5_C6.json": {
+      "claim": "A 5-edge-colouring of K_17 with no monochromatic C_6",
+      "construction": "Dzido--Nowik--Szuca (2005)",
+      "edges": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          0,
+          3,
+          3
+        ],
+        [
+          0,
+          4,
+          1
+        ],
+        [
+          0,
+          5,
+          1
+        ],
+        [
+          0,
+          6,
+          4
+        ],
+        [
+          0,
+          7,
+          4
+        ],
+        [
+          0,
+          8,
+          2
+        ],
+        [
+          0,
+          9,
+          2
+        ],
+        [
+          0,
+          10,
+          0
+        ],
+        [
+          0,
+          11,
+          0
+        ],
+        [
+          0,
+          12,
+          0
+        ],
+        [
+          0,
+          13,
+          1
+        ],
+        [
+          0,
+          14,
+          2
+        ],
+        [
+          0,
+          15,
+          3
+        ],
+        [
+          0,
+          16,
+          4
+        ],
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          3,
+          3
+        ],
+        [
+          1,
+          4,
+          1
+        ],
+        [
+          1,
+          5,
+          1
+        ],
+        [
+          1,
+          6,
+          4
+        ],
+        [
+          1,
+          7,
+          4
+        ],
+        [
+          1,
+          8,
+          2
+        ],
+        [
+          1,
+          9,
+          2
+        ],
+        [
+          1,
+          10,
+          0
+        ],
+        [
+          1,
+          11,
+          0
+        ],
+        [
+          1,
+          12,
+          0
+        ],
+        [
+          1,
+          13,
+          1
+        ],
+        [
+          1,
+          14,
+          2
+        ],
+        [
+          1,
+          15,
+          3
+        ],
+        [
+          1,
+          16,
+          4
+        ],
+        [
+          2,
+          3,
+          0
+        ],
+        [
+          2,
+          4,
+          4
+        ],
+        [
+          2,
+          5,
+          4
+        ],
+        [
+          2,
+          6,
+          2
+        ],
+        [
+          2,
+          7,
+          2
+        ],
+        [
+          2,
+          8,
+          0
+        ],
+        [
+          2,
+          9,
+          0
+        ],
+        [
+          2,
+          10,
+          1
+        ],
+        [
+          2,
+          11,
+          1
+        ],
+        [
+          2,
+          12,
+          0
+        ],
+        [
+          2,
+          13,
+          1
+        ],
+        [
+          2,
+          14,
+          2
+        ],
+        [
+          2,
+          15,
+          3
+        ],
+        [
+          2,
+          16,
+          4
+        ],
+        [
+          3,
+          4,
+          4
+        ],
+        [
+          3,
+          5,
+          4
+        ],
+        [
+          3,
+          6,
+          2
+        ],
+        [
+          3,
+          7,
+          2
+        ],
+        [
+          3,
+          8,
+          0
+        ],
+        [
+          3,
+          9,
+          0
+        ],
+        [
+          3,
+          10,
+          1
+        ],
+        [
+          3,
+          11,
+          1
+        ],
+        [
+          3,
+          12,
+          0
+        ],
+        [
+          3,
+          13,
+          1
+        ],
+        [
+          3,
+          14,
+          2
+        ],
+        [
+          3,
+          15,
+          3
+        ],
+        [
+          3,
+          16,
+          4
+        ],
+        [
+          4,
+          5,
+          0
+        ],
+        [
+          4,
+          6,
+          0
+        ],
+        [
+          4,
+          7,
+          0
+        ],
+        [
+          4,
+          8,
+          3
+        ],
+        [
+          4,
+          9,
+          3
+        ],
+        [
+          4,
+          10,
+          2
+        ],
+        [
+          4,
+          11,
+          2
+        ],
+        [
+          4,
+          12,
+          0
+        ],
+        [
+          4,
+          13,
+          1
+        ],
+        [
+          4,
+          14,
+          2
+        ],
+        [
+          4,
+          15,
+          3
+        ],
+        [
+          4,
+          16,
+          4
+        ],
+        [
+          5,
+          6,
+          0
+        ],
+        [
+          5,
+          7,
+          0
+        ],
+        [
+          5,
+          8,
+          3
+        ],
+        [
+          5,
+          9,
+          3
+        ],
+        [
+          5,
+          10,
+          2
+        ],
+        [
+          5,
+          11,
+          2
+        ],
+        [
+          5,
+          12,
+          0
+        ],
+        [
+          5,
+          13,
+          1
+        ],
+        [
+          5,
+          14,
+          2
+        ],
+        [
+          5,
+          15,
+          3
+        ],
+        [
+          5,
+          16,
+          4
+        ],
+        [
+          6,
+          7,
+          0
+        ],
+        [
+          6,
+          8,
+          1
+        ],
+        [
+          6,
+          9,
+          1
+        ],
+        [
+          6,
+          10,
+          3
+        ],
+        [
+          6,
+          11,
+          3
+        ],
+        [
+          6,
+          12,
+          0
+        ],
+        [
+          6,
+          13,
+          1
+        ],
+        [
+          6,
+          14,
+          2
+        ],
+        [
+          6,
+          15,
+          3
+        ],
+        [
+          6,
+          16,
+          4
+        ],
+        [
+          7,
+          8,
+          1
+        ],
+        [
+          7,
+          9,
+          1
+        ],
+        [
+          7,
+          10,
+          3
+        ],
+        [
+          7,
+          11,
+          3
+        ],
+        [
+          7,
+          12,
+          0
+        ],
+        [
+          7,
+          13,
+          1
+        ],
+        [
+          7,
+          14,
+          2
+        ],
+        [
+          7,
+          15,
+          3
+        ],
+        [
+          7,
+          16,
+          4
+        ],
+        [
+          8,
+          9,
+          0
+        ],
+        [
+          8,
+          10,
+          4
+        ],
+        [
+          8,
+          11,
+          4
+        ],
+        [
+          8,
+          12,
+          0
+        ],
+        [
+          8,
+          13,
+          1
+        ],
+        [
+          8,
+          14,
+          2
+        ],
+        [
+          8,
+          15,
+          3
+        ],
+        [
+          8,
+          16,
+          4
+        ],
+        [
+          9,
+          10,
+          4
+        ],
+        [
+          9,
+          11,
+          4
+        ],
+        [
+          9,
+          12,
+          0
+        ],
+        [
+          9,
+          13,
+          1
+        ],
+        [
+          9,
+          14,
+          2
+        ],
+        [
+          9,
+          15,
+          3
+        ],
+        [
+          9,
+          16,
+          4
+        ],
+        [
+          10,
+          11,
+          0
+        ],
+        [
+          10,
+          12,
+          0
+        ],
+        [
+          10,
+          13,
+          1
+        ],
+        [
+          10,
+          14,
+          2
+        ],
+        [
+          10,
+          15,
+          3
+        ],
+        [
+          10,
+          16,
+          4
+        ],
+        [
+          11,
+          12,
+          0
+        ],
+        [
+          11,
+          13,
+          1
+        ],
+        [
+          11,
+          14,
+          2
+        ],
+        [
+          11,
+          15,
+          3
+        ],
+        [
+          11,
+          16,
+          4
+        ],
+        [
+          12,
+          13,
+          0
+        ],
+        [
+          12,
+          14,
+          0
+        ],
+        [
+          12,
+          15,
+          0
+        ],
+        [
+          12,
+          16,
+          0
+        ],
+        [
+          13,
+          14,
+          1
+        ],
+        [
+          13,
+          15,
+          1
+        ],
+        [
+          13,
+          16,
+          1
+        ],
+        [
+          14,
+          15,
+          2
+        ],
+        [
+          14,
+          16,
+          2
+        ],
+        [
+          15,
+          16,
+          3
+        ]
+      ],
+      "format": "erdos555-edge-coloring-v1",
+      "metadata": {
+        "groups": [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            6,
+            7
+          ],
+          [
+            8,
+            9
+          ],
+          [
+            10,
+            11
+          ]
+        ],
+        "special": [
+          12,
+          13,
+          14,
+          15,
+          16
+        ],
+        "type": "odd"
+      },
+      "n_colors": 5,
+      "n_vertices": 17,
+      "sha256_without_hash_field": "9c5b96fe2e8970b9b45eb4feedd3a7507784a5a03b871fdbe78f6dee3eeddf36",
+      "target_cycle_length": 6
+    },
+    "milp_k2_K5_C4.json": {
+      "claim": "A 2-edge-colouring of K_5 with no monochromatic C_4",
+      "construction": "SciPy/HiGHS MILP feasibility solution",
+      "edges": [
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          0,
+          3,
+          1
+        ],
+        [
+          0,
+          4,
+          0
+        ],
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          1,
+          3,
+          1
+        ],
+        [
+          1,
+          4,
+          1
+        ],
+        [
+          2,
+          3,
+          0
+        ],
+        [
+          2,
+          4,
+          0
+        ],
+        [
+          3,
+          4,
+          0
+        ]
+      ],
+      "format": "erdos555-edge-coloring-v1",
+      "metadata": {
+        "solver_result": {
+          "cycle_color_constraints": 30,
+          "cycle_length": 4,
+          "edge_variables": 20,
+          "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+          "mip_gap": 0.0,
+          "mip_node_count": 1,
+          "n_colors": 2,
+          "n_vertices": 5,
+          "rounded_solution_verified": true,
+          "rounded_solution_witness": null,
+          "seconds": 0.003030593000062254,
+          "status": 0,
+          "success": true,
+          "undirected_target_cycles": 15
+        }
+      },
+      "n_colors": 2,
+      "n_vertices": 5,
+      "sha256_without_hash_field": "bc490157bec8fa44e6379560f40016f7bab1fc34a00e1df2ef2966634dcb6bad",
+      "target_cycle_length": 4
+    },
+    "milp_k2_K7_C6.json": {
+      "claim": "A 2-edge-colouring of K_7 with no monochromatic C_6",
+      "construction": "SciPy/HiGHS MILP feasibility solution",
+      "edges": [
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          3,
+          1
+        ],
+        [
+          0,
+          4,
+          0
+        ],
+        [
+          0,
+          5,
+          1
+        ],
+        [
+          0,
+          6,
+          0
+        ],
+        [
+          1,
+          2,
+          1
+        ],
+        [
+          1,
+          3,
+          0
+        ],
+        [
+          1,
+          4,
+          1
+        ],
+        [
+          1,
+          5,
+          0
+        ],
+        [
+          1,
+          6,
+          1
+        ],
+        [
+          2,
+          3,
+          1
+        ],
+        [
+          2,
+          4,
+          0
+        ],
+        [
+          2,
+          5,
+          0
+        ],
+        [
+          2,
+          6,
+          0
+        ],
+        [
+          3,
+          4,
+          1
+        ],
+        [
+          3,
+          5,
+          0
+        ],
+        [
+          3,
+          6,
+          1
+        ],
+        [
+          4,
+          5,
+          0
+        ],
+        [
+          4,
+          6,
+          0
+        ],
+        [
+          5,
+          6,
+          0
+        ]
+      ],
+      "format": "erdos555-edge-coloring-v1",
+      "metadata": {
+        "solver_result": {
+          "cycle_color_constraints": 840,
+          "cycle_length": 6,
+          "edge_variables": 42,
+          "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+          "mip_gap": 0.0,
+          "mip_node_count": 1,
+          "n_colors": 2,
+          "n_vertices": 7,
+          "rounded_solution_verified": true,
+          "rounded_solution_witness": null,
+          "seconds": 0.005924652999965474,
+          "status": 0,
+          "success": true,
+          "undirected_target_cycles": 420
+        }
+      },
+      "n_colors": 2,
+      "n_vertices": 7,
+      "sha256_without_hash_field": "c2f62e0034dae87bc57ed0192a394b853c703f0406c8d7e9bfa157770c68cfe8",
+      "target_cycle_length": 6
+    },
+    "milp_k3_K10_C4.json": {
+      "claim": "A 3-edge-colouring of K_10 with no monochromatic C_4",
+      "construction": "SciPy/HiGHS MILP feasibility solution",
+      "edges": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          2,
+          2
+        ],
+        [
+          0,
+          3,
+          1
+        ],
+        [
+          0,
+          4,
+          0
+        ],
+        [
+          0,
+          5,
+          1
+        ],
+        [
+          0,
+          6,
+          1
+        ],
+        [
+          0,
+          7,
+          2
+        ],
+        [
+          0,
+          8,
+          2
+        ],
+        [
+          0,
+          9,
+          0
+        ],
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          1,
+          3,
+          2
+        ],
+        [
+          1,
+          4,
+          1
+        ],
+        [
+          1,
+          5,
+          1
+        ],
+        [
+          1,
+          6,
+          2
+        ],
+        [
+          1,
+          7,
+          1
+        ],
+        [
+          1,
+          8,
+          2
+        ],
+        [
+          1,
+          9,
+          0
+        ],
+        [
+          2,
+          3,
+          2
+        ],
+        [
+          2,
+          4,
+          1
+        ],
+        [
+          2,
+          5,
+          0
+        ],
+        [
+          2,
+          6,
+          1
+        ],
+        [
+          2,
+          7,
+          2
+        ],
+        [
+          2,
+          8,
+          1
+        ],
+        [
+          2,
+          9,
+          1
+        ],
+        [
+          3,
+          4,
+          1
+        ],
+        [
+          3,
+          5,
+          0
+        ],
+        [
+          3,
+          6,
+          2
+        ],
+        [
+          3,
+          7,
+          0
+        ],
+        [
+          3,
+          8,
+          0
+        ],
+        [
+          3,
+          9,
+          0
+        ],
+        [
+          4,
+          5,
+          2
+        ],
+        [
+          4,
+          6,
+          0
+        ],
+        [
+          4,
+          7,
+          0
+        ],
+        [
+          4,
+          8,
+          2
+        ],
+        [
+          4,
+          9,
+          1
+        ],
+        [
+          5,
+          6,
+          1
+        ],
+        [
+          5,
+          7,
+          0
+        ],
+        [
+          5,
+          8,
+          2
+        ],
+        [
+          5,
+          9,
+          2
+        ],
+        [
+          6,
+          7,
+          0
+        ],
+        [
+          6,
+          8,
+          1
+        ],
+        [
+          6,
+          9,
+          2
+        ],
+        [
+          7,
+          8,
+          1
+        ],
+        [
+          7,
+          9,
+          2
+        ],
+        [
+          8,
+          9,
+          0
+        ]
+      ],
+      "format": "erdos555-edge-coloring-v1",
+      "metadata": {
+        "solver_result": {
+          "cycle_color_constraints": 1890,
+          "cycle_length": 4,
+          "edge_variables": 135,
+          "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+          "mip_gap": 0.0,
+          "mip_node_count": 1,
+          "n_colors": 3,
+          "n_vertices": 10,
+          "rounded_solution_verified": true,
+          "rounded_solution_witness": null,
+          "seconds": 0.29441472299993166,
+          "status": 0,
+          "success": true,
+          "undirected_target_cycles": 630
+        }
+      },
+      "n_colors": 3,
+      "n_vertices": 10,
+      "sha256_without_hash_field": "43917b81e1913557073f790e8260576d7c53d3af6d79f2b509efd5f0cca7c27e",
+      "target_cycle_length": 4
+    },
+    "negative_all_red_K6_C4.json": {
+      "claim": "Deliberately invalid all-red colouring used to test witness production",
+      "construction": "negative test fixture",
+      "edges": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          3,
+          0
+        ],
+        [
+          0,
+          4,
+          0
+        ],
+        [
+          0,
+          5,
+          0
+        ],
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          1,
+          3,
+          0
+        ],
+        [
+          1,
+          4,
+          0
+        ],
+        [
+          1,
+          5,
+          0
+        ],
+        [
+          2,
+          3,
+          0
+        ],
+        [
+          2,
+          4,
+          0
+        ],
+        [
+          2,
+          5,
+          0
+        ],
+        [
+          3,
+          4,
+          0
+        ],
+        [
+          3,
+          5,
+          0
+        ],
+        [
+          4,
+          5,
+          0
+        ]
+      ],
+      "format": "erdos555-edge-coloring-v1",
+      "metadata": {
+        "expected_valid": false
+      },
+      "n_colors": 2,
+      "n_vertices": 6,
+      "sha256_without_hash_field": "512f2bbb7d2ab652be900f26d701096325b1e13bbf048782741a6efebc295329",
+      "target_cycle_length": 4
+    }
+  }
+}
