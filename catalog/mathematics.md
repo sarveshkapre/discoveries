@@ -1,6 +1,6 @@
 # Mathematics
 
-215 public records. Each title opens the statement, evidence and review history.
+229 public records. Each title opens the statement, evidence and review history.
 
 ## Alternate derivation
 
@@ -91,6 +91,10 @@
 
 - [Selecting ciphertext fields under seed exposure](<records/hybrid-seeded-field-selection.md>) · Written proof and finite models · 2026-12-15
 
+## Congruence obstruction
+
+- [Five necessary congruences on six endpoints](<records/binomial-cubes-prime-collisions.md>) · Modular rank checks · 2026-12-15
+
 ## Construction check
 
 - [Two shapes with the maximal connected-map count](<records/connected-functions-two-witnesses.md>) · Written counting argument · 2026-12-15
@@ -132,13 +136,25 @@
 - [Factorial growth in the number of starting clauses](<records/php-rup-asymptotic.md>) · Written proof and exact checks · 2026-12-15
 - [Counting consistent orders of sixteen slots](<records/php-resolution-parent-order.md>) · Formula and dynamic program · 2026-12-15
 
+## Equivalence
+
+- [Testing an eleven-power support](<records/binomial-cubes-eleven-cubic.md>) · Written proof and checks · 2026-12-15
+
 ## Event inequality
 
 - [Three overlapping pair commitments](<records/hybrid-event-cover.md>) · Lean and indicator proof · 2026-12-15
 
+## Exact construction
+
+- [A reflected example of order eight](<records/binomial-cubes-reflected-real.md>) · Two algebraic checks · 2026-12-15
+
 ## Exact probability
 
 - [Acceptance under two public keys](<records/hybrid-acceptance-product.md>) · Finite models and counting proof · 2026-12-15
+
+## Existence over algebraic numbers
+
+- [Algebraic points from modular lifts](<records/binomial-cubes-complex-lifts.md>) · Hensel lifting · 2026-12-15
 
 ## Extension
 
@@ -155,6 +171,7 @@
 ## Finite classification
 
 - [All minimal first clauses for five pigeons and four holes](<records/php-rup-initial-clauses.md>) · Two finite checks agree · 2026-12-15
+- [The sharp bound through span 65](<records/binomial-cubes-span65.md>) · Exhaustive through 65 · 2026-12-15
 - [When the ten-vertex fragment requires a fifth color](<records/cubic-fragment-fifth-color.md>) · Written proof and independently enumerated extension counts · 2026-11-26
 
 ## Finite construction
@@ -168,6 +185,10 @@
 ## Finite exclusion
 
 - [A restriction on the largest two primes in a 60-prime solution](<records/erdos307-bounded-pair-sector.md>) · Two complete enumerations · 2026-12-15
+
+## Finiteness theorem
+
+- [Finitely many five-endpoint shapes](<records/binomial-cubes-eleven-finite.md>) · Written proof and algebra · 2026-12-15
 
 ## Formal bound
 
@@ -213,6 +234,10 @@
 
 - [A six-fifths bound for witnessed rises](<records/recaman-witnessed-rises.md>) · Lean and compiled search · 2026-12-13
 
+## Height bound
+
+- [A million-height exclusion for five endpoints](<records/binomial-cubes-height10000.md>) · Two counters and algebra · 2026-12-15
+
 ## Incidence bound
 
 - [Plane orders excluded by two incidence inequalities](<records/packing-six-plane-obstructions.md>) · Verified in Lean · 2026-12-15
@@ -245,6 +270,11 @@
 ## Matrix congruence
 
 - [Cubic scaling without commuting matrices](<records/path-words-ordered-products.md>) · Written proof and exact tests · 2026-12-15
+
+## Multiplicity bound
+
+- [One vanishing input bounds the order by seven](<records/binomial-cubes-one-vanishing.md>) · Lean kernel checked · 2026-12-15
+- [A collision of means bounds the order by six](<records/binomial-cubes-equal-means.md>) · Lean kernel checked · 2026-12-15
 
 ## Necessary condition
 
@@ -433,6 +463,17 @@
 ## Structural bound
 
 - [Reusing a collision on five pigeons](<records/php-resolution-single-collision.md>) · Lean lemma and finite check · 2026-12-15
+
+## Support obstruction
+
+- [Five endpoints in a short progression](<records/binomial-cubes-six-progression.md>) · Two exact projections · 2026-12-15
+- [Four input exponents do not suffice](<records/binomial-cubes-four-input-exponents.md>) · Algebra and enumeration · 2026-12-15
+- [Five endpoints require eleven powers](<records/binomial-cubes-five-layout.md>) · Exact case analysis · 2026-12-15
+
+## Symmetry case
+
+- [A reflected pair with rational exponents](<records/binomial-cubes-reflected-rational.md>) · Exact elimination · 2026-12-15
+- [A shared midpoint allows at most seven](<records/binomial-cubes-common-midpoint.md>) · Written proof and algebra · 2026-12-15
 
 ## Symmetry obstruction
 

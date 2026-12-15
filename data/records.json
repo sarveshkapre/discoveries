@@ -1,5 +1,565 @@
 [
   {
+    "id": "binomial-cubes-one-vanishing",
+    "title": "One vanishing input bounds the order by seven",
+    "problem": "Can a root of order at least eight have a single vanishing input?",
+    "result": "No. For a nonzero weighted sum with integer exponents and a nonzero real evaluation point, order at least eight forces all weights and all three input values to be nonzero.",
+    "kind": "Multiplicity bound",
+    "field": "Algebra",
+    "domain": "Mathematics",
+    "status": "Lean kernel checked",
+    "date": "2026-12-15",
+    "method": "Aargau proved the upper bound of nine. The order-seven polynomial, common-root bound and descent modulo five are due to maxkieff. NathanNT describes the earlier span-32 calculation and the two-cube interpolation method. The included span-64 census is the earlier Kapre release. Sarvesh Kapre used OpenAI Codex to develop and formalize the arguments, adapt prior proof code, implement and replay the calculations and draft the paper.",
+    "links": [
+      {
+        "label": "Sparse root bounds",
+        "url": "https://github.com/NathanNT/pequalnp-proofs/blob/7899eeecc840bc735de49f344f83a2da5fad36dd/notes/note-sparse-root-bounds/paper/sparse-root-bounds.tex#L677"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/06f67a19fcbc297000868a381f9d7f13e80c6714/solves/three-binomial-cube-multiplicities/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/9d52a030239774a51b9f3aac0195b42f410a8d9e/solves/three-binomial-cube-multiplicities"
+      },
+      {
+        "label": "maxkieff’s argument",
+        "url": "https://github.com/open-goat/pequalnp-proofs/discussions/21999#discussioncomment-19903895"
+      },
+      {
+        "label": "Aargau’s bound",
+        "url": "https://github.com/open-goat/pequalnp-proofs/pull/23576"
+      },
+      {
+        "label": "Earlier span-64 calculation",
+        "url": "https://github.com/sarveshkapre/pequalnp-proofs/tree/6623f56f248065441749a430db1da34eaeed3170/notes/sparse-cube-span-64"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "The one-vanishing proof needs moments only through degree seven. The combined theorem also formalizes maxkieff’s common-root argument and handles an identically zero input."
+  },
+  {
+    "id": "binomial-cubes-equal-means",
+    "title": "A collision of means bounds the order by six",
+    "problem": "What if two of the three logarithmic derivatives agree at a nonzero point?",
+    "result": "With nonzero weights and all three binomials nonzero there, equality of two normalized derivatives bounds the order of a nonzero total by six.",
+    "kind": "Multiplicity bound",
+    "field": "Algebra",
+    "domain": "Mathematics",
+    "status": "Lean kernel checked",
+    "date": "2026-12-15",
+    "method": "Aargau proved the upper bound of nine. The order-seven polynomial, common-root bound and descent modulo five are due to maxkieff. NathanNT describes the earlier span-32 calculation and the two-cube interpolation method. The included span-64 census is the earlier Kapre release. Sarvesh Kapre used OpenAI Codex to develop and formalize the arguments, adapt prior proof code, implement and replay the calculations and draft the paper.",
+    "links": [
+      {
+        "label": "Sparse root bounds",
+        "url": "https://github.com/NathanNT/pequalnp-proofs/blob/7899eeecc840bc735de49f344f83a2da5fad36dd/notes/note-sparse-root-bounds/paper/sparse-root-bounds.tex#L677"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/06f67a19fcbc297000868a381f9d7f13e80c6714/solves/three-binomial-cube-multiplicities/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/9d52a030239774a51b9f3aac0195b42f410a8d9e/solves/three-binomial-cube-multiplicities"
+      },
+      {
+        "label": "maxkieff’s argument",
+        "url": "https://github.com/open-goat/pequalnp-proofs/discussions/21999#discussioncomment-19903895"
+      },
+      {
+        "label": "Aargau’s bound",
+        "url": "https://github.com/open-goat/pequalnp-proofs/pull/23576"
+      },
+      {
+        "label": "Earlier span-64 calculation",
+        "url": "https://github.com/sarveshkapre/pequalnp-proofs/tree/6623f56f248065441749a430db1da34eaeed3170/notes/sparse-cube-span-64"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "EqualMean and NecessaryEight use Aargau’s centered mixture lemma. The proof includes zero variance, monomials and negative evaluation points."
+  },
+  {
+    "id": "binomial-cubes-common-midpoint",
+    "title": "A shared midpoint allows at most seven",
+    "problem": "What is the sharp order if all three exponent pairs have the same midpoint?",
+    "result": "At a positive root the sharp bound is seven. With only nonvanishing active inputs the bound drops to six, attained for real exponents.",
+    "kind": "Symmetry case",
+    "field": "Algebra",
+    "domain": "Mathematics",
+    "status": "Written proof and algebra",
+    "date": "2026-12-15",
+    "method": "Aargau proved the upper bound of nine. The order-seven polynomial, common-root bound and descent modulo five are due to maxkieff. NathanNT describes the earlier span-32 calculation and the two-cube interpolation method. The included span-64 census is the earlier Kapre release. Sarvesh Kapre used OpenAI Codex to develop and formalize the arguments, adapt prior proof code, implement and replay the calculations and draft the paper.",
+    "links": [
+      {
+        "label": "Sparse root bounds",
+        "url": "https://github.com/NathanNT/pequalnp-proofs/blob/7899eeecc840bc735de49f344f83a2da5fad36dd/notes/note-sparse-root-bounds/paper/sparse-root-bounds.tex#L677"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/06f67a19fcbc297000868a381f9d7f13e80c6714/solves/three-binomial-cube-multiplicities/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/9d52a030239774a51b9f3aac0195b42f410a8d9e/solves/three-binomial-cube-multiplicities"
+      },
+      {
+        "label": "maxkieff’s argument",
+        "url": "https://github.com/open-goat/pequalnp-proofs/discussions/21999#discussioncomment-19903895"
+      },
+      {
+        "label": "Aargau’s bound",
+        "url": "https://github.com/open-goat/pequalnp-proofs/pull/23576"
+      },
+      {
+        "label": "Earlier span-64 calculation",
+        "url": "https://github.com/sarveshkapre/pequalnp-proofs/tree/6623f56f248065441749a430db1da34eaeed3170/notes/sparse-cube-span-64"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "The order-seven witness is due to maxkieff. The real-exponent example attaining six does not imply attainment at integer exponents."
+  },
+  {
+    "id": "binomial-cubes-reflected-rational",
+    "title": "A reflected pair with rational exponents",
+    "problem": "Can a reflected pair and an even third summand give order eight?",
+    "result": "When all three inputs are nonzero and the exponents are rational, the order is at most six for a nonzero sum in this family.",
+    "kind": "Symmetry case",
+    "field": "Algebra",
+    "domain": "Mathematics",
+    "status": "Exact elimination",
+    "date": "2026-12-15",
+    "method": "Aargau proved the upper bound of nine. The order-seven polynomial, common-root bound and descent modulo five are due to maxkieff. NathanNT describes the earlier span-32 calculation and the two-cube interpolation method. The included span-64 census is the earlier Kapre release. Sarvesh Kapre used OpenAI Codex to develop and formalize the arguments, adapt prior proof code, implement and replay the calculations and draft the paper.",
+    "links": [
+      {
+        "label": "Sparse root bounds",
+        "url": "https://github.com/NathanNT/pequalnp-proofs/blob/7899eeecc840bc735de49f344f83a2da5fad36dd/notes/note-sparse-root-bounds/paper/sparse-root-bounds.tex#L677"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/06f67a19fcbc297000868a381f9d7f13e80c6714/solves/three-binomial-cube-multiplicities/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/9d52a030239774a51b9f3aac0195b42f410a8d9e/solves/three-binomial-cube-multiplicities"
+      },
+      {
+        "label": "maxkieff’s argument",
+        "url": "https://github.com/open-goat/pequalnp-proofs/discussions/21999#discussioncomment-19903895"
+      },
+      {
+        "label": "Aargau’s bound",
+        "url": "https://github.com/open-goat/pequalnp-proofs/pull/23576"
+      },
+      {
+        "label": "Earlier span-64 calculation",
+        "url": "https://github.com/sarveshkapre/pequalnp-proofs/tree/6623f56f248065441749a430db1da34eaeed3170/notes/sparse-cube-span-64"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "Reflection exchanges the weighted summands in centered logarithmic coordinates. Evenness of just the total is a weaker hypothesis."
+  },
+  {
+    "id": "binomial-cubes-reflected-real",
+    "title": "A reflected example of order eight",
+    "problem": "What changes if the exponent pairs can be real?",
+    "result": "A real algebraic construction with three nonzero values and distinct means has exact order eight. This is sharp within the reflected family by evenness and the general bound of nine.",
+    "kind": "Exact construction",
+    "field": "Algebra",
+    "domain": "Mathematics",
+    "status": "Two algebraic checks",
+    "date": "2026-12-15",
+    "method": "Aargau proved the upper bound of nine. The order-seven polynomial, common-root bound and descent modulo five are due to maxkieff. NathanNT describes the earlier span-32 calculation and the two-cube interpolation method. The included span-64 census is the earlier Kapre release. Sarvesh Kapre used OpenAI Codex to develop and formalize the arguments, adapt prior proof code, implement and replay the calculations and draft the paper.",
+    "links": [
+      {
+        "label": "Sparse root bounds",
+        "url": "https://github.com/NathanNT/pequalnp-proofs/blob/7899eeecc840bc735de49f344f83a2da5fad36dd/notes/note-sparse-root-bounds/paper/sparse-root-bounds.tex#L677"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/06f67a19fcbc297000868a381f9d7f13e80c6714/solves/three-binomial-cube-multiplicities/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/9d52a030239774a51b9f3aac0195b42f410a8d9e/solves/three-binomial-cube-multiplicities"
+      },
+      {
+        "label": "maxkieff’s argument",
+        "url": "https://github.com/open-goat/pequalnp-proofs/discussions/21999#discussioncomment-19903895"
+      },
+      {
+        "label": "Aargau’s bound",
+        "url": "https://github.com/open-goat/pequalnp-proofs/pull/23576"
+      },
+      {
+        "label": "Earlier span-64 calculation",
+        "url": "https://github.com/sarveshkapre/pequalnp-proofs/tree/6623f56f248065441749a430db1da34eaeed3170/notes/sparse-cube-span-64"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "The real exponents need not be rational. The order-nine example reported by NathanNT has vanishing inputs."
+  },
+  {
+    "id": "binomial-cubes-prime-collisions",
+    "title": "Five necessary congruences on six endpoints",
+    "problem": "Which primes must see some repeated input residue?",
+    "result": "For six distinct primitive integer endpoints the order-eight condition forces a collision modulo each of 11, 17, 19, 31 and 41.",
+    "kind": "Congruence obstruction",
+    "field": "Algebra",
+    "domain": "Mathematics",
+    "status": "Modular rank checks",
+    "date": "2026-12-15",
+    "method": "Aargau proved the upper bound of nine. The order-seven polynomial, common-root bound and descent modulo five are due to maxkieff. NathanNT describes the earlier span-32 calculation and the two-cube interpolation method. The included span-64 census is the earlier Kapre release. Sarvesh Kapre used OpenAI Codex to develop and formalize the arguments, adapt prior proof code, implement and replay the calculations and draft the paper.",
+    "links": [
+      {
+        "label": "Sparse root bounds",
+        "url": "https://github.com/NathanNT/pequalnp-proofs/blob/7899eeecc840bc735de49f344f83a2da5fad36dd/notes/note-sparse-root-bounds/paper/sparse-root-bounds.tex#L677"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/06f67a19fcbc297000868a381f9d7f13e80c6714/solves/three-binomial-cube-multiplicities/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/9d52a030239774a51b9f3aac0195b42f410a8d9e/solves/three-binomial-cube-multiplicities"
+      },
+      {
+        "label": "maxkieff’s argument",
+        "url": "https://github.com/open-goat/pequalnp-proofs/discussions/21999#discussioncomment-19903895"
+      },
+      {
+        "label": "Aargau’s bound",
+        "url": "https://github.com/open-goat/pequalnp-proofs/pull/23576"
+      },
+      {
+        "label": "Earlier span-64 calculation",
+        "url": "https://github.com/sarveshkapre/pequalnp-proofs/tree/6623f56f248065441749a430db1da34eaeed3170/notes/sparse-cube-span-64"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "The prime 11 calculation was also checked in PARI/GP on 378 anchored diagrams. A class where a rank test fails supplies no example."
+  },
+  {
+    "id": "binomial-cubes-four-input-exponents",
+    "title": "Four input exponents do not suffice",
+    "problem": "Can three cubes on at most four input exponents have positive-root order eight?",
+    "result": "No. The three-edge cases reduce to a triangle, a star or a path. The residual path supports lie within the earlier verified census.",
+    "kind": "Support obstruction",
+    "field": "Algebra",
+    "domain": "Mathematics",
+    "status": "Algebra and enumeration",
+    "date": "2026-12-15",
+    "method": "Aargau proved the upper bound of nine. The order-seven polynomial, common-root bound and descent modulo five are due to maxkieff. NathanNT describes the earlier span-32 calculation and the two-cube interpolation method. The included span-64 census is the earlier Kapre release. Sarvesh Kapre used OpenAI Codex to develop and formalize the arguments, adapt prior proof code, implement and replay the calculations and draft the paper.",
+    "links": [
+      {
+        "label": "Sparse root bounds",
+        "url": "https://github.com/NathanNT/pequalnp-proofs/blob/7899eeecc840bc735de49f344f83a2da5fad36dd/notes/note-sparse-root-bounds/paper/sparse-root-bounds.tex#L677"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/06f67a19fcbc297000868a381f9d7f13e80c6714/solves/three-binomial-cube-multiplicities/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/9d52a030239774a51b9f3aac0195b42f410a8d9e/solves/three-binomial-cube-multiplicities"
+      },
+      {
+        "label": "maxkieff’s argument",
+        "url": "https://github.com/open-goat/pequalnp-proofs/discussions/21999#discussioncomment-19903895"
+      },
+      {
+        "label": "Aargau’s bound",
+        "url": "https://github.com/open-goat/pequalnp-proofs/pull/23576"
+      },
+      {
+        "label": "Earlier span-64 calculation",
+        "url": "https://github.com/sarveshkapre/pequalnp-proofs/tree/6623f56f248065441749a430db1da34eaeed3170/notes/sparse-cube-span-64"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "This uses the aggregate coefficient at a shared expanded power and treats the contributions of the incident cubes separately."
+  },
+  {
+    "id": "binomial-cubes-six-progression",
+    "title": "Five endpoints in a short progression",
+    "problem": "How far can the sixth rational endpoint be from a nine-term progression containing the other five?",
+    "result": "No distance works for order at least eight. Thirty-seven primitive templates give 555 pairings. All residual candidates have span at most 24 and fail the finite test.",
+    "kind": "Support obstruction",
+    "field": "Algebra",
+    "domain": "Mathematics",
+    "status": "Two exact projections",
+    "date": "2026-12-15",
+    "method": "Aargau proved the upper bound of nine. The order-seven polynomial, common-root bound and descent modulo five are due to maxkieff. NathanNT describes the earlier span-32 calculation and the two-cube interpolation method. The included span-64 census is the earlier Kapre release. Sarvesh Kapre used OpenAI Codex to develop and formalize the arguments, adapt prior proof code, implement and replay the calculations and draft the paper.",
+    "links": [
+      {
+        "label": "Sparse root bounds",
+        "url": "https://github.com/NathanNT/pequalnp-proofs/blob/7899eeecc840bc735de49f344f83a2da5fad36dd/notes/note-sparse-root-bounds/paper/sparse-root-bounds.tex#L677"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/06f67a19fcbc297000868a381f9d7f13e80c6714/solves/three-binomial-cube-multiplicities/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/9d52a030239774a51b9f3aac0195b42f410a8d9e/solves/three-binomial-cube-multiplicities"
+      },
+      {
+        "label": "maxkieff’s argument",
+        "url": "https://github.com/open-goat/pequalnp-proofs/discussions/21999#discussioncomment-19903895"
+      },
+      {
+        "label": "Aargau’s bound",
+        "url": "https://github.com/open-goat/pequalnp-proofs/pull/23576"
+      },
+      {
+        "label": "Earlier span-64 calculation",
+        "url": "https://github.com/sarveshkapre/pequalnp-proofs/tree/6623f56f248065441749a430db1da34eaeed3170/notes/sparse-cube-span-64"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "Two implementations use exponential and ordinary Taylor moments. Neither restricts the sixth endpoint to the progression grid."
+  },
+  {
+    "id": "binomial-cubes-span65",
+    "title": "The sharp bound through span 65",
+    "problem": "Does seven remain the sharp order through normalized input span 65?",
+    "result": "Yes. All 10,825,361 translated multisets of pairs at exact span 65 were excluded for order at least eight. The earlier span-64 result and maxkieff’s example complete the bound.",
+    "kind": "Finite classification",
+    "field": "Algebra",
+    "domain": "Mathematics",
+    "status": "Exhaustive through 65",
+    "date": "2026-12-15",
+    "method": "Aargau proved the upper bound of nine. The order-seven polynomial, common-root bound and descent modulo five are due to maxkieff. NathanNT describes the earlier span-32 calculation and the two-cube interpolation method. The included span-64 census is the earlier Kapre release. Sarvesh Kapre used OpenAI Codex to develop and formalize the arguments, adapt prior proof code, implement and replay the calculations and draft the paper.",
+    "links": [
+      {
+        "label": "Sparse root bounds",
+        "url": "https://github.com/NathanNT/pequalnp-proofs/blob/7899eeecc840bc735de49f344f83a2da5fad36dd/notes/note-sparse-root-bounds/paper/sparse-root-bounds.tex#L677"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/06f67a19fcbc297000868a381f9d7f13e80c6714/solves/three-binomial-cube-multiplicities/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/9d52a030239774a51b9f3aac0195b42f410a8d9e/solves/three-binomial-cube-multiplicities"
+      },
+      {
+        "label": "maxkieff’s argument",
+        "url": "https://github.com/open-goat/pequalnp-proofs/discussions/21999#discussioncomment-19903895"
+      },
+      {
+        "label": "Aargau’s bound",
+        "url": "https://github.com/open-goat/pequalnp-proofs/pull/23576"
+      },
+      {
+        "label": "Earlier span-64 calculation",
+        "url": "https://github.com/sarveshkapre/pequalnp-proofs/tree/6623f56f248065441749a430db1da34eaeed3170/notes/sparse-cube-span-64"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "The count includes dilations and repeated endpoints. The separate five-endpoint census to 96 does not cover the larger six-endpoint case."
+  },
+  {
+    "id": "binomial-cubes-five-layout",
+    "title": "Five endpoints require eleven powers",
+    "problem": "Which layouts on five input exponents could reach order eight?",
+    "result": "Two binomials must share one exponent. The remaining binomial has two separate endpoints. All eleven expanded powers left after the forced overlap must be distinct. No four inputs lie in a nine-term progression.",
+    "kind": "Support obstruction",
+    "field": "Algebra",
+    "domain": "Mathematics",
+    "status": "Exact case analysis",
+    "date": "2026-12-15",
+    "method": "Aargau proved the upper bound of nine. The order-seven polynomial, common-root bound and descent modulo five are due to maxkieff. NathanNT describes the earlier span-32 calculation and the two-cube interpolation method. The included span-64 census is the earlier Kapre release. Sarvesh Kapre used OpenAI Codex to develop and formalize the arguments, adapt prior proof code, implement and replay the calculations and draft the paper.",
+    "links": [
+      {
+        "label": "Sparse root bounds",
+        "url": "https://github.com/NathanNT/pequalnp-proofs/blob/7899eeecc840bc735de49f344f83a2da5fad36dd/notes/note-sparse-root-bounds/paper/sparse-root-bounds.tex#L677"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/06f67a19fcbc297000868a381f9d7f13e80c6714/solves/three-binomial-cube-multiplicities/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/9d52a030239774a51b9f3aac0195b42f410a8d9e/solves/three-binomial-cube-multiplicities"
+      },
+      {
+        "label": "maxkieff’s argument",
+        "url": "https://github.com/open-goat/pequalnp-proofs/discussions/21999#discussioncomment-19903895"
+      },
+      {
+        "label": "Aargau’s bound",
+        "url": "https://github.com/open-goat/pequalnp-proofs/pull/23576"
+      },
+      {
+        "label": "Earlier span-64 calculation",
+        "url": "https://github.com/sarveshkapre/pequalnp-proofs/tree/6623f56f248065441749a430db1da34eaeed3170/notes/sparse-cube-span-64"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "Two checks of the nine-node strata cover 230 lines. The ten-node calculations cover 28 planes in nine symmetry classes."
+  },
+  {
+    "id": "binomial-cubes-eleven-cubic",
+    "title": "Testing an eleven-power support",
+    "problem": "Is there an exact criterion for one fixed support?",
+    "result": "One real nonzero root of a cubic must satisfy both private cube identities, the shared coefficient equation and all nonvanishing tests. These conditions suffice as well.",
+    "kind": "Equivalence",
+    "field": "Algebra",
+    "domain": "Mathematics",
+    "status": "Written proof and checks",
+    "date": "2026-12-15",
+    "method": "Aargau proved the upper bound of nine. The order-seven polynomial, common-root bound and descent modulo five are due to maxkieff. NathanNT describes the earlier span-32 calculation and the two-cube interpolation method. The included span-64 census is the earlier Kapre release. Sarvesh Kapre used OpenAI Codex to develop and formalize the arguments, adapt prior proof code, implement and replay the calculations and draft the paper.",
+    "links": [
+      {
+        "label": "Sparse root bounds",
+        "url": "https://github.com/NathanNT/pequalnp-proofs/blob/7899eeecc840bc735de49f344f83a2da5fad36dd/notes/note-sparse-root-bounds/paper/sparse-root-bounds.tex#L677"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/06f67a19fcbc297000868a381f9d7f13e80c6714/solves/three-binomial-cube-multiplicities/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/9d52a030239774a51b9f3aac0195b42f410a8d9e/solves/three-binomial-cube-multiplicities"
+      },
+      {
+        "label": "maxkieff’s argument",
+        "url": "https://github.com/open-goat/pequalnp-proofs/discussions/21999#discussioncomment-19903895"
+      },
+      {
+        "label": "Aargau’s bound",
+        "url": "https://github.com/open-goat/pequalnp-proofs/pull/23576"
+      },
+      {
+        "label": "Earlier span-64 calculation",
+        "url": "https://github.com/sarveshkapre/pequalnp-proofs/tree/6623f56f248065441749a430db1da34eaeed3170/notes/sparse-cube-span-64"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "Finding separate roots for the three identities is insufficient. For rational exponents the isolated coefficient ratio has algebraic degree at most three."
+  },
+  {
+    "id": "binomial-cubes-eleven-finite",
+    "title": "Finitely many five-endpoint shapes",
+    "problem": "How many normalized shapes survive the necessary algebraic equations?",
+    "result": "With eleven distinct nodes the number of ordered complex support triples is at most 156,584. This bounds the number of possible rational shapes too.",
+    "kind": "Finiteness theorem",
+    "field": "Algebra",
+    "domain": "Mathematics",
+    "status": "Written proof and algebra",
+    "date": "2026-12-15",
+    "method": "Aargau proved the upper bound of nine. The order-seven polynomial, common-root bound and descent modulo five are due to maxkieff. NathanNT describes the earlier span-32 calculation and the two-cube interpolation method. The included span-64 census is the earlier Kapre release. Sarvesh Kapre used OpenAI Codex to develop and formalize the arguments, adapt prior proof code, implement and replay the calculations and draft the paper.",
+    "links": [
+      {
+        "label": "Sparse root bounds",
+        "url": "https://github.com/NathanNT/pequalnp-proofs/blob/7899eeecc840bc735de49f344f83a2da5fad36dd/notes/note-sparse-root-bounds/paper/sparse-root-bounds.tex#L677"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/06f67a19fcbc297000868a381f9d7f13e80c6714/solves/three-binomial-cube-multiplicities/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/9d52a030239774a51b9f3aac0195b42f410a8d9e/solves/three-binomial-cube-multiplicities"
+      },
+      {
+        "label": "maxkieff’s argument",
+        "url": "https://github.com/open-goat/pequalnp-proofs/discussions/21999#discussioncomment-19903895"
+      },
+      {
+        "label": "Aargau’s bound",
+        "url": "https://github.com/open-goat/pequalnp-proofs/pull/23576"
+      },
+      {
+        "label": "Earlier span-64 calculation",
+        "url": "https://github.com/sarveshkapre/pequalnp-proofs/tree/6623f56f248065441749a430db1da34eaeed3170/notes/sparse-cube-span-64"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "The degree product is an upper bound before the common-root, reality and rationality checks. It includes possible extraneous candidates."
+  },
+  {
+    "id": "binomial-cubes-height10000",
+    "title": "A million-height exclusion for five endpoints",
+    "problem": "How large must the ratio of the two connected gaps be when written in lowest terms?",
+    "result": "The larger of the absolute numerator and denominator must exceed 1,000,000. The primitive span is therefore at least 1,000,001. The isolated endpoints are unrestricted.",
+    "kind": "Height bound",
+    "field": "Algebra",
+    "domain": "Mathematics",
+    "status": "Two counters and algebra",
+    "date": "2026-12-15",
+    "method": "Aargau proved the upper bound of nine. The order-seven polynomial, common-root bound and descent modulo five are due to maxkieff. NathanNT describes the earlier span-32 calculation and the two-cube interpolation method. The included span-64 census is the earlier Kapre release. Sarvesh Kapre used OpenAI Codex to develop and formalize the arguments, adapt prior proof code, implement and replay the calculations and draft the paper.",
+    "links": [
+      {
+        "label": "Sparse root bounds",
+        "url": "https://github.com/NathanNT/pequalnp-proofs/blob/7899eeecc840bc735de49f344f83a2da5fad36dd/notes/note-sparse-root-bounds/paper/sparse-root-bounds.tex#L677"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/06f67a19fcbc297000868a381f9d7f13e80c6714/solves/three-binomial-cube-multiplicities/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/9d52a030239774a51b9f3aac0195b42f410a8d9e/solves/three-binomial-cube-multiplicities"
+      },
+      {
+        "label": "maxkieff’s argument",
+        "url": "https://github.com/open-goat/pequalnp-proofs/discussions/21999#discussioncomment-19903895"
+      },
+      {
+        "label": "Aargau’s bound",
+        "url": "https://github.com/open-goat/pequalnp-proofs/pull/23576"
+      },
+      {
+        "label": "Earlier span-64 calculation",
+        "url": "https://github.com/sarveshkapre/pequalnp-proofs/tree/6623f56f248065441749a430db1da34eaeed3170/notes/sparse-cube-span-64"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "Two separate prime groups each reach 10,000. Their union covers 1,000,001,000,000 signed pairs with multiples. Three enumerations agree on 15 reduced exceptions, all excluded. The earlier record identifier is retained."
+  },
+  {
+    "id": "binomial-cubes-complex-lifts",
+    "title": "Algebraic points from modular lifts",
+    "problem": "Do the five-endpoint equations have genuine solutions over the complex numbers?",
+    "result": "Yes. Nonsingular modular points and the finite locus yield nondegenerate algebraic complex exponents and coefficients with eight vanishing moments.",
+    "kind": "Existence over algebraic numbers",
+    "field": "Algebra",
+    "domain": "Mathematics",
+    "status": "Hensel lifting",
+    "date": "2026-12-15",
+    "method": "Aargau proved the upper bound of nine. The order-seven polynomial, common-root bound and descent modulo five are due to maxkieff. NathanNT describes the earlier span-32 calculation and the two-cube interpolation method. The included span-64 census is the earlier Kapre release. Sarvesh Kapre used OpenAI Codex to develop and formalize the arguments, adapt prior proof code, implement and replay the calculations and draft the paper.",
+    "links": [
+      {
+        "label": "Sparse root bounds",
+        "url": "https://github.com/NathanNT/pequalnp-proofs/blob/7899eeecc840bc735de49f344f83a2da5fad36dd/notes/note-sparse-root-bounds/paper/sparse-root-bounds.tex#L677"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/06f67a19fcbc297000868a381f9d7f13e80c6714/solves/three-binomial-cube-multiplicities/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/9d52a030239774a51b9f3aac0195b42f410a8d9e/solves/three-binomial-cube-multiplicities"
+      },
+      {
+        "label": "maxkieff’s argument",
+        "url": "https://github.com/open-goat/pequalnp-proofs/discussions/21999#discussioncomment-19903895"
+      },
+      {
+        "label": "Aargau’s bound",
+        "url": "https://github.com/open-goat/pequalnp-proofs/pull/23576"
+      },
+      {
+        "label": "Earlier span-64 calculation",
+        "url": "https://github.com/sarveshkapre/pequalnp-proofs/tree/6623f56f248065441749a430db1da34eaeed3170/notes/sparse-cube-span-64"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "The lifts include a point modulo 193. They do not supply a rational support or a real polynomial witness."
+  },
+  {
     "id": "riffle-univariate-arbitrary-basis",
     "title": "A quadratic lower bound after every change of basis",
     "problem": "Can an arbitrary message basis make univariate evaluation reads cheap?",

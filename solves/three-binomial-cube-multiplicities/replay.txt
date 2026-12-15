@@ -1,0 +1,351 @@
+Lean 4.36.0 with Mathlib at fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+All 8 modules compiled and passed individual kernel replay.
+Used the LeanChecker.lean entry point with --tstack=65536 and -j1.
+
+'EqualMean.zero_of_seven_equal_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EqualMean.order_le_six_of_mean_collision' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEqualNP.Outside.L_gct_234.SparseCubes.first_four_conditions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEqualNP.Outside.L_gct_234.SparseCubes.single_input_excludes_eight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BinomialOrder.order_le_seven_single' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BinomialOrder.maxkieff_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BinomialOrder.maxkieff_descent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BinomialOrder.common_mixture' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BinomialOrder.maxkieff_common' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BinomialOrder.necessary_eight' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+replaying CubeMoments
+replaying EqualMean
+replaying SingleInput
+replaying BinomialOrder
+replaying CommonDescent
+replaying CommonMoments
+replaying CommonRoot
+replaying NecessaryEight
+
+Computer algebra and enumeration
+Checked 15 December 2026 with assertions enabled, PARI/GP 2.17.4,
+SymPy 1.14.0, NumPy 2.3.5 and a C++17 compiler.
+Below are selected program outputs. Stack-size notices and compiler
+environment diagnostics are omitted. Each heading gives the working
+directory and equivalent invocation. See the eight notes in originals/.
+
+[originals/distinct-eight] gp -q -f check.gp
+PASS common exponent midpoint: eliminated moments 0..7; sharpness witness checked
+PASS common midpoint and all input values nonzero: sharp real-exponent order 6
+PASS reciprocal pair: exact resultant, mod 7 exclusion, three rational cases
+PASS algebraic real exponents: all three values 1, distinct means, exact order 8
+
+[originals/distinct-eight] gp -q -f independent-taylor.gp
+PASS direct Taylor and barycentric derivation of common midpoint obstruction
+PASS exact order eight over the independent tilt field with three nonzero inputs
+
+[originals/one-vanishing-cube] python3 -B check_moments.py
+Three exact polynomial identities and the nonsquare discriminant verified.
+
+[originals/unrestricted] gp -q -f common.gp
+Ten nodes, determinant and conic: eliminant degree 268; rational roots [0, 1, 2, 3, 1/2, 1/3, 2/3, 3/2]
+Nine nodes, ratio 2: all rational candidates have at most eight nodes: [0, 1, 2, 3]
+Nine nodes, ratio 3: all rational candidates have at most eight nodes: [0, 1, 3]
+Nine nodes, ratio 3/2: all rational candidates have at most eight nodes: [0, 1/2, 1, 3/2]
+PASS common endpoint at every rational exponent span
+
+[originals/unrestricted] gp -q -f common_independent.gp
+Ten nodes, raw cardinal derivatives and pairwise resultants: degree 256; rational candidates [0, 2, 3, 1/2, 1/3, 2/3, 3/2]
+Nine nodes, signed cofactors, ratio 2: all rational candidates collapse
+Nine nodes, signed cofactors, ratio 3: all rational candidates collapse
+Nine nodes, signed cofactors, ratio 3/2: all rational candidates collapse
+PASS independent common-endpoint verification
+
+[originals/unrestricted] gp -q -f path.gp
+Inner chart, ten nodes. Rational projection [-3, -3/2, -1, 1/2, 2/3, 3/4, 3/2, 5/3, 2, 3]; 22 candidate pairs, maximum normalized span 20
+Inner chart, nine nodes. 20 collision lines, 0 candidate pairs, maximum normalized span 0
+Outer chart, ten nodes. Rational projection [-3, -1, -1/2, 0, 1/2, 3/4, 1, 5/4, 3/2, 5/2, 3]; 24 candidate pairs, maximum normalized span 16
+Outer chart, nine nodes. 20 collision lines, 0 candidate pairs, maximum normalized span 0
+PASS both path projections and both collision-line calculations
+
+[originals/unrestricted] gp -q -f progression.gp
+[0, 1, 2, 3, 4]  15 matchings  candidate span <= 12
+[0, 1, 2, 3, 5]  15 matchings  candidate span <= 15
+[0, 1, 2, 4, 5]  15 matchings  candidate span <= 15
+[0, 1, 2, 3, 6]  15 matchings  candidate span <= 18
+[0, 1, 2, 4, 6]  15 matchings  candidate span <= 18
+[0, 1, 2, 5, 6]  15 matchings  candidate span <= 18
+[0, 1, 3, 4, 6]  15 matchings  candidate span <= 18
+[0, 1, 3, 5, 6]  15 matchings  candidate span <= 18
+[0, 2, 3, 4, 6]  15 matchings  candidate span <= 18
+[0, 1, 2, 3, 7]  15 matchings  candidate span <= 21
+[0, 1, 2, 4, 7]  15 matchings  candidate span <= 21
+[0, 1, 2, 5, 7]  15 matchings  candidate span <= 21
+[0, 1, 2, 6, 7]  15 matchings  candidate span <= 21
+[0, 1, 3, 4, 7]  15 matchings  candidate span <= 21
+[0, 1, 3, 5, 7]  15 matchings  candidate span <= 21
+[0, 1, 3, 6, 7]  15 matchings  candidate span <= 21
+[0, 1, 4, 5, 7]  15 matchings  candidate span <= 21
+[0, 2, 3, 4, 7]  15 matchings  candidate span <= 21
+[0, 2, 3, 5, 7]  15 matchings  candidate span <= 21
+[0, 1, 2, 3, 8]  15 matchings  candidate span <= 24
+[0, 1, 2, 4, 8]  15 matchings  candidate span <= 24
+[0, 1, 2, 5, 8]  15 matchings  candidate span <= 24
+[0, 1, 2, 6, 8]  15 matchings  candidate span <= 24
+[0, 1, 2, 7, 8]  15 matchings  candidate span <= 24
+[0, 1, 3, 4, 8]  15 matchings  candidate span <= 24
+[0, 1, 3, 5, 8]  15 matchings  candidate span <= 24
+[0, 1, 3, 6, 8]  15 matchings  candidate span <= 24
+[0, 1, 3, 7, 8]  15 matchings  candidate span <= 24
+[0, 1, 4, 5, 8]  15 matchings  candidate span <= 24
+[0, 1, 4, 6, 8]  15 matchings  candidate span <= 24
+[0, 1, 4, 7, 8]  15 matchings  candidate span <= 8
+[0, 1, 5, 6, 8]  15 matchings  candidate span <= 24
+[0, 2, 3, 4, 8]  15 matchings  candidate span <= 24
+[0, 2, 3, 5, 8]  15 matchings  candidate span <= 24
+[0, 2, 3, 6, 8]  15 matchings  candidate span <= 24
+[0, 2, 4, 5, 8]  15 matchings  candidate span <= 24
+[0, 3, 4, 5, 8]  15 matchings  candidate span <= 24
+PASS nine-term progression: 37 templates, 555 matchings, maximum candidate span 24
+
+[originals/unrestricted] python3 -B progression_verify.py
+(0, 1, 2, 3, 4)  15 matchings  candidate span <= 12
+(0, 1, 2, 3, 5)  15 matchings  candidate span <= 15
+(0, 1, 2, 3, 6)  15 matchings  candidate span <= 18
+(0, 1, 2, 3, 7)  15 matchings  candidate span <= 21
+(0, 1, 2, 3, 8)  15 matchings  candidate span <= 24
+(0, 1, 2, 4, 5)  15 matchings  candidate span <= 15
+(0, 1, 2, 4, 6)  15 matchings  candidate span <= 18
+(0, 1, 2, 4, 7)  15 matchings  candidate span <= 21
+(0, 1, 2, 4, 8)  15 matchings  candidate span <= 24
+(0, 1, 2, 5, 6)  15 matchings  candidate span <= 18
+(0, 1, 2, 5, 7)  15 matchings  candidate span <= 21
+(0, 1, 2, 5, 8)  15 matchings  candidate span <= 24
+(0, 1, 2, 6, 7)  15 matchings  candidate span <= 21
+(0, 1, 2, 6, 8)  15 matchings  candidate span <= 24
+(0, 1, 2, 7, 8)  15 matchings  candidate span <= 24
+(0, 1, 3, 4, 6)  15 matchings  candidate span <= 18
+(0, 1, 3, 4, 7)  15 matchings  candidate span <= 21
+(0, 1, 3, 4, 8)  15 matchings  candidate span <= 24
+(0, 1, 3, 5, 6)  15 matchings  candidate span <= 18
+(0, 1, 3, 5, 7)  15 matchings  candidate span <= 21
+(0, 1, 3, 5, 8)  15 matchings  candidate span <= 24
+(0, 1, 3, 6, 7)  15 matchings  candidate span <= 21
+(0, 1, 3, 6, 8)  15 matchings  candidate span <= 24
+(0, 1, 3, 7, 8)  15 matchings  candidate span <= 24
+(0, 1, 4, 5, 7)  15 matchings  candidate span <= 21
+(0, 1, 4, 5, 8)  15 matchings  candidate span <= 24
+(0, 1, 4, 6, 8)  15 matchings  candidate span <= 24
+(0, 1, 4, 7, 8)  15 matchings  candidate span <= 8
+(0, 1, 5, 6, 8)  15 matchings  candidate span <= 24
+(0, 2, 3, 4, 6)  15 matchings  candidate span <= 18
+(0, 2, 3, 4, 7)  15 matchings  candidate span <= 21
+(0, 2, 3, 4, 8)  15 matchings  candidate span <= 24
+(0, 2, 3, 5, 7)  15 matchings  candidate span <= 21
+(0, 2, 3, 5, 8)  15 matchings  candidate span <= 24
+(0, 2, 3, 6, 8)  15 matchings  candidate span <= 24
+(0, 2, 4, 5, 8)  15 matchings  candidate span <= 24
+(0, 3, 4, 5, 8)  15 matchings  candidate span <= 24
+PASS independent Taylor elimination, 37 templates, 555 matchings, maximum candidate span 24
+
+[originals/unrestricted] python3 -B triangle_and_crt.py
+PASS triangle polynomial identity at 33 distinct arguments (degree at most 32).
+PASS all 15 pairings at normalized span 4,221,118, independently excluded by full rank modulo 67.
+
+[originals/unrestricted] python3 -B residuals.py
+PASS fresh check of all 1,002,824 support multisets through span 24 containing every finite residual.
+
+[originals/overlap64] python3 -B replay.py
+PASS aggregate verifier retains the characteristic-11 witness
+PASS two-cube verifier retains the characteristic-11 witness
+PASS shared-coefficient elimination retains the characteristic-11 witness
+PASS direct Taylor controls at orders seven (rational) and eight (modulo eleven)
+PASS 18,644,672 pairwise-overlap patterns in spans 33-64; both verifiers complete
+PASS 134,359,744 support multisets over all spans 1-64 in the two-cube verifier
+PASS all per-span counts match the independent combinatorial formulas
+
+[originals/unrestricted] python3 -B span65.py
+Two-cube interpolation: all 10,825,361 translated support multisets of exact span 65 excluded (dilations included).
+Aggregate overlap finish: all 202 residual cases excluded. Shared-endpoint offset check: 8,449 distinct supports excluded.
+634,880 primitive six-endpoint sets; 4,699 survived the five-prime sieve; certified matchings by prime [(67, 70485)]
+
+[originals/five] python3 -B scan.py
+PASS both enumerations: 79,347,600 translated five-endpoint pair layouts at spans 66-96.
+All 11,038 aggregate first-pass residuals excluded by shared-coefficient elimination.
+
+[originals/residue-sieve] gp -q -f verify11.gp
+Matches verify11.log exactly.
+
+[originals/residue-sieve] python3 -B sieve.py 7 11 13 17 19 23 29 31 37 41
+Matches sieve.log exactly.
+
+[originals/residue-sieve] python3 -B shared.py 11 17 19 31 41
+Matches shared.log exactly.
+
+[originals/residue-sieve] python3 -B common_endpoint.py 64
+Matches common64.log exactly.
+
+[originals/residue-sieve] python3 -B span64.py
+Matches span64.log exactly.
+
+[originals/five] gp -q -f monomial.gp
+Derivative chart, width ratio 1, candidate offsets [-1, 0, 1]
+Derivative chart, width ratio 2, candidate offsets []
+Cardinal chart, width ratio 1, candidate offsets [-2, 0, 2]
+Cardinal chart, width ratio 2, candidate offsets []
+Cardinal chart, width ratio 3, candidate offsets []
+PASS no two-binomial-plus-monomial witness at any rational span
+
+[originals/five] python3 -B replay.py nine
+PASS aggregate nine-node constraints on 230 collision lines, no rational candidate.
+
+[originals/five] python3 -B nine_verify.py
+PASS independent remote-pair chart, 230 lines with nine nodes, maximum candidate normalized span 0 (0 means none).
+
+[originals/five] python3 -B replay.py derivative
+PASS derivative chart for ('isolated', 0, 1)
+PASS derivative chart for ('isolated', 1, 0)
+PASS derivative chart for ('isolated', 2, 0)
+PASS derivative chart for ('isolated', 2, 1)
+PASS derivative chart for ('isolated', 1, 1)
+PASS derivative chart for ('isolated', 3, 1)
+PASS derivative chart for ('connected', 1, 2)
+PASS derivative chart for ('connected', 1, 3)
+PASS derivative chart for ('connected', 2, 3)
+PASS derivative: all 28 planes via their nine symmetry classes, no rational candidate.
+
+[originals/five] python3 -B replay.py pivots
+PASS pivots chart for ('isolated', 0, 1)
+PASS pivots chart for ('isolated', 1, 0)
+PASS pivots chart for ('isolated', 2, 0)
+PASS pivots chart for ('isolated', 2, 1)
+PASS pivots chart for ('isolated', 1, 1)
+PASS pivots chart for ('isolated', 3, 1)
+PASS pivots chart for ('connected', 1, 2)
+PASS pivots chart for ('connected', 1, 3)
+PASS pivots chart for ('connected', 2, 3)
+PASS pivots: all 28 planes via their nine symmetry classes, no rational candidate.
+
+[originals/five] python3 -B replay.py templates
+PASS 31 primitive four-point templates, 930 layouts, 712 with eleven generic nodes, maximum residual spans [0, 0].
+PASS large family with M=955049953 and an arbitrary rational fifth exponent, both eliminations.
+
+[originals/five] python3 -B residues.py
+prime 11: 3 normalized diagrams, both certificates passed
+prime 13: 9 normalized diagrams, both certificates passed
+prime 17: 95 normalized diagrams, both certificates passed
+prime 19: 218 normalized diagrams, both certificates passed
+prime 23: 742 normalized diagrams, both certificates passed
+prime 29: 2549 normalized diagrams, both certificates passed
+prime 31: 3522 normalized diagrams, both certificates passed
+
+[originals/five] python3 -B challenge.py
+PASS exact cubic gcd and independent modular rank on 256 CRT supports; primitive spans 159,193,631 through 953,839,364 (sample extrema).
+
+[originals/eleven] python3 -B replay.py --save eleven-replay
+H2: 15701 terms, homogeneous degree 46
+H3: 15701 terms, homogeneous degree 46
+H4: 64512 terms, homogeneous degree 74
+homogeneous degree, input degree, centered bidegrees 46 40 40 20
+top width gcd degree 0
+
+center 7 degree 940
+center 11 degree 940
+gcd degree 110
+rational exceptions [1/3, 1/2, 2/3, 1, 3/2, 2, 3]~
+squarefree gcd [r - 3, r - 2, r - 1, 2*r - 3, 2*r - 1, 3*r - 2, 3*r - 1]
+
+center projection degrees [760, 1178]; anchor pairs 18
+affine collision neighborhoods certified 18
+fixed infinity points (with reflected chart) 20; tangent and leading gcd degrees [0, 0]
+
+residue width projections [760, 1178]; affine pairs 18
+fixed infinity points (with reflected chart) 20; tangent and leading gcd degrees [0, 0]
+no eleven-power lift when r = 7279 mod 10007
+
+p 193; (r,a,b,z) [76, 78, 117, 98]; moments [0, 0, 0, 0, 0, 0, 0, 0]; determinants [29, 75]; lift verified through p^64
+p 227; (r,a,b,z) [58, 5, 16, 53]; moments [0, 0, 0, 0, 0, 0, 0, 0]; determinants [39, 86]; lift verified through p^64
+p 263; (r,a,b,z) [84, 140, 209, 261]; moments [0, 0, 0, 0, 0, 0, 0, 0]; determinants [225, 155]; lift verified through p^64
+
+[originals/eleven] python3 -B height.py eleven-replay first > first.txt
+60794972 signed reduced ratios; 15 exceptional ratios
+
+[originals/eleven] python3 -B height.py eleven-replay second > second.txt
+60794972 signed reduced ratios; 15 exceptional ratios
+
+[.] python3 -IB audit_tables.py originals/eleven/eleven-replay originals/eleven/first.txt originals/eleven/second.txt originals/eleven/verification.txt
+H2.terms 1aea0ae2a32f8943c25eea8ae9643068004a71d27bf102c6056a0cb7f6e595ea
+H3.terms 7d19dbd09fb742cb7607c3b4dc624aa25d4b1109ff98557a7f45e1e998e1fe45
+H4.terms 9e6a3be5aeca2f712f60c1fda8037bd442e8155058cecadc1e29bdeec5551529
+first 24 exact residue tables match
+second 20 exact residue tables match
+Closed counts through 64, at 65, and on five endpoints at 66 to 96: 134359744 10825361 79347600
+
+[.] python3 -B recount_height.py
+first 24 primes, 60794972 ratios, 15 exceptions
+second 20 primes, 60794972 ratios, 15 exceptions
+
+[.] python3 -B check_height_exceptions.py
+-1 excluded by both projections
+-2 excluded by both projections
+-3 excluded by both projections
+-3/2 excluded by both projections
+4 excluded by both projections
+5 excluded by both projections
+6 excluded by both projections
+5/2 excluded by both projections
+4/3 excluded by both projections
+5/3 excluded by both projections
+6/5 excluded by both projections
+
+[originals/eleven] python3 -B slice_scan.py 10
+60 eligible ratios checked.
+-1 [760, 17, 0, 0, []]
+...
+-10/9 [760, 18, 0, 0, []]
+
+[originals/eleven] python3 -B slice_scan.py 10 --independent
+60 eligible ratios checked.
+-1 [760, 5, 5, 0]
+...
+-10/9 [760, 8, 8, 0]
+
+[originals/eleven] python3 -B slice_scan.py 5 --complex
+16 eligible ratios checked.
+-1 [17, 0, 0]
+...
+-5/4 [18, 0, 0]
+
+Extension on the combined tables. The two orientations share code.
+[.] c++ -O3 -std=c++17 sweep.cpp -o sweep
+[.] ./sweep originals/eleven/first.txt originals/eleven/second.txt 10000 numerator
+height 10000, fixed numerator, 7 packed primes, 44 total primes
+100010000 signed pairs including nonreduced multiples, 57664 unremoved before reduction, 15 coprime survivors
+-3/1 -3/2 -2/1 -1/1 1/1 2/1 3/1 3/2 4/1 4/3 5/1 5/2 5/3 6/1 6/5
+
+[.] ./sweep originals/eleven/first.txt originals/eleven/second.txt 10000 denominator
+height 10000, fixed denominator, 8 packed primes, 44 total primes
+100010000 signed pairs including nonreduced multiples, 57664 unremoved before reduction, 15 coprime survivors
+-3/1 -3/2 -2/1 -1/1 1/1 2/1 3/1 3/2 4/1 4/3 5/1 5/2 5/3 6/1 6/5
+
+[.] python3 -IB ratio_mask.py originals/eleven/verification.txt 10000
+last denominator 10000
+integer masks: 100010000 pairs, 57664 multiples
+[((-3, 1), 3333), ((-3, 2), 3333), ((-2, 1), 5000), ((-1, 1), 10000), ((1, 1), 10000), ((2, 1), 5000), ((3, 1), 3333), ((3, 2), 3333), ((4, 1), 2500), ((4, 3), 2500), ((5, 1), 2000), ((5, 2), 2000), ((5, 3), 2000), ((6, 1), 1666), ((6, 5), 1666)]
+
+[.] ./sweep originals/eleven/first.txt originals/eleven/second.txt 1000000 numerator
+height 1000000, fixed numerator, 7 packed primes, 44 total primes
+1000001000000 signed pairs including nonreduced multiples, 5766664 unremoved before reduction, 15 coprime survivors
+-3/1 -3/2 -2/1 -1/1 1/1 2/1 3/1 3/2 4/1 4/3 5/1 5/2 5/3 6/1 6/5
+
+[.] ./sweep originals/eleven/first.txt originals/eleven/second.txt 1000000 denominator
+height 1000000, fixed denominator, 8 packed primes, 44 total primes
+1000001000000 signed pairs including nonreduced multiples, 5766664 unremoved before reduction, 15 coprime survivors
+-3/1 -3/2 -2/1 -1/1 1/1 2/1 3/1 3/2 4/1 4/3 5/1 5/2 5/3 6/1 6/5
+
+[.] python3 -IB ratio_mask.py originals/eleven/verification.txt 1000000
+last denominator 131071
+last denominator 262142
+last denominator 393213
+last denominator 524284
+last denominator 655355
+last denominator 786426
+last denominator 917497
+last denominator 1000000
+integer masks: 1000001000000 pairs, 5766664 multiples
+[((-3, 1), 333333), ((-3, 2), 333333), ((-2, 1), 500000), ((-1, 1), 1000000), ((1, 1), 1000000), ((2, 1), 500000), ((3, 1), 333333), ((3, 2), 333333), ((4, 1), 250000), ((4, 3), 250000), ((5, 1), 200000), ((5, 2), 200000), ((5, 3), 200000), ((6, 1), 166666), ((6, 5), 166666)]

@@ -4,6 +4,20 @@ Dates follow the public contribution records. Pull-request opening and merge dat
 
 ## 2026-12-15
 
+- [One vanishing input bounds the order by seven](<records/binomial-cubes-one-vanishing.md>) · Lean kernel checked
+- [A collision of means bounds the order by six](<records/binomial-cubes-equal-means.md>) · Lean kernel checked
+- [A shared midpoint allows at most seven](<records/binomial-cubes-common-midpoint.md>) · Written proof and algebra
+- [A reflected pair with rational exponents](<records/binomial-cubes-reflected-rational.md>) · Exact elimination
+- [A reflected example of order eight](<records/binomial-cubes-reflected-real.md>) · Two algebraic checks
+- [Five necessary congruences on six endpoints](<records/binomial-cubes-prime-collisions.md>) · Modular rank checks
+- [Four input exponents do not suffice](<records/binomial-cubes-four-input-exponents.md>) · Algebra and enumeration
+- [Five endpoints in a short progression](<records/binomial-cubes-six-progression.md>) · Two exact projections
+- [The sharp bound through span 65](<records/binomial-cubes-span65.md>) · Exhaustive through 65
+- [Five endpoints require eleven powers](<records/binomial-cubes-five-layout.md>) · Exact case analysis
+- [Testing an eleven-power support](<records/binomial-cubes-eleven-cubic.md>) · Written proof and checks
+- [Finitely many five-endpoint shapes](<records/binomial-cubes-eleven-finite.md>) · Written proof and algebra
+- [A million-height exclusion for five endpoints](<records/binomial-cubes-height10000.md>) · Two counters and algebra
+- [Algebraic points from modular lifts](<records/binomial-cubes-complex-lifts.md>) · Hensel lifting
 - [A quadratic lower bound after every change of basis](<records/riffle-univariate-arbitrary-basis.md>) · Written proof and Lean
 - [The exact cost of recovering evaluation targets](<records/riffle-univariate-evaluation-width.md>) · Lean and written proof
 - [Fixed block count over arbitrary fields](<records/riffle-fixed-block-all-fields.md>) · Written proof and examples
