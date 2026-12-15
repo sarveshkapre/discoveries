@@ -132,21 +132,27 @@ Our [joint papers and verification notes](collaborations/README.md) include resu
 <tr>
 <td width="50%" valign="top">
 <a href="solves/witnessed-rise-bound/paper.pdf"><img src="solves/witnessed-rise-bound/preview.png" alt="First page of A six-fifths bound for witnessed rises and the growth of Recamán’s sequence" width="480"></a>
-<p><strong><a href="solves/witnessed-rise-bound/paper.pdf">A six-fifths bound for witnessed rises and the growth of Recamán’s sequence</a></strong></p>
+<p><strong><a href="solves/witnessed-rise-bound/paper.pdf">A six-fifths bound for witnessed rises and the growth of Recamán’s sequence</a></strong><br>
+Preprint v1 · <a href="solves/witnessed-rise-bound/README.md">Lean and verification</a></p>
 </td>
 <td width="50%" valign="top">
-<p>A bound on witnessed rises and its consequence for the growth of Recamán’s sequence.</p>
-<p><a href="catalog/records/recaman-witnessed-rises.md">Scope and attribution</a> · <a href="solves/witnessed-rise-bound/replay.txt">Replay notes</a></p>
+<p><strong><a href="catalog/records/recaman-witnessed-rises.md">How far can Recamán’s sequence climb?</a></strong></p>
+<p>In any finite walk with unit steps, the number of witnessed rises is at most six fifths of the number of descents. Chardine’s transfer theorem then gives limsup a(N)/N² ≤ 1/22 for Recamán’s sequence. The sharper one-for-one bound holds when all descent heights are distinct.</p>
+<p>Lean checks the reverse search, the distinct-height case and the transfer to Recamán’s sequence. The large search relies on the Lean compiler. An independent C++ program expanded 463,131,062 nodes and agreed at every level with the saved counts.</p>
+<p><a href="solves/witnessed-rise-bound/citation.bib">BibTeX</a> · <a href="solves/witnessed-rise-bound/replay.txt">Lean replay</a></p>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <a href="solves/debruijn-position-cycle/paper.pdf"><img src="solves/debruijn-position-cycle/preview.png" alt="First page of Single-cycle position maps of binary de Bruijn words at orders 25 to 32" width="480"></a>
-<p><strong><a href="solves/debruijn-position-cycle/paper.pdf">Single-cycle position maps of binary de Bruijn words at orders 25 to 32</a></strong></p>
+<p><strong><a href="solves/debruijn-position-cycle/paper.pdf">Single-cycle position maps of binary de Bruijn words at orders 25 to 32</a></strong><br>
+Preprint v1 · <a href="solves/debruijn-position-cycle/README.md">Lean and verification</a></p>
 </td>
 <td width="50%" valign="top">
-<p>Computational witnesses at orders 25–32; the Lean first-return lemma is distinct from the computation.</p>
-<p><a href="catalog/records/debruijn-position-cycle-32.md">Scope and attribution</a> · <a href="solves/debruijn-position-cycle/replay.txt">Replay notes</a></p>
+<p><strong><a href="catalog/records/debruijn-position-cycle-32.md">A single orbit through four billion positions</a></strong></p>
+<p>For each order from 25 through 32, a cyclic binary word gives a single cycle when each window is read as the next position. Eight exception lists totalling 70,247 bytes specify the words. The largest orbit visits 4,294,967,296 positions.</p>
+<p>Two checks agree on every order. Lean proves that the first return suffices, derives the overlap rule and checks an order-three example. The eight large orbits are computations outside Lean.</p>
+<p><a href="solves/debruijn-position-cycle/citation.bib">BibTeX</a> · <a href="solves/debruijn-position-cycle/replay.txt">Lean replay</a></p>
 </td>
 </tr>
 <tr>

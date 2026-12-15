@@ -5,10 +5,125 @@
     "debruijn-position-cycle-32"
   ],
   "author": "Sarvesh Kapre",
-  "source": "https://github.com/sarveshkapre/discoveries/tree/2df078bf260a62dfac4883e74d68b07a18686925/solves/debruijn-position-cycle",
+  "source": "https://github.com/sarveshkapre/discoveries/tree/ee4fab56179b8a9608046deba53344b207512499/solves/debruijn-position-cycle",
   "source_date": "2026-12-13",
-  "site_pending": true,
+  "category": "Combinatorics",
+  "verification": "Two checks agree on every order. Lean proves that the first return suffices, derives the overlap rule and checks an order-three example. The eight large orbits are computations outside Lean.",
+  "lean": "4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "targets": [
+    "Example",
+    "FirstReturn",
+    "PositionCycle"
+  ],
+  "public_files": {
+    "Example.lean": {
+      "path": "solves/debruijn-position-cycle/Example.lean",
+      "git_blob": "83209dbff60e06ec602adf4f6008ae38ec1cd0c3"
+    },
+    "FirstReturn.lean": {
+      "path": "solves/debruijn-position-cycle/FirstReturn.lean",
+      "git_blob": "b35f9497c4f233ff0c21f6ef398578bae5fbbe69"
+    },
+    "LICENSE": {
+      "path": "solves/debruijn-position-cycle/LICENSE",
+      "git_blob": "1cadab39e352e2ba42c5a550b2bcab6011e88e72"
+    },
+    "PositionCycle.lean": {
+      "path": "solves/debruijn-position-cycle/PositionCycle.lean",
+      "git_blob": "93a7f8de5fe1372851d9f091782330d0cb2562ea"
+    },
+    "controls.py": {
+      "path": "solves/debruijn-position-cycle/controls.py",
+      "git_blob": "a54251f4146be2db6a6e76303849e504a997b439"
+    },
+    "lake-manifest.json": {
+      "path": "solves/debruijn-position-cycle/lake-manifest.json",
+      "git_blob": "9f4d4f4fc1182d66c0b2717485fb4bcc4284abd1"
+    },
+    "lakefile.toml": {
+      "path": "solves/debruijn-position-cycle/lakefile.toml",
+      "git_blob": "bff689cc71baefad9b17e6475d07c0ffbbdd03bf"
+    },
+    "lean-toolchain": {
+      "path": "solves/debruijn-position-cycle/lean-toolchain",
+      "git_blob": "a8afa7d1b02d96f0671eba854a8dc4b416beb473"
+    },
+    "moves25.txt": {
+      "path": "solves/debruijn-position-cycle/moves25.txt",
+      "git_blob": "54daa0d21577be1aaebab6d4070212c16f142d6f"
+    },
+    "moves26.txt": {
+      "path": "solves/debruijn-position-cycle/moves26.txt",
+      "git_blob": "9f787b4960f5c0c69b1ff0a83a4eb20e25f48883"
+    },
+    "moves27.txt": {
+      "path": "solves/debruijn-position-cycle/moves27.txt",
+      "git_blob": "c4addcedb59ae03f0e1e9dffd5643aa193d1e765"
+    },
+    "moves28.txt": {
+      "path": "solves/debruijn-position-cycle/moves28.txt",
+      "git_blob": "6c11f8721dcaf5861d6c5b31ed295d3f3be53a98"
+    },
+    "moves29.txt": {
+      "path": "solves/debruijn-position-cycle/moves29.txt",
+      "git_blob": "57b94fc6170d9850e32e7c6f7002a7ced89bf3d8"
+    },
+    "moves30.txt": {
+      "path": "solves/debruijn-position-cycle/moves30.txt",
+      "git_blob": "cea267c7f5fa17d6ecf47849d3eeb77a3ec68316"
+    },
+    "moves31.txt": {
+      "path": "solves/debruijn-position-cycle/moves31.txt",
+      "git_blob": "17f89a4f46d0f1966a8c1258b033eb7155a501c5"
+    },
+    "moves32.txt": {
+      "path": "solves/debruijn-position-cycle/moves32.txt",
+      "git_blob": "00d0484f8ec69ea7f7544e6e31a0d3dcb3ab2084"
+    },
+    "orbit.cpp": {
+      "path": "solves/debruijn-position-cycle/orbit.cpp",
+      "git_blob": "1fcaa1afcd16a97c71d5f50ed72e6f4d91c4b53f"
+    },
+    "paper.pdf": {
+      "path": "solves/debruijn-position-cycle/paper.pdf",
+      "git_blob": "35f9fbf0e1595f63ab0e0f5d6238f0bace7b64d0"
+    },
+    "paper.tex": {
+      "path": "solves/debruijn-position-cycle/paper.tex",
+      "git_blob": "f7a0110301ae57973268708bf7121d30cc5f2576"
+    },
+    "preview.png": {
+      "path": "solves/debruijn-position-cycle/preview.png",
+      "git_blob": "8452c5db79e16586c7b14f49dab3cac81fb5ca28"
+    },
+    "replay.txt": {
+      "path": "solves/debruijn-position-cycle/replay.txt",
+      "git_blob": "e98b59139411be561505e7439281ad5deccc1943"
+    },
+    "reproduce.py": {
+      "path": "solves/debruijn-position-cycle/reproduce.py",
+      "git_blob": "cc603f520a250468321b1e4f56113a64ce998528"
+    },
+    "verify.cpp": {
+      "path": "solves/debruijn-position-cycle/verify.cpp",
+      "git_blob": "297b065981cc36b6162118456d85ce82420dd254"
+    },
+    "verify_segmented.cpp": {
+      "path": "solves/debruijn-position-cycle/verify_segmented.cpp",
+      "git_blob": "73bcc85c6c40ec048bc8db79a340032017d2e937"
+    },
+    "witness.cpp": {
+      "path": "solves/debruijn-position-cycle/witness.cpp",
+      "git_blob": "4fed4395c1c754f3c7cb22f3a31c1ca791deebc4"
+    }
+  },
   "paper": {
-    "sha256": "734a0bf0bc5c8bd998c9dac3fcabbd4bbf9bb7d892bda9edecf6fe9c721275dc"
-  }
+    "version": "v1",
+    "edition": "Author preprint, December 13, 2026",
+    "sha256": "734a0bf0bc5c8bd998c9dac3fcabbd4bbf9bb7d892bda9edecf6fe9c721275dc",
+    "url": "https://github.com/sarveshkapre/discoveries/blob/2603e09e13a5f0b110570d051211badcbb62172d/solves/debruijn-position-cycle/paper.pdf"
+  },
+  "revision": "2603e09e13a5f0b110570d051211badcbb62172d",
+  "site_pending": true
 }

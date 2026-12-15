@@ -6,10 +6,148 @@
     "recaman-distinct-heights"
   ],
   "author": "Sarvesh Kapre",
-  "source": "https://github.com/sarveshkapre/discoveries/tree/2df078bf260a62dfac4883e74d68b07a18686925/solves/witnessed-rise-bound",
+  "source": "https://github.com/sarveshkapre/discoveries/tree/ee4fab56179b8a9608046deba53344b207512499/solves/witnessed-rise-bound",
   "source_date": "2026-12-13",
-  "site_pending": true,
+  "category": "Combinatorics",
+  "verification": "Lean checks the reverse search, the distinct-height case and the transfer to Recamán’s sequence. The large search relies on the Lean compiler. An independent C++ program expanded 463,131,062 nodes and agreed at every level with the saved counts.",
+  "lean": "4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "targets": [
+    "Audit",
+    "Chord",
+    "Controls",
+    "Credit",
+    "Endpoint",
+    "FiveFourths",
+    "Reverse",
+    "SixFifths",
+    "SixFifthsCheck",
+    "Sound",
+    "Sweep",
+    "Trace",
+    "Transfer",
+    "Unique"
+  ],
+  "public_files": {
+    "Audit.lean": {
+      "path": "solves/witnessed-rise-bound/Audit.lean",
+      "git_blob": "a0ff63a37639eb893b516d2ca6f9771f94b4418b"
+    },
+    "Chord.lean": {
+      "path": "solves/witnessed-rise-bound/Chord.lean",
+      "git_blob": "66e389d0d7f863abaed2d2df1149c3f94d1d637e"
+    },
+    "Controls.lean": {
+      "path": "solves/witnessed-rise-bound/Controls.lean",
+      "git_blob": "2c531473773731fbf2182170661206702611382d"
+    },
+    "Credit.lean": {
+      "path": "solves/witnessed-rise-bound/Credit.lean",
+      "git_blob": "992a47890fd5302e623a4e9e604d2b374905fbc3"
+    },
+    "Endpoint.lean": {
+      "path": "solves/witnessed-rise-bound/Endpoint.lean",
+      "git_blob": "5b980170119c2bed874a23837b0ce6a7408b2ffb"
+    },
+    "FiveFourths.lean": {
+      "path": "solves/witnessed-rise-bound/FiveFourths.lean",
+      "git_blob": "254f6f30b67c5846b7ec57877ab5a10b0c42ff49"
+    },
+    "LICENSE": {
+      "path": "solves/witnessed-rise-bound/LICENSE",
+      "git_blob": "1cadab39e352e2ba42c5a550b2bcab6011e88e72"
+    },
+    "Reverse.lean": {
+      "path": "solves/witnessed-rise-bound/Reverse.lean",
+      "git_blob": "807280102368cd5f77ab61d369ae74d73a2d1ebb"
+    },
+    "SixFifths.lean": {
+      "path": "solves/witnessed-rise-bound/SixFifths.lean",
+      "git_blob": "1b27208579567dbb0289fbb7af8ba486aa1aa2d5"
+    },
+    "SixFifthsCheck.lean": {
+      "path": "solves/witnessed-rise-bound/SixFifthsCheck.lean",
+      "git_blob": "f8db18e3ea6c0727dfaacdaab57e66048bb53883"
+    },
+    "Sound.lean": {
+      "path": "solves/witnessed-rise-bound/Sound.lean",
+      "git_blob": "9e2f5f7fb311418b2f34f1d221ac96868232d8b3"
+    },
+    "Sweep.lean": {
+      "path": "solves/witnessed-rise-bound/Sweep.lean",
+      "git_blob": "b61a7306abe9d51c19b3c75f677bd8da0987ec65"
+    },
+    "Trace.lean": {
+      "path": "solves/witnessed-rise-bound/Trace.lean",
+      "git_blob": "cc4df1532e903caf46494db1752d0f955852f17c"
+    },
+    "Transfer.lean": {
+      "path": "solves/witnessed-rise-bound/Transfer.lean",
+      "git_blob": "540930ce14873c333dbaac1952f802c138d6b871"
+    },
+    "Unique.lean": {
+      "path": "solves/witnessed-rise-bound/Unique.lean",
+      "git_blob": "cc7f4f7a8413e49508158db7561fbe40141f2b1f"
+    },
+    "audit.py": {
+      "path": "solves/witnessed-rise-bound/audit.py",
+      "git_blob": "63ea7254000fc41c716b9957a34cabb59c757db5"
+    },
+    "independent.cpp": {
+      "path": "solves/witnessed-rise-bound/independent.cpp",
+      "git_blob": "8c36e315469afe5727e58b3aab169b31dbfffbfe"
+    },
+    "lake-manifest.json": {
+      "path": "solves/witnessed-rise-bound/lake-manifest.json",
+      "git_blob": "42a03a4255c291ade84a9f177c3e2dc7ebf29434"
+    },
+    "lakefile.toml": {
+      "path": "solves/witnessed-rise-bound/lakefile.toml",
+      "git_blob": "4021a38718a42b21da01e9dda8242562ca80f6af"
+    },
+    "lean-toolchain": {
+      "path": "solves/witnessed-rise-bound/lean-toolchain",
+      "git_blob": "a8afa7d1b02d96f0671eba854a8dc4b416beb473"
+    },
+    "paper.pdf": {
+      "path": "solves/witnessed-rise-bound/paper.pdf",
+      "git_blob": "dde66e30f3014099642192464be052c275078933"
+    },
+    "paper.tex": {
+      "path": "solves/witnessed-rise-bound/paper.tex",
+      "git_blob": "f016c66f95ca3da1b058bd80926330c4c7498d09"
+    },
+    "prepare_chardine.py": {
+      "path": "solves/witnessed-rise-bound/prepare_chardine.py",
+      "git_blob": "3412c4629335614b52b9f44bdaa5b9fd5f4d7573"
+    },
+    "preview.png": {
+      "path": "solves/witnessed-rise-bound/preview.png",
+      "git_blob": "886b39de25d040fa5f0be8de098077100c930d49"
+    },
+    "q4.txt": {
+      "path": "solves/witnessed-rise-bound/q4.txt",
+      "git_blob": "72b4d92776bfabfc61a6ed92cd9b4fb3399ac5da"
+    },
+    "q5.txt": {
+      "path": "solves/witnessed-rise-bound/q5.txt",
+      "git_blob": "76f6f41055ebab2b56d749ad26a2349b238d7e75"
+    },
+    "replay.txt": {
+      "path": "solves/witnessed-rise-bound/replay.txt",
+      "git_blob": "d51d3b8ea4bdde105ad60201d445fbd376626a1c"
+    },
+    "reproduce.sh": {
+      "path": "solves/witnessed-rise-bound/reproduce.sh",
+      "git_blob": "caa291020c99f2687d7de6d89c55727f13602f22"
+    }
+  },
   "paper": {
-    "sha256": "69d57e36644065c56ec712f0d61d040fb80db7dd16f2e1842144a80b57940a53"
-  }
+    "version": "v1",
+    "edition": "Author preprint, December 13, 2026",
+    "sha256": "69d57e36644065c56ec712f0d61d040fb80db7dd16f2e1842144a80b57940a53",
+    "url": "https://github.com/sarveshkapre/discoveries/blob/2603e09e13a5f0b110570d051211badcbb62172d/solves/witnessed-rise-bound/paper.pdf"
+  },
+  "revision": "2603e09e13a5f0b110570d051211badcbb62172d",
+  "site_pending": true
 }
