@@ -1,0 +1,494 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,hmargin=0.86in,vmargin=0.83in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={A cyclic pair coloring for every linear space on thirteen points},pdfauthor={Sarvesh Kapre}}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\setlength{\emergencystretch}{1.6em}
+\begin{document}
+\begin{center}
+{\LARGE\bfseries A cyclic pair coloring for every\\[2pt]linear space on thirteen points\par}
+\vspace{7pt}
+Sarvesh Kapre \quad December 15, 2026
+\end{center}
+
+\begin{abstract}
+For every pairwise balanced design on thirteen points we find a numbering
+by residues modulo thirteen for which the following prescription works.
+Give every block of size two the sum of its point labels. The larger blocks
+can then be colored with the same thirteen colors, with distinct colors at
+every point. This proves the thirteen-point case of the
+Erd\H os--Faber--Lov\'asz conjecture by finite computation.
+The calculation checks a positive coloring on each of
+$8\,764\,098\,353$ isomorphism representatives, including the single line.
+As a second test of coverage it compares labeled extension and deletion
+counts in every occupied cell of a two-parameter table. A Lean development
+proves that the specified census conditions imply the hypergraph and
+clique statements. The enumeration and witness checks run outside Lean.
+\end{abstract}
+
+\section{The finite result}
+
+Let $X$ have thirteen points. A linear hypergraph is a family of distinct
+subsets of $X$ in which two distinct members have at most one common
+point. An edge coloring is proper if intersecting members have different
+colors. We call a family of subsets of size at least two in which every
+point pair occurs exactly once a \emph{design}. We allow the single
+block $X$. A block of size at least three is called large.
+
+\begin{theorem}\label{thm:cyclic}
+Every design on $X$ has a proper edge coloring by $\mathbb Z/13\mathbb Z$
+and a bijection $\lambda\colon X\to\mathbb Z/13\mathbb Z$ such that
+\[
+            c(\{u,v\})=\lambda(u)+\lambda(v)
+\]
+whenever $\{u,v\}$ is a block.
+\end{theorem}
+
+Here one may choose the labeling after seeing the design. For example,
+suppose the only large block is $\{0,1,2\}$ in the usual labeling.
+Color it $2$. At point $1$ the unique partner giving sum $2$
+would be itself. At points $0$ and $2$ the corresponding pair is inside
+the triple, so it is absent. Thus the triple can use this color at all
+three points. In contrast, the labels $0,1,3$ on a single triple give
+no common free color. The possible colors at its three points are
+respectively $\{0,1,3\}$, $\{1,2,4\}$ and $\{3,4,6\}$.
+The freedom to change the labeling matters.
+
+\begin{corollary}\label{cor:forms}
+Every linear hypergraph on thirteen points is properly edge colorable with
+thirteen colors. A union of thirteen cliques of order thirteen meeting
+pairwise in at most one vertex has chromatic number thirteen.
+\end{corollary}
+\begin{proof}
+Temporarily omit edges of size below two. Add every missing pair as
+an edge. This gives a design, whose coloring restricts to the original
+edges of size at least two. At most twelve of those meet a given point,
+since they need distinct other points. Restore each singleton using a
+spare color there. An empty edge is unconstrained.
+
+For the clique form, index the cliques by $X$. Every vertex in at least
+two cliques gives an edge consisting of their indices. These edges are
+distinct and linear, since a pair of indices can occur at most once.
+Color the corresponding vertices by the edge coloring. Finish each clique
+with its remaining colors, which is possible independently because the
+remaining vertices each belong to only one clique. One clique already
+requires thirteen colors.
+\end{proof}
+
+\paragraph{Context.}
+Kang, Kelly, K\"uhn, Methuku and Osthus \cite{KKKMO} proved the assertion
+for all sufficiently large orders. Kirchweger, Peitl and Szeider
+\cite{KPS} verified it through order twelve. At order thirteen their
+SAT analysis of the reduced problem covers block counts $13$ to $32$
+and $55$ to $78$. The 3-uniform result through fourteen in
+\cite{small} concerns a different restriction. Even when all our large
+blocks are triples, the remaining two-point blocks must also be colored.
+Theorem \ref{thm:cyclic} treats order thirteen only. We do not infer
+a result at any larger order.
+
+\section{Which families and colorings are checked?}
+
+Write $A$ for the set of large blocks. The only restriction on $A$,
+besides block size, is linearity. It determines the design by adding
+every uncovered pair. Put $t=|A|$ and let $m$ be the total block count.
+The disjoint sets of covered pairs give
+\[
+  t\le 26,\qquad
+  m=78-\sum_{B\in A}\left(\binom{|B|}{2}-1\right).
+                                                       \tag{1}
+\]
+For $v\in X$ let $D(v)$ consist of the other points lying with $v$
+in a large block. For a fixed labeling define
+\[
+   L(v)=\lambda(v)+\lambda\bigl(\{v\}\cup D(v)\bigr),
+   \qquad L(B)=\bigcap_{v\in B} L(v).
+\]
+Here addition to a set means translation modulo thirteen.
+The colors already used by pairs at $v$ are all distinct by cancellation.
+They omit precisely $L(v)$ since their second arguments run through
+$X\setminus(\{v\}\cup D(v))$. It suffices to assign to every large block
+$B$ a color from $L(B)$ so that intersecting large blocks receive
+different colors.
+
+\paragraph{Finding and verifying a witness.}
+In each trial compute these lists with thirteen-bit masks. Visit
+the blocks with singleton lists first, then the remaining blocks, in
+stored order within each group. Choose the least color still available
+at all points of the block. If a choice fails, change the labeling and
+start again. The identity labeling comes first. A fixed sequence of
+permutations, specified by \texttt{initialize} and \texttt{certify}
+in the source, makes every trial reproducible. No inference is drawn
+from failure. Exhaustion of the trial limit would abort the calculation.
+
+For each success the routine \texttt{proper} checks the labeling is
+a permutation and reads the large blocks and proposed colors afresh.
+It reconstructs covered pairs, checks that no pair is repeated and
+checks every incidence for color conflicts. It then visits all remaining
+pairs individually, computes the prescribed sums and checks both endpoints.
+It also checks (1). This routine does not use the lists or the success
+criterion of the search. A design contributes to the census only after
+this direct test. Relabeling transports a witness to every copy.
+
+\section{One representative per isomorphism class}
+
+Use bit masks for blocks. A family is stored by decreasing block size.
+The construction adds a block compatible with all previous ones, of size
+at most the current minimum. A deletion therefore removes any block of
+minimum size. We specify a preferred orbit of deletions in the manner of
+canonical construction paths \cite{McKay}.
+
+\paragraph{Canonical form and automorphism order.}
+Start the points in one ordered cell. When a block is marked, put its
+points in a second, last cell. Repeatedly refine the cells by signatures
+computed from the current partition. For each block encode the histogram
+of its point cells in base sixteen, apply a fixed unsigned mixing
+function and sum the resulting words at each incident point. Order the
+subcells within each old cell by these values. These operations commute
+with isomorphisms. A collision of two signatures can delay a split.
+
+At stability, call points with equal incidence columns twins.
+Choose the first smallest cell containing non-twins and individualize
+each of its possible first points in turn. Repeat refinement.
+A node in which every cell consists of twins is terminal. Label points
+in cell order. Sort the resulting blocks by decreasing size and then by
+increasing mask. Use the lexicographically least full list over the
+terminal labelings. In a marked family the last $|B|$ points determine
+the mark $B$. All marked comparisons use marks of equal size. Equality
+of lists therefore certifies an isomorphism, including the mark when
+present. Conversely isomorphic inputs have corresponding trees and
+the same minimum.
+
+The number of labelings producing the minimum equals the automorphism
+order. In the unpruned tree two distinct choices of first point give
+disjoint sets of labelings. All labelings giving one minimum differ
+by automorphisms and the set of explored labelings is closed under
+automorphisms. The implementation combines equivalent choices among
+twins with the corresponding multiplicity, and multiplies by the
+factorials of terminal cell sizes. If a preliminary invariant already
+distinguishes every point, the automorphism group is trivial.
+
+\paragraph{Selecting the last block.}
+Write $d_v$ for the number of large blocks containing $v$. Among the
+minimum-size blocks of the child first maximize
+\[
+                         S(B)=\sum_{v\in B}16^{d_v}.
+\]
+Since $d_v\le6$, this compares degree histograms. Up to and including
+layer eight retain all ties and coalesce the children by their full
+canonical forms. Beginning with layer nine, break ties by maximizing a
+second invariant, then the full marked canonical form. The second
+invariant sums point signatures on the block after two rounds of
+incidence refinement starting with $16^{d_v}$, as in \texttt{Traits}.
+The final maximizing marks constitute one orbit under the child's
+automorphisms. A hash alone never certifies an isomorphism.
+
+In the latter layers we also retain only one member of each orbit of
+new blocks under the parent's automorphisms. For a rigid parent this is
+automatic. Otherwise take initial segments within each class of twins.
+If any non-twin of the same invariant value as a selected point lies
+outside the candidate block, compare the full marked child with earlier
+candidates having the same sum of parent signatures. An isomorphism of marked children carries their parents into one
+another by deletion. Indeed, consider two different normalized candidates $B,B'$
+related by a parent automorphism $\pi$ with $\pi(B)=B'$.
+The automorphism permutes whole twin classes. Some class $C$ has
+$|C\cap B'|>|C\cap B|$, since the candidates are normalized and
+have equal sizes. So a point from a different class in $B$ maps to
+$C\setminus B$. Applying the same reasoning to $\pi^{-1}$ shows that
+the expensive test is triggered for both candidates.
+
+Every class has a parent by deletion of a preferred mark. Inductively
+the parent occurs, and the corresponding augmentation survives for a
+representative of its orbit. Conversely isomorphic retained children
+have marks in corresponding preferred orbits, so an isomorphism can
+be chosen to preserve the marks. Their parents coincide up to isomorphism
+and the sibling test removes any duplicate. In the early layers the
+full canonical list already ensures uniqueness.
+
+\paragraph{Generating the candidates.}
+Compatible blocks are the cliques in the graph of uncovered pairs.
+Generate them in increasing point order by intersecting the remaining
+candidate points with uncovered neighborhoods after each choice.
+The permitted sizes range from three to the current minimum, or
+thirteen for the empty family. For triples after layer eight one can
+test the first invariant particularly cheaply. In the parent put
+$w_i=16^{d_i}$, let $G$ be the largest old triple score, and put
+\[
+       C_i=\max_{A\ni i,\ |A|=3}\bigl(S(A)+15w_i\bigr)
+\]
+with empty maxima zero. A proposed triple $B$ receives the score
+$16\sum_{i\in B} w_i$. The largest old triple score after insertion
+is exactly $\max(\{G\}\cup\{C_i:i\in B\})$, since no old triple meets
+$B$ twice. A tie triggers the further invariant comparisons.
+Larger blocks are handled by evaluating the scores directly.
+
+\section{A second coverage test by counting labeled flags}
+
+There is a way to detect lost classes without relying on the preferred
+deletion choice. A flag consists of a labeled family and a child
+obtained by adding an eligible block. Equivalently, it consists of
+a child and the choice of any minimum-size block to delete. Let
+\[
+  W(A)=13!/|\operatorname{Aut}(A)|,\quad
+  d(A)=\#\{\text{minimum-size blocks in }A\}.
+\]
+Let $e_m(A)$ count \emph{all} compatible additions of permitted size
+that leave $m$ blocks after completion. Count these additions before
+the preference and sibling tests. If $\mathcal R_{t,m}$ is the set
+of retained representatives in a cell and $\mathcal R_t$ the union
+of its row, check for every $t\ge1$ and every $m$ that
+\[
+     \sum_{A\in\mathcal R_{t-1}}W(A)e_m(A)
+       =\sum_{B\in\mathcal R_{t,m}} W(B)d(B).                  \tag{2}
+\]
+Both sides count labeled objects. In particular the left side does
+not divide the additions into orbits.
+
+\begin{lemma}\label{lem:flags}
+Suppose the retained families are admissible and pairwise
+nonisomorphic, the empty family is present, the weights and incident
+flag counts are exact, and (2) holds. Then every design is represented.
+\end{lemma}
+\begin{proof}
+Induct on $t$. With the preceding layer complete, the left side is
+the number of all incoming flags in the cell. The right side counts
+a subset of those flags without multiplicity, by orbit--stabilizer
+and invariance of the counts under renaming. Every child has at
+least one minimum-size block. An omitted class would therefore force
+a strict inequality.
+\end{proof}
+
+This test still needs correct automorphism orders and no duplicate
+representatives. The extension counts also share the candidate generation
+code with the census. It checks the effect of the rejection rules by a
+different identity. As a separate control on the symmetry calculations,
+a program on at most eight points always takes the first uncovered pair
+and branches over every compatible block containing it, including the
+pair itself. This enumerates labeled designs exactly once. With $n=8$
+it obtains $433\,039$ designs in $69$ classes. On every order through
+eight, every class frequency agrees with the weight predicted from
+its automorphism order, adjusting for unused points.
+
+\section{Results}
+The following are all the layer counts. Each entry counts designs
+up to permutation of the points.
+\[
+\begin{array}{r|r@{\qquad}r|r@{\qquad}r|r}
+ t & \text{designs}&t & \text{designs}&t&\text{designs}\\ \hline
+0&1&9&7\,737\,458&18&455\,151\,192\\
+1&11&10&40\,636\,744&19&134\,908\,188\\
+2&45&11&161\,489\,791&20&26\,262\,599\\
+3&149&12&477\,279\,238&21&3\,198\,536\\
+4&572&13&1\,042\,848\,727&22&233\,079\\
+5&3\,004&14&1\,678\,951\,852&23&9\,942\\
+6&19\,926&15&1\,982\,300\,629&24&267\\
+7&152\,254&16&1\,702\,329\,086&25&10\\
+8&1\,165\,667&17&1\,049\,419\,384&26&2
+\end{array}
+\]
+Their sum is $8\,764\,098\,353$. Each representative passed the direct coloring check.
+The algorithm made $15\,364\,492\,590$ trials altogether. The largest number of trials
+for a single representative was $562$. There were $482$ occupied
+$(t,m)$ cells. The two sides of (2) agree in each cell, with a total
+of $720\,901\,032\,573\,643\,213\,813$ labeled flags on each side. These checks and the construction
+above give Theorem \ref{thm:cyclic}.
+
+\paragraph{Comparisons with earlier subcases.}
+There are $1\,078\,588$ representatives with $t\le7$ or with $t=8$
+and $33\le m\le54$. At $m=53$ there are $16\,932\,272$ in total.
+Of these $196\,991$ have $t\le8$ and $188\,444$ have $t=9$.
+The remaining $16\,546\,837$ have one four-point block and ten triples.
+A previous count of $173\,372\,711$ compatible extensions from
+$3\,165\,219$ parents in this last case counted repeated isomorphism
+classes. At $m=52$ there are $48\,917\,119$ in total. Exactly $7\,757\,524$
+have two four-point blocks and eight triples, and $41\,023\,224$ have
+thirteen triples. These comparisons do not enter the generation rules.
+
+\paragraph{Labeled enumeration.}
+Let $U_p$ and $V_p$ denote the unlabeled and labeled totals on thirteen
+points whose large blocks use exactly $p$ points. Choosing the $p$-point
+support shows that the labeled total on $n\le13$ points is
+\[
+          \sum_{p=0}^n\binom np\,\frac{V_p}{\binom{13}p}.
+\]
+The corresponding unlabeled total is $\sum_{p\le n}U_p$, since all
+extra points lie outside every large block. The summands use the
+convention that every remaining pair is filled in. We obtain
+\[
+\begin{array}{c|r|r}
+ n&\text{unlabeled}&\text{labeled}\\ \hline
+9&384&50\,166\,354\\
+10&5\,250&13\,480\,967\,630\\
+11&232\,929&8\,666\,190\,123\,746\\
+12&28\,872\,973&13\,695\,169\,681\,145\,383\\
+13&8\,764\,098\,353&54\,512\,038\,382\,322\,475\,838
+\end{array}
+\]
+The labeled counts through ten agree with A056642 \cite{OEIS}.
+The nontrivial designs for $n\ge3$ are the simple rank-three matroids
+on $n$ points, by taking the lines as rank-two flats. In the other
+direction the bases are the noncollinear triples. For basis exchange,
+given a pair left after removing one point of a basis, some point of
+the other basis lies outside the unique line through that pair.
+Thus the unlabeled totals agree with the rank-three row of Mousa's
+Table 2 \cite{Mousa} after adding the single line at each order.
+This gives an external comparison for the class count.
+
+
+\section{A separate count by adding two points}
+
+The large labeled totals allow a check that avoids automorphism
+orders, canonical deletion and the generation of thirteen-point
+representatives. It uses a relation between consecutive orders.
+
+Fix a design $D$ on $X$, now of arbitrary finite size. A matching
+in $D$ is a collection of pairwise disjoint blocks, including the
+possibility of the empty collection. For $S\subseteq X$ use only
+blocks entirely in $S$ and define
+\[
+ M(S)=\#\{\text{matchings}\},\qquad
+ E(S)=\sum_{\mathcal A\text{ a perfect matching of }S}(-1)^{|\mathcal A|}.
+\]
+Use $M(\varnothing)=E(\varnothing)=1$. Put
+\[
+          P(S)=\sum_{T\subseteq S} E(T)M(S\setminus T)^2 .
+\]
+
+\begin{proposition}
+The number of extensions of $D$ by one specified new point is $M(X)$.
+The number by two specified distinct new points is
+\[
+       P(X)+\sum_{v\in X} P(X\setminus\{v\})
+           +\sum_{B\in D}P(X\setminus B).                     \tag{3}
+\]
+Restriction deletes the added points and discards blocks of size below two.
+\end{proposition}
+\begin{proof}
+A single point is attached to the blocks of a matching. All points
+left out of those blocks are paired individually with the new point.
+The matching is forced by the extension.
+
+For two new points, consider their common block. Its old part $U$
+is empty, a singleton or one whole block of $D$. Each new point
+can also join a matching of old blocks contained in $X\setminus U$.
+The two matchings may meet in points, but may not share a block.
+Conversely, given this data, include the common block, enlarge the
+chosen old blocks and complete all missing pairs. This recovers the
+extension uniquely. In particular, blocks incident with $U$ but
+not contained in it remain unchanged.
+
+For $S=X\setminus U$, count ordered pairs of matchings by inclusion
+and exclusion on blocks common to both. A set of required common
+blocks must itself be a matching. If its union is $T$, the two
+remaining matchings have $M(S\setminus T)^2$ choices. Summing the
+signs of the required matchings gives $E(T)$, proving (3).
+\end{proof}
+
+For nonempty $S$ take its first point $v$. Compute $M(S)$ by adding
+$M(S\setminus\{v\})$ to the sum of $M(S\setminus B)$ over blocks
+$B\subseteq S$ containing $v$. For $E(S)$ take the negative of the
+corresponding block sum, with no term for a free point. Thus (3)
+needs only subset tables on the original point set.
+
+The separate program \texttt{addpoints.cpp} starts at order zero
+and constructs designs through eleven by adding one point at a time.
+It groups them by an explicit search for a bijection preserving
+collinear triples in both directions. The point signatures only
+filter this search. Give the empty design mass one. For every matching
+add the entire parent mass to its child's class. This counts labeled
+objects because every labeled child restricts uniquely, and isomorphic
+parents have matching extensions in bijection. At every order compare
+these totals with the one- and two-point formulas whenever both
+are available. Applying (3) to the $232\,929$ classes at order eleven
+gives $54\,512\,038\,382\,322\,475\,838$ at thirteen, in agreement
+with the orbit weights above. This independent computation counts
+designs. It does not check the coloring witnesses.
+
+For the auxiliary arithmetic, mapping every block to its first two
+points injects its matchings into ordinary graph matchings. Thus
+$M(S)\le35\,696$ through eleven points and $|E(S)|\le M(S)$.
+Summing at most $2^{11}$ signed terms of absolute value at most
+$35\,696^3$ is safe in signed 64-bit arithmetic. Each resulting $P$
+is at most $35\,696^2$. The labeled totals use 128-bit arithmetic.
+
+\section{Verification boundary}
+
+The \href{https://github.com/sarveshkapre/discoveries/tree/ab734e69f86c7f07f2a6d3963dc36871cec6a238/solves/efl-thirteen-points}{proof package} contains the generator, a replay
+driver, checksums of the prefix and every shard, the unrounded tables,
+negative tests, the Lean files and replay instructions. The prefix lists
+all $1\,165\,667$ representatives with eight large blocks, in canonical
+order. To divide the work, assign line $i$ (numbering from zero) to
+shard $i\bmod 512$. All descendants after this point are generated inside
+the corresponding shard. A full rerun checks the raw file digests,
+recomputes the tables and compares them with the published values.
+It reconstructs the witnesses on demand.
+The checksums serve to detect differences on replay. They do not by
+themselves prove any combinatorial claim.
+
+The implementation uses C++17 with 128-bit unsigned arithmetic for
+the mass counters. Each weight is at most $13!$. There are fewer
+than $2^{34}$ representatives, each with fewer than $2^{13}$ possible
+large-block extensions, so these sums are below $2^{80}$. The factor
+$16^{d_i}$ has $d_i\le6$ since every large incidence uses at least two
+distinct other points. Unsigned wraparound is intentional in the
+signature and permutation functions. Python uses unbounded integers
+for the final additions and checks.
+
+\paragraph{What Lean proves.}
+Ten modules use \texttt{Fin 13} for points and colors.
+They formalize pair completion, the singleton extension, cyclic
+availability and coloring, the pair count, transport under renaming,
+Lemma \ref{lem:flags} and the transfer to cliques. The final statements
+\texttt{Thirteen.weighted\_color} and
+\texttt{Thirteen.weighted\_cliques} assume a finite set of representatives
+with disjoint isomorphism classes, containing the empty family, with
+equal weighted flag totals between successive layers and a compatible
+color witness per representative. The cell equalities imply the required
+layer equalities by summation. These hypotheses are supplied by the
+mathematical argument and the external computation. The files do not
+assert an unconditional kernel-checked enumeration.
+Two further modules prove the signed count
+\texttt{PointExtension.matching\_pairs} for an arbitrary finite
+family of nonempty blocks. The extension correspondence and the
+second program are separate from that formal identity.
+
+\paragraph{History and assistance.}
+The July investigation treated the sparse part, the $53$-block case
+and one profile at $52$ blocks. This revision replaces those partial
+enumerations with a single full calculation. The earlier study used AI assistance.
+OpenAI Codex developed the new enumeration,
+checks and formalization and assisted with the mathematical argument
+and writing. This is an author preprint.
+
+\begin{thebibliography}{9}
+\bibitem{KKKMO}
+D. Y. Kang, T. Kelly, D. K\"uhn, A. Methuku and D. Osthus.
+\href{https://doi.org/10.4007/annals.2023.198.2.2}{A proof of the
+Erd\H os--Faber--Lov\'asz conjecture}. Annals of Mathematics
+198 (2023), 537--618.
+\bibitem{KPS}
+M. Kirchweger, T. Peitl and S. Szeider.
+\href{https://doi.org/10.4230/LIPIcs.SAT.2023.13}{A SAT solver's opinion
+on the Erd\H os--Faber--Lov\'asz conjecture}. SAT 2023, article 13.
+\bibitem{small}
+Math Discoveries.
+\href{https://mathdiscoveries.org/results/erdos-faber-lovasz-small-n}{All-rank
+minimum-size bounds, 3-uniform cases through $n=14$, and single-block
+extremality for Erd\H os--Faber--Lov\'asz}. Edition 7, December 13, 2026.
+\bibitem{McKay}
+B. D. McKay.
+\href{https://doi.org/10.1006/jagm.1997.0898}{Isomorph-free exhaustive
+generation}. Journal of Algorithms 26 (1998), 306--324.
+\bibitem{Mousa}
+G. Mousa.
+\href{https://arxiv.org/abs/2612.14521}{Generation of matroids with
+ten elements}. Appendix A, Table 2, 2026.
+\bibitem{OEIS}
+OEIS Foundation Inc. The On-Line Encyclopedia of Integer Sequences.
+\href{https://oeis.org/A001200}{A001200} and
+\href{https://oeis.org/A056642}{A056642}. Accessed December 15, 2026.
+\end{thebibliography}
+\end{document}
