@@ -1,5 +1,149 @@
 [
   {
+    "id": "erdos617-quartic",
+    "title": "A quadratic local threshold for balanced colorings",
+    "problem": "How many colors suffice to force s + 1 points avoiding one selected color in every set of sr + 1?",
+    "result": "For s ≥ 5 the bound 7s(s − 3) + 2 suffices. At five rows 56 suffices. This implies the earlier quartic bound and removes its clique restriction.",
+    "kind": "Balanced colorings",
+    "field": "Graph theory",
+    "domain": "Mathematics",
+    "status": "Proof and computation",
+    "date": "2026-12-15",
+    "method": "The local framework comes from Robert Sneiderman’s overfull core argument. The fractional method adapts the cutoff work of Sneiderman and the contributors credited there. OutBlade gives an earlier exclusion at 13. Sneiderman and Xia–Szeider treat the full five-color case. Sarvesh Kapre is the author. OpenAI Codex assisted with the arguments, formalization, verification code, literature checks and writing.",
+    "links": [
+      {
+        "label": "Erdős problem 617",
+        "url": "https://www.erdosproblems.com/617"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/81d2261520cb0c0997060f8a5613c771e1f9a144/solves/balanced-coloring-rows/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/60ac34b7aecb7a698887ff73f542d5009c177572/solves/balanced-coloring-rows"
+      },
+      {
+        "label": "Sneiderman’s local core bound",
+        "url": "https://github.com/Robby955/erdos-617-fixed-cases/blob/3fcf23c7aa153bf98870dcd5fea2cf9efa7038fd/cutoff/proof/overfull-core.md"
+      },
+      {
+        "label": "Fractional method and attribution",
+        "url": "https://github.com/Robby955/erdos-617-fixed-cases/blob/ae193aeb7acba177219a70394197460b6ce2701d/cutoff-9825/Argument.md"
+      },
+      {
+        "label": "Brouwer’s Theorem 2",
+        "url": "https://ir.cwi.nl/pub/6791/6791D.pdf"
+      },
+      {
+        "label": "Earlier finite symmetric cases",
+        "url": "https://github.com/OutBlade/erdos-notes/blob/main/notes/617-prime-symmetries.md"
+      },
+      {
+        "label": "Xia and Szeider",
+        "url": "https://arxiv.org/abs/2610.24484"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "The paper proves the graph reduction. Lean verifies the numerical contradiction from the stated hypotheses. The global conjecture has a different parameter range."
+  },
+  {
+    "id": "erdos617-two-layer",
+    "title": "A prime orbit forces too many colors",
+    "problem": "Could two layers of 13 points carry a balanced five-coloring invariant under simultaneous translation?",
+    "result": "No. On one layer all six distance classes must have different colors. More generally a prime orbit of size p is impossible when 2r + 1 < p < (r + 1)².",
+    "kind": "Symmetry",
+    "field": "Graph theory",
+    "domain": "Mathematics",
+    "status": "Proof and computation",
+    "date": "2026-12-15",
+    "method": "The local framework comes from Robert Sneiderman’s overfull core argument. The fractional method adapts the cutoff work of Sneiderman and the contributors credited there. OutBlade gives an earlier exclusion at 13. Sneiderman and Xia–Szeider treat the full five-color case. Sarvesh Kapre is the author. OpenAI Codex assisted with the arguments, formalization, verification code, literature checks and writing.",
+    "links": [
+      {
+        "label": "Erdős problem 617",
+        "url": "https://www.erdosproblems.com/617"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/81d2261520cb0c0997060f8a5613c771e1f9a144/solves/balanced-coloring-rows/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/60ac34b7aecb7a698887ff73f542d5009c177572/solves/balanced-coloring-rows"
+      },
+      {
+        "label": "Sneiderman’s local core bound",
+        "url": "https://github.com/Robby955/erdos-617-fixed-cases/blob/3fcf23c7aa153bf98870dcd5fea2cf9efa7038fd/cutoff/proof/overfull-core.md"
+      },
+      {
+        "label": "Fractional method and attribution",
+        "url": "https://github.com/Robby955/erdos-617-fixed-cases/blob/ae193aeb7acba177219a70394197460b6ce2701d/cutoff-9825/Argument.md"
+      },
+      {
+        "label": "Brouwer’s Theorem 2",
+        "url": "https://ir.cwi.nl/pub/6791/6791D.pdf"
+      },
+      {
+        "label": "Earlier finite symmetric cases",
+        "url": "https://github.com/OutBlade/erdos-notes/blob/main/notes/617-prime-symmetries.md"
+      },
+      {
+        "label": "Xia and Szeider",
+        "url": "https://arxiv.org/abs/2610.24484"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "The 13-point obstruction was known. The Lean proof uses signed differences in a prime field. All 15 original pair witnesses replay."
+  },
+  {
+    "id": "erdos617-color-edges",
+    "title": "The one-color edge floor on 26 vertices",
+    "problem": "What edge count would balance force in each color of a putative five-color example on 26 vertices?",
+    "result": "At least 59 by Brouwer’s theorem. The elementary count gave 56. A separate test excludes four exact five-edge repairs with one additional color-zero edge in the affine model.",
+    "kind": "Extremal graphs",
+    "field": "Graph theory",
+    "domain": "Mathematics",
+    "status": "Proof and computation",
+    "date": "2026-12-15",
+    "method": "The local framework comes from Robert Sneiderman’s overfull core argument. The fractional method adapts the cutoff work of Sneiderman and the contributors credited there. OutBlade gives an earlier exclusion at 13. Sneiderman and Xia–Szeider treat the full five-color case. Sarvesh Kapre is the author. OpenAI Codex assisted with the arguments, formalization, verification code, literature checks and writing.",
+    "links": [
+      {
+        "label": "Erdős problem 617",
+        "url": "https://www.erdosproblems.com/617"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/81d2261520cb0c0997060f8a5613c771e1f9a144/solves/balanced-coloring-rows/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/60ac34b7aecb7a698887ff73f542d5009c177572/solves/balanced-coloring-rows"
+      },
+      {
+        "label": "Sneiderman’s local core bound",
+        "url": "https://github.com/Robby955/erdos-617-fixed-cases/blob/3fcf23c7aa153bf98870dcd5fea2cf9efa7038fd/cutoff/proof/overfull-core.md"
+      },
+      {
+        "label": "Fractional method and attribution",
+        "url": "https://github.com/Robby955/erdos-617-fixed-cases/blob/ae193aeb7acba177219a70394197460b6ce2701d/cutoff-9825/Argument.md"
+      },
+      {
+        "label": "Brouwer’s Theorem 2",
+        "url": "https://ir.cwi.nl/pub/6791/6791D.pdf"
+      },
+      {
+        "label": "Earlier finite symmetric cases",
+        "url": "https://github.com/OutBlade/erdos-notes/blob/main/notes/617-prime-symmetries.md"
+      },
+      {
+        "label": "Xia and Szeider",
+        "url": "https://arxiv.org/abs/2610.24484"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "This is a necessary condition. The unrestricted five-color case has already been settled. The affine computation concerns only the specified family."
+  },
+  {
     "id": "erdos556-standard-extension",
     "title": "Sharp cycle counts after extending a block coloring",
     "problem": "How many monochromatic nine-cycles can remain after a vertex is added to the standard coloring on 32 vertices?",

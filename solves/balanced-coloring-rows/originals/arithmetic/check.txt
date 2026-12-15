@@ -1,0 +1,10 @@
+{'s': 5, 'r_threshold': 56, 'incidence_vectors': 160, 'moments': [54, 45, 37, 30, 24], 'losses': [0, 5, 10, 16, 20], 'totals': [54, 50, 47, 46, 44]}
+{'s': 6, 'r_threshold': 204, 'incidence_vectors': 7435, 'moments': [202, 185, 169, 154, 140, 127, 115, 104, 94, 78, 65, 55], 'losses': [0, 7, 13, 22, 32, 35, 38, 44, 52, 54, 59, 66], 'totals': [202, 192, 182, 176, 172, 162, 153, 148, 146, 132, 124, 121]}
+first interval endpoint: positive coefficients at s=7+u = [Fraction(69, 1), Fraction(95, 1), Fraction(26, 1), Fraction(2, 1)]
+second interval endpoint: positive coefficients at s=7+u = [Fraction(1180, 1), Fraction(2340, 1), Fraction(1437, 1), Fraction(378, 1), Fraction(45, 1), Fraction(2, 1)]
+list-bound prerequisite: positive coefficients at s=7+u = [Fraction(134, 1), Fraction(61, 1), Fraction(6, 1)]
+final contradiction: positive coefficients at s=7+u = [Fraction(397, 1), Fraction(384, 1), Fraction(131, 1), Fraction(19, 1), Fraction(1, 1)]
+monotonicity: positive coefficients at s=7+u = [Fraction(628, 1), Fraction(356, 1), Fraction(66, 1), Fraction(4, 1)]
+interval nonempty: positive coefficients at s=7+u = [10, 8, 1]
+universal polynomial certificates PASS
+PASS: arithmetic only; graph theorem still requires mathematical review.
