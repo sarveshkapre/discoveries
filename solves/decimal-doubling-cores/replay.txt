@@ -1,0 +1,132 @@
+Lean 4.36.0 with Mathlib at fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+All 11 modules compiled and passed individual kernel replay.
+Used the LeanChecker.lean entry point with --tstack=65536 and -j1.
+
+'DecimalGrid.rows_ok' depends on axioms: [propext]
+'DecimalGrid.size' depends on axioms: [propext]
+'DecimalGrid.exact_bits' depends on axioms: [propext]
+'DecimalGrid.separated' depends on axioms: [propext]
+'DecimalGrid.scatter_on' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DecimalGrid.fold_on' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DecimalGrid.copies_on' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DecimalGrid.collect_on' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DecimalGrid.pass_on' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DecimalGrid.survives' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DecimalGrid.distinct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DecimalGrid.listed_reduced' depends on axioms: [propext, Quot.sound]
+'DecimalGrid.listed_closed' depends on axioms: [propext, Quot.sound]
+'DecimalGrid.located' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DecimalGrid.gap' depends on axioms: [propext]
+'DecimalGrid.classify_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DecimalGrid.classify_traced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DecimalGrid.clear_buckets' depends on axioms: [propext]
+'DecimalGrid.window_checked' depends on axioms: [propext]
+'DecimalGrid.window_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DecimalGrid.candidate_thin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DecimalGrid.extra_check' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DecimalGrid.middle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DecimalGrid.classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DecimalGrid.cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DecimalGrid.sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DecimalGrid.orbits_ok' depends on axioms: [propext]
+'DecimalGrid.orbit_table' depends on axioms: [propext]
+'DecimalGrid.orbit_distinct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DecimalGrid.realized' depends on axioms: [propext, Quot.sound]
+
+replaying GridKernel
+replaying GridShifts
+replaying GridCollect
+replaying GridOrbit
+replaying GridList
+replaying GridClass
+replaying GridWindow
+replaying GridLayers
+replaying GridMiddle
+replaying CyclicDecimal
+replaying CyclicCounts
+
+Independent Python reconstruction and comparison with the C++ grid.
+The C++ final cell list was produced with undefined-behavior checking enabled.
+1048 survivors, 28 joint orbits
+decimal periods [(2, 90), (3, 54), (5, 40), (6, 162), (8, 72), (9, 54), (16, 32), (18, 90), (21, 42), (22, 22), (32, 256), (42, 84), (50, 50)]
+step 36 8536082614639173 equal pair starts (zero-based) []
+step 37 7072165229278347 equal pair starts (zero-based) [7, 15]
+cells at t=15 after each sweep [16572, 6814, 3958, 2552, 1404, 1100, 1064]
+Independent final grid matches all 1048 rational addresses.
+
+C++ grid refinement, ordinary optimized build.
+t grid_size initial retained scans
+0 100 90 90 1
+1 200 170 170 1
+2 400 320 320 1
+3 800 600 600 1
+4 1600 1126 1062 2
+5 3200 1898 1858 2
+6 6400 3266 3254 2
+7 12800 5714 5528 2
+8 25600 9500 9036 2
+9 51200 14914 14700 2
+10 102400 24128 23418 2
+11 204800 37724 35670 3
+12 409600 54926 53288 3
+13 819200 80422 77586 3
+14 1638400 114876 107226 3
+15 3276800 150422 144558 4
+16 6553600 197392 188108 3
+17 13107200 248644 233180 3
+18 26214400 298760 283864 4
+19 52428800 352942 332386 5
+20 104857600 398794 371376 5
+21 209715200 423882 393084 5
+22 419430400 430628 397032 6
+23 838860800 417320 379770 6
+24 1677721600 375404 336954 7
+25 3355443200 313694 280844 7
+26 6710886400 247992 217702 8
+27 13421772800 180218 151374 9
+28 26843545600 111508 94012 9
+29 53687091200 62574 50576 10
+30 107374182400 31126 23816 11
+31 214748364800 13254 9936 12
+32 429496729600 5410 4336 8
+33 858993459200 2836 2602 8
+34 1717986918400 1976 1900 7
+35 3435973836800 1540 1494 6
+36 6871947673600 1260 1240 4
+37 13743895347200 1062 1048 3
+period counts
+2 90
+3 54
+5 40
+6 162
+8 72
+9 54
+16 32
+18 90
+21 42
+22 22
+32 256
+42 84
+50 50
+
+Separate historical endpoint checks.
+
+Original periodic_search.py. This script reports a running maximum across cohorts.
+2 5 Counter({10: 3, 30: 2}) [(1, 30), (3, 10), (5, 30), (9, 10), (15, 10)]
+3 2 Counter({36: 1, 18: 1}) [(27, 36), (37, 18)]
+4 5 Counter({10: 3, 30: 2}) [(101, 30), (303, 10), (505, 30), (909, 10), (1515, 10)]
+5 2 Counter({20: 2}) [(2439, 20), (7317, 20)]
+Pure periodic seeds: all converge. Latest arrival (606, 45, 170)
+Boundary perturbations: all converge. Latest arrival (606, 45, 170)
+
+Independent check.py with separate maxima.
+Width 2 safe cycles by length [(10, 3), (30, 2)]
+Width 3 safe cycles by length [(18, 1), (36, 1)]
+Width 4 safe cycles by length [(10, 3), (30, 2)]
+Width 5 safe cycles by length [(20, 2)]
+360 starts; maximum first arrival (606, (45, 170)) ; terminal counts [(1, 194), (5, 166)]
+4000 starts; maximum first arrival (211, (847, 46, 2021, 2919)) ; terminal counts [(0, 375), (1, 1839), (5, 1786)]
+
+Check with leading zeros retained during deletion.
+360 starts, 84704 matching steps, maximum 606, first arrivals at (0, 1, 5) = (0, 194, 166)
+4000 starts, 512632 matching steps, maximum 211, first arrivals at (0, 1, 5) = (375, 1839, 1786)
