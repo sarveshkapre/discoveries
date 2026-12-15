@@ -1,0 +1,81 @@
+Lean 4.36.0 with Mathlib at fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+All 10 modules compiled and passed individual kernel replay.
+Used the LeanChecker.lean entry point with --tstack=65536 and -j1.
+
+'Thirteen.core_subset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thirteen.pair_coverage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thirteen.spare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thirteen.extend_core' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thirteen.reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thirteen.pair_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thirteen.available_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thirteen.complete_coloring' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thirteen.incidence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thirteen.all_blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thirteen.at_most' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thirteen.previous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thirteen.exhaustive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thirteen.move_color' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thirteen.from_census' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thirteen.support_linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thirteen.local_palette' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thirteen.clique_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thirteen.closure_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thirteen.class_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thirteen.link_change' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thirteen.same_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thirteen.weighted_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thirteen.weighted_color' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thirteen.weighted_cliques' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+replaying PairCompletion
+replaying CoreReduction
+replaying CyclicPalette
+replaying BlockCount
+replaying FlagCoverage
+replaying CensusTransfer
+replaying CliqueForm
+replaying OrbitWeight
+replaying LinkInvariant
+replaying WeightedCensus
+
+The ten modules prove the reduction and conditional transfer.
+Generation and checking every witness are separate C++ computations.
+
+c++ -O3 -std=c++17 tests.cpp -o tests
+./tests
+Malformed witnesses rejected. Marked symmetry and palette checks passed.
+1 points 1 orbits 1 labeled
+2 points 1 orbits 1 labeled
+3 points 2 orbits 2 labeled
+4 points 3 orbits 6 labeled
+5 points 5 orbits 32 labeled
+6 points 10 orbits 353 labeled
+7 points 24 orbits 8390 labeled
+8 points 69 orbits 433039 labeled
+
+python3 -IB malformed.py
+Rejected 25 malformed outputs or tables.
+
+c++ -O3 -std=c++17 design.cpp -o design
+python3 -IB replay.py ./design out --jobs 3
+python3 -IB audit42.py --replay out
+The full run called the same two binary modes directly and used
+three concurrent workers after generating the prefix. The audit
+compared the raw runs, file checksums and every aggregate entry.
+Aggregate checks passed. 8764098353 designs, 482 cells.
+Every generated file and all recomputed totals match.
+Prefix root list SHA-256 339e482906d42e4b0d81e0b386a7f9e80c05de8c9ce01290cdeca5051281c8d6
+720901032573643213813 labeled flags on each side.
+54512038382322475838 labeled designs.
+15364492590 trials, maximum 562.
+Separate replay with the public driver and a resume from the same directory.
+python3 -IB replay.py ./design partial --jobs 2 --shard 0 --shard 511
+python3 -IB replay.py ./design partial --resume --shard 0
+Starter list and prefix match.
+1/2  shard 0 matches.
+2/2  shard 511 matches.
+Partial replay only. Resume without --shard for a complete comparison.
+Starter list and prefix match.
+1/1  shard 0 matches.
+Partial replay only. Resume without --shard for a complete comparison.
