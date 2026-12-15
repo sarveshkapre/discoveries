@@ -1,0 +1,229 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,hmargin=0.86in,vmargin=0.83in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={A quadratic lower bound for polynomial reads in two-block riffle rank},pdfauthor={Sarvesh Kapre}}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\setlength{\emergencystretch}{1.6em}
+\begin{document}
+\begin{center}
+{\LARGE\bfseries A quadratic lower bound for polynomial reads\\[2pt]in two-block riffle rank\par}
+\vspace{7pt}
+Sarvesh Kapre \quad December 15, 2026
+\end{center}
+
+\begin{abstract}
+Suppose a common list of evaluations of a polynomial of degree less than
+$n$ must recover each of $n$ independent linear functionals times the
+$n$-by-$n$ identity. Each use of a sample contributes a matrix of rank at
+most one. Over every field the list must have length at least $n(n+1)/2$,
+even with repeated nodes, arbitrary choice of message coordinates and
+overlapping decoders. This is sharp for even $n$ over the rationals and
+also for $n=3$, where changing the coordinates saves one sample. The
+argument turns a short list into a common factor of vector polynomials,
+then forces each root to occur in more than half as many positions as
+the output dimension. The restriction to evaluation reads is essential.
+\end{abstract}
+
+\section{A shared list of samples}
+In Rossman's two-block problem [1] the sum of terms $A_i(a)C_i(b,c)D_i(b,d)$
+must be $[a=b][c=d]$. Extend the first index by linearity. Each term now
+reads a common linear form in the input, multiplied by a rank-one matrix
+that may depend on the requested coordinate $b$. We study the following
+restriction on those forms.
+
+Let $S_j$ denote homogeneous binary forms of degree $j$ over a field $F$,
+of dimension $j+1$. We allow evaluations at projective points $p_i$ using
+chosen nonzero vector representatives. Ordinary samples at $t_i$ use
+$p_i=(t_i,1)$. Changing the representative just rescales the decoder.
+Let $\lambda_1,\ldots,\lambda_n$ be a basis of $S_{n-1}^*$. For each
+$\lambda$ in the basis there must be columns $c_i$ and rows $b_i$, which
+can depend on $\lambda$, such that
+\begin{equation}
+ \sum_{i=1}^r f(p_i)c_i b_i=\lambda(f)I_n \qquad(f\in S_{n-1}).
+ \label{eq:read}
+\end{equation}
+Repeated points count separately. A term with zero weight is allowed.
+\begin{theorem}\label{th:main}
+For $n\ge1$, equation \eqref{eq:read} for a basis requires $2r\ge n(n+1)$.
+Over $\mathbb Q$ the bound is attained if $n$ is even or $n=1,3$.
+If the basis consists of evaluations at distinct rational nodes, the minimum
+for finite rational samples is $n\lceil n/2\rceil+\lfloor n/2\rfloor$.
+\end{theorem}
+
+In particular changing the message basis cannot make the width subquadratic
+in this model. Unrestricted riffle rank behaves differently. The earlier
+interpolation construction [3] has exponent one for two blocks in
+characteristic zero. In that construction products of digit evaluations
+are allowed. The evaluation points here must lie on a single rational
+normal curve in the space of first forms. For example, at $n=32$ the
+minimum within this model is exactly $528$ over the rationals. Nothing
+here forces an unrestricted dictionary to have $528$ entries.
+
+\newpage
+\section{A common factor from the decoder}
+For the lower bound extend scalars to an algebraic closure. All identities
+and independence of the basis persist under extension. The case $n=1$
+is immediate, so take $n\ge2$ and suppose
+\[
+                    2r<n(n+1).
+\]
+Fix a single target $\lambda$ and its decoder. Write
+\[
+ A_e:S_e^n\longrightarrow F^r,\qquad (A_e V)_i=b_i V(p_i).
+\]
+Here and below $F$ denotes the extended field. For $0\le e<n$, every
+component $P$ of any $V\in\ker A_e$ belongs to the scalar space
+\[
+ I_e=\{P\in S_e:\lambda(P H)=0\text{ for all }H\in S_{n-1-e}\}.
+\]
+Indeed, use $f=H V_j$ in \eqref{eq:read}, take column $j$ and sum over $j$.
+The resulting vector identity is
+\[
+  (\lambda(HV_j))_{j=1}^n
+      =\sum_{i=1}^r H(p_i)c_i\, b_i V(p_i) = 0 .
+\]
+
+Put $h=\lfloor n/2\rfloor$. As $n(h+1)>r$, the kernel at $h$ is nonzero.
+Let $s$ be the least index with $I_s\ne0$, and choose $0\ne q\in I_s$.
+Then $1\le s\le h$ because $\lambda\ne0$. Put $d=n-s$.
+
+\begin{lemma}\label{lem:factor}
+$ I_d=q S_{d-s} $.
+\end{lemma}
+\begin{proof}
+The inclusion from right to left follows by multiplication. If $P\in I_d$
+is nonzero and is not divisible by $q$, let $g$ be their greatest common
+divisor of degree $e<s$. Write $q=gQ$ and $P=gB$. Consider
+\[
+ S_{n-1-s}\oplus S_{n-1-d}\longrightarrow S_{n-1-e},
+               \qquad (U,W)\longmapsto QU+BW .
+\]
+The domain has dimension $n$. Since $Q,B$ are relatively prime, the
+kernel consists of $(BL,-QL)$ with $L$ of degree $e-1$, hence has
+dimension $e$ (zero for $e=0$). The map is therefore onto. Multiplying
+its image by $g$ shows that $\lambda$ vanishes on $gS_{n-1-e}$, contrary
+to minimality of $s$.
+\end{proof}
+
+This argument is the elementary two-variable version of the familiar
+apolarity calculation for binary forms [2]. Using the product pairing
+avoids differentiation in small characteristic. In particular every
+$V\in K=\ker A_d$ has a unique expression $V=qW$. The dimension estimate
+\begin{equation}
+ \dim K\ \ge\ n(d+1)-r\ >\ \frac{n}{2}(n-2s+1)>0
+ \label{eq:big}
+\end{equation}
+is the extra information supplied by the matrix decoder.
+
+\newpage
+\section{Every root would have to be frequent}
+Let $\alpha$ be any projective root of $q$. Write $L$ for a linear form
+vanishing there and choose another linear form $M$ nonzero there. If $V$
+is a nonzero element of $K$, every component is divisible by $L$. Replacing
+$V$ by $(M/L)V$ leaves the degree unchanged and preserves every row
+condition away from $\alpha$, since the vector at each such point has
+only been scaled.
+
+\begin{lemma}
+The form $q$ is squarefree. Every root $\alpha$ occurs among the sample
+points with multiplicity $m_\alpha>n/2$.
+\end{lemma}
+\begin{proof}
+If $L^2$ divides $q$, the replacement also preserves the conditions at
+$\alpha$ because the new vector still vanishes there. Thus it carries
+every nonzero member of $K$ to another nonzero member of $K$ with one
+fewer common factor $L$. Choosing a member of least $L$-multiplicity gives
+a contradiction.
+
+For the count, let $J=\{i:p_i=\alpha\}$, where equality is projective.
+Define a linear map
+\[
+ K\longrightarrow \bigoplus_{i\in J} S_{d-s},\qquad
+ V=qW\longmapsto (b_i W)_{i\in J}.
+\]
+The output in each slot is a whole polynomial. If the map kills $V$,
+then $b_i V$ vanishes identically for every $i\in J$. Should $V\ne0$,
+divide out the largest power of $L$ common to all its components and
+multiply by the same power of $M$. Each of these polynomial row identities
+still holds after division, so the resulting vector satisfies the rows at
+$\alpha$ as well as the other rows. This gives a member of $K$ without
+the common factor $L$, contradicting Lemma~\ref{lem:factor}. The map is
+injective, whence
+\[
+ \dim K\le m_\alpha(d-s+1)=m_\alpha(n-2s+1).
+\]
+Comparison with \eqref{eq:big} proves the assertion.
+\end{proof}
+
+By squarefreeness, the forms of degree $n-1$ vanishing on the $s$ roots
+of $q$ are precisely $q S_{n-1-s}$. As $\lambda$ vanishes on this space,
+it is in the span of the evaluations at those roots. Apply this conclusion
+to every target. All $n$ independent targets lie in the span of evaluations
+at points occurring more than $n/2$ times in the \emph{same} list. There
+must be at least $n$ such points. Thus $r\ge n(\lfloor n/2\rfloor+1)\ge
+n(n+1)/2$, the required contradiction.
+
+\paragraph{Relation to the formal lemmas.}
+Use coordinates with $\alpha=(0,1)$ and set $Y=1$. Reading the constant
+coefficient is evaluation at the root. On a vector whose constant term
+vanishes, the operation above with $L=X$ and $M=Y$ shifts the coefficients
+down by one. A shift preserves membership in $K$ precisely when the rows
+at the root still vanish. The trace map above detects every coefficient
+seen by those rows, since $b_iV=q(b_iW)$. These are the hypotheses
+of the shift and dimension lemmas in the file \emph{KernelWidth.lean}.
+
+\newpage
+\section{When the bound is attained}
+For distinct finite rational evaluation targets store $\lceil n/2\rceil$
+copies of every target and $\lfloor n/2\rfloor$ copies of one outside
+point. For a chosen target use its copies on separate diagonal coordinates.
+For each remaining coordinate interpolate from a fresh copy of each other
+target and the outside point. This gives the width in
+Theorem~\ref{th:main}, and settles even $n$ and $n=1$.
+
+To see optimality for these targets, let $m$ be the least target
+multiplicity and choose the corresponding target $b$. Off its $m$ copies
+write $C,D$ for the decoder columns and rows, and $T$ for the invertible
+diagonal with entries $t_i-b$. Then $\operatorname{rank}(CD)\ge n-m$
+and $CT^jD=0$ for $1\le j<n$. On a subspace $U$ of dimension
+$\operatorname{rank}(CD)$ where $CD$ is injective, the spaces
+$T^jD(U)$ for $0\le j<n$ sum directly. Apply $C$ to a relation to remove
+the first term, divide by $T$ and repeat. Hence $r-m\ge n(n-m)$.
+The Lagrange polynomial for $b$ also forces at least $n-m$ nontarget
+samples. Minimizing $\max\{n^2-(n-1)m,n+(n-1)m\}$ over integer $m$
+gives the stated width.
+
+\paragraph{Six samples for a different basis.}
+In the coefficient order $1,t,t^2$, take nodes
+$(0,1/4,1/3,2/5,1/2,1)$ indexed from zero. In the table, $ij:(a,b)$
+means $a f(t_i)+b f(t_j)$. Every entry in a row realizes the functional
+at its left. The three pairs are disjoint and give the three diagonal
+positions.
+\[
+\begin{array}{c|ccc}
+(26,8,2)&01:(-6,32)&25:(27,-1)&34:(50,-24)\\
+(22,10,4)&03:(-3,25)&12:(-32,54)&45:(24,-2)\\
+(28,10,4)&03:(3,25)&14:(16,12)&25:(27,1)
+\end{array}
+\]
+The rows have determinant $72$. This completes the proof of
+Theorem~\ref{th:main}. For odd $n\ge5$ these arguments leave a gap of
+at most $\lfloor n/2\rfloor$.
+
+\paragraph{Verification and assistance.}
+The \href{https://github.com/sarveshkapre/discoveries/tree/b757cc72878498d25dacdee6566ac47742571c5e/solves/riffle-width-restrictions}{proof package} includes Lean proofs of the kernel
+dimension implication and the six-sample identities, plus exact checks and
+separate studies of limiting width, projections and symmetry. The reduction
+to those lemmas and the polynomial argument are written proofs.
+Sarvesh Kapre used OpenAI Codex to develop the arguments, run the checks
+and draft this manuscript. This is an author preprint.
+
+\medskip\small
+\noindent [1] B.~Rossman, \href{https://users.cs.duke.edu/~br148/riffle-rank.pdf}{Riffle Rank}, Appendix C (2025).\\
+{}[2] F.~Gesmundo, A.~Oneto and E.~Ventura, \href{https://arxiv.org/abs/1810.07679}{Partially symmetric variants of Comon's problem via simultaneous rank}, Sec.~2.5.3.\\
+{}[3] S.~Kapre, \href{https://github.com/sarveshkapre/pequalnp-proofs/tree/5321257113e55e1eeb7e022df967e53d3d17b5d0/notes/riffle-rank-characteristic-zero}{Riffle rank in characteristic zero}, public note (2026).
+\end{document}
