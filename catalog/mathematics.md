@@ -1,6 +1,6 @@
 # Mathematics
 
-264 public records. Each title opens the statement, evidence and review history.
+265 public records. Each title opens the statement, evidence and review history.
 
 ## Alternate derivation
 
@@ -150,6 +150,10 @@
 ## Cyclic classification
 
 - [The cyclic five- and seven-sheet exceptions](<records/markstrom-five-sheets.md>) · Computer-assisted proof · 2026-12-15
+
+## Cyclic colorings
+
+- [The exact period for avoiding even cycles on a circle](<records/erdos555-cyclic-even.md>) · Proof and computation · 2026-12-15
 
 ## Decimal doubling
 

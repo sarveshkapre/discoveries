@@ -149,6 +149,19 @@ Our [joint papers and verification notes](collaborations/README.md) include resu
 <table>
 <tr>
 <td width="50%" valign="top">
+<a href="solves/erdos555-even-cycles/paper.pdf"><img src="solves/erdos555-even-cycles/preview.png" alt="First page of The exact period of the largest cyclic coloring avoiding an even cycle" width="480"></a>
+<p><strong><a href="solves/erdos555-even-cycles/paper.pdf">The exact period of the largest cyclic coloring avoiding an even cycle</a></strong><br>
+Preprint v1 · <a href="solves/erdos555-even-cycles/README.md">Lean and verification</a></p>
+</td>
+<td width="50%" valign="top">
+<p><strong><a href="catalog/records/erdos555-cyclic-even.md">Why does the extra room repeat every 30 colors?</a></strong></p>
+<p>For a fixed even length L, let F(k) be the largest cyclic group admitting a translation-invariant edge coloring with at most k colors and no monochromatic cycle of length L. For every even L ≥ 6 the least period of F(k) − 2k − 1 is half the least common multiple of 1 through L. At length four the correction is zero.</p>
+<p>The subgroup criterion gives an exact minimum palette and a count at every palette size. Six Lean modules verify components. The general period proof is in the paper. The unrestricted Ramsey problem remains open.</p>
+<p><a href="solves/erdos555-even-cycles/citation.bib">BibTeX</a> · <a href="solves/erdos555-even-cycles/replay.txt">Lean replay</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 <a href="solves/connected-coloring-game/paper.pdf"><img src="solves/connected-coloring-game/preview.png" alt="First page of An unbounded cost of connected play in the graph coloring game" width="480"></a>
 <p><strong><a href="solves/connected-coloring-game/paper.pdf">An unbounded cost of connected play in the graph coloring game</a></strong><br>
 Preprint v1 · <a href="solves/connected-coloring-game/README.md">Lean and verification</a></p>

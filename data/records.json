@@ -1,5 +1,45 @@
 [
   {
+    "id": "erdos555-cyclic-even",
+    "title": "The exact period for avoiding even cycles on a circle",
+    "problem": "How large can a translation-invariant coloring be if one even cycle length is forbidden?",
+    "result": "The excess over 2k + 1 has least period lcm(1,…,L)/2 for every even L ≥ 6. It vanishes at length four. Eight finite cases cover 330,446 assignments.",
+    "kind": "Cyclic colorings",
+    "field": "Graph theory",
+    "domain": "Mathematics",
+    "status": "Proof and computation",
+    "date": "2026-12-15",
+    "method": "Alspach, Bendit and Maitland proved the even-cycle theorem for abelian Cayley graphs used in the reduction. The vector-space case uses Khare’s covering result. Ten finite checks reproduce constructions of Dzido, Nowik and Szuca. Sarvesh Kapre is the author. OpenAI Codex assisted with the derivations, formalization, programming, literature checks and writing.",
+    "links": [
+      {
+        "label": "Erdős problem 555",
+        "url": "https://www.erdosproblems.com/555"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/5982906bf0e2764bfe3a98c999104eef07266c01/solves/erdos555-even-cycles/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/576064e1e4db5dcb2fd3e4a1c999f172295aaa81/solves/erdos555-even-cycles"
+      },
+      {
+        "label": "Pancyclicity theorem",
+        "url": "https://doi.org/10.1002/jgt.21708"
+      },
+      {
+        "label": "Subspace covers",
+        "url": "https://arxiv.org/abs/0803.2746"
+      },
+      {
+        "label": "Even-cycle constructions",
+        "url": "https://www.combinatorics.org/ojs/index.php/eljc/article/download/v12i1n13/pdf/"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "A divisor formula gives the minimum palette and every named count. The symmetry restriction is essential. Six Lean modules verify component lemmas."
+  },
+  {
     "id": "connected-game-corona-gap",
     "title": "Connected play can cost arbitrarily many colors",
     "problem": "Can connected play require at least two extra colors, even on a corona product?",
