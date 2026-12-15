@@ -1,0 +1,319 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,hmargin=0.96in,vmargin=0.95in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={Edge bipartization in small triangle-free graphs and in Mycielski cycles},pdfauthor={Sarvesh Kapre}}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\setlength{\emergencystretch}{1.6em}
+\begin{document}
+\begin{center}
+{\LARGE\bfseries Edge bipartization in small triangle-free graphs\\[2pt]and in Mycielski cycles\par}
+\vspace{7pt}
+Sarvesh Kapre \quad December 15, 2026
+\end{center}
+
+\begin{abstract}
+How many edges must one delete to make a triangle-free graph bipartite?
+At orders 14 and 19 the largest such numbers are 7 and 13. All six graphs
+attaining these two bounds have chromatic number four. In contrast, the
+unique maximizers one vertex later are three-colorable. We give a
+computer-assisted classification through order 21 and separate proofs
+about the cost of a third color, the exact cuts of Mycielski cycles and the
+limitations of a proposed construction for a hereditary version of the problem.
+\end{abstract}
+
+\section{The finite maxima}
+For a finite simple graph $G$ let $\beta(G)$ be the minimum number of
+edges internal to the parts of a cut. The parts may be empty. Deleting the
+internal edges gives a bipartite graph. Conversely a bipartition after deletions
+puts every original internal edge among the deletions. Thus the two minima
+are equal. Write $a(n)$ for the maximum of $\beta(G)$ over all triangle-free
+graphs of order $n$, allowing disconnected graphs. A conjecture of
+Erd\H{o}s asks whether $a(n)\le n^2/25$ for every $n$
+\cite{bcl}. The table concerns a finite range.
+
+\begin{theorem}[Computer-assisted]\label{th:table}
+The following table gives $a(n)$ and the numbers of maximizers up to
+isomorphism. The row $M$ counts those maximizers that are maximal
+triangle-free, meaning that every missing edge would create a triangle.
+The remaining two rows count \emph{all} maximizers by chromatic number.
+\end{theorem}
+\begin{center}
+\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{r|rrrrrrrrrrrrrrrrr}
+$n$ &5&6&7&8&9&10&11&12&13&14&15&16&17&18&19&20&21\\ \hline
+$a(n)$ &1&1&1&2&2&4&4&5&6&7&9&9&10&12&13&16&16\\
+$M$ &1&1&3&2&5&1&4&2&3&1&1&6&17&2&4&1&6\\
+$\chi=3$ &1&3&19&7&86&1&13&1&6&0&1&30&12&5&0&1&82\\
+$\chi=4$ &0&0&0&0&0&0&1&1&2&1&0&4&32&2&5&0&3
+\end{tabular}
+\end{center}
+For $n<5$ every triangle-free graph is bipartite. At orders $5k$ in the
+table, replace each vertex of a pentagon by $k$ independent vertices and
+each edge by a complete bipartite graph. A cut of the pentagon missing one
+edge gives cost $k^2$. Choosing one vertex uniformly and independently
+from each class produces an odd cycle, so the expected number of uncut
+edges on it is at least one. Each edge is sampled with probability $1/k^2$.
+Thus the construction has cost exactly $k^2$ and accounts for the unique
+maximizer in each of these columns.
+
+The columns at 14 and 19 illustrate a different phenomenon. No blow-up
+of \emph{any} three-colorable graph can be extremal at either order, since
+the classes could inherit its coloring. Already at 12 the two extremizers
+differ in chromatic number. Duplicating the vertex of degree five in the
+Gr\"otzsch graph gives the four-chromatic one. At 21 there are three
+four-chromatic ties. All three are already maximal triangle-free.
+Only three of the 82 three-chromatic ties are maximal.
+
+\newpage
+\section{How the classification was checked}
+\paragraph{Saturation.}
+Adding edges cannot lower $\beta$. A triangle-free graph can be extended,
+on the same vertices, to a maximal one. In such a graph each nonadjacent
+pair has a common neighbor. The generation uses the dominating-set
+method of Brandt, Brinkmann and Harmuth \cite{mtf} with the following
+choice of deleted vertex.
+
+Delete a minimum-degree vertex $v$ of a maximal graph $H$, and let $S$ be
+its old neighborhood. Saturate $H-v$ to a maximal triangle-free graph $P$.
+Only pairs inside $S$ could have lost their last common neighbor. Adding
+edges preserves all surviving common neighbors, so the saturation adds
+edges only inside $S$. The set $S$ was independent in $H$, and it dominates
+the remaining vertices since every nonneighbor of $v$ had a common
+neighbor with $v$.
+
+Hence one can generate $H$ from $P$ by erasing the edges inside a dominating
+set $S$ and adding $v$ with neighborhood exactly $S$. We check that every
+old nonadjacent pair with just one endpoint in $S$ still has a common
+neighbor outside $S$. Pairs inside $S$ now share $v$, and pairs outside $S$
+are unaffected. These checks give maximality and the construction preserves
+triangle-freeness.
+
+\paragraph{Degree bound and generation.}
+Set $d=|S|$ and $\delta=\delta(P)$. Old degrees rise by at most one. Since
+$v$ has minimum degree, $d\le\delta+1$. In the equality case $S$ must
+contain every vertex of degree $\delta$ in $P$. The program branches on
+the first available member selected from an uncovered closed neighborhood.
+Once every neighborhood is hit, it tries all permitted supersets. It rejects
+a choice if any vertex inside $S$ has new degree less than $d$.
+Outside $S$ the degree bound follows from the two cases above.
+
+Within each order the program splits ordered cells by vectors of neighbor
+counts into the cells. At stability it individualizes a vertex of the first
+smallest nonsingleton cell, branching over the whole cell except for choices
+related by a transposition fixing every other vertex. It takes the least full
+adjacency code at discrete leaves. Isomorphisms transport this search,
+and equal codes exhibit a common labeling. Starting at one vertex therefore
+generates all required isomorphism classes.
+
+\paragraph{A safe filter for large layers.}
+Any cut of $P$ restricts to the old edges of $H$, and one can place $v$ on
+the cheaper side. Thus $\beta(H)\le\beta(P)+\lfloor d/2\rfloor$.
+The next extension has new degree at most $d+1$, so two extensions
+together increase cost by at most $d\le\delta+1$.
+
+We keep all maximal classes through order 18. The lower targets at 19, 20
+and 21 are respectively $12,16,16$, by the order-18 result and the
+pentagon construction at 20, allowing an extra isolated vertex.
+For a maximal graph with minimum degree $\delta$ put $u=\delta+1$.
+At order 19 we keep every graph of cost at least $\min(12,16-u)$.
+At order 20 the threshold is $16-\lfloor u/2\rfloor$, and at order 21 it
+is 16. The one- and two-extension bounds show that these filters preserve
+every maximizing chain. At 19 the graph need only be extended if its cost
+is at least $16-u$. The numbers retained at orders 19, 20 and 21 are respectively
+$2{,}362{,}105$, $212{,}348$ and $6$.
+
+\paragraph{Cut search and equality cases.}
+For fast rejection the program tries the cut given by a neighborhood
+and improves a cut by moving one vertex at a time. Failure to find a cheap
+cut this way proves nothing. The decision search then branches over both
+colors of the next vertex, fixing the first by complement symmetry. It
+charges edges once, when the second endpoint receives a color. For each
+uncolored vertex, the smaller of its two counts of already colored
+neighbors is unavoidable. Their sum is a valid lower bound because the
+edges counted are distinct. A separate Gray-code scan computes exact
+values at the top of each layer.
+
+From every maximal tie the program tries deleting each edge, retaining
+only graphs still at the maximum. Every extremizer occurs this way. We
+saturate it, then reverse the additions. Every intermediate graph must also
+tie. Python recomputes all cut values in the list by the recurrence
+$e(U)=e(U\setminus\{x\})+|N(x)\cap (U\setminus\{x\})|$ for $x\in U$,
+and minimizes $e(U)+e(V\setminus U)$. It checks maximality, absence of
+triangles, pairwise nonisomorphism within each order, and chromatic numbers
+by exhaustive coloring in a fixed degree order. These checks verify the
+listed examples. Completeness at larger orders relies on the generation
+and pruning argument above.
+
+\paragraph{Cross-checks.}
+Through order 18 the unfiltered maximal counts agree with the
+\href{https://houseofgraphs.org/MTF}{House of Graphs} tables, including
+$1{,}337{,}848$ at order 18. A separate generator adds a vertex with
+any nonempty independent neighborhood to a connected graph. Removing
+a leaf of a spanning tree explains why it suffices. Its totals by order through
+12 agree with \href{https://oeis.org/A024607}{OEIS A024607}. The
+$11{,}569$ connected classes through 10, $90{,}842$ at 11 and
+$1{,}144{,}061$ at 12 give exactly the connected part of the corresponding
+extremal lists. This computation uses no flag-algebra certificate.
+In particular it does not use the withdrawn estimate in \cite{withdrawn}.
+We make no claim of priority for the finite values.
+
+\section{Which cuts admit a third color?}
+For any fixed cut call its internal edges \emph{marked}. Recoloring one
+independent set with a third color works precisely when that set meets
+every marked edge. Related bounds for critical graphs appear in
+R\"odl and Tuza \cite{rt}.
+
+\begin{theorem}\label{th:cover}
+In a triangle-free graph, any cut with at most three marked edges admits
+such a recoloring. With four marks the only failure occurs when the marked
+endpoints induce an eight-cycle with the four opposite pairs joined and
+marked. This is the marked Wagner graph.
+\end{theorem}
+\begin{proof}
+If a vertex $v$ meets at least two marks, start by choosing $v$. At most
+two marks remain. On a single remaining edge some endpoint avoids $v$.
+If two share a vertex, choose their common endpoint if possible, and
+otherwise choose the two other endpoints. They avoid $v$ and each other by
+triangle-freeness. For two disjoint remaining edges, if both endpoints of
+one avoid $v$, first choose a permissible endpoint of the other, then a
+nonneighbor of that choice on the flexible edge. In the remaining case each
+edge meets $N(v)$. Use $N(v)$ itself instead of $v$. It is independent
+and hits all the marks.
+
+We may therefore suppose the marks form a matching. Make one binary
+choice per marked edge, and join two variables when an edge of the graph
+runs between their endpoint pairs. These joins can occur only across the
+original cut. The forbidden pairs of choices on each join form a partial
+matching, since a vertex adjacent to both ends of a mark would give a
+triangle. On a forest choose a root value freely and extend outward.
+
+A bipartite interaction graph on at most four vertices can have a cycle
+only if it is a square. If some join forbids only one pair, set it aside.
+Complete the forbidden pairs on each of the other three joins to perfect
+matchings. The permitted choices along the resulting path have two
+solutions, one the bitwise complement of the other. At most one solution
+violates the omitted join.
+
+If all four forbidden matchings are perfect, each join requires equal or
+opposite bits. Inconsistency means an odd number of flips around the
+square. Relabel endpoints successively to make the first three forbidden
+matchings straight. The fourth must then be crossed. The eight cross edges
+form a single eight-cycle with the two ends of each mark opposite.
+Conversely these matchings make the choices inconsistent.
+\end{proof}
+
+The path argument also handles any number of disjoint marks when each
+interaction component has at most one cycle. Peel attached trees, solve
+the cycle and extend back. Failure is equivalent to some cycle having
+only perfect forbidden matchings and odd flip parity.
+
+The marked Wagner graph itself has cost two and admits three colors.
+The obstruction concerns the specified cut. In contrast, every cut
+attaining $\beta$ in a four-chromatic
+triangle-free graph with $\beta=4$ must have that obstruction. A direct
+enumeration finds $72$ failures among $47{,}892$ labeled configurations
+on the marked endpoints. All have the stated structure.
+
+\section{Cycles with shadows}
+For each old vertex $i$ of $C_n$ add a shadow adjacent to its two old
+neighbors. Join all shadows to one new apex. This is the Mycielskian
+$M(C_n)$. Fixing the apex color removes the symmetry of exchanging colors.
+
+\begin{theorem}
+For $n\ge3$,
+\[
+ \beta(M(C_{2r}))=r,\qquad \beta(M(C_{2r+1}))=r+2.
+\]
+There are two minimizing cuts up to complement at even orders of the
+original cycle, $n$ at odd orders $n\ge5$, and four at $n=3$.
+\end{theorem}
+\begin{proof}
+Give the apex color zero. Let $S$ be the old vertices of color one and
+$m=|S|$. Each shadow has a unique optimal color. Its cost is zero when
+both its old neighbors have color zero, and one otherwise. Thus the
+shadows contribute $|(S-1)\cup(S+1)|$, with indices modulo $n$.
+This is at least $m$. For a nonconstant coloring and odd $n$ the bound
+improves to $m+1$: equality at $m$ would make $S$ invariant under adding
+two, which generates the whole cycle.
+
+If the coloring is nonconstant with $k$ cyclic runs of ones, the old edges
+cost $n-2k$. Now $k\le m$ and $k\le\lfloor n/2\rfloor$. At even order the
+total is at least $n-k\ge r$ and at odd order at least $n-k+1\ge r+2$.
+Equality requires $m=k=r$. At even order this gives the two alternating
+patterns. At odd order one gap between successive ones has two zeroes and
+all the others have one. The $n$ rotations all work: there is one uncut old
+edge and the shadow cost is $r+1$. The constant old colorings cost $n$
+and $2n$, so only the all-zero pattern at $n=3$ gives an extra tie.
+\end{proof}
+
+In particular $M(C_5)$ is triangle-free with cost four. In any proposed
+three-coloring, replace each old vertex having the apex color by the
+color of its shadow. Adjacent old vertices cannot both need replacement.
+The result would two-color $C_5$, a contradiction. Four colors suffice
+by copying a three-coloring of the old cycle on the shadows and giving
+the apex a fresh color. This proves sharpness in Theorem~\ref{th:cover}.
+The five optimal cuts all induce the marked obstruction.
+
+\newpage
+\section{A limit on a hereditary construction}
+An earlier proposal for the square-root rate in Erd\H{o}s problem 74
+sought arbitrarily high-chromatic blocks on at most $t^2$ vertices with
+$\beta(J)\le |V(J)|/t$ on every subgraph $J$. The following bound rules
+out those blocks.
+
+\begin{theorem}
+Let $t\ge4$ be an integer and suppose every induced subgraph on $s$
+vertices has cost at most $s/t$. For each integer $r\ge2$, a graph with
+this property on at most $t^r$ vertices has chromatic number at most
+$2r$. If its order is strictly less than $t^2/2$, three colors suffice.
+\end{theorem}
+\begin{proof}
+Every set of fewer than $t$ vertices induces a bipartite graph. In particular
+there are no triangles. In an optimal cut on at most $t^2$ vertices there
+are at most $t$ marks. Choose one endpoint per mark to form a set $U$.
+The remaining vertices induce a bipartite graph. If there is a mark,
+choose its endpoint $v$ first and on every mark choose an endpoint
+nonadjacent to $v$, possible by triangle-freeness. The vertex $v$ is then
+isolated in $U$, and $U\setminus\{v\}$ has fewer than $t$ vertices.
+So $U$ is bipartite too. Two disjoint palettes give four colors.
+
+For $r>2$, choosing one endpoint per mark leaves a bipartite complement
+and a set of at most $t^{r-1}$ vertices. Induct on $r$. Finally, below
+$t^2/2$ the set of \emph{all} marked endpoints has fewer than $t$ vertices.
+One part of its bipartition is an independent set hitting all marks.
+\end{proof}
+
+This corrects the proposed finite hypothesis. It leaves open what can be
+deduced here from a square-root bound alone. The separate assertion for
+\emph{every} diverging rate was disproved by GPT-6 Astra in the FrontierMath
+Erd\H{o}s benchmark. See the \href{https://github.com/tadamcz/erdos74/tree/e127ee587c7c91267eecdb3569443d2b0ad64b52}{formal proof archived by Tom Adamczewski}.
+
+\paragraph{Verification and assistance.}
+The \href{https://github.com/sarveshkapre/discoveries/tree/1b0e5135b28e9dccb2f949441916f468ad19a05c/solves/triangle-free-cut-obstructions}{proof package} includes the full extremal lists,
+generators and independent checks. Four Lean modules verify the
+hereditary bound, the local extension inequalities, binary path and cycle
+constraints, and the shadow cost inequalities. The graph enumeration,
+structural reduction to binary constraints and counting of optimal patterns
+are separate arguments. Sarvesh Kapre used OpenAI Codex to develop and
+check arguments, write and run the programs, formalize supporting results
+and draft this manuscript.
+
+\begin{thebibliography}{9}
+\bibitem{bcl} J. Balogh, F. C. Clemen and B. Lidick\'y.
+\href{https://arxiv.org/abs/2103.14179}{Max cuts in triangle-free graphs}. EuroComb, 2021.
+\bibitem{mtf} S. Brandt, G. Brinkmann and T. Harmuth.
+\href{https://caagt.ugent.be/mtf/}{The generation of maximal triangle-free graphs}.
+Graphs and Combinatorics 16 (2000), 149--157.
+\bibitem{withdrawn} A. Ferudun.
+\href{https://arxiv.org/abs/2606.28041v2}{The Erd\H{o}s $n^2/25$ max-cut conjecture for small multiples of five}.
+Withdrawal notice, 2026.
+\bibitem{rt} V. R\"odl and Z. Tuza.
+\href{https://doi.org/10.1016/0095-8956(85)90066-8}{On color critical graphs}.
+Journal of Combinatorial Theory, Series B 38 (1985), 204--213.
+\end{thebibliography}
+\end{document}
