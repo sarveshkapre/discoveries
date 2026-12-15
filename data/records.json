@@ -1,5 +1,85 @@
 [
   {
+    "id": "eulerian-square-interlacing-100",
+    "title": "Strict interlacing of the squared Eulerian triangle through row 1,024",
+    "problem": "Do the nonzero roots of consecutive rows alternate strictly?",
+    "result": "Yes, through 1,024. An independent integer verifier checks both polynomials at both ends of all 522,753 separating intervals.",
+    "kind": "Interlacing",
+    "field": "Combinatorics",
+    "domain": "Mathematics",
+    "status": "Proof and computation",
+    "date": "2026-12-15",
+    "method": "Mao and Wang posed the real-rootedness question. Qihang Xie reported interlacing through 300 in the December revision and proposed an all-orders proof of real-rootedness. Chengyi Fang separately treated products of weighted Delannoy triangles. Sarvesh Kapre is the author. OpenAI Codex assisted with the mathematical arguments, literature comparison, implementation, verification, formalization and writing.",
+    "links": [
+      {
+        "label": "The Narayana transformation",
+        "url": "https://arxiv.org/abs/2607.01572v1"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/57226567cddf3b358a7c31e879552032ecee14c3/solves/eulerian-matrix-square/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/f250ae6ac694154a260a138145d77f64c2fc1399/solves/eulerian-matrix-square"
+      },
+      {
+        "label": "Xie’s November version",
+        "url": "https://doi.org/10.5281/zenodo.24630779"
+      },
+      {
+        "label": "Xie’s December revision, Lemma 8.1",
+        "url": "https://aixiv.online/pdf/2612.03519v2#page=17"
+      },
+      {
+        "label": "Fang’s separate Delannoy result",
+        "url": "https://hexagonmath.org/2611.01343v1"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "The programs establish a finite range. Lean verifies the sign-bracket implication and rounding estimates."
+  },
+  {
+    "id": "eulerian-square-tie-obstruction",
+    "title": "A missing plateau midpoint at row 352",
+    "problem": "Can the midpoint required in the revised argument always be chosen?",
+    "result": "No. At row 352 the only eligible plateau extends far enough to put its midpoint strictly above the requested range. A rational-root argument addresses a different condition in the earlier version.",
+    "kind": "Proof check",
+    "field": "Combinatorics",
+    "domain": "Mathematics",
+    "status": "Formal proof",
+    "date": "2026-12-15",
+    "method": "Mao and Wang posed the real-rootedness question. Qihang Xie reported interlacing through 300 in the December revision and proposed an all-orders proof of real-rootedness. Chengyi Fang separately treated products of weighted Delannoy triangles. Sarvesh Kapre is the author. OpenAI Codex assisted with the mathematical arguments, literature comparison, implementation, verification, formalization and writing.",
+    "links": [
+      {
+        "label": "The Narayana transformation",
+        "url": "https://arxiv.org/abs/2607.01572v1"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/57226567cddf3b358a7c31e879552032ecee14c3/solves/eulerian-matrix-square/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/f250ae6ac694154a260a138145d77f64c2fc1399/solves/eulerian-matrix-square"
+      },
+      {
+        "label": "Xie’s November version",
+        "url": "https://doi.org/10.5281/zenodo.24630779"
+      },
+      {
+        "label": "Xie’s December revision, Lemma 8.1",
+        "url": "https://aixiv.online/pdf/2612.03519v2#page=17"
+      },
+      {
+        "label": "Fang’s separate Delannoy result",
+        "url": "https://hexagonmath.org/2611.01343v1"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "The failure is in the stated midpoint condition. Row 352 itself passes the exact test for interlacing."
+  },
+  {
     "id": "erdos617-quartic",
     "title": "A quadratic local threshold for balanced colorings",
     "problem": "How many colors suffice to force s + 1 points avoiding one selected color in every set of sr + 1?",

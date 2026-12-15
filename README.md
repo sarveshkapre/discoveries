@@ -149,6 +149,19 @@ Our [joint papers and verification notes](collaborations/README.md) include resu
 <table>
 <tr>
 <td width="50%" valign="top">
+<a href="solves/eulerian-matrix-square/paper.pdf"><img src="solves/eulerian-matrix-square/preview.png" alt="First page of Strict interlacing through row 1024 of the squared Eulerian triangle" width="480"></a>
+<p><strong><a href="solves/eulerian-matrix-square/paper.pdf">Strict interlacing through row 1024 of the squared Eulerian triangle</a></strong><br>
+Preprint v1 · <a href="solves/eulerian-matrix-square/README.md">Lean and verification</a></p>
+</td>
+<td width="50%" valign="top">
+<p><strong><a href="catalog/records/eulerian-square-interlacing-100.md">A gap in the proof at row 352</a></strong></p>
+<p>After removing the common factor x, the row polynomials of the ordinary square of the Eulerian triangle have simple negative roots and strictly interlace through row 1,024. A separate proof shows that the midpoint required by Lemma 8.1(2) of Qihang Xie’s December revision does not exist at row 352.</p>
+<p>Two integer programs certify 522,753 intervals. The second verifier checks 2,093,060 signs, including both endpoints of each interval and the two outside signs of each row. The midpoint result concerns the argument for all rows. It gives no counterexample to real-rootedness or interlacing.</p>
+<p><a href="solves/eulerian-matrix-square/citation.bib">BibTeX</a> · <a href="solves/eulerian-matrix-square/replay.txt">Lean replay</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 <a href="solves/balanced-coloring-rows/paper.pdf"><img src="solves/balanced-coloring-rows/preview.png" alt="First page of A quadratic local bound for balanced edge colorings" width="480"></a>
 <p><strong><a href="solves/balanced-coloring-rows/paper.pdf">A quadratic local bound for balanced edge colorings</a></strong><br>
 Preprint v1 · <a href="solves/balanced-coloring-rows/README.md">Lean and verification</a></p>
