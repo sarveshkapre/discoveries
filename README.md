@@ -149,6 +149,19 @@ Our [joint papers and verification notes](collaborations/README.md) include resu
 <table>
 <tr>
 <td width="50%" valign="top">
+<a href="solves/markstrom-covers/paper.pdf"><img src="solves/markstrom-covers/preview.png" alt="First page of Rooted power-of-two cycles in covers of the Markström graph" width="480"></a>
+<p><strong><a href="solves/markstrom-covers/paper.pdf">Rooted power-of-two cycles in covers of the Markström graph</a></strong><br>
+Preprint v1 · <a href="solves/markstrom-covers/README.md">Lean and verification</a></p>
+</td>
+<td width="50%" valign="top">
+<p><strong><a href="catalog/records/markstrom-abelian-sharp.md">A short cycle through every vertex</a></strong></p>
+<p>In any abelian voltage cover of the 24-vertex Markström graph, every vertex lies on a simple cycle of length 8, 16 or 32. A connected five-sheet example needs 32. The proof allows infinite groups and torsion.</p>
+<p>The eight root cases use 737 nodes. Lean checks the voltage implications, and Python checks the graph witnesses. With arbitrary permutations of three sheets, 16-cycles meet at least 17 of the 24 fibers, sharply. For cyclic lifts on five or seven sheets, exactly two and fourteen graph types respectively avoid 4-, 8- and 16-cycles.</p>
+<p><a href="solves/markstrom-covers/citation.bib">BibTeX</a> · <a href="solves/markstrom-covers/replay.txt">Lean replay</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 <a href="solves/triangle-free-cut-obstructions/paper.pdf"><img src="solves/triangle-free-cut-obstructions/preview.png" alt="First page of Edge bipartization in small triangle-free graphs and in Mycielski cycles" width="480"></a>
 <p><strong><a href="solves/triangle-free-cut-obstructions/paper.pdf">Edge bipartization in small triangle-free graphs and in Mycielski cycles</a></strong><br>
 Preprint v1 · <a href="solves/triangle-free-cut-obstructions/README.md">Lean and verification</a></p>

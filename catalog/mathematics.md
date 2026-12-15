@@ -1,6 +1,6 @@
 # Mathematics
 
-244 public records. Each title opens the statement, evidence and review history.
+250 public records. Each title opens the statement, evidence and review history.
 
 ## Alternate derivation
 
@@ -26,6 +26,10 @@
 ## Asymptotic lower bound
 
 - [A quarter of the collision rules in the large-grid limit](<records/php-resolution-reuse-density.md>) · Written proof with Lean lemmas · 2026-12-15
+
+## Binary descent
+
+- [Binary supports in cubic bipartite graphs](<records/markstrom-binary-descent.md>) · Written proof · 2026-12-15
 
 ## Block congruence
 
@@ -138,6 +142,14 @@
 ## Covolume formula
 
 - [The smallest rank-k covolume in the root lattice](<records/lattice-root-minors.md>) · Cauchy–Binet proof · 2026-12-15
+
+## Cyclic classification
+
+- [The cyclic five- and seven-sheet exceptions](<records/markstrom-five-sheets.md>) · Computer-assisted proof · 2026-12-15
+
+## Degree restrictions
+
+- [Few high-degree vertices in a minimum counterexample](<records/markstrom-high-degree.md>) · Computer-assisted proof · 2026-12-15
 
 ## Dimension bound
 
@@ -504,6 +516,10 @@
 
 - [Excluding five roots for a restricted family](<records/six-term-gap-exclusion.md>) · Lean kernel replay · 2026-12-15
 
+## Rooted cycle bound
+
+- [Rooted cycles in every abelian Markström cover](<records/markstrom-abelian-sharp.md>) · Lean and graph checks · 2026-12-15
+
 ## Sample verification
 
 - [Cyclic layer samples on 57 points](<records/packing-six-phase-samples.md>) · Exhaustive only within the two samples · 2026-12-15
@@ -535,6 +551,10 @@
 
 - [Large prime symmetries](<records/packing-six-prime-symmetry.md>) · Numerical implication verified in Lean · 2026-12-15
 
+## Three-sheet covers
+
+- [Exactly how many fibers can 16-cycles miss?](<records/markstrom-three-sheets.md>) · Computer-assisted proof · 2026-12-15
+
 ## Through order 21
 
 - [A written reconstruction of Erdős 580 through order 21](<records/tree-vertex-through21.md>) · Written reconstruction · 2026-12-15
@@ -552,6 +572,10 @@
 
 - [Thresholding on known total support](<records/verifier-total-support-transfer.md>) · Written reduction and Lean · 2026-12-15
 - [Appending a finite random tape](<records/verifier-finite-tape-transfer.md>) · Written reduction and Lean · 2026-12-15
+
+## Vertex replacements
+
+- [Mixing triangle and larger replacements](<records/markstrom-mixed-replacements.md>) · Certificate verified · 2026-12-15
 
 ## Written theorem
 

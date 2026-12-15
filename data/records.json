@@ -1,5 +1,293 @@
 [
   {
+    "id": "markstrom-abelian-sharp",
+    "title": "Rooted cycles in every abelian Markström cover",
+    "problem": "Can a prescribed vertex miss all cycles of length 8, 16 and 32?",
+    "result": "No. One of these lengths works at every vertex for any abelian voltage group. A connected example on 120 vertices has no cycle of length 4, 8 or 16.",
+    "kind": "Rooted cycle bound",
+    "field": "Graph theory",
+    "domain": "Mathematics",
+    "status": "Lean and graph checks",
+    "date": "2026-12-15",
+    "method": "Cinna Davis obtained a sharp bound on a subdivided tetrahedron. MathLab proved a vertex theorem for the Petersen graph. The supplement uses Ducoffe and Dumitru’s descent and Garcia’s gadgets. The unrestricted Erdős–Gyárfás question remains open. Sarvesh Kapre used OpenAI Codex to develop arguments, search for and verify certificates, formalize voltage and counting implications, and draft the paper.",
+    "links": [
+      {
+        "label": "Erdős 64",
+        "url": "https://www.erdosproblems.com/64"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/01ce1686826f75eae3e39ca731a5f770d64be946/solves/markstrom-covers/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/29733626d6463898c83460236590f5ebac275707/solves/markstrom-covers"
+      },
+      {
+        "label": "Markström graph",
+        "url": "https://mathworld.wolfram.com/MarkstroemGraph.html"
+      },
+      {
+        "label": "Davis on a subdivided tetrahedron",
+        "url": "https://itsdavis.com/solved-conjectures/results/erdos-gyarfas-abelian-covers/proof/"
+      },
+      {
+        "label": "MathLab on Petersen covers",
+        "url": "https://hexagonmath.org/2612.01080v1"
+      },
+      {
+        "label": "Ducoffe and Dumitru",
+        "url": "https://arxiv.org/abs/2609.28594"
+      },
+      {
+        "label": "Garcia",
+        "url": "https://arxiv.org/abs/2609.04686"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "Eight Lean root proofs check integral voltage implications. The written construction and Python graph checks supply the geometric premises. The result is for this base graph."
+  },
+  {
+    "id": "markstrom-three-sheets",
+    "title": "Exactly how many fibers can 16-cycles miss?",
+    "problem": "In an arbitrary three-sheet cover of this graph, how many base vertices have a lift on a 16-cycle?",
+    "result": "At least 17 of 24, and exactly 17 is possible. Two exceptional patterns up to rotation and negation miss seven or three fibers.",
+    "kind": "Three-sheet covers",
+    "field": "Graph theory",
+    "domain": "Mathematics",
+    "status": "Computer-assisted proof",
+    "date": "2026-12-15",
+    "method": "Cinna Davis obtained a sharp bound on a subdivided tetrahedron. MathLab proved a vertex theorem for the Petersen graph. The supplement uses Ducoffe and Dumitru’s descent and Garcia’s gadgets. The unrestricted Erdős–Gyárfás question remains open. Sarvesh Kapre used OpenAI Codex to develop arguments, search for and verify certificates, formalize voltage and counting implications, and draft the paper.",
+    "links": [
+      {
+        "label": "Erdős 64",
+        "url": "https://www.erdosproblems.com/64"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/01ce1686826f75eae3e39ca731a5f770d64be946/solves/markstrom-covers/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/29733626d6463898c83460236590f5ebac275707/solves/markstrom-covers"
+      },
+      {
+        "label": "Markström graph",
+        "url": "https://mathworld.wolfram.com/MarkstroemGraph.html"
+      },
+      {
+        "label": "Davis on a subdivided tetrahedron",
+        "url": "https://itsdavis.com/solved-conjectures/results/erdos-gyarfas-abelian-covers/proof/"
+      },
+      {
+        "label": "MathLab on Petersen covers",
+        "url": "https://hexagonmath.org/2612.01080v1"
+      },
+      {
+        "label": "Ducoffe and Dumitru",
+        "url": "https://arxiv.org/abs/2609.28594"
+      },
+      {
+        "label": "Garcia",
+        "url": "https://arxiv.org/abs/2609.04686"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "A rooted binary rank check reduces the signs to two cases. Each search covers all 1,594,323 ternary assignments, followed by direct cycle checks on the remaining graphs."
+  },
+  {
+    "id": "markstrom-five-sheets",
+    "title": "The cyclic five- and seven-sheet exceptions",
+    "problem": "How many cyclic lifts on five or seven sheets avoid all three short power-of-two lengths?",
+    "result": "Up to graph isomorphism there are two examples for five sheets and fourteen for seven. Each has a simple 32-cycle through every vertex.",
+    "kind": "Cyclic classification",
+    "field": "Graph theory",
+    "domain": "Mathematics",
+    "status": "Computer-assisted proof",
+    "date": "2026-12-15",
+    "method": "Cinna Davis obtained a sharp bound on a subdivided tetrahedron. MathLab proved a vertex theorem for the Petersen graph. The supplement uses Ducoffe and Dumitru’s descent and Garcia’s gadgets. The unrestricted Erdős–Gyárfás question remains open. Sarvesh Kapre used OpenAI Codex to develop arguments, search for and verify certificates, formalize voltage and counting implications, and draft the paper.",
+    "links": [
+      {
+        "label": "Erdős 64",
+        "url": "https://www.erdosproblems.com/64"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/01ce1686826f75eae3e39ca731a5f770d64be946/solves/markstrom-covers/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/29733626d6463898c83460236590f5ebac275707/solves/markstrom-covers"
+      },
+      {
+        "label": "Markström graph",
+        "url": "https://mathworld.wolfram.com/MarkstroemGraph.html"
+      },
+      {
+        "label": "Davis on a subdivided tetrahedron",
+        "url": "https://itsdavis.com/solved-conjectures/results/erdos-gyarfas-abelian-covers/proof/"
+      },
+      {
+        "label": "MathLab on Petersen covers",
+        "url": "https://hexagonmath.org/2612.01080v1"
+      },
+      {
+        "label": "Ducoffe and Dumitru",
+        "url": "https://arxiv.org/abs/2609.28594"
+      },
+      {
+        "label": "Garcia",
+        "url": "https://arxiv.org/abs/2609.04686"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "The enumeration uses additive labels modulo a prime. The multiset of rooted closed-walk counts through length 21 distinguishes the different orbits."
+  },
+  {
+    "id": "markstrom-binary-descent",
+    "title": "Binary supports in cubic bipartite graphs",
+    "problem": "What would a nonzero binary kernel word imply in a cubic bipartite counterexample?",
+    "result": "Its support gives a smaller cubic counterexample. Counting the incidences and applying the Griesmer bound gives restrictions in terms of kernel dimension.",
+    "kind": "Binary descent",
+    "field": "Graph theory",
+    "domain": "Mathematics",
+    "status": "Written proof",
+    "date": "2026-12-15",
+    "method": "Cinna Davis obtained a sharp bound on a subdivided tetrahedron. MathLab proved a vertex theorem for the Petersen graph. The supplement uses Ducoffe and Dumitru’s descent and Garcia’s gadgets. The unrestricted Erdős–Gyárfás question remains open. Sarvesh Kapre used OpenAI Codex to develop arguments, search for and verify certificates, formalize voltage and counting implications, and draft the paper.",
+    "links": [
+      {
+        "label": "Erdős 64",
+        "url": "https://www.erdosproblems.com/64"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/01ce1686826f75eae3e39ca731a5f770d64be946/solves/markstrom-covers/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/29733626d6463898c83460236590f5ebac275707/solves/markstrom-covers"
+      },
+      {
+        "label": "Markström graph",
+        "url": "https://mathworld.wolfram.com/MarkstroemGraph.html"
+      },
+      {
+        "label": "Davis on a subdivided tetrahedron",
+        "url": "https://itsdavis.com/solved-conjectures/results/erdos-gyarfas-abelian-covers/proof/"
+      },
+      {
+        "label": "MathLab on Petersen covers",
+        "url": "https://hexagonmath.org/2612.01080v1"
+      },
+      {
+        "label": "Ducoffe and Dumitru",
+        "url": "https://arxiv.org/abs/2609.28594"
+      },
+      {
+        "label": "Garcia",
+        "url": "https://arxiv.org/abs/2609.04686"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "This specializes uniform subdivision descent. A nonsingular biadjacency matrix escapes the argument. Lean checks the numerical inequalities."
+  },
+  {
+    "id": "markstrom-high-degree",
+    "title": "Few high-degree vertices in a minimum counterexample",
+    "problem": "How many cubic vertices must accompany h vertices of degree at least four?",
+    "result": "In a smallest counterexample chosen with the fewest edges, at least 2h + 5 cubic vertices are needed for h ≥ 6. For h ≥ 21 the bound is 2h + 11.",
+    "kind": "Degree restrictions",
+    "field": "Graph theory",
+    "domain": "Mathematics",
+    "status": "Computer-assisted proof",
+    "date": "2026-12-15",
+    "method": "Cinna Davis obtained a sharp bound on a subdivided tetrahedron. MathLab proved a vertex theorem for the Petersen graph. The supplement uses Ducoffe and Dumitru’s descent and Garcia’s gadgets. The unrestricted Erdős–Gyárfás question remains open. Sarvesh Kapre used OpenAI Codex to develop arguments, search for and verify certificates, formalize voltage and counting implications, and draft the paper.",
+    "links": [
+      {
+        "label": "Erdős 64",
+        "url": "https://www.erdosproblems.com/64"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/01ce1686826f75eae3e39ca731a5f770d64be946/solves/markstrom-covers/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/29733626d6463898c83460236590f5ebac275707/solves/markstrom-covers"
+      },
+      {
+        "label": "Markström graph",
+        "url": "https://mathworld.wolfram.com/MarkstroemGraph.html"
+      },
+      {
+        "label": "Davis on a subdivided tetrahedron",
+        "url": "https://itsdavis.com/solved-conjectures/results/erdos-gyarfas-abelian-covers/proof/"
+      },
+      {
+        "label": "MathLab on Petersen covers",
+        "url": "https://hexagonmath.org/2612.01080v1"
+      },
+      {
+        "label": "Ducoffe and Dumitru",
+        "url": "https://arxiv.org/abs/2609.28594"
+      },
+      {
+        "label": "Garcia",
+        "url": "https://arxiv.org/abs/2609.04686"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "The first bound follows by hand. For the second, the auxiliary graph of Ducoffe and Dumitru has no possible 21-vertex prefix with deficit at most ten. Lean checks the transfer inequalities."
+  },
+  {
+    "id": "markstrom-mixed-replacements",
+    "title": "Mixing triangle and larger replacements",
+    "problem": "Can independent one-level replacements on the Markström graph eliminate every power-of-two cycle?",
+    "result": "No. Keeping each vertex or inserting a triangle, a seven-vertex gadget or a fifteen-vertex gadget gives no example in any of the eight states per vertex.",
+    "kind": "Vertex replacements",
+    "field": "Graph theory",
+    "domain": "Mathematics",
+    "status": "Certificate verified",
+    "date": "2026-12-15",
+    "method": "Cinna Davis obtained a sharp bound on a subdivided tetrahedron. MathLab proved a vertex theorem for the Petersen graph. The supplement uses Ducoffe and Dumitru’s descent and Garcia’s gadgets. The unrestricted Erdős–Gyárfás question remains open. Sarvesh Kapre used OpenAI Codex to develop arguments, search for and verify certificates, formalize voltage and counting implications, and draft the paper.",
+    "links": [
+      {
+        "label": "Erdős 64",
+        "url": "https://www.erdosproblems.com/64"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/01ce1686826f75eae3e39ca731a5f770d64be946/solves/markstrom-covers/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/29733626d6463898c83460236590f5ebac275707/solves/markstrom-covers"
+      },
+      {
+        "label": "Markström graph",
+        "url": "https://mathworld.wolfram.com/MarkstroemGraph.html"
+      },
+      {
+        "label": "Davis on a subdivided tetrahedron",
+        "url": "https://itsdavis.com/solved-conjectures/results/erdos-gyarfas-abelian-covers/proof/"
+      },
+      {
+        "label": "MathLab on Petersen covers",
+        "url": "https://hexagonmath.org/2612.01080v1"
+      },
+      {
+        "label": "Ducoffe and Dumitru",
+        "url": "https://arxiv.org/abs/2609.28594"
+      },
+      {
+        "label": "Garcia",
+        "url": "https://arxiv.org/abs/2609.04686"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "The verifier checks 42,796 nodes and 37,079 leaves using Garcia’s terminal-path windows. Further levels of replacement are outside this calculation."
+  },
+  {
     "id": "triangle-free-census-ten",
     "title": "The triangle-free cut maxima through 21 vertices",
     "problem": "Which triangle-free graphs need the most edges removed to admit two colors?",
