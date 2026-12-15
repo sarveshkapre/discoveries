@@ -1,0 +1,280 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,hmargin=0.86in,vmargin=0.83in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={Exact dyadic periods for a normalized Euler convolution},pdfauthor={Sarvesh Kapre}}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\vT}{\nu_2}
+\setlength{\emergencystretch}{1.5em}
+\begin{document}
+\begin{center}
+{\LARGE\bfseries Exact dyadic periods for a normalized Euler convolution\par}
+\vspace{7pt}
+Sarvesh Kapre \quad December 15, 2026
+\end{center}
+\begin{abstract}
+Divide term $2m+2$ of Kurkov's factorial-weighted Euler convolution,
+OEIS A386381, by $4^m$. The resulting integers have least period
+$2^{\max(2,k)}$ modulo $2^k$ for every $k\ge1$. A recurrence in the even
+terms alone explains the lift. Its coefficients and their derivatives
+have the same sparse parity pattern. This also gives a continuously
+differentiable interpolation on $\Z_2$. On two of the eight input classes
+modulo eight the interpolation is an isometry onto a full residue class.
+\end{abstract}
+
+\section{The sequence}
+Let $E(j)$ count alternating permutations, with exponential generating
+function $\sec x+\tan x$. We take the form of A386381 given by
+P.~Luschny in M.~Kurkov's entry [1],
+\[
+ a(0)=a(1)=1,\qquad
+ a(n+2)=\sum_{j=0}^n\binom{n}{j}^2 j!\,E(j)\,a(n+1-j).
+\]
+The normalized even terms start as follows.
+\[
+ B_m=\frac{a(2m+2)}{4^m},\qquad
+ (B_0,\ldots,B_5)=(1,2,40,4135,1407545,1206495850).
+\]
+Luschny's valuation question is recorded in [2]. The earlier proof by
+CydeWeys [3] uses normalized even terms and an auxiliary series, with a
+congruence modulo sixteen. Here the question is how the entire residue
+pattern of $B$ changes at each increase in precision. No new claim is
+made for the valuation formula.
+
+\begin{theorem}\label{main}
+All $B_m$ are integers. For $k\ge1$ and $s\ge0$ the congruences
+$B_{m+s}\equiv B_m\pmod{2^k}$ hold for every $m\ge0$ if and only if
+$2^{\max(2,k)}\mid s$.
+\end{theorem}
+The first two precisions have the same period. From the third on, every
+lift splits at least one residue. To see which ones split we will also
+study the integer differences
+\[
+                 D_k(m)=\frac{B_{m+2^k}-B_m}{2^k}\quad(k\ge3).
+\]
+
+\section{A recurrence in the even terms}
+Write $Lf=(xf')'$ and $p=\sum_{n\ge0}a(n+1)x^n/(n!)^2$.
+Coefficient comparison gives Luschny's equation $Lp=(\sec x+\tan x)p$.
+Let $u$ and $v$ be the even and odd parts of $p$, respectively.
+Since $L$ reverses parity,
+\begin{equation}\label{eliminate}
+                u=\cos x\,Lv-\sin x\,v,\qquad
+                Lu=\cos x\,v+\sin x\,Lv .
+\end{equation}
+These relations also follow by splitting
+$e^{ix}(Lp+ip)=p+iLp$. They already give an integer recurrence.
+With $W(k,j)=\binom{k-1}j^2j!$ for $0\le j<k$ and zero otherwise, equate
+the two expressions for $a(2m-1)$ from degrees $2m-2$ and $2m-3$ in
+\eqref{eliminate}. For $m\ge2$ this gives
+\[
+\begin{aligned}
+ a(2m)&=\sum_{s=1}^{m-1}(-1)^{s+1}a(2m-2s)\big[
+ W(2m-1,2s-1)+W(2m-1,2s)\\[-2pt]
+ &\hspace{44mm}{}+W(2m-2,2s-2)+W(2m-2,2s-1)\big].
+\end{aligned}
+\]
+For studying periods we want the factorial weights in a different form.
+Apply $L$ to the first equation of \eqref{eliminate} and substitute the
+second. The product rule $L(fg)=fLg+gLf+2xf'g'$ gives
+\[
+  L^2v=2x\tan x\,(Lv)' +(3\tan x+x)Lv+2xv'+(2-x\tan x)v.
+\]
+Write $\tan x=\sum_{r\ge1}t_r x^{2r-1}$. The identity
+$(\tan x)'=1+\tan^2x$ gives $t_1=1$ and
+$(2r-1)t_r=\sum_{j=1}^{r-1}t_jt_{r-j}$ for $r>1$. In particular
+$t_r\in R=\Z_{(2)}$, the rationals with odd denominator.
+
+\paragraph{Coefficients.}
+In the following polynomials set $y=X-r$ and take $r\ge1$:
+\begin{align*}
+ C_0(X)&=(X+1)((2X+1)^2+1),\\
+ P_r(X)&=\prod_{j=0}^{r-1}(X-j)(2X+1-2j),\\
+ T_r(X)&=(4y+3)(2y+1)^2t_{r+1}-t_r,\qquad
+ C_r(X)=P_r(X)^2 T_r(X)/4 .
+\end{align*}
+In the equation for $L^2v$ compare the coefficients of $x^{2m+1}$,
+multiplying by $(2m+1)!^2/4^{m+1}$. The two applications of $L$ on
+the left give $B_{m+1}$. The terms on the right involving
+$[x^{2m-2r+1}]v$ for $r\ge1$ acquire the factor
+\[
+  \frac{1}{4^{r+1}}\left(\frac{(2m+1)!}{(2m-2r+1)!}\right)^2
+    = P_r(m)^2/4 .
+\]
+Their remaining multiplier is $T_r(m)$. The terms involving
+$[x^{2m+1}]v$ give $C_0(m)$. Thus
+\begin{equation}\label{rec}
+             B_{m+1}=\sum_{r=0}^{m}C_r(m)B_{m-r}.
+\end{equation}
+
+\begin{lemma}\label{mask}
+For $m\ge0$, both $C_r(m)$ and $C'_r(m)$ are in $R$. They vanish when
+$r>m$. Modulo two their common value is one precisely when
+\[
+     (r=2,\ m\equiv2,3\bmod4)\quad\mathrm{or}\quad
+     (r=3,\ m\equiv3\bmod4).
+\]
+\end{lemma}
+\begin{proof}
+For $r=0$ the polynomial has even coefficients. For $r=1$,
+$T_1/4=y(4y^2+7y+4)/3$ and $P_1=X(2X+1)$, so $C_1$ reduces to
+$X^2(X-1)^2$ over $\mathbb F_2$. Both its value and its derivative
+are zero there. For $r\ge2$ we have $r!\mid P_r(m)$, $4\mid T'_r$
+over $R$, and
+\[
+ C'_r(m)=\tfrac12 P_r(m)P'_r(m)T_r(m)+\tfrac14 P_r(m)^2 T'_r(m).
+\]
+This gives integrality and the stated vanishing. Both values are even
+for $r\ge4$ since $8\mid r!$. For $r=2,3$, use
+$t_2=1/3$, $t_3=2/15$, $t_4=17/315$, so $T_r(m)$ is odd.
+The products $P_2(m)/2$ and $P_3(m)/2$ are odd in exactly the
+respective classes displayed above. Modulo two,
+$P'_2(X)=1$ and $P'_3(X)=X^2$, so the derivative has the same pattern.
+\end{proof}
+
+From \eqref{rec} we have $B_m\in R$ by induction. Its defining denominator
+is a power of two, so $B_m\in\Z$. Throughout, a sum in \eqref{rec} or a
+corresponding derivative sum may be padded by zero terms on the right.
+For a negative subscript in such a term one may use the value at zero.
+
+\paragraph{Two translation rules.}
+Since $4C_r$ and $2C'_r$ lie in $R[X]$, polynomial expansion gives,
+for $q=2^k$, $k\ge3$,
+\begin{equation}\label{taylor}
+ C_r(m+q)\equiv C_r(m)+qC'_r(m)\pmod{q^2/4}.
+\end{equation}
+In particular, modulo $2q$ the right side is $(1+q)C_r(m)$.
+For $h=2^{l+1}$, $l\ge2$, both $C_r(m+h)$ and $C'_r(m+h)$ agree with
+their values at $m$ modulo $2^l$. For the value, use \eqref{taylor}
+and integrality of the derivative. For the derivative use $2C'_r\in R[X]$.
+
+\section{Period doubling}
+\begin{proof}[Proof of Theorem~\ref{main}]
+Reducing \eqref{rec} modulo two gives the pattern
+$(B_{4t},B_{4t+1},B_{4t+2},B_{4t+3})\equiv(1,0,0,1)$ for all $t$.
+Indeed, only $B_{4t}$ contributes to $B_{4t+3}$ and only $B_{4t}$
+and $B_{4t+1}$ to $B_{4t+4}$.
+
+Fix $k\ge3$ and put $q=2^k$. Suppose first $B_q\equiv B_0\bmod q$.
+Then $B_{m+q}\equiv B_m\bmod q$ propagates by \eqref{rec} and
+\eqref{taylor}. The extra coefficients for $m<r\le m+q$ vanish
+modulo $q^2/4$ by Lemma~\ref{mask}. In the same subtraction, retain
+the first-order terms and divide by $q$:
+\begin{equation}\label{diff}
+ D_k(m+1)\equiv\sum_{r=0}^m
+ \big(C_r(m)D_k(m-r)+C'_r(m)B_{m-r}\big)\pmod{2^{k-2}}.
+\end{equation}
+The product of the two differences contributes a multiple of $q$
+after division. By Lemma~\ref{mask} the second sum modulo two is
+$B_{m+1}$. Thus, putting $d=D_k$ and $c=1$, we have
+\begin{equation}\label{rule}
+ d(m+1)\equiv
+ \begin{cases}
+  0& m\equiv0,1\pmod4,\\
+  c+d(m-2)& m\equiv2\pmod4,\\
+  c+d(m-2)+d(m-3)& m\equiv3\pmod4
+ \end{cases}
+ \pmod2.
+\end{equation}
+If $d(4t)\equiv z$ then the next four parities are $0,0,c+z,c+z$.
+For $c=1$ this repeats after eight steps, with opposite values at
+$0$ and $4$. Hence
+\[
+        B_{m+2q}-B_m=q\big(D_k(m+q)+D_k(m)\big)\equiv0\pmod{2q}.
+\]
+On the other hand $q$ fails as a period modulo $2q$, since at least
+one of the differences at $0$ and $4$ is odd after division by $q$.
+
+The initial data for this induction, computed from \eqref{rec}, are
+\[
+          (B_0,\ldots,B_8)\equiv(1,2,0,7,1,2,4,7,1)\pmod8 .
+\]
+They start the propagation at $q=8$ and rule out period four modulo
+eight. The first eight values now give period four modulo four and
+modulo two. Period two fails in both. A sequence periodic from zero
+with period $P$ has least period dividing $P$, since translation by
+any period $s$ on the first $P$ values also gives period $\gcd(P,s)$.
+Thus failure of each half-period proves minimality.
+\end{proof}
+
+\section{Slopes and two isometries}
+\begin{theorem}\label{slopes}
+For $1\le l\le k-2$ the sequence $D_k$ modulo $2^l$ has period
+$2^{l+2}$, possibly nonminimal. Moreover, uniformly in $m$,
+\[
+                  D_{k+1}(m)\equiv D_k(m)\pmod{2^{k-3}} .
+\]
+\end{theorem}
+\begin{proof}
+The case $l=1$ follows from \eqref{rule}. For $l\ge2$ let
+$h=2^{l+1}$. By induction $F(m)=(D_k(m+h)-D_k(m))/2^{l-1}$ is integral.
+Subtract \eqref{diff} at $m$ from the same equation at $m+h$, now
+working modulo $2^l$. Both coefficient families agree at these two
+arguments to this precision. Also $B_{j+h}\equiv B_j\bmod 2^l$ by
+Theorem~\ref{main}. All extra terms have zero coefficient modulo $2^l$.
+Division by $2^{l-1}$ leaves
+$F(m+1)\equiv\sum_{r=0}^m C_r(m)F(m-r)\bmod2$.
+This is \eqref{rule} with $c=0$, so $F$ has period four modulo two.
+As $4\mid h$, the sum $F(m+h)+F(m)$ is even. This proves the claim
+for $2h$. Finally
+$2D_{k+1}(m)=D_k(m+2^k)+D_k(m)$. Taking $l=k-2$ in the period
+statement and cancelling two gives the second assertion.
+\end{proof}
+
+\newpage
+\begin{corollary}
+The function $m\mapsto B_m$ extends uniquely to a continuous function
+$f:\Z_2\to\Z_2$. It is continuously differentiable, and whenever
+$\vT(y-x)=k\ge3$,
+\[
+        \vT\big(f(y)-f(x)-(y-x)f'(x)\big)\ge 2k-3 .
+\]
+Its restrictions to $8\Z_2$ and $7+8\Z_2$ are surjective isometries
+onto $1+8\Z_2$ and $7+8\Z_2$, respectively.
+\end{corollary}
+\begin{proof}
+Theorem~\ref{main} gives uniform continuity on the nonnegative integers.
+By Theorem~\ref{slopes}, $G(m)=\lim_{k\to\infty}D_k(m)$ exists uniformly
+and $G(m)\equiv D_k(m)\bmod 2^{k-3}$. Its residues modulo $2^l$ have
+period $2^{l+2}$, so $G$ also extends continuously. To pass between
+nonnegative integers $x,y$ with $y-x$ an odd multiple of $2^k$, sum
+the increments in steps of $2^k$, reversing their signs if needed.
+Each corresponding slope equals $G(x)$ modulo $2^{k-3}$. This gives
+the displayed bound on integers and then by density on $\Z_2$.
+After division by $y-x$ the error tends to zero. Hence $f'=G$.
+
+By \eqref{rec}, $B_8\equiv9\bmod16$ and $B_{16}\equiv17\bmod32$.
+Thus $D_3(0)$ and $D_4(0)$ are odd and stability gives the same for
+every higher $k$. Equation~\eqref{rule} now says $D_k(m)$ is odd exactly
+at $m\equiv0,7\bmod8$. On either class the sum of an odd number of
+successive step slopes is odd, including at $k=3$. The map therefore
+preserves distances within each class. At every precision $k\ge3$ it
+induces an injection from the given class modulo $2^k$ into the target
+class. Each has $2^{k-3}$ elements, so the maps are bijections.
+Their compatible inverses give surjectivity on the two balls.
+\end{proof}
+
+\paragraph{Scope and reproduction.}
+The \href{https://github.com/sarveshkapre/discoveries/tree/fd03fd4f158c8385f4acf09ffa57b96dbd5d848c/solves/reflected-triangle-periods}{proof package} checks the initial triangle and
+both recurrences. The direct modular computation reaches $m=2048$.
+The Lean proof starts with nine initial integers and, at each precision,
+integer representatives of $C_r,C'_r$ satisfying the recurrence,
+vanishing, parity and translation congruences above. It proves
+Theorem~\ref{main}'s period equivalence and Theorem~\ref{slopes} from
+those inputs. The series elimination, verification of those inputs for
+the explicit coefficients, and interpolation argument are written proofs.
+Sarvesh Kapre selected the research problem and directed the project.
+OpenAI Codex developed the period and slope arguments, wrote the code
+and Lean proofs, and drafted the text.
+
+\small
+\paragraph{References.}
+[1] M.~Kurkov, \href{https://oeis.org/A386381}{OEIS A386381}, 2025,
+with formulas by P.~Luschny, 2026.
+[2] \href{https://oeis.org/A402435}{OEIS A402435}, valuation of A386381.
+[3] CydeWeys, \href{https://github.com/lefttosolve2/open-math-agents/pull/65531}{Lean proof for A402435},
+Open Math Agents, pull request 65531, November 29, 2026.
+\end{document}
