@@ -149,6 +149,19 @@ Our [joint papers and verification notes](collaborations/README.md) include resu
 <table>
 <tr>
 <td width="50%" valign="top">
+<a href="solves/riffle-width-restrictions/paper.pdf"><img src="solves/riffle-width-restrictions/preview.png" alt="First page of A quadratic lower bound for polynomial reads in two-block riffle rank" width="480"></a>
+<p><strong><a href="solves/riffle-width-restrictions/paper.pdf">A quadratic lower bound for polynomial reads in two-block riffle rank</a></strong><br>
+Preprint v1 · <a href="solves/riffle-width-restrictions/README.md">Lean and verification</a></p>
+</td>
+<td width="50%" valign="top">
+<p><strong><a href="catalog/records/riffle-univariate-arbitrary-basis.md">Can a change of coordinates save a sample?</a></strong></p>
+<p>A two-block equality test shares a list of polynomial samples. Each use contributes a matrix of rank at most one. How short can the list be if the n requested coordinates are allowed to change?</p>
+<p>Every choice of basis needs at least n(n+1)/2 polynomial reads over any field. The bound is exact over the rationals for even n and for n = 3. The paper proves the reduction in writing. Lean checks the dimension argument under explicit hypotheses and a six-read example.</p>
+<p><a href="solves/riffle-width-restrictions/citation.bib">BibTeX</a> · <a href="solves/riffle-width-restrictions/replay.txt">Lean replay</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 <a href="solves/ten-input-graph-restrictions/paper.pdf"><img src="solves/ten-input-graph-restrictions/preview.png" alt="First page of Exact circuit sizes on every restriction of three graph functions" width="480"></a>
 <p><strong><a href="solves/ten-input-graph-restrictions/paper.pdf">Exact circuit sizes on every restriction of three graph functions</a></strong><br>
 Preprint v1 · <a href="solves/ten-input-graph-restrictions/README.md">Lean and verification</a></p>
