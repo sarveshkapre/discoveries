@@ -4,6 +4,16 @@ Dates follow the public contribution records. Pull-request opening and merge dat
 
 ## 2026-12-15
 
+- [Selecting ciphertext fields under seed exposure](<records/hybrid-seeded-field-selection.md>) · Written proof and finite models
+- [Acceptance under two public keys](<records/hybrid-acceptance-product.md>) · Finite models and counting proof
+- [Three overlapping pair commitments](<records/hybrid-event-cover.md>) · Lean and indicator proof
+- [An equality check with two Boolean rows](<records/hybrid-equality-closure.md>) · Lean and written proof
+- [A product bound at equal query budgets](<records/verifier-fractional-local-product.md>) · Written proof and Lean estimates
+- [A support bound for local tests](<records/verifier-optimized-local-product.md>) · Calculus and Lean estimates
+- [Thresholding on known total support](<records/verifier-total-support-transfer.md>) · Written reduction and Lean
+- [Appending a finite random tape](<records/verifier-finite-tape-transfer.md>) · Written reduction and Lean
+- [A finite difference on the Boolean cube](<records/verifier-cube-obstruction.md>) · Lean cancellation and proof
+- [Checking an annotated Merkle path](<records/verifier-annotated-quantum-path.md>) · Written proof
 - [Three roots for every positive offset](<records/six-term-sharp-three-roots.md>) · Written proof and exact checks
 - [Excluding five roots for a restricted family](<records/six-term-gap-exclusion.md>) · Lean kernel replay
 - [A six-term polynomial with five positive roots](<records/six-term-five-root-example.md>) · Signs and Sturm sequence

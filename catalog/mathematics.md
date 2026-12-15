@@ -1,6 +1,6 @@
 # Mathematics
 
-203 public records. Each title opens the statement, evidence and review history.
+213 public records. Each title opens the statement, evidence and review history.
 
 ## Alternate derivation
 
@@ -47,6 +47,14 @@
 
 - [A tree-packing bound for Gaussian mass](<records/lattice-tree-theta.md>) · Written proof and Lean endpoint · 2026-12-15
 
+## Classical implication
+
+- [An equality check with two Boolean rows](<records/hybrid-equality-closure.md>) · Lean and written proof · 2026-12-15
+
+## Classical method
+
+- [A finite difference on the Boolean cube](<records/verifier-cube-obstruction.md>) · Lean cancellation and proof · 2026-12-15
+
 ## Closed attempt
 
 - [Hohn’s shortest diagonal walks](<records/lts-a386251.md>) · Closed without merge · 2026-11-28
@@ -78,6 +86,10 @@
 
 - [The 56-point transversal case](<records/packing-six-group-resolution.md>) · Group type, resolution and filling verified in Lean · 2026-12-15
 - [The unique candidate type at 57 points](<records/packing-six-group-filling.md>) · Verified in Lean · 2026-12-15
+
+## Conditional separation
+
+- [Selecting ciphertext fields under seed exposure](<records/hybrid-seeded-field-selection.md>) · Written proof and finite models · 2026-12-15
 
 ## Construction check
 
@@ -119,6 +131,14 @@
 
 - [Factorial growth in the number of starting clauses](<records/php-rup-asymptotic.md>) · Written proof and exact checks · 2026-12-15
 - [Counting consistent orders of sixteen slots](<records/php-resolution-parent-order.md>) · Formula and dynamic program · 2026-12-15
+
+## Event inequality
+
+- [Three overlapping pair commitments](<records/hybrid-event-cover.md>) · Lean and indicator proof · 2026-12-15
+
+## Exact probability
+
+- [Acceptance under two public keys](<records/hybrid-acceptance-product.md>) · Finite models and counting proof · 2026-12-15
 
 ## Extension
 
@@ -229,6 +249,10 @@
 
 - [Validating two sample families](<records/packing-six-repair-controls.md>) · Direct checks on saved samples · 2026-12-15
 
+## Optimized bound
+
+- [A support bound for local tests](<records/verifier-optimized-local-product.md>) · Calculus and Lean estimates · 2026-12-15
+
 ## Partial result
 
 - [Young’s polygon formula for odd primes and orders without small prime factors](<records/young-odd-polygon-faces.md>) · Computer-assisted proof · 2026-12-13
@@ -279,6 +303,10 @@
 - [A coefficient ratio at the binary fixed point](<records/lts-a251581.md>) · Closed without merge · 2026-11-28
 - [Stabilization of directed multigraph counts](<records/lts-a136564.md>) · Statement merged · 2026-11-28
 - [Alternating connectivity in labeled digraphs](<records/lts-a005333.md>) · Statement merged · 2026-11-28
+
+## Product inequality
+
+- [A product bound at equal query budgets](<records/verifier-fractional-local-product.md>) · Written proof and Lean estimates · 2026-12-15
 
 ## Proof submission
 
@@ -362,6 +390,10 @@
 - [Mathar’s recurrence for noncrossing graph distances](<records/lts-a143020.md>) · Merged proof · 2026-11-28
 - [Exley’s 23-cell trihexagonal boundary](<records/a395802-trihexagonal-shell.md>) · Lean checks the size-23 witness and its infinite exterior. The radius family and the asymptotic bound have written proofs. · 2026-11-28
 
+## Restricted application
+
+- [Checking an annotated Merkle path](<records/verifier-annotated-quantum-path.md>) · Written proof · 2026-12-15
+
 ## Restricted case
 
 - [One witnessed rise per distinct descent height](<records/recaman-distinct-heights.md>) · Lean checked · 2026-12-13
@@ -409,6 +441,11 @@
 
 - [Separated shifts in the path coefficient](<records/path-words-isolated-shifts.md>) · Corollary and finite checks · 2026-12-15
 - [Checking both ends of the known interval](<records/packing-six-known-interval.md>) · Bound and example verified in Lean · 2026-12-15
+
+## Verifier reduction
+
+- [Thresholding on known total support](<records/verifier-total-support-transfer.md>) · Written reduction and Lean · 2026-12-15
+- [Appending a finite random tape](<records/verifier-finite-tape-transfer.md>) · Written reduction and Lean · 2026-12-15
 
 ## Written theorem
 
