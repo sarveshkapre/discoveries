@@ -4,6 +4,18 @@ Dates follow the public contribution records. Pull-request opening and merge dat
 
 ## 2026-12-15
 
+- [Two endings for a minimal pigeonhole conflict](<records/php-rup-staircases.md>) · Written proof with Lean lemmas
+- [Factorial growth in the number of starting clauses](<records/php-rup-asymptotic.md>) · Written proof and exact checks
+- [Thirteen learned clauses and one empty clause](<records/php-rup-fourteen.md>) · Witness verified in Lean
+- [All minimal first clauses for five pigeons and four holes](<records/php-rup-initial-clauses.md>) · Two finite checks agree
+- [A sixteen-step comparison trace](<records/php-rup-sixteen.md>) · Witness verified in Lean
+- [Stable partial assignments on four pigeons](<records/php-rup-small-stable.md>) · Exhaustive finite check
+- [A quarter of the collision rules in the large-grid limit](<records/php-resolution-reuse-density.md>) · Written proof with Lean lemmas
+- [Every five-by-four rectangle needs a repeated input](<records/php-resolution-rectangle.md>) · Local implication in Lean
+- [Reusing a collision on five pigeons](<records/php-resolution-single-collision.md>) · Lean lemma and finite check
+- [A limit on children with several negative literals](<records/php-resolution-critical-capacity.md>) · Capacity arithmetic in Lean
+- [Counting consistent orders of sixteen slots](<records/php-resolution-parent-order.md>) · Formula and dynamic program
+- [Solareyon’s 156-line resolution control](<records/php-resolution-solareyon-replay.md>) · Exact certificate replay
 - [Ten-block stability on 58 points](<records/packing-six-exchanges.md>) · Exhaustive through ten removals
 - [The 56-point transversal case](<records/packing-six-group-resolution.md>) · Group type, resolution and filling verified in Lean
 - [Uncovered pairs on 56 points](<records/packing-six-leave-degrees.md>) · Verified in Lean

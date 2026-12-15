@@ -1,0 +1,127 @@
+{
+  "slug": "pigeonhole-rup",
+  "title": "Minimal first clauses in pigeonhole RUP proofs",
+  "records": [
+    "php-rup-staircases",
+    "php-rup-asymptotic",
+    "php-rup-fourteen",
+    "php-rup-initial-clauses",
+    "php-rup-sixteen",
+    "php-rup-small-stable"
+  ],
+  "author": "Sarvesh Kapre",
+  "source": "https://github.com/sarveshkapre/discoveries/tree/0cc0f93aecfd320698fb1d9d4e4d787d855e6a71/solves/pigeonhole-rup",
+  "source_date": "2026-12-15",
+  "category": "Proof complexity",
+  "verification": "Lean checks the 14- and 16-step traces, the two stopping tests and the width inequalities. The classification and asymptotic count have written proofs. The exact shortest length remains undetermined here.",
+  "lean": "4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "targets": [
+    "FirstClause",
+    "Fourteen",
+    "RupDefinitions",
+    "Sixteen"
+  ],
+  "public_files": {
+    "FirstClause.lean": {
+      "path": "solves/pigeonhole-rup/FirstClause.lean",
+      "git_blob": "d3b417148247b7dff2daac01ca4c566c7db0bd4f"
+    },
+    "Fourteen.lean": {
+      "path": "solves/pigeonhole-rup/Fourteen.lean",
+      "git_blob": "e3bd07163100d93b3df27d15d3f016582362e262"
+    },
+    "LICENSE": {
+      "path": "solves/pigeonhole-rup/LICENSE",
+      "git_blob": "1cadab39e352e2ba42c5a550b2bcab6011e88e72"
+    },
+    "LICENSE-Apache-2.0": {
+      "path": "solves/pigeonhole-rup/LICENSE-Apache-2.0",
+      "git_blob": "d645695673349e3947e8e5ae42332d0ac3164cd7"
+    },
+    "RupDefinitions.lean": {
+      "path": "solves/pigeonhole-rup/RupDefinitions.lean",
+      "git_blob": "117a4cd16ca7c7d965335072e8c9a7882d056002"
+    },
+    "Sixteen.lean": {
+      "path": "solves/pigeonhole-rup/Sixteen.lean",
+      "git_blob": "dfed797cfebeae22ad5e5ca1a302044b1267fe03"
+    },
+    "check.py": {
+      "path": "solves/pigeonhole-rup/check.py",
+      "git_blob": "bf97657ec5e6e3812786fa43b94a561d9b5fa091"
+    },
+    "discussion15.json": {
+      "path": "solves/pigeonhole-rup/discussion15.json",
+      "git_blob": "b3fd4beb7966c0f9396d7623d0d08ca97a446d4a"
+    },
+    "first4x3.json": {
+      "path": "solves/pigeonhole-rup/first4x3.json",
+      "git_blob": "4f7ef9aeaf595eefe1e29c5b382b5e77418ae1b2"
+    },
+    "first5x4.json": {
+      "path": "solves/pigeonhole-rup/first5x4.json",
+      "git_blob": "55b749b6b1db8aab022d11d0e2f8ad903721e881"
+    },
+    "five-4x3.json": {
+      "path": "solves/pigeonhole-rup/five-4x3.json",
+      "git_blob": "78b583cf8dc0a993c151d1a72412a2003cae43c6"
+    },
+    "lake-manifest.json": {
+      "path": "solves/pigeonhole-rup/lake-manifest.json",
+      "git_blob": "ae170f25d8133dc92660a4e500cac3d3655e0328"
+    },
+    "lakefile.toml": {
+      "path": "solves/pigeonhole-rup/lakefile.toml",
+      "git_blob": "13ce1293b46672c3e7f1d828f931fde85e209a79"
+    },
+    "lean-toolchain": {
+      "path": "solves/pigeonhole-rup/lean-toolchain",
+      "git_blob": "a8afa7d1b02d96f0671eba854a8dc4b416beb473"
+    },
+    "nineteen-5x4.json": {
+      "path": "solves/pigeonhole-rup/nineteen-5x4.json",
+      "git_blob": "22b76587e9ce5aa0e2687a13ba2564593f0dfc1f"
+    },
+    "paper.pdf": {
+      "path": "solves/pigeonhole-rup/paper.pdf",
+      "git_blob": "58611cb72a0336a9ccfbb4ae49706e19fba511bb"
+    },
+    "paper.tex": {
+      "path": "solves/pigeonhole-rup/paper.tex",
+      "git_blob": "84ca9f413ff4b975e12bd70272292db4024ad869"
+    },
+    "preview.png": {
+      "path": "solves/pigeonhole-rup/preview.png",
+      "git_blob": "dc66284e138fdeb0e3ba1ad113d0ca465b9cefdf"
+    },
+    "public15.json": {
+      "path": "solves/pigeonhole-rup/public15.json",
+      "git_blob": "720ea46ed6f6c624497438d8f3f91bee384f4194"
+    },
+    "replay.txt": {
+      "path": "solves/pigeonhole-rup/replay.txt",
+      "git_blob": "fd74b59cbaac98805735eff3e719e7b23416ceb4"
+    },
+    "staircases.py": {
+      "path": "solves/pigeonhole-rup/staircases.py",
+      "git_blob": "1669a063436b449cb8aa12c5324e7039918b8f1e"
+    },
+    "trace14.json": {
+      "path": "solves/pigeonhole-rup/trace14.json",
+      "git_blob": "64d5730709aef40d6e5e19b06084bc75e9774076"
+    },
+    "trace16.json": {
+      "path": "solves/pigeonhole-rup/trace16.json",
+      "git_blob": "2ddb98da06ff7fd214ce6e1fa92a4adffe33fc89"
+    }
+  },
+  "paper": {
+    "version": "v1",
+    "edition": "Author preprint, December 15, 2026",
+    "sha256": "5d16eadf35f4d69532158bce9a99283f11d9d75334094410b4f5018378d2e050",
+    "url": "https://github.com/sarveshkapre/discoveries/blob/a980531e579c640cbdb6afd589460a1b6672df51/solves/pigeonhole-rup/paper.pdf"
+  },
+  "revision": "a980531e579c640cbdb6afd589460a1b6672df51",
+  "site_pending": true
+}

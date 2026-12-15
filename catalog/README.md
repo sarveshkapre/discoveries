@@ -1,8 +1,8 @@
 # Contribution catalog
 
-356 deduplicated records from the public research portfolio. One problem can have several submissions and several distinct results. A status applies to the claim described in its record. Entries with source references alone describe author-reported checks. A formal proof, an experiment and independent review are distinct forms of evidence.
+368 deduplicated records from the public research portfolio. One problem can have several submissions and several distinct results. A status applies to the claim described in its record. Entries with source references alone describe author-reported checks. A formal proof, an experiment and independent review are distinct forms of evidence.
 
-[Complexity (99)](<complexity.md>) · [Cryptography (57)](<cryptography.md>) · [Engineering (15)](<engineering.md>) · [Mathematics (185)](<mathematics.md>)
+[Complexity (99)](<complexity.md>) · [Cryptography (57)](<cryptography.md>) · [Engineering (15)](<engineering.md>) · [Mathematics (197)](<mathematics.md>)
 
 [Lean source index](<lean.md>) · [Chronological index](<timeline.md>) · [Community submissions](<submissions.md>) · [Software contribution history](<software-history.md>) · [Core records](<../data/records.json>) · [Open PR records](<../data/open-submissions.json>)
 
@@ -16,9 +16,9 @@
 | Formal proof | 11 |
 | Computational experiment | 11 |
 | Problem statement | 9 |
+| Replication | 8 |
 | Counterexample | 8 |
 | Literature correction | 8 |
-| Replication | 7 |
 | Computational result | 7 |
 | Partial theorem | 6 |
 | Alternate proof | 6 |
@@ -26,8 +26,18 @@
 | Restricted computation | 4 |
 | Formal verification | 3 |
 | Proposed bound | 3 |
+| Enumeration | 2 |
+| Finite classification | 2 |
 | Conditional construction | 2 |
 | Verification | 2 |
+| General classification | 1 |
+| Upper bound | 1 |
+| Comparison | 1 |
+| Candidate bound | 1 |
+| Asymptotic lower bound | 1 |
+| Local obstruction | 1 |
+| Structural bound | 1 |
+| Counting bound | 1 |
 | Local exclusion | 1 |
 | Necessary condition | 1 |
 | Extension | 1 |
@@ -66,7 +76,6 @@
 | Computational witness | 1 |
 | Published engineering study | 1 |
 | Counterexample to a local inference | 1 |
-| Finite classification | 1 |
 | Physical experiment | 1 |
 | Software contribution | 1 |
 | Research manuscript | 1 |

@@ -1,0 +1,49 @@
+Lean 4.33.1 with Mathlib at 0df444a360eaa60ab8c11dca51a86af692955474
+All 2 source modules compiled and passed individual kernel replay.
+
+'CollisionStep.preserve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollisionStep.four' depends on axioms: [propext, Quot.sound]
+'CollisionStep.total' depends on axioms: [propext, Quot.sound]
+'ReuseDensity.gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReuseDensity.sumBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+replaying CollisionStep
+replaying ReuseDensity
+
+The two public-control checks used Solareyon’s data saved as solareyon-156.json.
+SHA-256 b63b0458767ccf5e9ea280282fcf9c0794803dbcec8daa585e12577c00ea7f64
+
+$ python3 -I -B check_single_use.py
+Checked 81,920 parent shapes across 80 collision orientations.
+
+$ python3 -I -B replay.py
+24 matchings checked. Of 8! two-hole orders, 720 pass per direction.
+Four-hole schedules passing the order condition: 15,552,000 of 20,922,789,888,000.
+
+$ python3 -I -B check_trace.py solareyon-156.json
+Valid PHP(5,4) refutation: 156 lines, 45 axioms, 111 resolutions.
+
+$ python3 -I -B check_capacity.py
+Critical assignments per collision child, by negative-literal count 1,2,3,4,5+: 6,2,1,1,0.
+Solareyon control: 45 axiom lines, 69 collision-parent resolutions, 42 other resolutions.
+
+$ python3 -I -B orders.py
+Order condition on 3 by 3: 2,304
+Order condition on 4 by 4: 15,552,000
+Order condition on 5 by 5: 6,191,736,422,400
+Order condition on 6 by 6: 216,801,070,940,160,000,000
+Order condition on 7 by 7: 927,675,257,431,734,720,921,600,000,000
+Order condition on 8 by 8: 642,321,365,353,921,704,706,409,238,626,304,000,000,000
+Order condition on 9 by 9: 91,979,332,437,986,436,468,384,100,796,589,932,544,000,000,000,000,000,000
+Five-clique inequality checked on 33,792 graphs.
+holes | five rows | sampled | density | best | cover construction
+4 | 1 | 1 | -1 | 1 | 1
+5 | 3 | 3 | -5 | 3 | 4
+6 | 7 | 7 | -13 | 7 | 9
+7 | 12 | 12 | -24 | 12 | 16
+8 | 18 | 18 | -37 | 18 | 30
+9 | 27 | 27 | -53 | 27 | 48
+10 | 39 | 39 | -70 | 39 | 70
+20 | 357 | 357 | -162 | 357 | 765
+100 | 48985 | 61274 | 85561 | 85561 | 118825
+1000 | 49899850 | 80569378 | 120781522 | 120781522 | 124375750
