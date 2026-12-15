@@ -1,0 +1,165 @@
+{
+  "slug": "markstrom-covers",
+  "title": "Rooted power-of-two cycles in covers of the Markström graph",
+  "records": [
+    "markstrom-abelian-sharp",
+    "markstrom-three-sheets",
+    "markstrom-five-sheets",
+    "markstrom-binary-descent",
+    "markstrom-high-degree",
+    "markstrom-mixed-replacements"
+  ],
+  "author": "Sarvesh Kapre",
+  "source": "https://github.com/sarveshkapre/discoveries/tree/29733626d6463898c83460236590f5ebac275707/solves/markstrom-covers",
+  "source_date": "2026-12-15",
+  "category": "Graph covers",
+  "verification": "The eight root cases use 737 nodes. Lean checks the voltage implications, and Python checks the graph witnesses. With arbitrary permutations of three sheets, 16-cycles meet at least 17 of the 24 fibers, sharply. For cyclic lifts on five or seven sheets, exactly two and fourteen graph types respectively avoid 4-, 8- and 16-cycles.",
+  "lean": "4.36.0",
+  "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "targets": [
+    "DescentBounds",
+    "IntegralVoltages",
+    "Root0",
+    "Root1",
+    "Root10",
+    "Root11",
+    "Root18",
+    "Root2",
+    "Root21",
+    "Root9"
+  ],
+  "public_files": {
+    "DescentBounds.lean": {
+      "path": "solves/markstrom-covers/DescentBounds.lean",
+      "git_blob": "5e106f31d071813214be815d24159e55cf7b2a33"
+    },
+    "IntegralVoltages.lean": {
+      "path": "solves/markstrom-covers/IntegralVoltages.lean",
+      "git_blob": "d8b62dee8a4e83792757b347f08545d035984669"
+    },
+    "LICENSE": {
+      "path": "solves/markstrom-covers/LICENSE",
+      "git_blob": "1cadab39e352e2ba42c5a550b2bcab6011e88e72"
+    },
+    "Root0.lean": {
+      "path": "solves/markstrom-covers/Root0.lean",
+      "git_blob": "566e88697d21ad6a28fa75d910955ba634cb9f6d"
+    },
+    "Root1.lean": {
+      "path": "solves/markstrom-covers/Root1.lean",
+      "git_blob": "42474f794228844635852afecccfd28b346521a1"
+    },
+    "Root10.lean": {
+      "path": "solves/markstrom-covers/Root10.lean",
+      "git_blob": "90c4f64097a77980dc1ad9639b5875f6e643678d"
+    },
+    "Root11.lean": {
+      "path": "solves/markstrom-covers/Root11.lean",
+      "git_blob": "154c276ab62f22c7df2be912d03bb33ec20c4293"
+    },
+    "Root18.lean": {
+      "path": "solves/markstrom-covers/Root18.lean",
+      "git_blob": "cb17bfcc9e41c5f23251869fa7305084f4539d82"
+    },
+    "Root2.lean": {
+      "path": "solves/markstrom-covers/Root2.lean",
+      "git_blob": "abf12d216a1acdae2a34fdcadec6b94593125f88"
+    },
+    "Root21.lean": {
+      "path": "solves/markstrom-covers/Root21.lean",
+      "git_blob": "7b11d22a56d8a594cd01118539c04fbd91f9edf5"
+    },
+    "Root9.lean": {
+      "path": "solves/markstrom-covers/Root9.lean",
+      "git_blob": "6bfd8aac29ce9fdcd471cbdf77ba4d3d6ec59b6e"
+    },
+    "base.json": {
+      "path": "solves/markstrom-covers/base.json",
+      "git_blob": "544f9e0d806694201fc32f67dd1752be5d6edce8"
+    },
+    "check_fibers.py": {
+      "path": "solves/markstrom-covers/check_fibers.py",
+      "git_blob": "324e6d44612d3355ddf7b7e32fd8cf9e8d1a2775"
+    },
+    "emit_lean.py": {
+      "path": "solves/markstrom-covers/emit_lean.py",
+      "git_blob": "c7a0bd845639a1df4288e6e937a29b1833a89b10"
+    },
+    "five.json": {
+      "path": "solves/markstrom-covers/five.json",
+      "git_blob": "f88bd3a030b7d547dc0df6279693b15b3b21b514"
+    },
+    "lake-manifest.json": {
+      "path": "solves/markstrom-covers/lake-manifest.json",
+      "git_blob": "7669abcd2ca256471cc14e8b2a3bd021fd63ca12"
+    },
+    "lakefile.toml": {
+      "path": "solves/markstrom-covers/lakefile.toml",
+      "git_blob": "07172bb3152c032fa857cb7ed07e97158b9bf912"
+    },
+    "layers.cpp": {
+      "path": "solves/markstrom-covers/layers.cpp",
+      "git_blob": "5a9c87c9cfa243636f9dca59e28333bdda2e0eaa"
+    },
+    "layers.txt": {
+      "path": "solves/markstrom-covers/layers.txt",
+      "git_blob": "fd38f24019eab4f51a8c9962bb3eeae27c876812"
+    },
+    "lean-toolchain": {
+      "path": "solves/markstrom-covers/lean-toolchain",
+      "git_blob": "00f848359b1cdaf7c12cd6b7acc5b4364752e154"
+    },
+    "mixed_data.json": {
+      "path": "solves/markstrom-covers/mixed_data.json",
+      "git_blob": "dc7e599ef83823a2f9c88faaa3fe71e581804e38"
+    },
+    "mixed_tree.txt": {
+      "path": "solves/markstrom-covers/mixed_tree.txt",
+      "git_blob": "12d867fb10c2df2414df5b1989bbebbe2f0f4f72"
+    },
+    "paper.pdf": {
+      "path": "solves/markstrom-covers/paper.pdf",
+      "git_blob": "9628e5b4def514f1d8de37d8b4ca9881fd5c9b70"
+    },
+    "paper.tex": {
+      "path": "solves/markstrom-covers/paper.tex",
+      "git_blob": "a430af94ef48bb9e3628701c7a870b3feed9ea88"
+    },
+    "preview.png": {
+      "path": "solves/markstrom-covers/preview.png",
+      "git_blob": "c7ad56b0a69c39269b1418d6efc966f2d97c8ef6"
+    },
+    "replay.txt": {
+      "path": "solves/markstrom-covers/replay.txt",
+      "git_blob": "4b391bb3f26b7cd981300fd40a6cfd4fba1d6c58"
+    },
+    "roots.json": {
+      "path": "solves/markstrom-covers/roots.json",
+      "git_blob": "ef2e74db4d1c416979d6caff1acec1eb202eb655"
+    },
+    "sharp.json": {
+      "path": "solves/markstrom-covers/sharp.json",
+      "git_blob": "c582adf6cddd72b8590bc91dacff4b609c42734f"
+    },
+    "supplement.md": {
+      "path": "solves/markstrom-covers/supplement.md",
+      "git_blob": "bd759a169f6a7d9a6441d9c8da397d1143be42e5"
+    },
+    "verify_mixed.py": {
+      "path": "solves/markstrom-covers/verify_mixed.py",
+      "git_blob": "9901befea6e27ea329bd4e18003f158dcb763493"
+    },
+    "verify_roots.py": {
+      "path": "solves/markstrom-covers/verify_roots.py",
+      "git_blob": "05f2adc997b76ae3fbf2424e152fd25ed805ba10"
+    }
+  },
+  "paper": {
+    "version": "v1",
+    "edition": "Author preprint, December 15, 2026",
+    "sha256": "f60c8fa73faf6d422d0186e1045ed3d7a0117490c46ff42749f8da7bf59a6335",
+    "url": "https://github.com/sarveshkapre/discoveries/blob/01ce1686826f75eae3e39ca731a5f770d64be946/solves/markstrom-covers/paper.pdf"
+  },
+  "revision": "01ce1686826f75eae3e39ca731a5f770d64be946",
+  "site_pending": true
+}

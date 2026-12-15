@@ -4,6 +4,12 @@ Dates follow the public contribution records. Pull-request opening and merge dat
 
 ## 2026-12-15
 
+- [Rooted cycles in every abelian Markström cover](<records/markstrom-abelian-sharp.md>) · Lean and graph checks
+- [Exactly how many fibers can 16-cycles miss?](<records/markstrom-three-sheets.md>) · Computer-assisted proof
+- [The cyclic five- and seven-sheet exceptions](<records/markstrom-five-sheets.md>) · Computer-assisted proof
+- [Binary supports in cubic bipartite graphs](<records/markstrom-binary-descent.md>) · Written proof
+- [Few high-degree vertices in a minimum counterexample](<records/markstrom-high-degree.md>) · Computer-assisted proof
+- [Mixing triangle and larger replacements](<records/markstrom-mixed-replacements.md>) · Certificate verified
 - [The triangle-free cut maxima through 21 vertices](<records/triangle-free-census-ten.md>) · Computer-assisted proof
 - [A third color repairs three uncut edges](<records/triangle-free-three-defects.md>) · Written proof
 - [The marked Wagner obstruction to recoloring](<records/triangle-free-wagner-cover.md>) · Written proof
