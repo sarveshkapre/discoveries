@@ -1,6 +1,6 @@
 # Mathematics
 
-290 public records. Each title opens the statement, evidence and review history.
+294 public records. Each title opens the statement, evidence and review history.
 
 ## Accounting
 
@@ -193,6 +193,13 @@
 ## Dimension bound
 
 - [All ternary linear blocks through rank four](<records/trifferent-block-dimension-four.md>) · Two exact enumerations · 2026-12-15
+
+## Distinct partial sums
+
+- [Appending two steps to a simple cycle](<records/partial-sums-two-step.md>) · Lean and proof · 2026-12-15
+- [A normalized family at prime 47](<records/partial-sums-prime47.md>) · Finite verification · 2026-12-15
+- [A determinant bound with opposite pairs](<records/partial-sums-minimal-rank.md>) · Partial result · 2026-12-15
+- [At most four missing negatives](<records/partial-sums-four-unpaired.md>) · Partial result · 2026-12-15
 
 ## Divisibility theorem
 

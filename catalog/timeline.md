@@ -4,6 +4,10 @@ Dates follow the public contribution records. Pull-request opening and merge dat
 
 ## 2026-12-15
 
+- [At most four missing negatives](<records/partial-sums-four-unpaired.md>) · Partial result
+- [Appending two steps to a simple cycle](<records/partial-sums-two-step.md>) · Lean and proof
+- [A determinant bound with opposite pairs](<records/partial-sums-minimal-rank.md>) · Partial result
+- [A normalized family at prime 47](<records/partial-sums-prime47.md>) · Finite verification
 - [Seven cycles allow a small completion](<records/matching-blocks-seven-cycle-completion.md>) · Proof and computation
 - [An address bound with two exceptional matchings](<records/matching-blocks-two-cycle-completion.md>) · Proof and computation
 - [A 1/38 bound for Recamán’s sequence](<records/recaman-game-growth.md>) · Lean and compiled search

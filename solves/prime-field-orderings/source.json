@@ -1,0 +1,111 @@
+{
+  "slug": "prime-field-orderings",
+  "title": "Opposite pairs and distinct partial sums in a prime field",
+  "records": [
+    "partial-sums-four-unpaired",
+    "partial-sums-two-step",
+    "partial-sums-minimal-rank",
+    "partial-sums-prime47"
+  ],
+  "author": "Sarvesh Kapre",
+  "source": "https://github.com/sarveshkapre/discoveries/tree/69443d52964e5c9a688dae9f628287b606f43c2b/solves/prime-field-orderings",
+  "source_date": "2026-12-15",
+  "category": "Additive combinatorics",
+  "verification": "Six Lean modules cover the reduction, the two-step criterion, a periodic extension lemma and the projected row bound. A separate verifier checked 69,074,944 prime-47 orderings in a specified family.",
+  "lean": "4.36.0",
+  "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "targets": [
+    "BoundaryPaths",
+    "CycleCut",
+    "InverseBudget",
+    "PeriodicExtension",
+    "ProjectedRows",
+    "ZeroReduction"
+  ],
+  "public_files": {
+    "BoundaryPaths.lean": {
+      "path": "solves/prime-field-orderings/BoundaryPaths.lean",
+      "git_blob": "67d5406b0924eff6c6e249d4c1d309d039246bce"
+    },
+    "CycleCut.lean": {
+      "path": "solves/prime-field-orderings/CycleCut.lean",
+      "git_blob": "4132e80286a66a93433da030f8a21398f908312c"
+    },
+    "InverseBudget.lean": {
+      "path": "solves/prime-field-orderings/InverseBudget.lean",
+      "git_blob": "76c22248a9eaa07f7a9ba472b7a8b835248d70a4"
+    },
+    "LICENSE": {
+      "path": "solves/prime-field-orderings/LICENSE",
+      "git_blob": "1cadab39e352e2ba42c5a550b2bcab6011e88e72"
+    },
+    "PeriodicExtension.lean": {
+      "path": "solves/prime-field-orderings/PeriodicExtension.lean",
+      "git_blob": "8b4a64f84d1d993a837a6f4d4a99d871556e0938"
+    },
+    "ProjectedRows.lean": {
+      "path": "solves/prime-field-orderings/ProjectedRows.lean",
+      "git_blob": "416eb7979b17d004f583aaabbbd3c95bd623f099"
+    },
+    "ZeroReduction.lean": {
+      "path": "solves/prime-field-orderings/ZeroReduction.lean",
+      "git_blob": "f5c7e79b5f5f3dd018cc411be88e2212fe60c101"
+    },
+    "check.py": {
+      "path": "solves/prime-field-orderings/check.py",
+      "git_blob": "258e4f2d0869c897de4040df4535c5f60ef9ba81"
+    },
+    "exceptional_generator.cpp": {
+      "path": "solves/prime-field-orderings/exceptional_generator.cpp",
+      "git_blob": "4f96e93c62ec9dc9cc947fce47f013f7dd811fac"
+    },
+    "exceptional_verifier.cpp": {
+      "path": "solves/prime-field-orderings/exceptional_verifier.cpp",
+      "git_blob": "1f22ae422242cd1d7aaefc9a5720d751ddd7e85a"
+    },
+    "lake-manifest.json": {
+      "path": "solves/prime-field-orderings/lake-manifest.json",
+      "git_blob": "91514b9c5906a7c0586445b3c17955d1581afe07"
+    },
+    "lakefile.toml": {
+      "path": "solves/prime-field-orderings/lakefile.toml",
+      "git_blob": "675bc4a2860b30583b5683d46444f656481fe43b"
+    },
+    "lean-toolchain": {
+      "path": "solves/prime-field-orderings/lean-toolchain",
+      "git_blob": "00f848359b1cdaf7c12cd6b7acc5b4364752e154"
+    },
+    "paper.pdf": {
+      "path": "solves/prime-field-orderings/paper.pdf",
+      "git_blob": "8e3b2309b0b3704c666cd6d7eaa4f4401a7f07c9"
+    },
+    "paper.tex": {
+      "path": "solves/prime-field-orderings/paper.tex",
+      "git_blob": "3f7eb47e29fceec9ff741a9c17643d8c42a51040"
+    },
+    "preview.png": {
+      "path": "solves/prime-field-orderings/preview.png",
+      "git_blob": "ad57a2d9d629bd416fdbcbb2e8223191ab219865"
+    },
+    "replay.txt": {
+      "path": "solves/prime-field-orderings/replay.txt",
+      "git_blob": "dce6a81be8f43669324847099c08fa0f29269225"
+    },
+    "tests.py": {
+      "path": "solves/prime-field-orderings/tests.py",
+      "git_blob": "173923f80def6dd9e1f8d1b73fc122584016bf0e"
+    },
+    "verification.json": {
+      "path": "solves/prime-field-orderings/verification.json",
+      "git_blob": "738d89d0357cf92513e2de907aab23d2ddf86b59"
+    }
+  },
+  "paper": {
+    "version": "v1",
+    "edition": "Author preprint, December 15, 2026",
+    "sha256": "9069be80bfb2884ac677a90d95d20a521004ad358bd7ea4db54c8a697cc37a10",
+    "url": "https://github.com/sarveshkapre/discoveries/blob/4f0fdaeaa3a16625184a9f5cc5a76be31fae6603/solves/prime-field-orderings/paper.pdf"
+  },
+  "revision": "4f0fdaeaa3a16625184a9f5cc5a76be31fae6603",
+  "site_pending": true
+}

@@ -1,0 +1,289 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,hmargin=0.86in,vmargin=0.83in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={Opposite pairs and distinct partial sums in a prime field},pdfauthor={Sarvesh Kapre}}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\setlength{\emergencystretch}{1.6em}
+\begin{document}
+\begin{center}
+{\LARGE\bfseries Opposite pairs and distinct partial sums\\[2pt]in a prime field\par}
+\vspace{7pt}
+Sarvesh Kapre \quad December 15, 2026
+\end{center}
+
+\begin{abstract}
+A counterexample to Graham's rearrangement problem over a prime field
+can be chosen to have sum zero without increasing its size or its
+number of unpaired elements. With constructions of Lin this gives
+valid orderings for all sets with at most four unpaired elements.
+For a minimal obstruction with $r$ opposite pairs and $m$ unpaired
+elements we obtain a determinant bound in dimension $r+m-1$.
+For instance, at most five unpaired elements and size at most 21
+suffice if $p>600\,917$. We also characterize when a fixed simple
+cycle can be extended by two steps and give a periodic version of
+the criterion.
+\end{abstract}
+
+\section{Moving the total to zero}
+
+Let $p$ be an odd prime and $A\subseteq\mathbb F_p^\times$.
+An ordering is \emph{valid} if its nonempty partial sums are distinct.
+The empty list is valid. On a nonempty set of total zero, a valid
+ordering traces a simple cycle from $0$ back to $0$. In general
+a proper initial segment may sum to zero. We use this convention
+throughout, as in \href{https://www.erdosproblems.com/475}{Erd\H os problem 475}.
+Write $U(A)=\{a\in A:-a\notin A\}$ and call its elements unpaired.
+
+\begin{theorem}\label{red}
+If $A$ has no valid ordering, some $B\subseteq\mathbb F_p^\times$
+with no valid ordering satisfies
+\[
+   \sum B=0,\qquad |B|\le |A|,\qquad |U(B)|\le |U(A)|.
+\]
+\end{theorem}
+\begin{proof}
+Put $s=\sum A$. Take $B=A$ if $s=0$. Otherwise $U=U(A)$
+is nonempty because the intact pairs cancel. There exists
+$u\in U$ with $v=u-s\notin U$. Indeed, translation by $-s$ has
+one orbit, whereas $U$ misses $0$.
+
+If $v=0$, delete $u$. Given a valid ordering of the remaining set,
+let $V$ be the vertices of its cycle. For a nonempty cycle choose
+$x\in V$ with $x+u\notin V$, using the same orbit argument.
+Start the cycle at $x$, translate back to $0$, and append $u$.
+The last vertex is outside $V-x$. The empty case simply gives $[u]$.
+
+If $v\ne0$ lies outside $A$, replace $u$ by $v$. This removes one
+unpaired element and introduces at most one. If $v\in A$, its
+negative also lies in $A$. Replace $-v$ by $-u$. This pairs $u$
+and leaves $v$ unpaired. In each replacement $x\mapsto y$ we
+have $y=x-s$. The resulting set has sum zero.
+Rotate a valid cycle for that set so that $y$ is last. The vertices
+before that last step, including the initial $0$, are distinct.
+Drop $y$ and put $x$ at the \emph{front}. The resulting nonempty
+partial sums are exactly those vertices translated by $x$.
+Thus any successful ordering in the reduced instance would lift.
+\end{proof}
+
+\begin{corollary}\label{four}
+Every set with at most four unpaired elements has a valid ordering.
+This includes $|A|\ge p-5$.
+\end{corollary}
+\begin{proof}
+Apply Theorem~\ref{red}. At total zero the unpaired elements sum
+to zero. One or two are impossible. For zero, three or four use
+Lin's inverse-pair and missing-step constructions [1,2].
+Every unpaired element has a different missing negative.
+\end{proof}
+
+\newpage
+\section{A determinant bound sensitive to the pairs}
+
+Fix a cap $M$ on the number of unpaired elements. Suppose there is a
+counterexample under this cap at $p$. By Theorem~\ref{red} we may
+choose a smallest one $B$ of total zero. Write $r$ for its number
+of opposite pairs, $m=|U(B)|$ and $n=2r+m$. By Corollary~\ref{four},
+$m\ge5$. Minimality here only applies to sets under the same cap.
+
+\begin{lemma}\label{rank}
+The incidence vectors of zero-sum subsets of $B$ span $\mathbb Q^n$.
+\end{lemma}
+\begin{proof}
+Lin [3, Lemmas 9.1 and 9.3] uses a height argument for the stronger
+sequencing problem. We give the version needed when smaller sets are
+only known to have distinct nonempty partial sums under a cap.
+Suppose a nonzero rational weight $w$ vanishes in sum on every
+zero-sum subset. The total weight is zero, so both signs occur.
+The zero-weight set $Z$ keeps either both or neither member of
+each opposite pair. In particular $|U(Z)|\le m$.
+
+Take a valid ordering of $Z$ by minimality. If it is nonempty,
+put its first element at the very beginning of the answer and
+let $T$ be its tail. Otherwise take $T$ empty. No nonempty interval
+inside $T$ sums to zero, by comparison of two nonempty prefixes of
+the ordering of $Z$.
+
+Construct a list around the fixed middle $T$, filling the left
+side with positive elements from the outside in and the right side
+with negative elements from the outside in. At each stage consider
+the remaining set, including $T$. If some signed elements remain,
+remove a positive element to the left when the remaining weight is
+nonnegative and a negative element to the right otherwise.
+Such a sign is available. Keep the new remaining sum nonzero
+whenever the new set is nonempty. Only one choice can spoil this,
+namely the current residue sum. If there is just one candidate,
+its removal leaves either weight of strict opposite sign or $T$,
+so the requirement still holds.
+
+Any interval meeting just one sign has nonzero weight. An interval
+meeting both signs and omitting the reserved first element is
+specified by exclusions $(i,j)$ from the two outside ends of the
+signed blocks. The construction visits a monotone lattice path of
+such pairs. Each visited nonempty remainder has nonzero residue
+sum, except possibly the initial whole list. Indeed, if an element
+was reserved, the initial remainder has sum its negative.
+For an unvisited pair take the first step exiting the rectangle
+$[0,i]\times[0,j]$. If it goes right from $(i,j')$, then $j'<j$.
+The weight there is nonnegative and excluding $j-j'$ more negatives
+makes it positive. An upward exit gives strictly negative weight by
+the same comparison. A nonzero weight precludes a zero residue sum.
+This covers every interval omitting the first element of the final
+list, which is exactly validity, a contradiction.
+\end{proof}
+
+\begin{proposition}\label{size}
+One has $p\le n^{n/2}/2^{n-1}$.
+\end{proposition}
+\begin{proof}
+Choose a row basis including the all-ones row. Its integral
+determinant is nonzero and divisible by $p$, because the column
+of the elements of $B$ lies in its kernel modulo $p$.
+Double each other row and subtract the all-ones row. Hadamard's
+inequality applied to the resulting sign matrix gives the claim.
+\end{proof}
+
+\newpage
+\section{Eliminating paired coordinates}
+
+\begin{theorem}\label{project}
+With $D=r+m-1$ and $q=\lfloor m^2/4\rfloor$ one has
+\[
+   p^2\ \le\ mD^D \left(\frac{q}{m(m-1)}\right)^{m-1}.
+\]
+\end{theorem}
+\begin{proof}
+Use the $r$ pair rows and the indicator of the $m$ unpaired
+elements as the start of a row basis in Lemma~\ref{rank}.
+Their supports are disjoint, nonempty sets of residue sum zero.
+Within each pair subtract the second column from the first.
+Expansion in the pair rows deletes the second columns and leaves
+an integral matrix with unchanged absolute determinant. The first
+remaining row is
+\[
+             (0,\ldots,0\,|\,1,\ldots,1).
+\]
+The remaining $D$ rows have $r$ entries from $\{-1,0,1\}$ followed
+by $m$ binary entries. For a row with $h$ final ones subtract
+$h/m$ times the first row over the reals. Its last $m$ coordinates
+now have squared norm
+\[
+          h(1-h/m)^2+(m-h)(h/m)^2
+            = h(m-h)/m\le q/m.
+\]
+Scale the last $m$ columns by $c=\sqrt{m(m-1)/q}$.
+The first row now has length $c\sqrt m$ and every other row
+has squared length at most $r+(m-1)=D$. The absolute determinant
+has grown by $c^m$. Hadamard gives $p c^m\le c\sqrt m\,D^{D/2}$.
+\end{proof}
+
+\begin{corollary}
+Let $R\ge0$ be integral. If $|A|\le 2R+5$ and $|U(A)|\le5$, then
+$A$ has a valid ordering whenever
+\[
+                 p^2>\frac{81}{2000}(R+4)^{R+4}.
+\]
+\end{corollary}
+\begin{proof}
+Take $M=5$. A smallest obstruction has $m=5$ and $r\le R$.
+Substitute $q=6$ into Theorem~\ref{project} and use monotonicity
+of $D^D$ for positive integers.
+\end{proof}
+
+\noindent
+The table gives integer upper bounds on a putative prime, without
+rounding it down further to a prime. Its last column uses
+Proposition~\ref{size} on the same total size.
+\begin{center}
+\begin{tabular}{r r r r}
+$R$& $2R+5$ & Five unpaired & Size alone\\ \hline
+4&13&824&4,248\\
+5&15&3,961&40,389\\
+6&17&20,124&438,870\\
+7&19&107,494&5,365,612\\
+8&21&600,917&72,895,829\\
+9&23&3,502,348&1,089,457,290
+\end{tabular}
+\end{center}
+\noindent
+These are comparisons of the two bounds. Independent results may
+eliminate entire rows. For example, Lin [3, Theorem G] gives the
+zero-sum case of size 13. The table makes no assertion that any
+counterexample exists below a displayed value.
+
+For a concrete application, take a prime $p$ between $10^6$ and $2\cdot10^6$ and choose eight
+opposite pairs and five further unpaired steps, with any total.
+The fifth row rules out an obstruction for this input. The principle
+is that each extra pair adds one coordinate to the determinant
+problem, although it adds two steps to the ordering.
+
+\newpage
+\section{A criterion for appending steps}
+
+Let a nonempty, valid zero-sum list have vertex set $V$, including
+$0$, and put $W=\mathbb F_p\setminus V$. Take a cyclic word
+$d_1,\ldots,d_k$ of distinct new steps with nonzero total $s$,
+and assume each nonempty proper cyclic interval has nonzero sum.
+This makes any $k$ successive vertices in the repeated walk distinct.
+
+\begin{theorem}\label{period}
+A rotation of the cycle followed by a rotation of the word is valid
+if and only if $W$ contains a translate of the $k$ nonempty partial
+sums of some rotation of the word.
+\end{theorem}
+\begin{proof}
+Rotation at $v\in V$ translates the cycle vertices to $V-v$.
+Thus the condition is necessary, with translation by $v$.
+Conversely take the specified $k$ vertices in $W$. Extend the
+walk backwards by periodically repeating the steps.
+If all predecessors lay in $W$, looking back every $k$ steps
+would give a full orbit under $-s$ inside $W$. Stop at the first
+predecessor $v\in V$. The next $k$ vertices are distinct and lie in
+$W$. Start the cycle at $v$, then append the corresponding rotation.
+\end{proof}
+
+\begin{corollary}
+For distinct new nonzero steps $u,t$ with $u+t\ne0$, the extension
+in some order works exactly when $u$ or $t$ lies in $W-W$.
+It always works for $|V|\le(p+1)/2$.
+\end{corollary}
+\begin{proof}
+The two vertices in the test differ by the second step.
+Failure would exclude the four distinct residues $\pm u,\pm t$ from
+$W-W$. Cauchy--Davenport gives $\min(p,2|W|-1)\le p-4$, hence
+$|V|\ge(p+3)/2$.
+\end{proof}
+
+\section{A finite check and its scope}
+
+At $p=47$ an earlier search considered $A=U\cup B$ with $|U|=4$,
+$\sum U=1$, $U\cap(-U)=\varnothing$ and $B=-B$ disjoint from
+$U\cup(-U)\cup\{0\}$. Require $B$ to contain
+$B_0=\{\pm(1-u):u\in U\}$. There are 306 admissible choices of $U$
+with $|B_0|=6$ and 1,496 with $|B_0|=8$. Each allows arbitrary
+subsets of 16 or 15 further pairs, respectively. A separate verifier
+enumerated this domain, checked all $69\,074\,944$ permutations
+against their prescribed sets, and found the partial sums distinct
+even including the initial vertex. Corollary~\ref{four} requires no
+computation and has the weaker nonempty-prefix conclusion.
+
+The \href{https://github.com/sarveshkapre/discoveries/tree/69443d52964e5c9a688dae9f628287b606f43c2b/solves/prime-field-orderings}{proof package} contains the generator, verifier
+and digest of the reproducible stream. Lean checks Theorem~\ref{red},
+the two-step equivalence, the periodic gap argument and the projected
+row norm. The remaining arguments, Lin's inputs and finite run are
+outside those checks. Kuang and Wang [4] cover sufficiently large
+cardinalities. We do not resolve the unrestricted problem.
+
+\medskip
+\noindent\textbf{Sources and assistance.}\quad
+[1] Z. Lin, \href{https://github.com/oscar030406/math-conjecture-blitz/blob/acd18fd8338d0d486c06b76bf417a5734298b9d5/alspach-strong-sequenceability/docs/inverse-pairs.md}{Ordering inverse pairs}.
+[2] Z. Lin, \href{https://github.com/oscar030406/math-conjecture-blitz/blob/acd18fd8338d0d486c06b76bf417a5734298b9d5/alspach-strong-sequenceability/docs/three-unpaired.md}{Three unpaired elements in a cyclic group}.
+[3] Z. Lin, \href{https://aixiv.online/abs/2611.03107}{Strong sequencings in finite abelian groups}, aiXiv 2611.03107.
+[4] P. Kuang and Y. Wang, \href{https://arxiv.org/abs/2612.02209}{Graham's rearrangement conjecture in finite groups}.
+OpenAI ChatGPT assisted the initial proofs and computation.
+OpenAI Codex developed the projected bound and periodic extension,
+wrote Lean proofs, checked the code and drafted the paper.
+\end{document}
