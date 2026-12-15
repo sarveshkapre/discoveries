@@ -1,6 +1,6 @@
 # Mathematics
 
-235 public records. Each title opens the statement, evidence and review history.
+239 public records. Each title opens the statement, evidence and review history.
 
 ## Alternate derivation
 
@@ -308,6 +308,18 @@
 
 - [A support bound for local tests](<records/verifier-optimized-local-product.md>) · Calculus and Lean estimates · 2026-12-15
 
+## Orders 28 and 29
+
+- [The vertex formulation of Erdős 580 at orders 28 and 29](<records/tree-vertex-28-29.md>) · Computer-assisted proof · 2026-12-15
+
+## Orders 30 and 31
+
+- [The vertex formulation of Erdős 580 at orders 30 and 31](<records/tree-vertex-30-31.md>) · Computer-assisted proof · 2026-12-15
+
+## Orders 32 and 33
+
+- [The vertex formulation of Erdős 580 at orders 32 and 33](<records/tree-vertex-32-33.md>) · Computer-assisted proof · 2026-12-15
+
 ## Partial result
 
 - [Young’s polygon formula for odd primes and orders without small prime factors](<records/young-odd-polygon-faces.md>) · Computer-assisted proof · 2026-12-13
@@ -502,6 +514,10 @@
 ## Symmetry obstruction
 
 - [Large prime symmetries](<records/packing-six-prime-symmetry.md>) · Numerical implication verified in Lean · 2026-12-15
+
+## Through order 21
+
+- [A written reconstruction of Erdős 580 through order 21](<records/tree-vertex-through21.md>) · Written reconstruction · 2026-12-15
 
 ## Upper bound
 

@@ -4,6 +4,10 @@ Dates follow the public contribution records. Pull-request opening and merge dat
 
 ## 2026-12-15
 
+- [The vertex formulation of Erdős 580 at orders 32 and 33](<records/tree-vertex-32-33.md>) · Computer-assisted proof
+- [The vertex formulation of Erdős 580 at orders 30 and 31](<records/tree-vertex-30-31.md>) · Computer-assisted proof
+- [The vertex formulation of Erdős 580 at orders 28 and 29](<records/tree-vertex-28-29.md>) · Computer-assisted proof
+- [A written reconstruction of Erdős 580 through order 21](<records/tree-vertex-through21.md>) · Written reconstruction
 - [A sharp sampling bound for signed ternary blocks](<records/trifferent-graph-sampling.md>) · Proof and Lean arithmetic
 - [Counting failed triples by rank](<records/trifferent-block-rank-formula.md>) · Lean kernel checked
 - [All ternary linear blocks through rank four](<records/trifferent-block-dimension-four.md>) · Two exact enumerations
