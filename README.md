@@ -149,6 +149,19 @@ Our [joint papers and verification notes](collaborations/README.md) include resu
 <table>
 <tr>
 <td width="50%" valign="top">
+<a href="solves/erdos307-reciprocal-primes/paper.pdf"><img src="solves/erdos307-reciprocal-primes/preview.png" alt="First page of Two restrictions on products of prime reciprocal sums" width="480"></a>
+<p><strong><a href="solves/erdos307-reciprocal-primes/paper.pdf">Two restrictions on products of prime reciprocal sums</a></strong><br>
+Preprint v1 · <a href="solves/erdos307-reciprocal-primes/README.md">Lean and verification</a></p>
+</td>
+<td width="50%" valign="top">
+<p><strong><a href="catalog/records/erdos307-bounded-pair-sector.md">When the largest prime cannot rescue the sum</a></strong></p>
+<p>If two prime reciprocal sums multiply to one and the union contains 60 primes, the 59 smallest already have reciprocal sum greater than two. A separate parity certificate gives a lower bound of 1,414 primes when every prime is odd.</p>
+<p>Rust and Python agree on the eight final supports in the bounded case. All fail an exact residue test. Lean proves the algebraic bounds and the all-odd result, which uses eight compiler-backed checks. General existence remains open here.</p>
+<p><a href="solves/erdos307-reciprocal-primes/citation.bib">BibTeX</a> · <a href="solves/erdos307-reciprocal-primes/replay.txt">Lean replay</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 <a href="solves/hybrid-binding-composition/paper.pdf"><img src="solves/hybrid-binding-composition/preview.png" alt="First page of Binding in hybrid key encapsulation with an exposed seed" width="480"></a>
 <p><strong><a href="solves/hybrid-binding-composition/paper.pdf">Binding in hybrid key encapsulation with an exposed seed</a></strong><br>
 Preprint v1 · <a href="solves/hybrid-binding-composition/README.md">Lean and verification</a></p>
