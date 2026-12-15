@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "certificate_polynomials": 32,
+  "exact_identity_grid_points": 728,
+  "degree_bound_per_variable": 6,
+  "positivity": "Every integer-scaled polynomial has nonnegative coefficients and positive constant.",
+  "logical_scope": "Universal chamber identities plus positivity; the complete theorem also uses the middle-region argument in r4_logconcavity_proof.md.",
+  "certificate_sha256": "bbad0b85542cbf69ae47706fefd81743492b410ffd23569942313e5db396bdfb"
+}
