@@ -1,6 +1,6 @@
 # Mathematics
 
-250 public records. Each title opens the statement, evidence and review history.
+254 public records. Each title opens the statement, evidence and review history.
 
 ## Alternate derivation
 
@@ -151,6 +151,10 @@
 
 - [Few high-degree vertices in a minimum counterexample](<records/markstrom-high-degree.md>) · Computer-assisted proof · 2026-12-15
 
+## Descent windows
+
+- [A single threshold for paired suffix swaps](<records/parity-bruhat-lifting.md>) · Lean rank criterion · 2026-12-15
+
 ## Dimension bound
 
 - [All ternary linear blocks through rank four](<records/trifferent-block-dimension-four.md>) · Two exact enumerations · 2026-12-15
@@ -199,6 +203,10 @@
 ## Extremal classification
 
 - [The gap below the maximum near an omission star](<records/connected-functions-second-gap.md>) · Comparison and ties checked in Lean · 2026-12-15
+
+## Finite audit
+
+- [A weighted audit of the parity bijection through length 20](<records/parity-bruhat-finite.md>) · Weighted enumeration · 2026-12-15
 
 ## Finite certificates
 
@@ -281,6 +289,10 @@
 ## Incidence bound
 
 - [Plane orders excluded by two incidence inequalities](<records/packing-six-plane-obstructions.md>) · Verified in Lean · 2026-12-15
+
+## Insertion schedules
+
+- [Earliest placements with a matching lower bound](<records/bruhat-earliest-placements.md>) · Written proof and checks · 2026-12-15
 
 ## Interpolation
 
@@ -531,6 +543,10 @@
 ## Sharp upper bound
 
 - [Three roots for every positive offset](<records/six-term-sharp-three-roots.md>) · Written proof and exact checks · 2026-12-15
+
+## Simultaneous insertion
+
+- [The sharp cost of simultaneous Bruhat comparisons](<records/bruhat-poset-completion.md>) · Proof with Lean checks · 2026-12-15
 
 ## Structural bound
 

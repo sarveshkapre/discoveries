@@ -1,5 +1,165 @@
 [
   {
+    "id": "bruhat-poset-completion",
+    "title": "The sharp cost of simultaneous Bruhat comparisons",
+    "problem": "How many new largest letters can be necessary per word to realize a fixed partial order?",
+    "result": "At word length m ≥ 3, a longest chain of L ≥ 1 steps forces a worst case of exactly L(m − 2) + 1. For m = 2 the answer is the ceiling of L/2. An antichain or a one-letter alphabet costs zero.",
+    "kind": "Simultaneous insertion",
+    "field": "Combinatorics",
+    "domain": "Mathematics",
+    "status": "Proof with Lean checks",
+    "date": "2026-12-15",
+    "method": "The paired insertion was motivated by Pan, Skandera and Wang. They proved the all-size comparison for their own bijection in Theorem 8.17. The simultaneous insertion question allows arbitrary words. There is no priority claim for the earlier conjecture. Sarvesh Kapre used OpenAI Codex to develop and test the arguments, write the solver and Lean proofs, and draft the paper.",
+    "links": [
+      {
+        "label": "Pan, Skandera and Wang",
+        "url": "https://arxiv.org/abs/2606.13162"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/9efb9390a9c4e3fb7f4005ff936bb5a7d17d3121/solves/parity-bruhat/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/73e547af3f2ff02111a1b23e968a9b1ea9e4a8a5/solves/parity-bruhat"
+      },
+      {
+        "label": "Tableau criterion",
+        "url": "https://doi.org/10.37236/1246"
+      },
+      {
+        "label": "Pan, Skandera and Wang, Theorem 8.17",
+        "url": "https://arxiv.org/abs/2610.04809v2"
+      },
+      {
+        "label": "Separate formal treatment",
+        "url": "https://www.trureturing.org/research/psw-bruhat-increasing-bijection/"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "Weak comparisons in strong Bruhat order are required on comparable vertices. The formalization gives the offset bound and alternating lower inequalities for m ≥ 3."
+  },
+  {
+    "id": "bruhat-earliest-placements",
+    "title": "Earliest placements with a matching lower bound",
+    "problem": "Can we find the exact minimum for an individual assignment of permutations?",
+    "result": "One prefix sweep per edge and a longest-path computation give the earliest positions. A path of prefix-rank obstructions certifies the answer. Using the same order for the new letters everywhere suffices.",
+    "kind": "Insertion schedules",
+    "field": "Combinatorics",
+    "domain": "Mathematics",
+    "status": "Written proof and checks",
+    "date": "2026-12-15",
+    "method": "The paired insertion was motivated by Pan, Skandera and Wang. They proved the all-size comparison for their own bijection in Theorem 8.17. The simultaneous insertion question allows arbitrary words. There is no priority claim for the earlier conjecture. Sarvesh Kapre used OpenAI Codex to develop and test the arguments, write the solver and Lean proofs, and draft the paper.",
+    "links": [
+      {
+        "label": "Pan, Skandera and Wang",
+        "url": "https://arxiv.org/abs/2606.13162"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/9efb9390a9c4e3fb7f4005ff936bb5a7d17d3121/solves/parity-bruhat/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/73e547af3f2ff02111a1b23e968a9b1ea9e4a8a5/solves/parity-bruhat"
+      },
+      {
+        "label": "Tableau criterion",
+        "url": "https://doi.org/10.37236/1246"
+      },
+      {
+        "label": "Pan, Skandera and Wang, Theorem 8.17",
+        "url": "https://arxiv.org/abs/2610.04809v2"
+      },
+      {
+        "label": "Separate formal treatment",
+        "url": "https://www.trureturing.org/research/psw-bruhat-increasing-bijection/"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "The solver uses only the generating comparisons of an acyclic graph. For a fixed common order the schedules form a distributive lattice in the positions of the old letters."
+  },
+  {
+    "id": "parity-bruhat-lifting",
+    "title": "A single threshold for paired suffix swaps",
+    "problem": "Which insertions preserve a comparison after swapping consecutive pairs in the right suffix?",
+    "result": "Insert the right maximum no later than the left one. The left position must also exceed the last endpoint of a tight descent with the same parity as the old length. The threshold is independent of the legal right position.",
+    "kind": "Descent windows",
+    "field": "Combinatorics",
+    "domain": "Mathematics",
+    "status": "Lean rank criterion",
+    "date": "2026-12-15",
+    "method": "The paired insertion was motivated by Pan, Skandera and Wang. They proved the all-size comparison for their own bijection in Theorem 8.17. The simultaneous insertion question allows arbitrary words. There is no priority claim for the earlier conjecture. Sarvesh Kapre used OpenAI Codex to develop and test the arguments, write the solver and Lean proofs, and draft the paper.",
+    "links": [
+      {
+        "label": "Pan, Skandera and Wang",
+        "url": "https://arxiv.org/abs/2606.13162"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/9efb9390a9c4e3fb7f4005ff936bb5a7d17d3121/solves/parity-bruhat/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/73e547af3f2ff02111a1b23e968a9b1ea9e4a8a5/solves/parity-bruhat"
+      },
+      {
+        "label": "Tableau criterion",
+        "url": "https://doi.org/10.37236/1246"
+      },
+      {
+        "label": "Pan, Skandera and Wang, Theorem 8.17",
+        "url": "https://arxiv.org/abs/2610.04809v2"
+      },
+      {
+        "label": "Separate formal treatment",
+        "url": "https://www.trureturing.org/research/psw-bruhat-increasing-bijection/"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "Both original words must already be comparable. The new checks include 71,425 insertions at base sizes up to five, including right positions later than the left."
+  },
+  {
+    "id": "parity-bruhat-finite",
+    "title": "A weighted audit of the parity bijection through length 20",
+    "problem": "Can the earlier finite comparisons be reproduced without the missing shard files?",
+    "result": "Yes. At length 20, 6,210,528 pairs of binary masks counted across cuts represent 13,168,189,440,000 inputs per cut. Every rank comparison passes.",
+    "kind": "Finite audit",
+    "field": "Combinatorics",
+    "domain": "Mathematics",
+    "status": "Weighted enumeration",
+    "date": "2026-12-15",
+    "method": "The paired insertion was motivated by Pan, Skandera and Wang. They proved the all-size comparison for their own bijection in Theorem 8.17. The simultaneous insertion question allows arbitrary words. There is no priority claim for the earlier conjecture. Sarvesh Kapre used OpenAI Codex to develop and test the arguments, write the solver and Lean proofs, and draft the paper.",
+    "links": [
+      {
+        "label": "Pan, Skandera and Wang",
+        "url": "https://arxiv.org/abs/2606.13162"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/9efb9390a9c4e3fb7f4005ff936bb5a7d17d3121/solves/parity-bruhat/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/73e547af3f2ff02111a1b23e968a9b1ea9e4a8a5/solves/parity-bruhat"
+      },
+      {
+        "label": "Tableau criterion",
+        "url": "https://doi.org/10.37236/1246"
+      },
+      {
+        "label": "Pan, Skandera and Wang, Theorem 8.17",
+        "url": "https://arxiv.org/abs/2610.04809v2"
+      },
+      {
+        "label": "Separate formal treatment",
+        "url": "https://www.trureturing.org/research/psw-bruhat-increasing-bijection/"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "This verifies a finite range of the known Pan–Skandera–Wang theorem. Independent full-word histograms agree through 11. The old run receipts are distinct from the new calculation."
+  },
+  {
     "id": "markstrom-abelian-sharp",
     "title": "Rooted cycles in every abelian Markström cover",
     "problem": "Can a prescribed vertex miss all cycles of length 8, 16 and 32?",
