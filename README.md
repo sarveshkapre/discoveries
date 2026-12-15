@@ -149,6 +149,19 @@ Our [joint papers and verification notes](collaborations/README.md) include resu
 <table>
 <tr>
 <td width="50%" valign="top">
+<a href="solves/fang-subsequences/paper.pdf"><img src="solves/fang-subsequences/preview.png" alt="First page of A linear excess over half for the shortest most frequent binary subsequence" width="480"></a>
+<p><strong><a href="solves/fang-subsequences/paper.pdf">A linear excess over half for the shortest most frequent binary subsequence</a></strong><br>
+Preprint v1 · <a href="solves/fang-subsequences/README.md">Lean and verification</a></p>
+</td>
+<td width="50%" valign="top">
+<p><strong><a href="catalog/records/fang-shortening.md">When the most frequent subsequence needs more than half</a></strong></p>
+<p>There is an explicit 87-letter binary block whose every positive power has all most frequent subsequences longer than 733/1450 of the input. Padding yields the same lower bound for the limit inferior of the largest shortest-mode fraction over binary words. A deletion inequality gives a necessary condition on runs over any alphabet.</p>
+<p>The bound controls all occurrences across block boundaries, including ties and different cuts of one output. A finite run count and a second procedure agree on 107,970 outputs for the block. The paper gives a hand proof and makes no optimality claim.</p>
+<p><a href="solves/fang-subsequences/citation.bib">BibTeX</a> · <a href="solves/fang-subsequences/replay.txt">Lean replay</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 <a href="solves/eulerian-matrix-square/paper.pdf"><img src="solves/eulerian-matrix-square/preview.png" alt="First page of Strict interlacing through row 1024 of the squared Eulerian triangle" width="480"></a>
 <p><strong><a href="solves/eulerian-matrix-square/paper.pdf">Strict interlacing through row 1024 of the squared Eulerian triangle</a></strong><br>
 Preprint v1 · <a href="solves/eulerian-matrix-square/README.md">Lean and verification</a></p>

@@ -1,5 +1,85 @@
 [
   {
+    "id": "fang-shortening",
+    "title": "A binary family with a linear excess over half",
+    "problem": "Can the shortest most frequent subsequence beat half the word by a linear margin on a fixed binary alphabet?",
+    "result": "Yes. In m copies of the 87-letter block every maximizing subsequence has length greater than 2199m/50, or more than 50.55% of the input.",
+    "kind": "Binary words",
+    "field": "Combinatorics",
+    "domain": "Mathematics",
+    "status": "Proof and computation",
+    "date": "2026-12-15",
+    "method": "Ali Romman previously disproved the conjecture with a four-letter example, a growing-alphabet family and a 14-letter binary example. This study asks for a linear excess with a fixed binary alphabet. Bukh and Saatashvili study extremal frequencies. Sarvesh Kapre is the author. OpenAI Codex developed the repeated-block construction and assisted with the arguments, literature checks, code, formalization and writing.",
+    "links": [
+      {
+        "label": "Fang’s Conjecture 5.7",
+        "url": "https://doi.org/10.56994/JXM.001.002.002"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/d5c8e501714e4c0b616c36394ad648d241760a0f/solves/fang-subsequences/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/e690bbe599a6c9619faa4dda5f70a77f6d8e3d67/solves/fang-subsequences"
+      },
+      {
+        "label": "Ali Romman’s disproof and formalization",
+        "url": "https://github.com/aliromman/math/pull/42"
+      },
+      {
+        "label": "Bukh and Saatashvili on frequencies",
+        "url": "https://arxiv.org/abs/2509.22619"
+      },
+      {
+        "label": "Fang’s final statement, page 236",
+        "url": "https://jexpmath.org/index.php/jem/article/download/Vol-1Issue-2Paper-2/Vol-1Issue-2Paper-2/64885#page=21"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "Romman gave earlier counterexamples, including a binary one. The new argument controls arbitrary repetitions. The single-block count and padding proof are in the paper."
+  },
+  {
+    "id": "fang-shortest-maximizer",
+    "title": "How many copies of each letter must a shortest maximizer leave unused?",
+    "problem": "What constraint does deleting one letter from a run impose?",
+    "result": "If a shortest maximizer uses k copies of a letter and has a run of length r in that letter, then the input contains at least k + r copies.",
+    "kind": "Run lengths",
+    "field": "Combinatorics",
+    "domain": "Mathematics",
+    "status": "Formal proof",
+    "date": "2026-12-15",
+    "method": "Ali Romman previously disproved the conjecture with a four-letter example, a growing-alphabet family and a 14-letter binary example. This study asks for a linear excess with a fixed binary alphabet. Bukh and Saatashvili study extremal frequencies. Sarvesh Kapre is the author. OpenAI Codex developed the repeated-block construction and assisted with the arguments, literature checks, code, formalization and writing.",
+    "links": [
+      {
+        "label": "Fang’s Conjecture 5.7",
+        "url": "https://doi.org/10.56994/JXM.001.002.002"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/d5c8e501714e4c0b616c36394ad648d241760a0f/solves/fang-subsequences/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/e690bbe599a6c9619faa4dda5f70a77f6d8e3d67/solves/fang-subsequences"
+      },
+      {
+        "label": "Ali Romman’s disproof and formalization",
+        "url": "https://github.com/aliromman/math/pull/42"
+      },
+      {
+        "label": "Bukh and Saatashvili on frequencies",
+        "url": "https://arxiv.org/abs/2509.22619"
+      },
+      {
+        "label": "Fang’s final statement, page 236",
+        "url": "https://jexpmath.org/index.php/jem/article/download/Vol-1Issue-2Paper-2/Vol-1Issue-2Paper-2/64885#page=21"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "The inequality holds for every run and every alphabet. It implies the half-length cutoff when every used letter occurs in a single run."
+  },
+  {
     "id": "eulerian-square-interlacing-100",
     "title": "Strict interlacing of the squared Eulerian triangle through row 1,024",
     "problem": "Do the nonzero roots of consecutive rows alternate strictly?",

@@ -4,6 +4,8 @@ Dates follow the public contribution records. Pull-request opening and merge dat
 
 ## 2026-12-15
 
+- [A binary family with a linear excess over half](<records/fang-shortening.md>) · Proof and computation
+- [How many copies of each letter must a shortest maximizer leave unused?](<records/fang-shortest-maximizer.md>) · Formal proof
 - [Strict interlacing of the squared Eulerian triangle through row 1,024](<records/eulerian-square-interlacing-100.md>) · Proof and computation
 - [A missing plateau midpoint at row 352](<records/eulerian-square-tie-obstruction.md>) · Formal proof
 - [A quadratic local threshold for balanced colorings](<records/erdos617-quartic.md>) · Proof and computation
