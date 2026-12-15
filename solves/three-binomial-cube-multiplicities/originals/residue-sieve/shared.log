@@ -1,0 +1,13 @@
+p=11: excluded 39 of 252 anchored shared-endpoint diagrams
+p=17: excluded 529 of 1365 anchored shared-endpoint diagrams
+p=19: excluded 910 of 2040 anchored shared-endpoint diagrams
+p=31: excluded 7242 of 10962 anchored shared-endpoint diagrams
+p=41: excluded 20439 of 27417 anchored shared-endpoint diagrams
+Worked classes p=11, first=(0,1), middle=(2,3), last=(0,end)
+  end=4 excluded=True
+  end=5 excluded=True
+  end=6 excluded=False
+  end=7 excluded=False
+  end=8 excluded=False
+  end=9 excluded=False
+  end=10 excluded=True

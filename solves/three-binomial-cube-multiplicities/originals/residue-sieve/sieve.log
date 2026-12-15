@@ -1,0 +1,45 @@
+p=7 anchored diagrams=15 affine orbits=5
+  degree=inconclusive anchored=1 orbits=1
+  degree=3 anchored=3 orbits=1
+  degree=4 anchored=11 orbits=3
+  example=((0, 1), (2, 3), (4, 5)), moment rank=6, degree=4, certificate rank=126
+p=11 anchored diagrams=378 affine orbits=70
+  degree=3 anchored=315 orbits=58
+  degree=4 anchored=63 orbits=12
+  example=((0, 1), (2, 3), (4, 5)), moment rank=8, degree=3, certificate rank=20
+p=13 anchored diagrams=990 affine orbits=180
+  degree=inconclusive anchored=12 orbits=5
+  degree=3 anchored=886 orbits=157
+  degree=4 anchored=92 orbits=18
+  example=((0, 1), (2, 3), (4, 5)), moment rank=8, degree=3, certificate rank=20
+p=17 anchored diagrams=4095 affine orbits=707
+  degree=3 anchored=3951 orbits=681
+  degree=4 anchored=144 orbits=26
+  example=((0, 1), (2, 3), (4, 5)), moment rank=8, degree=3, certificate rank=20
+p=19 anchored diagrams=7140 affine orbits=1228
+  degree=3 anchored=6964 orbits=1196
+  degree=4 anchored=176 orbits=32
+  example=((0, 1), (2, 3), (4, 5)), moment rank=8, degree=3, certificate rank=20
+p=23 anchored diagrams=17955 affine orbits=3045
+  degree=inconclusive anchored=3 orbits=1
+  degree=3 anchored=17724 orbits=3004
+  degree=4 anchored=228 orbits=40
+  example=((0, 1), (2, 3), (4, 5)), moment rank=8, degree=3, certificate rank=20
+p=29 anchored diagrams=52650 affine orbits=8866
+  degree=inconclusive anchored=6 orbits=1
+  degree=3 anchored=52332 orbits=8811
+  degree=4 anchored=312 orbits=54
+  example=((0, 1), (2, 3), (4, 5)), moment rank=8, degree=3, certificate rank=20
+p=31 anchored diagrams=71253 affine orbits=11991
+  degree=3 anchored=70913 orbits=11931
+  degree=4 anchored=340 orbits=60
+  example=((0, 1), (2, 3), (4, 5)), moment rank=8, degree=3, certificate rank=20
+p=37 anchored diagrams=157080 affine orbits=26350
+  degree=inconclusive anchored=8 orbits=2
+  degree=3 anchored=156648 orbits=26274
+  degree=4 anchored=424 orbits=74
+  example=((0, 1), (2, 3), (4, 5)), moment rank=8, degree=3, certificate rank=20
+p=41 anchored diagrams=246753 affine orbits=41325
+  degree=3 anchored=246273 orbits=41243
+  degree=4 anchored=480 orbits=82
+  example=((0, 1), (2, 3), (4, 5)), moment rank=8, degree=3, certificate rank=20
