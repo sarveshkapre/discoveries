@@ -1,0 +1,302 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,hmargin=0.86in,vmargin=0.83in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={Seven observed cycles admit a small circuit completion},pdfauthor={Sarvesh Kapre}}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\setlength{\emergencystretch}{1.6em}
+\begin{document}
+\begin{center}
+{\LARGE\bfseries Seven observed cycles admit\\[2pt]a small circuit completion\par}
+\vspace{7pt}
+Sarvesh Kapre \quad December 15, 2026
+\end{center}
+
+\begin{abstract}
+A partial specification of a regular bipartite graph gives all the matchings on
+some edges of a fixed base. Can the revealed blocks alone force large monotone
+circuit size? For the eight-group base of degree five we give a negative answer
+through cycle rank seven. For every sheet size $m\geq 1$, there is a completion
+with at most $36m-1$ gates on the one-hot promise. The proof uses a finite
+library of circuits and a change of spanning forest. A circuit is needed for just
+one choice of the seven edges outside the forest. A consistency test on
+single-edge exchanges proves that such a choice always exists.
+\end{abstract}
+
+\section{Which information is sufficient?}
+Let $B$ have eight row and eight column vertices, indexed on each side by
+$\mathbb Z/8\mathbb Z$. Row $i$ meets columns $i$ through $i+4$ in cyclic
+order. Replace each vertex by $m$ labelled points and every edge by an
+arbitrary perfect matching between its two sets of points. Write $N=8m$.
+For the resulting incidence matrix $A$, let $R(A)$ count the fewest binary
+AND and OR gates with unrestricted wire reuse needed to return $A_{uv}$
+when the only selected inputs are row $u$ and column $v$.
+
+An observation specifies the entire matching on every edge of $H\subseteq B$.
+Include all sixteen vertices, so that the cycle rank is
+$r(H)=|E(H)|-16+c(H)$ with isolated vertices counted in $c(H)$.
+\begin{theorem}\label{main}
+For every observation of rank at most seven there is an extension $A$ with
+\[
+                    R(A)\leq 36m-1 < 4.5N .
+\]
+\end{theorem}
+For example, a connected observation spanning all groups may fix any 22
+matching blocks. A sound rule for proving $R(A)\geq 4.5N$ that sees only
+whole blocks cannot accept such a transcript. This also applies to a
+deterministic adaptive rule, since the completion gives the same replies.
+There is no bound here on the hardest fully specified lift.
+
+\paragraph{Origins.}
+In \href{https://github.com/open-goat/pequalnp-proofs/discussions/33154}{the
+November 26--27, 2026 discussion of the degree-five problem}, pjscruggs
+posed the family and threshold, gave the forest argument and described
+alignment on a tree. Jonathan McCaffrey showed how useful it can be to
+compile one sheet at a time. JunhongLimQ supplied explicit small circuits
+including a partner input for a damaged block. The three mixed cuts below
+adapt that construction. We use seven separately oriented partner inputs
+and certify that varying the forest suffices. Section 5 also gives a different
+bound for two cycles at large powers of two.
+\newpage
+
+\section{A local problem independent of the sheet size}
+Since $B$ is connected and has 40 edges, its rank is 25. Adding one edge
+increases the rank by zero or one. Extend the observation, when necessary,
+to rank exactly seven by choosing arbitrary matchings on added edges.
+For a spanning forest $T$ of $H$ put $D=E(H)\setminus T$. Give the points
+at a root of each component arbitrary sheet labels. Propagate labels along
+$T$ by the given bijections or their inverses. Then every forest block is an
+identity. Choose every unobserved matching to be the identity in these
+coordinates. All of this is wire naming. Only the seven matchings in $D$
+need special treatment.
+
+Add two modulo eight to the column indices. The allowed pairs $(i,j)$ now
+satisfy $2\leq |i-j|\leq6$ on representatives $0,\ldots,7$. In sheet $t$ let
+$x_i,y_j$ be its sixteen input wires. For $e=(i,j)\in D$ let $\pi_e$ take
+row labels to column labels. Choose an orientation, the same for every sheet.
+The local input $a_e$ and its partner wire $p_e$ are
+\[
+ (a_e,p_e)=
+ \begin{cases}
+ (x_i,\,y_j(\pi_e(t))) &\text{if anchored at the row},\\
+ (y_j,\,x_i(\pi_e^{-1}(t))) &\text{if anchored at the column}.
+ \end{cases}
+\]
+Here a subscript with no sheet argument refers to the current sheet.
+Partners are individual input wires, even when two of them coincide.
+The required local output is
+\[
+ L_D=\bigvee_{(i,j)\in E(B)\setminus D} (x_i\wedge y_j)
+           \ \vee\ \bigvee_{e\in D}(a_e\wedge p_e).
+\]
+Call $D$ \emph{covered} if the library gives a circuit of at most 35 gates
+for this expression up to a symmetry described below.
+
+\begin{lemma}\label{local}
+It suffices to check at most one local input per shore, with independent
+partner bits subject to the following rule. If a local input on a shore is
+selected, partners from other groups on that shore are zero. A covered $D$
+therefore proves Theorem~\ref{main} for its observation.
+\end{lemma}
+\begin{proof}
+The global promise implies the stated local rule. We allow additional
+assignments, even inconsistent choices for repeated wires. An ordinary edge
+appears in the sheet of its endpoints. An exceptional edge appears in the
+sheet of its anchor, regardless of the other endpoint's label. Conversely
+every true product is an edge of the completion. OR the $m$ local outputs
+using $m-1$ gates. The total is at most $35m+m-1$.
+\end{proof}
+Simultaneous cyclic shifts and reflections of the colours, and interchange
+of shores, preserve this test. They act by renaming wires and transporting
+orientations. Interchanging shores inverts a matching. This gives 32 actions.
+
+\paragraph{Why the forest matters.}
+For one observation we are free to complete the unspecified blocks in
+different ways. Changing the forest may change the actual completion.
+For a fixed forest the local test must handle every choice of the seven
+residual permutations, including fixed points. For a fixed observation we
+need only one forest with a successful test. No residual permutation has
+to be recognized by a subcircuit. It enters only through the
+choice of the input wire called $p_e$.
+\newpage
+
+\section{Circuits and their verification}
+A useful starting point is $z_i=x_i\vee y_i$. For two sets of colours
+$S,T$, take the AND of the two ORs of their $z$ wires. On the local promise
+only opposite shores can contribute when the sets are disjoint. Use the cuts
+\[
+ \{1,2,3\}\mid\{5,6,7\},\qquad
+ \{3,4,5\}\mid\{7,0,1\},\qquad
+ \{0,4\}\mid\{2,6\}.
+\]
+Their union gives exactly the ordinary board before any exceptions. Indeed
+the cyclic gaps across each cut are allowed, and their union gives five
+distinct neighbours at each of the eight colours. This is the mixed
+construction of JunhongLimQ in the shifted indices.
+
+To search, choose an anchor for each exceptional edge. Delete its anchor
+literal from the sides of cuts that would still accept the ordinary pair.
+Restore uncovered ordinary pairs as stars, adding the appropriate partner
+wires to the stars. A star is an anchor AND the OR of its targets.
+Sometimes an already computed OR can be reused. For instance,
+$(x_i\wedge U)\vee(y_i\wedge V)$ can be replaced by
+$z_i\wedge(U\vee V)$ if $x_i\wedge V$ and $y_i\wedge U$ are impossible.
+These operations are search ideas. The check uses only the resulting gates.
+
+\paragraph{Literal certificates.}
+The file \texttt{templates.cpp} tries four rotations and all $2^7$ choices
+of anchors, stopping at a successful recipe. It emits 140,504 gate lists.
+Three further lists found by varying the cut inputs and reuse of partial
+ORs are stored directly in \texttt{exceptions.txt}.
+Each line starts with a hexadecimal mask for $D$ (bit $8i+j$), then a
+decimal orientation mask and gate count. Enumerate the set bits from low
+to high. A set orientation bit chooses a column anchor. Wires $0$--$7$ are
+rows, $8$--$15$ columns and $16$--$22$ partners in set-bit order.
+A gate is a triple of operation (0 for OR or 1 for AND) and two earlier
+wire numbers. The last gate is the output.
+
+\paragraph{Truth tables.}
+The separate program \texttt{truth.cpp} checks indices, operations and size.
+For each of $9^2$ local choices, including empty choices, it evaluates two
+64-bit words for the 128 partner settings. It compares the output directly
+with $L_D$ on every setting allowed by Lemma~\ref{local}. Of 1,456,776,576
+settings, 106,433,654 remain under this rule. The verified gate counts are
+\[
+\begin{array}{c|rrrrr}
+\text{gates}&31&32&33&34&35\\ \hline
+\text{lists}&7&16&312&6{,}155&134{,}017
+\end{array}
+\]
+The program emits the least mask under all 32 symmetries for each verified
+list. There are 140,507 distinct representatives. No claim of minimality
+is needed. The next step treats every other orbit as unresolved.
+For a compact way to identify the additional witnesses, their mask and
+orientation pairs are
+\[
+ (\mathrm{10020280804800},60),\quad(\mathrm{84022408004},100),\quad
+ (\mathrm{1001010400a08000},61).
+\]
+Each uses 35 gates. They go through exactly the same truth test as the
+generated lists. The elimination step reads only the resulting masks.
+\newpage
+
+\section{Eliminating the unresolved family}
+Suppose some rank-seven $H$ has no covered forest complement. For every
+spanning forest $T$ its complement $D$ is then on the unresolved list.
+For $i\in D$, write $P_D(i)$ for the unique path in $T$ between the ends
+of $i$. We keep overestimates $A_D(i)$ of its edges. Say a set \emph{joins}
+$i$ if it connects these ends in the base graph.
+
+Initially keep all unresolved $D$ and set
+\[
+ A_D(i)=\{j\in E(B)\setminus D:\ D-i+j\text{ is unresolved}\}.
+\]
+This contains $P_D(i)$ because exchanging any edge on that path for $i$
+gives another spanning forest of the same $H$. In one pass, retain
+$j\in A_D(i)$ only if, writing $D'=D-i+j$, all three tests hold.
+\begin{enumerate}
+\item $D'$ is still present and $i\in A_{D'}(j)$.
+\item $\{j\}\cup(A_D(i)\cap A_{D'}(j))$ joins $i$.
+\item For each $k\in D\setminus\{i\}$, either $j\in A_D(k)$ and
+$i\in A_{D'}(k)$, or $A_D(k)\cap A_{D'}(k)$ joins $k$.
+\end{enumerate}
+Use the previous table throughout a pass. Remove $D$ if any of its updated
+sets fails to join its corresponding edge.
+\begin{lemma}
+Every forest complement of the hypothetical $H$ remains present and every
+one of its true path edges is retained.
+\end{lemma}
+\begin{proof}
+Assume the invariant and take $j\in P_D(i)$. Reversing the exchange is
+valid. Both fundamental cycles for this exchange are the same cycle,
+so the second test contains the entire old path. If the old path for $k$
+uses $j$, its ends lie in different pieces of that tree after deleting $j$.
+The new path must use $i$. Otherwise its path is unchanged. This proves
+the third test and hence the invariant by induction.
+\end{proof}
+\paragraph{Finite calculation.}
+The program \texttt{eliminate.cpp} enumerates all $\binom{40}{7}=18{,}643{,}560$
+sets. It checks the index $\sum_{s=1}^7\binom{p_s}{s}$ against the traversal
+counter, where $p_s$ are increasing positions in the zero-based list of 40
+edges. Every test commutes with the symmetries. The program stores one
+row per orbit and transports the masks for $D'$ back to the queried
+coordinates. An empty first mask can be discarded immediately. The number
+of unresolved orbits, starting at pass zero, is
+\[
+\begin{gathered}
+444072,\ 306979,\ 241367,\ 187044,\ 141611,\ 104124,\ 73494,\\
+48812,\ 28032,\ 12710,\ 3436,\ 327,\ 3,\ 0 .
+\end{gathered}
+\]
+This contradicts the lemma and proves Theorem~\ref{main} by Lemma~\ref{local}.
+A second implementation of the connectivity test gives the same counts.
+
+\paragraph{Formal invariant.}
+View even subgraphs of $H$ as binary words supported on the 40 coordinates
+of $B$. The fundamental cycles meet $D$ in unit vectors. A word vanishing
+on $D$ is empty, since a nonempty forest has a leaf. Exchanging $i$ with
+$j$ replaces the cycle at $j$ by the old cycle at $i$ and adds that old
+cycle modulo two to each other cycle using $j$. For any cut separating
+the ends of $i$, its cycle contains a second crossing by even degree.
+Taking the cut of the reachable set proves the required join test.
+These are the hypotheses and operations used in the formal filter.
+\newpage
+
+\section{An address bound for two cycles}
+Here is a complementary bound with a smaller leading coefficient for
+large powers of two. Return to the original group names.
+For $N=2^k\geq 16{,}384$ set $h=k-3$,
+$U=2^{\lceil k/2\rceil}$ and $V=2^{\lfloor k/2\rfloor}$.
+For observations of rank at most two there is a completion with
+\[
+ R(A)\leq 4N+3m+4(U+V)+52h+124 .
+\]
+After forest alignment, distinguish two exceptional blocks, padding with
+identity blocks if necessary. Conjugate all sheet labels by the same
+permutation. On each cycle of the first exceptional matching give the
+points consecutive labels in the order of increasing even offsets followed
+by decreasing odd offsets. This makes successive differences, including the
+closing one, at most two in absolute value. The other matching may be
+arbitrary.
+
+Use a row or column address with three group bits followed by $h$ sheet
+bits. Split it into digits of sizes $U,V$. For each shore, pool the two
+sets of digit values by ORs for $2N-U-V$ gates. At digit length $d$, OR
+the even and odd positions separately to obtain the two polarities of the
+low bit. OR adjacent pairs to recurse at half length. The total per digit
+is at most $3d$ by summing a geometric series. Both shores together
+therefore cost at most $4N+4(U+V)$.
+
+Compare the column sheet with the row sheet displaced by
+$0,\pm1,\pm2$ modulo $m$. At most $4h$ gates suffice per comparison
+(two ANDs and an OR for equality per bit, then a conjunction).
+For each nonzero shift, propagate a carry or borrow starting at bit zero
+or one. The two polarities of the sum bit take six gates by the two
+exclusive-or formulas. With rails $(x_0,x_1)$ and $(b_0,b_1)$ for bit and
+carry, the outgoing rails are $(x_0\vee b_0,x_1\wedge b_1)$, or
+$(x_1\vee b_0,x_0\wedge b_1)$ for a borrow. Initial constants simplify
+away. The total for shifts and comparisons is at most $52h$.
+
+Decode the sixteen groups in 32 gates. Select the 38 ordinary pairs in
+$38+37$ gates and AND with equality. In the first exceptional block pool
+the $m$ row wires by their $s\leq5$ nonempty displacement classes, AND
+with the respective comparisons, OR, and require the target group. This
+costs $(m-s)+s+(s-1)+1=m+s$. The arbitrary matching costs $2m-1$ gates by
+listing its pairs. Two more ORs suffice. These counts imply the stated
+bound, which is $73{,}400$ at $N=16{,}384$. The correction beyond $4N+3m$
+is then below $m$ and grows by less than a factor of two per doubling.
+
+\smallskip
+\noindent\small\textbf{Verification and authorship.}
+The \href{https://github.com/sarveshkapre/discoveries/tree/fe1ec8a2b620e5648e868ab74191194ffbda2d65/solves/matching-block-completions}{proof package} includes four Lean modules for the
+binary cycle exchanges, conditional filter soundness, reachability from
+the cut condition, and assembly of the local outputs. For a graph, cycle
+supports meet a cut evenly, and a forest supports no nonempty cycle.
+The graphic interpretation, C++ tables and address argument are separate
+from the Lean checks. OpenAI Codex developed the seven-cycle extension,
+wrote the code and formal proofs and drafted this manuscript.
+This author preprint has no independent review.
+\end{document}
