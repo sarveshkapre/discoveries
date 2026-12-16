@@ -1,0 +1,207 @@
+[
+  {
+    "n": 8,
+    "k": 4,
+    "inverse_tv_exact": "32/5",
+    "terminal_tv_exact": "5/32",
+    "critical_terminal_states": [
+      [
+        true,
+        6
+      ],
+      [
+        true,
+        7
+      ]
+    ],
+    "bounded_mean": true
+  },
+  {
+    "n": 12,
+    "k": 10,
+    "inverse_tv_exact": "3845/7",
+    "terminal_tv_exact": "7/3845",
+    "critical_terminal_states": [
+      [
+        false,
+        9
+      ],
+      [
+        false,
+        10
+      ]
+    ],
+    "bounded_mean": true
+  },
+  {
+    "n": 16,
+    "k": 14,
+    "inverse_tv_exact": "711088/33",
+    "terminal_tv_exact": "33/711088",
+    "critical_terminal_states": [
+      [
+        false,
+        11
+      ],
+      [
+        false,
+        12
+      ]
+    ],
+    "bounded_mean": true
+  },
+  {
+    "n": 20,
+    "k": 10,
+    "inverse_tv_exact": "191901/4004",
+    "terminal_tv_exact": "4004/191901",
+    "critical_terminal_states": [
+      [
+        true,
+        16
+      ],
+      [
+        true,
+        17
+      ]
+    ],
+    "bounded_mean": true
+  },
+  {
+    "n": 20,
+    "k": 17,
+    "inverse_tv_exact": "120093060/1001",
+    "terminal_tv_exact": "1001/120093060",
+    "critical_terminal_states": [
+      [
+        false,
+        14
+      ],
+      [
+        false,
+        15
+      ]
+    ],
+    "bounded_mean": true,
+    "law_plus": [
+      "2002/6004653",
+      "0",
+      "152152/6004653",
+      "0",
+      "437019/2001551",
+      "0",
+      "922488/2001551",
+      "0",
+      "529074/2001551",
+      "0",
+      "184756/6004653",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "law_minus": [
+      "0",
+      "103103/24018612",
+      "0",
+      "725439/8006204",
+      "0",
+      "746130/2001551",
+      "0",
+      "827526/2001551",
+      "0",
+      "1381471/12009306",
+      "0",
+      "46189/12009306",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "mean_scores": [
+      "0",
+      "1/4",
+      "2/5",
+      "1/2",
+      "4/7",
+      "5/8",
+      "2/3",
+      "7/10",
+      "8/11",
+      "3/4",
+      "10/13",
+      "11/14",
+      "4/5",
+      "13/16",
+      "14/17",
+      "5/6",
+      "16/19",
+      "1",
+      "16/17",
+      "8/9",
+      "16/19"
+    ]
+  },
+  {
+    "n": 20,
+    "k": 19,
+    "inverse_tv_exact": "1132134390/91",
+    "terminal_tv_exact": "91/1132134390",
+    "critical_terminal_states": [
+      [
+        false,
+        14
+      ],
+      [
+        false,
+        15
+      ]
+    ],
+    "bounded_mean": true
+  },
+  {
+    "n": 24,
+    "k": 21,
+    "inverse_tv_exact": "5953881483/1190",
+    "terminal_tv_exact": "1190/5953881483",
+    "critical_terminal_states": [
+      [
+        false,
+        17
+      ],
+      [
+        false,
+        18
+      ]
+    ],
+    "bounded_mean": true
+  },
+  {
+    "n": 32,
+    "k": 27,
+    "inverse_tv_exact": "570794408656/3927",
+    "terminal_tv_exact": "3927/570794408656",
+    "critical_terminal_states": [
+      [
+        false,
+        22
+      ],
+      [
+        false,
+        23
+      ]
+    ],
+    "bounded_mean": true
+  }
+]

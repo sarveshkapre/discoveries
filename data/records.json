@@ -1,5 +1,149 @@
 [
   {
+    "id": "evaluation-rare-labels",
+    "title": "When does a random map hit a mark?",
+    "problem": "What chance of a hit is guaranteed if any two inputs land independently and any three marks are independent?",
+    "result": "For independent stages at load λ between one and two the limiting minimum is λ times the smaller of (11 − 2λ)/24 and (80 − 17λ)/162. We give a finite error of order 1/√M and characterize the limiting occupancy fractions.",
+    "kind": "Random maps",
+    "field": "Probability",
+    "domain": "Mathematics",
+    "status": "Proof and Lean estimates",
+    "date": "2026-12-15",
+    "method": "Prékopa studied bounds from binomial moments. Pătrașcu and Thorup studied structured random maps. DeVeaux, Kane and Zelterman describe the stopping rule, and Ipsen and Selee study the matrix norm used in the inverse bound. Fluri and coauthors motivated the 17-of-20 example. NIST provides the polynomial parameters. All data here are synthetic. Sarvesh Kapre directed the research. OpenAI Codex developed the arguments, strengthened the bounds, wrote the formal checks and programs, and drafted the paper.",
+    "links": [
+      {
+        "label": "Stopped negative binomial sampling",
+        "url": "https://arxiv.org/abs/1508.01264"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/5511150f00c65b0be6b16b5246c0b298e01857f8/solves/benchmark-measurements/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/f24213c0814357a876d8c043d41b7d0192558e15/solves/benchmark-measurements"
+      },
+      {
+        "label": "Prékopa on probability bounds",
+        "url": "https://doi.org/10.1287/opre.38.2.227"
+      },
+      {
+        "label": "Pătrașcu and Thorup",
+        "url": "https://arxiv.org/abs/1011.5200"
+      },
+      {
+        "label": "Ipsen and Selee",
+        "url": "https://doi.org/10.1137/090752948"
+      },
+      {
+        "label": "Fluri and coauthors",
+        "url": "https://arxiv.org/abs/2607.18538"
+      },
+      {
+        "label": "FIPS 203",
+        "url": "https://doi.org/10.6028/NIST.FIPS.203"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "The theorem covers all growing integer sizes. The Lean checks include the weighted covariance estimate and the scalar margins. The probability argument is written."
+  },
+  {
+    "id": "evaluation-stopped-scores",
+    "title": "What a stopped score reveals",
+    "problem": "Can a decision and a stopping time identify the population distribution of all potential scores?",
+    "result": "Yes under exchangeability. At a 17-of-20 threshold, the sharp inverse variation factor is 120093060/1001. One explicit pair of disjoint score laws requires exactly 83,159 independent records for optimal accuracy of 75% with equal priors.",
+    "kind": "Stopped testing",
+    "field": "Probability",
+    "domain": "Mathematics",
+    "status": "Proof and computation",
+    "date": "2026-12-15",
+    "method": "Prékopa studied bounds from binomial moments. Pătrașcu and Thorup studied structured random maps. DeVeaux, Kane and Zelterman describe the stopping rule, and Ipsen and Selee study the matrix norm used in the inverse bound. Fluri and coauthors motivated the 17-of-20 example. NIST provides the polynomial parameters. All data here are synthetic. Sarvesh Kapre directed the research. OpenAI Codex developed the arguments, strengthened the bounds, wrote the formal checks and programs, and drafted the paper.",
+    "links": [
+      {
+        "label": "Stopped negative binomial sampling",
+        "url": "https://arxiv.org/abs/1508.01264"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/5511150f00c65b0be6b16b5246c0b298e01857f8/solves/benchmark-measurements/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/f24213c0814357a876d8c043d41b7d0192558e15/solves/benchmark-measurements"
+      },
+      {
+        "label": "Prékopa on probability bounds",
+        "url": "https://doi.org/10.1287/opre.38.2.227"
+      },
+      {
+        "label": "Pătrașcu and Thorup",
+        "url": "https://arxiv.org/abs/1011.5200"
+      },
+      {
+        "label": "Ipsen and Selee",
+        "url": "https://doi.org/10.1137/090752948"
+      },
+      {
+        "label": "Fluri and coauthors",
+        "url": "https://arxiv.org/abs/2607.18538"
+      },
+      {
+        "label": "FIPS 203",
+        "url": "https://doi.org/10.6028/NIST.FIPS.203"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "The record count applies to this pair. A separate complete-run audit on 1% of cases brings the worst amplification below 100."
+  },
+  {
+    "id": "evaluation-wrap-signs",
+    "title": "Five random products reveal the signs",
+    "problem": "How many polynomial products with independent random sign coefficients distinguish all fixed sign conventions on the wrapped terms?",
+    "result": "For degree below n with n at least three and prime modulus above n, five tests give probability at least 31177/32768. Four give at most 15/16. A fixed monic operand with a uniform second operand yields a different exact formula.",
+    "kind": "Polynomial products",
+    "field": "Probability",
+    "domain": "Mathematics",
+    "status": "Lean and computation",
+    "date": "2026-12-15",
+    "method": "Prékopa studied bounds from binomial moments. Pătrașcu and Thorup studied structured random maps. DeVeaux, Kane and Zelterman describe the stopping rule, and Ipsen and Selee study the matrix norm used in the inverse bound. Fluri and coauthors motivated the 17-of-20 example. NIST provides the polynomial parameters. All data here are synthetic. Sarvesh Kapre directed the research. OpenAI Codex developed the arguments, strengthened the bounds, wrote the formal checks and programs, and drafted the paper.",
+    "links": [
+      {
+        "label": "Stopped negative binomial sampling",
+        "url": "https://arxiv.org/abs/1508.01264"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/5511150f00c65b0be6b16b5246c0b298e01857f8/solves/benchmark-measurements/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/f24213c0814357a876d8c043d41b7d0192558e15/solves/benchmark-measurements"
+      },
+      {
+        "label": "Prékopa on probability bounds",
+        "url": "https://doi.org/10.1287/opre.38.2.227"
+      },
+      {
+        "label": "Pătrașcu and Thorup",
+        "url": "https://arxiv.org/abs/1011.5200"
+      },
+      {
+        "label": "Ipsen and Selee",
+        "url": "https://doi.org/10.1137/090752948"
+      },
+      {
+        "label": "Fluri and coauthors",
+        "url": "https://arxiv.org/abs/2607.18538"
+      },
+      {
+        "label": "FIPS 203",
+        "url": "https://doi.org/10.6028/NIST.FIPS.203"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "The full coefficient vector must be visible. The pairwise independence argument uses a forest of coefficient pairs. Lean checks the discrete tail estimate."
+  },
+  {
     "id": "interval-lcm-height",
     "title": "Two bounded lists of equal LCMs",
     "problem": "At lengths five and six, which later blocks have the same LCM within the earlier-centre cutoff?",

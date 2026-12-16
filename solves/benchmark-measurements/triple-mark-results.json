@@ -1,0 +1,87 @@
+{
+  "rank_three": {
+    "load": 1.510790239383459,
+    "clip_log2": 42,
+    "covariance_error": 1.6334711024208173e-13,
+    "truncation_error": 1.2545244859932563e-12,
+    "lower": 0.5022382640979733,
+    "upper": 0.5022382640993912,
+    "enclosure_width": 1.417871596235338e-12,
+    "best_witness_multiplicity": 2,
+    "union_upper_at_224": 0.37414945080397877
+  },
+  "critical_load_brackets": {
+    "96": {
+      "load_half_width": "1/1024",
+      "witness_below_margin": 0.00020352999369303385,
+      "guarantee_above_margin": 7.729143439786391e-05
+    },
+    "144": {
+      "load_half_width": "1/262144",
+      "witness_below_margin": 7.947298096648107e-07,
+      "guarantee_above_margin": 3.0298609709431105e-07
+    },
+    "192": {
+      "load_half_width": "1/67108864",
+      "witness_below_margin": 3.104408600555312e-09,
+      "guarantee_above_margin": 1.1835557081176836e-09
+    },
+    "256": {
+      "load_half_width": "1/137438953472",
+      "witness_below_margin": 1.515824502959292e-12,
+      "guarantee_above_margin": 1.1960802716730093e-13
+    }
+  },
+  "witness_transition": {
+    "6/5": {
+      "load": 1.2,
+      "clip_log2": 42,
+      "covariance_error": 8.185452315959146e-14,
+      "truncation_error": 7.967173587530851e-13,
+      "lower": 0.4299999999991214,
+      "upper": 0.43,
+      "enclosure_width": 8.785718819126766e-13,
+      "best_witness_multiplicity": 2
+    },
+    "8/5": {
+      "load": 1.6,
+      "clip_log2": 42,
+      "covariance_error": 1.9402553637827433e-13,
+      "truncation_error": 1.4115357771515847e-12,
+      "lower": 0.5199999999983944,
+      "upper": 0.52,
+      "enclosure_width": 1.6055613135298589e-12,
+      "best_witness_multiplicity": 2
+    },
+    "23/14": {
+      "load": 1.6428571428571428,
+      "clip_log2": 42,
+      "covariance_error": 2.1003822803681468e-13,
+      "truncation_error": 1.491311123830018e-12,
+      "lower": 0.5280612244880946,
+      "upper": 0.5280612244897959,
+      "enclosure_width": 1.7013493518668326e-12,
+      "best_witness_multiplicity": 2
+    },
+    "17/10": {
+      "load": 1.7,
+      "clip_log2": 42,
+      "covariance_error": 2.327264307193475e-13,
+      "truncation_error": 1.6021886040107347e-12,
+      "lower": 0.5362345678993996,
+      "upper": 0.5362345679012346,
+      "enclosure_width": 1.8349150347300823e-12,
+      "best_witness_multiplicity": 3
+    },
+    "19/10": {
+      "load": 1.9,
+      "clip_log2": 42,
+      "covariance_error": 3.249075083053051e-13,
+      "truncation_error": 2.032606971624773e-12,
+      "lower": 0.559444444442087,
+      "upper": 0.5594444444444444,
+      "enclosure_width": 2.3575144799300783e-12,
+      "best_witness_multiplicity": 3
+    }
+  }
+}

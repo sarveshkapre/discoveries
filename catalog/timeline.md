@@ -4,6 +4,9 @@ Dates follow the public contribution records. Pull-request opening and merge dat
 
 ## 2026-12-15
 
+- [When does a random map hit a mark?](<records/evaluation-rare-labels.md>) · Proof and Lean estimates
+- [What a stopped score reveals](<records/evaluation-stopped-scores.md>) · Proof and computation
+- [Five random products reveal the signs](<records/evaluation-wrap-signs.md>) · Lean and computation
 - [Two bounded lists of equal LCMs](<records/interval-lcm-height.md>) · Finite verification
 - [A distance bound for disjoint blocks](<records/interval-lcm-separation.md>) · Lean and computation
 - [An interval avoiding small fractions](<records/interval-lcm-rational.md>) · Lean and computation
