@@ -1,0 +1,1853 @@
+{"notice": "Changed by Sarvesh Kapre. Numeric study grids and archived counts derived from CedarBench and AutoCedar. Copyright 2026 AutoCedar Authors. Apache-2.0. See NOTICE.txt.",
+ "grids":
+[
+ {
+  "scenario": 0,
+  "shape": [
+   2,
+   2
+  ],
+  "labels": "FFRF",
+  "fixed": [
+   2,
+   2
+  ]
+ },
+ {
+  "scenario": 0,
+  "shape": [
+   2
+  ],
+  "labels": "FR",
+  "fixed": [
+   2
+  ]
+ },
+ {
+  "scenario": 0,
+  "shape": [
+   2
+  ],
+  "labels": "FR",
+  "fixed": [
+   2
+  ]
+ },
+ {
+  "scenario": 1,
+  "shape": [
+   2
+  ],
+  "labels": "FR",
+  "fixed": [
+   2
+  ]
+ },
+ {
+  "scenario": 1,
+  "shape": [
+   2,
+   2
+  ],
+  "labels": "FFFR",
+  "fixed": [
+   2,
+   2
+  ]
+ },
+ {
+  "scenario": 2,
+  "shape": [
+   2,
+   2
+  ],
+  "labels": "FFRF",
+  "fixed": [
+   2,
+   2
+  ]
+ },
+ {
+  "scenario": 2,
+  "shape": [
+   2,
+   3
+  ],
+  "labels": "FFFRRF",
+  "fixed": [
+   4,
+   3
+  ]
+ },
+ {
+  "scenario": 3,
+  "shape": [
+   3
+  ],
+  "labels": "RDF",
+  "fixed": [
+   3
+  ]
+ },
+ {
+  "scenario": 3,
+  "shape": [
+   2,
+   3,
+   3,
+   2
+  ],
+  "labels": "RRRRFFDDDDFFFFFFFFRRRRFFDDDDFRFFFFFF",
+  "fixed": [
+   2,
+   27,
+   21,
+   2
+  ]
+ },
+ {
+  "scenario": 3,
+  "shape": [
+   2,
+   4,
+   2,
+   5
+  ],
+  "labels": "DRRRFDRRRFDDDDFDDDDFRFFFFRFFFFFFFFFFFFFFDRRRFDRRRFDDDDFDDDDRRFFFFRFFFFFFFFFFFFFF",
+  "fixed": [
+   2,
+   68,
+   2,
+   55
+  ]
+ },
+ {
+  "scenario": 3,
+  "shape": [
+   4
+  ],
+  "labels": "DDRF",
+  "fixed": [
+   4
+  ]
+ },
+ {
+  "scenario": 4,
+  "shape": [
+   2
+  ],
+  "labels": "RF",
+  "fixed": [
+   2
+  ]
+ },
+ {
+  "scenario": 4,
+  "shape": [
+   2
+  ],
+  "labels": "RF",
+  "fixed": [
+   2
+  ]
+ },
+ {
+  "scenario": 4,
+  "shape": [
+   4
+  ],
+  "labels": "DRDF",
+  "fixed": [
+   4
+  ]
+ },
+ {
+  "scenario": 5,
+  "shape": [
+   4
+  ],
+  "labels": "DRDF",
+  "fixed": [
+   4
+  ]
+ },
+ {
+  "scenario": 5,
+  "shape": [
+   2,
+   3,
+   3
+  ],
+  "labels": "RDFFRFFFFRDFRRFFFF",
+  "fixed": [
+   2,
+   12,
+   12
+  ]
+ },
+ {
+  "scenario": 6,
+  "shape": [
+   2
+  ],
+  "labels": "RF",
+  "fixed": [
+   2
+  ]
+ },
+ {
+  "scenario": 6,
+  "shape": [
+   4,
+   4,
+   2
+  ],
+  "labels": "FRFFFFFFFDFFFRFFFDFRFDFFFDFFFFFF",
+  "fixed": [
+   8,
+   16,
+   14
+  ]
+ },
+ {
+  "scenario": 6,
+  "shape": [
+   3
+  ],
+  "labels": "RDF",
+  "fixed": [
+   3
+  ]
+ },
+ {
+  "scenario": 7,
+  "shape": [
+   3
+  ],
+  "labels": "FRR",
+  "fixed": [
+   3
+  ]
+ },
+ {
+  "scenario": 7,
+  "shape": [
+   5,
+   5
+  ],
+  "labels": "FFFFFRRFFFRRRRFRRRRDRRRRD",
+  "fixed": [
+   25,
+   10
+  ]
+ },
+ {
+  "scenario": 8,
+  "shape": [
+   2
+  ],
+  "labels": "RF",
+  "fixed": [
+   2
+  ]
+ },
+ {
+  "scenario": 8,
+  "shape": [
+   3
+  ],
+  "labels": "RRF",
+  "fixed": [
+   3
+  ]
+ },
+ {
+  "scenario": 8,
+  "shape": [
+   4
+  ],
+  "labels": "RDDF",
+  "fixed": [
+   4
+  ]
+ },
+ {
+  "scenario": 9,
+  "shape": [
+   2
+  ],
+  "labels": "RF",
+  "fixed": [
+   2
+  ]
+ },
+ {
+  "scenario": 10,
+  "shape": [
+   3,
+   4,
+   2
+  ],
+  "labels": "RFDFFFFFRFDFDFFFFFDFFFFF",
+  "fixed": [
+   6,
+   12,
+   12
+  ]
+ },
+ {
+  "scenario": 10,
+  "shape": [
+   3,
+   4
+  ],
+  "labels": "DRFFDRDFFRFF",
+  "fixed": [
+   6,
+   12
+  ]
+ },
+ {
+  "scenario": 11,
+  "shape": [
+   3,
+   5
+  ],
+  "labels": "RRRRRRRRRFFFFFF",
+  "fixed": [
+   15,
+   5
+  ]
+ },
+ {
+  "scenario": 12,
+  "shape": [
+   2
+  ],
+  "labels": "RF",
+  "fixed": [
+   2
+  ]
+ },
+ {
+  "scenario": 13,
+  "shape": [
+   2,
+   2,
+   2,
+   2,
+   2
+  ],
+  "labels": "RRRRFRFRFFFFFFFFRRRRFRFRFFRRFFFR",
+  "fixed": [
+   6,
+   18,
+   10,
+   6,
+   10
+  ]
+ },
+ {
+  "scenario": 13,
+  "shape": [
+   2
+  ],
+  "labels": "FR",
+  "fixed": [
+   2
+  ]
+ },
+ {
+  "scenario": 14,
+  "shape": [
+   2
+  ],
+  "labels": "RF",
+  "fixed": [
+   2
+  ]
+ },
+ {
+  "scenario": 14,
+  "shape": [
+   3
+  ],
+  "labels": "DRF",
+  "fixed": [
+   3
+  ]
+ },
+ {
+  "scenario": 15,
+  "shape": [
+   51
+  ],
+  "labels": "RRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRF",
+  "fixed": [
+   51
+  ]
+ },
+ {
+  "scenario": 15,
+  "shape": [
+   51
+  ],
+  "labels": "RRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRF",
+  "fixed": [
+   51
+  ]
+ },
+ {
+  "scenario": 15,
+  "shape": [
+   51
+  ],
+  "labels": "RRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRF",
+  "fixed": [
+   51
+  ]
+ },
+ {
+  "scenario": 15,
+  "shape": [
+   51
+  ],
+  "labels": "RRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRF",
+  "fixed": [
+   51
+  ]
+ },
+ {
+  "scenario": 15,
+  "shape": [
+   51
+  ],
+  "labels": "RRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRF",
+  "fixed": [
+   51
+  ]
+ },
+ {
+  "scenario": 15,
+  "shape": [
+   51
+  ],
+  "labels": "RRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRF",
+  "fixed": [
+   51
+  ]
+ },
+ {
+  "scenario": 15,
+  "shape": [
+   51
+  ],
+  "labels": "RRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRF",
+  "fixed": [
+   51
+  ]
+ },
+ {
+  "scenario": 15,
+  "shape": [
+   51
+  ],
+  "labels": "RRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRF",
+  "fixed": [
+   51
+  ]
+ },
+ {
+  "scenario": 15,
+  "shape": [
+   51
+  ],
+  "labels": "RRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRF",
+  "fixed": [
+   51
+  ]
+ },
+ {
+  "scenario": 15,
+  "shape": [
+   51
+  ],
+  "labels": "RRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRF",
+  "fixed": [
+   51
+  ]
+ },
+ {
+  "scenario": 16,
+  "shape": [
+   2,
+   3
+  ],
+  "labels": "RRRFRF",
+  "fixed": [
+   4,
+   3
+  ]
+ },
+ {
+  "scenario": 17,
+  "shape": [
+   2,
+   2
+  ],
+  "labels": "FFRF",
+  "fixed": [
+   2,
+   2
+  ]
+ },
+ {
+  "scenario": 18,
+  "shape": [
+   5,
+   4
+  ],
+  "labels": "FFFFFFRFRFDFDRDFDDDF",
+  "fixed": [
+   15,
+   16
+  ]
+ },
+ {
+  "scenario": 18,
+  "shape": [
+   5,
+   4
+  ],
+  "labels": "FFFFFFRFDRDFDRDFDDDF",
+  "fixed": [
+   15,
+   16
+  ]
+ },
+ {
+  "scenario": 19,
+  "shape": [
+   2,
+   2,
+   2,
+   2
+  ],
+  "labels": "FFFFRFFFFFFFFFFF",
+  "fixed": [
+   2,
+   2,
+   2,
+   2
+  ]
+ },
+ {
+  "scenario": 20,
+  "shape": [
+   3,
+   6
+  ],
+  "labels": "RRRRRDRRRRRDFFFFFF",
+  "fixed": [
+   18,
+   0
+  ]
+ },
+ {
+  "scenario": 20,
+  "shape": [
+   5,
+   2
+  ],
+  "labels": "RFRFRFRFFF",
+  "fixed": [
+   5,
+   8
+  ]
+ },
+ {
+  "scenario": 20,
+  "shape": [
+   11,
+   6
+  ],
+  "labels": "RRRRRDRRRRRDRRRRRDRRRRRDRRRRRDRRRRRDRRRRRDRRRRRDRRRRRDRRRRRDFFFFFF",
+  "fixed": [
+   66,
+   0
+  ]
+ },
+ {
+  "scenario": 20,
+  "shape": [
+   3,
+   2
+  ],
+  "labels": "RFRFFF",
+  "fixed": [
+   3,
+   4
+  ]
+ },
+ {
+  "scenario": 20,
+  "shape": [
+   3,
+   6
+  ],
+  "labels": "RRRRRDRRRRRDFFFFFF",
+  "fixed": [
+   18,
+   0
+  ]
+ },
+ {
+  "scenario": 20,
+  "shape": [
+   4,
+   2
+  ],
+  "labels": "RFRFRFFF",
+  "fixed": [
+   4,
+   6
+  ]
+ },
+ {
+  "scenario": 20,
+  "shape": [
+   4,
+   2
+  ],
+  "labels": "RFRFRFFF",
+  "fixed": [
+   4,
+   6
+  ]
+ },
+ {
+  "scenario": 20,
+  "shape": [
+   3,
+   2
+  ],
+  "labels": "RFRFFF",
+  "fixed": [
+   3,
+   4
+  ]
+ },
+ {
+  "scenario": 20,
+  "shape": [
+   4,
+   2
+  ],
+  "labels": "RFRFRFFF",
+  "fixed": [
+   4,
+   6
+  ]
+ },
+ {
+  "scenario": 20,
+  "shape": [
+   11,
+   6
+  ],
+  "labels": "RRRRRDRRRRRDRRRRRDRRRRRDRRRRRDRRRRRDRRRRRDRRRRRDRRRRRDRRRRRDFFFFFF",
+  "fixed": [
+   66,
+   0
+  ]
+ },
+ {
+  "scenario": 21,
+  "shape": [
+   3
+  ],
+  "labels": "FRR",
+  "fixed": [
+   3
+  ]
+ },
+ {
+  "scenario": 22,
+  "shape": [
+   2
+  ],
+  "labels": "RF",
+  "fixed": [
+   2
+  ]
+ },
+ {
+  "scenario": 22,
+  "shape": [
+   3
+  ],
+  "labels": "RRF",
+  "fixed": [
+   3
+  ]
+ },
+ {
+  "scenario": 22,
+  "shape": [
+   4
+  ],
+  "labels": "DRRF",
+  "fixed": [
+   4
+  ]
+ },
+ {
+  "scenario": 23,
+  "shape": [
+   3
+  ],
+  "labels": "DRF",
+  "fixed": [
+   3
+  ]
+ },
+ {
+  "scenario": 23,
+  "shape": [
+   2,
+   2
+  ],
+  "labels": "FRFF",
+  "fixed": [
+   2,
+   2
+  ]
+ },
+ {
+  "scenario": 23,
+  "shape": [
+   5,
+   2,
+   4
+  ],
+  "labels": "FFFFFFFFFFFFFFDFFFFFFRDFFFFFRRDFFFFFRRDF",
+  "fixed": [
+   15,
+   18,
+   16
+  ]
+ },
+ {
+  "scenario": 23,
+  "shape": [
+   2
+  ],
+  "labels": "FR",
+  "fixed": [
+   2
+  ]
+ },
+ {
+  "scenario": 24,
+  "shape": [
+   2,
+   4,
+   2,
+   2
+  ],
+  "labels": "DRDRDDDDRFFFDFFFDFDFDFDFRFFFDFFF",
+  "fixed": [
+   8,
+   16,
+   8,
+   16
+  ]
+ },
+ {
+  "scenario": 24,
+  "shape": [
+   2,
+   3,
+   2
+  ],
+  "labels": "FDFRFFFFFFFF",
+  "fixed": [
+   4,
+   3,
+   4
+  ]
+ },
+ {
+  "scenario": 24,
+  "shape": [
+   4,
+   2,
+   2
+  ],
+  "labels": "DDDDRFFFDRDRDFFF",
+  "fixed": [
+   12,
+   4,
+   4
+  ]
+ },
+ {
+  "scenario": 25,
+  "shape": [
+   2
+  ],
+  "labels": "RF",
+  "fixed": [
+   2
+  ]
+ },
+ {
+  "scenario": 26,
+  "shape": [
+   2
+  ],
+  "labels": "FR",
+  "fixed": [
+   2
+  ]
+ },
+ {
+  "scenario": 26,
+  "shape": [
+   2
+  ],
+  "labels": "FR",
+  "fixed": [
+   2
+  ]
+ },
+ {
+  "scenario": 26,
+  "shape": [
+   2
+  ],
+  "labels": "FR",
+  "fixed": [
+   2
+  ]
+ },
+ {
+  "scenario": 26,
+  "shape": [
+   2,
+   2
+  ],
+  "labels": "RFFF",
+  "fixed": [
+   2,
+   2
+  ]
+ },
+ {
+  "scenario": 27,
+  "shape": [
+   51
+  ],
+  "labels": "RRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRF",
+  "fixed": [
+   51
+  ]
+ },
+ {
+  "scenario": 27,
+  "shape": [
+   51
+  ],
+  "labels": "RRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRF",
+  "fixed": [
+   51
+  ]
+ },
+ {
+  "scenario": 27,
+  "shape": [
+   51
+  ],
+  "labels": "RRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRF",
+  "fixed": [
+   51
+  ]
+ },
+ {
+  "scenario": 27,
+  "shape": [
+   51
+  ],
+  "labels": "RRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRF",
+  "fixed": [
+   51
+  ]
+ },
+ {
+  "scenario": 27,
+  "shape": [
+   51
+  ],
+  "labels": "RRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRF",
+  "fixed": [
+   51
+  ]
+ },
+ {
+  "scenario": 27,
+  "shape": [
+   51
+  ],
+  "labels": "RRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRF",
+  "fixed": [
+   51
+  ]
+ },
+ {
+  "scenario": 27,
+  "shape": [
+   51
+  ],
+  "labels": "RRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRF",
+  "fixed": [
+   51
+  ]
+ },
+ {
+  "scenario": 27,
+  "shape": [
+   51
+  ],
+  "labels": "RRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRF",
+  "fixed": [
+   51
+  ]
+ },
+ {
+  "scenario": 27,
+  "shape": [
+   51
+  ],
+  "labels": "RRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRF",
+  "fixed": [
+   51
+  ]
+ },
+ {
+  "scenario": 27,
+  "shape": [
+   51
+  ],
+  "labels": "RRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRF",
+  "fixed": [
+   51
+  ]
+ },
+ {
+  "scenario": 27,
+  "shape": [
+   51
+  ],
+  "labels": "RRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRF",
+  "fixed": [
+   51
+  ]
+ },
+ {
+  "scenario": 27,
+  "shape": [
+   51
+  ],
+  "labels": "RRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRF",
+  "fixed": [
+   51
+  ]
+ },
+ {
+  "scenario": 27,
+  "shape": [
+   51
+  ],
+  "labels": "RRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRF",
+  "fixed": [
+   51
+  ]
+ },
+ {
+  "scenario": 27,
+  "shape": [
+   51
+  ],
+  "labels": "RRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRF",
+  "fixed": [
+   51
+  ]
+ },
+ {
+  "scenario": 27,
+  "shape": [
+   51
+  ],
+  "labels": "RRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRF",
+  "fixed": [
+   51
+  ]
+ },
+ {
+  "scenario": 27,
+  "shape": [
+   51
+  ],
+  "labels": "RRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRF",
+  "fixed": [
+   51
+  ]
+ },
+ {
+  "scenario": 27,
+  "shape": [
+   51
+  ],
+  "labels": "RRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRF",
+  "fixed": [
+   51
+  ]
+ },
+ {
+  "scenario": 27,
+  "shape": [
+   51
+  ],
+  "labels": "RRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRF",
+  "fixed": [
+   51
+  ]
+ },
+ {
+  "scenario": 27,
+  "shape": [
+   51
+  ],
+  "labels": "RRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRF",
+  "fixed": [
+   51
+  ]
+ },
+ {
+  "scenario": 27,
+  "shape": [
+   51
+  ],
+  "labels": "RRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRF",
+  "fixed": [
+   51
+  ]
+ },
+ {
+  "scenario": 28,
+  "shape": [
+   26
+  ],
+  "labels": "RRRRRRRRRRRRRRRRRRRRRRRRRF",
+  "fixed": [
+   26
+  ]
+ },
+ {
+  "scenario": 28,
+  "shape": [
+   26
+  ],
+  "labels": "RRRRRRRRRRRRRRRRRRRRRRRRRF",
+  "fixed": [
+   26
+  ]
+ },
+ {
+  "scenario": 28,
+  "shape": [
+   26
+  ],
+  "labels": "RRRRRRRRRRRRRRRRRRRRRRRRRF",
+  "fixed": [
+   26
+  ]
+ },
+ {
+  "scenario": 28,
+  "shape": [
+   26
+  ],
+  "labels": "RRRRRRRRRRRRRRRRRRRRRRRRRF",
+  "fixed": [
+   26
+  ]
+ },
+ {
+  "scenario": 28,
+  "shape": [
+   26
+  ],
+  "labels": "RRRRRRRRRRRRRRRRRRRRRRRRRF",
+  "fixed": [
+   26
+  ]
+ },
+ {
+  "scenario": 28,
+  "shape": [
+   26
+  ],
+  "labels": "RRRRRRRRRRRRRRRRRRRRRRRRRF",
+  "fixed": [
+   26
+  ]
+ },
+ {
+  "scenario": 28,
+  "shape": [
+   26
+  ],
+  "labels": "RRRRRRRRRRRRRRRRRRRRRRRRRF",
+  "fixed": [
+   26
+  ]
+ },
+ {
+  "scenario": 28,
+  "shape": [
+   26
+  ],
+  "labels": "RRRRRRRRRRRRRRRRRRRRRRRRRF",
+  "fixed": [
+   26
+  ]
+ },
+ {
+  "scenario": 28,
+  "shape": [
+   26
+  ],
+  "labels": "RRRRRRRRRRRRRRRRRRRRRRRRRF",
+  "fixed": [
+   26
+  ]
+ },
+ {
+  "scenario": 28,
+  "shape": [
+   26
+  ],
+  "labels": "RRRRRRRRRRRRRRRRRRRRRRRRRF",
+  "fixed": [
+   26
+  ]
+ },
+ {
+  "scenario": 28,
+  "shape": [
+   26
+  ],
+  "labels": "RRRRRRRRRRRRRRRRRRRRRRRRRF",
+  "fixed": [
+   26
+  ]
+ },
+ {
+  "scenario": 28,
+  "shape": [
+   26
+  ],
+  "labels": "RRRRRRRRRRRRRRRRRRRRRRRRRF",
+  "fixed": [
+   26
+  ]
+ },
+ {
+  "scenario": 28,
+  "shape": [
+   26
+  ],
+  "labels": "RRRRRRRRRRRRRRRRRRRRRRRRRF",
+  "fixed": [
+   26
+  ]
+ },
+ {
+  "scenario": 28,
+  "shape": [
+   26
+  ],
+  "labels": "RRRRRRRRRRRRRRRRRRRRRRRRRF",
+  "fixed": [
+   26
+  ]
+ },
+ {
+  "scenario": 28,
+  "shape": [
+   26
+  ],
+  "labels": "RRRRRRRRRRRRRRRRRRRRRRRRRF",
+  "fixed": [
+   26
+  ]
+ },
+ {
+  "scenario": 28,
+  "shape": [
+   26
+  ],
+  "labels": "RRRRRRRRRRRRRRRRRRRRRRRRRF",
+  "fixed": [
+   26
+  ]
+ },
+ {
+  "scenario": 28,
+  "shape": [
+   26
+  ],
+  "labels": "RRRRRRRRRRRRRRRRRRRRRRRRRF",
+  "fixed": [
+   26
+  ]
+ },
+ {
+  "scenario": 28,
+  "shape": [
+   26
+  ],
+  "labels": "RRRRRRRRRRRRRRRRRRRRRRRRRF",
+  "fixed": [
+   26
+  ]
+ },
+ {
+  "scenario": 28,
+  "shape": [
+   26
+  ],
+  "labels": "RRRRRRRRRRRRRRRRRRRRRRRRRF",
+  "fixed": [
+   26
+  ]
+ },
+ {
+  "scenario": 28,
+  "shape": [
+   26
+  ],
+  "labels": "RRRRRRRRRRRRRRRRRRRRRRRRRF",
+  "fixed": [
+   26
+  ]
+ },
+ {
+  "scenario": 29,
+  "shape": [
+   2,
+   2,
+   2
+  ],
+  "labels": "FFFFFFRF",
+  "fixed": [
+   2,
+   2,
+   2
+  ]
+ },
+ {
+  "scenario": 29,
+  "shape": [
+   2,
+   2,
+   3,
+   4
+  ],
+  "labels": "FFFFFFFFFFFFFFFFFFFFFFFFDDFDDRFDFFFFDDDDDRDDFFFF",
+  "fixed": [
+   20,
+   4,
+   15,
+   16
+  ]
+ },
+ {
+  "scenario": 29,
+  "shape": [
+   2,
+   2,
+   5
+  ],
+  "labels": "FRFFFFRDFFFRFFFFRDRF",
+  "fixed": [
+   2,
+   6,
+   20
+  ]
+ },
+ {
+  "scenario": 30,
+  "shape": [
+   2,
+   2,
+   2,
+   2,
+   2,
+   2
+  ],
+  "labels": "RFFFRFRFFFFFFFFFFFFFFFFFFFFFFFFFRRFFRRRRFFFFFFFFFFFFFFFFFFFFFFFF",
+  "fixed": [
+   6,
+   18,
+   18,
+   6,
+   6,
+   6
+  ]
+ },
+ {
+  "scenario": 30,
+  "shape": [
+   2,
+   2,
+   2
+  ],
+  "labels": "RFRRFFFF",
+  "fixed": [
+   6,
+   2,
+   2
+  ]
+ },
+ {
+  "scenario": 31,
+  "shape": [
+   2
+  ],
+  "labels": "RF",
+  "fixed": [
+   2
+  ]
+ },
+ {
+  "scenario": 31,
+  "shape": [
+   2
+  ],
+  "labels": "RF",
+  "fixed": [
+   2
+  ]
+ },
+ {
+  "scenario": 31,
+  "shape": [
+   3
+  ],
+  "labels": "DRF",
+  "fixed": [
+   3
+  ]
+ },
+ {
+  "scenario": 32,
+  "shape": [
+   2,
+   3
+  ],
+  "labels": "FRDDRD",
+  "fixed": [
+   2,
+   3
+  ]
+ },
+ {
+  "scenario": 32,
+  "shape": [
+   2,
+   2,
+   2
+  ],
+  "labels": "FFFFFFRF",
+  "fixed": [
+   2,
+   2,
+   2
+  ]
+ },
+ {
+  "scenario": 32,
+  "shape": [
+   2,
+   2,
+   4
+  ],
+  "labels": "RFRFRFRFRFRFRRRF",
+  "fixed": [
+   2,
+   2,
+   16
+  ]
+ },
+ {
+  "scenario": 32,
+  "shape": [
+   2,
+   2
+  ],
+  "labels": "FFRF",
+  "fixed": [
+   2,
+   2
+  ]
+ },
+ {
+  "scenario": 33,
+  "shape": [
+   4,
+   2,
+   5,
+   2
+  ],
+  "labels": "FFFFDFFFFFFFFFDDFFFFFFDFDFFFFFFFDDDDFFFFRFDFDFFFFFRDDDDDFFFFFFFFFFFFFFFFFFFFFFFF",
+  "fixed": [
+   36,
+   12,
+   45,
+   12
+  ]
+ },
+ {
+  "scenario": 34,
+  "shape": [
+   2,
+   2,
+   2,
+   2,
+   2
+  ],
+  "labels": "FFFFFFFRFFFRFDRFFFFRFDDFFDDFRFFF",
+  "fixed": [
+   20,
+   20,
+   20,
+   20,
+   20
+  ]
+ },
+ {
+  "scenario": 35,
+  "shape": [
+   2
+  ],
+  "labels": "RF",
+  "fixed": [
+   2
+  ]
+ },
+ {
+  "scenario": 35,
+  "shape": [
+   4,
+   2
+  ],
+  "labels": "DDDDFRFF",
+  "fixed": [
+   8,
+   2
+  ]
+ },
+ {
+  "scenario": 35,
+  "shape": [
+   3
+  ],
+  "labels": "DRF",
+  "fixed": [
+   3
+  ]
+ },
+ {
+  "scenario": 36,
+  "shape": [
+   2,
+   3,
+   2,
+   2
+  ],
+  "labels": "FRFRRFFFFFFFFRRDRFRFFFRF",
+  "fixed": [
+   6,
+   18,
+   6,
+   14
+  ]
+ },
+ {
+  "scenario": 37,
+  "shape": [
+   3,
+   2
+  ],
+  "labels": "RFFFFF",
+  "fixed": [
+   3,
+   2
+  ]
+ },
+ {
+  "scenario": 38,
+  "shape": [
+   5,
+   4
+  ],
+  "labels": "RRDFRFDFRFDFRFFFRFFF",
+  "fixed": [
+   10,
+   20
+  ]
+ },
+ {
+  "scenario": 38,
+  "shape": [
+   3
+  ],
+  "labels": "DRF",
+  "fixed": [
+   3
+  ]
+ },
+ {
+  "scenario": 39,
+  "shape": [
+   4
+  ],
+  "labels": "DDRF",
+  "fixed": [
+   4
+  ]
+ },
+ {
+  "scenario": 40,
+  "shape": [
+   3
+  ],
+  "labels": "RRF",
+  "fixed": [
+   3
+  ]
+ },
+ {
+  "scenario": 41,
+  "shape": [
+   2,
+   3,
+   4
+  ],
+  "labels": "FFFFFFFFFFFFDRFFDDDFFFFF",
+  "fixed": [
+   10,
+   9,
+   8
+  ]
+ },
+ {
+  "scenario": 41,
+  "shape": [
+   2,
+   2
+  ],
+  "labels": "FFRF",
+  "fixed": [
+   2,
+   2
+  ]
+ },
+ {
+  "scenario": 41,
+  "shape": [
+   2,
+   4,
+   2,
+   4
+  ],
+  "labels": "FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFDDFFDDDDFDFFRRRRDDRFDDDDFDFFDDDD",
+  "fixed": [
+   46,
+   8,
+   18,
+   16
+  ]
+ },
+ {
+  "scenario": 42,
+  "shape": [
+   2
+  ],
+  "labels": "RF",
+  "fixed": [
+   2
+  ]
+ },
+ {
+  "scenario": 42,
+  "shape": [
+   3
+  ],
+  "labels": "RRF",
+  "fixed": [
+   3
+  ]
+ },
+ {
+  "scenario": 42,
+  "shape": [
+   4
+  ],
+  "labels": "RRRF",
+  "fixed": [
+   4
+  ]
+ },
+ {
+  "scenario": 43,
+  "shape": [
+   5,
+   4
+  ],
+  "labels": "RFRFRRRDRRRDRFRFRFRF",
+  "fixed": [
+   5,
+   20
+  ]
+ },
+ {
+  "scenario": 43,
+  "shape": [
+   5,
+   2
+  ],
+  "labels": "RFFFFFRFRF",
+  "fixed": [
+   5,
+   6
+  ]
+ },
+ {
+  "scenario": 44,
+  "shape": [
+   6
+  ],
+  "labels": "DDDRDF",
+  "fixed": [
+   6
+  ]
+ },
+ {
+  "scenario": 44,
+  "shape": [
+   4
+  ],
+  "labels": "DRDF",
+  "fixed": [
+   4
+  ]
+ },
+ {
+  "scenario": 44,
+  "shape": [
+   3
+  ],
+  "labels": "DRF",
+  "fixed": [
+   3
+  ]
+ },
+ {
+  "scenario": 44,
+  "shape": [
+   3
+  ],
+  "labels": "DRF",
+  "fixed": [
+   3
+  ]
+ },
+ {
+  "scenario": 44,
+  "shape": [
+   3
+  ],
+  "labels": "DRF",
+  "fixed": [
+   3
+  ]
+ },
+ {
+  "scenario": 44,
+  "shape": [
+   4
+  ],
+  "labels": "DDRF",
+  "fixed": [
+   4
+  ]
+ },
+ {
+  "scenario": 44,
+  "shape": [
+   5
+  ],
+  "labels": "DDRDF",
+  "fixed": [
+   5
+  ]
+ },
+ {
+  "scenario": 44,
+  "shape": [
+   3
+  ],
+  "labels": "DRF",
+  "fixed": [
+   3
+  ]
+ },
+ {
+  "scenario": 44,
+  "shape": [
+   3
+  ],
+  "labels": "DRF",
+  "fixed": [
+   3
+  ]
+ },
+ {
+  "scenario": 44,
+  "shape": [
+   4
+  ],
+  "labels": "DRDF",
+  "fixed": [
+   4
+  ]
+ },
+ {
+  "scenario": 44,
+  "shape": [
+   5
+  ],
+  "labels": "DDRDF",
+  "fixed": [
+   5
+  ]
+ },
+ {
+  "scenario": 44,
+  "shape": [
+   3
+  ],
+  "labels": "DRF",
+  "fixed": [
+   3
+  ]
+ },
+ {
+  "scenario": 44,
+  "shape": [
+   3
+  ],
+  "labels": "DRF",
+  "fixed": [
+   3
+  ]
+ },
+ {
+  "scenario": 44,
+  "shape": [
+   4
+  ],
+  "labels": "DRDF",
+  "fixed": [
+   4
+  ]
+ },
+ {
+  "scenario": 44,
+  "shape": [
+   3
+  ],
+  "labels": "DRF",
+  "fixed": [
+   3
+  ]
+ },
+ {
+  "scenario": 44,
+  "shape": [
+   4
+  ],
+  "labels": "DDRF",
+  "fixed": [
+   4
+  ]
+ },
+ {
+  "scenario": 44,
+  "shape": [
+   3
+  ],
+  "labels": "DRF",
+  "fixed": [
+   3
+  ]
+ },
+ {
+  "scenario": 44,
+  "shape": [
+   4
+  ],
+  "labels": "DDRF",
+  "fixed": [
+   4
+  ]
+ },
+ {
+  "scenario": 44,
+  "shape": [
+   4
+  ],
+  "labels": "DRDF",
+  "fixed": [
+   4
+  ]
+ },
+ {
+  "scenario": 45,
+  "shape": [
+   2,
+   2,
+   2
+  ],
+  "labels": "FFFRFFFF",
+  "fixed": null
+ },
+ {
+  "scenario": 46,
+  "shape": [
+   2,
+   2,
+   3
+  ],
+  "labels": "FFFFRFRFFRRF",
+  "fixed": [
+   4,
+   4,
+   9
+  ]
+ }
+]
+}

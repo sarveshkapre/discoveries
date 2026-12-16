@@ -1,0 +1,19 @@
+AutoCedar
+Copyright 2026 AutoCedar Authors
+
+This product is licensed under the Apache License, Version 2.0.
+
+CedarBench. A Verification-Ready Benchmark for Cedar Policy Synthesis.
+https://github.com/neselab/cedarbench/tree/26539202f02af19466002cecc3db42fbada40702
+AutoCedar. Vatsa, Shome, Zhou and Eiers.
+https://arxiv.org/abs/2607.03656
+https://github.com/neselab/cedar-synthesis-engine/tree/a0cf180977d799cf943514b67ffc260fc579b9a5
+
+Changes by Sarvesh Kapre, December 2026.
+The study groups scalar cases into finite products, numbers scenarios
+locally, replaces labels with R, F and D, and keeps only aggregate
+comparison counts for each masked axis. It converts the cases to fibers
+in GridA.lean, GridB.lean and GridC.lean. GridArchive.lean includes
+repeated observations. The numerical data and their encodings retain
+the upstream attribution and Apache 2.0 terms in Apache-2.0.txt.
+The package's MIT license applies to original code and proofs.

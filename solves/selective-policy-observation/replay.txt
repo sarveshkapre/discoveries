@@ -1,0 +1,111 @@
+Lean 4.36.0 with Mathlib at fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+All 12 modules compiled and passed individual kernel replay.
+Used the LeanChecker.lean entry point with --tstack=65536 and -j1.
+
+'Policy.selective_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GridCut.forced_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GridCut.aggregate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GridCut.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GridCut.optimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GridCut.endpoints' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GridCut.half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GridCut.checked_totals' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GridCut.pass60' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GridCut.pass58' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GridCut.pass59' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GridCut.matched_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GridCut.complete_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rectangle.remove_forced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rectangle.exact_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rectangle.blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rectangle.dominated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rectangle.price_bound' depends on axioms: [propext, Quot.sound]
+'Rectangle.choose_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rectangle.uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rectangle.sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+replaying Observation
+replaying Selective
+replaying GridCut
+replaying GridTotal
+replaying GridA
+replaying GridB
+replaying GridC
+replaying GridArchive
+replaying RectangleCut
+replaying BlockCut
+replaying SizeCut
+replaying SharpGrid
+
+'Policy.interval' does not depend on any axioms
+'Policy.realizable' does not depend on any axioms
+'Policy.liftRefinement' does not depend on any axioms
+'Policy.mixed_iff_both_vary' does not depend on any axioms
+
+The Lean total theorems quantify over labelings of the literal fiber lists.
+The Python replay ties the lists to grids.json and enumerates every completion.
+The archived comparison counts are inputs. Their joint attainability is checked.
+No regeneration of an earlier model or original source benchmark is assumed.
+102229062dad44a9d240dc5243c38782bac854a3c39f842376beef3336afe886  grids.json
+
+python3 -IB certify.py
+full scenarios, scopes, cells, axes, pairs 47 166 3404 262 6032
+floor 3309
+best 3410
+gap 101
+least 3538
+greatest 3756
+count 1387456
+variable 69
+positive gap 16
+ambiguous optimum 37
+matched scenarios, scopes, cells, axes, pairs 46 165 3396 259 6008
+floor 3303
+best 3404
+gap 101
+least 3532
+greatest 3750
+count 1387455
+variable 69
+positive gap 16
+ambiguous optimum 37
+archived 3747
+strictly higher 19
+higher by axis 54
+unique compatible 122
+multiple compatible 43
+unmatched indices [164]
+positive gaps (index, floor, optimum)
+8 43 46
+9 112 117
+17 26 30
+20 30 35
+48 15 18
+50 55 66
+52 15 18
+57 55 66
+66 20 32
+68 12 20
+115 14 18
+122 3 5
+126 20 22
+131 41 44
+139 24 44
+143 17 22
+GridA.lean c4e6b15411d6cb95395d8d650942a077bb7a24bcc0ebf59e31e61b530bd781c0
+GridB.lean 7dfacb15b1f1b34e7707de53f4aee06f9ecfaea995b19b3f1c03bfbc57927405
+GridC.lean 37bf84ac99bd0195b4e84526d19467526f9cc55ad775c505398037d82d1fa18f
+GridArchive.lean 25b156291f02bd1bd890c313fe6bbfea53371be4103852811ebdc6d1640fcb2b
+df21845a09a839157d1516fa4feefeb39b767ae894ffadd4a04c078e730d683b  certify.py
+
+python3 -IB rectangles.py
+2 x 2, 2 colors, 81 patterns. Maxima [4, 3]
+2 x 3, 2 colors, 729 patterns. Maxima [5, 3]
+2 x 4, 2 colors, 6561 patterns. Maxima [8, 3]
+2 x 5, 2 colors, 59049 patterns. Maxima [9, 3]
+3 x 3, 2 colors, 19683 patterns. Maxima [9, 6]
+2 x 2, 3 colors, 256 patterns. Maxima [4, 3]
+2 x 3, 3 colors, 4096 patterns. Maxima [5, 3]
+3 x 3, 3 colors, 262144 patterns. Maxima [9, 6]
+Total patterns 352599 weight tests 705198
+468e08bb784b8d10ad000788a1fb56582e176f95d6960084d4ae94e587d34bd8  rectangles.py
