@@ -1,6 +1,6 @@
 # Mathematics
 
-328 public records. Each title opens the statement, evidence and review history.
+330 public records. Each title opens the statement, evidence and review history.
 
 ## Accounting
 
@@ -100,6 +100,7 @@
 
 ## Combinatorics
 
+- [The worst extra cost of a shared table](<records/shared-completion-rectangles.md>) · Lean proof · 2026-12-15
 - [Separated minor increments for growing boxes](<records/kursungoz-weighted-boxes.md>) · Partial result · 2026-12-15
 
 ## Comparison
@@ -210,6 +211,10 @@
 ## Dimension bound
 
 - [All ternary linear blocks through rank four](<records/trifferent-block-dimension-four.md>) · Two exact enumerations · 2026-12-15
+
+## Discrete optimization
+
+- [The cost of preserving one set of decisions](<records/policy-fixed-completion.md>) · Lean and enumeration · 2026-12-15
 
 ## Distinct partial sums
 

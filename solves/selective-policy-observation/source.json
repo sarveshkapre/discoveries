@@ -1,0 +1,139 @@
+{
+  "slug": "selective-policy-observation",
+  "title": "The cost of sharing a completion across missing coordinates",
+  "records": [
+    "shared-completion-rectangles",
+    "policy-fixed-completion"
+  ],
+  "author": "Sarvesh Kapre",
+  "source": "https://github.com/sarveshkapre/discoveries/tree/1e70555aed7439a1f636525d63f080198c835028/solves/selective-policy-observation",
+  "source_date": "2026-12-15",
+  "category": "Combinatorial optimization",
+  "verification": "Four totals give the exact binary answer on any rectangle. For n rows and m columns, both at least two, the largest possible extra cost is nm if the dimensions have a common factor greater than one. Otherwise it is nm − 1. A separate comparison certifies 101 extra lookups across 166 finite grids.",
+  "lean": "4.36.0",
+  "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "targets": [
+    "BlockCut",
+    "GridA",
+    "GridArchive",
+    "GridB",
+    "GridC",
+    "GridCut",
+    "GridTotal",
+    "Observation",
+    "RectangleCut",
+    "Selective",
+    "SharpGrid",
+    "SizeCut"
+  ],
+  "public_files": {
+    "Apache-2.0.txt": {
+      "path": "solves/selective-policy-observation/Apache-2.0.txt",
+      "git_blob": "dd60944bc951886592b0f093ef2a3b4ae88353cd"
+    },
+    "BlockCut.lean": {
+      "path": "solves/selective-policy-observation/BlockCut.lean",
+      "git_blob": "ec103780d2014d6f5fd84ba8d9c05ec612360907"
+    },
+    "GridA.lean": {
+      "path": "solves/selective-policy-observation/GridA.lean",
+      "git_blob": "fa5fd0ec65c299a89173ad30ef38851bedff044a"
+    },
+    "GridArchive.lean": {
+      "path": "solves/selective-policy-observation/GridArchive.lean",
+      "git_blob": "97c256fbd1b02d66524475340006831fa590c2da"
+    },
+    "GridB.lean": {
+      "path": "solves/selective-policy-observation/GridB.lean",
+      "git_blob": "3cfc69032d6b7618bbd237b2ac75268ec36b2280"
+    },
+    "GridC.lean": {
+      "path": "solves/selective-policy-observation/GridC.lean",
+      "git_blob": "03c7f1d3671ed6273089990247f96f59eae399fb"
+    },
+    "GridCut.lean": {
+      "path": "solves/selective-policy-observation/GridCut.lean",
+      "git_blob": "3dec8b8c3fecdd5a3a7570705b07c0e8cd442b87"
+    },
+    "GridTotal.lean": {
+      "path": "solves/selective-policy-observation/GridTotal.lean",
+      "git_blob": "f2063d0d28149f29d34a7aa3d67e49d73608329e"
+    },
+    "LICENSE": {
+      "path": "solves/selective-policy-observation/LICENSE",
+      "git_blob": "1cadab39e352e2ba42c5a550b2bcab6011e88e72"
+    },
+    "NOTICE.txt": {
+      "path": "solves/selective-policy-observation/NOTICE.txt",
+      "git_blob": "bbb0eb678f6f92e6bd1a4245f86fd87037f42722"
+    },
+    "Observation.lean": {
+      "path": "solves/selective-policy-observation/Observation.lean",
+      "git_blob": "43a68e3d3d642d8f56af835a532ef67bf9044a29"
+    },
+    "RectangleCut.lean": {
+      "path": "solves/selective-policy-observation/RectangleCut.lean",
+      "git_blob": "679ae579e251f0adefe43debe8fd679e03e4f2f7"
+    },
+    "Selective.lean": {
+      "path": "solves/selective-policy-observation/Selective.lean",
+      "git_blob": "ee0e5b59fe93645d68bbfcc8609e9519ce67a0d8"
+    },
+    "SharpGrid.lean": {
+      "path": "solves/selective-policy-observation/SharpGrid.lean",
+      "git_blob": "8cd0a096c8cc30249ec5ed36f191de8b33cef8f6"
+    },
+    "SizeCut.lean": {
+      "path": "solves/selective-policy-observation/SizeCut.lean",
+      "git_blob": "099c57ef1f705b7bea83f63efd8342ae3b588384"
+    },
+    "certify.py": {
+      "path": "solves/selective-policy-observation/certify.py",
+      "git_blob": "0c51c44463a4afca60bde5baa7c68584ea13c1cf"
+    },
+    "grids.json": {
+      "path": "solves/selective-policy-observation/grids.json",
+      "git_blob": "b92ceeab29ec582600d85f0e0c237c43f48e89b6"
+    },
+    "lake-manifest.json": {
+      "path": "solves/selective-policy-observation/lake-manifest.json",
+      "git_blob": "f7f5a3901bb5780a5b07eb8cdf5b0188e532087f"
+    },
+    "lakefile.toml": {
+      "path": "solves/selective-policy-observation/lakefile.toml",
+      "git_blob": "3bdddbaf8ff788316effd23b207c83e5db29786f"
+    },
+    "lean-toolchain": {
+      "path": "solves/selective-policy-observation/lean-toolchain",
+      "git_blob": "00f848359b1cdaf7c12cd6b7acc5b4364752e154"
+    },
+    "paper.pdf": {
+      "path": "solves/selective-policy-observation/paper.pdf",
+      "git_blob": "70c10ce44ff4a4d19a612a6302ae4ac7704b6bb2"
+    },
+    "paper.tex": {
+      "path": "solves/selective-policy-observation/paper.tex",
+      "git_blob": "f9424121b07a9126f6a54d573e8091991dbfbb3b"
+    },
+    "preview.png": {
+      "path": "solves/selective-policy-observation/preview.png",
+      "git_blob": "683ed6c7c830e35e8a1fb50a46e6f4ac2989b5cb"
+    },
+    "rectangles.py": {
+      "path": "solves/selective-policy-observation/rectangles.py",
+      "git_blob": "6300cffd1457aeb1828152d91d58f09eddd26761"
+    },
+    "replay.txt": {
+      "path": "solves/selective-policy-observation/replay.txt",
+      "git_blob": "9f3a04766d30548b14f896c741d886a2dd9c8032"
+    }
+  },
+  "paper": {
+    "version": "v1",
+    "edition": "Author preprint, December 15, 2026",
+    "sha256": "7f20b6a243126ac952bdba5884668e5e7ba7ecc61e31d95821596cce1f8c87b4",
+    "url": "https://github.com/sarveshkapre/discoveries/blob/683891312a32376129be209edb4fc32ceef52886/solves/selective-policy-observation/paper.pdf"
+  },
+  "revision": "683891312a32376129be209edb4fc32ceef52886",
+  "site_pending": true
+}

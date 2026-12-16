@@ -4,6 +4,8 @@ Dates follow the public contribution records. Pull-request opening and merge dat
 
 ## 2026-12-15
 
+- [The worst extra cost of a shared table](<records/shared-completion-rectangles.md>) · Lean proof
+- [The cost of preserving one set of decisions](<records/policy-fixed-completion.md>) · Lean and enumeration
 - [Sharp sizes for contact certificates](<records/sharp-contact-supports.md>) · Lean and written proof
 - [Exact contact times along a translation](<records/proofmesh-rigid-translation.md>) · Lean proof
 - [A translated tetrahedron loses two faces](<records/proofmesh-translated-export.md>) · Lean and measurement
