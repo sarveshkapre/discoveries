@@ -144,7 +144,7 @@ These submissions await independent review. Their Lean files cover the specific 
 
 The [joint manuscript index](collaborations/sunidhiashtekar/manuscripts/README.md) lists 41 coauthored papers and verification notes, with sources, prior work and editorial status for each.
 
-Our two latest notes identify [the first two exceptions to a squared-totient bound](collaborations/sunidhiashtekar/manuscripts/squared-totients/README.md) and establish [a sharp threshold for large character degrees](collaborations/sunidhiashtekar/manuscripts/solvable-sylow/README.md).
+We found [the exact minimum at the second exception to a squared-totient bound](collaborations/sunidhiashtekar/manuscripts/squared-totients/minimum/README.md). Our [Hexagon preprint](https://hexagonmath.org/2612.02248v1) gives the least witness at 482,254 as 249,278,581,071. Our [Sylow threshold paper](https://hexagonmath.org/2612.01835v1) establishes where the conclusion about large character degrees breaks down.
 
 The [working research collection](collaborations/working-notes/README.md) includes Sunidhi’s partial proofs, computational searches, Boolean model audits and ten studies in machine learning and perception. Its [question index](collaborations/working-notes/QUESTIONS.md) links the evidence and unresolved steps for each problem.
 

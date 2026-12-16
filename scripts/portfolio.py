@@ -41,10 +41,16 @@ def joint_index():
         plain = lambda s: re.sub(r'\[([^]]+)\]\([^)]+\)',r'\1',s.strip()).replace('*','')
         references = []
         for label, href in re.findall(r'\[([^]]+)\]\((https://[^)]+)\)', status):
-            if re.fullmatch(r'https://(?:hexagonmath\.org/\d{4}\.\d+v\d+|github\.com/sunidhiashtekar/discoveries/tree/[a-f0-9]{40}/manuscripts/[a-z0-9/-]+|palomar-registry\.org/entry\.html\?id=PALOMAR-[0-9-]+&version=\d+)', href):
+            if re.fullmatch(r'https://(?:mathworld\.wolfram\.com/TotientFunction\.html|hexagonmath\.org/\d{4}\.\d+v\d+|github\.com/sunidhiashtekar/discoveries/tree/[a-f0-9]{40}/manuscripts/[a-z0-9/-]+|palomar-registry\.org/entry\.html\?id=PALOMAR-[0-9-]+&version=\d+)', href):
                 references.append(dict(label=label, url=href))
+        display_status = plain(status.split(' [')[0])
+        # A leading Hexagon link already appears in references.
+        if re.match(r'\[Hexagon v\d+\]\(https://hexagonmath\.org/', status.strip()) and references:
+            display_status = 'Public preprint.'
+        if path == 'squared-totients/minimum/minimum.pdf':
+            references.append(dict(label='Verification', url=f'{BASE}/tree/main/{JOINT}/squared-totients/minimum'))
         rows.append(dict(title=title, url=url,
-                         summary=plain(claim), status=plain(status.split(' [')[0]),
+                         summary=plain(claim), status=display_status,
                          **({'references': references} if references else {})))
     if not rows or len({r['url'] for r in rows})!=len(rows) or f'{len(rows)} joint' not in source:
         raise ValueError('Review joint manuscript inventory')
