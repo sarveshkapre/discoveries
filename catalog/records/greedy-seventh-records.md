@@ -20,3 +20,4 @@ Additive combinatorics · 2026-12-13 · Record theorem
 - [Earlier seventh-term formula](<https://github.com/FlareZ123/sniper/blob/a034344068268aa4cb1475bb9bfb613e2b14930d/problems/greedy-bh-quasipolynomial/im-results/seventh-term-full-quasipolynomial-agent25.md>)
 - [First six terms and degree theorem](<https://hexagonmath.org/2612.01603v1>)
 - [Archived prefix proof](<https://doi.org/10.5281/zenodo.25145392>)
+- [Archived proof supplement v1.0.0](<https://doi.org/10.5281/zenodo.25268668>)

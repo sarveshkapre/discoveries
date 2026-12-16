@@ -20,3 +20,4 @@ Combinatorics · 2026-12-15 · Method comparison
 - [Yuan and Zhu](<https://arxiv.org/abs/2611.11262>)
 - [Sun and Ge](<https://arxiv.org/abs/2612.20852>)
 - [Girardi and coauthors](<https://arxiv.org/abs/2612.20309>)
+- [Archived proof supplement v1.0.0](<https://doi.org/10.5281/zenodo.25269413>)

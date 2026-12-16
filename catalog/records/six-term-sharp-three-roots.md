@@ -20,3 +20,4 @@ Real algebra · 2026-12-15 · Sharp upper bound
 - [Hedanbaomi’s earlier construction](<https://github.com/open-goat/pequalnp-proofs/pull/13871>)
 - [Original eight-root theorem](<https://sarveshkapre.com/papers/eight-positive-roots/>)
 - [Source adapted for Lean 4.33.1](<https://github.com/sarveshkapre/eight-positive-roots/tree/6d650fe316d1d3160f038f885e4b77d25a7e8c8a>)
+- [Archived proof supplement v1.0.0](<https://doi.org/10.5281/zenodo.25269007>)

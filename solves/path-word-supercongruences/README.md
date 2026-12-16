@@ -4,6 +4,8 @@ Sarvesh Kapre · December 15, 2026 · v1.0.0
 
 [Paper](paper.pdf) · [TeX](paper.tex) · [BibTeX](citation.bib) · [Proof files at a pinned revision](https://github.com/sarveshkapre/discoveries/tree/24e49f9cb80453fe7d2f4c9a442fe85c9df0dc7e/solves/path-word-supercongruences) · [Verification](replay.txt)
 
+Archived software DOI [10.5281/zenodo.25268899](https://doi.org/10.5281/zenodo.25268899) · [Download the proof ZIP](https://zenodo.org/records/25268899/files/path-word-supercongruences-lean-v1.0.0.zip?download=1)
+
 In the reciprocal determinant of a path with loops, shift selected indices down by one. A run of length 2 modulo 3 is singular. Link successive singular runs across a single unshifted site. A chain of b such runs contributes exactly b − ⌊b/p⌋ to the minimum p-adic valuation over positive multiplicity vectors. The contributions add over chains.
 
 Lean verifies the chain estimate from local hypotheses, the forced digit and an unshifted tower. The sharp examples, matrix estimates and relative cubic congruence for each supported block are proved on paper. Exact checks cover 3,832 short witnesses and 42 longer cases.

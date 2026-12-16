@@ -21,3 +21,4 @@ Circuit complexity · 2026-12-15 · Lower bounds
 - [Sheep12358 on 136358](<https://github.com/open-goat/pequalnp-proofs/pull/180038>)
 - [Henri-Mertens on 136418](<https://github.com/open-goat/pequalnp-proofs/pull/172323>)
 - [Auxiliary result by tmuniz1901-code](<https://github.com/open-goat/pequalnp-proofs/pull/16459>)
+- [Archived proof supplement v1.0.0](<https://doi.org/10.5281/zenodo.25269261>)

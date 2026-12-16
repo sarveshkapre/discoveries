@@ -20,3 +20,4 @@ Combinatorics · 2026-12-15 · Construction check
 - [Mapika’s reduction](<https://github.com/lefttosolve2/open-math-agents/pull/108871>)
 - [Mapika’s large-order estimate](<https://github.com/Mapika/open-math-agents/blob/5ebaaf6f88614abe8f774026e933f1cdf11c6e9a/research/harrary-connected-maps/eventual.md>)
 - [Formal maximum-value result](<https://lefttosolve.com/p/oeis-a359628>)
+- [Archived proof supplement v1.0.0](<https://doi.org/10.5281/zenodo.25268184>)

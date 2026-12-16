@@ -20,3 +20,4 @@ Combinatorics · 2026-12-15 · Proof check
 - [Xie’s November version](<https://doi.org/10.5281/zenodo.24630779>)
 - [Xie’s December revision, Lemma 8.1](<https://aixiv.online/pdf/2612.03519v2#page=17>)
 - [Fang’s separate Delannoy result](<https://hexagonmath.org/2611.01343v1>)
+- [Archived proof supplement v1.0.0](<https://doi.org/10.5281/zenodo.25268662>)

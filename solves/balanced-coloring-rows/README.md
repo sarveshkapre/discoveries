@@ -4,6 +4,8 @@ Sarvesh Kapre · December 15, 2026 · v1.0.0
 
 [Paper](paper.pdf) · [TeX](paper.tex) · [BibTeX](citation.bib) · [Proof files at a pinned revision](https://github.com/sarveshkapre/discoveries/tree/60ac34b7aecb7a698887ff73f542d5009c177572/solves/balanced-coloring-rows) · [Verification](replay.txt)
 
+Archived software DOI [10.5281/zenodo.25267826](https://doi.org/10.5281/zenodo.25267826) · [Download the proof ZIP](https://zenodo.org/records/25267826/files/balanced-coloring-rows-lean-v1.0.0.zip?download=1)
+
 In a balanced r-coloring every r + 1 vertices see all r colors. Fix one color. If s ≥ 5 and r ≥ 7s(s − 3) + 2, then every sr + 1 vertices contain s + 1 vertices avoiding it. A separate count allows r ≥ 56 at s = 5. The size sr + 1 is sharp for prime powers r in this range.
 
 The sufficient threshold is quadratic in s. The local argument uses a minimum partition and independently enlarges its rows. A separate theorem excludes translation-invariant balanced colorings on a prime layer of size 2r + 1 < p < (r + 1)². The main theorem gives no new global cutoff for Erdős 617.

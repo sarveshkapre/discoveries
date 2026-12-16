@@ -20,3 +20,4 @@ Geometry of numbers · 2026-12-15 · Classical consequence
 - [Bost and Chen, Proposition 1.11](<https://arxiv.org/abs/1203.0216>)
 - [Chekuri, Quanrud and Xu, Theorem 2.1](<https://chekuri.cs.illinois.edu/papers/kcut-revisited-sidma.pdf>)
 - [Wainwright, Jaakkola and Willsky on tree reweighting](<https://people.csail.mit.edu/tommi/papers/WaiJaaWil05_Upper.pdf>)
+- [Archived proof supplement v1.0.0](<https://doi.org/10.5281/zenodo.25269269>)

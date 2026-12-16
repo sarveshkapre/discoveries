@@ -63,6 +63,10 @@ def software_dois(papers):
     for slug, doi in software.items():
         if slug not in papers or not re.fullmatch(r'10[.]5281/zenodo[.][0-9]+', doi):
             raise ValueError('Check software deposit for '+slug)
+        if f'(https://doi.org/{doi})' not in (ROOT/'solves'/slug/'README.md').read_text():
+            raise ValueError('Check software DOI in README for '+slug)
+    if len(set(software.values())) != len(software):
+        raise ValueError('A software version DOI cannot identify multiple studies')
     return software
 
 

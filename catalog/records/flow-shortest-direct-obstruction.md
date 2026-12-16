@@ -20,3 +20,4 @@ Graph theory · 2026-12-15 · Graph flows
 - [Esperet et al., Problem 2.6](<https://arxiv.org/pdf/2512.17342v4#page=6>)
 - [Goel’s cut criterion and bound](<https://hexagonmath.org/2611.00521v1>)
 - [Goel’s uniform connectivity results](<https://hexagonmath.org/2611.01084v2>)
+- [Archived proof supplement v1.0.0](<https://doi.org/10.5281/zenodo.25268666>)

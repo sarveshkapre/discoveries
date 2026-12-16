@@ -4,6 +4,8 @@ Sarvesh Kapre · December 13, 2026 · v1.0.0
 
 [Paper](paper.pdf) · [TeX](paper.tex) · [BibTeX](citation.bib) · [Proof files at a pinned revision](https://github.com/sarveshkapre/discoveries/tree/ee4fab56179b8a9608046deba53344b207512499/solves/witnessed-rise-bound) · [Verification](replay.txt)
 
+Archived software DOI [10.5281/zenodo.25269417](https://doi.org/10.5281/zenodo.25269417) · [Download the proof ZIP](https://zenodo.org/records/25269417/files/witnessed-rise-bound-lean-v1.0.0.zip?download=1)
+
 In any finite walk with unit steps, the number of witnessed rises is at most six fifths of the number of descents. Chardine’s transfer theorem then gives limsup a(N)/N² ≤ 1/22 for Recamán’s sequence. The sharper one-for-one bound holds when all descent heights are distinct.
 
 Lean checks the reverse search, the distinct-height case and the transfer to Recamán’s sequence. The large search relies on the Lean compiler. An independent C++ program expanded 463,131,062 nodes and agreed at every level with the saved counts.

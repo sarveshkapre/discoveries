@@ -20,3 +20,4 @@ Query complexity · 2026-12-15 · Verifier reduction
 - [Finner on generalized Hölder inequalities](<https://doi.org/10.1214/aop/1176989534>)
 - [Goldstein and Rinott, Theorem 1.3](<https://arxiv.org/abs/1508.07267>)
 - [Small-error quantum search](<https://arxiv.org/abs/cs/9904019>)
+- [Archived proof supplement v1.0.0](<https://doi.org/10.5281/zenodo.25269420>)

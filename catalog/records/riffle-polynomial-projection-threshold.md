@@ -21,3 +21,4 @@ Algebraic complexity · 2026-12-15 · Exact threshold
 - [Disjoint recoveries](<https://github.com/open-goat/pequalnp-proofs/discussions/26249>)
 - [Earlier interpolation result](<https://github.com/sarveshkapre/discoveries/tree/b8dfbceb8910c1194aeacd20a2365a26d48769d7/solves/riffle-rank-interpolation>)
 - [Separate all-field lower bound](<https://github.com/sarveshkapre/discoveries/tree/b8dfbceb8910c1194aeacd20a2365a26d48769d7/solves/riffle-rank-lower-bound>)
+- [Archived proof supplement v1.0.0](<https://doi.org/10.5281/zenodo.25269009>)

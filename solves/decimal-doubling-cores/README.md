@@ -4,6 +4,8 @@ Sarvesh Kapre · December 15, 2026 · v1.0.0
 
 [Paper](paper.pdf) · [TeX](paper.tex) · [BibTeX](citation.bib) · [Proof files at a pinned revision](https://github.com/sarveshkapre/discoveries/tree/f2d2cf92ab37fbe6e47fa9127a4d9b8037cb1f9c/solves/decimal-doubling-cores) · [Verification](replay.txt)
 
+Archived software DOI [10.5281/zenodo.25268189](https://doi.org/10.5281/zenodo.25268189) · [Download the proof ZIP](https://zenodo.org/records/25268189/files/decimal-doubling-cores-lean-v1.0.0.zip?download=1)
+
 How many times can you double a repeating decimal before the first equal neighbors appear? Starting with clean digits, surviving 37 doublings guarantees that they will never appear. For decimals allowed an initial nonrepeating part, the cutoff is 68.
 
 There are 1,048 permanent cyclic survivors in 28 orbits under doubling and rotation. For one-sided expansions, 132,578 points survive. Twelve Lean modules verify the cyclic theorem, both sharp examples, the rational tail reduction and the recurrences. Python and C++ independently check the one-sided count and upper bound.

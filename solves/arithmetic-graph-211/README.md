@@ -4,6 +4,8 @@ Sarvesh Kapre · December 15, 2026 · v1.0.0
 
 [Paper](paper.pdf) · [TeX](paper.tex) · [BibTeX](citation.bib) · [Proof files at a pinned revision](https://github.com/sarveshkapre/discoveries/tree/008d30e60a6082fc36aa270de1487864a77bcc34/solves/arithmetic-graph-211) · [Verification](replay.txt)
 
+Archived software DOI [10.5281/zenodo.25267164](https://doi.org/10.5281/zenodo.25267164) · [Download the proof ZIP](https://zenodo.org/records/25267164/files/arithmetic-graph-211-lean-v1.0.0.zip?download=1)
+
 Any 212-coloring of the arithmetic graph at 211 that is periodic in the prime exponents has period index at least 846. The color assigned to each residue class is unrestricted. The proof combines packing, projection, a rank map for small gaps and two independent finite searches.
 
 The threshold excludes translation-equivariant colorings and more general periodic assignments with at most 845 residue classes. At order 212 the 169 labels with no prime factor above 59 still fit. The three additional labels with largest prime factor 61 make the assignment impossible. The unrestricted choice between 212 and 213 colors is outside this result.

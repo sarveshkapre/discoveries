@@ -24,3 +24,4 @@ Circuit complexity · 2026-12-15 · Exact rank
 - [Pjscruggs on the rank bound](<https://github.com/pjscruggs/pequalnp-proofs/blob/7da7d81614b93ea808c11ac27f27136942fec385/notes/star-intersection-atlas/larger-planes.md>)
 - [Three-intersection example](<https://github.com/open-goat/pequalnp-proofs/discussions/23239>)
 - [Knop, Lovett, McGuire and Yuan, Claim 4.1](<https://arxiv.org/abs/2010.08994>)
+- [Archived proof supplement v1.0.0](<https://doi.org/10.5281/zenodo.25269267>)

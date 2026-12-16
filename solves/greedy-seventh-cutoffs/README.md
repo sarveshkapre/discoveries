@@ -4,6 +4,8 @@ Sarvesh Kapre · December 13, 2026 · v1.0.0
 
 [Paper](paper.pdf) · [TeX](paper.tex) · [BibTeX](citation.bib) · [Proof files at a pinned revision](https://github.com/sarveshkapre/discoveries/tree/13b9f8dc1fb29b06eb7cc8b8117924df65e7088a/solves/greedy-seventh-cutoffs) · [Verification](replay.txt)
 
+Archived software DOI [10.5281/zenodo.25268668](https://doi.org/10.5281/zenodo.25268668) · [Download the proof ZIP](https://zenodo.org/records/25268668/files/greedy-seventh-cutoffs-lean-v1.0.0.zip?download=1)
+
 The seventh positive term of the greedy Bₕ set has a formula of least period 300 from h = 92. Separating the inputs into two classes gives two strictly increasing subsequences. Every high input is a record, and the last low record occurs at 2,100. The limiting fraction of inverted pairs is irrational.
 
 Six Lean modules verify the period, cutoffs and record rule on the explicit table. Separate integer checks establish the greedy minimum. The paper proves the inversion asymptotic.

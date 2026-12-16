@@ -4,6 +4,8 @@ Sarvesh Kapre · December 15, 2026 · v1.0.0
 
 [Paper](paper.pdf) · [TeX](paper.tex) · [BibTeX](citation.bib) · [Proof files at a pinned revision](https://github.com/sarveshkapre/discoveries/tree/b757cc72878498d25dacdee6566ac47742571c5e/solves/riffle-width-restrictions) · [Verification](replay.txt)
 
+Archived software DOI [10.5281/zenodo.25269009](https://doi.org/10.5281/zenodo.25269009) · [Download the proof ZIP](https://zenodo.org/records/25269009/files/riffle-width-restrictions-lean-v1.0.0.zip?download=1)
+
 A two-block equality test shares a list of polynomial samples. Each use contributes a matrix of rank at most one. How short can the list be if the n requested coordinates are allowed to change?
 
 Every choice of basis needs at least n(n+1)/2 polynomial reads over any field. The bound is exact over the rationals for even n and for n = 3. The paper proves the reduction in writing. Lean checks the dimension argument under explicit hypotheses and a six-read example.

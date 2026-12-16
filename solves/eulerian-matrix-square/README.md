@@ -4,6 +4,8 @@ Sarvesh Kapre · December 15, 2026 · v1.0.0
 
 [Paper](paper.pdf) · [TeX](paper.tex) · [BibTeX](citation.bib) · [Proof files at a pinned revision](https://github.com/sarveshkapre/discoveries/tree/f250ae6ac694154a260a138145d77f64c2fc1399/solves/eulerian-matrix-square) · [Verification](replay.txt)
 
+Archived software DOI [10.5281/zenodo.25268662](https://doi.org/10.5281/zenodo.25268662) · [Download the proof ZIP](https://zenodo.org/records/25268662/files/eulerian-matrix-square-lean-v1.0.0.zip?download=1)
+
 After removing the common factor x, the row polynomials of the ordinary square of the Eulerian triangle have simple negative roots and strictly interlace through row 1,024. A separate proof shows that the midpoint required by Lemma 8.1(2) of Qihang Xie’s December revision does not exist at row 352.
 
 Two integer programs certify 522,753 intervals. The second verifier checks 2,093,060 signs, including both endpoints of each interval and the two outside signs of each row. The midpoint result concerns the argument for all rows. It gives no counterexample to real-rootedness or interlacing.

@@ -20,3 +20,4 @@ Combinatorics · 2026-12-13 · Growth bound
 - [Chardine’s formalization](<https://github.com/eyusd/recaman-growth/tree/a4ead171af5be0f5cc199d4d7eadb16b3afcb75f>)
 - [Four-thirds bound](<https://rainwangphy.github.io/aftd-platform/blog/2026-12-09-arxiv-2612-03291-3/>)
 - [Drawdown two](<https://rainwangphy.github.io/aftd-platform/blog/2026-12-08-op-2872/>)
+- [Archived proof supplement v1.0.0](<https://doi.org/10.5281/zenodo.25269417>)

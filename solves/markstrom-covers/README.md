@@ -4,6 +4,8 @@ Sarvesh Kapre · December 15, 2026 · v1.0.0
 
 [Paper](paper.pdf) · [TeX](paper.tex) · [BibTeX](citation.bib) · [Proof files at a pinned revision](https://github.com/sarveshkapre/discoveries/tree/29733626d6463898c83460236590f5ebac275707/solves/markstrom-covers) · [Verification](replay.txt)
 
+Archived software DOI [10.5281/zenodo.25268782](https://doi.org/10.5281/zenodo.25268782) · [Download the proof ZIP](https://zenodo.org/records/25268782/files/markstrom-covers-lean-v1.0.0.zip?download=1)
+
 In any abelian voltage cover of the 24-vertex Markström graph, every vertex lies on a simple cycle of length 8, 16 or 32. A connected five-sheet example needs 32. The proof allows infinite groups and torsion.
 
 The eight root cases use 737 nodes. Lean checks the voltage implications, and Python checks the graph witnesses. With arbitrary permutations of three sheets, 16-cycles meet at least 17 of the 24 fibers, sharply. For cyclic lifts on five or seven sheets, exactly two and fourteen graph types respectively avoid 4-, 8- and 16-cycles.

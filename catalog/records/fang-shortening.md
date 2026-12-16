@@ -20,3 +20,4 @@ Combinatorics · 2026-12-15 · Binary words
 - [Ali Romman’s disproof and formalization](<https://github.com/aliromman/math/pull/42>)
 - [Bukh and Saatashvili on frequencies](<https://arxiv.org/abs/2509.22619>)
 - [Fang’s final statement, page 236](<https://jexpmath.org/index.php/jem/article/download/Vol-1Issue-2Paper-2/Vol-1Issue-2Paper-2/64885#page=21>)
+- [Archived proof supplement v1.0.0](<https://doi.org/10.5281/zenodo.25268664>)

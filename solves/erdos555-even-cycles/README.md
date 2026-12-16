@@ -4,6 +4,8 @@ Sarvesh Kapre · December 15, 2026 · v1.0.0
 
 [Paper](paper.pdf) · [TeX](paper.tex) · [BibTeX](citation.bib) · [Proof files at a pinned revision](https://github.com/sarveshkapre/discoveries/tree/576064e1e4db5dcb2fd3e4a1c999f172295aaa81/solves/erdos555-even-cycles) · [Verification](replay.txt)
 
+Archived software DOI [10.5281/zenodo.25268388](https://doi.org/10.5281/zenodo.25268388) · [Download the proof ZIP](https://zenodo.org/records/25268388/files/erdos555-even-cycles-lean-v1.0.0.zip?download=1)
+
 For a fixed even length L, let F(k) be the largest cyclic group admitting a translation-invariant edge coloring with at most k colors and no monochromatic cycle of length L. For every even L ≥ 6 the least period of F(k) − 2k − 1 is half the least common multiple of 1 through L. At length four the correction is zero.
 
 The subgroup criterion gives an exact minimum palette and a count at every palette size. Six Lean modules verify components. The general period proof is in the paper. The unrestricted Ramsey problem remains open.

@@ -21,3 +21,4 @@ Combinatorics · 2026-12-15 · Verification
 - [Earlier five-block calculation](<https://isitsolved.com/journal/2612.00727/excluding-exchanges-of-at-most-five-blocks-in-a-fixed>)
 - [Krčadinac’s Steiner designs](<https://web.math.pmf.unizg.hr/~krcko/results/steiner.html>)
 - [Resolvable designs at order 45](<https://bica.the-ica.org/Volumes/84/Reprints/BICA2018-07-Main-Reprint.pdf>)
+- [Archived proof supplement v1.0.0](<https://doi.org/10.5281/zenodo.25269263>)

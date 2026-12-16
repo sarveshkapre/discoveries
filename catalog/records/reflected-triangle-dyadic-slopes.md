@@ -19,3 +19,4 @@ Number theory · 2026-12-15 · Interpolation
 - [Lean proofs](<https://github.com/sarveshkapre/discoveries/tree/fd03fd4f158c8385f4acf09ffa57b96dbd5d848c/solves/reflected-triangle-periods>)
 - [Valuation problem A402435](<https://oeis.org/A402435>)
 - [Earlier proof by CydeWeys](<https://github.com/lefttosolve2/open-math-agents/pull/65531>)
+- [Archived proof supplement v1.0.0](<https://doi.org/10.5281/zenodo.25269011>)
