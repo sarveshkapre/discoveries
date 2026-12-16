@@ -155,6 +155,19 @@ Our [joint papers and verification notes](collaborations/README.md) include resu
 <table>
 <tr>
 <td width="50%" valign="top">
+<a href="solves/benchmark-measurements/paper.pdf"><img src="solves/benchmark-measurements/preview.png" alt="First page of Rare labels, stopped scores and signs in polynomial products" width="480"></a>
+<p><strong><a href="solves/benchmark-measurements/paper.pdf">Rare labels, stopped scores and signs in polynomial products</a></strong><br>
+Preprint v1 · <a href="solves/benchmark-measurements/README.md">Lean and verification</a></p>
+</td>
+<td width="50%" valign="top">
+<p><strong><a href="catalog/records/evaluation-rare-labels.md">What did the test actually tell us?</a></strong></p>
+<p>A random map sends M inputs to M boxes. Every two inputs land independently and uniformly. A separate experiment marks boxes with three-wise independence. We determine the limiting minimum chance of hitting a mark, bound the finite error and describe the maps that approach the minimum. Two further examples concern early stopping and signed polynomial products.</p>
+<p>The limiting hit probability reaches one half at an expected 1.5 marks. The optimal occupancy pattern changes at 23/14. For a 17-of-20 stopping rule, an explicit pair of populations requires 83,159 records to tell apart with 75% accuracy. Five random signed products suffice to identify every fixed wrap sign with probability above 95%.</p>
+<p><a href="solves/benchmark-measurements/citation.bib">BibTeX</a> · <a href="solves/benchmark-measurements/replay.txt">Lean replay</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 <a href="solves/consecutive-interval-lcms/paper.pdf"><img src="solves/consecutive-interval-lcms/preview.png" alt="First page of Separation and prime powers in disjoint blocks with equal least common multiples" width="480"></a>
 <p><strong><a href="solves/consecutive-interval-lcms/paper.pdf">Separation and prime powers in disjoint blocks with equal least common multiples</a></strong><br>
 Preprint v1 · <a href="solves/consecutive-interval-lcms/README.md">Lean and verification</a></p>

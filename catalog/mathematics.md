@@ -1,6 +1,6 @@
 # Mathematics
 
-309 public records. Each title opens the statement, evidence and review history.
+312 public records. Each title opens the statement, evidence and review history.
 
 ## Accounting
 
@@ -533,6 +533,10 @@
 
 - [The least period of the normalized even terms of A386381](<records/reflected-triangle-dyadic-periods.md>) · Lifting verified in Lean · 2026-12-15
 
+## Polynomial products
+
+- [Five random products reveal the signs](<records/evaluation-wrap-signs.md>) · Lean and computation · 2026-12-15
+
 ## Positive predecessors
 
 - [Each repeated positive predecessor adds at least two](<records/pair-count-positive-growth.md>) · Lean proof · 2026-12-15
@@ -587,6 +591,10 @@
 ## Ramsey theory
 
 - [Sharp cycle counts after extending a block coloring](<records/erdos556-standard-extension.md>) · Proof and computation · 2026-12-15
+
+## Random maps
+
+- [When does a random map hit a mark?](<records/evaluation-rare-labels.md>) · Proof and Lean estimates · 2026-12-15
 
 ## Record theorem
 
@@ -697,6 +705,10 @@
 ## Simultaneous insertion
 
 - [The sharp cost of simultaneous Bruhat comparisons](<records/bruhat-poset-completion.md>) · Proof with Lean checks · 2026-12-15
+
+## Stopped testing
+
+- [What a stopped score reveals](<records/evaluation-stopped-scores.md>) · Proof and computation · 2026-12-15
 
 ## Structural bound
 
