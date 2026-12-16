@@ -41,7 +41,7 @@ def joint_index():
         plain = lambda s: re.sub(r'\[([^]]+)\]\([^)]+\)',r'\1',s.strip()).replace('*','')
         references = []
         for label, href in re.findall(r'\[([^]]+)\]\((https://[^)]+)\)', status):
-            if re.fullmatch(r'https://(?:hexagonmath\.org/\d{4}\.\d+v\d+|github\.com/sunidhiashtekar/discoveries/tree/[a-f0-9]{40}/manuscripts/[a-z0-9/-]+|palomar-registry\.org/entry\.html\?id=PALOMAR-[0-9-]+&version=\d+)', href):
+            if re.fullmatch(r'https://(?:mathworld\.wolfram\.com/TotientFunction\.html|hexagonmath\.org/\d{4}\.\d+v\d+|github\.com/sunidhiashtekar/discoveries/tree/[a-f0-9]{40}/manuscripts/[a-z0-9/-]+|palomar-registry\.org/entry\.html\?id=PALOMAR-[0-9-]+&version=\d+)', href):
                 references.append(dict(label=label, url=href))
         display_status = plain(status.split(' [')[0])
         # A leading Hexagon link already appears in references.
