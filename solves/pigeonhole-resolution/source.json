@@ -1,0 +1,92 @@
+{
+  "slug": "pigeonhole-resolution",
+  "title": "How many collision axioms must resolution reuse?",
+  "records": [
+    "php-resolution-reuse-density",
+    "php-resolution-rectangle",
+    "php-resolution-single-collision",
+    "php-resolution-critical-capacity",
+    "php-resolution-parent-order",
+    "php-resolution-solareyon-replay"
+  ],
+  "author": "Sarvesh Kapre",
+  "source": "https://github.com/sarveshkapre/discoveries/tree/0cc0f93aecfd320698fb1d9d4e4d787d855e6a71/solves/pigeonhole-resolution",
+  "source_date": "2026-12-15",
+  "category": "Proof complexity",
+  "verification": "Lean checks the local countermodel, capacity arithmetic and density implication under the stated hypotheses. The proof of the covering property and the schedule count are written arguments. The 130-line question remains open here.",
+  "lean": "4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "targets": [
+    "CollisionStep",
+    "ReuseDensity"
+  ],
+  "public_files": {
+    "CollisionStep.lean": {
+      "path": "solves/pigeonhole-resolution/CollisionStep.lean",
+      "git_blob": "d2b26107bc5cda5fc96f52a177ea1d65ab9d1b4f"
+    },
+    "LICENSE": {
+      "path": "solves/pigeonhole-resolution/LICENSE",
+      "git_blob": "1cadab39e352e2ba42c5a550b2bcab6011e88e72"
+    },
+    "ReuseDensity.lean": {
+      "path": "solves/pigeonhole-resolution/ReuseDensity.lean",
+      "git_blob": "c45f6f59da6913ee95461818cce248385000b7a5"
+    },
+    "check_capacity.py": {
+      "path": "solves/pigeonhole-resolution/check_capacity.py",
+      "git_blob": "e97ad9c880d3fad47c75ea1fa4aba09cd5fd1445"
+    },
+    "check_single_use.py": {
+      "path": "solves/pigeonhole-resolution/check_single_use.py",
+      "git_blob": "93c5d0ffe70c9b0b8df3006997960d2a6c114770"
+    },
+    "check_trace.py": {
+      "path": "solves/pigeonhole-resolution/check_trace.py",
+      "git_blob": "d8374ed88c460d1b660ed90d8f8027c946250657"
+    },
+    "lake-manifest.json": {
+      "path": "solves/pigeonhole-resolution/lake-manifest.json",
+      "git_blob": "14556e58c2f5a74bf800f7ac87d11246956920b3"
+    },
+    "lakefile.toml": {
+      "path": "solves/pigeonhole-resolution/lakefile.toml",
+      "git_blob": "78bb450dff4083952027bcd739df7d7bc8210f68"
+    },
+    "lean-toolchain": {
+      "path": "solves/pigeonhole-resolution/lean-toolchain",
+      "git_blob": "a8afa7d1b02d96f0671eba854a8dc4b416beb473"
+    },
+    "orders.py": {
+      "path": "solves/pigeonhole-resolution/orders.py",
+      "git_blob": "9f244b4f0747c276c0f69b0e74026c6aee7f7eb8"
+    },
+    "paper.pdf": {
+      "path": "solves/pigeonhole-resolution/paper.pdf",
+      "git_blob": "4826895d19c2361de70f476ea5af663e8ff9854c"
+    },
+    "paper.tex": {
+      "path": "solves/pigeonhole-resolution/paper.tex",
+      "git_blob": "83904e60af130b18272d0653a4eaa4008afffaaa"
+    },
+    "preview.png": {
+      "path": "solves/pigeonhole-resolution/preview.png",
+      "git_blob": "cf9754fda01df9d11d21643edc093a4bf007673b"
+    },
+    "replay.py": {
+      "path": "solves/pigeonhole-resolution/replay.py",
+      "git_blob": "11ca412a6f9eb418029d93113df9859928b8f9fc"
+    },
+    "replay.txt": {
+      "path": "solves/pigeonhole-resolution/replay.txt",
+      "git_blob": "6e38f4e43d85e8e79d484b6ff12760f2f679c266"
+    }
+  },
+  "paper": {
+    "version": "v1",
+    "edition": "Author preprint, December 15, 2026",
+    "sha256": "aeda16f1b4a72117fb849f88093ca92368cc48d36530177ca5680ba2a8108ff9",
+    "url": "https://github.com/sarveshkapre/discoveries/blob/a980531e579c640cbdb6afd589460a1b6672df51/solves/pigeonhole-resolution/paper.pdf"
+  },
+  "revision": "a980531e579c640cbdb6afd589460a1b6672df51"
+}

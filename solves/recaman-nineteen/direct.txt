@@ -1,0 +1,8 @@
+Independent traversal: {'depth': 78, 'credit': 88, 'splits': 59921, 'largest subset': 14, 'single': 3683, 'joint': 34680, 'record': 9995, 'forbidden': 11564} bytes 458597
+Rejected: premature leaf
+Rejected: truncated
+Rejected: invalid index
+Rejected: too little fuel
+Rejected: credit overrun
+Direct sample a(100000): 199508
+65-step suffix: every pair passes, triple fails.

@@ -1,0 +1,93 @@
+{
+  "slug": "ordinary-ladder-positivity",
+  "title": "Realizing sink distributions by paths of cliques",
+  "records": [
+    "clique-path-inverse-sink-law",
+    "ordinary-ladder-positivity",
+    "ordinary-ladder-sink-polynomials"
+  ],
+  "author": "Sarvesh Kapre",
+  "source": "https://github.com/sarveshkapre/discoveries/tree/fd03fd4f158c8385f4acf09ffa57b96dbd5d848c/solves/ordinary-ladder-positivity",
+  "source_date": "2026-12-15",
+  "category": "Acyclic orientations and graph polynomials",
+  "verification": "Lean checks the rational reconstruction identities and a coloring transfer. The interlacing and graph arguments are written proofs. Direct counts cover 97,629 orientations and the inverse construction passes 3,279 round-trip tests.",
+  "lean": "4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "targets": [
+    "LadderIdentity",
+    "SinkPaths"
+  ],
+  "public_files": {
+    "LICENSE": {
+      "path": "solves/ordinary-ladder-positivity/LICENSE",
+      "git_blob": "1cadab39e352e2ba42c5a550b2bcab6011e88e72"
+    },
+    "LadderIdentity.lean": {
+      "path": "solves/ordinary-ladder-positivity/LadderIdentity.lean",
+      "git_blob": "ca558123caafdef86822bea2d3d0d82d5b87ce3f"
+    },
+    "SinkPaths.lean": {
+      "path": "solves/ordinary-ladder-positivity/SinkPaths.lean",
+      "git_blob": "8a82b53971a13de315c1b80cd64e4b3ef94ef77e"
+    },
+    "controls.py": {
+      "path": "solves/ordinary-ladder-positivity/controls.py",
+      "git_blob": "ade1acb5c8424f35e682980fa57f2d0e3f8d4483"
+    },
+    "inverse.py": {
+      "path": "solves/ordinary-ladder-positivity/inverse.py",
+      "git_blob": "cdb7799ab0a645b68d9e152e2bd35b2900d8d4b5"
+    },
+    "ladder.py": {
+      "path": "solves/ordinary-ladder-positivity/ladder.py",
+      "git_blob": "d4a7bdeaacf4c3173b49b6e31f6c7a639454b00b"
+    },
+    "ladder.txt": {
+      "path": "solves/ordinary-ladder-positivity/ladder.txt",
+      "git_blob": "8dfb402961d60be9b713e13fe4fe96f1e7f8f4f9"
+    },
+    "lake-manifest.json": {
+      "path": "solves/ordinary-ladder-positivity/lake-manifest.json",
+      "git_blob": "c5f32aa428fd7932947f6c8cfa1b7fba5391c7f3"
+    },
+    "lakefile.toml": {
+      "path": "solves/ordinary-ladder-positivity/lakefile.toml",
+      "git_blob": "929208a8b396020ea9f4edd78b03aec804ac8a6f"
+    },
+    "lean-toolchain": {
+      "path": "solves/ordinary-ladder-positivity/lean-toolchain",
+      "git_blob": "a8afa7d1b02d96f0671eba854a8dc4b416beb473"
+    },
+    "paper.pdf": {
+      "path": "solves/ordinary-ladder-positivity/paper.pdf",
+      "git_blob": "669d7d601a951742de70597e9461d7c011098fc6"
+    },
+    "paper.tex": {
+      "path": "solves/ordinary-ladder-positivity/paper.tex",
+      "git_blob": "24eb0e17c04afa4c2d3766a9e1dd89e7813e5b30"
+    },
+    "path-checks.txt": {
+      "path": "solves/ordinary-ladder-positivity/path-checks.txt",
+      "git_blob": "d60c24d5b8f9ec0bae33f18a643016f6f42dc24e"
+    },
+    "preview.png": {
+      "path": "solves/ordinary-ladder-positivity/preview.png",
+      "git_blob": "27001f9f339a4e3d6073adb69fa1e84383119487"
+    },
+    "replay.txt": {
+      "path": "solves/ordinary-ladder-positivity/replay.txt",
+      "git_blob": "6c0038463aadc4eab10f650059facae5f6580404"
+    },
+    "sink-inverse.txt": {
+      "path": "solves/ordinary-ladder-positivity/sink-inverse.txt",
+      "git_blob": "af8c04d7a643024c1a81513da834ee6c62779757"
+    }
+  },
+  "paper": {
+    "version": "v1",
+    "edition": "Author preprint, December 15, 2026",
+    "sha256": "df46cef4d4b52c8e796c2b5b8d08227cd62128534e9bd993d0d5cbc03f901ead",
+    "url": "https://github.com/sarveshkapre/discoveries/blob/8c77640e6303b119649dea99e224f82d8cf22f7b/solves/ordinary-ladder-positivity/paper.pdf"
+  },
+  "revision": "8c77640e6303b119649dea99e224f82d8cf22f7b"
+}

@@ -1,0 +1,19 @@
+{
+  "slug": "galileo-chord-times",
+  "title": "Equal travel times along chords",
+  "records": [
+    "galileo-chord-times"
+  ],
+  "category": "Classical formalization",
+  "source": "Sarvesh Kapre directed the research. OpenAI Codex assisted with the arguments, formalization and verification.",
+  "verification": "This is a formalization of Galileo’s classical result.",
+  "sha256": {
+    "Galileo.lean": "0d533c572560f2d8e8c8e8abeb5cb48bd93ffd80f13c4eb27e80bdf871447022",
+    "README.md": "c378358856aac136a1f014477b90eefb23b07b0aeb9988cfb51db5ff6a22aaac",
+    "lakefile.toml": "556f8c48f0f811b635e4c521d2e038204ea4d6378e21b4be9efb32af3e848961",
+    "lean-toolchain": "aff3a276fcd1daa6f311e07baf168d5c0c89a3ddad4cd4e8de3e2ec779504e46"
+  },
+  "git_blobs": {
+    "Galileo.lean": "e7e4ad72acbc9f2cc43b33dc49567345d82864c4"
+  }
+}

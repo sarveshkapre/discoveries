@@ -1,0 +1,153 @@
+{
+  "slug": "triangle-free-cut-obstructions",
+  "title": "Edge bipartization in small triangle-free graphs and in Mycielski cycles",
+  "records": [
+    "triangle-free-census-ten",
+    "triangle-free-three-defects",
+    "triangle-free-wagner-cover",
+    "mycielski-cycle-bipartization",
+    "hereditary-defect-square-root"
+  ],
+  "author": "Sarvesh Kapre",
+  "source": "https://github.com/sarveshkapre/discoveries/tree/1b0e5135b28e9dccb2f949441916f468ad19a05c/solves/triangle-free-cut-obstructions",
+  "source_date": "2026-12-15",
+  "category": "Extremal graph theory",
+  "verification": "At orders 14 and 19 the maxima are 7 and 13. All six extremizers at these orders need four colors. At 15 and 20 the unique maximizers are balanced blow-ups of a pentagon. The C++ search and Python checks are separate from the four Lean modules. A proposed route to the square-root case of Erdős 74 fails because its blocks would be four-colorable.",
+  "lean": "4.36.0",
+  "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "targets": [
+    "CutExtension",
+    "HereditaryPeeling",
+    "MatchingParity",
+    "ShadowCost"
+  ],
+  "public_files": {
+    "CutExtension.lean": {
+      "path": "solves/triangle-free-cut-obstructions/CutExtension.lean",
+      "git_blob": "3bd4b00b51d89164449f96697f8d33837ec616d1"
+    },
+    "HereditaryPeeling.lean": {
+      "path": "solves/triangle-free-cut-obstructions/HereditaryPeeling.lean",
+      "git_blob": "ad5bcf402a0a62b9616b5a166c570787d159576d"
+    },
+    "LICENSE": {
+      "path": "solves/triangle-free-cut-obstructions/LICENSE",
+      "git_blob": "1cadab39e352e2ba42c5a550b2bcab6011e88e72"
+    },
+    "MatchingParity.lean": {
+      "path": "solves/triangle-free-cut-obstructions/MatchingParity.lean",
+      "git_blob": "6d7a594032b4f366a9f9734d2e8ddf5e209b6165"
+    },
+    "ShadowCost.lean": {
+      "path": "solves/triangle-free-cut-obstructions/ShadowCost.lean",
+      "git_blob": "c86b9ec7c1a6646081f65c187e36a97fce91c259"
+    },
+    "atlas_summary.json": {
+      "path": "solves/triangle-free-cut-obstructions/atlas_summary.json",
+      "git_blob": "57b31820901164ae37fa674d2ac5202754dd4ed5"
+    },
+    "census.cpp": {
+      "path": "solves/triangle-free-cut-obstructions/census.cpp",
+      "git_blob": "36f541c5e999b3352e08a049ff1d224bcb151afd"
+    },
+    "census.tsv": {
+      "path": "solves/triangle-free-cut-obstructions/census.tsv",
+      "git_blob": "ade53c5d937d5537235de28a1acddf02a3b0bb25"
+    },
+    "check_cuts.py": {
+      "path": "solves/triangle-free-cut-obstructions/check_cuts.py",
+      "git_blob": "8ccfd0edecbe1b107380c5ad4601f14394c934f0"
+    },
+    "check_extrema.py": {
+      "path": "solves/triangle-free-cut-obstructions/check_extrema.py",
+      "git_blob": "2be52027fb327a01bc086278c225e64c75ab8fea"
+    },
+    "check_models.py": {
+      "path": "solves/triangle-free-cut-obstructions/check_models.py",
+      "git_blob": "35876f72ebbe5cdcb07cacdfe960ec31c6dc460c"
+    },
+    "endpoints.cpp": {
+      "path": "solves/triangle-free-cut-obstructions/endpoints.cpp",
+      "git_blob": "cf66b2b08b9ca4280ee1ee0fc6aeb7d98ea2561a"
+    },
+    "extremal.txt": {
+      "path": "solves/triangle-free-cut-obstructions/extremal.txt",
+      "git_blob": "e7b56170de5686b003689ef448d170573c9bbe90"
+    },
+    "grotzsch.json": {
+      "path": "solves/triangle-free-cut-obstructions/grotzsch.json",
+      "git_blob": "74671fe1d1c2a3ac9f15f2591e7745d447a845a5"
+    },
+    "hereditary.md": {
+      "path": "solves/triangle-free-cut-obstructions/hereditary.md",
+      "git_blob": "08ef8f0485fc6f2610cf05ad6358ee9c7319e852"
+    },
+    "july-cases.json": {
+      "path": "solves/triangle-free-cut-obstructions/july-cases.json",
+      "git_blob": "ac2d3771cba1d098b0dd9d3bca1d6f76b7412988"
+    },
+    "lake-manifest.json": {
+      "path": "solves/triangle-free-cut-obstructions/lake-manifest.json",
+      "git_blob": "9aaff80982a0802b674869a75cc7f88d00a6db6d"
+    },
+    "lakefile.toml": {
+      "path": "solves/triangle-free-cut-obstructions/lakefile.toml",
+      "git_blob": "d38fbd30de0454d2e74115543e553a97e9d4facb"
+    },
+    "lean-toolchain": {
+      "path": "solves/triangle-free-cut-obstructions/lean-toolchain",
+      "git_blob": "00f848359b1cdaf7c12cd6b7acc5b4364752e154"
+    },
+    "paper.pdf": {
+      "path": "solves/triangle-free-cut-obstructions/paper.pdf",
+      "git_blob": "41262a8b211f067f1582841bdd2e523db0005e10"
+    },
+    "paper.tex": {
+      "path": "solves/triangle-free-cut-obstructions/paper.tex",
+      "git_blob": "855df488fd40a2c1743e2e83aa5c9df20b6e41e3"
+    },
+    "preview.png": {
+      "path": "solves/triangle-free-cut-obstructions/preview.png",
+      "git_blob": "e789a12c2ed775302a96cc006aac3f47bbc73e8b"
+    },
+    "replay.txt": {
+      "path": "solves/triangle-free-cut-obstructions/replay.txt",
+      "git_blob": "2a239396d9938a86b99c058955d41b0c229ddc39"
+    },
+    "saturate.cpp": {
+      "path": "solves/triangle-free-cut-obstructions/saturate.cpp",
+      "git_blob": "a6b324e3880845440b42dd960815342aca330efd"
+    },
+    "saturation.txt": {
+      "path": "solves/triangle-free-cut-obstructions/saturation.txt",
+      "git_blob": "33587d2d945d6cbbd921d278693b75539952b829"
+    },
+    "selected.txt": {
+      "path": "solves/triangle-free-cut-obstructions/selected.txt",
+      "git_blob": "12aebba48d904d760a26ac31598adc84849fd805"
+    },
+    "through12.tsv": {
+      "path": "solves/triangle-free-cut-obstructions/through12.tsv",
+      "git_blob": "3453e95b609ee2750535928317eedfc4fe939e27"
+    },
+    "trianglefree_connected_n_le_10_summary.json": {
+      "path": "solves/triangle-free-cut-obstructions/trianglefree_connected_n_le_10_summary.json",
+      "git_blob": "f9b24a6c71a07dc25badd0db2872236a4c0f5610"
+    },
+    "verify.py": {
+      "path": "solves/triangle-free-cut-obstructions/verify.py",
+      "git_blob": "e1ad8d4f86ab17283778c20da9eb9f661d4310c3"
+    },
+    "wagner_endpoint_obstruction.json": {
+      "path": "solves/triangle-free-cut-obstructions/wagner_endpoint_obstruction.json",
+      "git_blob": "2dc7bc09d31af7861ba9a41964a3bb1e8fc66d7f"
+    }
+  },
+  "paper": {
+    "version": "v1",
+    "edition": "Author preprint, December 15, 2026",
+    "sha256": "02c0b20baac7202409af0fd45c8b545048b0805ea97d75dc0b709b9ae42a19bd",
+    "url": "https://github.com/sarveshkapre/discoveries/blob/b067e4e49ab963ab3adc8597b0b9f63a414bfe2d/solves/triangle-free-cut-obstructions/paper.pdf"
+  },
+  "revision": "b067e4e49ab963ab3adc8597b0b9f63a414bfe2d"
+}

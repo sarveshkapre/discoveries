@@ -1,0 +1,506 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,hmargin=0.86in,vmargin=0.83in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={High multiplicity in sums of three cubed binomials},pdfauthor={Sarvesh Kapre}}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\setlength{\emergencystretch}{1.6em}
+\begin{document}
+\begin{center}
+{\LARGE\bfseries High multiplicity in sums of three cubed binomials\par}
+\vspace{7pt}
+Sarvesh Kapre \quad December 15, 2026
+\end{center}
+\begin{abstract}
+For a nonzero sum of three weighted binomial cubes, how large can the
+multiplicity at one positive root be? For polynomial exponents, order at
+least eight requires three nonvanishing inputs with pairwise distinct
+logarithmic derivatives. We formalize this restriction in Lean, including
+maxkieff's common-root argument. Exact computations extend the sharp
+bound seven to normalized input span 65. With five distinct input exponents,
+the remaining rational shapes form a finite set and the ratio of the two connected
+gaps must have height at least 1,000,001. The unrestricted polynomial
+question remains open. We also give a reflected real-exponent example of
+order eight with all three inputs nonzero.
+\end{abstract}
+
+\section{One root and three inputs}
+Consider
+\[
+  P(x)=\sum_{i=1}^3 s_i g_i(x)^3,\qquad
+  g_i(x)=A_i x^{a_i}+B_i x^{b_i},\qquad a_i,b_i\in\mathbb Z_{\ge0},
+\]
+with real coefficients and $P\ne0$. Zero coefficients and repeated
+exponents are allowed. We count multiplicity, as opposed to the number
+of distinct roots. Aargau's upper bound of nine and the following
+example of maxkieff leave only two orders to investigate above seven:
+\[
+ 2250(x^3-x^2)^3-125(x^4-x)^3+9(x^5-1)^3.
+\]
+After division by $(x-1)^7$ its value at 1 is 2925.
+NathanNT's account [1] gives the earlier span-32 computation and
+two-cube interpolation method, as well as an example of order nine
+with real exponents. The earlier span-64 release [4] is included in the
+computational comparisons below.
+
+\begin{theorem}\label{main}
+If $r\ne0$ is real and $\operatorname{ord}_r P\ge8$, then all $s_i$
+and $g_i(r)$ are nonzero. The three means
+$\mu_i=r g_i'(r)/g_i(r)$ are pairwise distinct.
+If all three weights and input values are nonzero, equality of any two
+means already forces order at most six.
+\end{theorem}
+
+The main arithmetic distinction in the theorem occurs when just one
+input vanishes. Four moment comparisons due to Aargau leave a quadratic
+with no rational root. The argument for three vanishing inputs is due to
+maxkieff [2]. We give the details because the integer hypothesis enters
+in two different ways.
+
+\paragraph{Moment convention.}
+Put $x=r e^t$ and absorb the powers of $r$ into the coefficients.
+This preserves order even at negative $r$. Multiplying by any exponential
+also preserves order. The first $k$ derivatives vanish exactly when the
+aggregate coefficient $H(\lambda)$ of each frequency satisfies
+$\sum_\lambda H(\lambda)\lambda^j=0$ for $0\le j<k$.
+Thus $k$ or fewer distinct frequencies force the zero function, by
+Vandermonde. Two cubes have at most eight frequencies, so no weight
+or input polynomial can be zero at order eight. Exactly two zero
+values at the root are impossible by the constant equation.
+
+\section{Vanishing inputs}
+\paragraph{All three vanish.}
+An active vanishing binomial has the form
+$A(e^{at}-e^{bt})$ with $a\ne b$. Factor $t^3$ out of its cube,
+and write $m=3(a+b)/2$, $v=(a-b)^2/4$, $W=s A^3(a-b)^3$.
+After taking out $W$ the first five derivatives are
+\[
+ 1,\quad m,\quad m^2+v,\quad m^3+3mv,\quad
+ m^4+6m^2v+13v^2/5.
+\]
+Their weighted sums must vanish. If two means coincide the third
+must agree. Centering there leaves the moments of $1,v,v^2$.
+Grouping by $v$ gives cancellation in every group, hence identically,
+since the normalized functions depend only on $m,v$.
+
+Otherwise put $L_i=a_i+b_i$, $p=L_3-L_2$, $q=L_1-L_3$ and $D_i=a_i-b_i$.
+The weights are proportional to $(p,q,-p-q)$.
+Subtract $m_3$ from all means and scale by $1/(m_1-m_2)$.
+The first two means become $1-u,-u$ for $u=p/(p+q)$.
+Writing $V_i=v_i/(m_1-m_2)^2$, the third, second and fourth derivative
+equations in that order give
+\[
+ V_1-V_2=(2u-1)/3,\qquad V_3=uV_1+(1-u)V_2+u(1-u),
+ \qquad 9V_2=8u^2-11u+8.
+\]
+In the original variables these imply maxkieff's two equations
+\[
+ D_1^2=8p^2+5pq+5q^2,\qquad D_2^2=8q^2+5pq+5p^2.
+\]
+Since 3 is a nonsquare modulo 5, both $p,q$ and both $D_i$ in these
+equations are divisible by 5. Dividing all four by 5 repeats the
+argument and forces $p=q=0$, a contradiction.
+
+\paragraph{One vanishes.}
+Divide the other two inputs by their values at the root. Their weighted
+cubes now have opposite masses, so, up to scaling, their sum is
+$S^3-T^3$ with $S(0)=T(0)=1$. The third cube starts in degree three.
+Consequently $S,T$ agree in derivatives one and two. Let $m$ be the
+common first derivative and multiply both inputs by $e^{-mt}$, shifting
+the vanishing input as well. The new first derivatives are zero and
+the second derivatives have common value $v$. With exponents $\alpha,\beta$
+before centering, the centered derivatives satisfy
+\[
+ f_0=1,\quad f_1=0,\quad f_{j+2}=\sigma f_{j+1}+v f_j,\qquad
+ \sigma=\alpha+\beta-2m,\quad v=-(\alpha-m)(\beta-m).
+\]
+Write the two recurrence parameters as $h+d,h-d$.
+If $vd=0$, the centered inputs coincide and the third cube is left alone.
+
+Let $C_j(\sigma,v)$ be derivative $j$ of the cube given by this recurrence,
+and let $U_j(M,B)$ be the five polynomials displayed at the start of this
+section with $m,v$ replaced by $M,B$. These are the corresponding
+parameters of the vanishing cube after centering. The degree-three
+equation fixes its scale. Aargau's comparison [3] then reads
+\[
+ C_{j+3}(h+d,v)-C_{j+3}(h-d,v)
+ = vd(j+1)(j+2)(j+3)U_j(M,B),\qquad 0\le j\le4 .
+\]
+The indices 1 and 2 give $M=h/2$ and $B=(d^2+3h^2+22v)/10-M^2$.
+Index 3 gives $h(d^2+40v)=0$. Substituting $v=-d^2/40$ into index 4
+would give $18549d^4+14720d^2h^2+400h^4=0$, impossible over the
+reals. Thus $h=0$ and, setting $z=v/d^2$, index 4 becomes
+\[
+                 816z^2-844z-1=0 .
+\]
+Now $m$ is a quarter of the sum of the four original exponents, since
+$h=0$. It follows that $d,v,z$ are rational. But the discriminant
+is $715600=20^2\cdot1789$, with $42^2<1789<43^2$. This excludes
+order eight without using any moment above seven.
+
+\paragraph{None vanishes.}
+For order at least seven the masses $W_i=s_i g_i(r)^3$ obey
+$\sum W_i=\sum W_i\mu_i=0$. Two equal means then imply three equal
+means. After centering, each normalized input has the recurrence just
+given. When all variances are nonzero, Aargau's centered mixture lemma
+[3] at degrees zero through six forces equality of all variances and
+recurrence parameters. The normalized inputs coincide, and the total
+is zero. If the third variance is zero, name the other variances $u,v$,
+parameters $\sigma,\tau$ and masses $a,b$. Degrees two and three
+give $au+bv=au\sigma+bv\tau=0$. If both variances are nonzero then
+$\sigma=\tau$ and degree four gives $au^2+bv^2=0$. Thus $u=v$,
+contradicting $a+b\ne0$. Otherwise all three variances vanish and
+all centered inputs are constant. This proves Theorem 1.
+
+\section{From eight moments to a finite computation}
+For the rest of the polynomial problem take $r>0$. Subtracting the
+least input exponent and dividing by the gcd of the differences preserves
+multiplicity. The range after this normalization is the \emph{span}.
+Count only exponents with nonzero coefficients after combining terms
+within each active input.
+
+\begin{theorem}\label{supports}
+An example of order at least eight requires five or six distinct input
+exponents and span at least 66. With six exponents, no five belong to
+one nine-term arithmetic progression. With five, no four belong to such
+a progression, and the span is at least 1,000,001.
+\end{theorem}
+
+This theorem uses exact computations. We describe the reductions and
+the certificates they require. The companion notes in the proof package
+give the separate elimination charts, including the exceptional cases.
+For the $N$ distinct expanded frequencies let $D(X)=\prod_\lambda(X-\lambda)$.
+Then $N\ge9$ and the moment kernel is exactly
+\[
+ H(\lambda)=Q(\lambda)/D'(\lambda),\qquad \deg Q\le N-9.
+\]
+Indeed the leading coefficient in Lagrange interpolation vanishes for
+$X^jQ(X)$ of degree at most $N-2$ and the dimensions agree. For the
+four coefficients of a single cube, in exponent order from one endpoint
+to the other, we have
+\[
+ h_1^2=3h_0h_2,\qquad h_2^2=3h_1h_3,\qquad h_1 h_2=9h_0h_3 .
+\]
+At a shared frequency only the sum is specified. Treating that sum as
+one cube's own coefficient would discard valid solutions.
+
+\paragraph{At most four endpoints.}
+Represent an input by an edge, padding a monomial with a zero coefficient
+if necessary. At most two distinct edges give at most eight frequencies.
+Three distinct edges on at most four vertices form a triangle, star or
+path. Normalize a triangle to $0,1,t$ with $t\ge2$. The only case to
+check has nine nodes. The coefficient at zero must be the sum of the
+two recovered end coefficients:
+\[
+ 3H(0)=H(1)^2/H(2)+H(t)^2/H(2t).
+\]
+Using $Q=1$ and clearing the nonzero differences gives
+$77t^4+95t^3-396t^2+95t+77=0$. This is impossible since
+$77t^2+95t-396\ge102$.
+
+For a star the offsets are $1,x,y$ from zero. With ten distinct
+frequencies, $Q=u+vX$ and each of the three arms with offset $b$ gives
+$H(2b)^2=3H(b)H(3b)$. Their three rows in $(u^2,uv,v^2)$ must have zero
+determinant and the cross product of the first two rows must lie on
+the same conic. Eliminating $y$ with node collisions removed gives a
+degree-268 polynomial whose rational roots are all collisions.
+With nine nodes the colliding ratio is $2,3$ or $3/2$ after ordering.
+The remaining arm identity leaves no admissible rational offset.
+
+For a path, use the outer cube identities and recover the two shared
+coefficients. Two coordinate choices for the ten-node elimination leave,
+respectively, 22 and 24 candidate pairs of normalized spans at most 20
+and 16. Both are inside the checked census. The nine-node calculation
+checks all 20 collision lines in each chart. None survives. The programs
+and the division conditions appear in the four-endpoint note [5].
+
+\paragraph{Progressions and collisions.}
+For six endpoints, normalize the five on a progression to primitive
+positions in $\{0,\ldots,8\}$, up to reflection. There are 37 such
+sets and 15 pairings per set. Allow the remaining endpoint to be an
+arbitrary rational number. Interpolating the two fixed cubes from the
+moving cube and eliminating its coefficient ratio leaves candidates
+of span at most 24. The separate Taylor calculation agrees.
+For five endpoints the four-in-progression
+test uses 31 primitive templates and all 30 layouts on each.
+In 712 of those 930 cases the number of distinct expanded frequencies
+is generically eleven. Two projections of the equations in the next
+section leave no rational candidate on these open sets. The cases
+with fewer distinct frequencies use the collision computations below.
+
+\paragraph{Finite checks.}
+One kind of certificate retains all twelve coefficient slots. Choose
+a nonzero Vandermonde pivot minor modulo a prime and substitute the
+free variables in the nine cube quadrics. Multiply by all monomials
+needed to reach a fixed degree $d$. Full row span in the space of
+degree-$d$ forms proves that every free variable must vanish. A
+nonzero maximal minor lifts to characteristic zero, since the pivot
+denominators are invertible modulo that prime. This argument reduces
+integer frequencies, never arbitrary real coefficients.
+
+For each of $11,17,19,31,41$, the rank test covers every pairing
+with six distinct endpoint residues, after translating and scaling
+one edge to $(0,1)$. For instance at 11 the 378 anchored configurations
+split into groups of 3, 36 and 339 at moment ranks 6, 7 and 8, with
+full degree-four ranks 126, 70 and 35 respectively. At span 65 the
+five tests leave 4,699 of the 634,880 primitive six-element sets.
+All their 70,485 pairings are certified modulo 67.
+
+A separate interpolation count allows repeated endpoints. Let
+$B(m)=\binom{\binom m2+2}{3}$ count multisets of three pairs on $m$
+positions. The exact number of translated layouts at span $s$ is
+$B(s+1)-2B(s)+B(s-1)$. Both extrema must occur. With exactly five
+endpoints one chooses the shared endpoint and its two neighbors,
+giving $5\binom42=30$ edge layouts per set. The exact counts, retaining
+dilations, are
+\[
+\begin{array}{lrr}
+ \text{input pairs} & \text{spans} & \text{layouts excluded}\\ \hline
+ \text{all, earlier calculation [4]}&1\text{--}64&134{,}359{,}744\\
+ \text{all}&65&10{,}825{,}361\\
+ \text{five endpoints}&66\text{--}96&79{,}347{,}600
+\end{array}
+\]
+The last row sums $30\binom{s-1}3$. The aggregate calculation needed
+shared-coefficient elimination on 202 and 11,038 residual layouts in
+the last two rows. These counts are of supports, with all real
+coefficients covered by the necessary conditions.
+
+\section{The five-endpoint problem}
+If one input is a monomial, nine positions are required. Normalize the
+two grids of four expanded frequencies to $j$ and $X+jY$, $0\le j\le3$,
+$Y\ge1$, and write $Z$ for the monomial frequency. On either grid the
+four values of $(s-Z)\prod_{t\text{ on other grid}}(s-t)$ must form
+a geometric progression by the constant kernel and the internal
+Vandermonde factors. Eliminating $Z$ then $X$ leaves rational widths 1
+and 2. Width 1 gives only grid overlaps and width 2 no rational offset.
+
+Three genuine arms on five endpoints must have the form
+$(0,1),(0,R),(a,b)$ after affine normalization and relabeling.
+Their expanded node list is
+\[
+ K=(0,1,2,3,R,2R,3R),\qquad T_j=(3-j)a+jb\quad(0\le j\le3).
+\]
+An equality of two nodes defines an affine plane. Intersecting these
+planes while maintaining five endpoints gives 28 planes with ten
+generic nodes and 230 lines with nine. There is no plane with nine
+generic nodes. Three independent equalities would merge at least three
+pairs, since a cycle of equality edges makes their differences dependent.
+
+For nine nodes substitute $Q=1$ in the private identities or reconstruct
+the weights at shared positions. The 230 rational-parameter checks leave
+no eligible point. For ten nodes the planes fall into nine classes under
+swapping the connected arms and reversing the isolated arm. Two
+computations use respectively a linear $Q$ (including its constant
+chart) and two independent private coefficients as projective coordinates.
+They eliminate the coefficient parameter, then one exponent, checking
+rational candidates upon specialization. Neither chart leaves a rational
+candidate. The companion five-endpoint note gives the case division and
+the factors removed on each stratum [5].
+
+\begin{proposition}
+For eleven distinct nodes set $c_j=\binom3j z^j$ and, for $k\in K$, set
+\[
+ h(k)=-\sum_{j=0}^3c_j\prod_{s\in K\setminus\{k\}}\frac{T_j-s}{k-s}.
+\]
+A fixed support of this form admits order at least eight if and only
+if there is one real $z\ne0$ with all six $h(k)$ for $k\ne0$ nonzero
+satisfying
+\begin{align*}
+ \sum_j c_j\prod_{s\in K}(T_j-s)&=0,\\
+ h(2)^2=3h(1)h(3),\qquad h(2R)^2&=3h(R)h(3R),\\
+ 3h(0)h(2)h(2R)&=h(1)^2h(2R)+h(R)^2h(2).
+\end{align*}
+\end{proposition}
+
+\begin{proof}
+Normalize the first isolated coefficient to one. Interpolation on $K$
+solves moments zero through six uniquely. Evaluating the monic
+polynomial vanishing on $K$ gives the seventh moment equation,
+a cubic with nonzero leading coefficient. The next two equations
+make the private slots of each connected cube consistent. For instance
+the first cube has missing coefficient $h(1)^2/(3h(2))$ and adjacent
+binomial ratio $h(2)/h(1)$. The last equation says the missing
+coefficients sum to the required value. This recovers real cubes since
+each real initial coefficient has a real cube root. The isolated slots
+preclude an identically zero sum.
+\end{proof}
+
+\begin{theorem}
+At most $156{,}584$ ordered complex triples $(R,a,b)$ with eleven
+distinct nodes satisfy the three necessary eliminants of this test.
+Every rational solution has $H(R)>1{,}000{,}000$, where
+$H(n/q)=\max(|n|,q)$ in lowest terms with $q>0$.
+\end{theorem}
+
+\begin{proof}
+Eliminate $z$ separately between the cubic and each remaining identity.
+Clear denominators and remove factors supported on node collisions.
+The three primitive polynomials have degrees 46, 46 and 74. Their common zeros
+need not come from the same $z$, so the count will be an upper bound.
+The following certificate uses exact coefficient calculations of [5].
+
+\emph{Fixed ratio.}
+Use $M=(a+b)/2$ and $w=((b-a)/2)^2$.
+The first two equations have weighted degree at most 40 for weights
+1 and 2. Their leading coefficients in $w^{20}$ have gcd 1 in $R$.
+At $M=7,11$ the width resultants have degree 940 in $R$. The squarefree
+part of their gcd has roots $1/3,1/2,2/3,1,3/2,2,3$, all forbidden by
+collisions in $K$. Thus the width resultant at an eligible ratio is
+not identically zero as a polynomial in $M$, and every eligible center
+has only finitely many widths.
+
+\emph{Varying ratio.}
+Any curve of eligible solutions would dominate the ratio line. Its
+closure with endpoints in the projective plane would meet $R=11/7$
+by properness. At this anchor the two center projections have degrees
+760 and 1178. Taking their gcd and checking the three equations leaves
+18 unordered finite endpoint pairs, all collisions.
+
+At each such pair continue its two collision equalities to affine
+functions $a_0(R),b_0(R)$ and put $X=a-a_0(R),Y=b-b_0(R)$.
+For each eliminant the coefficients below an edge $i/I+j/J=1$
+vanish identically in $R$, while both intercepts are nonzero at the
+anchor. An approaching branch with nonzero $X,Y$ must therefore satisfy
+$I\,\operatorname{ord}X=J\,\operatorname{ord}Y$ for each equation.
+The leading coefficients must solve the three edge equations. After
+scaling the first to 1, the three resulting polynomials have gcd 1
+at each of the 18 pairs. A single zero displacement is excluded by
+the remaining intercept, and two zero displacements stay on a collision.
+
+At infinity take $b=1$ and homogenizing parameter $s$. The first two
+equations start $A_{40}(a)+sA_{39}(a)+s^2 A_{38}(a)+\cdots$.
+They share a fixed square factor $L^2$ in the top layer, with
+$L$ squarefree of degree 19, and $L$ divides the next layer. The
+reflected chart accounts for the last direction. At a root $\alpha$
+of $L$ the possible leading slopes $\lambda=(a-\alpha)/s$ must satisfy
+both quadratics
+\[
+ \tfrac12 A_{40}''(\alpha)\lambda^2+
+ A_{39}'(\alpha)\lambda+A_{38}(\alpha)=0 .
+\]
+At the anchor their resultant and the first leading coefficient
+are each coprime to $L$. This excludes finite and unbounded slopes.
+Thus there is no eligible curve. The isolated-point B\'ezout bound is
+$46^2\cdot74=156{,}584$.
+
+\emph{Rational height.}
+Swap the two connected gaps to arrange $1\le q\le |n|$ for $R=n/q$.
+For a prime not dividing $q$, specialize the three equations, test
+directions at infinity and enumerate the finite residue pairs. Exclude
+a residue class only when the intercept and leading-direction tests at
+every possible collision rule out a lift by comparison of valuations.
+The tests at infinity use the two projective charts above. A class
+without a certificate remains eligible for that prime.
+
+Two disjoint sets of 24 and 20 primes each leave 15 of the
+$60{,}794{,}972$ signed reduced ratios through height 10,000.
+Four collide in $K$. The remaining ratios are
+\[
+ -1,-2,-3,-3/2,4,5,6,5/2,4/3,5/3,6/5.
+\]
+Elimination in two different parameterizations excludes every one.
+
+To extend the range, use all 44 prime tables at once. For fixed signed
+numerator $n$ and positive denominator $q$, a certified residue $d$
+eliminates the pair exactly when
+\[
+ q\not\equiv0\pmod\ell,\qquad n\equiv dq\pmod\ell
+\]
+for its prime $\ell$. For each fixed coordinate the allowed bits are
+periodic in the other coordinate. Pack 64 of them into each word.
+Intersect the first seven tables in decreasing order of excluded
+fraction, then test the surviving bits against the remaining tables.
+A transposed sweep uses denominators first and eight packed primes in
+decreasing prime order. Both include all multiples, postponing reduction.
+At $H=10^6$, each covers $\sum_{m=1}^H2m=1{,}000{,}001{,}000{,}000$
+signed pairs $1\le q\le |n|\le H$.
+There are $5{,}766{,}664$ unremoved pairs before reduction, exactly
+the multiples of the same fifteen ratios. The companion integer bitset
+check starts from the saved masks and uses $q\equiv n/d$ for $d\ne0$,
+handling $d=0$ separately. Thus every ratio in the extended range is
+excluded. Both gaps in primitive integer coordinates are bounded by
+the span, which proves the remaining assertion in Theorem 2.
+\end{proof}
+
+\paragraph{Tests outside the finite range.}
+At each prime $11,13,17,19,23,29,31$, all eleven expanded nodes cannot
+stay distinct modulo the prime. This follows from the two rank checks
+on the normalized five-endpoint diagrams. Passing these necessary tests
+alone is weak. Put $D=955{,}049{,}953$, the product of these primes.
+For $(0,1),(0,D+2),(2D+5,t)$, the first two grids meet modulo every
+one of them. Yet the simultaneous coefficient tests exclude every
+rational $t$ in the eleven-node chart. An additional set of 256
+individual examples, with spans between $159{,}193{,}631$ and
+$953{,}839{,}364$, was checked by both a cubic gcd and modular rank.
+These examples give no exhaustive coverage between those endpoints.
+
+\paragraph{Algebraic lifts.}
+The algebraic locus is not vacuous. For example the original four
+equations admit $(R,a,b,z)=(76,78,117,98)$ modulo 193. The eleven nodes
+are distinct, the private weights nonzero and the Jacobian determinant
+is 75 modulo 193 in the connected-node coordinates. Hensel's lemma
+lifts the point. Finiteness and the cubic make the coordinates algebraic
+over $\mathbb Q$, hence they also give a complex solution. No rational
+shape or suitable real embedding follows.
+
+\section{Why the exponent field matters}
+The next example satisfies all the nonvanishing and distinct-mean
+conditions. In logarithmic coordinates consider
+\[
+ G(y)=e^{zy}(\cosh y+t\sinh y)^3+
+ e^{-zy}(\cosh y-t\sinh y)^3-2\cosh(cy)^3 .
+\]
+Reflection exchanges the weighted summands of the pair and fixes the
+last one. After normalization this covers a genuine reflected pair with
+each input nonzero at the root. This hypothesis is stronger than evenness
+of the sum alone. For the first summand put
+\[
+ M_n=2^{-3}\sum_{j=0}^3\binom 3j(1-t)^{3-j}(1+t)^j(z+2j-3)^n.
+\]
+Since odd derivatives vanish, order at least eight requires
+$M_2=3c^2$, $3M_4=7M_2^2$ and $9M_6=61M_2^3$. The resultant in $t$
+of the last two equations is a nonzero constant times
+$(z-3)^4 z^4(z+3)^4 f(z)$, where
+\[
+ f(z)=145z^{12}-990z^{10}-7344z^8+48915z^6+
+ 115965z^4-679050z^2-16875.
+\]
+Reduction modulo 7 rules out rational roots of $f$. At $z=-3,0,3$
+the only possible $t$ is respectively $1,0,-1$, giving the zero
+function after the second moment is imposed. Thus for rational
+exponents, which force rational $z$, every nonzero member has order
+at most six.
+
+Instead choose the unique root of $f$ in $(2.03548,2.03549)$ and the
+root $t$ of the linear gcd in the corresponding number field.
+Set $c=\sqrt{M_2/3}$. Exact sign checks give $c^2>0$, $z+3t<0$,
+$t<-1$ and $M_8-1641c^8<0$. The means $z/3+t,-z/3-t,0$ are distinct
+and the order is exactly eight. A second computation eliminates $z$
+first and uses ordinary Taylor coefficients. The companion note also
+treats the different condition of three equal exponent midpoints,
+with sharp bound seven overall and six for nonvanishing inputs with
+real exponents.
+
+\paragraph{Scope and reproducibility.}
+The eight Lean modules prove Theorem 1 and verify the order-seven
+example. The finite enumerations, eliminations and number field
+calculations use separate programs and written arguments. In
+particular the height test does not decide the remaining rationality
+problem. The \href{https://github.com/sarveshkapre/discoveries/tree/9d52a030239774a51b9f3aac0195b42f410a8d9e/solves/three-binomial-cube-multiplicities}{versioned proof package} includes the
+proof guide, the eight supporting notes, exact programs and replay
+record. OpenAI Codex assisted in developing the arguments, formalizing
+and checking results, writing the programs and drafting this text.
+
+\paragraph{References and supporting material.}
+\begin{enumerate}
+\item NathanNT, \href{https://github.com/NathanNT/pequalnp-proofs/blob/7899eeecc840bc735de49f344f83a2da5fad36dd/notes/note-sparse-root-bounds/paper/sparse-root-bounds.tex}{note on sparse root bounds}, especially the common-root family and open question 1.
+\item maxkieff, \href{https://github.com/open-goat/pequalnp-proofs/discussions/21999}{PEqualNP discussion 21999}, order-seven example and common-root bound.
+\item Aargau, \href{https://github.com/open-goat/pequalnp-proofs/blob/b268b4137498b0089b15f32291548d70d2311028/lean/PEqualNP/Outside/L_gct_234.lean}{Lean proof of L-gct-234}, especially the centered mixtures and vanishing-arm identities.
+\item S. Kapre, \href{https://github.com/sarveshkapre/pequalnp-proofs/tree/6623f56f248065441749a430db1da34eaeed3170/notes/sparse-cube-span-64}{span-64 computation}, November 2026.
+\item S. Kapre, supporting notes in the accompanying archive. See the proof guide for the individual algorithms, source credits and reproduction commands.
+\end{enumerate}
+\end{document}

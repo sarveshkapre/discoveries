@@ -1,0 +1,85 @@
+Lean 4.36.0 with Mathlib at fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+All 4 modules compiled and passed individual kernel replay.
+Used the LeanChecker.lean entry point with --tstack=65536 and -j1.
+
+'RankSlack.early' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankSlack.blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankSlack.poset_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankSlack.necessary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankSlack.sufficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankSlack.meet' depends on axioms: [propext, Quot.sound]
+'RankSlack.join' depends on axioms: [propext, Quot.sound]
+'RankSlack.force_time' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankSlack.two_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankSlack.odd_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankSlack.even_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankSlack.partial_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankSlack.tight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankSlack.suffix_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+replaying RankSlack
+replaying RankSchedule
+replaying SharpChains
+replaying PairBoundary
+
+Checks outside Lean, using Python and ordinary integer arithmetic.
+
+1 pairs 1 single 4 suffix 2 eligible failures 0
+2 pairs 4 single 36 suffix 18 eligible failures 2
+3 pairs 36 single 576 suffix 152 eligible failures 10
+4 pairs 576 single 14400 suffix 3195 eligible failures 350
+5 pairs 14400 single 518400 suffix 68058 eligible failures 5326
+Pair totals (15017, 533416, 71425, 5688)
+1 large 2 placements with both orders varied 36
+2 large 2 placements with both orders varied 576
+3 large 2 placements with both orders varied 14400
+4 large 2 placements with both orders varied 518400
+3 large 3 placements with both orders varied 518400
+Three-word placements 648000
+Maximum verified through length 16 at size 1
+Maximum verified through length 16 at size 2
+Maximum verified through length 16 at size 3
+Maximum verified through length 16 at size 4
+Maximum verified through length 16 at size 5
+Maximum verified through length 16 at size 6
+Maximum verified through length 16 at size 7
+Sharp chains verified 345
+Other acyclic comparison graphs verified 100
+
+Direct checks and historical receipt arithmetic from check.py.
+n=4: 4 images, no duplicates and all Bruhat comparisons hold.
+n=5: 12 images, no duplicates and all Bruhat comparisons hold.
+n=6: 36 images, no duplicates and all Bruhat comparisons hold.
+n=7: 144 images, no duplicates and all Bruhat comparisons hold.
+n=8: 576 images, no duplicates and all Bruhat comparisons hold.
+n=9: 2,880 images, no duplicates and all Bruhat comparisons hold.
+n=10: 14,400 images, no duplicates and all Bruhat comparisons hold.
+n=11: 86,400 images, no duplicates and all Bruhat comparisons hold.
+m=1: 1 insertions compared; 0 exact failure coordinates verified.
+m=2: 12 insertions compared; 2 exact failure coordinates verified.
+m=3: 76 insertions compared; 10 exact failure coordinates verified.
+m=4: 1,917 insertions compared; 350 exact failure coordinates verified.
+m=5: 34,029 insertions compared; 5,326 exact failure coordinates verified.
+n=17: both historical receipts report 14,631,321,600 target cases. Large scans were not rerun.
+n=18: both historical receipts report 131,681,894,400 target cases. Large scans were not rerun.
+
+Fresh cut-mask recursion, independent of the old coverage receipts.
+The large totals count input permutations by multiplicity, not separate full-word comparisons.
+n,inputs,states,largest_layer,tight_coordinates,total_margin
+4,4,10,4,25,12
+5,12,21,6,110,90
+6,36,41,12,528,432
+7,144,92,30,2664,3024
+8,576,194,50,14580,17280
+9,2880,467,150,85606,129600
+10,14400,1056,290,540320,864000
+11,86400,2486,690,3667168,7128000
+12,518400,5526,1098,26486096,54432000
+13,3628800,13658,3497,204668024,495331200
+14,25401600,31229,5842,1670282112,4267468800
+15,203212800,77926,20558,14515109808,42674688000
+16,1625702400,179082,38250,132363986400,409677004800
+17,14631321600,454037,110902,1278695658096,4477184409600
+18,131681894400,1046346,179533,12896956045440,47405481984000
+19,1316818944000,2688735,600752,137215748502480,562940098560000
+20,13168189440000,6210528,1013945,1517758225745760,6518253772800000

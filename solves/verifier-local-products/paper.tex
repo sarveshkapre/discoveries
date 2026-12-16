@@ -1,0 +1,384 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,hmargin=0.86in,vmargin=0.83in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={Adaptive search for local witnesses at equal query budgets},pdfauthor={Sarvesh Kapre}}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\setlength{\emergencystretch}{1.6em}
+\begin{document}
+\begin{center}
+{\LARGE\bfseries Adaptive search for local witnesses\\[2pt]at equal query budgets\par}
+\vspace{7pt}
+Sarvesh Kapre \quad December 15, 2026
+\end{center}
+
+\newcommand{\E}{\mathbb E}
+\newcommand{\es}{\mathbb E_*}
+\begin{abstract}
+Consider a classical searcher reading independent coordinates, then selecting
+several local tests. If the selected tests have disjoint supports, their
+expected product is at most the product of the best individual expectations
+times $\exp(P/e)$. All searches have the same query budget. Here $P$ counts
+only the adaptive prefix before a final batch of fixed locations. In
+particular there is no loss for a nonadaptive search. We prove a version
+for fractional overlap, give a second bound in terms of support sizes,
+and separate two restricted reductions for randomized verification from
+the general verifier question.
+\end{abstract}
+
+\section{The search problem}
+
+Knowing the support of a test does not mean knowing the support of the test
+the searcher will select. For example, a searcher can look at a list of
+coordinates and report the first one containing a rare symbol. Even if
+its outputs use different coordinates, the selections depend on the same
+observations.
+
+Christ, Korten, Malkin, Mazor and Patel [1, Lemma 6.1] give a disjoint
+product bound in the random oracle model. For $t$ Boolean tests on at
+most $k$ points each and a $Q$-query search, their upper bound is
+$e^{tk}\eta^t$, using single-test hardness at $Q+tk$ queries.
+We use their idea of tilting a search tree and coupling answers.
+The changes here are to integrate the unread coordinates, to move a
+final batch outside the tilt, and to optimize the cost of each tilted
+answer. In particular the single-test premise below uses $Q$ queries.
+
+Let $R=(R_x:x\in X)$ have a known product distribution on finite sets,
+with marginal laws $p_x$. For each $j\in[t]$ there is a nonempty finite
+list of candidates $z$. Candidate $z$ has a fixed support $S_j(z)\subseteq X$
+and score $a_j(z,R)\in[0,1]$ depending only on that support. A score can
+be the acceptance probability averaged over a verifier's private coins.
+A product of such probabilities represents simultaneous acceptance for
+fresh independent invocations.
+
+All searches in this section are classical, with unrestricted local
+computation, independent private randomness and no advice correlated with
+$R$. Suppose for each $j$, every search $H$ reading at most $Q$ coordinates
+satisfies
+\begin{equation}\label{single}
+  \E\,a_j(H^R,R)\le\eta_j,\qquad 0\le\eta_j\le1.
+\end{equation}
+A search $A$ reads at most $Q$ coordinates in total and outputs
+$z_1,\ldots,z_t$. Cache repeated queries. Fix $0<w_j\le1$ and require
+on every output
+\[
+ c_x=\sum_{j:x\in S_j(z_j)}w_j\le1\qquad(x\in X).
+\]
+An unsuccessful search can output dummy candidates of score zero and
+empty support. Our quantity of interest is $\Delta=\E\prod_j a_j(z_j,R)^{w_j}$.
+
+\section{Charging the adaptive prefix}
+
+After fixing its coins, let $A$ make at most $P$ adaptive queries followed
+by a batch $B$ of fresh locations fixed by the prefix transcript $\tau$.
+It may use all the batch answers in selecting its outputs. One can always
+take $P=Q$ and $B=\varnothing$.
+
+For a nonempty batch assume the following condition at each $\tau$.
+There is a probability distribution $(\theta_I)$ on subsets of $[t]$ with
+marginals $\sum_{I\ni j}\theta_I=w_j$. For each $I$ with $\theta_I>0$,
+on every possible completion of $\tau$, the sets $B\cap S_j(z_j)$,
+$j\in I$, are pairwise disjoint. The distribution can depend on $\tau$
+but must work for all answers to that batch. For disjoint outputs one
+can sample indices independently. A fixed proper coloring of possible
+batch conflicts with $d$ colors also works at weights $1/d$ by sampling
+one color uniformly.
+
+For $0\le c\le1$, $0<h\le1$, put
+\[
+ \phi(c)=c+(1-c)\log(1-c),\quad
+ D_h(c)=h-1-\log h+\max\{0,\phi(c)+c\log h\}
+\]
+using $0\log 0=0$ and natural logarithms. Both functions are nonnegative.
+
+\begin{theorem}\label{price}
+Suppose $C$ bounds $\sum_{x\ {\rm read\ in\ the\ prefix}}D_h(c_x)$
+on every execution, using the loads of the final output. Then
+\[
+  \Delta\le \exp(C)\prod_j\eta_j^{w_j}.
+\]
+In particular $h=1$ charges $\phi(c_x)$, and $h=1/e$ charges exactly
+$1/e$ per prefix location since $\phi(c)\le c$.
+\end{theorem}
+
+\begin{proof}
+Fix the search coins. Write $\Delta$ for this conditional mean until the
+end of the proof. It suffices to handle $\Delta>0$. A candidate of
+positive mean then exists for each task, so all $\eta_j$ are positive.
+
+\paragraph{Outside the prefix.}
+At a leaf $\tau$ of the prefix tree, write $y$ for the batch answers.
+For a fixed candidate define
+\[
+ \alpha_{j,z}(y)=\E[a_j(z,R)\mid\tau,y],\qquad
+ G(\tau)=\E\bigg[\prod_j a_j(z_j,R)^{w_j}\,\bigg|\,\tau\bigg].
+\]
+Here $z_j=z_j(y)$ at the leaf. For fixed $z$, the only relevant entries
+of $y$ in $\alpha_{j,z}$ are in $B\cap S_j(z)$. Given $\tau,y$, the
+unread coordinates remain independent. Finner's inequality [2] gives
+\begin{equation}\label{finner}
+ G(\tau)\le\E_y\prod_j\alpha_{j,z_j(y)}(y)^{w_j}.
+\end{equation}
+Indeed integrate one unread coordinate at a time, applying H\"older
+with weights $w_j$ to just the functions using it and adding the
+constant one for any slack. This replaces each such score by its mean
+in that coordinate, with the same outer exponent.
+
+\paragraph{Drawing the prefix.}
+Tilt the leaf law by $G(\tau)/\Delta$. At a node $v$ querying $x$,
+write $g(v)$ for the original conditional mean of $G$.
+The tilted transition to its child $v_u$ has probability
+$\mu_v(u)=p_x(u)g(v_u)/g(v)$. Along a tilted path, with query $x_i$
+and answer $u_i$ at node $v_i$, put
+\[
+ r_i=\frac{p_{x_i}(u_i)}{\mu_{v_i}(u_i)},\qquad
+ m_i=\min(1,r_i),\qquad S=\sum_i(r_i-1).
+\]
+Only positive transitions occur. Telescoping gives
+$\prod_i r_i=\Delta/G(\tau)$. Also $\es S\le0$ under the tilted law,
+since at each visited node the conditional mean of $r_i$ equals the
+original mass of the support of $\mu_{v_i}$, at most one.
+
+One can sample this path while querying a real oracle. At a node, couple
+the real answer of law $p_x$ to the ideal answer of law $\mu_v$. Assign
+diagonal mass $\min(p_x(u),\mu_v(u))$ at $u$ and couple any residual
+laws independently. Equivalently, first read the real answer and sample
+the ideal answer conditionally. Continue down the ideal branch.
+Given the entire ideal prefix, the real prefix answers are independent,
+each matching the prescribed answer with probability $m_i$. This follows
+by factoring the path probability as a product of the node couplings:
+future locations depend only on the ideal past, and each is fresh.
+All remaining real coordinates still have their original product law.
+
+\paragraph{An individual search.}
+Read the real batch $y$ and output, with a fixed tie rule, a maximizer of
+\[
+ f_{j,z}(y)=\alpha_{j,z}(y)
+  \prod_{i:x_i\in S_j(z)}m_i,\qquad
+ b_j(\tau)=\E_y\max_z f_{j,z}(y).
+\]
+For fixed $\tau,y$ the choice ignores the real prefix after coupling.
+When the relevant prefix answers agree, its expected score is
+$\alpha_{j,z}(y)$. Nonnegativity handles disagreement. Thus this search
+has expected score at least $\es b_j$ and uses at most $Q$ real queries,
+so $\es b_j\le\eta_j$. All tables are finite and independent of the
+real oracle before querying. If necessary, approximate the randomized
+transition tables by rational ones, using the same deterministic choices,
+and take the limit in the expected score.
+
+\paragraph{Selection in the last batch.}
+We claim that
+\begin{equation}\label{batch}
+ \E_y\prod_j f_{j,z_j(y)}(y)^{w_j}\le\prod_j b_j(\tau)^{w_j}.
+\end{equation}
+For $B=\varnothing$ this follows by pointwise maximization.
+Otherwise for each block $I$ of positive mass the selected product
+$\prod_{j\in I}f_{j,z_j(y)}(y)$ is bounded by the maximum product over
+choices with disjoint batch supports. The functional van den Berg--Kesten--Reimer
+inequality of Goldstein and Rinott [3, Theorem 1.3] bounds the expectation
+of this maximum by $\prod_{j\in I}\E_y\max_z f_{j,z}(y)$.
+Its hypotheses hold because the functions are nonnegative, the batch
+coordinates independent, and each fixed-candidate function uses
+a subset of its declared batch coordinates. Functions with the same
+declared support in a list can first be combined by a pointwise maximum.
+Take the weighted geometric mean of the block products with weights
+$\theta_I$, then apply H\"older over $y$. The marginals give
+\eqref{batch}, including the empty block with product one.
+
+\paragraph{Cost of agreement.}
+For $r>0$ one has
+\begin{equation}\label{scalar}
+ \log r-c\log\min(1,r)\le h(r-1)+D_h(c).
+\end{equation}
+For $r\ge1$ use $\log(hr)\le hr-1$. For $r\le1$ use
+$(1-c)\log(hr/(1-c))\le hr-(1-c)$, taking the limit at $c=1$.
+Summing on this prefix for each $y$ gives
+\[
+ \prod_i m_i^{c_{x_i}}\ge
+  \frac{\Delta}{G(\tau)}\exp(-hS-C).
+\]
+This comparison is uniform in $y$ despite the variable loads.
+The left side multiplies the integrand of \eqref{finner} to give that
+of \eqref{batch}. Hence
+$\Delta\exp(-hS-C)\le\prod_j b_j(\tau)^{w_j}$ on every tilted leaf.
+All $b_j$ there are positive. Take logs, average over leaves, and apply
+Jensen's inequality:
+\[
+ \log\Delta\le C+h\es S+\sum_jw_j\log\es b_j
+       \le C+\sum_jw_j\log\eta_j.
+\]
+This bound holds for every fixed choice of the search coins.
+Averaging the original product over those coins finishes the proof.
+\end{proof}
+
+\section{Three ways to use the bound}
+
+\paragraph{Disjoint outputs.}
+Take all weights equal to one. A nonadaptive search has $P=0$, giving
+$\Delta\le\prod_j\eta_j$. For a general search, even the last single
+query can be treated as a batch if $Q\ge1$, giving $P\le Q-1$.
+If at most $M\le P$ prefix locations meet the output supports, then
+\[
+ C=P(h-1-\log h)+M\max(0,1+\log h)
+\]
+suffices. When $P>0$, taking $h=\max(1/e,1-M/P)$ gives
+$C=-(P-M)\log(1-M/P)$ for $M/P\le1-1/e$ and $C=P/e$ otherwise.
+This only uses the support count along the adaptive portion of the search.
+
+\paragraph{Small supports and bounded overlap.}
+Suppose any coordinate occurs in at most $d$ output supports, and
+$|S_j(z_j)|\le k_j$ with $k_j\ge1$. Use an empty batch, $h=1$ and
+$w_j=u_j/d$ for $0<u_j\le1$. Since $\phi$ is convex with $\phi(0)=0$,
+pad the incident $u_j$ with zeros to length $d$ and average. This gives
+$\sum_x\phi(c_x)\le\sum_j k_j\phi(u_j)/d$. Reducing exponents only
+increases the scores in $[0,1]$. Consequently
+\[
+ \E\prod_j a_j
+ \le \left(\prod_j\big[\eta_j^{u_j}\exp(k_j\phi(u_j))\big]\right)^{1/d}
+ .
+\]
+For $0<\eta_j<1$ the log of each factor is minimized at
+$u_j=1-\eta_j^{1/k_j}$, since $\phi'(u)=-\log(1-u)$.
+Using limits at the endpoints gives
+\[
+ \E\prod_j a_j\le
+ \left(\prod_j\big[\eta_j\exp\big(k_j(1-\eta_j^{1/k_j})\big)\big]\right)^{1/d}.
+\]
+For disjoint tests of common size bound $k$ and hardness $\eta$, this
+is $[\eta\exp(k(1-\eta^{1/k}))]^t$. Taking $u_j=1$ directly recovers
+the loss in [1] at the smaller single-search budget.
+
+\paragraph{Example.}
+For ten disjoint single-coordinate tests with $\eta_j=1/2$ the optimized
+size bound is $e^5/1024<0.145$. If only two locations are read before
+a final batch, the prefix bound is $e^{2/e}/1024<0.00204$.
+These are upper bounds, with no assertion that either loss is necessary.
+
+\section{What transfers to verification}
+
+These next reductions concern the deterministic lower bound of [1].
+They are separate from Theorem~\ref{price}. In a vector commitment let
+$a_R(c,i,b,\pi)$ be the acceptance probability of a classical opening
+under fresh verifier coins. For an honest commitment and openings to
+a bit vector $x$, assume
+$\E[1-\prod_i a_R(c,i,x_i,\pi_i)]\le\varepsilon_c$ for every $x$.
+Let $\beta$ bound the expected product for two contradictory openings at
+one index of one commitment, for adversaries of the given query budget.
+
+\begin{proposition}
+Each of the following hypotheses permits a deterministic verifier with
+at most $k$ queries, without changing the commitment.
+\begin{enumerate}
+\item A known oracle-independent set of at most $k$ coordinates per
+opening determines its exactly computable acceptance probability.
+The new completeness error is at most $2\varepsilon_c$ and the
+binding error at most $4\beta$.
+\item Each verification uses at most $k$ classical queries on any one
+of $M$ known equiprobable tapes. Joint completeness is preserved and
+the binding error is at most $M^2\beta$.
+\end{enumerate}
+\end{proposition}
+\begin{proof}
+In the first case accept exactly when the score is at least $1/2$.
+One honest failure makes the original joint failure probability at
+least $1/2$, and two contradictory successes give product at least
+$1/4$. In the second case append an independently sampled tape to each
+honest opening. Check its format and run the indicated computation.
+Removing the tapes from an accepted contradictory pair leaves two
+scores each at least $1/M$. Neither transformation of an adversary
+requires extra queries.
+\end{proof}
+
+Thus in the regime of [1], with all its other hypotheses and polynomial
+$M$ in the second case, negligible errors stay negligible and its
+deterministic bound applies. An execution reading one random coordinate
+can have a score depending on every coordinate. Nor can one generally
+fix a public tape: add a separate commitment tag never used honestly,
+under which either bit is accepted exactly when the proof guesses a fresh
+uniform $m$-bit tape. Its extra binding error is at most $2^{-2m}$, but
+every public fixed tape lets both claims pass. A shared tape in the two
+executions would also change the product calculation.
+
+\section{Quantum checking of classical data}
+
+\paragraph{A fixed Boolean input.}
+Consider a quantum algorithm reading a violation vector $z\in\{0,1\}^L$
+by ordinary bit queries. All other inputs are fixed. Assume it accepts
+zero with probability at least $1-\varepsilon_c$ and every nonzero vector
+with probability at most $\varepsilon_s$. With fewer than $L$ queries,
+\begin{equation}\label{obstruction}
+ 1-\varepsilon_c\le(2^L-1)^2\varepsilon_s.
+\end{equation}
+Indeed purify the computation and defer measurement. Each component of
+the projected accepting vector $v(z)$ is a multilinear polynomial of
+degree at most the query count on the Boolean cube [4]. Each bit query
+raises the degree by at most one and fixed linear maps preserve the bound.
+Every monomial of degree below $L$ omits a variable, so summing over its
+two values with opposite signs cancels it. Thus
+$\sum_{S\subseteq[L]}(-1)^{|S|}v(1_S)=0$. Isolate $v(0)$, apply the
+triangle inequality and square. This proves \eqref{obstruction}.
+For $L=O(\log\lambda)$, vanishing completeness error and negligible
+pointwise soundness error therefore require at least $L$ such queries
+eventually.
+
+\paragraph{A classical path with quantum verification.}
+For a Merkle opening supply all labels, including the path and its
+siblings. Check the position, length, order, domain-separated encodings
+and the claimed root classically. The remaining $L$ equations have the
+form $R(q_i)=y_i$, from the encoded leaf to the root. A coherent violation
+query costs a constant number of calls to the function oracle and its
+inverse. For $0<\epsilon\le1/2$, small-error search [5, Theorem 3],
+checking any reported violation, or direct inspection, gives perfect
+completeness and error at most $\epsilon$ for every invalid path in
+\[
+ O\big(\min\{L,\sqrt{L\log(1/\epsilon)}\}\big)
+\]
+hash queries. Use fresh registers for each verification and classical
+measured openings. For a $Q$-query quantum adversary the binding probability
+is at most $\epsilon+(1-\epsilon)\mathrm{Col}_R(Q)$, where
+$\mathrm{Col}_R(Q)$ is the best probability of outputting a collision with
+$Q$ queries. Unless both paths are valid the conditional product is at most
+$\epsilon$. If both are valid, follow the different leaf encodings up to
+the first equal output label. The distinct inputs there are available from
+the paths alone. A reduction can select this pair using the labels even
+without first testing validity, succeeding whenever both paths are valid.
+
+A small average binding probability need not give pointwise soundness
+on the entire Boolean cube. A quantum searcher need not have a classical
+transcript. These observations leave general randomized and quantum
+verifier lower bounds open in this treatment. All openings here are
+classical.
+
+\section*{Verification and authorship}
+The \href{https://github.com/sarveshkapre/discoveries/tree/31149437731714de308924ff0d0a117ea309107b/solves/verifier-local-products}{proof package} includes seven Lean files.
+They check scalar and transcript inequalities, the final averaging step
+given block bounds, reduction arithmetic, and finite-difference arguments.
+The oracle simulation, the functional inequalities used above, and the
+connections to verification and quantum algorithms are written proofs.
+The first script tests 300 extended trees and 12 couplings. A second
+tests 120 small cases with the same budget, computing individual optima
+by dynamic programming on biased bits. Its separate last-batch tests
+use disjoint supports. These examples are checks of the reasoning.
+Sarvesh Kapre directed the study. OpenAI Codex developed arguments, wrote
+and checked code, and drafted this preprint. No claim of priority is made
+for the underlying probabilistic or quantum methods.
+
+\clearpage
+\begin{thebibliography}{9}
+\bibitem{merkle} M. Christ, O. Korten, T. Malkin, N. Mazor and S. Patel.
+\href{https://arxiv.org/abs/2611.33508v1}{Merkle Trees Minimize Verifier Complexity in the ROM}, 2026.
+\bibitem{finner} H. Finner.
+\href{https://doi.org/10.1214/aop/1176989534}{A generalization of H\"older's inequality and some probability inequalities}.
+Annals of Probability 20 (1992), 1893--1901.
+\bibitem{bkr} L. Goldstein and Y. Rinott.
+\href{https://arxiv.org/abs/1508.07267}{Functional van den Berg--Kesten--Reimer inequalities and their duals, with applications}.
+Journal of Theoretical Probability 20 (2007), 275--293.
+\bibitem{polynomial} R. Beals, H. Buhrman, R. Cleve, M. Mosca and R. de Wolf.
+\href{https://arxiv.org/abs/quant-ph/9802049}{Quantum lower bounds by polynomials}, 1998.
+\bibitem{search} H. Buhrman, R. Cleve, R. de Wolf and C. Zalka.
+\href{https://arxiv.org/abs/cs/9904019}{Bounds for small-error and zero-error quantum algorithms}, 1999.
+\end{thebibliography}
+\end{document}

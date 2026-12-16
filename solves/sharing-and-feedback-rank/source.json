@@ -1,0 +1,143 @@
+{
+  "slug": "sharing-and-feedback-rank",
+  "title": "Two ranks from the wiring of a circuit with feedback",
+  "records": [
+    "sharing-rank-orientations",
+    "sharing-rank-integral",
+    "sharing-rank-defect",
+    "sharing-rank-single-omissions",
+    "sharing-rank-formula-roots",
+    "sharing-rank-near-parallel",
+    "sharing-rank-restrictions"
+  ],
+  "author": "Sarvesh Kapre",
+  "source": "https://github.com/sarveshkapre/discoveries/tree/2bdf6417c1af2fd7bd8d86d33fb6eb5462548bf3/solves/sharing-and-feedback-rank",
+  "source_date": "2026-12-15",
+  "category": "Circuit complexity",
+  "verification": "At a feedback cost of k ≥ 3, the largest field rank requiring more than k ordinary gates is 3ᵏ − 4. Lean checks the rank and threshold results. The exact cost comparison and the forest argument have written proofs.",
+  "lean": "4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "targets": [
+    "FeedbackDeletion",
+    "FeedbackExpansion",
+    "FeedbackExtremalRank",
+    "FieldRankThreshold",
+    "FormulaCounts",
+    "MaskFibers",
+    "OneShortMask",
+    "OrientationRectangles",
+    "TernaryCuts",
+    "TernaryFibers",
+    "UniversalFeedbackRank",
+    "ZetaRank"
+  ],
+  "public_files": {
+    "FeedbackDeletion.lean": {
+      "path": "solves/sharing-and-feedback-rank/FeedbackDeletion.lean",
+      "git_blob": "928483c258f8cc3c46df01a95e6692938b119a16"
+    },
+    "FeedbackExpansion.lean": {
+      "path": "solves/sharing-and-feedback-rank/FeedbackExpansion.lean",
+      "git_blob": "b147edeeb82f41cabad85e44c8813494735ef5f9"
+    },
+    "FeedbackExtremalRank.lean": {
+      "path": "solves/sharing-and-feedback-rank/FeedbackExtremalRank.lean",
+      "git_blob": "4003902d6e5ba96de40033afe999093b6f8f03c6"
+    },
+    "FieldRankThreshold.lean": {
+      "path": "solves/sharing-and-feedback-rank/FieldRankThreshold.lean",
+      "git_blob": "9938cb53f6e7903469763f8109d8578143e4c374"
+    },
+    "FormulaCounts.lean": {
+      "path": "solves/sharing-and-feedback-rank/FormulaCounts.lean",
+      "git_blob": "8c252160ffc69e032904249db722140a637a72d6"
+    },
+    "LICENSE": {
+      "path": "solves/sharing-and-feedback-rank/LICENSE",
+      "git_blob": "1cadab39e352e2ba42c5a550b2bcab6011e88e72"
+    },
+    "MaskFibers.lean": {
+      "path": "solves/sharing-and-feedback-rank/MaskFibers.lean",
+      "git_blob": "4fecd4635fd42557932bb1ea7e73d42a87293782"
+    },
+    "OneShortMask.lean": {
+      "path": "solves/sharing-and-feedback-rank/OneShortMask.lean",
+      "git_blob": "89837cd386da44e0b6e7ba660c1f428cc0150d68"
+    },
+    "OrientationRectangles.lean": {
+      "path": "solves/sharing-and-feedback-rank/OrientationRectangles.lean",
+      "git_blob": "b2d21d50c9cac0a0e1595372fb16734622f83c3a"
+    },
+    "TernaryCuts.lean": {
+      "path": "solves/sharing-and-feedback-rank/TernaryCuts.lean",
+      "git_blob": "3164eac3d07397aefd8ea5d880252f7fdfbeae7b"
+    },
+    "TernaryFibers.lean": {
+      "path": "solves/sharing-and-feedback-rank/TernaryFibers.lean",
+      "git_blob": "44206f333198ed7c392fd088c15cf3cf28e493ce"
+    },
+    "UniversalFeedbackRank.lean": {
+      "path": "solves/sharing-and-feedback-rank/UniversalFeedbackRank.lean",
+      "git_blob": "615ea56774e81b146e5e4127cad2c30a779fecea"
+    },
+    "ZetaRank.lean": {
+      "path": "solves/sharing-and-feedback-rank/ZetaRank.lean",
+      "git_blob": "1111006cce20b57ee737ddec0d43d2d534025f7f"
+    },
+    "check_boolean_rank.py": {
+      "path": "solves/sharing-and-feedback-rank/check_boolean_rank.py",
+      "git_blob": "b7728bc3b0fee96b8355e15c6f511b072fdf189a"
+    },
+    "check_cyclic_rank_parallel.py": {
+      "path": "solves/sharing-and-feedback-rank/check_cyclic_rank_parallel.py",
+      "git_blob": "badb49c765b1352f9511382fe5847f40d3bbc337"
+    },
+    "check_feedback_defect.py": {
+      "path": "solves/sharing-and-feedback-rank/check_feedback_defect.py",
+      "git_blob": "784a41a2f1f42321ce0b81128017d3f9b5dd5d56"
+    },
+    "check_feedback_field_rank.py": {
+      "path": "solves/sharing-and-feedback-rank/check_feedback_field_rank.py",
+      "git_blob": "5a0164925bb3435bb2876bdcf886c9813cf12dc0"
+    },
+    "formula_extrema.py": {
+      "path": "solves/sharing-and-feedback-rank/formula_extrema.py",
+      "git_blob": "121b56786e546c6fe6f9112722eba6cbd4699477"
+    },
+    "lake-manifest.json": {
+      "path": "solves/sharing-and-feedback-rank/lake-manifest.json",
+      "git_blob": "4e24259081d621334831d01cebfc78143e4d8242"
+    },
+    "lakefile.toml": {
+      "path": "solves/sharing-and-feedback-rank/lakefile.toml",
+      "git_blob": "466d53b943ff5b3eaaa5feed7fd8bc6555745f2f"
+    },
+    "lean-toolchain": {
+      "path": "solves/sharing-and-feedback-rank/lean-toolchain",
+      "git_blob": "a8afa7d1b02d96f0671eba854a8dc4b416beb473"
+    },
+    "paper.pdf": {
+      "path": "solves/sharing-and-feedback-rank/paper.pdf",
+      "git_blob": "38ff107227e37a6261d3462bd5b20193bd67c97e"
+    },
+    "paper.tex": {
+      "path": "solves/sharing-and-feedback-rank/paper.tex",
+      "git_blob": "e1c7c0cbef9592c2320651ffe5b0f6df87b7a66a"
+    },
+    "preview.png": {
+      "path": "solves/sharing-and-feedback-rank/preview.png",
+      "git_blob": "c5807a59b59900601e3db1ecc794988e92016747"
+    },
+    "replay.txt": {
+      "path": "solves/sharing-and-feedback-rank/replay.txt",
+      "git_blob": "4091223096cd4c33cf292f678a187da0e53d0281"
+    }
+  },
+  "paper": {
+    "version": "v1",
+    "edition": "Author preprint, December 15, 2026",
+    "sha256": "e12b9513ba5e2931da6e78c0af1a490ea8273ef0c535f72ade6f140b25c9450d",
+    "url": "https://github.com/sarveshkapre/discoveries/blob/42f494b63a744687f6f185ebff46f64856ffc36a/solves/sharing-and-feedback-rank/paper.pdf"
+  },
+  "revision": "42f494b63a744687f6f185ebff46f64856ffc36a"
+}

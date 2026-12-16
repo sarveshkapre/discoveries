@@ -1,0 +1,257 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,hmargin=0.87in,vmargin=0.8in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={The second connected-map count near a star of omitted arcs},pdfauthor={Sarvesh Kapre}}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\setlength{\emergencystretch}{1.3em}
+\begin{document}
+\begin{center}
+{\LARGE\bfseries The second connected-map count\\[2pt] near a star of omitted arcs\par}
+\vspace{7pt}
+Sarvesh Kapre \quad December 15, 2026
+\end{center}
+\begin{abstract}
+Each of $n$ vertices forbids one destination in addition to itself.
+How many of the remaining maps have a single weak component?
+When at least $n-3$ vertices forbid the same destination, we find the
+second distinct count and all maps of prohibitions attaining it. The
+gap follows from three counts for a pair of prescribed arrows. The same
+answer holds without the restriction through order fifteen by enumeration
+and for $n\ge10^{14}$ using Mapika's quantitative comparison. The
+unrestricted second value at intervening orders remains a question.
+\end{abstract}
+
+\section{Omissions and counts}
+Let $p$ be a fixed-point-free function on $V$, $|V|=n$. Write $N(p)$
+for the number of functions $f$ on $V$ with $f(i)\notin\{i,p(i)\}$
+whose arrows form one weakly connected component. A shape means an
+omission map $p$ up to simultaneous relabeling of its vertices.
+The maximization problem is Y.~Harrary's diagonal in OEIS A359628 [1].
+A.~Howroyd gave the star construction. Mapika's reduction [2] records
+both the star and triangle constructions, and the earlier comparison [3]
+classifies maximizers for sufficiently large orders.
+The Left to Solve record [4] credits Mapika, Hiphex and xor2k for a
+Lean proof of the formal maximum-value statement, with the translation
+of that statement under review. Our question concerns the next value.
+
+Fix $n\ge5$ and use the following constants:
+\[
+\begin{gathered}
+ m=n-1,\qquad d=m-1,\qquad R=m^{m-3},\qquad T=mR,\\
+ L=(m-1)!\sum_{j=0}^{m-2}\frac{m^j}{j!},\qquad
+ s=L/d,\qquad H=(s-2R)/(m-2),\\
+ M=dL,\qquad \Delta=(m-3)R+(m-4)(H-2R).
+\end{gathered}
+\]
+Here and below a bracket around a condition is its indicator.
+\begin{theorem}\label{near}
+Suppose $x$ has at least $n-3$ incoming omitted arrows. The largest
+value of $N(p)$ is $M$. It occurs on the star, where everyone other
+than $x$ omits $x$, and the triangle, where $x\to y\to a\to x$ is an
+omitted cycle and every vertex off it omits $x$.
+
+The second value is $M-\Delta$. Begin with the triangle. Choose a
+vertex $t$ outside it and change its omitted target from $x$ to either
+$y$ or $a$. These are all the second-place shapes. The two choices
+give one shape when $n=5$ and two when $n\ge6$.
+\end{theorem}
+For example, at $n=6$ the two counts are $3776$ and $3714$.
+The gap $62$ is smaller than the loss from a single exceptional row
+that does not form the maximizing triangle.
+
+\section{Forcing one and two arrows}
+Work first on $Y=V\setminus\{x\}$ without omissions, excluding loops.
+The connected count is $L$. Indeed, a directed cycle of length $j\ge2$
+can be chosen in $\binom mj(j-1)!$ ways, and each choice admits
+$j m^{m-j-1}$ forests directed into those roots, with value one for
+$j=m$. Summing gives the stated formula. The forest count follows,
+for example, by contracting the roots in the complete graph. The
+reduced Laplacian is $mI-J$ on $m-j$
+vertices, where $J$ has all entries one. Its determinant is $j m^{m-j-1}$. A prescribed nonloop arrow
+has $s$ connected completions by symmetry.
+
+Fix distinct tails $y,t\in Y$. Let $J(a,b)$ count connected loopless
+completions with $y\to a$ and $t\to b$, where $a\ne y$ and $b\ne t$.
+Then
+\begin{equation}\label{J}
+ J(a,b)=\begin{cases}
+ 2R & a=t,\ b=y,\\
+ H & \text{the two arrows form a tree on three vertices},\\
+ G & \text{the arrows are disjoint}.
+ \end{cases}
+\end{equation}
+The first count follows from the two-root formula. For a tree the one
+free row at its root has two possible targets inside the tree and all
+targets outside. Each outside row has three possible targets inside.
+After contracting this tree these multiplicities and connectivity are
+independent of its orientation. The disjoint case is unique up to
+relabeling. Force first $y\to t$ and sum over the target of $t$, then
+do the same with $y\to a$ for $a\notin\{y,t\}$. This yields
+\[
+           s=2R+(m-2)H=2H+(m-3)G.
+\]
+In the expression $s=(m-2)!\sum_{j=0}^{m-2}m^j/j!$, the last two
+summands alone give $(2m-2)R$. At least one positive summand remains.
+Hence $H>2R$, and the two identities imply $G<H$.
+
+We will also use rooted trees on $Y$ directed toward $y$. There are
+$T$ of them. Of these, $2R$ have $t\to y$, by deleting that edge
+and using the two-root count. For each $b\notin\{y,t\}$ the number
+with $t\to b$ is $(T-2R)/(m-2)=R$ by symmetry.
+
+\section{Conditioning on arrivals at the special vertex}
+Write $r=p(x)$. Call $i\in Y$ exceptional if $p(i)\ne x$.
+With no exceptions the count is $dL$ because $x$ receives no
+$f$-arrow. For one exception $y$ with $p(y)=a$, the maps avoiding
+$x$ as an image give $d(L-s)$. When $f(y)=x$, contract the two-step
+path $y\to x\to z$ into $y\to z$. This is a bijection with maps on
+$Y$ in which $y$ may choose any $z\ne r$, including $y$ itself if
+$r\ne y$. Such a loop forces a tree directed to $y$ on the other
+arrows. The contribution is $L$ if $r=y$, and $L-s+T$ otherwise.
+Thus the totals are $M$ and $M-(s-T)$ as in the one-row comparison
+of [3]. In particular
+\[
+                   s-T-\Delta=2(H-2R)+R>0 .
+\]
+
+Now let $y,t$ be the two exceptions, with omissions $p(y)=a$ and
+$p(t)=b$. Put $e=[r\ne y]+[r\ne t]$. There are four disjoint cases.
+\begin{itemize}
+\item Neither row sends its arrow to $x$. The contribution is
+$d(L-2s+J(a,b))$ by inclusion and exclusion.
+\item Only $y$ sends its arrow to $x$. The same contraction as above
+gives
+\[
+ L-s+[r\ne y]\big(T-R(1+[b=y])-s+J(r,b)\big).
+\]
+Indeed we must forbid $t\to b$. When $r\ne y$, remove the nonloop
+completions using $y\to r$, then add the rooted trees avoiding
+$t\to b$. The term $J(r,b)$ is used only when $r\ne y$.
+\item Only $t$ sends its arrow to $x$. Interchange $y,t$ and $a,b$ in
+the preceding count.
+\item Both rows send their arrows to $x$. If $z=f(x)$ is outside
+$\{y,t\}$, contract $x$ by sending both arrows to $z$. This gives
+$H$ completions per target. When $z=y$ or $t$, the contraction creates
+one loop and the other row points to its root, giving $2R$ completions.
+The total is $(d-e)H+2eR$.
+\end{itemize}
+\newpage
+\begin{proof}[Proof of Theorem~\ref{near}]
+For $r=y$, summing the four counts and subtracting from $M$ yields
+\[
+       M-N(p)=\Delta+d\big(H-J(a,b)\big)+[a=t](H-R).
+\]
+The minimum is $\Delta>0$. By \eqref{J} it occurs just when $a\ne t$
+and either $b=y$ or $b=a$. The case $r=t$ is symmetric. If
+$r\notin\{y,t\}$, using $J\le H$ throughout gives
+\[
+ M-N(p)\ge 2(m-3)(H-R)
+         =\Delta+(m-3)R+(m-2)(H-2R)>\Delta .
+\]
+This completes the count for every permitted number of exceptions.
+For $n=5$ a rotation of the directed cycle identifies the two ways
+of decorating two vertices with one incoming leaf each. For $n\ge6$
+the vertex $x$ has at least two leaves and distinguishes the successor
+from the predecessor. The two shapes are then distinct.
+\end{proof}
+
+\section{When the restriction can be dropped}
+The following consequence uses an external estimate. The local counting
+argument in Theorem~\ref{near} is independent of it.
+\begin{corollary}\label{large}
+Using the comparison bound of [3, equation (1) and its explicit error
+estimate], Theorem~\ref{near} holds among all omission shapes for
+$n\ge10^{14}$.
+\end{corollary}
+\begin{proof}
+Write $d_i$ for the omitted indegrees, $D=n-1-\max_i d_i$ and $q_p$
+for the number of two-cycles of $p$. Set
+\[
+ A_p=\frac{(n-1)^2+1-\sum_i d_i^2}{2n(n-1)}
+                          +\frac{q_p-1}{n}.
+\]
+In this notation [3] gives
+\[
+ \left|\frac{M-N(p)}{n^n}-K_n A_p\right|
+       \le\frac{22000D}{n^3},\qquad
+ K_n=\frac{u_n(1-1/n)^{n-1}}{n-1}\ge\frac1{16n^{3/2}},
+\]
+where $u_n$ is the connected loopless count on $n$ labels divided by
+$n^n$. For a second-place shape $p_*$ in Theorem~\ref{near}, the
+positive indegrees are $n-3,2,1$ and $q_{p_*}=0$. Thus
+$A_{p_*}=(n-5)/(n(n-1))<1/n$ and $D_*=2$.
+
+Take any $p$ with $D\ge3$. For $3\le D\le8$, the other indegrees sum
+to $D+1$ after removing a largest one. Bounding their sum of squares by
+$(D+1)^2$ gives
+\[
+ A_p-A_{p_*}\ge\frac{D(n-2-D)}{n(n-1)}-\frac2n
+                         \ge\frac{D+2}{6n}.
+\]
+The last inequality uses $(n-2-D)/(n-1)\ge 99/100$ in this range.
+For $D\ge9$ use $\sum_i d_i^2\le n(n-1-D)$ instead. This yields
+\[
+ A_p-A_{p_*}\ge\frac{D-1}{2(n-1)}-\frac2n
+                       \ge\frac{D+2}{6n}.
+\]
+Consequently $(N(p_*)-N(p))/n^n$ is at least
+$(D+2)(1/(96n^{5/2})-22000/n^3)>0$ at the stated threshold.
+\end{proof}
+
+\newpage
+\paragraph{Finite verification.}
+For an arbitrary subset $S\subseteq V$ let $A(S)$ count all allowed
+maps $S\to S$ and let $C(S)$ count the connected ones. Then
+\[
+ A(S)=\prod_{i\in S}(|S|-1-[p(i)\in S]),\qquad
+ C(S)=A(S)-\sum_{v\in U\subsetneq S} C(U) A(S\setminus U),
+\]
+where $v$ is any fixed vertex of nonempty $S$ and $A(\varnothing)=1$.
+The component containing $v$ determines the subtracted class uniquely.
+Enumerate omission maps by directed cycles of length at least two with
+rooted trees at their vertices. Use multisets for children and components
+and least rotations for cycles. As a check, a permutation with $c_j$
+cycles of length $j$ fixes precisely
+$\prod_j(\sum_{i\mid j} i c_i-1)^{c_j}$ loopless maps, by choosing
+one image per cycle. Burnside's lemma independently gives the number
+of shapes. The two counts agree at every tested order.
+
+\begin{center}
+\begin{tabular}{r r r r}
+$n$ & Shapes & Maximum & Second value\\\hline
+5 & 13 & 234 & 230\\
+6 & 40 & 3\,776 & 3\,714\\
+10 & 2\,273 & 846\,579\,456 & 840\,015\,990\\
+14 & 148\,666 & 898\,098\,661\,427\,904 & 894\,324\,282\,682\,154\\
+15 & 425\,529 & 34\,896\,767\,330\,274\,304 & 34\,767\,887\,902\,487\,040
+\end{tabular}
+\end{center}
+
+The \href{https://github.com/sarveshkapre/discoveries/tree/fd03fd4f158c8385f4acf09ffa57b96dbd5d848c/solves/connected-omission-extrema}{replay package} contains the full table, code
+and output digests for 654\,286 shapes over $3\le n\le15$.
+A direct labeled check runs through order five. For $5\le n\le15$
+the unrestricted first and second shapes agree with
+Theorem~\ref{near}. The earlier census in [3] reaches order fourteen.
+At order three both shapes tie. At order four two shapes maximize
+and three share the second value. No inference for $16\le n<10^{14}$
+is made here about the unrestricted second count.
+
+\paragraph{Scope.}
+Lean verifies the exact comparison and ties from the four counting
+formulas and the inequalities on $H,G,R$. The combinatorial derivation
+and the use of [3] are written arguments. The census is a separate
+integer computation. Sarvesh Kapre selected the problem and directed
+the project. OpenAI Codex developed the gap argument, wrote the software
+and Lean comparison, and drafted the manuscript.
+
+\small
+\paragraph{References.}
+[1] Y.~Harrary, \href{https://oeis.org/A359628}{OEIS A359628}, with
+a construction by A.~Howroyd.
+[2] Mapika, \href{https://github.com/lefttosolve2/open-math-agents/pull/108871}{Reduction of A359628}, 2026.
+[3] Mapika, \href{https://github.com/Mapika/open-math-agents/blob/5ebaaf6f88614abe8f774026e933f1cdf11c6e9a/research/harrary-connected-maps/eventual.md}{Eventual exactness of Harrary's diagonal and its two extremizers}, 2026.
+[4] \href{https://lefttosolve.com/p/oeis-a359628}{Left to Solve, A359628}, credit and status of the formal proof.
+\end{document}

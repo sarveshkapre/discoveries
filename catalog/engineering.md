@@ -1,6 +1,6 @@
 # Engineering
 
-14 public records. Each title opens the statement, evidence and review history.
+15 public records. Each title opens the statement, evidence and review history.
 
 ## Computational experiment
 
@@ -15,6 +15,10 @@
 - [Single-channel matrix and activation ablations](<records/atlas-deepseek-channel-gain.md>) · Published experiment · 2026-11-22
 - [Paired name scores and freely generated answers](<records/atlas-candidate-vs-free.md>) · Published experiment · 2026-11-22
 - [Answer formatting and next-token scores](<records/atlas-answer-boundary.md>) · Published experiment · 2026-11-22
+
+## Formalization
+
+- [Equal travel times along chords](<records/galileo-chord-times.md>) · Classical formalization · Lean 4.15.0 · 2026-12-12
 
 ## Physical experiment
 

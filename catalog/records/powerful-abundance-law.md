@@ -21,3 +21,5 @@ Number theory · 2026-12-13 · Quantitative refinement
 - [Formal statement](<https://github.com/lefttosolve2/open-math-agents/pull/78477>)
 - [Golomb’s parametrization](<https://doi.org/10.1080/00029890.1970.11992598>)
 - [Distribution criteria](<https://arxiv.org/abs/2002.07475>)
+- [Archived proof supplement v1.0.0](<https://doi.org/10.5281/zenodo.25227751>)
+- [Hexagon preprint 2612.01908v1](<https://hexagonmath.org/2612.01908v1>)

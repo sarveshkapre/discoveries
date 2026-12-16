@@ -1,0 +1,340 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,hmargin=0.86in,vmargin=0.83in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={Odd cycles through one more vertex in a recursive coloring},pdfauthor={Sarvesh Kapre}}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\setlength{\emergencystretch}{1.6em}
+\begin{document}
+\begin{center}
+{\LARGE\bfseries Odd cycles through one more vertex\\[1pt]in a recursive coloring\par}
+\vspace{7pt}
+Sarvesh Kapre \quad December 15, 2026
+\end{center}
+
+\begin{abstract}
+Start with the recursive \(k\)-color construction on \(2^{k-1}m\) vertices
+for an even integer \(m\ge6\). Add one vertex, coloring its incident edges
+arbitrarily. Even after deleting \(d\le m-2\) edges anywhere, at least
+\(\binom{m-d}{2}(m-2)!\) monochromatic cycles of length \(m+1\)
+pass through the new vertex. This is sharp. We determine the relevant
+clique deletion extremizers and give local versions of the bound.
+For \(m=8,k=3\) there are exactly 826,524 labeled extensions attaining
+the minimum of 20,160 cycles before deletion. A separate difference
+argument gives the exact Toeplitz threshold at every odd length
+\(L\ge2^k+1\).
+\end{abstract}
+
+\section{The template and its scope}
+For \(k\ge1\), let the old vertices be the leaves of a full binary tree
+of depth \(k-1\), with each leaf replaced by a block of \(m\) vertices.
+Each internal node selects one of the colors still available on its branch
+and gives it to all edges between its children. Remove this color from
+both child palettes. Inside each leaf use the last remaining color.
+This is the familiar recursive lower construction for odd-cycle Ramsey
+numbers. A fixed color occurs on disjoint complete bipartite graphs and
+cliques of order \(m\), since two nodes using it cannot be ancestor and
+descendant. Thus the old graph avoids a monochromatic \(C_{m+1}\).
+
+Add a vertex \(z\) and assign each of its edges any one of the \(k\) colors.
+Count undirected simple cycles by their edge sets, allowing chords. We ask
+how few monochromatic cycles of length \(m+1\) through \(z\) can survive
+damage to the template. Write
+\[
+ H(m,d)=\binom{m-d}{2}(m-2)!.
+\]
+\begin{theorem}\label{main}
+For every even \(m\ge6\), every \(k\ge1\) and \(0\le d\le m-2\), the minimum
+over all such extensions and all choices of \(d\) edges to delete is
+\(H(m,d)\). Deletions may include edges at \(z\). The lower bound also
+holds when any of the deletions are replaced by recolorings.
+\end{theorem}
+
+The hypothesis on the old graph matters. The first unresolved odd length
+in the three-color problem of Bondy and Erd\H os is nine in the survey
+of Radziszowski~\cite{survey}. We do not settle that case. Jenssen and
+Skokan~\cite{js} proved the unrestricted Ramsey formula for fixed \(k\)
+and sufficiently large odd lengths. In two colors Huang, Lu, Yang and
+Chen~\cite{hlyc} obtain unrestricted multiplicity results for sufficiently
+large odd lengths. Theorem~\ref{main} concerns extensions of the specified
+construction and allows each split to choose its own available color.
+
+\section{How many Hamilton cycles survive?}
+\begin{lemma}\label{clique}
+In \(K_{m+1}\), deleting \(d\le m-2\) edges leaves at least \(H(m,d)\)
+Hamilton cycles, for every \(m\ge2\). For \(d\ge1\) equality holds
+precisely when the missing edges form a star or, for \(d=3\), a triangle.
+\end{lemma}
+
+\begin{proof}
+If the missing edges form a star, choose the two neighbors of its center
+on the cycle and then order the remaining vertices between them, fixing
+one orientation. This gives \(H(m,d)\), also the full count when \(d=0\).
+
+Induct on \(m\), the case \(m=2\) being immediate. Assume \(d>0\).
+Take a vertex \(v\) incident to a maximum number \(a\) of missing edges,
+and let \(b=d-a,\ p=m-d\). Thus \(a\ge1\) and \(p\ge2\).
+
+\smallskip\noindent
+\emph{If \(a\le b\), insert \(v\) last.}
+Removing \(v\) leaves \(m\) vertices and \(b\le m-3\) missing edges.
+Each surviving Hamilton cycle there has at least \(m-2a\) edges into
+which \(v\) can be inserted, since each forbidden neighbor rules out at
+most two edges. Removing \(v\) recovers the cycle and insertion position.
+The resulting lower bound \((m-2a)H(m-1,b)\) is at least \(H(m,d)\).
+Indeed, after dividing the difference by \((m-3)!/2\) we obtain
+\[
+ (a-1)\big[(p-a+b)(2p+a-2)-2p(p-1)\big].
+\]
+The bracket is at least \(ap>0\). If \(a=1\), the missing edges form a
+matching of size at least two. Pick another missing edge \(xy\).
+There is a spanning path from \(x\) to \(y\) off \(v\) avoiding the matching.
+Between the endpoints list one endpoint of every remaining intact pair
+of the matching, then all vertices unmatched after removing \(v,x,y\),
+then the other endpoints. The middle list contains the former mate of
+\(v\), so it separates the pairs. Closing through \(v\) gives a further
+cycle that insertion cannot produce, since \(xy\) is missing. The bound
+is therefore strict in this case too.
+
+\smallskip\noindent
+\emph{If \(a>b\), expose the neighbors of \(v\) first.}
+Put \(t=m-a\). The star at \(v\) alone leaves \(\binom t2(m-2)!\)
+cycles. If \(b=0\) we are done. Otherwise \(m\ge5\).
+In a uniform such cycle, conditional on the two neighbors of \(v\),
+the \(m-2\) internal vertices on the path between them are uniformly
+permuted. An additional missing edge occurs with probability at most
+\(2/(m-2)\). Its probability is zero if it joins the endpoints, \(1/(m-2)\)
+if it meets just one, and \(2/(m-2)\) if both its ends are internal.
+The union bound leaves at least
+\[
+ \binom t2(m-2)!\left(1-\frac{2b}{m-2}\right).
+\]
+Subtracting \(H(m,d)\) and dividing by \((m-3)!/2\) gives
+\[
+ b\big[2t(a-1)-(b+1)(t+a-2)\big].
+\]
+For \(t\ge a\) use \(b+1\le a\), giving a bracket at least
+\((a-2)(t-a)\). For \(t\le a\) use \(b+1<t\), giving a bracket strictly
+greater than \(t(a-t)\). Equality thus requires \(t>a,\ a=2,\ b=1\).
+The last missing edge must always be internal, so its ends must be
+the two forbidden neighbors of \(v\). This is a triangle, and the single
+extra edge then attains the probability bound exactly.
+\end{proof}
+
+\section{The split and descent argument}
+Write \(m=2s\). At a split with \(M\) vertices on each side, take two
+fixed vertices \(x,y\) on opposite sides. There are
+\[
+ P(M,s)=\left(\frac{(M-1)!}{(M-s)!}\right)^2
+\]
+alternating simple paths of length \(2s-1\) from \(x\) to \(y\) in
+the complete split. Indeed choose the two ordered lists of \(s-1\)
+internal vertices independently. In a uniform such path an edge at one
+specified endpoint has probability \(1/(M-1)\) unless it is \(xy\), which
+never occurs. An edge between internal candidates has probability
+\((2s-3)/(M-1)^2\) by symmetry. Thus deleting \(j\) split edges leaves at
+least
+\begin{equation}\label{split}
+ P(M,s)\left(1-\frac{j}{M-1}\right)
+\end{equation}
+paths because \(M\ge2s\).
+
+For every \(s\ge3\), \(P(M,s)\ge P(2s,s)>(2s)!/2\). At \(s=3\) the
+comparison is \(400>360\). The ratio \(P(2s,s)/((2s)!/2)\) grows by the
+factor \(2s^2(2s+1)/(s+1)^3>1\) at the next step. Hence for \(j\le d\le m-2\)
+the expression in~\eqref{split} strictly exceeds \(H(m,d)\), using
+\[
+ \frac{H(m,d)}{m!/2}=\frac{m-d}{m}\frac{m-d-1}{m-1}
+ \le 1-\frac{d}{m-1}\le 1-\frac{j}{M-1}.
+\]
+
+\begin{proof}[Proof of Theorem~\ref{main}]
+Begin at the root. At the current split, if \(z\) has surviving neighbors
+of the split color on both sides, choose one per side. Each path just
+counted closes through \(z\) to a distinct monochromatic \(C_{m+1}\).
+Otherwise enter a child having no surviving edge to \(z\) of the split
+color. Throughout the descent all surviving edges from \(z\) to the
+current node have colors still available there. At a leaf the only
+remaining color makes the block together with \(z\) a clique with at most
+\(d\) edges missing. Lemma~\ref{clique} gives the bound. Ignoring
+recolored edges as deletions proves the recoloring assertion.
+
+For sharpness, select one leaf and put \(z\) in that block, coloring
+its edges exactly as for another member of the leaf. The split components
+remain bipartite. Only the enlarged leaf can contain the required cycle.
+Delete a star of \(d\) edges inside it. This realizes equality even if only
+old edges may be deleted. At \(d=m-1\) an old vertex can be left with
+only one neighbor in the enlarged clique, destroying every such cycle.
+\end{proof}
+
+The same lower bound holds if each leaf together with its edges to \(z\)
+has at most \(d\) deletions, and each split separately has a deletion
+count \(j\) making~\eqref{split} at least \(H(m,d)\). No global sum is
+needed in the descent. With \(m=8\) and three colors, for example, one
+can lose six edges per leaf, six at each of the two smaller splits and
+fourteen at the top. Even all 50 losses together leave at least 720
+monochromatic nine-cycles through \(z\).
+
+\section{The three-color nine-cycle}
+In the standard coloring take four blocks of eight. Use red within blocks,
+green between the two blocks of each half, and blue across the halves.
+For a full extension let \(r_i,g_i,b_i\) count the edges from \(z\) of
+each color into block \(i\), with blocks \(1,2\) in the first half.
+
+\begin{proposition}\label{equality}
+Exactly \(826{,}524\) of the \(3^{32}\) assignments attain \(20{,}160\)
+monochromatic nine-cycles through \(z\).
+\end{proposition}
+\begin{proof}
+The exact number is
+\[
+ 720\sum_{i=1}^4\binom{r_i}{2}+
+ 44100(g_1g_2+g_3g_4)+7452900(b_1+b_2)(b_3+b_4).
+\]
+Indeed a cycle minus \(z\) is a path in one old component.
+The two split coefficients are \(P(8,4)\) and \(P(16,4)\).
+At the minimum both split terms vanish. The descent gives an all-red
+block. Every other block has at most one red edge to \(z\).
+The all-red block's half must have no blue edges to \(z\), since otherwise
+the other half has none and supplies a second all-red block.
+
+Choose the all-red block in four ways. Its sibling permits nine assignments,
+all green except for at most one red. In the other half, if no edge to \(z\)
+is green, the two blocks permit \(9^2\) assignments. Otherwise select the
+unique block with green in two ways. Its partner permits nine choices.
+The green block permits \(2^8+8\cdot2^7\) assignments with at most one red,
+of which nine have no green. All these assignments attain equality, yielding
+\[
+ 4\cdot9\big[9^2+2\cdot9(2^8+8\cdot2^7-9)\big]=826524.
+\]
+\end{proof}
+
+\begin{proposition}\label{degree}
+In the same template, even if every vertex loses up to three incident
+edges, every extension contains a monochromatic nine-cycle through \(z\).
+Four losses per vertex can prevent this.
+\end{proposition}
+\begin{proof}
+At a leaf the nine vertices have minimum degree at least five in the
+remaining color, so Dirac's theorem gives a Hamilton cycle. Indeed the graph is connected, and on a longest path the neighbors of its first vertex and the successors of the neighbors of its last vertex must overlap by the degree sum. Reversing the tail there closes the path into a cycle, which must span by maximality. At a split
+we need a seven-edge path between any specified opposite \(x\in A\) and
+\(y\in B\). Each vertex misses at most three of its split neighbors.
+For \(M=16\), choose any three other vertices of \(A\) ending in a
+neighbor of \(y\). Between consecutive vertices of this list starting at
+\(x\), choose distinct common neighbors outside \(y\) greedily, since each
+pair has at least ten common neighbors.
+
+For \(M=8\), let \(d_y\ge5\) be the degree of \(y\). Choose
+\(S=\{x,a_2,a_3\}\subset A\) with
+\(|S\cap N(y)|\le d_y-4\) and with some member of \(S\) having at least
+five neighbors outside \(y\). If \(d_y<8\), take as many nonneighbors of
+\(y\) as possible after fixing \(x\), which achieves both conditions.
+If \(d_y=8\), the seven other vertices of \(B\) send at least 35 edges
+to \(A\), so some vertex receives at least five. Include it.
+
+In \(B\setminus\{y\}\), all three neighborhoods have size at least four
+and at least one has size five or more. The consecutive pairs in
+\(x,a_2,a_3\) therefore have at least one common neighbor each, with at
+least two for one pair. Choose distinct connectors \(b_1,b_2\).
+Take \(b_3\) adjacent to \(a_3\) outside \(\{y,b_1,b_2\}\).
+There are at least \(d_y-3\) common neighbors of \(b_3,y\), so one,
+\(a_4\), is outside \(S\). The path
+\(x,b_1,a_2,b_2,a_3,b_3,a_4,y\) works. The descent now applies.
+For sharpness enlarge one leaf as before and delete all edges between two
+halves of its eight old vertices. Removing \(z\) separates the two remaining
+red cliques, precluding a cycle through all nine vertices.
+\end{proof}
+
+\section{What four differences can force}
+A Toeplitz coloring of the interval of integers \(0,\ldots,N-1\)
+gives an edge a color depending only on its absolute difference.
+The Erd\H os Problem a Day working report~\cite{report} already gives
+a six-witness proof at \(k=3,L=9\), using differences \(1,2,4,8\).
+It includes the cyclic case, so no priority is claimed for that observation.
+The same approach admits a uniform construction.
+
+\begin{theorem}
+For \(k\ge1\) and odd \(L\ge2^k+1\), the least interval order forcing
+a monochromatic \(C_L\) in every Toeplitz \(k\)-coloring is
+\(N=2^{k-1}(L-1)+1\). For the upper bound only the differences
+\(2^i\) for \(0\le i\le k\) need be constant in color.
+\end{theorem}
+\begin{proof}
+On \(N-1\) vertices color each difference by its 2-adic valuation capped
+at \(k-1\). An uncapped lower color switches one fixed binary digit at
+every edge. The last color gives cliques of size \(L-1\) in residue
+classes modulo \(2^{k-1}\). This proves the lower bound.
+
+Of the \(k+1\) specified differences two, say \(a<b\), have the same color.
+Put \(q=b/a\) and \(h=(L-q-1)/2\), a nonnegative integer since \(q\)
+is even and at most \(2^k\). Start with the cycle \(0,1,\ldots,q,0\).
+Replace its top unit edge \((q-1,q)\) by ascending the progression
+\[
+ q-1,\ 2q-1,\ \ldots,\ (h+1)q-1,
+\]
+crossing to \((h+1)q\) and descending in steps of \(q\) to \(q\).
+The two progressions occupy different residues modulo \(q\). All added
+vertices exceed \(q\), and the new length is \(q+1+2h=L\).
+Scale by \(a\) to get a cycle with steps \(a,b\) and largest vertex
+\(b(h+1)\le 2^{k-1}(L-1)\).
+\end{proof}
+
+\newpage
+\section{Checks and attribution}
+The clique search stores each undirected Hamilton cycle once, rooted at
+vertex zero and oriented by comparing its first and last neighbors.
+Every edge records the cycles avoiding it. Intersecting these sets gives
+an exact count for any chosen deletion set. For the block enlarged to nine
+vertices the full table is as follows.
+
+\begin{center}
+\begin{tabular}{r|rrr}
+Missing edges & Deletion sets & Fewest cycles & Sets attaining the minimum\\
+\hline
+0 & 1 & 20,160 & 1\\
+1 & 36 & 15,120 & 36\\
+2 & 630 & 10,800 & 252\\
+3 & 7,140 & 7,200 & 588\\
+4 & 58,905 & 4,320 & 630\\
+5 & 376,992 & 2,160 & 504\\
+6 & 1,947,792 & 720 & 252
+\end{tabular}
+\end{center}
+For example, in the three-edge row there are \(9\binom83=504\) stars
+and \(\binom93=84\) triangles. For \(d=1\) the same single edge would
+be counted at both ends if we simply chose a center.
+
+The \href{https://github.com/sarveshkapre/discoveries/tree/d105e4ce35efa219195614c2d6af785ff474bbf5/solves/erdos556-nine-cycle}{proof package} includes a direct enumeration of
+Hamilton cycles after each of \(2{,}522{,}121\) deletion sets for
+\(2\le m\le8\), \(0\le d\le m-2\). It tests both minima and numbers of
+extremizers. An independent count by \(45^4\) neighborhood profiles, weighted
+by multinomial coefficients, checks Proposition~\ref{equality}. The
+difference construction was tested on 7,040 pairs. Two earlier finite
+certificates for the cyclic and fixed-extension cases were also replayed.
+
+Eight Lean modules check the clique inequalities and their strictness
+conditions, factorial and coverage bounds, abstract descent, neighbor
+selection lemmas, step arithmetic and an explicit four-difference
+certificate for \(C_9\). The graph arguments assembling these facts,
+including the clique counting proof, are written proofs.
+
+\paragraph{Author and assistance.}
+Sarvesh Kapre is the author. OpenAI Codex assisted with the arguments,
+formalization, verification code, literature checks and writing.
+
+\begin{thebibliography}{9}
+\bibitem{survey} S. P. Radziszowski,
+\href{https://www.combinatorics.org/ojs/index.php/eljc/article/viewFile/DS1/pdf}{Small Ramsey numbers},
+\emph{Electron. J. Combin.}, Dynamic Survey DS1, section on triple odd cycles.
+\bibitem{js} M. Jenssen and J. Skokan,
+\href{https://arxiv.org/abs/1608.05705}{Exact Ramsey numbers of odd cycles via nonlinear optimisation}, arXiv:1608.05705.
+\bibitem{hlyc} T. Huang, J. Lu, J. Yang and Y. Chen,
+\href{https://arxiv.org/abs/2609.07285}{Ramsey multiplicity and extremal colorings for odd cycles}, arXiv:2609.07285.
+\bibitem{report} Erd\H os Problem a Day,
+\href{https://erdosproblemaday.com/report/556}{Problem 556, working report, Result 3},
+Toeplitz colorings at length nine.
+\end{thebibliography}
+\end{document}

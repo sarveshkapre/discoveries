@@ -1,0 +1,111 @@
+Lean 4.36.0 with Mathlib at fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+All 16 modules compiled and passed individual kernel replay.
+Used the LeanChecker.lean entry point with --tstack=65536 and -j1.
+
+'CoverPowers.Mix.witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoverPowers.Mix.move' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoverPowers.Mix.sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoverPowers.trim' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoverPowers.step_ready' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoverPowers.step_success' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoverPowers.extend_mix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoverPowers.large_mix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoverPowers.safe_finish' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoverPowers.tiny_chance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoverPowers.earlier_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoverPowers.late_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoverPowers.pack' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoverPowers.affordable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoverPowers.savings' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoverPowers.power_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoverPowers.cross_of_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoverPowers.Cross.flip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoverPowers.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoverPowers.Parameters.between' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoverPowers.Parameters.early' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoverPowers.Parameters.late' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoverPowers.half_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoverPowers.peak' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoverPowers.small_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoverPowers.low_cases' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoverPowers.tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoverPowers.Parameters.split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoverPowers.pack_at_exponent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoverPowers.cross_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoverPowers.optimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoverPowers.tree_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoverPowers.packing_optimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+replaying FiniteSplits
+replaying SlotBound
+replaying LargeSlots
+replaying SmallSlots
+replaying SlotNumerics
+replaying AssembleSlots
+replaying PowerPair
+replaying QuotientPower
+replaying PowerShape
+replaying PowerBudgets
+replaying PowerEntry
+replaying PowerTable
+replaying PowerTail
+replaying PowerSplit
+replaying SharpTransfer
+replaying PowerTree
+
+The proofs cover the packing construction, exponent, partition
+bounds, sharpness and the abstract substitution induction.
+The graph interpretation and the computer census are separate.
+
+python3 -IB check_order_five.py
+Unlabeled graph counts by order: [1, 2, 4, 11, 34]
+Fractional exception: C5, all-half vector only.
+Adding sum(x) >= 3 leaves exactly its 11 integral covers.
+
+python3 -IB witnesses.py
+18 labeled certificates, orders 5–16: maximal cliques, all minimum transversals, and both fractional optima agree.
+Six-vertex quotient E@dW: four maximal independent supports, transversal size 2, feasible half-weight vector of total 3/2.
+
+python3 -IB parameters.py
+2 cut 1/2 upper power 1 anchor 1/2
+3 cut 1/3 upper power 10/17 anchor 13/25
+4 cut 1/5 upper power 5/12 anchor 51/100
+5 cut 1/7 upper power 13/40 anchor 53/100
+6 cut 1/9 upper power 4/15 anchor 11/20
+7 cut 1/11 upper power 9/40 anchor 29/50
+8 cut 1/13 upper power 1/5 anchor 59/100
+9 cut 1/15 upper power 7/40 anchor 31/50
+Tail and chord comparisons passed.
+Split 3 leaf-pair and center-pair transversals 6
+Split 4 leaf-pair and center-pair transversals 10
+Split 5 leaf-pair and center-pair transversals 15
+Split 6 leaf-pair and center-pair transversals 21
+Split 7 leaf-pair and center-pair transversals 28
+Split 8 leaf-pair and center-pair transversals 36
+Binary selectors checked at every size from 3 through 64.
+
+python3 -IB tests.py
+18 labeled certificates, orders 5–16: maximal cliques, all minimum transversals, and both fractional optima agree.
+Six-vertex quotient E@dW: four maximal independent supports, transversal size 2, feasible half-weight vector of total 3/2.
+Cycle vertices agree. Rejected nine damaged graph certificates, two invalid vectors, an unsupported order and an invalid chord for a different hypergraph.
+
+c++ -O3 -std=c++17 tests.cpp -o tests && ./tests
+Six exact fallbacks passed. Both invalid bounds failed both methods. Active-row tests passed.
+
+python3 -IB cone.py
+1 1 0 0
+2 2 0 0
+3 4 0 0
+4 11 0 0
+5 34 1 1
+6 156 9 9
+7 1044 178 176
+8 12346 5289 5621
+9 274668 297961 330191
+
+c++ -O3 -std=c++17 census.cpp -o census
+./census > observed.txt
+cmp observed.txt census.txt
+Both methods agree on all 9 graph and vertex totals.
+At order nine 16 reduced primal cases used direct comparison.
+There were zero unresolved cases on either side at every order.

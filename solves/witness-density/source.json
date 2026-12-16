@@ -9,7 +9,6 @@
   "revision": "1d74da6e29494ff13c14a8e352520304b138392d",
   "source_date": "2026-12-13",
   "category": "Research result",
-  "site_pending": true,
   "verification": "Lean proves the matched exponential rate for finite walks in strips, including arbitrarily long closed examples. All ten modules passed leanchecker. The infimum and root limit follow on paper. Chardine’s unrestricted witness–descent conjecture remains open.",
   "lean": "4.33.1",
   "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",

@@ -1,0 +1,259 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,hmargin=0.87in,vmargin=0.78in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={Realizing sink distributions by paths of cliques},pdfauthor={Sarvesh Kapre}}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\setlength{\emergencystretch}{1.5em}
+\setlength{\parindent}{1em}
+\linespread{0.97}
+\begin{document}
+\begin{center}
+{\LARGE\bfseries Realizing sink distributions by paths of cliques\par}
+\vspace{7pt}
+Sarvesh Kapre \quad December 15, 2026
+\end{center}
+
+\begin{abstract}
+Choose a uniformly random acyclic orientation of a graph formed by
+replacing the vertices of a path by complete graphs and joining consecutive
+columns completely. Which laws can the number of sinks have? Its probability
+polynomial has rational coefficients, value one at one, a simple zero at
+zero and all other roots simple and negative. Conversely every such
+polynomial of degree $k$ occurs, both with $2k-1$ and with $2k$ columns.
+A backward recurrence constructs integer column sizes without computing
+any roots. The penultimate continuant parametrizes all solutions up to
+common scaling. A coloring identity explains the connection with the
+ordinary two-rail ladder.
+\end{abstract}
+
+\section{From the sizes to the law}
+For positive integers $s_1,\ldots,s_n$ let $B(s)$ have one clique of size
+$s_i$ at each vertex of a path, all edges between neighboring cliques and
+no further edges. Let $P_s(t)=\operatorname{E}[t^K]$, where $K$ counts vertices
+with no outgoing edges in a uniformly random acyclic orientation. For
+example, the sizes $(2,1,3,2,4)$ give
+\[
+                   P_s(t)=(t+3t^2+t^3)/5 .
+\]
+Thus one or three sinks each occur one fifth of the time. Both nonzero
+roots are irrational.
+
+Real-rootedness follows already from Alexandersson and Saud Maia Leite
+[1, Theorem 3.1]. These graphs are chordal and claw-free. Our question is
+which polynomials occur and how to find the sizes. We use the classical
+interlacing construction of Wendroff [2] and make the integer realization
+explicit. We keep the order of the columns, so a reversal can give a
+second vector representing the same polynomial.
+
+\paragraph{The local choices.}
+Within each clique the orientation is a total order. After fixing all
+these orders, interleave the orders of neighboring columns independently.
+Every edge has thereby been oriented. Each triangle lies in at most two
+consecutive columns, so it is acyclic. Removing columns from the left,
+one vertex at a time, is a perfect elimination ordering. Any shortest
+directed cycle in this chordal graph would have to be a triangle, because
+a chord gives a shorter directed cycle whichever way it points.
+Conversely every acyclic orientation gives exactly this data. In particular
+there are
+\[
+               \prod_i s_i!\ \prod_{i=1}^{n-1}
+               \binom{s_i+s_{i+1}}{s_i}
+\]
+orientations, and independent uniform choices give a uniform sample.
+
+Write $p_0=1$, $p_n=0$ and $p_i=s_{i+1}/(s_i+s_{i+1})$ for $0<i<n$.
+The chance that the last vertex in the merged order of columns $i,i+1$
+lies on the right is $p_i$. Only the last vertex of a column can be a
+sink. The chance it is one is
+\[
+                         w_i=p_{i-1}(1-p_i).
+\]
+Adjacent columns cannot both have sinks. For any set of pairwise
+nonadjacent columns the sink events involve disjoint interleavings and
+are independent. Expanding a product of indicators gives
+\begin{equation}
+ P_s(t)=\sum_{I\ \mathrm{independent\ in}\ P_n}
+                    (t-1)^{|I|}\prod_{i\in I} w_i .                 \label{match}
+\end{equation}
+Here $P_n$ in the subscript denotes the path on $n$ vertices.
+
+
+\section{An inverse with rational arithmetic}
+Define monic polynomials $D_0=1$, $D_1=x$ and
+\begin{equation}
+              D_{j+1}=xD_j-w_jD_{j-1}\qquad(1\le j\le n).       \label{jac}
+\end{equation}
+These are the leading principal characteristic polynomials of a symmetric
+tridiagonal matrix with zero diagonal and off-diagonal entries $\sqrt{w_j}$.
+Each $D_j$ has the parity of its degree. By taking or omitting the last
+column in \eqref{match}, we obtain the polynomial identity
+\begin{equation}
+                 D_{n+1}(x)=x^{n+1}P_s(1-x^{-2}).               \label{transform}
+\end{equation}
+A set of $\lceil n/2\rceil$ nonadjacent columns exists and every $w_i$
+is positive, so $P_s$ has degree $\lceil n/2\rceil$.
+
+\begin{theorem}\label{inverse}
+Let $Q$ be a rational polynomial of degree $k\ge1$ and $Q(1)=1$. It is $P_s$
+for some positive integer vector $s$ if and only if all of its roots are
+real and simple, one is zero and every other root is negative.
+The possible lengths are exactly $n=2k-1,2k$.
+
+For either length put $F=x^{n+1}Q(1-x^{-2})$. Among vectors of that
+length with relatively prime entries, the map $s\mapsto D_n$ is a
+bijection onto the monic rational polynomials of degree $n$ with parity
+$n$ whose roots strictly interlace those of $F$.
+\end{theorem}
+
+\begin{proof}
+The positivity of $w_j$ gives simple roots and strict interlacing in
+\eqref{jac}. In fact, at consecutive roots of $D_j$ the values of
+$-w_jD_{j-1}$ alternate in sign, and monicity supplies a root on each
+outer side. This starts with $1,x$. Evaluating at one gives inductively
+\[
+             D_{j+1}(1)=p_jD_j(1) \quad(0\le j\le n).
+\]
+Thus $D_j(1)>0$ through $j=n$, while $D_{n+1}(1)=0$. By interlacing, as
+long as the previous roots are below one, there is only one new root to
+the right of the largest of them. The signs at one show that this outer
+root stays below one until it reaches one in the last step. Parity now
+pairs all nonzero final roots as $\pm\lambda$ with $0<\lambda\le1$.
+Each positive root gives a different root $1-\lambda^{-2}$ in
+\eqref{transform}. There are exactly $k$ positive roots. This proves
+necessity.
+
+Conversely write $Q(t)=c\prod_{\ell=1}^k(t-r_\ell)$ with the stated
+roots. The polynomial $F$ is rational, monic by $Q(1)=1$, and has simple
+roots $\pm(1-r_\ell)^{-1/2}$, with one additional zero for $n=2k$.
+Its extreme roots are $-1,1$. Set $D_{n+1}=F$. A permissible $D_n$ is
+$F'/(n+1)$ by Rolle's theorem. Allow any of the interlacers in the
+statement.
+
+Work backwards from $j=n$ to $1$. The polynomial
+$R=xD_j-D_{j+1}$ has degree at most $j-1$ by monicity and parity. At
+the $j$ roots of $D_j$ its signs alternate, with positive value at the
+rightmost one. Hence it has degree $j-1$, strictly interlacing roots
+and positive leading coefficient $w_j$. When $j=1$ it is a positive
+constant. Taking $D_{j-1}=R/w_j$ continues the construction using
+rational arithmetic and gives $D_1=x$ and $D_0=1$ at the end.
+
+All earlier roots are strictly between $-1$ and $1$, so $D_j(1)>0$
+for $j\le n$. Set $p_j=D_{j+1}(1)/D_j(1)$, for $0\le j\le n$.
+The endpoints are $1,0$ and \eqref{jac} gives
+$w_j=p_{j-1}(1-p_j)$. Thus $0<p_j<1$ for $0<j<n$. Starting at $s_1=1$,
+take
+\begin{equation}
+                      s_{j+1}=s_j\,\frac{p_j}{1-p_j}\quad(1\le j<n).
+                                                                    \label{sizes}
+\end{equation}
+All sizes are positive rationals. Clear denominators and divide by their
+common divisor. This preserves every probability. Equations
+\eqref{jac}--\eqref{transform} now give $P_s=Q$ and the prescribed
+$D_n$. Conversely each backward step was forced by the two consecutive
+monic polynomials. The ratios in \eqref{sizes} determine exactly one
+primitive integer vector.
+\end{proof}
+
+\newpage
+For example, for $Q=(t+3t^2+t^3)/5$ and $n=5$ we obtain
+\[
+ F=x^6-2x^4+\tfrac65x^2-\tfrac15,\qquad
+ D_5=F'/6=x^5-\tfrac43x^3+\tfrac25x.
+\]
+The internal probabilities are $1/3,3/4,2/5,2/3$. Formula \eqref{sizes}
+produces the example in the introduction. The derivative choice for
+six columns gives $(336,392,637,819,936,1248)$. No minimality in total
+vertex count is implicit in this choice.
+
+There is just one primitive solution when $n=1$. For $n\ge2$, strict
+interlacing is open in the parity subspace, where we may vary the
+coefficient of $x^{n-2}$ by small rational amounts. The theorem gives
+infinitely many primitive solutions, even up to reversal.
+
+
+\section{Uniform columns and the ordinary ladder}
+When $s_i=s$ for all $i$, the $n-1$ interleaving endpoints are independent
+fair bits between a fixed initial $1$ and a fixed final $0$. A sink occurs
+at a $1$ to $0$ transition. To have $j+1$ sinks the word must switch
+$2j+1$ times, and choosing these positions determines it. Thus
+\[
+ P_s(t)=2^{1-n}\sum_{j\ge0}\binom n{2j+1}t^{j+1}.
+\]
+The same normalized law occurs on the ordinary path [1, Proposition 5.1].
+At $t=-u^2$, $u>0$, its zeros correspond to a vanishing imaginary part
+of $(1+iu)^n$, so the nonzero roots are
+$-\tan^2(j\pi/n)$ for $1\le j<n/2$. For two vertices per column,
+multiplication by $2^n6^{n-1}$ gives the unnormalized polynomial
+$2^n3^{n-1}\sum_{j\ge0}\binom n{2j+1}t^{j+1}$.
+
+Let $L_n$ be the ordinary ladder with only two rail edges
+between consecutive rungs. Write $B_j=B(2,\ldots,2)$ with $j$ columns
+and $X_G$ for the chromatic symmetric function of $G$. The following
+identity keeps track of colors before counting sinks.
+\begin{equation}
+                 X_{L_n}
+                 =2^{1-n}\sum_{j_1+\cdots+j_b=n}
+                                        \prod_{h=1}^b X_{B_{j_h}}.         \label{cut}
+\end{equation}
+Here the sum is over ordered compositions into positive parts. Indeed,
+fix the unordered pair of colors $S_i$ in each column. There are two
+assignments to the first rung. For each later rung there are two choices
+when neighboring pairs are disjoint, one otherwise, since a repeated
+color must switch rails. Expand
+$2\prod_i(1+[S_i\cap S_{i+1}=\varnothing])$ by cutting at
+every boundary where the constant term is chosen. Within a resulting
+block of length $j$, the sum of monomial weights over its unordered
+pairs is $2^{-j} X_{B_j}$ because each admissible sequence admits all
+$2^j$ assignments. Summing proves \eqref{cut} over any finite alphabet
+and hence as a symmetric-function identity.
+
+Each $B_j$ is a unit interval graph, as witnessed by intervals of
+length $3/2$ with centers $i$ and $i+1/4$ for the two vertices of
+column $i$. The theorem of Hikita [3] gives elementary positivity of
+its chromatic symmetric function. Products preserve that property
+because elementary monomials multiply by concatenation of parts.
+This gives a route to the ladder result of OEIS A321982 [4], which
+already has a Lean submission by PrimordialAA. We make no priority
+claim for positivity.
+
+Under Stanley's specialization $e_i\mapsto t$ for $i\ge1$ [5],
+the image of $X_G$ is the unnormalized acyclic sink polynomial $S_G$.
+If $A(z)=\sum_{j\ge1} S_{B_j}(t) z^j/2^j$, then \eqref{cut} gives
+\[
+ \sum_{n\ge1} S_{L_n}(t) z^n/2=\frac{A(z)}{1-A(z)}
+             =\frac{tz}{1-(6+t)z-9(t-1)z^2}.
+\]
+The last equality follows by summing the odd binomial coefficients,
+which gives $A(z)=tz/(1-6z-9(t-1)z^2)$. This recovers
+\href{https://www.symmetricfunctions.com/realRootedGraphs.htm}{Alexandersson's ladder recurrence}.
+For two rungs the ladder has two sinks with positive probability, whereas the doubled path is a clique.
+
+\paragraph{Checks and scope.}
+The \href{https://github.com/sarveshkapre/discoveries/tree/fd03fd4f158c8385f4acf09ffa57b96dbd5d848c/solves/ordinary-ladder-positivity}{proof package} includes rational reconstruction,
+direct counts of $97\,629$ orientations across all $127$ ordered size
+vectors totalling at most seven vertices, and $3\,279$ round trips using
+the original penultimate polynomial and the two derivative choices.
+A frontier computation checks the ladder coefficients through fourteen
+rungs and the first $74$ terms of [4].
+Lean verifies the rational recurrence, the passage back to positive
+rational sizes and the weighted coloring transfer. The interlacing
+proof, graph interpretation and symmetric-function applications are
+written arguments. Sarvesh Kapre directed the study. OpenAI Codex
+developed the inverse construction, wrote the programs and Lean proofs,
+and drafted the manuscript.
+
+\small
+\paragraph{References.}
+[1] P.~Alexandersson and L.~Saud Maia Leite,
+\href{https://arxiv.org/abs/2610.41502}{Sink polynomials of line graphs and weighted matching polynomials}, 2026.
+[2] B.~Wendroff, \href{https://doi.org/10.1090/S0002-9939-1961-0131120-2}{On orthogonal polynomials},
+Proc. Amer. Math. Soc. 12 (1961), 554--555.
+[3] T.~Hikita, \href{https://arxiv.org/abs/2410.12758v2}{A proof of the Stanley--Stembridge conjecture}, Cor.~1.7.
+[4] G.~Wiseman, \href{https://oeis.org/A321982}{OEIS A321982}, 2018.
+See \href{https://lefttosolve.com/p/oeis-a321982}{PrimordialAA's proof submission}.
+[5] R.~P.~Stanley,
+\href{https://math.mit.edu/~rstan/pubs/pubfiles/100.pdf}{A symmetric function generalization of the chromatic polynomial of a graph},
+Adv. Math. 111 (1995), 166--194.
+\end{document}

@@ -1,6 +1,15 @@
 # Complexity
 
-99 public records. Each title opens the statement, evidence and review history.
+126 public records. Each title opens the statement, evidence and review history.
+
+## Asymptotic bound
+
+- [The cost of all target permutations](<records/riffle-symmetry-width.md>) · Written proof and examples · 2026-12-15
+- [Fixed block count over arbitrary fields](<records/riffle-fixed-block-all-fields.md>) · Written proof and examples · 2026-12-15
+
+## Circuit cost
+
+- [Parallel cost near the rectangle maximum](<records/sharing-rank-near-parallel.md>) · Written proof and controls · 2026-12-15
 
 ## Closed attempt
 
@@ -40,9 +49,53 @@
 
 - [At least 93 terms for two-block riffle rank on 32 symbols](<records/riffle-32-all-fields-93.md>) · Public fork argument and reproduced exact checks. Seven modules passed kernel replay. The product-code reduction is written and the end-to-end statement is not formalized. · 2026-11-26
 
+## Conditional reduction
+
+- [Sixty-six choices for a first gate](<records/side-graph-136358-first-gates.md>) · Lean verification · 2026-12-15
+
 ## Construction
 
+- [A restriction that distinguishes fields](<records/sharing-rank-restrictions.md>) · Determinant and products · 2026-12-15
 - [An irredundant rational 64-column dictionary for six targets](<records/riffle-six-target-translated-cube.md>) · Public fork example and independent local replay of all pairs and triples. The implication about deletions uses the written target-line argument. · 2026-11-26
+
+## Counterexample
+
+- [Passing all planes and failing on five inputs](<records/riffle-two-planes-five-input-failure.md>) · Written and exact checks · 2026-12-15
+
+## Counting identity
+
+- [How reader counts determine both ranks](<records/sharing-rank-single-omissions.md>) · Written proof and checks · 2026-12-15
+
+## Exact capacity
+
+- [Exact decoder capacity on a plane](<records/riffle-pencil-capacity.md>) · Lean and enumeration · 2026-12-15
+
+## Exact circuit size
+
+- [From twelve masks to 190](<records/side-graph-136358-restrictions.md>) · Lean and formulas · 2026-12-15
+- [Four layers of zero restrictions](<records/side-graph-136220-four-layers.md>) · Lean and formulas · 2026-12-15
+- [Exact gate counts for three restricted graph functions](<records/edge-function-all-restrictions.md>) · Lean and enumeration · 2026-12-15
+
+## Exact limiting width
+
+- [The width of a rational one-parameter limit](<records/riffle-rational-degeneration-width.md>) · Written proof and examples · 2026-12-15
+
+## Exact rank
+
+- [Tracing one or both gate inputs](<records/sharing-rank-orientations.md>) · Lean and enumeration · 2026-12-15
+- [Five in a limit and six for exact equality](<records/riffle-three-symbol-exact.md>) · Lean and written proof · 2026-12-15
+
+## Exact threshold
+
+- [A threshold for polynomial restrictions](<records/riffle-polynomial-projection-threshold.md>) · Lean and written proof · 2026-12-15
+
+## Exact width
+
+- [The exact cost of recovering evaluation targets](<records/riffle-univariate-evaluation-width.md>) · Lean and written proof · 2026-12-15
+
+## Family exclusions
+
+- [Exclusions for separated binary masks](<records/riffle-separated-translation-masks.md>) · Written proof and examples · 2026-12-15
 
 ## Formal proof
 
@@ -86,9 +139,29 @@
 - [Seven gates for a five-input promise problem](<records/pnp-guide-mask-69.md>) · Documented · 2026-11-26
 - [The four-intersection quadrangle in Lean](<records/discussion-quadrangle-formalization.md>) · Documented · 2026-11-26
 
+## Generic exclusion
+
+- [Generic triples of translation masks](<records/riffle-generic-translation-triples.md>) · Lean and exact checks · 2026-12-15
+
+## Historical estimate
+
+- [An early shortening calculation](<records/riffle-shortening-rational-early.md>) · Lean and written proof · 2026-12-15
+
 ## Literature correction
 
 - [Theorem 12 for planted orthogonal vectors](<records/crypto-0098.md>) · Under review · 2026-11-29
+
+## Lower bounds
+
+- [Two smaller graphs and a nine-vertex restriction](<records/side-graph-136418-two-cores.md>) · Lean and formulas · 2026-12-15
+
+## Matrix invariants
+
+- [The signs in the universal zero matrix](<records/sharing-rank-integral.md>) · Integral congruence · 2026-12-15
+
+## Necessary conditions
+
+- [Counting Walsh spectral profiles](<records/riffle-walsh-spectrum-obstructions.md>) · Written proof and examples · 2026-12-15
 
 ## Partial result
 
@@ -133,3 +206,17 @@
 - [Flattening star-intersection circuits to one layer](<records/discussion-parallel-flattening.md>) · Documented · 2026-11-26
 - [Deleting an edge can increase intersection cost](<records/discussion-deleting-edge.md>) · Documented · 2026-11-26
 - [A chain family separating formula and circuit size](<records/discussion-chain-sharing.md>) · Documented · 2026-11-26
+
+## Restricted lower bound
+
+- [A quadratic lower bound after every change of basis](<records/riffle-univariate-arbitrary-basis.md>) · Written proof and Lean · 2026-12-15
+- [A group-size obstruction for coefficient selection](<records/riffle-unique-coefficient-group.md>) · Written deduction · 2026-12-15
+- [The cost of disjoint recoveries](<records/riffle-disjoint-recovery-width.md>) · Sampling and enumeration · 2026-12-15
+
+## Sharp bounds
+
+- [Maximum ranks of a forest of formulas](<records/sharing-rank-formula-roots.md>) · Recurrences and Lean lemmas · 2026-12-15
+
+## Sharp threshold
+
+- [How far feedback must fall below maximum rank](<records/sharing-rank-defect.md>) · Lean and written proof · 2026-12-15

@@ -4,6 +4,15 @@ Mathematical proofs, counterexamples, exact bounds and cryptographic research by
 
 ## 1. Mathematical proofs and counterexamples
 
+- **Recamán’s sequence.** Forced moves in Chardine’s game give limsup a(N)/N² ≤ 1/38. Subquadratic growth remains open. [Preprint](solves/recaman-nineteen/paper.pdf) · [Lean and compiler assumption](solves/recaman-nineteen/README.md) · [Earlier 1/22 bound](solves/witnessed-rise-bound/)
+- **Binary Golay generators.** The preprint gives the distribution of symmetry orders 20, 60 and 660 under random column order. The community submission remains open. [Preprint](https://doi.org/10.5281/zenodo.24877689) · [Lean and enumeration](catalog/records/lts-mo-151567.md)
+
+- **Nested cycle cuts.** The supremum over finite nested rules lies strictly between 0.75884161491553714523 and 0.75884161491553714524. It is irrational. The unrestricted optimum remains open. [Lean](solves/nested-cutoff-limit/README.md)
+- **One-round upper bound.** The optimal cut fraction is below 0.761202830149. A separate reflection bound constrains any rule beating 0.758841614915536. [Upper bound](solves/cycle-variation/StrictGap.lean) · [Reflection](solves/cycle-variation/Twist.lean)
+- **Ternary discrepancy.** One word meets Tokushige’s strict target on rows 1, 2 and 24 onward for every shift. Rows 3 to 23 remain outside the guarantee. [Lean](solves/ternary-radii/Uniform.lean)
+- **Witness reuse.** For Chardine’s inequality, the proof covers witnesses within 38 steps or windows needing at most three earlier starts. Any counterexample needs at least 52 steps. [Lean and finite checks](solves/witness-reuse/README.md)
+- **Unordered factorizations.** Under a square-divisor condition, the absolute Möbius value has just two possibilities. In a separate bound, four classes of terms cost at most 3445/4608 of the output weight. [Two-value law](solves/word-band/README.md) · [Column bound](solves/reverse-columns/README.md)
+
 - **Witness density in a strip.** The smallest possible fraction of unwitnessed rises decays with exponential base 3/5 as the strip widens. This answers AFTD’s rate question. Chardine’s conjecture remains open. [Preprint](solves/witness-density/paper.pdf) · [Lean proofs and verification](solves/witness-density/)
 - **One-round cycle coloring.** A rule using 24 random bits per vertex cuts more than 0.758841614915536 of the edges in expectation. A seven-bit example beats the exact supremum for the centered family. The unrestricted problem remains open. [Partial-result preprint](solves/nested-cycle-cuts/paper.pdf) · [Lean proofs and verification](solves/nested-cycle-cuts/)
 - **Colored partitions.** Proved all six parts of Ulas–Żmija Conjecture 6.6 for positive color counts, with positive indices in part (5). Four-ary partition valuations are unbounded exactly when the color count is 6 modulo 8. [Preprint](https://hexagonmath.org/2612.00392v1) · [Lean proof](solves/colored-partition-valuations/proof/UlasZmijaConjecture66.lean)
@@ -29,6 +38,10 @@ Mathematical proofs, counterexamples, exact bounds and cryptographic research by
 - **Online hypergrid contraction.** Submitted an online choice rule beating the conjectured constant at $B=1$ for every fixed aspect ratio, with a further bound at small aspect ratios. [Proof](https://github.com/sarveshkapre/crypto-conjura.github.io/blob/1d51b73e0280e19f8d08891e06b9a2438339c048/c/0094/pdf/proof.pdf) · [Submission](https://github.com/crypto-conjura/crypto-conjura.github.io/pull/269)
 
 ## 2. Integer sequences and community Lean proofs
+
+- **Greedy sequences with bounded representations.** For fixed multiplicity bound $g\ge1$, term $k+1$ starting at zero is eventually quasipolynomial in the order $h$, of degree $k$ in every residue class. [Lean](solves/greedy-bounded-representations/README.md)
+- **Records of the seventh term.** The first drop occurs from 245 to 246. The seventh terms split into two increasing lists, and the last record from the lower list occurs at 2,100. [Paper](solves/greedy-seventh-cutoffs/paper.pdf) · [Checks](solves/greedy-seventh-cutoffs/README.md)
+- **Reciprocal sums.** At 29 orders, a finite competitor beats the full greedy sum at exponent one. A proposed extension to orders $30n+28$ and exponents from 1 to 2 awaits review. [Certificates](solves/greedy-reciprocal-comparisons/README.md) · [Argument](solves/greedy-reciprocal-comparisons/finite/progression.md)
 
 Left to Solve records a proof merge and a check against the original question separately. Several merged proofs below still await that second check. [Example review record](https://lefttosolve.com/p/oeis-a107055)
 
@@ -77,7 +90,16 @@ Left to Solve records a proof merge and a check against the original question se
 
 ## 4. Cryptography, coding theory and proof systems
 
-The Crypto Conjura arguments below are public submissions. Each entry identifies the scope of the result and links to the manuscript or formal evidence.
+These submissions await independent review. Their Lean files cover the specific steps listed in each record.
+
+- **Three-move blind signatures (c/0014).** Compared two correctness requirements for the construction of Chairattana-Apirom, Reichle and Tessaro. The stronger reading depends on the hash interface. [Comparison](catalog/records/crypto-0014.md)
+- **Small-field VOLE (c/0057 and c/0058).** The submission specializes an earlier construction and proposes key-read bounds for adaptive evaluation. [Note and finite checks](catalog/records/crypto-0057.md)
+- **Single-output obfuscation (c/0101).** A proposed conditional overhead bound uses vertex-cover recovery. The finite tests exercise the extractor. The general reduction remains unverified. [Corrected note and tests](catalog/records/crypto-0101.md)
+
+- **Joint decoding (c/0039).** If either bit can be read separately with error at most ε, a proposed bound gives joint success of at least 1 − (2 + √2)ε up to negligible synthesis error. [Submission and scope](catalog/records/crypto-0039.md)
+- **Non-adaptive DDH (c/0061).** The proposed fixed-coefficient bound removes a logarithmic factor. A matching algorithm remains open. [Proposal](catalog/records/crypto-0061.md)
+
+### Cryptographic results and submissions
 
 - **Secret-sharing duality.** Constructed a connected 175-participant counterexample to Csirmaz’s Conjecture 1. Its information-ratio infimum is 1 and its dual’s is at least $1926/1925$. Lean-checked and submitted to *Designs, Codes and Cryptography*. [Manuscript](solves/csirmaz-duality/paper.pdf) · [Lean development](solves/csirmaz-duality/formal/src/) · [Submission status](solves/csirmaz-duality/)
 - **Parallel repetition.** At two rounds and base error $1/8$, six copies can miss the $1/512$ target. Seven are necessary and sufficient in the worst case. Aries Yuangga’s group independently obtained the example and recurrence. [Research draft](solves/parallel-repetition/paper.pdf) · [Lean bounds](solves/parallel-repetition/SevenCopies.lean) · [GitHub PR](https://github.com/crypto-conjura/crypto-conjura.github.io/pull/294)
@@ -112,6 +134,8 @@ The Crypto Conjura arguments below are public submissions. Each entry identifies
 
 ## Experiments and work in progress
 
+- **Galileo’s chord theorem.** Formalized the classical result that a frictionless slider released from rest reaches the bottom in time $\sqrt{4R/g}$ along any nondegenerate chord ending there. [Lean](solves/galileo-chord-times/Galileo.lean)
+
 [Model Atlas](catalog/engineering.md) covers language-model measurements, including the gap between ranking and free generation. [Lightfold](catalog/records/lightfold-phone-prefix.md) separates camera measurements from simulation. The [research report](https://sarveshkapre.com/research-report.html) lists the individual experiments alongside the mathematical records.
 
 [Open research submissions](https://github.com/sarveshkapre/discoveries/pulls?q=is%3Apr+is%3Aopen) include [Hanna’s congruences](https://github.com/sarveshkapre/discoveries/pull/27), [positive preperiods](https://github.com/sarveshkapre/discoveries/pull/28), [A397244 modulo three](https://github.com/sarveshkapre/discoveries/pull/29) and a [draft discrepancy bound](https://github.com/sarveshkapre/discoveries/pull/30). These proposals await review.
@@ -129,6 +153,617 @@ Our [joint papers and verification notes](collaborations/README.md) include resu
 ## Papers
 
 <table>
+<tr>
+<td width="50%" valign="top">
+<a href="solves/selective-policy-observation/paper.pdf"><img src="solves/selective-policy-observation/preview.png" alt="First page of The cost of sharing a completion across missing coordinates" width="480"></a>
+<p><strong><a href="solves/selective-policy-observation/paper.pdf">The cost of sharing a completion across missing coordinates</a></strong><br>
+Preprint v1 · <a href="solves/selective-policy-observation/README.md">Lean and verification</a></p>
+</td>
+<td width="50%" valign="top">
+<p><strong><a href="catalog/records/shared-completion-rectangles.md">Two blanks and a missing lookup</a></strong></p>
+<p>A partially filled grid admits many ways to complete the entries. Charge a nonconstant line its length. How much extra cost can arise when every direction must use the same completion?</p>
+<p>Four totals give the exact binary answer on any rectangle. For n rows and m columns, both at least two, the largest possible extra cost is nm if the dimensions have a common factor greater than one. Otherwise it is nm − 1. A separate comparison certifies 101 extra lookups across 166 finite grids.</p>
+<p><a href="solves/selective-policy-observation/citation.bib">BibTeX</a> · <a href="solves/selective-policy-observation/replay.txt">Lean replay</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="solves/proofmesh-geometry/paper.pdf"><img src="solves/proofmesh-geometry/preview.png" alt="First page of Sharp row bounds for contact times of translating simplices" width="480"></a>
+<p><strong><a href="solves/proofmesh-geometry/paper.pdf">Sharp row bounds for contact times of translating simplices</a></strong><br>
+Preprint v1 · <a href="solves/proofmesh-geometry/README.md">Lean and verification</a></p>
+</td>
+<td width="50%" valign="top">
+<p><strong><a href="catalog/records/sharp-contact-supports.md">A collision between frames</a></strong></p>
+<p>Two simplices translate relative to one another. In a fixed barycentric formulation, how many inequalities suffice to prove the first and last times that two of their points meet a coordinatewise tolerance?</p>
+<p>In dimension d, one endpoint can require 2d + 1 rows. Certifying both together can require 4d + 2. Proving the window empty can require 2d + 2. Rational examples attain all three bounds, even for exact contact. The counts depend on which constraints are included.</p>
+<p><a href="solves/proofmesh-geometry/citation.bib">BibTeX</a> · <a href="solves/proofmesh-geometry/replay.txt">Lean replay</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="solves/additive-assignment-benchmarks/paper.pdf"><img src="solves/additive-assignment-benchmarks/preview.png" alt="First page of Sharp limits for additive scores on permutation tests" width="480"></a>
+<p><strong><a href="solves/additive-assignment-benchmarks/paper.pdf">Sharp limits for additive scores on permutation tests</a></strong><br>
+Preprint v1 · <a href="solves/additive-assignment-benchmarks/README.md">Lean and verification</a></p>
+</td>
+<td width="50%" valign="top">
+<p><strong><a href="catalog/records/atlas-assignment-ceiling.md">How much can a shortcut get right?</a></strong></p>
+<p>One table gives a score for each query and label. Each permutation gets its own adjustment for every label, shared across all queries. We determine the sharp distributional bound for the number of correct answers and the information cost of selecting a table.</p>
+<p>A single table attains the longest increasing subsequence bound at every threshold. Two tables attain the union bound through six labels. At seven, the optimum lies between 20,436 and 20,664 of 35,280. We also classify all balanced four-label panels and give exact small designs for incomplete pairwise comparisons.</p>
+<p><a href="solves/additive-assignment-benchmarks/citation.bib">BibTeX</a> · <a href="solves/additive-assignment-benchmarks/replay.txt">Lean replay</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="solves/benchmark-measurements/paper.pdf"><img src="solves/benchmark-measurements/preview.png" alt="First page of Rare labels, stopped scores and signs in polynomial products" width="480"></a>
+<p><strong><a href="solves/benchmark-measurements/paper.pdf">Rare labels, stopped scores and signs in polynomial products</a></strong><br>
+Preprint v1 · <a href="solves/benchmark-measurements/README.md">Lean and verification</a></p>
+</td>
+<td width="50%" valign="top">
+<p><strong><a href="catalog/records/evaluation-rare-labels.md">What did the test actually tell us?</a></strong></p>
+<p>A random map sends M inputs to M boxes. Every two inputs land independently and uniformly. A separate experiment marks boxes with three-wise independence. We determine the limiting minimum chance of hitting a mark, bound the finite error and describe the maps that approach the minimum. Two further examples concern early stopping and signed polynomial products.</p>
+<p>The limiting hit probability reaches one half at an expected 1.5 marks. The optimal occupancy pattern changes at 23/14. For a 17-of-20 stopping rule, an explicit pair of populations requires 83,159 records to tell apart with 75% accuracy. Five random signed products suffice to identify every fixed wrap sign with probability above 95%.</p>
+<p><a href="solves/benchmark-measurements/citation.bib">BibTeX</a> · <a href="solves/benchmark-measurements/replay.txt">Lean replay</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="solves/consecutive-interval-lcms/paper.pdf"><img src="solves/consecutive-interval-lcms/preview.png" alt="First page of Separation and prime powers in disjoint blocks with equal least common multiples" width="480"></a>
+<p><strong><a href="solves/consecutive-interval-lcms/paper.pdf">Separation and prime powers in disjoint blocks with equal least common multiples</a></strong><br>
+Preprint v1 · <a href="solves/consecutive-interval-lcms/README.md">Lean and verification</a></p>
+</td>
+<td width="50%" valign="top">
+<p><strong><a href="catalog/records/interval-lcm-height.md">How far apart must two equal LCMs be?</a></strong></p>
+<p>Suppose two disjoint blocks of k consecutive positive integers have equal least common multiples. A computational argument gives a distance of at least 17k + 2 between their starts. Every fraction s/t between the smallest and largest cross-block ratios, written in lowest terms with the later number above the earlier one, must have s + t at least 19.</p>
+<p>The key step removes the terms that match exactly after scaling. The remaining product retains a factorial bound. Fourteen Lean modules check the arithmetic reduction. Two finite implementations agree. The estimates about primes and the executable computations are external inputs. The general conjecture remains open.</p>
+<p><a href="solves/consecutive-interval-lcms/citation.bib">BibTeX</a> · <a href="solves/consecutive-interval-lcms/replay.txt">Lean replay</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="solves/efl-thirteen-points/paper.pdf"><img src="solves/efl-thirteen-points/preview.png" alt="First page of A cyclic pair coloring for every linear space on thirteen points" width="480"></a>
+<p><strong><a href="solves/efl-thirteen-points/paper.pdf">A cyclic pair coloring for every linear space on thirteen points</a></strong><br>
+Preprint v1 · <a href="solves/efl-thirteen-points/README.md">Lean and verification</a></p>
+</td>
+<td width="50%" valign="top">
+<p><strong><a href="catalog/records/efl-thirteen-cyclic.md">Thirteen colors for thirteen points</a></strong></p>
+<p>Every pairwise balanced design on thirteen points admits a numbering modulo thirteen such that each two-point block can be colored by the sum of its labels. The larger blocks can use the same thirteen colors without any repeated color at a point. This gives a computational proof of the thirteen-point case of Erdős–Faber–Lovász.</p>
+<p>The program checked a coloring on all 8,764,098,353 design classes and balanced extension and deletion counts in 482 cells. A separate two-point extension calculation reproduced the labeled total. Twelve Lean modules verify the reduction, conditional transfer and a signed matching identity. The enumerations run outside Lean.</p>
+<p><a href="solves/efl-thirteen-points/citation.bib">BibTeX</a> · <a href="solves/efl-thirteen-points/replay.txt">Lean replay</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="solves/erdos611-modular-width/paper.pdf"><img src="solves/erdos611-modular-width/preview.png" alt="First page of Sharp power rounding and transversals in graphs of bounded modular width" width="480"></a>
+<p><strong><a href="solves/erdos611-modular-width/paper.pdf">Sharp power rounding and transversals in graphs of bounded modular width</a></strong><br>
+Preprint v1 · <a href="solves/erdos611-modular-width/README.md">Lean and verification</a></p>
+</td>
+<td width="50%" valign="top">
+<p><strong><a href="catalog/records/erdos611-bounded-modular-width.md">Why the five-cycle changes the answer</a></strong></p>
+<p>Among r items of weights below one, a random set can always stay strictly below unit weight and include item j with probability at least 1 − wⱼᵖ for p = log₂(r/(r−1)). This exponent is sharp. For graphs of modular width at most r, both τiᵖ and iτᵖ are at most the graph order, where i is the size of a smallest maximal independent set and τ the minimum number of vertices meeting them all.</p>
+<p>Sixteen Lean modules check the packing argument, the sharp exponent and the induction for abstract trees. Two exact computations and matching constructions determine both optimal graph exponents through width nine.</p>
+<p><a href="solves/erdos611-modular-width/citation.bib">BibTeX</a> · <a href="solves/erdos611-modular-width/replay.txt">Lean replay</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="solves/prime-field-orderings/paper.pdf"><img src="solves/prime-field-orderings/preview.png" alt="First page of Opposite pairs and distinct partial sums in a prime field" width="480"></a>
+<p><strong><a href="solves/prime-field-orderings/paper.pdf">Opposite pairs and distinct partial sums in a prime field</a></strong><br>
+Preprint v1 · <a href="solves/prime-field-orderings/README.md">Lean and verification</a></p>
+</td>
+<td width="50%" valign="top">
+<p><strong><a href="catalog/records/partial-sums-four-unpaired.md">What a missing opposite tells us</a></strong></p>
+<p>A counterexample over an odd prime field reduces to a zero-sum set without increasing its size or its number of unpaired elements. Lin’s constructions give valid orderings for at most four unpaired elements. A determinant bound that counts opposite pairs separately gives the five-unpaired case through size 21 for primes above 600,917.</p>
+<p>Six Lean modules cover the reduction, the two-step criterion, a periodic extension lemma and the projected row bound. A separate verifier checked 69,074,944 prime-47 orderings in a specified family.</p>
+<p><a href="solves/prime-field-orderings/citation.bib">BibTeX</a> · <a href="solves/prime-field-orderings/replay.txt">Lean replay</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="solves/matching-block-completions/paper.pdf"><img src="solves/matching-block-completions/preview.png" alt="First page of Seven observed cycles admit a small circuit completion" width="480"></a>
+<p><strong><a href="solves/matching-block-completions/paper.pdf">Seven observed cycles admit a small circuit completion</a></strong><br>
+Preprint v1 · <a href="solves/matching-block-completions/README.md">Lean and verification</a></p>
+</td>
+<td width="50%" valign="top">
+<p><strong><a href="catalog/records/matching-blocks-seven-cycle-completion.md">How much can a partial graph tell us?</a></strong></p>
+<p>Each shore of a bipartite graph has eight groups of m points. Five perfect matchings leave each row group. In the cyclic family, any prescribed blocks of cycle rank at most seven admit a completion using at most 36m − 1 binary monotone gates when exactly one row and one column are selected.</p>
+<p>Four Lean modules check the exchange argument, the conditional filter, reachability and fibre assembly. Two C++ connectivity tests give the same 13 passes. The circuit library and its exhaustive truth tables are checked outside Lean.</p>
+<p><a href="solves/matching-block-completions/citation.bib">BibTeX</a> · <a href="solves/matching-block-completions/replay.txt">Lean replay</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="solves/recaman-nineteen/paper.pdf"><img src="solves/recaman-nineteen/preview.png" alt="First page of A 1/38 growth bound for Recamán’s sequence" width="480"></a>
+<p><strong><a href="solves/recaman-nineteen/paper.pdf">A 1/38 growth bound for Recamán’s sequence</a></strong><br>
+Preprint v1 · <a href="solves/recaman-nineteen/README.md">Lean and verification</a></p>
+</td>
+<td width="50%" valign="top">
+<p><strong><a href="catalog/records/recaman-game-growth.md">A tighter bound on Recamán’s sequence</a></strong></p>
+<p>For every N ≥ 0, the terms of Recamán’s sequence satisfy 38a(N) ≤ N² + 464N(⌊√N⌋ + 3). Hence limsup a(N)/N² ≤ 1/38. The argument uses both directions of the rule in Chardine’s game. Subquadratic growth and the general witness conjecture remain open here.</p>
+<p>Lean 4.33.1 replayed 24 modules. Seven of 58 audited results, including the growth bound, rely on a native_decide computation that trusts the compiler and runtime. A separate Python check traversed all 59,922 leaves.</p>
+<p><a href="solves/recaman-nineteen/citation.bib">BibTeX</a> · <a href="solves/recaman-nineteen/replay.txt">Lean replay</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="solves/proofbox-accounting/paper.pdf"><img src="solves/proofbox-accounting/preview.png" alt="First page of Comparing delayed charges under a budget for extra capacity" width="480"></a>
+<p><strong><a href="solves/proofbox-accounting/paper.pdf">Comparing delayed charges under a budget for extra capacity</a></strong><br>
+Preprint v1 · <a href="solves/proofbox-accounting/README.md">Lean and verification</a></p>
+</td>
+<td width="50%" valign="top">
+<p><strong><a href="catalog/records/proofbox-ledger.md">How much of an unused budget is really free?</a></strong></p>
+<p>Compare two eligibility policies for delayed charges at the same gate capacities. With a baseline and any finite downward-closed family of capacity increases, the maximum difference is attained by concentrating the increase on the gates of a tight cut. For nondecreasing slot prices a matching calculation gives the optimum on each such set.</p>
+<p>Four Lean modules check the serialized accounting model and the comparison under cut and attainment hypotheses. Two Python checks test 31,616 matching optima and 61,000 policy comparisons. The flow construction and the matching argument for prices are written proofs.</p>
+<p><a href="solves/proofbox-accounting/citation.bib">BibTeX</a> · <a href="solves/proofbox-accounting/replay.txt">Lean replay</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="solves/kursungoz-profiles/paper.pdf"><img src="solves/kursungoz-profiles/preview.png" alt="First page of Log-concavity for component profiles and minor inequalities for growing boxes" width="480"></a>
+<p><strong><a href="solves/kursungoz-profiles/paper.pdf">Log-concavity for component profiles and minor inequalities for growing boxes</a></strong><br>
+Preprint v1 · <a href="solves/kursungoz-profiles/README.md">Lean and verification</a></p>
+</td>
+<td width="50%" valign="top">
+<p><strong><a href="catalog/records/kursungoz-two-components.md">When do growing boxes keep a smooth peak?</a></strong></p>
+<p>The coefficients are log-concave for every two-part profile and for one part of size three or four with any number of singletons. The size-four inequalities are strict. For sums of products of d growing q-integers with arbitrary positive offsets, the minor at i and j increases weakly at every growth step when j ≥ (d−1)i.</p>
+<p>Twelve Lean modules check the two-part estimates, the rectangular rank comparison, the charge bound and all 32 size-four polynomial cases. A separate rational checker verifies 728 interpolation points. The paper gives the generating function identities and higher-dimensional decomposition.</p>
+<p><a href="solves/kursungoz-profiles/citation.bib">BibTeX</a> · <a href="solves/kursungoz-profiles/replay.txt">Lean replay</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="solves/packing-4d-degree13/paper.pdf"><img src="solves/packing-4d-degree13/preview.png" alt="First page of A finite-degree gap and two certificates for lattice packing in dimension four" width="480"></a>
+<p><strong><a href="solves/packing-4d-degree13/paper.pdf">A finite-degree gap and two certificates for lattice packing in dimension four</a></strong><br>
+Preprint v1 · <a href="solves/packing-4d-degree13/README.md">Lean and verification</a></p>
+</td>
+<td width="50%" valign="top">
+<p><strong><a href="catalog/records/packing-4d-axis-gap.md">How close can one degree get to the lattice density?</a></strong></p>
+<p>A finite set of lattice shells gives a uniform positive gap above π²/16 for the Gaussian lattice three-point certificates with a fixed sum-of-squares degree on the coordinate axes. At level 13 the density gap exceeds 1.5 × 10⁻²⁰. At that same level, revised feasible points give the upper bounds 0.616858174837933 and 0.616858081527365, rounded upward.</p>
+<p>Six Lean modules check the shell convolution, interpolation, arithmetic and the gap from the retained-shell inequality. Arb verifies 964 and 990 equations with 20 and 25 positive-definite blocks at 768, 896 and 1,024 bits. Both changes are smaller than the paper’s printed precision.</p>
+<p><a href="solves/packing-4d-degree13/citation.bib">BibTeX</a> · <a href="solves/packing-4d-degree13/replay.txt">Lean replay</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="solves/flow-direct-lift-threshold/paper.pdf"><img src="solves/flow-direct-lift-threshold/preview.png" alt="First page of Sharp length thresholds for lifting modular flow steps" width="480"></a>
+<p><strong><a href="solves/flow-direct-lift-threshold/paper.pdf">Sharp length thresholds for lifting modular flow steps</a></strong><br>
+Preprint v1 · <a href="solves/flow-direct-lift-threshold/README.md">Lean and verification</a></p>
+</td>
+<td width="50%" valign="top">
+<p><strong><a href="catalog/records/flow-shortest-direct-obstruction.md">When a modular flow needs a detour</a></strong></p>
+<p>For a nonzero modular flow step of increment c on a cycle C, impose lower bounds t and s on the edge cuts of G and G minus the edges of C. For 3 ≤ c ≤ k − 3 the shortest step without adjacent integer representatives has length 2A(c) + 2A(k − c), where A(j) is the larger of ⌈(k + s)/(j − 2)⌉ and ⌈(k + t)/j⌉. Simple bipartite graphs attain the bound with C induced. With both requirements zero, simple planar cubic graphs also attain it.</p>
+<p>At modulus seven and increment three the threshold rises from 22 to 32 when every cut has at least 20 edges, then to 38 if every cut must retain five edges outside the cycle. The obstruction concerns direct adjacency. No claim of disconnectedness follows.</p>
+<p><a href="solves/flow-direct-lift-threshold/citation.bib">BibTeX</a> · <a href="solves/flow-direct-lift-threshold/replay.txt">Lean replay</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="solves/arithmetic-graph-211/paper.pdf"><img src="solves/arithmetic-graph-211/preview.png" alt="First page of A period bound for 212-colorings of the arithmetic graph at 211" width="480"></a>
+<p><strong><a href="solves/arithmetic-graph-211/paper.pdf">A period bound for 212-colorings of the arithmetic graph at 211</a></strong><br>
+Preprint v1 · <a href="solves/arithmetic-graph-211/README.md">Lean and verification</a></p>
+</td>
+<td width="50%" valign="top">
+<p><strong><a href="catalog/records/arithmetic211-equivariant-exclusion.md">How big would a repeating coloring have to be?</a></strong></p>
+<p>Any 212-coloring of the arithmetic graph at 211 that is periodic in the prime exponents has period index at least 846. The color assigned to each residue class is unrestricted. The proof combines packing, projection, a rank map for small gaps and two independent finite searches.</p>
+<p>The threshold excludes translation-equivariant colorings and more general periodic assignments with at most 845 residue classes. At order 212 the 169 labels with no prime factor above 59 still fit. The three additional labels with largest prime factor 61 make the assignment impossible. The unrestricted choice between 212 and 213 colors is outside this result.</p>
+<p><a href="solves/arithmetic-graph-211/citation.bib">BibTeX</a> · <a href="solves/arithmetic-graph-211/replay.txt">Lean replay</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="solves/fang-subsequences/paper.pdf"><img src="solves/fang-subsequences/preview.png" alt="First page of A linear excess over half for the shortest most frequent binary subsequence" width="480"></a>
+<p><strong><a href="solves/fang-subsequences/paper.pdf">A linear excess over half for the shortest most frequent binary subsequence</a></strong><br>
+Preprint v1 · <a href="solves/fang-subsequences/README.md">Lean and verification</a></p>
+</td>
+<td width="50%" valign="top">
+<p><strong><a href="catalog/records/fang-shortening.md">When the most frequent subsequence needs more than half</a></strong></p>
+<p>There is an explicit 87-letter binary block whose every positive power has all most frequent subsequences longer than 733/1450 of the input. Padding yields the same lower bound for the limit inferior of the largest shortest-mode fraction over binary words. A deletion inequality gives a necessary condition on runs over any alphabet.</p>
+<p>The bound controls all occurrences across block boundaries, including ties and different cuts of one output. A finite run count and a second procedure agree on 107,970 outputs for the block. The paper gives a hand proof and makes no optimality claim.</p>
+<p><a href="solves/fang-subsequences/citation.bib">BibTeX</a> · <a href="solves/fang-subsequences/replay.txt">Lean replay</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="solves/eulerian-matrix-square/paper.pdf"><img src="solves/eulerian-matrix-square/preview.png" alt="First page of Strict interlacing through row 1024 of the squared Eulerian triangle" width="480"></a>
+<p><strong><a href="solves/eulerian-matrix-square/paper.pdf">Strict interlacing through row 1024 of the squared Eulerian triangle</a></strong><br>
+Preprint v1 · <a href="solves/eulerian-matrix-square/README.md">Lean and verification</a></p>
+</td>
+<td width="50%" valign="top">
+<p><strong><a href="catalog/records/eulerian-square-interlacing-100.md">A gap in the proof at row 352</a></strong></p>
+<p>After removing the common factor x, the row polynomials of the ordinary square of the Eulerian triangle have simple negative roots and strictly interlace through row 1,024. A separate proof shows that the midpoint required by Lemma 8.1(2) of Qihang Xie’s December revision does not exist at row 352.</p>
+<p>Two integer programs certify 522,753 intervals. The second verifier checks 2,093,060 signs, including both endpoints of each interval and the two outside signs of each row. The midpoint result concerns the argument for all rows. It gives no counterexample to real-rootedness or interlacing.</p>
+<p><a href="solves/eulerian-matrix-square/citation.bib">BibTeX</a> · <a href="solves/eulerian-matrix-square/replay.txt">Lean replay</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="solves/balanced-coloring-rows/paper.pdf"><img src="solves/balanced-coloring-rows/preview.png" alt="First page of A quadratic local bound for balanced edge colorings" width="480"></a>
+<p><strong><a href="solves/balanced-coloring-rows/paper.pdf">A quadratic local bound for balanced edge colorings</a></strong><br>
+Preprint v1 · <a href="solves/balanced-coloring-rows/README.md">Lean and verification</a></p>
+</td>
+<td width="50%" valign="top">
+<p><strong><a href="catalog/records/erdos617-quartic.md">What one extra point forces in a balanced coloring</a></strong></p>
+<p>In a balanced r-coloring every r + 1 vertices see all r colors. Fix one color. If s ≥ 5 and r ≥ 7s(s − 3) + 2, then every sr + 1 vertices contain s + 1 vertices avoiding it. A separate count allows r ≥ 56 at s = 5. The size sr + 1 is sharp for prime powers r in this range.</p>
+<p>The sufficient threshold is quadratic in s. The local argument uses a minimum partition and independently enlarges its rows. A separate theorem excludes translation-invariant balanced colorings on a prime layer of size 2r + 1 &lt; p &lt; (r + 1)². The main theorem gives no new global cutoff for Erdős 617.</p>
+<p><a href="solves/balanced-coloring-rows/citation.bib">BibTeX</a> · <a href="solves/balanced-coloring-rows/replay.txt">Lean replay</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="solves/erdos556-nine-cycle/paper.pdf"><img src="solves/erdos556-nine-cycle/preview.png" alt="First page of Odd cycles through one more vertex in a recursive coloring" width="480"></a>
+<p><strong><a href="solves/erdos556-nine-cycle/paper.pdf">Odd cycles through one more vertex in a recursive coloring</a></strong><br>
+Preprint v1 · <a href="solves/erdos556-nine-cycle/README.md">Lean and verification</a></p>
+</td>
+<td width="50%" valign="top">
+<p><strong><a href="catalog/records/erdos556-standard-extension.md">How many nine-cycles go through the new vertex?</a></strong></p>
+<p>Extend the recursive k-color construction with blocks of even size m ≥ 6 by one vertex. After d ≤ m − 2 arbitrary edge deletions, at least binom(m − d, 2) · (m − 2)! monochromatic cycles of length m + 1 pass through the new vertex. The minimum is exact. We classify the corresponding clique deletion sets and give local versions of the bound.</p>
+<p>With four blocks of eight, exactly 826,524 labeled extensions attain the minimum of 20,160 nine-cycles. Separately, the Toeplitz threshold is 2^(k − 1)(L − 1) + 1 for odd L ≥ 2^k + 1. The paper gives the graph proofs. Eight Lean modules check components and the explicit nine-cycle certificate. The unrestricted three-color problem at length nine remains open.</p>
+<p><a href="solves/erdos556-nine-cycle/citation.bib">BibTeX</a> · <a href="solves/erdos556-nine-cycle/replay.txt">Lean replay</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="solves/erdos555-even-cycles/paper.pdf"><img src="solves/erdos555-even-cycles/preview.png" alt="First page of The exact period of the largest cyclic coloring avoiding an even cycle" width="480"></a>
+<p><strong><a href="solves/erdos555-even-cycles/paper.pdf">The exact period of the largest cyclic coloring avoiding an even cycle</a></strong><br>
+Preprint v1 · <a href="solves/erdos555-even-cycles/README.md">Lean and verification</a></p>
+</td>
+<td width="50%" valign="top">
+<p><strong><a href="catalog/records/erdos555-cyclic-even.md">Why does the extra room repeat every 30 colors?</a></strong></p>
+<p>For a fixed even length L, let F(k) be the largest cyclic group admitting a translation-invariant edge coloring with at most k colors and no monochromatic cycle of length L. For every even L ≥ 6 the least period of F(k) − 2k − 1 is half the least common multiple of 1 through L. At length four the correction is zero.</p>
+<p>The subgroup criterion gives an exact minimum palette and a count at every palette size. Six Lean modules verify components. The general period proof is in the paper. The unrestricted Ramsey problem remains open.</p>
+<p><a href="solves/erdos555-even-cycles/citation.bib">BibTeX</a> · <a href="solves/erdos555-even-cycles/replay.txt">Lean replay</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="solves/connected-coloring-game/paper.pdf"><img src="solves/connected-coloring-game/preview.png" alt="First page of An unbounded cost of connected play in the graph coloring game" width="480"></a>
+<p><strong><a href="solves/connected-coloring-game/paper.pdf">An unbounded cost of connected play in the graph coloring game</a></strong><br>
+Preprint v1 · <a href="solves/connected-coloring-game/README.md">Lean and verification</a></p>
+</td>
+<td width="50%" valign="top">
+<p><strong><a href="catalog/records/connected-game-corona-gap.md">How much can one rule cost in a coloring game?</a></strong></p>
+<p>For any fixed nonempty graph H, there are connected base graphs whose corona with H needs n + 1 colors in connected play while a fixed number depending only on the order of H suffices in ordinary play. Alice starts in both games. The construction adds an unequal number of local neighbors to the two sides of a crown.</p>
+<p>The written proof gives both strategies, including a Bob win at each palette from 1 through n. For H with one vertex and n = 61, the resulting graph has 736 vertices. Alice wins the ordinary game with 60 colors. Connected play needs exactly 62. Six Lean modules verify component lemmas. A Python simulator checks sample plays. The complete theorem is proved in the paper.</p>
+<p><a href="solves/connected-coloring-game/citation.bib">BibTeX</a> · <a href="solves/connected-coloring-game/replay.txt">Lean replay</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="solves/pair-count-growth/paper.pdf"><img src="solves/pair-count-growth/preview.png" alt="First page of Return barriers for the earlier-pair-counting sequence" width="480"></a>
+<p><strong><a href="solves/pair-count-growth/paper.pdf">Return barriers for the earlier-pair-counting sequence</a></strong><br>
+Preprint v1 · <a href="solves/pair-count-growth/README.md">Lean and verification</a></p>
+</td>
+<td width="50%" valign="top">
+<p><strong><a href="catalog/records/pair-count-return-interval.md">How far must the sequence go before it can return?</a></strong></p>
+<p>A term counts pairs of distinct earlier positions whose values sum to its predecessor. A fixed prefix gives a lower bound on the output at any new occurrence of a value. A descending scan finds the greatest lower endpoint of an interval preserved by that test until the sequence exits at the top.</p>
+<p>Any future return below 15,667 requires an earlier value of at least 141,395,782. Before either 5 or 9 can occur, a term must reach at least 141,444,400. Lean proves the general results and the 32-term starting check. C++ checks 100 million terms, the two intervals and their endpoints. Infinite avoidance remains open.</p>
+<p><a href="solves/pair-count-growth/citation.bib">BibTeX</a> · <a href="solves/pair-count-growth/replay.txt">Lean replay</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="solves/decimal-doubling-cores/paper.pdf"><img src="solves/decimal-doubling-cores/preview.png" alt="First page of Sharp cutoffs for decimal doubling without equal adjacent digits" width="480"></a>
+<p><strong><a href="solves/decimal-doubling-cores/paper.pdf">Sharp cutoffs for decimal doubling without equal adjacent digits</a></strong><br>
+Preprint v1 · <a href="solves/decimal-doubling-cores/README.md">Lean and verification</a></p>
+</td>
+<td width="50%" valign="top">
+<p><strong><a href="catalog/records/decimal-cyclic-cores.md">The first repeated digits arrive on doubling 37</a></strong></p>
+<p>How many times can you double a repeating decimal before the first equal neighbors appear? Starting with clean digits, surviving 37 doublings guarantees that they will never appear. For decimals allowed an initial nonrepeating part, the cutoff is 68.</p>
+<p>There are 1,048 permanent cyclic survivors in 28 orbits under doubling and rotation. For one-sided expansions, 132,578 points survive. Twelve Lean modules verify the cyclic theorem, both sharp examples, the rational tail reduction and the recurrences. Python and C++ independently check the one-sided count and upper bound.</p>
+<p><a href="solves/decimal-doubling-cores/citation.bib">BibTeX</a> · <a href="solves/decimal-doubling-cores/replay.txt">Lean replay</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="solves/two-query-permutation-channels/paper.pdf"><img src="solves/two-query-permutation-channels/preview.png" alt="First page of Sharp information amplification in two-query permutation channels" width="480"></a>
+<p><strong><a href="solves/two-query-permutation-channels/paper.pdf">Sharp information amplification in two-query permutation channels</a></strong><br>
+Preprint v1 · <a href="solves/two-query-permutation-channels/README.md">Lean and verification</a></p>
+</td>
+<td width="50%" valign="top">
+<p><strong><a href="catalog/records/permutation-adaptive-kl.md">When four lookups all lead to zero</a></strong></p>
+<p>Read a permutation at a starting address. Use that answer to choose a permutation of addresses and read again. How much information can the separate two-read transcripts carry in total, compared with observing the full permutation once?</p>
+<p>The worst relative entropy ratio grows as log n / log log n, with leading constant one. The cyclic rule attains that scale. Its chi-square ratio tends to (3 + √5)/2. Four Lean modules check the star packing, counting and scalar steps of the written proof.</p>
+<p><a href="solves/two-query-permutation-channels/citation.bib">BibTeX</a> · <a href="solves/two-query-permutation-channels/replay.txt">Lean replay</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="solves/parity-bruhat/paper.pdf"><img src="solves/parity-bruhat/preview.png" alt="First page of Simultaneous Bruhat comparisons by inserting large letters" width="480"></a>
+<p><strong><a href="solves/parity-bruhat/paper.pdf">Simultaneous Bruhat comparisons by inserting large letters</a></strong><br>
+Preprint v1 · <a href="solves/parity-bruhat/README.md">Lean and verification</a></p>
+</td>
+<td width="50%" valign="top">
+<p><strong><a href="catalog/records/bruhat-poset-completion.md">How many extra letters make the whole chain work?</a></strong></p>
+<p>Fix a permutation of m letters at each vertex of a finite partial order. Insert the same k new largest letters into each word, preserving its old order. How small can k be if all required Bruhat comparisons must hold at once?</p>
+<p>For m ≥ 3 and a longest chain of L ≥ 1 steps, the sharp worst case is L(m − 2) + 1. At m = 2 it is the ceiling of L/2. For a given assignment, the solver returns earliest placements and a sequence of rank inequalities witnessing optimality. Four Lean modules check key implications.</p>
+<p><a href="solves/parity-bruhat/citation.bib">BibTeX</a> · <a href="solves/parity-bruhat/replay.txt">Lean replay</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="solves/markstrom-covers/paper.pdf"><img src="solves/markstrom-covers/preview.png" alt="First page of Rooted power-of-two cycles in covers of the Markström graph" width="480"></a>
+<p><strong><a href="solves/markstrom-covers/paper.pdf">Rooted power-of-two cycles in covers of the Markström graph</a></strong><br>
+Preprint v1 · <a href="solves/markstrom-covers/README.md">Lean and verification</a></p>
+</td>
+<td width="50%" valign="top">
+<p><strong><a href="catalog/records/markstrom-abelian-sharp.md">A short cycle through every vertex</a></strong></p>
+<p>In any abelian voltage cover of the 24-vertex Markström graph, every vertex lies on a simple cycle of length 8, 16 or 32. A connected five-sheet example needs 32. The proof allows infinite groups and torsion.</p>
+<p>The eight root cases use 737 nodes. Lean checks the voltage implications, and Python checks the graph witnesses. With arbitrary permutations of three sheets, 16-cycles meet at least 17 of the 24 fibers, sharply. For cyclic lifts on five or seven sheets, exactly two and fourteen graph types respectively avoid 4-, 8- and 16-cycles.</p>
+<p><a href="solves/markstrom-covers/citation.bib">BibTeX</a> · <a href="solves/markstrom-covers/replay.txt">Lean replay</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="solves/triangle-free-cut-obstructions/paper.pdf"><img src="solves/triangle-free-cut-obstructions/preview.png" alt="First page of Edge bipartization in small triangle-free graphs and in Mycielski cycles" width="480"></a>
+<p><strong><a href="solves/triangle-free-cut-obstructions/paper.pdf">Edge bipartization in small triangle-free graphs and in Mycielski cycles</a></strong><br>
+Preprint v1 · <a href="solves/triangle-free-cut-obstructions/README.md">Lean and verification</a></p>
+</td>
+<td width="50%" valign="top">
+<p><strong><a href="catalog/records/triangle-free-census-ten.md">When the hardest cut needs a fourth color</a></strong></p>
+<p>How many edges must you remove from a triangle-free graph so that two colors suffice? I classified all maximizers up to relabeling through 21 vertices and proved when a third color can repair a nearly perfect cut.</p>
+<p>At orders 14 and 19 the maxima are 7 and 13. All six extremizers at these orders need four colors. At 15 and 20 the unique maximizers are balanced blow-ups of a pentagon. The C++ search and Python checks are separate from the four Lean modules. A proposed route to the square-root case of Erdős 74 fails because its blocks would be four-colorable.</p>
+<p><a href="solves/triangle-free-cut-obstructions/citation.bib">BibTeX</a> · <a href="solves/triangle-free-cut-obstructions/replay.txt">Lean replay</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="solves/erdos-tree-orders/paper.pdf"><img src="solves/erdos-tree-orders/preview.png" alt="First page of The vertex formulation of Erdős problem 580 at orders 28 through 33" width="480"></a>
+<p><strong><a href="solves/erdos-tree-orders/paper.pdf">The vertex formulation of Erdős problem 580 at orders 28 through 33</a></strong><br>
+Preprint v1 · <a href="solves/erdos-tree-orders/README.md">Lean and verification</a></p>
+</td>
+<td width="50%" valign="top">
+<p><strong><a href="catalog/records/tree-vertex-32-33.md">Fitting a tree by leaving out one vertex</a></strong></p>
+<p>If at least half the vertices of a graph have degree at least half its order, must it contain every tree on at most half as many vertices? I give a computer-assisted proof for graphs on 28 through 33 vertices. Copies may have extra edges.</p>
+<p>Two generators agree on 30,220 tree types. All 21,805 remaining tree and cycle cases close. Lean checks the extension and counting lemmas. The finite search runs in Python and C++. The unrestricted problem and the stronger bound on tree edges are outside this result.</p>
+<p><a href="solves/erdos-tree-orders/citation.bib">BibTeX</a> · <a href="solves/erdos-tree-orders/replay.txt">Lean replay</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="solves/trifferent-asymptotic-estimates/paper.pdf"><img src="solves/trifferent-asymptotic-estimates/preview.png" alt="First page of Independent sampling from sparse ternary linear blocks" width="480"></a>
+<p><strong><a href="solves/trifferent-asymptotic-estimates/paper.pdf">Independent sampling from sparse ternary linear blocks</a></strong><br>
+Preprint v1 · <a href="solves/trifferent-asymptotic-estimates/README.md">Lean and verification</a></p>
+</td>
+<td width="50%" valign="top">
+<p><strong><a href="catalog/records/trifferent-graph-sampling.md">When four columns are enough</a></strong></p>
+<p>Sample three independent words of a linear ternary code. When every column uses at most two coordinates in a basis of columns, the probability of missing a rainbow is at least (5/9)^(n/2). Only sums of tetracodes attain equality.</p>
+<p>A signed graph argument handles arbitrarily many rows. An independent enumeration proves the inequality for every generator of rank at most four. The general higher-rank question is open in this work.</p>
+<p><a href="solves/trifferent-asymptotic-estimates/citation.bib">BibTeX</a> · <a href="solves/trifferent-asymptotic-estimates/replay.txt">Lean replay</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="solves/three-binomial-cube-multiplicities/paper.pdf"><img src="solves/three-binomial-cube-multiplicities/preview.png" alt="First page of High multiplicity in sums of three cubed binomials" width="480"></a>
+<p><strong><a href="solves/three-binomial-cube-multiplicities/paper.pdf">High multiplicity in sums of three cubed binomials</a></strong><br>
+Preprint v1 · <a href="solves/three-binomial-cube-multiplicities/README.md">Lean and verification</a></p>
+</td>
+<td width="50%" valign="top">
+<p><strong><a href="catalog/records/binomial-cubes-one-vanishing.md">How flat can three cubes be?</a></strong></p>
+<p>A sum of three cubed binomials can vanish to order seven at one positive root. I study what an order-eight example would require. In the five-exponent case only finitely many normalized shapes can work, and the span must exceed one million.</p>
+<p>Lean proves that order eight or higher requires three nonzero input values with distinct normalized derivatives. Exact computations give the sharp bound seven through span 65. The general polynomial question remains open.</p>
+<p><a href="solves/three-binomial-cube-multiplicities/citation.bib">BibTeX</a> · <a href="solves/three-binomial-cube-multiplicities/replay.txt">Lean replay</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="solves/riffle-width-restrictions/paper.pdf"><img src="solves/riffle-width-restrictions/preview.png" alt="First page of A quadratic lower bound for polynomial reads in two-block riffle rank" width="480"></a>
+<p><strong><a href="solves/riffle-width-restrictions/paper.pdf">A quadratic lower bound for polynomial reads in two-block riffle rank</a></strong><br>
+Preprint v1 · <a href="solves/riffle-width-restrictions/README.md">Lean and verification</a></p>
+</td>
+<td width="50%" valign="top">
+<p><strong><a href="catalog/records/riffle-univariate-arbitrary-basis.md">Can a change of coordinates save a sample?</a></strong></p>
+<p>A two-block equality test shares a list of polynomial samples. Each use contributes a matrix of rank at most one. How short can the list be if the n requested coordinates are allowed to change?</p>
+<p>Every choice of basis needs at least n(n+1)/2 polynomial reads over any field. The bound is exact over the rationals for even n and for n = 3. The paper proves the reduction in writing. Lean checks the dimension argument under explicit hypotheses and a six-read example.</p>
+<p><a href="solves/riffle-width-restrictions/citation.bib">BibTeX</a> · <a href="solves/riffle-width-restrictions/replay.txt">Lean replay</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="solves/ten-input-graph-restrictions/paper.pdf"><img src="solves/ten-input-graph-restrictions/preview.png" alt="First page of Exact circuit sizes on every restriction of three graph functions" width="480"></a>
+<p><strong><a href="solves/ten-input-graph-restrictions/paper.pdf">Exact circuit sizes on every restriction of three graph functions</a></strong><br>
+Preprint v1 · <a href="solves/ten-input-graph-restrictions/README.md">Lean and verification</a></p>
+</td>
+<td width="50%" valign="top">
+<p><strong><a href="catalog/records/edge-function-all-restrictions.md">What one fixed input can save</a></strong></p>
+<p>Select vertices of a graph and ask whether both ends of an edge are selected. For three ten-vertex graphs I determine the exact circuit size after any partial assignment. One formula covers all 177,147 cases.</p>
+<p>Fixing one or more inputs leaves maxima of 14, 15 and 15 gates. Lean certifies 446 restricted lower bounds and a further nine-vertex calculation. A Python verifier checks the reductions to 168 graphs.</p>
+<p><a href="solves/ten-input-graph-restrictions/citation.bib">BibTeX</a> · <a href="solves/ten-input-graph-restrictions/replay.txt">Lean replay</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="solves/sharing-and-feedback-rank/paper.pdf"><img src="solves/sharing-and-feedback-rank/preview.png" alt="First page of Two ranks from the wiring of a circuit with feedback" width="480"></a>
+<p><strong><a href="solves/sharing-and-feedback-rank/paper.pdf">Two ranks from the wiring of a circuit with feedback</a></strong><br>
+Preprint v1 · <a href="solves/sharing-and-feedback-rank/README.md">Lean and verification</a></p>
+</td>
+<td width="50%" valign="top">
+<p><strong><a href="catalog/records/sharing-rank-orientations.md">Two ways to trace a circuit backwards</a></strong></p>
+<p>The zero entries of a circuit’s universal matrix can be covered optimally by tracing one arm of each gate. Allowing both arms gives its zero-indicator rank over any field. The two counts also give exact maxima for formulas with a fixed number of roots.</p>
+<p>At a feedback cost of k ≥ 3, the largest field rank requiring more than k ordinary gates is 3ᵏ − 4. Lean checks the rank and threshold results. The exact cost comparison and the forest argument have written proofs.</p>
+<p><a href="solves/sharing-and-feedback-rank/citation.bib">BibTeX</a> · <a href="solves/sharing-and-feedback-rank/replay.txt">Lean replay</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="solves/erdos307-reciprocal-primes/paper.pdf"><img src="solves/erdos307-reciprocal-primes/preview.png" alt="First page of Two restrictions on products of prime reciprocal sums" width="480"></a>
+<p><strong><a href="solves/erdos307-reciprocal-primes/paper.pdf">Two restrictions on products of prime reciprocal sums</a></strong><br>
+Preprint v1 · <a href="solves/erdos307-reciprocal-primes/README.md">Lean and verification</a></p>
+</td>
+<td width="50%" valign="top">
+<p><strong><a href="catalog/records/erdos307-bounded-pair-sector.md">When the largest prime cannot rescue the sum</a></strong></p>
+<p>If two prime reciprocal sums multiply to one and the union contains 60 primes, the 59 smallest already have reciprocal sum greater than two. A separate parity certificate gives a lower bound of 1,414 primes when every prime is odd.</p>
+<p>Rust and Python agree on the eight final supports in the bounded case. All fail an exact residue test. Lean proves the algebraic bounds and the all-odd result, which uses eight compiler-backed checks. General existence remains open here.</p>
+<p><a href="solves/erdos307-reciprocal-primes/citation.bib">BibTeX</a> · <a href="solves/erdos307-reciprocal-primes/replay.txt">Lean replay</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="solves/hybrid-binding-composition/paper.pdf"><img src="solves/hybrid-binding-composition/preview.png" alt="First page of Binding in hybrid key encapsulation with an exposed seed" width="480"></a>
+<p><strong><a href="solves/hybrid-binding-composition/paper.pdf">Binding in hybrid key encapsulation with an exposed seed</a></strong><br>
+Preprint v1 · <a href="solves/hybrid-binding-composition/README.md">Lean and verification</a></p>
+</td>
+<td width="50%" valign="top">
+<p><strong><a href="catalog/records/hybrid-seeded-field-selection.md">What a generation seed reveals</a></strong></p>
+<p>For a fixed choice of ciphertext fields and an exposed master seed, full inclusion gives a universal binding guarantee in a specified class of combiners. Every proper choice has a counterexample when the ingredients may be designed together. A separate calculation gives the exact overlap probability for independent components.</p>
+<p>Eight Lean files check finite steps and an enumerator checks nine examples. The computational reductions are written arguments. The counterexample concerns a class of models and makes no finding about a deployed system.</p>
+<p><a href="solves/hybrid-binding-composition/citation.bib">BibTeX</a> · <a href="solves/hybrid-binding-composition/replay.txt">Lean replay</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="solves/verifier-local-products/paper.pdf"><img src="solves/verifier-local-products/preview.png" alt="First page of Adaptive search for local witnesses at equal query budgets" width="480"></a>
+<p><strong><a href="solves/verifier-local-products/paper.pdf">Adaptive search for local witnesses at equal query budgets</a></strong><br>
+Preprint v1 · <a href="solves/verifier-local-products/README.md">Lean and verification</a></p>
+</td>
+<td width="50%" valign="top">
+<p><strong><a href="catalog/records/verifier-fractional-local-product.md">What does it cost to choose the next question?</a></strong></p>
+<p>A classical search reads independent coordinates and chooses local tests with disjoint supports. Their expected product is at most exp(P/e) times the product of the best individual expectations at the same query budget. Only the P adaptive queries before the final fixed batch count toward the loss.</p>
+<p>Seven Lean files check parts of the inequalities and reductions. The two scripts test 300 extended trees, 12 couplings and 120 cases at equal budgets. The oracle simulation and the applications are written proofs.</p>
+<p><a href="solves/verifier-local-products/citation.bib">BibTeX</a> · <a href="solves/verifier-local-products/replay.txt">Lean replay</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="solves/reduced-six-term-roots/paper.pdf"><img src="solves/reduced-six-term-roots/preview.png" alt="First page of Three positive roots in a six-term reduction" width="480"></a>
+<p><strong><a href="solves/reduced-six-term-roots/paper.pdf">Three positive roots in a six-term reduction</a></strong><br>
+Preprint v1 · <a href="solves/reduced-six-term-roots/README.md">Lean and verification</a></p>
+</td>
+<td width="50%" valign="top">
+<p><strong><a href="catalog/records/six-term-sharp-three-roots.md">When can six terms give five roots?</a></strong></p>
+<p>A six-term reduction has at most three positive roots counting multiplicity whenever a &gt; 2, 12(b − 2) ≥ 11(a − 2) and the offset and scale are positive. Large positive values of the linear coefficient parameter attain three. An example outside the range gives five.</p>
+<p>Lean checks a restricted exclusion and Wronskian lemmas. The full multiplicity argument uses a written proof and two exact calculations covering 95 boxes and 12,586 strata.</p>
+<p><a href="solves/reduced-six-term-roots/citation.bib">BibTeX</a> · <a href="solves/reduced-six-term-roots/replay.txt">Lean replay</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="solves/tree-packing-theta/paper.pdf"><img src="solves/tree-packing-theta/preview.png" alt="First page of A Gaussian mass cutoff for the root lattice" width="480"></a>
+<p><strong><a href="solves/tree-packing-theta/paper.pdf">A Gaussian mass cutoff for the root lattice</a></strong><br>
+Preprint v1 · <a href="solves/tree-packing-theta/README.md">Lean and verification</a></p>
+</td>
+<td width="50%" valign="top">
+<p><strong><a href="catalog/records/lattice-normalized-root-threshold.md">What the shortest lattice vectors miss</a></strong></p>
+<p>For the root lattice of integer vectors with N coordinates summing to zero, the Gaussian mass reaches 3/2 at a rescaled parameter tending to 0.6688795767. A convergent expansion gives the next two terms in 1/N. A tree-packing argument gives a separate bound for weighted graphs.</p>
+<p>The series expansion and lattice proofs are written arguments. Lean checks a product remainder and the Bernoulli endpoint. Rational computations bracket five finite cutoffs through N = 100,000.</p>
+<p><a href="solves/tree-packing-theta/citation.bib">BibTeX</a> · <a href="solves/tree-packing-theta/replay.txt">Lean replay</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="solves/pigeonhole-rup/paper.pdf"><img src="solves/pigeonhole-rup/preview.png" alt="First page of Minimal first clauses in pigeonhole RUP proofs" width="480"></a>
+<p><strong><a href="solves/pigeonhole-rup/paper.pdf">Minimal first clauses in pigeonhole RUP proofs</a></strong><br>
+Preprint v1 · <a href="solves/pigeonhole-rup/README.md">Lean and verification</a></p>
+</td>
+<td width="50%" valign="top">
+<p><strong><a href="catalog/records/php-rup-staircases.md">What can the first clause rule out?</a></strong></p>
+<p>For m pigeons and n holes with m &gt; n ≥ 3, every minimal first RUP clause other than a collision consists of pinned holes and nested bans. The maximum width is n(n−1)/2. With one extra pigeon, dividing the count by n!(n+1)! gives a limit near 1.66807.</p>
+<p>Lean checks the 14- and 16-step traces, the two stopping tests and the width inequalities. The classification and asymptotic count have written proofs. The exact shortest length remains undetermined here.</p>
+<p><a href="solves/pigeonhole-rup/citation.bib">BibTeX</a> · <a href="solves/pigeonhole-rup/replay.txt">Lean replay</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="solves/pigeonhole-resolution/paper.pdf"><img src="solves/pigeonhole-resolution/preview.png" alt="First page of How many collision axioms must resolution reuse?" width="480"></a>
+<p><strong><a href="solves/pigeonhole-resolution/paper.pdf">How many collision axioms must resolution reuse?</a></strong><br>
+Preprint v1 · <a href="solves/pigeonhole-resolution/README.md">Lean and verification</a></p>
+</td>
+<td width="50%" valign="top">
+<p><strong><a href="catalog/records/php-resolution-reuse-density.md">Which pigeonhole rules must a proof use twice?</a></strong></p>
+<p>In any non-tautological DAG-resolution refutation for n+1 pigeons and n ≥ 4 holes, every five rows and four columns contain a repeated collision input. Counting five-cliques gives a lower bound of 1/4 − O(1/n) on the fraction of distinct collision inputs used at least twice.</p>
+<p>Lean checks the local countermodel, capacity arithmetic and density implication under the stated hypotheses. The proof of the covering property and the schedule count are written arguments. The 130-line question remains open here.</p>
+<p><a href="solves/pigeonhole-resolution/citation.bib">BibTeX</a> · <a href="solves/pigeonhole-resolution/replay.txt">Lean replay</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="solves/six-set-packings/paper.pdf"><img src="solves/six-set-packings/preview.png" alt="First page of Ten-block stability of a six-set packing on 58 points" width="480"></a>
+<p><strong><a href="solves/six-set-packings/paper.pdf">Ten-block stability of a six-set packing on 58 points</a></strong><br>
+Preprint v1 · <a href="solves/six-set-packings/README.md">Lean and verification</a></p>
+</td>
+<td width="50%" valign="top">
+<p><strong><a href="catalog/records/packing-six-exchanges.md">How much of a 99-block packing must change?</a></strong></p>
+<p>Two exhaustive searches show that every packing of at least 99 six-sets on the same 58 points sharing 89 or more blocks with Boisclair’s example equals the original. The search uses its symmetries to fix one new block. The replacements may break every symmetry.</p>
+<p>The exchange bound is computational. Lean verifies the reduction and structural restrictions on 56 to 58 points. The minimum order for 100 blocks remains between 56 and 59 in this work.</p>
+<p><a href="solves/six-set-packings/citation.bib">BibTeX</a> · <a href="solves/six-set-packings/replay.txt">Lean replay</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="solves/path-word-supercongruences/paper.pdf"><img src="solves/path-word-supercongruences/preview.png" alt="First page of Sharp divisibility for shifted coefficients of a path determinant" width="480"></a>
+<p><strong><a href="solves/path-word-supercongruences/paper.pdf">Sharp divisibility for shifted coefficients of a path determinant</a></strong><br>
+Preprint v1 · <a href="solves/path-word-supercongruences/README.md">Lean and verification</a></p>
+</td>
+<td width="50%" valign="top">
+<p><strong><a href="catalog/records/path-words-singular-runs.md">When five neighboring pairs save a factor of five</a></strong></p>
+<p>In the reciprocal determinant of a path with loops, shift selected indices down by one. A run of length 2 modulo 3 is singular. Link successive singular runs across a single unshifted site. A chain of b such runs contributes exactly b − ⌊b/p⌋ to the minimum p-adic valuation over positive multiplicity vectors. The contributions add over chains.</p>
+<p>Lean verifies the chain estimate from local hypotheses, the forced digit and an unshifted tower. The sharp examples, matrix estimates and relative cubic congruence for each supported block are proved on paper. Exact checks cover 3,832 short witnesses and 42 longer cases.</p>
+<p><a href="solves/path-word-supercongruences/citation.bib">BibTeX</a> · <a href="solves/path-word-supercongruences/replay.txt">Lean replay</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="solves/reflected-triangle-periods/paper.pdf"><img src="solves/reflected-triangle-periods/preview.png" alt="First page of Exact dyadic periods for a normalized Euler convolution" width="480"></a>
+<p><strong><a href="solves/reflected-triangle-periods/paper.pdf">Exact dyadic periods for a normalized Euler convolution</a></strong><br>
+Preprint v1 · <a href="solves/reflected-triangle-periods/README.md">Lean and verification</a></p>
+</td>
+<td width="50%" valign="top">
+<p><strong><a href="catalog/records/reflected-triangle-dyadic-periods.md">When each extra bit doubles the period</a></strong></p>
+<p>For A386381, put B(m) = a(2m + 2)/4ᵐ. Its least period modulo 2ᵏ is 2^max(2,k) for every k ≥ 1. The sequence extends to a continuously differentiable function on the 2-adic integers, with two residue classes on which it preserves distances.</p>
+<p>Lean proves the period and slope estimates from the initial terms and coefficient congruences. The recurrence, coefficient analysis and interpolation are written proofs. Direct checks run through m = 2,048.</p>
+<p><a href="solves/reflected-triangle-periods/citation.bib">BibTeX</a> · <a href="solves/reflected-triangle-periods/replay.txt">Lean replay</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="solves/ordinary-ladder-positivity/paper.pdf"><img src="solves/ordinary-ladder-positivity/preview.png" alt="First page of Realizing sink distributions by paths of cliques" width="480"></a>
+<p><strong><a href="solves/ordinary-ladder-positivity/paper.pdf">Realizing sink distributions by paths of cliques</a></strong><br>
+Preprint v1 · <a href="solves/ordinary-ladder-positivity/README.md">Lean and verification</a></p>
+</td>
+<td width="50%" valign="top">
+<p><strong><a href="catalog/records/clique-path-inverse-sink-law.md">Building a graph from its sink probabilities</a></strong></p>
+<p>Replace each point of a path by a clique and join neighboring cliques completely. A rational probability polynomial of degree k occurs as the sink law of a uniform acyclic orientation exactly when its roots are simple, one is zero and the rest are negative. Both 2k − 1 and 2k columns work.</p>
+<p>Lean checks the rational reconstruction identities and a coloring transfer. The interlacing and graph arguments are written proofs. Direct counts cover 97,629 orientations and the inverse construction passes 3,279 round-trip tests.</p>
+<p><a href="solves/ordinary-ladder-positivity/citation.bib">BibTeX</a> · <a href="solves/ordinary-ladder-positivity/replay.txt">Lean replay</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="solves/connected-omission-extrema/paper.pdf"><img src="solves/connected-omission-extrema/preview.png" alt="First page of The second connected-map count near a star of omitted arcs" width="480"></a>
+<p><strong><a href="solves/connected-omission-extrema/paper.pdf">The second connected-map count near a star of omitted arcs</a></strong><br>
+Preprint v1 · <a href="solves/connected-omission-extrema/README.md">Lean and verification</a></p>
+</td>
+<td width="50%" valign="top">
+<p><strong><a href="catalog/records/connected-functions-second-gap.md">Which forbidden arrows cost the fewest connected maps?</a></strong></p>
+<p>Each vertex forbids itself and one more target. When at least n − 3 vertices forbid the same target, the paper gives the exact second connected-map count and all shapes attaining it. The same shapes come second without that restriction for 5 ≤ n ≤ 15 and, using Mapika’s estimate, for n ≥ 10¹⁴.</p>
+<p>Lean verifies the comparison and tie cases from the counting formulas. An independent enumeration covers 654,286 shapes over orders 3 to 15. The unrestricted second value at orders 16 through 10¹⁴ − 1 is left open.</p>
+<p><a href="solves/connected-omission-extrema/citation.bib">BibTeX</a> · <a href="solves/connected-omission-extrema/replay.txt">Lean replay</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="solves/witnessed-rise-bound/paper.pdf"><img src="solves/witnessed-rise-bound/preview.png" alt="First page of A six-fifths bound for witnessed rises and the growth of Recamán’s sequence" width="480"></a>
+<p><strong><a href="solves/witnessed-rise-bound/paper.pdf">A six-fifths bound for witnessed rises and the growth of Recamán’s sequence</a></strong><br>
+Preprint v1 · <a href="solves/witnessed-rise-bound/README.md">Lean and verification</a></p>
+</td>
+<td width="50%" valign="top">
+<p><strong><a href="catalog/records/recaman-witnessed-rises.md">How far can Recamán’s sequence climb?</a></strong></p>
+<p>In any finite walk with unit steps, the number of witnessed rises is at most six fifths of the number of descents. Chardine’s transfer theorem then gives limsup a(N)/N² ≤ 1/22 for Recamán’s sequence. The sharper one-for-one bound holds when all descent heights are distinct.</p>
+<p>Lean checks the reverse search, the distinct-height case and the transfer to Recamán’s sequence. The large search relies on the Lean compiler. An independent C++ program expanded 463,131,062 nodes and agreed at every level with the saved counts.</p>
+<p><a href="solves/witnessed-rise-bound/citation.bib">BibTeX</a> · <a href="solves/witnessed-rise-bound/replay.txt">Lean replay</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="solves/debruijn-position-cycle/paper.pdf"><img src="solves/debruijn-position-cycle/preview.png" alt="First page of Single-cycle position maps of binary de Bruijn words at orders 25 to 32" width="480"></a>
+<p><strong><a href="solves/debruijn-position-cycle/paper.pdf">Single-cycle position maps of binary de Bruijn words at orders 25 to 32</a></strong><br>
+Preprint v1 · <a href="solves/debruijn-position-cycle/README.md">Lean and verification</a></p>
+</td>
+<td width="50%" valign="top">
+<p><strong><a href="catalog/records/debruijn-position-cycle-32.md">A single orbit through four billion positions</a></strong></p>
+<p>For each order from 25 through 32, a cyclic binary word gives a single cycle when each window is read as the next position. Eight exception lists totalling 70,247 bytes specify the words. The largest orbit visits 4,294,967,296 positions.</p>
+<p>Two checks agree on every order. Lean proves that the first return suffices, derives the overlap rule and checks an order-three example. The eight large orbits are computations outside Lean.</p>
+<p><a href="solves/debruijn-position-cycle/citation.bib">BibTeX</a> · <a href="solves/debruijn-position-cycle/replay.txt">Lean replay</a></p>
+</td>
+</tr>
 <tr>
 <td width="50%" valign="top">
 <a href="solves/greedy-seventh-cutoffs/paper.pdf"><img src="solves/greedy-seventh-cutoffs/preview.png" alt="First page of Records and inversions of the seventh term of a greedy additive sequence" width="480"></a>

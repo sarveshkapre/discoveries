@@ -1,0 +1,272 @@
+Lean 4.33.1 with Mathlib at 0df444a360eaa60ab8c11dca51a86af692955474
+All 19 source modules compiled and passed individual kernel replay.
+
+The all-odd theorem uses eight compiler-backed finite checks. Kernel replay
+retains these dependencies. PairSectorBound checks the algebraic reductions,
+including the tail inequalities, with only standard axioms. The two full
+enumerations are independent computations outside Lean. The additional
+single-tail and implementation lemmas do not certify any single-tail search.
+
+'Erdos307BitOperation.and_one_eq_mod_two' depends on axioms: [propext, Quot.sound]
+'Erdos307BitOperation.sourceOdd_iff_mod_two_eq_one' depends on axioms: [propext, Quot.sound]
+'Erdos307BitOperation.sourceHalf_eq_div_two' depends on axioms: [propext]
+'Erdos307CallbackFold.foldl_step_eq' depends on axioms: [propext]
+'Erdos307CallbackFold.run_product' depends on axioms: [propext]
+'Erdos307CallbackFold.run_derivative' depends on axioms: [propext]
+'Erdos307CallbackFold.partition_fold_selected' depends on axioms: [propext]
+'Erdos307CallbackFold.partition_fold_omitted' depends on axioms: [propext]
+'Erdos307CallbackFold.partitionRun_selected' depends on axioms: [propext]
+'Erdos307CallbackFold.partitionRun_omitted' depends on axioms: [propext]
+'Erdos307CallbackFold.exactAccepts_iff_exact_products_and_derivatives' depends on axioms: [propext]
+'Erdos307CallbackFold.wrappedStep_reduceState' depends on axioms: [propext]
+'Erdos307CallbackFold.foldl_wrappedStep_eq_reduceState' depends on axioms: [propext]
+'Erdos307CallbackFold.wrappedRun_eq_reduceState' depends on axioms: [propext]
+'Erdos307CallbackFold.exact_products_and_derivatives_imply_wrappedAccepts' depends on axioms: [propext]
+'Erdos307CallbackFold.exact_products_and_derivatives_imply_uint64_callback' depends on axioms: [propext]
+'Erdos307CallbackFold.uint64Step_toNatural' depends on axioms: [propext]
+'Erdos307CallbackFold.foldl_uint64Step_toNatural' depends on axioms: [propext]
+'Erdos307CallbackFold.uint64Run_toNatural' depends on axioms: [propext]
+'Erdos307CallbackFold.exact_products_and_derivatives_imply_concrete_uint64_callback' depends on axioms: [propext]
+'Erdos307CallbackCycleBridge.genuine_cycle_implies_concrete_uint64_callback' depends on axioms: [propext]
+'Erdos307PairCrt.pairCoefficient_fits_int64' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos307PairCrt.pairModulus_fits_int64' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos307PairCrt.pairRaw_fits_int64' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos307AllOdd.cofactor_sum_cast_at_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos307AllOdd.support_product_cast_at_mem_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos307AllOdd.prime_not_dvd_list_prod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos307AllOdd.support_single_subset_implies_all_omitted_accept' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos307AllOdd.support_genuine_cycle_implies_all_omitted_accept' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos307AllOdd.left_cycle_local_cofactor_is_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos307AllOdd.cycle_union_cofactor_is_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos307AllOdd.square_support_product_implies_qr_parity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos307AllOdd.cycle_union_qr_parity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos307AllOdd.jacobi_eq_one_of_coprime_isSquare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos307AllOdd.omitted_prime_coprime_supportProduct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos307AllOdd.cofactor_sum_coprime_support_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos307AllOdd.cofactor_sum_odd_iff_card_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos307AllOdd.support_product_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos307AllOdd.all_odd_cycle_union_card_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos307AllOdd.reciprocal_mass_mul_support_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos307AllOdd.cycle_reciprocal_masses_mul_eq_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos307AllOdd.cycle_union_mass_at_least_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos307AllOdd.reciprocal_product_one_implies_crossmatches' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos307AllOdd.reciprocal_product_one_implies_disjoint_cycle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos307AllOdd.reciprocal_mass_le_of_initial_segment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos307AllOdd.card_ge_1412_of_odd_prime_mass_at_least_two' depends on axioms: [propext, Classical.choice, Quot.sound, Erdos307AllOdd.lower_bound_extremal_data._native.native_decide.ax_1_1]
+'Erdos307AllOdd.finite_shape' depends on axioms: [propext, Classical.choice, Quot.sound, Erdos307AllOdd.finite_shape._native.native_decide.ax_1_1]
+'Erdos307AllOdd.exact_mass_data' depends on axioms: [propext, Classical.choice, Quot.sound, Erdos307AllOdd.exact_mass_data._native.native_decide.ax_1_1]
+'Erdos307AllOdd.certificate_well_formed' depends on axioms: [propext, Classical.choice, Quot.sound, Erdos307AllOdd.certificate_well_formed._native.native_decide.ax_1_1]
+'Erdos307AllOdd.certificate_coefficients_cancel' depends on axioms: [propext, Classical.choice, Quot.sound, Erdos307AllOdd.certificate_coefficients_cancel._native.native_decide.ax_1_1]
+'Erdos307AllOdd.certificate_right_hand_side_is_one' depends on axioms: [propext, Classical.choice, Quot.sound, Erdos307AllOdd.certificate_right_hand_side_is_one._native.native_decide.ax_1_1]
+'Erdos307AllOdd.forced_core_disjoint_optional_pool' depends on axioms: [propext, Classical.choice, Quot.sound, Erdos307AllOdd.forced_core_disjoint_optional_pool._native.native_decide.ax_1_1]
+'Erdos307AllOdd.qr_system_inconsistent' depends on axioms: [propext, Classical.choice, Quot.sound, Erdos307AllOdd.certificate_coefficients_cancel._native.native_decide.ax_1_1, Erdos307AllOdd.certificate_right_hand_side_is_one._native.native_decide.ax_1_1]
+'Erdos307AllOdd.certificate_excludes_every_selected_tail' depends on axioms: [propext, Classical.choice, Quot.sound, Erdos307AllOdd.certificate_coefficients_cancel._native.native_decide.ax_1_1, Erdos307AllOdd.certificate_right_hand_side_is_one._native.native_decide.ax_1_1]
+'Erdos307AllOdd.certificate_excludes_cycle_with_finite_decomposition' depends on axioms: [propext, Classical.choice, Quot.sound, Erdos307AllOdd.certificate_coefficients_cancel._native.native_decide.ax_1_1, Erdos307AllOdd.certificate_right_hand_side_is_one._native.native_decide.ax_1_1, Erdos307AllOdd.certificate_well_formed._native.native_decide.ax_1_1]
+'Erdos307AllOdd.no_cycle_with_forced_core_and_optional_tail' depends on axioms: [propext, Classical.choice, Quot.sound, Erdos307AllOdd.certificate_coefficients_cancel._native.native_decide.ax_1_1, Erdos307AllOdd.certificate_right_hand_side_is_one._native.native_decide.ax_1_1, Erdos307AllOdd.certificate_well_formed._native.native_decide.ax_1_1, Erdos307AllOdd.forced_core_disjoint_optional_pool._native.native_decide.ax_1_1]
+'Erdos307AllOdd.mass_forces_core' depends on axioms: [propext, Classical.choice, Quot.sound, Erdos307AllOdd.extremal_prime_data._native.native_decide.ax_1_1]
+'Erdos307AllOdd.mass_bounds_support_by_15592' depends on axioms: [propext, Classical.choice, Quot.sound, Erdos307AllOdd.extremal_prime_data._native.native_decide.ax_1_1, Erdos307AllOdd.forced_core_card_and_bound._native.native_decide.ax_1_1, Erdos307AllOdd.generated_comparison_sets_are_prime._native.native_decide.ax_1_1]
+'Erdos307AllOdd.finite_decomposition_of_card_and_mass' depends on axioms: [propext, Classical.choice, Quot.sound, Erdos307AllOdd.extremal_prime_data._native.native_decide.ax_1_1, Erdos307AllOdd.extremal_set_shape._native.native_decide.ax_1_1, Erdos307AllOdd.generated_comparison_sets_are_prime._native.native_decide.ax_1_1]
+'Erdos307AllOdd.no_cycle_avoiding_two_with_union_card_1412' depends on axioms: [propext, Classical.choice, Quot.sound, Erdos307AllOdd.certificate_coefficients_cancel._native.native_decide.ax_1_1, Erdos307AllOdd.certificate_right_hand_side_is_one._native.native_decide.ax_1_1, Erdos307AllOdd.certificate_well_formed._native.native_decide.ax_1_1, Erdos307AllOdd.extremal_prime_data._native.native_decide.ax_1_1, Erdos307AllOdd.extremal_set_shape._native.native_decide.ax_1_1, Erdos307AllOdd.forced_core_disjoint_optional_pool._native.native_decide.ax_1_1, Erdos307AllOdd.generated_comparison_sets_are_prime._native.native_decide.ax_1_1]
+'Erdos307AllOdd.all_odd_cycle_union_card_ge_1414' depends on axioms: [propext, Classical.choice, Quot.sound, Erdos307AllOdd.certificate_coefficients_cancel._native.native_decide.ax_1_1, Erdos307AllOdd.certificate_right_hand_side_is_one._native.native_decide.ax_1_1, Erdos307AllOdd.certificate_well_formed._native.native_decide.ax_1_1, Erdos307AllOdd.extremal_prime_data._native.native_decide.ax_1_1, Erdos307AllOdd.extremal_set_shape._native.native_decide.ax_1_1, Erdos307AllOdd.forced_core_disjoint_optional_pool._native.native_decide.ax_1_1, Erdos307AllOdd.generated_comparison_sets_are_prime._native.native_decide.ax_1_1, Erdos307AllOdd.lower_bound_extremal_data._native.native_decide.ax_1_1]
+'Erdos307AllOdd.all_odd_reciprocal_product_union_card_ge_1414' depends on axioms: [propext, Classical.choice, Quot.sound, Erdos307AllOdd.certificate_coefficients_cancel._native.native_decide.ax_1_1, Erdos307AllOdd.certificate_right_hand_side_is_one._native.native_decide.ax_1_1, Erdos307AllOdd.certificate_well_formed._native.native_decide.ax_1_1, Erdos307AllOdd.extremal_prime_data._native.native_decide.ax_1_1, Erdos307AllOdd.extremal_set_shape._native.native_decide.ax_1_1, Erdos307AllOdd.forced_core_disjoint_optional_pool._native.native_decide.ax_1_1, Erdos307AllOdd.generated_comparison_sets_are_prime._native.native_decide.ax_1_1, Erdos307AllOdd.lower_bound_extremal_data._native.native_decide.ax_1_1]
+'Erdos307PairSector.base_max_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos307PairSector.smaller_tail_reciprocal_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos307PairSector.larger_tail_denominator_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos307PairSector.minus_square_factorization' depends on axioms: [propext, Quot.sound]
+'Erdos307PairSector.larger_tail_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos307PairSector.smaller_tail_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos307SingleTail.jacobi_root_one_of_tail_congruence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos307SingleTail.quartic_residue_of_tail_congruence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos307SingleTail.quartic_residue_of_single_tail_equations' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos307SingleTail.signed_quartic_residue_of_second_tail_congruence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos307SingleTail.signed_quartic_residue_of_single_tail_equations' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos307SingleTail.quadratic_root_of_second_tail_congruence_three_mod_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos307SingleTail.canonical_root_of_second_tail_congruence_three_mod_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos307SingleTail.canonical_root_of_single_tail_equations_three_mod_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos307SingleTail.quartic_power_eq_legendre_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos307SingleTail.no_two_factor_root_of_negative_legendre_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos307SingleTail.tail_base_mul_root_le' depends on axioms: [propext]
+'Erdos307SingleTail.tail_root_lt_coefficient' depends on axioms: [propext, Quot.sound]
+'Erdos307SingleTail.zmod_square_root_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos307SingleTail.tail_base_mul_difference_root_add_le' depends on axioms: [propext, Quot.sound]
+'Erdos307SingleTail.tail_partition_return_equation' depends on axioms: [propext]
+'Erdos307SingleTail.tail_single_subset_equation' depends on axioms: [propext]
+'Erdos307SingleTail.tail_quotient_identity' depends on axioms: [propext]
+'Erdos307SingleTail.jacobi_numerator_eq_product_of_tail_quotient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos307SingleTail.tail_single_subset_equation_implies_partition_return' depends on axioms: [propext]
+'Erdos307SingleTail.tail_single_subset_equation_recovers_integer_tail' depends on axioms: [propext, Quot.sound]
+'Erdos307SingleTail.selected_factor_dvd_complement_derivative' depends on axioms: [propext, Quot.sound]
+'Erdos307SingleTail.complement_factor_cubic_congruence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos307SingleTail.partition_return_sum_lt_two_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos307SingleTail.three_mul_square_lt_of_tail_pressure' depends on axioms: [propext, Quot.sound]
+'Erdos307SingleTail.square_mod_three_eq_one_of_not_dvd' depends on axioms: [propext, Quot.sound]
+'Erdos307SingleTail.omitted_three_return_is_linear' depends on axioms: [propext, Quot.sound]
+'Erdos307SingleTail.eq_of_dvd_of_pos_of_lt_two_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos307SingleTail.prime_support_product_dvd_of_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos307SingleTail.partition_return_of_support_divisibility' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos307SingleTail.partition_return_of_all_support_congruences' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos307OmittedPrimeCallback.foldl_product_cast' depends on axioms: [propext, Quot.sound]
+'Erdos307OmittedPrimeCallback.foldl_mass_cast' depends on axioms: [propext, Quot.sound]
+'Erdos307OmittedPrimeCallback.product_update_fits_int64' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos307OmittedPrimeCallback.mass_update_fits_int64' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos307OmittedPrimeCallback.widthSafe_of_reduced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos307OmittedPrimeCallback.sourceEntries_widthSafe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos307OmittedPrimeCallback.terminal_expression_fits_int64' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos307OmittedPrimeCallback.source_terminal_expression_fits_int64' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos307OmittedPrimeCallback.listDerivative_cast_eq_product_mul_inverseSum' depends on axioms: [propext, Quot.sound]
+'Erdos307OmittedPrimeCallback.binary_inverse_pair_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos307OmittedPrimeCallback.single_subset_implies_accepts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos307OmittedPrimeCallback.single_subset_implies_source_accepts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos307OmittedPrimeCallback.single_subset_implies_all_omitted_accept' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos307SingleTail.tail_single_subset_equation_recovers_tail_quotient' depends on axioms: [propext, Quot.sound]
+'Erdos307SingleTail.no_tail_return_of_cardinality_pressure' depends on axioms: [propext, Quot.sound]
+'Erdos307SingleTail.level60_cardinality_numeric_gaps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos307SingleTail.common_denominator_target_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos307SingleTail.common_denominator_tail_order_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos307SingleTail.tail_order_polynomial_identity' depends on axioms: [propext, Quot.sound]
+'Erdos307SingleTail.tail_order_polynomial_nonnegative_of_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos307SingleTail.tail_order_polynomial_nonnegative_of_least_prime_above' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos307SingleTail.tail_order_function_antitone_on_high_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos307SingleTail.tail_base_mul_difference_root_le' depends on axioms: [propext, Quot.sound]
+'Erdos307SingleTail.tail_base_mul_least_difference_root_le' depends on axioms: [propext, Quot.sound]
+'Erdos307SingleTail.square_root_mod_coefficient_factor' depends on axioms: [propext, Quot.sound]
+'Erdos307SingleTail.selected_tail_product_residue' depends on axioms: [propext, Quot.sound]
+'Erdos307SingleTail.omitted_tail_product_residue' depends on axioms: [propext, Quot.sound]
+'Erdos307SingleTail.tail_lt_complement_of_cycle_equation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos307SingleTail.eq_of_mod_eq_of_lt' depends on axioms: [propext]
+'Erdos307SingleTail.jacobi_product_eq_two_of_even_squarefree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos307SingleTail.jacobi_numerator_eq_two_of_even_squarefree_quotient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos307SingleTail.jacobi_product_half_denominator_of_odd_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos307SingleTail.jacobi_numerator_half_denominator_of_odd_odd_quotient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos307SingleTail.jacobi_denominator_eq_base_product_of_single_subset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos307SingleTail.fourth_power_mod_derivative_factor_of_single_subset' depends on axioms: [propext, Quot.sound]
+'Erdos307SingleTail.derivative_factor_log_state_of_single_subset' depends on axioms: [propext, Quot.sound]
+'Erdos307SingleTail.fixed_derivative_log_state_of_single_subset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos307BinaryModPow.loop_correct' depends on axioms: [propext, Quot.sound]
+'Erdos307BinaryModPow.binaryModPow_correct' depends on axioms: [propext, Quot.sound]
+'Erdos307BinaryModPow.binaryModPow_modEq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos307BinaryModPow.binaryModPow_inverse_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos307BinaryModPow.widthSafe_of_reduced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos307BinaryModPow.binaryModPow_widthSafe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos307BinaryModPow.loop_result_lt_modulus' depends on axioms: [propext, Quot.sound]
+'Erdos307BinaryModPow.binaryModPow_lt_modulus' depends on axioms: [propext, Quot.sound]
+'Erdos307BinaryModPow.reduced_product_fits_int64' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos307CompletionPair.pair_reachable_symm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos307CompletionPair.valid_completion_pair_reachable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos307CompletionPair.valid_completion_is_clique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos307CompletionPair.clique_vertex_possible_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos307CompletionPair.low_possible_degree_excludes_clique_vertex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos307CompletionPair.degree_lt_seven_excludes_eight_clique_vertex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos307SevenChoice.exists_three_four_partition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos307SevenChoice.exists_three_four_sum_join' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos307CrtBlock.encode_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos307CrtBlock.encode_finset_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos307CrtBlock.encoded_complement_iff_tuple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos307CrtBlock.encoded_complement_iff_coordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos307CrtBlock.fermat_inverse_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos307CrtBlock.source_quotient_coprime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos307CrtBlock.source_fermat_inverse_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos307CrtBlock.source_binary_inverse_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos307CrtBlock.modEq_product_of_coordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos307CrtBlock.source_coefficient_basis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos307CrtBlock.source_fermat_coefficient_basis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos307CrtBlock.source_binary_coefficient_basis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos307CrtBlock.source_coefficient_sum_coordinate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos307CrtBlock.source_coefficient_reconstruction_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos307CrtBlock.exists_three_four_encoded_join' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos307CrtBlockWidth.coefficient_fits_uint64' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos307CrtBlockWidth.four_key_sum_fits_uint64' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos307CrtBlockWidth.four_coefficient_term_sum_fits_uint64' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos307MaskBucket.empty_valid' depends on axioms: [propext]
+'Erdos307MaskBucket.addMask_valid' depends on axioms: [propext]
+'Erdos307MaskBucket.stored_addMask' depends on axioms: [propext]
+'Erdos307MaskBucket.stored_foldl_addMask' depends on axioms: [propext]
+'Erdos307MaskBucket.stored_foldl_empty' depends on axioms: [propext]
+'Erdos307MaskBucket.hasCompatible_eq_true_iff' depends on axioms: [propext, Quot.sound]
+'Erdos307MaskBucket.eraseDup_preserves_accepting_mask' depends on axioms: [propext, Quot.sound]
+'Erdos307PairCrt.pairEncode_mod_first' depends on axioms: [propext]
+'Erdos307PairCrt.pairEncode_mod_second' depends on axioms: [propext]
+'Erdos307PairCrt.pairEncode_correct' depends on axioms: [propext]
+'Erdos307PairCrt.fermatInverse_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos307PairCrt.pairEncode_fermat_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos307PairCrt.pairEncode_binaryModPow_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos307CompletionPair.valid_completion_excludes_low_possible_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos307CompletionPair.valid_completion_survives_low_degree_erase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos307CompletionPair.active_card_lt_eight_excludes_valid_completion' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+replaying PairSectorBound
+replaying SingleTailQuartic
+replaying BinaryModPow
+replaying BitOperationCorrespondence
+replaying CallbackProductDerivative
+replaying CompletionPairClique
+replaying SevenChoiceJoin
+replaying CrtBlockWidth
+replaying MaskBucketDedup
+replaying QuotientDenominatorJacobi
+replaying BinaryModPowWidth
+replaying PairCrtFormula
+replaying CallbackCycleBridge
+replaying OmittedPrimeCallback
+replaying CompletionPairPeeling
+replaying CrtBlockJoin
+replaying PairCrtWidth
+replaying Erdos307AllOdd
+replaying Check
+
+$ rustc -C overflow-checks=yes -O pair_sieve.rs -o pair_sieve
+$ ./pair_sieve
+sieving primes through 113698668
+indexed tail primes: 6502649
+largest q: 1579, integer p ceiling: 113698668, reached for 0000000000006acfffffffffffff:347
+mass-feasible bases: 2781524
+bases admitting prime tails: 2187973
+bounded prime-tail families: 17008215
+ordered matches: 1647778
+empty forced-signature buckets: 15431637
+signature bucket entries: 1647781
+matches inside exact mass bound: 8
+candidate 0000000000003b5bffffffffffff:353:12361793 qr_failure=107
+candidate 000000000000467fffffffffffff:523:4380461 qr_failure=109
+candidate 00000000000125fcffffffffffff:347:907 qr_failure=107
+candidate 0000000000021eadffffffffffff:347:1303 qr_failure=113
+candidate 000000000002913fffffffffffff:373:7433 qr_failure=107
+candidate 000000000008117fffffffffffff:587:809 qr_failure=109
+candidate 00000000001140fbffffffffffff:419:569 qr_failure=107
+candidate 000000000021ac59ffffffffffff:353:389 qr_failure=107
+full-union QR matches: 0
+
+$ python3 -IB direct_scan.py
+indexed 6502707 primes
+bases before and after testing the tails 2781524 2187973
+families 17008215 pairs 534096700
+largest q and integer p ceiling 1579 113698668
+candidate 0000000000003b5bffffffffffff:353:12361793 qr_failure=107
+candidate 000000000000467fffffffffffff:523:4380461 qr_failure=109
+candidate 00000000000125fcffffffffffff:347:907 qr_failure=107
+candidate 0000000000021eadffffffffffff:347:1303 qr_failure=113
+candidate 000000000002913fffffffffffff:373:7433 qr_failure=107
+candidate 000000000008117fffffffffffff:587:809 qr_failure=109
+candidate 00000000001140fbffffffffffff:419:569 qr_failure=107
+candidate 000000000021ac59ffffffffffff:353:389 qr_failure=107
+
+$ python3 -IB terminal.py
+candidate 0000000000003b5bffffffffffff:353:12361793 qr_failure=107 plus_square=False minus_square=False
+candidate 000000000000467fffffffffffff:523:4380461 qr_failure=109 plus_square=False minus_square=False
+candidate 00000000000125fcffffffffffff:347:907 qr_failure=107 plus_square=False minus_square=False
+candidate 0000000000021eadffffffffffff:347:1303 qr_failure=113 plus_square=False minus_square=False
+candidate 000000000002913fffffffffffff:373:7433 qr_failure=107 plus_square=False minus_square=False
+candidate 000000000008117fffffffffffff:587:809 qr_failure=109 plus_square=False minus_square=False
+candidate 00000000001140fbffffffffffff:419:569 qr_failure=107 plus_square=False minus_square=False
+candidate 000000000021ac59ffffffffffff:353:389 qr_failure=107 plus_square=False minus_square=False
+CHECKED: all eight enumerator candidates fail necessary conditions
+
+$ python3 -IB all_odd_1412.py
+all-odd support size: 1412
+reciprocal slack above 2: 2.0691262304876108e-05
+forced odd primes: 1174 through 9479
+tail choice: 238 from 643 primes through 15592
+QR system rank before contradiction: 642
+inconsistent forced-prime equation: 4793
+explicit XOR certificate rows: 326
+VERIFIED: no 1412-prime all-odd support passes the necessary QR filter

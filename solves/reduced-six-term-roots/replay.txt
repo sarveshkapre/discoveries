@@ -1,0 +1,56 @@
+Lean 4.33.1 with Mathlib at 0df444a360eaa60ab8c11dca51a86af692955474
+All 2 source modules compiled and passed individual kernel replay.
+
+'SixTermSign.wronskian_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SixTermSign.wronskian_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SixTermSign.endpoint_separation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConeCert.check_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SparseProductRoots.remove_many' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SparseProductRoots.two_zeros_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EightRootAudit.minorant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EightRootAudit.threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EightRootAudit.wronskian' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EightRootAudit.no_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EightRootAudit.twice_crossing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EightRootAudit.two_to_coef' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EightRootAudit.single_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EightRootAudit.six_to_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EightRootAudit.six_to_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EightRootAudit.exclude_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GapAudit.rectangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GapAudit.nine_to_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GapAudit.nine_to_high' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GapAudit.six_inner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GapAudit.six_outer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GapAudit.tests' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GapAudit.spaced_five_excluded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GapAudit.degree85_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+replaying SignBridge
+replaying SixTerm
+
+SixTerm.lean adapts the prefix through testTwo_neg_of_window of the Apache-licensed
+EightPositiveRoots.lean at sarveshkapre/eight-positive-roots commit
+6d650fe316d1d3160f038f885e4b77d25a7e8c8a with the previously separate appendix.
+See LICENSE-Apache-2.0. Lean covers the earlier restricted exclusion and sign lemmas.
+The full multiplicity bound uses a written proof and exact polynomial checks.
+
+$ python3 -IB witness.py
+Recovered all six exact coefficients with a=15, b=3, k=9/5 and normalized H=1/114.
+Six nonzero alternating endpoint values and five coefficient sign changes.
+Sturm variations at zero and positive infinity: 6 and 1. Exactly five distinct positive roots.
+
+$ python3 -IB weights.py
+verified leaves Counter({0: 25, 1: 24, 'depth': 20, 2: 19, 4: 16, 3: 11}) unresolved 0 []
+Disjoint interiors. Leaves, by test: [25, 24, 19, 11, 16]
+12586 relatively open strata cover the cube with V=1 included, including internal shared faces.
+Exact polynomial identities for W, both slope inequalities, and all five sign alternatives passed.
+F(1/1000) = 7883358999970699987/22000000000000000000
+F(1/2) = -65083/1408
+F(2) = 259107/88
+F(1000) = -43200125999906133293/88
+Three disjoint positive root intervals for a=4, b=5, s=1/2, H=1, k=100.
+
+$ python3 -IB interpolation.py
+Rational interpolation samples: 88905
+All 95 boxes and 12586 strata passed, using the original weights directly.

@@ -1,0 +1,94 @@
+{
+  "slug": "erdos-tree-orders",
+  "title": "The vertex formulation of Erdős problem 580 at orders 28 through 33",
+  "records": [
+    "tree-vertex-32-33",
+    "tree-vertex-30-31",
+    "tree-vertex-28-29",
+    "tree-vertex-through21"
+  ],
+  "author": "Sarvesh Kapre",
+  "source": "https://github.com/sarveshkapre/discoveries/tree/7b828ca48b79d3bcec9910a2145bc0064c4ba86f/solves/erdos-tree-orders",
+  "source_date": "2026-12-15",
+  "category": "Extremal graph theory",
+  "verification": "Two generators agree on 30,220 tree types. All 21,805 remaining tree and cycle cases close. Lean checks the extension and counting lemmas. The finite search runs in Python and C++. The unrestricted problem and the stronger bound on tree edges are outside this result.",
+  "lean": "4.36.0",
+  "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "targets": [
+    "SharedNeighbor",
+    "TreeCapacity"
+  ],
+  "public_files": {
+    "LICENSE": {
+      "path": "solves/erdos-tree-orders/LICENSE",
+      "git_blob": "1cadab39e352e2ba42c5a550b2bcab6011e88e72"
+    },
+    "SharedNeighbor.lean": {
+      "path": "solves/erdos-tree-orders/SharedNeighbor.lean",
+      "git_blob": "1ab27796a5d5df8314a391abee4cd2652c970b15"
+    },
+    "TreeCapacity.lean": {
+      "path": "solves/erdos-tree-orders/TreeCapacity.lean",
+      "git_blob": "bc2de71fa8d7197d24566382bc47f4cf58ee95f7"
+    },
+    "check_trace.py": {
+      "path": "solves/erdos-tree-orders/check_trace.py",
+      "git_blob": "e08c2bf51ce358883a9a7dcca4603282a5785313"
+    },
+    "cycles.cpp": {
+      "path": "solves/erdos-tree-orders/cycles.cpp",
+      "git_blob": "d1332db8fe565544e306fa8d24dec6da10decad8"
+    },
+    "expected.json": {
+      "path": "solves/erdos-tree-orders/expected.json",
+      "git_blob": "2c824dc4498d39e93b6be0abf614052bd5020b17"
+    },
+    "lake-manifest.json": {
+      "path": "solves/erdos-tree-orders/lake-manifest.json",
+      "git_blob": "7895db0be20f11f0a58c0c6280358dc37a52501f"
+    },
+    "lakefile.toml": {
+      "path": "solves/erdos-tree-orders/lakefile.toml",
+      "git_blob": "be274fb070eedf8ec73478d4183054929d4d406e"
+    },
+    "lean-toolchain": {
+      "path": "solves/erdos-tree-orders/lean-toolchain",
+      "git_blob": "00f848359b1cdaf7c12cd6b7acc5b4364752e154"
+    },
+    "paper.pdf": {
+      "path": "solves/erdos-tree-orders/paper.pdf",
+      "git_blob": "ed78922e078be6a9059490e51598d47845459a43"
+    },
+    "paper.tex": {
+      "path": "solves/erdos-tree-orders/paper.tex",
+      "git_blob": "12fc7ba8730b8907edd75e3905a86f8e2006803d"
+    },
+    "preview.png": {
+      "path": "solves/erdos-tree-orders/preview.png",
+      "git_blob": "5b83ac269d60b936a92a845072a60ecdf933efdf"
+    },
+    "replay.txt": {
+      "path": "solves/erdos-tree-orders/replay.txt",
+      "git_blob": "930898e77ef4674d4b9abbfc724d505dfd26bf68"
+    },
+    "test_cases.py": {
+      "path": "solves/erdos-tree-orders/test_cases.py",
+      "git_blob": "35cb8003536113d112e901bd0f4c5b27a319850f"
+    },
+    "through21.md": {
+      "path": "solves/erdos-tree-orders/through21.md",
+      "git_blob": "5f1801e8b3d1ceeb4ee9146fd4634810838b2efd"
+    },
+    "tree_cases.py": {
+      "path": "solves/erdos-tree-orders/tree_cases.py",
+      "git_blob": "c2011e811d34a652c565ddb4e58795ae891d876b"
+    }
+  },
+  "paper": {
+    "version": "v1",
+    "edition": "Author preprint, December 15, 2026",
+    "sha256": "1b5d1b17ec2f5a94d72eb5e2aa9bdda750b5428413b9d066d4408717790809c4",
+    "url": "https://github.com/sarveshkapre/discoveries/blob/1476199e200714f06ade60756a5801f1e922d593/solves/erdos-tree-orders/paper.pdf"
+  },
+  "revision": "1476199e200714f06ade60756a5801f1e922d593"
+}

@@ -1,0 +1,112 @@
+{
+  "slug": "flow-direct-lift-threshold",
+  "title": "Sharp length thresholds for lifting modular flow steps",
+  "records": [
+    "flow-shortest-direct-obstruction"
+  ],
+  "author": "Sarvesh Kapre",
+  "source": "https://github.com/sarveshkapre/discoveries/tree/2cd6b0deedbf6feb90803b14f62f8ab0ca7b8957/solves/flow-direct-lift-threshold",
+  "source_date": "2026-12-15",
+  "category": "Graph theory",
+  "verification": "At modulus seven and increment three the threshold rises from 22 to 32 when every cut has at least 20 edges, then to 38 if every cut must retain five edges outside the cycle. The obstruction concerns direct adjacency. No claim of disconnectedness follows.",
+  "lean": "4.36.0",
+  "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "targets": [
+    "Attainment",
+    "BipartiteFill",
+    "CutCharge",
+    "CutThreshold",
+    "LiftSigns",
+    "PlanarBlocks",
+    "TwoCuts"
+  ],
+  "public_files": {
+    "Attainment.lean": {
+      "path": "solves/flow-direct-lift-threshold/Attainment.lean",
+      "git_blob": "053622eb825836a5c4a46cb49bfc868348bb74ae"
+    },
+    "BipartiteFill.lean": {
+      "path": "solves/flow-direct-lift-threshold/BipartiteFill.lean",
+      "git_blob": "2bb3f0f9196dc448eb151752a9f966d9ad8d240f"
+    },
+    "CutCharge.lean": {
+      "path": "solves/flow-direct-lift-threshold/CutCharge.lean",
+      "git_blob": "9a84ae678225add822408aac58e344f96db5fc04"
+    },
+    "CutThreshold.lean": {
+      "path": "solves/flow-direct-lift-threshold/CutThreshold.lean",
+      "git_blob": "8d964133ff66a30d1bcad4c3dbd085edbd036bf2"
+    },
+    "LICENSE": {
+      "path": "solves/flow-direct-lift-threshold/LICENSE",
+      "git_blob": "1cadab39e352e2ba42c5a550b2bcab6011e88e72"
+    },
+    "LiftSigns.lean": {
+      "path": "solves/flow-direct-lift-threshold/LiftSigns.lean",
+      "git_blob": "93dd3ec20f0528a5056f5c8e18d9aa0eb7548062"
+    },
+    "PlanarBlocks.lean": {
+      "path": "solves/flow-direct-lift-threshold/PlanarBlocks.lean",
+      "git_blob": "a48b7f826c84a1dcdbdedac290175ddb71a7cbb5"
+    },
+    "TwoCuts.lean": {
+      "path": "solves/flow-direct-lift-threshold/TwoCuts.lean",
+      "git_blob": "f1be5a145b45ed7de8c76d2db6b1cee8958ffdd6"
+    },
+    "check.py": {
+      "path": "solves/flow-direct-lift-threshold/check.py",
+      "git_blob": "a71d8aa33b62502a24785caa4e613c92a55f7e3f"
+    },
+    "examples.py": {
+      "path": "solves/flow-direct-lift-threshold/examples.py",
+      "git_blob": "abd225736be8de3d7c60398fdb17293ec33a2641"
+    },
+    "lake-manifest.json": {
+      "path": "solves/flow-direct-lift-threshold/lake-manifest.json",
+      "git_blob": "3cfeaa5da726720cdaf8764b530681d6424574ac"
+    },
+    "lakefile.toml": {
+      "path": "solves/flow-direct-lift-threshold/lakefile.toml",
+      "git_blob": "022c8c8bcd7b83b6c0795d9b351a4dff9a0ef086"
+    },
+    "lean-toolchain": {
+      "path": "solves/flow-direct-lift-threshold/lean-toolchain",
+      "git_blob": "00f848359b1cdaf7c12cd6b7acc5b4364752e154"
+    },
+    "originals/direct_lift_example.py": {
+      "path": "solves/flow-direct-lift-threshold/originals/direct_lift_example.py",
+      "git_blob": "8e6ab34396b7bc76a27ba5aab693d0d80b2279e8"
+    },
+    "originals/search.py": {
+      "path": "solves/flow-direct-lift-threshold/originals/search.py",
+      "git_blob": "f56bc9bab0cf227ce968b322c2807684b54d6e02"
+    },
+    "paper.pdf": {
+      "path": "solves/flow-direct-lift-threshold/paper.pdf",
+      "git_blob": "afd8cb8675dba50ec34c61b0098d707af8b6298d"
+    },
+    "paper.tex": {
+      "path": "solves/flow-direct-lift-threshold/paper.tex",
+      "git_blob": "a165ecb920704974956ee7a3d7946eb92ad91025"
+    },
+    "preview.png": {
+      "path": "solves/flow-direct-lift-threshold/preview.png",
+      "git_blob": "db3ba9ac2298b28712f12d7d95c3206c4403d00f"
+    },
+    "replay.txt": {
+      "path": "solves/flow-direct-lift-threshold/replay.txt",
+      "git_blob": "8be81024c65bd2382a6fcfd8b214c1c2c01dff6e"
+    },
+    "tests.py": {
+      "path": "solves/flow-direct-lift-threshold/tests.py",
+      "git_blob": "860cf268824ff71387eee06a08746065170372fe"
+    }
+  },
+  "paper": {
+    "version": "v1",
+    "edition": "Author preprint, December 15, 2026",
+    "sha256": "14b05cad60825d3c5072087b214cf41521502119a6a501a1e2c982d00573bbba",
+    "url": "https://github.com/sarveshkapre/discoveries/blob/bd350501f3406a7ffae4c973a38d744ac1211870/solves/flow-direct-lift-threshold/paper.pdf"
+  },
+  "revision": "bd350501f3406a7ffae4c973a38d744ac1211870"
+}

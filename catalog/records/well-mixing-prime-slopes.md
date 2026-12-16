@@ -20,3 +20,4 @@ Combinatorics · 2026-12-13 · Formal proof
 - [Egan and Wanless, Table 6](<https://arxiv.org/abs/1406.3681>)
 - [Formal statement by Marcus Buffett](<https://github.com/lefttosolve2/open-math-agents/pull/151361>)
 - [Scope discussion](<https://github.com/lefttosolve2/open-math-agents/issues/271786>)
+- [Archived proof supplement v1.0.0](<https://doi.org/10.5281/zenodo.25228007>)

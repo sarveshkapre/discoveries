@@ -1,0 +1,286 @@
+{
+  "count": 11569,
+  "counts_by_chromatic": {
+    "1": 1,
+    "2": 5015,
+    "3": 6553
+  },
+  "counts_by_n": {
+    "1": 1,
+    "2": 1,
+    "3": 1,
+    "4": 3,
+    "5": 6,
+    "6": 19,
+    "7": 59,
+    "8": 267,
+    "9": 1380,
+    "10": 9832
+  },
+  "elapsed_seconds": 27.76955008506775,
+  "extrema": {
+    "global_maxbeta": {
+      "beta": 4,
+      "chi": 3,
+      "degree_sequence": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "graph6": "Is`bBo]F_",
+      "m": 20,
+      "n": 10,
+      "odd_girth": 5
+    },
+    "min_n_beta0": {
+      "beta": 0,
+      "chi": 1,
+      "degree_sequence": [
+        0
+      ],
+      "graph6": "@",
+      "m": 0,
+      "n": 1,
+      "odd_girth": null
+    },
+    "min_n_beta1": {
+      "beta": 1,
+      "chi": 3,
+      "degree_sequence": [
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "graph6": "DqK",
+      "m": 5,
+      "n": 5,
+      "odd_girth": 5
+    },
+    "min_n_beta2": {
+      "beta": 2,
+      "chi": 3,
+      "degree_sequence": [
+        3,
+        3,
+        3,
+        3,
+        2,
+        2,
+        2,
+        2
+      ],
+      "graph6": "GsO_qg",
+      "m": 10,
+      "n": 8,
+      "odd_girth": 5
+    },
+    "min_n_beta3": {
+      "beta": 3,
+      "chi": 3,
+      "degree_sequence": [
+        4,
+        4,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        2,
+        2
+      ],
+      "graph6": "IsP@@oUS_",
+      "m": 15,
+      "n": 10,
+      "odd_girth": 5
+    },
+    "min_n_beta4": {
+      "beta": 4,
+      "chi": 3,
+      "degree_sequence": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "graph6": "Is`bBo]F_",
+      "m": 20,
+      "n": 10,
+      "odd_girth": 5
+    },
+    "n10_maxbeta": {
+      "beta": 4,
+      "chi": 3,
+      "degree_sequence": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "graph6": "Is`bBo]F_",
+      "m": 20,
+      "n": 10,
+      "odd_girth": 5
+    },
+    "n1_maxbeta": {
+      "beta": 0,
+      "chi": 1,
+      "degree_sequence": [
+        0
+      ],
+      "graph6": "@",
+      "m": 0,
+      "n": 1,
+      "odd_girth": null
+    },
+    "n2_maxbeta": {
+      "beta": 0,
+      "chi": 2,
+      "degree_sequence": [
+        1,
+        1
+      ],
+      "graph6": "A_",
+      "m": 1,
+      "n": 2,
+      "odd_girth": null
+    },
+    "n3_maxbeta": {
+      "beta": 0,
+      "chi": 2,
+      "degree_sequence": [
+        2,
+        1,
+        1
+      ],
+      "graph6": "Bo",
+      "m": 2,
+      "n": 3,
+      "odd_girth": null
+    },
+    "n4_maxbeta": {
+      "beta": 0,
+      "chi": 2,
+      "degree_sequence": [
+        2,
+        2,
+        1,
+        1
+      ],
+      "graph6": "Cq",
+      "m": 3,
+      "n": 4,
+      "odd_girth": null
+    },
+    "n5_maxbeta": {
+      "beta": 1,
+      "chi": 3,
+      "degree_sequence": [
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "graph6": "DqK",
+      "m": 5,
+      "n": 5,
+      "odd_girth": 5
+    },
+    "n6_maxbeta": {
+      "beta": 1,
+      "chi": 3,
+      "degree_sequence": [
+        3,
+        2,
+        2,
+        2,
+        2,
+        1
+      ],
+      "graph6": "EsOg",
+      "m": 6,
+      "n": 6,
+      "odd_girth": 5
+    },
+    "n7_maxbeta": {
+      "beta": 1,
+      "chi": 3,
+      "degree_sequence": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "graph6": "FqGOW",
+      "m": 7,
+      "n": 7,
+      "odd_girth": 7
+    },
+    "n8_maxbeta": {
+      "beta": 2,
+      "chi": 3,
+      "degree_sequence": [
+        3,
+        3,
+        3,
+        3,
+        2,
+        2,
+        2,
+        2
+      ],
+      "graph6": "GsO_qg",
+      "m": 10,
+      "n": 8,
+      "odd_girth": 5
+    },
+    "n9_maxbeta": {
+      "beta": 2,
+      "chi": 3,
+      "degree_sequence": [
+        4,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "graph6": "Hs`@?gI",
+      "m": 10,
+      "n": 9,
+      "odd_girth": 5
+    }
+  },
+  "four_chromatic_graphs": [],
+  "schema": "erdos74.trianglefree-catalog-analysis.v1",
+  "sha256_jsonl": "105e69d16d222562450201961dcf0173821287face068f70d1380c977959690b",
+  "violations_trianglefree_beta_le_3_implies_3colorable": []
+}

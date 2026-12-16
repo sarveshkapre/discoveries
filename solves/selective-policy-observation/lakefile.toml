@@ -1,0 +1,25 @@
+name = "selective_policy_observation"
+version = "1.0.0"
+defaultTargets = ["Proofs"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
+
+[[lean_lib]]
+name = "Proofs"
+roots = [
+  "Observation",
+  "Selective",
+  "GridCut",
+  "GridTotal",
+  "GridA",
+  "GridB",
+  "GridC",
+  "GridArchive",
+  "RectangleCut",
+  "BlockCut",
+  "SizeCut",
+  "SharpGrid",
+]

@@ -1,0 +1,150 @@
+{
+  "slug": "trifferent-asymptotic-estimates",
+  "title": "Independent sampling from sparse ternary linear blocks",
+  "records": [
+    "trifferent-graph-sampling",
+    "trifferent-block-rank-formula",
+    "trifferent-block-dimension-four",
+    "trifferent-refined-base",
+    "trifferent-optimal-moment-charge",
+    "trifferent-upper-leading-constant"
+  ],
+  "author": "Sarvesh Kapre",
+  "source": "https://github.com/sarveshkapre/discoveries/tree/88e7ed70535f4c5e4044291784a97957db27a374/solves/trifferent-asymptotic-estimates",
+  "source_date": "2026-12-15",
+  "category": "Coding theory",
+  "verification": "A signed graph argument handles arbitrarily many rows. An independent enumeration proves the inequality for every generator of rank at most four. The general higher-rank question is open in this work.",
+  "lean": "4.36.0",
+  "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "targets": [
+    "ExtensionBounds",
+    "ParameterCuts",
+    "TernaryRanks",
+    "UpperConstant"
+  ],
+  "public_files": {
+    "ExtensionBounds.lean": {
+      "path": "solves/trifferent-asymptotic-estimates/ExtensionBounds.lean",
+      "git_blob": "3fa7659f63f0612ce7bda9911b4b2a4d5cffb43f"
+    },
+    "INDEPENDENT_VERIFIER.md": {
+      "path": "solves/trifferent-asymptotic-estimates/INDEPENDENT_VERIFIER.md",
+      "git_blob": "873a78f6c35d79eed86fe06076858495a88086de"
+    },
+    "LICENSE": {
+      "path": "solves/trifferent-asymptotic-estimates/LICENSE",
+      "git_blob": "1cadab39e352e2ba42c5a550b2bcab6011e88e72"
+    },
+    "PARAMETER_REFINEMENT.md": {
+      "path": "solves/trifferent-asymptotic-estimates/PARAMETER_REFINEMENT.md",
+      "git_blob": "5318be9bd912fce3fcfa1c84c0d403cbe7ea06ee"
+    },
+    "ParameterCuts.lean": {
+      "path": "solves/trifferent-asymptotic-estimates/ParameterCuts.lean",
+      "git_blob": "318979bc6beada720a6db4ab1fc9cfb555b47daa"
+    },
+    "TernaryRanks.lean": {
+      "path": "solves/trifferent-asymptotic-estimates/TernaryRanks.lean",
+      "git_blob": "2b9929787eb128da0488f14ee374ce3614d4e71e"
+    },
+    "UpperConstant.lean": {
+      "path": "solves/trifferent-asymptotic-estimates/UpperConstant.lean",
+      "git_blob": "abe91ed564dc52bd7d3499e9cab7cca75feed32c"
+    },
+    "UpperConstantProof.md": {
+      "path": "solves/trifferent-asymptotic-estimates/UpperConstantProof.md",
+      "git_blob": "011238d1fea8762dc894600ba03e1f2f77b133d6"
+    },
+    "audit_upper.json": {
+      "path": "solves/trifferent-asymptotic-estimates/audit_upper.json",
+      "git_blob": "37eeff7a2669f3f0d23aff7c728508291c684ae4"
+    },
+    "audit_upper.py": {
+      "path": "solves/trifferent-asymptotic-estimates/audit_upper.py",
+      "git_blob": "eaa9c7b544dda7ed3fcf3ccd14e5126231af7619"
+    },
+    "check.py": {
+      "path": "solves/trifferent-asymptotic-estimates/check.py",
+      "git_blob": "b64ad1c49e93618f4b8392e0635a59d6326f766b"
+    },
+    "hashes.json": {
+      "path": "solves/trifferent-asymptotic-estimates/hashes.json",
+      "git_blob": "d43a7fc909a168674b3e3d4eb43f291310a579c1"
+    },
+    "lake-manifest.json": {
+      "path": "solves/trifferent-asymptotic-estimates/lake-manifest.json",
+      "git_blob": "775a5b8e710af6fcfe4c02e088bcbdd253aaa775"
+    },
+    "lakefile.toml": {
+      "path": "solves/trifferent-asymptotic-estimates/lakefile.toml",
+      "git_blob": "268095f75a8291551aead261bbe156c620ebb8d4"
+    },
+    "lean-toolchain": {
+      "path": "solves/trifferent-asymptotic-estimates/lean-toolchain",
+      "git_blob": "00f848359b1cdaf7c12cd6b7acc5b4364752e154"
+    },
+    "linear_blocks.cpp": {
+      "path": "solves/trifferent-asymptotic-estimates/linear_blocks.cpp",
+      "git_blob": "d77e91f5f69c2b5061c739a7e926d915d5ce5c41"
+    },
+    "local_crosscheck.py": {
+      "path": "solves/trifferent-asymptotic-estimates/local_crosscheck.py",
+      "git_blob": "da5a6825661e703390fe2312677851a67f2dcdb0"
+    },
+    "pair.txt.gz": {
+      "path": "solves/trifferent-asymptotic-estimates/pair.txt.gz",
+      "git_blob": "8292c0ce63db1be53f2a84c7d75e4274915b36aa"
+    },
+    "paper.pdf": {
+      "path": "solves/trifferent-asymptotic-estimates/paper.pdf",
+      "git_blob": "1de62cb2a778758f565b4d142ae92e225c924a2b"
+    },
+    "paper.tex": {
+      "path": "solves/trifferent-asymptotic-estimates/paper.tex",
+      "git_blob": "f9030c8808a6db52f4e2bf078fe2307584da1c9b"
+    },
+    "preview.png": {
+      "path": "solves/trifferent-asymptotic-estimates/preview.png",
+      "git_blob": "29d0bb0bdf345b1f5abb487a6e3a88c84528926d"
+    },
+    "products.py": {
+      "path": "solves/trifferent-asymptotic-estimates/products.py",
+      "git_blob": "eb79790452316155f540a1a1d3e35e5342f90e92"
+    },
+    "rank_enum.txt": {
+      "path": "solves/trifferent-asymptotic-estimates/rank_enum.txt",
+      "git_blob": "93b437682a7ddb0ac748a1c67da8b496dff46173"
+    },
+    "recount.cpp": {
+      "path": "solves/trifferent-asymptotic-estimates/recount.cpp",
+      "git_blob": "b4c5112f1f66e6be0b964006cde368ec872b214c"
+    },
+    "replay.txt": {
+      "path": "solves/trifferent-asymptotic-estimates/replay.txt",
+      "git_blob": "2bea791bf9d40b39cfe554524b7f9f5ed60905ed"
+    },
+    "signed.cpp": {
+      "path": "solves/trifferent-asymptotic-estimates/signed.cpp",
+      "git_blob": "8ec62b6187b2da92d7c3673326d4dab2c5e857ef"
+    },
+    "triple.txt.gz": {
+      "path": "solves/trifferent-asymptotic-estimates/triple.txt.gz",
+      "git_blob": "e615a81c1c196692fc81b19112ae9fcb99f60873"
+    },
+    "verified_blocks.txt": {
+      "path": "solves/trifferent-asymptotic-estimates/verified_blocks.txt",
+      "git_blob": "940b977fe04e593381247d090ab9d3ef637f2e46"
+    },
+    "verify_blocks.cpp": {
+      "path": "solves/trifferent-asymptotic-estimates/verify_blocks.cpp",
+      "git_blob": "206937c28ec1c4d4fc0dfc8f953e7a8fa06c951c"
+    }
+  },
+  "paper": {
+    "version": "v1",
+    "edition": "Author preprint, December 15, 2026",
+    "sha256": "c16ee7716f52b46a4a71eeffba5f9302dcc4b8171d0281bd8a762f7ea22f009b",
+    "url": "https://github.com/sarveshkapre/discoveries/blob/c50f019a03698b9b76b6bfb705e166c45ed4e8c9/solves/trifferent-asymptotic-estimates/paper.pdf"
+  },
+  "revision": "c50f019a03698b9b76b6bfb705e166c45ed4e8c9"
+}

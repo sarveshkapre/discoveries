@@ -1,6 +1,15 @@
 # Mathematics
 
-139 public records. Each title opens the statement, evidence and review history.
+330 public records. Each title opens the statement, evidence and review history.
+
+## Accounting
+
+- [When an allowance can be safely reissued](<records/proofbox-safe-regrant.md>) · Proof · 2026-12-15
+- [Conservation in a serialized budget ledger](<records/proofbox-ledger.md>) · Proof · 2026-12-15
+
+## Alternate derivation
+
+- [A composition identity for the ordinary ladder](<records/ordinary-ladder-positivity.md>) · Weighted transfer checked in Lean · 2026-12-15
 
 ## Alternate proof
 
@@ -15,9 +24,88 @@
 
 - [The opening block in self-banning rows](<records/oeis-a398589-preperiod.md>) · Direct Lean proof and bridge to the catalog definition. The preperiod conclusion follows from prior work by Tyler B. Hughes. The eventual-periodicity proof is separate. PR #28 is open · 2026-12-07
 
+## Arbitrary extensions
+
+- [When eight old pairs are necessary and sufficient](<records/pair-count-sharp-test.md>) · Lean proof · 2026-12-15
+
+## Asymptotic expansion
+
+- [Locating the mass cutoff for the root lattice](<records/lattice-normalized-root-threshold.md>) · Series proof and finite checks · 2026-12-15
+
+## Asymptotic lower bound
+
+- [A quarter of the collision rules in the large-grid limit](<records/php-resolution-reuse-density.md>) · Written proof with Lean lemmas · 2026-12-15
+
+## Balanced colorings
+
+- [A quadratic local threshold for balanced colorings](<records/erdos617-quartic.md>) · Proof and computation · 2026-12-15
+
+## Balanced designs
+
+- [The cost of keeping earlier questions](<records/atlas-assignment-nested-budgets.md>) · Proof and computation · 2026-12-15
+- [Choosing the hardest balanced panel](<records/atlas-assignment-balanced-budgets.md>) · Proof and computation · 2026-12-15
+
+## Binary descent
+
+- [Binary supports in cubic bipartite graphs](<records/markstrom-binary-descent.md>) · Written proof · 2026-12-15
+
+## Binary words
+
+- [A binary family with a linear excess over half](<records/fang-shortening.md>) · Proof and computation · 2026-12-15
+
+## Block congruence
+
+- [A relative congruence before the cut sums are combined](<records/path-words-first-scale.md>) · Written proof and exact tests · 2026-12-15
+
+## Boundary estimates
+
+- [Ten boundary projections at higher levels](<records/path-words-ten-boundaries.md>) · Written proof and exact tests · 2026-12-15
+
+## Candidate bound
+
+- [Stable partial assignments on four pigeons](<records/php-rup-small-stable.md>) · Exhaustive finite check · 2026-12-15
+
+## Catalogue calculation
+
+- [A pentad extension test](<records/packing-six-steiner-extensions.md>) · Two exact searches agree · 2026-12-15
+
+## Circuit bounds
+
+- [An address bound with two exceptional matchings](<records/matching-blocks-two-cycle-completion.md>) · Proof and computation · 2026-12-15
+- [Seven cycles allow a small completion](<records/matching-blocks-seven-cycle-completion.md>) · Proof and computation · 2026-12-15
+
+## Classical consequence
+
+- [A tree-packing bound for Gaussian mass](<records/lattice-tree-theta.md>) · Written proof and Lean endpoint · 2026-12-15
+
+## Classical implication
+
+- [An equality check with two Boolean rows](<records/hybrid-equality-closure.md>) · Lean and written proof · 2026-12-15
+
+## Classical method
+
+- [A finite difference on the Boolean cube](<records/verifier-cube-obstruction.md>) · Lean cancellation and proof · 2026-12-15
+
 ## Closed attempt
 
 - [Hohn’s shortest diagonal walks](<records/lts-a386251.md>) · Closed without merge · 2026-11-28
+
+## Closed form
+
+- [Sink polynomials for equal-size clique paths](<records/ordinary-ladder-sink-polynomials.md>) · Written proof and direct enumeration · 2026-12-15
+
+## Coloring threshold
+
+- [A third color repairs three uncut edges](<records/triangle-free-three-defects.md>) · Written proof · 2026-12-15
+
+## Combinatorics
+
+- [The worst extra cost of a shared table](<records/shared-completion-rectangles.md>) · Lean proof · 2026-12-15
+- [Separated minor increments for growing boxes](<records/kursungoz-weighted-boxes.md>) · Partial result · 2026-12-15
+
+## Comparison
+
+- [A sixteen-step comparison trace](<records/php-rup-sixteen.md>) · Witness verified in Lean · 2026-12-15
 
 ## Computational result
 
@@ -34,8 +122,38 @@
 
 - [Sharp cutoffs for the seventh greedy term](<records/greedy-bh-seventh-period.md>) · Exact arithmetic and Lean · 2026-12-13
 
+## Conditional construction
+
+- [The 56-point transversal case](<records/packing-six-group-resolution.md>) · Group type, resolution and filling verified in Lean · 2026-12-15
+- [The unique candidate type at 57 points](<records/packing-six-group-filling.md>) · Verified in Lean · 2026-12-15
+
+## Conditional inequality
+
+- [An optimal coefficient for two hole-count identities](<records/trifferent-optimal-moment-charge.md>) · Lean kernel checked · 2026-12-15
+
+## Conditional separation
+
+- [Selecting ciphertext fields under seed exposure](<records/hybrid-seeded-field-selection.md>) · Written proof and finite models · 2026-12-15
+
+## Congruence obstruction
+
+- [Five necessary congruences on six endpoints](<records/binomial-cubes-prime-collisions.md>) · Modular rank checks · 2026-12-15
+
+## Construction check
+
+- [Two shapes with the maximal connected-map count](<records/connected-functions-two-witnesses.md>) · Written counting argument · 2026-12-15
+
+## Construction estimate
+
+- [The distance cost of changing the port counts](<records/trifferent-refined-base.md>) · Rational certificates · 2026-12-15
+
+## Convex geometry
+
+- [Sharp sizes for contact certificates](<records/sharp-contact-supports.md>) · Lean and written proof · 2026-12-15
+
 ## Counterexample
 
+- [A six-term polynomial with five positive roots](<records/six-term-five-root-example.md>) · Signs and Sturm sequence · 2026-12-15
 - [Two failures with a placement on every board](<records/lozenge-attainable-stencils.md>) · Lean with 6 native checks · 2026-12-13
 - [A Wolstenholme-prime obstruction to Conjecture 6.2](<records/uz-c62-wolstenholme.md>) · Lean-checked · 2026-12-12
 - [Sharpness in the colored binary partition dilation conjecture](<records/uz-c61-sharpness.md>) · Lean-checked · 2026-12-12
@@ -49,9 +167,148 @@
 
 - [A six-color obstruction to fixed-neighborhood recoloring](<records/cubic-boundary-six-color-local.md>) · Explicit local configuration and exact replay · 2026-11-26
 
+## Counterexamples
+
+- [Reciprocal sums of greedy Bₕ sequences](<records/greedy-reciprocal-finite.md>) · Exact finite computation · 2026-12-13
+
+## Counting bound
+
+- [A limit on children with several negative literals](<records/php-resolution-critical-capacity.md>) · Capacity arithmetic in Lean · 2026-12-15
+
+## Covolume formula
+
+- [The smallest rank-k covolume in the root lattice](<records/lattice-root-minors.md>) · Cauchy–Binet proof · 2026-12-15
+
+## Cyclic classification
+
+- [The cyclic five- and seven-sheet exceptions](<records/markstrom-five-sheets.md>) · Computer-assisted proof · 2026-12-15
+
+## Cyclic colorings
+
+- [Odd cycles from a few fixed differences](<records/erdos556-cyclic-nine.md>) · Proof and computation · 2026-12-15
+- [The exact period for avoiding even cycles on a circle](<records/erdos555-cyclic-even.md>) · Proof and computation · 2026-12-15
+
+## Decimal doubling
+
+- [Sharp cutoffs for doubling decimals](<records/decimal-cyclic-cores.md>) · Lean and computation · 2026-12-15
+
+## Degree restrictions
+
+- [Few high-degree vertices in a minimum counterexample](<records/markstrom-high-degree.md>) · Computer-assisted proof · 2026-12-15
+
+## Descent windows
+
+- [A single threshold for paired suffix swaps](<records/parity-bruhat-lifting.md>) · Lean rank criterion · 2026-12-15
+
+## Design enumeration
+
+- [Counting designs by adding two points](<records/efl-thirteen-counts.md>) · Lean and computation · 2026-12-15
+
+## Difference sets
+
+- [When all pair counts are tight](<records/atlas-assignment-saturated-designs.md>) · Proof and Lean lemmas · 2026-12-15
+
+## Dimension bound
+
+- [All ternary linear blocks through rank four](<records/trifferent-block-dimension-four.md>) · Two exact enumerations · 2026-12-15
+
+## Discrete optimization
+
+- [The cost of preserving one set of decisions](<records/policy-fixed-completion.md>) · Lean and enumeration · 2026-12-15
+
+## Distinct partial sums
+
+- [Appending two steps to a simple cycle](<records/partial-sums-two-step.md>) · Lean and proof · 2026-12-15
+- [A normalized family at prime 47](<records/partial-sums-prime47.md>) · Finite verification · 2026-12-15
+- [A determinant bound with opposite pairs](<records/partial-sums-minimal-rank.md>) · Partial result · 2026-12-15
+- [At most four missing negatives](<records/partial-sums-four-unpaired.md>) · Partial result · 2026-12-15
+
+## Divisibility theorem
+
+- [Sharp minimum for singular runs](<records/path-words-singular-runs.md>) · Chain bound verified in Lean · 2026-12-15
+
+## Earlier-pair counting
+
+- [A lower barrier for 3,836 missing values](<records/pair-count-return-interval.md>) · Proof and computation · 2026-12-15
+
+## Entropy inequality
+
+- [A sharp entropy bound for two adaptive reads](<records/permutation-adaptive-kl.md>) · Written proof and Lean · 2026-12-15
+
+## Enumeration
+
+- [Factorial growth in the number of starting clauses](<records/php-rup-asymptotic.md>) · Written proof and exact checks · 2026-12-15
+- [Counting consistent orders of sixteen slots](<records/php-resolution-parent-order.md>) · Formula and dynamic program · 2026-12-15
+
+## Equivalence
+
+- [Testing an eleven-power support](<records/binomial-cubes-eleven-cubic.md>) · Written proof and checks · 2026-12-15
+
+## Event inequality
+
+- [Three overlapping pair commitments](<records/hybrid-event-cover.md>) · Lean and indicator proof · 2026-12-15
+
+## Exact construction
+
+- [A reflected example of order eight](<records/binomial-cubes-reflected-real.md>) · Two algebraic checks · 2026-12-15
+
+## Exact count
+
+- [Counting failed triples by rank](<records/trifferent-block-rank-formula.md>) · Lean kernel checked · 2026-12-15
+
+## Exact probability
+
+- [Acceptance under two public keys](<records/hybrid-acceptance-product.md>) · Finite models and counting proof · 2026-12-15
+
+## Existence over algebraic numbers
+
+- [Algebraic points from modular lifts](<records/binomial-cubes-complex-lifts.md>) · Hensel lifting · 2026-12-15
+
+## Extension
+
+- [Extending a small leave](<records/packing-six-leave-extension.md>) · Verified in Lean · 2026-12-15
+
+## Extremal census
+
+- [The triangle-free cut maxima through 21 vertices](<records/triangle-free-census-ten.md>) · Computer-assisted proof · 2026-12-15
+
+## Extremal classification
+
+- [The gap below the maximum near an omission star](<records/connected-functions-second-gap.md>) · Comparison and ties checked in Lean · 2026-12-15
+
+## Extremal graphs
+
+- [The one-color edge floor on 26 vertices](<records/erdos617-color-edges.md>) · Proof and computation · 2026-12-15
+
+## Finite audit
+
+- [A weighted audit of the parity bijection through length 20](<records/parity-bruhat-finite.md>) · Weighted enumeration · 2026-12-15
+
+## Finite certificates
+
+- [Selected transfer certificates for the word count](<records/path-words-finite-box.md>) · Box reduction verified in Lean · 2026-12-15
+
 ## Finite classification
 
+- [All minimal first clauses for five pigeons and four holes](<records/php-rup-initial-clauses.md>) · Two finite checks agree · 2026-12-15
+- [The sharp bound through span 65](<records/binomial-cubes-span65.md>) · Exhaustive through 65 · 2026-12-15
 - [When the ten-vertex fragment requires a fifth color](<records/cubic-fragment-fifth-color.md>) · Written proof and independently enumerated extension counts · 2026-11-26
+
+## Finite construction
+
+- [Single-cycle position maps at orders 25 through 32](<records/debruijn-position-cycle-32.md>) · Computed and cross-checked · 2026-12-13
+
+## Finite enumeration
+
+- [The top two counts through order fifteen](<records/connected-functions-through-fifteen.md>) · Orbit counts and small cases cross-checked · 2026-12-15
+
+## Finite exclusion
+
+- [A restriction on the largest two primes in a 60-prime solution](<records/erdos307-bounded-pair-sector.md>) · Two complete enumerations · 2026-12-15
+
+## Finiteness theorem
+
+- [Finitely many five-endpoint shapes](<records/binomial-cubes-eleven-finite.md>) · Written proof and algebra · 2026-12-15
 
 ## Formal bound
 
@@ -68,8 +325,14 @@
 - [The residue two in A397245](<records/oeis-a397245-mod-three.md>) · Lean-checked criterion for residue two. The full classification of all residues has a separate written argument and a finite check through 4,096. PR #27 is open · 2026-12-06
 - [Powers of three in A396846](<records/oeis-a396846-mod-three.md>) · Lean and kernel checks reported for all indices. Separate recurrence check through 4,096. PR #27 is open · 2026-12-06
 
+## Formal theorem
+
+- [Eventual quasipolynomials for greedy Bₕ\[g\] sequences](<records/greedy-bounded-representations.md>) · Lean 4.33.1 · formal proof · 2026-12-13
+
 ## Formal verification
 
+- [Prime-power scaling of the unshifted cut sum](<records/path-words-denominator-tower.md>) · Cut sum verified in Lean · 2026-12-15
+- [The all-odd reciprocal-product certificate](<records/erdos307-odd-support.md>) · Lean and exact certificate · 2026-12-15
 - [The inverse conditions for well-mixing permutations](<records/well-mixing-latin-equivalence.md>) · Lean and finite checks · 2026-12-13
 - [A cubic from adjacent trees in an ordered forest](<records/dyck-uduudu-cubic.md>) · Lean and finite checks · 2026-12-13
 
@@ -83,10 +346,179 @@
 - [Kimberling’s inverse Thue–Morse ratio](<records/lts-a225132.md>) · Merged proof · 2026-11-28
 - [Bala’s two Catalan valuation formulas](<records/lts-a186997.md>) · Merged proof · 2026-11-28
 
+## General classification
+
+- [Two endings for a minimal pigeonhole conflict](<records/php-rup-staircases.md>) · Written proof with Lean lemmas · 2026-12-15
+
+## Generating functions
+
+- [One part of size three and any number of ones](<records/kursungoz-sparse-log-concavity.md>) · Proof · 2026-12-15
+
+## Graph coloring
+
+- [A period index of at least 846 at 211](<records/arithmetic211-equivariant-exclusion.md>) · Proof and computation · 2026-12-15
+
+## Graph coloring games
+
+- [Connected play can cost arbitrarily many colors](<records/connected-game-corona-gap.md>) · Proof and computation · 2026-12-15
+- [Two copies of Hollom’s graph joined by an edge](<records/connected-game-bridge.md>) · Exact computation · 2026-12-15
+
+## Graph flows
+
+- [Shortest modular flow steps without a direct integer lift](<records/flow-shortest-direct-obstruction.md>) · Proof and computation · 2026-12-15
+
+## Graph transversals
+
+- [Why module costs matter](<records/erdos611-six-vertex-obstruction.md>) · Proof · 2026-12-15
+- [Optimal exponents through width nine](<records/erdos611-sharp-order-five.md>) · Finite verification · 2026-12-15
+- [Eighteen finite transversal certificates](<records/erdos611-finite-transversal-witnesses.md>) · Finite verification · 2026-12-15
+- [A sharp packing power for graph substitution](<records/erdos611-bounded-modular-width.md>) · Lean and proof · 2026-12-15
+
+## Growth bound
+
+- [A 1/38 bound for Recamán’s sequence](<records/recaman-game-growth.md>) · Lean and compiled search · 2026-12-15
+- [A six-fifths bound for witnessed rises](<records/recaman-witnessed-rises.md>) · Lean and compiled search · 2026-12-13
+
+## Height bound
+
+- [A million-height exclusion for five endpoints](<records/binomial-cubes-height10000.md>) · Two counters and algebra · 2026-12-15
+
+## Hereditary costs
+
+- [Why the proposed square-root blocks cannot work](<records/hereditary-defect-square-root.md>) · Lean-checked correction · 2026-12-15
+
+## Hypergraph coloring
+
+- [Coloring the sparse designs](<records/efl-thirteen-sparse.md>) · Finite verification · 2026-12-15
+- [Cyclic pair colorings at order thirteen](<records/efl-thirteen-cyclic.md>) · Finite verification · 2026-12-15
+- [All 53-block designs](<records/efl-thirteen-53.md>) · Finite verification · 2026-12-15
+- [Two four-point blocks and eight triples](<records/efl-thirteen-52-two-quads.md>) · Finite verification · 2026-12-15
+
+## Incidence bound
+
+- [Plane orders excluded by two incidence inequalities](<records/packing-six-plane-obstructions.md>) · Verified in Lean · 2026-12-15
+
+## Information bound
+
+- [Information in a maximizing shift and its stored value](<records/permutation-shift-advice.md>) · Proof and enumeration · 2026-12-15
+
+## Information theory
+
+- [The cost of selecting a scoring table](<records/atlas-assignment-information.md>) · Proof and computation · 2026-12-15
+- [The best yes-or-no message](<records/atlas-assignment-binary-logloss.md>) · Finite computation · 2026-12-15
+
+## Insertion schedules
+
+- [Earliest placements with a matching lower bound](<records/bruhat-earliest-placements.md>) · Written proof and checks · 2026-12-15
+
+## Interlacing
+
+- [Strict interlacing of the squared Eulerian triangle through row 1,024](<records/eulerian-square-interlacing-100.md>) · Proof and computation · 2026-12-15
+
+## Interpolation
+
+- [Two isometric residue classes in A386381](<records/reflected-triangle-dyadic-slopes.md>) · Slope stability verified in Lean · 2026-12-15
+
+## Interval LCMs
+
+- [Prime powers in every cell](<records/interval-lcm-transport.md>) · Proof · 2026-12-15
+- [A distance bound for disjoint blocks](<records/interval-lcm-separation.md>) · Lean and computation · 2026-12-15
+- [Five product ratios ruled out](<records/interval-lcm-runge.md>) · Proof and computation · 2026-12-15
+- [An interval avoiding small fractions](<records/interval-lcm-rational.md>) · Lean and computation · 2026-12-15
+- [Two bounded lists of equal LCMs](<records/interval-lcm-height.md>) · Finite verification · 2026-12-15
+- [Exact certificates for cross-block divisibility](<records/interval-lcm-gcds.md>) · Finite verification · 2026-12-15
+
+## Inverse construction
+
+- [Reconstructing integer clique sizes from a sink law](<records/clique-path-inverse-sink-law.md>) · Reconstruction identities checked in Lean · 2026-12-15
+
+## Latin squares
+
+- [Eight clues and two kinds of completion](<records/atlas-assignment-fractional-five.md>) · Finite computation · 2026-12-15
+
+## Lattice packing
+
+- [A tighter strengthened degree-13 lattice certificate](<records/packing-4d-degree13-strengthened.md>) · Computational certificate · 2026-12-15
+- [A tighter ordinary degree-13 lattice certificate](<records/packing-4d-degree13-ordinary.md>) · Computational certificate · 2026-12-15
+- [A quantitative gap at every fixed axis degree](<records/packing-4d-axis-gap.md>) · Proof and computation · 2026-12-15
+
 ## Literature correction
 
 - [A prior refutation of the Reed–Solomon proximity gap](<records/crypto-0081.md>) · Under review · 2026-11-29
 - [Circles determined by a two-row grid](<records/lts-a359859.md>) · Statement merged · 2026-11-28
+
+## Local counterexample
+
+- [A limit on local scaling at unequal depths](<records/path-words-adjacent-obstruction.md>) · Exact integer calculation · 2026-12-15
+
+## Local exclusion
+
+- [Ten-block stability on 58 points](<records/packing-six-exchanges.md>) · Exhaustive through ten removals · 2026-12-15
+
+## Local obstruction
+
+- [Every five-by-four rectangle needs a repeated input](<records/php-resolution-rectangle.md>) · Local implication in Lean · 2026-12-15
+
+## Marked endpoints
+
+- [The marked Wagner obstruction to recoloring](<records/triangle-free-wagner-cover.md>) · Written proof · 2026-12-15
+
+## Matrix congruence
+
+- [Cubic scaling without commuting matrices](<records/path-words-ordered-products.md>) · Written proof and exact tests · 2026-12-15
+
+## Mesh geometry
+
+- [A translated tetrahedron loses two faces](<records/proofmesh-translated-export.md>) · Lean and measurement · 2026-12-15
+
+## Method comparison
+
+- [Weighted projections in a box count](<records/trifferent-upper-leading-constant.md>) · Finite inequality and proof · 2026-12-15
+
+## Multiplicity bound
+
+- [One vanishing input bounds the order by seven](<records/binomial-cubes-one-vanishing.md>) · Lean kernel checked · 2026-12-15
+- [A collision of means bounds the order by six](<records/binomial-cubes-equal-means.md>) · Lean kernel checked · 2026-12-15
+
+## Necessary condition
+
+- [Uncovered pairs on 56 points](<records/packing-six-leave-degrees.md>) · Verified in Lean · 2026-12-15
+
+## Negative control
+
+- [Validating two sample families](<records/packing-six-repair-controls.md>) · Direct checks on saved samples · 2026-12-15
+
+## Network flow
+
+- [Counting the old charges that can still arrive](<records/proofbox-exposure-flow.md>) · Proof and computation · 2026-12-15
+
+## Numerical correction
+
+- [Repeated leading eigenvalues for cyclic translations](<records/permutation-translation-spectrum.md>) · Spectral computation · 2026-12-15
+
+## Optimal cuts
+
+- [Optimal cuts in the Mycielskian of a cycle](<records/mycielski-cycle-bipartization.md>) · Written proof · 2026-12-15
+
+## Optimization
+
+- [A worst case for two policies sharing a capacity budget](<records/proofbox-budgeted-comparison.md>) · Proof and computation · 2026-12-15
+
+## Optimized bound
+
+- [A support bound for local tests](<records/verifier-optimized-local-product.md>) · Calculus and Lean estimates · 2026-12-15
+
+## Orders 28 and 29
+
+- [The vertex formulation of Erdős 580 at orders 28 and 29](<records/tree-vertex-28-29.md>) · Computer-assisted proof · 2026-12-15
+
+## Orders 30 and 31
+
+- [The vertex formulation of Erdős 580 at orders 30 and 31](<records/tree-vertex-30-31.md>) · Computer-assisted proof · 2026-12-15
+
+## Orders 32 and 33
+
+- [The vertex formulation of Erdős 580 at orders 32 and 33](<records/tree-vertex-32-33.md>) · Computer-assisted proof · 2026-12-15
 
 ## Partial result
 
@@ -114,6 +546,36 @@
 - [Two-homogeneous colorings of generalized Petersen graphs](<records/gp-n-2-coloring.md>) · Documented · 2026-11-26
 - [Recoloring the leaves of a cubic fragment](<records/cubic-boundary-leaf-recoloring.md>) · Written proof and exhaustive local checks · 2026-11-26
 
+## Partial theorem
+
+- [Balancing ternary words outside 21 rows](<records/tokushige-ternary-uniform.md>) · Lean 4.33.1 · formal proof · 2026-12-13
+- [Two possible Möbius values for unordered factorizations](<records/factorization-word-band.md>) · Lean 4.33.1 · formal proof · 2026-12-13
+- [A column bound for the factorization recurrence](<records/factorization-reverse-columns.md>) · Lean 4.33.1 · formal proof · 2026-12-13
+- [Limits of the local optimality test](<records/cycle-variation-reflection.md>) · Lean 4.33.1 · formal proof · 2026-12-13
+- [A strict gap for one-round cycle cuts](<records/cycle-gap-rectangles.md>) · Lean 4.33.1 · formal proof · 2026-12-13
+- [Reusing witnesses in integer walks](<records/chardine-reuse-walks.md>) · Lean 4.33.1 · compiler-backed checks · 2026-12-13
+
+## Partitions
+
+- [Log-concavity for any two component sizes](<records/kursungoz-two-components.md>) · Proof · 2026-12-15
+- [Strict log-concavity with one part of size four](<records/kursungoz-four-singletons.md>) · Proof and computation · 2026-12-15
+
+## Period theorem
+
+- [The least period of the normalized even terms of A386381](<records/reflected-triangle-dyadic-periods.md>) · Lifting verified in Lean · 2026-12-15
+
+## Permutation tests
+
+- [A sharp limit for shared label scores](<records/atlas-assignment-ceiling.md>) · Lean proof · 2026-12-15
+
+## Polynomial products
+
+- [Five random products reveal the signs](<records/evaluation-wrap-signs.md>) · Lean and computation · 2026-12-15
+
+## Positive predecessors
+
+- [Each repeated positive predecessor adds at least two](<records/pair-count-positive-growth.md>) · Lean proof · 2026-12-15
+
 ## Problem statement
 
 - [Two phase limits of the trampled carousel](<records/lts-a398367.md>) · Under review · 2026-11-29
@@ -125,6 +587,18 @@
 - [A coefficient ratio at the binary fixed point](<records/lts-a251581.md>) · Closed without merge · 2026-11-28
 - [Stabilization of directed multigraph counts](<records/lts-a136564.md>) · Statement merged · 2026-11-28
 - [Alternating connectivity in labeled digraphs](<records/lts-a005333.md>) · Statement merged · 2026-11-28
+
+## Product inequality
+
+- [A product bound at equal query budgets](<records/verifier-fractional-local-product.md>) · Written proof and Lean estimates · 2026-12-15
+
+## Projection inequality
+
+- [Quadratic information under permutation selectors](<records/permutation-selector-chi-square.md>) · Proof and Lean algebra · 2026-12-15
+
+## Proof check
+
+- [A missing plateau midpoint at row 352](<records/eulerian-square-tie-obstruction.md>) · Formal proof · 2026-12-15
 
 ## Proof submission
 
@@ -141,16 +615,33 @@
 - [Polynomial compatibility under low influence](<records/crypto-0023.md>) · Under review · 2026-11-29
 - [Mathar’s seven-row Hamiltonian path recurrence](<records/lts-a333603.md>) · Under review · 2026-11-28
 
+## Proposed extension
+
+- [Reciprocal sums at orders 28 modulo 30](<records/greedy-reciprocal-progression.md>) · Partial verification · argument pending review · 2026-12-13
+
 ## Quantitative refinement
 
 - [A narrower interval for the proportion of abundant powerful numbers](<records/powerful-abundance-law.md>) · Computer-assisted proof · 2026-12-13
+
+## Ramsey theory
+
+- [Sharp cycle counts after extending a block coloring](<records/erdos556-standard-extension.md>) · Proof and computation · 2026-12-15
+
+## Random maps
+
+- [When does a random map hit a mark?](<records/evaluation-rare-labels.md>) · Proof and Lean estimates · 2026-12-15
 
 ## Record theorem
 
 - [Records of the seventh greedy term](<records/greedy-seventh-records.md>) · Lean checks the table · 2026-12-13
 
+## Recurrence
+
+- [Two recurrences among the even terms of A386381](<records/reflected-triangle-even-recurrence.md>) · Written proof and exact checks · 2026-12-15
+
 ## Replication
 
+- [Solareyon’s 156-line resolution control](<records/php-resolution-solareyon-replay.md>) · Exact certificate replay · 2026-12-15
 - [A factorial cube in the triangular-board recurrence](<records/rook-unique-weight-cube.md>) · Lean verified · 2026-12-13
 - [Checking Mathar’s recurrence for A394578](<records/mathar-interpolation-recurrence.md>) · Lean-checked · 2026-12-13
 - [The consecutive ratio for A394578 tends to four](<records/mathar-interpolation-ratio.md>) · Lean-checked · 2026-12-13
@@ -198,6 +689,132 @@
 - [A coefficient ratio for an iterated substitution](<records/lts-a251582.md>) · Merged proof · 2026-11-28
 - [Mathar’s recurrence for noncrossing graph distances](<records/lts-a143020.md>) · Merged proof · 2026-11-28
 - [Exley’s 23-cell trihexagonal boundary](<records/a395802-trihexagonal-shell.md>) · Lean checks the size-23 witness and its infinite exterior. The radius family and the asymptotic bound have written proofs. · 2026-11-28
+
+## Restricted application
+
+- [Checking an annotated Merkle path](<records/verifier-annotated-quantum-path.md>) · Written proof · 2026-12-15
+
+## Restricted case
+
+- [One witnessed rise per distinct descent height](<records/recaman-distinct-heights.md>) · Lean checked · 2026-12-13
+
+## Restricted computation
+
+- [Shortening the 59-point example](<records/packing-six-shortening.md>) · All 59 deletions checked · 2026-12-15
+- [Opening eight whole block orbits](<records/packing-six-orbit-exchanges.md>) · Exhaustive for this action and budget · 2026-12-15
+- [Collinear blocks on invariant point sets](<records/packing-six-homothety.md>) · Exact for these point sets · 2026-12-15
+- [Freeing any two coordinates of the 58-point example](<records/packing-six-coordinate-exchanges.md>) · Exhaustive for this seed · 2026-12-15
+
+## Restricted impossibility
+
+- [No full transversal design on 58 points](<records/packing-six-group-impossibility.md>) · Verified in Lean · 2026-12-15
+
+## Restricted optimum
+
+- [The exact limit of nested cycle cutoffs](<records/cycle-cut-unequal-supremum.md>) · Lean 4.33.1 · formal proof · 2026-12-13
+
+## Restricted theorem
+
+- [Excluding five roots for a restricted family](<records/six-term-gap-exclusion.md>) · Lean kernel replay · 2026-12-15
+
+## Rooted cycle bound
+
+- [Rooted cycles in every abelian Markström cover](<records/markstrom-abelian-sharp.md>) · Lean and graph checks · 2026-12-15
+
+## Run lengths
+
+- [How many copies of each letter must a shortest maximizer leave unused?](<records/fang-shortest-maximizer.md>) · Formal proof · 2026-12-15
+
+## Sample verification
+
+- [Cyclic layer samples on 57 points](<records/packing-six-phase-samples.md>) · Exhaustive only within the two samples · 2026-12-15
+
+## Sampling inequality
+
+- [A sharp sampling bound for signed ternary blocks](<records/trifferent-graph-sampling.md>) · Proof and Lean arithmetic · 2026-12-15
+
+## Score interactions
+
+- [How much interaction does a lower loss require?](<records/atlas-assignment-loss-residual.md>) · Written proof · 2026-12-15
+
+## Sequence scoring
+
+- [A perfect ranking with low generation probability](<records/atlas-assignment-two-token.md>) · Explicit construction · 2026-12-15
+
+## Sharp upper bound
+
+- [Three roots for every positive offset](<records/six-term-sharp-three-roots.md>) · Written proof and exact checks · 2026-12-15
+
+## Simultaneous insertion
+
+- [The sharp cost of simultaneous Bruhat comparisons](<records/bruhat-poset-completion.md>) · Proof with Lean checks · 2026-12-15
+
+## Stopped testing
+
+- [What a stopped score reveals](<records/evaluation-stopped-scores.md>) · Proof and computation · 2026-12-15
+
+## Structural bound
+
+- [Reusing a collision on five pigeons](<records/php-resolution-single-collision.md>) · Lean lemma and finite check · 2026-12-15
+
+## Support obstruction
+
+- [Five endpoints in a short progression](<records/binomial-cubes-six-progression.md>) · Two exact projections · 2026-12-15
+- [Four input exponents do not suffice](<records/binomial-cubes-four-input-exponents.md>) · Algebra and enumeration · 2026-12-15
+- [Five endpoints require eleven powers](<records/binomial-cubes-five-layout.md>) · Exact case analysis · 2026-12-15
+
+## Symmetry
+
+- [A prime orbit forces too many colors](<records/erdos617-two-layer.md>) · Proof and computation · 2026-12-15
+
+## Symmetry case
+
+- [A reflected pair with rational exponents](<records/binomial-cubes-reflected-rational.md>) · Exact elimination · 2026-12-15
+- [A shared midpoint allows at most seven](<records/binomial-cubes-common-midpoint.md>) · Written proof and algebra · 2026-12-15
+
+## Symmetry obstruction
+
+- [Large prime symmetries](<records/packing-six-prime-symmetry.md>) · Numerical implication verified in Lean · 2026-12-15
+
+## Table selection
+
+- [When reversing the order is optimal](<records/atlas-assignment-two-experts.md>) · Proof and computation · 2026-12-15
+- [Seven labels separate the two kinds of tables](<records/atlas-assignment-seven-experts.md>) · Bounds and computation · 2026-12-15
+
+## Test design
+
+- [Minimum sizes for pairwise tests](<records/atlas-assignment-sparse-designs.md>) · Proof and computation · 2026-12-15
+- [One more observation to cover all seven names](<records/atlas-assignment-seven-coverage.md>) · Finite computation · 2026-12-15
+
+## Three-sheet covers
+
+- [Exactly how many fibers can 16-cycles miss?](<records/markstrom-three-sheets.md>) · Computer-assisted proof · 2026-12-15
+
+## Through order 21
+
+- [A written reconstruction of Erdős 580 through order 21](<records/tree-vertex-through21.md>) · Written reconstruction · 2026-12-15
+
+## Upper bound
+
+- [Thirteen learned clauses and one empty clause](<records/php-rup-fourteen.md>) · Witness verified in Lean · 2026-12-15
+
+## Verification
+
+- [Separated shifts in the path coefficient](<records/path-words-isolated-shifts.md>) · Corollary and finite checks · 2026-12-15
+- [Checking both ends of the known interval](<records/packing-six-known-interval.md>) · Bound and example verified in Lean · 2026-12-15
+
+## Verified geometry
+
+- [Exact contact times along a translation](<records/proofmesh-rigid-translation.md>) · Lean proof · 2026-12-15
+
+## Verifier reduction
+
+- [Thresholding on known total support](<records/verifier-total-support-transfer.md>) · Written reduction and Lean · 2026-12-15
+- [Appending a finite random tape](<records/verifier-finite-tape-transfer.md>) · Written reduction and Lean · 2026-12-15
+
+## Vertex replacements
+
+- [Mixing triangle and larger replacements](<records/markstrom-mixed-replacements.md>) · Certificate verified · 2026-12-15
 
 ## Written theorem
 

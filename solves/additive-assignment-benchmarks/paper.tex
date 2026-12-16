@@ -1,0 +1,420 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,hmargin=0.86in,vmargin=0.83in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={Sharp limits for additive scores on permutation tests},pdfauthor={Sarvesh Kapre}}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\setlength{\emergencystretch}{1.6em}
+\begin{document}
+\begin{center}
+{\LARGE\bfseries Sharp limits for additive scores\\[3pt]on permutation tests\par}
+\vspace{7pt}
+Sarvesh Kapre \quad December 15, 2026
+\end{center}
+
+\begin{abstract}
+A test presents a permutation and asks for each of its entries. A scorer has one table of query preferences and can adjust the score of each label freely after seeing the permutation. The adjustments must be shared across queries. We prove that the maximum number of correct answers is stochastically dominated by the length of a longest increasing subsequence of a uniform permutation. One table attains every tail at once. We give the exact information cost of improving accuracy by selecting a table, determine the optimum with two tables through six labels and bound it between 20,436 and 20,664 of 35,280 answers at seven labels. We also classify balanced four-label tests, give a small fractional Latin-square obstruction and determine several minimum sizes for incomplete pairwise tests.
+\end{abstract}
+
+\section{The assignment problem}
+
+Give the queries and the labels the indices $0,\ldots,n-1$, where $n\ge2$. A context is a permutation $p$ of the labels. For query $i$ the correct answer is $p(i)$. A fixed real table $B$ and a vector $a$ give label $j$ score
+\[
+                  B_{ij}+a_j .
+\]
+The vector may depend arbitrarily on $p$. Let $M_B(p)$ be the largest number of correct strict winners obtainable with one vector. A fixed priority order on labels gives the same optimum, since on finitely many comparisons a sufficiently small common offset implements the order while preserving all strict comparisons.
+
+For example, on four labels there are $24$ contexts and $96$ questions. Even if the vector encodes the whole answer key, this scoring rule can answer at most $58$ questions correctly. The restriction that the same vector applies across queries is crucial.
+
+\begin{theorem}\label{t:main}
+Let $P$ be uniform on the symmetric group and let $L(p)$ denote longest increasing subsequence length. At every threshold $1\le k\le n$,
+\[
+      \Pr(M_B(P)\ge k)\ \le\ \Pr(L(P)\ge k).
+\]
+The single table $B_{ij}=ij$ satisfies $M_B(p)=L(p)$ for every $p$. Thus the best expected fraction correct is $\mathbb E L(P)/n$.
+\end{theorem}
+
+We give a direct proof of the needed rank formula. The dimension statement is known from Rhoades's basis for local permutation statistics \cite[Theorem 3.16]{rhoades}. Our application uses a pivot supplied by each attainable answer pattern. The same pivot explains the small finite computations later in the paper.
+
+\begin{lemma}\label{l:minor}
+A set $S$ of queries can all be correct for $p$ if and only if $p|_S$ is the unique maximum-weight assignment from $S$ to $p(S)$ in the table $B$.
+\end{lemma}
+\begin{proof}
+Sum the winning inequalities against another assignment. The label adjustments cancel, and any different assignment loses strictly. Conversely put an arc from $j$ to $p(i)$ of weight $B_{ij}-B_{i,p(i)}$ for $i\in S$ and $j\ne p(i)$. Every simple directed cycle has negative weight by uniqueness, since its rotation would otherwise give a competing assignment. Add a common small positive number to all weights, leaving every cycle negative. With a new source and zero-weight arcs to every label, take $a_j$ to be the largest weight of a path to $j$. Removing cycles makes this maximum finite. The arc inequalities now imply every required strict win. For integer entries one may scale by $n+1$ and add one on the original arcs.
+\end{proof}
+
+\section{Counting possible winners}
+
+Let $A_k$ have one row per permutation. A column specifies the images of $n-k$ positions by an injection. Its entries indicate the permutations extending that injection. Write $T_k=\#\{p:L(p)\ge k\}$. Repeated copies of a column have no effect on rank.
+
+\begin{lemma}\label{l:rank}
+Over any field the rank of $A_k$ is at most $T_k$.
+\end{lemma}
+\begin{proof}
+Suppose $L(p)<k$. Color each position by the length of a longest increasing subsequence ending there. At most $k-1$ colors occur. Within each color the entries of $p$ decrease, since a rise would extend the earlier subsequence.
+
+Let $\mathcal F$ be all permutations obtained by rearranging the entries within each color. For the row $R_q$ of $A_k$ we have
+\[
+             \sum_{q\in\mathcal F}\operatorname{sgn}(q) R_q=0 .
+\]
+Indeed, in each column two of the $k$ unspecified positions have the same color. Swapping their entries pairs the extensions with opposite signs. This works also in characteristic two. The row of $p$ has a nonzero coefficient and $p$ is lexicographically largest in $\mathcal F$, by the decreasing order within each color. Induction in lexicographic order expresses every row using those with $L\ge k$.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{t:main}]
+Order the rows by decreasing $F_B(p)=\sum_i B_{i,p(i)}$, breaking ties arbitrarily. If $k$ queries can be answered correctly, choose $k$ such positions and fix all other positions as a column. Lemma~\ref{l:minor} makes $p$ the unique highest-weight row in that column. Each selected row therefore has a nonzero entry in a column that vanishes on every earlier row. These rows are independent. Apply Lemma~\ref{l:rank}.
+
+For attainment take $B'_{ij}=(2i+1)j$. The factor two and column term $j$ can be absorbed by scaling and adjusting biases, giving the same possibilities as $ij$. Two positions in an inversion cannot both be correct, by exchanging their images. Conversely let $S$ be any increasing subsequence and put
+\[
+ h(t)=\max\big(\{i+1:i\in S,\ p(i)\le t\}\cup\{0\}\big),
+ \qquad a_j=-2\sum_{0\le t<j} h(t).
+\]
+For $i\in S$ the score change from $t$ to $t+1$ is $2i+1-2h(t)$. It is positive for $t<p(i)$ and negative thereafter. This realizes the entire subsequence. The attaining table supplies $T_k$ independent rows, so the rank above is exactly $T_k$. Sum the tail probabilities for the mean.
+\end{proof}
+
+For $n=4$ the numbers of permutations with $L=1,2,3,4$ are $1,13,9,1$. This gives the claimed total $58$. In the accompanying calculation, binary elimination on every incidence matrix through $n=7$ agrees with the formula. At $n=7$ the ranks in increasing threshold order are
+\[
+                    5040,\ 5039,\ 4611,\ 2279,\ 458,\ 37,\ 1 .
+\]
+
+
+\section{Selecting a table after seeing the context}
+
+A message $Z$ drawn conditionally on $P$ selects a table $B_Z$ before any queries are issued. We allow an arbitrary finite alphabet and any biases depending on both $P$ and $Z$. Throughout this section logs are natural unless bits are specified. Write $L=L(P)$.
+
+\begin{theorem}
+The least mutual information in nats required to average at least $r$ correct answers, $0\le r\le n$, is
+\[
+                 \sup_{t\ge0}\{tr-\log\mathbb E e^{tL}\}.
+\]
+\end{theorem}
+\begin{proof}
+Let $J$ be the joint law, $Q$ the product of the marginals and $M=M_{B_Z}(P)$. Under $Q$, Theorem~\ref{t:main} yields $\mathbb E_Q e^{tM}\le\mathbb E e^{tL}$. Nonnegativity of relative entropy from $J$ to the law proportional to $e^{tM}Q$ gives
+\[
+ I(P;Z)=D(J\Vert Q)\ge t\mathbb E_J M-\log\mathbb E_Q e^{tM}
+                    \ge tr-\log\mathbb E e^{tL}.
+\]
+
+For equality use one table for each ordering $z$ of the labels. Score label $j$ by $i$ times its rank in $z$, then choose the biases realizing the longest increasing subsequence of those ranks in $p$. The resulting count $m(p,z)$ is the longest common subsequence length of $p,z$. Each row and each column of $m$ has the same histogram as $L$ over permutations. Draw $z$ with probability proportional to $e^{tm(p,z)}$ given $p$. Both marginals are uniform, and with $K(t)=\log\mathbb E e^{tL}$ the expected count is $K'(t)$ and the information is $tK'(t)-K(t)$. The derivative increases continuously from $\mathbb E L$ to $n$ in the limit, since the second derivative is a positive tilted variance. At the endpoint send $z=p$ exactly. For targets at or below the mean a fixed table suffices.
+\end{proof}
+
+The attaining construction uses the Ulam distance $n-m(p,z)$ and the familiar group rate-distortion calculation \cite{harremoes}. The converse covers all real tables with arbitrary free label shifts. For four labels and $r=3.2$ the cost is about $0.9987294$ bits. To reproduce it put $y=e^t$ and solve $\sum_j(5j-16)c_j y^j=0$ for $y\ge1$ with $(c_1,c_2,c_3,c_4)=(1,13,9,1)$. Perfect accuracy costs $\log_2 24$ bits.
+
+\section{Exactly two tables}
+
+With at most two tables the optimum total over all contexts is
+\[
+ D_n=\max_{B,C}\sum_p\max\{M_B(p),M_C(p)\}
+       \ \le\ U_n:=\sum_{k=1}^n\min(n!,2T_k).
+\]
+Here the choice is free once the context is known. An ordered table has the form $ij$ up to reordering rows and columns. At sizes three through six, using the ordinary order and its reverse attains the union bound.
+
+\begin{center}
+\begin{tabular}{rrrrr}
+$n$ & questions & best ordered pair & best exhibited pair & $U_n$\\ \hline
+3&18&14&14&14\\
+4&96&70&70&70\\
+5&600&396&396&396\\
+6&4,320&2,628&2,628&2,628\\
+7&35,280&20,270&20,436&20,670
+\end{tabular}
+\end{center}
+
+\begin{proposition}\label{p:two}
+With seven labels the ordered-pair optimum is $20{,}270$ and
+\[
+                   20{,}436\le D_7\le20{,}664 .
+\]
+\end{proposition}
+
+\paragraph{Ordered pairs.}
+Relabeling queries and labels and changing the summation variable reduces the two scores to $L(pu), L(vp)$ for arbitrary permutations $u,v$ (composition acts right to left). For instance, writing the two original lengths as $L(b_1xa_1), L(b_2xa_2)$, put $p=b_1xa_2$. The program \texttt{seven.cpp} checks all $5040^2$ choices. At threshold $k$, if $2T_k\le5040$ the deficit from the union bound is the size of the intersection of the two success sets. Otherwise it is the size of the intersection of the failure sets. Bit vectors count both. A partial deficit already at least the incumbent cannot improve it. The minimum deficit is $400$, also attained by reversing label order.
+
+\paragraph{Two explicit tables.}
+In the following arrays replace each entry $b_{ij}$ by $2^{50}b_{ij}+2^{7i+j}$. The primary integer sum decides first, and the distinct bits distinguish all tied matchings. The arrays were found by varying entries and scoring the resulting best matchings of square minors. The lower bound uses only the final arrays.
+{\setlength{\arraycolsep}{4pt}
+\[
+\begin{pmatrix}
+-399&-14&-179&801&-2950&-3674&-4827\\
+378&264&-798&-1347&918&-3974&-3027\\
+313&-3815&278&-374&-650&-679&-2866\\
+-1809&505&-796&1404&-2329&-3466&1704\\
+-5738&-3014&-337&1530&1649&709&-370\\
+-1599&181&999&1906&-2237&1289&2114\\
+-472&-249&-1276&-2&1398&333&1026
+\end{pmatrix}
+\qquad\text{(first)}
+\]
+\[
+\begin{pmatrix}
+-916&-2168&-248&-2011&-395&1074&846\\
+-1353&-1812&210&-262&-2703&203&108\\
+-2236&149&-2545&-972&-1063&-4414&-639\\
+-133&-1341&-392&-2956&-1213&-656&-1491\\
+659&548&400&-1392&-2768&-2165&-289\\
+771&424&-3617&-724&-443&-5358&-3371\\
+-76&-57&962&444&-3747&-2850&-2152
+\end{pmatrix}
+\qquad\text{(second)}
+\]}
+For each nonempty row subset and equally large label subset, \texttt{prices.py} compares every bijection. Then for each $p$ it finds the largest winning restriction and reconstructs the biases of Lemma~\ref{l:minor} for each table. The better of the two tables gives the following complete histogram.
+\[
+\begin{array}{c|rrrrr}
+ \text{correct} & 3&4&5&6&7\\ \hline
+ \text{contexts} &716&3408&842&72&2
+\end{array}
+\]
+The total is $20{,}436$. The archive also verifies an earlier pair scoring $20{,}340$.
+
+\paragraph{Why the union bound loses at least six.}
+It suffices to consider tables with pairwise distinct total weights of the full permutations. A small generic perturbation preserves the finitely many strict wins of any given pair. Let $R$ be the number of contexts attaining at least four correct answers with \emph{both} tables. We will prove $R\ge6$.
+
+Choose an ordered pair $X,Y$ of disjoint three-element sets of positions and call the remaining position $i$. Write $U=X^c,V=Y^c$. There is a context simultaneously optimal for $B$ on $U$ and $C$ on $V$, each time keeping the other positions fixed. Indeed, subtract row $i$ of each table from all its rows. This changes every full weight by a constant. Merge the normalized tables using the first on $U$ and the second on $V$. They agree at $i$. A maximum-weight assignment on the merged table has the two desired properties. Uniqueness in the individual tables and Lemma~\ref{l:minor} finish the argument. Thus all $35\cdot4=140$ ordered choices have a witness among the $R$ contexts.
+
+For each such $p$ call a triple $X$ red if $p$ is optimal for $B$ on $X^c$, and define blue using $C$. Color a pair of positions by every color of a triple containing it. If a pair has both colors, exchanging the images of its two positions gives another common context, since both certified four-position restrictions survive. Different pairs give different neighbors. Thus at most $R-1$ pairs have both colors. Color any uncolored pairs arbitrarily. Each split witnessed by $p$ gives disjoint red and blue triangles.
+
+For $d=0,1,2,3,4$ doubly colored pairs, the maximum numbers of disjoint red-blue triangle pairs are respectively $20,22,24,26,28$. Here is the entire finite calculation underlying this step. List each simple red graph $G$ on seven vertices up to permutation by marking all relabelings of each first unmarked edge mask. This gives $1044$ graphs. For a triple $Y$ put $E_Y=E(G)\cap\binom{Y}{2}$ and add the number of red triangles disjoint from $Y$ to bucket $E_Y$. The blue edges are the nonred edges together with a chosen set $H$ of red edges. Exactly the buckets indexed by subsets of $H$ count. Sum them by the usual subset recurrence, adding the value with one bit cleared to the value with that bit set, for one bit at a time. Maximize by $|H|$ in \texttt{triangles.cpp}.
+
+If $R\le4$, at most $4\cdot28<140$ splits could be witnessed. If $R=5$, equality would require four doubly colored pairs at every context. Each would then be a transposition neighbor of all four others. This is impossible since a transposition changes parity. Therefore $R\ge6$. The term at threshold four in $U_7$ is $2T_4=4558<5040$, so these overlaps save at least six. This proves Proposition~\ref{p:two}. The unrestricted optimum remains undetermined.
+
+
+\section{Log loss and what the score measures}
+
+Use softmax probabilities and average negative log probability of the correct label. Bits use base two, and nats use the natural logarithm. Let $Q$ be an independent uniform query and $Y=P(Q)$.
+
+\subsection{Information versus a binary alphabet}
+
+For fixed $Z=z$ and table $B$, the part of mean loss in nats that depends on the bias vector is
+\[
+     \frac1n\sum_i\log\sum_j e^{B_{ij}+a_j}-\frac1n\sum_j a_j .
+\]
+Every context uses each label exactly once, so this is the same function of $a$ for every permutation. A common near-minimizer can be used for all of them and absorbed into $B$. Optimizing over tables therefore yields the infimum $H(Y\mid Q,Z)$, using conditional label probabilities and taking limits at zeros.
+
+In bits the infimum for $I(P;Z)\le b$ and $0\le b\le\log_2(n!)$ is
+\[
+                 \log_2 n \left(1-\frac{b}{\log_2(n!)}\right).
+\]
+Indeed the permutation entropy inequality of Bristiel and Caputo \cite[Lemma 4.1 and Theorem 1.17]{entropy}, applied to the density of each posterior against uniform measure, gives
+\[
+    \sum_i I(P(i);Z)\le\frac{n\log n}{\log(n!)} I(P;Z).
+\]
+Divide by $n$ to bound $I(Y;Z\mid Q)$. With independent probability $b/\log_2(n!)$ reveal all of $P$, otherwise send one erasure symbol. This attains the information bound.
+
+A two-symbol alphabet is more restrictive. Randomization cannot improve the minimum conditional entropy because that entropy is concave in the joint law, and each channel is a mixture of deterministic channels. At four labels there are $2^{23}$ partitions up to complementation, including the constant one. For a part of size $m$ let $c_{ij}$ be the number of its permutations mapping $i$ to $j$. Two raised to $96$ times the conditional entropy in bits equals
+\[
+ \frac{(m^m(24-m)^{24-m})^4}
+      {\prod_{i,j} c_{ij}^{c_{ij}} (6-c_{ij})^{6-c_{ij}}},\qquad 0^0=1.
+\]
+The formula follows by multiplying the inverses of all 96 conditional probabilities. A Gray code flips one permutation at a time, keeping one fixed outside. Fold sizes to $\min(m,24-m)$ and frequencies to $\min(c,6-c)$. This gives $599$ size and histogram combinations. Comparing the rational products exactly gives $24$ optimal partitions, all balanced. Twelve ask if one fixed query maps into a given pair of labels, up to complement. The other twelve ask the inverse question. Directly testing these distinct partitions accounts for all ties.
+
+The resulting loss is about $1.688722$ bits, compared with $1.563791$ for the larger alphabet at the same information budget of one bit. Permutation parity also gives one bit but leaves loss at two bits. Swapping two unqueried positions switches parity without changing the answer.
+
+\subsection{How much interaction is forced by the loss?}
+
+Retain $n$ contexts forming a Latin square, so each query receives each label once. The $n^2$ observations suffice for the uniform additive loss floor $\log n$, by the same bias argument. They are also necessary if each query-label pair must occur. A cyclic Latin square attains this size.
+
+For any scores $z$ on this test, center each cell over labels. Remove the least-squares fit by the sum of a query table and a context table. Let $R$ be the residual and let $\rho$ be its root mean square over all $n^3$ entries. For mean loss $\ell>0$ in nats the least possible $\rho$ is
+\[
+        \max\left\{0,\frac{\sqrt{n-1}}{n}
+                    \log\frac{n-1}{e^\ell-1}\right\}.
+\]
+To see this, write $g=z_y-\frac1n\sum_j z_j$ at a cell with answer $y$ and $C_j=1_{j=y}-1/n$. Balance makes $C$ orthogonal to the additive fit. Thus $G=\mathbb E g=\mathbb E\sum_j C_jR_j\le\sqrt{n-1}\rho$. Jensen's inequality on the incorrect labels bounds cell loss below by $f(g)=\log(1+(n-1)e^{-ng/(n-1)})$. This function is convex and decreasing, so $\ell\ge f(G)\ge f(\sqrt{n-1}\rho)$. Invert. Scores $aC$ attain equality below $\log n$, while a fixed preference for a single label realizes every loss at least $\log n$ by continuity. Top-choice accuracy alone cannot force a positive scale because all scores can be multiplied by a small positive constant.
+
+\subsection{A two-step counterexample}
+
+At a fixed prefix, additive raw scores need not give additive log probabilities for whole sequences \cite{andor}. Consider $n$ candidate strings, each a different label followed by the same finishing symbol. Allow a second possible continuation outside the candidate list. For a scale $\alpha>0$ put $x_j=\alpha(i-p^{-1}(j))$. First-step logits are $x_j$. After $j$, use logits $-2x_j$ for the finish and zero for the other continuation. These are additive in query and context at each fixed prefix. With $Z_i=\sum_j e^{x_j}$, candidate $j$ has probability
+\[
+ \frac{e^{x_j}}{Z_i(1+e^{2x_j})}=\frac{1}{2 Z_i\cosh(x_j)}.
+\]
+The correct string always ranks first. The first letter alone wins only for query zero. Its probability distribution is independent of $i$, and the correct letter finishes with probability one half. Averaging over queries gives exact generation probability $1/(2n)$, even as the normalized share of the right answer among candidates tends to one with increasing scale.
+
+\section{Accuracy on Latin tests}
+
+In a fractional Latin square each cell contains a probability vector. Each symbol has total mass one in each row and column. Consider an ordinary Latin square and fix a set of entries as clues.
+
+\begin{proposition}
+The complement of the clues can all be strict winners under additive scores if and only if the clues determine the original square uniquely among fractional completions.
+\end{proposition}
+\begin{proof}
+For each unclued cell and each rival symbol, take the feature difference between gold and rival in the row-symbol and column-symbol tables. Simultaneous strict wins mean one linear functional is positive on all these differences. By the strict alternative for linear inequalities, failure means some nonzero nonnegative combination of the differences vanishes. Equivalently, separate zero from their convex hull. Normalize the coefficients to sum to one and move that amount of mass from the gold symbol to the specified rival in each cell. Nonnegativity and both sets of symbol totals are preserved. Conversely, any other fractional completion supplies exactly such a combination via its off-gold masses.
+\end{proof}
+
+Integral uniqueness alone can fail. Here are eight clues, their sole ordinary completion and a second fractional completion. A pair $ab$ gives mass $1/2$ to each of $a,b$, including the case $a=b$.
+\[
+\begin{pmatrix}
+ .&.&.&.&.\\
+ 1&.&.&4&.\\
+ .&0&.&.&3\\
+ 3&.&.&.&1\\
+ .&.&1&.&2
+\end{pmatrix}
+\qquad
+\begin{pmatrix}
+ 0&1&2&3&4\\
+ 1&2&3&4&0\\
+ 2&0&4&1&3\\
+ 3&4&0&2&1\\
+ 4&3&1&0&2
+\end{pmatrix}
+\qquad
+\begin{pmatrix}
+ 02&11&03&23&44\\
+ 11&23&23&44&00\\
+ 24&00&24&11&33\\
+ 33&24&04&02&11\\
+ 04&34&11&03&22
+\end{pmatrix}
+\]
+The last array changes 13 cells. Enumerating the $161{,}280$ ordinary squares of order five leaves one completion. Deleting clues individually in row order gives $2,11,11,2,9,6,7,7$ completions respectively.
+
+Order five is minimal. Normalize the first row and column by symbol and row relabeling, retaining all clue subsets. The numbers of reduced squares for orders $2,3,4$ are $1,1,4$. Generate all ordinary squares by successively appending permutations that disagree with each earlier row in every column. Intersect the sets of completions for each clue. Among uniquely completed patterns, test the inclusion-minimal ones, since supersets inherit fractional uniqueness. There are $4,27,2784$ respectively. In every case a repeated single-variable rule finishes the square. When a cell, row-symbol or column-symbol constraint has only one available variable left, it must equal one. Delete its conflicting variables and repeat. This argument works for nonnegative real entries. See \cite{kemperman,leahu,critical} for related uniqueness questions, relaxations and critical sets.
+
+
+\section{Balanced tests on four labels}
+
+A panel consists of distinct permutations and asks all four questions on each. Each query must see each label equally often. For a panel $A$ its ceiling is $\max_B\sum_{p\in A}M_B(p)$. The test designer minimizes this ceiling. The following counts are for named labels and queries.
+\[
+\begin{array}{r|r|rr|rr}
+ \text{questions}&\text{panels}&\text{minimum}&\text{count}&\text{other value}&\text{count}\\\hline
+16&24&11&6&12&18\\
+32&255&21&9&22&246\\
+48&640&31&2&32&638\\
+64&255&41&15&42&240\\
+80&24&50&6&51&18\\
+96&1&58&1&-&0
+\end{array}
+\]
+We detail the finite proof to specify what must be verified in addition to running \texttt{panels.py}.
+
+\paragraph{Panels and lower bounds.}
+For $4b$ contexts choose $b$ of the six permutations having each possible first image. Check the remaining query counts. Relabeling queries or labels preserves the ceiling. Transposing all matchings preserves it as well, by Lemma~\ref{l:minor} applied to the transposed table. The $1199$ panels form $23$ classes. The file \texttt{costs.json} gives one integer table per class. Testing all subsets and recovering integer biases verifies each displayed lower bound.
+
+For four contexts the answers form a Latin square. To beat the witnessed lower bound $d$, at most $16-d-1$ errors would remain. Even fixing any $16-d-1$ cells leaves at least two ordinary completions in the representative, checked by enumeration. The preceding proposition rules this out. For all 24 contexts use Theorem~\ref{t:main}.
+
+\paragraph{A short list of possible three-win contexts.}
+As before, perturb the scores to make all comparisons of distinct full assignments strict. Rename the best full matching to the identity and put $c_{ij}=B_{ii}-B_{ij}$. Every nontrivial directed cycle costs strictly more than zero. The cheapest assignment forced to contain $i\to j$ for $i\ne j$ consists of that edge closed by a shortest path back from $j$ to $i$, fixing everything else. Disjoint nontrivial cycles only raise cost. The return path is simple and unique. A forced diagonal edge has the identity as its optimum.
+
+By Lemma~\ref{l:minor}, the set $H$ of contexts capable of at least three wins consists exactly of the identity and the distinct forced-edge optima. The only four-win context is the identity. Every system of shortest paths has a rooted tree of paths from each source. The program generates all such trees on four vertices and requires the suffix starting at any intermediate vertex to be the path from that vertex. This includes every realizable system and gives 3243 distinct lists of forced optima. Drop $|H|>10$ by Theorem~\ref{t:main}. For every possible relabeling of the best matching and every remaining system, bound the score on $A$ by
+\[
+     \min\{2|A|+|A\cap H|+1_{\mathrm{id}\in A},\ 58-(24-|A|)\}.
+\]
+The second term uses at least one possible win on each omitted permutation. Whenever the minimum exceeds the witnessed value, the first term is exactly one too high.
+
+\paragraph{Parity cases at 48 questions.}
+In these exceptions $A$ consists of the even permutations in the normalized coordinates. The four residual systems have precisely the direct shortest paths of a bidirectional star. This is checked by reading off which forced optima are transpositions. Consider now a \emph{maximum}-cost assignment. It cannot fix two positions because swapping them adds a positive two-cycle. It cannot be a four-cycle because bypassing the hub and fixing it would increase cost, by strict preference for the two-edge path between those leaves. Hence it is even, since the odd types are transpositions and four-cycles. On that assignment every transposition lowers cost, so two correct queries are impossible. This saves one point.
+
+\paragraph{The other exceptions.}
+Write $p\prec q$ for a mandatory strict cost increase. Include the comparisons from the overall and forced optima and from adjoining disjoint nontrivial cycles. Close under transitivity and equal differences of permutation matrices. If a permutation can earn two points, exchanging some pair of its images must increase cost. Try to remove vertices in decreasing cost order. Remove any maximal vertex outside the panel and any maximal panel vertex with an already removed transposition neighbor. Removing all eligible vertices can only make further removals easier. A stall precludes two points on every panel vertex, since the largest remaining cost would have to be eligible.
+
+Four systems survive this last test. Each has four mandatory comparisons $p_j\prec q_j$ with
+\[
+                       \sum_{j=1}^4 (P_{q_j}-P_{p_j})=0,
+\]
+where $P_p$ is the permutation matrix of $p$. For example, numbering permutations from zero in lexicographic order, one list is $(4,20),(8,11),(15,3),(19,12)$. Pairing with the cost matrix contradicts strict increase. The program checks membership of all sixteen comparisons in their respective closures and all sixteen coordinates of each sum. This completes the upper bounds.
+
+\paragraph{Keeping previous questions.}
+The Klein four group consisting of the identity and the three double transpositions has six cosets, each with one parity. Enumerating unions of these blocks reproduces all minimizers. At four contexts take any block, at eight take one of each parity, and at twelve take all three of one parity. At sixteen or twenty take any four or five blocks. Consequently every optimal 32-question panel overlaps every optimal 48-question panel in exactly 16 questions. A nested sequence must lose at least one point at one of these stages. Both sequences of ceilings
+\[
+   (11,22,31,41,50,58),\qquad(11,21,32,41,50,58)
+\]
+occur by ordering the blocks. The exact masks are recorded in \texttt{checks.json}.
+
+
+\section{Sparse comparisons}
+
+A different test retains only some query cells of each context. Each row is a partial injection from queries to labels. For every pair of labels, retain only cells having either answer and require the additive binary rule to fail on at least one of them, even when optimized for just that pair. What is the minimum number of observations? We count one observation per retained cell.
+
+For a pair $A,B$ the score difference is a query potential minus a row potential. Direct the observed cells from row to query for $A$ and from query to row for $B$. Correct answers demand strictly increasing potentials along the arrows. This is possible exactly for an acyclic graph, by topological sorting. We therefore need a directed cycle for each pair.
+
+\begin{proposition}
+Put $k=\min\{t\ge1:t(t-1)\ge2(n-1)\}$. At least $nk$ cells are necessary. For $n=2,3,4,5,6,8,16$ the bound is attained, with respective totals $4,9,12,20,24,40,96$. At seven labels the minimum is $30$ without a coverage requirement and $31$ if at least six queries must appear.
+\end{proposition}
+\begin{proof}
+Suppose $A$ occurs $t$ times. A cycle against $B$ uses at least two $B$ cells, each at the row of one $A$ occurrence and the column of a different one. There are at most $t(t-1)$ such positions, and different rivals require distinct cells. Sum the resulting bounds over $A$.
+
+The constructions in \texttt{sparse.py} include completions to distinct full records. The verifier reconstructs and checks each directed cycle. At powers of two use binary shifts whose pair differences cover all nonzero vectors. At three labels take cyclic shifts. At six labels use rows $012345,103254,240513,534120$. At five labels six partial rows suffice. Four full rows never suffice, even at the same total cost of 20. Normalize one to the identity and test all $\binom{119}{3}=273819$ choices. For each label pair, intersect the sets of query orders supporting the required comparisons in the four rows. At most eight pairs have empty intersection. Repeating a row adds no constraint.
+
+The seven-label witnesses are below. Dots indicate unobserved cells. The first uses only five columns and the second uses all seven.
+\[
+\begin{pmatrix}
+ 0&1&2&3&4&.&.\\
+ 1&0&4&5&2&.&.\\
+ 2&4&0&6&1&.&.\\
+ 3&5&6&0&1&.&.\\
+ 6&1&3&2&5&.&.\\
+ 1&6&5&4&3&.&.
+\end{pmatrix}
+\qquad
+\begin{pmatrix}
+ 0&1&2&3&4&5&6\\
+ 1&0&4&5&2&3&.\\
+ 2&4&0&6&1&.&3\\
+ 3&5&6&0&.&1&2\\
+ .&6&5&4&3&2&1
+\end{pmatrix}.
+\]
+
+Here are the finite exclusions. Each label needs at least four cells. A label occurring exactly four times is tight. For such a label all twelve cross positions are used, its four columns are distinct, and each rival uses exactly two positions in a four-cycle. Thus the four occurrences are a diagonal of a filled $4\times4$ square. Each unordered pair of diagonal positions indexes one rival occupying the two opposite corners. Normalize a tight label to zero and the six rival labels in lexicographic pair order to $1,\ldots,6$.
+
+At 28 or 29 cells designate one rival as exceptional with zero or one extra occurrence. At 30 cells either one has two extras or two have one each. In the latter case the indexing pairs of the two exceptional labels are adjacent or disjoint, giving representatives $(1,2)$ and $(1,6)$. These exhaust the symmetries. A row touching any tight label contains at least four cells, so there are at most seven such rows. The search allows a separate additional row for every exceptional occurrence outside the normalized square.
+
+For each remaining tight label enumerate the two missing positions in the first seven rows and seven columns. Require distinct rows and columns and consistency of each forced pair of opposite corners with the normalized square. Combine choices disjointly, requiring a swapped rectangle for each pair of tight labels. For each exceptional label take unions of one required opposite pair from every tight label, retaining its two initial cells. Fill its unused quota in all available positions with distinct rows. When two exceptional labels occur, also check their joint cells for any directed cycle. The search permits repeated columns for exceptional labels. It finds no solution for 28 or 29 cells and none with at least six columns in the three 30-cell cases. This proves the exclusions.
+\end{proof}
+
+\subsection{When can all counting inequalities be tight?}
+
+\begin{theorem}
+Suppose $k(k-1)=2(n-1)$, there are exactly $nk$ observations, every label pair has a cycle and every query occurs. The possible values of $n$ are $2,4,16$.
+\end{theorem}
+\begin{proof}
+Every label is tight by the counting argument, so it spans a filled $k\times k$ square with swaps against every rival. Every used column therefore has at least $k$ entries. Coverage forces exactly $k$ in every column. All columns of one label have exactly the same row set, and any two labels share a column via their swap. Thus there are precisely $k$ complete rows.
+
+Normalize one row to identity. The relative permutation of any two rows is a fixed-point-free involution, since the two occurrences of each label in those rows have opposite corners carrying the same rival. Thus the normalized rows are involutions or identity and commute in pairs. The group they generate is elementary abelian and acts transitively since each pair of labels is interchanged by a relative permutation. A group element fixing one point fixes every point by commutativity, so the action is regular. We obtain a binary vector space of order $n$ and a set $S$ of $k$ shifts whose unordered pair sums use every nonzero vector once. This is a special difference-set condition. For related difference bases see \cite{difference}.
+
+The case $k=2$ gives $n=2$. Otherwise $k<n$, so translate $S$ to avoid zero. For each nonconstant sign character $\chi$ let $s_\chi=\sum_{x\in S}\chi(x)$. Summing products gives
+\[
+      s_\chi^2=k+2\sum_{g\ne0}\chi(g)=k-2 .
+\]
+Every $s_\chi$ has the same positive integer magnitude $d$. On the other hand $\sum_{\chi\ne1}s_\chi=-k$, since the full set of binary characters sums to zero at each nonzero vector. Both cancellations follow by pairing along a coordinate on which the relevant vector or functional is nonzero. Hence $d$ divides $k$ as well as $k-2=d^2$. It divides two. This gives $k=3,6$ and $n=4,16$. In binary notation interpreted as integers the shift sets $\{0,1\}$, $\{0,1,2\}$ and $\{0,1,2,4,8,15\}$ realize the three cases.
+\end{proof}
+
+\clearpage
+\section*{Verification and attribution}
+
+The \href{https://github.com/sarveshkapre/discoveries/tree/ec5bf1dfa5ec8013667c57b51c023e84143590ee/solves/additive-assignment-benchmarks}{proof package} contains the Lean files, scripts, numerical witnesses and replay instructions. Lean 4.36.0 checks the general incidence bound and rank, the additive upper bound and construction, the simultaneous restricted maximum, and the character obstruction given its stated identities. The converse in Lemma~\ref{l:minor}, the information formulas, the panel and sparse reductions, and the other applications use the written proofs. The finite searches use separate Python and C++17 programs. Run \texttt{python3 -IB replay.py} to compare their results with the archived checks. No empirical performance of a trained model is inferred from these mathematical examples.
+
+Sarvesh Kapre directed the study. OpenAI Codex assisted with derivations, searches, the Lean formalization, verification code and drafting. We make no priority claim for the rank formula, the entropy inequalities or the examples in related design problems.
+
+\begin{thebibliography}{9}
+\raggedright
+\bibitem{rhoades} B. Rhoades.
+\href{https://doi.org/10.1017/fms.2024.75}{Increasing subsequences, matrix loci and Viennot shadows}.
+Forum of Mathematics, Sigma 12 (2024), e97.
+
+\bibitem{harremoes} P. Harremo\"es.
+\href{https://doi.org/10.3390/e11020222}{Maximum entropy on compact groups}. Entropy 11 (2009), 222--237.
+
+\bibitem{entropy} A. Bristiel and P. Caputo.
+\href{https://arxiv.org/abs/2109.06009}{Entropy inequalities for random walks and permutations}, arXiv:2109.06009.
+
+\bibitem{andor} D. Andor et al.
+\href{https://arxiv.org/abs/1603.06042}{Globally normalized transition-based neural networks}.
+ACL, 2016.
+
+\bibitem{kemperman} J. H. B. Kemperman.
+\href{https://msp.org/pjm/1991/148-2/pjm-v148-n2-p06-p.pdf}{Sets of uniqueness and systems of inequalities having a unique solution}.
+Pacific Journal of Mathematics 148 (1991).
+
+\bibitem{leahu} L. Leahu and C. P. Gomes.
+\href{https://www.cs.cornell.edu/gomes/papers/leahu-gomes-cp04.pdf}{Quality of LP-based approximations for highly combinatorial problems}, 2004.
+
+\bibitem{critical} R. M. Falc\'on, L. Johnson and S. Perkins.
+\href{https://doi.org/10.3934/math.2021017}{A census of critical sets based on non-trivial autotopisms of Latin squares of order up to five}.
+AIMS Mathematics 6 (2021).
+
+\bibitem{difference} T. Banakh and V. Gavrylkiv.
+\href{https://arxiv.org/abs/1704.02471}{Difference bases in finite Abelian groups}, arXiv:1704.02471.
+\end{thebibliography}
+\end{document}

@@ -1,0 +1,28 @@
+Lean 4.33.1 with Mathlib at 0df444a360eaa60ab8c11dca51a86af692955474
+All 2 source modules compiled and passed individual kernel replay.
+
+'PeriodLift.from_coefficients' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeriodLift.slope_period' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeriodLift.slope_stability' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+replaying PeriodLift
+replaying CoefficientLift
+
+python3 check_periods.py
+Exact recurrence agrees with the triangle through m = 64
+Coefficient and derivative shift checks: 5440
+mod    2: shift    4 passes, half-shift fails
+mod    4: shift    4 passes, half-shift fails
+mod    8: shift    8 passes, half-shift fails
+mod   16: shift   16 passes, half-shift fails
+mod   32: shift   32 passes, half-shift fails
+mod   64: shift   64 passes, half-shift fails
+mod  128: shift  128 passes, half-shift fails
+mod  256: shift  256 passes, half-shift fails
+mod  512: shift  512 passes, half-shift fails
+mod 1024: shift 1024 passes, half-shift fails
+All available slope and restricted residue checks through m = 2048 passed
+
+python3 earlier.py
+Valuations agree through 1,200. Checked 160 Gaussian identities and 79 even recurrences.
+Observed sample periods modulo 2^1 through 2^8: [4, 4, 8, 16, 32, 64, 128, 256]

@@ -1,0 +1,67 @@
+Lean 4.36.0 with Mathlib at fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+All 6 modules compiled and passed individual kernel replay.
+Used the LeanChecker.lean entry point with --tstack=65536 and -j1.
+
+'Assignment.extend_below' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Assignment.decreasing_layers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Assignment.first_decrease' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Assignment.signK_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Assignment.alternating_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Assignment.span_long' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Assignment.pivot_independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Assignment.pivot_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Assignment.gets_pivot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Assignment.upper_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Assignment.price_subsequence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Assignment.ordered_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Assignment.sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Assignment.exact_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Assignment.transfer_max' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Assignment.simultaneous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Assignment.ShiftDesign.moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Assignment.ShiftDesign.square_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Assignment.ShiftDesign.shift_sizes' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+replaying PermutationLayers
+replaying AtlasIncidence
+replaying AdditiveCeiling
+replaying SharpAssignment
+replaying SharedMaximum
+replaying ShiftDesign
+
+Formal scope. The exact rank, upper bound and attaining construction,
+the simultaneous-maximization lemma and the character obstruction.
+Other reductions and finite enumeration arguments are in the paper.
+
+python3 -IB replay.py
+verified orders
+verified seven
+verified triangles
+verified incidence
+verified prices
+verified information
+verified binary
+verified latin
+verified panels
+verified sparse
+verified two_token
+
+SHA256 of replay inputs and expected results
+5cdbe2682646d5c7c03dee9de9e7f011430d6bb62491d6efc942a1cf7c1e8630  binary.cpp
+deaa5649a5c8cca2489857f83206cc4e322c692a9fedb7cb0f1f2ba04669d27a  binary.py
+2133210ca1c41fa278bfad833e9cc4d3158df20e16eaf3f9d63f553c9967e7fc  checks.json
+ef618d8512f2bd6f17d5184062c187040cbb910fbb02d115282312780475d05f  costs.json
+b4ab4331970a55592c7c48e10bde6f428eb2a2285897c5bdc41345398f7bbb97  frontier.csv
+c107945cde9ff089b507ebe9dccdf3367e7c7537d82dc18a1ecce49adbe3cc32  incidence.py
+fe2aed67455d38bfc3754aa38df21ba91f2c17d68c26d881a5bcc45b9c77abc2  information.py
+698cf5c9ead24aa2e7799dfe45c3efb8a658ad05a634f861b1f2b3103589df68  latin.py
+073cee9a8caa936a2a265ef77f28b0218872fb07651d751aca1dc3c245d0f83e  latin5.json
+b8bb935904e3cfe2066561805ac8e9c2f88237ee19db96bece705240717ff94e  orders.cpp
+5d938778df7962e47eeb82c5318abc85dc83bf1cef1b39b11b7b666a3653720b  panels.py
+13f14a610dda2fa629958a82efd95853cb3903d9fa1ae80db3c7a3dff8f7b5e4  prices.py
+86dbb26f8c68b8f95c71a90bf9325a1f91c7aa93a6587ab38a493b9798f2988f  replay.py
+0f5f78493cb6a3f2c1d17de93155042a3f2adb85c6a572661065d07ee2256f54  seven.cpp
+59f5944063cd963838d350233d912d530280cfe3dc2f2598cd96f50265f555ab  sparse.py
+f1a2ca483bc31670e515a8ca8a91c9c5acf7bd7dbf8cbacb0fa7b77e566b1412  tables.json
+3a95ff97aab5c8f594c4d0ae93e4b1a9d24ed55ecff8787de3834b902c078a3e  triangles.cpp
+9867350d81423ae749ccd137370d68fde148ef8960b5638550e28095d28817e3  two_token.py

@@ -1,0 +1,29 @@
+name = "erdos611_modular_width"
+version = "1.0.0"
+defaultTargets = ["Proofs"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
+
+[[lean_lib]]
+name = "Proofs"
+roots = [
+  "FiniteSplits",
+  "SlotBound",
+  "LargeSlots",
+  "SmallSlots",
+  "SlotNumerics",
+  "AssembleSlots",
+  "PowerPair",
+  "QuotientPower",
+  "PowerShape",
+  "PowerBudgets",
+  "PowerEntry",
+  "PowerTable",
+  "PowerTail",
+  "PowerSplit",
+  "SharpTransfer",
+  "PowerTree",
+]

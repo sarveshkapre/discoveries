@@ -1,0 +1,465 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,hmargin=0.86in,vmargin=0.83in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={The cost of sharing a completion across missing coordinates},pdfauthor={Sarvesh Kapre}}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\setlength{\emergencystretch}{1.6em}
+\begin{document}
+\begin{center}
+{\LARGE\bfseries The cost of sharing a completion\\[2pt]across missing coordinates\par}
+\vspace{7pt}
+Sarvesh Kapre \quad December 15, 2026
+\end{center}
+
+\begin{abstract}
+A partially filled table may be easy to complete one direction at a time.
+How much does it cost to commit to the same entries in every direction?
+Charge each nonconstant line its length and subtract what the fixed entries
+already force. For a binary $n\times m$ table, $n,m\ge2$, the largest
+possible minimum extra charge is $nm$ if $\gcd(n,m)>1$, and $nm-1$
+otherwise. Four sums give the exact answer on an individual rectangle,
+even for unequal line weights. Two opposite fixed blocks suffice to
+attain the worst case. With more colors the arithmetic obstruction can
+disappear. We also certify the two binary optima for 166 finite grids
+derived from CedarBench and isolate which costs depend on using a single
+completion.
+\end{abstract}
+
+\section{Two blanks}
+Suppose you know a cell's row or its column, but must pay to learn
+the other coordinate. The fixed answers are red $(R)$ and blue $(B)$. A dot can take
+either answer.
+\[
+ \begin{array}{c|cc}
+       &1&2\\ \hline
+     1 & R & \cdot\\
+     2 & \cdot & B
+ \end{array}
+ \qquad\longrightarrow\qquad
+ \begin{array}{c|cc}
+       &1&2\\ \hline
+     1 & R & R\\
+     2 & B & B
+ \end{array}
+ \qquad\text{or}\qquad
+ \begin{array}{c|cc}
+       &1&2\\ \hline
+     1 & R & B\\
+     2 & R & B
+ \end{array}
+\]
+The first completion makes both rows constant. The second does the same
+for both columns. If one completion must serve both directions, each blank
+breaks a different line regardless of its color. Four of the eight
+cell--direction pairs require a lookup. The arithmetic of larger tables
+comes from asking when the same fraction is possible.
+
+\paragraph{Model.}
+A direction partitions a finite set of cells into lines (fibers).
+A pin fixes a color and a blank admits every color in a finite palette.
+For each line $e$ prescribe a nonnegative weight $w_e$. Keeping the
+direction visible, first observe only the line. A deterministic rule can
+either give one answer or pay to distinguish the cells. With a complete
+labeling $p$, exactly the nonconstant lines need payment. Put
+\[
+ C(p)=\sum_{e:\ p|_e\ {\rm nonconstant}}w_e,\quad
+ F=\sum_{e:\ {\rm two\ distinct\ pinned\ colors}}w_e,\quad
+ G=\min_{p\ {\rm extends\ pins}} C(p)-F .
+\]
+The floor $F$ is attainable if each direction chooses its own completion.
+Within that partition, fill each line with at most one pinned color
+constantly whenever possible. All costs below count each line occurrence,
+including repeats. For unit weight per cell--direction pair, $w_e=|e|$.
+The question is how large $G$ can be.
+
+\newpage
+\section{The exact cost on a rectangle}
+Consider the full product of $n$ rows and $m$ columns. Call a line
+\emph{forced} if it already contains two different pinned colors. All other
+lines are \emph{free lines}, including ones containing pins of just one
+color. Let $U,V$ be the total weights of the free rows and free columns.
+For each color $a$, let $H_a$ be the total weight of all lines whose
+nonempty set of pinned colors is $\{a\}$. Write $H=\sum_a H_a$.
+Thus a line with no pins contributes to $U$ or $V$ but never to $H$.
+
+\begin{theorem}[Line totals]\label{formula}
+For every finite palette of at least two colors,
+\[
+             G=\min\{U,V,H-\max_a H_a\}.
+\]
+In particular the binary answer is $\min\{U,V,H_R,H_B\}$.
+\end{theorem}
+\begin{proof}
+Complete every free column constantly. At most the free rows
+contribute beyond $F$, at cost at most $U$. Interchange rows and columns
+to obtain $V$. Now fill every blank with a single color $a$. A newly
+split line must have pins of just one color different from $a$. This
+costs at most $H-H_a$.
+
+Conversely, fix any completion. If all rows are nonconstant it pays $U$
+beyond the forced rows and columns, possibly more. If all columns are
+nonconstant the corresponding bound is $V$. Otherwise a constant row
+meets a constant column. Their colors agree, say at $a$. Every constant
+row meets that column and every constant column meets that row. They all
+have color $a$. Hence every line counted by $H-H_a$ must be nonconstant,
+which proves the lower bound.
+\end{proof}
+
+\paragraph{A coprime example.}
+Place pins in the two indicated blocks of a $2\times3$ rectangle.
+The charge for a row is three, and the charge for a column is two.
+\[
+  \begin{array}{ccc}
+    R&R&\cdot\\
+    \cdot&\cdot&B
+  \end{array}
+  \qquad
+  \begin{array}{c|cc}
+       & R & B\\ \hline
+    \text{row weight}&3&3\\
+    \text{column weight}&4&2\\ \hline
+    H_a &7&5
+  \end{array}
+\]
+There are no forced lines. The answer is $\min\{6,6,7,5\}=5$.
+Filling all blanks red breaks only the bottom row and the last column.
+The missing sixth unit has an explanation independent of this example.
+
+\paragraph{Computing an optimal completion.}
+Scan the pins once. Each row and column needs only a record of whether it
+is empty, has one specified color, or has at least two colors. Accumulate the
+weights by state. If $U$ wins, make the free columns constant, using
+their pin color when present. If $V$ wins, do this for rows instead.
+Otherwise fill blanks with a color of maximum $H_a$. Ties can be
+settled either way. Even if every cell is blank, the rule needs just
+one pass over the lines in addition to reading the pins. Writing out
+all $nm$ answers is optional.
+
+\paragraph{Why the full product matters.}
+The crossing argument requires every row to meet every column. For
+example, keep only the two disjoint edges $(1,1),(2,2)$ and pin them
+opposite colors. With unit line charges, $U=V=H_R=H_B=2$, but all four
+lines are singletons and $G=0$.
+
+
+\newpage
+\section{The hardest binary pattern for fixed weights}
+Write $u_i$ for the weight of row $i$ and $v_j$ for that of column $j$.
+Let $A=\sum_i u_i$, $B=\sum_j v_j$ and use $u(S)$ and $v(T)$ for partial
+sums. In this section $n,m\ge2$. A side is a nonempty proper subset of its
+index set.
+
+\begin{theorem}[Two blocks]\label{blocks}
+Over all binary pin patterns the maximum of $G$ is
+\[
+ \max_{S,T\ {\rm sides}}\min\{A,B,z,A+B-z\},
+ \qquad z=u(S)+v(T).
+\]
+A maximizing pattern fixes $S\times T$ red and $S^c\times T^c$ blue,
+leaving the other two blocks blank.
+\end{theorem}
+\begin{proof}
+For any pair of sides the displayed blocks touch every line. No line is
+forced. The two one-color weights are $z$ and $A+B-z$, so
+Theorem~\ref{formula} realizes the expression.
+
+To go the other way, consider any pattern with both colors present.
+In each direction put every red-only line on the red side, and every
+blue-only line on the other side. Lines with both or neither can go to
+either side. Neither prescribed set exhausts the direction, since some
+pin of the other color exists. If one side is empty, assign it a spare
+line. If both are empty there are at least two lines to divide.
+This gives sides $S,T$ with $H_R\le z$, $H_B\le A+B-z$. Since $U\le A$
+and $V\le B$, the formula is bounded above as claimed. A pattern with
+at most one pinned color has zero gap.
+\end{proof}
+
+\paragraph{Equal total weight.}
+When $A=B=W$ the maximum is
+\[
+                     W-\min_{S,T\ {\rm sides}} |u(S)-v(T)| .
+\]
+Indeed the inner minimum of the theorem is $W-|z-W|$ and replacing
+$T$ by its complement permutes the sides. Equal totals occur for
+any cell masses when a line costs the sum of the masses of its cells.
+
+\begin{corollary}
+For positive integer weights in binary and equal totals $W$, deciding
+whether the worst gap reaches $W$ is NP-complete, even for two rows.
+\end{corollary}
+\begin{proof}
+Two equal-weight sides certify a yes answer. For a positive
+PARTITION instance $a_1,\ldots,a_m$ with $m\ge2$ and sum $L$,
+use row weights $L,L$ and column weights $2a_1,\ldots,2a_m$.
+A matching column side has weight $L$ precisely for an equal partition
+\cite{karp}. These weights even arise by putting mass $a_j$ in both
+cells of column $j$.
+\end{proof}
+There is a pseudo-polynomial test. Compute attainable sums in each
+direction by starting with zero and adjoining a translated copy of the
+current set for each weight. Intersect the two sets on $1,\ldots,W-1$.
+This takes $O((n+m)W)$ Boolean operations. The optimization over
+patterns accounts for the difficulty. A given pattern only requires
+the line totals.
+
+\newpage
+\section{The arithmetic obstruction}
+Now give each cell unit mass. Each row costs $m$ and each column costs
+$n$. The two totals are $nm$.
+
+\begin{theorem}[Sharp binary bound]\label{sharp}
+For all $n,m\ge 2$ the maximum gap is
+\[
+ \max G =
+ \begin{cases}
+ nm, & \gcd(n,m)>1,\\
+ nm-1, & \gcd(n,m)=1 .
+ \end{cases}
+\]
+\end{theorem}
+\begin{proof}
+By the equal-total formula the deficit from $nm$ is
+\[
+         \min_{1\le x<n,\ 1\le y<m}|mx-ny|.
+\]
+If $g=\gcd(n,m)>1$, choose $x=n/g$ and $y=m/g$. Otherwise
+$mx=ny$ would imply $n\mid x$, impossible. Choose the inverse $x$ of
+$m$ modulo $n$ in $\{1,\ldots,n-1\}$. The integer $y=(mx-1)/n$
+lies strictly between zero and $m$, so the deficit is exactly one.
+For the construction take $x$ red rows and $m-y$ red columns.
+\end{proof}
+
+\paragraph{A square and its neighbor.}
+A $5\times5$ square permits a gap of 25. On a $5\times6$ rectangle
+the inverse is $x=1$ and $y=1$. One red row and five red columns
+give weights $6+25=31$ and $24+5=29$. The optimum gap is 29.
+The change is visible even when every line has a pin and no line
+has conflicting pins.
+
+\begin{proposition}[Larger palettes]\label{palette}
+With at least three colors, the maximum for $n,m\ge2$ is $nm$, except
+when one dimension is two and the other is odd. In that case it is $nm-1$.
+\end{proposition}
+\begin{proof}
+Theorem~\ref{formula} bounds the answer by $nm$. For $n,m\ge3$ divide
+both index sets into three nonempty parts, with sizes as equal as
+possible. For each color pin the product of its two parts and leave
+the rest blank. All lines are free and carry pins. Each color has weight
+at most $m\lceil n/3\rceil+n\lceil m/3\rceil\le nm$, since
+$\lceil k/3\rceil\le k/2$ for $k\ge3$. Thus $H=2nm$ and the upper
+bound is reached.
+
+When there are two rows, any forced line already makes
+$\min\{U,V\}<nm$. Otherwise each row has at most one pinned color, so
+at most two occur. Unused colors do not improve the expression in
+Theorem~\ref{formula}. The binary maximum is attainable and gives the
+answer. Transposition handles two columns.
+\end{proof}
+
+\paragraph{Where a third color helps.}
+With three rows and four columns the binary maximum is 11. The pattern
+\[
+ \begin{array}{cccc}
+ R&R&\cdot&\cdot\\
+ \cdot&\cdot&B&\cdot\\
+ \cdot&\cdot&\cdot&Y
+ \end{array}
+ \qquad (H_R,H_B,H_{Y})=(10,7,7)
+\]
+has gap 12, since each direction weighs 12 and $24-10=14$.
+Here $Y$ denotes yellow.
+
+Only the full binary statement is formalized here. The larger-palette
+proof uses the same line totals, with the largest color class replacing
+the choice between two endpoint completions.
+
+
+\newpage
+\section{Binary fibers in more directions}
+A full rectangle has a special intersection property. The binary problem
+also has a direct formulation for an arbitrary finite family of partitions.
+Write $W=\sum_e w_e$ for the total over all line occurrences.
+
+\begin{proposition}\label{half}
+One always has $2G\le W-F$. Equality is possible for every even number
+$d\ge2$ of coordinate directions on $\{0,1\}^d$ with line charge two.
+\end{proposition}
+\begin{proof}
+Consider the two completions that fill all blanks red or all blanks blue.
+On a free line at most one completion can split it. Their extra charges
+sum to at most $W-F$, so the cheaper one proves the bound.
+
+For equality, pin each vertex of even parity. Give it the color determined
+by the parity of its first $d/2$ coordinates. Every line has one pin and
+one blank. The neighbors of any blank divide equally between the two
+colors, according as the flipped coordinate lies in the first half or
+the second. Either choice for that blank therefore breaks half its incident
+lines. Every line has exactly one blank, so $G=W/2$ and $F=0$.
+\end{proof}
+
+\paragraph{Finding the optimum.}
+Delete forced lines and identify all red pins as a source and all blue
+pins as a sink. Keep a vertex for each blank. A remaining line is a
+hyperedge charged once if cut. Its weight is unchanged when several pins
+collapse to one vertex. The following is the usual all-or-nothing
+hypergraph cut construction \cite{lawler,veldt}. For each free line $e$
+create nodes $a_e,b_e$, an arc $a_e\to b_e$ of capacity $w_e$, and
+arcs $i\to a_e$, $b_e\to i$ of capacity $M>W$ for every member $i$.
+A split line forces the middle arc across any cut costing less than $M$.
+A constant line can place both nodes on its own side. Hence the minimum
+cut equals $G$. In particular $G=0$ exactly when no chain of intersecting
+positive-weight free lines connects opposite pins.
+
+\paragraph{Checking the optimum without trusting a solver.}
+For positive integer charges, route units from one member of each free
+line to another, using at most $w_e$ units per line. Impose conservation
+at all blanks and net outflow $g$ at the red terminal. For any completion
+let $p_i$ be the indicator of red. The sum of $p_i-p_j$ over routed
+units $i\to j$ is $g$. A constant line contributes zero, and a split
+line contributes at most its charge. Thus $G\ge g$. A completion of
+extra charge $g$ proves equality. Integral maximum flow yields such
+witnesses. The checker uses equal-length lists of senders and recipients.
+It verifies membership and capacity locally, and checks conservation by
+comparing two multisets after adjoining $g$ copies of the appropriate
+terminals. No ordering of units or augmenting paths is needed.
+
+\paragraph{When can the half bound be tight?}
+For positive integer weights it is necessary that every free line have
+both a pin and a blank. Otherwise the two constant fills together pay
+strictly less than $W-F$. Under this condition each free line has a
+single pin color. Form a bipartite graph of red and blue free lines,
+joining lines sharing a blank. Equality holds exactly when nonnegative
+integral amounts on these edges can saturate every vertex weight.
+Indeed such amounts route units through their common blanks, totaling
+$(W-F)/2$. Conversely a flow of that value can be split into unit paths
+from red to blue, omitting cycles. Each path uses at least two middle
+arcs. The total available capacity is $W-F$, so each path uses exactly
+two and every middle arc is saturated. These paths give the amounts.
+
+\newpage
+\section{A finite comparison}
+We use a bounded scalar study derived from CedarBench and AutoCedar
+\cite{cedar}. A scope fixes a scenario, action and pair of entity types.
+The study grouped paired lower and upper conditions, took the union of
+the lower sets and the intersection of the upper sets, and retained
+consistent products from a restricted scalar fragment. The study design
+capped the number of referenced fields at six and the product at 512
+cells. Each released axis is a finite set of representative values. A
+cell is required ($R$), forbidden ($F$ in the data), or discretionary
+($D$). These correspond to red pins, blue pins and blanks. Dropping
+one coordinate gives one direction. We count all cell--direction pairs
+equally and optimize independently across scopes, with no restrictions on
+the complexity of the table used for a completion.
+
+\begin{center}
+\begin{tabular}{lrr}
+\hline
+ & Full sample & With comparison\\
+\hline
+Scenarios / scopes & 47 / 166 & 46 / 165\\
+Cells / dropped coordinates & 3,404 / 262 & 3,396 / 259\\
+Cell--direction pairs & 6,032 & 6,008\\
+\hline
+Separate completions ($F$) & 3,309 & 3,303\\
+Best shared completion ($F+G$) & 3,410 & 3,404\\
+All blanks blue & 3,538 & 3,532\\
+All blanks red & 3,756 & 3,750\\
+Archived comparison & --- & 3,747\\
+\hline
+\end{tabular}
+\end{center}
+
+The 3,404 cells comprise 2,398 required, 781 forbidden and 225 blank.
+There are 110 one-axis scopes. They contribute 2,230 unavoidable lookups
+and cannot contribute any gap. The 31 two-axis scopes add 40 units of
+gap, the 14 three-axis scopes add 12, and the eight four-axis scopes add
+49. The last three scopes by dimension, with five or six axes, add zero.
+
+The scope at zero-based index 164 has no archived comparison. Its eight
+cells contain no blanks and contribute six unavoidable lookups. On the
+matched sample the difference of 444 between the archived cost and the
+separate floor decomposes as
+\[
+                  3747-3303=(3747-3404)+(3404-3303)=343+101.
+\]
+Only 343 lookups can be saved by choosing a better single completion per
+scope. The other 101 require the flexibility to choose separately. Exactly
+16 scopes have positive gap, the largest being 20 at index 139. In 19
+scopes the best shared cost strictly improves the archived sum. The
+per-direction floor improves 54 of the 259 individual counts.
+
+\paragraph{What the counts identify.}
+The comparison column uses archived directional cost vectors as inputs.
+Enumerating all blank assignments finds at least one completion realizing
+each vector simultaneously. In 122 scopes it finds exactly one, and in
+43 it finds several. This check cannot identify the original rule in the
+latter cases. Across the full sample 37 scopes have more than one
+minimizer and 69 blank cells vary among minimizers. Enumeration visits
+1,387,456 assignments summed over scopes, including repeats. The result
+describes these finite grids. It estimates neither live request frequencies
+nor the performance of a deployed system.
+
+
+\newpage
+\section{Scope of verification}
+The \href{https://github.com/sarveshkapre/discoveries/tree/1e70555aed7439a1f636525d63f080198c835028/solves/selective-policy-observation}{proof package} includes the anonymous product
+grids, a line-by-line replay log and two Python checks. The grids are
+ordered with the final axis varying fastest. A blank gets a fresh index,
+while pins map to terminals 0 and 1. The length of the list retains
+the original line charge even when several entries coincide.
+
+\paragraph{Machine-checked results.}
+The Lean modules \texttt{RectangleCut}, \texttt{BlockCut},
+\texttt{SizeCut} and \texttt{SharpGrid} prove the binary line formula
+with natural-number charges, the two-block domination and attainment
+results, and Theorem~\ref{sharp} for all dimensions in its range.
+\texttt{Observation} and \texttt{Selective} prove realizability and the
+lookup criterion when the refined view suffices and the observer knows
+whether a lookup occurred. \texttt{GridCut} and \texttt{GridTotal}
+prove the certificate bound, the binary half bound for length charges
+and aggregation over a list of instances. \texttt{GridArchive} certifies
+the two pairs of optima in the table for literal fibers. The Lean kernel
+checks 61 distinct packets and accounts for repeated cases at their
+original multiplicities.
+
+\paragraph{Computational and written results.}
+Python checks the conversion of the grids to the exact Lean inputs,
+enumerates completions in Gray order, and tests the individual archived
+vectors. A separate dynamic program minimizes over the children of
+the first blank for 352,599 small patterns, each with two weight choices.
+The weighted complexity statement, the larger palette and the cube
+construction have written proofs. The original benchmark extraction and
+the archived counts are outside the formal verification.
+
+\paragraph{Context.}
+Lower and upper approximations, feasibility from limited attributes,
+and support minimization for incompletely specified functions are related
+questions \cite{pawlak,mining,sawada}. Our focus is the extra cost of
+using one completion across a family of views. The general cut algorithm
+is classical. The extremal results use the incidence structure of a
+full rectangle.
+
+\paragraph{Authorship.}
+Sarvesh Kapre directed the study. OpenAI Codex assisted with the
+constructions, proofs, formalization, enumeration and writing.
+
+\begingroup
+\small
+\begin{thebibliography}{9}
+\setlength{\itemsep}{1pt}
+\bibitem{karp} R. M. Karp.
+\href{https://www2.seas.gwu.edu/~simhaweb/champalg/tsp/papers/KarpOriginal.pdf}{Reducibility among combinatorial problems}. Complexity of Computer Computations, 1972, problem 20.
+\bibitem{lawler} E. L. Lawler. \href{https://doi.org/10.1002/net.3230030306}{Cutsets and partitions of hypergraphs}. Networks 3 (1973), 275--285.
+\bibitem{veldt} N. Veldt, A. R. Benson and J. Kleinberg. \href{https://doi.org/10.1137/20M1321048}{Hypergraph cuts with general splitting functions}. \href{https://arxiv.org/abs/2001.02817}{arXiv:2001.02817}.
+\bibitem{cedar} A. Vatsa, S. Shome, Y. Zhou and W. Eiers. \href{https://arxiv.org/abs/2607.03656}{AutoCedar: An Agentic Framework for Verifier-Guided Access Control Policy Synthesis}. Preprint, 2026. \href{https://github.com/neselab/cedarbench/tree/26539202f02af19466002cecc3db42fbada40702}{CedarBench, 2653920} and \href{https://github.com/neselab/cedar-synthesis-engine/tree/a0cf180977d799cf943514b67ffc260fc579b9a5}{AutoCedar, a0cf180}.
+\bibitem{pawlak} Z. Pawlak. \href{https://doi.org/10.1007/BF01001956}{Rough sets}. International Journal of Computer and Information Sciences 11 (1982), 341--356.
+\bibitem{mining} S. Chakraborty, R. Sandhu and R. Krishnan. \href{https://doi.org/10.1109/IRI.2019.00047}{On the feasibility of attribute-based access control policy mining}. IEEE IRI, 2019.
+\bibitem{sawada} H. Sawada, T. Suyama and A. Nagoya.
+\href{https://www.cs.york.ac.uk/rts/docs/SIGDA-Compendium-1994-2004/papers/1995/iccad95/pdffiles/06a_2.pdf}{Logic synthesis for look-up table based FPGAs using functional decomposition and support minimization}. ICCAD, 1995, 353--358.
+\end{thebibliography}
+\endgroup
+\end{document}

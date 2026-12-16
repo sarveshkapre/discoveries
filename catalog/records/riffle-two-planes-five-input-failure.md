@@ -1,0 +1,23 @@
+# Passing all planes and failing on five inputs
+
+Algebraic complexity · 2026-12-15 · Counterexample
+
+**Question.** Do separate two-dimensional tests guarantee a common decoder?
+
+**Result.** At size 32 a single 96-column integer dictionary works for every rational plane and every target. On one five-dimensional restriction it fails for target 31.
+
+**Verification.** Written and exact checks. The least failing dimension of this example is between three and five. The proof checks modular determinants and a coefficient height bound.
+
+**Method and credit.** Benjamin Rossman posed the identity problem. The proof uses classical binary apolarity. The supplementary notes credit the disjoint recovery proposal by tomatotomata, the interpolation method of Bini and the earlier proofs for unrestricted reads. Sarvesh Kapre used OpenAI Codex to develop the arguments, implement the checks, prepare the Lean proofs and write the paper.
+
+**In this archive.** [A quadratic lower bound for polynomial reads in two-block riffle rank](<../../solves/riffle-width-restrictions/>)
+
+## Sources
+
+- [Rossman, Appendix C](<https://users.cs.duke.edu/~br148/riffle-rank.pdf>)
+- [Preprint](<https://github.com/sarveshkapre/discoveries/blob/e01e72a2aaa70f3d2efdff09a69eacda68ebcbc5/solves/riffle-width-restrictions/paper.pdf>)
+- [Lean proofs](<https://github.com/sarveshkapre/discoveries/tree/b757cc72878498d25dacdee6566ac47742571c5e/solves/riffle-width-restrictions>)
+- [Binary apolarity, Section 2.5.3](<https://arxiv.org/abs/1810.07679>)
+- [Disjoint recoveries](<https://github.com/open-goat/pequalnp-proofs/discussions/26249>)
+- [Earlier interpolation result](<https://github.com/sarveshkapre/discoveries/tree/b8dfbceb8910c1194aeacd20a2365a26d48769d7/solves/riffle-rank-interpolation>)
+- [Separate all-field lower bound](<https://github.com/sarveshkapre/discoveries/tree/b8dfbceb8910c1194aeacd20a2365a26d48769d7/solves/riffle-rank-lower-bound>)

@@ -1,0 +1,447 @@
+{
+  "scope": "Exact scalar bound verification, not graph enumeration or kernel proof",
+  "results": [
+    {
+      "s": 5,
+      "threshold_r": 56,
+      "E0": 4,
+      "parameter_pairs_tested": 15,
+      "maximum_scalar_bound": 54,
+      "contradictory_minimum_r_minus_one": 55,
+      "E0_rows": [
+        {
+          "sigma": 0,
+          "T": 4,
+          "D": 10,
+          "moment_max": 54,
+          "degree_witness": [
+            2,
+            2,
+            2,
+            4,
+            10
+          ],
+          "penalty_max": 0,
+          "high_degree_witness": [],
+          "penalty_by_excess": {
+            "1": 5,
+            "2": 12,
+            "3": 22
+          },
+          "total_bound": 54
+        },
+        {
+          "sigma": 1,
+          "T": 3,
+          "D": 9,
+          "moment_max": 45,
+          "degree_witness": [
+            2,
+            2,
+            2,
+            4,
+            9
+          ],
+          "penalty_max": 5,
+          "high_degree_witness": [
+            3
+          ],
+          "penalty_by_excess": {
+            "1": 5,
+            "2": 11,
+            "3": 19
+          },
+          "total_bound": 50
+        },
+        {
+          "sigma": 2,
+          "T": 2,
+          "D": 8,
+          "moment_max": 37,
+          "degree_witness": [
+            2,
+            2,
+            2,
+            4,
+            8
+          ],
+          "penalty_max": 10,
+          "high_degree_witness": [
+            4
+          ],
+          "penalty_by_excess": {
+            "1": 4,
+            "2": 10,
+            "3": 17
+          },
+          "total_bound": 47
+        },
+        {
+          "sigma": 3,
+          "T": 1,
+          "D": 7,
+          "moment_max": 30,
+          "degree_witness": [
+            2,
+            2,
+            2,
+            4,
+            7
+          ],
+          "penalty_max": 16,
+          "high_degree_witness": [
+            5
+          ],
+          "penalty_by_excess": {
+            "1": 4,
+            "2": 9,
+            "3": 16
+          },
+          "total_bound": 46
+        },
+        {
+          "sigma": 4,
+          "T": 0,
+          "D": 6,
+          "moment_max": 24,
+          "degree_witness": [
+            2,
+            2,
+            2,
+            4,
+            6
+          ],
+          "penalty_max": 20,
+          "high_degree_witness": [
+            3,
+            5
+          ],
+          "penalty_by_excess": {
+            "1": 4,
+            "2": 9,
+            "3": 16
+          },
+          "total_bound": 44
+        }
+      ]
+    },
+    {
+      "s": 6,
+      "threshold_r": 204,
+      "E0": 11,
+      "parameter_pairs_tested": 78,
+      "maximum_scalar_bound": 202,
+      "contradictory_minimum_r_minus_one": 203,
+      "E0_rows": [
+        {
+          "sigma": 0,
+          "T": 11,
+          "D": 18,
+          "moment_max": 202,
+          "degree_witness": [
+            2,
+            2,
+            2,
+            2,
+            10,
+            18
+          ],
+          "penalty_max": 0,
+          "high_degree_witness": [],
+          "penalty_by_excess": {
+            "1": 7,
+            "2": 16,
+            "3": 28,
+            "4": 43
+          },
+          "total_bound": 202
+        },
+        {
+          "sigma": 1,
+          "T": 10,
+          "D": 17,
+          "moment_max": 185,
+          "degree_witness": [
+            2,
+            2,
+            2,
+            2,
+            10,
+            17
+          ],
+          "penalty_max": 7,
+          "high_degree_witness": [
+            3
+          ],
+          "penalty_by_excess": {
+            "1": 7,
+            "2": 15,
+            "3": 26,
+            "4": 40
+          },
+          "total_bound": 192
+        },
+        {
+          "sigma": 2,
+          "T": 9,
+          "D": 16,
+          "moment_max": 169,
+          "degree_witness": [
+            2,
+            2,
+            2,
+            2,
+            10,
+            16
+          ],
+          "penalty_max": 13,
+          "high_degree_witness": [
+            4
+          ],
+          "penalty_by_excess": {
+            "1": 6,
+            "2": 13,
+            "3": 24,
+            "4": 37
+          },
+          "total_bound": 182
+        },
+        {
+          "sigma": 3,
+          "T": 8,
+          "D": 15,
+          "moment_max": 154,
+          "degree_witness": [
+            2,
+            2,
+            2,
+            2,
+            10,
+            15
+          ],
+          "penalty_max": 22,
+          "high_degree_witness": [
+            5
+          ],
+          "penalty_by_excess": {
+            "1": 5,
+            "2": 12,
+            "3": 22,
+            "4": 34
+          },
+          "total_bound": 176
+        },
+        {
+          "sigma": 4,
+          "T": 7,
+          "D": 14,
+          "moment_max": 140,
+          "degree_witness": [
+            2,
+            2,
+            2,
+            2,
+            10,
+            14
+          ],
+          "penalty_max": 32,
+          "high_degree_witness": [
+            6
+          ],
+          "penalty_by_excess": {
+            "1": 5,
+            "2": 11,
+            "3": 20,
+            "4": 32
+          },
+          "total_bound": 172
+        },
+        {
+          "sigma": 5,
+          "T": 6,
+          "D": 13,
+          "moment_max": 127,
+          "degree_witness": [
+            2,
+            2,
+            2,
+            2,
+            10,
+            13
+          ],
+          "penalty_max": 35,
+          "high_degree_witness": [
+            3,
+            6
+          ],
+          "penalty_by_excess": {
+            "1": 5,
+            "2": 11,
+            "3": 19,
+            "4": 30
+          },
+          "total_bound": 162
+        },
+        {
+          "sigma": 6,
+          "T": 5,
+          "D": 12,
+          "moment_max": 115,
+          "degree_witness": [
+            2,
+            2,
+            2,
+            2,
+            10,
+            12
+          ],
+          "penalty_max": 38,
+          "high_degree_witness": [
+            4,
+            6
+          ],
+          "penalty_by_excess": {
+            "1": 4,
+            "2": 10,
+            "3": 18,
+            "4": 28
+          },
+          "total_bound": 153
+        },
+        {
+          "sigma": 7,
+          "T": 4,
+          "D": 11,
+          "moment_max": 104,
+          "degree_witness": [
+            2,
+            2,
+            2,
+            2,
+            10,
+            11
+          ],
+          "penalty_max": 44,
+          "high_degree_witness": [
+            5,
+            6
+          ],
+          "penalty_by_excess": {
+            "1": 4,
+            "2": 10,
+            "3": 17,
+            "4": 27
+          },
+          "total_bound": 148
+        },
+        {
+          "sigma": 8,
+          "T": 3,
+          "D": 10,
+          "moment_max": 94,
+          "degree_witness": [
+            2,
+            2,
+            2,
+            2,
+            10,
+            10
+          ],
+          "penalty_max": 52,
+          "high_degree_witness": [
+            6,
+            6
+          ],
+          "penalty_by_excess": {
+            "1": 4,
+            "2": 9,
+            "3": 16,
+            "4": 26
+          },
+          "total_bound": 146
+        },
+        {
+          "sigma": 9,
+          "T": 2,
+          "D": 9,
+          "moment_max": 78,
+          "degree_witness": [
+            2,
+            2,
+            2,
+            3,
+            9,
+            9
+          ],
+          "penalty_max": 54,
+          "high_degree_witness": [
+            3,
+            6,
+            6
+          ],
+          "penalty_by_excess": {
+            "1": 4,
+            "2": 9,
+            "3": 16,
+            "4": 25
+          },
+          "total_bound": 132
+        },
+        {
+          "sigma": 10,
+          "T": 1,
+          "D": 8,
+          "moment_max": 65,
+          "degree_witness": [
+            2,
+            2,
+            2,
+            4,
+            8,
+            8
+          ],
+          "penalty_max": 59,
+          "high_degree_witness": [
+            4,
+            6,
+            6
+          ],
+          "penalty_by_excess": {
+            "1": 4,
+            "2": 9,
+            "3": 16,
+            "4": 25
+          },
+          "total_bound": 124
+        },
+        {
+          "sigma": 11,
+          "T": 0,
+          "D": 7,
+          "moment_max": 55,
+          "degree_witness": [
+            2,
+            2,
+            2,
+            5,
+            7,
+            7
+          ],
+          "penalty_max": 66,
+          "high_degree_witness": [
+            5,
+            6,
+            6
+          ],
+          "penalty_by_excess": {
+            "1": 4,
+            "2": 9,
+            "3": 16,
+            "4": 25
+          },
+          "total_bound": 121
+        }
+      ]
+    }
+  ]
+}

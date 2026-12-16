@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "n": 17,
+  "implementation": "primary",
+  "source": "coverage/coverage_n17_primary.csv",
+  "source_sha256": "800197028f0c787d669ab99e80256a4510465fb28247b2f8927b9d64ce50e766",
+  "coverage_rows": 40320,
+  "base_interval": [
+    0,
+    1625702400
+  ],
+  "base_checked": 1625702400,
+  "target_cases_certified": 14631321600,
+  "expected_base": 1625702400,
+  "expected_target": 14631321600,
+  "no_gaps_or_overlaps": true,
+  "complete": true
+}

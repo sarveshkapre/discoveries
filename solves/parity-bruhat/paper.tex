@@ -1,0 +1,356 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,hmargin=0.86in,vmargin=0.83in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={Simultaneous Bruhat comparisons by inserting large letters},pdfauthor={Sarvesh Kapre}}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\setlength{\emergencystretch}{1.6em}
+\begin{document}
+\begin{center}
+{\LARGE\bfseries Simultaneous Bruhat comparisons\\[2pt]by inserting large letters\par}
+\vspace{7pt}
+Sarvesh Kapre \quad December 15, 2026
+\end{center}
+
+\begin{abstract}
+Assign a permutation of length $m$ to each vertex of a finite poset.
+How many new largest letters, inserted in each word without changing the
+order of its old letters, are needed to realize all required weak
+comparisons in strong Bruhat order? If a longest chain has $L\ge1$ steps,
+the maximum of this minimum over all assignments is $L(m-2)+1$ for
+$m\ge3$, and $\lceil L/2\rceil$ for $m=2$. We give an algorithm for
+each instance, with a matching lower-bound path. A common order of the
+new letters always suffices. We also determine the exact obstruction to
+a single maximum insertion followed by paired suffix swaps and give a
+weighted audit of a known bijection.
+\end{abstract}
+
+\section{A comparison with room to move}
+
+Write $R_u(i,q)$ for the number of entries at most $q$ among the first
+$i$ letters of a permutation $u$ of $[m]$. Use the standard rank
+criterion for strong Bruhat order.
+\[
+ u\le v \quad\Longleftrightarrow\quad R_u(i,q)\ge R_v(i,q)
+   \quad (0\le i,q\le m).
+\]
+Equivalently, at every prefix length the sorted left prefix is
+componentwise at most the sorted right prefix. See
+\href{https://doi.org/10.37236/1246}{Bj\"orner and Brenti} for the
+tableau criterion and its refinement.
+
+Let $P$ be a finite nonempty poset. At each $x\in P$ fix a word
+$w_x\in S_m$, $m\ge1$. A completion inserts each of $m+1,\ldots,m+k$
+exactly once in every word. Deleting the new letters recovers each
+original word. We require $W_x\le W_y$ whenever $x<y$ in $P$, and
+place no constraint on incomparable vertices. Equality of completed
+words is allowed. Let $K(P,w)$ be the least possible $k$. Even the
+chain $21,12,21,12$ needs two new letters per word, although each
+adjacent pair individually needs at most one.
+
+\begin{theorem}\label{extreme}
+Let $L$ be the number of edges in a longest chain of $P$. Then
+\[
+ \max_w K(P,w)=
+ \begin{cases}
+ 0 & L=0\ \mathrm{or}\ m=1,\\
+ \lceil L/2\rceil & m=2,\\
+ L(m-2)+1 & m\ge3,\ L\ge1 .
+ \end{cases}
+\]
+The maximum is the same if one prescribes any single common order
+of the new symbols in advance. In fact this restriction does not change
+the minimum for any individual assignment.
+\end{theorem}
+
+Our starting point was a paired insertion in a map of Pan, Skandera
+and Wang. Their all-size theorem concerns a particular pair of
+permutations. Here the input words are arbitrary, and the same
+placement at a vertex must serve all its incoming and outgoing comparisons.
+
+\section{An exact computation for a given assignment}
+
+Represent the constraints by an acyclic directed graph $G=(P,E)$
+generating the order, for instance its cover relations. For an edge
+with words $u,v$ put
+\[
+ H_{uv}(j)=\min\{i: R_u(i,q)\ge R_v(j,q)\ \,\mathrm{for\ all}\ 0\le q\le m\}.
+\]
+The set contains $m$. The function is nondecreasing, $H(0)=0$, and
+$H(j)\ge j$ by taking $q=m$. Let $T_x(j)$ be the position of the
+$j$th old letter of $w_x$ in $W_x$, for $1\le j\le m$, and set
+$T_x(0)=0$.
+
+\begin{lemma}\label{edge}
+Every completion satisfies
+\[
+       T_x(H_{uv}(j))\le T_y(j)
+       \qquad(x\to y,\ u=w_x,\ v=w_y,\ 1\le j\le m).
+\]
+Conversely, increasing position lists in $[m+k]$ satisfying the displayed
+constraints give a completion by filling the unoccupied positions in
+any common order of the new symbols.
+\end{lemma}
+
+\begin{proof}
+At the time of the $j$th old right letter, rank comparison at the old
+cuts requires at least $H_{uv}(j)$ old left letters. This proves necessity
+without assumptions on the new letters. Conversely consider any time
+$t$, with $i$ old letters on the left and $j$ on the right. The inequality
+at $T_y(j)$ gives $i\ge H_{uv}(j)$, also true when $j=0$. The old cuts
+therefore work. At a higher cut let $F(a)$ count the qualifying symbols
+in the first $a$ places of the common new order. Since $i\ge j$ and
+$F$ increases by at most one per step,
+\[
+       i+F(t-i)\ge j+F(t-j).
+\]
+Thus every cut works.
+\end{proof}
+
+\begin{theorem}\label{algorithm}
+The coordinatewise earliest feasible old positions are given by
+$T_x(0)=0$ and
+\[
+ T_y(j)=\max\Big(\{T_y(j-1)+1\}\ \cup\
+       \{T_x(H_{w_x w_y}(j)):x\to y\}\Big).
+\]
+The optimum is $\max_y T_y(m)-m$. These positions and a certificate of
+optimality can be computed in
+$O(m|P|+m\log(m+1)|E|)$ time and $O(m|P|+|E|)$ space.
+\end{theorem}
+
+\begin{proof}
+Process vertices in topological order and each word from left to right.
+Every candidate on the right is a lower bound, by Lemma~\ref{edge}
+or strict increase within a word. Induction gives minimality. The
+result satisfies all the inequalities, proving feasibility at the
+claimed length. To certify the lower bound trace a maximizing term
+backwards from a last position. Each step within a word costs one.
+At a cross step from index $i$ on the left to $j$ on the right, supply
+one cut $q$ with $R_u(i-1,q)<R_v(j,q)$. This certifies that the $i$th
+left letter must be present by the time of the $j$th right letter.
+The path begins with a first old letter at time at least one. Counting
+within-word steps gives the claimed finishing time as a lower bound.
+
+For one edge maintain the $m$ differences
+$R_u(i,q)-R_v(j,q)$, $1\le q\le m$, initially zero.
+Advance $j$ by one, subtracting one on the suffix of cuts beginning at
+$v_j$. While the minimum is negative, record a minimizing cut and
+advance $i$ by one, adding one on the suffix beginning at $u_i$.
+Monotonicity of $H$ shows that the first successful $i$ is $H(j)$.
+If no new left step was needed, the previous witness at $i-1$ is still
+valid since right ranks only increase. Both pointers advance at most
+$m$ times. A segment tree supports these additions and minimum queries
+in logarithmic time. For each incoming edge update the current row of
+lower bounds and discard its temporary arrays. Propagation along this
+row, keeping one predecessor per cell, completes the computation.
+\end{proof}
+
+For fixed $k$ and fixed common order the feasible schedules, when
+nonempty, form a distributive lattice. Coordinatewise minimum and
+maximum both preserve strict increase within a word and each weak
+cross inequality. The insertion positions of the old letters determine
+the completed words uniquely.
+
+\paragraph{Two words.}
+The minimum is
+$d(u,v)=\max_j(H_{uv}(j)-j)$.
+Indeed $T_x(i)\ge i$ and $T_y(j)\le j+k$ force this lower bound.
+Use the entire old left word first and the entire old right word last
+to attain it. If $P_w(q,r)$ is the position of the $r$th entry of $w$
+at most $q$, then
+\[
+ d(u,v)=\max_{1\le r\le q\le m}
+      \big(P_u(q,r)-P_v(q,r)\big).
+\]
+The $r$th qualifying left letter must be available at the corresponding
+right event. Conversely these events certify every old cut. This formula
+gives the directed triangle inequality, and $d(u,v)=0$ exactly when $u\le v$.
+
+For one maximum inserted at positions $p$ on the left and $s$ on the
+right, let $B=\{j:H(j)>j\}$. There is no solution when $d>1$.
+When $B$ is empty all $s\le p$ work. In the remaining case $d=1$,
+the exact region is $s\le\min B$ and $p\ge\max B+2$.
+In fact for $j\in B$ the left letter $j+1$ in the old order must have
+arrived by the $j$th right event, forcing both restrictions. All other
+events need only $s\le p$.
+
+\section{A one-bit bound and sharp chains}
+
+Assume $m\ge3$. Define $g(w)=1$ if $w$ begins with 1 or with the pair
+$2,1$, and let it be zero otherwise.
+
+\begin{lemma}
+For any two words of size $m\ge3$,
+\[
+                 d(u,v)\le m-2+g(v)-g(u).
+\]
+\end{lemma}
+\begin{proof}
+Each difference in the position formula is at most $m-q$, because
+$r\le P_w(q,r)\le m-q+r$. To reach $m-1$, the value 1 must be last
+in $u$ and first in $v$. This gives $g(u)=0$ and $g(v)=1$.
+
+Only the case $g(u)=1$, $g(v)=0$ needs a further saving. The value 1
+lies among the first two entries of $u$, and occurs after the first
+entry in $v$. The difference for $q=1$ is at most zero. For $q=2$
+the first qualifying letter in $u$ is already at position 1.
+The second qualifying letter in $v$ occurs at position at least 3,
+since neither $1,2$ nor $2,1$ is its opening pair. Both differences
+are at most $m-3$. Larger cuts already have this bound.
+\end{proof}
+
+\begin{proof}[Upper bound in Theorem~\ref{extreme}]
+The cases $m=1$ and $L=0$ need no changes. Otherwise write $\ell(x)$
+for the maximum number of edges on a chain ending at $x$. For $m\ge3$
+place $w_x$ as a single block after
+\[
+                    a_x=(m-2)\ell(x)+g(w_x)
+\]
+new letters. Each offset is at most $L(m-2)+1$. On each edge
+$a_y-a_x\ge d(w_x,w_y)$, so Lemma~\ref{edge} applies.
+For $m=2$ the only positive distance is one from $21$ to $12$.
+Use as offset the largest sum of edge distances on a path ending at
+the given vertex. Two positive steps cannot be consecutive. The offset
+is at most $\lceil L/2\rceil$, and again all edges work.
+\end{proof}
+
+\begin{proof}[Lower bound in Theorem~\ref{extreme}]
+It suffices to prescribe the words on one longest chain, assigning the
+remaining vertices arbitrarily. Write $D_x(j)=T_x(j)-j$, a nondecreasing
+sequence in $[0,k]$. If a cut requires the $a$th old left letter by the
+$b$th old right letter, then
+\[
+                    D_y(b)\ge D_x(a)+a-b .
+\]
+When $m=2$, alternate $21,12$ starting at $21$. For the transition to
+$12$ the value 1 forces the delay at position 1 to be at least one more
+than the preceding delay at position 2. For the transition back, the
+second-position delay cannot decrease. This forces $\lceil L/2\rceil$.
+
+For $m\ge3$ use
+\[
+ U=(2,3,\ldots,m,1),\qquad V=(1,4,5,\ldots,m,2,3),
+ \qquad Z=(1,3,4,\ldots,m,2),
+\]
+omitting empty runs, and let $I$ be the identity. In $U\to V$ the
+value 1 forces $(a,b)=(m,1)$. In $V\to U$ use the second value at most
+3, giving $(a,b)=(m-1,2)$. Since the delay in $V$ cannot decrease from
+position 1 to position $m-1$, the two-step sequence $U,V,U$ increases
+the delay at position $m$ by at least
+$(m-1)+(m-3)=2(m-2)$.
+
+For $L=2r+1$ concatenate $r$ such two-step sequences and finish with
+$U\to V$, gaining a final $m-1$. For $L=2r+2$ instead finish with
+$U\to Z\to I$. The value 1 first gives a gain of $m-1$, then the
+second value at most 2 gives $m-2$ more. Both constructions force
+$k\ge L(m-2)+1$.
+\end{proof}
+
+For example at $m=4$ on the chain $2341,1423,2341,1423$ the earliest
+old positions are
+\[
+\begin{array}{c|rrrr}
+2341&1&2&3&4\\
+1423&4&5&6&7\\
+2341&4&6&7&8\\
+1423&8&9&10&11 .
+\end{array}
+\]
+The last old letter cannot arrive before time 11, so seven new letters
+are necessary even though no single comparison ever requires more
+than three.
+
+\section{One maximum with paired suffix swaps}
+
+We return to the local insertion that motivated the question. Let
+$u\le v$ in $S_m$. On the left insert $m+1$ at $p$. On the right
+insert it at $s$, then swap the first two old letters after it, the next
+two, and so on. Thus $1\le p,s\le m+1$ and $m+1-s$ is even.
+
+\begin{proposition}
+Let $b$ be the largest $t\in[2,m]$ congruent to $m$ modulo two
+for which some $q$ satisfies
+\[
+        v_t\le q<v_{t-1},\qquad R_u(t-1,q)=R_v(t-1,q),
+\]
+with $b=0$ when no such $t$ exists. The lifted comparison holds
+exactly for $s\le p$ and $b<p$. In particular one test handles every
+legal right insertion position.
+\end{proposition}
+\begin{proof}
+If $p<s$, the value cut $m$ at time $p$ fails. Assume $s\le p$.
+At times $t<p$ the old rank comparison suffices since the old letters
+on the right form a subset of its first $t$ old letters. At $t\ge p$
+both new maxima are present. If $t-s$ is even, use the old comparison
+at $t-1$. Otherwise the right prefix has replaced $v_{t-1}$ by $v_t$.
+It gains a unit precisely on the displayed interval, where the old
+margin must therefore be positive. The odd offsets are exactly
+$t\equiv m\pmod 2$. This proves the test and identifies a failing cell
+whenever $s\le p\le b$.
+\end{proof}
+
+\paragraph{What was already proved.}
+In \href{https://arxiv.org/abs/2606.13162}{their June paper}, Pan,
+Skandera and Wang gave a map from permutations preserving the two
+consecutive blocks of sizes $\lfloor n/2\rfloor,\lceil n/2\rceil$
+to permutations preserving position parity. They asked whether each
+input lies below its image. They proved this for all $n\ge4$ in
+\href{https://arxiv.org/abs/2610.04809v2}{Theorem 8.17 of the October paper}.
+A separate \href{https://www.trureturing.org/research/psw-bruhat-increasing-bijection/}{trureturing treatment}
+also gives a formal proof. The local test here concerns arbitrary comparable
+inputs. It does not assert priority for their theorem.
+
+\paragraph{A reproducible cut count.}
+At a value cut $q$, record the two bit strings marking letters at most $q$
+in the input and its image. Start with the four base pairs
+\[
+ 1234\mapsto1234,\quad1243\mapsto1432,\quad
+ 2134\mapsto3214,\quad2143\mapsto3412 .
+\]
+For each new length $n$ and each possible position
+$p=\lfloor n/2\rfloor+1,\ldots,n$ of the new maximum, take $s=2p-n$.
+At odd $n$ retain both old bit strings. At even $n$ the map uses
+reverse complementation on length $n-1$, sending the old cut $q$ to
+$n-1-q$ and both strings to their reversed bitwise complements.
+Insert a zero at $p$ and at $s$ respectively, applying the paired swaps
+in the second string. Add the all-ones cut $n$ separately.
+
+Deleting the maximum recovers the previous input, up to the prescribed
+reverse complement. Thus these transitions, adding multiplicities for
+coincident string pairs, give the exact frequencies at every cut.
+Every prefix comparison is readable directly from its two strings.
+Against explicit words through length 11, the full histograms agree.
+At length 20 there are 6,210,528 states summed across cuts, accounting
+for $13{,}168{,}189{,}440{,}000$ inputs at each cut. All comparisons pass.
+The calculation works with multiplicities throughout.
+
+There is a numerical cross-check independent of the recursion.
+The sum of the old rank margins over all proper positive cuts and
+prefixes equals $\sum_i i(u_i-v_i)$, by counting each entry's
+contribution. In the two uniform classes the expected letter at a
+position is the mean of its block or parity class respectively.
+Consequently for $n=2a$ the expected sum is $a(a^2-1)/2$, and for
+$n=2a+1$ it is $n a(a+1)/4$. The weighted totals agree at every
+tested length. No reconstruction of missing historical shards is needed.
+
+\paragraph{Verification.}
+The \href{https://github.com/sarveshkapre/discoveries/tree/73e547af3f2ff02111a1b23e968a9b1ea9e4a8a5/solves/parity-bruhat}{proof package} includes a solver returning
+the old positions and a lower-bound path. A separate verifier checks
+actual extended tableaux and witnesses. Among other controls it tests
+all 533,416 plain single insertions on ordered pairs through size five,
+the suffix criterion on 71,425 cases including right insertions after
+the left one, and 648,000 placement tests on three words of size three.
+The four Lean modules prove the rank bound and offset construction,
+the event implications and lattice inequalities, the forced gains of
+the extremal chains for $m\ge3$, and the suffix test from prefix
+formulas. The identification of the rank model with permutation
+insertions, the algorithm analysis and the numerical audits are separate.
+
+\paragraph{Assistance.}
+Sarvesh Kapre used OpenAI Codex to develop the arguments, write and check
+the formalization and computations, and draft this manuscript.
+\end{document}

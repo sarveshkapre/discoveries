@@ -1,0 +1,267 @@
+{
+  "slug": "six-set-packings",
+  "title": "Ten-block stability of a six-set packing on 58 points",
+  "records": [
+    "packing-six-exchanges",
+    "packing-six-group-resolution",
+    "packing-six-leave-degrees",
+    "packing-six-leave-extension",
+    "packing-six-group-impossibility",
+    "packing-six-group-filling",
+    "packing-six-plane-obstructions",
+    "packing-six-prime-symmetry",
+    "packing-six-coordinate-exchanges",
+    "packing-six-shortening",
+    "packing-six-orbit-exchanges",
+    "packing-six-steiner-extensions",
+    "packing-six-homothety",
+    "packing-six-phase-samples",
+    "packing-six-known-interval",
+    "packing-six-repair-controls"
+  ],
+  "author": "Sarvesh Kapre",
+  "source": "https://github.com/sarveshkapre/discoveries/tree/a6f5c10ee4bfdd509cd6511633d6393ad6b356d1/solves/six-set-packings",
+  "source_date": "2026-12-15",
+  "category": "Combinatorial designs and constant weight codes",
+  "verification": "The exchange bound is computational. Lean verifies the reduction and structural restrictions on 56 to 58 points. The minimum order for 100 blocks remains between 56 and 59 in this work.",
+  "lean": "4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "targets": [
+    "ExchangeAnchor",
+    "GroupDesign",
+    "Leave",
+    "OrbitProfiles",
+    "PackingBound",
+    "PackingWitness",
+    "PlaneBound"
+  ],
+  "public_files": {
+    "ExchangeAnchor.lean": {
+      "path": "solves/six-set-packings/ExchangeAnchor.lean",
+      "git_blob": "fb22a008933906df01b23803c40cbc3694aee871"
+    },
+    "GroupDesign.lean": {
+      "path": "solves/six-set-packings/GroupDesign.lean",
+      "git_blob": "2c13844477d1298ff181024f9b3d3d618719996b"
+    },
+    "LICENSE": {
+      "path": "solves/six-set-packings/LICENSE",
+      "git_blob": "1caf8566a272db2daec63d11403bf30dde6d714b"
+    },
+    "Leave.lean": {
+      "path": "solves/six-set-packings/Leave.lean",
+      "git_blob": "b33212f66592809fee181828b2c2772013849c74"
+    },
+    "OrbitProfiles.lean": {
+      "path": "solves/six-set-packings/OrbitProfiles.lean",
+      "git_blob": "857cc588f15029f8bd96223cb035fff616a63706"
+    },
+    "PackingBound.lean": {
+      "path": "solves/six-set-packings/PackingBound.lean",
+      "git_blob": "a690efdbac3c60a9bd8b3930e71c3a69b130a3af"
+    },
+    "PackingWitness.lean": {
+      "path": "solves/six-set-packings/PackingWitness.lean",
+      "git_blob": "77bffd07bdc37be79ca64086a7e508335cabb42d"
+    },
+    "PlaneBound.lean": {
+      "path": "solves/six-set-packings/PlaneBound.lean",
+      "git_blob": "4a066eb1e6edd6aade18a3ed613a18a9f147db76"
+    },
+    "autos.py": {
+      "path": "solves/six-set-packings/autos.py",
+      "git_blob": "28abb467a5b5ee8144e025ad3f71e4e19ed385c6"
+    },
+    "checks.py": {
+      "path": "solves/six-set-packings/checks.py",
+      "git_blob": "4568bc38ee54182e00b57764225848a78a31b081"
+    },
+    "cross.cpp": {
+      "path": "solves/six-set-packings/cross.cpp",
+      "git_blob": "4685155b73121286d10e68bcedb8f5468a6f4abf"
+    },
+    "exchanges.py": {
+      "path": "solves/six-set-packings/exchanges.py",
+      "git_blob": "b4140c1767acebf20db90c980b4a977ca0ef6d96"
+    },
+    "extend.cpp": {
+      "path": "solves/six-set-packings/extend.cpp",
+      "git_blob": "00c852ad36f2819f03947d648f5773557da269a5"
+    },
+    "factors57-batch.txt.gz": {
+      "path": "solves/six-set-packings/factors57-batch.txt.gz",
+      "git_blob": "3378295945fb0e48995c0c45b9f55666338d66fc"
+    },
+    "fivefold.cpp": {
+      "path": "solves/six-set-packings/fivefold.cpp",
+      "git_blob": "408b857661bf44679b4cf4f1dc6d667e77477d9c"
+    },
+    "hashes.json": {
+      "path": "solves/six-set-packings/hashes.json",
+      "git_blob": "c3fd162c231baee91821a77a714c10f9881dda6c"
+    },
+    "lake-manifest.json": {
+      "path": "solves/six-set-packings/lake-manifest.json",
+      "git_blob": "c17e8a173afc6d93f86194a29670e93ebe1d59d1"
+    },
+    "lakefile.toml": {
+      "path": "solves/six-set-packings/lakefile.toml",
+      "git_blob": "f4e24b5d82f04c1687f236270e78f669d13d1543"
+    },
+    "lean-toolchain": {
+      "path": "solves/six-set-packings/lean-toolchain",
+      "git_blob": "a8afa7d1b02d96f0671eba854a8dc4b416beb473"
+    },
+    "neighbors.cpp": {
+      "path": "solves/six-set-packings/neighbors.cpp",
+      "git_blob": "4b086c795cf3cb9f5c59004eb1826a8ff3993e77"
+    },
+    "orbit_exchanges.cpp": {
+      "path": "solves/six-set-packings/orbit_exchanges.cpp",
+      "git_blob": "8e2e044b4dc15c0cbeaa64f1f118028c037b3c95"
+    },
+    "paper.pdf": {
+      "path": "solves/six-set-packings/paper.pdf",
+      "git_blob": "06ef244dddfca92b9d3f5fc2a97c584d5af33966"
+    },
+    "paper.tex": {
+      "path": "solves/six-set-packings/paper.tex",
+      "git_blob": "efb071257fa110fc9948792361de872928d4f62b"
+    },
+    "pg11-58-best.txt": {
+      "path": "solves/six-set-packings/pg11-58-best.txt",
+      "git_blob": "8a9661a63d02f411400c7dd171e721471d994a30"
+    },
+    "plane_homology.cpp": {
+      "path": "solves/six-set-packings/plane_homology.cpp",
+      "git_blob": "cb8ab333858b60110b9d3e58c4743a7bfcb04548"
+    },
+    "point_exchanges.py": {
+      "path": "solves/six-set-packings/point_exchanges.py",
+      "git_blob": "ba68297fca0e47885f2ab4bac5c284d29869c3b1"
+    },
+    "preview.png": {
+      "path": "solves/six-set-packings/preview.png",
+      "git_blob": "3f3359281aa96232f6fb4a147b7da8586987abc1"
+    },
+    "profile-factors57.txt.gz": {
+      "path": "solves/six-set-packings/profile-factors57.txt.gz",
+      "git_blob": "abb3840e717f29acd02e93eb336cb67efad07112"
+    },
+    "projective_search.cpp": {
+      "path": "solves/six-set-packings/projective_search.cpp",
+      "git_blob": "55e80330a00cb8eb8e7f46a203575683395d9c4d"
+    },
+    "replay.txt": {
+      "path": "solves/six-set-packings/replay.txt",
+      "git_blob": "f883fee810c30fc634aa78ed8f0512d8324793ee"
+    },
+    "search.cpp": {
+      "path": "solves/six-set-packings/search.cpp",
+      "git_blob": "0d44194ae39dd8e5e94a753dd01f32ef4ec67752"
+    },
+    "seed58-repair-best.txt": {
+      "path": "solves/six-set-packings/seed58-repair-best.txt",
+      "git_blob": "3cfc9b76e9f05ce7a4c11c5d31ea66c3af4058e4"
+    },
+    "seed_orbit_repair.cpp": {
+      "path": "solves/six-set-packings/seed_orbit_repair.cpp",
+      "git_blob": "0079b46123e425a8f117ed69f0d310ed59bf6e51"
+    },
+    "seed_orbits.cpp": {
+      "path": "solves/six-set-packings/seed_orbits.cpp",
+      "git_blob": "cbd8a3ceead2f2d2bd6d3fab1ab6bfe1124254a7"
+    },
+    "seed_symmetry.py": {
+      "path": "solves/six-set-packings/seed_symmetry.py",
+      "git_blob": "bedbfec85a77f027f767f22acccfd54668bbd6c0"
+    },
+    "shorten.py": {
+      "path": "solves/six-set-packings/shorten.py",
+      "git_blob": "7dfe3ac3b86b70c8435022f63d08f344d72e17a3"
+    },
+    "signs57-all.txt.gz": {
+      "path": "solves/six-set-packings/signs57-all.txt.gz",
+      "git_blob": "7626cbd49b6566888228feb99ed7e16fea884928"
+    },
+    "signs57-batch.txt.gz": {
+      "path": "solves/six-set-packings/signs57-batch.txt.gz",
+      "git_blob": "6881f0f00e97d9942a7a1cd07e39f0c852758834"
+    },
+    "sixfold-skeletons.txt.gz": {
+      "path": "solves/six-set-packings/sixfold-skeletons.txt.gz",
+      "git_blob": "b2c6f396f278c5a32f7daa7adadf8e3895148001"
+    },
+    "sixfold_grams.py": {
+      "path": "solves/six-set-packings/sixfold_grams.py",
+      "git_blob": "b55ac43c4710846fceeb49338f04251211935f4e"
+    },
+    "sixfold_lift.py": {
+      "path": "solves/six-set-packings/sixfold_lift.py",
+      "git_blob": "43e0ffcb32312c182ebcc11beb5f0dbb8e59bde5"
+    },
+    "sixfold_profiles.cpp": {
+      "path": "solves/six-set-packings/sixfold_profiles.cpp",
+      "git_blob": "788789a7a6b51ea022be1e51493dbd80220a7b0f"
+    },
+    "sixfold_residues.py": {
+      "path": "solves/six-set-packings/sixfold_residues.py",
+      "git_blob": "0088f4cab8fa545147368c4bf37ed4aea56d49b0"
+    },
+    "sixfold_search.cpp": {
+      "path": "solves/six-set-packings/sixfold_search.cpp",
+      "git_blob": "5cb97e848c9ea5f7d92ada3b61f58f125402bbb0"
+    },
+    "sixfold_signs.cpp": {
+      "path": "solves/six-set-packings/sixfold_signs.cpp",
+      "git_blob": "c508eec9f3e532565100bb6547536b65750c8af2"
+    },
+    "sixfold_skeleton.py": {
+      "path": "solves/six-set-packings/sixfold_skeleton.py",
+      "git_blob": "8324f3203b5bd2e626e28608f59af66126159f65"
+    },
+    "skeletons57-batch.txt.gz": {
+      "path": "solves/six-set-packings/skeletons57-batch.txt.gz",
+      "git_blob": "dceff76f066c612cc73712e14f7f17f6204c3c01"
+    },
+    "steiner_color.cpp": {
+      "path": "solves/six-set-packings/steiner_color.cpp",
+      "git_blob": "315c70ea1f97203ec4636858011106dfcc102525"
+    },
+    "steiner_data.py": {
+      "path": "solves/six-set-packings/steiner_data.py",
+      "git_blob": "1dded8f83cd0a54b1fb7e6090b2392c4431565e5"
+    },
+    "steiner_obstruction.cpp": {
+      "path": "solves/six-set-packings/steiner_obstruction.cpp",
+      "git_blob": "c4dcf7f9024a10aea7b51c1f0dc7253838b8a035"
+    },
+    "tally.cpp": {
+      "path": "solves/six-set-packings/tally.cpp",
+      "git_blob": "70528478d70d429416a73d8bfa61dd87f9ae4ea9"
+    },
+    "test_exchange.cpp": {
+      "path": "solves/six-set-packings/test_exchange.cpp",
+      "git_blob": "73f473d027d10461f8b59c61dbccdf49f881b625"
+    },
+    "verify_neighbors.cpp": {
+      "path": "solves/six-set-packings/verify_neighbors.cpp",
+      "git_blob": "fe0ed8cb31ce9d056d49c10b03d8b617b5658f62"
+    },
+    "verify_sixfold_residues.py": {
+      "path": "solves/six-set-packings/verify_sixfold_residues.py",
+      "git_blob": "dae3adc70b983fa266a29b7b21dc7494a8052bc6"
+    },
+    "verify_steiner_obstruction.py": {
+      "path": "solves/six-set-packings/verify_steiner_obstruction.py",
+      "git_blob": "9bbafd79ea7a840133ebbc34cfa05953f4919874"
+    }
+  },
+  "paper": {
+    "version": "v1",
+    "edition": "Author preprint, December 15, 2026",
+    "sha256": "cba0ea1f1cbce0beabe60c3ff5e5703a0d91e4655063cce261eb42a09be6a9ff",
+    "url": "https://github.com/sarveshkapre/discoveries/blob/9c444889b156e839a9b3268817d6e5149d61fff1/solves/six-set-packings/paper.pdf"
+  },
+  "revision": "9c444889b156e839a9b3268817d6e5149d61fff1"
+}

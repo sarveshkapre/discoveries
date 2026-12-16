@@ -1,0 +1,61 @@
+Lean 4.33.1 with Mathlib at 0df444a360eaa60ab8c11dca51a86af692955474
+All 4 source modules compiled and passed individual kernel replay.
+
+'FirstClause.Stable.excludes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstClause.lastHole' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstClause.automaticWidth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstClause.earlyWidth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PigeonholeFourteen.witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PigeonholeSixteen.witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+replaying RupDefinitions
+replaying FirstClause
+replaying Fourteen
+replaying Sixteen
+
+$ python3 -B -s check.py
+five-4x3.json: 5 chronological learned clauses ending in empty.
+nineteen-5x4.json: 19 chronological learned clauses ending in empty.
+trace16.json: 16 chronological learned clauses ending in empty.
+public15.json: 15 chronological learned clauses ending in empty.
+discussion15.json: 15 chronological learned clauses ending in empty.
+trace14.json: 14 chronological learned clauses ending in empty.
+PHP(4,3): 214 minimal initial RUP clauses in 6 orbits; 24 non-tautological representative input resolutions checked.
+PHP(5,4): 4505 minimal initial RUP clauses in 11 orbits; 90 non-tautological representative input resolutions checked.
+All 531,441 ternary partial assignments checked: 304 stable, 736 distinct clauses falsified by a stable assignment, 950 candidates including the 214 primes.
+
+$ python3 -B -s staircases.py
+PHP(4,3): 214 minimal initial RUP clauses in 6 orbits; 24 non-tautological representative input resolutions checked.
+PHP(4,3): 214 clauses, 6 orbits, max width 3, orbits expanded
+PHP(5,3): 350 clauses, 6 orbits, max width 3, orbits expanded
+  collision pins ()         forced 0 width 2 size 40
+  automatic pins ()         forced 3 width 6 size 1440
+  early     pins ()         forced 0 width 4 size 5
+  early     pins ()         forced 1 width 6 size 40
+  automatic pins (1,)       forced 2 width 4 size 1440
+  early     pins (1,)       forced 0 width 4 size 80
+  automatic pins (2,)       forced 1 width 3 size 240
+  automatic pins (1, 1)     forced 1 width 3 size 720
+  automatic pins (3,)       forced 0 width 3 size 20
+  automatic pins (2, 1)     forced 0 width 3 size 240
+  automatic pins (1, 1, 1)  forced 0 width 3 size 240
+PHP(5,4): 4505 minimal initial RUP clauses in 11 orbits; 90 non-tautological representative input resolutions checked.
+PHP(5,4): 4,505 clauses, 11 orbits, max width 6, orbits expanded
+PHP(6,4): 8,670 clauses, 11 orbits, max width 6, orbits expanded
+PHP(6,5): 140,886 clauses, 20 orbits, max width 10, orbits expanded
+PHP(7,5): 313,992 clauses, 20 orbits, max width 10, representatives checked
+PHP(7,6): 6,014,533 clauses, 34 orbits, max width 15, representatives checked
+PHP(8,6): 15,258,768 clauses, 34 orbits, max width 15, representatives checked
+PHP(8,7): 338,459,136 clauses, 57 orbits, max width 21, representatives checked
+PHP(9,7): 964,551,492 clauses, 57 orbits, max width 21, representatives checked
+PHP(9,8): 24,398,707,761 clauses, 91 orbits, max width 28, representatives checked
+PHP(10,8): 77,223,626,190 clauses, 91 orbits, max width 28, representatives checked
+Normalized identities verified for n = 3 through 30.
+Partial sum through t = 30: 1.66806855651486
+
+Checked the 14- and 16-row JSON lists against the Lean clauses, including signs and ordering.
+RupDefinitions.lean combines ProofComplexity.lean (blob 29bbeaea1c54e4d2840f48f4e326ed1e08a05f60)
+and SearchRUP.lean (blob d02cd6f8f17bf271bed574438f323b47bece1a5d) from open-goat/pequalnp-proofs
+revision 7da7d81614b93ea808c11ac27f27136942fec385 under Apache 2.0.
+The inputs are licensed separately. See LICENSE-Apache-2.0.
+The enumeration and the general classification are separate from the formal traces.

@@ -1,0 +1,172 @@
+{
+  "slug": "additive-assignment-benchmarks",
+  "title": "Sharp limits for additive scores on permutation tests",
+  "records": [
+    "atlas-assignment-ceiling",
+    "atlas-assignment-information",
+    "atlas-assignment-two-experts",
+    "atlas-assignment-seven-experts",
+    "atlas-assignment-sparse-designs",
+    "atlas-assignment-seven-coverage",
+    "atlas-assignment-binary-logloss",
+    "atlas-assignment-loss-residual",
+    "atlas-assignment-fractional-five",
+    "atlas-assignment-balanced-budgets",
+    "atlas-assignment-nested-budgets",
+    "atlas-assignment-two-token",
+    "atlas-assignment-saturated-designs"
+  ],
+  "author": "Sarvesh Kapre",
+  "source": "https://github.com/sarveshkapre/discoveries/tree/ec5bf1dfa5ec8013667c57b51c023e84143590ee/solves/additive-assignment-benchmarks",
+  "source_date": "2026-12-15",
+  "category": "Discrete mathematics",
+  "verification": "A single table attains the longest increasing subsequence bound at every threshold. Two tables attain the union bound through six labels. At seven, the optimum lies between 20,436 and 20,664 of 35,280. We also classify all balanced four-label panels and give exact small designs for incomplete pairwise comparisons.",
+  "lean": "4.36.0",
+  "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "targets": [
+    "AdditiveCeiling",
+    "AtlasIncidence",
+    "PermutationLayers",
+    "SharedMaximum",
+    "SharpAssignment",
+    "ShiftDesign"
+  ],
+  "public_files": {
+    "AdditiveCeiling.lean": {
+      "path": "solves/additive-assignment-benchmarks/AdditiveCeiling.lean",
+      "git_blob": "08c476e652748c7a8d4312e384440422ce08cc1b"
+    },
+    "AtlasIncidence.lean": {
+      "path": "solves/additive-assignment-benchmarks/AtlasIncidence.lean",
+      "git_blob": "b4313596883aec2c5a661e829238808457af7c4c"
+    },
+    "LICENSE": {
+      "path": "solves/additive-assignment-benchmarks/LICENSE",
+      "git_blob": "1cadab39e352e2ba42c5a550b2bcab6011e88e72"
+    },
+    "PermutationLayers.lean": {
+      "path": "solves/additive-assignment-benchmarks/PermutationLayers.lean",
+      "git_blob": "212cd3131bd7b4e140938e1b2598d46ae87cc68d"
+    },
+    "SharedMaximum.lean": {
+      "path": "solves/additive-assignment-benchmarks/SharedMaximum.lean",
+      "git_blob": "cc32538a07509174fc9c3afae83a0bf3c5b933ba"
+    },
+    "SharpAssignment.lean": {
+      "path": "solves/additive-assignment-benchmarks/SharpAssignment.lean",
+      "git_blob": "f45da3d98a106f92ce089a78665eaa47a329fadc"
+    },
+    "ShiftDesign.lean": {
+      "path": "solves/additive-assignment-benchmarks/ShiftDesign.lean",
+      "git_blob": "f9d7539d7625ff1d9bb645beb294422408969fb6"
+    },
+    "binary.cpp": {
+      "path": "solves/additive-assignment-benchmarks/binary.cpp",
+      "git_blob": "fc7911dc17757291df92e743bf91bada24b75b43"
+    },
+    "binary.py": {
+      "path": "solves/additive-assignment-benchmarks/binary.py",
+      "git_blob": "45820ca922211ec860ab9d311a1d3436c09e189b"
+    },
+    "checks.json": {
+      "path": "solves/additive-assignment-benchmarks/checks.json",
+      "git_blob": "38703edc736fb3b88ed5f697ef6bf3d2b597cbd8"
+    },
+    "costs.json": {
+      "path": "solves/additive-assignment-benchmarks/costs.json",
+      "git_blob": "366d63c7e3c351f652031d9014636b3d737860d9"
+    },
+    "frontier.csv": {
+      "path": "solves/additive-assignment-benchmarks/frontier.csv",
+      "git_blob": "ad5d1b0bbd5947eea6d5a8d0c2cceb14f88a9ff1"
+    },
+    "incidence.py": {
+      "path": "solves/additive-assignment-benchmarks/incidence.py",
+      "git_blob": "50a3738b5bd2c23bc0e1489f772aaf29e3ecbba5"
+    },
+    "information.py": {
+      "path": "solves/additive-assignment-benchmarks/information.py",
+      "git_blob": "f204c51e9b3af0ae9c4ab51f9a0b97a8eebec402"
+    },
+    "lake-manifest.json": {
+      "path": "solves/additive-assignment-benchmarks/lake-manifest.json",
+      "git_blob": "a78588a5b0d053e0ad14d1b5cf2914ae2e4ac5b0"
+    },
+    "lakefile.toml": {
+      "path": "solves/additive-assignment-benchmarks/lakefile.toml",
+      "git_blob": "41fbb917da01ca645861277ebdfceb8a442c5fcf"
+    },
+    "latin.py": {
+      "path": "solves/additive-assignment-benchmarks/latin.py",
+      "git_blob": "abc7186640b24876637ad939f78b3fd1078ee41a"
+    },
+    "latin5.json": {
+      "path": "solves/additive-assignment-benchmarks/latin5.json",
+      "git_blob": "7839512a859b43bc917c6493cd317aaa4d10c4ab"
+    },
+    "lean-toolchain": {
+      "path": "solves/additive-assignment-benchmarks/lean-toolchain",
+      "git_blob": "00f848359b1cdaf7c12cd6b7acc5b4364752e154"
+    },
+    "orders.cpp": {
+      "path": "solves/additive-assignment-benchmarks/orders.cpp",
+      "git_blob": "6155e94a28f4274cea4de0c4618850333e8de549"
+    },
+    "panels.py": {
+      "path": "solves/additive-assignment-benchmarks/panels.py",
+      "git_blob": "198819ea8bac8717b3e5a241fc11234c9a8fe0e7"
+    },
+    "paper.pdf": {
+      "path": "solves/additive-assignment-benchmarks/paper.pdf",
+      "git_blob": "ab422a5b96524feeb4aa463aa6181f129b781ae4"
+    },
+    "paper.tex": {
+      "path": "solves/additive-assignment-benchmarks/paper.tex",
+      "git_blob": "9eb62c2970a95604b6ebdf8694533a5af6b90168"
+    },
+    "preview.png": {
+      "path": "solves/additive-assignment-benchmarks/preview.png",
+      "git_blob": "2dbde25f1cf5b9d184c69694cf2ae284f3ef1514"
+    },
+    "prices.py": {
+      "path": "solves/additive-assignment-benchmarks/prices.py",
+      "git_blob": "69c16076370c7979f1684fe9e1fb463aa724f176"
+    },
+    "replay.py": {
+      "path": "solves/additive-assignment-benchmarks/replay.py",
+      "git_blob": "00ae16bd5cb2427c1169496b982d087b92768b6e"
+    },
+    "replay.txt": {
+      "path": "solves/additive-assignment-benchmarks/replay.txt",
+      "git_blob": "96e4fe039f5f85393c27a83f0e4fc6d3bafe1f98"
+    },
+    "seven.cpp": {
+      "path": "solves/additive-assignment-benchmarks/seven.cpp",
+      "git_blob": "6f53f0eb3a528e3d5a2d21a3859d4bd77ad114b8"
+    },
+    "sparse.py": {
+      "path": "solves/additive-assignment-benchmarks/sparse.py",
+      "git_blob": "edac33ab8ffb3a60cddd0c9dd77d473bab76d02f"
+    },
+    "tables.json": {
+      "path": "solves/additive-assignment-benchmarks/tables.json",
+      "git_blob": "8df9d85328bbf9715c46cc1e158678f93c949a8c"
+    },
+    "triangles.cpp": {
+      "path": "solves/additive-assignment-benchmarks/triangles.cpp",
+      "git_blob": "2b2ebd8edb1c84fae2dd6e45c49101027aec8d30"
+    },
+    "two_token.py": {
+      "path": "solves/additive-assignment-benchmarks/two_token.py",
+      "git_blob": "9e2b09de6e794b23f61aa8c0d55a50efc65d32ba"
+    }
+  },
+  "paper": {
+    "version": "v1",
+    "edition": "Author preprint, December 15, 2026",
+    "sha256": "8e5f543249307f41fe400d949e66a6a60c9966a5275d07b756db70d3c7269c21",
+    "url": "https://github.com/sarveshkapre/discoveries/blob/396f24bdba39b716d1b766f348cdf5806313fb8f/solves/additive-assignment-benchmarks/paper.pdf"
+  },
+  "revision": "396f24bdba39b716d1b766f348cdf5806313fb8f",
+  "site_pending": true
+}

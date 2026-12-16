@@ -1,6 +1,6 @@
 # Community submissions
 
-177 distinct pull requests. A merged statement, partial proof or correction retains its role in the linked contribution record.
+195 distinct pull requests. A merged statement, partial proof or correction retains its role in the linked contribution record.
 
 ## lefttosolve2/open-math-agents
 
@@ -137,10 +137,28 @@
 
 ## crypto-conjura/crypto-conjura.github.io
 
-0 merged · 58 open · 0 closed without merge
+0 merged · 76 open · 0 closed without merge
 
 | Submission | Status | Contribution records |
 | --- | --- | --- |
+| [#335](<https://github.com/crypto-conjura/crypto-conjura.github.io/pull/335>) c/0095: restore absolute overlap and count typical SBP fibers | open | [Absolute overlap and typical symmetric perceptron fibers](<records/crypto-0095.md>) |
+| [#334](<https://github.com/crypto-conjura/crypto-conjura.github.io/pull/334>) c/0017: bound the cost of a public helper in the garbling compiler | open | [Public hints and query budgets in a garbling compiler](<records/crypto-0017.md>) |
+| [#333](<https://github.com/crypto-conjura/crypto-conjura.github.io/pull/333>) c/0039: quantify joint decoding under the printed quorum rule | open | [Joint decoding of two classical bits](<records/crypto-0039.md>) |
+| [#332](<https://github.com/crypto-conjura/crypto-conjura.github.io/pull/332>) c/0042: compare fixed and independent noise at the same search cutoff | open | [Fixed and independent noise at the same cutoff](<records/crypto-0042.md>) |
+| [#331](<https://github.com/crypto-conjura/crypto-conjura.github.io/pull/331>) c/0012: compare pairwise errors for full MDS mixing with unequal runs | open | [Pairwise error under sparse mixing](<records/crypto-0012.md>) |
+| [#330](<https://github.com/crypto-conjura/crypto-conjura.github.io/pull/330>) c/0029: clarify Definition 8 and give an oracle separation with classical advice | open | [A relativized comparison of one-way functions](<records/crypto-0029.md>) |
+| [#329](<https://github.com/crypto-conjura/crypto-conjura.github.io/pull/329>) c/0065: bound sender and recipient work in Construction 5.10 | open | [The cost of refreshing a broadcast group](<records/crypto-0065.md>) |
+| [#328](<https://github.com/crypto-conjura/crypto-conjura.github.io/pull/328>) c/0014: credit the three-move DL construction and compare correctness clauses | open | [Correctness in three-move blind signatures](<records/crypto-0014.md>) |
+| [#327](<https://github.com/crypto-conjura/crypto-conjura.github.io/pull/327>) c/0092: clarify Definition 4.2 and give a four-message sufficient condition | open | [A sufficient condition for four-message proofs](<records/crypto-0092.md>) |
+| [#326](<https://github.com/crypto-conjura/crypto-conjura.github.io/pull/326>) c/0054 and c/0055: separate injective key encodings from efficient decryption | open | [Injective key encodings and efficient recovery](<records/crypto-0054.md>) |
+| [#325](<https://github.com/crypto-conjura/crypto-conjura.github.io/pull/325>) c/0044: test quadratic images with shared factors and bound the degree of relations | open | [Low-degree relations in noisy quadratic images](<records/crypto-0044.md>) |
+| [#324](<https://github.com/crypto-conjura/crypto-conjura.github.io/pull/324>) c/0057 and c/0058: specialize small-field VOLE and bound adaptive key reads | open | [The cost of replicating VOLE keys](<records/crypto-0057.md>) |
+| [#323](<https://github.com/crypto-conjura/crypto-conjura.github.io/pull/323>) c/0019 and c/0020: test black-box helpfulness with stateless oracle answers | open | [Stateless oracles and black-box hashing](<records/crypto-0019.md>) · [A proposed counterexample for key agreement](<records/crypto-0020.md>) |
+| [#322](<https://github.com/crypto-conjura/crypto-conjura.github.io/pull/322>) c/0101: a proposed linear overhead bound for single-output obfuscation | open | [A proposed overhead bound for single-output obfuscation](<records/crypto-0101.md>) |
+| [#321](<https://github.com/crypto-conjura/crypto-conjura.github.io/pull/321>) Bound oracle calls for adaptive secret-key PIR with preprocessing (c/0107) | open | [Oracle costs for private retrieval with preprocessing](<records/crypto-0107.md>) |
+| [#320](<https://github.com/crypto-conjura/crypto-conjura.github.io/pull/320>) Prove the time-space lower bound for three-way collisions (c/0007) | open | [Three-way collisions without repeated queries](<records/crypto-0007.md>) |
+| [#319](<https://github.com/crypto-conjura/crypto-conjura.github.io/pull/319>) c/0061: propose a log-free upper bound for non-adaptive DDH with preprocessing | open | [A proposed log-free DDH bound](<records/crypto-0061.md>) |
+| [#318](<https://github.com/crypto-conjura/crypto-conjura.github.io/pull/318>) Bound short collisions with preprocessing and isolate a two-block obstruction (c/0050–0052) | open | [Short collisions in iterated hashing](<records/crypto-0050.md>) · [Repeated inverse rates in a two-block sponge](<records/crypto-0051.md>) · [A bound for scattered inverse arguments](<records/crypto-0052.md>) |
 | [#317](<https://github.com/crypto-conjura/crypto-conjura.github.io/pull/317>) c/0103: bound multi-instance extraction by the entropy threshold and error | open | [Entropy and error in multi-instance extraction](<records/crypto-0103.md>) |
 | [#316](<https://github.com/crypto-conjura/crypto-conjura.github.io/pull/316>) c/0034: preserve the binomial law in a high-success parity reduction | open | [A high-success parity reduction](<records/crypto-0034.md>) |
 | [#315](<https://github.com/crypto-conjura/crypto-conjura.github.io/pull/315>) c/0106: separate independent-key XOR under low-noise LPN | open | [Independent-key XOR at low noise](<records/crypto-0106.md>) |

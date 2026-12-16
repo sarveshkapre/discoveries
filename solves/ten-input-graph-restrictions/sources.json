@@ -1,0 +1,30 @@
+{
+  "8401": {
+    "author": "tmuniz1901-code",
+    "contribution": "https://github.com/open-goat/pequalnp-proofs/pull/16459",
+    "file": "https://github.com/open-goat/pequalnp-proofs/blob/c0ec02e8532355d9b4b2fb4986d41323c7b33b35/lean/PEqualNP/Outside/L_meta_8401.lean",
+    "git_blob": "b8b705b2c3813ce35512217bb007786b8c398319",
+    "statement": "theorem PEqualNP.Outside.L_meta_8401 : ∀ t : ℕ, PEqualNP.MetaComplexity.HasCircuitSize 8 (fun x : Fin 8 → Bool => (x 0 && x 1) || (x 0 && x 2) || (x 0 && x 3) || (x 0 && x 4) || (x 1 && x 2) || (x 1 && x 5) || (x 3 && x 4) || (x 3 && x 6) || (x 5 && x 6) || (x 5 && x 7) || (x 6 && x 7)) t → 15 ≤ t"
+  },
+  "136220": {
+    "author": "Henri-Mertens",
+    "contribution": "https://github.com/open-goat/pequalnp-proofs/pull/177985",
+    "file": "https://github.com/open-goat/pequalnp-proofs/blob/c0ec02e8532355d9b4b2fb4986d41323c7b33b35/lean/PEqualNP/Outside/L_meta_136220.lean",
+    "git_blob": "cfea99f0219a80a3bd9cbc66eed8c39518a48678",
+    "statement": "theorem PEqualNP.Outside.L_meta_136220 : (∀ t : ℕ, PEqualNP.MetaComplexity.HasCircuitSize 10 (fun x : Fin 10 → Bool => (x 0 && x 1) || (x 0 && x 9) || (x 1 && x 8) || (x 2 && x 3) || (x 2 && x 7) || (x 3 && x 6) || (x 4 && x 8) || (x 4 && x 9) || (x 5 && x 6) || (x 5 && x 7) || (x 6 && x 9) || (x 7 && x 8)) t → 17 ≤ t)"
+  },
+  "136358": {
+    "author": "Sheep12358",
+    "contribution": "https://github.com/open-goat/pequalnp-proofs/pull/180038",
+    "file": "https://github.com/open-goat/pequalnp-proofs/blob/c0ec02e8532355d9b4b2fb4986d41323c7b33b35/lean/PEqualNP/Outside/L_meta_136358.lean",
+    "git_blob": "fa852e420ed45d73ac4c09e8d168de6a6ddd748b",
+    "statement": "theorem PEqualNP.Outside.L_meta_136358 : (∀ t : ℕ, PEqualNP.MetaComplexity.HasCircuitSize 10 (fun x : Fin 10 → Bool => (x 0 && x 1) || (x 0 && x 7) || (x 1 && x 9) || (x 2 && x 3) || (x 2 && x 9) || (x 3 && x 9) || (x 4 && x 7) || (x 4 && x 8) || (x 5 && x 7) || (x 5 && x 9) || (x 6 && x 8) || (x 6 && x 9) || (x 8 && x 9)) t → 17 ≤ t)"
+  },
+  "136418": {
+    "author": "Henri-Mertens",
+    "contribution": "https://github.com/open-goat/pequalnp-proofs/pull/172323",
+    "file": "https://github.com/open-goat/pequalnp-proofs/blob/c0ec02e8532355d9b4b2fb4986d41323c7b33b35/lean/PEqualNP/Outside/L_meta_136418.lean",
+    "git_blob": "eb4727b33f9772a12f16065ea3f6b00fdfd8cb55",
+    "statement": "theorem PEqualNP.Outside.L_meta_136418 : (∀ t : ℕ, PEqualNP.MetaComplexity.HasCircuitSize 10 (fun x : Fin 10 → Bool => (x 0 && x 1) || (x 0 && x 2) || (x 1 && x 6) || (x 2 && x 9) || (x 3 && x 6) || (x 3 && x 7) || (x 4 && x 7) || (x 4 && x 9) || (x 5 && x 8) || (x 5 && x 9) || (x 6 && x 8) || (x 7 && x 9) || (x 8 && x 9)) t → 17 ≤ t)"
+  }
+}

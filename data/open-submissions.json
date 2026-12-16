@@ -463,5 +463,599 @@
       "crypto-conjura/crypto-conjura.github.io#317"
     ],
     "reviewNote": "The revised six-page note and finite checks are pinned to the December 13 submission. The general transfer bound awaits review."
+  },
+  {
+    "id": "crypto-0050",
+    "title": "Short collisions in iterated hashing",
+    "problem": "How tightly can a sequential game bound short Merkle–Damgård collisions with preprocessing?",
+    "field": "Hash-function theory",
+    "domain": "Cryptography",
+    "result": "The note proposes a sharper sequential upper bound and identifies a parameter range where the sequential game alone cannot yield the proposed advice bound.",
+    "kind": "Partial result",
+    "status": "Under review",
+    "date": "2026-12-15",
+    "method": "Sarvesh Kapre directed the research. OpenAI Codex developed the submitted arguments and checks.",
+    "links": [
+      {
+        "label": "Original question",
+        "url": "https://aicr.info/c/0050/"
+      },
+      {
+        "label": "GitHub PR #318",
+        "url": "https://github.com/crypto-conjura/crypto-conjura.github.io/pull/318"
+      },
+      {
+        "label": "Research note",
+        "url": "https://github.com/sarveshkapre/crypto-conjura.github.io/blob/b502f03340eadcfa9439eed6fd7b0e2bf501a355/c/0050/pdf/proof.pdf"
+      },
+      {
+        "label": "Checks",
+        "url": "https://github.com/sarveshkapre/crypto-conjura.github.io/blob/b502f03340eadcfa9439eed6fd7b0e2bf501a355/c/0050/check.py"
+      },
+      {
+        "label": "Source",
+        "url": "https://github.com/sarveshkapre/crypto-conjura.github.io/blob/b502f03340eadcfa9439eed6fd7b0e2bf501a355/c/0050/latex/proof.tex"
+      }
+    ],
+    "prs": [
+      "crypto-conjura/crypto-conjura.github.io#318"
+    ],
+    "reviewNote": "The probabilistic argument awaits independent review. The general advice question remains open."
+  },
+  {
+    "id": "crypto-0051",
+    "title": "Repeated inverse rates in a two-block sponge",
+    "problem": "How does repeated use of an inverse rate affect the two-block sponge bound?",
+    "field": "Hash-function theory",
+    "domain": "Cryptography",
+    "result": "The submission proposes a two-block bound that depends on how often an inverse query rate repeats.",
+    "kind": "Partial result",
+    "status": "Under review",
+    "date": "2026-12-15",
+    "method": "Sarvesh Kapre directed the research. OpenAI Codex developed the submitted arguments and checks.",
+    "links": [
+      {
+        "label": "Original question",
+        "url": "https://aicr.info/c/0051/"
+      },
+      {
+        "label": "GitHub PR #318",
+        "url": "https://github.com/crypto-conjura/crypto-conjura.github.io/pull/318"
+      },
+      {
+        "label": "Research note",
+        "url": "https://github.com/sarveshkapre/crypto-conjura.github.io/blob/b502f03340eadcfa9439eed6fd7b0e2bf501a355/c/0051/pdf/proof.pdf"
+      },
+      {
+        "label": "Checks",
+        "url": "https://github.com/sarveshkapre/crypto-conjura.github.io/blob/b502f03340eadcfa9439eed6fd7b0e2bf501a355/c/0051/check.py"
+      },
+      {
+        "label": "Source",
+        "url": "https://github.com/sarveshkapre/crypto-conjura.github.io/blob/b502f03340eadcfa9439eed6fd7b0e2bf501a355/c/0051/latex/proof.tex"
+      }
+    ],
+    "prs": [
+      "crypto-conjura/crypto-conjura.github.io#318"
+    ],
+    "reviewNote": "The argument applies to a restricted model. Finite checks do not establish the probability estimates."
+  },
+  {
+    "id": "crypto-0052",
+    "title": "A bound for scattered inverse arguments",
+    "problem": "Can a short-collision estimate tolerate noncontiguous inverse arguments at each rate?",
+    "field": "Hash-function theory",
+    "domain": "Cryptography",
+    "result": "At S = T² and R = C = 2T⁴ the proposed probability bound is O(1/T), allowing T² inverse arguments per rate at scattered locations.",
+    "kind": "Partial result",
+    "status": "Under review",
+    "date": "2026-12-15",
+    "method": "Sarvesh Kapre directed the research. OpenAI Codex developed the submitted arguments and checks.",
+    "links": [
+      {
+        "label": "Original question",
+        "url": "https://aicr.info/c/0052/"
+      },
+      {
+        "label": "GitHub PR #318",
+        "url": "https://github.com/crypto-conjura/crypto-conjura.github.io/pull/318"
+      },
+      {
+        "label": "Research note",
+        "url": "https://github.com/sarveshkapre/crypto-conjura.github.io/blob/b502f03340eadcfa9439eed6fd7b0e2bf501a355/c/0052/pdf/proof.pdf"
+      },
+      {
+        "label": "Checks",
+        "url": "https://github.com/sarveshkapre/crypto-conjura.github.io/blob/b502f03340eadcfa9439eed6fd7b0e2bf501a355/c/0052/check_rows.py"
+      },
+      {
+        "label": "Source",
+        "url": "https://github.com/sarveshkapre/crypto-conjura.github.io/blob/b502f03340eadcfa9439eed6fd7b0e2bf501a355/c/0052/latex/proof.tex"
+      },
+      {
+        "label": "Lean · RowReplay.lean",
+        "url": "https://github.com/sarveshkapre/crypto-conjura.github.io/blob/b502f03340eadcfa9439eed6fd7b0e2bf501a355/c/0052/lean/RowReplay.lean"
+      }
+    ],
+    "prs": [
+      "crypto-conjura/crypto-conjura.github.io#318"
+    ],
+    "reviewNote": "Lean covers finite replay lemmas. The row permutation and weighted history estimate await review."
+  },
+  {
+    "id": "crypto-0107",
+    "title": "Oracle costs for private retrieval with preprocessing",
+    "problem": "How many distinct oracle inputs can an adaptive private lookup require?",
+    "field": "Private information retrieval",
+    "domain": "Cryptography",
+    "result": "For a fully black-box construction with error at most 1/20, near-linear preprocessing outside key generation and at most √N stored bits read, the proposed worst-case lower bound is (½ − o(1)) log₂ N distinct inputs per lookup.",
+    "kind": "Proposed bound",
+    "status": "Under review",
+    "date": "2026-12-15",
+    "method": "Sarvesh Kapre directed the research. OpenAI Codex developed the submitted arguments and checks. The argument builds on Lin, Mook and Wichs and the disclosure method of Canetti, Holmgren and Richelson.",
+    "links": [
+      {
+        "label": "Original question",
+        "url": "https://aicr.info/c/0107/"
+      },
+      {
+        "label": "GitHub PR #321",
+        "url": "https://github.com/crypto-conjura/crypto-conjura.github.io/pull/321"
+      },
+      {
+        "label": "Research note",
+        "url": "https://github.com/sarveshkapre/crypto-conjura.github.io/blob/a80f0e125053482e2ed2259decdd4e63d708f03a/c/0107/pdf/proof.pdf"
+      },
+      {
+        "label": "Source",
+        "url": "https://github.com/sarveshkapre/crypto-conjura.github.io/blob/a80f0e125053482e2ed2259decdd4e63d708f03a/c/0107/latex/proof.tex"
+      },
+      {
+        "label": "Lean · PrefixLearning.lean",
+        "url": "https://github.com/sarveshkapre/crypto-conjura.github.io/blob/a80f0e125053482e2ed2259decdd4e63d708f03a/c/0107/lean/PrefixLearning.lean"
+      },
+      {
+        "label": "Hoover, Persiano and Yeo, Remark 4.10",
+        "url": "https://arxiv.org/abs/2607.06451v3"
+      }
+    ],
+    "prs": [
+      "crypto-conjura/crypto-conjura.github.io#321"
+    ],
+    "reviewNote": "The model assumes negligible distinguishing advantage after polynomially many learning lookups. Lean covers finite inequalities. The reduction and unrestricted question remain open."
+  },
+  {
+    "id": "crypto-0019",
+    "title": "Stateless oracles and black-box hashing",
+    "problem": "Can a one-way function help only the proof of security for collision-resistant hashing?",
+    "field": "Foundations of cryptography",
+    "domain": "Cryptography",
+    "result": "The submission proposes a witness for fully black-box helpfulness using a stateless symbol oracle.",
+    "kind": "Proof submission",
+    "status": "Under review",
+    "date": "2026-12-15",
+    "method": "Sarvesh Kapre directed the research. OpenAI Codex developed the submitted arguments and checks.",
+    "links": [
+      {
+        "label": "Original question",
+        "url": "https://aicr.info/c/0019/"
+      },
+      {
+        "label": "GitHub PR #323",
+        "url": "https://github.com/crypto-conjura/crypto-conjura.github.io/pull/323"
+      },
+      {
+        "label": "Research note",
+        "url": "https://github.com/sarveshkapre/crypto-conjura.github.io/blob/d71afe034b5e2a25014010c9cd19facf23f0fee6/c/0019/pdf/proof.pdf"
+      },
+      {
+        "label": "Checks",
+        "url": "https://github.com/sarveshkapre/crypto-conjura.github.io/blob/d71afe034b5e2a25014010c9cd19facf23f0fee6/c/0019/check.py"
+      },
+      {
+        "label": "Source",
+        "url": "https://github.com/sarveshkapre/crypto-conjura.github.io/blob/d71afe034b5e2a25014010c9cd19facf23f0fee6/c/0019/latex/proof.tex"
+      },
+      {
+        "label": "Lean · Certificate.lean",
+        "url": "https://github.com/sarveshkapre/crypto-conjura.github.io/blob/d71afe034b5e2a25014010c9cd19facf23f0fee6/c/0019/lean/Certificate.lean"
+      },
+      {
+        "label": "Couteau, Farshim and Mahmoody’s definitions",
+        "url": "https://eprint.iacr.org/2021/016"
+      }
+    ],
+    "prs": [
+      "crypto-conjura/crypto-conjura.github.io#323"
+    ],
+    "reviewNote": "Lean checks a certificate lemma. The oracle interface and the application of Theorem 4.12 of Couteau, Farshim and Mahmoody await independent review."
+  },
+  {
+    "id": "crypto-0020",
+    "title": "A proposed counterexample for key agreement",
+    "problem": "How does a stateless symbol oracle affect the helpfulness question for ordinary key agreement?",
+    "field": "Foundations of cryptography",
+    "domain": "Cryptography",
+    "result": "The note proposes a counterexample in which one fixed implementation works over intervals of input lengths.",
+    "kind": "Proof submission",
+    "status": "Under review",
+    "date": "2026-12-15",
+    "method": "Sarvesh Kapre directed the research. OpenAI Codex developed the submitted arguments and checks.",
+    "links": [
+      {
+        "label": "Original question",
+        "url": "https://aicr.info/c/0020/"
+      },
+      {
+        "label": "GitHub PR #323",
+        "url": "https://github.com/crypto-conjura/crypto-conjura.github.io/pull/323"
+      },
+      {
+        "label": "Research note",
+        "url": "https://github.com/sarveshkapre/crypto-conjura.github.io/blob/d71afe034b5e2a25014010c9cd19facf23f0fee6/c/0020/pdf/proof.pdf"
+      },
+      {
+        "label": "Checks",
+        "url": "https://github.com/sarveshkapre/crypto-conjura.github.io/blob/d71afe034b5e2a25014010c9cd19facf23f0fee6/c/0020/check.py"
+      },
+      {
+        "label": "Source",
+        "url": "https://github.com/sarveshkapre/crypto-conjura.github.io/blob/d71afe034b5e2a25014010c9cd19facf23f0fee6/c/0020/latex/proof.tex"
+      },
+      {
+        "label": "Lean · Window.lean",
+        "url": "https://github.com/sarveshkapre/crypto-conjura.github.io/blob/d71afe034b5e2a25014010c9cd19facf23f0fee6/c/0020/lean/Window.lean"
+      },
+      {
+        "label": "Couteau, Farshim and Mahmoody’s definitions",
+        "url": "https://eprint.iacr.org/2021/016"
+      }
+    ],
+    "prs": [
+      "crypto-conjura/crypto-conjura.github.io#323"
+    ],
+    "reviewNote": "Lean covers finite interval and counting lemmas. The security argument and the interpretation of Couteau, Farshim and Mahmoody’s definitions remain open."
+  },
+  {
+    "id": "crypto-0065",
+    "title": "The cost of refreshing a broadcast group",
+    "problem": "Does an implicit roster make group refresh sublinear in Construction 5.10?",
+    "field": "Cryptography",
+    "domain": "Cryptography",
+    "result": "The note proposes a sender lower bound of one query per member for an exact fresh aggregate and a combined N²/r lower bound for N separate recipients with verification rank r.",
+    "kind": "Partial result",
+    "status": "Under review",
+    "date": "2026-12-15",
+    "method": "Sarvesh Kapre directed the research. OpenAI Codex developed the submitted arguments and checks.",
+    "links": [
+      {
+        "label": "Original question",
+        "url": "https://aicr.info/c/0065/"
+      },
+      {
+        "label": "GitHub PR #329",
+        "url": "https://github.com/crypto-conjura/crypto-conjura.github.io/pull/329"
+      },
+      {
+        "label": "Research note",
+        "url": "https://github.com/sarveshkapre/crypto-conjura.github.io/blob/ae0b606e6adb53d6d1d8522e29cac12a72403836/c/0065/pdf/proof.pdf"
+      },
+      {
+        "label": "Checks",
+        "url": "https://github.com/sarveshkapre/crypto-conjura.github.io/blob/ae0b606e6adb53d6d1d8522e29cac12a72403836/c/0065/check.py"
+      },
+      {
+        "label": "Source",
+        "url": "https://github.com/sarveshkapre/crypto-conjura.github.io/blob/ae0b606e6adb53d6d1d8522e29cac12a72403836/c/0065/latex/proof.tex"
+      },
+      {
+        "label": "Lean · Refresh.lean",
+        "url": "https://github.com/sarveshkapre/crypto-conjura.github.io/blob/ae0b606e6adb53d6d1d8522e29cac12a72403836/c/0065/lean/Refresh.lean"
+      },
+      {
+        "label": "Construction 5.10",
+        "url": "https://opencryptology.org/2026/1677/versions/20261112T213510Z.pdf#page=38"
+      }
+    ],
+    "prs": [
+      "crypto-conjura/crypto-conjura.github.io#329"
+    ],
+    "reviewNote": "The second bound assumes the original message and no shared online answers. Lean covers six finite steps. The general refresh question stays open."
+  },
+  {
+    "id": "crypto-0029",
+    "title": "A relativized comparison of one-way functions",
+    "problem": "What does the universal condition in Definition 8 of Buxbaum and Mahmoody imply for classical and quantum one-way functions?",
+    "field": "Foundations of cryptography",
+    "domain": "Cryptography",
+    "result": "The submission reformulates the condition as an existence implication and proposes an oracle separation allowing polynomial classical advice.",
+    "kind": "Partial result",
+    "status": "Under review",
+    "date": "2026-12-15",
+    "method": "Sarvesh Kapre directed the research. OpenAI Codex developed the submitted arguments and checks.",
+    "links": [
+      {
+        "label": "Original question",
+        "url": "https://aicr.info/c/0029/"
+      },
+      {
+        "label": "GitHub PR #330",
+        "url": "https://github.com/crypto-conjura/crypto-conjura.github.io/pull/330"
+      },
+      {
+        "label": "Research note",
+        "url": "https://github.com/sarveshkapre/crypto-conjura.github.io/blob/8de10f34489d844e46872158f61fdb984b065b7d/c/0029/pdf/proof.pdf"
+      },
+      {
+        "label": "Checks",
+        "url": "https://github.com/sarveshkapre/crypto-conjura.github.io/blob/8de10f34489d844e46872158f61fdb984b065b7d/c/0029/check.py"
+      },
+      {
+        "label": "Source",
+        "url": "https://github.com/sarveshkapre/crypto-conjura.github.io/blob/8de10f34489d844e46872158f61fdb984b065b7d/c/0029/latex/proof.tex"
+      },
+      {
+        "label": "Lean · Likelihood.lean",
+        "url": "https://github.com/sarveshkapre/crypto-conjura.github.io/blob/8de10f34489d844e46872158f61fdb984b065b7d/c/0029/lean/Likelihood.lean"
+      },
+      {
+        "label": "Lean · Minimality.lean",
+        "url": "https://github.com/sarveshkapre/crypto-conjura.github.io/blob/8de10f34489d844e46872158f61fdb984b065b7d/c/0029/lean/Minimality.lean"
+      },
+      {
+        "label": "Buxbaum and Mahmoody, Definition 8",
+        "url": "https://eprint.iacr.org/2024/2095.pdf#page=11"
+      }
+    ],
+    "prs": [
+      "crypto-conjura/crypto-conjura.github.io#330"
+    ],
+    "reviewNote": "Lean checks the equivalence and finite estimates. The simulation argument is informal. The unrelativized question remains open."
+  },
+  {
+    "id": "crypto-0012",
+    "title": "Pairwise error under sparse mixing",
+    "problem": "When does a comparison of two-input mixing errors survive unequal intervening runs?",
+    "field": "Symmetric cryptography",
+    "domain": "Cryptography",
+    "result": "For the branch-17 map, the note proposes a strict two-input error comparison from round 24 onward if consecutive retained interior mixing positions are at least four apart.",
+    "kind": "Partial result",
+    "status": "Under review",
+    "date": "2026-12-15",
+    "method": "Sarvesh Kapre directed the research. OpenAI Codex developed the submitted arguments and checks.",
+    "links": [
+      {
+        "label": "Original question",
+        "url": "https://aicr.info/c/0012/"
+      },
+      {
+        "label": "GitHub PR #331",
+        "url": "https://github.com/crypto-conjura/crypto-conjura.github.io/pull/331"
+      },
+      {
+        "label": "Research note",
+        "url": "https://github.com/sarveshkapre/crypto-conjura.github.io/blob/b3855c80cc1854bfbe1d6436cdddecfb0d77bca3/c/0012/pdf/proof.pdf"
+      },
+      {
+        "label": "Checks",
+        "url": "https://github.com/sarveshkapre/crypto-conjura.github.io/blob/b3855c80cc1854bfbe1d6436cdddecfb0d77bca3/c/0012/check.py"
+      },
+      {
+        "label": "Source",
+        "url": "https://github.com/sarveshkapre/crypto-conjura.github.io/blob/b3855c80cc1854bfbe1d6436cdddecfb0d77bca3/c/0012/latex/proof.tex"
+      },
+      {
+        "label": "Lean · Cone.lean",
+        "url": "https://github.com/sarveshkapre/crypto-conjura.github.io/blob/b3855c80cc1854bfbe1d6436cdddecfb0d77bca3/c/0012/lean/Cone.lean"
+      }
+    ],
+    "prs": [
+      "crypto-conjura/crypto-conjura.github.io#331"
+    ],
+    "reviewNote": "Lean covers inequalities. The matrix argument awaits review. The claim excludes standard AES diffusion, higher orders and shorter spacings."
+  },
+  {
+    "id": "crypto-0042",
+    "title": "Fixed and independent noise at the same cutoff",
+    "problem": "Can a change in the noise model preserve negligible success at an exact search cutoff?",
+    "field": "Cryptography",
+    "domain": "Cryptography",
+    "result": "The submission proposes a two-way transfer of negligible success for the same solver at each fixed density, with a separate comparison for affine-code experiments.",
+    "kind": "Partial result",
+    "status": "Under review",
+    "date": "2026-12-15",
+    "method": "Sarvesh Kapre directed the research. OpenAI Codex developed the submitted arguments and checks. Jain et al. studied exact LPN for planted-secret recovery with dense random matrices.",
+    "links": [
+      {
+        "label": "Original question",
+        "url": "https://aicr.info/c/0042/"
+      },
+      {
+        "label": "GitHub PR #332",
+        "url": "https://github.com/crypto-conjura/crypto-conjura.github.io/pull/332"
+      },
+      {
+        "label": "Research note",
+        "url": "https://github.com/sarveshkapre/crypto-conjura.github.io/blob/37717849964bba854b9f5a1645564f4a52b0cac0/c/0042/pdf/proof.pdf"
+      },
+      {
+        "label": "Checks",
+        "url": "https://github.com/sarveshkapre/crypto-conjura.github.io/blob/37717849964bba854b9f5a1645564f4a52b0cac0/c/0042/check.py"
+      },
+      {
+        "label": "Source",
+        "url": "https://github.com/sarveshkapre/crypto-conjura.github.io/blob/37717849964bba854b9f5a1645564f4a52b0cac0/c/0042/latex/proof.tex"
+      },
+      {
+        "label": "Lean · Mask.lean",
+        "url": "https://github.com/sarveshkapre/crypto-conjura.github.io/blob/37717849964bba854b9f5a1645564f4a52b0cac0/c/0042/lean/Mask.lean"
+      },
+      {
+        "label": "Jain et al.",
+        "url": "https://eprint.iacr.org/2012/513"
+      }
+    ],
+    "prs": [
+      "crypto-conjura/crypto-conjura.github.io#332"
+    ],
+    "reviewNote": "Lean covers four finite identities. The asymptotic proof awaits review and the encryption question remains open."
+  },
+  {
+    "id": "crypto-0039",
+    "title": "Joint decoding of two classical bits",
+    "problem": "If each of two bits is separately readable from one quantum system with error at most ε, how often can one measurement recover both?",
+    "field": "Quantum information",
+    "domain": "Cryptography",
+    "result": "The submission proposes joint success of at least 1 − (2 + √2)ε up to negligible synthesis error.",
+    "kind": "Proposed bound",
+    "status": "Under review",
+    "date": "2026-12-15",
+    "method": "Sarvesh Kapre directed the research. OpenAI Codex developed the submitted arguments and checks. The note compares prior results of Chailloux, Kerenidis and Sikora and Tavakoli et al. and credits Cojocaru et al. for the single-receiver obstruction.",
+    "links": [
+      {
+        "label": "Original question",
+        "url": "https://aicr.info/c/0039/"
+      },
+      {
+        "label": "GitHub PR #333",
+        "url": "https://github.com/crypto-conjura/crypto-conjura.github.io/pull/333"
+      },
+      {
+        "label": "Research note",
+        "url": "https://github.com/sarveshkapre/crypto-conjura.github.io/blob/eab8c924db24458299a2deb568f43b86d38114b8/c/0039/pdf/proof.pdf"
+      },
+      {
+        "label": "Checks",
+        "url": "https://github.com/sarveshkapre/crypto-conjura.github.io/blob/eab8c924db24458299a2deb568f43b86d38114b8/c/0039/check.py"
+      },
+      {
+        "label": "Source",
+        "url": "https://github.com/sarveshkapre/crypto-conjura.github.io/blob/eab8c924db24458299a2deb568f43b86d38114b8/c/0039/latex/proof.tex"
+      },
+      {
+        "label": "Lean · Joint.lean",
+        "url": "https://github.com/sarveshkapre/crypto-conjura.github.io/blob/eab8c924db24458299a2deb568f43b86d38114b8/c/0039/lean/Joint.lean"
+      },
+      {
+        "label": "Cojocaru et al.",
+        "url": "https://eprint.iacr.org/2026/1072"
+      },
+      {
+        "label": "Chailloux, Kerenidis and Sikora, Theorem 1",
+        "url": "https://ir.cwi.nl/pub/22153/22153B.pdf#page=3"
+      },
+      {
+        "label": "Tavakoli et al.",
+        "url": "https://arxiv.org/pdf/2007.16145#page=13"
+      }
+    ],
+    "prs": [
+      "crypto-conjura/crypto-conjura.github.io#333"
+    ],
+    "reviewNote": "Lean covers quorum arithmetic and measurement inequalities. The circuit implementation and sharpness examples remain informal. The cumulative-cap question is open."
+  },
+  {
+    "id": "crypto-0017",
+    "title": "Public hints and query budgets in a garbling compiler",
+    "problem": "What query costs arise for a public helper under the added simulation requirement?",
+    "field": "Cryptography",
+    "domain": "Cryptography",
+    "result": "The note proposes matching worst-case and expected bounds on one family and examines the error convention in Appendix A of Garg et al.",
+    "kind": "Partial result",
+    "status": "Under review",
+    "date": "2026-12-15",
+    "method": "Sarvesh Kapre directed the research. OpenAI Codex developed the submitted arguments and checks. The scheduling principle is due to Righter and Shanthikumar.",
+    "links": [
+      {
+        "label": "Original question",
+        "url": "https://aicr.info/c/0017/"
+      },
+      {
+        "label": "GitHub PR #334",
+        "url": "https://github.com/crypto-conjura/crypto-conjura.github.io/pull/334"
+      },
+      {
+        "label": "Research note",
+        "url": "https://github.com/sarveshkapre/crypto-conjura.github.io/blob/bc7cd99a1d0c29512acf594d93693cc4dcb59bba/c/0017/pdf/proof.pdf"
+      },
+      {
+        "label": "Checks",
+        "url": "https://github.com/sarveshkapre/crypto-conjura.github.io/blob/bc7cd99a1d0c29512acf594d93693cc4dcb59bba/c/0017/check.py"
+      },
+      {
+        "label": "Source",
+        "url": "https://github.com/sarveshkapre/crypto-conjura.github.io/blob/bc7cd99a1d0c29512acf594d93693cc4dcb59bba/c/0017/latex/proof.tex"
+      },
+      {
+        "label": "Lean · PublicHelper.lean",
+        "url": "https://github.com/sarveshkapre/crypto-conjura.github.io/blob/bc7cd99a1d0c29512acf594d93693cc4dcb59bba/c/0017/lean/PublicHelper.lean"
+      },
+      {
+        "label": "Garg et al., Appendix A",
+        "url": "https://eprint.iacr.org/2018/555.pdf#page=49"
+      },
+      {
+        "label": "Righter and Shanthikumar",
+        "url": "https://doi.org/10.2307/3214728"
+      }
+    ],
+    "prs": [
+      "crypto-conjura/crypto-conjura.github.io#334"
+    ],
+    "reviewNote": "Lean covers a finite decision-tree bound. The oracle argument awaits review. The general polynomial-round separation remains open."
+  },
+  {
+    "id": "crypto-0095",
+    "title": "Absolute overlap and typical symmetric perceptron fibers",
+    "problem": "How many inputs share a typical output of the symmetric binary perceptron under the absolute-overlap condition of Benedetti et al.?",
+    "field": "Probability theory",
+    "domain": "Cryptography",
+    "result": "At density 0.9 and width 0.675, the note proposes a typical fiber size of about 2^(0.1n), with most inputs having small absolute overlap with the sampled input.",
+    "kind": "Proposed bound",
+    "status": "Under review",
+    "date": "2026-12-15",
+    "method": "Sarvesh Kapre directed the research. OpenAI Codex developed the submitted arguments and checks.",
+    "links": [
+      {
+        "label": "Original question",
+        "url": "https://aicr.info/c/0095/"
+      },
+      {
+        "label": "GitHub PR #335",
+        "url": "https://github.com/crypto-conjura/crypto-conjura.github.io/pull/335"
+      },
+      {
+        "label": "Research note",
+        "url": "https://github.com/sarveshkapre/crypto-conjura.github.io/blob/168d2b6b33a36ee9769b5ae55271be0fb51de481/c/0113/pdf/proof.pdf"
+      },
+      {
+        "label": "Proposed statement",
+        "url": "https://github.com/sarveshkapre/crypto-conjura.github.io/blob/168d2b6b33a36ee9769b5ae55271be0fb51de481/c/0113/pdf/main.pdf"
+      },
+      {
+        "label": "Checks",
+        "url": "https://github.com/sarveshkapre/crypto-conjura.github.io/blob/168d2b6b33a36ee9769b5ae55271be0fb51de481/c/0113/check.py"
+      },
+      {
+        "label": "Source · main",
+        "url": "https://github.com/sarveshkapre/crypto-conjura.github.io/blob/168d2b6b33a36ee9769b5ae55271be0fb51de481/c/0113/latex/main.tex"
+      },
+      {
+        "label": "Source · proof",
+        "url": "https://github.com/sarveshkapre/crypto-conjura.github.io/blob/168d2b6b33a36ee9769b5ae55271be0fb51de481/c/0113/latex/proof.tex"
+      },
+      {
+        "label": "Lean · Overlap.lean",
+        "url": "https://github.com/sarveshkapre/crypto-conjura.github.io/blob/168d2b6b33a36ee9769b5ae55271be0fb51de481/c/0113/lean/Overlap.lean"
+      },
+      {
+        "label": "Benedetti et al., Definition 3.1",
+        "url": "https://arxiv.org/html/2606.03807v1#S3"
+      }
+    ],
+    "prs": [
+      "crypto-conjura/crypto-conjura.github.io#335"
+    ],
+    "reviewNote": "The submission proposes c/0113 as a revision to c/0095. Lean covers six finite steps. The probabilistic argument awaits review and the computational question stays open."
   }
 ]

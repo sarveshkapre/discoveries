@@ -1,0 +1,192 @@
+{
+  "slug": "path-word-supercongruences",
+  "title": "Sharp divisibility for shifted coefficients of a path determinant",
+  "records": [
+    "path-words-singular-runs",
+    "path-words-first-scale",
+    "path-words-denominator-tower",
+    "path-words-isolated-shifts",
+    "path-words-ordered-products",
+    "path-words-ten-boundaries",
+    "path-words-adjacent-obstruction",
+    "path-words-finite-box"
+  ],
+  "author": "Sarvesh Kapre",
+  "source": "https://github.com/sarveshkapre/discoveries/tree/24e49f9cb80453fe7d2f4c9a442fe85c9df0dc7e/solves/path-word-supercongruences",
+  "source_date": "2026-12-15",
+  "category": "Number theory and enumerative combinatorics",
+  "verification": "Lean verifies the chain estimate from local hypotheses, the forced digit and an unshifted tower. The sharp examples, matrix estimates and relative cubic congruence for each supported block are proved on paper. Exact checks cover 3,832 short witnesses and 42 longer cases.",
+  "lean": "4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "targets": [
+    "CartierBox",
+    "EndpointContraction",
+    "HarmonicBlocks",
+    "PathBinomial",
+    "PathDenominator",
+    "PathMultinomial",
+    "PathProducts",
+    "PathUnitSums",
+    "PrimeBoundary",
+    "PrimeLocal",
+    "ScalingIdentities",
+    "ShiftResidue",
+    "SingularRuns",
+    "TernaryBlocks",
+    "TernaryProducts",
+    "TernarySeries",
+    "TernaryValuation",
+    "UnitCut",
+    "UnitProducts",
+    "UnitShell"
+  ],
+  "public_files": {
+    "CartierBox.lean": {
+      "path": "solves/path-word-supercongruences/CartierBox.lean",
+      "git_blob": "29e7d1f07624a586f83974c24dcaca932c9da074"
+    },
+    "EndpointContraction.lean": {
+      "path": "solves/path-word-supercongruences/EndpointContraction.lean",
+      "git_blob": "ebeff1de665ae00ad528dd381c1829033ad062fa"
+    },
+    "HarmonicBlocks.lean": {
+      "path": "solves/path-word-supercongruences/HarmonicBlocks.lean",
+      "git_blob": "c6325551bfef6f6daa71f12cf9c2ed91d84917a5"
+    },
+    "LICENSE": {
+      "path": "solves/path-word-supercongruences/LICENSE",
+      "git_blob": "1cadab39e352e2ba42c5a550b2bcab6011e88e72"
+    },
+    "PathBinomial.lean": {
+      "path": "solves/path-word-supercongruences/PathBinomial.lean",
+      "git_blob": "fd7cd973d68d0d2471c486c1e9049a7977867215"
+    },
+    "PathDenominator.lean": {
+      "path": "solves/path-word-supercongruences/PathDenominator.lean",
+      "git_blob": "b42d59ea6ed77ee1d4b7d9479d570a8ac285f72b"
+    },
+    "PathMultinomial.lean": {
+      "path": "solves/path-word-supercongruences/PathMultinomial.lean",
+      "git_blob": "16a8cf1af3695d7df2476c4a803aa016076abbbe"
+    },
+    "PathProducts.lean": {
+      "path": "solves/path-word-supercongruences/PathProducts.lean",
+      "git_blob": "34a91dc6c1c86b4b79581ae10835719daeb548ad"
+    },
+    "PathUnitSums.lean": {
+      "path": "solves/path-word-supercongruences/PathUnitSums.lean",
+      "git_blob": "bf2a37cc4358d0dc123a19b6a4983bade2cc9695"
+    },
+    "PrimeBoundary.lean": {
+      "path": "solves/path-word-supercongruences/PrimeBoundary.lean",
+      "git_blob": "4e53f07abe04bd0fd6e9eec0655c5e1385cdf5e4"
+    },
+    "PrimeLocal.lean": {
+      "path": "solves/path-word-supercongruences/PrimeLocal.lean",
+      "git_blob": "5d4b00adce86e198dd8439be20639d7e1ca7a885"
+    },
+    "ScalingIdentities.lean": {
+      "path": "solves/path-word-supercongruences/ScalingIdentities.lean",
+      "git_blob": "23a3577aad429ee12bf038f01e08180929720bdd"
+    },
+    "ShiftResidue.lean": {
+      "path": "solves/path-word-supercongruences/ShiftResidue.lean",
+      "git_blob": "cec6bd423b2adb717a4d70daf90f74bf1ca3bdae"
+    },
+    "SingularRuns.lean": {
+      "path": "solves/path-word-supercongruences/SingularRuns.lean",
+      "git_blob": "72ed97183a65cadc48b59066bcb40bc72bc9c0ab"
+    },
+    "TernaryBlocks.lean": {
+      "path": "solves/path-word-supercongruences/TernaryBlocks.lean",
+      "git_blob": "d8720fb8b6773e8b7cefe00aa378b92b7fac456d"
+    },
+    "TernaryProducts.lean": {
+      "path": "solves/path-word-supercongruences/TernaryProducts.lean",
+      "git_blob": "de9a2a5bbe5478b2165e8151832bd474c1953e98"
+    },
+    "TernarySeries.lean": {
+      "path": "solves/path-word-supercongruences/TernarySeries.lean",
+      "git_blob": "741baef771d4f6d669d303f53f05cea2cae64155"
+    },
+    "TernaryValuation.lean": {
+      "path": "solves/path-word-supercongruences/TernaryValuation.lean",
+      "git_blob": "22c697216d7c0e6bf62b9bc984955c4ec8e1ccdb"
+    },
+    "UnitCut.lean": {
+      "path": "solves/path-word-supercongruences/UnitCut.lean",
+      "git_blob": "f626946164fa69794460f94a78e3f5c545d1bd58"
+    },
+    "UnitProducts.lean": {
+      "path": "solves/path-word-supercongruences/UnitProducts.lean",
+      "git_blob": "79ed7002ddbecae5c17b3216dbe2a340908af6b7"
+    },
+    "UnitShell.lean": {
+      "path": "solves/path-word-supercongruences/UnitShell.lean",
+      "git_blob": "3c46194d69af06dcc1092d5d00c3f08095f74cdc"
+    },
+    "certify.py": {
+      "path": "solves/path-word-supercongruences/certify.py",
+      "git_blob": "05c9fa7b86b3c03ec4d0b89be8798fd7868cbec2"
+    },
+    "check.py": {
+      "path": "solves/path-word-supercongruences/check.py",
+      "git_blob": "5feda1587f78e140f2513222ab0bc745884e3a39"
+    },
+    "lake-manifest.json": {
+      "path": "solves/path-word-supercongruences/lake-manifest.json",
+      "git_blob": "7c2f8e1ea8cfa086e20abeffefd1d6fb5c275561"
+    },
+    "lakefile.toml": {
+      "path": "solves/path-word-supercongruences/lakefile.toml",
+      "git_blob": "a22f9ba5507eff4bfcf7f0ec63ec07277099b23d"
+    },
+    "lean-toolchain": {
+      "path": "solves/path-word-supercongruences/lean-toolchain",
+      "git_blob": "a8afa7d1b02d96f0671eba854a8dc4b416beb473"
+    },
+    "notes.md": {
+      "path": "solves/path-word-supercongruences/notes.md",
+      "git_blob": "b9b4e9951595d91fbb9cc847fb008291bb7c1a26"
+    },
+    "paper.pdf": {
+      "path": "solves/path-word-supercongruences/paper.pdf",
+      "git_blob": "6a8a011fb93853c3a2e0c266a6d6748878026ff1"
+    },
+    "paper.tex": {
+      "path": "solves/path-word-supercongruences/paper.tex",
+      "git_blob": "6abf14c930e20b303b0a7c031a65e1de107759e6"
+    },
+    "preview.png": {
+      "path": "solves/path-word-supercongruences/preview.png",
+      "git_blob": "25cffbf9299bfda0729da0e12c23187c5a7d524d"
+    },
+    "replay.txt": {
+      "path": "solves/path-word-supercongruences/replay.txt",
+      "git_blob": "02e177f09e6668fb155ed74d6bfdc852d640c1d6"
+    },
+    "singular.py": {
+      "path": "solves/path-word-supercongruences/singular.py",
+      "git_blob": "f224320a787d6ecdc2f1dcaf0a2f7293d1671939"
+    },
+    "transfer5.cpp": {
+      "path": "solves/path-word-supercongruences/transfer5.cpp",
+      "git_blob": "b77be5002de7b7f97e0f08ba9c3180d2c2ba7f5d"
+    },
+    "verify.py": {
+      "path": "solves/path-word-supercongruences/verify.py",
+      "git_blob": "9e8c3f43854e4e4905ef80cbbe01f88845754ac4"
+    },
+    "verify_shifts.py": {
+      "path": "solves/path-word-supercongruences/verify_shifts.py",
+      "git_blob": "f50a56614be7eb6809bf84742afc027fca222b84"
+    }
+  },
+  "paper": {
+    "version": "v1",
+    "edition": "Author preprint, December 15, 2026",
+    "sha256": "ed8e04eaa0ed09c33a52f79afee7da460e7925cb0cc4577e2c5b9317cf39aa7a",
+    "url": "https://github.com/sarveshkapre/discoveries/blob/8dca5ed5815d1c59febaa9afb9fca877a4e30728/solves/path-word-supercongruences/paper.pdf"
+  },
+  "revision": "8dca5ed5815d1c59febaa9afb9fca877a4e30728"
+}

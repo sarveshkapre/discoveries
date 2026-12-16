@@ -1,0 +1,13 @@
+relative colour-0 conflict coverage checked 168245 K6s
+target 1 rescue-compatible patterns 68 / 6100
+target 2 rescue-compatible patterns 2930 / 5978
+target 3 rescue-compatible patterns 2930 / 5978
+target 4 rescue-compatible patterns 2936 / 5978
+adj 12=1952
+adj 13=1952
+adj 14=2348
+adj 23=83684
+adj 24=80826
+adj 34=80826
+triangles 0 quadruples 0
+PASS: no four exact-five repairs plus one colour-0 rescue edge exist

@@ -1,0 +1,129 @@
+Lean 4.36.0 with Mathlib at fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+All 14 modules compiled and passed individual kernel replay.
+Used the LeanChecker.lean entry point with --tstack=65536 and -j1.
+
+'IntervalLCM.locate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntervalLCM.force' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntervalLCM.unaligned_smooth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntervalLCM.bounds_hits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntervalLCM.residual_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntervalLCM.valuation_layers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntervalLCM.product_divides' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntervalLCM.in_matched' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntervalLCM.upper_align' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntervalLCM.residual_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntervalLCM.strip_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntervalLCM.smooth_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntervalLCM.aligned_span' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntervalLCM.align_order' depends on axioms: [propext, Quot.sound]
+'IntervalLCM.aligned_meets' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntervalLCM.compressed_span' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntervalLCM.radius_span' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntervalLCM.candidates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntervalLCM.compressed_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntervalLCM.no_rough' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntervalLCM.lower_defect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntervalLCM.upper_defect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntervalLCM.defect_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntervalLCM.prime_free' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntervalLCM.large_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntervalLCM.width_exclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntervalLCM.separation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntervalLCM.price_exclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntervalLCM.no_small_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntervalLCM.fraction_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntervalLCM.centered_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntervalLCM.single_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntervalLCM.two_blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntervalLCM.strip_estimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntervalLCM.analytic_reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntervalLCM.both_costs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntervalLCM.cofactor_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntervalLCM.collision_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+replaying PowerAlignment
+replaying IntervalCount
+replaying ResidualLayers
+replaying AlignedRun
+replaying ProductStrip
+replaying EndpointSpan
+replaying SpanBound
+replaying SieveReduction
+replaying IntervalDefect
+replaying SearchTransfer
+replaying RationalExclusion
+replaying ReflectedBlock
+replaying NumericTail
+replaying Cofactors
+
+The arithmetic reduction takes the explicit hypotheses in PrimeInput,
+the finite inequalities smallRadii, the search finiteCheck, and the
+elementary consequence lcm(1,...,k) < 3^k of the first Chebyshev bound.
+The programs, gap tables and auxiliary polynomial arguments are separate.
+
+python3 -IB radii49.py
+Analytic comparisons passed.
+Factorial and LCM comparisons passed for 54518 pairs.
+
+c++ -O3 -std=c++17 negative49.cpp -o tests && ./tests
+Grid checks passed for seven segments and four height windows.
+
+c++ -O3 -std=c++17 grid49.cpp -o grid && ./grid
+2 15000000000 5714999926848 563 122263 13 95396 450868 494181
+
+c++ -O3 -std=c++17 second49.cpp -o second && ./second
+2 15000000000 563 122263 13 95396 450868
+
+python3 -IB heights.py
+5 3 4 8545 [(14, 15, True, False)]
+5 2 3 8399 [(9, 10, True, False)]
+5 1 2 8488 [(4, 5, True, False)]
+5 1 3 8422 []
+5 1 4 8484 []
+5 1 6 8418 [(0, 1, True, False), (2, 4, False, False)]
+5 1 12 8260 [(2, 5, False, False)]
+6 1 2 30646 [(5, 6, True, False), (13, 15, True, False)]
+6 2 5 30746 [(3, 4, True, False)]
+6 1 5 30699 []
+6 1 10 31103 []
+
+python3 -IB make_proof.py scratch
+5 1 2 max digits 170
+5 1 3 max digits 175
+5 1 4 max digits 181
+5 1 6 max digits 187
+5 1 12 max digits 197
+5 2 3 max digits 187
+5 3 4 max digits 204
+6 1 2 max digits 504
+6 1 5 max digits 536
+6 1 10 max digits 540
+6 2 5 max digits 546
+Regenerated 319 polynomials. 6643d27880f4325bdad600c1b99d3c8ce276c9321b53a235444e6d800a808aec
+
+python3 -IB verify_transport.py scratch
+5 1 2 checked 25 max digits 170
+5 1 3 checked 25 max digits 175
+5 1 4 checked 25 max digits 181
+5 1 6 checked 25 max digits 187
+5 1 12 checked 25 max digits 197
+5 2 3 checked 25 max digits 187
+5 3 4 checked 25 max digits 204
+6 1 2 checked 36 max digits 504
+6 1 5 checked 36 max digits 536
+6 1 10 checked 36 max digits 540
+6 2 5 checked 36 max digits 546
+{"status": "pass", "polynomials": 319, "exact_zero_jets": 9240, "groups": {"5:2/1": {"polynomials": 25, "max_bound_digits": 170}, "5:3/1": {"polynomials": 25, "max_bound_digits": 175}, "5:4/1": {"polynomials": 25, "max_bound_digits": 181}, "5:6/1": {"polynomials": 25, "max_bound_digits": 187}, "5:12/1": {"polynomials": 25, "max_bound_digits": 197}, "5:3/2": {"polynomials": 25, "max_bound_digits": 187}, "5:4/3": {"polynomials": 25, "max_bound_digits": 204}, "6:2/1": {"polynomials": 36, "max_bound_digits": 504}, "6:5/1": {"polynomials": 36, "max_bound_digits": 536}, "6:10/1": {"polynomials": 36, "max_bound_digits": 540}, "6:5/2": {"polynomials": 36, "max_bound_digits": 546}}}
+
+python3 -IB verify_runge.py scratch
+{'status': 'pass', 'integer_product_targets_checked': 489595, 'exact_product_hits': [[7, 8, True]], 'disjoint_collisions': 0}
+
+python3 -IB tests49.py scratch
+75 slope comparisons and 11 height comparisons passed.
+Ten certificate mutations rejected.
+
+Use a fresh directory named scratch for the certificate producer.
+The two search outputs share the fields for smooth windows, their
+largest start and length, and the rough and aligned candidate counts.
+All eleven lists of product solutions agree with the archived searches.
+Every LCM equality in those lists has overlapping blocks.

@@ -1,0 +1,81 @@
+Lean 4.36.0 with Mathlib at fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+All 21 modules compiled and passed individual kernel replay.
+Used the LeanChecker.lean entry point with --tstack=65536 and -j1.
+
+'PEqualNP.Outside.L_meta_136358.allRestrictions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEqualNP.Outside.L_meta_136358.firstGateImplications' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEqualNP.Outside.L_meta_136358.all190' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEqualNP.Outside.L_meta_136358.faceCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEqualNP.Outside.L_meta_136358.differentMasks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEqualNP.Outside.L_meta_136220.allFourLayers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEqualNP.Outside.L_meta_136220.root_p' depends on axioms: [propext]
+'PEqualNP.Outside.Side136418' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NeighborGraphAudit.fromArchivedCores' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEqualNP.Outside.NineVertex.allSubs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEqualNP.Outside.NineVertex.nineLower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEqualNP.Outside.L_meta_136220.onRestrictions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEqualNP.Outside.L_meta_136358.onRestrictions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEqualNP.Outside.NineVertex.faceFive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEqualNP.Outside.L_meta_8401' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+replaying GraphDefinitions
+replaying GraphEngine
+replaying GraphFaces
+replaying Engine
+replaying Faces16a64
+replaying LastFace
+replaying GateProof
+replaying Restricted
+replaying AllCases
+replaying Conditional
+replaying Audit
+replaying Archive136418
+replaying CoreTransfer
+replaying NineEngine
+replaying NineFaces
+replaying NineHigh
+replaying NineOne
+replaying NineZero
+replaying NineBound
+replaying FaceBridge
+replaying Archive8401
+
+$ python3 -IB check.py
+Identical local and public predicate: 13 edges, 1,024 assignments, 911 positive.
+All 2836 active bit positions of the restricted encoding agree with the graph predicate.
+Twelve distinct restrictions, thresholds: [(11, 1), (12, 2), (13, 2), (14, 4), (15, 3)]
+First-gate list: 42 AND and 24 OR cases.
+Three labeled graphs: all 1,024 evaluations per graph and three first separating inputs verified.
+
+$ python3 -IB check_neighbors.py
+136220: 2,944 active sample positions, 470 distinct inputs; every target bit agrees.
+1 fixed inputs: 10 masks; lower bounds 13–14.
+2 fixed inputs: 39 masks; lower bounds 9–12.
+3 fixed inputs: 120 masks; lower bounds 6–10.
+4 fixed inputs: 87 masks; lower bounds 5–8.
+136418: both seven-input predicates match the archived core statements on all 128 inputs apiece. The 9-edge core needs a relabeling; the 10-edge core uses the same labels.
+
+$ python3 -IB covers.py
+136220 packed bits and unique inputs 2944 470
+Counts by (fixed inputs, gap) [((1, 0), 10), ((2, 0), 39), ((3, 0), 120), ((4, 0), 87)]
+Exact matches 256 of 256
+Total truth-table rows checked 36032
+136358 packed bits and unique inputs 2836 476
+Counts by (fixed inputs, gap) [((1, 0), 12), ((2, 0), 51), ((3, 0), 53), ((4, 0), 59), ((5, 0), 15)]
+Exact matches 190 of 190
+Total truth-table rows checked 30240
+
+$ python3 -IB all_graphs.py
+Proofs including one extra graph: 169 {'leaf': 2, 'public': 4, 'quotient': 5, 'sample': 92, 'seven': 1, 'special': 2, 'subset': 44, 'support': 13, 'two': 6}
+136220 45 types, counts by gate cost 0 through 17: [41120, 4350, 4896, 3867, 2352, 1210, 588, 313, 181, 76, 48, 31, 6, 4, 6, 0, 0, 1]
+Constants false / true: 777 37929 single wires: 2414
+136358 105 types, counts by gate cost 0 through 17: [41603, 4731, 4860, 3679, 2077, 1023, 504, 251, 139, 87, 38, 24, 21, 4, 4, 3, 0, 1]
+Constants false / true: 997 37673 single wires: 2933
+136418 115 types, counts by gate cost 0 through 17: [41824, 4275, 4675, 3677, 2204, 1128, 571, 313, 169, 99, 55, 24, 20, 7, 3, 4, 0, 1]
+Constants false / true: 797 38569 single wires: 2458
+Verified 168 pairwise nonisomorphic induced graphs, ignoring isolated vertices.
+Verified 177147 restrictions and 3145728 completions, counting graph IDs separately.
+
+See CREDITS.md for the origin and scope of each proof. The 17-gate results
+for 136220 and 136358 are quoted for the unrestricted inputs only.
+The transfer of the 136418 proof and the 8401 bound were replayed here.

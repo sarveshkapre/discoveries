@@ -1,0 +1,160 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,hmargin=0.86in,vmargin=0.83in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={Three positive roots in a six-term reduction},pdfauthor={Sarvesh Kapre}}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\setlength{\emergencystretch}{1.6em}
+\begin{document}
+\begin{center}
+{\LARGE\bfseries Three positive roots in a six-term reduction\par}
+\vspace{7pt}
+Sarvesh Kapre \quad December 15, 2026
+\end{center}
+
+\begin{abstract}
+An intermediate exponential sum in the shifted-product problem can have five positive roots. We give a range of the parameters where its maximum is exactly three, counting multiplicity. The range allows every positive initial offset and a second gap slightly smaller than the first. The proof combines slope constraints, a quotient of quadratics and a finite sign certificate. Two exact calculations check the certificate, including the limiting face that belongs to the parameter range.
+\end{abstract}
+
+\section{The reduced question}
+
+Let $a,b>2$, $s>0$ and $H>0$ be real. Put
+\[
+ W(e)=(s+e)\prod_{i=0}^2(a+b+i-e),\qquad
+ (p,q,r,t)=\left(\frac{W(0)}{W(1)},\frac{W(2)}{W(1)},
+ \frac{W(a)}{W(a+1)},\frac{W(a+2)}{W(a+1)}\right).
+\]
+All four ratios are positive. For $k\in\mathbb R$ and $x>0$ set
+\[
+ F(x)=p-kx+qx^2-Hx^a(r-kx+tx^2).
+\]
+In the exponents $0,1,2,a,a+1,a+2,a+b,a+b+1,a+b+2$, the last block accounts for the last three factors of $W$. This reduction arose by differentiating a shifted product of two trinomials. The original problem was posed by NathanNT [1]. The eight-root example is due to hedanbaomi [2], and the matching upper bound for the original product is treated in [3]. Here we study the reduced function on its own.
+
+\begin{theorem}\label{main}
+If $12(b-2)\ge 11(a-2)$, then $F$ has at most three positive roots counted with multiplicity. For each fixed $a,b,s,H$ in this range, every sufficiently large positive $k$ gives three simple positive roots.
+\end{theorem}
+
+The factor $11/12$ is sufficient. We do not claim it is optimal. In the opposite direction take $a=15$, $b=3$, $s=1$, $H=1/114$ and $k=9/5$. Then
+\[
+ 19380F(x)=11400-34884x+24480x^2-400x^{15}+306x^{16}-45x^{17}.
+\]
+The signs alternate at $1/8,3/4,6/5,3/2,3,8$. Descartes' rule gives exactly five simple positive roots. The Sturm variations at zero and positive infinity are six and one.
+
+For attainment in the theorem, fix $0<x_-<H^{-1/a}<x_+$. The coefficient of $k$ is $x(Hx^a-1)$, negative at $x_-$ and positive at $x_+$. For large $k$ the signs near zero, at $x_-$, at $x_+$ and near infinity are $+,-,+,-$. Once the upper bound is proved, these three crossings must be simple. When $k\le 0$, division by $x^a$ gives a strictly negative derivative, hence just one simple crossing.
+
+\newpage
+\section{What five zeros force}
+
+Assume $k>0$ and at least four positive zeros, counted with multiplicity. The zeros are isolated because $F$ is real analytic, and lie in a compact subinterval of $(0,\infty)$ by the signs at its ends. Since those signs differ, the sum of the multiplicities is odd and hence at least five.
+
+For any real $\lambda$ use
+\[
+ L_\lambda F=xF'-\lambda F=x^{\lambda+1}(x^{-\lambda}F)' .
+\]
+Between consecutive distinct roots there is a derivative root. At a root of order $m$ the derivative retains order $m-1$. Thus applying $L_\lambda$ loses at most one from the total count. A shift equal to an exponent removes that term and multiplies all others by their exponent minus the shift. The operators commute.
+
+Write $e_i=0,1,2,a,a+1,a+2$ in order, with indices $0$ through $5$, and let $c_i$ be the signed coefficients. Define
+\[
+ D_i=\prod_{j\ne i}|e_i-e_j|,\qquad Y_i=|c_i|D_i.
+\]
+For three consecutive indices $i,j,\ell$, remove the other three terms. The surviving trinomial has at least two positive zeros counted with multiplicity. Each removal preserves the alternating signs of this block up to an overall factor. Put $m=e_j-e_i$ and $n=e_\ell-e_j$. Dividing by $x^{e_j}$ and multiplying by $mn$, the equation becomes
+\[
+ Y_j=\frac{n}{m+n}Y_i x^{-m}+\frac{m}{m+n}Y_\ell x^n.
+\]
+The minimum of the right side is $Y_i^{n/(m+n)}Y_\ell^{m/(m+n)}$, attained at $Y_i x^{-m}=Y_\ell x^n$. In particular the successive slopes of $\log Y_i$ against $e_i$ are nonincreasing. Equality is allowed for a double zero.
+
+Set $X=q/t$, $Y=p/r$, and $C=(a^2-4)/(a^2-1)$. We have
+\[
+ D_1=D_4=a(a-1)(a+1),\quad
+ D_2=D_3=2a(a-2)(a-1),\quad D_5=2a(a+1)(a+2).
+\]
+The last three terms give $Y_4^2\ge Y_3Y_5$. Comparing the unit slopes from 1 to 2 and from 3 to 4 gives $Y_2/Y_1\ge Y_4/Y_3$. Substitution yields
+\begin{equation}\label{window}
+ 4rtC\le k^2\le 4qr\left(\frac{a-2}{a+1}\right)^2,
+ \qquad X\ge\frac{(a+2)(a+1)}{(a-2)(a-1)} .
+\end{equation}
+The weak signs matter because we are counting multiplicity. The next step supplies a strict inequality even on the shared faces of the certificate.
+
+\newpage
+\section{Separating the two quadratics}
+
+For $2<\lambda\le a$ define
+\[
+ A_0=\frac{\lambda p}{\lambda-1},\qquad A_2=\frac{(\lambda-2)q}{\lambda-1},
+ \qquad B_0=\frac{(a-\lambda)r}{a+1-\lambda},\qquad
+ B_2=\frac{(a+2-\lambda)t}{a+1-\lambda}.
+\]
+With $A=A_0-kx+A_2x^2$ and $B=B_0-kx+B_2x^2$ we obtain
+\[
+ -L_\lambda F/(\lambda-1)=A(x)+H\frac{a+1-\lambda}{\lambda-1}x^a B(x).
+\]
+
+\begin{lemma}\label{sep}
+If $A_0>B_0$, $B_2>A_2$ and
+\[
+ k^2(A_0-B_0)(B_2-A_2)>(A_0B_2-A_2B_0)^2 ,
+\]
+then $L_\lambda F$ has at most three positive zeros, all simple.
+\end{lemma}
+\begin{proof}
+The Wronskian is
+\[
+ A'B-AB'=k(A_0-B_0)+2(A_2B_0-A_0B_2)x+k(B_2-A_2)x^2.
+\]
+Its leading coefficient is positive and its discriminant negative. In particular $A$ and $B$ have no common zero. Off the zeros of $B$, the function
+\[
+ A/B+H\frac{a+1-\lambda}{\lambda-1}x^a
+\]
+has strictly positive derivative. It has at most one zero in each connected interval of its domain and every zero is simple. There are at most three intervals. A zero of $B$ cannot be a zero of $L_\lambda F$.
+\end{proof}
+
+\noindent The finite calculation in Section 4 gives at least one of the following tests.
+\begin{itemize}
+\item[(S)] $X<(a+2)(a+1)/((a-2)(a-1))$.
+\item[(E)] $C[2(a-1)-(a-2)X]>aY$.
+\item[(I)] For $\lambda=2+g(a-2)$ with $g\in\{9/10,17/20,19/20\}$, both
+\[
+ A_0>B_0,\qquad 4rtC(A_0-B_0)(B_2-A_2)>(A_0B_2-A_2B_0)^2.
+\]
+\end{itemize}
+
+Test (S) contradicts (\ref{window}). Test (E) gives (I) at $\lambda=a$ since $B_0=0$, $B_2=2t$ and then $rC(2t-A_2)>tA_0$. In either derivative test $B_2>A_2$ follows from the strict inequality. Equation (\ref{window}) gives the hypothesis of Lemma \ref{sep}. This contradicts the four zeros required by Rolle's theorem with multiplicity, proving Theorem \ref{main} subject to the check below.
+
+\newpage
+\section{Reproducing the sign certificate}
+
+Use $T=2/a$, $Z=2s/(a+2s)$, $V=(11a+2)/(12b)$. The domain is $(0,1)^2\times(0,1]$. Set $D=11+T$, $U=12V$, $J=1-Z$. Then $a/b=U/D$ and
+\[
+\begin{aligned}
+ X_n&=(Z+2TJ)(Z+(2+T)J)(2D+2U-2TU)(2D+TU),\\
+ X_d&=(Z+TJ)(Z+(2+2T)J)(2D+2U+TU)(2D-2TU),\\
+ Y_n&=Z(Z+(2+T)J)(2D+2U+2TU)(2D-TU),\\
+ Y_d&=(Z+TJ)(Z+2J)(2D+2U-TU)(2D+2TU).
+\end{aligned}
+\]
+Substitution gives $X=X_n/X_d$, $Y=Y_n/Y_d$. All denominator factors are positive, including $D-TU\ge 11(1-T)$. To get polynomials for (I) divide $A_0,B_0$ by $r$ and $A_2,B_2$ by $t$, then clear positive denominators.
+
+For each test, use the tensor Bernstein basis. In one coordinate of degree $d$, replace power coefficients $a_j$ by $b_i=\sum_{j\le i}a_j\binom{i}{j}/\binom{d}{j}$. Nonnegative coefficients with at least one positive give strict positivity on the open box. On a face retain only the endpoint index for each fixed coordinate. Positive monomials may be cancelled first. Bisect in cyclic coordinate order $T,Z,V$ until a test succeeds. The resulting leaf counts are
+\[
+\begin{array}{c|ccccc}
+ \mathrm{test}&\mathrm{S}&\mathrm{E}&9/10&17/20&19/20\\ \hline
+ \mathrm{leaves}&25&24&19&11&16 .
+\end{array}
+\]
+The deepest leaf has 20 splits. Subdividing at all projected cuts gives 12,586 relatively open strata, including the face $V=1$. Each lies on a face or in the interior of a leaf with the required strict signs.
+
+A second checker reads a fixed list of binary paths, verifies disjointness of interiors and total volume one, and evaluates the original $W$ directly. In each interval $[l,h]$ it substitutes $(l+hy)/(1+y)$, clearing $(1+y)^d$ with the degree bound for that coordinate. Bounds for (S), (E), the first and the second inequalities of (I) are respectively $(6,2,2),(10,4,4),(5,2,2),(20,8,8)$ by the products above. Rational interpolation at $1,\ldots,d+1$ in each variable recovers every coefficient. The checker verifies all the strata again using the constant and top coefficients at endpoints.
+
+\small
+\paragraph{Evidence and credit.}
+The \href{https://github.com/sarveshkapre/discoveries/tree/e12cd51799fdab278e7a54be2d6c4e9b6405c0db/solves/reduced-six-term-roots}{proof package} includes both computations. Lean checks the Wronskian identities and separation lemmas, and an earlier exclusion of five distinct zeros for $s=1$, $b\ge a\ge12$. The full bound uses the written proof and exact arithmetic above. OpenAI Codex helped develop the arguments, wrote code, ran the checks and drafted this paper.
+
+\begin{enumerate}
+\item NathanNT, \href{https://github.com/NathanNT/pequalnp-proofs/blob/7899eeecc840bc735de49f344f83a2da5fad36dd/notes/note-sparse-root-bounds/paper/sparse-root-bounds.tex}{Sparse root bounds}, question on shifted products.
+\item hedanbaomi, \href{https://github.com/open-goat/pequalnp-proofs/pull/13871}{construction attaining eight positive roots}.
+\item S. Kapre, \href{https://sarveshkapre.com/papers/eight-positive-roots/}{Eight positive roots for a shifted product of two trinomials} (2026).
+\end{enumerate}
+\end{document}

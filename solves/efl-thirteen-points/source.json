@@ -1,0 +1,166 @@
+{
+  "slug": "efl-thirteen-points",
+  "title": "A cyclic pair coloring for every linear space on thirteen points",
+  "records": [
+    "efl-thirteen-cyclic",
+    "efl-thirteen-counts",
+    "efl-thirteen-sparse",
+    "efl-thirteen-53",
+    "efl-thirteen-52-two-quads"
+  ],
+  "author": "Sarvesh Kapre",
+  "source": "https://github.com/sarveshkapre/discoveries/tree/ab734e69f86c7f07f2a6d3963dc36871cec6a238/solves/efl-thirteen-points",
+  "source_date": "2026-12-15",
+  "category": "Hypergraph coloring",
+  "verification": "The program checked a coloring on all 8,764,098,353 design classes and balanced extension and deletion counts in 482 cells. A separate two-point extension calculation reproduced the labeled total. Twelve Lean modules verify the reduction, conditional transfer and a signed matching identity. The enumerations run outside Lean.",
+  "lean": "4.36.0",
+  "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "targets": [
+    "BlockCount",
+    "CensusTransfer",
+    "CliqueForm",
+    "CoreReduction",
+    "CyclicPalette",
+    "FlagCoverage",
+    "LinkInvariant",
+    "MatchedPairs",
+    "OrbitWeight",
+    "PairCompletion",
+    "SignedSupport",
+    "WeightedCensus"
+  ],
+  "public_files": {
+    "BlockCount.lean": {
+      "path": "solves/efl-thirteen-points/BlockCount.lean",
+      "git_blob": "3e0e26a0d14acd2a2ce764057795fb732c466e2d"
+    },
+    "CensusTransfer.lean": {
+      "path": "solves/efl-thirteen-points/CensusTransfer.lean",
+      "git_blob": "d7bccaed1e5f020d14d413ac4846cb0e6e6cf2fa"
+    },
+    "CliqueForm.lean": {
+      "path": "solves/efl-thirteen-points/CliqueForm.lean",
+      "git_blob": "1ea2779be13b7d99f5c16b1167ff68c6a26e89bf"
+    },
+    "CoreReduction.lean": {
+      "path": "solves/efl-thirteen-points/CoreReduction.lean",
+      "git_blob": "fa5db13936e74d6e0843433813a0b90caa25d4c2"
+    },
+    "CyclicPalette.lean": {
+      "path": "solves/efl-thirteen-points/CyclicPalette.lean",
+      "git_blob": "0d1b36dc7f9cff3670e0d9b33b2e640ec31d09c5"
+    },
+    "FlagCoverage.lean": {
+      "path": "solves/efl-thirteen-points/FlagCoverage.lean",
+      "git_blob": "ef9b52725f0bf2f8cff5bfe23e0d6d27128ff022"
+    },
+    "LICENSE": {
+      "path": "solves/efl-thirteen-points/LICENSE",
+      "git_blob": "1cadab39e352e2ba42c5a550b2bcab6011e88e72"
+    },
+    "LinkInvariant.lean": {
+      "path": "solves/efl-thirteen-points/LinkInvariant.lean",
+      "git_blob": "50deaed78b5865aa7db5624f2ce4daa49b7e1161"
+    },
+    "MatchedPairs.lean": {
+      "path": "solves/efl-thirteen-points/MatchedPairs.lean",
+      "git_blob": "0b94c416ba90eecb856e645fae69c87de9e94412"
+    },
+    "OrbitWeight.lean": {
+      "path": "solves/efl-thirteen-points/OrbitWeight.lean",
+      "git_blob": "3daf70daabe5cd73a294376f7e6add92abd90d59"
+    },
+    "PairCompletion.lean": {
+      "path": "solves/efl-thirteen-points/PairCompletion.lean",
+      "git_blob": "3248011ac0f0ecfba870feb5ccd22aad6638aaf5"
+    },
+    "SignedSupport.lean": {
+      "path": "solves/efl-thirteen-points/SignedSupport.lean",
+      "git_blob": "75e39c83cc33e13ef8cf4e091db0e81bec4c8728"
+    },
+    "WeightedCensus.lean": {
+      "path": "solves/efl-thirteen-points/WeightedCensus.lean",
+      "git_blob": "2c4773cef9b786cd02d09c5d1378ab8c1d55ff2b"
+    },
+    "addpoints.cpp": {
+      "path": "solves/efl-thirteen-points/addpoints.cpp",
+      "git_blob": "27b87fd56d1b6e38cf1466962c5d7d6e9cd1713e"
+    },
+    "addpoints.txt": {
+      "path": "solves/efl-thirteen-points/addpoints.txt",
+      "git_blob": "8030b82e7e7c2139d599b3120b109e25a71eaab4"
+    },
+    "audit42.py": {
+      "path": "solves/efl-thirteen-points/audit42.py",
+      "git_blob": "3807e8ff477f2a9d04e1c608020a0911a7686c28"
+    },
+    "cells.csv": {
+      "path": "solves/efl-thirteen-points/cells.csv",
+      "git_blob": "05d53910c75154d17dbf873722369870f6957631"
+    },
+    "design.cpp": {
+      "path": "solves/efl-thirteen-points/design.cpp",
+      "git_blob": "150d1d0370a4b002ea2967612775a435606ea563"
+    },
+    "lake-manifest.json": {
+      "path": "solves/efl-thirteen-points/lake-manifest.json",
+      "git_blob": "515c0bda9db7a4d94c00aad0372782a831dd1938"
+    },
+    "lakefile.toml": {
+      "path": "solves/efl-thirteen-points/lakefile.toml",
+      "git_blob": "51b9546fc96cf468813c2ef72f5ab5b24fe889a6"
+    },
+    "lean-toolchain": {
+      "path": "solves/efl-thirteen-points/lean-toolchain",
+      "git_blob": "00f848359b1cdaf7c12cd6b7acc5b4364752e154"
+    },
+    "malformed.py": {
+      "path": "solves/efl-thirteen-points/malformed.py",
+      "git_blob": "44fa64754188acf7590596929ca520ea19caf245"
+    },
+    "paper.pdf": {
+      "path": "solves/efl-thirteen-points/paper.pdf",
+      "git_blob": "69d4f28ee2502908b206b8003b6a9095f8aae3a8"
+    },
+    "paper.tex": {
+      "path": "solves/efl-thirteen-points/paper.tex",
+      "git_blob": "fa1077a130a5b8366c9c3a383b76f2e1fe772710"
+    },
+    "preview.png": {
+      "path": "solves/efl-thirteen-points/preview.png",
+      "git_blob": "133c47608d01ddcd849d91729d6a553430e4214a"
+    },
+    "replay.py": {
+      "path": "solves/efl-thirteen-points/replay.py",
+      "git_blob": "656d1cec5d81de8820dbae3977a60f0996bc49e2"
+    },
+    "replay.txt": {
+      "path": "solves/efl-thirteen-points/replay.txt",
+      "git_blob": "fc6ace2a43c882408d4d0bcc7155cb5b9fe01777"
+    },
+    "results.json": {
+      "path": "solves/efl-thirteen-points/results.json",
+      "git_blob": "f515806db0a1f1368f4b8db85f7b86daac5b6c80"
+    },
+    "shards.sha256": {
+      "path": "solves/efl-thirteen-points/shards.sha256",
+      "git_blob": "67acb9143be0aad2dba582fa5e9d3aec24448d08"
+    },
+    "support.csv": {
+      "path": "solves/efl-thirteen-points/support.csv",
+      "git_blob": "9b43262617818ced28cd229cf684c3eac56b8b51"
+    },
+    "tests.cpp": {
+      "path": "solves/efl-thirteen-points/tests.cpp",
+      "git_blob": "28e5ea7468e754bad5a2070c2e2fe21221e8cb5d"
+    }
+  },
+  "paper": {
+    "version": "v1",
+    "edition": "Author preprint, December 15, 2026",
+    "sha256": "2450bce601139ebf02a21ee3f503a5ea2698ac06ca6e907e09a1ba98e6ee0838",
+    "url": "https://github.com/sarveshkapre/discoveries/blob/6a6bd28e3dc3e9dba568db43dd05d7b0f53dcead/solves/efl-thirteen-points/paper.pdf"
+  },
+  "revision": "6a6bd28e3dc3e9dba568db43dd05d7b0f53dcead",
+  "site_pending": true
+}

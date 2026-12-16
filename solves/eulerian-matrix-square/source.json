@@ -1,0 +1,133 @@
+{
+  "slug": "eulerian-matrix-square",
+  "title": "Strict interlacing through row 1024 of the squared Eulerian triangle",
+  "records": [
+    "eulerian-square-interlacing-100",
+    "eulerian-square-tie-obstruction"
+  ],
+  "author": "Sarvesh Kapre",
+  "source": "https://github.com/sarveshkapre/discoveries/tree/f250ae6ac694154a260a138145d77f64c2fc1399/solves/eulerian-matrix-square",
+  "source_date": "2026-12-15",
+  "category": "Combinatorics",
+  "verification": "Two integer programs certify 522,753 intervals. The second verifier checks 2,093,060 signs, including both endpoints of each interval and the two outside signs of each row. The midpoint result concerns the argument for all rows. It gives no counterexample to real-rootedness or interlacing.",
+  "lean": "4.36.0",
+  "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "targets": [
+    "AlternatingGaps",
+    "HornerEnclosure",
+    "MissingMidpoint",
+    "SeamLogs",
+    "SeamWeight",
+    "TieExclusion",
+    "UniquePair"
+  ],
+  "public_files": {
+    "AlternatingGaps.lean": {
+      "path": "solves/eulerian-matrix-square/AlternatingGaps.lean",
+      "git_blob": "f765247452877985b7902f79a21be9cdca4c7483"
+    },
+    "HornerEnclosure.lean": {
+      "path": "solves/eulerian-matrix-square/HornerEnclosure.lean",
+      "git_blob": "b460fe6df9d20d32f62ba7bea3ffe073822afbee"
+    },
+    "LICENSE": {
+      "path": "solves/eulerian-matrix-square/LICENSE",
+      "git_blob": "1cadab39e352e2ba42c5a550b2bcab6011e88e72"
+    },
+    "MissingMidpoint.lean": {
+      "path": "solves/eulerian-matrix-square/MissingMidpoint.lean",
+      "git_blob": "cae763935e4074572a8bf40738e06362cfb7b8bc"
+    },
+    "SeamLogs.lean": {
+      "path": "solves/eulerian-matrix-square/SeamLogs.lean",
+      "git_blob": "da402c36f01c9cea28605ddaff6c50b673a1f02c"
+    },
+    "SeamWeight.lean": {
+      "path": "solves/eulerian-matrix-square/SeamWeight.lean",
+      "git_blob": "bbd45feb5d1d349043ec6846e6063f48b25ff5d6"
+    },
+    "TieExclusion.lean": {
+      "path": "solves/eulerian-matrix-square/TieExclusion.lean",
+      "git_blob": "2f22952863681d319f0ad37b926a413cb5491b57"
+    },
+    "UniquePair.lean": {
+      "path": "solves/eulerian-matrix-square/UniquePair.lean",
+      "git_blob": "bb986981301fd8f0f33bc0a8aadd8637ed8c658b"
+    },
+    "check_eulerian_square.py": {
+      "path": "solves/eulerian-matrix-square/check_eulerian_square.py",
+      "git_blob": "c3929f3748c8e668d8b4d49faf0c7633e928f283"
+    },
+    "generator.txt": {
+      "path": "solves/eulerian-matrix-square/generator.txt",
+      "git_blob": "eb4fd39c38fc1e75a94e69849cfcebf8b3044aa1"
+    },
+    "interlace.cpp": {
+      "path": "solves/eulerian-matrix-square/interlace.cpp",
+      "git_blob": "4448e3941ad88d971d15931d1c4ecfe2b079c296"
+    },
+    "lake-manifest.json": {
+      "path": "solves/eulerian-matrix-square/lake-manifest.json",
+      "git_blob": "7c1abbd72450c0252e6d8f85675d7aa002e1f3d4"
+    },
+    "lakefile.toml": {
+      "path": "solves/eulerian-matrix-square/lakefile.toml",
+      "git_blob": "c5693f79a9a8cb24c29361e1935eff30138ba876"
+    },
+    "lean-toolchain": {
+      "path": "solves/eulerian-matrix-square/lean-toolchain",
+      "git_blob": "00f848359b1cdaf7c12cd6b7acc5b4364752e154"
+    },
+    "negative.py": {
+      "path": "solves/eulerian-matrix-square/negative.py",
+      "git_blob": "a2391edfa9739e1b90b47b1425ad12615d922b28"
+    },
+    "negative.txt": {
+      "path": "solves/eulerian-matrix-square/negative.txt",
+      "git_blob": "3702ae038537d876c295a0726cb975951314b3ba"
+    },
+    "paper.pdf": {
+      "path": "solves/eulerian-matrix-square/paper.pdf",
+      "git_blob": "28607211a777ebe825632b56ea72b0829fd580bc"
+    },
+    "paper.tex": {
+      "path": "solves/eulerian-matrix-square/paper.tex",
+      "git_blob": "2d21b378c449ae14d5c38b603935941906554cf6"
+    },
+    "preview.png": {
+      "path": "solves/eulerian-matrix-square/preview.png",
+      "git_blob": "85e98223f18ea4430df9eedea628afa655659adb"
+    },
+    "replay.txt": {
+      "path": "solves/eulerian-matrix-square/replay.txt",
+      "git_blob": "2db369581d99cc55450787aff72b7f1437a449f0"
+    },
+    "samples.txt": {
+      "path": "solves/eulerian-matrix-square/samples.txt",
+      "git_blob": "9ffb0911c39036f5c9617c86c157684ae4241a43"
+    },
+    "through100.txt": {
+      "path": "solves/eulerian-matrix-square/through100.txt",
+      "git_blob": "4025bc28c7ea7a69c1f286db475be5733c6acf17"
+    },
+    "verifier.txt": {
+      "path": "solves/eulerian-matrix-square/verifier.txt",
+      "git_blob": "e05bfef1426e56dc4ba95ccc83b331c514a3e4b1"
+    },
+    "verify.cpp": {
+      "path": "solves/eulerian-matrix-square/verify.cpp",
+      "git_blob": "30ecd35144cc23f68ccd061ecbad5bbb1cd83ee5"
+    },
+    "versions.txt": {
+      "path": "solves/eulerian-matrix-square/versions.txt",
+      "git_blob": "89eb4800c07e381c0b018772dc6639b73b4b01bb"
+    }
+  },
+  "paper": {
+    "version": "v1",
+    "edition": "Author preprint, December 15, 2026",
+    "sha256": "3ca9a38e337d6826f218f7f926ff17d2c53a0ee80b9343da9330036a7d45b525",
+    "url": "https://github.com/sarveshkapre/discoveries/blob/57226567cddf3b358a7c31e879552032ecee14c3/solves/eulerian-matrix-square/paper.pdf"
+  },
+  "revision": "57226567cddf3b358a7c31e879552032ecee14c3"
+}

@@ -1,0 +1,261 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,hmargin=0.86in,vmargin=0.83in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={Strict interlacing through row 1024 of the squared Eulerian triangle},pdfauthor={Sarvesh Kapre}}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\setlength{\emergencystretch}{1.6em}
+\begin{document}
+\begin{center}
+{\LARGE\bfseries Strict interlacing through row 1024\\[2pt]of the squared Eulerian triangle\par}
+\vspace{7pt}
+Sarvesh Kapre \quad December 15, 2026
+\end{center}
+
+\begin{abstract}
+We give reproducible integer certificates for strict consecutive
+interlacing through row $1024$ of the ordinary matrix square of the
+Eulerian triangle, after removing the common factor $x$. The certificates
+enclose the roots of one row and test the next row at \emph{both} ends
+of each enclosure. Separately, at $n=352$ we prove that a required
+plateau midpoint in a proposed all-orders argument does not exist.
+The discrepancy concerns that argument. The same row passes the
+interlacing tests.
+\end{abstract}
+
+\section{Two distinct statements}
+Let $A(1,1)=1$ and
+\[
+ A(n,k)=k A(n-1,k)+(n+1-k) A(n-1,k-1)
+\]
+for $n\ge2$, with entries zero outside $1\le k\le n$. For the ordinary
+lower triangular matrix product let
+\[
+ C(n,j)=\sum_{k=j}^n A(n,k)A(k,j),\quad
+ Q_n(x)=\sum_{j=1}^n C(n,j)x^{j-1},\quad P_n(t)=Q_n(-t).
+\]
+The row polynomial of $A^2$ is $xQ_n(x)$. Mao and Wang
+\cite[Conjecture 4.1]{mw} ask for real nonpositive zeros. Strict
+consecutive interlacing, as in the Eulerian part of
+Xie's Conjecture 9.3 \cite{xie}, asks more. We divide by $x$
+before stating strict inequalities.
+
+\begin{theorem}\label{thm:interlacing}
+For $1\le n\le1024$, $Q_n$ has $n-1$ simple negative zeros.
+For $2\le n\le1024$, each open gap between consecutive zeros of
+$Q_n$ contains one zero of $Q_{n-1}$.
+\end{theorem}
+
+Xie's earlier version \cite[Proposition 8.2]{zen} reports interlacing
+through $100$, and the December revision \cite[Proposition 8.2]{xie}
+through $300$. We reproduce the range from the start. A point close
+to an old zero is useful for detecting a new sign change. By itself,
+a sign at an approximation does not locate the old zero relative to
+the new one. We instead certify a two-sided interval for every old
+zero. This gives a short test independent of the search for intervals.
+
+The second result concerns the transition between two ranges in
+\cite[Lemma 8.1(2)]{xie}. Its midpoint condition fails already within
+the range of Theorem~\ref{thm:interlacing}. The proof below is
+independent of the computation. We make no inference of a nonreal
+root and no all-orders claim. For the separate Delannoy clause,
+see for example the product theorem of Fang \cite{fang} at unit weights.
+
+\section{A certificate with two endpoints}
+Fix $n\ge2$. Since $\sum_k A(n,k)=n!$ by the recurrence and
+$A(k,1)=A(k,k)=1$, $P_n(0)=n!$ and the leading coefficient is
+$(-1)^{n-1}$. In a certificate choose
+\[
+ 0<L<a_1<b_1<\cdots<a_{n-2}<b_{n-2}<R .
+\]
+When $n=2$ no interior pair is needed. Require signs $+$ and
+$(-1)^{n-1}$ for $P_n$ at $L,R$, respectively. For $1\le i\le n-2$,
+require the four signs
+\[
+\begin{array}{c|cc}
+ &a_i&b_i\\\hline
+ P_{n-1}&(-1)^{i-1}&(-1)^i\\
+ P_n&(-1)^i&(-1)^i .
+\end{array}
+\]
+The old polynomial has a root inside each interval $(a_i,b_i)$.
+The new polynomial has a root in each complementary gap from $L$ to
+$R$. The numbers of disjoint intervals are the two degrees, so all
+these roots are simple and exhaust the roots. Reflection about zero
+gives the claimed interlacing.
+
+\paragraph{Encoding.}
+Let $D=2^{38}$. For integers $h\ge0$, writing $h=qD+v$ with
+$0\le v<D$, put
+\[
+ T(-h)=\frac{2D-v}{2^{39+q}},\qquad T(h)=1/T(-h).
+\]
+This is strictly increasing as a function of the signed index.
+The outer indices are $\pm8256D$. A row of the certificate records
+$n,i$ and the integer indices of $a_i,b_i$. No decimal approximation
+is used. To generate the intervals, start from the sign-changing gaps
+for the preceding row and bisect their index ranges until both
+endpoints pass the new sign test. For an exact old zero at the
+midpoint, move both sides inward while retaining that midpoint
+strictly inside. All four signs are tested. The separate verifier
+only reads the indices and checks the displayed conditions.
+
+\paragraph{Rigorous signs.}
+For $t>1$ evaluate the reversed polynomial at $1/t$, accounting
+for the sign of the leading term. This strips off a positive
+power of $t$. Use integer coefficients scaled by a fixed power of
+two and evaluate at $y$ or $-y$, where $0<y\le1$. In a Horner
+step replace $c\pm yb$ by $c\pm\lfloor yb\rfloor$. Only an integer
+multiply and a shift with rounding toward minus infinity are needed.
+If the incoming absolute error is $e$, the new one is less than
+$1+ye$. Thus the error with $n$ coefficients is strictly below $n$.
+For the plus recurrence the computed value is also a lower bound.
+A magnitude of at least $n$ determines the sign, as does a positive
+lower bound. The generator can fall back to a full denominator-cleared
+evaluation. The separate verifier requires the absolute error test.
+
+\paragraph{Reproduction.}
+The generator uses the Eulerian recurrence and $48$ scaling bits.
+The verifier uses $32$ scaling bits, the negative-argument recurrence,
+and the formula
+\[
+ A(n,k)=\sum_{j=0}^{k-1}(-1)^j\binom{n+1}{j}(k-j)^n,
+ \qquad A(n,k)=A(n,n+1-k).
+\]
+The formula follows by taking a coefficient in
+\[
+ \sum_{m\ge1} m^n z^{m-1}
+   =\frac{\sum_{k=1}^n A(n,k)z^{k-1}}{(1-z)^{n+1}},
+\]
+which follows by differentiating after multiplication by $z$ and
+using the recurrence. Symmetry follows by induction.
+The complete run gives the following counts. A separator is one pair
+$(a_i,b_i)$. The verifier includes both outer signs even for $n=1$.
+\[
+\begin{array}{r|r|r}
+ \mbox{last row}&\mbox{separators}&\mbox{verifier signs}\\\hline
+ 100&4\,851&19\,604\\
+ 300&44\,551&178\,804\\
+ 352&61\,425&246\,404\\
+ 1024&522\,753&2\,093\,060
+\end{array}
+\]
+There were no full-evaluation fallbacks. The two-sided sign tests
+supply Theorem~\ref{thm:interlacing}, with $Q_1=1$.
+The generated plain-text table has SHA-256
+\begin{center}
+{\small\ttfamily d53a4aa851f02842216303e297cb181a48340e051625c7c8222e62ed7b3f2506}.
+\end{center}
+
+\section{A missing midpoint at row 352}
+We now examine the December revision \cite{xie}, using its
+equation (27) and Lemmas 7.2 and 8.1. Set $n=352$. For nonnegative
+integers $r,s$ let
+\[
+ W(r,s;u)=352\log(r+1)+(352-r)\log(s+1)-(r+s)u .
+\]
+A plateau of index $d$ is the interval where the maximizing pair
+has $r+s=d$. Different maximizing pairs with the same sum give
+parallel lines as functions of $u$. Consequently the winning set for
+one sum is an interval, being defined by linear comparisons.
+The strip used in Lemma 7.2 is
+\[
+ J=[1.95\sqrt{352},\sqrt{0.85\cdot352\log352}].
+\]
+Part (2) of Lemma 8.1 requires a wide plateau with midpoint in
+$I=[1.95\sqrt{352},2\sqrt{352}]$ in the course of joining two regimes.
+
+\begin{proposition}\label{prop:mid}
+No maximizing plateau has midpoint in $I$, whether one takes full
+plateaus or intersects them with $J$. No width condition is needed.
+\end{proposition}
+
+\begin{proof}
+Write $L(k)=\log((k+2)/(k+1))$. We use the strict bounds
+\[
+\begin{split}
+ 0.1177<L(7)<0.118,\qquad &0.1053<L(8)<0.1054,\\
+ 2<\log9,\qquad &\log10<2.31,\\
+ 36.5<1.95\sqrt{352},\qquad &2\sqrt{352}<37.6,\qquad
+ 39<\sqrt{0.85\cdot352\log352}.
+\end{split}
+\]
+For example, for $0<x<1$ bound half the logarithm of
+$(1+x)/(1-x)$ below by $x+x^3/3$ and above by adding
+$x^5/(1-x^2)$ to this sum. Use $x=1/17,1/19$.
+The remaining bounds follow by squaring or by using
+$0.6931<\log 2<0.6932$ with $9=8(9/8)$, $10=9(10/9)$ and $352>256$.
+
+For $36.5\le u\le39$, the unique maximizing pair is $(8,8)$.
+Indeed the forward differences for increasing $r,s$ are
+\[
+ 352 L(r)-\log(s+1)-u,\qquad (352-r)L(s)-u .
+\]
+For $r\ge9$ the first is negative, since $L(r)\le1/(r+1)$.
+Thus we can reduce to $r\le9$, and by the second difference
+also to $s\le9$. For $r\le7$ the first difference is at least
+$352 L(7)-\log10-39>0$. For $s\le7$ the second is at least
+$343 L(7)-39>0$. So both coordinates are $8$ or $9$.
+Now the first difference at $r=8$ is at most
+$352 L(8)-\log9-36.5<0$, forcing $r=8$. The second at $(8,8)$
+is at most $344 L(8)-36.5<0$, forcing $s=8$.
+
+In contrast, for $u\le36.2$ the second difference at $(8,8)$
+is $344 L(8)-u>0$. No other pair of sum $16$ can do better than
+$(8,8)$ anywhere, by parallelism and the strict comparison at $37$.
+Thus a plateau with midpoint in $I$ must have index $16$, its left
+endpoint is at least $36.2$, and its right endpoint is at least $39$.
+Both the full and the clipped midpoint must therefore be at least
+$(36.2+39)/2=37.6$, strictly above $I$.
+\end{proof}
+
+Thus the universal midpoint assertion for $n\ge300$ fails at $352$. In particular, a count using that midpoint needs a modified
+transition argument or a change of range. Proposition~\ref{prop:mid}
+does not address whether some different choice of samples works.
+
+\paragraph{Distinction between revisions.}
+In the November version \cite[Lemma 7.2, p.~14]{zen}, two samples
+were described using both a zero of an infinite sum and a tie of
+adjacent magnitudes. After the constant factors are removed, each
+sum has the form
+\[
+ \sum_{j\ge0}(-1)^j(j+1)^m z^j
+ =\frac{\sum_{k=1}^m A(m,k)(-z)^{k-1}}{(1+z)^{m+1}}.
+\]
+For its $Y_0$ the parameters are $m=n-r_0$, $z=e^{-u}$, and for
+$X_0$ they are $m=n$, $z=e^{-u}/(s_0+1)$. An adjacent tie gives
+$z=(i/(i+1))^m$ with $i,m\ge1$. Then $-z$ lies strictly between
+$-1$ and $0$ and is rational, whereas the polynomial in the numerator
+is monic integral in $-z$. The integral root theorem rules out a zero.
+The December version uses a different prescription with finite sums,
+so this particular objection is confined to the earlier wording.
+
+\paragraph{Verification and authorship.}
+The \href{https://github.com/sarveshkapre/discoveries/tree/f250ae6ac694154a260a138145d77f64c2fc1399/solves/eulerian-matrix-square}{proof package} supplies the generator, verifier,
+reproduction commands, sample certificates and the earlier Python
+checker. Four Lean modules prove Proposition~\ref{prop:mid}, including
+the logarithmic bounds and the unbounded discrete maximization.
+Three more check the integral-root step, the error bounds for Horner
+steps and the implication from ordered sign brackets to simple roots
+and strict interlacing. The large sign table is checked by integer
+programs outside Lean. Sarvesh Kapre is the author. OpenAI Codex
+assisted with the mathematical arguments, source comparison,
+implementation, verification, formalization and writing.
+
+\begin{thebibliography}{9}
+\bibitem{mw} J. Mao and L. Wang,
+\href{https://arxiv.org/abs/2607.01572v1}{The Narayana transformation},
+arXiv:2607.01572v1 (2026), Conjecture 4.1.
+\bibitem{zen} Q. Xie,
+\href{https://doi.org/10.5281/zenodo.24630779}{Real-rootedness of squares and powers of the Delannoy and Eulerian triangles},
+Zenodo 24630779, November 2026.
+\bibitem{xie} Q. Xie,
+\href{https://aixiv.online/pdf/2612.03519v2}{Real-rootedness of squares and powers of the Delannoy and Eulerian triangles},
+aiXiv:2612.03519v2, December 11, 2026, pp.~15--19.
+\bibitem{fang} C. Fang,
+\href{https://hexagonmath.org/2611.01343v1}{A sharp real-rootedness threshold for products of weighted Delannoy triangles}, Hexagon 2611.01343v1 (2026).
+\end{thebibliography}
+\end{document}

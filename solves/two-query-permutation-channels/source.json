@@ -1,0 +1,140 @@
+{
+  "slug": "two-query-permutation-channels",
+  "title": "Sharp information amplification in two-query permutation channels",
+  "records": [
+    "permutation-adaptive-kl",
+    "permutation-shift-advice",
+    "permutation-selector-chi-square",
+    "permutation-translation-spectrum"
+  ],
+  "author": "Sarvesh Kapre",
+  "source": "https://github.com/sarveshkapre/discoveries/tree/fe24ef5eb7e7d8dec16bdeb81d30d95142ba6918/solves/two-query-permutation-channels",
+  "source_date": "2026-12-15",
+  "category": "Information theory",
+  "verification": "The worst relative entropy ratio grows as log n / log log n, with leading constant one. The cyclic rule attains that scale. Its chi-square ratio tends to (3 + √5)/2. Four Lean modules check the star packing, counting and scalar steps of the written proof.",
+  "lean": "4.36.0",
+  "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "targets": [
+    "PairFrame",
+    "PeelStar",
+    "StarCounting",
+    "StarPacking"
+  ],
+  "public_files": {
+    "LICENSE": {
+      "path": "solves/two-query-permutation-channels/LICENSE",
+      "git_blob": "1cadab39e352e2ba42c5a550b2bcab6011e88e72"
+    },
+    "PairFrame.lean": {
+      "path": "solves/two-query-permutation-channels/PairFrame.lean",
+      "git_blob": "55904c9d21e60249ad56263b00add9e76c7e6abc"
+    },
+    "PeelStar.lean": {
+      "path": "solves/two-query-permutation-channels/PeelStar.lean",
+      "git_blob": "f479e9c1a7385ee760af994174fa24bc5bcaa9e4"
+    },
+    "StarCounting.lean": {
+      "path": "solves/two-query-permutation-channels/StarCounting.lean",
+      "git_blob": "cc2ad0aa1fcdfda21e16f465f1857ca6bdfcbd47"
+    },
+    "StarPacking.lean": {
+      "path": "solves/two-query-permutation-channels/StarPacking.lean",
+      "git_blob": "741678c5d49937cbfec73d9a2d7c3d8c822e4198"
+    },
+    "check_bounds.py": {
+      "path": "solves/two-query-permutation-channels/check_bounds.py",
+      "git_blob": "8069687a9999afbbda29cedc189d94239a0d8758"
+    },
+    "closed_form_scaling.csv": {
+      "path": "solves/two-query-permutation-channels/closed_form_scaling.csv",
+      "git_blob": "cc7b3343a49883160e068656a8a6842606fefca2"
+    },
+    "closed_form_transcript.py": {
+      "path": "solves/two-query-permutation-channels/closed_form_transcript.py",
+      "git_blob": "1ca8aab50db2d9404f08c69a29afa75044c29268"
+    },
+    "lake-manifest.json": {
+      "path": "solves/two-query-permutation-channels/lake-manifest.json",
+      "git_blob": "d015e784a415c26128b0b33e7b18bf3b204c7eb0"
+    },
+    "lakefile.toml": {
+      "path": "solves/two-query-permutation-channels/lakefile.toml",
+      "git_blob": "b0185a7b1662e4633a81bcbb3bc1febbfba660df"
+    },
+    "lean-toolchain": {
+      "path": "solves/two-query-permutation-channels/lean-toolchain",
+      "git_blob": "00f848359b1cdaf7c12cd6b7acc5b4364752e154"
+    },
+    "paper.pdf": {
+      "path": "solves/two-query-permutation-channels/paper.pdf",
+      "git_blob": "d301714bf02187fa103d248d3177f606b1920b55"
+    },
+    "paper.tex": {
+      "path": "solves/two-query-permutation-channels/paper.tex",
+      "git_blob": "de2e124610330a1a23a38f4e7cb48a4889d592ab"
+    },
+    "preview.png": {
+      "path": "solves/two-query-permutation-channels/preview.png",
+      "git_blob": "e456cb7a5d3a9d734578be90b6bbaad77812317c"
+    },
+    "replay.txt": {
+      "path": "solves/two-query-permutation-channels/replay.txt",
+      "git_blob": "db417a0294c1ca77bf18b0288791fcf6d4faeddf"
+    },
+    "results/analytic_bounds.csv": {
+      "path": "solves/two-query-permutation-channels/results/analytic_bounds.csv",
+      "git_blob": "1d4c19b4c275b88c9c6d43cd58c8e0b96ce88a66"
+    },
+    "results/closed_form_large.json": {
+      "path": "solves/two-query-permutation-channels/results/closed_form_large.json",
+      "git_blob": "76b4527c6e93be0b50d005c62c3559ce65ba2eea"
+    },
+    "results/closed_form_validation.json": {
+      "path": "solves/two-query-permutation-channels/results/closed_form_validation.json",
+      "git_blob": "ebe088290e9279cf3d54228592d66b19b5e16ad1"
+    },
+    "results/corrections.csv": {
+      "path": "solves/two-query-permutation-channels/results/corrections.csv",
+      "git_blob": "172756ae56441d6a416d10780b30ae53166c8461"
+    },
+    "results/exhaustive_checks.csv": {
+      "path": "solves/two-query-permutation-channels/results/exhaustive_checks.csv",
+      "git_blob": "14ad2803c2a2a1fb6c36558b8b927fed29ccd13b"
+    },
+    "results/maximum_load_verification.csv": {
+      "path": "solves/two-query-permutation-channels/results/maximum_load_verification.csv",
+      "git_blob": "cbd540c059d008b53a9ac99ea262dc44ef2fffb7"
+    },
+    "results/spectral_probe_results.corrected.txt": {
+      "path": "solves/two-query-permutation-channels/results/spectral_probe_results.corrected.txt",
+      "git_blob": "8e218d1ff43bc0e4cf2cf8e7b33822ee81cfc0c3"
+    },
+    "results/verification_summary.json": {
+      "path": "solves/two-query-permutation-channels/results/verification_summary.json",
+      "git_blob": "41c1a2a46635e330306ac4e9015dc887746fffcc"
+    },
+    "spectra.py": {
+      "path": "solves/two-query-permutation-channels/spectra.py",
+      "git_blob": "283a396c564f03b058a01ec58609244bef758749"
+    },
+    "spectral_probe_results.txt": {
+      "path": "solves/two-query-permutation-channels/spectral_probe_results.txt",
+      "git_blob": "045d66b13b298a4af138af12f0ec897413b13bf5"
+    },
+    "verify_entropy_barrier.py": {
+      "path": "solves/two-query-permutation-channels/verify_entropy_barrier.py",
+      "git_blob": "ed3e50a1164dad251388c124b47e724e4a8280f0"
+    },
+    "verify_maximum_load_advice.py": {
+      "path": "solves/two-query-permutation-channels/verify_maximum_load_advice.py",
+      "git_blob": "3ad75deef7c35f254cc8644aed501af4ce980cfd"
+    }
+  },
+  "paper": {
+    "version": "v1",
+    "edition": "Author preprint, December 15, 2026",
+    "sha256": "fe6b2b257967b9734c19b20fd6a30c06179bbf021d108fad6c337b8504d35ac0",
+    "url": "https://github.com/sarveshkapre/discoveries/blob/c84c0a4074ad9fc6c5a8d8af33446921af90c492/solves/two-query-permutation-channels/paper.pdf"
+  },
+  "revision": "c84c0a4074ad9fc6c5a8d8af33446921af90c492"
+}

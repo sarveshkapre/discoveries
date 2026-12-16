@@ -1,0 +1,136 @@
+{
+  "slug": "connected-coloring-game",
+  "title": "An unbounded cost of connected play in the graph coloring game",
+  "records": [
+    "connected-game-corona-gap",
+    "connected-game-bridge"
+  ],
+  "author": "Sarvesh Kapre",
+  "source": "https://github.com/sarveshkapre/discoveries/tree/4dd0054f2664a38c897c30fef845dd52d868bae0/solves/connected-coloring-game",
+  "source_date": "2026-12-15",
+  "category": "Graph theory",
+  "verification": "The written proof gives both strategies, including a Bob win at each palette from 1 through n. For H with one vertex and n = 61, the resulting graph has 736 vertices. Alice wins the ordinary game with 60 colors. Connected play needs exactly 62. Six Lean modules verify component lemmas. A Python simulator checks sample plays. The complete theorem is proved in the paper.",
+  "lean": "4.36.0",
+  "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "targets": [
+    "CrownAccess",
+    "CrownBudget",
+    "CrownFamily",
+    "CrownGuard",
+    "CrownPairing",
+    "CrownTransitions"
+  ],
+  "public_files": {
+    "CrownAccess.lean": {
+      "path": "solves/connected-coloring-game/CrownAccess.lean",
+      "git_blob": "56466d36de45220ead98178909016c95c482bb90"
+    },
+    "CrownBudget.lean": {
+      "path": "solves/connected-coloring-game/CrownBudget.lean",
+      "git_blob": "38d1aa989ab03f91109d0956db7eb1fa08803863"
+    },
+    "CrownFamily.lean": {
+      "path": "solves/connected-coloring-game/CrownFamily.lean",
+      "git_blob": "834c7b460a98cd0335d11b82d35781ddee4d1af3"
+    },
+    "CrownGuard.lean": {
+      "path": "solves/connected-coloring-game/CrownGuard.lean",
+      "git_blob": "ef88b9874cfbc6ad593388977f6f1741bfc49090"
+    },
+    "CrownPairing.lean": {
+      "path": "solves/connected-coloring-game/CrownPairing.lean",
+      "git_blob": "3376be18074c1287e972bda311a7063396f423ef"
+    },
+    "CrownTransitions.lean": {
+      "path": "solves/connected-coloring-game/CrownTransitions.lean",
+      "git_blob": "6f266fc8064e73d7ee1e849954580925bd1a9d29"
+    },
+    "LICENSE": {
+      "path": "solves/connected-coloring-game/LICENSE",
+      "git_blob": "1cadab39e352e2ba42c5a550b2bcab6011e88e72"
+    },
+    "games.txt": {
+      "path": "solves/connected-coloring-game/games.txt",
+      "git_blob": "cdb8e8af12e458ebd775218e6e6ac55814567ea9"
+    },
+    "historical.txt": {
+      "path": "solves/connected-coloring-game/historical.txt",
+      "git_blob": "d51819d7b99d267d20bb4cfdbefa36033d542823"
+    },
+    "lake-manifest.json": {
+      "path": "solves/connected-coloring-game/lake-manifest.json",
+      "git_blob": "b3da4c101a670c72cc3687cfe643162ef03d105e"
+    },
+    "lakefile.toml": {
+      "path": "solves/connected-coloring-game/lakefile.toml",
+      "git_blob": "4502c135f019a87aebf9775d4138dc740b578b43"
+    },
+    "lean-toolchain": {
+      "path": "solves/connected-coloring-game/lean-toolchain",
+      "git_blob": "00f848359b1cdaf7c12cd6b7acc5b4364752e154"
+    },
+    "originals/historical/candidates.txt": {
+      "path": "solves/connected-coloring-game/originals/historical/candidates.txt",
+      "git_blob": "a1583553ca5bb479b18924c01a0ea126616f4a22"
+    },
+    "originals/historical/corona.cpp": {
+      "path": "solves/connected-coloring-game/originals/historical/corona.cpp",
+      "git_blob": "542e467bbc990edab7c7612fdfa520b265d04ef8"
+    },
+    "originals/historical/crown.cpp": {
+      "path": "solves/connected-coloring-game/originals/historical/crown.cpp",
+      "git_blob": "80a85c28fd5026c9fd2e0885eefbc67d76b061a0"
+    },
+    "originals/historical/rooted.cpp": {
+      "path": "solves/connected-coloring-game/originals/historical/rooted.cpp",
+      "git_blob": "a729093b4b0c87510f3afbab362e4f9f69f72b59"
+    },
+    "originals/historical/search.cpp": {
+      "path": "solves/connected-coloring-game/originals/historical/search.cpp",
+      "git_blob": "1db0129555b34d6dc87e1365c222c9897f445d76"
+    },
+    "originals/historical/search_opening.cpp": {
+      "path": "solves/connected-coloring-game/originals/historical/search_opening.cpp",
+      "git_blob": "db6863a1acac55172fdf7dc441d5082c062c3068"
+    },
+    "paper.pdf": {
+      "path": "solves/connected-coloring-game/paper.pdf",
+      "git_blob": "8206f5baf91bf0c73b1ca444d880a9145696a2c7"
+    },
+    "paper.tex": {
+      "path": "solves/connected-coloring-game/paper.tex",
+      "git_blob": "89eee5ce7961b87d993a3e4b117104b81a46eeec"
+    },
+    "preview.png": {
+      "path": "solves/connected-coloring-game/preview.png",
+      "git_blob": "67d77330c2ff1aa79dba4571374a23873e0258b0"
+    },
+    "prior.py": {
+      "path": "solves/connected-coloring-game/prior.py",
+      "git_blob": "e046a3de0ee0dfe853fb488a859135ed15507b79"
+    },
+    "replay.txt": {
+      "path": "solves/connected-coloring-game/replay.txt",
+      "git_blob": "efc40ab27dcaa561ea63c4e388500e33d2badd58"
+    },
+    "samples.txt": {
+      "path": "solves/connected-coloring-game/samples.txt",
+      "git_blob": "03965ffd540a206b17dfc7aad34bd0dffcc9bd45"
+    },
+    "small.cpp": {
+      "path": "solves/connected-coloring-game/small.cpp",
+      "git_blob": "b473b6f4fc10b7427f6d5f51e11874a4dc152d79"
+    },
+    "strategy.py": {
+      "path": "solves/connected-coloring-game/strategy.py",
+      "git_blob": "3a2c1564e5717600ce1789dd819d6b872ab70ae2"
+    }
+  },
+  "paper": {
+    "version": "v1",
+    "edition": "Author preprint, December 15, 2026",
+    "sha256": "829948f9798159b6e111532205e42a7ef53cb7f5466aa8d9e00a654876d6388d",
+    "url": "https://github.com/sarveshkapre/discoveries/blob/2efcb065c5ff442a6e8d9b4aad894b962ae2ec58/solves/connected-coloring-game/paper.pdf"
+  },
+  "revision": "2efcb065c5ff442a6e8d9b4aad894b962ae2ec58"
+}

@@ -1,0 +1,16 @@
+n,count,method,primary_seconds,independent_seconds,critical_coordinates,failures,implementation_count
+4,4,direct full enumeration,,,,0,2
+5,12,direct full enumeration,,,,0,2
+6,36,direct full enumeration,,,,0,2
+7,144,direct full enumeration,,,,0,2
+8,576,direct full enumeration,,,,0,2
+9,2880,direct full enumeration,,,,0,2
+10,14400,direct full enumeration,,,,0,2
+11,86400,direct full enumeration,,,,0,1
+12,518400,direct full enumeration,,,,0,1
+13,3628800,direct full enumeration,,,,0,1
+14,25401600,direct full enumeration,0.304536325,3.94805,,0,2
+15,203212800,direct full enumeration,1.523551568,31.6481,,0,2
+16,1625702400,direct full enumeration,26.477299303,26.290842982,,0,2
+17,14631321600,exact lifting criterion,28.16738778,30.575047405,14224896000,0,2
+18,131681894400,exact lifting criterion,179.100210819,168.692907554,165821644800,0,2

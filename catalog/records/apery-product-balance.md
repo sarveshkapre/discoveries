@@ -19,3 +19,4 @@ Number theory · 2026-12-13 · Written theorem
 - [Lean proofs](<https://github.com/sarveshkapre/discoveries/tree/df64222aeef8b3ac95a1e6ee547f3582fc339426/solves/apery-companion-descent>)
 - [Bajaj’s proof of the ordinary tower](<https://github.com/rbajaj5/a183068-supercongruence/blob/a1fb5ba98798d258d669a18dcc11bc4e4b425f69/related-results/A376466OrdinaryTower.md>)
 - [Bajaj’s shifted counterexample](<https://github.com/rbajaj5/a183068-supercongruence/blob/main/related-results/A376AperyCompanionReduction.md>)
+- [Archived proof supplement v1.0.0](<https://doi.org/10.5281/zenodo.25228229>)

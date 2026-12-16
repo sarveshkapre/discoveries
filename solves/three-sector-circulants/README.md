@@ -2,7 +2,7 @@
 
 Sarvesh Kapre · v1.0.0 · December 2026
 
-[Paper and citation](https://sarveshkapre.com/papers/three-sector-circulants/) · [Lean software DOI 10.5281/zenodo.25146625](https://doi.org/10.5281/zenodo.25146625) · [Download the proof ZIP](https://zenodo.org/records/25146625/files/three-sector-circulants-v1.0.0.zip?download=1)
+[Paper and citation](https://sarveshkapre.com/papers/three-sector-circulants/) · [Hexagon preprint 2612.02286v1](https://hexagonmath.org/2612.02286v1) · [Lean software DOI 10.5281/zenodo.25146625](https://doi.org/10.5281/zenodo.25146625) · [Download the proof ZIP](https://zenodo.org/records/25146625/files/three-sector-circulants-v1.0.0.zip?download=1)
 
 Start at zero on a cyclic group and allow two integer steps. A walk may use either step backwards, provided both coefficients are never negative together. At radius k ≥ 1, the largest group one can cover has order ⌊(9k² + 22k + 9)/8⌋.
 

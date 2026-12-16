@@ -1,0 +1,33 @@
+name = "path_word_supercongruences"
+version = "1.0.0"
+defaultTargets = ["Proofs"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "0df444a360eaa60ab8c11dca51a86af692955474"
+
+[[lean_lib]]
+name = "Proofs"
+roots = [
+  "CartierBox",
+  "EndpointContraction",
+  "HarmonicBlocks",
+  "PathBinomial",
+  "PathDenominator",
+  "PathMultinomial",
+  "PathProducts",
+  "PathUnitSums",
+  "PrimeBoundary",
+  "PrimeLocal",
+  "ScalingIdentities",
+  "ShiftResidue",
+  "SingularRuns",
+  "TernaryBlocks",
+  "TernaryProducts",
+  "TernarySeries",
+  "TernaryValuation",
+  "UnitCut",
+  "UnitProducts",
+  "UnitShell",
+]

@@ -1,0 +1,295 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,hmargin=0.86in,vmargin=0.83in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={Return barriers for the earlier-pair-counting sequence},pdfauthor={Sarvesh Kapre}}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\setlength{\emergencystretch}{1.6em}
+\begin{document}
+\begin{center}
+{\LARGE\bfseries Return barriers for the\\[2pt] earlier-pair-counting sequence\par}
+\vspace{7pt}
+Sarvesh Kapre \quad December 15, 2026
+\end{center}
+
+\begin{abstract}
+Each new term of Weinstein's sequence counts pairs of previous positions
+whose entries sum to the current term. A prefix determines a sharp lower
+bound for the successor of any new occurrence of a value, independent of
+the intervening entries. A descending scan then finds the greatest lower
+endpoint of an interval preserved by this test until an upper exit.
+For the first $10^8$ terms, a return below $15\,667$ would require a prior
+value of at least $141\,395\,782$. This applies to $3\,836$ integers missing
+below the lower endpoint. A first appearance of $5$ or $9$ requires a value
+of at least $141\,444\,400$. We give an online calculation and an independent
+reverse verification. The infinite avoidance question remains open.
+\end{abstract}
+
+\section{Which values can still lead to a small term?}
+
+Use one-based indexing. For a finite list $L$ let $H_L(t)$ count unordered
+pairs of distinct positions in $L$ whose entries sum to $t$. Write
+$L_N=(a_1,\ldots,a_N)$ and $H_N=H_{L_N}$. Joshua B. Weinstein's
+sequence A399995 \cite{oeis} is
+\[
+ a_1=0,\qquad a_{N+1}=H_N(a_N).
+\]
+It starts $0,0,1,2,2,4,3,4,6,6,8,7,6,10,11,6$.
+The two pairs of a zero with the first $1$ explain the first $2$.
+Throughout, $N$ is a length. A bound on a term's \emph{value} gives no
+bound on the \emph{index} where it is reached.
+
+The conjecture that $5$ and $9$ are absent appears in the OEIS and as a
+formal problem \cite{statement}. The reduction in \cite{record} already
+uses eight old pairs and a lower bound from distinct values. It asks for
+control of the support and height at record times. Here we retain full
+multiplicities, allow sparse checkpoints, and optimize an entire interval
+of predecessor values. We prove no
+unconditional estimate on all record heights.
+
+\begin{lemma}\label{lem:zeros}
+Every $L_N$ with $N\ge3$ contains exactly two zeros and one $1$.
+If $3\le i<j$ and $a_i=a_j$, then $a_{j+1}\ge a_{i+1}+2$.
+\end{lemma}
+\begin{proof}
+Starting at the third position, the current positive entry forms a pair
+with each of the two earlier zeros. This gives the first statement by
+induction. At the later occurrence, both these pairs use position $j$,
+and all the pairs counted at $i$ still exist.
+\end{proof}
+
+\begin{proposition}\label{prop:sharp}
+Fix $N\ge3$ and $t\ge6$. Over arbitrary finite lists $E$ of nonnegative
+integers the possible values of $H_{(L_N,E,t)}(t)$ are exactly
+\[
+ H_N(t)+2,\quad H_N(t)+3,\quad H_N(t)+4,\ \ldots .
+\]
+For $t\ge11$ this remains true even if every entry of $E$ must be at least ten.
+\end{proposition}
+\begin{proof}
+Old pairs persist and the final $t$ contributes at least two more.
+Take $b$ copies of $t-1$ as $E$. Each gives one pair with the unique
+$1$, no two copies add to $t$, and there are still exactly two zeros.
+The total is $H_N(t)+2+b$.
+\end{proof}
+
+Thus $H_N(t)\ge8$ is necessary and sufficient to rule out $9$ at a new
+$t$ under arbitrary intervening entries. If $H_N(t)=7$, simply appending
+$t$ gives nine pairs. This sharpness concerns the information supplied
+by a fixed prefix. An arbitrary continuation need not obey the recurrence.
+
+\section{A greatest lower endpoint}
+
+Put $f(t)=H_N(t)+2$ and fix an upper endpoint $U$. Call $r$ feasible if
+\begin{equation}\label{eq:test}
+ r\le\min(U,a_{N+1}),\qquad f(t)\ge r\quad(r\le t\le U).
+\end{equation}
+For every $t$, including $t<6$, the minimum after appending $t$ with
+arbitrary intervening terms equals $f(t)$: take the empty intervening list.
+Hence \eqref{eq:test} is the exact one-step test for this interval.
+
+\begin{theorem}\label{thm:barrier}
+Start $s=\min(U,a_{N+1})$. Visit $t=U,U-1,\ldots$ while $t\ge s$ and
+$t>0$, setting $s\leftarrow\min(s,f(t))$. The final $s$ is the greatest
+feasible $r$. If $m>N$ and every $a_j$ for $N<j<m$ is at most $U$, then
+$a_m\ge s$.
+\end{theorem}
+\begin{proof}
+Initially $s$ bounds every feasible $r$ from above. Whenever a row $t$ is
+visited we have $r\le s\le t\le U$, so $r\le f(t)$ and the update preserves
+the bound. Each visited row has $f(t)$ at least the final $s$, and all rows
+from $s$ to $U$ were visited, except possibly zero when $s=0$. Thus $s$
+is feasible. For the last statement start with $a_{N+1}\ge s$. If
+$s\le a_j\le U$ and $j>N$, the pairs in $L_N$ and the two new zero pairs
+give $a_{j+1}\ge f(a_j)\ge s$.
+\end{proof}
+
+\paragraph{A sparse criterion.}
+Let $G_N$ be the last integer in the run starting at $6$ on which
+$H_N(t)\ge8$, with $G_N=5$ for the empty run. The first 32 terms avoid
+$5,9$, with $a_{33}=26$, $G_{32}=34$ and $H_{32}(35)=6$. Suppose
+$32=N_0<N_1<\cdots$ is infinite and
+\begin{equation}\label{eq:cap}
+ \max_{N_i<j\le N_{i+1}}a_j\le G_{N_i}\qquad\text{for every }i.
+\end{equation}
+Then $a_j\ge10$ for every $j>32$. Indeed, each block starts with an
+entry at least ten, and each predecessor in the block yields at least ten
+by the old pairs. This includes the first term of the next block.
+Zero-based indexing in the Lean files uses $p(i)=N_i-1$.
+
+\section{The finite result}
+
+For $N=100\,000\,000$ the computation gives
+\[
+ \max L_N=70\,741\,034,\quad a_N=70\,709\,568,\quad a_{N+1}=70\,711\,712.
+\]
+Among $0,\ldots,15\,666$ exactly $3\,836$ integers are absent. The first
+are $5,9,23,25,32,34,39,41,42,53$. The last term below $15\,667$ in the
+prefix occurs at position $22\,756$.
+
+\begin{theorem}[Computer-assisted]\label{thm:result}
+After this prefix, the following implications hold.
+\begin{enumerate}
+\item Before a term below $15\,667$ can occur, there must be a term at
+least $141\,395\,782$.
+\item Before either $5$ or $9$ can occur, there must be a term at
+least $141\,444\,400$.
+\end{enumerate}
+\end{theorem}
+\begin{proof}
+The computed rows, independently checked as described below, satisfy
+\[
+\begin{array}{r@{\ \le t\le\ }r|r|r}
+\multicolumn{2}{c|}{\text{interval}} & \text{lower bound on }H_N(t)
+  & H_N(\text{right end}+1)\\ \hline
+15\,667&141\,395\,781&15\,665&15\,587\\
+6&141\,444\,399&8&7
+\end{array}
+\]
+The first line gives feasibility of $15\,667$. For the second, $10$ is
+feasible at the larger right endpoint. Apply Theorem~\ref{thm:barrier}
+and use the direct check that $5$ and $9$ do not occur in $L_N$.
+\end{proof}
+
+The two right endpoints cannot be increased while keeping their displayed
+row bounds. For the first line the lower endpoint is optimal as well:
+the descending scan already gives $15\,667$ at $U=\max L_N$. A higher
+feasible lower endpoint at the displayed $U$ would also work at $\max L_N$
+since $a_{N+1}\le\max L_N$. The row at $15\,722$ attains $15\,665$.
+
+The file \texttt{steps.csv} gives 32 checkpoints from 32 to $10^8$.
+For each consecutive pair the maximum up to the later checkpoint is
+at most the earlier $G$. Some entries follow.
+\[
+\begin{array}{r|r|r|r}
+ N&\max L_N&G_N&H_N(G_N+1)\\ \hline
+ 32&21&34&6\\
+ 200&147&261&7\\
+ 40\,000&28\,596&56\,643&7\\
+ 900\,000&638\,732&1\,274\,005&6\\
+ 6\,000\,000&4\,248\,768&8\,489\,164&5\\
+ 40\,000\,000&28\,301\,312&56\,582\,379&7\\
+ 100\,000\,000&70\,741\,034&141\,444\,399&7
+\end{array}
+\]
+These are finite checks of \eqref{eq:cap}. They give no infinite chain.
+
+\section{Computing without a monotone-growth assumption}
+
+Let $c_x$ be the frequency of value $x$ and $F(z)=\sum_x c_x z^x$.
+As in Scheuerle's formula in \cite{oeis},
+\[
+ H(t)=\tfrac12 [z^t]\big(F(z)^2-F(z^2)\big).
+\]
+The subtraction removes pairs using one position twice.
+A full transform at each step would be expensive. Computing a block
+once and leaving it unchanged would also be wrong: a later term can
+fall far below a running maximum.
+
+\paragraph{Online construction.}
+Write $M$ for the running maximum and fix $K=8192$. For a query at $t$,
+sum directly over smaller summands $x<2K$, using $c_x c_{t-x}$ for
+$x<t-x$ and $\binom{c_x}{2}$ for a diagonal. For any remaining pair, there
+is a unique $k=2^bK$ such that the lesser value belongs to $[2k,4k)$.
+It lies in tile $i=2$ or $3$, where tile $i$ is $[ik,(i+1)k)$, and the
+other value lies in some tile $j\ge i$.
+
+For each such pair of tiles, activate its contribution when $M$ first
+reaches or exceeds $(i+j)k$. No query before activation needs this
+contribution. Multiply the two polynomials of frequencies with their
+tile origins removed, using a transform of length $2k$. For a repeated
+tile subtract its diagonal and halve. Add the result at offset $(i+j)k$
+in a common array. Coefficients beyond the allocated query range may
+be discarded. At each scale the transforms of tiles 2 and 3 can be cached.
+
+On inserting a new occurrence of $v$, add the old frequency $c_y$ at
+$v+y$ for each partner $y$ from a previously activated tile pair.
+At scale $k$, this amounts to the conditions
+\[
+ v,y\ge2k,\qquad\min(v,y)<4k,\qquad
+ \lfloor v/k\rfloor+\lfloor y/k\rfloor\le\lfloor M/k\rfloor
+\]
+with the old $M$. Invalidate any affected cached transform, increment
+$c_v$, advance $M$ and activate newly eligible tiles. A new maximum
+has no previously activated partners. This proves the invariant by induction:
+every pair in the query range with both values at least $2K$ enters once,
+either at activation or at the insertion of its later position. In
+particular the rule handles a fall of any size, subject to the explicit
+storage and field bounds.
+
+For clarity about cost, at a fixed scale there are $O(M/k)$ products
+through the final maximum $M$. Summing gives $O(M\log^2(2M))$ arithmetic
+operations for activation. If a correction runs, $k$ is at most the
+lag $d=M-v$ and all its partners are below $d+2k$. Each partner belongs
+to only one scale. Thus the work in the direct and correction loops is
+$O(NK+\sum d)$, excluding scale traversal, output and diagnostic checks.
+No bound on the future lags is assumed.
+
+\paragraph{Reverse verification.}
+An independent program takes all $N$ terms and computes $H_N$ with one
+global polynomial square. At position $i$, let $t=a_i$ and let $g_y$
+count occurrences strictly after $i$. Write $w$ for the least such
+value. We need $H_i(t)$ to verify $a_{i+1}$ for $i<N$.
+If $w>t$ nothing is lost. If $t/2<w\le t$, every lost pair has exactly
+one later endpoint and
+\[
+ H_i(t)=H_N(t)-\sum_{x=0}^{t-w}c_x g_{t-x}.
+\]
+Here $x<w$, so the other endpoint is certainly old. When $w\le t/2$,
+compute directly from $c-g$. Include position $i$ in the suffix only
+after this check. All $99\,999\,999$ transitions passed. Just one needed
+the last case, and the largest $t-w$ in the subtraction case was $101\,578$.
+
+Both programs use integer transforms, modulo $2\,013\,265\,921$ in the
+online pass and $3\,221\,225\,473$ in the reverse pass. Roots are derived
+from 31 and 5 respectively with power-of-two order checks. Zero padding
+prevents wraparound in the degrees. By Cauchy--Schwarz, each ordered
+coefficient is bounded by $\sum c_x^2$, which increases to $241\,432\,714$.
+Thus no reduction modulo the primes changes an integer coefficient.
+
+\paragraph{A check without transforms.}
+Set $M=\max L_N$. For each $t$ let $I=[\max(0,t-M),\min(t,M)]$ have
+$w$ integer points, of which $D$ are occupied. Partition $I$ into
+complementary pairs and a possible midpoint. At most $\lceil w/2\rceil$
+boxes are available, hence at least $D-\lceil w/2\rceil$ contain two
+different occupied points. These give distinct pairs of positions.
+Update $D$ as the endpoints move. This bound, related to the distinct-value
+argument in \cite{record}, certifies $141\,282\,380$ targets in the
+union of the two rows of Theorem~\ref{thm:result}, using the stronger
+bound on the overlap. Direct multiplication of the frequencies handles
+the other $162\,014$ targets and checks both first failures.
+
+\section{Reproduction and scope}
+
+The \href{https://github.com/sarveshkapre/discoveries/tree/28240ec64e97015e7dadc5e7e13333ef65f54c32/solves/pair-count-growth}{proof package} includes C++17 sources, checksums and
+replay logs. \texttt{baseline.cpp} reproduces the original
+$40\,000$-term computation. \texttt{online.cpp} writes the terms as
+little-endian unsigned 32-bit integers; \texttt{verify.cpp} reads this
+stream, and \texttt{support.cpp} implements the last check.
+An optional comparison with Sean A. Irvine's table \cite{oeis} agrees at all
+one million positions. Only the programs, summaries and digests are
+distributed here. No priority claim about the length computed is intended.
+
+Five Lean files cover the recurrence and growth lemma, sharpness, the
+sparse criterion, the first 32 terms and the optimal scan. The large
+numerical statements use external computation. The two transforms,
+their implementations and the large table have no Lean certification.
+OpenAI Codex assisted with the mathematics, programming, formalization,
+verification and writing. This is an author preprint.
+
+\begin{thebibliography}{9}\small
+\bibitem{oeis} J. B. Weinstein, \href{https://oeis.org/A399995}{A399995},
+\emph{The On-Line Encyclopedia of Integer Sequences} (2026). Includes
+T. Scheuerle's generating function and S. A. Irvine's
+\href{https://oeis.org/A399995/a399995_1.txt.gz}{million-term table}.
+\bibitem{statement} \href{https://google-deepmind.github.io/formal-conjectures/src/FormalConjectures/OEIS/\%C2\%AB399995\%C2\%BB/}{Formal Conjectures, OEIS 399995}.
+See also max-otc, \href{https://github.com/lefttosolve2/open-math-agents/pull/66504}{project statement}, and SebasBlackburn,
+\href{https://github.com/lefttosolve2/open-math-agents/pull/175003}{finite split}, Open Math Agents (2026).
+\bibitem{record} aleksandralekseev78140-star with Arena Agent Mode,
+\href{https://github.com/lefttosolve2/open-math-agents/pull/122828}{Reduction to record heights and distinct positive support},
+Open Math Agents, contribution 122828 (2026).
+\end{thebibliography}
+\end{document}

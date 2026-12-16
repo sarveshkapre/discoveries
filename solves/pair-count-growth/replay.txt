@@ -1,0 +1,75 @@
+Lean 4.36.0 with Mathlib at fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+All 5 modules compiled and passed individual kernel replay.
+Used the LeanChecker.lean entry point with --tstack=65536 and -j1.
+
+'PairCount.history_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairCount.growth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairCount.attain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairCount.guard_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairCount.sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairCount.protected_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairCount.first_return' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairCount.checkpoints' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairCount.criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairCount.checkpoint32' depends on axioms: [propext, Quot.sound]
+'PairCount.optimum' depends on axioms: [propext, Quot.sound]
+'PairCount.no_return' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairCount.robust' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+replaying PairHistory
+replaying PairGuards
+replaying PairCrossing
+replaying PairSeed
+replaying PairScan
+
+
+Original 40,000-term computation.
+A399995 prefix 0 0 1 2 2 4 3 4 6 6 8 7 6 10 11 6 12 13 10 15 8 14 18 14 20 16 19 13 13 15 17 21 26 18 22 22 24 27 22 26 30 28 37 20 26 36 27 27 29 29 31 30 40 36 35 38 31 33 44 43 37 47 33 46 44 48 46 48 50 51 43 45 38 35 46 55 45 43 49 61 49 63 52 56 59 58 59 61 57 64 63 66 57 66 59 67 68 54 51 65 80 54 54 56 67 83 67 85 66 70 77 67 88 61 70 80 80 82 70 82
+40000 terms, 120 direct pair-count comparisons; frequencies at 5 and 9 both zero; 18643 repeated positive predecessors; maximum 28596
+
+Online update test and 40,000 terms with base tile 16 under undefined-behavior checks.
+Adversarial update tests passed
+N 40000 high 28596 lag 1231 multiplicity 8 distinct 21355 energy 96614 last 28118
+prefix 40000 high 28596 positive support 21354 squared frequency sum 96614
+guard [6,56643] first uncovered 56644 old pairs 7
+verified 39999 transitions, direct 1, subtracted 39234, largest overlap 1231
+
+Verifier negative controls.
+Rejected single changed term with recurrence mismatch
+Rejected truncated term with truncated or oversized input
+
+Online checkpoints with base tile 8192. Distinct includes zero.
+nice: setpriority: Operation not permitted
+N 40000 high 28596 lag 1231 multiplicity 8 distinct 21355 energy 96614 last 28118
+N 9000000 high 6371259 lag 26381 multiplicity 11 distinct 4816032 energy 21729794 last 6360679
+N 24000000 high 16982274 lag 42106 multiplicity 11 distinct 12844117 energy 57932574 last 16966807
+N 49000000 high 34665405 lag 64540 multiplicity 11 distinct 26223014 energy 118286738 last 34652151
+N 74000000 high 52348476 lag 81992 multiplicity 11 distinct 39599261 energy 178658396 last 52306219
+N 99000000 high 70027506 lag 101578 multiplicity 11 distinct 52977984 energy 239018078 last 69999872
+Stream SHA-256 077afd82ef9f7cf4bfd91acbabd4e233396acbb32befdfddaf28bf0d35c2d63d
+
+Comparison with the table supplied by Sean A. Irvine on OEIS A399995.
+1000000 terms agree with Sean A. Irvine's A399995 table
+Table gzip SHA-256 ed9692473c538baf3c14d1198e8e3bb07d42e05efab8a1fc7eda318525953e5b
+First million UInt32 little-endian SHA-256 f23e48d5a26b89f29c8edd11c2556d79415380a3bacfde74dbf1371cdc32e480
+
+Independent reverse check. Positive support excludes zero.
+prefix 100000000 high 70741034 positive support 53513009 squared frequency sum 241432714
+guard [6,141444399] first uncovered 141444400 old pairs 7
+next 70711712
+tenths 10 through 70741034 floor 15667 drops 57715 extends 141395781 first count 15587
+tenths 11 through 77815137 floor 15667 drops 54457 extends 141395781 first count 15587
+tenths 12 through 84889240 floor 15667 drops 51063 extends 141395781 first count 15587
+tenths 13 through 91963344 floor 15667 drops 47558 extends 141395781 first count 15587
+tenths 14 through 99037447 floor 15667 drops 43757 extends 141395781 first count 15587
+tenths 15 through 106111551 floor 15667 drops 39552 extends 141395781 first count 15587
+tenths 16 through 113185654 floor 15667 drops 35060 extends 141395781 first count 15587
+tenths 17 through 120259757 floor 15667 drops 29950 extends 141395781 first count 15587
+tenths 18 through 127333861 floor 15667 drops 23906 extends 141395781 first count 15587
+tenths 19 through 134407964 floor 15667 drops 16106 extends 141395781 first count 15587
+verified 99999999 transitions, direct 1, subtracted 99954396, largest overlap 101578
+
+Independent check without transforms. Optimized and sanitizer builds agreed.
+last below 15667 at one-based index 22756, missing 3836 of 15667 nonnegative values
+support certificates 141282380, direct checks 162014
+H(15722) = 15665, H(141395782) = 15587, H(141444400) = 7

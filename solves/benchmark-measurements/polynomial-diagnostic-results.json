@@ -1,0 +1,60 @@
+{
+  "all_degree_five_item_failure_upper_bound": "589416627853/12060268167168",
+  "degree_256": [
+    {
+      "items": 1,
+      "uniform_monic_separation": 0.9262500145613716,
+      "signed_separation_interval": [
+        0.0,
+        0.06840240171006574
+      ],
+      "signed_expected_unresolved_positions": 11.753692143651879
+    },
+    {
+      "items": 2,
+      "uniform_monic_separation": 0.9999769904771265,
+      "signed_separation_interval": [
+        0.0,
+        0.36532974323906064
+      ],
+      "signed_expected_unresolved_positions": 1.6101038647749761
+    },
+    {
+      "items": 3,
+      "uniform_monic_separation": 0.9999999930880785,
+      "signed_separation_interval": [
+        0.6385738574194586,
+        0.6936583911945275
+      ],
+      "signed_expected_unresolved_positions": 0.36142614258054145
+    },
+    {
+      "items": 4,
+      "uniform_monic_separation": 0.9999999999979238,
+      "signed_separation_interval": [
+        0.8821567285849465,
+        0.8868749153212309
+      ],
+      "signed_expected_unresolved_positions": 0.11784327141505345
+    },
+    {
+      "items": 5,
+      "uniform_monic_separation": 0.9999999999999993,
+      "signed_separation_interval": [
+        0.953200843099006,
+        0.953773765550427
+      ],
+      "signed_expected_unresolved_positions": 0.04679915690099397
+    },
+    {
+      "items": 6,
+      "uniform_monic_separation": 1.0,
+      "signed_separation_interval": [
+        0.9795402110094882,
+        0.9796230138459
+      ],
+      "signed_expected_unresolved_positions": 0.02045978899051186
+    }
+  ],
+  "exhaustive_checks_passed": true
+}

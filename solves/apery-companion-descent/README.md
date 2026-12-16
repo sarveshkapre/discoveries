@@ -4,6 +4,8 @@ Sarvesh Kapre · December 13, 2026 · v1.0.0
 
 [Paper](paper.pdf) · [TeX](paper.tex) · [BibTeX](citation.bib) · [Proof files at a pinned revision](https://github.com/sarveshkapre/discoveries/tree/df64222aeef8b3ac95a1e6ee547f3582fc339426/solves/apery-companion-descent) · [Verification](replay.txt)
 
+Archived software DOI [10.5281/zenodo.25228229](https://doi.org/10.5281/zenodo.25228229) · [Download the proof ZIP](https://zenodo.org/records/25228229/files/apery-companion-descent-lean-v1.0.0.zip?download=1)
+
 For a family of products of five binomial factors and an odd prime p dividing N, two entries decide whether every term obeys digit descent modulo p²ʳ, where r is the exponent of p in N. One exponent must be at least two, and the other four must balance modulo pʳ.
 
 Direct integer tests matched all 11,620 predictions across 28 scales. Lean checks the product algebra. The harmonic divisibility and the connection to the binomial row are proved in the text.

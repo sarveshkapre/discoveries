@@ -1,0 +1,128 @@
+{
+  "slug": "parity-bruhat",
+  "title": "Simultaneous Bruhat comparisons by inserting large letters",
+  "records": [
+    "bruhat-poset-completion",
+    "bruhat-earliest-placements",
+    "parity-bruhat-lifting",
+    "parity-bruhat-finite"
+  ],
+  "author": "Sarvesh Kapre",
+  "source": "https://github.com/sarveshkapre/discoveries/tree/73e547af3f2ff02111a1b23e968a9b1ea9e4a8a5/solves/parity-bruhat",
+  "source_date": "2026-12-15",
+  "category": "Algebraic combinatorics",
+  "verification": "For m ≥ 3 and a longest chain of L ≥ 1 steps, the sharp worst case is L(m − 2) + 1. At m = 2 it is the ceiling of L/2. For a given assignment, the solver returns earliest placements and a sequence of rank inequalities witnessing optimality. Four Lean modules check key implications.",
+  "lean": "4.36.0",
+  "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "targets": [
+    "PairBoundary",
+    "RankSchedule",
+    "RankSlack",
+    "SharpChains"
+  ],
+  "public_files": {
+    "LICENSE": {
+      "path": "solves/parity-bruhat/LICENSE",
+      "git_blob": "1cadab39e352e2ba42c5a550b2bcab6011e88e72"
+    },
+    "PairBoundary.lean": {
+      "path": "solves/parity-bruhat/PairBoundary.lean",
+      "git_blob": "5fbd310e7284fa2a3f469453ecb48b4624136fe7"
+    },
+    "RankSchedule.lean": {
+      "path": "solves/parity-bruhat/RankSchedule.lean",
+      "git_blob": "0d428abe9a33ab65a3765dd7532f807b8330c67a"
+    },
+    "RankSlack.lean": {
+      "path": "solves/parity-bruhat/RankSlack.lean",
+      "git_blob": "22c9a6fe8d1baf23fe39a7ca582d95defe2bf468"
+    },
+    "SharpChains.lean": {
+      "path": "solves/parity-bruhat/SharpChains.lean",
+      "git_blob": "2321a80db5159c870042397207a4d82cc16c4e87"
+    },
+    "check.py": {
+      "path": "solves/parity-bruhat/check.py",
+      "git_blob": "ec388e856c93016e2824a643bcfb90ba7e858170"
+    },
+    "checks.txt": {
+      "path": "solves/parity-bruhat/checks.txt",
+      "git_blob": "4a4a6406f9aa4b9b7be1ccff06b5c92f3d620730"
+    },
+    "completed_n17_independent.json": {
+      "path": "solves/parity-bruhat/completed_n17_independent.json",
+      "git_blob": "554ef64091aeefca0215b9664a4cb9f1461c760b"
+    },
+    "completed_n17_primary.json": {
+      "path": "solves/parity-bruhat/completed_n17_primary.json",
+      "git_blob": "570f7c1af1a8bb01e52bde424d86945e0f3ce482"
+    },
+    "completed_n18_independent.json": {
+      "path": "solves/parity-bruhat/completed_n18_independent.json",
+      "git_blob": "519d4d2487789f90e9f3228d72c1205f93fe9587"
+    },
+    "completed_n18_primary.json": {
+      "path": "solves/parity-bruhat/completed_n18_primary.json",
+      "git_blob": "b530be12bef1d8eaf996440bd753e675e267e878"
+    },
+    "exhaustive_table.csv": {
+      "path": "solves/parity-bruhat/exhaustive_table.csv",
+      "git_blob": "0c6b1cc95aa612233179859253e6b75af869ad7f"
+    },
+    "lake-manifest.json": {
+      "path": "solves/parity-bruhat/lake-manifest.json",
+      "git_blob": "b8ffe4128f55e9a3ad6e34f4384b5704b6d3489e"
+    },
+    "lakefile.toml": {
+      "path": "solves/parity-bruhat/lakefile.toml",
+      "git_blob": "85c82afb9d7c0c5064885acc9c3a5fc2b5a56c01"
+    },
+    "lean-toolchain": {
+      "path": "solves/parity-bruhat/lean-toolchain",
+      "git_blob": "00f848359b1cdaf7c12cd6b7acc5b4364752e154"
+    },
+    "masks.py": {
+      "path": "solves/parity-bruhat/masks.py",
+      "git_blob": "76e2abc3053be9337c117401b35258c1c31ce3c8"
+    },
+    "paper.pdf": {
+      "path": "solves/parity-bruhat/paper.pdf",
+      "git_blob": "c3b198d1acbfab71369b6dea0a7cf7e56c5d6a36"
+    },
+    "paper.tex": {
+      "path": "solves/parity-bruhat/paper.tex",
+      "git_blob": "99b626c35ff9bfc5641904a981f4a5dc67fcbba9"
+    },
+    "parity_bruhat.py": {
+      "path": "solves/parity-bruhat/parity_bruhat.py",
+      "git_blob": "9c05b2bbb8ef6eea734febc8b115033172c497cc"
+    },
+    "preview.png": {
+      "path": "solves/parity-bruhat/preview.png",
+      "git_blob": "28503453fa95593fdb2de6a6edec08228aa80c91"
+    },
+    "replay.txt": {
+      "path": "solves/parity-bruhat/replay.txt",
+      "git_blob": "8bed2fe8fb107ead05410b081d2a20d90e526551"
+    },
+    "schedules.py": {
+      "path": "solves/parity-bruhat/schedules.py",
+      "git_blob": "23f4ce8754af0579cc79d1ac74ab0f14cd369c9e"
+    },
+    "through20.csv": {
+      "path": "solves/parity-bruhat/through20.csv",
+      "git_blob": "b7c4b57415fb4ece873aa2bdcc0049cafc74a36b"
+    },
+    "verify_schedules.py": {
+      "path": "solves/parity-bruhat/verify_schedules.py",
+      "git_blob": "7437ea95b9ea1ca41d4d9eaec67baf37e3ca8779"
+    }
+  },
+  "paper": {
+    "version": "v1",
+    "edition": "Author preprint, December 15, 2026",
+    "sha256": "1dbbfa9067a0e6b6d4bc621e1a7ed4b76dc11e3d0609b9246cd7d5b8a13f24a7",
+    "url": "https://github.com/sarveshkapre/discoveries/blob/9efb9390a9c4e3fb7f4005ff936bb5a7d17d3121/solves/parity-bruhat/paper.pdf"
+  },
+  "revision": "9efb9390a9c4e3fb7f4005ff936bb5a7d17d3121"
+}

@@ -1,0 +1,21 @@
+{
+  "result": "PASS",
+  "prime": 47,
+  "normalized_total": 1,
+  "normalized_exceptional_U": 1802,
+  "B0_size_6_count": 306,
+  "B0_size_8_count": 1496,
+  "verified_sets": 69074944,
+  "verified_sequence_entries": 1844969472,
+  "stream_bytes": 1914051642,
+  "witness_stream_sha256": "a077b421442bcbc70be7f2ec3b596fb73c7c4778a7a369b31463b737f4003613",
+  "checks": [
+    "independent complete domain enumeration",
+    "exact input set",
+    "permutation",
+    "all prefix sums distinct including zero",
+    "total sum one",
+    "no omitted or extra records"
+  ],
+  "scope": "All sets A=B union U in F_p*, with U four-element, sum U=1, U disjoint -U, B=-B disjoint U union -U, and B containing every +(1-u) and -(1-u). This alone is not a global conjecture solution."
+}

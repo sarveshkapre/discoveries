@@ -1,0 +1,210 @@
+{
+  "slug": "ten-input-graph-restrictions",
+  "title": "Exact circuit sizes on every restriction of three graph functions",
+  "records": [
+    "edge-function-all-restrictions",
+    "side-graph-136358-restrictions",
+    "side-graph-136358-first-gates",
+    "side-graph-136220-four-layers",
+    "side-graph-136418-two-cores"
+  ],
+  "author": "Sarvesh Kapre",
+  "source": "https://github.com/sarveshkapre/discoveries/tree/d7b272a1343b091a56d3b7857a3e973de2f1a286/solves/ten-input-graph-restrictions",
+  "source_date": "2026-12-15",
+  "category": "Circuit complexity",
+  "verification": "Fixing one or more inputs leaves maxima of 14, 15 and 15 gates. Lean certifies 446 restricted lower bounds and a further nine-vertex calculation. A Python verifier checks the reductions to 168 graphs.",
+  "lean": "4.36.0",
+  "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "targets": [
+    "AllCases",
+    "Archive136418",
+    "Archive8401",
+    "Audit",
+    "Conditional",
+    "CoreTransfer",
+    "Engine",
+    "FaceBridge",
+    "Faces16a64",
+    "GateProof",
+    "GraphDefinitions",
+    "GraphEngine",
+    "GraphFaces",
+    "LastFace",
+    "NineBound",
+    "NineEngine",
+    "NineFaces",
+    "NineHigh",
+    "NineOne",
+    "NineZero",
+    "Restricted"
+  ],
+  "public_files": {
+    "AllCases.lean": {
+      "path": "solves/ten-input-graph-restrictions/AllCases.lean",
+      "git_blob": "b41edc00eb5aa0eb1f24874ebdc918f6b0199dbb"
+    },
+    "Archive136418.lean": {
+      "path": "solves/ten-input-graph-restrictions/Archive136418.lean",
+      "git_blob": "8f083c21970199b6729e0f7dfc0d698f7584a58d"
+    },
+    "Archive8401.lean": {
+      "path": "solves/ten-input-graph-restrictions/Archive8401.lean",
+      "git_blob": "b9d62f2516abee58b9a3bb073b0198ce3044d2e9"
+    },
+    "Audit.lean": {
+      "path": "solves/ten-input-graph-restrictions/Audit.lean",
+      "git_blob": "3a2734456eee2f14301440f883931eb5c966fccb"
+    },
+    "CREDITS.md": {
+      "path": "solves/ten-input-graph-restrictions/CREDITS.md",
+      "git_blob": "e750a57e2d13c0fef924f858151725c480752ab3"
+    },
+    "Conditional.lean": {
+      "path": "solves/ten-input-graph-restrictions/Conditional.lean",
+      "git_blob": "f1c81840a85343e628556c8afd21c06a49bb2812"
+    },
+    "CoreTransfer.lean": {
+      "path": "solves/ten-input-graph-restrictions/CoreTransfer.lean",
+      "git_blob": "75069a02743c06243617a2bd18a43b4841416244"
+    },
+    "Engine.lean": {
+      "path": "solves/ten-input-graph-restrictions/Engine.lean",
+      "git_blob": "7b7abdaf22cf9fdbf76b6077d5908c2397fff19e"
+    },
+    "FaceBridge.lean": {
+      "path": "solves/ten-input-graph-restrictions/FaceBridge.lean",
+      "git_blob": "36a4f92d0d0c05bb085bb366ad1c98ee5b079b85"
+    },
+    "Faces16a64.lean": {
+      "path": "solves/ten-input-graph-restrictions/Faces16a64.lean",
+      "git_blob": "76f6e7d77f42c8d87cc1908f9b3b190a19aa5dfd"
+    },
+    "GateProof.lean": {
+      "path": "solves/ten-input-graph-restrictions/GateProof.lean",
+      "git_blob": "a5eb2ed63c87233efee2d5af61177ec37f4d6ebb"
+    },
+    "GraphDefinitions.lean": {
+      "path": "solves/ten-input-graph-restrictions/GraphDefinitions.lean",
+      "git_blob": "604a9c241cfd25ed4b4b5a8317db760b0e060ab3"
+    },
+    "GraphEngine.lean": {
+      "path": "solves/ten-input-graph-restrictions/GraphEngine.lean",
+      "git_blob": "45dd67226d4c83e5b7356341b1db32024fc209be"
+    },
+    "GraphFaces.lean": {
+      "path": "solves/ten-input-graph-restrictions/GraphFaces.lean",
+      "git_blob": "c801cb5728d35db47aa2d3efee3f9ff7a0d02793"
+    },
+    "LICENSE": {
+      "path": "solves/ten-input-graph-restrictions/LICENSE",
+      "git_blob": "d645695673349e3947e8e5ae42332d0ac3164cd7"
+    },
+    "LastFace.lean": {
+      "path": "solves/ten-input-graph-restrictions/LastFace.lean",
+      "git_blob": "52afd2d59ef621ed17b791d084a144fb221db6e5"
+    },
+    "NineBound.lean": {
+      "path": "solves/ten-input-graph-restrictions/NineBound.lean",
+      "git_blob": "9d31574bf4b5aa2aee270aace087d8baaa8d00b3"
+    },
+    "NineEngine.lean": {
+      "path": "solves/ten-input-graph-restrictions/NineEngine.lean",
+      "git_blob": "9fb559c1bfaadedcec6432d58fa8b593e020afef"
+    },
+    "NineFaces.lean": {
+      "path": "solves/ten-input-graph-restrictions/NineFaces.lean",
+      "git_blob": "7109ade6d7cbdfdfba4f1b1badba70bfcea38c55"
+    },
+    "NineHigh.lean": {
+      "path": "solves/ten-input-graph-restrictions/NineHigh.lean",
+      "git_blob": "ce74b66e4ea36b4884f32e0e649c1998d36bb660"
+    },
+    "NineOne.lean": {
+      "path": "solves/ten-input-graph-restrictions/NineOne.lean",
+      "git_blob": "a2afb2cd9a6e7d3367ba090037f1e6db96aa36c5"
+    },
+    "NineZero.lean": {
+      "path": "solves/ten-input-graph-restrictions/NineZero.lean",
+      "git_blob": "2535547bb920eb8d30a772c88c2b91c017bfea50"
+    },
+    "Restricted.lean": {
+      "path": "solves/ten-input-graph-restrictions/Restricted.lean",
+      "git_blob": "6e5dd814ae244c8a1bb150b0547f4e5680b85d76"
+    },
+    "all_graphs.py": {
+      "path": "solves/ten-input-graph-restrictions/all_graphs.py",
+      "git_blob": "03859c1ed55a5f10851e5186bd3c904702b3ecb2"
+    },
+    "bounds.json": {
+      "path": "solves/ten-input-graph-restrictions/bounds.json",
+      "git_blob": "88ae1bd6ef3fe4b5cbdabe1109b04704f59467df"
+    },
+    "check.py": {
+      "path": "solves/ten-input-graph-restrictions/check.py",
+      "git_blob": "e63a10686e86d5fbf0270f5cd44d29d80b985299"
+    },
+    "check_neighbors.py": {
+      "path": "solves/ten-input-graph-restrictions/check_neighbors.py",
+      "git_blob": "9f7de4c48e6b1d1f61d97ac2e78a428078567414"
+    },
+    "covers.py": {
+      "path": "solves/ten-input-graph-restrictions/covers.py",
+      "git_blob": "ed0ed7617bcdfcc5b4937d9dedb81bc76135e304"
+    },
+    "derivations.json": {
+      "path": "solves/ten-input-graph-restrictions/derivations.json",
+      "git_blob": "3453bb0f7166e1998e6dacd373207b49e7272955"
+    },
+    "lake-manifest.json": {
+      "path": "solves/ten-input-graph-restrictions/lake-manifest.json",
+      "git_blob": "4f5b66ac07efe4911c5b95ac924b9c5e60371c61"
+    },
+    "lakefile.toml": {
+      "path": "solves/ten-input-graph-restrictions/lakefile.toml",
+      "git_blob": "452282b266d2dc96a75ee59bdeb65fc772f61238"
+    },
+    "lean-toolchain": {
+      "path": "solves/ten-input-graph-restrictions/lean-toolchain",
+      "git_blob": "00f848359b1cdaf7c12cd6b7acc5b4364752e154"
+    },
+    "neighboring-graphs.json": {
+      "path": "solves/ten-input-graph-restrictions/neighboring-graphs.json",
+      "git_blob": "56127205e842f69916494e081382d89cd4b3eb4a"
+    },
+    "paper.pdf": {
+      "path": "solves/ten-input-graph-restrictions/paper.pdf",
+      "git_blob": "f9b0fd229ed2d7387bfa10f5fb559095a58761c4"
+    },
+    "paper.tex": {
+      "path": "solves/ten-input-graph-restrictions/paper.tex",
+      "git_blob": "8ef696efe05a6c34d0e836eed2aa5e18975aa63c"
+    },
+    "preview.png": {
+      "path": "solves/ten-input-graph-restrictions/preview.png",
+      "git_blob": "4ad0c932d2b2e5bf1e3d6fd888fc28d7e4e94789"
+    },
+    "public-statement.json": {
+      "path": "solves/ten-input-graph-restrictions/public-statement.json",
+      "git_blob": "344b2f3b69804981d35f182a53b75f4e6e8f2156"
+    },
+    "replay.txt": {
+      "path": "solves/ten-input-graph-restrictions/replay.txt",
+      "git_blob": "37edf0a29e331efcccc2456d53fbe60adb8d19c0"
+    },
+    "sources.json": {
+      "path": "solves/ten-input-graph-restrictions/sources.json",
+      "git_blob": "bcbbd31e624fad2155dea6b4a11bc46b5c71ee02"
+    },
+    "statement.txt": {
+      "path": "solves/ten-input-graph-restrictions/statement.txt",
+      "git_blob": "339887eb8c71cf5f1bfbb0d893277a7a3db0400d"
+    }
+  },
+  "paper": {
+    "version": "v1",
+    "edition": "Author preprint, December 15, 2026",
+    "sha256": "0975cea890d25f5ada3a189b6c2f8b6bbc65d651e6ccd483e3c9d1fc1616f028",
+    "url": "https://github.com/sarveshkapre/discoveries/blob/56eacc50a518a2475c834f67efacdc23ab1b71d6/solves/ten-input-graph-restrictions/paper.pdf"
+  },
+  "revision": "56eacc50a518a2475c834f67efacdc23ab1b71d6"
+}

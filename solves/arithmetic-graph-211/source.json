@@ -1,0 +1,175 @@
+{
+  "slug": "arithmetic-graph-211",
+  "title": "A period bound for 212-colorings of the arithmetic graph at 211",
+  "records": [
+    "arithmetic211-equivariant-exclusion"
+  ],
+  "author": "Sarvesh Kapre",
+  "source": "https://github.com/sarveshkapre/discoveries/tree/008d30e60a6082fc36aa270de1487864a77bcc34/solves/arithmetic-graph-211",
+  "source_date": "2026-12-15",
+  "category": "Graph theory",
+  "verification": "The threshold excludes translation-equivariant colorings and more general periodic assignments with at most 845 residue classes. At order 212 the 169 labels with no prime factor above 59 still fit. The three additional labels with largest prime factor 61 make the assignment impossible. The unrestricted choice between 212 and 213 colors is outside this result.",
+  "lean": "4.36.0",
+  "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "targets": [
+    "ArithmeticControls",
+    "FourTranslates",
+    "GapCompression",
+    "RainbowPacking",
+    "SmallDefect",
+    "TilingProjection"
+  ],
+  "public_files": {
+    "ArithmeticControls.lean": {
+      "path": "solves/arithmetic-graph-211/ArithmeticControls.lean",
+      "git_blob": "a75704e7cfaaf1fc58442685a20eaf34fa2ce49b"
+    },
+    "FourTranslates.lean": {
+      "path": "solves/arithmetic-graph-211/FourTranslates.lean",
+      "git_blob": "ec1a386263ea5f4e26d1e2e734bc361a0b4e9ed6"
+    },
+    "GapCompression.lean": {
+      "path": "solves/arithmetic-graph-211/GapCompression.lean",
+      "git_blob": "30ff87c5d70876e2dd92220376c9578aad262386"
+    },
+    "LICENSE": {
+      "path": "solves/arithmetic-graph-211/LICENSE",
+      "git_blob": "1cadab39e352e2ba42c5a550b2bcab6011e88e72"
+    },
+    "RainbowPacking.lean": {
+      "path": "solves/arithmetic-graph-211/RainbowPacking.lean",
+      "git_blob": "695729f9785298173a531e875d90722db729cc53"
+    },
+    "SmallDefect.lean": {
+      "path": "solves/arithmetic-graph-211/SmallDefect.lean",
+      "git_blob": "9db9d0f9fd51f48ad54c630a923084b913422808"
+    },
+    "TilingProjection.lean": {
+      "path": "solves/arithmetic-graph-211/TilingProjection.lean",
+      "git_blob": "12040a1251584536f3b1255fa54c2f8f5d93e53c"
+    },
+    "compare424.py": {
+      "path": "solves/arithmetic-graph-211/compare424.py",
+      "git_blob": "95ecf732c70e7b097ed6543bd2094e3832965c91"
+    },
+    "compare636.py": {
+      "path": "solves/arithmetic-graph-211/compare636.py",
+      "git_blob": "1b9ddac16db4c00bdbed435c678a2698b2a5b8c2"
+    },
+    "cover37.cpp": {
+      "path": "solves/arithmetic-graph-211/cover37.cpp",
+      "git_blob": "3dbca9ff5602fe8ecc66d720e9f26bf0f55c810c"
+    },
+    "expand636.py": {
+      "path": "solves/arithmetic-graph-211/expand636.py",
+      "git_blob": "ea67f6c0c458a31d21ae789b5d8087d11800df69"
+    },
+    "expansion.txt": {
+      "path": "solves/arithmetic-graph-211/expansion.txt",
+      "git_blob": "4111ef838fce8152c3dceedfbe6bd0e53f776138"
+    },
+    "historical.py": {
+      "path": "solves/arithmetic-graph-211/historical.py",
+      "git_blob": "3ab59a5c5d7fe8a7dfd3b5611caebcf9f6c6a3d1"
+    },
+    "historical.txt": {
+      "path": "solves/arithmetic-graph-211/historical.txt",
+      "git_blob": "5e98535452bc131ba546a7b41bb166c044de8471"
+    },
+    "jobs636.py": {
+      "path": "solves/arithmetic-graph-211/jobs636.py",
+      "git_blob": "31812a6992539b56b5db2694df5f3a588cf5ff97"
+    },
+    "lake-manifest.json": {
+      "path": "solves/arithmetic-graph-211/lake-manifest.json",
+      "git_blob": "f02dea7dee1c74606fe94b8372a0d96e4e4b92b7"
+    },
+    "lakefile.toml": {
+      "path": "solves/arithmetic-graph-211/lakefile.toml",
+      "git_blob": "84f4ba5b80500bffd30b4fb2fc75c8673cd4d8cd"
+    },
+    "lean-toolchain": {
+      "path": "solves/arithmetic-graph-211/lean-toolchain",
+      "git_blob": "00f848359b1cdaf7c12cd6b7acc5b4364752e154"
+    },
+    "lift-replay.txt": {
+      "path": "solves/arithmetic-graph-211/lift-replay.txt",
+      "git_blob": "65109614d220a14fcff61be93ed2ff7808e82b10"
+    },
+    "originals/check_control.py": {
+      "path": "solves/arithmetic-graph-211/originals/check_control.py",
+      "git_blob": "10225c46549f0072b11ca8d698216a85f11b4a2b"
+    },
+    "originals/lift.py": {
+      "path": "solves/arithmetic-graph-211/originals/lift.py",
+      "git_blob": "25e72236bceb6c7062ab63bbecfd3956df03ec83"
+    },
+    "originals/search.cpp": {
+      "path": "solves/arithmetic-graph-211/originals/search.cpp",
+      "git_blob": "4fb5636d6ac4ab7f490ad69c7608c0be91c64ecb"
+    },
+    "originals/search_mrv.cpp": {
+      "path": "solves/arithmetic-graph-211/originals/search_mrv.cpp",
+      "git_blob": "84d4722dc168350188aba867f9245468c78f3a45"
+    },
+    "other37.cpp": {
+      "path": "solves/arithmetic-graph-211/other37.cpp",
+      "git_blob": "d247083ed5891f01a5d7eb48365bef44ab2238e7"
+    },
+    "other636.cpp": {
+      "path": "solves/arithmetic-graph-211/other636.cpp",
+      "git_blob": "540f6a2dcd28e119d2200e623074b4efa68a9d89"
+    },
+    "paper.pdf": {
+      "path": "solves/arithmetic-graph-211/paper.pdf",
+      "git_blob": "9aef057220cef718c40e20c8362113d6943d7f01"
+    },
+    "paper.tex": {
+      "path": "solves/arithmetic-graph-211/paper.tex",
+      "git_blob": "b0a3ee3084713192913d69850ba988abd2bdc1a5"
+    },
+    "prefix-reference.txt": {
+      "path": "solves/arithmetic-graph-211/prefix-reference.txt",
+      "git_blob": "c398717e90ffd02a91a8bdeb181e01b11435ab97"
+    },
+    "prefix37.cpp": {
+      "path": "solves/arithmetic-graph-211/prefix37.cpp",
+      "git_blob": "16a707ab786ed3d51882bb7d38975f2890323bdf"
+    },
+    "preview.png": {
+      "path": "solves/arithmetic-graph-211/preview.png",
+      "git_blob": "92432f29ac68bd690fa226d6190305bbe19e4f3d"
+    },
+    "replay.txt": {
+      "path": "solves/arithmetic-graph-211/replay.txt",
+      "git_blob": "768dbb1ad44bd85b9947f5c665f2dfc81d0d75a4"
+    },
+    "reproduce.py": {
+      "path": "solves/arithmetic-graph-211/reproduce.py",
+      "git_blob": "b3fba5d554c71484cc047d0bdea289f3aea70293"
+    },
+    "tables.sha256": {
+      "path": "solves/arithmetic-graph-211/tables.sha256",
+      "git_blob": "efbee5beefa66ce0836a475e5cef210d7527dc11"
+    },
+    "triples636.cpp": {
+      "path": "solves/arithmetic-graph-211/triples636.cpp",
+      "git_blob": "6698c87285079b927d5dec155a7730546b81380d"
+    },
+    "verified424.txt": {
+      "path": "solves/arithmetic-graph-211/verified424.txt",
+      "git_blob": "34c3a208119097410cead2dc7bf4b2048c3a07c6"
+    },
+    "verified636.txt": {
+      "path": "solves/arithmetic-graph-211/verified636.txt",
+      "git_blob": "b2945ee1117bc060c6f6e984a716ff10a05bc264"
+    }
+  },
+  "paper": {
+    "version": "v1",
+    "edition": "Author preprint, December 15, 2026",
+    "sha256": "ba70ce1cb3b42097526e8ec5fac7ed64f5a570d011deab46687dc6e9732261f1",
+    "url": "https://github.com/sarveshkapre/discoveries/blob/d9df0b80bd44f9ffe85b6522f317f1c587f780c7/solves/arithmetic-graph-211/paper.pdf"
+  },
+  "revision": "d9df0b80bd44f9ffe85b6522f317f1c587f780c7"
+}

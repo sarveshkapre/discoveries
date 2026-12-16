@@ -1,0 +1,319 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,hmargin=0.86in,vmargin=0.83in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={Sharp row bounds for contact times of translating simplices},pdfauthor={Sarvesh Kapre}}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\setlength{\emergencystretch}{1.6em}
+\begin{document}
+\begin{center}
+{\LARGE\bfseries Sharp row bounds for contact times\\[2pt]of translating simplices\par}
+\vspace{7pt}
+Sarvesh Kapre \quad December 15, 2026
+\end{center}
+
+\begin{abstract}
+A moving triangle can meet a fixed triangle during just one instant of a straight
+translation. How many input inequalities suffice to certify both ends of a contact interval? We study a specified barycentric formulation for two
+$(d-1)$-simplices in $\mathbb R^d$. Helly's theorem gives bounds of $2d+1$ rows
+for one endpoint, $4d+2$ for both, and $2d+2$ for infeasibility. We construct
+nondegenerate rational simplices attaining all three bounds, even at zero
+tolerance. The two endpoint supports in the example are disjoint. For triangles,
+Lean checks the bounds, deletion witnesses, time projection and the effect of
+perturbing the input. A binary mesh example illustrates why the coordinates
+used in such a calculation matter.
+\end{abstract}
+
+\section{What a certificate counts}
+Let $d\ge2$. Write $A_i,B_i$ for the vertices of two simplices, indexed from
+$0$ to $d-1$, and put $Au=\sum_i A_i u_i$ and $Bv=\sum_i B_i v_i$.
+The first simplex moves by $tD$. With $e$ the all-ones vector and $\tau\ge0$,
+contact at $t$ means that the following system has a solution at that time:
+\begin{align}
+ u,v&\ge0, &t&\ge0, &1-t&\ge0, \label{eq:signs}\\
+ U-1,\ 1-U&\ge0, & V-1,\ 1-V&\ge0, \label{eq:sums}\\
+ \tau e+Au+tD-Bv&\ge0, & \tau e-Au-tD+Bv&\ge0. \label{eq:cube}
+\end{align}
+Here $U=\sum_i u_i$, $V=\sum_i v_i$. Vector inequalities count component by
+component. The $4d+6$ scalar rows act on $2d+1$ unrestricted real variables.
+Thus $\tau$ is a coordinatewise tolerance. At zero it gives exact contact.
+
+A \emph{support} is a subset of the rows. It proves a lower bound $l$ if
+every assignment satisfying just those rows has $t\ge l$. Define upper bounds
+in the same way. A joint support enforces both bounds, and a refutation is an
+infeasible subset. For a nonempty window we ask for the exact first and last
+times. Their attainment can be checked separately on the full system.
+Omitting a row removes its constraint, even if it is a sign, a normalization
+or a time bound. This convention matters. We count distinct input rows,
+without charging for arithmetic or claiming a lower bound on running time.
+
+\section{Sharp bounds}
+
+\begin{theorem}\label{th:main}\normalfont
+For every $d\ge2$ the following are exact worst-case minimum support sizes.
+The single-endpoint count applies separately to entry and exit.
+\[
+\begin{array}{l|ccc}
+ & \text{one endpoint} & \text{both endpoints} & \text{empty window}\\ \hline
+\text{all rows counted} & 2d+1 & 4d+2 & 2d+2\\
+\text{normalizations fixed} & 2d-1 & 4d-2 & 2d\\ \hline
+\text{triangles, all rows} &7&14&8\\
+\text{triangles, normalizations fixed} &5&10&6
+\end{array}
+\]
+The second convention keeps $U=V=1$ for free. Both conventions attain their
+bounds with rational data and nondegenerate simplices at either $\tau=0$ or
+$\tau=1$. The same pair of simplices attains both endpoint bounds simultaneously
+and the refutation bound after shortening the translation.
+\end{theorem}
+
+\paragraph{Upper bounds.}
+The feasible set is compact when nonempty. Its projection onto $t$ is a closed
+interval, possibly a singleton. In dimension $m=2d+1$, any empty intersection
+of these halfspaces has an empty subfamily of size at most $m+1$ by Helly's
+theorem. For a first time $l$, add the open halfspace $t<l$. Every empty
+subfamily uses this extra set because a full feasible point satisfies every
+original row. At most $m$ original rows suffice. Repeat with $t>h$ at the last
+time $h$ and take the union. Inside the affine space $U=V=1$ the dimension
+drops by two. The argument applies there as well. For general certificate
+theory see Basu, Chen, Conforti and Jiang~\cite{helly}. These upper bounds
+use only dimension. The question is whether this particular geometry forces
+a saving.
+
+\paragraph{Plan of the construction.}
+Take $D=8e$. Arrange for entry at $1/4$ with vertex $A_0$ opposite the
+centroid of $B$, and exit at $3/4$ with vertex $B_0$ opposite the centroid
+of $A$. At entry we will need all but one of the signs on $u$, one orientation
+of each normalization and one orientation along every axis. At exit we will
+need signs on $v$ and all the opposite orientations. An explicit perturbation
+argument will show that every row counted is necessary even if every other
+row is available.
+
+\section{A pair in every dimension}
+
+Fix $\tau\in\{0,1\}$ and put $g=4-2\tau$, $p=d/(d-1)$. Take positive normals
+\[
+ \alpha=(2,1,\dots,1)/(d+1),\qquad \beta=(1,\dots,1,2)/(d+1).
+\]
+Both have dot product one with $e$. Set $a=(2,6,\dots,6)$ and
+$z=g(d-1,-2,\dots,-2)$. Then $\alpha\cdot z=0$ and $\beta\cdot z=-g$.
+In $W=\ker\alpha\cap\ker\beta$ take $d-1$ affinely independent points $w_i$
+with sum zero. For $1\le i\le d-2$ use endpoints $1,1$, middle coordinate
+$i$ equal to $-3$, and all other middle coordinates zero. Take the last
+point to be the negative sum of these vectors. The first $d-2$ form a basis
+of $W$, and the unique linear dependence among all $d-1$ is proportional
+to their sum. For $d=2$ use just the origin.
+
+Define the vertices by
+\[
+ \begin{array}{ll}
+ A_0=a, & A_i=a+pz+w_i,\\
+ B_0=b=a+z+(6-\tau)e, & B_i=b-p(z+ge)+w_i
+ \end{array}\qquad(1\le i<d).
+\]
+The two bases on indices $i>0$ span translates of $W$. The displacements
+$z$ and $z+ge$ lie outside $W$, so the simplices are nondegenerate.
+The centroids are $a+z$ and $a+(2+\tau)e$, respectively. Pair $A_0$ with
+the latter at $t=1/4$, and pair the former with $B_0$ at $t=3/4$.
+The moving point minus the fixed point is $-\tau e$ and $+\tau e$,
+respectively.
+
+\paragraph{Two supporting combinations.}
+Write $H=\beta\cdot a$, $G=\alpha\cdot a$. The following are identities
+of affine functions on the entire assignment space:
+\begin{align*}
+ 8t-2={}&\beta\cdot(\tau e+Au+8te-Bv)+pg\sum_{i>0}u_i\\
+        &+H(1-U)+(H+2+\tau)(V-1),\\
+ 6-8t={}&\alpha\cdot(\tau e-Au-8te+Bv)+pg\sum_{i>0}v_i\\
+        &+G(U-1)+(G+6-\tau)(1-V).
+\end{align*}
+Indeed, $\beta\cdot A_i=H-pg$ for $i>0$ and $\beta\cdot B_i=H+2+\tau$
+for every $i$. Similarly $\alpha\cdot A_i=G$ for every $i$ and
+$\alpha\cdot B_i=G+6-\tau-pg$ for $i>0$. All nonzero row weights are
+positive. These identities prove both bounds using disjoint supports.
+
+\section{Why no smaller subsets work}
+
+At entry, consider the $2d+1$ slacks on the right of the first identity as
+affine coordinates. The linear part is invertible. Indeed, if an increment
+leaves all these slacks unchanged, then $\delta u_i=0$ for $i>0$, and
+$\delta U=0$ gives $\delta u_0=0$. The other equations now give
+\[
+   \delta V=0,\qquad B\delta v=8\,\delta t\,e.
+\]
+Apply $\beta$ to see $\delta t=0$. Affine independence of the $B_i$ forces
+$\delta v=0$. At exit the same reasoning uses $\delta v=0$ first, then
+$\alpha$ and the affine independence of the $A_i$.
+
+At the stated entry point all the entry slacks vanish. Select one, decrease
+it by a small positive amount, and leave the rest at zero. Invertibility
+gives an actual assignment arbitrarily close to the entry point. Its time
+is strictly earlier by the first identity. A paired normalization row either
+stays tight or gains slack. When $\tau=0$ the unused spatial orientations
+behave exactly the same way. Every other unused row was strictly positive,
+so a sufficiently small change preserves it. Thus deleting just the selected
+row allows a time earlier than $1/4$. At exit, decreasing one selected slack
+forces a time later than $3/4$. This proves necessity of every row in the
+two disjoint sets. If normalization is imposed for free, vary only the other
+selected slacks. All those assignments still have $U=V=1$.
+
+\paragraph{No contact.}
+For $D=se$ the first identity has left side $st-2$ and uses $st$ in
+place of $8t$ on the right. For $0<s<2$, adding $s(1-t)$ proves
+infeasibility. Without $1-t\ge0$, entry at $t=2/s$ works. For each required
+entry row take the deletion assignment just constructed, with time $t_i$
+in $(0,1/4)$. Choose one rational $s$ with
+\[
+                  \max_i 8t_i < s < 2.
+\]
+Replace $t_i$ by $8t_i/s$. Each modified assignment meets the time bounds
+and has the same displacement as before. It still violates only its chosen
+row. Hence every refutation needs the entry rows and the upper time bound.
+This finishes the proof of Theorem~\ref{th:main} under both conventions.
+The examples at $\tau=1$ also scale to any positive rational tolerance by
+scaling the vertices and the translation together.
+
+\section{An exact triangle check}
+
+At $d=3$ and $\tau=1$ the two lists of vertices are
+\[
+\begin{array}{c|rrr|rrr}
+ i&A_{i,x}&A_{i,y}&A_{i,z}&B_{i,x}&B_{i,y}&B_{i,z}\\ \hline
+ 0& 2&6&6 &11&7&7\\
+ 1& 9&-3&1&3&7&11\\
+ 2& 7&3&-1&1&13&9
+\end{array}
+\]
+Number the rows from zero. Start with the three signs on $u$, the three
+on $v$, the two time bounds and the four rows of~\eqref{eq:sums} in order.
+Then interleave the two orientations of~\eqref{eq:cube}, starting with
+the plus sign on $Au$ for each of $x,y,z$. Multiplying the two identities
+by four gives the following data:
+\[
+\begin{array}{c|l|l}
+\text{slack proved}&\text{row indices}&\text{corresponding weights}\\ \hline
+32t-8 & 1,2,9,10,12,14,16 & 12,12,20,32,1,1,2\\
+24-32t& 4,5,8,11,13,15,17 & 12,12,16,36,2,1,1
+\end{array}
+\]
+For example, delete row 1 and use
+\[
+ u=(301,-1,0)/300,\quad v=(99,100,101)/300,\quad t=199/800.
+\]
+All the other rows hold. The negative component is precisely what the
+deleted row forbids. Every lower deletion in the files has this same time,
+and every upper deletion uses $601/800$. At speed $199/100$ the lower
+deletion assignments work at $t=1$. Adding row 7 to the weighted lower
+sum with weight $199/25$ produces the constant $-1/25$.
+
+\paragraph{What the checker establishes.}
+The rational rows are interpreted over the reals. Fourier--Motzkin elimination
+retains rows independent of the eliminated variable and combines every
+lower with every upper bound. Conversely a point satisfying the projected
+rows extends to a point of the original system by choosing between the
+largest lower and smallest upper bound, with the one-sided cases handled
+separately. Six steps project onto time. The remaining inequalities clip
+$[0,1]$ to a rational closed interval, with reversed endpoints denoting
+emptiness. Lean proves equivalence at every real time. Two feasible
+assignments and two weighted row sums certify a nonempty interval without
+running this full projection. Nonnegative weights with zero coefficient
+sum and negative constant certify emptiness.
+
+\section{What happens when coordinates change?}
+
+For a mesh, the time set is a finite union of pair windows. The checker
+takes integer vertex triples with a positive common denominator per mesh,
+valid indices, rational translation and nonnegative rational tolerance.
+A value of zero tests surface contact. Solid containment, rotation and
+a Euclidean distance threshold are different questions. For a simple
+example, put the same unit right triangle in the two planes $x=0$ and
+$x=1$, move the former by $(3,0,0)$, and keep the latter fixed. Contact
+occurs only at $1/3$. At tolerance $1/8$ the interval is $[7/24,3/8]$.
+
+\begin{proposition}
+Suppose the corresponding vertices change by at most $\eta_A,\eta_B$
+in the maximum norm and the travel vector by at most $\eta_D$. A contact
+at time $t$ with tolerance $\tau$ remains a contact at that time with
+tolerance $\tau+\eta_A+\eta_B+t\eta_D$.
+\end{proposition}
+\begin{proof}
+Retain the same barycentric coordinates. Each change of a mixed position
+is a convex combination of vertex changes, so each coordinate changes
+by at most the relevant vertex bound. Add the change of $tD$ and use the
+triangle inequality.
+\end{proof}
+In particular, clearance of the perturbed system at the uniformly wider
+tolerance $\tau+\eta_A+\eta_B+\eta_D$ implies clearance of the original
+system at $\tau$, provided each original face has a corresponding face.
+
+\paragraph{Two delivered files.}
+Consider a tetrahedron with vertices
+\[
+ (x,0,0),\quad(x+2^{-30},0,0),\quad(x,1,0),\quad(x,0,1).
+\]
+Its exact volume is $2^{-30}/6$ for every $x$. We checked two 311-byte
+binary little-endian PLY files from a Blender 5.3.0 run. At $x=0$ the
+delivered coordinates preserve the volume $1/6442450944$. At $x=1$ the
+first two vertices coincide in the file. Volume is zero and the first
+two triangles, with index triples $(0,2,1)$ and $(0,1,3)$, have zero
+area. Binary32 represents $2^{-30}$ exactly, but its next value above
+one is $1+2^{-23}$~\cite{float}. Nearest rounding of $1+2^{-30}$ therefore
+returns one. The file check establishes what the two byte sequences contain.
+It does not identify the first stage of the production pipeline at which
+the loss occurred.
+
+\section{Scope and reproduction}
+
+Linear programming for collision detection predates this work~\cite{lp}.
+Eberly~\cite{axes} treats moving convex sets and the times of overlap using
+separating axes. Related certificate methods include subspace and energy
+based self-collision culling~\cite{sscc,escc}. Dvorak and Kolmogorov
+formalize linear optimization duality~\cite{dual}. Our specific question
+concerns simultaneous sharpness within the row presentation
+\eqref{eq:signs}--\eqref{eq:cube}. Other formulations may use fewer rows.
+
+The \href{https://github.com/sarveshkapre/discoveries/tree/02ef3cfeef9c83dd628ff037170a4cc2b78b3b2d/solves/proofmesh-geometry}{proof package} contains eleven Lean modules and
+two standard-library Python checks. The translation and binary file
+routines adapt MIT-licensed ProofMesh code, with the original notice
+retained. \texttt{SmallSupports} and \texttt{SharpTriangleSupports}
+use Mathlib's finite Helly theorem and explicit assignments after deletion.
+\texttt{ExactContactSupports} gives the zero-tolerance examples. The formal
+support bounds use the all-rows convention in dimension three. The
+general-dimensional proof and the fixed-normalization variant are written
+arguments. \texttt{supports.py} checks the construction independently for
+$d=2,\ldots,10$ at tolerances zero and one using rational arithmetic.
+
+\texttt{DeliveredBytes} checks complete byte lists against a restricted
+PLY profile~\cite{ply} and proves the volume and degeneracy results by
+exact arithmetic. \texttt{delivered.py} extracts both lists, verifies
+SHA-256 digests and measures signed volume from oriented faces. The file
+checks require neither Blender nor a reproduction of the original run.
+
+\paragraph{Author and assistance.}
+Sarvesh Kapre directed the geometry study. OpenAI Codex helped develop the
+support construction and proofs, write and test the Lean and Python code,
+and draft this paper.
+
+\begingroup
+\small
+\begin{thebibliography}{9}
+\setlength{\itemsep}{2pt}
+\bibitem{helly} A. Basu, T. Chen, M. Conforti and H. Jiang.
+\href{https://arxiv.org/abs/2111.05225}{Helly systems and certificates in optimization}.
+arXiv:2111.05225.
+\bibitem{lp} H. D. Sherali, J. C. Smith and S. Z. Selim.
+\href{https://doi.org/10.1016/S0377-2217(00)00324-6}{Convex hull representations of models for computing collisions between multiple bodies}.
+European Journal of Operational Research 135 (2001), 514--526.
+\bibitem{axes} D. Eberly. \href{https://www.geometrictools.com/Documentation/MethodOfSeparatingAxes.pdf}{Intersection of convex objects: the method of separating axes}. Geometric Tools, 2022 revision, sections 6--9.
+\bibitem{sscc} J. Barbi\v{c} and D. L. James. \href{https://viterbi-web.usc.edu/~jbarbic/selfCD/}{Subspace self-collision culling}. ACM Transactions on Graphics 29(4), 2010.
+\bibitem{escc} C. Zheng and D. L. James. \href{https://www.cs.cornell.edu/projects/escc/}{Energy-based self-collision culling for arbitrary mesh deformations}. ACM Transactions on Graphics 31(4), 2012.
+\bibitem{dual} M. Dvorak and V. Kolmogorov.
+\href{https://doi.org/10.46298/afm.14253}{Duality theory in linear optimization and its extensions --- formally verified}. Annals of Formalized Mathematics 2, 2026.
+\bibitem{float} Oracle. \href{https://docs.oracle.com/cd/E19957-01/806-3568/ncg_math.html}{IEEE arithmetic}. Numerical Computation Guide, chapter 2.
+\bibitem{ply} Library of Congress. \href{https://www.loc.gov/preservation/digital/formats/fdd/fdd000501.shtml}{Polygon File Format (PLY) family}, 2025.
+\end{thebibliography}
+\endgroup
+\end{document}

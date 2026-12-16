@@ -21,3 +21,4 @@ Number theory · 2026-12-13 · Alternate proof
 - [Bajaj’s reduction](<https://github.com/rbajaj5/a183068-supercongruence/blob/main/related-results/EulerProductCubicCartierMoments.md>)
 - [Su’s preprint](<https://doi.org/10.5281/zenodo.23696124>)
 - [Hennyrick’s Lean proof](<https://github.com/lefttosolve2/open-math-agents/pull/13674>)
+- [Archived proof supplement v1.0.0](<https://doi.org/10.5281/zenodo.25228263>)

@@ -1,0 +1,87 @@
+Lean 4.36.0 with Mathlib at fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+All 12 modules compiled and passed individual kernel replay.
+Used the LeanChecker.lean entry point with --tstack=65536 and -j1.
+
+'Profiles.exceptional' depends on axioms: [propext]
+'Profiles.rising' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Profiles.arc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Profiles.tail_with_join' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankBox.front_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankBox.lower_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankBox.paid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankBox.far' depends on axioms: [propext, Quot.sound]
+'Four.difference' depends on axioms: [propext, Quot.sound]
+'Four.empty' depends on axioms: [propext, Quot.sound]
+'Four.middle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Four.strict_arc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Four.lead0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Four.lead1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Four.lead2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Four.lead3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Four.lead4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Four.lead5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Four.leadSmall1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Four.leadSmall2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Four.leadSmall3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Four.leadSmall4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Four.leadSmall5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Four.steady0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Four.steady1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Four.steady2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Four.steady3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Four.steady4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Four.steady5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Four.later00' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Four.later01' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Four.later02' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Four.later10' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Four.later11' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Four.later12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Four.laterSmall10' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Four.laterSmall11' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Four.laterSmall12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Four.laterSmall20' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Four.laterSmall21' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Four.laterSmall22' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Four.laterSmall30' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Four.laterSmall31' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Four.laterSmall32' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Four.early_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Four.steady_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Four.later_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Four.all_centers' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+replaying ProfileMinors
+replaying BoxEnds
+replaying BoxRanks
+replaying Compensation
+replaying FourCounts
+replaying FourLead
+replaying FourFirst
+replaying FourSteady
+replaying FourLast
+replaying FourJoins
+replaying FourCover
+replaying FourShape
+
+Kernel replay includes the residue proofs and their assembly from explicit
+coefficient hypotheses. The paper derives these hypotheses. BoxRanks covers
+the full lower half of a weighted rectangle. Compensation checks the higher
+dimensional charge bound and its separated-index consequence.
+
+python3 -IB verify_r4_lc_certificates.py
+{
+  "status": "PASS",
+  "certificate_polynomials": 32,
+  "exact_identity_grid_points": 728,
+  "degree_bound_per_variable": 6,
+  "positivity": "Every integer-scaled polynomial has nonnegative coefficients and positive constant.",
+  "logical_scope": "Universal chamber identities plus positivity; the complete theorem also uses the middle-region argument in r4_logconcavity_proof.md.",
+  "certificate_sha256": "bbad0b85542cbf69ae47706fefd81743492b410ffd23569942313e5db396bdfb"
+}
+
+python3 -IB tests.py
+Two parts, all pairs through 80, original recurrence through 20: 3240
+One four and zero through 100 singletons: 101 cases
+Separated minor increments: 549444
+Weighted fibers including all central differences in this finite grid: 163792

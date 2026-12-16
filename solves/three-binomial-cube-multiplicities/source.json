@@ -1,0 +1,390 @@
+{
+  "slug": "three-binomial-cube-multiplicities",
+  "title": "High multiplicity in sums of three cubed binomials",
+  "records": [
+    "binomial-cubes-one-vanishing",
+    "binomial-cubes-equal-means",
+    "binomial-cubes-common-midpoint",
+    "binomial-cubes-reflected-rational",
+    "binomial-cubes-reflected-real",
+    "binomial-cubes-prime-collisions",
+    "binomial-cubes-four-input-exponents",
+    "binomial-cubes-six-progression",
+    "binomial-cubes-span65",
+    "binomial-cubes-five-layout",
+    "binomial-cubes-eleven-cubic",
+    "binomial-cubes-eleven-finite",
+    "binomial-cubes-height10000",
+    "binomial-cubes-complex-lifts"
+  ],
+  "author": "Sarvesh Kapre",
+  "source": "https://github.com/sarveshkapre/discoveries/tree/9d52a030239774a51b9f3aac0195b42f410a8d9e/solves/three-binomial-cube-multiplicities",
+  "source_date": "2026-12-15",
+  "category": "Sparse polynomials",
+  "verification": "Lean proves that order eight or higher requires three nonzero input values with distinct normalized derivatives. Exact computations give the sharp bound seven through span 65. The general polynomial question remains open.",
+  "lean": "4.36.0",
+  "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "targets": [
+    "BinomialOrder",
+    "CommonDescent",
+    "CommonMoments",
+    "CommonRoot",
+    "CubeMoments",
+    "EqualMean",
+    "NecessaryEight",
+    "SingleInput"
+  ],
+  "public_files": {
+    "BinomialOrder.lean": {
+      "path": "solves/three-binomial-cube-multiplicities/BinomialOrder.lean",
+      "git_blob": "ea3055b8dd256610517aa1a91f9594a983b2715d"
+    },
+    "CREDITS.md": {
+      "path": "solves/three-binomial-cube-multiplicities/CREDITS.md",
+      "git_blob": "b556b7102e2880a64eb40b189e0d84e411ba5d22"
+    },
+    "CommonDescent.lean": {
+      "path": "solves/three-binomial-cube-multiplicities/CommonDescent.lean",
+      "git_blob": "f052454e1420c610424cdc2a7530613c9b157e19"
+    },
+    "CommonMoments.lean": {
+      "path": "solves/three-binomial-cube-multiplicities/CommonMoments.lean",
+      "git_blob": "7c4c6f5b5f942e03d455abb2d1a68b5ec9c54cca"
+    },
+    "CommonRoot.lean": {
+      "path": "solves/three-binomial-cube-multiplicities/CommonRoot.lean",
+      "git_blob": "7f19439b0a728e3af74d042f733a7e3509027973"
+    },
+    "CubeMoments.lean": {
+      "path": "solves/three-binomial-cube-multiplicities/CubeMoments.lean",
+      "git_blob": "6cd9791de7919dccd9fa3e741d3d79837189b708"
+    },
+    "EqualMean.lean": {
+      "path": "solves/three-binomial-cube-multiplicities/EqualMean.lean",
+      "git_blob": "6b27c8c903185f1f12f649c04a8b92df8fdee60d"
+    },
+    "LICENSE": {
+      "path": "solves/three-binomial-cube-multiplicities/LICENSE",
+      "git_blob": "d645695673349e3947e8e5ae42332d0ac3164cd7"
+    },
+    "NecessaryEight.lean": {
+      "path": "solves/three-binomial-cube-multiplicities/NecessaryEight.lean",
+      "git_blob": "26ec02a4b5fd58387e399faa1526eed18d8ce6b1"
+    },
+    "REPRODUCE.md": {
+      "path": "solves/three-binomial-cube-multiplicities/REPRODUCE.md",
+      "git_blob": "c468ff0404582c2a8b381466fff7c11471e48bc4"
+    },
+    "SingleInput.lean": {
+      "path": "solves/three-binomial-cube-multiplicities/SingleInput.lean",
+      "git_blob": "b7703ea8a62c2a16597e6e39f797f0b5c2f77861"
+    },
+    "audit_tables.py": {
+      "path": "solves/three-binomial-cube-multiplicities/audit_tables.py",
+      "git_blob": "f047f2c32adcb640f0a5f8b6440fac542d4917f0"
+    },
+    "check_height_exceptions.py": {
+      "path": "solves/three-binomial-cube-multiplicities/check_height_exceptions.py",
+      "git_blob": "a4c3c2f93f3bb729df6d0dfc7a73c96a248b6e7b"
+    },
+    "lake-manifest.json": {
+      "path": "solves/three-binomial-cube-multiplicities/lake-manifest.json",
+      "git_blob": "0fc082e0d1c05bf0e76b9877c1cbfc74b3579cad"
+    },
+    "lakefile.toml": {
+      "path": "solves/three-binomial-cube-multiplicities/lakefile.toml",
+      "git_blob": "d36e3f85dc10129f3c313e8bdde24921af1f4cc1"
+    },
+    "lean-toolchain": {
+      "path": "solves/three-binomial-cube-multiplicities/lean-toolchain",
+      "git_blob": "00f848359b1cdaf7c12cd6b7acc5b4364752e154"
+    },
+    "originals/distinct-eight/README.md": {
+      "path": "solves/three-binomial-cube-multiplicities/originals/distinct-eight/README.md",
+      "git_blob": "bbabe9a4df7f752e22a87a6177eba3b237e51d2c"
+    },
+    "originals/distinct-eight/check.gp": {
+      "path": "solves/three-binomial-cube-multiplicities/originals/distinct-eight/check.gp",
+      "git_blob": "4813f3f27904f0552888f22996899bb5ba14c3ff"
+    },
+    "originals/distinct-eight/independent-taylor.gp": {
+      "path": "solves/three-binomial-cube-multiplicities/originals/distinct-eight/independent-taylor.gp",
+      "git_blob": "e3957d2537f336f504dd01a28e93d76058783852"
+    },
+    "originals/eleven/README.md": {
+      "path": "solves/three-binomial-cube-multiplicities/originals/eleven/README.md",
+      "git_blob": "97bb9ba0fe9b558d76776fffeeb490db5735d068"
+    },
+    "originals/eleven/complex.gp": {
+      "path": "solves/three-binomial-cube-multiplicities/originals/eleven/complex.gp",
+      "git_blob": "112d9708a744b24bc922927575e1a24b1b80d508"
+    },
+    "originals/eleven/eliminants.gp": {
+      "path": "solves/three-binomial-cube-multiplicities/originals/eleven/eliminants.gp",
+      "git_blob": "afa7a32c7e8ae7d3c552a61864ca95f740a67cd6"
+    },
+    "originals/eleven/fibers.py": {
+      "path": "solves/three-binomial-cube-multiplicities/originals/eleven/fibers.py",
+      "git_blob": "488fa65dea12bd8effcf83e109b96473bc9b8e81"
+    },
+    "originals/eleven/finite_locus.gp": {
+      "path": "solves/three-binomial-cube-multiplicities/originals/eleven/finite_locus.gp",
+      "git_blob": "27b7fa96df1d6fd29651e4ca0d9155d0a1ba814e"
+    },
+    "originals/eleven/height.py": {
+      "path": "solves/three-binomial-cube-multiplicities/originals/eleven/height.py",
+      "git_blob": "b0f442d7559615eb84c47cd8fbe11d96ed7296d6"
+    },
+    "originals/eleven/infinity.gp": {
+      "path": "solves/three-binomial-cube-multiplicities/originals/eleven/infinity.gp",
+      "git_blob": "906f2f1bed0a56785cb43bcda73c99445eb64783"
+    },
+    "originals/eleven/quadratic.gp": {
+      "path": "solves/three-binomial-cube-multiplicities/originals/eleven/quadratic.gp",
+      "git_blob": "6d321427bc60a3cdf466e32ace0e1e73403a08fc"
+    },
+    "originals/eleven/replay.py": {
+      "path": "solves/three-binomial-cube-multiplicities/originals/eleven/replay.py",
+      "git_blob": "3cbc2270e19865eaf20b9fba8d845fcadee500a3"
+    },
+    "originals/eleven/residue_lift.gp": {
+      "path": "solves/three-binomial-cube-multiplicities/originals/eleven/residue_lift.gp",
+      "git_blob": "a49182d0dea4150a319f9cf618ee3993627b97df"
+    },
+    "originals/eleven/sieve.gp": {
+      "path": "solves/three-binomial-cube-multiplicities/originals/eleven/sieve.gp",
+      "git_blob": "036992a651d613467697fb8564d4f883e7a771bd"
+    },
+    "originals/eleven/slice_scan.py": {
+      "path": "solves/three-binomial-cube-multiplicities/originals/eleven/slice_scan.py",
+      "git_blob": "b99319d3db2a66539e8dcb293dab3492f03d1634"
+    },
+    "originals/eleven/slices.gp": {
+      "path": "solves/three-binomial-cube-multiplicities/originals/eleven/slices.gp",
+      "git_blob": "d1ccd5bd134e2d11127e3ade50487d1073460e07"
+    },
+    "originals/eleven/smooth.gp": {
+      "path": "solves/three-binomial-cube-multiplicities/originals/eleven/smooth.gp",
+      "git_blob": "679a468289f381329861182832ad5531e47aea7f"
+    },
+    "originals/eleven/verification.txt": {
+      "path": "solves/three-binomial-cube-multiplicities/originals/eleven/verification.txt",
+      "git_blob": "5036af0ee918452a7b29b9eca7181eda6cb75c1a"
+    },
+    "originals/eleven/verify_height.cpp": {
+      "path": "solves/three-binomial-cube-multiplicities/originals/eleven/verify_height.cpp",
+      "git_blob": "71ee44f596826ea6bada1e442509a2462611d56d"
+    },
+    "originals/equal-mean/README.md": {
+      "path": "solves/three-binomial-cube-multiplicities/originals/equal-mean/README.md",
+      "git_blob": "34ccac4be145613d8a59aa2002b1e3316cdeb4d4"
+    },
+    "originals/five/README.md": {
+      "path": "solves/three-binomial-cube-multiplicities/originals/five/README.md",
+      "git_blob": "4f14545cc4e92fe3f4808cdbb41d7995325c4677"
+    },
+    "originals/five/challenge.py": {
+      "path": "solves/three-binomial-cube-multiplicities/originals/five/challenge.py",
+      "git_blob": "276a7aa9ebfa6114fb978d123d242e81cea9c374"
+    },
+    "originals/five/flats.py": {
+      "path": "solves/three-binomial-cube-multiplicities/originals/five/flats.py",
+      "git_blob": "cfbee4026b9202328a5eab509a0fd684e6404c83"
+    },
+    "originals/five/monomial.gp": {
+      "path": "solves/three-binomial-cube-multiplicities/originals/five/monomial.gp",
+      "git_blob": "03d9e88cb9737ca727ba84bb4150c1f70adb09cb"
+    },
+    "originals/five/nine_verify.py": {
+      "path": "solves/three-binomial-cube-multiplicities/originals/five/nine_verify.py",
+      "git_blob": "79e973e4c14fbf6a349116e60f2267d36b4f28d7"
+    },
+    "originals/five/nodes.gp": {
+      "path": "solves/three-binomial-cube-multiplicities/originals/five/nodes.gp",
+      "git_blob": "0fab3030ecb4e2d2bf821ff92486f220f2d8d542"
+    },
+    "originals/five/project_scan.cpp": {
+      "path": "solves/three-binomial-cube-multiplicities/originals/five/project_scan.cpp",
+      "git_blob": "47764245d08b4ca0362f568a35fb4c7f1b7d766f"
+    },
+    "originals/five/replay.py": {
+      "path": "solves/three-binomial-cube-multiplicities/originals/five/replay.py",
+      "git_blob": "9e41ccb7f4214e16854e53970522fdf17d04af44"
+    },
+    "originals/five/residues.py": {
+      "path": "solves/three-binomial-cube-multiplicities/originals/five/residues.py",
+      "git_blob": "6797c1925c04441598a6fc6c8d62584d52f4d07d"
+    },
+    "originals/five/scan.py": {
+      "path": "solves/three-binomial-cube-multiplicities/originals/five/scan.py",
+      "git_blob": "4584667f745f0b50cdb586180c493ad57bd41ed7"
+    },
+    "originals/five/support.gp": {
+      "path": "solves/three-binomial-cube-multiplicities/originals/five/support.gp",
+      "git_blob": "a8235b1a1c0e4221592d7bbba02f6f34ae1b16e1"
+    },
+    "originals/five/templates.gp": {
+      "path": "solves/three-binomial-cube-multiplicities/originals/five/templates.gp",
+      "git_blob": "e04fa1203824719f54637d118bf31340a663ff79"
+    },
+    "originals/one-vanishing-cube/README.md": {
+      "path": "solves/three-binomial-cube-multiplicities/originals/one-vanishing-cube/README.md",
+      "git_blob": "13e28f171757bf5287ae458e21090834ce5c1dd3"
+    },
+    "originals/one-vanishing-cube/check_moments.py": {
+      "path": "solves/three-binomial-cube-multiplicities/originals/one-vanishing-cube/check_moments.py",
+      "git_blob": "8b826642a49432f6d09d68569c2a426a3b82ab6c"
+    },
+    "originals/overlap64/README.md": {
+      "path": "solves/three-binomial-cube-multiplicities/originals/overlap64/README.md",
+      "git_blob": "cca8521a2dc4c2fd05e092158a70afa312cf24ac"
+    },
+    "originals/overlap64/aggregate.cpp": {
+      "path": "solves/three-binomial-cube-multiplicities/originals/overlap64/aggregate.cpp",
+      "git_blob": "f40d1d5b6d38dcb47ce4cecc474d278e4e761dc5"
+    },
+    "originals/overlap64/aggregate.tsv": {
+      "path": "solves/three-binomial-cube-multiplicities/originals/overlap64/aggregate.tsv",
+      "git_blob": "8c60d99c744075f4743b2debd0d133f42710d51d"
+    },
+    "originals/overlap64/aggregate_finish.log": {
+      "path": "solves/three-binomial-cube-multiplicities/originals/overlap64/aggregate_finish.log",
+      "git_blob": "e6980af59f2136e07370429859cac4afa5e1d738"
+    },
+    "originals/overlap64/aggregate_finish.py": {
+      "path": "solves/three-binomial-cube-multiplicities/originals/overlap64/aggregate_finish.py",
+      "git_blob": "50d187dd89adc104deaa44d3519ad61b17c58091"
+    },
+    "originals/overlap64/complement.tsv": {
+      "path": "solves/three-binomial-cube-multiplicities/originals/overlap64/complement.tsv",
+      "git_blob": "d3274afe0a98cc081997a97b15843552e903299d"
+    },
+    "originals/overlap64/replay.py": {
+      "path": "solves/three-binomial-cube-multiplicities/originals/overlap64/replay.py",
+      "git_blob": "1c92b6f010fa94cdb0ef6a8ddf931d2ca4f5923a"
+    },
+    "originals/overlap64/two_cubes.cpp": {
+      "path": "solves/three-binomial-cube-multiplicities/originals/overlap64/two_cubes.cpp",
+      "git_blob": "e2b429117e4f8a033563be8d59df923a18e80da9"
+    },
+    "originals/overlap64/two_cubes.tsv": {
+      "path": "solves/three-binomial-cube-multiplicities/originals/overlap64/two_cubes.tsv",
+      "git_blob": "5f141dfb82251f446da9e12083e93c118bea1a05"
+    },
+    "originals/residue-sieve/README.md": {
+      "path": "solves/three-binomial-cube-multiplicities/originals/residue-sieve/README.md",
+      "git_blob": "f055cb11e2968a67e7378e000788da794effe0b7"
+    },
+    "originals/residue-sieve/common64.log": {
+      "path": "solves/three-binomial-cube-multiplicities/originals/residue-sieve/common64.log",
+      "git_blob": "d22106f1d6df030a74c60a710d8758647700c7b1"
+    },
+    "originals/residue-sieve/common_endpoint.py": {
+      "path": "solves/three-binomial-cube-multiplicities/originals/residue-sieve/common_endpoint.py",
+      "git_blob": "3955034e13e7583b1dc01374fd48a82a949088d9"
+    },
+    "originals/residue-sieve/shared.log": {
+      "path": "solves/three-binomial-cube-multiplicities/originals/residue-sieve/shared.log",
+      "git_blob": "db9b59498b7669ea5dcb4bc3f1ef0446b270a6c2"
+    },
+    "originals/residue-sieve/shared.py": {
+      "path": "solves/three-binomial-cube-multiplicities/originals/residue-sieve/shared.py",
+      "git_blob": "b614887e5fedea8ecd959f972fbba7edc62d9610"
+    },
+    "originals/residue-sieve/sieve.log": {
+      "path": "solves/three-binomial-cube-multiplicities/originals/residue-sieve/sieve.log",
+      "git_blob": "003ec03946b6839df0e25de4e611bc922b4a4a95"
+    },
+    "originals/residue-sieve/sieve.py": {
+      "path": "solves/three-binomial-cube-multiplicities/originals/residue-sieve/sieve.py",
+      "git_blob": "1d70cd9a9ce38e93ccb6d0f08de6846ade77724e"
+    },
+    "originals/residue-sieve/span64.log": {
+      "path": "solves/three-binomial-cube-multiplicities/originals/residue-sieve/span64.log",
+      "git_blob": "cf080093cb4c518212d5c46d1e3824f719063eba"
+    },
+    "originals/residue-sieve/span64.py": {
+      "path": "solves/three-binomial-cube-multiplicities/originals/residue-sieve/span64.py",
+      "git_blob": "c88310f9e34a201bcf880b9e1b34caa9b9078b31"
+    },
+    "originals/residue-sieve/verify11.gp": {
+      "path": "solves/three-binomial-cube-multiplicities/originals/residue-sieve/verify11.gp",
+      "git_blob": "8143903f67c591bb23def38c5a2506afe0045654"
+    },
+    "originals/residue-sieve/verify11.log": {
+      "path": "solves/three-binomial-cube-multiplicities/originals/residue-sieve/verify11.log",
+      "git_blob": "909b11452539d99de67d125b263aaa9ce196bd4b"
+    },
+    "originals/unrestricted/README.md": {
+      "path": "solves/three-binomial-cube-multiplicities/originals/unrestricted/README.md",
+      "git_blob": "b063e9f048fcffcc4118dc0da740c7c3d8fcd69f"
+    },
+    "originals/unrestricted/common.gp": {
+      "path": "solves/three-binomial-cube-multiplicities/originals/unrestricted/common.gp",
+      "git_blob": "6dc3fb9472fae341ab923e8a1277edad3695ecfe"
+    },
+    "originals/unrestricted/common_independent.gp": {
+      "path": "solves/three-binomial-cube-multiplicities/originals/unrestricted/common_independent.gp",
+      "git_blob": "11fb23e6ffae19cb741f38510b1f05789ef1fcee"
+    },
+    "originals/unrestricted/path.gp": {
+      "path": "solves/three-binomial-cube-multiplicities/originals/unrestricted/path.gp",
+      "git_blob": "59721d7379c8caf291b0eaeac8243757ef5f0898"
+    },
+    "originals/unrestricted/progression.gp": {
+      "path": "solves/three-binomial-cube-multiplicities/originals/unrestricted/progression.gp",
+      "git_blob": "e2966f64c8544c8af45efbbbe61bbc4c98067c46"
+    },
+    "originals/unrestricted/progression_verify.py": {
+      "path": "solves/three-binomial-cube-multiplicities/originals/unrestricted/progression_verify.py",
+      "git_blob": "8b81476f9a48fa5b041bf760c0d80473da6a6cec"
+    },
+    "originals/unrestricted/residuals.py": {
+      "path": "solves/three-binomial-cube-multiplicities/originals/unrestricted/residuals.py",
+      "git_blob": "65c7fdd0bdc490bfe703361e3bca0376202b7163"
+    },
+    "originals/unrestricted/span65.py": {
+      "path": "solves/three-binomial-cube-multiplicities/originals/unrestricted/span65.py",
+      "git_blob": "811b135f00c04c4686066e2c02c82931cf7bf73c"
+    },
+    "originals/unrestricted/triangle_and_crt.py": {
+      "path": "solves/three-binomial-cube-multiplicities/originals/unrestricted/triangle_and_crt.py",
+      "git_blob": "83f2c577a546e917f4fe10084ee4dc7fce8d9c66"
+    },
+    "paper.pdf": {
+      "path": "solves/three-binomial-cube-multiplicities/paper.pdf",
+      "git_blob": "60e8d1cc84a7d1d0174dfe01353fbbd76bcb9522"
+    },
+    "paper.tex": {
+      "path": "solves/three-binomial-cube-multiplicities/paper.tex",
+      "git_blob": "8810bd29b14e7d9a9285077bd7e2f0010fd0975a"
+    },
+    "preview.png": {
+      "path": "solves/three-binomial-cube-multiplicities/preview.png",
+      "git_blob": "ddaa7bbdb76860645d8323d3700f4c7beaa1e860"
+    },
+    "ratio_mask.py": {
+      "path": "solves/three-binomial-cube-multiplicities/ratio_mask.py",
+      "git_blob": "bc64ed5d46f8f63e4698d713bc5242d6951bf090"
+    },
+    "recount_height.py": {
+      "path": "solves/three-binomial-cube-multiplicities/recount_height.py",
+      "git_blob": "08c1d4af11105023620ff7f4e722abca7683f0f3"
+    },
+    "replay.txt": {
+      "path": "solves/three-binomial-cube-multiplicities/replay.txt",
+      "git_blob": "2ac714249e38296940b80d8c6c23c9b287a7888d"
+    },
+    "sweep.cpp": {
+      "path": "solves/three-binomial-cube-multiplicities/sweep.cpp",
+      "git_blob": "f1435e7515014d6c8ff4158461336c7983dc669b"
+    }
+  },
+  "paper": {
+    "version": "v1",
+    "edition": "Author preprint, December 15, 2026",
+    "sha256": "ed12a3ce9784d79146c012ea8771315456d74de1b1087833195efc667d369785",
+    "url": "https://github.com/sarveshkapre/discoveries/blob/06f67a19fcbc297000868a381f9d7f13e80c6714/solves/three-binomial-cube-multiplicities/paper.pdf"
+  },
+  "revision": "06f67a19fcbc297000868a381f9d7f13e80c6714"
+}

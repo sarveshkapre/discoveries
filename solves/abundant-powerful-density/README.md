@@ -2,7 +2,9 @@
 
 Sarvesh Kapre · December 13, 2026 · v1.0.0
 
-[Paper](paper.pdf) · [TeX](paper.tex) · [BibTeX](citation.bib) · [Proof files at a pinned revision](https://github.com/sarveshkapre/discoveries/tree/467ff19a227145f620efb0b513e1ae558952ff79/solves/abundant-powerful-density) · [Verification](replay.txt)
+[Paper](paper.pdf) · [TeX](paper.tex) · [BibTeX](citation.bib) · [Hexagon preprint 2612.01908v1](https://hexagonmath.org/2612.01908v1) · [Proof files at a pinned revision](https://github.com/sarveshkapre/discoveries/tree/467ff19a227145f620efb0b513e1ae558952ff79/solves/abundant-powerful-density) · [Verification](replay.txt)
+
+Archived software DOI [10.5281/zenodo.25227751](https://doi.org/10.5281/zenodo.25227751) · [Download the proof ZIP](https://zenodo.org/records/25227751/files/abundant-powerful-density-lean-v1.0.0.zip?download=1)
 
 Among the integers in which every prime factor occurs at least twice, the proportion whose proper divisors sum to more than the number itself tends to a limit d. Two integer calculations place d strictly between 0.50727257 and 0.50728145.
 

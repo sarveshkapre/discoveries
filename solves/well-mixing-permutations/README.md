@@ -4,6 +4,8 @@ Sarvesh Kapre · December 13, 2026 · v1.0.0
 
 [Paper](paper.pdf) · [TeX](paper.tex) · [BibTeX](citation.bib) · [Proof files at a pinned revision](https://github.com/sarveshkapre/discoveries/tree/5ae691366a525e9784149cd5d404ad72cecd915e/solves/well-mixing-permutations) · [Verification](replay.txt)
 
+Archived software DOI [10.5281/zenodo.25228007](https://doi.org/10.5281/zenodo.25228007) · [Download the proof ZIP](https://zenodo.org/records/25228007/files/well-mixing-permutations-lean-v1.0.0.zip?download=1)
+
 A well-mixing permutation is equivalent to a pair of orthogonal Latin squares under independent relabeling and two swaps. For odd prime p, the family (x + y, x + ry) has exactly (p−1)/2 classes. The slopes r and 1/r give the same class.
 
 Lean checks the inverse conditions, the allowed relabelings and the classification within the prime-field family. Direct enumeration verifies orders two through five. At order eleven the family gives five examples and leaves the total open here.

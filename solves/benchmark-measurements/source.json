@@ -1,0 +1,162 @@
+{
+  "slug": "benchmark-measurements",
+  "title": "Rare labels, stopped scores and signs in polynomial products",
+  "records": [
+    "evaluation-rare-labels",
+    "evaluation-stopped-scores",
+    "evaluation-wrap-signs"
+  ],
+  "author": "Sarvesh Kapre",
+  "source": "https://github.com/sarveshkapre/discoveries/tree/f24213c0814357a876d8c043d41b7d0192558e15/solves/benchmark-measurements",
+  "source_date": "2026-12-15",
+  "category": "Probability and statistics",
+  "verification": "The limiting hit probability reaches one half at an expected 1.5 marks. The optimal occupancy pattern changes at 23/14. For a 17-of-20 stopping rule, an explicit pair of populations requires 83,159 records to tell apart with 75% accuracy. Five random signed products suffice to identify every fixed wrap sign with probability above 95%.",
+  "lean": "4.36.0",
+  "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "targets": [
+    "MomentMargin",
+    "OccupancyStability",
+    "ScoreRecovery",
+    "SignedProducts",
+    "TripleMoment",
+    "TupleVariance"
+  ],
+  "public_files": {
+    "LICENSE": {
+      "path": "solves/benchmark-measurements/LICENSE",
+      "git_blob": "1cadab39e352e2ba42c5a550b2bcab6011e88e72"
+    },
+    "MomentMargin.lean": {
+      "path": "solves/benchmark-measurements/MomentMargin.lean",
+      "git_blob": "d7f89b8a193a78288cdb6d40ff618832c6037c57"
+    },
+    "OccupancyStability.lean": {
+      "path": "solves/benchmark-measurements/OccupancyStability.lean",
+      "git_blob": "4f1a3b1e32c18011611bf7dc72d92638379e0667"
+    },
+    "ScoreRecovery.lean": {
+      "path": "solves/benchmark-measurements/ScoreRecovery.lean",
+      "git_blob": "df1f7889001bc74707ef31fd5850d0498769b4bf"
+    },
+    "SignedProducts.lean": {
+      "path": "solves/benchmark-measurements/SignedProducts.lean",
+      "git_blob": "cd435ad145813482c8b5a651ebe89bcfba1d31a4"
+    },
+    "TripleMoment.lean": {
+      "path": "solves/benchmark-measurements/TripleMoment.lean",
+      "git_blob": "c8388a29c038d09e1b4fea7f4813b047679f7bf5"
+    },
+    "TupleVariance.lean": {
+      "path": "solves/benchmark-measurements/TupleVariance.lean",
+      "git_blob": "3ef261d68440ce3211d3da7c6ecf5e8144cbaacb"
+    },
+    "check_polynomial.py": {
+      "path": "solves/benchmark-measurements/check_polynomial.py",
+      "git_blob": "dee2251a3b36e718c0db161153428f60cd3de954"
+    },
+    "check_stopped_population.py": {
+      "path": "solves/benchmark-measurements/check_stopped_population.py",
+      "git_blob": "e417cdd33392177aa7b79cafe8dbfd7f174ed676"
+    },
+    "check_triple_marks.py": {
+      "path": "solves/benchmark-measurements/check_triple_marks.py",
+      "git_blob": "942ec491051c39aafdec96f0933f65e2e7db16cf"
+    },
+    "lake-manifest.json": {
+      "path": "solves/benchmark-measurements/lake-manifest.json",
+      "git_blob": "c12ca4a11d7980417c6052c1cc309630f8d1a463"
+    },
+    "lakefile.toml": {
+      "path": "solves/benchmark-measurements/lakefile.toml",
+      "git_blob": "54dfdddf1427d606a05db311bea6fccd598fbb5a"
+    },
+    "lean-toolchain": {
+      "path": "solves/benchmark-measurements/lean-toolchain",
+      "git_blob": "00f848359b1cdaf7c12cd6b7acc5b4364752e154"
+    },
+    "mark_moments.py": {
+      "path": "solves/benchmark-measurements/mark_moments.py",
+      "git_blob": "49c683cc742c005da53d92fffcd4dd5887fab680"
+    },
+    "paper.pdf": {
+      "path": "solves/benchmark-measurements/paper.pdf",
+      "git_blob": "4677b35ba4c22a49ba5be9d89dd1604b91897bd0"
+    },
+    "paper.tex": {
+      "path": "solves/benchmark-measurements/paper.tex",
+      "git_blob": "fb939656139f33a3796dc8b5580274a497307d1a"
+    },
+    "polynomial-check-results.json": {
+      "path": "solves/benchmark-measurements/polynomial-check-results.json",
+      "git_blob": "23ea9aead51c002bce1617b2043edaef62312f38"
+    },
+    "polynomial-diagnostic-results.json": {
+      "path": "solves/benchmark-measurements/polynomial-diagnostic-results.json",
+      "git_blob": "f3141da2938db7299ab64164e2d3fb166196a708"
+    },
+    "polynomial_diagnostics.py": {
+      "path": "solves/benchmark-measurements/polynomial_diagnostics.py",
+      "git_blob": "215250bc04e4dbd0b5c85cf86c09594ed207044c"
+    },
+    "preview.png": {
+      "path": "solves/benchmark-measurements/preview.png",
+      "git_blob": "4972be210ad4fa1eae7822944ae46cb885103cbb"
+    },
+    "refinements.json": {
+      "path": "solves/benchmark-measurements/refinements.json",
+      "git_blob": "333581f07ecad0a57cdbe3613886fe728ba311ba"
+    },
+    "refinements.py": {
+      "path": "solves/benchmark-measurements/refinements.py",
+      "git_blob": "378d274309b743e72ca22ffc3c9766b1f051a753"
+    },
+    "replay.py": {
+      "path": "solves/benchmark-measurements/replay.py",
+      "git_blob": "39c7dd0f1374492551f7ae73b941e635696bf3d6"
+    },
+    "replay.txt": {
+      "path": "solves/benchmark-measurements/replay.txt",
+      "git_blob": "4223fb3907465b6445b89a99a9d85b1d45283dcd"
+    },
+    "stopped-population-check-results.json": {
+      "path": "solves/benchmark-measurements/stopped-population-check-results.json",
+      "git_blob": "74326d661acb2a3ee8ba4e20656da8dc3ee3739e"
+    },
+    "stopped-population-results.json": {
+      "path": "solves/benchmark-measurements/stopped-population-results.json",
+      "git_blob": "5d128b7c0f473bba2e20bacb5f28e796a170aa39"
+    },
+    "stopped_population.py": {
+      "path": "solves/benchmark-measurements/stopped_population.py",
+      "git_blob": "e6a9f9efdda73e1f9a4bc985a24a80fc153aa982"
+    },
+    "triple-check-results.json": {
+      "path": "solves/benchmark-measurements/triple-check-results.json",
+      "git_blob": "e1ca76841bb8ce7edc50daf2f55067dc7c411639"
+    },
+    "triple-mark-results.json": {
+      "path": "solves/benchmark-measurements/triple-mark-results.json",
+      "git_blob": "03b671c204d03968b57eae8c76492a711d349f09"
+    },
+    "triple_marks.py": {
+      "path": "solves/benchmark-measurements/triple_marks.py",
+      "git_blob": "20fde13247439fca7e56cd758816e92dc3b0eb53"
+    },
+    "verifier-audit-results.json": {
+      "path": "solves/benchmark-measurements/verifier-audit-results.json",
+      "git_blob": "2102f67f14bc7ea3adff3cba4e5f2b6457524123"
+    },
+    "verifier_audits.py": {
+      "path": "solves/benchmark-measurements/verifier_audits.py",
+      "git_blob": "18c6ecea9673f98a546c46bc94b7a147c8162e27"
+    }
+  },
+  "paper": {
+    "version": "v1",
+    "edition": "Author preprint, December 15, 2026",
+    "sha256": "641fc43f88efef0832e0bf2591071469ac8b78f8a0eb15c72b4c6494d5e3065e",
+    "url": "https://github.com/sarveshkapre/discoveries/blob/5511150f00c65b0be6b16b5246c0b298e01857f8/solves/benchmark-measurements/paper.pdf"
+  },
+  "revision": "5511150f00c65b0be6b16b5246c0b298e01857f8",
+  "site_pending": true
+}

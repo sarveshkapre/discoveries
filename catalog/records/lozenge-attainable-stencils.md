@@ -20,3 +20,4 @@ Enumerative combinatorics · 2026-12-13 · Counterexample
 - [Source paper](<https://arxiv.org/abs/1909.06336>)
 - [Earlier counterexamples and eventual polynomiality](<https://github.com/lefttosolve2/open-math-agents/pull/45443>)
 - [Prior method](<https://github.com/lefttosolve2/open-math-agents/issues/236518#issuecomment-7547552317>)
+- [Archived proof supplement v1.0.0](<https://doi.org/10.5281/zenodo.25227338>)

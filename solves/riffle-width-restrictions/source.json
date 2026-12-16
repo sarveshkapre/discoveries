@@ -1,0 +1,192 @@
+{
+  "slug": "riffle-width-restrictions",
+  "title": "A quadratic lower bound for polynomial reads in two-block riffle rank",
+  "records": [
+    "riffle-univariate-arbitrary-basis",
+    "riffle-univariate-evaluation-width",
+    "riffle-fixed-block-all-fields",
+    "riffle-rational-degeneration-width",
+    "riffle-three-symbol-exact",
+    "riffle-disjoint-recovery-width",
+    "riffle-unique-coefficient-group",
+    "riffle-shortening-rational-early",
+    "riffle-pencil-capacity",
+    "riffle-two-planes-five-input-failure",
+    "riffle-polynomial-projection-threshold",
+    "riffle-symmetry-width",
+    "riffle-walsh-spectrum-obstructions",
+    "riffle-generic-translation-triples",
+    "riffle-separated-translation-masks"
+  ],
+  "author": "Sarvesh Kapre",
+  "source": "https://github.com/sarveshkapre/discoveries/tree/b757cc72878498d25dacdee6566ac47742571c5e/solves/riffle-width-restrictions",
+  "source_date": "2026-12-15",
+  "category": "Algebraic complexity",
+  "verification": "Every choice of basis needs at least n(n+1)/2 polynomial reads over any field. The bound is exact over the rationals for even n and for n = 3. The paper proves the reduction in writing. Lean checks the dimension argument under explicit hypotheses and a six-read example.",
+  "lean": "4.36.0",
+  "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "targets": [
+    "DecoderGrowth",
+    "ExactDictionary",
+    "KernelWidth",
+    "PencilRank",
+    "ProjectionHierarchy",
+    "RationalSix",
+    "RiffleRank",
+    "ThreeSymbols",
+    "WalshSupport"
+  ],
+  "public_files": {
+    "CREDITS.md": {
+      "path": "solves/riffle-width-restrictions/CREDITS.md",
+      "git_blob": "e8eb660a1106e24cb8bdfd676e87dcb0ef64669b"
+    },
+    "DecoderGrowth.lean": {
+      "path": "solves/riffle-width-restrictions/DecoderGrowth.lean",
+      "git_blob": "62b323c22b36f9f54fc6d54d9191569713bc713f"
+    },
+    "EXACT.md": {
+      "path": "solves/riffle-width-restrictions/EXACT.md",
+      "git_blob": "15ddd818d3384b68a3ecdc25f1c9b3df026ce9cb"
+    },
+    "ExactDictionary.lean": {
+      "path": "solves/riffle-width-restrictions/ExactDictionary.lean",
+      "git_blob": "910088292ec49175667c8abee5dfdb732554afe2"
+    },
+    "INTERPOLATION.md": {
+      "path": "solves/riffle-width-restrictions/INTERPOLATION.md",
+      "git_blob": "7f107f7bff94ef400b17a32bfa0d3799e93495f3"
+    },
+    "KernelWidth.lean": {
+      "path": "solves/riffle-width-restrictions/KernelWidth.lean",
+      "git_blob": "bbbf3608f82f2f3d3c4211eb5bc2b9f7db2df51e"
+    },
+    "LICENSE": {
+      "path": "solves/riffle-width-restrictions/LICENSE",
+      "git_blob": "d645695673349e3947e8e5ae42332d0ac3164cd7"
+    },
+    "LIMIT.md": {
+      "path": "solves/riffle-width-restrictions/LIMIT.md",
+      "git_blob": "da2d042a3284c83f91dec6516d2572d1cacbcf00"
+    },
+    "LINEAR.md": {
+      "path": "solves/riffle-width-restrictions/LINEAR.md",
+      "git_blob": "76f23945a5500cb3a8e9c9318fcdfbbabccf78d7"
+    },
+    "PENCILS.md": {
+      "path": "solves/riffle-width-restrictions/PENCILS.md",
+      "git_blob": "6e2d352c1e90c7febcc92459492ce79e1f614f82"
+    },
+    "PROJECTIONS.md": {
+      "path": "solves/riffle-width-restrictions/PROJECTIONS.md",
+      "git_blob": "27d2c9f9e99803b5f7cb59ea23c0630b2b553138"
+    },
+    "PencilRank.lean": {
+      "path": "solves/riffle-width-restrictions/PencilRank.lean",
+      "git_blob": "21a96a2e0159a3a4a3edc341698e0ecc4251dcac"
+    },
+    "ProjectionHierarchy.lean": {
+      "path": "solves/riffle-width-restrictions/ProjectionHierarchy.lean",
+      "git_blob": "74870197f4061dca53633e92338c39ec19e8c443"
+    },
+    "RationalSix.lean": {
+      "path": "solves/riffle-width-restrictions/RationalSix.lean",
+      "git_blob": "76a25e1c34bb04a7682c4d07323cbf143aee64a7"
+    },
+    "RiffleRank.lean": {
+      "path": "solves/riffle-width-restrictions/RiffleRank.lean",
+      "git_blob": "06926f9ca2a51c2d1cb427e0950541debd71ea11"
+    },
+    "SHORTENING.md": {
+      "path": "solves/riffle-width-restrictions/SHORTENING.md",
+      "git_blob": "59264b2ec028d6130f22945834851a50a4b4fdc1"
+    },
+    "THREE-BLOCKS.md": {
+      "path": "solves/riffle-width-restrictions/THREE-BLOCKS.md",
+      "git_blob": "7f4ae7b2ceec20be253964228e986092ef47348c"
+    },
+    "ThreeSymbols.lean": {
+      "path": "solves/riffle-width-restrictions/ThreeSymbols.lean",
+      "git_blob": "92b1033bf1836581f2e7e8a7c16f23436f18f4c5"
+    },
+    "WALSH.md": {
+      "path": "solves/riffle-width-restrictions/WALSH.md",
+      "git_blob": "cb3cc1ee0914dfaa5a39576a951a244b31956899"
+    },
+    "WalshSupport.lean": {
+      "path": "solves/riffle-width-restrictions/WalshSupport.lean",
+      "git_blob": "6cdd35d59067a5907a91a6abcac782d58a415d0c"
+    },
+    "check_apolar.py": {
+      "path": "solves/riffle-width-restrictions/check_apolar.py",
+      "git_blob": "6f8e2eb1313cca8854f3beb67cb6eda20fa13bcb"
+    },
+    "check_capacity.py": {
+      "path": "solves/riffle-width-restrictions/check_capacity.py",
+      "git_blob": "fdc8661835dc2001c05763953f893b10aa4b03e5"
+    },
+    "check_dictionaries.py": {
+      "path": "solves/riffle-width-restrictions/check_dictionaries.py",
+      "git_blob": "18306f4bd54461edd340915ea73da254cb13a992"
+    },
+    "check_limit.py": {
+      "path": "solves/riffle-width-restrictions/check_limit.py",
+      "git_blob": "f5f4003252d30b8b8fe66cf7d73dc45ddb7de582"
+    },
+    "check_pencils.py": {
+      "path": "solves/riffle-width-restrictions/check_pencils.py",
+      "git_blob": "116ad57559d78d27e6a74c5ef2dc1ad51b790e34"
+    },
+    "check_projection.py": {
+      "path": "solves/riffle-width-restrictions/check_projection.py",
+      "git_blob": "119354355beb23eddef65825ecd01a8cfea8b91c"
+    },
+    "check_three_blocks.py": {
+      "path": "solves/riffle-width-restrictions/check_three_blocks.py",
+      "git_blob": "8c5254a2bd1486638834112b3bbda8fe62aaa8e6"
+    },
+    "check_walsh.py": {
+      "path": "solves/riffle-width-restrictions/check_walsh.py",
+      "git_blob": "2ff3d406d2cfcdcf2bc68a37f2a62aeb052bca81"
+    },
+    "lake-manifest.json": {
+      "path": "solves/riffle-width-restrictions/lake-manifest.json",
+      "git_blob": "ed4f319e190973bbf1da00c78c4cb758a57c78f8"
+    },
+    "lakefile.toml": {
+      "path": "solves/riffle-width-restrictions/lakefile.toml",
+      "git_blob": "7e6dd15862574a9b08adeb7b0b1ee9fb2832dfe7"
+    },
+    "lean-toolchain": {
+      "path": "solves/riffle-width-restrictions/lean-toolchain",
+      "git_blob": "00f848359b1cdaf7c12cd6b7acc5b4364752e154"
+    },
+    "paper.pdf": {
+      "path": "solves/riffle-width-restrictions/paper.pdf",
+      "git_blob": "6fc1c1d24f34841a8d18b10ca3b6e062039db232"
+    },
+    "paper.tex": {
+      "path": "solves/riffle-width-restrictions/paper.tex",
+      "git_blob": "399a3090626c0012c1bb0ce7bcb7fe2c0860d4dd"
+    },
+    "preview.png": {
+      "path": "solves/riffle-width-restrictions/preview.png",
+      "git_blob": "cf1416a7ed4d2833fc94be32f4c78af856e87c14"
+    },
+    "replay.txt": {
+      "path": "solves/riffle-width-restrictions/replay.txt",
+      "git_blob": "6b6d1acdde6076fc4d5b4425b58a276b4141b782"
+    },
+    "verify.py": {
+      "path": "solves/riffle-width-restrictions/verify.py",
+      "git_blob": "3cf1d91f3b35760e1974c2a4f57fd85b2044e51c"
+    }
+  },
+  "paper": {
+    "version": "v1",
+    "edition": "Author preprint, December 15, 2026",
+    "sha256": "c20f78087766f9d861552bf9469fda0bbe1afda04f2161f0713dbc94d78d9b7e",
+    "url": "https://github.com/sarveshkapre/discoveries/blob/e01e72a2aaa70f3d2efdff09a69eacda68ebcbc5/solves/riffle-width-restrictions/paper.pdf"
+  },
+  "revision": "e01e72a2aaa70f3d2efdff09a69eacda68ebcbc5"
+}

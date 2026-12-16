@@ -1,0 +1,161 @@
+Initial replay, November 27, 2026. PARI/GP 2.17.4, exact integer and field arithmetic.
+Global polynomials reconstructed from scratch. SHA-256 of the text coefficient triples and coefficient, in the emitted order:
+H2.terms 1aea0ae2a32f8943c25eea8ae9643068004a71d27bf102c6056a0cb7f6e595ea
+H3.terms 7d19dbd09fb742cb7607c3b4dc624aa25d4b1109ff98557a7f45e1e998e1fe45
+H4.terms 9e6a3be5aeca2f712f60c1fda8037bd442e8155058cecadc1e29bdeec5551529
+
+H2: 15701 terms, homogeneous degree 46
+H3: 15701 terms, homogeneous degree 46
+H4: 64512 terms, homogeneous degree 74
+homogeneous degree, input degree, centered bidegrees 46 40 40 20
+top width gcd degree 0
+
+center 7 degree 940
+center 11 degree 940
+gcd degree 110
+rational exceptions [1/3, 1/2, 2/3, 1, 3/2, 2, 3]~
+squarefree gcd [r - 3, r - 2, r - 1, 2*r - 3, 2*r - 1, 3*r - 2, 3*r - 1]
+
+center projection degrees [760, 1178]; anchor pairs 18
+affine collision neighborhoods certified 18
+fixed infinity points (with reflected chart) 20; tangent and leading gcd degrees [0, 0]
+
+residue width projections [760, 1178]; affine pairs 18
+fixed infinity points (with reflected chart) 20; tangent and leading gcd degrees [0, 0]
+no eleven-power lift when r = 7279 mod 10007
+
+p 193; (r,a,b,z) [76, 78, 117, 98]; moments [0, 0, 0, 0, 0, 0, 0, 0]; determinants [29, 75]; lift verified through p^64
+p 227; (r,a,b,z) [58, 5, 16, 53]; moments [0, 0, 0, 0, 0, 0, 0, 0]; determinants [39, 86]; lift verified through p^64
+p 263; (r,a,b,z) [84, 140, 209, 261]; moments [0, 0, 0, 0, 0, 0, 0, 0]; determinants [225, 155]; lift verified through p^64
+
+Fixed rational gap ratio, arbitrary isolated endpoints. Each result is obtained after imposing the eleven-power stratum.
+ratio  center-degree  rational-centers  width-degree  rational-widths  viable-rational-pairs
+-1 760 17 760 5 0
+-2 760 17 760 7 0
+-3 760 15 760 7 0
+-3/2 760 16 760 7 0
+4 760 14 760 6 0
+-4 760 18 760 8 0
+4/3 760 14 760 6 0
+-4/3 760 18 760 8 0
+5 760 18 760 8 0
+-5 760 17 760 8 0
+5/2 760 17 760 8 0
+-5/2 760 18 760 8 0
+5/3 760 16 760 8 0
+-5/3 760 17 760 8 0
+5/4 760 18 760 8 0
+-5/4 760 18 760 8 0
+6 760 16 760 7 0
+-6 760 17 760 8 0
+6/5 760 17 760 8 0
+-6/5 760 18 760 8 0
+7 760 18 760 8 0
+-7 760 18 760 8 0
+7/2 760 18 760 8 0
+-7/2 760 18 760 8 0
+7/3 760 18 760 8 0
+-7/3 760 18 760 8 0
+7/4 760 18 760 8 0
+-7/4 760 18 760 8 0
+7/5 760 18 760 8 0
+-7/5 760 18 760 8 0
+7/6 760 18 760 8 0
+-7/6 760 18 760 8 0
+8 760 18 760 8 0
+-8 760 18 760 8 0
+8/3 760 17 760 8 0
+-8/3 760 18 760 8 0
+8/5 760 18 760 8 0
+-8/5 760 18 760 8 0
+8/7 760 18 760 8 0
+-8/7 760 18 760 8 0
+9 760 18 760 8 0
+-9 760 17 760 8 0
+9/2 760 17 760 8 0
+-9/2 760 17 760 8 0
+9/4 760 17 760 8 0
+-9/4 760 18 760 8 0
+9/5 760 17 760 8 0
+-9/5 760 18 760 8 0
+9/7 760 18 760 8 0
+-9/7 760 18 760 8 0
+9/8 760 17 760 8 0
+-9/8 760 18 760 8 0
+10 760 17 760 8 0
+-10 760 18 760 8 0
+10/3 760 16 760 8 0
+-10/3 760 18 760 8 0
+10/7 760 18 760 8 0
+-10/7 760 18 760 8 0
+10/9 760 17 760 8 0
+-10/9 760 18 760 8 0
+
+Algebraic endpoint checks using all three eliminants for the sixteen eligible ratios through height five.
+ratio  linear-center-roots  nonlinear-center-roots  centers-with-noncollision-algebraic-width
+-1 17 0 0
+-2 17 0 0
+-3 15 0 0
+-3/2 16 0 0
+4 14 0 0
+-4 18 0 0
+4/3 14 0 0
+-4/3 18 0 0
+5 18 0 0
+-5 17 0 0
+5/2 17 0 0
+-5/2 18 0 0
+5/3 16 0 0
+-5/3 17 0 0
+5/4 18 0 0
+-5/4 18 0 0
+
+Independent prime group first (bit k of the hex mask marks an excluded ratio residue).
+191 88 0x14786849bc69e86627cbe024b71cbc4dfcdf1a6240ee80
+193 100 0x343fc8a8a5352b70decfecc077a3e9b8eab9bb54c64fd200
+197 100 0x3e5ad7f9db9e73702bed52dc00b105a419623b27cbda76c80
+199 92 0x412f5bca9c59b968988632e0179bccde30e0bc4983a177d80
+211 120 0xff6cee70f1ff68d70ffb50bc606ff9cbbe067a04a6cc7e35bf80
+223 112 0xfec0bdee222eab5db8fe80ddba01cad4b4c43b6acb4d836d958ab00
+227 100 0xec569da3b889c480e456859bf2c03f9442b18101c1391f2cc6dafc00
+229 136 0x3ffe5d8bd3da4ead078beb06fad40ed2e6d7f8d6efb5b3d7ef0ad3f80
+233 146 0x55fa5ffc377ed5187c5fc8effeb079afdc5af1fea93f95f3fd6ffa780
+239 140 0xffbdb87f2c9df08dfd87372eeb6f83f1c6a739c31baebe050f7ae77fa80
+241 128 0xff09e69ccb0e94d77d88bd593fae07f2bb9e20827ea073a5d23ebfc4f80
+251 138 0xeadddd240bc0ff93669076c44ef7e20b88f1dffa47dbe548dcd1fdff6a1e80
+257 136 0x16bcb3b3d23d1f8d7b7f45e7fc8d36803fd67c2a1707e59441e52115b6d2ef80
+263 158 0x8ce0676ffa6f1febf6afc67f332bdfb00dff4bcdaec64317bec57e7f4faefd200
+269 168 0x2fda3bfdfa9976ed81ff443afeb4e55dc1ff3dceb5df19bfdeddf3bdbf5a516e880
+271 158 0xef8023fb4a9a82febffaa8fdfc76a9e780d8feb4bbc02df56ec59d62ef67f737f80
+277 146 0x19276f71fcb72b756c03e88f393ebaf6d01345e343ed68bb16c857a8a679f46be3e00
+281 176 0x3d2fff5ada15694385fef2c6ff9cfefefd076bf5b56fbb0f63fe6b39957b67ee9cdb80
+283 180 0xefedd76bbe66c6df968af686f9c1efebd20fe31efab7fe33f3b46f64feddefeee3fc80
+293 188 0x38bf9f7cbf55ef5d9af8bbb05bd78395e5ec1ffecbc7fe561fcf7fa7da66debdcefe6fb00
+307 188 0x8ef2f03f773e7c95fa7b9cf306ef782cbb69c0ffbdeb65cf763af67a9ef8a7e74fff925aff00
+311 218 0xfb3e65bff7e6ff9ac53f9e3f877e4f763f7ff039fd5ff9fdef47efdadb79fdfe75cfff5ddff00
+313 186 0x1ff8b79cbf4dcf61efa26efdb0fed206babf7600a97cfe2eb6d86beed91efe4594c3eddff67580
+317 198 0x23bfec6ffaff4fe8fff1bd3ddc1f56e2a8d3aac1dfe38de7a93b0befd8cff48dd9dfb3bcbf39f00
+60,794,972 signed reduced ratios. The surviving list is -1, -2, -3, 1, 2, 3, 4, 5, 6, -3/2, 3/2, 5/2, 4/3, 5/3, 6/5.
+
+Independent prime group second (bit k of the hex mask marks an excluded ratio residue).
+331 216 0xd865dfe4559fe729fbf1fd1fef07f67b14fdfdb60ffee2beddfdfa3efb37e5bf65be5bbfe83d9f3e00
+337 232 0x1fedb62ad4b5fdbeb276dbef69e8ffbf7e43dfff705f7b6ffe4f7ef8e4feefcdffcf6def6ffbf15fd300
+347 232 0xebafceefdffff3e4999f5d7ef3fc7b9df34ff7f8940fc9fed907edc5c3ff677f564f3ff1fdaffeffb73000
+349 226 0x17cf356f682efe2ffbf7eaf433be0f37dc3f9f44ffc19bdbb8bcebff28e6dfe7e5b9f29f3fbfeea5fedcf00
+353 242 0x3ef72fff7f7f7e7e76bbd8eefee5c379294beb6edfe06f75b9debff1b60bf6f8f5eeef0ff5effb3d9fd7df80
+359 242 0xebbbeeef957f6eff39fe5b7fe8dfc56e1ec09577f1f81dffbf7febbb7ec6f7eb8badb98fd255f7feffaf73380
+367 266 0x97ff7b5f374eb63df9fff6fbf78fd87fbf7eef5d5cef83ff7eb6dc7e6efe37b7fddeafffaff9b7f2afffdf7ea80
+373 248 0x27ffffbfefbcfeb3797a4ce7af6faa0f3ff78d67b4f9a41bcfbabffce1dab84ef775f3cd775a82ff6bfdff9d6fd80
+379 256 0xae984efbbbed93efb27fd7df7e0feb8da55f8afffdebbc0e3fefbde2ee6ffc1fdd7d6e2edfcef6febeffbe579fba00
+383 244 0xedef6f789d3d9fe93e3bbbceb66efdc7eb85622dbbd5db01b9df7edf7e50fa457b737fef5ff974ef263e97fd37dd180
+389 276 0x36dfdbdff5abbd6c45ffcdfeed341b7c5ffae9bffee7f7f41fbd73ffbeffa7e91d553d7fbfbdf3fed99f3fcbff7f7f680
+397 284 0x1d5fef7e7577deff733ad7769dffeff98ddfcfff9c7dfbd3c17ded75ffe3e7f9d85f57be1c33ffeffe7e7fdfdb5fdf5ef00
+401 274 0x1f1bdffffec3c7f75e79edfdcabf7fddc3adacedbdffb9ff705fdf0ca17defddef1b55efdf89e6b34773ccfff8ff1febbf00
+409 306 0x1fc3efebb97fff795eebcffff76dfffff0eabfdf9ffbffb36e015775ff7feffffb58ff5fff9f38eeb3bfdf3fffffc1c7ff5f80
+419 316 0xb5f6feff6cbfbfdebeef3eeff7ffb9fefc7fbcefeb7ffaff5be0ffa5fffd0a9bdbefc7fe7f0ffdef66cfdf9fbffffdd96dbf7f80
+421 310 0x3bdfffeefb97f07c87ff1f3b6eb3dbefff8ffefbfdbfebdf833c1fb2ffbcefdf7affd88fbbbfff3eefffedf77cb77efd65d7ff680
+431 318 0xbdf3ee67afeff56ecebb9fdfe6fbbef5dfc73b9a9f7fff6bff7d83d7aafd7bd9faf6eac67ffff7febfff2bf6effdf6fd7ed9fffe700
+433 328 0x239cfffddfeeb7d7e5ece7bbfbdfbffbfa38ff3db74477ffdf97f07fbffbffffdf77fdb8dffdfdbfd67feb5fd4eeffdf17eff7ffee80
+439 342 0xffffffff3dffff37e9fffbffefbebbfb6f78fdffff69ffebfffef83fefbeb7d56f7f7cb2377fffeeab8b3fcfffbefbefeb6bfdfa74780
+443 308 0x2ffe97dbeedff37f5b3c7795f78dda5dffbc6ceff2a3efd7ffec4e0cbfe7cbfbddd5d77dc6eef6ffb5737e6d7dfbffe9fdce7fd56abd80
+60,794,972 signed reduced ratios. The surviving list is -1, -2, -3, 1, 2, 3, 4, 5, 6, -3/2, 3/2, 5/2, 4/3, 5/3, 6/5.

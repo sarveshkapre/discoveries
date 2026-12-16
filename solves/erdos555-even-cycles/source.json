@@ -1,0 +1,123 @@
+{
+  "slug": "erdos555-even-cycles",
+  "title": "The exact period of the largest cyclic coloring avoiding an even cycle",
+  "records": [
+    "erdos555-cyclic-even"
+  ],
+  "author": "Sarvesh Kapre",
+  "source": "https://github.com/sarveshkapre/discoveries/tree/576064e1e4db5dcb2fd3e4a1c999f172295aaa81/solves/erdos555-even-cycles",
+  "source_date": "2026-12-15",
+  "category": "Graph theory",
+  "verification": "The subgroup criterion gives an exact minimum palette and a count at every palette size. Six Lean modules verify components. The general period proof is in the paper. The unrestricted Ramsey problem remains open.",
+  "lean": "4.36.0",
+  "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "targets": [
+    "CyclicThreshold",
+    "DistanceColors",
+    "DistanceSquare",
+    "DivisorDefect",
+    "PeriodWitness",
+    "SixCycleBonus"
+  ],
+  "public_files": {
+    "CyclicThreshold.lean": {
+      "path": "solves/erdos555-even-cycles/CyclicThreshold.lean",
+      "git_blob": "98f8a4b722ff69a038e2dfaac0ce87b405b7c785"
+    },
+    "DistanceColors.lean": {
+      "path": "solves/erdos555-even-cycles/DistanceColors.lean",
+      "git_blob": "5d033232c19663d02f5d0516bd238424a89108a5"
+    },
+    "DistanceSquare.lean": {
+      "path": "solves/erdos555-even-cycles/DistanceSquare.lean",
+      "git_blob": "172dbf03e9e594b56ddc3b98c226a2b6c32dc37e"
+    },
+    "DivisorDefect.lean": {
+      "path": "solves/erdos555-even-cycles/DivisorDefect.lean",
+      "git_blob": "3fafc984394a272652eb2b55916781f3e9f2ad96"
+    },
+    "LICENSE": {
+      "path": "solves/erdos555-even-cycles/LICENSE",
+      "git_blob": "1cadab39e352e2ba42c5a550b2bcab6011e88e72"
+    },
+    "PeriodWitness.lean": {
+      "path": "solves/erdos555-even-cycles/PeriodWitness.lean",
+      "git_blob": "6b9d27e89221938a9dabd1ffafd41ace2ce92948"
+    },
+    "SixCycleBonus.lean": {
+      "path": "solves/erdos555-even-cycles/SixCycleBonus.lean",
+      "git_blob": "b283fd033ef1b6f30a3a442b1bcc3cb988942f32"
+    },
+    "check.py": {
+      "path": "solves/erdos555-even-cycles/check.py",
+      "git_blob": "960c31330eb5114fce4924207c4bdf0426ad7d52"
+    },
+    "count.cpp": {
+      "path": "solves/erdos555-even-cycles/count.cpp",
+      "git_blob": "b4cc9fbdf8eff9e68ac5b966ab8fa4b13c5071bf"
+    },
+    "enumeration.txt": {
+      "path": "solves/erdos555-even-cycles/enumeration.txt",
+      "git_blob": "8b634cb5e870788aa523e4b4f98836dc44704f31"
+    },
+    "formula.py": {
+      "path": "solves/erdos555-even-cycles/formula.py",
+      "git_blob": "9bb481ebad917ab0aaa43f46c0ee84c7c42ad34d"
+    },
+    "july-data.json": {
+      "path": "solves/erdos555-even-cycles/july-data.json",
+      "git_blob": "3161f04eae677415bada68b520475b913808fe8b"
+    },
+    "labelled.txt": {
+      "path": "solves/erdos555-even-cycles/labelled.txt",
+      "git_blob": "89a41631b4c79fc89efadbc6f69b2cd6ad3c8a59"
+    },
+    "lake-manifest.json": {
+      "path": "solves/erdos555-even-cycles/lake-manifest.json",
+      "git_blob": "0f5bb7c43849bef465213c1fc3461686c63cb6a5"
+    },
+    "lakefile.toml": {
+      "path": "solves/erdos555-even-cycles/lakefile.toml",
+      "git_blob": "91575d548479257d9192fb61112460ee00960ddb"
+    },
+    "lean-toolchain": {
+      "path": "solves/erdos555-even-cycles/lean-toolchain",
+      "git_blob": "00f848359b1cdaf7c12cd6b7acc5b4364752e154"
+    },
+    "offsets.txt": {
+      "path": "solves/erdos555-even-cycles/offsets.txt",
+      "git_blob": "7db9a33b6090132c0b4a7ec3485e3cf6d40558f5"
+    },
+    "paper.pdf": {
+      "path": "solves/erdos555-even-cycles/paper.pdf",
+      "git_blob": "bb302159a78995ad20fa7723f81d39421d632a2e"
+    },
+    "paper.tex": {
+      "path": "solves/erdos555-even-cycles/paper.tex",
+      "git_blob": "41a4a71c48ba37388647940a993c7770bac1aa24"
+    },
+    "period.py": {
+      "path": "solves/erdos555-even-cycles/period.py",
+      "git_blob": "3712375414889783f6748d908fb635422c9ab01a"
+    },
+    "preview.png": {
+      "path": "solves/erdos555-even-cycles/preview.png",
+      "git_blob": "a65261d5e7b345aecdb670fd064eaba452b7ee7f"
+    },
+    "replay.txt": {
+      "path": "solves/erdos555-even-cycles/replay.txt",
+      "git_blob": "d584314d4ee3ad969f2eca6500d87b942540246d"
+    },
+    "witness.txt": {
+      "path": "solves/erdos555-even-cycles/witness.txt",
+      "git_blob": "513124407951e350d93896f0654876e20c2bab26"
+    }
+  },
+  "paper": {
+    "version": "v1",
+    "edition": "Author preprint, December 15, 2026",
+    "sha256": "387658f13520bb37544aa750bc9d11f6b7e5fca7d3eec565edfb306f3f91f039",
+    "url": "https://github.com/sarveshkapre/discoveries/blob/5982906bf0e2764bfe3a98c999104eef07266c01/solves/erdos555-even-cycles/paper.pdf"
+  },
+  "revision": "5982906bf0e2764bfe3a98c999104eef07266c01"
+}

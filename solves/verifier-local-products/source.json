@@ -1,0 +1,105 @@
+{
+  "slug": "verifier-local-products",
+  "title": "Adaptive search for local witnesses at equal query budgets",
+  "records": [
+    "verifier-fractional-local-product",
+    "verifier-optimized-local-product",
+    "verifier-total-support-transfer",
+    "verifier-finite-tape-transfer",
+    "verifier-cube-obstruction",
+    "verifier-annotated-quantum-path"
+  ],
+  "author": "Sarvesh Kapre",
+  "source": "https://github.com/sarveshkapre/discoveries/tree/31149437731714de308924ff0d0a117ea309107b/solves/verifier-local-products",
+  "source_date": "2026-12-15",
+  "category": "Probability and query complexity",
+  "verification": "Seven Lean files check parts of the inequalities and reductions. The two scripts test 300 extended trees, 12 couplings and 120 cases at equal budgets. The oracle simulation and the applications are written proofs.",
+  "lean": "4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "targets": [
+    "AnalyticCore",
+    "AxiomAudit",
+    "CubeCancellation",
+    "FinalBatch",
+    "PrefixCost",
+    "QuantumFiniteDifference",
+    "ReductionAccounting"
+  ],
+  "public_files": {
+    "AnalyticCore.lean": {
+      "path": "solves/verifier-local-products/AnalyticCore.lean",
+      "git_blob": "7c80f1ecb44d16e50155eb4f3a60f58902535093"
+    },
+    "AxiomAudit.lean": {
+      "path": "solves/verifier-local-products/AxiomAudit.lean",
+      "git_blob": "81bd2b09577d55f99335d74b2155b83a06c63e90"
+    },
+    "CubeCancellation.lean": {
+      "path": "solves/verifier-local-products/CubeCancellation.lean",
+      "git_blob": "c8c8c1adf5ba00448c71b637871f1ebe52b3172b"
+    },
+    "FinalBatch.lean": {
+      "path": "solves/verifier-local-products/FinalBatch.lean",
+      "git_blob": "bfb3f5bd36cdc3164cc1e298c16b41059a27ac56"
+    },
+    "LICENSE": {
+      "path": "solves/verifier-local-products/LICENSE",
+      "git_blob": "1cadab39e352e2ba42c5a550b2bcab6011e88e72"
+    },
+    "PrefixCost.lean": {
+      "path": "solves/verifier-local-products/PrefixCost.lean",
+      "git_blob": "dbc2cdba56252ec420708e02ca6dc861b0d4de61"
+    },
+    "QuantumFiniteDifference.lean": {
+      "path": "solves/verifier-local-products/QuantumFiniteDifference.lean",
+      "git_blob": "5bd4313c3f92115196efd0bd7a18356f783ebeb4"
+    },
+    "ReductionAccounting.lean": {
+      "path": "solves/verifier-local-products/ReductionAccounting.lean",
+      "git_blob": "50054e8bdd977b087e32f78249330c759af648c9"
+    },
+    "check_finite_models.py": {
+      "path": "solves/verifier-local-products/check_finite_models.py",
+      "git_blob": "28ea56d4fa791f193ea4f5d3c604e46594ed61da"
+    },
+    "lake-manifest.json": {
+      "path": "solves/verifier-local-products/lake-manifest.json",
+      "git_blob": "9e962afdf35291958f7ee1da6fd6154beb8d2166"
+    },
+    "lakefile.toml": {
+      "path": "solves/verifier-local-products/lakefile.toml",
+      "git_blob": "b780a14563fa7ed1e41087385c3641026951798f"
+    },
+    "lean-toolchain": {
+      "path": "solves/verifier-local-products/lean-toolchain",
+      "git_blob": "a8afa7d1b02d96f0671eba854a8dc4b416beb473"
+    },
+    "paper.pdf": {
+      "path": "solves/verifier-local-products/paper.pdf",
+      "git_blob": "79e0fc9243c40595b3364f9db4a123b098cdeb37"
+    },
+    "paper.tex": {
+      "path": "solves/verifier-local-products/paper.tex",
+      "git_blob": "c2a265ff5a6b8af302a15dd5d14c21076c4f122e"
+    },
+    "preview.png": {
+      "path": "solves/verifier-local-products/preview.png",
+      "git_blob": "e03c6950818efd43983c4d5adf1a917919f8f7c0"
+    },
+    "query_cost.py": {
+      "path": "solves/verifier-local-products/query_cost.py",
+      "git_blob": "376fb961e400529f655d922d8c41efd8bc4631a1"
+    },
+    "replay.txt": {
+      "path": "solves/verifier-local-products/replay.txt",
+      "git_blob": "8246ed6c3196e4a8891a819278d1d1c1a39ea7ad"
+    }
+  },
+  "paper": {
+    "version": "v1",
+    "edition": "Author preprint, December 15, 2026",
+    "sha256": "e24834d1fda237c7ebc77e3e7671aa4d3e6ba178602db6a3c0333bcd255dbed0",
+    "url": "https://github.com/sarveshkapre/discoveries/blob/db8b843c1b6868b3ad178a65184fd56422feec9a/solves/verifier-local-products/paper.pdf"
+  },
+  "revision": "db8b843c1b6868b3ad178a65184fd56422feec9a"
+}

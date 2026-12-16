@@ -1,0 +1,2180 @@
+{
+  "claim": "Strict coefficient log-concavity of sum_(t=0)^m [t+1]_q[t+2]_q[t+3]_q for every m>=0",
+  "status": "Exact algebraic certificates, combined with the proved middle-region strict concavity; not Lean-verified; novelty unconfirmed",
+  "certificate_count": 32,
+  "records": [
+    {
+      "region": "C_early_large",
+      "variables": [
+        "v",
+        "x"
+      ],
+      "parameters": {
+        "k_mod6": 0
+      },
+      "scale": 2,
+      "terms": [
+        {
+          "powers": [
+            4,
+            0
+          ],
+          "coefficient": 438
+        },
+        {
+          "powers": [
+            3,
+            1
+          ],
+          "coefficient": 168
+        },
+        {
+          "powers": [
+            3,
+            0
+          ],
+          "coefficient": 2337
+        },
+        {
+          "powers": [
+            2,
+            2
+          ],
+          "coefficient": 36
+        },
+        {
+          "powers": [
+            2,
+            1
+          ],
+          "coefficient": 693
+        },
+        {
+          "powers": [
+            2,
+            0
+          ],
+          "coefficient": 4640
+        },
+        {
+          "powers": [
+            1,
+            2
+          ],
+          "coefficient": 90
+        },
+        {
+          "powers": [
+            1,
+            1
+          ],
+          "coefficient": 937
+        },
+        {
+          "powers": [
+            1,
+            0
+          ],
+          "coefficient": 4061
+        },
+        {
+          "powers": [
+            0,
+            2
+          ],
+          "coefficient": 56
+        },
+        {
+          "powers": [
+            0,
+            1
+          ],
+          "coefficient": 416
+        },
+        {
+          "powers": [
+            0,
+            0
+          ],
+          "coefficient": 1322
+        }
+      ],
+      "polynomial": "219*v**4 + 84*v**3*x + 2337*v**3/2 + 18*v**2*x**2 + 693*v**2*x/2 + 2320*v**2 + 45*v*x**2 + 937*v*x/2 + 4061*v/2 + 28*x**2 + 208*x + 661",
+      "identity_degree_bound_per_variable": 6
+    },
+    {
+      "region": "C_early_large",
+      "variables": [
+        "v",
+        "x"
+      ],
+      "parameters": {
+        "k_mod6": 1
+      },
+      "scale": 2,
+      "terms": [
+        {
+          "powers": [
+            4,
+            0
+          ],
+          "coefficient": 438
+        },
+        {
+          "powers": [
+            3,
+            1
+          ],
+          "coefficient": 168
+        },
+        {
+          "powers": [
+            3,
+            0
+          ],
+          "coefficient": 2643
+        },
+        {
+          "powers": [
+            2,
+            2
+          ],
+          "coefficient": 36
+        },
+        {
+          "powers": [
+            2,
+            1
+          ],
+          "coefficient": 783
+        },
+        {
+          "powers": [
+            2,
+            0
+          ],
+          "coefficient": 5949
+        },
+        {
+          "powers": [
+            1,
+            2
+          ],
+          "coefficient": 102
+        },
+        {
+          "powers": [
+            1,
+            1
+          ],
+          "coefficient": 1203
+        },
+        {
+          "powers": [
+            1,
+            0
+          ],
+          "coefficient": 5920
+        },
+        {
+          "powers": [
+            0,
+            2
+          ],
+          "coefficient": 72
+        },
+        {
+          "powers": [
+            0,
+            1
+          ],
+          "coefficient": 610
+        },
+        {
+          "powers": [
+            0,
+            0
+          ],
+          "coefficient": 2198
+        }
+      ],
+      "polynomial": "219*v**4 + 84*v**3*x + 2643*v**3/2 + 18*v**2*x**2 + 783*v**2*x/2 + 5949*v**2/2 + 51*v*x**2 + 1203*v*x/2 + 2960*v + 36*x**2 + 305*x + 1099",
+      "identity_degree_bound_per_variable": 6
+    },
+    {
+      "region": "C_early_large",
+      "variables": [
+        "v",
+        "x"
+      ],
+      "parameters": {
+        "k_mod6": 2
+      },
+      "scale": 2,
+      "terms": [
+        {
+          "powers": [
+            4,
+            0
+          ],
+          "coefficient": 438
+        },
+        {
+          "powers": [
+            3,
+            1
+          ],
+          "coefficient": 168
+        },
+        {
+          "powers": [
+            3,
+            0
+          ],
+          "coefficient": 2949
+        },
+        {
+          "powers": [
+            2,
+            2
+          ],
+          "coefficient": 36
+        },
+        {
+          "powers": [
+            2,
+            1
+          ],
+          "coefficient": 873
+        },
+        {
+          "powers": [
+            2,
+            0
+          ],
+          "coefficient": 7416
+        },
+        {
+          "powers": [
+            1,
+            2
+          ],
+          "coefficient": 114
+        },
+        {
+          "powers": [
+            1,
+            1
+          ],
+          "coefficient": 1497
+        },
+        {
+          "powers": [
+            1,
+            0
+          ],
+          "coefficient": 8255
+        },
+        {
+          "powers": [
+            0,
+            2
+          ],
+          "coefficient": 90
+        },
+        {
+          "powers": [
+            0,
+            1
+          ],
+          "coefficient": 848
+        },
+        {
+          "powers": [
+            0,
+            0
+          ],
+          "coefficient": 3432
+        }
+      ],
+      "polynomial": "219*v**4 + 84*v**3*x + 2949*v**3/2 + 18*v**2*x**2 + 873*v**2*x/2 + 3708*v**2 + 57*v*x**2 + 1497*v*x/2 + 8255*v/2 + 45*x**2 + 424*x + 1716",
+      "identity_degree_bound_per_variable": 6
+    },
+    {
+      "region": "C_early_large",
+      "variables": [
+        "v",
+        "x"
+      ],
+      "parameters": {
+        "k_mod6": 3
+      },
+      "scale": 2,
+      "terms": [
+        {
+          "powers": [
+            4,
+            0
+          ],
+          "coefficient": 438
+        },
+        {
+          "powers": [
+            3,
+            1
+          ],
+          "coefficient": 168
+        },
+        {
+          "powers": [
+            3,
+            0
+          ],
+          "coefficient": 3255
+        },
+        {
+          "powers": [
+            2,
+            2
+          ],
+          "coefficient": 36
+        },
+        {
+          "powers": [
+            2,
+            1
+          ],
+          "coefficient": 963
+        },
+        {
+          "powers": [
+            2,
+            0
+          ],
+          "coefficient": 9041
+        },
+        {
+          "powers": [
+            1,
+            2
+          ],
+          "coefficient": 126
+        },
+        {
+          "powers": [
+            1,
+            1
+          ],
+          "coefficient": 1819
+        },
+        {
+          "powers": [
+            1,
+            0
+          ],
+          "coefficient": 11118
+        },
+        {
+          "powers": [
+            0,
+            2
+          ],
+          "coefficient": 110
+        },
+        {
+          "powers": [
+            0,
+            1
+          ],
+          "coefficient": 1134
+        },
+        {
+          "powers": [
+            0,
+            0
+          ],
+          "coefficient": 5106
+        }
+      ],
+      "polynomial": "219*v**4 + 84*v**3*x + 3255*v**3/2 + 18*v**2*x**2 + 963*v**2*x/2 + 9041*v**2/2 + 63*v*x**2 + 1819*v*x/2 + 5559*v + 55*x**2 + 567*x + 2553",
+      "identity_degree_bound_per_variable": 6
+    },
+    {
+      "region": "C_early_large",
+      "variables": [
+        "v",
+        "x"
+      ],
+      "parameters": {
+        "k_mod6": 4
+      },
+      "scale": 2,
+      "terms": [
+        {
+          "powers": [
+            4,
+            0
+          ],
+          "coefficient": 438
+        },
+        {
+          "powers": [
+            3,
+            1
+          ],
+          "coefficient": 168
+        },
+        {
+          "powers": [
+            3,
+            0
+          ],
+          "coefficient": 3477
+        },
+        {
+          "powers": [
+            2,
+            2
+          ],
+          "coefficient": 36
+        },
+        {
+          "powers": [
+            2,
+            1
+          ],
+          "coefficient": 1017
+        },
+        {
+          "powers": [
+            2,
+            0
+          ],
+          "coefficient": 10311
+        },
+        {
+          "powers": [
+            1,
+            2
+          ],
+          "coefficient": 138
+        },
+        {
+          "powers": [
+            1,
+            1
+          ],
+          "coefficient": 2043
+        },
+        {
+          "powers": [
+            1,
+            0
+          ],
+          "coefficient": 13542
+        },
+        {
+          "powers": [
+            0,
+            2
+          ],
+          "coefficient": 132
+        },
+        {
+          "powers": [
+            0,
+            1
+          ],
+          "coefficient": 1362
+        },
+        {
+          "powers": [
+            0,
+            0
+          ],
+          "coefficient": 6648
+        }
+      ],
+      "polynomial": "219*v**4 + 84*v**3*x + 3477*v**3/2 + 18*v**2*x**2 + 1017*v**2*x/2 + 10311*v**2/2 + 69*v*x**2 + 2043*v*x/2 + 6771*v + 66*x**2 + 681*x + 3324",
+      "identity_degree_bound_per_variable": 6
+    },
+    {
+      "region": "C_early_large",
+      "variables": [
+        "v",
+        "x"
+      ],
+      "parameters": {
+        "k_mod6": 5
+      },
+      "scale": 2,
+      "terms": [
+        {
+          "powers": [
+            4,
+            0
+          ],
+          "coefficient": 438
+        },
+        {
+          "powers": [
+            3,
+            1
+          ],
+          "coefficient": 168
+        },
+        {
+          "powers": [
+            3,
+            0
+          ],
+          "coefficient": 3867
+        },
+        {
+          "powers": [
+            2,
+            2
+          ],
+          "coefficient": 36
+        },
+        {
+          "powers": [
+            2,
+            1
+          ],
+          "coefficient": 1143
+        },
+        {
+          "powers": [
+            2,
+            0
+          ],
+          "coefficient": 12777
+        },
+        {
+          "powers": [
+            1,
+            2
+          ],
+          "coefficient": 150
+        },
+        {
+          "powers": [
+            1,
+            1
+          ],
+          "coefficient": 2571
+        },
+        {
+          "powers": [
+            1,
+            0
+          ],
+          "coefficient": 18720
+        },
+        {
+          "powers": [
+            0,
+            2
+          ],
+          "coefficient": 156
+        },
+        {
+          "powers": [
+            0,
+            1
+          ],
+          "coefficient": 1914
+        },
+        {
+          "powers": [
+            0,
+            0
+          ],
+          "coefficient": 10260
+        }
+      ],
+      "polynomial": "219*v**4 + 84*v**3*x + 3867*v**3/2 + 18*v**2*x**2 + 1143*v**2*x/2 + 12777*v**2/2 + 75*v*x**2 + 2571*v*x/2 + 9360*v + 78*x**2 + 957*x + 5130",
+      "identity_degree_bound_per_variable": 6
+    },
+    {
+      "region": "C_early_small",
+      "variables": [
+        "x"
+      ],
+      "parameters": {
+        "k": 1
+      },
+      "scale": 1,
+      "terms": [
+        {
+          "powers": [
+            2
+          ],
+          "coefficient": 3
+        },
+        {
+          "powers": [
+            1
+          ],
+          "coefficient": 11
+        },
+        {
+          "powers": [
+            0
+          ],
+          "coefficient": 11
+        }
+      ],
+      "polynomial": "3*x**2 + 11*x + 11",
+      "identity_degree_bound_per_variable": 6
+    },
+    {
+      "region": "C_early_small",
+      "variables": [
+        "x"
+      ],
+      "parameters": {
+        "k": 2
+      },
+      "scale": 1,
+      "terms": [
+        {
+          "powers": [
+            2
+          ],
+          "coefficient": 6
+        },
+        {
+          "powers": [
+            1
+          ],
+          "coefficient": 28
+        },
+        {
+          "powers": [
+            0
+          ],
+          "coefficient": 41
+        }
+      ],
+      "polynomial": "6*x**2 + 28*x + 41",
+      "identity_degree_bound_per_variable": 6
+    },
+    {
+      "region": "C_early_small",
+      "variables": [
+        "x"
+      ],
+      "parameters": {
+        "k": 3
+      },
+      "scale": 1,
+      "terms": [
+        {
+          "powers": [
+            2
+          ],
+          "coefficient": 10
+        },
+        {
+          "powers": [
+            1
+          ],
+          "coefficient": 55
+        },
+        {
+          "powers": [
+            0
+          ],
+          "coefficient": 106
+        }
+      ],
+      "polynomial": "10*x**2 + 55*x + 106",
+      "identity_degree_bound_per_variable": 6
+    },
+    {
+      "region": "C_early_small",
+      "variables": [
+        "x"
+      ],
+      "parameters": {
+        "k": 4
+      },
+      "scale": 1,
+      "terms": [
+        {
+          "powers": [
+            2
+          ],
+          "coefficient": 15
+        },
+        {
+          "powers": [
+            1
+          ],
+          "coefficient": 84
+        },
+        {
+          "powers": [
+            0
+          ],
+          "coefficient": 189
+        }
+      ],
+      "polynomial": "15*x**2 + 84*x + 189",
+      "identity_degree_bound_per_variable": 6
+    },
+    {
+      "region": "C_early_small",
+      "variables": [
+        "x"
+      ],
+      "parameters": {
+        "k": 5
+      },
+      "scale": 1,
+      "terms": [
+        {
+          "powers": [
+            2
+          ],
+          "coefficient": 21
+        },
+        {
+          "powers": [
+            1
+          ],
+          "coefficient": 159
+        },
+        {
+          "powers": [
+            0
+          ],
+          "coefficient": 444
+        }
+      ],
+      "polynomial": "21*x**2 + 159*x + 444",
+      "identity_degree_bound_per_variable": 6
+    },
+    {
+      "region": "b_stable_large",
+      "variables": [
+        "v"
+      ],
+      "parameters": {
+        "j_mod6": 0
+      },
+      "scale": 1,
+      "terms": [
+        {
+          "powers": [
+            4
+          ],
+          "coefficient": 12
+        },
+        {
+          "powers": [
+            3
+          ],
+          "coefficient": 72
+        },
+        {
+          "powers": [
+            2
+          ],
+          "coefficient": 163
+        },
+        {
+          "powers": [
+            1
+          ],
+          "coefficient": 165
+        },
+        {
+          "powers": [
+            0
+          ],
+          "coefficient": 63
+        }
+      ],
+      "polynomial": "12*v**4 + 72*v**3 + 163*v**2 + 165*v + 63",
+      "identity_degree_bound_per_variable": 6
+    },
+    {
+      "region": "b_stable_large",
+      "variables": [
+        "v"
+      ],
+      "parameters": {
+        "j_mod6": 1
+      },
+      "scale": 1,
+      "terms": [
+        {
+          "powers": [
+            4
+          ],
+          "coefficient": 12
+        },
+        {
+          "powers": [
+            3
+          ],
+          "coefficient": 84
+        },
+        {
+          "powers": [
+            2
+          ],
+          "coefficient": 219
+        },
+        {
+          "powers": [
+            1
+          ],
+          "coefficient": 252
+        },
+        {
+          "powers": [
+            0
+          ],
+          "coefficient": 108
+        }
+      ],
+      "polynomial": "12*v**4 + 84*v**3 + 219*v**2 + 252*v + 108",
+      "identity_degree_bound_per_variable": 6
+    },
+    {
+      "region": "b_stable_large",
+      "variables": [
+        "v"
+      ],
+      "parameters": {
+        "j_mod6": 2
+      },
+      "scale": 1,
+      "terms": [
+        {
+          "powers": [
+            4
+          ],
+          "coefficient": 12
+        },
+        {
+          "powers": [
+            3
+          ],
+          "coefficient": 84
+        },
+        {
+          "powers": [
+            2
+          ],
+          "coefficient": 219
+        },
+        {
+          "powers": [
+            1
+          ],
+          "coefficient": 252
+        },
+        {
+          "powers": [
+            0
+          ],
+          "coefficient": 108
+        }
+      ],
+      "polynomial": "12*v**4 + 84*v**3 + 219*v**2 + 252*v + 108",
+      "identity_degree_bound_per_variable": 6
+    },
+    {
+      "region": "b_stable_large",
+      "variables": [
+        "v"
+      ],
+      "parameters": {
+        "j_mod6": 3
+      },
+      "scale": 1,
+      "terms": [
+        {
+          "powers": [
+            4
+          ],
+          "coefficient": 12
+        },
+        {
+          "powers": [
+            3
+          ],
+          "coefficient": 96
+        },
+        {
+          "powers": [
+            2
+          ],
+          "coefficient": 289
+        },
+        {
+          "powers": [
+            1
+          ],
+          "coefficient": 388
+        },
+        {
+          "powers": [
+            0
+          ],
+          "coefficient": 196
+        }
+      ],
+      "polynomial": "12*v**4 + 96*v**3 + 289*v**2 + 388*v + 196",
+      "identity_degree_bound_per_variable": 6
+    },
+    {
+      "region": "b_stable_large",
+      "variables": [
+        "v"
+      ],
+      "parameters": {
+        "j_mod6": 4
+      },
+      "scale": 1,
+      "terms": [
+        {
+          "powers": [
+            4
+          ],
+          "coefficient": 12
+        },
+        {
+          "powers": [
+            3
+          ],
+          "coefficient": 108
+        },
+        {
+          "powers": [
+            2
+          ],
+          "coefficient": 363
+        },
+        {
+          "powers": [
+            1
+          ],
+          "coefficient": 540
+        },
+        {
+          "powers": [
+            0
+          ],
+          "coefficient": 300
+        }
+      ],
+      "polynomial": "12*v**4 + 108*v**3 + 363*v**2 + 540*v + 300",
+      "identity_degree_bound_per_variable": 6
+    },
+    {
+      "region": "b_stable_large",
+      "variables": [
+        "v"
+      ],
+      "parameters": {
+        "j_mod6": 5
+      },
+      "scale": 1,
+      "terms": [
+        {
+          "powers": [
+            4
+          ],
+          "coefficient": 12
+        },
+        {
+          "powers": [
+            3
+          ],
+          "coefficient": 108
+        },
+        {
+          "powers": [
+            2
+          ],
+          "coefficient": 363
+        },
+        {
+          "powers": [
+            1
+          ],
+          "coefficient": 540
+        },
+        {
+          "powers": [
+            0
+          ],
+          "coefficient": 300
+        }
+      ],
+      "polynomial": "12*v**4 + 108*v**3 + 363*v**2 + 540*v + 300",
+      "identity_degree_bound_per_variable": 6
+    },
+    {
+      "region": "b_upper_large",
+      "variables": [
+        "v",
+        "w"
+      ],
+      "parameters": {
+        "u_parity": 0,
+        "slack_mod3": 0
+      },
+      "scale": 4,
+      "terms": [
+        {
+          "powers": [
+            4,
+            0
+          ],
+          "coefficient": 76
+        },
+        {
+          "powers": [
+            3,
+            1
+          ],
+          "coefficient": 176
+        },
+        {
+          "powers": [
+            3,
+            0
+          ],
+          "coefficient": 678
+        },
+        {
+          "powers": [
+            2,
+            2
+          ],
+          "coefficient": 144
+        },
+        {
+          "powers": [
+            2,
+            1
+          ],
+          "coefficient": 1182
+        },
+        {
+          "powers": [
+            2,
+            0
+          ],
+          "coefficient": 2248
+        },
+        {
+          "powers": [
+            1,
+            3
+          ],
+          "coefficient": 42
+        },
+        {
+          "powers": [
+            1,
+            2
+          ],
+          "coefficient": 648
+        },
+        {
+          "powers": [
+            1,
+            1
+          ],
+          "coefficient": 2624
+        },
+        {
+          "powers": [
+            1,
+            0
+          ],
+          "coefficient": 3282
+        },
+        {
+          "powers": [
+            0,
+            4
+          ],
+          "coefficient": 3
+        },
+        {
+          "powers": [
+            0,
+            3
+          ],
+          "coefficient": 96
+        },
+        {
+          "powers": [
+            0,
+            2
+          ],
+          "coefficient": 723
+        },
+        {
+          "powers": [
+            0,
+            1
+          ],
+          "coefficient": 1926
+        },
+        {
+          "powers": [
+            0,
+            0
+          ],
+          "coefficient": 1780
+        }
+      ],
+      "polynomial": "19*v**4 + 44*v**3*w + 339*v**3/2 + 36*v**2*w**2 + 591*v**2*w/2 + 562*v**2 + 21*v*w**3/2 + 162*v*w**2 + 656*v*w + 1641*v/2 + 3*w**4/4 + 24*w**3 + 723*w**2/4 + 963*w/2 + 445",
+      "identity_degree_bound_per_variable": 6
+    },
+    {
+      "region": "b_upper_large",
+      "variables": [
+        "v",
+        "w"
+      ],
+      "parameters": {
+        "u_parity": 0,
+        "slack_mod3": 1
+      },
+      "scale": 4,
+      "terms": [
+        {
+          "powers": [
+            4,
+            0
+          ],
+          "coefficient": 76
+        },
+        {
+          "powers": [
+            3,
+            1
+          ],
+          "coefficient": 176
+        },
+        {
+          "powers": [
+            3,
+            0
+          ],
+          "coefficient": 710
+        },
+        {
+          "powers": [
+            2,
+            2
+          ],
+          "coefficient": 144
+        },
+        {
+          "powers": [
+            2,
+            1
+          ],
+          "coefficient": 1230
+        },
+        {
+          "powers": [
+            2,
+            0
+          ],
+          "coefficient": 2470
+        },
+        {
+          "powers": [
+            1,
+            3
+          ],
+          "coefficient": 42
+        },
+        {
+          "powers": [
+            1,
+            2
+          ],
+          "coefficient": 666
+        },
+        {
+          "powers": [
+            1,
+            1
+          ],
+          "coefficient": 2846
+        },
+        {
+          "powers": [
+            1,
+            0
+          ],
+          "coefficient": 3792
+        },
+        {
+          "powers": [
+            0,
+            4
+          ],
+          "coefficient": 3
+        },
+        {
+          "powers": [
+            0,
+            3
+          ],
+          "coefficient": 96
+        },
+        {
+          "powers": [
+            0,
+            2
+          ],
+          "coefficient": 765
+        },
+        {
+          "powers": [
+            0,
+            1
+          ],
+          "coefficient": 2180
+        },
+        {
+          "powers": [
+            0,
+            0
+          ],
+          "coefficient": 2168
+        }
+      ],
+      "polynomial": "19*v**4 + 44*v**3*w + 355*v**3/2 + 36*v**2*w**2 + 615*v**2*w/2 + 1235*v**2/2 + 21*v*w**3/2 + 333*v*w**2/2 + 1423*v*w/2 + 948*v + 3*w**4/4 + 24*w**3 + 765*w**2/4 + 545*w + 542",
+      "identity_degree_bound_per_variable": 6
+    },
+    {
+      "region": "b_upper_large",
+      "variables": [
+        "v",
+        "w"
+      ],
+      "parameters": {
+        "u_parity": 0,
+        "slack_mod3": 2
+      },
+      "scale": 4,
+      "terms": [
+        {
+          "powers": [
+            4,
+            0
+          ],
+          "coefficient": 76
+        },
+        {
+          "powers": [
+            3,
+            1
+          ],
+          "coefficient": 176
+        },
+        {
+          "powers": [
+            3,
+            0
+          ],
+          "coefficient": 782
+        },
+        {
+          "powers": [
+            2,
+            2
+          ],
+          "coefficient": 144
+        },
+        {
+          "powers": [
+            2,
+            1
+          ],
+          "coefficient": 1350
+        },
+        {
+          "powers": [
+            2,
+            0
+          ],
+          "coefficient": 3002
+        },
+        {
+          "powers": [
+            1,
+            3
+          ],
+          "coefficient": 42
+        },
+        {
+          "powers": [
+            1,
+            2
+          ],
+          "coefficient": 720
+        },
+        {
+          "powers": [
+            1,
+            1
+          ],
+          "coefficient": 3432
+        },
+        {
+          "powers": [
+            1,
+            0
+          ],
+          "coefficient": 5096
+        },
+        {
+          "powers": [
+            0,
+            4
+          ],
+          "coefficient": 3
+        },
+        {
+          "powers": [
+            0,
+            3
+          ],
+          "coefficient": 102
+        },
+        {
+          "powers": [
+            0,
+            2
+          ],
+          "coefficient": 895
+        },
+        {
+          "powers": [
+            0,
+            1
+          ],
+          "coefficient": 2892
+        },
+        {
+          "powers": [
+            0,
+            0
+          ],
+          "coefficient": 3228
+        }
+      ],
+      "polynomial": "19*v**4 + 44*v**3*w + 391*v**3/2 + 36*v**2*w**2 + 675*v**2*w/2 + 1501*v**2/2 + 21*v*w**3/2 + 180*v*w**2 + 858*v*w + 1274*v + 3*w**4/4 + 51*w**3/2 + 895*w**2/4 + 723*w + 807",
+      "identity_degree_bound_per_variable": 6
+    },
+    {
+      "region": "b_upper_large",
+      "variables": [
+        "v",
+        "w"
+      ],
+      "parameters": {
+        "u_parity": 1,
+        "slack_mod3": 0
+      },
+      "scale": 4,
+      "terms": [
+        {
+          "powers": [
+            4,
+            0
+          ],
+          "coefficient": 76
+        },
+        {
+          "powers": [
+            3,
+            1
+          ],
+          "coefficient": 176
+        },
+        {
+          "powers": [
+            3,
+            0
+          ],
+          "coefficient": 810
+        },
+        {
+          "powers": [
+            2,
+            2
+          ],
+          "coefficient": 144
+        },
+        {
+          "powers": [
+            2,
+            1
+          ],
+          "coefficient": 1410
+        },
+        {
+          "powers": [
+            2,
+            0
+          ],
+          "coefficient": 3220
+        },
+        {
+          "powers": [
+            1,
+            3
+          ],
+          "coefficient": 42
+        },
+        {
+          "powers": [
+            1,
+            2
+          ],
+          "coefficient": 774
+        },
+        {
+          "powers": [
+            1,
+            1
+          ],
+          "coefficient": 3746
+        },
+        {
+          "powers": [
+            1,
+            0
+          ],
+          "coefficient": 5658
+        },
+        {
+          "powers": [
+            0,
+            4
+          ],
+          "coefficient": 3
+        },
+        {
+          "powers": [
+            0,
+            3
+          ],
+          "coefficient": 114
+        },
+        {
+          "powers": [
+            0,
+            2
+          ],
+          "coefficient": 1035
+        },
+        {
+          "powers": [
+            0,
+            1
+          ],
+          "coefficient": 3300
+        },
+        {
+          "powers": [
+            0,
+            0
+          ],
+          "coefficient": 3708
+        }
+      ],
+      "polynomial": "19*v**4 + 44*v**3*w + 405*v**3/2 + 36*v**2*w**2 + 705*v**2*w/2 + 805*v**2 + 21*v*w**3/2 + 387*v*w**2/2 + 1873*v*w/2 + 2829*v/2 + 3*w**4/4 + 57*w**3/2 + 1035*w**2/4 + 825*w + 927",
+      "identity_degree_bound_per_variable": 6
+    },
+    {
+      "region": "b_upper_large",
+      "variables": [
+        "v",
+        "w"
+      ],
+      "parameters": {
+        "u_parity": 1,
+        "slack_mod3": 1
+      },
+      "scale": 4,
+      "terms": [
+        {
+          "powers": [
+            4,
+            0
+          ],
+          "coefficient": 76
+        },
+        {
+          "powers": [
+            3,
+            1
+          ],
+          "coefficient": 176
+        },
+        {
+          "powers": [
+            3,
+            0
+          ],
+          "coefficient": 842
+        },
+        {
+          "powers": [
+            2,
+            2
+          ],
+          "coefficient": 144
+        },
+        {
+          "powers": [
+            2,
+            1
+          ],
+          "coefficient": 1458
+        },
+        {
+          "powers": [
+            2,
+            0
+          ],
+          "coefficient": 3478
+        },
+        {
+          "powers": [
+            1,
+            3
+          ],
+          "coefficient": 42
+        },
+        {
+          "powers": [
+            1,
+            2
+          ],
+          "coefficient": 792
+        },
+        {
+          "powers": [
+            1,
+            1
+          ],
+          "coefficient": 4004
+        },
+        {
+          "powers": [
+            1,
+            0
+          ],
+          "coefficient": 6348
+        },
+        {
+          "powers": [
+            0,
+            4
+          ],
+          "coefficient": 3
+        },
+        {
+          "powers": [
+            0,
+            3
+          ],
+          "coefficient": 114
+        },
+        {
+          "powers": [
+            0,
+            2
+          ],
+          "coefficient": 1083
+        },
+        {
+          "powers": [
+            0,
+            1
+          ],
+          "coefficient": 3644
+        },
+        {
+          "powers": [
+            0,
+            0
+          ],
+          "coefficient": 4320
+        }
+      ],
+      "polynomial": "19*v**4 + 44*v**3*w + 421*v**3/2 + 36*v**2*w**2 + 729*v**2*w/2 + 1739*v**2/2 + 21*v*w**3/2 + 198*v*w**2 + 1001*v*w + 1587*v + 3*w**4/4 + 57*w**3/2 + 1083*w**2/4 + 911*w + 1080",
+      "identity_degree_bound_per_variable": 6
+    },
+    {
+      "region": "b_upper_large",
+      "variables": [
+        "v",
+        "w"
+      ],
+      "parameters": {
+        "u_parity": 1,
+        "slack_mod3": 2
+      },
+      "scale": 4,
+      "terms": [
+        {
+          "powers": [
+            4,
+            0
+          ],
+          "coefficient": 76
+        },
+        {
+          "powers": [
+            3,
+            1
+          ],
+          "coefficient": 176
+        },
+        {
+          "powers": [
+            3,
+            0
+          ],
+          "coefficient": 914
+        },
+        {
+          "powers": [
+            2,
+            2
+          ],
+          "coefficient": 144
+        },
+        {
+          "powers": [
+            2,
+            1
+          ],
+          "coefficient": 1578
+        },
+        {
+          "powers": [
+            2,
+            0
+          ],
+          "coefficient": 4106
+        },
+        {
+          "powers": [
+            1,
+            3
+          ],
+          "coefficient": 42
+        },
+        {
+          "powers": [
+            1,
+            2
+          ],
+          "coefficient": 846
+        },
+        {
+          "powers": [
+            1,
+            1
+          ],
+          "coefficient": 4698
+        },
+        {
+          "powers": [
+            1,
+            0
+          ],
+          "coefficient": 8168
+        },
+        {
+          "powers": [
+            0,
+            4
+          ],
+          "coefficient": 3
+        },
+        {
+          "powers": [
+            0,
+            3
+          ],
+          "coefficient": 120
+        },
+        {
+          "powers": [
+            0,
+            2
+          ],
+          "coefficient": 1237
+        },
+        {
+          "powers": [
+            0,
+            1
+          ],
+          "coefficient": 4644
+        },
+        {
+          "powers": [
+            0,
+            0
+          ],
+          "coefficient": 6072
+        }
+      ],
+      "polynomial": "19*v**4 + 44*v**3*w + 457*v**3/2 + 36*v**2*w**2 + 789*v**2*w/2 + 2053*v**2/2 + 21*v*w**3/2 + 423*v*w**2/2 + 2349*v*w/2 + 2042*v + 3*w**4/4 + 30*w**3 + 1237*w**2/4 + 1161*w + 1518",
+      "identity_degree_bound_per_variable": 6
+    },
+    {
+      "region": "b_upper_small",
+      "variables": [
+        "w"
+      ],
+      "parameters": {
+        "u": 1,
+        "m0": 1,
+        "m_extra_mod3": 0
+      },
+      "scale": 4,
+      "terms": [
+        {
+          "powers": [
+            4
+          ],
+          "coefficient": 3
+        },
+        {
+          "powers": [
+            3
+          ],
+          "coefficient": 30
+        },
+        {
+          "powers": [
+            2
+          ],
+          "coefficient": 75
+        },
+        {
+          "powers": [
+            1
+          ],
+          "coefficient": 60
+        },
+        {
+          "powers": [
+            0
+          ],
+          "coefficient": 16
+        }
+      ],
+      "polynomial": "3*w**4/4 + 15*w**3/2 + 75*w**2/4 + 15*w + 4",
+      "identity_degree_bound_per_variable": 6
+    },
+    {
+      "region": "b_upper_small",
+      "variables": [
+        "w"
+      ],
+      "parameters": {
+        "u": 1,
+        "m0": 1,
+        "m_extra_mod3": 1
+      },
+      "scale": 4,
+      "terms": [
+        {
+          "powers": [
+            4
+          ],
+          "coefficient": 3
+        },
+        {
+          "powers": [
+            3
+          ],
+          "coefficient": 36
+        },
+        {
+          "powers": [
+            2
+          ],
+          "coefficient": 121
+        },
+        {
+          "powers": [
+            1
+          ],
+          "coefficient": 152
+        },
+        {
+          "powers": [
+            0
+          ],
+          "coefficient": 64
+        }
+      ],
+      "polynomial": "3*w**4/4 + 9*w**3 + 121*w**2/4 + 38*w + 16",
+      "identity_degree_bound_per_variable": 6
+    },
+    {
+      "region": "b_upper_small",
+      "variables": [
+        "w"
+      ],
+      "parameters": {
+        "u": 1,
+        "m0": 1,
+        "m_extra_mod3": 2
+      },
+      "scale": 4,
+      "terms": [
+        {
+          "powers": [
+            4
+          ],
+          "coefficient": 3
+        },
+        {
+          "powers": [
+            3
+          ],
+          "coefficient": 42
+        },
+        {
+          "powers": [
+            2
+          ],
+          "coefficient": 171
+        },
+        {
+          "powers": [
+            1
+          ],
+          "coefficient": 268
+        },
+        {
+          "powers": [
+            0
+          ],
+          "coefficient": 144
+        }
+      ],
+      "polynomial": "3*w**4/4 + 21*w**3/2 + 171*w**2/4 + 67*w + 36",
+      "identity_degree_bound_per_variable": 6
+    },
+    {
+      "region": "b_upper_small",
+      "variables": [
+        "w"
+      ],
+      "parameters": {
+        "u": 2,
+        "m0": 2,
+        "m_extra_mod3": 0
+      },
+      "scale": 4,
+      "terms": [
+        {
+          "powers": [
+            4
+          ],
+          "coefficient": 3
+        },
+        {
+          "powers": [
+            3
+          ],
+          "coefficient": 54
+        },
+        {
+          "powers": [
+            2
+          ],
+          "coefficient": 219
+        },
+        {
+          "powers": [
+            1
+          ],
+          "coefficient": 308
+        },
+        {
+          "powers": [
+            0
+          ],
+          "coefficient": 144
+        }
+      ],
+      "polynomial": "3*w**4/4 + 27*w**3/2 + 219*w**2/4 + 77*w + 36",
+      "identity_degree_bound_per_variable": 6
+    },
+    {
+      "region": "b_upper_small",
+      "variables": [
+        "w"
+      ],
+      "parameters": {
+        "u": 2,
+        "m0": 2,
+        "m_extra_mod3": 1
+      },
+      "scale": 4,
+      "terms": [
+        {
+          "powers": [
+            4
+          ],
+          "coefficient": 3
+        },
+        {
+          "powers": [
+            3
+          ],
+          "coefficient": 54
+        },
+        {
+          "powers": [
+            2
+          ],
+          "coefficient": 243
+        },
+        {
+          "powers": [
+            1
+          ],
+          "coefficient": 388
+        },
+        {
+          "powers": [
+            0
+          ],
+          "coefficient": 212
+        }
+      ],
+      "polynomial": "3*w**4/4 + 27*w**3/2 + 243*w**2/4 + 97*w + 53",
+      "identity_degree_bound_per_variable": 6
+    },
+    {
+      "region": "b_upper_small",
+      "variables": [
+        "w"
+      ],
+      "parameters": {
+        "u": 2,
+        "m0": 2,
+        "m_extra_mod3": 2
+      },
+      "scale": 4,
+      "terms": [
+        {
+          "powers": [
+            4
+          ],
+          "coefficient": 3
+        },
+        {
+          "powers": [
+            3
+          ],
+          "coefficient": 60
+        },
+        {
+          "powers": [
+            2
+          ],
+          "coefficient": 319
+        },
+        {
+          "powers": [
+            1
+          ],
+          "coefficient": 634
+        },
+        {
+          "powers": [
+            0
+          ],
+          "coefficient": 428
+        }
+      ],
+      "polynomial": "3*w**4/4 + 15*w**3 + 319*w**2/4 + 317*w/2 + 107",
+      "identity_degree_bound_per_variable": 6
+    },
+    {
+      "region": "b_upper_small",
+      "variables": [
+        "w"
+      ],
+      "parameters": {
+        "u": 3,
+        "m0": 4,
+        "m_extra_mod3": 0
+      },
+      "scale": 4,
+      "terms": [
+        {
+          "powers": [
+            4
+          ],
+          "coefficient": 3
+        },
+        {
+          "powers": [
+            3
+          ],
+          "coefficient": 72
+        },
+        {
+          "powers": [
+            2
+          ],
+          "coefficient": 405
+        },
+        {
+          "powers": [
+            1
+          ],
+          "coefficient": 788
+        },
+        {
+          "powers": [
+            0
+          ],
+          "coefficient": 536
+        }
+      ],
+      "polynomial": "3*w**4/4 + 18*w**3 + 405*w**2/4 + 197*w + 134",
+      "identity_degree_bound_per_variable": 6
+    },
+    {
+      "region": "b_upper_small",
+      "variables": [
+        "w"
+      ],
+      "parameters": {
+        "u": 3,
+        "m0": 4,
+        "m_extra_mod3": 1
+      },
+      "scale": 4,
+      "terms": [
+        {
+          "powers": [
+            4
+          ],
+          "coefficient": 3
+        },
+        {
+          "powers": [
+            3
+          ],
+          "coefficient": 72
+        },
+        {
+          "powers": [
+            2
+          ],
+          "coefficient": 435
+        },
+        {
+          "powers": [
+            1
+          ],
+          "coefficient": 922
+        },
+        {
+          "powers": [
+            0
+          ],
+          "coefficient": 684
+        }
+      ],
+      "polynomial": "3*w**4/4 + 18*w**3 + 435*w**2/4 + 461*w/2 + 171",
+      "identity_degree_bound_per_variable": 6
+    },
+    {
+      "region": "b_upper_small",
+      "variables": [
+        "w"
+      ],
+      "parameters": {
+        "u": 3,
+        "m0": 4,
+        "m_extra_mod3": 2
+      },
+      "scale": 4,
+      "terms": [
+        {
+          "powers": [
+            4
+          ],
+          "coefficient": 3
+        },
+        {
+          "powers": [
+            3
+          ],
+          "coefficient": 78
+        },
+        {
+          "powers": [
+            2
+          ],
+          "coefficient": 535
+        },
+        {
+          "powers": [
+            1
+          ],
+          "coefficient": 1348
+        },
+        {
+          "powers": [
+            0
+          ],
+          "coefficient": 1172
+        }
+      ],
+      "polynomial": "3*w**4/4 + 39*w**3/2 + 535*w**2/4 + 337*w + 293",
+      "identity_degree_bound_per_variable": 6
+    }
+  ],
+  "stable_prefix_small_minors": [
+    3,
+    3,
+    13,
+    27,
+    27
+  ],
+  "base_m0_coefficients": [
+    1,
+    2,
+    2,
+    1
+  ],
+  "proof_file": "r4_logconcavity_proof.md",
+  "independent_verifier": "verify_r4_lc_certificates.py"
+}

@@ -4,6 +4,8 @@ Sarvesh Kapre · December 13, 2026 · v1.0.0
 
 [Paper](paper.pdf) · [TeX](paper.tex) · [BibTeX](citation.bib) · [Proof files at a pinned revision](https://github.com/sarveshkapre/discoveries/tree/f005afd84eb8b4e39447fd577030202c03e744bb/solves/mathar-interpolation) · [Verification](replay.txt)
 
+Archived software DOI [10.5281/zenodo.25227637](https://doi.org/10.5281/zenodo.25227637) · [Download the proof ZIP](https://zenodo.org/records/25227637/files/mathar-interpolation-lean-v1.0.0.zip?download=1)
+
 Kimberling’s interpolation sequence has consecutive ratio tending to 4. Mathar’s four-term recurrence holds starting at index 3. The Lean proof verifies both results and the signed Catalan formula directly from the interpolation data.
 
 The three Lean theorems use the standard axioms. A separate barycentric calculation checks 151 terms in exact rational arithmetic and reproduces the 26 displayed OEIS terms.

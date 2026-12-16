@@ -1,0 +1,146 @@
+{
+  "slug": "erdos556-nine-cycle",
+  "title": "Odd cycles through one more vertex in a recursive coloring",
+  "records": [
+    "erdos556-standard-extension",
+    "erdos556-cyclic-nine"
+  ],
+  "author": "Sarvesh Kapre",
+  "source": "https://github.com/sarveshkapre/discoveries/tree/d105e4ce35efa219195614c2d6af785ff474bbf5/solves/erdos556-nine-cycle",
+  "source_date": "2026-12-15",
+  "category": "Graph theory",
+  "verification": "With four blocks of eight, exactly 826,524 labeled extensions attain the minimum of 20,160 nine-cycles. Separately, the Toeplitz threshold is 2^(k − 1)(L − 1) + 1 for odd L ≥ 2^k + 1. The paper gives the graph proofs. Eight Lean modules check components and the explicit nine-cycle certificate. The unrestricted three-color problem at length nine remains open.",
+  "lean": "4.36.0",
+  "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "targets": [
+    "BlockDescent",
+    "DyadicRails",
+    "HamiltonLoss",
+    "NineRings",
+    "PathCoverage",
+    "SplitFactorials",
+    "SplitNeighbors",
+    "StrictDeletion"
+  ],
+  "public_files": {
+    "BlockDescent.lean": {
+      "path": "solves/erdos556-nine-cycle/BlockDescent.lean",
+      "git_blob": "fbc5e2729ae5810ac5a54872267823f17221cd3e"
+    },
+    "DyadicRails.lean": {
+      "path": "solves/erdos556-nine-cycle/DyadicRails.lean",
+      "git_blob": "b60691482f20b41286f7c0565bc87bdd632fab10"
+    },
+    "HamiltonLoss.lean": {
+      "path": "solves/erdos556-nine-cycle/HamiltonLoss.lean",
+      "git_blob": "e9decfe9a0756f4a8d37c18bdd9a022057742070"
+    },
+    "LICENSE": {
+      "path": "solves/erdos556-nine-cycle/LICENSE",
+      "git_blob": "1cadab39e352e2ba42c5a550b2bcab6011e88e72"
+    },
+    "NineRings.lean": {
+      "path": "solves/erdos556-nine-cycle/NineRings.lean",
+      "git_blob": "b795653e04e05935e6321e8af5850e0b0eacd466"
+    },
+    "PathCoverage.lean": {
+      "path": "solves/erdos556-nine-cycle/PathCoverage.lean",
+      "git_blob": "888295490d68657c0919e55d6161d9250211e58e"
+    },
+    "SplitFactorials.lean": {
+      "path": "solves/erdos556-nine-cycle/SplitFactorials.lean",
+      "git_blob": "92dd23b6377f1d85611fb9cca1bce15140512568"
+    },
+    "SplitNeighbors.lean": {
+      "path": "solves/erdos556-nine-cycle/SplitNeighbors.lean",
+      "git_blob": "441ea43304517c433f770d527cbe22454bdbb6ec"
+    },
+    "StrictDeletion.lean": {
+      "path": "solves/erdos556-nine-cycle/StrictDeletion.lean",
+      "git_blob": "4c0b2691838f810d4a9e8a427bd06b9655a7cb42"
+    },
+    "deletions.txt": {
+      "path": "solves/erdos556-nine-cycle/deletions.txt",
+      "git_blob": "e2b44c85b8820b0256e2475587a0b73498e1e45c"
+    },
+    "extensions.txt": {
+      "path": "solves/erdos556-nine-cycle/extensions.txt",
+      "git_blob": "1ac69ba831f8782e3d90db6f621fca266218dae0"
+    },
+    "hamilton.cpp": {
+      "path": "solves/erdos556-nine-cycle/hamilton.cpp",
+      "git_blob": "889aa50ba203b1f332281b1b6b65c7df16441ff7"
+    },
+    "historical.txt": {
+      "path": "solves/erdos556-nine-cycle/historical.txt",
+      "git_blob": "bf41757d6518df6455635cf6e72947a7d9bd35a4"
+    },
+    "lake-manifest.json": {
+      "path": "solves/erdos556-nine-cycle/lake-manifest.json",
+      "git_blob": "5fc1a454277581ee9802efce7fe6d66de2a19b76"
+    },
+    "lakefile.toml": {
+      "path": "solves/erdos556-nine-cycle/lakefile.toml",
+      "git_blob": "4a0d25d17675ac1944185670a083174f5e308cbe"
+    },
+    "lean-toolchain": {
+      "path": "solves/erdos556-nine-cycle/lean-toolchain",
+      "git_blob": "00f848359b1cdaf7c12cd6b7acc5b4364752e154"
+    },
+    "originals/recovered/cyclic_K33_C9.cnf": {
+      "path": "solves/erdos556-nine-cycle/originals/recovered/cyclic_K33_C9.cnf",
+      "git_blob": "d1f1d68978c04a31421f4ebb6b94946bc5f43111"
+    },
+    "originals/recovered/cyclic_K33_C9.drup": {
+      "path": "solves/erdos556-nine-cycle/originals/recovered/cyclic_K33_C9.drup",
+      "git_blob": "573541ac9702dd3969c9bc859d2b91ec1f7e6e56"
+    },
+    "originals/recovered/odd_n9_K32.json": {
+      "path": "solves/erdos556-nine-cycle/originals/recovered/odd_n9_K32.json",
+      "git_blob": "f5624ed6b8f819224117598a5657d14f0abbe0a9"
+    },
+    "originals/recovered/standard_K32_plus_vertex_C9.cnf": {
+      "path": "solves/erdos556-nine-cycle/originals/recovered/standard_K32_plus_vertex_C9.cnf",
+      "git_blob": "c6cb9229a203f06f0978add9a7fc68bcb4bd3cb0"
+    },
+    "originals/recovered/standard_K32_plus_vertex_C9.drup": {
+      "path": "solves/erdos556-nine-cycle/originals/recovered/standard_K32_plus_vertex_C9.drup",
+      "git_blob": "7949f2e9e547b6457d612ac3c990b751a1a55e29"
+    },
+    "originals/verification/check_erdos556.py": {
+      "path": "solves/erdos556-nine-cycle/originals/verification/check_erdos556.py",
+      "git_blob": "d2f6c364e34e3a68c2560e3ea338c58b8ebbbc82"
+    },
+    "originals/verification/check_partitions.py": {
+      "path": "solves/erdos556-nine-cycle/originals/verification/check_partitions.py",
+      "git_blob": "f5f14048664b45b06fde0000b2e08bda896250b9"
+    },
+    "paper.pdf": {
+      "path": "solves/erdos556-nine-cycle/paper.pdf",
+      "git_blob": "65fba101891c0d9b97f86960cb07d155ec328ad1"
+    },
+    "paper.tex": {
+      "path": "solves/erdos556-nine-cycle/paper.tex",
+      "git_blob": "68a37ed3f7f3b700992ff34d1c26b03a8c6837d6"
+    },
+    "preview.png": {
+      "path": "solves/erdos556-nine-cycle/preview.png",
+      "git_blob": "577967e3ffc2f9011258774db1b9794ba4d39716"
+    },
+    "profiles.py": {
+      "path": "solves/erdos556-nine-cycle/profiles.py",
+      "git_blob": "e1317c2c403572b3e781667344d401878a64da37"
+    },
+    "replay.txt": {
+      "path": "solves/erdos556-nine-cycle/replay.txt",
+      "git_blob": "23add7b061fc8a77c09c39600014f6d5c3628df3"
+    }
+  },
+  "paper": {
+    "version": "v1",
+    "edition": "Author preprint, December 15, 2026",
+    "sha256": "8ba84eba35b2051f927296ebf9801c49148114b9bba94c3b39d65838edbe12d2",
+    "url": "https://github.com/sarveshkapre/discoveries/blob/acb98a2a8298568db583580d2902436d9c69d8d3/solves/erdos556-nine-cycle/paper.pdf"
+  },
+  "revision": "acb98a2a8298568db583580d2902436d9c69d8d3"
+}

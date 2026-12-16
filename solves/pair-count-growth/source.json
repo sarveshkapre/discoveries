@@ -1,0 +1,120 @@
+{
+  "slug": "pair-count-growth",
+  "title": "Return barriers for the earlier-pair-counting sequence",
+  "records": [
+    "pair-count-return-interval",
+    "pair-count-sharp-test",
+    "pair-count-positive-growth"
+  ],
+  "author": "Sarvesh Kapre",
+  "source": "https://github.com/sarveshkapre/discoveries/tree/28240ec64e97015e7dadc5e7e13333ef65f54c32/solves/pair-count-growth",
+  "source_date": "2026-12-15",
+  "category": "Number theory",
+  "verification": "Any future return below 15,667 requires an earlier value of at least 141,395,782. Before either 5 or 9 can occur, a term must reach at least 141,444,400. Lean proves the general results and the 32-term starting check. C++ checks 100 million terms, the two intervals and their endpoints. Infinite avoidance remains open.",
+  "lean": "4.36.0",
+  "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "targets": [
+    "PairCrossing",
+    "PairGuards",
+    "PairHistory",
+    "PairScan",
+    "PairSeed"
+  ],
+  "public_files": {
+    "LICENSE": {
+      "path": "solves/pair-count-growth/LICENSE",
+      "git_blob": "1cadab39e352e2ba42c5a550b2bcab6011e88e72"
+    },
+    "PairCrossing.lean": {
+      "path": "solves/pair-count-growth/PairCrossing.lean",
+      "git_blob": "0422050f548ad8b9c92067efb8917c84e2316ced"
+    },
+    "PairGuards.lean": {
+      "path": "solves/pair-count-growth/PairGuards.lean",
+      "git_blob": "2a185745d573f3f4fb64f20a5888e6717d775d01"
+    },
+    "PairHistory.lean": {
+      "path": "solves/pair-count-growth/PairHistory.lean",
+      "git_blob": "9bea88db8219ebe6a64e3e240eeaa4520b2319d8"
+    },
+    "PairScan.lean": {
+      "path": "solves/pair-count-growth/PairScan.lean",
+      "git_blob": "4352e2d394929640f089139cbd44324b2babb44e"
+    },
+    "PairSeed.lean": {
+      "path": "solves/pair-count-growth/PairSeed.lean",
+      "git_blob": "e3034b065a5f8362476410991b7242927d41cce7"
+    },
+    "baseline.cpp": {
+      "path": "solves/pair-count-growth/baseline.cpp",
+      "git_blob": "63a534960cb647b8f021ef5fe844d8f7a7f38036"
+    },
+    "checkpoints.txt": {
+      "path": "solves/pair-count-growth/checkpoints.txt",
+      "git_blob": "c6f5cbe31ef21f728c57e9dd9fd954ad0e897680"
+    },
+    "compare.py": {
+      "path": "solves/pair-count-growth/compare.py",
+      "git_blob": "38d9c439bcd3b84c4ee41c20f5030311af5c3cd8"
+    },
+    "final.txt": {
+      "path": "solves/pair-count-growth/final.txt",
+      "git_blob": "dd1371a1cae8cf5ae89b8ab3670bf68337da3c53"
+    },
+    "lake-manifest.json": {
+      "path": "solves/pair-count-growth/lake-manifest.json",
+      "git_blob": "adc2e67f5983b5251a88cf41d56977b93074572a"
+    },
+    "lakefile.toml": {
+      "path": "solves/pair-count-growth/lakefile.toml",
+      "git_blob": "ca2c5d68b7376d0b23e14775a14fcefe170b897a"
+    },
+    "lean-toolchain": {
+      "path": "solves/pair-count-growth/lean-toolchain",
+      "git_blob": "00f848359b1cdaf7c12cd6b7acc5b4364752e154"
+    },
+    "online.cpp": {
+      "path": "solves/pair-count-growth/online.cpp",
+      "git_blob": "9d036efd23086185af9f48fc30bf66fa4575b473"
+    },
+    "paper.pdf": {
+      "path": "solves/pair-count-growth/paper.pdf",
+      "git_blob": "d06fffbb2b7f12852d8b7084c41b7ea213e76314"
+    },
+    "paper.tex": {
+      "path": "solves/pair-count-growth/paper.tex",
+      "git_blob": "e7480c77b782fb098400f531ccb012f038362eff"
+    },
+    "preview.png": {
+      "path": "solves/pair-count-growth/preview.png",
+      "git_blob": "fa339616bbf78b11640e2c87824f7ded6a3ad8e6"
+    },
+    "replay.txt": {
+      "path": "solves/pair-count-growth/replay.txt",
+      "git_blob": "9f2ae1f89586b2ec0faf657b6ff8d34823bba56f"
+    },
+    "steps.csv": {
+      "path": "solves/pair-count-growth/steps.csv",
+      "git_blob": "83d1d231dfbfb0a887a02f220b7f5ecc56ce2269"
+    },
+    "steps.py": {
+      "path": "solves/pair-count-growth/steps.py",
+      "git_blob": "36b7aa085b4af7f678a0f68d855982cc08d8bb48"
+    },
+    "support.cpp": {
+      "path": "solves/pair-count-growth/support.cpp",
+      "git_blob": "2cc71adbefcd5ccfc1af07ab66ea5199369e6bcd"
+    },
+    "verify.cpp": {
+      "path": "solves/pair-count-growth/verify.cpp",
+      "git_blob": "c97766b5f1d1bc3e765e179e4c10c02722ecaab6"
+    }
+  },
+  "paper": {
+    "version": "v1",
+    "edition": "Author preprint, December 15, 2026",
+    "sha256": "bb2906ec08f58485c9ab1c4cf1e193378fe318839a5826e84a2867780841271b",
+    "url": "https://github.com/sarveshkapre/discoveries/blob/845270c759be82194c91956da83a11065b69d087/solves/pair-count-growth/paper.pdf"
+  },
+  "revision": "845270c759be82194c91956da83a11065b69d087"
+}

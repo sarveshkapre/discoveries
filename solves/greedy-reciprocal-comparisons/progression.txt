@@ -1,0 +1,11 @@
+position 2 surviving states by dimension [2]
+position 3 surviving states by dimension [2, 2]
+position 4 surviving states by dimension [3, 3, 2]
+position 5 surviving states by dimension [7, 6, 4, 2]
+position 6 surviving states by dimension [7, 9, 8, 3, 2]
+position 7 surviving states by dimension [12, 28, 29, 15, 7, 2]
+s=1, numerator degree 43, normalized slack at n=3 > 86/1000 of sixth-term gain bound
+s=2, numerator degree 66, normalized slack at n=3 > 637/1000 of sixth-term gain bound
+h=28 endpoint inequalities verified, conditional on finite coverage
+h=58 endpoint inequalities verified, conditional on finite coverage
+h=88 endpoint inequalities verified, conditional on finite coverage

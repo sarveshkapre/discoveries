@@ -1,0 +1,173 @@
+{
+  "slug": "erdos307-reciprocal-primes",
+  "title": "Two restrictions on products of prime reciprocal sums",
+  "records": [
+    "erdos307-bounded-pair-sector",
+    "erdos307-odd-support"
+  ],
+  "author": "Sarvesh Kapre",
+  "source": "https://github.com/sarveshkapre/discoveries/tree/e03411be15f5652b0f4019d95c9c7cb767920327/solves/erdos307-reciprocal-primes",
+  "source_date": "2026-12-15",
+  "category": "Number theory",
+  "verification": "Rust and Python agree on the eight final supports in the bounded case. All fail an exact residue test. Lean proves the algebraic bounds and the all-odd result, which uses eight compiler-backed checks. General existence remains open here.",
+  "lean": "4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "targets": [
+    "BinaryModPow",
+    "BinaryModPowWidth",
+    "BitOperationCorrespondence",
+    "CallbackCycleBridge",
+    "CallbackProductDerivative",
+    "Check",
+    "CompletionPairClique",
+    "CompletionPairPeeling",
+    "CrtBlockJoin",
+    "CrtBlockWidth",
+    "Erdos307AllOdd",
+    "MaskBucketDedup",
+    "OmittedPrimeCallback",
+    "PairCrtFormula",
+    "PairCrtWidth",
+    "PairSectorBound",
+    "QuotientDenominatorJacobi",
+    "SevenChoiceJoin",
+    "SingleTailQuartic"
+  ],
+  "public_files": {
+    "BinaryModPow.lean": {
+      "path": "solves/erdos307-reciprocal-primes/BinaryModPow.lean",
+      "git_blob": "4f6a43db694d36a84c1762bd3304ca978f022080"
+    },
+    "BinaryModPowWidth.lean": {
+      "path": "solves/erdos307-reciprocal-primes/BinaryModPowWidth.lean",
+      "git_blob": "6d45eab1f49bc13362b08925998ab19434ce52da"
+    },
+    "BitOperationCorrespondence.lean": {
+      "path": "solves/erdos307-reciprocal-primes/BitOperationCorrespondence.lean",
+      "git_blob": "dbaabb3b4c899e82c7966a3226d05485608408df"
+    },
+    "CallbackCycleBridge.lean": {
+      "path": "solves/erdos307-reciprocal-primes/CallbackCycleBridge.lean",
+      "git_blob": "8f47a8bcc5f9f445cc3a688c15aa181be8e5c040"
+    },
+    "CallbackProductDerivative.lean": {
+      "path": "solves/erdos307-reciprocal-primes/CallbackProductDerivative.lean",
+      "git_blob": "e9b1bce395d624e6cf71a11e3fbeb119602c4f5d"
+    },
+    "Check.lean": {
+      "path": "solves/erdos307-reciprocal-primes/Check.lean",
+      "git_blob": "d2207a9f08cb694417fe38319bb805a7faec8ec2"
+    },
+    "CompletionPairClique.lean": {
+      "path": "solves/erdos307-reciprocal-primes/CompletionPairClique.lean",
+      "git_blob": "48f10dc8ced493046609c55de2b42aa9154da1ff"
+    },
+    "CompletionPairPeeling.lean": {
+      "path": "solves/erdos307-reciprocal-primes/CompletionPairPeeling.lean",
+      "git_blob": "80d8d680dec5fb9afc8830687883d2792b17c51f"
+    },
+    "CrtBlockJoin.lean": {
+      "path": "solves/erdos307-reciprocal-primes/CrtBlockJoin.lean",
+      "git_blob": "9dec9283b8ac13bc458cf34948d6bfa9b85e63bc"
+    },
+    "CrtBlockWidth.lean": {
+      "path": "solves/erdos307-reciprocal-primes/CrtBlockWidth.lean",
+      "git_blob": "9d538c0bf3245a428fe64799d8b2b4b99297293f"
+    },
+    "Erdos307AllOdd.lean": {
+      "path": "solves/erdos307-reciprocal-primes/Erdos307AllOdd.lean",
+      "git_blob": "617806776a201e233afa60b847a8feac7773861b"
+    },
+    "LICENSE": {
+      "path": "solves/erdos307-reciprocal-primes/LICENSE",
+      "git_blob": "1cadab39e352e2ba42c5a550b2bcab6011e88e72"
+    },
+    "MaskBucketDedup.lean": {
+      "path": "solves/erdos307-reciprocal-primes/MaskBucketDedup.lean",
+      "git_blob": "3aae002de1d3ece6bb8b09dce41cc05a7565f4e0"
+    },
+    "OmittedPrimeCallback.lean": {
+      "path": "solves/erdos307-reciprocal-primes/OmittedPrimeCallback.lean",
+      "git_blob": "3ae77f46a47c276af8a30b1cfc2ef6ff092d0f6c"
+    },
+    "PairCrtFormula.lean": {
+      "path": "solves/erdos307-reciprocal-primes/PairCrtFormula.lean",
+      "git_blob": "6b35dbd20227a9dea020efe147cf39a9ee5fb359"
+    },
+    "PairCrtWidth.lean": {
+      "path": "solves/erdos307-reciprocal-primes/PairCrtWidth.lean",
+      "git_blob": "d81e4a02a6fc79ae9771b408a1870f2d1679fd9f"
+    },
+    "PairSectorBound.lean": {
+      "path": "solves/erdos307-reciprocal-primes/PairSectorBound.lean",
+      "git_blob": "c268aa82eab649503416bea28401cfba006f1944"
+    },
+    "QuotientDenominatorJacobi.lean": {
+      "path": "solves/erdos307-reciprocal-primes/QuotientDenominatorJacobi.lean",
+      "git_blob": "e0e92d3482b07776a82110803b38889566fc05cd"
+    },
+    "SevenChoiceJoin.lean": {
+      "path": "solves/erdos307-reciprocal-primes/SevenChoiceJoin.lean",
+      "git_blob": "9f659a038c050873f30a0d70b5d0bb155405209b"
+    },
+    "SingleTailQuartic.lean": {
+      "path": "solves/erdos307-reciprocal-primes/SingleTailQuartic.lean",
+      "git_blob": "67fb1e2c62007d6a750932988ef15298f4fadde4"
+    },
+    "all_odd_1412.py": {
+      "path": "solves/erdos307-reciprocal-primes/all_odd_1412.py",
+      "git_blob": "246363bc989b9aec0b7af5334b29254fcd09dfd8"
+    },
+    "all_odd_1412_certificate.txt": {
+      "path": "solves/erdos307-reciprocal-primes/all_odd_1412_certificate.txt",
+      "git_blob": "e935b81d01f3d2b5aa8ab251070a8a452b8d3635"
+    },
+    "direct_scan.py": {
+      "path": "solves/erdos307-reciprocal-primes/direct_scan.py",
+      "git_blob": "9d2e0049fb97feb17cfa16812205708c827d801e"
+    },
+    "lake-manifest.json": {
+      "path": "solves/erdos307-reciprocal-primes/lake-manifest.json",
+      "git_blob": "d52f7a4cd705bb074df2af7e5ae59f6d532ca2d0"
+    },
+    "lakefile.toml": {
+      "path": "solves/erdos307-reciprocal-primes/lakefile.toml",
+      "git_blob": "ba1035f28e0493882dacc43b2f2c03989c5c10f6"
+    },
+    "lean-toolchain": {
+      "path": "solves/erdos307-reciprocal-primes/lean-toolchain",
+      "git_blob": "a8afa7d1b02d96f0671eba854a8dc4b416beb473"
+    },
+    "pair_sieve.rs": {
+      "path": "solves/erdos307-reciprocal-primes/pair_sieve.rs",
+      "git_blob": "8a14401d956a2f637fb9b967155d3103a22146da"
+    },
+    "paper.pdf": {
+      "path": "solves/erdos307-reciprocal-primes/paper.pdf",
+      "git_blob": "78bbb30147d0063e2d0ff01c238812499a7f6d9a"
+    },
+    "paper.tex": {
+      "path": "solves/erdos307-reciprocal-primes/paper.tex",
+      "git_blob": "ce0081f74acbdcdfb95f71be1179492b72189bf8"
+    },
+    "preview.png": {
+      "path": "solves/erdos307-reciprocal-primes/preview.png",
+      "git_blob": "9e3a48774397b2460ee0abf8fe918420795aea58"
+    },
+    "replay.txt": {
+      "path": "solves/erdos307-reciprocal-primes/replay.txt",
+      "git_blob": "440b3afd0dbea76f605619e7a38072b3bd9746dd"
+    },
+    "terminal.py": {
+      "path": "solves/erdos307-reciprocal-primes/terminal.py",
+      "git_blob": "6cdeb82200defae1dd65f14d5bf973e448c074fa"
+    }
+  },
+  "paper": {
+    "version": "v1",
+    "edition": "Author preprint, December 15, 2026",
+    "sha256": "238f269e53742172f7cda259604142837932d63c61e0773644fca3d89ff390ae",
+    "url": "https://github.com/sarveshkapre/discoveries/blob/55a7ee701fd75f96a1e8b3407a92a81d30926fa6/solves/erdos307-reciprocal-primes/paper.pdf"
+  },
+  "revision": "55a7ee701fd75f96a1e8b3407a92a81d30926fa6"
+}

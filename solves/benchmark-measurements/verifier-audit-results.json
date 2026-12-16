@@ -1,0 +1,31 @@
+{
+  "trials_for_75_percent_test_lower_bound": 83159,
+  "bounded_support_10_to_16_tv": "26621/2687360",
+  "audits": [
+    {
+      "audit_rate": "0",
+      "sharp_amplification": 119973.08691308691,
+      "extra_rounds_at_chance": 0.0
+    },
+    {
+      "audit_rate": "1/100",
+      "sharp_amplification": 99.91754952999888,
+      "extra_rounds_at_chance": 0.12003465652465821
+    },
+    {
+      "audit_rate": "1/20",
+      "sharp_amplification": 19.99683312450199,
+      "extra_rounds_at_chance": 0.6001732826232911
+    },
+    {
+      "audit_rate": "1/10",
+      "sharp_amplification": 9.999249888026492,
+      "extra_rounds_at_chance": 1.2003465652465821
+    },
+    {
+      "audit_rate": "1",
+      "sharp_amplification": 1.0,
+      "extra_rounds_at_chance": 12.00346565246582
+    }
+  ]
+}

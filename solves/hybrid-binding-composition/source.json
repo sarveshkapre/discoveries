@@ -1,0 +1,108 @@
+{
+  "slug": "hybrid-binding-composition",
+  "title": "Binding in hybrid key encapsulation with an exposed seed",
+  "records": [
+    "hybrid-seeded-field-selection",
+    "hybrid-acceptance-product",
+    "hybrid-event-cover",
+    "hybrid-equality-closure"
+  ],
+  "author": "Sarvesh Kapre",
+  "source": "https://github.com/sarveshkapre/discoveries/tree/31149437731714de308924ff0d0a117ea309107b/solves/hybrid-binding-composition",
+  "source_date": "2026-12-15",
+  "category": "Mathematical cryptography",
+  "verification": "Eight Lean files check finite steps and an enumerator checks nine examples. The computational reductions are written arguments. The counterexample concerns a class of models and makes no finding about a deployed system.",
+  "lean": "4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "targets": [
+    "AcceptanceProduct",
+    "DependencyClosure",
+    "EventCuts",
+    "FilteredCombiner",
+    "FiniteGames",
+    "SeedExposure",
+    "TaggedWrapper",
+    "TriangleHashes"
+  ],
+  "public_files": {
+    "AcceptanceProduct.lean": {
+      "path": "solves/hybrid-binding-composition/AcceptanceProduct.lean",
+      "git_blob": "2a5ef97d84f1d42820ae9083e18c33b0a48a03db"
+    },
+    "DependencyClosure.lean": {
+      "path": "solves/hybrid-binding-composition/DependencyClosure.lean",
+      "git_blob": "6ed5972808f9d3a01452e96156a25cd5378d8a6f"
+    },
+    "EventCuts.lean": {
+      "path": "solves/hybrid-binding-composition/EventCuts.lean",
+      "git_blob": "0087d05fcb0cf808058be03f7b2fbb39ca7dee09"
+    },
+    "FilteredCombiner.lean": {
+      "path": "solves/hybrid-binding-composition/FilteredCombiner.lean",
+      "git_blob": "17eaf5b700d0de7db3fb56061b7a09e7d5e0bf04"
+    },
+    "FiniteGames.lean": {
+      "path": "solves/hybrid-binding-composition/FiniteGames.lean",
+      "git_blob": "976c97a747516d0ec0033b15cee73bf7fb4d4527"
+    },
+    "LICENSE": {
+      "path": "solves/hybrid-binding-composition/LICENSE",
+      "git_blob": "1cadab39e352e2ba42c5a550b2bcab6011e88e72"
+    },
+    "SeedExposure.lean": {
+      "path": "solves/hybrid-binding-composition/SeedExposure.lean",
+      "git_blob": "e31397b3718b58c598e42c2226413ca44156960e"
+    },
+    "TaggedWrapper.lean": {
+      "path": "solves/hybrid-binding-composition/TaggedWrapper.lean",
+      "git_blob": "c4cbabee30ee267d5b038da95c865826724e494c"
+    },
+    "TriangleHashes.lean": {
+      "path": "solves/hybrid-binding-composition/TriangleHashes.lean",
+      "git_blob": "38626f3ab3b9bc8d80a6add8a008b11a2f1e5940"
+    },
+    "independent_verifier.py": {
+      "path": "solves/hybrid-binding-composition/independent_verifier.py",
+      "git_blob": "dae86ad35309c5823a66d8b612321db4781f888e"
+    },
+    "lake-manifest.json": {
+      "path": "solves/hybrid-binding-composition/lake-manifest.json",
+      "git_blob": "645d54b4f6d09f445b5fe0751eb272ab2b9d9733"
+    },
+    "lakefile.toml": {
+      "path": "solves/hybrid-binding-composition/lakefile.toml",
+      "git_blob": "36a5f157f829ed6e601ea39f59d01e2734fab6b7"
+    },
+    "lean-toolchain": {
+      "path": "solves/hybrid-binding-composition/lean-toolchain",
+      "git_blob": "a8afa7d1b02d96f0671eba854a8dc4b416beb473"
+    },
+    "models.json": {
+      "path": "solves/hybrid-binding-composition/models.json",
+      "git_blob": "54551a319a67337e35a9c98fd77f989e5b7adb90"
+    },
+    "paper.pdf": {
+      "path": "solves/hybrid-binding-composition/paper.pdf",
+      "git_blob": "d6c9239242de271d4ab1d3b99f8fe3ddfefdfbd2"
+    },
+    "paper.tex": {
+      "path": "solves/hybrid-binding-composition/paper.tex",
+      "git_blob": "3c9c4cc91bcb55c78d037f2e10360d01b934d0e3"
+    },
+    "preview.png": {
+      "path": "solves/hybrid-binding-composition/preview.png",
+      "git_blob": "56ba25ea04a2e4c64cc79401b320e66dd71f0fb3"
+    },
+    "replay.txt": {
+      "path": "solves/hybrid-binding-composition/replay.txt",
+      "git_blob": "ede9a72e756f0dadd992fd2971ac9934b0cc506a"
+    }
+  },
+  "paper": {
+    "version": "v1",
+    "edition": "Author preprint, December 15, 2026",
+    "sha256": "b96e9ee90bc80d5c5fc36f2ddf718a94c2438b90fee51648efd90de1ae174bbc",
+    "url": "https://github.com/sarveshkapre/discoveries/blob/db8b843c1b6868b3ad178a65184fd56422feec9a/solves/hybrid-binding-composition/paper.pdf"
+  },
+  "revision": "db8b843c1b6868b3ad178a65184fd56422feec9a"
+}

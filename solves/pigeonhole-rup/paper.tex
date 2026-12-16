@@ -1,0 +1,295 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,hmargin=0.86in,vmargin=0.83in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={Minimal first clauses in pigeonhole RUP proofs},pdfauthor={Sarvesh Kapre}}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\setlength{\emergencystretch}{1.6em}
+\begin{document}
+\begin{center}
+{\LARGE\bfseries Minimal first clauses in pigeonhole RUP proofs\par}
+\vspace{7pt}
+Sarvesh Kapre \quad December 15, 2026
+\end{center}
+\begin{abstract}
+We classify all inclusion-minimal non-tautological clauses derivable by
+one reverse unit propagation step from the ordinary pigeonhole formula
+with $m>n\ge3$. Outside the collision inputs, each clause consists of
+pinned holes and a nested sequence of forbidden sets. The sequence ends
+with either one available hole or a blocked row while at least three
+holes are available. The largest width is $\binom n2$. For $m=n+1$
+the number of clauses is asymptotic to $c\,n!(n+1)!$ for an explicit
+constant $c$ near $1.66807$. Separately we give a Lean-checked
+refutation for five pigeons in four holes with thirteen nonempty
+learned clauses followed by the empty clause.
+\end{abstract}
+
+\section{What can the first step learn?}
+Let $x_{ij}$ mean that row $i$ occupies hole $j$. Each row must occupy
+at least one hole. Each column forbids two different rows from occupying
+it together. Thus the inputs are
+\[
+ R_i=\bigvee_{j=1}^n x_{ij},\qquad
+ B_{irj}=\neg x_{ij}\vee\neg x_{rj}\quad(i<r).
+\]
+A single row may occupy several holes. Adding constraints to make the
+assignment a function changes the problem.
+
+A clause passes reverse unit propagation (RUP) if, after setting its
+literals false, iterating the unit rule falsifies a database clause.
+A clause with one unset literal and all others false forces that literal
+true. The database in this section contains just the inputs. Treat
+clauses as sets, omit tautologies and call a passing clause \emph{minimal}
+if no proper subset passes. We include the inputs themselves whenever
+they are minimal. The distinction matters for small search spaces.
+
+For example, with five rows and four holes, forbidding row $a$ all
+but hole 1, row $b$ all but holes 1 and 2, and row $c$ hole 4
+forces successive occupations of 1, 2 and 3. Two unseated rows are
+left for hole 4. There is a second way to obtain a conflict of the
+same width. Forbid both $a$ and $b$ all but hole 1. The two
+rows compete immediately. Neither set of six assumptions can be
+reduced. We will see why these are the two widest shapes.
+
+\paragraph{Relation to prior calculations.}
+The five-row problem prompted searches for short proofs in the
+PEqualNP project [1--3] and a separate conjecture [4]. Mizuho T.'s
+lower-bound project [5] also uses eleven first-clause classes for
+this particular formula. Here we derive the classes and their sizes
+for arbitrary $m>n\ge3$. The fourteen-step trace in Section~5
+builds on two public fifteen-step constructions.
+
+\section{The two endings}
+Setting a non-tautological clause false makes some cells true
+(\emph{pins}) and other cells false (\emph{bans}). Each pin consumes
+its hole, excluding every other row there. We will specify bans only
+in rows with no pins. For each pin write the corresponding negative
+literal in the clause, and for each ban write the positive literal.
+
+\begin{theorem}\label{shape}
+Besides the two-literal collision inputs, the minimal first clauses
+are exactly the following sets. Pin any $k$ distinct holes,
+$0\le k\le n-1$, to arbitrary rows, allowing repetitions of rows.
+Write $q=n-k$. Use distinct new rows for all the bans.
+
+\begin{enumerate}
+\item \emph{One hole left.} Order the free holes $h_1,\ldots,h_q$.
+For $1\le i\le q-1$, ban row $r_i$ from $h_{i+1},\ldots,h_q$.
+When $q=1$ the pins suffice.
+\item \emph{Blocked row.} Choose $0\le d\le q-3$ and order $d$
+of the free holes $h_1,\ldots,h_d$. Let $U$ be the other $u=q-d$
+free holes. For $1\le i\le d$, ban $r_i$ from $U$ and from
+$h_{i+1},\ldots,h_d$. Ban $r_{d+1}$ from $U$. For $d>0$
+the last two rows have the same bans and are unordered.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+Once two pins share a column the collision alone suffices, and a
+single pin cannot cause a conflict since $n\ge3$. Assume distinct
+pinned holes. At least two rows remain unseated as soon as precisely
+one hole remains, because $m>n$ and each consumed hole seats at most
+one new row. Both need that hole, or a row is already empty. This
+also shows that if all holes were pinned, one pin could be dropped.
+
+After propagating the column exclusions, the only possible progress
+is through an unseated row. Its remaining positions are the free
+holes outside its explicit bans. A singleton consumes its hole.
+An empty row ends the process. Otherwise, if all unseated rows
+have at least two available holes, the partial assignment is stable
+and propagation cannot reach a contradiction. For clarity, a
+consistent partial assignment in which each input is true or has
+at least two unset literals is stable. Every forced literal belongs
+to any stable extension of the assumptions, by induction on its
+derivation.
+
+If two free holes remain and an empty row occurs, retain only one
+of its two active bans and consume the other hole. Thus, whenever
+the process reaches one hole, the pins and the bans on the holes
+still free after each singleton give a subset of the first type.
+If an empty row occurs with at least three free holes, retain
+precisely the bans on still-free holes along that chain and on all
+the remaining holes in the last row. This gives the second type.
+Previously consumed holes need no explicit bans. Each listed subset
+forces the claimed conflict, proving necessity for a minimal set.
+
+It remains to check every single deletion. In the first type, removing
+a ban stops the process at the affected row. That row and each later
+unseated row have at least two options, including the hole that would
+have been taken there. Removing a pin leaves an extra hole from the
+start and again stops the process. Any row that loses its only pin
+has no bans. These assignments extend to stable ones simply by
+propagating the exclusions at occupied holes.
+
+In the second type with $d=0$, removing a pin or a ban gives the
+blocked row a position. After seating it, at least two holes remain
+for all other unseated rows. With $d>0$, removing a pin or a ban
+strictly before the final pair stalls the chain as above. If one
+of the last two rows loses a ban, let the unchanged row take $h_d$
+and the changed row take the restored hole. There are still $u-1\ge2$
+free holes. In each case stability rules out a conflict. Monotonicity
+under adding consistent assumptions now gives minimality.
+\end{proof}
+
+\section{Enumeration and widths}
+Write $(a)_b=a!/(a-b)!$ and let $p(k)$ count integer partitions
+with $p(0)=1$.
+
+\begin{corollary}
+For $q=n-k$, let
+\begin{align*}
+ A_k&=\binom nk q!\,(m)_{q-1}(m-q+1)^k,\\
+ E_{k,0}&=\binom nk m(m-1)^k,\\
+ E_{k,d}&=\tfrac12\binom nk(q)_d(m)_{d+1}(m-d-1)^k\qquad(d\ge1).
+\end{align*}
+The number of minimal first clauses is
+\[
+ T(m,n)=n\binom m2+\sum_{k=0}^{n-1} A_k+
+ \sum_{k=0}^{n-3}\sum_{d=0}^{n-k-3} E_{k,d}.
+\]
+Up to independent permutations of rows and holes their count is
+$1+\sum_{k=0}^{n-1}\max(1,n-k-1)p(k)$.
+\end{corollary}
+
+\begin{proof}
+Choose the pinned columns, order the required free holes, choose
+the ordered rows with bans, then assign each pin independently to
+any remaining row. The nested sets recover the order by successive
+differences, starting with the complement of the largest set in
+the free columns. In the second type the unused columns form the
+last set. Only the final equal pair gives a factor of two. The first
+type has smallest nonempty ban set of size one or no bans. In the
+second the smallest set has size at least three. The collision
+inputs use two pins at the same hole, so there is no overlap.
+
+Once the type, $k$ and $d$ are fixed, the multiset of positive pin
+multiplicities on their rows determines the orbit. Every partition
+of $k$ fits, since at most $q-1$ rows carry bans. Add one orbit for
+the collision clauses.
+\end{proof}
+
+\begin{corollary}
+The largest width is $\binom n2$. Exactly two orbits attain it.
+\end{corollary}
+\begin{proof}
+The first type has width $k+\binom q2$. The second has
+$k+\binom d2+(d+1)u=k+\binom q2-u(u-3)/2$.
+Since $\binom n2-\binom q2-k=k(n+q-3)/2$, equality requires
+$k=0$ and, for the second type, $u=3$. Collision width is two.
+\end{proof}
+
+\section{Growth for one extra row}
+\begin{proposition}
+For $m=n+1$, $T(m,n)/(n!\,m!)$ tends to
+\[
+ c=\sum_{t\ge2}\frac{t^{t-2}}{(t-2)!\,t!}
+   +\frac12\sum_{t\ge3}\sum_{u=3}^t
+     \frac{t^{t-u}}{u!\,(t-u)!\,t!}.
+\]
+\end{proposition}
+\begin{proof}
+After division, the first type gives the first sum through $t=n+1$
+by putting $t=k+2$. The second gives the second sum through $t=n$
+by putting $t=k+u$, with the final $t=n$ layer doubled because there
+$d=0$. Each sum is dominated termwise by a constant times
+\[
+ \sum_{u=0}^t \frac{t^{t-u}}{u!\,(t-u)!\,t!}=
+ \frac{(t+1)^t}{(t!)^2}.
+\]
+The ratio of consecutive majorants tends to zero. Thus the extra
+layer vanishes, as does the normalized collision term.
+\end{proof}
+
+The partial sum through 30 is $1.66806855651486$ to fourteen
+decimal places. For reproducibility, the checker compares the
+grouped and ungrouped counts using rational arithmetic through
+$n=30$. Smaller instances give the following counts.
+\begin{center}
+\begin{tabular}{rrrrr}
+$m$ & $n$ & Clauses & Orbits & Maximum width\\ \hline
+4 & 3 & 214 & 6 & 3\\
+5 & 4 & 4,505 & 11 & 6\\
+6 & 5 & 140,886 & 20 & 10\\
+7 & 6 & 6,014,533 & 34 & 15\\
+8 & 7 & 338,459,136 & 57 & 21\\
+9 & 8 & 24,398,707,761 & 91 & 28
+\end{tabular}
+\end{center}
+
+For the first three rows of the table the checker expands all
+permutation orbits, verifies their disjointness and checks propagation
+and every single deletion on representatives. For the first two it
+also compares against a separate finite catalogue. Resolve every
+representative with every input on every possible pivot. Each
+non-tautological result contains a catalogue member. This takes
+24 and 90 cases respectively. It proves coverage because one may
+reverse a unit conflict, starting at a falsified input and resolving
+backward with the input responsible for each forced literal. All
+intermediate clauses are falsified on the corresponding consistent
+trail. A contained member either survives a pivot or has an input
+resolvent contained in the next clause. The final clause is contained
+in the original goal. This gives an independent finite proof.
+
+On five rows, removing the 45 inputs leaves 4,460 clauses in nine
+orbits. The pool of 3,460 in eight classes reported in [4] is
+therefore a different count. Without an exact definition of that
+pool we do not infer an error in its search. On four rows, testing
+all $3^{12}$ partial assignments gives 304 stable ones. They falsify
+736 distinct non-tautological clauses, precisely the initially
+non-RUP clauses. Together with the 214 minimal initial clauses this
+leaves 950 candidates for any later minimal step: an initially
+derivable proper subclause stays derivable.
+
+\section{A separate short refutation}
+Number the cells by $4(i-1)+j$, starting both indices at 1.
+Negative integers encode negations. Start from the 45 inputs and
+learn the following clauses in order, adding each to the database.
+\begin{center}
+\begin{tabular}{rl@{\qquad}rl}
+1 & $1,3,9,-14$ & 8 & $4,16,-9$\\
+2 & $3,15,-17$ & 9 & $-8$\\
+3 & $3,15,-5$ & 10 & $-19$\\
+4 & $15,17,19,-6$ & 11 & $-20$\\
+5 & $-11$ & 12 & $-5$\\
+6 & $1,5,17,-3$ & 13 & $6$\\
+7 & $2,-13$ & 14 & $\varnothing$
+\end{tabular}
+\end{center}
+This trace arose by recombining clauses from NlkIas9 [2] and
+jascal [3] under row and column permutations. The formal convention
+in [1] includes the empty clause, giving length fourteen. Reference
+[4] excludes it, giving thirteen. This is an upper bound only.
+The trace neither proves nor refutes the assertion in [4] that
+twelve nonempty steps cannot suffice.
+
+\paragraph{Verification.}
+The \href{https://github.com/sarveshkapre/discoveries/tree/0cc0f93aecfd320698fb1d9d4e4d787d855e6a71/solves/pigeonhole-rup}{versioned proof package} includes both source
+traces, a comparison trace of length sixteen and independent checkers.
+The Lean declarations \texttt{PigeonholeFourteen.witness} and
+\texttt{PigeonholeSixteen.witness} check exact runs under [1].
+\texttt{FirstClause} proves the stable extension test, the one-hole
+conflict and the width inequalities given the sizes. The
+classification, orbit counts and asymptotic argument are written
+proofs. The package includes no lower-bound certificate.
+
+\section*{Sources and credit}
+\small
+\noindent [1] Open Goat, \href{https://github.com/open-goat/pequalnp-proofs/tree/7da7d81614b93ea808c11ac27f27136942fec385/lean/PEqualNP/Defs}{pinned PEqualNP definitions}, ProofComplexity and SearchRUP.
+
+\noindent [2] NlkIas9, \href{https://github.com/open-goat/pequalnp-proofs/pull/124133}{fifteen-step witness and checking framework}, PR 124133.
+
+\noindent [3] jascal, \href{https://github.com/open-goat/pequalnp-proofs/discussions/39203#discussioncomment-20095253}{fifteen-step construction}, discussion 39203.
+
+\noindent [4] WFTGF2024, \href{https://isitsolved.com/conjectures/IIS-N-00006}{IIS-N-00006}, Is it solved? (2026).
+
+\noindent [5] Mizuho T., \href{https://github.com/zerotume/rup-proof-complexity-research}{RUP proof-complexity research}, and \href{https://github.com/open-goat/pequalnp-proofs/pull/164821}{PR 164821}.
+
+\paragraph{Disclosure.}
+Sarvesh Kapre directed this research. OpenAI Codex developed
+arguments, wrote proofs and checks, ran the computations and drafted
+this manuscript. We make no claim of priority for the small instances
+or the shortest known refutation.
+\end{document}

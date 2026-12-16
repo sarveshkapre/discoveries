@@ -1,0 +1,141 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,hmargin=0.86in,vmargin=0.83in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={Comparing delayed charges under a budget for extra capacity},pdfauthor={Sarvesh Kapre}}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\setlength{\emergencystretch}{1.6em}
+\begin{document}
+\begin{center}
+{\LARGE\bfseries Comparing delayed charges under a budget\\[2pt]for extra capacity\par}
+\vspace{7pt}
+Sarvesh Kapre \quad December 15, 2026
+\end{center}
+
+\newcommand{\ex}[2]{E_{#1}(#2)}
+\newcommand{\bc}[1]{\overline{#1}}
+\begin{abstract}
+An outstanding unit of allowance may still produce a charge at any of several eligible gates. Given two eligibility policies, how much more can the first charge at the same unknown gate capacities? We allow a fixed baseline and a finite downward-closed set of possible increases. The exact maximum difference reduces to one supported allocation problem per subset of gates. A maximizing subset also gives capacities attaining the difference and a tight cut for the second policy. For a limit on the number of extra slots the inner problem has a closed form. With nondecreasing marginal prices a matching-rank computation suffices. We give independent integer checks and state the assumptions behind a Lean model of budget reissue.
+\end{abstract}
+
+\section{Outstanding commitments}
+Suppose a budget $B$ has $s$ settled charges. Let $E$ be the attained maximum number of further charges from earlier commitments. If every unit of a new allowance $q$ can be spent alongside those charges, the exact test for a safe grant is
+\[
+ s+E+q\le B .
+\]
+Sufficiency follows by bounding each history. Necessity uses a history attaining both maxima. If $s+E>B$, even a new grant of zero cannot satisfy this test. When coexistence fails the test can be conservative. For instance, the two possible histories $(1,0),(0,1)$ have joint maximum sum one and marginal maxima summing to two. For any finite family, equality of these two bounds is equivalent to simultaneous attainment, since all individual shortfalls are nonnegative.
+
+\paragraph{Gate model.}
+Fix a finite gate set $G$. A policy $P$ on finitely many units gives each old unit $u$ an eligible subset $A_u\subseteq G$. At integral capacities $c\ge0$ assign any subset of the units, each to one eligible gate, with at most $c_g$ assignments at gate $g$. Let $\ex P c$ be the maximum number assigned. Write $c(S)=\sum_{g\in S}c_g$, $\bar S=G\setminus S$, and
+\[
+ f_P(S)=\#\{u:A_u\cap S\ne\varnothing\}.
+\]
+For example, eight units can use only gate one, and two further units can use either of gates two and three. If the capacities are $(2,4,4)$, the total supply and the total capacity both equal ten. Only four units can actually be placed. The first gate takes two and the other gates share the two flexible units.
+
+For a second example take supplies $(6,2,3)$ with gate sets $\{1,2\},\{2,3\},\{4,5\}$ and capacities $(1,1,4,5,5)$. The first group can place at most two units. Filling the first two gates from this group, the third from the second group and the fourth from the last group gives seven, the maximum.
+
+This is an exact model when any integral assignment can occur. If every real charge maps injectively to such units but other constraints apply, the matching maximum is still an upper bound. Comparisons below concern the assignment model itself.
+
+\newpage
+\section{A quantitative comparison}
+
+The integral max-flow min-cut theorem [1] yields
+\begin{equation}
+ \ex P c=\min_{S\subseteq G}\{f_P(S)+c(\bar S)\}. \label{dual}
+\end{equation}
+Give each unit an incoming source arc of capacity one and arcs to its eligible gates of capacity larger than total supply. The gate-to-sink arcs have capacities $c_g$. For fixed sink-side gates $S$, each unit touching $S$ must be on the sink side of any minimum cut. Moving all other units to the source side gives precisely the displayed cost. Integral flows are assignments.
+
+Let $\ell\ge0$ be the integer baseline capacities, and $\mathcal A$ a nonempty finite set of nonnegative integral increases, closed under decreasing any entry. Put $a_S(g)=a_g$ if $g\in S$ and zero otherwise. For a second policy $Q$ on the same gates set
+\[
+ U(S)=\max_{a\in\mathcal A}\ex P{\ell+a_S},\qquad
+ b(S)=f_Q(S)+\ell(\bar S).
+\]
+
+\begin{theorem}\label{loss}
+The greatest signed increase in possible charges is
+\[
+ \max_{a\in\mathcal A}\bigl(\ex P{\ell+a}-\ex Q{\ell+a}\bigr)
+  =\max_{S\subseteq G}\bigl(U(S)-b(S)\bigr).
+\]
+For any maximizing $S$, any $a$ supported on $S$ attaining $U(S)$ is an optimal witness on the left, and its $Q$-cut at $S$ is tight.
+\end{theorem}
+\begin{proof}
+For fixed $a$ choose a minimizing $Q$-cut $S$ in \eqref{dual}. Deleting the extra slots outside $S$ loses at most one assignment per deleted slot. Therefore
+\[
+ \ex P{\ell+a}\le U(S)+a(\bar S),\qquad
+ \ex Q{\ell+a}= b(S)+a(\bar S).
+\]
+Subtract to obtain the upper bound. Conversely, take a maximizing $S$ and an increase supported on it attaining $U(S)$, possible by downward closure. Then $\ex Q{\ell+a}\le b(S)$ by \eqref{dual}. This proves the reverse bound. Strict inequality for the last cut would exceed the established upper bound.
+\end{proof}
+
+\paragraph{Two consequences.}
+For a box $0\le a\le h$, monotonicity gives $U(S)=\ex P{\ell+h_S}$. One of the corners therefore realizes the maximum difference. With zero baseline and every cap at least the number of $P$-units, $U(S)=f_P(S)$. Thus dominance for all capacities is exactly pointwise coverage dominance. For background on related set-function inequalities see Hannula [2]. The signed maximum can be negative at a fixed positive baseline. For example, give a single gate baseline one, no $P$-units and one eligible $Q$-unit. The difference stays at $-1$ for all increases.
+
+Closure matters. With one gate, no units under $P$, one eligible unit under $Q$, baseline zero and only the increase one allowed, the maximum difference is $-1$. Projecting to the empty set would incorrectly give a candidate of zero.
+
+
+\newpage
+\section{How much capacity to buy}
+
+Suppose a gate $g$ offers $h_g$ extra slots. Buying $a_g$ of them costs the sum of the first $a_g$ prices on its list. Prices are nonnegative and nondecreasing on each list. Let $\mathcal A$ consist of the choices of total cost at most $C\ge0$. This family is downward closed.
+
+\begin{proposition}\label{prices}
+Fix $S$. Start with all baseline slots, of matching rank $r=\ex P\ell$. Scan all extra slots in $S$ by increasing price, breaking ties arbitrarily. Record a price whenever the maximum matching size of the prefix increases. If the recorded prices are $p_1,\ldots,p_m$, then
+\[
+ U(S)=r+\max\{t:0\le t\le m,\ \textstyle\sum_{j=1}^t p_j\le C\}.
+\]
+In particular if each price is one and $C$ is integral then
+\[
+ U(S)=\min\{r+C,\ex P{\ell+h_S}\}.
+\]
+\end{proposition}
+
+\begin{proof}
+Regard each slot as a separate vertex adjacent to the units allowed at its gate. A new slot raises the rank by at most one. Maintain a maximum matching of the prefix. When the rank rises, compare the old matching with a larger one. Their symmetric difference consists of alternating paths and cycles, with at least one path having more new than old edges. Such a path must use the new slot, since otherwise it would have enlarged the previous matching. That slot was unmatched, hence is an endpoint. Switching along the path keeps every formerly occupied slot occupied and adds exactly this slot.
+
+Thus a matching of size $r+t$ exists with just the first $t$ recorded slots and the baseline. Slots at the same gate are interchangeable, so one can buy the corresponding counts at their actual prefix prices, for at most the displayed sum.
+
+Conversely, suppose a purchase gives rank at least $r+t$. Scan just the purchased slots in price order after the baseline. Let $x_j$ be the price at its $j$th increase. The full prefix through \emph{all} slots of price at most $x_j$ contains that smaller prefix. Its rank is at least $r+j$, so $p_j\le x_j$. Summing for $1\le j\le t$ bounds the recorded cost by the purchase cost. This also proves the unit price formula since $r+m$ is the full rank.
+\end{proof}
+
+This is a matching instance of greedy optimization on matroids [3]. The ordering assumption matters. Consider a single unit, no baseline and one gate offering two slots at prices three and zero in that order. A scan treating the second slot as freely available would place the unit at budget zero. The cheapest permitted purchase costs three.
+
+\paragraph{Example.}
+Use two gates. Under $P$ the numbers of units confined to each gate are $(4,2)$, under $Q$ they are $(1,4)$. Take baseline $(1,1)$ and price lists $(1,3,4)$ and $(1,1,1)$. For budgets zero through eight the largest differences are
+\[
+0,\ 1,\ 1,\ 1,\ 2,\ 2,\ 2,\ 2,\ 3.
+\]
+Buying at gate two never improves the difference. The changes occur at the three cumulative prices at gate one.
+
+\newpage
+\section{Limits and checks}
+
+\paragraph{The outer search.}
+The inner scan does not remove the search over gate sets. To see a difficulty, take a simple graph on $G$. For each edge give $P$ two units allowed at either endpoint and $Q$ one unit confined to each endpoint. Give $Q$ another $k$ units allowed everywhere. For $S\ne\varnothing$,
+\[
+ f_P(S)-f_Q(S)=\#\{\text{edges crossing }S\}-k.
+\]
+An internal edge contributes zero, a crossing edge contributes one and an external edge contributes zero. The empty set gives zero. Thus in the large box with zero baseline, a positive difference detects a cut of size greater than $k$. For this reduction $0\le k\le |E|$, where $E$ is the edge set. This explains why an efficient solution for a fixed $S$ is only part of the problem.
+
+\paragraph{An accounting model.}
+Escrow techniques for numeric invariants provide useful context [4]. The accompanying ProofBox model uses a single serialized history. Its first ledger conserves the budget through changes of account and accepts each redemption identity at most once. A second model tracks a funded generation of old units. Each unit binds to at most one eligible gate. Admission precedes a charge, a permit takes effect at most once, and a closed gate records its final admission count. Charges may arrive after closure.
+
+For any collection of authentic closure records, reserve the sum of their counts plus one per old unit eligible at some unclosed gate. This covers all old charges, including any already reported. To bound the remainder subtract the reports once. A new issue consumes the next version and must fit alongside prior settled charges, the reserve and all earlier new issues. Every subsequent history respects the budget, even counting all new issuance in place of actual new spending. Reuse of that version fails. This argument assumes the stated transition rules. It gives no guarantee that a deployed service follows them.
+
+\paragraph{Reproduction.}
+The \href{https://github.com/sarveshkapre/discoveries/tree/211bd501a95666948102c6ddf3755129bebf8d66/solves/proofbox-accounting}{proof package} contains four Lean modules. \texttt{ProofBox} and \texttt{Reclamation} check the ledger and transition arguments. \texttt{LossComparison} and \texttt{GateCuts} derive the comparison and a tight witness from attained cut and projection hypotheses, and check the numerical bounds for the rank and price arguments. The flow representation and the matching prefix argument are proved here on paper.
+
+With Python 3 run \texttt{python3 -IB matching.py} and \texttt{python3 -IB compare.py}. The first compares 31,616 optima with cut minima and checks the graph identity through five vertices. The second script checks 60,000 two-gate cases and 1,000 larger cases against direct enumeration, including the maximizing witnesses.
+
+\paragraph{Disclosure.} OpenAI ChatGPT and OpenAI Codex assisted with the models, derivations, comparison, proof code, numerical tests and writing. No priority is claimed.
+
+\medskip
+{\small\noindent
+[1] L.~R. Ford Jr. and D.~R. Fulkerson. \href{https://doi.org/10.4153/CJM-1956-045-5}{Maximal flow through a network}. 1956.\\
+{}[2] M. Hannula. \href{https://doi.org/10.4230/LIPIcs.ICDT.2024.19}{Information Inequality Problem over Set Functions}. 2024.\\
+{}[3] J. Edmonds. \href{https://doi.org/10.1007/BF01584082}{Matroids and the greedy algorithm}. 1971.\\
+{}[4] V. Balegas et al. \href{https://arxiv.org/abs/1503.09052}{Extending Eventually Consistent Cloud Databases for Enforcing Numeric Invariants}. 2015.\par}
+\end{document}

@@ -1,0 +1,177 @@
+{
+  "slug": "erdos611-modular-width",
+  "title": "Sharp power rounding and transversals in graphs of bounded modular width",
+  "records": [
+    "erdos611-bounded-modular-width",
+    "erdos611-sharp-order-five",
+    "erdos611-six-vertex-obstruction",
+    "erdos611-finite-transversal-witnesses"
+  ],
+  "author": "Sarvesh Kapre",
+  "source": "https://github.com/sarveshkapre/discoveries/tree/8bfe58d0686a1b75b893f904f10e0abe272de29b/solves/erdos611-modular-width",
+  "source_date": "2026-12-15",
+  "category": "Extremal graph theory",
+  "verification": "Sixteen Lean modules check the packing argument, the sharp exponent and the induction for abstract trees. Two exact computations and matching constructions determine both optimal graph exponents through width nine.",
+  "lean": "4.36.0",
+  "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "targets": [
+    "AssembleSlots",
+    "FiniteSplits",
+    "LargeSlots",
+    "PowerBudgets",
+    "PowerEntry",
+    "PowerPair",
+    "PowerShape",
+    "PowerSplit",
+    "PowerTable",
+    "PowerTail",
+    "PowerTree",
+    "QuotientPower",
+    "SharpTransfer",
+    "SlotBound",
+    "SlotNumerics",
+    "SmallSlots"
+  ],
+  "public_files": {
+    "AssembleSlots.lean": {
+      "path": "solves/erdos611-modular-width/AssembleSlots.lean",
+      "git_blob": "caab977f99f87644b4499b311a6df60fb953176c"
+    },
+    "FiniteSplits.lean": {
+      "path": "solves/erdos611-modular-width/FiniteSplits.lean",
+      "git_blob": "93df91f07e9583dd70991a678b10a3473f424b2a"
+    },
+    "LICENSE": {
+      "path": "solves/erdos611-modular-width/LICENSE",
+      "git_blob": "1cadab39e352e2ba42c5a550b2bcab6011e88e72"
+    },
+    "LargeSlots.lean": {
+      "path": "solves/erdos611-modular-width/LargeSlots.lean",
+      "git_blob": "3010020ffce24edd38557f7d35fbecc1b6c53e1d"
+    },
+    "PowerBudgets.lean": {
+      "path": "solves/erdos611-modular-width/PowerBudgets.lean",
+      "git_blob": "dc9e9a4d89a804ec869a9092fce38c85b9a9a531"
+    },
+    "PowerEntry.lean": {
+      "path": "solves/erdos611-modular-width/PowerEntry.lean",
+      "git_blob": "955d2466bf1922d3ae718209c701f7f154d4e1ab"
+    },
+    "PowerPair.lean": {
+      "path": "solves/erdos611-modular-width/PowerPair.lean",
+      "git_blob": "f4ba89190fde3fc652a3b95e613e95b68c8d8f53"
+    },
+    "PowerShape.lean": {
+      "path": "solves/erdos611-modular-width/PowerShape.lean",
+      "git_blob": "201f78c705d472bd77f29e0425240c067ee948cd"
+    },
+    "PowerSplit.lean": {
+      "path": "solves/erdos611-modular-width/PowerSplit.lean",
+      "git_blob": "33b5936effe76c25ff83dbe487940494431b410f"
+    },
+    "PowerTable.lean": {
+      "path": "solves/erdos611-modular-width/PowerTable.lean",
+      "git_blob": "b76a27154dbce9f433dc60dd189253efbfbaf785"
+    },
+    "PowerTail.lean": {
+      "path": "solves/erdos611-modular-width/PowerTail.lean",
+      "git_blob": "baca3c7b3997524a5a09405b102d37452b0f21f6"
+    },
+    "PowerTree.lean": {
+      "path": "solves/erdos611-modular-width/PowerTree.lean",
+      "git_blob": "93bdf91797937ddb3613f5a611e53b5e4d2c662a"
+    },
+    "QuotientPower.lean": {
+      "path": "solves/erdos611-modular-width/QuotientPower.lean",
+      "git_blob": "6644f043f69784820fd8c08ab51766780905c71a"
+    },
+    "SharpTransfer.lean": {
+      "path": "solves/erdos611-modular-width/SharpTransfer.lean",
+      "git_blob": "7a6ca6fe9d26bf9c0e39a1d56e7d75c54e3c04bd"
+    },
+    "SlotBound.lean": {
+      "path": "solves/erdos611-modular-width/SlotBound.lean",
+      "git_blob": "513d39289747401e827e4fd77cdfc69998398722"
+    },
+    "SlotNumerics.lean": {
+      "path": "solves/erdos611-modular-width/SlotNumerics.lean",
+      "git_blob": "75014ada362ab82d5e87ebee8cdae06889bff1d1"
+    },
+    "SmallSlots.lean": {
+      "path": "solves/erdos611-modular-width/SmallSlots.lean",
+      "git_blob": "5f289f66f023111c73b96885309e97b8355dbd50"
+    },
+    "census.cpp": {
+      "path": "solves/erdos611-modular-width/census.cpp",
+      "git_blob": "01a63436639599bf70a03812768c594865a6d714"
+    },
+    "census.txt": {
+      "path": "solves/erdos611-modular-width/census.txt",
+      "git_blob": "516c6229364c2e5e340f8764970b2b9209b0314d"
+    },
+    "check_order_five.py": {
+      "path": "solves/erdos611-modular-width/check_order_five.py",
+      "git_blob": "458a48e2d7800ab0b90a15f55ef9b48260b61ee3"
+    },
+    "cone.py": {
+      "path": "solves/erdos611-modular-width/cone.py",
+      "git_blob": "59135425b1a54ba3267527e5d55379158d78723c"
+    },
+    "graphs.json": {
+      "path": "solves/erdos611-modular-width/graphs.json",
+      "git_blob": "2d6ce25272c1c40c30c1ca6edfd92e32c3e7ee91"
+    },
+    "lake-manifest.json": {
+      "path": "solves/erdos611-modular-width/lake-manifest.json",
+      "git_blob": "c3fe55b3f1122ae78a6258574ada6930029a1a42"
+    },
+    "lakefile.toml": {
+      "path": "solves/erdos611-modular-width/lakefile.toml",
+      "git_blob": "28d26e3a029d421ae3896af5b41d326762d050dc"
+    },
+    "lean-toolchain": {
+      "path": "solves/erdos611-modular-width/lean-toolchain",
+      "git_blob": "00f848359b1cdaf7c12cd6b7acc5b4364752e154"
+    },
+    "paper.pdf": {
+      "path": "solves/erdos611-modular-width/paper.pdf",
+      "git_blob": "c46a8d24dbc7138f320d6a65002d56815d913977"
+    },
+    "paper.tex": {
+      "path": "solves/erdos611-modular-width/paper.tex",
+      "git_blob": "a2dfa7d95fb6cdaa15309076a3ed3c66da2d441c"
+    },
+    "parameters.py": {
+      "path": "solves/erdos611-modular-width/parameters.py",
+      "git_blob": "b6106b027b679da9fcf62e2274df2bdc01039d34"
+    },
+    "preview.png": {
+      "path": "solves/erdos611-modular-width/preview.png",
+      "git_blob": "33fbffd878bc2acd06f26a443aeff29c1609abde"
+    },
+    "replay.txt": {
+      "path": "solves/erdos611-modular-width/replay.txt",
+      "git_blob": "047bcbed8bfbf2817c30978d69440ae12cb73dcc"
+    },
+    "tests.cpp": {
+      "path": "solves/erdos611-modular-width/tests.cpp",
+      "git_blob": "32d9aed00cd7d64a78e39d4fafe29bc8974c1a36"
+    },
+    "tests.py": {
+      "path": "solves/erdos611-modular-width/tests.py",
+      "git_blob": "48b91ad89802f7b30546e5a78592526f8eda2fcf"
+    },
+    "witnesses.py": {
+      "path": "solves/erdos611-modular-width/witnesses.py",
+      "git_blob": "c28454e01ca97fcb3e7fcf8e246d0e1653df7d1d"
+    }
+  },
+  "paper": {
+    "version": "v1",
+    "edition": "Author preprint, December 15, 2026",
+    "sha256": "1e03260508a171e8c983a1ea02e91e3d551b1b5ba99ff9b508c559d822274dc2",
+    "url": "https://github.com/sarveshkapre/discoveries/blob/b70f669a93d3e130b5e4592bcbc7e3aecdff7bfa/solves/erdos611-modular-width/paper.pdf"
+  },
+  "revision": "b70f669a93d3e130b5e4592bcbc7e3aecdff7bfa",
+  "site_pending": true
+}
