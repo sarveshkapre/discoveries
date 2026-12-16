@@ -1,6 +1,6 @@
 # Mathematics
 
-312 public records. Each title opens the statement, evidence and review history.
+325 public records. Each title opens the statement, evidence and review history.
 
 ## Accounting
 
@@ -39,6 +39,11 @@
 ## Balanced colorings
 
 - [A quadratic local threshold for balanced colorings](<records/erdos617-quartic.md>) · Proof and computation · 2026-12-15
+
+## Balanced designs
+
+- [The cost of keeping earlier questions](<records/atlas-assignment-nested-budgets.md>) · Proof and computation · 2026-12-15
+- [Choosing the hardest balanced panel](<records/atlas-assignment-balanced-budgets.md>) · Proof and computation · 2026-12-15
 
 ## Binary descent
 
@@ -193,6 +198,10 @@
 ## Design enumeration
 
 - [Counting designs by adding two points](<records/efl-thirteen-counts.md>) · Lean and computation · 2026-12-15
+
+## Difference sets
+
+- [When all pair counts are tight](<records/atlas-assignment-saturated-designs.md>) · Proof and Lean lemmas · 2026-12-15
 
 ## Dimension bound
 
@@ -384,6 +393,11 @@
 
 - [Information in a maximizing shift and its stored value](<records/permutation-shift-advice.md>) · Proof and enumeration · 2026-12-15
 
+## Information theory
+
+- [The cost of selecting a scoring table](<records/atlas-assignment-information.md>) · Proof and computation · 2026-12-15
+- [The best yes-or-no message](<records/atlas-assignment-binary-logloss.md>) · Finite computation · 2026-12-15
+
 ## Insertion schedules
 
 - [Earliest placements with a matching lower bound](<records/bruhat-earliest-placements.md>) · Written proof and checks · 2026-12-15
@@ -408,6 +422,10 @@
 ## Inverse construction
 
 - [Reconstructing integer clique sizes from a sink law](<records/clique-path-inverse-sink-law.md>) · Reconstruction identities checked in Lean · 2026-12-15
+
+## Latin squares
+
+- [Eight clues and two kinds of completion](<records/atlas-assignment-fractional-five.md>) · Finite computation · 2026-12-15
 
 ## Lattice packing
 
@@ -532,6 +550,10 @@
 ## Period theorem
 
 - [The least period of the normalized even terms of A386381](<records/reflected-triangle-dyadic-periods.md>) · Lifting verified in Lean · 2026-12-15
+
+## Permutation tests
+
+- [A sharp limit for shared label scores](<records/atlas-assignment-ceiling.md>) · Lean proof · 2026-12-15
 
 ## Polynomial products
 
@@ -698,6 +720,14 @@
 
 - [A sharp sampling bound for signed ternary blocks](<records/trifferent-graph-sampling.md>) · Proof and Lean arithmetic · 2026-12-15
 
+## Score interactions
+
+- [How much interaction does a lower loss require?](<records/atlas-assignment-loss-residual.md>) · Written proof · 2026-12-15
+
+## Sequence scoring
+
+- [A perfect ranking with low generation probability](<records/atlas-assignment-two-token.md>) · Explicit construction · 2026-12-15
+
 ## Sharp upper bound
 
 - [Three roots for every positive offset](<records/six-term-sharp-three-roots.md>) · Written proof and exact checks · 2026-12-15
@@ -732,6 +762,16 @@
 ## Symmetry obstruction
 
 - [Large prime symmetries](<records/packing-six-prime-symmetry.md>) · Numerical implication verified in Lean · 2026-12-15
+
+## Table selection
+
+- [When reversing the order is optimal](<records/atlas-assignment-two-experts.md>) · Proof and computation · 2026-12-15
+- [Seven labels separate the two kinds of tables](<records/atlas-assignment-seven-experts.md>) · Bounds and computation · 2026-12-15
+
+## Test design
+
+- [Minimum sizes for pairwise tests](<records/atlas-assignment-sparse-designs.md>) · Proof and computation · 2026-12-15
+- [One more observation to cover all seven names](<records/atlas-assignment-seven-coverage.md>) · Finite computation · 2026-12-15
 
 ## Three-sheet covers
 

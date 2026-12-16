@@ -155,6 +155,19 @@ Our [joint papers and verification notes](collaborations/README.md) include resu
 <table>
 <tr>
 <td width="50%" valign="top">
+<a href="solves/additive-assignment-benchmarks/paper.pdf"><img src="solves/additive-assignment-benchmarks/preview.png" alt="First page of Sharp limits for additive scores on permutation tests" width="480"></a>
+<p><strong><a href="solves/additive-assignment-benchmarks/paper.pdf">Sharp limits for additive scores on permutation tests</a></strong><br>
+Preprint v1 · <a href="solves/additive-assignment-benchmarks/README.md">Lean and verification</a></p>
+</td>
+<td width="50%" valign="top">
+<p><strong><a href="catalog/records/atlas-assignment-ceiling.md">How much can a shortcut get right?</a></strong></p>
+<p>One table gives a score for each query and label. Each permutation gets its own adjustment for every label, shared across all queries. We determine the sharp distributional bound for the number of correct answers and the information cost of selecting a table.</p>
+<p>A single table attains the longest increasing subsequence bound at every threshold. Two tables attain the union bound through six labels. At seven, the optimum lies between 20,436 and 20,664 of 35,280. We also classify all balanced four-label panels and give exact small designs for incomplete pairwise comparisons.</p>
+<p><a href="solves/additive-assignment-benchmarks/citation.bib">BibTeX</a> · <a href="solves/additive-assignment-benchmarks/replay.txt">Lean replay</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 <a href="solves/benchmark-measurements/paper.pdf"><img src="solves/benchmark-measurements/preview.png" alt="First page of Rare labels, stopped scores and signs in polynomial products" width="480"></a>
 <p><strong><a href="solves/benchmark-measurements/paper.pdf">Rare labels, stopped scores and signs in polynomial products</a></strong><br>
 Preprint v1 · <a href="solves/benchmark-measurements/README.md">Lean and verification</a></p>
