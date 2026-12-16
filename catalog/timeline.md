@@ -4,6 +4,19 @@ Dates follow the public contribution records. Pull-request opening and merge dat
 
 ## 2026-12-15
 
+- [A sharp limit for shared label scores](<records/atlas-assignment-ceiling.md>) · Lean proof
+- [The cost of selecting a scoring table](<records/atlas-assignment-information.md>) · Proof and computation
+- [When reversing the order is optimal](<records/atlas-assignment-two-experts.md>) · Proof and computation
+- [Seven labels separate the two kinds of tables](<records/atlas-assignment-seven-experts.md>) · Bounds and computation
+- [Minimum sizes for pairwise tests](<records/atlas-assignment-sparse-designs.md>) · Proof and computation
+- [One more observation to cover all seven names](<records/atlas-assignment-seven-coverage.md>) · Finite computation
+- [The best yes-or-no message](<records/atlas-assignment-binary-logloss.md>) · Finite computation
+- [How much interaction does a lower loss require?](<records/atlas-assignment-loss-residual.md>) · Written proof
+- [Eight clues and two kinds of completion](<records/atlas-assignment-fractional-five.md>) · Finite computation
+- [Choosing the hardest balanced panel](<records/atlas-assignment-balanced-budgets.md>) · Proof and computation
+- [The cost of keeping earlier questions](<records/atlas-assignment-nested-budgets.md>) · Proof and computation
+- [A perfect ranking with low generation probability](<records/atlas-assignment-two-token.md>) · Explicit construction
+- [When all pair counts are tight](<records/atlas-assignment-saturated-designs.md>) · Proof and Lean lemmas
 - [When does a random map hit a mark?](<records/evaluation-rare-labels.md>) · Proof and Lean estimates
 - [What a stopped score reveals](<records/evaluation-stopped-scores.md>) · Proof and computation
 - [Five random products reveal the signs](<records/evaluation-wrap-signs.md>) · Lean and computation

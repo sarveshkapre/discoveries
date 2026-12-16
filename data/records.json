@@ -1,5 +1,629 @@
 [
   {
+    "id": "atlas-assignment-ceiling",
+    "title": "A sharp limit for shared label scores",
+    "problem": "How many entries of a random permutation can one query table recover if each permutation gets its own label adjustments?",
+    "result": "The best expected fraction is E[L]/n, with L the longest increasing subsequence length. The table B(i,j) = ij attains every tail bound. The four-label total is 58 out of 96.",
+    "kind": "Permutation tests",
+    "field": "Combinatorics",
+    "domain": "Mathematics",
+    "status": "Lean proof",
+    "date": "2026-12-15",
+    "method": "Rhoades proved the dimension formula. Harremoës studied rate distortion on compact groups. Bristiel and Caputo proved the entropy inequality. The paper also cites earlier work on Latin squares, difference bases and local normalization. The examples use synthetic data. Sarvesh Kapre directed the study. OpenAI Codex assisted with derivations, searches, the Lean formalization, verification code and drafting.",
+    "links": [
+      {
+        "label": "Rhoades on permutation statistics",
+        "url": "https://doi.org/10.1017/fms.2024.75"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/396f24bdba39b716d1b766f348cdf5806313fb8f/solves/additive-assignment-benchmarks/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/ec5bf1dfa5ec8013667c57b51c023e84143590ee/solves/additive-assignment-benchmarks"
+      },
+      {
+        "label": "Harremoës on rate distortion",
+        "url": "https://doi.org/10.3390/e11020222"
+      },
+      {
+        "label": "Bristiel and Caputo",
+        "url": "https://arxiv.org/abs/2109.06009"
+      },
+      {
+        "label": "Kemperman on uniqueness",
+        "url": "https://msp.org/pjm/1991/148-2/pjm-v148-n2-p06-p.pdf"
+      },
+      {
+        "label": "Latin critical sets",
+        "url": "https://doi.org/10.3934/math.2021017"
+      },
+      {
+        "label": "Banakh and Gavrylkiv",
+        "url": "https://arxiv.org/abs/1704.02471"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "Lean checks the rank and the sharp bound for every size. Rhoades gives the dimension formula in earlier work."
+  },
+  {
+    "id": "atlas-assignment-information",
+    "title": "The cost of selecting a scoring table",
+    "problem": "How much context information must a selector use to average r correct answers?",
+    "result": "The minimum in nats is the supremum over t ≥ 0 of tr − log E[exp(tL)]. Four labels require about 0.998729 bits for 80% accuracy and log₂ 24 bits for perfect accuracy.",
+    "kind": "Information theory",
+    "field": "Combinatorics",
+    "domain": "Mathematics",
+    "status": "Proof and computation",
+    "date": "2026-12-15",
+    "method": "Rhoades proved the dimension formula. Harremoës studied rate distortion on compact groups. Bristiel and Caputo proved the entropy inequality. The paper also cites earlier work on Latin squares, difference bases and local normalization. The examples use synthetic data. Sarvesh Kapre directed the study. OpenAI Codex assisted with derivations, searches, the Lean formalization, verification code and drafting.",
+    "links": [
+      {
+        "label": "Rhoades on permutation statistics",
+        "url": "https://doi.org/10.1017/fms.2024.75"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/396f24bdba39b716d1b766f348cdf5806313fb8f/solves/additive-assignment-benchmarks/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/ec5bf1dfa5ec8013667c57b51c023e84143590ee/solves/additive-assignment-benchmarks"
+      },
+      {
+        "label": "Harremoës on rate distortion",
+        "url": "https://doi.org/10.3390/e11020222"
+      },
+      {
+        "label": "Bristiel and Caputo",
+        "url": "https://arxiv.org/abs/2109.06009"
+      },
+      {
+        "label": "Kemperman on uniqueness",
+        "url": "https://msp.org/pjm/1991/148-2/pjm-v148-n2-p06-p.pdf"
+      },
+      {
+        "label": "Latin critical sets",
+        "url": "https://doi.org/10.3934/math.2021017"
+      },
+      {
+        "label": "Banakh and Gavrylkiv",
+        "url": "https://arxiv.org/abs/1704.02471"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "The bound applies to arbitrary finite message alphabets. The matching symmetric construction uses the Ulam distance."
+  },
+  {
+    "id": "atlas-assignment-two-experts",
+    "title": "When reversing the order is optimal",
+    "problem": "What is the best score with a choice of two fixed tables?",
+    "result": "For three through six labels, a pair of opposite orders attains the general upper bound. The totals are 14/18, 70/96, 396/600 and 2,628/4,320.",
+    "kind": "Table selection",
+    "field": "Combinatorics",
+    "domain": "Mathematics",
+    "status": "Proof and computation",
+    "date": "2026-12-15",
+    "method": "Rhoades proved the dimension formula. Harremoës studied rate distortion on compact groups. Bristiel and Caputo proved the entropy inequality. The paper also cites earlier work on Latin squares, difference bases and local normalization. The examples use synthetic data. Sarvesh Kapre directed the study. OpenAI Codex assisted with derivations, searches, the Lean formalization, verification code and drafting.",
+    "links": [
+      {
+        "label": "Rhoades on permutation statistics",
+        "url": "https://doi.org/10.1017/fms.2024.75"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/396f24bdba39b716d1b766f348cdf5806313fb8f/solves/additive-assignment-benchmarks/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/ec5bf1dfa5ec8013667c57b51c023e84143590ee/solves/additive-assignment-benchmarks"
+      },
+      {
+        "label": "Harremoës on rate distortion",
+        "url": "https://doi.org/10.3390/e11020222"
+      },
+      {
+        "label": "Bristiel and Caputo",
+        "url": "https://arxiv.org/abs/2109.06009"
+      },
+      {
+        "label": "Kemperman on uniqueness",
+        "url": "https://msp.org/pjm/1991/148-2/pjm-v148-n2-p06-p.pdf"
+      },
+      {
+        "label": "Latin critical sets",
+        "url": "https://doi.org/10.3934/math.2021017"
+      },
+      {
+        "label": "Banakh and Gavrylkiv",
+        "url": "https://arxiv.org/abs/1704.02471"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "Exhaustive permutation calculations and explicit strict scores verify attainment."
+  },
+  {
+    "id": "atlas-assignment-seven-experts",
+    "title": "Seven labels separate the two kinds of tables",
+    "problem": "Can two unrestricted tables beat every pair based on order?",
+    "result": "Yes. The best ordered pair scores 20,270 of 35,280. Explicit integer tables score 20,436. The unrestricted optimum is at most 20,664.",
+    "kind": "Table selection",
+    "field": "Combinatorics",
+    "domain": "Mathematics",
+    "status": "Bounds and computation",
+    "date": "2026-12-15",
+    "method": "Rhoades proved the dimension formula. Harremoës studied rate distortion on compact groups. Bristiel and Caputo proved the entropy inequality. The paper also cites earlier work on Latin squares, difference bases and local normalization. The examples use synthetic data. Sarvesh Kapre directed the study. OpenAI Codex assisted with derivations, searches, the Lean formalization, verification code and drafting.",
+    "links": [
+      {
+        "label": "Rhoades on permutation statistics",
+        "url": "https://doi.org/10.1017/fms.2024.75"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/396f24bdba39b716d1b766f348cdf5806313fb8f/solves/additive-assignment-benchmarks/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/ec5bf1dfa5ec8013667c57b51c023e84143590ee/solves/additive-assignment-benchmarks"
+      },
+      {
+        "label": "Harremoës on rate distortion",
+        "url": "https://doi.org/10.3390/e11020222"
+      },
+      {
+        "label": "Bristiel and Caputo",
+        "url": "https://arxiv.org/abs/2109.06009"
+      },
+      {
+        "label": "Kemperman on uniqueness",
+        "url": "https://msp.org/pjm/1991/148-2/pjm-v148-n2-p06-p.pdf"
+      },
+      {
+        "label": "Latin critical sets",
+        "url": "https://doi.org/10.3934/math.2021017"
+      },
+      {
+        "label": "Banakh and Gavrylkiv",
+        "url": "https://arxiv.org/abs/1704.02471"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "The exact optimum remains open. Lean verifies the shared maximum lemma. The overlap count and finite triangle calculation are separate."
+  },
+  {
+    "id": "atlas-assignment-sparse-designs",
+    "title": "Minimum sizes for pairwise tests",
+    "problem": "How few cells can force every binary comparison to make a mistake under additive scores?",
+    "result": "For 2, 3, 4, 5, 6, 8 and 16 labels, the minimum counts are 4, 9, 12, 20, 24, 40 and 96. At five labels, four complete records cannot match what six partial records achieve with the same 20 observations.",
+    "kind": "Test design",
+    "field": "Combinatorics",
+    "domain": "Mathematics",
+    "status": "Proof and computation",
+    "date": "2026-12-15",
+    "method": "Rhoades proved the dimension formula. Harremoës studied rate distortion on compact groups. Bristiel and Caputo proved the entropy inequality. The paper also cites earlier work on Latin squares, difference bases and local normalization. The examples use synthetic data. Sarvesh Kapre directed the study. OpenAI Codex assisted with derivations, searches, the Lean formalization, verification code and drafting.",
+    "links": [
+      {
+        "label": "Rhoades on permutation statistics",
+        "url": "https://doi.org/10.1017/fms.2024.75"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/396f24bdba39b716d1b766f348cdf5806313fb8f/solves/additive-assignment-benchmarks/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/ec5bf1dfa5ec8013667c57b51c023e84143590ee/solves/additive-assignment-benchmarks"
+      },
+      {
+        "label": "Harremoës on rate distortion",
+        "url": "https://doi.org/10.3390/e11020222"
+      },
+      {
+        "label": "Bristiel and Caputo",
+        "url": "https://arxiv.org/abs/2109.06009"
+      },
+      {
+        "label": "Kemperman on uniqueness",
+        "url": "https://msp.org/pjm/1991/148-2/pjm-v148-n2-p06-p.pdf"
+      },
+      {
+        "label": "Latin critical sets",
+        "url": "https://doi.org/10.3934/math.2021017"
+      },
+      {
+        "label": "Banakh and Gavrylkiv",
+        "url": "https://arxiv.org/abs/1704.02471"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "The checker supplies distinct full records completing each design and directed cycles for every pair."
+  },
+  {
+    "id": "atlas-assignment-seven-coverage",
+    "title": "One more observation to cover all seven names",
+    "problem": "How does a requirement to query more names change the smallest seven-label comparison test?",
+    "result": "Thirty observations suffice with five queried names. The minimum rises to 31 when six or seven names must appear.",
+    "kind": "Test design",
+    "field": "Combinatorics",
+    "domain": "Mathematics",
+    "status": "Finite computation",
+    "date": "2026-12-15",
+    "method": "Rhoades proved the dimension formula. Harremoës studied rate distortion on compact groups. Bristiel and Caputo proved the entropy inequality. The paper also cites earlier work on Latin squares, difference bases and local normalization. The examples use synthetic data. Sarvesh Kapre directed the study. OpenAI Codex assisted with derivations, searches, the Lean formalization, verification code and drafting.",
+    "links": [
+      {
+        "label": "Rhoades on permutation statistics",
+        "url": "https://doi.org/10.1017/fms.2024.75"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/396f24bdba39b716d1b766f348cdf5806313fb8f/solves/additive-assignment-benchmarks/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/ec5bf1dfa5ec8013667c57b51c023e84143590ee/solves/additive-assignment-benchmarks"
+      },
+      {
+        "label": "Harremoës on rate distortion",
+        "url": "https://doi.org/10.3390/e11020222"
+      },
+      {
+        "label": "Bristiel and Caputo",
+        "url": "https://arxiv.org/abs/2109.06009"
+      },
+      {
+        "label": "Kemperman on uniqueness",
+        "url": "https://msp.org/pjm/1991/148-2/pjm-v148-n2-p06-p.pdf"
+      },
+      {
+        "label": "Latin critical sets",
+        "url": "https://doi.org/10.3934/math.2021017"
+      },
+      {
+        "label": "Banakh and Gavrylkiv",
+        "url": "https://arxiv.org/abs/1704.02471"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "The exclusions enumerate normalized tight rectangles. The examples cover five and seven queries respectively."
+  },
+  {
+    "id": "atlas-assignment-binary-logloss",
+    "title": "The best yes-or-no message",
+    "problem": "Which binary message about a four-label permutation minimizes average log loss?",
+    "result": "Exactly 24 partitions up to complement attain about 1.688722 bits. Ask if a fixed query maps into a pair of labels, or ask the inverse question. Parity leaves the loss at two bits.",
+    "kind": "Information theory",
+    "field": "Combinatorics",
+    "domain": "Mathematics",
+    "status": "Finite computation",
+    "date": "2026-12-15",
+    "method": "Rhoades proved the dimension formula. Harremoës studied rate distortion on compact groups. Bristiel and Caputo proved the entropy inequality. The paper also cites earlier work on Latin squares, difference bases and local normalization. The examples use synthetic data. Sarvesh Kapre directed the study. OpenAI Codex assisted with derivations, searches, the Lean formalization, verification code and drafting.",
+    "links": [
+      {
+        "label": "Rhoades on permutation statistics",
+        "url": "https://doi.org/10.1017/fms.2024.75"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/396f24bdba39b716d1b766f348cdf5806313fb8f/solves/additive-assignment-benchmarks/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/ec5bf1dfa5ec8013667c57b51c023e84143590ee/solves/additive-assignment-benchmarks"
+      },
+      {
+        "label": "Harremoës on rate distortion",
+        "url": "https://doi.org/10.3390/e11020222"
+      },
+      {
+        "label": "Bristiel and Caputo",
+        "url": "https://arxiv.org/abs/2109.06009"
+      },
+      {
+        "label": "Kemperman on uniqueness",
+        "url": "https://msp.org/pjm/1991/148-2/pjm-v148-n2-p06-p.pdf"
+      },
+      {
+        "label": "Latin critical sets",
+        "url": "https://doi.org/10.3934/math.2021017"
+      },
+      {
+        "label": "Banakh and Gavrylkiv",
+        "url": "https://arxiv.org/abs/1704.02471"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "All 8,388,608 partitions were compared using integer products. A larger message alphabet with one bit of mutual information has a different optimum."
+  },
+  {
+    "id": "atlas-assignment-loss-residual",
+    "title": "How much interaction does a lower loss require?",
+    "problem": "On a Latin square test, what minimum root mean square interaction is compatible with mean loss ℓ in nats?",
+    "result": "The minimum is the larger of zero and √(n−1)/n times log((n−1)/(exp(ℓ)−1)). A balanced n by n Latin square already preserves the additive loss floor log n.",
+    "kind": "Score interactions",
+    "field": "Combinatorics",
+    "domain": "Mathematics",
+    "status": "Written proof",
+    "date": "2026-12-15",
+    "method": "Rhoades proved the dimension formula. Harremoës studied rate distortion on compact groups. Bristiel and Caputo proved the entropy inequality. The paper also cites earlier work on Latin squares, difference bases and local normalization. The examples use synthetic data. Sarvesh Kapre directed the study. OpenAI Codex assisted with derivations, searches, the Lean formalization, verification code and drafting.",
+    "links": [
+      {
+        "label": "Rhoades on permutation statistics",
+        "url": "https://doi.org/10.1017/fms.2024.75"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/396f24bdba39b716d1b766f348cdf5806313fb8f/solves/additive-assignment-benchmarks/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/ec5bf1dfa5ec8013667c57b51c023e84143590ee/solves/additive-assignment-benchmarks"
+      },
+      {
+        "label": "Harremoës on rate distortion",
+        "url": "https://doi.org/10.3390/e11020222"
+      },
+      {
+        "label": "Bristiel and Caputo",
+        "url": "https://arxiv.org/abs/2109.06009"
+      },
+      {
+        "label": "Kemperman on uniqueness",
+        "url": "https://msp.org/pjm/1991/148-2/pjm-v148-n2-p06-p.pdf"
+      },
+      {
+        "label": "Latin critical sets",
+        "url": "https://doi.org/10.3934/math.2021017"
+      },
+      {
+        "label": "Banakh and Gavrylkiv",
+        "url": "https://arxiv.org/abs/1704.02471"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "The scale concerns effective scores before softmax, with the mean over labels removed in each cell."
+  },
+  {
+    "id": "atlas-assignment-fractional-five",
+    "title": "Eight clues and two kinds of completion",
+    "problem": "When can one ordinary Latin square have an alternative fractional completion?",
+    "result": "The first possible order is five. Eight clues determine one ordinary square. A fractional solution changes 13 cells, and each clue is needed for ordinary uniqueness.",
+    "kind": "Latin squares",
+    "field": "Combinatorics",
+    "domain": "Mathematics",
+    "status": "Finite computation",
+    "date": "2026-12-15",
+    "method": "Rhoades proved the dimension formula. Harremoës studied rate distortion on compact groups. Bristiel and Caputo proved the entropy inequality. The paper also cites earlier work on Latin squares, difference bases and local normalization. The examples use synthetic data. Sarvesh Kapre directed the study. OpenAI Codex assisted with derivations, searches, the Lean formalization, verification code and drafting.",
+    "links": [
+      {
+        "label": "Rhoades on permutation statistics",
+        "url": "https://doi.org/10.1017/fms.2024.75"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/396f24bdba39b716d1b766f348cdf5806313fb8f/solves/additive-assignment-benchmarks/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/ec5bf1dfa5ec8013667c57b51c023e84143590ee/solves/additive-assignment-benchmarks"
+      },
+      {
+        "label": "Harremoës on rate distortion",
+        "url": "https://doi.org/10.3390/e11020222"
+      },
+      {
+        "label": "Bristiel and Caputo",
+        "url": "https://arxiv.org/abs/2109.06009"
+      },
+      {
+        "label": "Kemperman on uniqueness",
+        "url": "https://msp.org/pjm/1991/148-2/pjm-v148-n2-p06-p.pdf"
+      },
+      {
+        "label": "Latin critical sets",
+        "url": "https://doi.org/10.3934/math.2021017"
+      },
+      {
+        "label": "Banakh and Gavrylkiv",
+        "url": "https://arxiv.org/abs/1704.02471"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "The program checks every clue pattern through order four up to normalization, then verifies all 161,280 ordinary candidates at order five."
+  },
+  {
+    "id": "atlas-assignment-balanced-budgets",
+    "title": "Choosing the hardest balanced panel",
+    "problem": "What is the lowest possible ceiling at each balanced budget on four labels?",
+    "result": "For 16, 32, 48, 64, 80 and 96 questions the sharp counts are 11, 21, 31, 41, 50 and 58. Only the even and odd panels among the 640 half-size panels attain 31.",
+    "kind": "Balanced designs",
+    "field": "Combinatorics",
+    "domain": "Mathematics",
+    "status": "Proof and computation",
+    "date": "2026-12-15",
+    "method": "Rhoades proved the dimension formula. Harremoës studied rate distortion on compact groups. Bristiel and Caputo proved the entropy inequality. The paper also cites earlier work on Latin squares, difference bases and local normalization. The examples use synthetic data. Sarvesh Kapre directed the study. OpenAI Codex assisted with derivations, searches, the Lean formalization, verification code and drafting.",
+    "links": [
+      {
+        "label": "Rhoades on permutation statistics",
+        "url": "https://doi.org/10.1017/fms.2024.75"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/396f24bdba39b716d1b766f348cdf5806313fb8f/solves/additive-assignment-benchmarks/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/ec5bf1dfa5ec8013667c57b51c023e84143590ee/solves/additive-assignment-benchmarks"
+      },
+      {
+        "label": "Harremoës on rate distortion",
+        "url": "https://doi.org/10.3390/e11020222"
+      },
+      {
+        "label": "Bristiel and Caputo",
+        "url": "https://arxiv.org/abs/2109.06009"
+      },
+      {
+        "label": "Kemperman on uniqueness",
+        "url": "https://msp.org/pjm/1991/148-2/pjm-v148-n2-p06-p.pdf"
+      },
+      {
+        "label": "Latin critical sets",
+        "url": "https://doi.org/10.3934/math.2021017"
+      },
+      {
+        "label": "Banakh and Gavrylkiv",
+        "url": "https://arxiv.org/abs/1704.02471"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "The program verifies 1,199 panels and 3,243 path systems. The star case uses a separate parity argument in the paper."
+  },
+  {
+    "id": "atlas-assignment-nested-budgets",
+    "title": "The cost of keeping earlier questions",
+    "problem": "Can a nested sequence of panels attain the optimum at every size?",
+    "result": "Every optimal 32-question panel overlaps every optimal 48-question panel in exactly 16 questions. One extra correct answer at either stage is necessary and sufficient for nested panels.",
+    "kind": "Balanced designs",
+    "field": "Combinatorics",
+    "domain": "Mathematics",
+    "status": "Proof and computation",
+    "date": "2026-12-15",
+    "method": "Rhoades proved the dimension formula. Harremoës studied rate distortion on compact groups. Bristiel and Caputo proved the entropy inequality. The paper also cites earlier work on Latin squares, difference bases and local normalization. The examples use synthetic data. Sarvesh Kapre directed the study. OpenAI Codex assisted with derivations, searches, the Lean formalization, verification code and drafting.",
+    "links": [
+      {
+        "label": "Rhoades on permutation statistics",
+        "url": "https://doi.org/10.1017/fms.2024.75"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/396f24bdba39b716d1b766f348cdf5806313fb8f/solves/additive-assignment-benchmarks/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/ec5bf1dfa5ec8013667c57b51c023e84143590ee/solves/additive-assignment-benchmarks"
+      },
+      {
+        "label": "Harremoës on rate distortion",
+        "url": "https://doi.org/10.3390/e11020222"
+      },
+      {
+        "label": "Bristiel and Caputo",
+        "url": "https://arxiv.org/abs/2109.06009"
+      },
+      {
+        "label": "Kemperman on uniqueness",
+        "url": "https://msp.org/pjm/1991/148-2/pjm-v148-n2-p06-p.pdf"
+      },
+      {
+        "label": "Latin critical sets",
+        "url": "https://doi.org/10.3934/math.2021017"
+      },
+      {
+        "label": "Banakh and Gavrylkiv",
+        "url": "https://arxiv.org/abs/1704.02471"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "The six cosets of the Klein four group describe the optimal designs. Explicit orders realize both tradeoffs."
+  },
+  {
+    "id": "atlas-assignment-two-token",
+    "title": "A perfect ranking with low generation probability",
+    "problem": "Do additive raw scores at each step bound the ranking of complete two-token answers in the same way?",
+    "result": "For every n ≥ 2, the correct string can always rank first even though first-token accuracy is 1/n and mean probability of generating the right answer is 1/(2n).",
+    "kind": "Sequence scoring",
+    "field": "Combinatorics",
+    "domain": "Mathematics",
+    "status": "Explicit construction",
+    "date": "2026-12-15",
+    "method": "Rhoades proved the dimension formula. Harremoës studied rate distortion on compact groups. Bristiel and Caputo proved the entropy inequality. The paper also cites earlier work on Latin squares, difference bases and local normalization. The examples use synthetic data. Sarvesh Kapre directed the study. OpenAI Codex assisted with derivations, searches, the Lean formalization, verification code and drafting.",
+    "links": [
+      {
+        "label": "Rhoades on permutation statistics",
+        "url": "https://doi.org/10.1017/fms.2024.75"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/396f24bdba39b716d1b766f348cdf5806313fb8f/solves/additive-assignment-benchmarks/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/ec5bf1dfa5ec8013667c57b51c023e84143590ee/solves/additive-assignment-benchmarks"
+      },
+      {
+        "label": "Harremoës on rate distortion",
+        "url": "https://doi.org/10.3390/e11020222"
+      },
+      {
+        "label": "Bristiel and Caputo",
+        "url": "https://arxiv.org/abs/2109.06009"
+      },
+      {
+        "label": "Kemperman on uniqueness",
+        "url": "https://msp.org/pjm/1991/148-2/pjm-v148-n2-p06-p.pdf"
+      },
+      {
+        "label": "Latin critical sets",
+        "url": "https://doi.org/10.3934/math.2021017"
+      },
+      {
+        "label": "Banakh and Gavrylkiv",
+        "url": "https://arxiv.org/abs/1704.02471"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "This is a constructed scorer with the same final symbol for every candidate."
+  },
+  {
+    "id": "atlas-assignment-saturated-designs",
+    "title": "When all pair counts are tight",
+    "problem": "Which orders can satisfy k(k−1) = 2(n−1), use exactly nk cells and cover all queries while obstructing every pair?",
+    "result": "Precisely 2, 4 and 16. The tight rows reduce to binary shifts. Character sums then force the shift count to be 2, 3 or 6.",
+    "kind": "Difference sets",
+    "field": "Combinatorics",
+    "domain": "Mathematics",
+    "status": "Proof and Lean lemmas",
+    "date": "2026-12-15",
+    "method": "Rhoades proved the dimension formula. Harremoës studied rate distortion on compact groups. Bristiel and Caputo proved the entropy inequality. The paper also cites earlier work on Latin squares, difference bases and local normalization. The examples use synthetic data. Sarvesh Kapre directed the study. OpenAI Codex assisted with derivations, searches, the Lean formalization, verification code and drafting.",
+    "links": [
+      {
+        "label": "Rhoades on permutation statistics",
+        "url": "https://doi.org/10.1017/fms.2024.75"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/396f24bdba39b716d1b766f348cdf5806313fb8f/solves/additive-assignment-benchmarks/paper.pdf"
+      },
+      {
+        "label": "Lean proofs",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/ec5bf1dfa5ec8013667c57b51c023e84143590ee/solves/additive-assignment-benchmarks"
+      },
+      {
+        "label": "Harremoës on rate distortion",
+        "url": "https://doi.org/10.3390/e11020222"
+      },
+      {
+        "label": "Bristiel and Caputo",
+        "url": "https://arxiv.org/abs/2109.06009"
+      },
+      {
+        "label": "Kemperman on uniqueness",
+        "url": "https://msp.org/pjm/1991/148-2/pjm-v148-n2-p06-p.pdf"
+      },
+      {
+        "label": "Latin critical sets",
+        "url": "https://doi.org/10.3934/math.2021017"
+      },
+      {
+        "label": "Banakh and Gavrylkiv",
+        "url": "https://arxiv.org/abs/1704.02471"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "Lean checks the obstruction given the pair counts and character identities. The reduction to a binary group is written."
+  },
+  {
     "id": "evaluation-rare-labels",
     "title": "When does a random map hit a mark?",
     "problem": "What chance of a hit is guaranteed if any two inputs land independently and any three marks are independent?",

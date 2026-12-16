@@ -1,8 +1,8 @@
 # Contribution catalog
 
-523 deduplicated records from the public research portfolio. One problem can have several submissions and several distinct results. A status applies to the claim described in its record. Entries with source references alone describe author-reported checks. A formal proof, an experiment and independent review are distinct forms of evidence.
+536 deduplicated records from the public research portfolio. One problem can have several submissions and several distinct results. A status applies to the claim described in its record. Entries with source references alone describe author-reported checks. A formal proof, an experiment and independent review are distinct forms of evidence.
 
-[Complexity (126)](<complexity.md>) · [Cryptography (70)](<cryptography.md>) · [Engineering (15)](<engineering.md>) · [Mathematics (312)](<mathematics.md>)
+[Complexity (126)](<complexity.md>) · [Cryptography (70)](<cryptography.md>) · [Engineering (15)](<engineering.md>) · [Mathematics (325)](<mathematics.md>)
 
 [Lean source index](<lean.md>) · [Chronological index](<timeline.md>) · [Community submissions](<submissions.md>) · [Software contribution history](<software-history.md>) · [Core records](<../data/records.json>) · [Open PR records](<../data/open-submissions.json>)
 
@@ -35,6 +35,10 @@
 | Finite classification | 3 |
 | Restricted lower bound | 3 |
 | Exact circuit size | 3 |
+| Information theory | 2 |
+| Table selection | 2 |
+| Test design | 2 |
+| Balanced designs | 2 |
 | Circuit bounds | 2 |
 | Growth bound | 2 |
 | Accounting | 2 |
@@ -50,6 +54,11 @@
 | Enumeration | 2 |
 | Conditional construction | 2 |
 | Verification | 2 |
+| Permutation tests | 1 |
+| Score interactions | 1 |
+| Latin squares | 1 |
+| Sequence scoring | 1 |
+| Difference sets | 1 |
 | Random maps | 1 |
 | Stopped testing | 1 |
 | Polynomial products | 1 |
