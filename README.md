@@ -155,6 +155,19 @@ Our [joint papers and verification notes](collaborations/README.md) include resu
 <table>
 <tr>
 <td width="50%" valign="top">
+<a href="solves/proofmesh-geometry/paper.pdf"><img src="solves/proofmesh-geometry/preview.png" alt="First page of Sharp row bounds for contact times of translating simplices" width="480"></a>
+<p><strong><a href="solves/proofmesh-geometry/paper.pdf">Sharp row bounds for contact times of translating simplices</a></strong><br>
+Preprint v1 · <a href="solves/proofmesh-geometry/README.md">Lean and verification</a></p>
+</td>
+<td width="50%" valign="top">
+<p><strong><a href="catalog/records/sharp-contact-supports.md">A collision between frames</a></strong></p>
+<p>Two simplices translate relative to one another. In a fixed barycentric formulation, how many inequalities suffice to prove the first and last times that two of their points meet a coordinatewise tolerance?</p>
+<p>In dimension d, one endpoint can require 2d + 1 rows. Certifying both together can require 4d + 2. Proving the window empty can require 2d + 2. Rational examples attain all three bounds, even for exact contact. The counts depend on which constraints are included.</p>
+<p><a href="solves/proofmesh-geometry/citation.bib">BibTeX</a> · <a href="solves/proofmesh-geometry/replay.txt">Lean replay</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 <a href="solves/additive-assignment-benchmarks/paper.pdf"><img src="solves/additive-assignment-benchmarks/preview.png" alt="First page of Sharp limits for additive scores on permutation tests" width="480"></a>
 <p><strong><a href="solves/additive-assignment-benchmarks/paper.pdf">Sharp limits for additive scores on permutation tests</a></strong><br>
 Preprint v1 · <a href="solves/additive-assignment-benchmarks/README.md">Lean and verification</a></p>

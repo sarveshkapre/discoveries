@@ -1,0 +1,127 @@
+{
+  "slug": "proofmesh-geometry",
+  "title": "Sharp row bounds for contact times of translating simplices",
+  "records": [
+    "sharp-contact-supports",
+    "proofmesh-rigid-translation",
+    "proofmesh-translated-export"
+  ],
+  "author": "Sarvesh Kapre",
+  "source": "https://github.com/sarveshkapre/discoveries/tree/02ef3cfeef9c83dd628ff037170a4cc2b78b3b2d/solves/proofmesh-geometry",
+  "source_date": "2026-12-15",
+  "category": "Computational geometry",
+  "verification": "In dimension d, one endpoint can require 2d + 1 rows. Certifying both together can require 4d + 2. Proving the window empty can require 2d + 2. Rational examples attain all three bounds, even for exact contact. The counts depend on which constraints are included.",
+  "lean": "4.36.0",
+  "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "targets": [
+    "DeliveredBytes",
+    "ExactContactSupports",
+    "ExactTime",
+    "MovingTriangles",
+    "RationalProjection",
+    "SharpTriangleSupports",
+    "SmallSupports",
+    "ToleranceTransfer",
+    "TranslationProof",
+    "TwoPanels",
+    "WindowCertificate"
+  ],
+  "public_files": {
+    "DeliveredBytes.lean": {
+      "path": "solves/proofmesh-geometry/DeliveredBytes.lean",
+      "git_blob": "15f59950be3f5fd7026927b84a5352ddf4a5721f"
+    },
+    "ExactContactSupports.lean": {
+      "path": "solves/proofmesh-geometry/ExactContactSupports.lean",
+      "git_blob": "5b0c6cb44f184908145fc601ac350a1345207200"
+    },
+    "ExactTime.lean": {
+      "path": "solves/proofmesh-geometry/ExactTime.lean",
+      "git_blob": "2d3b233cc8d273620ebff837452bba446b00c2e3"
+    },
+    "LICENSE": {
+      "path": "solves/proofmesh-geometry/LICENSE",
+      "git_blob": "1cadab39e352e2ba42c5a550b2bcab6011e88e72"
+    },
+    "MovingTriangles.lean": {
+      "path": "solves/proofmesh-geometry/MovingTriangles.lean",
+      "git_blob": "4b9d220bf8aa4050276fa1176eb8b199616c4d89"
+    },
+    "ProofMesh-license.txt": {
+      "path": "solves/proofmesh-geometry/ProofMesh-license.txt",
+      "git_blob": "46345e5bc2ad466504e07dc71bc14faee91c0e17"
+    },
+    "RationalProjection.lean": {
+      "path": "solves/proofmesh-geometry/RationalProjection.lean",
+      "git_blob": "6c6e7c34015aa2b510e1de832bad1cb751cacd9a"
+    },
+    "SharpTriangleSupports.lean": {
+      "path": "solves/proofmesh-geometry/SharpTriangleSupports.lean",
+      "git_blob": "bc6ec2be865b8d14c45a0d563999d08c883aaafb"
+    },
+    "SmallSupports.lean": {
+      "path": "solves/proofmesh-geometry/SmallSupports.lean",
+      "git_blob": "8c389969d273bb73209a71a8b3935b87fef792c0"
+    },
+    "ToleranceTransfer.lean": {
+      "path": "solves/proofmesh-geometry/ToleranceTransfer.lean",
+      "git_blob": "cebb0875f71f74b4449dcefeb1da0bc32336282e"
+    },
+    "TranslationProof.lean": {
+      "path": "solves/proofmesh-geometry/TranslationProof.lean",
+      "git_blob": "eeeefacf37cb2ffb083ea30f8fb6ee0ce756a857"
+    },
+    "TwoPanels.lean": {
+      "path": "solves/proofmesh-geometry/TwoPanels.lean",
+      "git_blob": "6871401abe0cb02f561d58de4714855aaa1f7dc0"
+    },
+    "WindowCertificate.lean": {
+      "path": "solves/proofmesh-geometry/WindowCertificate.lean",
+      "git_blob": "b26bae04b1ee8fd7c23e82b7133716c430ab6545"
+    },
+    "delivered.py": {
+      "path": "solves/proofmesh-geometry/delivered.py",
+      "git_blob": "1154fc7da3e9c3c46c6ffccc4b9a231ff2359a6b"
+    },
+    "lake-manifest.json": {
+      "path": "solves/proofmesh-geometry/lake-manifest.json",
+      "git_blob": "aee38c9645e146ac25b88e06892378447823a1ba"
+    },
+    "lakefile.toml": {
+      "path": "solves/proofmesh-geometry/lakefile.toml",
+      "git_blob": "44b8f5c0d679d96d426bfa730260d0c79db1d51e"
+    },
+    "lean-toolchain": {
+      "path": "solves/proofmesh-geometry/lean-toolchain",
+      "git_blob": "00f848359b1cdaf7c12cd6b7acc5b4364752e154"
+    },
+    "paper.pdf": {
+      "path": "solves/proofmesh-geometry/paper.pdf",
+      "git_blob": "a6252f22d301483ac25c1f42ed499ecbaf1b4cb1"
+    },
+    "paper.tex": {
+      "path": "solves/proofmesh-geometry/paper.tex",
+      "git_blob": "644ea5c7fa2efd2a88ccc705a1a9d960b87554a0"
+    },
+    "preview.png": {
+      "path": "solves/proofmesh-geometry/preview.png",
+      "git_blob": "bc0e060bc8934d0d8b5bc85bf414032e6977020d"
+    },
+    "replay.txt": {
+      "path": "solves/proofmesh-geometry/replay.txt",
+      "git_blob": "b25cfd5f7075a5b1288d284af32ee3870e98989f"
+    },
+    "supports.py": {
+      "path": "solves/proofmesh-geometry/supports.py",
+      "git_blob": "8136f2feee5cb3fe5f4334338829b2b378f1bc0c"
+    }
+  },
+  "paper": {
+    "version": "v1",
+    "edition": "Author preprint, December 15, 2026",
+    "sha256": "8f99b567828badecaf12e511e1c3cc162beaefdd62eebe718c369e98924a6078",
+    "url": "https://github.com/sarveshkapre/discoveries/blob/cf9845d863256ecc461906d12301ea8c12a7ac0d/solves/proofmesh-geometry/paper.pdf"
+  },
+  "revision": "cf9845d863256ecc461906d12301ea8c12a7ac0d",
+  "site_pending": true
+}
