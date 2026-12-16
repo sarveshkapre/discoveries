@@ -1,0 +1,16 @@
+{
+  "independent_lower": 0.5022382640979547,
+  "independent_witness": 0.5022382640993912,
+  "load_vertices_checked": 17766,
+  "small_exhaustive": {
+    "labels": 8,
+    "planes": 14,
+    "structured": "1415/2048",
+    "shuffled": "7159/10240"
+  },
+  "rank_three_control": {
+    "affine_planes": 0.5062575188287292,
+    "shuffled_planes": 0.5122864009227359,
+    "absolute_difference": 0.006028882094006798
+  }
+}
