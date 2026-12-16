@@ -4,6 +4,8 @@ Sarvesh Kapre · December 15, 2026 · v1.0.0
 
 [Paper](paper.pdf) · [TeX](paper.tex) · [BibTeX](citation.bib) · [Proof files at a pinned revision](https://github.com/sarveshkapre/discoveries/tree/9d52a030239774a51b9f3aac0195b42f410a8d9e/solves/three-binomial-cube-multiplicities) · [Verification](replay.txt)
 
+Archived software DOI [10.5281/zenodo.25269265](https://doi.org/10.5281/zenodo.25269265) · [Download the proof ZIP](https://zenodo.org/records/25269265/files/three-binomial-cube-multiplicities-lean-v1.0.0.zip?download=1)
+
 A sum of three cubed binomials can vanish to order seven at one positive root. I study what an order-eight example would require. In the five-exponent case only finitely many normalized shapes can work, and the span must exceed one million.
 
 Lean proves that order eight or higher requires three nonzero input values with distinct normalized derivatives. Exact computations give the sharp bound seven through span 65. The general polynomial question remains open.

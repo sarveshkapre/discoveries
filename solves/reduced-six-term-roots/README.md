@@ -4,6 +4,8 @@ Sarvesh Kapre · December 15, 2026 · v1.0.0
 
 [Paper](paper.pdf) · [TeX](paper.tex) · [BibTeX](citation.bib) · [Proof files at a pinned revision](https://github.com/sarveshkapre/discoveries/tree/e12cd51799fdab278e7a54be2d6c4e9b6405c0db/solves/reduced-six-term-roots) · [Verification](replay.txt)
 
+Archived software DOI [10.5281/zenodo.25269007](https://doi.org/10.5281/zenodo.25269007) · [Download the proof ZIP](https://zenodo.org/records/25269007/files/reduced-six-term-roots-lean-v1.0.0.zip?download=1)
+
 A six-term reduction has at most three positive roots counting multiplicity whenever a > 2, 12(b − 2) ≥ 11(a − 2) and the offset and scale are positive. Large positive values of the linear coefficient parameter attain three. An example outside the range gives five.
 
 Lean checks a restricted exclusion and Wronskian lemmas. The full multiplicity argument uses a written proof and two exact calculations covering 95 boxes and 12,586 strata.

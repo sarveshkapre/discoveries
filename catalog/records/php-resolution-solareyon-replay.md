@@ -20,3 +20,4 @@ Proof complexity · 2026-12-15 · Replication
 - [Haken on total proof size](<https://doi.org/10.1016/0304-3975(85)90144-6>)
 - [Moon–Moser inequality, Theorem 4](<https://www.math.toronto.edu/swastik/courses/rutgers/graphtheory-F11/hom-inequalities.pdf>)
 - [Solareyon’s 156-line certificate](<https://gist.github.com/Solareyon/ce9f7f4e0c270c5b0e0fa3613bf4f46e/60400caed34b56d281cf841007ca05ae0e44c9be>)
+- [Archived proof supplement v1.0.0](<https://doi.org/10.5281/zenodo.25268907>)

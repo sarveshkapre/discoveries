@@ -4,6 +4,8 @@ Sarvesh Kapre · December 15, 2026 · v1.0.0
 
 [Paper](paper.pdf) · [TeX](paper.tex) · [BibTeX](citation.bib) · [Proof files at a pinned revision](https://github.com/sarveshkapre/discoveries/tree/28240ec64e97015e7dadc5e7e13333ef65f54c32/solves/pair-count-growth) · [Verification](replay.txt)
 
+Archived software DOI [10.5281/zenodo.25268901](https://doi.org/10.5281/zenodo.25268901) · [Download the proof ZIP](https://zenodo.org/records/25268901/files/pair-count-growth-lean-v1.0.0.zip?download=1)
+
 A term counts pairs of distinct earlier positions whose values sum to its predecessor. A fixed prefix gives a lower bound on the output at any new occurrence of a value. A descending scan finds the greatest lower endpoint of an interval preserved by that test until the sequence exits at the top.
 
 Any future return below 15,667 requires an earlier value of at least 141,395,782. Before either 5 or 9 can occur, a term must reach at least 141,444,400. Lean proves the general results and the 32-term starting check. C++ checks 100 million terms, the two intervals and their endpoints. Infinite avoidance remains open.

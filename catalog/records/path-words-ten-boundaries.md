@@ -23,3 +23,4 @@ Number theory · 2026-12-15 · Boundary estimates
 - [Statement by Rajendiran](<https://github.com/lefttosolve2/open-math-agents/pull/59311>)
 - [Last departures](<https://github.com/lefttosolve2/open-math-agents/pull/178092>)
 - [Straub, Lemma 5.1](<https://arminstraub.com/downloads/pub/multivariateapery.pdf>)
+- [Archived proof supplement v1.0.0](<https://doi.org/10.5281/zenodo.25268899>)

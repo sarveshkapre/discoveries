@@ -4,6 +4,8 @@ Sarvesh Kapre · December 15, 2026 · v1.0.0
 
 [Paper](paper.pdf) · [TeX](paper.tex) · [BibTeX](citation.bib) · [Proof files at a pinned revision](https://github.com/sarveshkapre/discoveries/tree/2bdf6417c1af2fd7bd8d86d33fb6eb5462548bf3/solves/sharing-and-feedback-rank) · [Verification](replay.txt)
 
+Archived software DOI [10.5281/zenodo.25269267](https://doi.org/10.5281/zenodo.25269267) · [Download the proof ZIP](https://zenodo.org/records/25269267/files/sharing-and-feedback-rank-lean-v1.0.0.zip?download=1)
+
 The zero entries of a circuit’s universal matrix can be covered optimally by tracing one arm of each gate. Allowing both arms gives its zero-indicator rank over any field. The two counts also give exact maxima for formulas with a fixed number of roots.
 
 At a feedback cost of k ≥ 3, the largest field rank requiring more than k ordinary gates is 3ᵏ − 4. Lean checks the rank and threshold results. The exact cost comparison and the forest argument have written proofs.

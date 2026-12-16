@@ -4,6 +4,8 @@ Sarvesh Kapre · December 13, 2026 · v1.0.0
 
 [Paper](paper.pdf) · [TeX](paper.tex) · [BibTeX](citation.bib) · [Proof files at a pinned revision](https://github.com/sarveshkapre/discoveries/tree/ee4fab56179b8a9608046deba53344b207512499/solves/debruijn-position-cycle) · [Verification](replay.txt)
 
+Archived software DOI [10.5281/zenodo.25268191](https://doi.org/10.5281/zenodo.25268191) · [Download the proof ZIP](https://zenodo.org/records/25268191/files/debruijn-position-cycle-lean-v1.0.0.zip?download=1)
+
 For each order from 25 through 32, a cyclic binary word gives a single cycle when each window is read as the next position. Eight exception lists totalling 70,247 bytes specify the words. The largest orbit visits 4,294,967,296 positions.
 
 Two checks agree on every order. Lean proves that the first return suffices, derives the overlap rule and checks an order-three example. The eight large orbits are computations outside Lean.

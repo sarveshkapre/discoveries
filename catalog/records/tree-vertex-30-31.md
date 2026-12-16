@@ -22,3 +22,4 @@ Graph theory · 2026-12-15 · Orders 30 and 31
 - [Riordan and Scott](<https://arxiv.org/abs/2609.15893v3>)
 - [Piguet and Stein](<https://arxiv.org/abs/0712.3382>)
 - [Erdős–Gallai bound](<https://arxiv.org/abs/1704.02866>)
+- [Archived proof supplement v1.0.0](<https://doi.org/10.5281/zenodo.25268390>)

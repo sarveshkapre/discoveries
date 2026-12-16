@@ -4,6 +4,8 @@ Sarvesh Kapre · December 15, 2026 · v1.0.0
 
 [Paper](paper.pdf) · [TeX](paper.tex) · [BibTeX](citation.bib) · [Proof files at a pinned revision](https://github.com/sarveshkapre/discoveries/tree/31149437731714de308924ff0d0a117ea309107b/solves/hybrid-binding-composition) · [Verification](replay.txt)
 
+Archived software DOI [10.5281/zenodo.25268780](https://doi.org/10.5281/zenodo.25268780) · [Download the proof ZIP](https://zenodo.org/records/25268780/files/hybrid-binding-composition-lean-v1.0.0.zip?download=1)
+
 For a fixed choice of ciphertext fields and an exposed master seed, full inclusion gives a universal binding guarantee in a specified class of combiners. Every proper choice has a counterexample when the ingredients may be designed together. A separate calculation gives the exact overlap probability for independent components.
 
 Eight Lean files check finite steps and an enumerator checks nine examples. The computational reductions are written arguments. The counterexample concerns a class of models and makes no finding about a deployed system.

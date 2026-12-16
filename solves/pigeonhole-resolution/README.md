@@ -4,6 +4,8 @@ Sarvesh Kapre · December 15, 2026 · v1.0.0
 
 [Paper](paper.pdf) · [TeX](paper.tex) · [BibTeX](citation.bib) · [Proof files at a pinned revision](https://github.com/sarveshkapre/discoveries/tree/0cc0f93aecfd320698fb1d9d4e4d787d855e6a71/solves/pigeonhole-resolution) · [Verification](replay.txt)
 
+Archived software DOI [10.5281/zenodo.25268907](https://doi.org/10.5281/zenodo.25268907) · [Download the proof ZIP](https://zenodo.org/records/25268907/files/pigeonhole-resolution-lean-v1.0.0.zip?download=1)
+
 In any non-tautological DAG-resolution refutation for n+1 pigeons and n ≥ 4 holes, every five rows and four columns contain a repeated collision input. Counting five-cliques gives a lower bound of 1/4 − O(1/n) on the fraction of distinct collision inputs used at least twice.
 
 Lean checks the local countermodel, capacity arithmetic and density implication under the stated hypotheses. The proof of the covering property and the schedule count are written arguments. The 130-line question remains open here.

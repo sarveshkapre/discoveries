@@ -4,6 +4,8 @@ Sarvesh Kapre · December 15, 2026 · v1.0.0
 
 [Paper](paper.pdf) · [TeX](paper.tex) · [BibTeX](citation.bib) · [Proof files at a pinned revision](https://github.com/sarveshkapre/discoveries/tree/73e547af3f2ff02111a1b23e968a9b1ea9e4a8a5/solves/parity-bruhat) · [Verification](replay.txt)
 
+Archived software DOI [10.5281/zenodo.25268903](https://doi.org/10.5281/zenodo.25268903) · [Download the proof ZIP](https://zenodo.org/records/25268903/files/parity-bruhat-lean-v1.0.0.zip?download=1)
+
 Fix a permutation of m letters at each vertex of a finite partial order. Insert the same k new largest letters into each word, preserving its old order. How small can k be if all required Bruhat comparisons must hold at once?
 
 For m ≥ 3 and a longest chain of L ≥ 1 steps, the sharp worst case is L(m − 2) + 1. At m = 2 it is the ceiling of L/2. For a given assignment, the solver returns earliest placements and a sequence of rank inequalities witnessing optimality. Four Lean modules check key implications.

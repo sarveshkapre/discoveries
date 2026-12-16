@@ -20,3 +20,4 @@ Combinatorics · 2026-12-15 · Finite audit
 - [Tableau criterion](<https://doi.org/10.37236/1246>)
 - [Pan, Skandera and Wang, Theorem 8.17](<https://arxiv.org/abs/2610.04809v2>)
 - [Separate formal treatment](<https://www.trureturing.org/research/psw-bruhat-increasing-bijection/>)
+- [Archived proof supplement v1.0.0](<https://doi.org/10.5281/zenodo.25268903>)

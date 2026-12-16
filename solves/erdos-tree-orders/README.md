@@ -4,6 +4,8 @@ Sarvesh Kapre · December 15, 2026 · v1.0.0
 
 [Paper](paper.pdf) · [TeX](paper.tex) · [BibTeX](citation.bib) · [Proof files at a pinned revision](https://github.com/sarveshkapre/discoveries/tree/7b828ca48b79d3bcec9910a2145bc0064c4ba86f/solves/erdos-tree-orders) · [Verification](replay.txt)
 
+Archived software DOI [10.5281/zenodo.25268390](https://doi.org/10.5281/zenodo.25268390) · [Download the proof ZIP](https://zenodo.org/records/25268390/files/erdos-tree-orders-lean-v1.0.0.zip?download=1)
+
 If at least half the vertices of a graph have degree at least half its order, must it contain every tree on at most half as many vertices? I give a computer-assisted proof for graphs on 28 through 33 vertices. Copies may have extra edges.
 
 Two generators agree on 30,220 tree types. All 21,805 remaining tree and cycle cases close. Lean checks the extension and counting lemmas. The finite search runs in Python and C++. The unrestricted problem and the stronger bound on tree edges are outside this result.

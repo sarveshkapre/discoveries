@@ -4,6 +4,8 @@ Sarvesh Kapre · December 15, 2026 · v1.0.0
 
 [Paper](paper.pdf) · [TeX](paper.tex) · [BibTeX](citation.bib) · [Proof files at a pinned revision](https://github.com/sarveshkapre/discoveries/tree/67e6bd752101c4eff4e7bdc9cea71a8496726588/solves/kursungoz-profiles) · [Verification](replay.txt)
 
+Archived software DOI [10.5281/zenodo.25268778](https://doi.org/10.5281/zenodo.25268778) · [Download the proof ZIP](https://zenodo.org/records/25268778/files/kursungoz-profiles-lean-v1.0.0.zip?download=1)
+
 The coefficients are log-concave for every two-part profile and for one part of size three or four with any number of singletons. The size-four inequalities are strict. For sums of products of d growing q-integers with arbitrary positive offsets, the minor at i and j increases weakly at every growth step when j ≥ (d−1)i.
 
 Twelve Lean modules check the two-part estimates, the rectangular rank comparison, the charge bound and all 32 size-four polynomial cases. A separate rational checker verifies 728 interpolation points. The paper gives the generating function identities and higher-dimensional decomposition.

@@ -4,6 +4,8 @@ Sarvesh Kapre · December 15, 2026 · v1.0.0
 
 [Paper](paper.pdf) · [TeX](paper.tex) · [BibTeX](citation.bib) · [Proof files at a pinned revision](https://github.com/sarveshkapre/discoveries/tree/88e7ed70535f4c5e4044291784a97957db27a374/solves/trifferent-asymptotic-estimates) · [Verification](replay.txt)
 
+Archived software DOI [10.5281/zenodo.25269413](https://doi.org/10.5281/zenodo.25269413) · [Download the proof ZIP](https://zenodo.org/records/25269413/files/trifferent-asymptotic-estimates-lean-v1.0.0.zip?download=1)
+
 Sample three independent words of a linear ternary code. When every column uses at most two coordinates in a basis of columns, the probability of missing a rainbow is at least (5/9)^(n/2). Only sums of tetracodes attain equality.
 
 A signed graph argument handles arbitrarily many rows. An independent enumeration proves the inequality for every generator of rank at most four. The general higher-rank question is open in this work.

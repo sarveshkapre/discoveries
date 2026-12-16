@@ -24,3 +24,4 @@ Graph theory · 2026-12-15 · Optimal cuts
 - [Rödl and Tuza](<https://doi.org/10.1016/0095-8956(85)90066-8>)
 - [Erdős 74](<https://www.erdosproblems.com/74>)
 - [External disproof](<https://github.com/tadamcz/erdos74/tree/e127ee587c7c91267eecdb3569443d2b0ad64b52>)
+- [Archived proof supplement v1.0.0](<https://doi.org/10.5281/zenodo.25269410>)

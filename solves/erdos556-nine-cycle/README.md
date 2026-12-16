@@ -4,6 +4,8 @@ Sarvesh Kapre · December 15, 2026 · v1.0.0
 
 [Paper](paper.pdf) · [TeX](paper.tex) · [BibTeX](citation.bib) · [Proof files at a pinned revision](https://github.com/sarveshkapre/discoveries/tree/d105e4ce35efa219195614c2d6af785ff474bbf5/solves/erdos556-nine-cycle) · [Verification](replay.txt)
 
+Archived software DOI [10.5281/zenodo.25268396](https://doi.org/10.5281/zenodo.25268396) · [Download the proof ZIP](https://zenodo.org/records/25268396/files/erdos556-nine-cycle-lean-v1.0.0.zip?download=1)
+
 Extend the recursive k-color construction with blocks of even size m ≥ 6 by one vertex. After d ≤ m − 2 arbitrary edge deletions, at least binom(m − d, 2) · (m − 2)! monochromatic cycles of length m + 1 pass through the new vertex. The minimum is exact. We classify the corresponding clique deletion sets and give local versions of the bound.
 
 With four blocks of eight, exactly 826,524 labeled extensions attain the minimum of 20,160 nine-cycles. Separately, the Toeplitz threshold is 2^(k − 1)(L − 1) + 1 for odd L ≥ 2^k + 1. The paper gives the graph proofs. Eight Lean modules check components and the explicit nine-cycle certificate. The unrestricted three-color problem at length nine remains open.

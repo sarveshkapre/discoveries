@@ -4,6 +4,8 @@ Sarvesh Kapre · December 15, 2026 · v1.0.0
 
 [Paper](paper.pdf) · [TeX](paper.tex) · [BibTeX](citation.bib) · [Proof files at a pinned revision](https://github.com/sarveshkapre/discoveries/tree/1b0e5135b28e9dccb2f949441916f468ad19a05c/solves/triangle-free-cut-obstructions) · [Verification](replay.txt)
 
+Archived software DOI [10.5281/zenodo.25269410](https://doi.org/10.5281/zenodo.25269410) · [Download the proof ZIP](https://zenodo.org/records/25269410/files/triangle-free-cut-obstructions-lean-v1.0.0.zip?download=1)
+
 How many edges must you remove from a triangle-free graph so that two colors suffice? I classified all maximizers up to relabeling through 21 vertices and proved when a third color can repair a nearly perfect cut.
 
 At orders 14 and 19 the maxima are 7 and 13. All six extremizers at these orders need four colors. At 15 and 20 the unique maximizers are balanced blow-ups of a pentagon. The C++ search and Python checks are separate from the four Lean modules. A proposed route to the square-root case of Erdős 74 fails because its blocks would be four-colorable.

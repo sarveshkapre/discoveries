@@ -21,3 +21,4 @@ Graph theory · 2026-12-15 · Cyclic colorings
 - [Jenssen and Skokan](<https://arxiv.org/abs/1608.05705>)
 - [Huang, Lu, Yang and Chen](<https://arxiv.org/abs/2609.07285>)
 - [Small Ramsey Numbers](<https://www.combinatorics.org/ojs/index.php/eljc/article/viewFile/DS1/pdf>)
+- [Archived proof supplement v1.0.0](<https://doi.org/10.5281/zenodo.25268396>)

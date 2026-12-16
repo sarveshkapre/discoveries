@@ -19,3 +19,4 @@ Discrete geometry · 2026-12-15 · Lattice packing
 - [Lean proofs](<https://github.com/sarveshkapre/discoveries/tree/2eaa1697f3b8bfcb34c8d936cbcd9b436707047d/solves/packing-4d-degree13>)
 - [Numerical data at MIT](<https://hdl.handle.net/1721.1/143590>)
 - [Original axis constraints](<https://arxiv.org/pdf/2206.15373#page=28>)
+- [Archived proof supplement v1.0.0](<https://doi.org/10.5281/zenodo.25268905>)

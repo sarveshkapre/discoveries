@@ -18,3 +18,4 @@ Combinatorics · 2026-12-13 · Finite construction
 - [Preprint](<https://github.com/sarveshkapre/discoveries/blob/2603e09e13a5f0b110570d051211badcbb62172d/solves/debruijn-position-cycle/paper.pdf>)
 - [Lean proofs](<https://github.com/sarveshkapre/discoveries/tree/ee4fab56179b8a9608046deba53344b207512499/solves/debruijn-position-cycle>)
 - [Registered problem](<https://github.com/lefttosolve2/open-math-agents/pull/22653>)
+- [Archived proof supplement v1.0.0](<https://doi.org/10.5281/zenodo.25268191>)

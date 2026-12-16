@@ -22,3 +22,4 @@ Graph theory · 2026-12-15 · Rooted cycle bound
 - [MathLab on Petersen covers](<https://hexagonmath.org/2612.01080v1>)
 - [Ducoffe and Dumitru](<https://arxiv.org/abs/2609.28594>)
 - [Garcia](<https://arxiv.org/abs/2609.04686>)
+- [Archived proof supplement v1.0.0](<https://doi.org/10.5281/zenodo.25268782>)

@@ -20,3 +20,4 @@ Information theory · 2026-12-15 · Numerical correction
 - [Carlen, Lieb and Loss](<https://arxiv.org/abs/math/0508096>)
 - [Czumaj, Kontogeorgiou and Paterson](<https://doi.org/10.1002/rsa.21114>)
 - [Anantharam and coauthors](<https://arxiv.org/abs/1304.6133>)
+- [Archived proof supplement v1.0.0](<https://doi.org/10.5281/zenodo.25269415>)

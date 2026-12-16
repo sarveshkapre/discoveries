@@ -4,6 +4,8 @@ Sarvesh Kapre · December 15, 2026 · v1.0.0
 
 [Paper](paper.pdf) · [TeX](paper.tex) · [BibTeX](citation.bib) · [Proof files at a pinned revision](https://github.com/sarveshkapre/discoveries/tree/a6f5c10ee4bfdd509cd6511633d6393ad6b356d1/solves/six-set-packings) · [Verification](replay.txt)
 
+Archived software DOI [10.5281/zenodo.25269263](https://doi.org/10.5281/zenodo.25269263) · [Download the proof ZIP](https://zenodo.org/records/25269263/files/six-set-packings-lean-v1.0.0.zip?download=1)
+
 Two exhaustive searches show that every packing of at least 99 six-sets on the same 58 points sharing 89 or more blocks with Boisclair’s example equals the original. The search uses its symmetries to fix one new block. The replacements may break every symmetry.
 
 The exchange bound is computational. Lean verifies the reduction and structural restrictions on 56 to 58 points. The minimum order for 100 blocks remains between 56 and 59 in this work.

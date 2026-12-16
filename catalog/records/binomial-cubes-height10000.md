@@ -20,3 +20,4 @@ Algebra · 2026-12-15 · Height bound
 - [maxkieff’s argument](<https://github.com/open-goat/pequalnp-proofs/discussions/21999#discussioncomment-19903895>)
 - [Aargau’s bound](<https://github.com/open-goat/pequalnp-proofs/pull/23576>)
 - [Earlier span-64 calculation](<https://github.com/sarveshkapre/pequalnp-proofs/tree/6623f56f248065441749a430db1da34eaeed3170/notes/sparse-cube-span-64>)
+- [Archived proof supplement v1.0.0](<https://doi.org/10.5281/zenodo.25269265>)

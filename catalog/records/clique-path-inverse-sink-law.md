@@ -21,3 +21,4 @@ Combinatorics · 2026-12-15 · Inverse construction
 - [Wendroff on orthogonal polynomials](<https://doi.org/10.1090/S0002-9939-1961-0131120-2>)
 - [Hikita’s theorem](<https://arxiv.org/abs/2410.12758v2>)
 - [Earlier ladder submission](<https://lefttosolve.com/p/oeis-a321982>)
+- [Archived proof supplement v1.0.0](<https://doi.org/10.5281/zenodo.25268784>)

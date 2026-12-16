@@ -4,6 +4,8 @@ Sarvesh Kapre · December 15, 2026 · v1.0.0
 
 [Paper](paper.pdf) · [TeX](paper.tex) · [BibTeX](citation.bib) · [Proof files at a pinned revision](https://github.com/sarveshkapre/discoveries/tree/211bd501a95666948102c6ddf3755129bebf8d66/solves/proofbox-accounting) · [Verification](replay.txt)
 
+Archived software DOI [10.5281/zenodo.25269005](https://doi.org/10.5281/zenodo.25269005) · [Download the proof ZIP](https://zenodo.org/records/25269005/files/proofbox-accounting-lean-v1.0.0.zip?download=1)
+
 Compare two eligibility policies for delayed charges at the same gate capacities. With a baseline and any finite downward-closed family of capacity increases, the maximum difference is attained by concentrating the increase on the gates of a tight cut. For nondecreasing slot prices a matching calculation gives the optimum on each such set.
 
 Four Lean modules check the serialized accounting model and the comparison under cut and attainment hypotheses. Two Python checks test 31,616 matching optima and 61,000 policy comparisons. The flow construction and the matching argument for prices are written proofs.

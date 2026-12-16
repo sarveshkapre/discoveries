@@ -4,6 +4,8 @@ Sarvesh Kapre · December 15, 2026 · v1.0.0
 
 [Paper](paper.pdf) · [TeX](paper.tex) · [BibTeX](citation.bib) · [Proof files at a pinned revision](https://github.com/sarveshkapre/discoveries/tree/fe24ef5eb7e7d8dec16bdeb81d30d95142ba6918/solves/two-query-permutation-channels) · [Verification](replay.txt)
 
+Archived software DOI [10.5281/zenodo.25269415](https://doi.org/10.5281/zenodo.25269415) · [Download the proof ZIP](https://zenodo.org/records/25269415/files/two-query-permutation-channels-lean-v1.0.0.zip?download=1)
+
 Read a permutation at a starting address. Use that answer to choose a permutation of addresses and read again. How much information can the separate two-read transcripts carry in total, compared with observing the full permutation once?
 
 The worst relative entropy ratio grows as log n / log log n, with leading constant one. The cyclic rule attains that scale. Its chi-square ratio tends to (3 + √5)/2. Four Lean modules check the star packing, counting and scalar steps of the written proof.

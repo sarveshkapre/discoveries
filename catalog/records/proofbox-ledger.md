@@ -20,3 +20,4 @@ Combinatorics · 2026-12-15 · Accounting
 - [Ford and Fulkerson on network flow](<https://doi.org/10.4153/CJM-1956-045-5>)
 - [Hannula on set functions](<https://doi.org/10.4230/LIPIcs.ICDT.2024.19>)
 - [Edmonds on the greedy algorithm](<https://doi.org/10.1007/BF01584082>)
+- [Archived proof supplement v1.0.0](<https://doi.org/10.5281/zenodo.25269005>)

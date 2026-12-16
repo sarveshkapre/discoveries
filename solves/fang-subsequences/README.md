@@ -4,6 +4,8 @@ Sarvesh Kapre · December 15, 2026 · v1.0.0
 
 [Paper](paper.pdf) · [TeX](paper.tex) · [BibTeX](citation.bib) · [Proof files at a pinned revision](https://github.com/sarveshkapre/discoveries/tree/e690bbe599a6c9619faa4dda5f70a77f6d8e3d67/solves/fang-subsequences) · [Verification](replay.txt)
 
+Archived software DOI [10.5281/zenodo.25268664](https://doi.org/10.5281/zenodo.25268664) · [Download the proof ZIP](https://zenodo.org/records/25268664/files/fang-subsequences-lean-v1.0.0.zip?download=1)
+
 There is an explicit 87-letter binary block whose every positive power has all most frequent subsequences longer than 733/1450 of the input. Padding yields the same lower bound for the limit inferior of the largest shortest-mode fraction over binary words. A deletion inequality gives a necessary condition on runs over any alphabet.
 
 The bound controls all occurrences across block boundaries, including ties and different cuts of one output. A finite run count and a second procedure agree on 107,970 outputs for the block. The paper gives a hand proof and makes no optimality claim.

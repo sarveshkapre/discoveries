@@ -4,6 +4,8 @@ Sarvesh Kapre · December 15, 2026 · v1.0.0
 
 [Paper](paper.pdf) · [TeX](paper.tex) · [BibTeX](citation.bib) · [Proof files at a pinned revision](https://github.com/sarveshkapre/discoveries/tree/e12cd51799fdab278e7a54be2d6c4e9b6405c0db/solves/tree-packing-theta) · [Verification](replay.txt)
 
+Archived software DOI [10.5281/zenodo.25269269](https://doi.org/10.5281/zenodo.25269269) · [Download the proof ZIP](https://zenodo.org/records/25269269/files/tree-packing-theta-lean-v1.0.0.zip?download=1)
+
 For the root lattice of integer vectors with N coordinates summing to zero, the Gaussian mass reaches 3/2 at a rescaled parameter tending to 0.6688795767. A convergent expansion gives the next two terms in 1/N. A tree-packing argument gives a separate bound for weighted graphs.
 
 The series expansion and lattice proofs are written arguments. Lean checks a product remainder and the Bernoulli endpoint. Rational computations bracket five finite cutoffs through N = 100,000.

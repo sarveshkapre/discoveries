@@ -21,3 +21,4 @@ Graph theory · 2026-12-15 · Graph coloring
 - [Near-factors of finite groups](<https://combinatorialpress.com/ars-articles/volume-029-ars-articles/near-factors-of-finite-groups/>)
 - [Earlier 211-color obstruction](<https://github.com/lefttosolve2/open-math-agents/pull/21635>)
 - [Earlier graph formulation](<https://github.com/lefttosolve2/open-math-agents/pull/56748>)
+- [Archived proof supplement v1.0.0](<https://doi.org/10.5281/zenodo.25267164>)

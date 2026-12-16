@@ -4,6 +4,8 @@ Sarvesh Kapre · December 15, 2026 · v1.0.0
 
 [Paper](paper.pdf) · [TeX](paper.tex) · [BibTeX](citation.bib) · [Proof files at a pinned revision](https://github.com/sarveshkapre/discoveries/tree/4dd0054f2664a38c897c30fef845dd52d868bae0/solves/connected-coloring-game) · [Verification](replay.txt)
 
+Archived software DOI [10.5281/zenodo.25267816](https://doi.org/10.5281/zenodo.25267816) · [Download the proof ZIP](https://zenodo.org/records/25267816/files/connected-coloring-game-lean-v1.0.0.zip?download=1)
+
 For any fixed nonempty graph H, there are connected base graphs whose corona with H needs n + 1 colors in connected play while a fixed number depending only on the order of H suffices in ordinary play. Alice starts in both games. The construction adds an unequal number of local neighbors to the two sides of a crown.
 
 The written proof gives both strategies, including a Bob win at each palette from 1 through n. For H with one vertex and n = 61, the resulting graph has 736 vertices. Alice wins the ordinary game with 60 colors. Connected play needs exactly 62. Six Lean modules verify component lemmas. A Python simulator checks sample plays. The complete theorem is proved in the paper.

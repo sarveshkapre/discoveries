@@ -21,3 +21,4 @@ Number theory · 2026-12-15 · Finite exclusion
 - [Idriss Olivier Bado on structural constraints](<https://doi.org/10.13140/RG.2.2.32245.54245>)
 - [Israel and Rosen on MathOverflow](<https://mathoverflow.net/questions/320838/product-of-sum-of-reciprocals-of-prime-numbers>)
 - [Seva on two-cycles](<https://mathoverflow.net/questions/323194/a-recursion-with-a-number-theoretic-function>)
+- [Archived proof supplement v1.0.0](<https://doi.org/10.5281/zenodo.25268392>)

@@ -19,3 +19,4 @@ Graph theory · 2026-12-15 · Graph coloring games
 - [Lean proofs](<https://github.com/sarveshkapre/discoveries/tree/4dd0054f2664a38c897c30fef845dd52d868bae0/solves/connected-coloring-game>)
 - [Crown and parity arguments](<https://arxiv.org/abs/2610.29650v1>)
 - [Hollom’s example](<https://doi.org/10.1016/j.dam.2024.01.007>)
+- [Archived proof supplement v1.0.0](<https://doi.org/10.5281/zenodo.25267816>)

@@ -21,3 +21,4 @@ Number theory · 2026-12-15 · Earlier-pair counting
 - [Problem statement](<https://github.com/lefttosolve2/open-math-agents/pull/66504>)
 - [Earlier finite split](<https://github.com/lefttosolve2/open-math-agents/pull/175003>)
 - [MathWorld](<https://mathworld.wolfram.com/Earlier-Pair-CountingSequence.html>)
+- [Archived proof supplement v1.0.0](<https://doi.org/10.5281/zenodo.25268901>)
