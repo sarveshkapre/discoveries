@@ -1,0 +1,546 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,hmargin=0.86in,vmargin=0.83in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={Rare labels, stopped scores and signs in polynomial products},pdfauthor={Sarvesh Kapre}}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\setlength{\emergencystretch}{1.6em}
+\begin{document}
+\begin{center}
+{\LARGE\bfseries Rare labels, stopped scores and signs\\[2pt]in polynomial products\par}
+\vspace{7pt}
+Sarvesh Kapre \quad December 15, 2026
+\end{center}
+\newcommand{\E}{\mathbb E}
+\newcommand{\tv}{\mathrm{TV}}
+\newcommand{\ind}{\mathrm{1}}
+\begin{abstract}
+How much can a randomized test guarantee from the information it actually
+records? For a pairwise uniform random map and an independent set of three-wise
+independent marks, we determine the limiting minimum hit probability at loads
+between one and two. We give an explicit error of order $M^{-1/2}$ for
+$M$ labels and describe the occupancy profiles of all near minimizers.
+Two other tests illustrate distinct issues. Early stopping preserves the
+population law of exchangeable scores, yet one pair of disjoint score laws
+needs 83,159 records for a decision with 75\% accuracy. For full polynomial
+outputs, five independent signed products suffice to identify every fixed
+wrap convention with probability above 95\%, uniformly in the degree.
+\end{abstract}
+
+\section{When does a random map hit a marked label?}
+Throw $M$ balls into $M$ boxes. Any two different balls land independently
+and uniformly, but the entire assignment $F$ can have structure. Independently
+draw a set $B$ of marked boxes. Each mark has probability $p$ and any three
+distinct mark indicators are independent. A hit occurs when an occupied box
+is marked. Both laws can use the same fixed geometry on the labels. Neither
+needs to be invariant under relabeling.
+
+Put $p=\lambda/M$, $\mu=(M-1)p$, and write $H_M(\lambda)$ for the
+infimum of the hit probability over these pairs of laws. For a real $v$ put
+\[
+ L_2(v)=\frac{11-2v}{24},\qquad L_3(v)=\frac{80-17v}{162},
+ \qquad L_*(v)=\min\{L_2(v),L_3(v)\}.
+\]
+\begin{theorem}\label{thm:limit}
+For each fixed $1<\lambda<2$, as $M$ tends to infinity through the integers,
+\[
+ H_M(\lambda)=\lambda L_*(\lambda)+O_\lambda(M^{-1/2}).
+\]
+The minimizing branch switches at $23/14$. The limiting guarantee crosses
+one half at $3/2$.
+\end{theorem}
+
+A law that usually puts balls in pairs is asymptotically optimal at the lower
+loads. Above the switch, the optimal mixture splits equally between maps
+close to permutations and maps that put balls in triples. Theorem~\ref{thm:shape}
+makes this description precise. It applies even when the law of the marks
+uses the same fixed geometry.
+
+The problem combines two familiar ideas. Binomial moments give bounds for
+unions of events \cite{pre}, while structured random maps may retain substantial
+dependence even when low-order marginals look uniform \cite{pt}. We keep the
+two stages separate. In particular, we condition on the presence of one specified
+label in the marked set before optimizing the count distribution.
+
+\subsection{Sampling at most three marks}
+Write $n_y=|F^{-1}(y)|$ and $J=|B|$. Expanding the occupancies as sums of
+indicators gives $\E n_y=1$ and
+$\operatorname{Cov}(n_y,n_z)=\ind_{y=z}-1/M$. Thus, for deterministic $v$,
+\begin{equation}\label{eq:variance}
+ \E\Big(\sum_y v_y(n_y-1)\Big)^2
+ =\sum_y v_y^2-\frac{(\sum_y v_y)^2}{M}\le\sum_y v_y^2 .
+\end{equation}
+If $J>0$, sample $r=\min(J,3)$ different marks in uniform random order,
+without looking at $F$. For $1\le r\le3$, let $q_r(\vec y)$ be
+the unconditional probability of sampling that ordered tuple with that
+length. Give repeated labels weight zero. Since selection of a specified
+marked tuple has conditional probability $1/(J)_r$ in the corresponding
+case, where $(J)_r=J(J-1)\cdots(J-r+1)$,
+\[
+ 0\le q_r(\vec y)\le p^r/r!= A_r/M^r,\qquad A_r=\lambda^r/r!.
+\]
+A sampled hit is a hit. The next estimate lets us compare the miss probability
+with a one-label expression even for a nonuniform tuple law.
+
+\begin{lemma}\label{lem:replace}
+Fix a coordinate $i$. Let $V$ depend on $F$ and the other $r-1$ labels.
+Suppose $\sum_{\vec y_{-i}}\E V^2\le (KM)^{r-1}$. Then
+\begin{equation}\label{eq:remove}
+ \left|\sum_{\vec y}q_r(\vec y)
+       \E[(n_{y_i}-1)V]\right|\le A_r K^{(r-1)/2}/\sqrt M .
+\end{equation}
+In particular this holds for products of one factor per remaining label
+when each lies in $[0,K]$ and sums over its label to at most $M$ for
+each $F$. It also holds for $|V|\le1$ with $K=1$.
+\end{lemma}
+\begin{proof}
+Fix the other labels. With $v_y$ the tuple weights along coordinate $i$,
+Cauchy--Schwarz and \eqref{eq:variance} bound the absolute contribution by
+$A_r M^{1/2-r}\sqrt{\E V^2}$. Sum and apply Cauchy--Schwarz to the
+$M^{r-1}$ choices of the other labels. For the product assertion, each
+factor has sum of squares at most $KM$. In this estimate the summation
+over the other labels includes repetitions.
+\end{proof}
+
+\subsection{Clipping with a fixed cutoff}
+Take $K=40$ and put
+\[
+ a_y=\min(n_y,K),\quad x_y=\ind_{n_y=0},\quad z_y=(a_y-1)_+,\quad
+ h(s)=\begin{cases}1-1/s&s\ge1,\\0&s=0.\end{cases}
+\]
+Then $x_y-z_y=1-a_y$ and $z_y=a_yh(a_y)$. Let
+$\tau=M^{-1}\E\sum_y(n_y-K)_+$. Write $a_i$ for $a_{y_i}$ in tuples and
+likewise for other factors. Keep track of the arithmetic--geometric mean
+deficit
+\[
+ D=\sum_{r=1}^3\sum_{\vec y} q_r(\vec y)
+ \E\left[\left(\prod_i a_i\right)
+ \left(\frac1r\sum_i h(a_i)^r-\prod_i h(a_i)\right)\right]\ge0 .
+\]
+For each $y$ take independent variables $S_y,J_y$ with
+$\Pr(S_y=s)=s\Pr(n_y=s)$ for $s\ge1$ and $J_y$ distributed as
+$J$ given $y\in B$. They have means $2-1/M$ and $1+\mu$, respectively,
+by pairwise independence within each stage.
+
+\begin{lemma}\label{lem:clip}
+For $1<\lambda<2$, the actual hit probability $H$ satisfies
+\begin{align}
+ H &\ge p\sum_y\E\left[\frac{1-h(S_y)^{\min(J_y,3)}}{J_y}\right]
+        +D-E_M-5\lambda\tau , \label{eq:reduce}\\
+ E_M&=\frac{\lambda+21\lambda^2/2+200\lambda^3/6}{\sqrt M}.\nonumber
+\end{align}
+\end{lemma}
+\begin{proof}
+In the sampled miss product $\prod_i x_i$ replace factors successively by
+$z_i$. Each difference equals $(1-n_i)V+(n_i-a_i)V$ for a product $V$
+of other $x$ and $z$ factors. The first term costs at most
+$A_r K^{(r-1)/2}/\sqrt M$ by Lemma~\ref{lem:replace}. For the second,
+bound $q_r$ by $A_r/M^r$ and sum at fixed $F$. Each other coordinate
+contributes at most $M$, since $x_y\le1$ and $z_y\le n_y$. Averaging
+gives a cost of at most $A_r\tau$.
+
+Replace $\prod_i z_i$ by the average of
+$a_i h(a_i)^r\prod_{j\ne i} a_j$, subtracting exactly the deficit
+recorded in $D$. In each term replace the other $r-1$ factors by one, in
+order. For an upper bound the difference $(a_j-1)V$ is at most
+$(n_j-1)V$ since all remaining factors are nonnegative. Each replacement
+therefore costs at most the same covariance bound. Finally
+$a_i h(a_i)^r\le n_i h(n_i)^r$.
+
+The covariance costs sum to at most $E_M$ because $\sqrt{40}<7$ and
+there are $2r-1$ replacements. The remaining cost is at most
+$\sum_r r A_r\tau\le5\lambda\tau$. Subtract the resulting miss bound
+from $\Pr(J>0)$. Conditional on $B$, each sampled coordinate is uniform
+on its $J$ labels. Thus an average of a single-coordinate function contributes
+a factor $1/J$ for each marked $y$. Independence of the stages and size
+biasing give \eqref{eq:reduce}.
+\end{proof}
+
+\subsection{The integer optimization}
+A positive integer law of mean $2-1/M$ is a mixture with mass $1/M$
+on the point mass at one and weight $(s-1)\Pr(S=s)$ on the following
+law for each $s\ge2$. The law puts probability $1/(s-1)$ on $s$ and the
+rest on one. For this component, the expected value of $1-h(S)^r$ is
+\[
+ b_s(r)=1-\frac{(s-1)^{r-1}}{s^r},\qquad
+ L_s(v)=(2-v)\frac{b_s(2)}2+(v-1)\frac{b_s(3)}3 .
+\]
+These definitions agree with $L_2,L_3$ above. For the point mass use
+$b_1(r)=1$ and the same formula for $L_1$. Put
+\[
+ \delta(j)=\frac{\ind_{j=1}+(j-3)_+}{96},\quad
+ G=\Pr(J=1)+\E[J(J-3)_+],\quad
+ w_s=\frac1M\sum_y s(s-1)\Pr(n_y=s)\quad(s\ge2).
+\]
+Thus $\sum_{s\ge2}w_s=1-1/M$. In the next display each $L$ is evaluated
+at $\mu$.
+
+\begin{proposition}\label{prop:finite}
+If $1<\lambda<2$ and $1\le\mu\le2$, then
+\begin{align}
+ H\ge\ &\lambda\left[L_*+\frac{4}{81M}+w_2(L_2-L_*)+w_3(L_3-L_*)
+                    +\frac1{400}\sum_{s\ge4}w_s\right]\nonumber\\
+ &\quad + G/96 + D - E_M. \label{eq:finite}
+\end{align}
+\end{proposition}
+\begin{proof}
+For every positive integer $j$ we have
+\begin{equation}\label{eq:sec}
+  b_s(\min(j,3))/j\ \ge\ L_s(j-1)+\delta(j).
+\end{equation}
+For $s\ge2$ the gap above the line at $j=1$ is
+$b_s(3)/3-1/s^2$. At $s=2$ this is $1/24$ and for $s\ge3$ use
+$b_s(3)\ge3/4$. Equality without a penalty holds at two and three. At
+four the gap is $(6b_s(2)-5b_s(3))/12\ge1/96$ because $b_s(2)\ge3/4$
+and $b_s(3)-b_s(2)=(s-1)/s^3\le1/8$. Subsequent increments of
+$b_s(3)/j$ increase, proving the bound for all $j\ge4$. The same check
+for $1/j$ covers $s=1$.
+
+At each label, mix the components of $S_y$ independently of $J_y$,
+then use the mean of $J_y$ in the affine part of \eqref{eq:sec}.
+Summing the penalties gives $p\sum_y\E\delta(J_y)=\E[J\delta(J)]=G/96$.
+The affine terms contribute $\lambda[L_1/M+\sum_{s\ge2}w_sL_s]$.
+For $\mu\in[1,2]$,
+\[
+ L_1\ge L_3+4/81,\quad L_s\ge L_3+1/400\ (s\ge4),\quad
+ L_s\ge L_3+1/400+5/158\ (s\ge41).
+\]
+Indeed $b_s(2),b_s(3)$ are nondecreasing for $s\ge3$ by differentiation.
+It suffices to substitute $s=1,4,41$ at $\mu=1,2$.
+The last improvement covers the entire clipping loss, since
+\[
+ s(s-1)-158(s-40)=(s-79)(s-80)\ge0
+\]
+at every integer $s$, and consequently $\sum_{s\ge41}w_s\ge158\tau$.
+Use $L_3\ge L_*$ in these comparisons and insert them into
+\eqref{eq:reduce}.
+\end{proof}
+
+\subsection{Attaining the limit}
+For $k=2$ or $3$ write $M=kt+s$, $0\le s<k$. Use a random permutation
+with probability $1-\alpha$. With probability $\alpha$ use $t$ labels
+$k$ times each and one further label $s$ times if $s>0$. Uniformly permute
+the labels and the input positions independently. Set
+\[
+ \alpha=\frac{M-1}{tk(k-1)+s(s-1)} .
+\]
+This is in $[0,1]$ for $M\ge8$. Two given inputs then coincide with
+probability $1/M$, and by symmetry every ordered output pair has probability
+$1/M^2$.
+
+Independently take a uniform $J$-subset with $J$ supported on
+$\{0,2,3,M\}$. Put $f_i=(M)_i p^i$ and choose masses
+\begin{align*}
+ u_M&=(f_3-2f_2+2f_1)/[M(M-2)(M-3)],\\
+ u_3&=(f_2-f_1-M(M-2)u_M)/3,\qquad
+ u_2=(f_1-3u_3-Mu_M)/2
+\end{align*}
+with the rest at zero. Direct substitution gives $\E(J)_i=f_i$ for
+$i=1,2,3$, so inclusion--exclusion gives three-wise independent Bernoulli
+marks. For fixed $1<\lambda<2$ we have
+$M^3u_M\to\lambda[(\lambda-1)^2+1]>0$ and
+\[
+ u_2=\lambda-\lambda^2/2+O_\lambda(1/M),\qquad
+ u_3=(\lambda^2-\lambda)/3+O_\lambda(1/M).
+\]
+All masses are therefore nonnegative for sufficiently large $M$.
+
+With $d$ occupied labels, the conditional miss probability for $j$ marks
+is $\binom{M-d}{j}/\binom Mj$. On the repeated-label draw, $d=M/k+O(1)$,
+and $\alpha=1/(k-1)+O(1/M)$. For $j=2,3$ this gives a hit probability
+$b_k(j)+O(1/M)$ after averaging over the two map choices. Consequently
+$H=\lambda L_k(\lambda)+O_\lambda(1/M)$. This and \eqref{eq:finite}
+prove the first assertion of Theorem~\ref{thm:limit}. The difference
+$L_3(v)-L_2(v)=(23-14v)/648$ gives the switch. Each branch times
+$\lambda$ increases on its interval and the first reaches one half at
+$3/2$. Independent thinning preserves three-wise independence, so the
+minimum hit probability cannot decrease as $p$ increases.
+
+\subsection{Which maps are almost optimal?}
+Define $X_s=M^{-1}\sum_{y:n_y=s}n_y$. This is the fraction of all inputs
+at boxes of size $s$ in one realization of the map. Write $e_1,e_2,e_3$
+for the three coordinate vectors.
+\begin{theorem}\label{thm:shape}
+For fixed $1<\lambda<2$, a sequence of admissible laws has
+$H-\lambda L_*(\lambda)\to0$ if and only if $G\to0$ and every
+subsequential weak limit of $(X_1,X_2,X_3)$ is supported on
+$e_1,e_2,e_3$ with respective masses
+\[
+ (u/2,\ 1-u,\ u/2).
+\]
+Here $u=0$ below $23/14$, $u=1$ above $23/14$, and $0\le u\le1$ at the
+switch. Every listed mixture occurs. This specifies the limiting occupancy
+fractions without specifying the geometry of the occupied labels.
+\end{theorem}
+\begin{proof}
+For necessity, \eqref{eq:finite} shows $G$, $D$ and $W=\sum_{s\ge4}w_s$ all
+tend to zero. The weight on the more expensive branch tends to zero
+away from the switch. Also $\E\sum_{s\ge4}X_s\le W/3$, and $\tau\to0$.
+
+Call an ordered pair bad if both occupancies lie in $\{1,2,3\}$ and they
+differ. In a bad pair the two $h$ values differ by at least $1/6$.
+For $r=2$ its contribution inside the expectation defining $D$ is at
+least $1/72$. For $r=3$ a bad first pair contributes at least $a_3/432$.
+Indeed, with $z_i=h(a_i)$ in this identity only,
+\[
+ \frac{z_1^3+z_2^3+z_3^3}{3}-z_1z_2z_3
+ =\frac{z_1+z_2+z_3}{6}\sum_{i<j}(z_i-z_j)^2,
+\]
+and $z_1+z_2\ge1/2$. To remove the factor $a_3$ against the bad-pair
+indicator, apply \eqref{eq:remove} with $K=1$ to $n_3-1$, then pay at
+most $A_3\tau$ for $n_3-a_3$ by summing over all triples. The probability
+of a bad first pair in a sample of length at least two is thus bounded
+by $432D+A_3/\sqrt M+A_3\tau=o(1)$.
+
+For $J=2,3$ any ordered marked pair is selected first with probability at
+least $1/6$. Larger $J$ contribute at most
+$\E[(J)_2\ind_{J\ge4}]\le3G$ to the expected number of pairs. Thus the
+expected number of bad marked pairs tends to zero. By stage independence and
+pairwise independence of the marks, this expectation is exactly
+\[
+ p^2\E[\#\{\text{bad ordered label pairs}\}]
+  =\lambda^2\E\sum_{\substack{1\le s,t\le3\\s\ne t}}\frac{X_sX_t}{st}.
+\]
+The three coordinates sum to one in the limit and their mixed products
+vanish in mean. Any weak limit must therefore be supported on the three
+vertices. Since $\E X_2=w_2$, $\E X_3=w_3/2$ and $w_2+w_3\to1$, the
+claimed masses follow.
+
+For sufficiency pass to any subsequence with a limiting profile law,
+possible by compactness. For each $F$, choose the smallest $k\in\{1,2,3\}$
+maximizing $X_k$. Then $\E(1-X_k)\to0$ and the probabilities of the three
+choices converge to the vertex masses. The condition on $G$ and the first
+two factorial moments force the same limiting masses at $J=2,3$ as in the
+construction above. All positive counts outside these two contribute
+$o(1)$ to the hit probability.
+
+In a sample of length $r=2,3$, successively replace $x_i$ in the miss
+product by $h(k)$. Indeed,
+\[
+ x_i-h(k)=-(n_i-1)/k+\epsilon_i,\qquad
+ |\epsilon_i|\le n_i\ind_{n_i\ne k}.
+\]
+The other factors and $1/k$ depend only on $F$ and the other labels, with
+absolute value at most one. Each step costs at most $A_r/\sqrt M$ by
+\eqref{eq:remove}, plus $A_r\E(1-X_k)$ by the tuple density bound.
+Thus the sampled miss mass for length $r$ equals
+$\Pr(\min(J,3)=r)\E h(k)^r+o(1)$. The discrepancy between sampled and
+actual hits is at most $\Pr(J\ge4)=o(1)$. Averaging over the vertex
+masses gives the limit
+$\lambda[(1-u)L_2(\lambda)+uL_3(\lambda)]$ as required. This applies on
+every convergent subsequence. To attain all mixtures at the switch,
+randomize between the two first-stage constructions using a common
+independently drawn mark law.
+\end{proof}
+
+\subsection{Two numerical checks}
+With $M=2^{256}$ let $p$ be the probability that a
+$\operatorname{Bin}(768,5/8)$ variable is at most 225. This is a
+synthetic marginal, chosen for its scale. Here $\lambda\approx1.5107902394$.
+Proposition~\ref{prop:finite} and the two explicit constructions give
+\[
+ \begin{aligned}
+ H_M(\lambda)&>0.50223826409939124810553017788962466788,\\
+ H_M(\lambda)&<0.50223826409939124810553017788962466830 .
+ \end{aligned}
+\]
+The unrounded enclosure has width less than $4.13\cdot10^{-37}$.
+For the same $M$, the constructed upper bound at $\lambda=3/2-2^{-118}$
+is below one half and the lower bound at $3/2+2^{-118}$ is above it.
+The program \texttt{refinements.py} uses rational numbers, cross-checks
+the constructed bounds against a separate moment calculation and repeats
+the comparison at 412 smaller size and load combinations.
+
+Individual laws at fixed load need not give the same probability. On the
+eight binary triples take a uniform permutation with probability $1/8$.
+Otherwise choose a uniform affine plane and put two balls at each of
+its four points in random order. The two-input law is uniform by symmetry
+and the collision probability $1/8$. At $p=1/4$ take $J$ on $\{0,2,4,8\}$
+with masses $(45,168,42,1)/256$ respectively, matching the first three
+factorial moments. At size four compare a uniform
+affine plane with a uniform four-subset. Use uniform subsets at all other
+sizes. The affine group acts transitively on ordered triples of distinct
+points, so both laws give the required three-wise marks. Enumeration
+over the 14 planes gives $1415/2048$ for structured marks and $7159/10240$
+for uniform subsets. Counts alone cannot distinguish these examples.
+
+\section{What a stopped record retains}
+Suppose there are $n$ potential binary outcomes. Let $S$ be their total
+number of successes. Assume exchangeability, so conditional on $S=s$ the
+placements of the successes are uniform. Stop at $k$ successes or
+$b=n-k+1$ failures, with $1\le k\le n$. Observe the boundary $Y$ and time
+$T$. This is the usual curtailed sampling rule \cite{stop}. Our example
+uses the 17-of-20 design motivated by the benchmark of Fluri et al.\
+\cite{fluri}. The population laws below are constructed examples.
+
+\begin{proposition}
+The distribution of $(Y,T)$ determines the population law of $S$.
+At $(n,k)=(20,17)$ the sharp inverse total variation factor is
+$120093060/1001$. For an extremal pair with equal prior probabilities,
+the least number of independent records giving at least $75\%$ optimal
+testing accuracy is exactly $83{,}159$.
+\end{proposition}
+\begin{proof}
+On the success side set $(a,c)=(k,s)$ and on the failure side set
+$(a,c)=(b,n-s)$. Counting the placements before and after the final
+observed trial gives
+\[
+ K_{(Y,t),s}=\frac{\binom{t-1}{a-1}\binom{n-t}{c-a}}{\binom nc}.
+\]
+A binomial coefficient is zero when its lower argument is out of range.
+The sides use disjoint columns of $K$. The $n+1$ terminal states give
+two square blocks. Write $\pi$ for the score distribution, $y=K\pi$,
+$j=n-t$, $i=c-a$, and $\pi^{(a)}_{a+i}$ for the mass at count $a+i$
+of the relevant outcome type. Within a block indexed by its boundary,
+\[
+ \frac{y_{Y,n-j}}{\binom{n-j-1}{a-1}}
+ =\sum_{i=0}^j\binom ji\frac{\pi^{(a)}_{a+i}}{\binom n{a+i}}.
+\]
+This is triangular with nonzero diagonal. Binomial inversion gives the
+entry of the inverse in row $i$ and column $j$ as
+$(-1)^{i-j}\binom n{a+i}\binom ij/\binom{n-j-1}{a-1}$ when $j\le i$,
+and zero otherwise.
+
+Let $v_i$ be the columns of $K^{-1}$. The norm on zero-sum differences
+is the classical column-diameter expression \cite{ipsen}
+\[
+ C=\max_{i,j}\tfrac12\|v_i-v_j\|_1,\qquad
+ \tv(\pi,\pi')\le C\tv(K\pi,K\pi').
+\]
+Indeed a zero-sum vector is half its $\ell^1$ norm times a difference of
+probability vectors, and their images are convex combinations of columns.
+Conversely, split $(v_i-v_j)/C$ for a maximizing pair into positive and
+negative parts. These are probability vectors since the inverse preserves
+mass. They have disjoint support and their observable distance is $1/C$.
+
+At $n=20,k=17$, taking the maximum of the 210 column pairs gives the
+stated constant at failure times 14 and 15. The exact inverse formula and a
+separate rational elimination agree. For the split pair the two observed
+laws $P,Q$ differ only in the following cells.
+\[
+\begin{array}{c|cc}
+ \text{failure time}&P&Q\\ \hline
+ 14&286/6004653&1573/40031020\\
+ 15&0&1001/120093060
+\end{array}
+\]
+On the support of $P$, $Q$ never exceeds $P$. Hence any sequence including
+the second cell selects $Q$, and otherwise selecting $P$ is optimal,
+with ties immaterial. For $m$ independent observations the error under
+equal priors is exactly $(1-1/C)^m/2$. Raising the numerator and denominator
+of $1-1/C$ to integer powers gives
+$(1-1/C)^{83158}>1/2\ge(1-1/C)^{83159}$.
+\end{proof}
+
+The full score law can thus be unstable while its mean is easy to estimate.
+For $T>1$ use the success fraction among the first $T-1$ trials, namely
+$(k-1)/(T-1)$ on success or $(T-b)/(T-1)$ on failure. For $T=1$ use
+the observed outcome. Conditional symmetry before the stopping trial
+makes this the conditional expectation of the first outcome. Its mean
+is $\E(S/n)$. Neither exchangeability nor inversion tells us the unobserved
+trials for an individual record.
+
+An independent audit can improve conditioning. With probability $r$ run all
+$n$ trials and retain the score. Otherwise retain $(Y,T)$. Record which
+arm was used. The new total variation distance is exactly
+$r\tv(\pi,\pi')+(1-r)\tv(K\pi,K\pi')$ because the arms are disjoint.
+The sharp inverse factor becomes $1/[r+(1-r)/C]$, with the same extremal
+pair. At $r=0.01$ it is about $99.92$. Under independent fair trials the
+extra expected cost, $r(n-\E T)$, is about $0.1200$ trials per record.
+Choosing the audit arm after seeing the stopping outcome would change
+the experiment.
+
+\section{When do polynomial products reveal all the signs?}
+Let $n\ge3$. Multiply two polynomials of degree less than $n$ over a
+finite field of odd characteristic and write $c_j$ for the ordinary
+product coefficients. For each $0\le j\le n-2$ a procedure reports
+$c_j+\sigma_jc_{n+j}$ with a fixed $\sigma_j\in\{-1,1\}$, and it reports
+$c_{n-1}$ unchanged. For example, reduction modulo $x^n+1$ uses all
+minus signs. The input operands and the whole output are visible.
+If $U$ wrapped positions have zero high coefficient in every test, then
+exactly $2^U$ sign vectors fit the observations from any member of the
+family. Two opposite signs agree exactly when $2c_{n+j}=0$.
+
+Fix a monic first operand of degree $n-1$ and take the second uniformly
+over all coefficient vectors in a field of size $q$. From the top down,
+the high coefficients are a triangular transformation with unit diagonal
+of the top $n-1$ coefficients of the second operand. They are jointly
+uniform. After $r$ independent tests the probability of identifying all
+signs is $(1-q^{-r})^{n-1}$. With $n=256,q=3329$ \cite{nist} this gives
+about $92.6250\%$ for one test and $99.9977\%$ for two. We specify our own
+diagnostic distributions throughout.
+
+\begin{theorem}
+Over a prime field of order $q>n$, draw every coefficient of both operands
+independently and uniformly from $\{-1,1\}$, afresh on every test. Five
+tests give success probability at least $31177/32768>95\%$. Four give
+at most $15/16$.
+\end{theorem}
+\begin{proof}
+A high coefficient with $h$ contributing products is a sum of $h$
+independent fair signs, since each input coefficient appears at most
+once in that sum. It vanishes only at even $h=2k$, with probability
+$p_k=\binom{2k}k/4^k$. The prime exceeds the largest possible absolute
+sum. The overlap of length two alone gives failure probability at least
+$2^{-4}$ for four tests.
+
+For five tests bound failure by $\sum_{1\le k\le(n-1)/2}p_k^5$. Put
+$R_k=(2k+3)p_k^5/3$. The ratio $p_{k+1}/p_k=(2k+1)/(2k+2)$ gives
+$p_k^5+R_{k+1}\le R_k$ for $k\ge1$. To check this, expand
+$2k(2k+2)^5-(2k+5)(2k+1)^5$ in $k-1$ and observe the nonnegative
+coefficients. Thus the sum is at most $p_1^5+R_2=1591/32768$.
+\end{proof}
+
+Sharper bounds at a fixed $n$ follow from pairwise independence across
+different diagonals. In the bipartite graph on the two coefficient arrays,
+edges $i+j=d$ form a matching. Two different diagonals form a forest.
+Every two alternating steps move the first index by the same nonzero
+difference, precluding a cycle. Edge products of independent vertex signs
+on a forest are jointly uniform since each prescribed edge pattern permits
+one free sign per component. Hence the two coefficient sums are independent.
+
+Writing $a_k=p_k^r$, $m=\sum a_k$ and $V=\sum a_k(1-a_k)$ over the
+even overlaps, we obtain
+\[
+ 1-m\le\Pr(U=0)\le
+ \min\left\{1-m+\sum_{i<j}a_i a_j,\ \frac{V}{V+m^2},\ 1-2^{-r}\right\}.
+\]
+The upper bounds use two-term inclusion--exclusion, Cauchy--Schwarz
+on $U\ind_{U>0}$ and the shortest even overlap. At dimension 256 they
+give at most $6.841\%$ for one signed test and an interval
+$[95.320\%,95.378\%]$ for five. In 8,192 seeded suites the first five tests
+identified every sign in 7,832 suites. Those counts illustrate sampling
+variation. The theorem concerns this particular random design. An
+all-ones pair distinguishes all fixed signs deterministically in a single
+test when the prime exceeds $n$.
+
+\section*{Reproduction and scope}
+The \href{https://github.com/sarveshkapre/discoveries/tree/f24213c0814357a876d8c043d41b7d0192558e15/solves/benchmark-measurements}{proof package} contains six Lean modules and eight
+reproducible reports. Lean checks the covariance and scalar estimates,
+several stability inequalities, the inverse bound given a column diameter,
+the product overlap identity, sign identification in one position and
+the discrete tail estimate. The conditioning arguments, asymptotic
+classification, combinatorial constructions and executable calculations
+are separate. Run \texttt{python3 -IB replay.py} for the reports. The
+two earlier rare-label calculations retain the weaker growing-cutoff
+estimate for comparison. The tighter constants are in
+\texttt{refinements.json}. The programs use synthetic inputs and no
+external system measurements.
+
+Sarvesh Kapre directed the research. OpenAI Codex developed the arguments,
+refinements, code and formal checks and drafted the manuscript. The claims
+are proposed for review. No priority claim or inference about the behavior
+of a deployed system follows from the examples.
+
+\begin{thebibliography}{9}
+\bibitem{pre} A. Pr\'ekopa, \href{https://doi.org/10.1287/opre.38.2.227}{Sharp bounds on probabilities using linear programming}, Operations Research 38 (1990), 227--239.
+\bibitem{pt} M. P\v{a}tra\c{s}cu and M. Thorup, \href{https://arxiv.org/abs/1011.5200}{The power of simple tabulation hashing}, arXiv 1011.5200.
+\bibitem{stop} M. DeVeaux, M. J. Kane and D. Zelterman, \href{https://arxiv.org/abs/1508.01264}{A stopped negative binomial distribution}, arXiv 1508.01264.
+\bibitem{fluri} L. Fluri et al., \href{https://arxiv.org/abs/2607.18538}{CryptanalysisBench}, arXiv 2607.18538. The test design motivated our stopping example.
+\bibitem{ipsen} I. C. F. Ipsen and T. M. Selee, \href{https://doi.org/10.1137/090752948}{Ergodicity coefficients defined by vector norms}, SIAM J. Matrix Anal. Appl. 32 (2011).
+\bibitem{nist} National Institute of Standards and Technology, \href{https://doi.org/10.6028/NIST.FIPS.203}{FIPS 203}, Section 2.4 (2024).
+\end{thebibliography}
+\end{document}
