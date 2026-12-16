@@ -155,6 +155,19 @@ Our [joint papers and verification notes](collaborations/README.md) include resu
 <table>
 <tr>
 <td width="50%" valign="top">
+<a href="solves/selective-policy-observation/paper.pdf"><img src="solves/selective-policy-observation/preview.png" alt="First page of The cost of sharing a completion across missing coordinates" width="480"></a>
+<p><strong><a href="solves/selective-policy-observation/paper.pdf">The cost of sharing a completion across missing coordinates</a></strong><br>
+Preprint v1 · <a href="solves/selective-policy-observation/README.md">Lean and verification</a></p>
+</td>
+<td width="50%" valign="top">
+<p><strong><a href="catalog/records/shared-completion-rectangles.md">Two blanks and a missing lookup</a></strong></p>
+<p>A partially filled grid admits many ways to complete the entries. Charge a nonconstant line its length. How much extra cost can arise when every direction must use the same completion?</p>
+<p>Four totals give the exact binary answer on any rectangle. For n rows and m columns, both at least two, the largest possible extra cost is nm if the dimensions have a common factor greater than one. Otherwise it is nm − 1. A separate comparison certifies 101 extra lookups across 166 finite grids.</p>
+<p><a href="solves/selective-policy-observation/citation.bib">BibTeX</a> · <a href="solves/selective-policy-observation/replay.txt">Lean replay</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 <a href="solves/proofmesh-geometry/paper.pdf"><img src="solves/proofmesh-geometry/preview.png" alt="First page of Sharp row bounds for contact times of translating simplices" width="480"></a>
 <p><strong><a href="solves/proofmesh-geometry/paper.pdf">Sharp row bounds for contact times of translating simplices</a></strong><br>
 Preprint v1 · <a href="solves/proofmesh-geometry/README.md">Lean and verification</a></p>
