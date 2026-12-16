@@ -4,6 +4,9 @@ Dates follow the public contribution records. Pull-request opening and merge dat
 
 ## 2026-12-15
 
+- [Sharp sizes for contact certificates](<records/sharp-contact-supports.md>) · Lean and written proof
+- [Exact contact times along a translation](<records/proofmesh-rigid-translation.md>) · Lean proof
+- [A translated tetrahedron loses two faces](<records/proofmesh-translated-export.md>) · Lean and measurement
 - [A sharp limit for shared label scores](<records/atlas-assignment-ceiling.md>) · Lean proof
 - [The cost of selecting a scoring table](<records/atlas-assignment-information.md>) · Proof and computation
 - [When reversing the order is optimal](<records/atlas-assignment-two-experts.md>) · Proof and computation

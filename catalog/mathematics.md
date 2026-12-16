@@ -1,6 +1,6 @@
 # Mathematics
 
-325 public records. Each title opens the statement, evidence and review history.
+328 public records. Each title opens the statement, evidence and review history.
 
 ## Accounting
 
@@ -145,6 +145,10 @@
 ## Construction estimate
 
 - [The distance cost of changing the port counts](<records/trifferent-refined-base.md>) · Rational certificates · 2026-12-15
+
+## Convex geometry
+
+- [Sharp sizes for contact certificates](<records/sharp-contact-supports.md>) · Lean and written proof · 2026-12-15
 
 ## Counterexample
 
@@ -457,6 +461,10 @@
 ## Matrix congruence
 
 - [Cubic scaling without commuting matrices](<records/path-words-ordered-products.md>) · Written proof and exact tests · 2026-12-15
+
+## Mesh geometry
+
+- [A translated tetrahedron loses two faces](<records/proofmesh-translated-export.md>) · Lean and measurement · 2026-12-15
 
 ## Method comparison
 
@@ -789,6 +797,10 @@
 
 - [Separated shifts in the path coefficient](<records/path-words-isolated-shifts.md>) · Corollary and finite checks · 2026-12-15
 - [Checking both ends of the known interval](<records/packing-six-known-interval.md>) · Bound and example verified in Lean · 2026-12-15
+
+## Verified geometry
+
+- [Exact contact times along a translation](<records/proofmesh-rigid-translation.md>) · Lean proof · 2026-12-15
 
 ## Verifier reduction
 
