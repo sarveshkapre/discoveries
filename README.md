@@ -144,9 +144,11 @@ These submissions await independent review. Their Lean files cover the specific 
 
 ## Collaboration with Sunidhi Ashtekar
 
+**[Universal maximizers of weighted divisor sums](collaborations/switkay-divisor-maxima/paper.pdf)** · Joint preprint, 20 December 2026. Exactly seven integers satisfy [Switkay’s condition](https://oeis.org/A328549). The list skips 120 and returns at 2520, disproving the proposed initial segment. [Proof, partial Lean verification and citation](collaborations/switkay-divisor-maxima/README.md)
+
 The [joint manuscript index](collaborations/sunidhiashtekar/manuscripts/README.md) lists 41 coauthored papers and verification notes, with sources, prior work and editorial status for each.
 
-Our two latest notes identify [the first two exceptions to a squared-totient bound](collaborations/sunidhiashtekar/manuscripts/squared-totients/README.md) and establish [a sharp threshold for large character degrees](collaborations/sunidhiashtekar/manuscripts/solvable-sylow/README.md).
+Two earlier notes identify [the first two exceptions to a squared-totient bound](collaborations/sunidhiashtekar/manuscripts/squared-totients/README.md) and establish [a sharp threshold for large character degrees](collaborations/sunidhiashtekar/manuscripts/solvable-sylow/README.md).
 
 The [working research collection](collaborations/working-notes/README.md) includes Sunidhi’s partial proofs, computational searches, Boolean model audits and ten studies in machine learning and perception. Its [question index](collaborations/working-notes/QUESTIONS.md) links the evidence and unresolved steps for each problem.
 

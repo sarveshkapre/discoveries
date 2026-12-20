@@ -1,0 +1,240 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=1.08in,headheight=14pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,fancyhdr,xcolor}
+\definecolor{ink}{HTML}{143D52}
+\usepackage[colorlinks=true,urlcolor=ink,linkcolor=ink,citecolor=ink]{hyperref}
+\hypersetup{pdftitle={Universal maximizers of weighted divisor sums},pdfauthor={Sunidhi Ashtekar and Sarvesh Kapre}}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\color{ink}Ashtekar and Kapre}
+\fancyhead[R]{\small\color{ink}Universal maximizers of weighted divisor sums}
+\fancyfoot[L]{\footnotesize\color{ink}PREPRINT \quad v1 \quad 20 December 2026}
+\fancyfoot[R]{\small\thepage}
+\renewcommand{\headrulewidth}{0.3pt}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newcommand{\av}[2]{\mathcal{M}_{#1,#2}}
+\newcommand{\oeisentry}[1]{\href{https://oeis.org/A#1}{A#1}}
+\newcommand{\sect}[1]{\section*{\color{ink}#1}}
+\setlength{\parskip}{3pt}
+\raggedbottom
+\begin{document}
+\thispagestyle{plain}
+\begin{center}
+{\small\color{ink} NUMBER THEORY \quad / \quad PREPRINT V1 \quad / \quad 20 DECEMBER 2026}\\[15pt]
+{\LARGE\bfseries Universal maximizers of weighted divisor sums}\\[11pt]
+{\large Sunidhi Ashtekar \qquad Sarvesh Kapre}
+\end{center}
+\begin{abstract}
+For which integers $n$ does every real $k\le 0$ admit an exponent $e>0$ for which
+$\sigma_k(x)/x^e$ attains its global maximum at $n$? We answer a question of
+Hal M. Switkay by proving that two tests suffice. The integer must be a least
+common multiple of consecutive integers starting at one, and it must pass the
+maximization test at $k=0$. Exactly seven integers satisfy both conditions.
+The answer skips $120$ and returns at $2520$, disproving the proposed
+initial-segment property.
+\end{abstract}
+\sect{1. The question}
+Write $\sigma_k(x)=\sum_{d\mid x}d^k$ for $x$ a positive integer. Call $n$
+\emph{universal} if
+\[
+ \forall k\in(-\infty,0]\quad \exists e>0\quad \forall x\in\mathbb Z_{>0}
+ \qquad \frac{\sigma_k(x)}{x^e}\le\frac{\sigma_k(n)}{n^e}.
+\]
+The exponent may depend on $k$, and ties are allowed. Put
+$L_m=\operatorname{lcm}(1,2,\ldots,m)$.
+\begin{theorem}\label{main}
+An integer $n\ge1$ is universal if and only if $n=L_m$ for some $m\ge1$
+and $n$ satisfies the displayed condition at $k=0$. The complete list is
+\[
+\boxed{1,\quad 2,\quad 6,\quad 12,\quad 60,\quad 2520,\quad 720720.}
+\]
+\end{theorem}
+Switkay asked this question in the comments to \oeisentry{328549} \cite{S}.
+He conjectured that the answers form an initial segment of the sequence
+defined there by four record conditions. For example, $120$ occurs before
+$2520$ in the entry. Yet $120$ contains the prime power $8$ and misses $7$.
+This single inversion rules it out for sufficiently negative $k$.
+
+At $k=0$ one is maximizing the divisor count with a power penalty, the
+classical problem of superior highly composite numbers \cite{R,N}. The problem for fixed negative $k$ belongs to Ramanujan's generalized theory.
+The step needed here is to compare the prime-power tests across \emph{all}
+those parameters. We give a self-contained argument.
+
+\paragraph{Two related lists.}
+The intersection in \oeisentry{095921} uses ordinary highly composite numbers.
+Here the stronger requirement at zero matters. For instance $840=L_8$
+occurs in that intersection but fails our test. The question about all
+$k\le0$ also differs from deciding whether the four conditions defining
+\oeisentry{328549} have any solutions beyond the terms displayed in that
+entry. Our proof does not assume completeness of either list.
+\newpage
+\sect{2. The prime-power test}
+Let $s=-k\ge0$. For a prime $p$ and integer $j\ge1$ define
+\begin{align*}
+ H_s(p,j)
+ &=\frac{1}{\log p}\log
+   \frac{1+p^{-s}+\cdots+p^{-js}}{1+p^{-s}+\cdots+p^{-(j-1)s}}\\
+ &=\frac{1}{\log p}\log\!\left(1+\frac{1}{p^s+p^{2s}+\cdots+p^{js}}\right).
+\end{align*}
+Increasing the exponent of $p$ from $j-1$ to $j$ changes the logarithm of the
+objective by $(H_s(p,j)-e)\log p$. The numbers $H_s(p,j)$ are positive and
+strictly decreasing in $j$. Call $p^j$ included when $p^j\mid n$ and excluded
+otherwise.
+
+For $n>1$ the necessary and sufficient condition at fixed $s$ is
+\begin{equation}\label{pair}
+ H_s(p,j)\ge H_s(q,i)
+ \qquad(p^j\text{ included},\ q^i\text{ excluded}).
+\end{equation}
+Indeed, comparing $n$ with $n/p$ and $nq$ bounds $e$ above by each last
+included value and below by each first excluded value. Monotonicity extends
+these bounds to all pairs. Conversely take $e$ to be the smallest included
+value. Each local factor is maximal at the exponent in $n$. Multiplicativity
+then gives the global maximum, since comparing any two integers involves
+only finitely many primes. For $n=1$ use $e=1$, as $\sigma_{-s}(x)\le x$.
+
+\paragraph{The two endpoints.}
+At zero we have $H_0(p,j)=\log(1+1/j)/\log p$. At the other end,
+\[
+ H_s(p,j)\sim \frac{(p^j)^{-s}}{\log p}\qquad (s\longrightarrow\infty)
+\]
+for each fixed $p,j$, by factoring $p^{js}$ out of the sum and using
+$\log(1+z)\sim z$. If $p^j>q^i$, the ratio of the two sides of
+\eqref{pair} tends to zero. Hence every included prime power must be smaller
+than every excluded one. Equality is impossible by unique factorization.
+Taking $m$ to be the largest included prime power gives $n=L_m$.
+Conversely, the prime powers dividing $L_m$ are exactly those at most $m$.
+
+\paragraph{Averages.}
+For $0<a<b$ write $\av{a}{b} f=(b-a)^{-1}\int_a^b f(x)\,dx$. Define
+\[
+ K_0(x)=1/x,\qquad K_s(x)=\frac{s}{\exp(sx)-1}\quad(s>0).
+\]
+With $a=j\log p$ and $b=(j+1)\log p$ we get
+$H_s(p,j)=\av{a}{b}K_s$. For $s=0$ integrate $1/x$. For $s>0$ use the
+primitive $F_s(x)=\log(1-\exp(-sx))$ and the geometric sum formula.
+Thus the order of the prime powers gives the order of the left endpoints.
+The next lemma shows why it suffices to compare the averages at zero.
+\newpage
+\sect{3. Comparing the averages}
+\begin{lemma}\label{compare}
+Suppose $0<a<b$, $a<c<d$ and $\av{a}{b}K_0\ge\av{c}{d}K_0$.
+Then $\av{a}{b}K_s\ge\av{c}{d}K_s$ for every $s>0$.
+\end{lemma}
+\begin{proof}
+If $b\le d$, then $a+t(b-a)\le c+t(d-c)$ for $0\le t\le1$.
+Apply the decreasing function $K_s$ and integrate in $t$.
+
+Suppose instead that $a<c<d<b$. The key is that $K_s(x)=g(1/x)$ for the
+increasing convex function $g(y)=s/(\exp(s/y)-1)$ on $y>0$. To check this,
+write $u=s/y$. Differentiation gives
+\[
+ g'(y)=\frac{u^2e^u}{(e^u-1)^2},\qquad
+ g''(y)=\frac{u^3e^u}{s(e^u-1)^3}
+          \big((u-2)e^u+u+2\big).
+\]
+The expression in parentheses and its first derivative vanish at zero.
+Its second derivative is $ue^u>0$ for $u>0$.
+
+Draw the secant line $\alpha y+\beta$ through the graph of $g$ at $1/d$
+and $1/c$. Its slope $\alpha$ is nonnegative. Convexity places the graph
+below the line between those two points and above its extension elsewhere.
+Consequently
+\[
+ R(x)=K_s(x)-\alpha/x-\beta
+ \begin{cases}
+ \le 0 & (c\le x\le d),\\
+ \ge 0 & (0<x<c\ \text{or}\ x>d).
+ \end{cases}
+\]
+Adding the two outer integrals can only increase the integral of $R$.
+Dividing the nonpositive inner integral by the longer length also increases
+it weakly. In particular,
+\[
+ \av{a}{b}R\ \ge\ \frac{1}{b-a}\int_c^d R(x)\,dx
+ \ \ge\ \av{c}{d}R .
+\]
+Add back the constant and use the hypothesis for $\alpha K_0$.
+\end{proof}
+
+For $n=L_m>1$ passing the test at zero, take any pair in \eqref{pair}.
+Set $a=\log(p^j)$, $b=a+\log p$, $c=\log(q^i)$ and $d=c+\log q$.
+Then $a<c$ and the test at zero gives the hypothesis of Lemma~\ref{compare}.
+This proves \eqref{pair} for all $s>0$ and completes the equivalence in
+Theorem~\ref{main}.
+
+\paragraph{Why the gap matters.}
+To see an explicit failure at $n=120$, put $s=10$.
+Comparing with $60$ forces $e\le H_{10}(2,3)$ and comparing with $840$
+forces $e\ge H_{10}(7,1)$. These requirements are incompatible. Indeed,
+\[
+ \left(1+\frac{1}{2^{10}+4^{10}+8^{10}}\right)^3
+       <1+\frac{1}{7^{10}},\qquad 7<2^3 .
+\]
+Taking logarithms gives $H_{10}(2,3)<H_{10}(7,1)$.
+In contrast, $2520=L_9$ contains every prime power through $9$. Once the
+zero test is checked, the lemma rules out any reversal at an intermediate
+parameter. No sampling of real exponents is needed.
+\newpage
+\sect{4. The seven integers}
+First let $m\ge128$ and write $2^{h+1}\le m<2^{h+2}$ with $h\ge6$.
+Bertrand's postulate gives a prime $2^h<p\le2^{h+1}$. Thus $p$ is
+included and $2^{h+2}$ is excluded. But
+\[
+ H_0(p,1)<1/h<H_0(2,h+2).
+\]
+For the second inequality put $B_h=(1+1/(h+2))^h$. We have
+$B_6=(9/8)^6>2$. Writing $z=h+3$, Bernoulli's inequality gives
+\[
+ \frac{B_{h+1}}{B_h}=(1+1/z)(1-1/z^2)^h
+ \ \ge\ (1+1/z)(1-h/z^2)=1+\frac{2z+3}{z^3}>1.
+\]
+This excludes the entire tail.
+
+For the remaining cases $H_0(p,j)>r/t$ is equivalent to
+$(j+1)^t>j^t p^r$, with the same equivalence for $<$. On the left below,
+$r/t$ separates the included values above it from the excluded values
+below it. For each prime through $P$, the first prime beyond $m$, check the
+last included power if present and the first excluded power. Larger primes
+have smaller first values. On the right, the indicated powers witness
+$H_0(p,1)<r/t<H_0(q,j)$.
+\begin{center}
+\begin{tabular}{@{}rrrr@{\qquad\qquad}rrrr@{}}
+\multicolumn{4}{c}{\textbf{Pass}}&\multicolumn{4}{c}{\textbf{Fail}}\\
+\cmidrule(r{2em}){1-4}\cmidrule{5-8}
+$m$&$L_m$&$P$&$r/t$&$m$&$p$&$q^j$&$r/t$\\
+\midrule
+2&2&3&2/3 & 7&7&$2^3$&2/5\\
+3&6&5&3/5 & 8&7&$3^2$&4/11\\
+4&12&5&1/2 & 11--15&11&$2^4$&3/10\\
+5--6&60&7&3/7 & 17--31&17&$2^5$&1/4\\
+9--10&2520&11&1/3 & 32--63&31&$2^6$&2/9\\
+16&720720&17&4/15 & 64--127&61&$2^7$&2/11\\
+\bottomrule
+\end{tabular}
+\end{center}
+Together with $L_1=1$, this finishes the classification.\hfill\qedsymbol
+
+\small
+\paragraph{Provenance and verification.}
+Ashtekar's \href{https://github.com/lefttosolve2/open-math-agents/pull/228690}{Lean counterexample}
+to the four-condition list motivated this investigation. A
+\href{https://github.com/lefttosolve2/open-math-agents/pull/231230}{second submission}
+addresses that same list. Kapre directed the follow-up. OpenAI Codex developed
+the classification, drafted the proof and wrote the checks. The supplement
+formalizes Lemma~\ref{compare} in terms of primitive slopes, the inequality at $s=10$, the two ingredients
+of the tail bound and the table arithmetic. The reduction from divisor sums
+and the assembly of Theorem~\ref{main} are written arguments.
+\begingroup
+\renewcommand{\refname}{\large\color{ink}References}
+\begin{thebibliography}{9}\small
+\setlength{\itemsep}{0pt}
+\bibitem{S} H. M. Switkay, comment of 4 November 2019 on \oeisentry{328549},
+\emph{The On-Line Encyclopedia of Integer Sequences}. See also \oeisentry{002201} and \oeisentry{095921}.
+\bibitem{R} S. Ramanujan, Highly composite numbers, annotated by J.-L. Nicolas and G. Robin,
+\emph{Ramanujan J.} \textbf{1} (1997), 119--153.
+\bibitem{N} J.-L. Nicolas, \href{https://wwwhomes.uni-bielefeld.de/achim/HCN/hcnrevisited.pdf}{On highly composite numbers},
+in \emph{Ramanujan Revisited}, Academic Press, 1988, 215--244.
+\end{thebibliography}
+\endgroup
+\end{document}
