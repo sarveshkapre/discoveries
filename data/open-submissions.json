@@ -1057,5 +1057,155 @@
       "crypto-conjura/crypto-conjura.github.io#335"
     ],
     "reviewNote": "The submission proposes c/0113 as a revision to c/0095. Lean covers six finite steps. The probabilistic argument awaits review and the computational question stays open."
+  },
+  {
+    "id": "crypto-0011",
+    "title": "Bound formula size and local rounds from logarithmic independence",
+    "problem": "Crypto Conjura c/0011",
+    "field": "Cryptography",
+    "domain": "Cryptography",
+    "result": "Open submission to Crypto Conjura. The proposed bound awaits independent review.",
+    "kind": "Proof submission",
+    "status": "Under review",
+    "date": "2026-12-15",
+    "method": null,
+    "links": [
+      {
+        "label": "Original question",
+        "url": "https://aicr.info/c/0011/"
+      },
+      {
+        "label": "GitHub submission",
+        "url": "https://github.com/crypto-conjura/crypto-conjura.github.io/pull/336"
+      }
+    ],
+    "prs": [
+      "crypto-conjura/crypto-conjura.github.io#336"
+    ]
+  },
+  {
+    "id": "crypto-0040",
+    "title": "Bound direct product success under a shared time limit",
+    "problem": "Crypto Conjura c/0040",
+    "field": "Cryptography",
+    "domain": "Cryptography",
+    "result": "Open submission to Crypto Conjura. The proposed bound awaits independent review.",
+    "kind": "Proof submission",
+    "status": "Under review",
+    "date": "2026-12-15",
+    "method": null,
+    "links": [
+      {
+        "label": "Original question",
+        "url": "https://aicr.info/c/0040/"
+      },
+      {
+        "label": "GitHub submission",
+        "url": "https://github.com/crypto-conjura/crypto-conjura.github.io/pull/337"
+      }
+    ],
+    "prs": [
+      "crypto-conjura/crypto-conjura.github.io#337"
+    ]
+  },
+  {
+    "id": "crypto-0100",
+    "title": "Bound what joint compression of parity samples can preserve",
+    "problem": "Crypto Conjura c/0100",
+    "field": "Cryptography",
+    "domain": "Cryptography",
+    "result": "Open submission to Crypto Conjura. The proposed bound awaits independent review.",
+    "kind": "Proof submission",
+    "status": "Under review",
+    "date": "2026-12-15",
+    "method": null,
+    "links": [
+      {
+        "label": "Original question",
+        "url": "https://aicr.info/c/0100/"
+      },
+      {
+        "label": "GitHub submission",
+        "url": "https://github.com/crypto-conjura/crypto-conjura.github.io/pull/338"
+      }
+    ],
+    "prs": [
+      "crypto-conjura/crypto-conjura.github.io#338"
+    ]
+  },
+  {
+    "id": "crypto-0099",
+    "title": "Give the preprocessor the circuit and update the space bound",
+    "problem": "Crypto Conjura c/0099",
+    "field": "Cryptography",
+    "domain": "Cryptography",
+    "result": "Open submission to Crypto Conjura. The proposed bound awaits independent review.",
+    "kind": "Proof submission",
+    "status": "Under review",
+    "date": "2026-12-15",
+    "method": null,
+    "links": [
+      {
+        "label": "Original question",
+        "url": "https://aicr.info/c/0099/"
+      },
+      {
+        "label": "GitHub submission",
+        "url": "https://github.com/crypto-conjura/crypto-conjura.github.io/pull/339"
+      }
+    ],
+    "prs": [
+      "crypto-conjura/crypto-conjura.github.io#339"
+    ]
+  },
+  {
+    "id": "crypto-0041",
+    "title": "Test the one-quarter barrier for fixed directories",
+    "problem": "Crypto Conjura c/0041",
+    "field": "Cryptography",
+    "domain": "Cryptography",
+    "result": "Open submission to Crypto Conjura. The proposed bound awaits independent review.",
+    "kind": "Proof submission",
+    "status": "Under review",
+    "date": "2026-12-15",
+    "method": null,
+    "links": [
+      {
+        "label": "Original question",
+        "url": "https://aicr.info/c/0041/"
+      },
+      {
+        "label": "GitHub submission",
+        "url": "https://github.com/crypto-conjura/crypto-conjura.github.io/pull/340"
+      }
+    ],
+    "prs": [
+      "crypto-conjura/crypto-conjura.github.io#340"
+    ]
+  },
+  {
+    "id": "crypto-0079",
+    "title": "Bound the cost of hidden audits from random bit OT",
+    "problem": "Crypto Conjura c/0079",
+    "field": "Cryptography",
+    "domain": "Cryptography",
+    "result": "Open submission to Crypto Conjura. The proposed bound awaits independent review.",
+    "kind": "Proof submission",
+    "status": "Under review",
+    "date": "2026-12-15",
+    "method": null,
+    "links": [
+      {
+        "label": "Original question",
+        "url": "https://aicr.info/c/0079/"
+      },
+      {
+        "label": "GitHub submission",
+        "url": "https://github.com/crypto-conjura/crypto-conjura.github.io/pull/341"
+      }
+    ],
+    "prs": [
+      "crypto-conjura/crypto-conjura.github.io#341"
+    ]
   }
 ]

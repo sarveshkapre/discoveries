@@ -1,0 +1,17 @@
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'PlaneApproximation.clearing_from_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying StarClearing
+Kernel checked: StarClearing
+'PlaneApproximation.MarkedType.Pair.representative' depends on axioms: [propext, Quot.sound]
+'PlaneApproximation.MarkedType.Triple.representative' depends on axioms: [propext, Quot.sound]
+replaying MarkedType
+Kernel checked: MarkedType
+'PlaneApproximation.ErrorEndpoints.exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlaneApproximation.ErrorEndpoints.squareFree_of_le' does not depend on any axioms
+'PlaneApproximation.ErrorEndpoints.type_capacity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlaneApproximation.ErrorEndpoints.no_two_by_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlaneApproximation.ErrorEndpoints.two_rows' depends on axioms: [propext, Quot.sound]
+'PlaneApproximation.ErrorEndpoints.three_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlaneApproximation.ErrorEndpoints.affine' depends on axioms: [propext, Quot.sound]
+replaying ErrorEndpoints
+Kernel checked: ErrorEndpoints

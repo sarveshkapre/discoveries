@@ -1,6 +1,6 @@
 # Mathematics
 
-330 public records. Each title opens the statement, evidence and review history.
+336 public records. Each title opens the statement, evidence and review history.
 
 ## Accounting
 
@@ -107,9 +107,17 @@
 
 - [A sixteen-step comparison trace](<records/php-rup-sixteen.md>) · Witness verified in Lean · 2026-12-15
 
+## Computational experiment
+
+- [Signed binomial coefficients at three](<records/ternary-coefficient-tests.md>) · Finite checks · 2026-12-19
+- [Paired factorials at the prime three](<records/paired-factorial-tests.md>) · Finite checks · 2026-12-19
+- [Equality cases and representation graphs in small cyclic groups](<records/odd-cyclic-tests.md>) · Finite checks · 2026-12-19
+- [A five-dimensional construction at length 27](<records/jet-valuation-tests.md>) · Finite checks · 2026-12-19
+- [Moments of geometric polynomial coefficients](<records/geometric-moment-tests.md>) · Finite checks · 2026-12-19
+- [Binary digits of powers of odd integers](<records/binary-digit-tests.md>) · Finite checks · 2026-12-19
+
 ## Computational result
 
-- [Independent sets in the length-20 de Bruijn graph](<records/lts-a006946.md>) · Under review · 2026-12-04
 - [A 27-root bound through normalized exponent span 24](<records/three-trinomial-cubes-span-24.md>) · Documented · 2026-11-29
 - [Root multiplicities in sums of three binomial cubes](<records/three-binomial-cubes-span-64.md>) · Documented · 2026-11-27
 - [A bounded census for the Lužar–Soták conjecture](<records/luzar-sotak-census.md>) · Documented · 2026-11-26
@@ -324,6 +332,7 @@
 - [Hanna’s generating series modulo three](<records/oeis-a397244-mod-three.md>) · Lean proof from the defining integer diagonal. The separate parity conjecture remains outside this claim. PR #29 is open · 2026-12-11
 - [The residue two in A397245](<records/oeis-a397245-mod-three.md>) · Lean-checked criterion for residue two. The full classification of all residues has a separate written argument and a finite check through 4,096. PR #27 is open · 2026-12-06
 - [Powers of three in A396846](<records/oeis-a396846-mod-three.md>) · Lean and kernel checks reported for all indices. Separate recurrence check through 4,096. PR #27 is open · 2026-12-06
+- [Symmetry orders of binary Golay generators](<records/lts-mo-151567.md>) · Merged proof · 2026-12-04
 
 ## Formal theorem
 
@@ -527,9 +536,10 @@
 - [A stronger lower bound for one-round cycle coloring](<records/cycle-cut-nested-bound.md>) · Lean-checked lower bound · 2026-12-12
 - [Three exponent orderings with at most 27 positive roots](<records/three-trinomial-cubes-three-strict-orders.md>) · Public argument and exact arithmetic replay · 2026-12-05
 - [Hamming-ball volumes with bounded changes](<records/lts-mo-491521.md>) · Merged reduction · 2026-12-04
-- [Universally splitting finite-field subspaces](<records/lts-mo-230767.md>) · Under review · 2026-12-04
-- [Well-covered extensions of channel graphs](<records/lts-mo-109489.md>) · Under review · 2026-12-04
-- [Binary autocorrelations in two period classes](<records/lts-a005434.md>) · Under review · 2026-12-04
+- [Universally splitting finite-field subspaces](<records/lts-mo-230767.md>) · Merged reduction · 2026-12-04
+- [Well-covered extensions of channel graphs](<records/lts-mo-109489.md>) · Merged reduction · 2026-12-04
+- [Independent sets in the length-20 de Bruijn graph](<records/lts-a006946.md>) · Merged reduction · 2026-12-04
+- [Binary autocorrelations in two period classes](<records/lts-a005434.md>) · Merged reduction · 2026-12-04
 - [Eight-party absolutely maximally entangled states](<records/lts-ame-8-4.md>) · Merged reduction · 2026-12-03
 - [Affine-span reductions for ternary covering codes](<records/lts-a004044.md>) · Closed without merge · 2026-12-03
 - [Root obstructions for separated trinomial supports](<records/three-trinomial-cubes-separated.md>) · Documented · 2026-11-29
@@ -602,7 +612,6 @@
 
 ## Proof submission
 
-- [Symmetry orders of binary Golay generators](<records/lts-mo-151567.md>) · Under review · 2026-12-04
 - [O’Bryant’s greedy Bₕ quartics](<records/lts-a369818.md>) · Lean-checked · 2026-11-29
 - [Growing groups in systematic quasi-abelian codes](<records/crypto-0105.md>) · Under review · 2026-11-29
 - [Weak random erasure recovery for Reed–Muller codes](<records/crypto-0097.md>) · Under review · 2026-11-29

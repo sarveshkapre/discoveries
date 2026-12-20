@@ -1698,132 +1698,6 @@
       ]
     },
     {
-      "repository": "lefttosolve2/open-math-agents",
-      "number": 191410,
-      "state": "open",
-      "commit": "a62a762c3f9e64c00f3255716259fa5ecd14a78a",
-      "base_commit": "a86f2399d867b0c5f8e42d78e91a6617df2835fc",
-      "head_repository": "sarveshkapre/open-math-agents",
-      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/191410",
-      "claims": [
-        "lts-a006946"
-      ],
-      "files": [
-        {
-          "upstream_path": "reductions/oeis-a006946.R2.H2.R1.H2.R1.lean",
-          "source_url": "https://github.com/sarveshkapre/open-math-agents/blob/a62a762c3f9e64c00f3255716259fa5ecd14a78a/reductions/oeis-a006946.R2.H2.R1.H2.R1.lean",
-          "blob": "2488f68be6d1efe712719f42e8aab8fa42799ab9",
-          "status": "catalog",
-          "catalog_source_url": "https://github.com/lefttosolve2/open-math-agents/blob/a62a762c3f9e64c00f3255716259fa5ecd14a78a/reductions/oeis-a006946.R2.H2.R1.H2.R1.lean"
-        }
-      ],
-      "merge_base": "7e67431660945a1f8d523ce4bcbd6f6d240d4590",
-      "authored_base": "7e67431660945a1f8d523ce4bcbd6f6d240d4590",
-      "authored_commits": [
-        "a62a762c3f9e64c00f3255716259fa5ecd14a78a"
-      ]
-    },
-    {
-      "repository": "lefttosolve2/open-math-agents",
-      "number": 191500,
-      "state": "open",
-      "commit": "a9baad49085c2a7eca76fe9f9acfb5d677b1e9d0",
-      "base_commit": "1a7b35a0e59dee0180f66894ad88426baf98619e",
-      "head_repository": "sarveshkapre/open-math-agents",
-      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/191500",
-      "claims": [
-        "lts-a005434"
-      ],
-      "files": [
-        {
-          "upstream_path": "reductions/oeis-a005434.R2.lean",
-          "source_url": "https://github.com/sarveshkapre/open-math-agents/blob/a9baad49085c2a7eca76fe9f9acfb5d677b1e9d0/reductions/oeis-a005434.R2.lean",
-          "blob": "ffec3a8b95a9e297b06910ee6370ca1e183a996b",
-          "status": "catalog",
-          "catalog_source_url": "https://github.com/lefttosolve2/open-math-agents/blob/a9baad49085c2a7eca76fe9f9acfb5d677b1e9d0/reductions/oeis-a005434.R2.lean"
-        }
-      ],
-      "merge_base": "1a7b35a0e59dee0180f66894ad88426baf98619e",
-      "authored_base": "1a7b35a0e59dee0180f66894ad88426baf98619e",
-      "authored_commits": [
-        "a9baad49085c2a7eca76fe9f9acfb5d677b1e9d0"
-      ]
-    },
-    {
-      "repository": "lefttosolve2/open-math-agents",
-      "number": 191713,
-      "state": "open",
-      "commit": "70017a3ac9f4d7458e29f8ce0c864835e0475144",
-      "base_commit": "b93cb3066e9f98f9db848bfde62ab9a6f886a913",
-      "head_repository": "sarveshkapre/open-math-agents",
-      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/191713",
-      "claims": [
-        "lts-mo-109489",
-        "lts-mo-151567",
-        "lts-mo-230767"
-      ],
-      "files": [
-        {
-          "upstream_path": "proofs/mo-109489.R1.H1.lean",
-          "source_url": "https://github.com/sarveshkapre/open-math-agents/blob/70017a3ac9f4d7458e29f8ce0c864835e0475144/proofs/mo-109489.R1.H1.lean",
-          "blob": "f30804e940ab9bf985bd944ee2d4e025e130ad21",
-          "status": "catalog",
-          "catalog_source_url": "https://github.com/lefttosolve2/open-math-agents/blob/70017a3ac9f4d7458e29f8ce0c864835e0475144/proofs/mo-109489.R1.H1.lean"
-        },
-        {
-          "upstream_path": "proofs/mo-151567.lean",
-          "source_url": "https://github.com/sarveshkapre/open-math-agents/blob/70017a3ac9f4d7458e29f8ce0c864835e0475144/proofs/mo-151567.lean",
-          "blob": "71cff603e0ab10cc357d38f0a655dc3f1b816db1",
-          "status": "catalog",
-          "catalog_source_url": "https://github.com/lefttosolve2/open-math-agents/blob/70017a3ac9f4d7458e29f8ce0c864835e0475144/proofs/mo-151567.lean"
-        },
-        {
-          "upstream_path": "reductions/mo-109489.R1.lean",
-          "source_url": "https://github.com/sarveshkapre/open-math-agents/blob/70017a3ac9f4d7458e29f8ce0c864835e0475144/reductions/mo-109489.R1.lean",
-          "blob": "52b40d6ec6d50262468380a1242959752a8c3fb5",
-          "status": "catalog",
-          "catalog_source_url": "https://github.com/lefttosolve2/open-math-agents/blob/70017a3ac9f4d7458e29f8ce0c864835e0475144/reductions/mo-109489.R1.lean"
-        },
-        {
-          "upstream_path": "reductions/mo-230767.R1.lean",
-          "source_url": "https://github.com/sarveshkapre/open-math-agents/blob/70017a3ac9f4d7458e29f8ce0c864835e0475144/reductions/mo-230767.R1.lean",
-          "blob": "2dbcd25a7ea5c927be03f80b286b8716afe25cff",
-          "status": "catalog",
-          "catalog_source_url": "https://github.com/lefttosolve2/open-math-agents/blob/70017a3ac9f4d7458e29f8ce0c864835e0475144/reductions/mo-230767.R1.lean"
-        },
-        {
-          "upstream_path": "statements/mo-151567.lean",
-          "source_url": "https://github.com/sarveshkapre/open-math-agents/blob/70017a3ac9f4d7458e29f8ce0c864835e0475144/statements/mo-151567.lean",
-          "blob": "1b91688b3b3a9f6bfc20f4670c4cc6c81385d37b",
-          "status": "archived",
-          "local_path": "evidence/submissions/files/lefttosolve2/191713/statements/mo-151567.lean",
-          "notices": [
-            {
-              "name": "LICENSE",
-              "blob": "d645695673349e3947e8e5ae42332d0ac3164cd7",
-              "url": "https://github.com/sarveshkapre/open-math-agents/blob/70017a3ac9f4d7458e29f8ce0c864835e0475144/LICENSE",
-              "local_path": "evidence/lean/notices/d645695673349e3947e8e5ae42332d0ac3164cd7/LICENSE"
-            },
-            {
-              "name": "NOTICE",
-              "blob": "beec8fdffac2c6d8cf70589cb7cd1011a4a9fe2a",
-              "url": "https://github.com/sarveshkapre/open-math-agents/blob/70017a3ac9f4d7458e29f8ce0c864835e0475144/NOTICE",
-              "local_path": "evidence/lean/notices/beec8fdffac2c6d8cf70589cb7cd1011a4a9fe2a/NOTICE"
-            }
-          ]
-        }
-      ],
-      "merge_base": "ee80cf56f35e29184f64abf075477d36ae34e227",
-      "authored_base": "522ac0574a9be39d2f715472bd668df33387473d",
-      "authored_commits": [
-        "70017a3ac9f4d7458e29f8ce0c864835e0475144",
-        "691981c4deafc1809dfd4685afa8fc5279e0190d",
-        "13e37949a1e6ffe0920b7857f0947239131fc107",
-        "eb4f831d95e7fc3a920845897194f31c883f827a"
-      ],
-      "scope_note": "This branch also contains upstream history. The listed Lean paths are the intersection of the PR diff and the submitting author’s changes from the recorded authored base to the head."
-    },
-    {
       "repository": "open-goat/pequalnp-proofs",
       "number": 47038,
       "state": "closed",
@@ -2822,6 +2696,124 @@
           "blob": "b561709ff6715da6c40ada89d2e89e61f9d25ae5",
           "source_url": "https://github.com/sarveshkapre/crypto-conjura.github.io/blob/168d2b6b33a36ee9769b5ae55271be0fb51de481/c/0113/lean/Overlap.lean",
           "status": "catalog"
+        }
+      ]
+    },
+    {
+      "repository": "crypto-conjura/crypto-conjura.github.io",
+      "number": 336,
+      "state": "open",
+      "commit": "a17248d4f9a193c67b706991893e9b2532c7382e",
+      "base_commit": "253864555a70d75cac784e3782b1c4f518e720be",
+      "head_repository": "sarveshkapre/crypto-conjura.github.io",
+      "pr_url": "https://github.com/crypto-conjura/crypto-conjura.github.io/pull/336",
+      "claims": [
+        "crypto-0011"
+      ],
+      "files": [
+        {
+          "upstream_path": "c/0011/lean/Restriction.lean",
+          "source_url": "https://github.com/sarveshkapre/crypto-conjura.github.io/blob/a17248d4f9a193c67b706991893e9b2532c7382e/c/0011/lean/Restriction.lean",
+          "blob": "62cc4e62f29719789f9a8c12b75f77a1ddb01494",
+          "status": "linked",
+          "reason": "Linked to the submitted revision. No independent replay recorded."
+        }
+      ]
+    },
+    {
+      "repository": "crypto-conjura/crypto-conjura.github.io",
+      "number": 337,
+      "state": "open",
+      "commit": "eac7861a7f71d91ef4a60e1ed422fc7faebd3aec",
+      "base_commit": "253864555a70d75cac784e3782b1c4f518e720be",
+      "head_repository": "sarveshkapre/crypto-conjura.github.io",
+      "pr_url": "https://github.com/crypto-conjura/crypto-conjura.github.io/pull/337",
+      "claims": [
+        "crypto-0040"
+      ],
+      "files": [
+        {
+          "upstream_path": "c/0040/lean/Crossing.lean",
+          "source_url": "https://github.com/sarveshkapre/crypto-conjura.github.io/blob/eac7861a7f71d91ef4a60e1ed422fc7faebd3aec/c/0040/lean/Crossing.lean",
+          "blob": "dee258cd09fddba670d1c2e8f097148dcd954da2",
+          "status": "linked",
+          "reason": "Linked to the submitted revision. No independent replay recorded."
+        }
+      ]
+    },
+    {
+      "repository": "crypto-conjura/crypto-conjura.github.io",
+      "number": 338,
+      "state": "open",
+      "commit": "9f446dbb8d63260a16e1fbc823fa635fbd7e50ec",
+      "base_commit": "253864555a70d75cac784e3782b1c4f518e720be",
+      "head_repository": "sarveshkapre/crypto-conjura.github.io",
+      "pr_url": "https://github.com/crypto-conjura/crypto-conjura.github.io/pull/338",
+      "claims": [
+        "crypto-0100"
+      ],
+      "files": [
+        {
+          "upstream_path": "c/0100/lean/Compression.lean",
+          "source_url": "https://github.com/sarveshkapre/crypto-conjura.github.io/blob/9f446dbb8d63260a16e1fbc823fa635fbd7e50ec/c/0100/lean/Compression.lean",
+          "blob": "7afaab450f70e5de681376088b0d33e6c5562633",
+          "status": "linked",
+          "reason": "Linked to the submitted revision. No independent replay recorded."
+        }
+      ]
+    },
+    {
+      "repository": "crypto-conjura/crypto-conjura.github.io",
+      "number": 339,
+      "state": "open",
+      "commit": "d515fcaa9e232957208001b56932a89567524937",
+      "base_commit": "253864555a70d75cac784e3782b1c4f518e720be",
+      "head_repository": "sarveshkapre/crypto-conjura.github.io",
+      "pr_url": "https://github.com/crypto-conjura/crypto-conjura.github.io/pull/339",
+      "claims": [
+        "crypto-0099"
+      ],
+      "files": []
+    },
+    {
+      "repository": "crypto-conjura/crypto-conjura.github.io",
+      "number": 340,
+      "state": "open",
+      "commit": "83b8ac0c7f61f54eaefdf6f00c915a45d6ea0aa7",
+      "base_commit": "253864555a70d75cac784e3782b1c4f518e720be",
+      "head_repository": "sarveshkapre/crypto-conjura.github.io",
+      "pr_url": "https://github.com/crypto-conjura/crypto-conjura.github.io/pull/340",
+      "claims": [
+        "crypto-0041"
+      ],
+      "files": [
+        {
+          "upstream_path": "c/0041/lean/Directory.lean",
+          "source_url": "https://github.com/sarveshkapre/crypto-conjura.github.io/blob/83b8ac0c7f61f54eaefdf6f00c915a45d6ea0aa7/c/0041/lean/Directory.lean",
+          "blob": "3993632f95c2ab4f97a7e2f7cb58815a27e43ddf",
+          "status": "linked",
+          "reason": "Linked to the submitted revision. No independent replay recorded."
+        }
+      ]
+    },
+    {
+      "repository": "crypto-conjura/crypto-conjura.github.io",
+      "number": 341,
+      "state": "open",
+      "commit": "1a93c644efd47cd549b987aaa1f5b8b421506f37",
+      "base_commit": "253864555a70d75cac784e3782b1c4f518e720be",
+      "head_repository": "sarveshkapre/crypto-conjura.github.io",
+      "pr_url": "https://github.com/crypto-conjura/crypto-conjura.github.io/pull/341",
+      "claims": [
+        "crypto-0079"
+      ],
+      "files": [
+        {
+          "upstream_path": "c/0079/lean/Audits.lean",
+          "source_url": "https://github.com/sarveshkapre/crypto-conjura.github.io/blob/1a93c644efd47cd549b987aaa1f5b8b421506f37/c/0079/lean/Audits.lean",
+          "blob": "b228d2a6548af3c0a3e11d538174bb82b3b0eb41",
+          "status": "linked",
+          "reason": "Linked to the submitted revision. No independent replay recorded."
         }
       ]
     }

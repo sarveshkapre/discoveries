@@ -1,0 +1,34 @@
+{
+  "paired-factorials": {
+    "defining_sums": 104,
+    "p3_odd_values": 250
+  },
+  "ternary-defects": {
+    "classification_parameters": 81,
+    "defect_tests": 3888
+  },
+  "binary-digits": {
+    "rows": 1280,
+    "zero": 188,
+    "half": 8
+  },
+  "coefficient-moments": {
+    "parameters": 479,
+    "coefficients": 100422,
+    "moments": 3353
+  },
+  "valuation-tuples": {
+    "below_27": 231,
+    "at_27": 295,
+    "basis_multisets": 126
+  },
+  "odd-sumsets": {
+    "sets": 23570,
+    "valid": 2268,
+    "equality": 17
+  },
+  "representation-graphs": {
+    "odd_fibers": 34544,
+    "max_midpoint": 3
+  }
+}

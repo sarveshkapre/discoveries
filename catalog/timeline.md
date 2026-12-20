@@ -2,6 +2,15 @@
 
 Dates follow the public contribution records. Pull-request opening and merge dates are available in the [submission index](submissions.md).
 
+## 2026-12-19
+
+- [Signed binomial coefficients at three](<records/ternary-coefficient-tests.md>) · Finite checks
+- [Paired factorials at the prime three](<records/paired-factorial-tests.md>) · Finite checks
+- [Binary digits of powers of odd integers](<records/binary-digit-tests.md>) · Finite checks
+- [Moments of geometric polynomial coefficients](<records/geometric-moment-tests.md>) · Finite checks
+- [A five-dimensional construction at length 27](<records/jet-valuation-tests.md>) · Finite checks
+- [Equality cases and representation graphs in small cyclic groups](<records/odd-cyclic-tests.md>) · Finite checks
+
 ## 2026-12-15
 
 - [The worst extra cost of a shared table](<records/shared-completion-rectangles.md>) · Lean proof
@@ -230,6 +239,12 @@ Dates follow the public contribution records. Pull-request opening and merge dat
 - [Joint decoding of two classical bits](<records/crypto-0039.md>) · Under review
 - [Public hints and query budgets in a garbling compiler](<records/crypto-0017.md>) · Under review
 - [Absolute overlap and typical symmetric perceptron fibers](<records/crypto-0095.md>) · Under review
+- [Bound formula size and local rounds from logarithmic independence](<records/crypto-0011.md>) · Under review
+- [Bound direct product success under a shared time limit](<records/crypto-0040.md>) · Under review
+- [Bound what joint compression of parity samples can preserve](<records/crypto-0100.md>) · Under review
+- [Give the preprocessor the circuit and update the space bound](<records/crypto-0099.md>) · Under review
+- [Test the one-quarter barrier for fixed directories](<records/crypto-0041.md>) · Under review
+- [Bound the cost of hidden audits from random bit OT](<records/crypto-0079.md>) · Under review
 
 ## 2026-12-13
 
@@ -334,11 +349,11 @@ Dates follow the public contribution records. Pull-request opening and merge dat
 ## 2026-12-04
 
 - [Hamming-ball volumes with bounded changes](<records/lts-mo-491521.md>) · Merged reduction
-- [Universally splitting finite-field subspaces](<records/lts-mo-230767.md>) · Under review
-- [Symmetry orders of binary Golay generators](<records/lts-mo-151567.md>) · Under review
-- [Well-covered extensions of channel graphs](<records/lts-mo-109489.md>) · Under review
-- [Independent sets in the length-20 de Bruijn graph](<records/lts-a006946.md>) · Under review
-- [Binary autocorrelations in two period classes](<records/lts-a005434.md>) · Under review
+- [Universally splitting finite-field subspaces](<records/lts-mo-230767.md>) · Merged reduction
+- [Symmetry orders of binary Golay generators](<records/lts-mo-151567.md>) · Merged proof
+- [Well-covered extensions of channel graphs](<records/lts-mo-109489.md>) · Merged reduction
+- [Independent sets in the length-20 de Bruijn graph](<records/lts-a006946.md>) · Merged reduction
+- [Binary autocorrelations in two period classes](<records/lts-a005434.md>) · Merged reduction
 - [Blue beads on a ten-bead ring](<records/pnp-l-lib-19119.md>) · Proof landed in upstream archive batch
 - [Bethe–Hessian values on a 13-vertex graph](<records/pnp-l-lib-17691.md>) · Proof landed in upstream archive batch
 - [A 12-gate circuit for a six-input truth table](<records/pnp-l-lib-17302.md>) · Proof landed in upstream archive batch
