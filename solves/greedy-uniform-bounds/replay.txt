@@ -1,0 +1,17 @@
+2026-12-19 · Reproduction summary
+Python exact arithmetic and C++20 enumeration check collision transfers, residue classes, heights and bounds. The general argument is in the manuscript.
+The cutoff calculation verified 65 lower bounds across 157,940 systems. The multiplicity and sixth- and seventh-term checks completed.
+
+check-fourth.py
+check-rows.py
+check-transfer.py
+check-strings.py
+check-limits.py
+check-small.py
+check-heights.py
+check-cutoff.py
+multiplicity/offsets.py
+multiplicity/heights.py
+check-seventh.py
+check-rooms.py
+check-trials.py

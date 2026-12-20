@@ -1,0 +1,13 @@
+2026-12-19 · Reproduction summary
+Exact arithmetic and C++20 certificate generation with Python verification. The replay checks 300 and 600 progressions and 12 deliberately corrupted certificates. The eighth-term check also covers 1,850 individual orders.
+Seventh term: 2,250,519 individual and 587,270 progression nodes.
+Eighth term: 22,897,701 individual and 7,620,356 progression nodes.
+
+seventh/formula.py 91 92 245 246
+eighth/data8.py 94 95 4123 4124
+seventh/consequences.py
+eighth/contacts.py
+eighth/consequences.py
+eighth/regression.py
+seventh/replay.py
+eighth/replay.py

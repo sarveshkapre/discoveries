@@ -1,0 +1,8 @@
+2026-12-19 · Reproduction summary
+Four Python programs check finite trials, independently enumerate the fifth terms, certify polytope covers and verify the cuts by integer rank.
+26 affine and 101 sixth-term cases. 1,234 projected cells and 3,923 full cells. 8,061 cuts and 52,912 crossing edges.
+
+trials.py
+audit.py
+cover.py
+edges.py

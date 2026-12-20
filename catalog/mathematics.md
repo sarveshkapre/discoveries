@@ -1,6 +1,6 @@
 # Mathematics
 
-330 public records. Each title opens the statement, evidence and review history.
+333 public records. Each title opens the statement, evidence and review history.
 
 ## Accounting
 
@@ -491,6 +491,12 @@
 ## Network flow
 
 - [Counting the old charges that can still arrive](<records/proofbox-exposure-flow.md>) · Proof and computation · 2026-12-15
+
+## Number theory
+
+- [Uniform Bounds and the First Oscillation in Greedy Bₕ\[g\] Sequences](<records/greedy-uniform-bounds.md>) · Computer-assisted proof · 2026-12-19
+- [When the Seventh and Eighth Terms of the Greedy Bₕ Sequence Decrease](<records/greedy-order-decreases.md>) · Computer-assisted proof · 2026-12-19
+- [The Cost of a Greedy Choice in a Bₕ\[g\] Sequence](<records/greedy-choice.md>) · Computer-assisted proof · 2026-12-19
 
 ## Numerical correction
 

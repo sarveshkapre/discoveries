@@ -155,6 +155,42 @@ Our [joint papers and verification notes](collaborations/README.md) include resu
 <table>
 <tr>
 <td width="50%" valign="top">
+<a href="solves/greedy-order-decreases/paper.pdf"><img src="solves/greedy-order-decreases/preview.png" alt="First page of When the Seventh and Eighth Terms of the Greedy Bₕ Sequence Decrease" width="480"></a>
+<p><strong><a href="solves/greedy-order-decreases/paper.pdf">When the Seventh and Eighth Terms of the Greedy Bₕ Sequence Decrease</a></strong><br>
+Preprint v1 · <a href="solves/greedy-order-decreases/README.md">Computational verification</a></p>
+</td>
+<td width="50%" valign="top">
+<p><strong><a href="catalog/records/greedy-order-decreases.md">When a stricter rule picks a smaller number</a></strong></p>
+<p>Start with zero and append the least larger integer that keeps all sums of h terms distinct up to order, allowing repetition. When does increasing h by one make the seventh or eighth positive term smaller?</p>
+<p>The first drops occur at 245 to 246 for the seventh term and 94 to 95 for the eighth. The sets of drops never intersect. Their densities are 1/6 and 61/300, respectively.</p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="solves/greedy-uniform-bounds/paper.pdf"><img src="solves/greedy-uniform-bounds/preview.png" alt="First page of Uniform Bounds and the First Oscillation in Greedy Bₕ[g] Sequences" width="480"></a>
+<p><strong><a href="solves/greedy-uniform-bounds/paper.pdf">Uniform Bounds and the First Oscillation in Greedy Bₕ[g] Sequences</a></strong><br>
+Preprint v1 · <a href="solves/greedy-uniform-bounds/README.md">Computational verification</a></p>
+</td>
+<td width="50%" valign="top">
+<p><strong><a href="catalog/records/greedy-uniform-bounds.md">Seven exceptions at the sixth term</a></strong></p>
+<p>Grow a sequence from zero by taking the least larger integer that allows at most g representations of each sum of h terms. Ignore order and allow repeated terms. As h increases, when does the sixth positive term divided by h⁵ converge?</p>
+<p>The normalized sixth term converges exactly for g equal to 1, 2, 3, 8, 10, 11 or 20. At every other positive multiplicity there are two distinct subsequential limits.</p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="solves/greedy-choice/paper.pdf"><img src="solves/greedy-choice/preview.png" alt="First page of The Cost of a Greedy Choice in a Bₕ[g] Sequence" width="480"></a>
+<p><strong><a href="solves/greedy-choice/paper.pdf">The Cost of a Greedy Choice in a Bₕ[g] Sequence</a></strong><br>
+Preprint v1 · <a href="solves/greedy-choice/README.md">Computational verification</a></p>
+</td>
+<td width="50%" valign="top">
+<p><strong><a href="catalog/records/greedy-choice.md">When waiting one extra step pays</a></strong></p>
+<p>Allow at most g unordered representations of each sum of h terms, with repetition. Does choosing the least legal integer each time maximize the sum of 1/(a + 1) over the sequence?</p>
+<p>For every fixed g of at least two, the greedy rule loses on arithmetic progressions of orders. On some progressions, increasing the fourth positive term by one can beat every continuation of the greedy prefix.</p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 <a href="solves/selective-policy-observation/paper.pdf"><img src="solves/selective-policy-observation/preview.png" alt="First page of The cost of sharing a completion across missing coordinates" width="480"></a>
 <p><strong><a href="solves/selective-policy-observation/paper.pdf">The cost of sharing a completion across missing coordinates</a></strong><br>
 Preprint v1 · <a href="solves/selective-policy-observation/README.md">Lean and verification</a></p>
