@@ -70,7 +70,34 @@ def software_dois(papers):
     return software
 
 
-def report(records, submissions, joint, papers, date, software):
+def alphaxiv_editions(papers):
+    """Only verified public AI Track pages for the exact archived PDF."""
+    links = {}
+    for slug, entry in read('data/alphaxiv.json').items():
+        url = entry['url']
+        if slug not in papers or not re.fullmatch(r'https://www[.]alphaxiv[.]org/abs/[0-9]{4}[.][A-Za-z0-9._-]+', url):
+            raise ValueError('Check public alphaXiv edition for '+slug)
+        if url in links.values():
+            raise ValueError('Duplicate alphaXiv edition for '+slug)
+        if entry['sha256'] != sha256((ROOT/'solves'/slug/'paper.pdf').read_bytes()).hexdigest():
+            raise ValueError('Reconcile the alphaXiv version before replacing '+slug)
+        links[slug] = url
+    return links
+
+
+def paper_gallery(md, links):
+    # Keep all existing links, captions and credited work in each gallery cell.
+    md = re.sub(r' · <a href="https://www[.]alphaxiv[.]org/abs/[^"]+">alphaXiv AI Track</a>', '', md)
+    for slug, url in links.items():
+        start = md.index(f'<img src="solves/{slug}/preview.png"')
+        end = md.index('</p>', start)
+        if end > md.index('</td>', start):
+            raise ValueError('Check gallery cell for '+slug)
+        md = md[:end] + f' · <a href="{e(url)}">alphaXiv AI Track</a>' + md[end:]
+    return md
+
+
+def report(records, submissions, joint, papers, date, software, alphaxiv):
     headings = ['Mathematics and counterexamples','Sequences and community Lean proofs',
                 'Circuit and computational complexity','Cryptography and information theory',
                 'Experiments and engineering']
@@ -117,6 +144,8 @@ small{font-size:.82rem}button{font:inherit;color:var(--link);background:none;bor
         label = 'Code archive' if source.is_file() and read(source).get('software_kind') == 'code' else 'Lean archive'
         proof = (f' · <a href="https://doi.org/{software[slug]}">{label}</a>'
                  if slug in software else '')
+        if slug in alphaxiv:
+            proof += f' · <a href="{e(alphaxiv[slug])}">alphaXiv AI Track</a>'
         if slug in preprints:
             proof += f' · <a href="{e(preprints[slug])}">Hexagon</a>'
         output.append(f'<li><a href="{url}">{e(title)}</a> · <a href="{BASE}/blob/main/solves/{slug}/paper.pdf">PDF</a>{proof}</li>')
@@ -146,8 +175,9 @@ def main():
     if f'{len(joint)} coauthored' not in md:
         raise ValueError('Update the joint manuscript count')
     software = software_dois(papers)
-    html=report(records,prs,joint,papers,stamp,software)
-    outputs={ROOT/'research-report.html':html}
+    alphaxiv = alphaxiv_editions(papers)
+    html=report(records,prs,joint,papers,stamp,software,alphaxiv)
+    outputs={ROOT/'research-report.html':html, ROOT/'README.md':paper_gallery(md, alphaxiv)}
     if args.site:
         site=args.site.resolve()
         snapshot=read(site/'content/research-record.json')
@@ -164,6 +194,10 @@ def main():
             raise ValueError('Reconcile public preprints with the paper index')
         for paper in editions:
             slug=paper['slug']
+            if slug in alphaxiv:
+                paper['alphaXiv'] = alphaxiv[slug]
+            else:
+                paper.pop('alphaXiv', None)
             doi = software.get(slug)
             if paper.get('softwareDoi') and paper['softwareDoi'] != doi:
                 raise ValueError('Reconcile the software DOI for '+slug)
