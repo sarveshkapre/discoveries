@@ -273,7 +273,7 @@ Preprint v1 · <a href="solves/efl-thirteen-points/README.md">Lean and verificat
 <td width="50%" valign="top">
 <a href="solves/erdos611-modular-width/paper.pdf"><img src="solves/erdos611-modular-width/preview.png" alt="First page of Sharp power rounding and transversals in graphs of bounded modular width" width="480"></a>
 <p><strong><a href="solves/erdos611-modular-width/paper.pdf">Sharp power rounding and transversals in graphs of bounded modular width</a></strong><br>
-Preprint v1 · <a href="solves/erdos611-modular-width/README.md">Lean and verification</a></p>
+Preprint v1 · <a href="solves/erdos611-modular-width/README.md">Lean and verification</a> · <a href="https://www.alphaxiv.org/abs/2612.power-rounding-modular-width-transversals">alphaXiv AI Track</a></p>
 </td>
 <td width="50%" valign="top">
 <p><strong><a href="catalog/records/erdos611-bounded-modular-width.md">Why the five-cycle changes the answer</a></strong></p>
@@ -286,7 +286,7 @@ Preprint v1 · <a href="solves/erdos611-modular-width/README.md">Lean and verifi
 <td width="50%" valign="top">
 <a href="solves/prime-field-orderings/paper.pdf"><img src="solves/prime-field-orderings/preview.png" alt="First page of Opposite pairs and distinct partial sums in a prime field" width="480"></a>
 <p><strong><a href="solves/prime-field-orderings/paper.pdf">Opposite pairs and distinct partial sums in a prime field</a></strong><br>
-Preprint v1 · <a href="solves/prime-field-orderings/README.md">Lean and verification</a></p>
+Preprint v1 · <a href="solves/prime-field-orderings/README.md">Lean and verification</a> · <a href="https://www.alphaxiv.org/abs/2612.opposite-pairs-distinct-partial-sums">alphaXiv AI Track</a></p>
 </td>
 <td width="50%" valign="top">
 <p><strong><a href="catalog/records/partial-sums-four-unpaired.md">What a missing opposite tells us</a></strong></p>
@@ -338,7 +338,7 @@ Preprint v1 · <a href="solves/proofbox-accounting/README.md">Lean and verificat
 <td width="50%" valign="top">
 <a href="solves/kursungoz-profiles/paper.pdf"><img src="solves/kursungoz-profiles/preview.png" alt="First page of Log-concavity for component profiles and minor inequalities for growing boxes" width="480"></a>
 <p><strong><a href="solves/kursungoz-profiles/paper.pdf">Log-concavity for component profiles and minor inequalities for growing boxes</a></strong><br>
-Preprint v1 · <a href="solves/kursungoz-profiles/README.md">Lean and verification</a></p>
+Preprint v1 · <a href="solves/kursungoz-profiles/README.md">Lean and verification</a> · <a href="https://www.alphaxiv.org/abs/2612.component-profiles-growing-boxes-log-concavity">alphaXiv AI Track</a></p>
 </td>
 <td width="50%" valign="top">
 <p><strong><a href="catalog/records/kursungoz-two-components.md">When do growing boxes keep a smooth peak?</a></strong></p>
@@ -351,7 +351,7 @@ Preprint v1 · <a href="solves/kursungoz-profiles/README.md">Lean and verificati
 <td width="50%" valign="top">
 <a href="solves/packing-4d-degree13/paper.pdf"><img src="solves/packing-4d-degree13/preview.png" alt="First page of A finite-degree gap and two certificates for lattice packing in dimension four" width="480"></a>
 <p><strong><a href="solves/packing-4d-degree13/paper.pdf">A finite-degree gap and two certificates for lattice packing in dimension four</a></strong><br>
-Preprint v1 · <a href="solves/packing-4d-degree13/README.md">Lean and verification</a></p>
+Preprint v1 · <a href="solves/packing-4d-degree13/README.md">Lean and verification</a> · <a href="https://www.alphaxiv.org/abs/2612.finite-degree-lattice-packing-certificates">alphaXiv AI Track</a></p>
 </td>
 <td width="50%" valign="top">
 <p><strong><a href="catalog/records/packing-4d-axis-gap.md">How close can one degree get to the lattice density?</a></strong></p>
@@ -364,7 +364,7 @@ Preprint v1 · <a href="solves/packing-4d-degree13/README.md">Lean and verificat
 <td width="50%" valign="top">
 <a href="solves/flow-direct-lift-threshold/paper.pdf"><img src="solves/flow-direct-lift-threshold/preview.png" alt="First page of Sharp length thresholds for lifting modular flow steps" width="480"></a>
 <p><strong><a href="solves/flow-direct-lift-threshold/paper.pdf">Sharp length thresholds for lifting modular flow steps</a></strong><br>
-Preprint v1 · <a href="solves/flow-direct-lift-threshold/README.md">Lean and verification</a></p>
+Preprint v1 · <a href="solves/flow-direct-lift-threshold/README.md">Lean and verification</a> · <a href="https://www.alphaxiv.org/abs/2612.modular-flow-lifting-thresholds">alphaXiv AI Track</a></p>
 </td>
 <td width="50%" valign="top">
 <p><strong><a href="catalog/records/flow-shortest-direct-obstruction.md">When a modular flow needs a detour</a></strong></p>
@@ -377,7 +377,7 @@ Preprint v1 · <a href="solves/flow-direct-lift-threshold/README.md">Lean and ve
 <td width="50%" valign="top">
 <a href="solves/arithmetic-graph-211/paper.pdf"><img src="solves/arithmetic-graph-211/preview.png" alt="First page of A period bound for 212-colorings of the arithmetic graph at 211" width="480"></a>
 <p><strong><a href="solves/arithmetic-graph-211/paper.pdf">A period bound for 212-colorings of the arithmetic graph at 211</a></strong><br>
-Preprint v1 · <a href="solves/arithmetic-graph-211/README.md">Lean and verification</a></p>
+Preprint v1 · <a href="solves/arithmetic-graph-211/README.md">Lean and verification</a> · <a href="https://www.alphaxiv.org/abs/2612.period-bound-arithmetic-graph-colorings">alphaXiv AI Track</a></p>
 </td>
 <td width="50%" valign="top">
 <p><strong><a href="catalog/records/arithmetic211-equivariant-exclusion.md">How big would a repeating coloring have to be?</a></strong></p>
@@ -390,7 +390,7 @@ Preprint v1 · <a href="solves/arithmetic-graph-211/README.md">Lean and verifica
 <td width="50%" valign="top">
 <a href="solves/fang-subsequences/paper.pdf"><img src="solves/fang-subsequences/preview.png" alt="First page of A linear excess over half for the shortest most frequent binary subsequence" width="480"></a>
 <p><strong><a href="solves/fang-subsequences/paper.pdf">A linear excess over half for the shortest most frequent binary subsequence</a></strong><br>
-Preprint v1 · <a href="solves/fang-subsequences/README.md">Lean and verification</a></p>
+Preprint v1 · <a href="solves/fang-subsequences/README.md">Lean and verification</a> · <a href="https://www.alphaxiv.org/abs/2612.shortest-most-frequent-binary-subsequence">alphaXiv AI Track</a></p>
 </td>
 <td width="50%" valign="top">
 <p><strong><a href="catalog/records/fang-shortening.md">When the most frequent subsequence needs more than half</a></strong></p>
@@ -403,7 +403,7 @@ Preprint v1 · <a href="solves/fang-subsequences/README.md">Lean and verificatio
 <td width="50%" valign="top">
 <a href="solves/eulerian-matrix-square/paper.pdf"><img src="solves/eulerian-matrix-square/preview.png" alt="First page of Strict interlacing through row 1024 of the squared Eulerian triangle" width="480"></a>
 <p><strong><a href="solves/eulerian-matrix-square/paper.pdf">Strict interlacing through row 1024 of the squared Eulerian triangle</a></strong><br>
-Preprint v1 · <a href="solves/eulerian-matrix-square/README.md">Lean and verification</a></p>
+Preprint v1 · <a href="solves/eulerian-matrix-square/README.md">Lean and verification</a> · <a href="https://www.alphaxiv.org/abs/2612.squared-eulerian-triangle-interlacing">alphaXiv AI Track</a></p>
 </td>
 <td width="50%" valign="top">
 <p><strong><a href="catalog/records/eulerian-square-interlacing-100.md">A gap in the proof at row 352</a></strong></p>
@@ -416,7 +416,7 @@ Preprint v1 · <a href="solves/eulerian-matrix-square/README.md">Lean and verifi
 <td width="50%" valign="top">
 <a href="solves/balanced-coloring-rows/paper.pdf"><img src="solves/balanced-coloring-rows/preview.png" alt="First page of A quadratic local bound for balanced edge colorings" width="480"></a>
 <p><strong><a href="solves/balanced-coloring-rows/paper.pdf">A quadratic local bound for balanced edge colorings</a></strong><br>
-Preprint v1 · <a href="solves/balanced-coloring-rows/README.md">Lean and verification</a></p>
+Preprint v1 · <a href="solves/balanced-coloring-rows/README.md">Lean and verification</a> · <a href="https://www.alphaxiv.org/abs/2612.balanced-edge-colorings-local-bound">alphaXiv AI Track</a></p>
 </td>
 <td width="50%" valign="top">
 <p><strong><a href="catalog/records/erdos617-quartic.md">What one extra point forces in a balanced coloring</a></strong></p>
@@ -429,7 +429,7 @@ Preprint v1 · <a href="solves/balanced-coloring-rows/README.md">Lean and verifi
 <td width="50%" valign="top">
 <a href="solves/erdos556-nine-cycle/paper.pdf"><img src="solves/erdos556-nine-cycle/preview.png" alt="First page of Odd cycles through one more vertex in a recursive coloring" width="480"></a>
 <p><strong><a href="solves/erdos556-nine-cycle/paper.pdf">Odd cycles through one more vertex in a recursive coloring</a></strong><br>
-Preprint v1 · <a href="solves/erdos556-nine-cycle/README.md">Lean and verification</a></p>
+Preprint v1 · <a href="solves/erdos556-nine-cycle/README.md">Lean and verification</a> · <a href="https://www.alphaxiv.org/abs/2612.odd-cycles-recursive-coloring">alphaXiv AI Track</a></p>
 </td>
 <td width="50%" valign="top">
 <p><strong><a href="catalog/records/erdos556-standard-extension.md">How many nine-cycles go through the new vertex?</a></strong></p>
@@ -442,7 +442,7 @@ Preprint v1 · <a href="solves/erdos556-nine-cycle/README.md">Lean and verificat
 <td width="50%" valign="top">
 <a href="solves/erdos555-even-cycles/paper.pdf"><img src="solves/erdos555-even-cycles/preview.png" alt="First page of The exact period of the largest cyclic coloring avoiding an even cycle" width="480"></a>
 <p><strong><a href="solves/erdos555-even-cycles/paper.pdf">The exact period of the largest cyclic coloring avoiding an even cycle</a></strong><br>
-Preprint v1 · <a href="solves/erdos555-even-cycles/README.md">Lean and verification</a></p>
+Preprint v1 · <a href="solves/erdos555-even-cycles/README.md">Lean and verification</a> · <a href="https://www.alphaxiv.org/abs/2612.cyclic-coloring-even-cycle-period">alphaXiv AI Track</a></p>
 </td>
 <td width="50%" valign="top">
 <p><strong><a href="catalog/records/erdos555-cyclic-even.md">Why does the extra room repeat every 30 colors?</a></strong></p>
@@ -455,7 +455,7 @@ Preprint v1 · <a href="solves/erdos555-even-cycles/README.md">Lean and verifica
 <td width="50%" valign="top">
 <a href="solves/connected-coloring-game/paper.pdf"><img src="solves/connected-coloring-game/preview.png" alt="First page of An unbounded cost of connected play in the graph coloring game" width="480"></a>
 <p><strong><a href="solves/connected-coloring-game/paper.pdf">An unbounded cost of connected play in the graph coloring game</a></strong><br>
-Preprint v1 · <a href="solves/connected-coloring-game/README.md">Lean and verification</a></p>
+Preprint v1 · <a href="solves/connected-coloring-game/README.md">Lean and verification</a> · <a href="https://www.alphaxiv.org/abs/2612.connected-play-graph-coloring-game">alphaXiv AI Track</a></p>
 </td>
 <td width="50%" valign="top">
 <p><strong><a href="catalog/records/connected-game-corona-gap.md">How much can one rule cost in a coloring game?</a></strong></p>
@@ -468,7 +468,7 @@ Preprint v1 · <a href="solves/connected-coloring-game/README.md">Lean and verif
 <td width="50%" valign="top">
 <a href="solves/pair-count-growth/paper.pdf"><img src="solves/pair-count-growth/preview.png" alt="First page of Return barriers for the earlier-pair-counting sequence" width="480"></a>
 <p><strong><a href="solves/pair-count-growth/paper.pdf">Return barriers for the earlier-pair-counting sequence</a></strong><br>
-Preprint v1 · <a href="solves/pair-count-growth/README.md">Lean and verification</a></p>
+Preprint v1 · <a href="solves/pair-count-growth/README.md">Lean and verification</a> · <a href="https://www.alphaxiv.org/abs/2612.earlier-pair-counting-return-barriers">alphaXiv AI Track</a></p>
 </td>
 <td width="50%" valign="top">
 <p><strong><a href="catalog/records/pair-count-return-interval.md">How far must the sequence go before it can return?</a></strong></p>
@@ -481,7 +481,7 @@ Preprint v1 · <a href="solves/pair-count-growth/README.md">Lean and verificatio
 <td width="50%" valign="top">
 <a href="solves/decimal-doubling-cores/paper.pdf"><img src="solves/decimal-doubling-cores/preview.png" alt="First page of Sharp cutoffs for decimal doubling without equal adjacent digits" width="480"></a>
 <p><strong><a href="solves/decimal-doubling-cores/paper.pdf">Sharp cutoffs for decimal doubling without equal adjacent digits</a></strong><br>
-Preprint v1 · <a href="solves/decimal-doubling-cores/README.md">Lean and verification</a></p>
+Preprint v1 · <a href="solves/decimal-doubling-cores/README.md">Lean and verification</a> · <a href="https://www.alphaxiv.org/abs/2612.decimal-doubling-adjacent-digits-cutoffs">alphaXiv AI Track</a></p>
 </td>
 <td width="50%" valign="top">
 <p><strong><a href="catalog/records/decimal-cyclic-cores.md">The first repeated digits arrive on doubling 37</a></strong></p>
@@ -507,7 +507,7 @@ Preprint v1 · <a href="solves/two-query-permutation-channels/README.md">Lean an
 <td width="50%" valign="top">
 <a href="solves/parity-bruhat/paper.pdf"><img src="solves/parity-bruhat/preview.png" alt="First page of Simultaneous Bruhat comparisons by inserting large letters" width="480"></a>
 <p><strong><a href="solves/parity-bruhat/paper.pdf">Simultaneous Bruhat comparisons by inserting large letters</a></strong><br>
-Preprint v1 · <a href="solves/parity-bruhat/README.md">Lean and verification</a></p>
+Preprint v1 · <a href="solves/parity-bruhat/README.md">Lean and verification</a> · <a href="https://www.alphaxiv.org/abs/2612.simultaneous-bruhat-comparisons-insertion">alphaXiv AI Track</a></p>
 </td>
 <td width="50%" valign="top">
 <p><strong><a href="catalog/records/bruhat-poset-completion.md">How many extra letters make the whole chain work?</a></strong></p>
@@ -520,7 +520,7 @@ Preprint v1 · <a href="solves/parity-bruhat/README.md">Lean and verification</a
 <td width="50%" valign="top">
 <a href="solves/markstrom-covers/paper.pdf"><img src="solves/markstrom-covers/preview.png" alt="First page of Rooted power-of-two cycles in covers of the Markström graph" width="480"></a>
 <p><strong><a href="solves/markstrom-covers/paper.pdf">Rooted power-of-two cycles in covers of the Markström graph</a></strong><br>
-Preprint v1 · <a href="solves/markstrom-covers/README.md">Lean and verification</a></p>
+Preprint v1 · <a href="solves/markstrom-covers/README.md">Lean and verification</a> · <a href="https://www.alphaxiv.org/abs/2612.rooted-power-two-cycles-markstrom-covers">alphaXiv AI Track</a></p>
 </td>
 <td width="50%" valign="top">
 <p><strong><a href="catalog/records/markstrom-abelian-sharp.md">A short cycle through every vertex</a></strong></p>
@@ -533,7 +533,7 @@ Preprint v1 · <a href="solves/markstrom-covers/README.md">Lean and verification
 <td width="50%" valign="top">
 <a href="solves/triangle-free-cut-obstructions/paper.pdf"><img src="solves/triangle-free-cut-obstructions/preview.png" alt="First page of Edge bipartization in small triangle-free graphs and in Mycielski cycles" width="480"></a>
 <p><strong><a href="solves/triangle-free-cut-obstructions/paper.pdf">Edge bipartization in small triangle-free graphs and in Mycielski cycles</a></strong><br>
-Preprint v1 · <a href="solves/triangle-free-cut-obstructions/README.md">Lean and verification</a></p>
+Preprint v1 · <a href="solves/triangle-free-cut-obstructions/README.md">Lean and verification</a> · <a href="https://www.alphaxiv.org/abs/2612.edge-bipartization-triangle-free-graphs">alphaXiv AI Track</a></p>
 </td>
 <td width="50%" valign="top">
 <p><strong><a href="catalog/records/triangle-free-census-ten.md">When the hardest cut needs a fourth color</a></strong></p>
@@ -546,7 +546,7 @@ Preprint v1 · <a href="solves/triangle-free-cut-obstructions/README.md">Lean an
 <td width="50%" valign="top">
 <a href="solves/erdos-tree-orders/paper.pdf"><img src="solves/erdos-tree-orders/preview.png" alt="First page of The vertex formulation of Erdős problem 580 at orders 28 through 33" width="480"></a>
 <p><strong><a href="solves/erdos-tree-orders/paper.pdf">The vertex formulation of Erdős problem 580 at orders 28 through 33</a></strong><br>
-Preprint v1 · <a href="solves/erdos-tree-orders/README.md">Lean and verification</a></p>
+Preprint v1 · <a href="solves/erdos-tree-orders/README.md">Lean and verification</a> · <a href="https://www.alphaxiv.org/abs/2612.erdos-problem-580-vertex-formulation">alphaXiv AI Track</a></p>
 </td>
 <td width="50%" valign="top">
 <p><strong><a href="catalog/records/tree-vertex-32-33.md">Fitting a tree by leaving out one vertex</a></strong></p>
@@ -572,7 +572,7 @@ Preprint v1 · <a href="solves/trifferent-asymptotic-estimates/README.md">Lean a
 <td width="50%" valign="top">
 <a href="solves/three-binomial-cube-multiplicities/paper.pdf"><img src="solves/three-binomial-cube-multiplicities/preview.png" alt="First page of High multiplicity in sums of three cubed binomials" width="480"></a>
 <p><strong><a href="solves/three-binomial-cube-multiplicities/paper.pdf">High multiplicity in sums of three cubed binomials</a></strong><br>
-Preprint v1 · <a href="solves/three-binomial-cube-multiplicities/README.md">Lean and verification</a></p>
+Preprint v1 · <a href="solves/three-binomial-cube-multiplicities/README.md">Lean and verification</a> · <a href="https://www.alphaxiv.org/abs/2612.multiplicity-three-cubed-binomials">alphaXiv AI Track</a></p>
 </td>
 <td width="50%" valign="top">
 <p><strong><a href="catalog/records/binomial-cubes-one-vanishing.md">How flat can three cubes be?</a></strong></p>
@@ -585,7 +585,7 @@ Preprint v1 · <a href="solves/three-binomial-cube-multiplicities/README.md">Lea
 <td width="50%" valign="top">
 <a href="solves/riffle-width-restrictions/paper.pdf"><img src="solves/riffle-width-restrictions/preview.png" alt="First page of A quadratic lower bound for polynomial reads in two-block riffle rank" width="480"></a>
 <p><strong><a href="solves/riffle-width-restrictions/paper.pdf">A quadratic lower bound for polynomial reads in two-block riffle rank</a></strong><br>
-Preprint v1 · <a href="solves/riffle-width-restrictions/README.md">Lean and verification</a></p>
+Preprint v1 · <a href="solves/riffle-width-restrictions/README.md">Lean and verification</a> · <a href="https://www.alphaxiv.org/abs/2612.polynomial-reads-riffle-rank">alphaXiv AI Track</a></p>
 </td>
 <td width="50%" valign="top">
 <p><strong><a href="catalog/records/riffle-univariate-arbitrary-basis.md">Can a change of coordinates save a sample?</a></strong></p>
