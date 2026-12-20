@@ -22,4 +22,4 @@ Sarvesh Kapre directed the research and reviewed the code. OpenAI Codex assisted
 
 The code is under the MIT license. The manuscript, including any TeX inputs, is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
-[Paper](paper.pdf) · [TeX](paper.tex) · [Citation](citation.bib)
+[Paper](paper.pdf) · [TeX](paper.tex) · [Citation](citation.bib) · [Code archive v1.0.0](https://doi.org/10.5281/zenodo.25441068)
