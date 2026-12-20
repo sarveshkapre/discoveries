@@ -27,9 +27,25 @@
     "sha256": "89546d6a58c33c1613c476a7239d4a224bdb3d9c9021dbfedee5401dbc484a69",
     "url": "https://www.alphaxiv.org/abs/2612.shifted-trinomial-product-positive-roots"
   },
+  "exact-dilation-valuations": {
+    "sha256": "6301622a02e8cd935bf135f55ff0ada322736178b4dc7ca58f73eb67103b520d",
+    "url": "https://www.alphaxiv.org/abs/2612.dilation-valuations-colored-binary-partitions"
+  },
   "greedy-bh-sequences": {
     "sha256": "c7d810a10ec233764f14d48d1aa8996e022cf2a2e27f130ee3262fdc4fa9495a",
     "url": "https://www.alphaxiv.org/abs/2612.greedy-bh-sequence-quasipolynomiality"
+  },
+  "greedy-choice": {
+    "sha256": "1951e4341775e739482acdefb2a8e856d9f1afa10c82d2a8663a043202d3a4a3",
+    "url": "https://www.alphaxiv.org/abs/2612.greedy-choice-bh-sequences"
+  },
+  "greedy-order-decreases": {
+    "sha256": "62395fa03a5a4dca4bbc2fad3725725b3f3f211e94305a8947249c207da09f43",
+    "url": "https://www.alphaxiv.org/abs/2612.greedy-bh-sequence-term-decreases"
+  },
+  "greedy-uniform-bounds": {
+    "sha256": "bf919d50cad20ecbea2ac9bfff887055e7f31218ad8a10a0d3fa35396e36a581",
+    "url": "https://www.alphaxiv.org/abs/2612.greedy-bh-g-sequences-oscillation"
   },
   "initial-permutable-words": {
     "sha256": "76adab059de9e3398d56447089ca5aaf67cffdf3ab42b5014fdcc6ce6e7b3448",
@@ -42,6 +58,10 @@
   "rainbow-matching-ten": {
     "sha256": "5e2a1932eefb4c39df0be68bd4650a4793d8821d8a3433df52aaa35608f1e41a",
     "url": "https://www.alphaxiv.org/abs/2612.rainbow-perfect-matching-ten-vertices"
+  },
+  "recaman-nineteen": {
+    "sha256": "2489697c349d12f679290a96d799c30c2e28cd4ee8d7b75d040c12b3c309521d",
+    "url": "https://www.alphaxiv.org/abs/2612.recamans-sequence-growth-bound"
   },
   "signed-forbidden-patterns": {
     "sha256": "1f95fe5edce1fbaef04c437c83644c90deb818d9c434518518d857309e612f9b",

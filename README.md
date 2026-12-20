@@ -157,7 +157,7 @@ Our [joint papers and verification notes](collaborations/README.md) include resu
 <td width="50%" valign="top">
 <a href="solves/greedy-order-decreases/paper.pdf"><img src="solves/greedy-order-decreases/preview.png" alt="First page of When the Seventh and Eighth Terms of the Greedy Bₕ Sequence Decrease" width="480"></a>
 <p><strong><a href="solves/greedy-order-decreases/paper.pdf">When the Seventh and Eighth Terms of the Greedy Bₕ Sequence Decrease</a></strong><br>
-Preprint v1 · <a href="solves/greedy-order-decreases/README.md">Computational verification</a></p>
+Preprint v1 · <a href="solves/greedy-order-decreases/README.md">Computational verification</a> · <a href="https://www.alphaxiv.org/abs/2612.greedy-bh-sequence-term-decreases">alphaXiv AI Track</a></p>
 </td>
 <td width="50%" valign="top">
 <p><strong><a href="catalog/records/greedy-order-decreases.md">When a stricter rule picks a smaller number</a></strong></p>
@@ -169,7 +169,7 @@ Preprint v1 · <a href="solves/greedy-order-decreases/README.md">Computational v
 <td width="50%" valign="top">
 <a href="solves/greedy-uniform-bounds/paper.pdf"><img src="solves/greedy-uniform-bounds/preview.png" alt="First page of Uniform Bounds and the First Oscillation in Greedy Bₕ[g] Sequences" width="480"></a>
 <p><strong><a href="solves/greedy-uniform-bounds/paper.pdf">Uniform Bounds and the First Oscillation in Greedy Bₕ[g] Sequences</a></strong><br>
-Preprint v1 · <a href="solves/greedy-uniform-bounds/README.md">Computational verification</a></p>
+Preprint v1 · <a href="solves/greedy-uniform-bounds/README.md">Computational verification</a> · <a href="https://www.alphaxiv.org/abs/2612.greedy-bh-g-sequences-oscillation">alphaXiv AI Track</a></p>
 </td>
 <td width="50%" valign="top">
 <p><strong><a href="catalog/records/greedy-uniform-bounds.md">Seven exceptions at the sixth term</a></strong></p>
@@ -181,7 +181,7 @@ Preprint v1 · <a href="solves/greedy-uniform-bounds/README.md">Computational ve
 <td width="50%" valign="top">
 <a href="solves/greedy-choice/paper.pdf"><img src="solves/greedy-choice/preview.png" alt="First page of The Cost of a Greedy Choice in a Bₕ[g] Sequence" width="480"></a>
 <p><strong><a href="solves/greedy-choice/paper.pdf">The Cost of a Greedy Choice in a Bₕ[g] Sequence</a></strong><br>
-Preprint v1 · <a href="solves/greedy-choice/README.md">Computational verification</a></p>
+Preprint v1 · <a href="solves/greedy-choice/README.md">Computational verification</a> · <a href="https://www.alphaxiv.org/abs/2612.greedy-choice-bh-sequences">alphaXiv AI Track</a></p>
 </td>
 <td width="50%" valign="top">
 <p><strong><a href="catalog/records/greedy-choice.md">When waiting one extra step pays</a></strong></p>
@@ -310,7 +310,7 @@ Preprint v1 · <a href="solves/matching-block-completions/README.md">Lean and ve
 <td width="50%" valign="top">
 <a href="solves/recaman-nineteen/paper.pdf"><img src="solves/recaman-nineteen/preview.png" alt="First page of A 1/38 growth bound for Recamán’s sequence" width="480"></a>
 <p><strong><a href="solves/recaman-nineteen/paper.pdf">A 1/38 growth bound for Recamán’s sequence</a></strong><br>
-Preprint v1 · <a href="solves/recaman-nineteen/README.md">Lean and verification</a></p>
+Preprint v1 · <a href="solves/recaman-nineteen/README.md">Lean and verification</a> · <a href="https://www.alphaxiv.org/abs/2612.recamans-sequence-growth-bound">alphaXiv AI Track</a></p>
 </td>
 <td width="50%" valign="top">
 <p><strong><a href="catalog/records/recaman-game-growth.md">A tighter bound on Recamán’s sequence</a></strong></p>
@@ -1170,7 +1170,7 @@ Preprint v2 · Partial result · <a href="solves/nested-cycle-cuts/README.md">Pr
 <td width="50%" valign="top">
 <a href="solves/exact-dilation-valuations/paper.pdf"><img src="solves/exact-dilation-valuations/preview.png" alt="First page of Exact dilation valuations for colored binary partitions" width="480"></a>
 <p><strong><a href="solves/exact-dilation-valuations/paper.pdf">Exact dilation valuations for colored binary partitions</a></strong><br>
-<a href="https://sarveshkapre.com/papers/exact-dilation-valuations/">Submitted to Monatshefte für Mathematik</a> · <a href="solves/exact-dilation-valuations/proof/Solution.lean">Lean</a></p>
+<a href="https://sarveshkapre.com/papers/exact-dilation-valuations/">Submitted to Monatshefte für Mathematik</a> · <a href="solves/exact-dilation-valuations/proof/Solution.lean">Lean</a> · <a href="https://www.alphaxiv.org/abs/2612.dilation-valuations-colored-binary-partitions">alphaXiv AI Track</a></p>
 </td>
 </tr>
 <tr>
