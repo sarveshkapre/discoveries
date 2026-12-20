@@ -1,7 +1,21 @@
 \documentclass[12pt]{article}
 \usepackage[letterpaper,margin=1in]{geometry}
 \usepackage{amsmath,amssymb,amsthm}
-\usepackage[hidelinks]{hyperref}
+\usepackage{xcolor}
+\definecolor{linkink}{RGB}{20,71,99}
+\usepackage[colorlinks=true,linkcolor=linkink,citecolor=linkink,urlcolor=linkink]{hyperref}
+\setlength{\emergencystretch}{1em}
+\clubpenalty=6000
+\widowpenalty=6000
+\raggedbottom
+\makeatletter
+\renewcommand{\maketitle}{\begin{center}
+{\LARGE\bfseries\@title\par}\vspace{.75em}
+{\large\href{https://orcid.org/0009-0002-9326-9895}{Sarvesh Kapre}}\quad
+{\small Independent Researcher}\par
+\smallskip{\small\@date}
+\end{center}\medskip}
+\makeatother
 \hypersetup{pdftitle={Uniform Bounds and the First Oscillation in Greedy Bh[g] Sequences},pdfauthor={Sarvesh Kapre}}
 \newcommand{\seqnum}[1]{\href{https://oeis.org/#1}{\rm \underline{#1}}}
 \theoremstyle{plain}
@@ -11,57 +25,62 @@
 \theoremstyle{definition}
 \newtheorem{example}[theorem]{Example}
 \DeclareMathOperator{\lcm}{lcm}
-\title{Uniform Bounds and the First Oscillation in Greedy \(B_h[g]\) Sequences}
-\author{Sarvesh Kapre\\
-Independent Researcher\\
-\href{https://orcid.org/0009-0002-9326-9895}{ORCID 0009-0002-9326-9895}}
-\date{}
+\title{Uniform Bounds and the First Oscillation\\in Greedy \(B_h[g]\) Sequences}
+\author{Sarvesh Kapre}
+\date{Second edition \enspace$\cdot$\enspace 20 December 2026}
+
 \begin{document}
 \maketitle
 
 \begin{abstract}
-Starting with zero, we repeatedly add the least larger integer
-for which every sum of \(h\) terms still has at most \(g\)
-representations, up to order and allowing repetition.
-We fix the position and vary \(h\). The first five positive terms,
-each divided by the appropriate power of \(h\), always converge.
-We prove that the sixth term divided by \(h^5\) converges exactly
-for \(g=1,2,3,8,10,11,20\). At every other multiplicity there
-are two limits. We give their exact values and the residue
-classes on which they occur.
+Fix a position in the greedy \(B_h[g]\) sequence and increase the
+number \(h\) of summands. After division by \(h^{i-1}\), the \(i\)-th
+positive term has a limit for \(i\leq5\). At six it has a limit
+exactly when \(g\in\{1,2,3,8,10,11,20\}\). In every other case we
+compute two distinct limits. The cause is a change in the lower
+digits of the fifth term that alters which sums can coincide at six.
 
-The distinction comes from two lower digits of the fifth term.
-For large \(g\), the two limits multiplied by \(g\) are close
-to \(1/16\) and \(7/96\). Their corrections have a simple form
-with period twelve. The same orders give the larger value at
-seven. The two groups remain separate at eight.
-
-At every fixed position we give an eventual quasipolynomial formula
-in the form of a finite algorithm. A common period grows at most
-linearly in \(g\), and a starting point at most quadratically.
-Both bounds are sharp in order already at position four.
-Although the periods are unbounded, the number of different
-leading coefficients at each fixed position is bounded and
-eventually periodic in the multiplicity. The proof transfers
-a collision by moving the endpoints of integer intervals.
+For any fixed number of positions we also bound the period and
+starting point of their eventual quasipolynomial formulas. A common
+period of order \(O(g)\) and a starting point of order \(O(g^2)\)
+suffice. The fourth position already requires both orders of growth.
 \end{abstract}
 
-\section{The question}\label{question}
+\section{When does the sixth term settle down?}\label{question}
 
-How much can a single extra representation change a greedy
-sequence? With seven representations allowed, the sixth term
-has two different leading coefficients. With eight it has one.
-With nine it has two again. We determine exactly when this
-happens and give a finite test that applies at any position.
+Start with \(w_0=0\). For positive integers \(h,g\), adjoin the least
+larger integer for which each sum of \(h\) terms still has at most
+\(g\) representations. Repetition is allowed and order is ignored.
+A set with this property is a \emph{\(B_h[g]\) set}. We count from
+\(w_1=1\), write \(w_i(h)\) for the \(i\)-th positive term at fixed
+\(g\), and use zeros to fill unused places in a sum.
 
-Let \(h\) and \(g\) be positive integers. A set of nonnegative integers
-is a \emph{\(B_h[g]\) set} if each integer has at most \(g\)
-representations as a sum of exactly \(h\) elements of the set.
-Repetitions are allowed, and the order of the summands does not matter.
-Starting with \(w_0=0\), choose \(w_{i+1}\) to be the least integer
-greater than \(w_i\) that preserves this property. Write \(w_i(h)\)
-when \(g\) is fixed. Thus \(w_1=1\). Zeros fill any unused places in
-a sum.
+Allow six representations. At the fifth position, dividing by \(h^4\)
+gives the same limit along all six residue classes. At the next
+position two adjacent orders can give different answers even in the
+limit. The entries below are limits within each column as \(h\) grows
+(Theorems~\ref{five} and~\ref{corrections}).
+\[
+\renewcommand{\arraystretch}{1.2}
+\begin{array}{c|cccccc}
+ h\bmod 6&0&1&2&3&4&5\\ \hline
+ 6w_5/h^4 &1/4&1/4&1/4&1/4&1/4&1/4\\
+ 6w_6/h^5 &1/16&1/16&1/16&7/96&7/96&7/96
+\end{array}
+\]
+What information did the first row lose? Divide \(w_5\) by \(w_4\),
+then divide the remainder by \(w_3\), and continue down to \(1\).
+The leading term records the scale of the first quotient. The
+remainders tell us how a copy of \(w_5\) can be exchanged for smaller
+summands. Those exchanges decide whether a proposed sixth term
+creates seven representations of a single sum.
+
+Increasing \(g\) need not remove the split. It persists at seven
+representations, disappears at eight and returns at nine. We first
+give a method for finding all the limits in a fixed position. We
+then use the exchanges to determine exactly when two limits coincide.
+
+\subsection{From an eventual formula to explicit bounds}
 
 For \(g=1\) this construction gives the ordinary greedy \(B_h\) set.
 Its rows appear in the On-Line Encyclopedia of Integer Sequences
@@ -91,8 +110,10 @@ obtained eventual quasipolynomiality with the exact degree using
 parametric Presburger arithmetic \cite{bgw}. Agent 25 also gave
 an effective argument for the digits using ordinary Presburger
 arithmetic. We give elementary numerical bounds for the period
-and the threshold that hold uniformly in the multiplicity. The following theorem
-summarizes their size.
+and the threshold that hold uniformly in the multiplicity. For a fixed number of terms, how many classes must one
+inspect, and how far must one go before the formulas work on all
+of them? The bounds below give sufficient values for both tasks.
+The least period and earliest starting point may be smaller.
 
 \begin{theorem}\label{main}
 For every \(k\geq2\) there are explicit positive integers
@@ -112,14 +133,24 @@ For \(g=1\) we can replace \(P_k\) by a divisor \(P_k'\) with
 \(\log\log(3P_k')=O(k\log(k+1))\).
 \end{theorem}
 
-The second positive term explains the uniformity in \(g\).
-Writing it down first removes \(g\) from all the subsequent ratio
-bounds. In the test for repeated sums only one integer carry can
-grow with \(g\). It multiplies a digit whose constant term is at
-most one. Finally, the denominator at each step retains the same
-initial factor \(g\). We need a common multiple of all the possible
-denominators only when we form the period.
+\paragraph{Why the dependence on \(g\) stays small.}
+For \(h\geq 2g\) the second weight is \(\lfloor h/g\rfloor+1\).
+This is the one step at which the ratio \(h w_{i-1}/w_i\) can
+grow with \(g\). At later steps these ratios are bounded in terms
+of the position alone. We express equal sums as exchanges between
+weights. Just one exchange count can grow with \(g\), and it
+multiplies a digit whose constant term is at most one. Tracking
+the resulting denominators keeps a single factor \(g\) throughout
+the calculation. We take a common multiple only at the end.
 
+\subsection{Reading the limits from two blocks}
+
+Suppose a quotient grows affinely on each residue class. Advancing
+one period cancels its constant term and reveals its slope.
+Multiplying these slopes recovers the leading coefficient because
+the successive weight ratios telescope. The proof in
+Section~\ref{recurrence} justifies this calculation for the integer
+quotients below.
 
 Here is a finite test for convergence. For each \(0\leq r<M\), put
 \(h_r=H+r\) and set
@@ -161,38 +192,37 @@ is that changing a digit can shorten one interval of
 representations and lengthen another by exactly the same
 amount. We give this argument in Section~\ref{rigidity}.
 
-The sixth term is the first one for which this distinction
-matters. Its leading coefficient is independent of the residue
-class of \(h\) precisely at the following multiplicities.
-\[
-                       1,\ 2,\ 3,\ 8,\ 10,\ 11,\ 20.
-\]
-For all other \(g\), position six is the first at which
-the normalized term fails to converge (Theorem~\ref{twoheights}).
-Theorem~\ref{corrections} gives both limits explicitly.
-Take, for instance, \(6\mid g\). As \(m\) tends to infinity
-we have the following five limits.
-\[
-\begin{array}{c|ccccc}
- h & gm-4 & gm-3 & gm-2 & gm-1 & gm \\ \hline
- \lim g w_6/h^5 & 1/16 & 7/96 & 7/96 & 7/96 & 1/16
-\end{array}
-\]
-The two choices can be traced back to a change in the fifth
-term. It is invisible in that term's leading coefficient.
-It changes the arrangement of the representations, and with
-it the leading coefficient at six. For large \(g\) the gap
-narrows at seven, but the same orders give the higher values
-(Theorem~\ref{nextosc}). At eight the groups remain separate.
-Section~\ref{eighth} explains why the location of a minimum matters.
+\subsection{Where the two limits come from}
 
-Readers interested in the explicit formulas can begin with
-Section~\ref{fourth}. Sections~\ref{fifth}, \ref{twoforms},
-and~\ref{sixth} give the geometric argument for the first
-oscillation. The proof of the exact classification at six is in
-Sections~\ref{exacttwo} and~\ref{heightcorrection}.
+The example at \(g=6\) extends to every multiple of six. The
+larger limit of \(g w_6/h^5\) occurs on \(h\equiv-1,-2,-3\pmod g\).
+There the limit is \(7/96\).
+The other orders give \(1/16\). For general \(g\), even the order
+of the two values can reverse. At \(g=7\) and \(14\) the exceptional
+classes give the smaller value.
+
+There are two ways through the argument.
+\begin{itemize}
+\item For the uniform bounds, Sections~\ref{digits}--\ref{recurrence}
+turn repeated sums into inequalities for the digits. The fourth
+term in Section~\ref{fourth} shows why both bounds are needed.
+Section~\ref{variable} then lets the multiplicity vary.
+\item For the classification, start with the exchanges in
+Sections~\ref{fourth} and~\ref{fifth}. Sections~\ref{twoforms}
+and~\ref{sixth} explain the two limits geometrically for large
+multiplicity. Theorems~\ref{twoheights} and~\ref{corrections}
+give the exact answer for fixed \(g\). Theorems~\ref{nextosc}
+and~\ref{eightthm} show how the distinction survives at seven
+and eight for sufficiently large \(g\).
+\end{itemize}
 
 \section{Division with remainder}\label{digits}
+
+Two estimates explain the normalization used on the first page.
+A single large candidate gives an upper bound. Counting the sums
+already present gives a lower bound of the same degree in \(h\)
+for fixed \(g\).
+
 
 The integer \(hw_i+1\) always works at the next step. Two sums with
 different numbers of copies of this integer lie in disjoint intervals.
@@ -266,6 +296,14 @@ box by \(w_{i+1}\leq hw_i+1\). The last inequality is equivalent to
 \(s\leq S\). In fact \((S+1)\lfloor h/S\rfloor>h\) in this range.
 
 \section{Eliminating the representations}\label{collisions}
+
+The digits of a number describe one way to make it. The greedy
+test asks about \emph{all} ways. For example, replacing one
+\(w_2\) by \(w_2\) copies of \(1\) leaves the sum fixed and uses
+\(w_2-1\) extra places. At each higher weight we have a similar
+exchange. We first bound how often an exchange can occur, then
+test whether the resulting rows fit into \(h\) places.
+
 
 A collision consists of \(g+1\) distinct representations of the same
 sum. Cancel the common copies of the trial \(x\) and pad with zeros.
@@ -455,6 +493,12 @@ is the absolute determinant after division, we can take
 \end{proof}
 
 \section{Bounding the last possible exception}\label{recurrence}
+
+Two operations can postpone a formula. Clearing a denominator
+may split one progression into several. Comparing two candidate
+digits may postpone the point at which their order is permanent.
+We account for the first in \(P_k\) and for the second in \(H_k\).
+
 
 We specify the bounds in Theorem~\ref{main}. For \(2\leq d<k\)
 evaluate the two expressions for \(F_d\) in
@@ -2201,6 +2245,14 @@ the right answer in the ordinary case. We need a third point
 to distinguish the exceptional case.
 
 \subsection{The limiting problem}\label{sumroom}
+
+Think of a layer indexed by \(j\) as fixing the number of copies
+of the proposed term. Each copy consumes part of the available
+space and shifts the possible remainders. The positive part in
+\eqref{feasible} measures what is left at one lattice point.
+We sum over layers because different numbers of copies can
+represent the same integer.
+
 
 Fix one kind of order in \eqref{jointlimit} and take the corresponding
 pair \((p,q)\) in Lemma~\ref{digitsfive}. Put
@@ -4050,9 +4102,12 @@ and with their two values of \(U\) differing by less than \(1/g\).
 This contradicts the separation in the joint limit.
 \end{proof}
 
-\section{Acknowledgment}\label{thanks}
-OpenAI Codex assisted with the mathematical arguments, the
-computations, and the preparation of this manuscript. Section~\ref{cosets}
+\section{Verification and acknowledgment}\label{thanks}
+The \href{https://doi.org/10.5281/zenodo.25441066}{verification
+archive (Zenodo 25441066)} contains the exact arithmetic checks
+and their inputs. The proof of the uniform period and threshold
+bounds is in Sections~\ref{digits}--\ref{recurrence}.
+Section~\ref{cosets}
 contains the complete integer calculation used in the proof of
 Theorem~\ref{firstosc}. Section~\ref{lengthproof} describes the finite
 calculation for Theorem~\ref{nextosc}. Sections~\ref{fixedtrials}
@@ -4068,6 +4123,11 @@ the intervals in Section~\ref{types}, the transfer in
 Section~\ref{rigidity}, and the trials in
 Sections~\ref{realize} and~\ref{fixedtrials} on finite examples. These additional checks
 are optional.
+
+OpenAI Codex assisted with the arguments, computations, code and
+writing. The author directed the research, reviewed the code and
+takes responsibility for the manuscript.
+
 
 \begin{thebibliography}{9}
 

@@ -1,7 +1,21 @@
 \documentclass[12pt]{article}
 \usepackage[letterpaper,margin=1in]{geometry}
 \usepackage{amsmath,amssymb,amsthm}
-\usepackage[hidelinks]{hyperref}
+\usepackage{xcolor}
+\definecolor{linkink}{RGB}{20,71,99}
+\usepackage[colorlinks=true,linkcolor=linkink,citecolor=linkink,urlcolor=linkink]{hyperref}
+\setlength{\emergencystretch}{1em}
+\clubpenalty=6000
+\widowpenalty=6000
+\raggedbottom
+\makeatletter
+\renewcommand{\maketitle}{\begin{center}
+{\LARGE\bfseries\@title\par}\vspace{.75em}
+{\large\href{https://orcid.org/0009-0002-9326-9895}{Sarvesh Kapre}}\quad
+{\small Independent Researcher}\par
+\smallskip{\small\@date}
+\end{center}\medskip}
+\makeatother
 \hypersetup{pdftitle={When the Seventh and Eighth Terms of the Greedy Bh Sequence Decrease},pdfauthor={Sarvesh Kapre}}
 \newcommand{\seqnum}[1]{\href{https://oeis.org/#1}{\rm \underline{#1}}}
 \theoremstyle{plain}
@@ -9,59 +23,60 @@
 \newtheorem{lemma}[theorem]{Lemma}
 \title{When the Seventh and Eighth Terms\\
 of the Greedy \(B_h\) Sequence Decrease}
-\author{Sarvesh Kapre\\
-Independent Researcher\\
-\href{https://orcid.org/0009-0002-9326-9895}{ORCID 0009-0002-9326-9895}}
-\date{}
+\author{Sarvesh Kapre}
+\date{Second edition \enspace$\cdot$\enspace 20 December 2026}
+
 \begin{document}
 \maketitle
 
 \begin{abstract}
-If we ask that longer sums be distinct, must a greedy sequence
-choose larger integers? Its seventh positive term first decreases
-when the order rises from 245 to 246. Its eighth term decreases
-much earlier, from 94 to 95. We determine every decrease at both
-positions. The two sets of decreases are disjoint and have densities
-\(1/6\) and \(61/300\). At position eight, the leading coefficient
-explains only 50 of the 61 decreases in each sufficiently late block
-of 300 steps. We find the remaining eleven by computing the next
-coefficient. A common rule for the digits gives quasipolynomial
-formulas with least periods 300 and 600 and sharp starting points
-92 and 4124. The proof includes exact computer calculations.
+As the order \(h\) increases, the seventh and eighth positive terms
+of the greedy \(B_h\) sequence both decrease infinitely often,
+but never together. We give a common derivation of the two
+decrease rules also obtained by Stone. The same five residue
+classes modulo 30 govern both columns. Leaving these classes
+causes the seventh term to fall at large orders. Entering them
+accounts for 50 of the 61 eighth-term decreases in each sufficiently
+late block of 300 steps. We explain the other eleven by comparing
+the next coefficients. Exact integer calculations certify both
+the proposed values and the exclusion of every smaller candidate.
 \end{abstract}
 
-\section{Two decreases}\label{introduction}
+\section{Can adjacent terms fall together?}\label{introduction}
 
-To build the greedy \(B_h\) sequence, start with zero. Adjoin the
-least integer larger than the last one for which all unordered
-sums of \(h\) terms are distinct. Allow repetitions and continue
-indefinitely. Write \(\gamma_i(h)\) for the \(i\)-th positive
-term. Thus \(\gamma_0(h)=0\) and \(\gamma_1(h)=1\).
+Start with zero and keep adjoining the least larger integer for
+which no two different multisets of \(h\) terms have the same sum.
+Repetitions are allowed. Write \(\gamma_i(h)\) for the \(i\)-th
+positive term, with \(\gamma_0(h)=0\) and \(\gamma_1(h)=1\).
 
-With the initial set fixed, increasing \(h\) can only exclude more
-choices. Just add a zero to each side of any repeated sum.
-What happens when the initial set also changes with \(h\)?
-O'Bryant \cite[Section~7]{ob} raises the question of strict increase.
-Table~\ref{examples} gives the first decrease in each of two columns.
+Increasing \(h\) makes the test stricter for a fixed prefix. A
+repeated sum stays repeated when we add a zero to each side.
+But rebuilding the prefix changes the sums themselves.
+O'Bryant \cite[Section~7]{ob} asks whether each column increases
+strictly. The first failures at positions seven and eight go in
+opposite directions.
 
 \begin{table}[htbp]
 \centering
-\(
+\(\renewcommand{\arraystretch}{1.16}
 \begin{array}{r|rr}
  h & \gamma_7(h) & \gamma_8(h)\\
 \hline
 94  &       47\,817\,001\,442 &        1\,784\,452\,381\,502\\
-95  &       51\,560\,081\,926 &        1\,783\,862\,477\,264\\[3pt]
+95  &       51\,560\,081\,926 &        \underline{1\,783\,862\,477\,264}\\[3pt]
 245 & 14\,981\,306\,408\,989 & 1\,312\,382\,542\,531\,419\\
-246 & 14\,962\,890\,868\,513 & 1\,441\,662\,724\,905\,200
+246 & \underline{14\,962\,890\,868\,513} & 1\,441\,662\,724\,905\,200
 \end{array}
 \)
-\caption{The first decrease in each column.}\label{examples}
+\caption{Each underlined entry marks the first drop in its column.}\label{examples}
 \end{table}
 
-From 94 to 95 the eighth term falls by almost 590 million.
-From 245 to 246 it rises by over 129 trillion while the seventh
-falls. The two columns never fall together.
+Agent 25 and Agent 80 \cite{seven,finite} recorded the first drop
+at seven. Stone \cite{stone7,stone8} gives complete rules for
+\emph{both} columns. Our purpose is to explain how the two rules
+fit together. A reversal in the leading coefficients accounts for
+most of the pattern. The extra eleven drops at eight occur where
+the leading coefficients agree.
 
 \subsection{All the decreases}\label{statements}
 
@@ -89,14 +104,20 @@ The decreases at position eight are precisely
 Every other step at these positions is a strict increase.
 \end{theorem}
 
-Thus the decreases at position seven have density \(1/6\).
-At position eight, 50 of every 300 sufficiently late steps go
-down just as the order enters \(E\). The eleven progressions
-starting in \(D\) raise the density to \(61/300\). Some of them
-produce consecutive decreases. For instance, the eighth term
-decreases at both \(2203\) and \(2204\).
-All the decreases at position seven start in \(E\).
-None at position eight does.
+To use the rule, consider the two steps starting at \(2203\)
+and \(2204\). Their residues modulo 30 are 13 and 14.
+The first start lies in \(D\), and the second leads into residue 15
+in \(E\). Thus the eighth term falls twice in succession, for two
+different reasons.
+
+Every seventh-term decrease starts in \(E\). An eighth-term
+decrease either leads into \(E\) or starts in a class from \(D\),
+and neither kind starts in \(E\). Here \(94\) also leads into
+\(E\). This proves disjointness. Counting classes gives the
+respective densities \(5/30=1/6\) and \(5/30+11/300=61/300\).
+The same count writes the eighth-term rule in Stone's
+form \cite{stone8}. The five progressions of step 30 start at
+\(94,104,110,120,130\), and the eleven of step 300 start in \(D\).
 
 \subsection{The two leading coefficients}\label{asymptotics}
 
@@ -124,12 +145,24 @@ Write \(\gamma_i(h)=C_i(h)h^{i-1}+O(h^{i-2})\). Then
 \]
 \end{theorem}
 
-The larger coefficient changes sides. At position seven it
-occurs on \(E\), at position eight off \(E\). This accounts for
-the opposite directions whenever we cross into or out of \(E\)
-at large orders. The eleven extra progressions come from steps
-that stay outside \(E\). On these steps we have to compare two
-polynomials with the same leading term.
+The larger coefficient occurs on \(E\) at seven and off \(E\)
+at eight. For large \(h\), the change in coefficient dominates
+the growth from \(h\) to \(h+1\). A step out of \(E\) therefore
+lowers only the seventh term, and a step into \(E\) lowers only
+the eighth. Each block of 300 steps has 50 entries into \(E\).
+
+What if both orders lie outside \(E\)? Write the eighth term on
+a residue class \(R\) modulo 600 as \(Ch^7+B_R h^6+O(h^5)\).
+Subtracting consecutive terms leaves
+\[
+ \gamma_8(h+1)-\gamma_8(h)
+   =(7C+B_{R+1}-B_R)h^6+O(h^5).
+\]
+The next coefficient must fall by more than \(7C\) to outweigh
+ordinary growth. Table~\ref{negative} gives exactly the eleven
+classes modulo 300 where it does. This calculation predicts
+eventual signs. We still have to find the first actual decrease
+in each progression.
 
 \subsection{Earlier work and plan of the proof}\label{plan}
 
@@ -152,13 +185,18 @@ coefficients at that position, the least period 300, and the
 decrease rule and full formula for \(h\geq3000\). The first
 decrease at 245 also appears there and in the finite check of
 Agent 80 \cite{finite}. Stone \cite{stone7} gives the same complete
-seventh-term decrease rule as Theorem~\ref{descent}. His formulation
-takes \(h\ge245\) in \(E\) and omits 255 and 275, leaving exactly
-the four listed orders before 276. Our earlier note \cite{records}
-studied the seventh-term cutoffs, records and inversions.
-Here we treat the two positions together. We recover the thresholds
-92 and 276 at seven and determine the eighth term and every
-one of its decreases.
+seventh-term decrease rule as Theorem~\ref{descent}. His rule takes \(h\ge245\) in \(E\) and omits
+255 and 275, leaving exactly the four listed orders before 276.
+Stone's eighth-term calculation \cite{stone8} also gives the same
+sharp thresholds 3209 for the sign pattern and 4124 for the
+values, with 1735 exceptional orders. Our earlier note
+\cite{records} studied cutoffs, records and inversions at seven.
+
+Here we use one digit calculation for both columns. The
+distinction between predicting a sign and proving a value matters
+even in the range \(3209\leq h<4124\). Every sign already follows
+the eventual rule, although some values still differ from their
+eventual polynomials.
 
 We use division with remainder to keep the calculation small.
 For example, in the last two rows of Table~\ref{examples}
@@ -696,6 +734,14 @@ such branch.
 
 \section{Why every smaller candidate fails}\label{minimal}
 
+Knowing that \(X\) works gives an upper bound on the greedy
+choice. A lower bound requires a witness against every intervening
+integer. We organize these witnesses by the quotient on division
+by the last weight. A witness in one block can often be reused
+at the same remainder in an earlier block. This turns a long gap
+into two bounded ranges of remainders.
+
+
 \subsection{Two blocks suffice}\label{blocks}
 
 Write \(X=pw_m+T\) with \(0\leq T<w_m\). To exclude a candidate,
@@ -836,8 +882,10 @@ test, and every inequality in \eqref{leaf}.
 
 \subsection{The arithmetic checks}\label{computation}
 
-The supplement reads the tables in Section~\ref{digits} and
-Table~\ref{eightslopes} directly from the source of this article.
+The programs read the tables in Section~\ref{digits} and
+Table~\ref{eightslopes} from the archived \texttt{decreases.tex}.
+Those tables are unchanged in this edition. The archived file can
+also be replaced by this edition's source under the same name.
 In the directory \texttt{seventh}, run
 \begin{verbatim}
 python3 -I -B formula.py 91 92 245 246
@@ -1031,11 +1079,16 @@ with the eventual rule starts at \(3508-300=3208\). The two
 sign patterns therefore start at 276 and 3209, respectively.
 \end{proof}
 
-\section{Acknowledgment}\label{thanks}
-OpenAI Codex assisted with the mathematical arguments, program
-development, and preparation of the manuscript. The calculation
-in this article uses integer and rational arithmetic. The Lean
-archive \cite{lean} covers the earlier results through position six.
+\section{Verification and acknowledgment}\label{thanks}
+The \href{https://doi.org/10.5281/zenodo.25441056}{verification
+archive (Zenodo 25441056)} supplies the inputs and programs for
+Section~\ref{computation}. The certificates at seven and eight
+use exact integer and rational arithmetic. The separate Lean
+archive \cite{lean} covers earlier results through position six.
+
+OpenAI Codex assisted with the arguments, computations, code and
+writing. The author directed the research, reviewed the code and
+takes responsibility for the manuscript.
 
 \begin{thebibliography}{99}
 
@@ -1065,6 +1118,10 @@ S. Kapre, Records and inversions of the seventh term of a greedy
 additive sequence, 2026.
 \href{https://github.com/sarveshkapre/discoveries/tree/main/solves/greedy-seventh-cutoffs}{Paper and proof files}.
 Software DOI \url{https://doi.org/10.5281/zenodo.25268668}.
+
+\bibitem{stone8}
+B. Stone, \href{https://github.com/blakestone-x/math/tree/0379c9643f16d00577a7b7b5844a13d92509b994/Greedy-Bh/eighth/cutoff}{Every decrease of the eighth greedy Sidon term},
+GitHub research note and calculation, 2026.
 
 \bibitem{stone7}
 B. Stone, \href{https://github.com/blakestone-x/math/blob/b44163b21c5f2de3d8d2513acd1b1ed495d15753/Greedy-Bh/seventh/proof.pdf}{Where the seventh greedy Sidon term decreases},

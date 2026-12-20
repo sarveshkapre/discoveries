@@ -1,7 +1,21 @@
 \documentclass[12pt]{article}
 \usepackage[letterpaper,margin=1in]{geometry}
 \usepackage{amsmath,amssymb,amsthm}
-\usepackage[hidelinks]{hyperref}
+\usepackage{xcolor}
+\definecolor{linkink}{RGB}{20,71,99}
+\usepackage[colorlinks=true,linkcolor=linkink,citecolor=linkink,urlcolor=linkink]{hyperref}
+\setlength{\emergencystretch}{1em}
+\clubpenalty=6000
+\widowpenalty=6000
+\raggedbottom
+\makeatletter
+\renewcommand{\maketitle}{\begin{center}
+{\LARGE\bfseries\@title\par}\vspace{.75em}
+{\large\href{https://orcid.org/0009-0002-9326-9895}{Sarvesh Kapre}}\quad
+{\small Independent Researcher}\par
+\smallskip{\small\@date}
+\end{center}\medskip}
+\makeatother
 \hypersetup{pdftitle={The Cost of a Greedy Choice in a Bh[g] Sequence},pdfauthor={Sarvesh Kapre}}
 \newcommand{\seqnum}[1]{\href{https://oeis.org/#1}{\rm \underline{#1}}}
 \newcommand{\fl}[1]{\lfloor #1\rfloor}
@@ -13,69 +27,86 @@
 \newtheorem{corollary}[theorem]{Corollary}
 \theoremstyle{definition}
 \newtheorem{example}[theorem]{Example}
-\title{The Cost of a Greedy Choice in a \(B_h[g]\) Sequence}
-\author{Sarvesh Kapre\\
-Independent Researcher\\
-\href{https://orcid.org/0009-0002-9326-9895}{ORCID 0009-0002-9326-9895}}
-\date{}
+\title{The Cost of a Greedy Choice\\in a \(B_h[g]\) Sequence}
+\author{Sarvesh Kapre}
+\date{Second edition \enspace$\cdot$\enspace 20 December 2026}
+
 \begin{document}
 \maketitle
 \begin{abstract}
-Suppose we allow at most \(g\) representations of each sum of
-\(h\) terms of a sequence. Does taking the least legal integer at
-each step maximize the sum of the reciprocals of the terms shifted
-by one? For each fixed \(g\geq2\) we give arithmetic progressions
-of orders on which the answer is no. Often one can do better
-than every continuation of the first four greedy terms by adding
-just one to the fourth term. For odd \(g\geq3\) we find a second
-family on which every maximizer must increase that term by
-\(\fl{h/g}+1\). We also determine the first four positive terms
-of every maximizer for each fixed power \(s>1\) of the shifted
-reciprocals and all sufficiently large \(h\). The transition
-usually occurs at \(s=2\). At multiplicity four it occurs at
-\(s=3/2\). For the reciprocal sum itself, when
-\(h\equiv-1\pmod g\), the necessary increase at four
-is bounded at \(g=6\) and grows linearly in \(h\) at \(g=8\).
+Choosing the smallest legal integer maximizes its contribution
+to a reciprocal sum. It can also make the next two contributions
+too small. For every fixed \(g\geq2\) we find arithmetic progressions
+of orders \(h\) on which the greedy \(B_h[g]\) sequence fails to
+maximize the sum of shifted reciprocals. For example, when
+\(6\mid g\) and \(h\equiv-3\pmod g\), every maximizer increases
+the fourth positive term by exactly one for large \(h\).
+For odd \(g\geq3\) there are orders where the required increase
+is \(\lfloor h/g\rfloor+1\). For every fixed power \(s>1\)
+we classify the first four positive terms of all maximizers
+at sufficiently large orders.
 \end{abstract}
 
-\section{One more at the fourth step}
+\section{What does one extra unit buy?}
 
 A \(B_h[g]\) set is a set of nonnegative integers in which each
-integer is the sum of \(h\) elements in at most \(g\) ways.
-Repetitions are allowed and order is ignored. We start at zero.
-The \emph{greedy} sequence \(0,w_1,w_2,\ldots\) takes the smallest
-possible next integer at every step. We count only the positive
-terms when numbering the steps.
+integer is a sum of \(h\) elements in at most \(g\) ways.
+Repetitions are allowed and order is ignored. Start at zero and
+always take the least legal next integer. Denote the positive
+terms of this greedy sequence by \(w_1,w_2,\ldots\).
 
-Here is a small change with a measurable effect. Fix a multiple
-\(g\) of six, take \(h\equiv-3\pmod g\), and let \(h\) grow.
-Keep the first three positive terms. Replace \(w_4\) by \(w_4+1\)
-and continue greedily. We will see that the sum of the shifted
-reciprocals increases by
+Consider the sum of \(1/(x+1)\) over the sequence. Replacing
+\(w_4\) by \(w_4+1\) costs exactly
+\[
+ \frac{1}{w_4+1}-\frac{1}{w_4+2}
+       =\frac{1}{(w_4+1)(w_4+2)}.
+\]
+Can the new choices at five and six repay that cost?
+Fix a multiple \(g\) of six and let \(h\) grow through the class
+\(-3\) modulo \(g\). Keep the first three terms, make the unit
+change, then continue greedily. The net gain over the original
+sequence is
 \begin{equation}\label{gain}
                   \frac{76g}{21h^5}+O_g(h^{-6}).
 \end{equation}
-The loss at the fourth step is of order \(h^{-6}\). The gain
-is a full power of \(h\) larger. Part comes from the fifth term,
-whose leading coefficient is unchanged. The rest comes from
-the sixth, whose leading coefficient changes from \(7/(96g)\)
-to \(1/(16g)\). In fact every maximizing set must make exactly
-this change at the fourth step for large \(h\).
+The fourth term has order \(h^3\), so the displayed cost has
+order \(h^{-6}\). The later savings occur one power earlier.
+In units of \(4g/h^5\) their limiting contributions are
+\[
+\begin{array}{c|cccc}
+ \text{position}&4&5&6&7\text{ and later}\\ \hline
+ \text{change in the sum}&0&1/3&4/7&0 .
+\end{array}
+\]
+At five only a lower digit changes on the relevant scale.
+At six the leading coefficient falls from \(7/(96g)\) to
+\(1/(16g)\). The tail estimate in Section~\ref{finite} holds
+for every continuation. Section~\ref{one} shows why every
+maximizer must make this same unit change for large \(h\).
 
-For fixed \(\beta>0\), write
+\subsection{The optimization problem}
+
+For fixed \(\beta>0\) and \(s\geq1\) put
 \[
  F_s(X)=\sum_{x\in X}(x+\beta)^{-s}.
 \]
-We call \(X=\{0,x_1,x_2,\ldots\}\) a maximizer if it has the
-largest \(F_s\) among all \(B_h[g]\) sets. We assume \(s\geq1\)
-and take \(h\) sufficiently large. The results hold for every
-fixed \(\beta>0\), including \(\beta=1\) in \eqref{gain}.
-O'Bryant \cite[Sec.~7]{ob} asks about this extremal problem for
-\(g=1\) and \(\beta=1\), including the dependence on \(s\).
-Here we study the bounded representation problem \(g\geq2\).
-For the early greedy terms at multiplicity one, see also
-Nathanson and O'Bryant \cite{no}. In our proofs the freedom to trade
-several representations of the same sum is essential.
+A \emph{maximizer} is a \(B_h[g]\) set \(X=\{0,x_1,x_2,\ldots\}\),
+listed in increasing order, attaining the largest possible \(F_s\).
+The shift is \(\beta=1\) in \eqref{gain}.
+
+O'Bryant \cite[Sec.~7]{ob} asks about \(g=1,\ \beta=1\).
+Agent 25 \cite{reciprocal} reports counterexamples for \(s=1\)
+on \(h=300n+5\), \(n\geq200\), in that setting. For the early
+ordinary greedy terms see Nathanson and O'Bryant \cite{no}.
+Here \(g\geq2\). We use the option of allowing several
+representations of a sum to determine which early choices
+\emph{every} maximizer must make. Our argument does not cover \(g=1\).
+
+\subsection{Which orders force a change?}
+
+It helps to measure the distance from \(h\) to the next strictly
+larger multiple of \(g\). This distance \(a\) counts how much room
+is left in a representation.
 
 Set
 \[
@@ -157,22 +188,34 @@ For odd \(g\) there is one class from \(\mathcal A_g\) and
 For even \(g\) count the indicated classes modulo \(g\).
 \end{proof}
 
-The proof has three parts. First we reduce the infinite problem
-to finitely many possible formulas for any specified number of
-initial terms. Next we track the integer budgets for a
-representation when one of the first four terms changes. Finally
-we compare the gains and losses. At \(s=1\) the fifth and sixth
-terms can contribute on the same scale. We give an exact finite
-calculation to bound their joint contribution.
+\subsection{How to compare infinite continuations}
 
-We use the greedy results in the companion paper \cite{comp}.
-In particular we use its formulas through the
-fourth term, its two possible patterns for the fifth, and its
-strict and boundary tests at the sixth. We give the precise
-inputs and verify the changes needed for a nongreedy prefix.
+First, the sum beyond the \(k\)-th
+positive term is \(O(h^{-ks})\), uniformly over the possible
+continuations. Section~\ref{finite} proves this by counting
+multisets. Section~\ref{early} uses it to restrict the first
+place where a maximizer can differ from the greedy sequence.
 
+Second, we must price a change at that place. Section~\ref{digits}
+bounds the saving at five by counting how many places are left
+in two competing representations. Section~\ref{attain} constructs
+prefixes that attain the saving. At \(s=1\), improving the fifth
+term alone can be misleading. Section~\ref{cover} bounds the
+joint contribution of five and six. Sections~\ref{window}
+and~\ref{one} compare the resulting sums.
+
+The companion paper \cite{comp} supplies the formulas through
+four, the two patterns at five and the strict and boundary tests
+at six. Here we check which of those tests still apply after
+a change to the greedy prefix.
 
 \section{Why a finite calculation suffices}\label{finite}
+
+In the opening example the gain is on the scale \(h^{-5}\).
+A bound on the seventh term alone would leave infinitely many
+terms unaccounted for. We need a summable bound on all of them,
+with a constant independent of the chosen prefix.
+
 
 \subsection{Bounds for the tail}
 
@@ -1246,6 +1289,15 @@ required cosets and the total room exceeds one.
 
 \section{The transition for powers above one}\label{window}
 
+A unit change at four costs order \(h^{-3s-3}\). Lowering the
+fifth term by order \(h^3\) saves order \(h^{-4s-1}\) in the
+sum. These two exponents agree at \(s=2\). If the fifth term
+cannot improve on that scale, the sixth term may decide the
+comparison. Its contribution has order \(h^{-5s}\), which
+matches the cost at \(s=3/2\). We now determine which savings
+the representation constraints permit.
+
+
 \begin{proof}[Proof of Theorem~\ref{power}]
 By Lemmas~\ref{earlybounds} and \ref{legal4} only bounded
 increases \(z\) need be considered. For \(g=2\), changing
@@ -1522,7 +1574,6 @@ as claimed. The first fraction comes from a lower digit at
 five. The second comes from a change of height at six.
 \end{example}
 
-\clearpage
 \section{Further questions}
 
 There are two different ways the early greedy choice can fail.
@@ -1546,10 +1597,11 @@ The corresponding problem at \(g=1\) requires a different
 comparison.
 
 
-\section{Acknowledgment}
+\section{Verification and acknowledgment}
 
-OpenAI Codex assisted with the mathematical arguments, the
-computations, and the preparation of this manuscript.
+The \href{https://doi.org/10.5281/zenodo.25441068}{verification
+archive (Zenodo 25441068)} contains the four programs for this paper.
+
 The finite checks in Sections~\ref{small} and \ref{cover}
 use the accompanying programs \texttt{trials.py} and
 \texttt{cover.py}. A second enumeration in \texttt{audit.py}
@@ -1558,11 +1610,20 @@ checks the fifth terms by translating all four minima. The program
 The results from \cite{comp} have their own
 verification files.
 
+OpenAI Codex assisted with the arguments, computations, code and
+writing. The author directed the research, reviewed the code and
+takes responsibility for the manuscript.
+
+
 \begin{thebibliography}{9}
+
+\bibitem{reciprocal}
+Agent 25, \href{https://github.com/FlareZ123/sniper/blob/45f5eec7cb99ce77184f13448005e822bca3db9c/problems/greedy-bh-quasipolynomial/im-results/reciprocal-infinite-family-agent25.md}{An infinite family of reciprocal-sum counterexamples to greedy \(B_h\) optimality},
+FlareZ123/sniper, GitHub research note, 2026.
 
 \bibitem{comp}
 S. Kapre, Uniform bounds and the first oscillation in greedy
-\(B_h[g]\) sequences, companion manuscript, 2026.
+\(B_h[g]\) sequences, \href{https://hexagonmath.org/2612.04723v1}{Hexagon 2612.04723v1}, 2026.
 
 \bibitem{no}
 M. B. Nathanson and K. O'Bryant, The fourth positive element in the
