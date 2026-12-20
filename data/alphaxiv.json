@@ -167,6 +167,16 @@
     "sha256": "992cef34967738ee8c54e8f263d5d4b45a411cad59ea952896a3941e6b595928",
     "url": "https://www.alphaxiv.org/abs/2612.iterated-duchon-supercongruences-counterexample"
   },
+  "joint-analytic-spread": {
+    "sha256": "b1d03032a323f9774ad19195f9de66dca433da7004dd390c9f6043b388c71047",
+    "source": "https://github.com/sarveshkapre/discoveries/blob/main/collaborations/sunidhiashtekar/manuscripts/analytic-spread/spread.pdf",
+    "url": "https://www.alphaxiv.org/abs/2612.coordinate-quotients-squarefree-monomial-ideals"
+  },
+  "joint-class-transpositions": {
+    "sha256": "5778e34956ba2ef92e5e5611906bf88f868445efc464d55ae217e133fb6d3959",
+    "source": "https://github.com/sarveshkapre/discoveries/blob/main/collaborations/sunidhiashtekar/manuscripts/class-transpositions/orbits.pdf",
+    "url": "https://www.alphaxiv.org/abs/2612.class-transpositions-orbit-bounds"
+  },
   "joint-cofibrancy": {
     "sha256": "1fca0db213917086603e27f47c41a58e7360052a37bcbbdd132c064356e31b21",
     "source": "https://github.com/sarveshkapre/discoveries/blob/main/collaborations/sunidhiashtekar/manuscripts/cofibrancy/cofibrancy.pdf",
@@ -177,10 +187,25 @@
     "source": "https://github.com/sarveshkapre/discoveries/blob/main/collaborations/sunidhiashtekar/manuscripts/coprime-successor-permutations/permutations.pdf",
     "url": "https://www.alphaxiv.org/abs/2612.coprime-square-successor-permutations"
   },
+  "joint-deterministic-shifts": {
+    "sha256": "c48c33c366b45a21d274fe6af718e3431e6f113ad2321297fbc004a3ee4ac4c8",
+    "source": "https://github.com/sarveshkapre/discoveries/blob/main/collaborations/sunidhiashtekar/manuscripts/deterministic-shifts/shifts.pdf",
+    "url": "https://www.alphaxiv.org/abs/2612.one-coordinate-discrepancies-cubical-shifts"
+  },
   "joint-digit-deletion": {
     "sha256": "37a5448ac14362dfb5566880ef7da5b3b313b7f7bdb1d47500ff9b6a0c7857eb",
     "source": "https://github.com/sarveshkapre/discoveries/blob/main/collaborations/sunidhiashtekar/manuscripts/digit-deletion/digits.pdf",
     "url": "https://www.alphaxiv.org/abs/2612.decimal-deletion-convergence-proof"
+  },
+  "joint-e8-frames": {
+    "sha256": "25a0af8c7ffd98c98f22d042d3e12ac10b1a165f963ff96563c5364f67ede7a5",
+    "source": "https://github.com/sarveshkapre/discoveries/blob/main/collaborations/sunidhiashtekar/manuscripts/e8-frames/frames.pdf",
+    "url": "https://www.alphaxiv.org/abs/2612.coset-frames-e8-parity-obstruction"
+  },
+  "joint-fake-laver": {
+    "sha256": "677ed8c07af22fab2705287a4dba69cfb702cb660343b75b2419876565985e39",
+    "source": "https://github.com/sarveshkapre/discoveries/blob/main/collaborations/sunidhiashtekar/manuscripts/fake-laver/densities.pdf",
+    "url": "https://www.alphaxiv.org/abs/2612.bit-densities-fake-laver-tables"
   },
   "joint-graph-boundary": {
     "sha256": "f0902154fcb160545ada20abcaa6a91cf9001654a545d8ec165b6d4d568e4562",
@@ -192,6 +217,21 @@
     "source": "https://github.com/sarveshkapre/discoveries/blob/main/collaborations/sunidhiashtekar/manuscripts/hausdorff/ashtekar.pdf",
     "url": "https://www.alphaxiv.org/abs/2612.hausdorff-space-graph-coloring-bases"
   },
+  "joint-laver-families": {
+    "sha256": "7206a4c50070127d69d7a93556caee1573152999b7e32a84bccf59efbf002e7f",
+    "source": "https://github.com/sarveshkapre/discoveries/blob/main/collaborations/sunidhiashtekar/manuscripts/laver-families/lifts.pdf",
+    "url": "https://www.alphaxiv.org/abs/2612.laver-tables-row-periods-identities"
+  },
+  "joint-lcm-interval": {
+    "sha256": "9cf1ff030aa2b06d0970d030611882d64f37db1a610a4b124ac45f6e3ed68ed3",
+    "source": "https://github.com/sarveshkapre/discoveries/blob/main/collaborations/sunidhiashtekar/manuscripts/lcm-interval/intervals.pdf",
+    "url": "https://www.alphaxiv.org/abs/2612.consecutive-product-lcm-sums"
+  },
+  "joint-log-crossing": {
+    "sha256": "3090eb8629575c2f8e2fc4c3a3c679a78cf09cb70812a6b223b8955a5488b7f7",
+    "source": "https://github.com/sarveshkapre/discoveries/blob/main/collaborations/sunidhiashtekar/manuscripts/log-crossing/coordinates.pdf",
+    "url": "https://www.alphaxiv.org/abs/2612.logarithmic-volume-normal-form-coordinates"
+  },
   "joint-oblong-records": {
     "sha256": "516e40d3e0d2effc1a53f2f6f68d2e48aa9c339aee42bf011f441f07be6260bc",
     "source": "https://github.com/sarveshkapre/discoveries/blob/main/collaborations/sunidhiashtekar/manuscripts/oblong-records/records.pdf",
@@ -201,6 +241,36 @@
     "sha256": "1f7ea9c74c04ab9087bac10bc343ed2bfb79d1bb40c399369d0fbf92dda83418",
     "source": "https://github.com/sarveshkapre/discoveries/blob/main/collaborations/sunidhiashtekar/manuscripts/orientable-genus/genus.pdf",
     "url": "https://www.alphaxiv.org/abs/2612.rotation-certificates-four-partite-genus"
+  },
+  "joint-pawn-walk": {
+    "sha256": "b90b56a5a52ae6c37cb1a3088e7b2b6411796656fbd17c51498dd9ddb141a2dd",
+    "source": "https://github.com/sarveshkapre/discoveries/blob/main/collaborations/sunidhiashtekar/manuscripts/pawn-walk/pawn.pdf",
+    "url": "https://www.alphaxiv.org/abs/2612.diagonal-board-pawn-walk"
+  },
+  "joint-pivot-growth": {
+    "sha256": "139bed981ab4b3842d1a66310ee35bb1657885d3143bdb567c35c985c4e07401",
+    "source": "https://github.com/sarveshkapre/discoveries/blob/main/collaborations/sunidhiashtekar/manuscripts/pivot-growth/pivots.pdf",
+    "url": "https://www.alphaxiv.org/abs/2612.degree-61-complete-pivoting-maximality"
+  },
+  "joint-prime-generators": {
+    "sha256": "d4e450feb032827ede9c2b2ff3e9ab51b46cf68dfc56560e5eabdf7a10b38d1a",
+    "source": "https://github.com/sarveshkapre/discoveries/blob/main/collaborations/sunidhiashtekar/manuscripts/prime-generators/generators.pdf",
+    "url": "https://www.alphaxiv.org/abs/2612.reachable-primes-dyadic-bands"
+  },
+  "joint-prime-suffix": {
+    "sha256": "167fc108a4e1e3fcba24450a2e844fa0a4a506be46e421bbf69afd813c36b7b9",
+    "source": "https://github.com/sarveshkapre/discoveries/blob/main/collaborations/sunidhiashtekar/manuscripts/prime-suffix/primorial.pdf",
+    "url": "https://www.alphaxiv.org/abs/2612.primorial-residue-lean-certificate"
+  },
+  "joint-prime-support": {
+    "sha256": "9a8e6489c4913ab31e18a8a11df6fb35eb21dc668458dc10ae2b54525e749b4b",
+    "source": "https://github.com/sarveshkapre/discoveries/blob/main/collaborations/sunidhiashtekar/manuscripts/prime-support/ranks.pdf",
+    "url": "https://www.alphaxiv.org/abs/2612.integer-ranks-prime-support"
+  },
+  "joint-prime-toeplitz": {
+    "sha256": "9e1cdc4a263954cd364042f8c749df879370ce47cb5904f5c01185897cd6e9ba",
+    "source": "https://github.com/sarveshkapre/discoveries/blob/main/collaborations/sunidhiashtekar/manuscripts/prime-toeplitz/permanent.pdf",
+    "url": "https://www.alphaxiv.org/abs/2612.prime-bands-toeplitz-permanent"
   },
   "joint-sequential": {
     "sha256": "3ca20854e0e67754f3f333481bdbb66970a4af8413c00bbfdee3705ee753ce50",
@@ -212,10 +282,40 @@
     "source": "https://github.com/sarveshkapre/discoveries/blob/main/collaborations/sunidhiashtekar/manuscripts/solvable-sylow/threshold.pdf",
     "url": "https://www.alphaxiv.org/abs/2612.derived-length-character-degree-threshold"
   },
+  "joint-spectral-moments": {
+    "sha256": "1859a8ebbbcb16bc85c51ccfbcc84b2e887a0f457f792e57283b2acc2ff39b0a",
+    "source": "https://github.com/sarveshkapre/discoveries/blob/main/collaborations/sunidhiashtekar/manuscripts/spectral-moments/spectrum.pdf",
+    "url": "https://www.alphaxiv.org/abs/2612.spectral-blocks-two-regular-graphs"
+  },
+  "joint-steenrod-symmetry": {
+    "sha256": "ef938947abbcd5ee31f4fc7ba2d14622cd62f76b1d9ddae7c420a674ce53ad6b",
+    "source": "https://github.com/sarveshkapre/discoveries/blob/main/collaborations/sunidhiashtekar/manuscripts/steenrod-symmetry/symmetry.pdf",
+    "url": "https://www.alphaxiv.org/abs/2612.common-factor-steenrod-squares-identities"
+  },
+  "joint-tangential-spheres": {
+    "sha256": "33647357e6875d79f1e6d1d29d0b513efa715b8851daa1898e96c7a068270e5c",
+    "source": "https://github.com/sarveshkapre/discoveries/blob/main/collaborations/sunidhiashtekar/manuscripts/tangential-spheres/spheres.pdf",
+    "url": "https://www.alphaxiv.org/abs/2612.parallel-tangent-planes-odd-sphere"
+  },
+  "joint-three-factor-transfers": {
+    "sha256": "22b8cdd9e04c2d44032177aac658022f1b94ce6f3f9f96d62b0833655b0f3fc2",
+    "source": "https://github.com/sarveshkapre/discoveries/blob/main/collaborations/sunidhiashtekar/manuscripts/three-factor-transfers/transfers.pdf",
+    "url": "https://www.alphaxiv.org/abs/2612.fixed-transfers-consecutive-factors"
+  },
   "joint-totients-2612-02248v1": {
     "sha256": "fcf08d9a9fa8c1ce59e6e100fc7fc66733ec5bd9c67aa02feceec03d5e2ced6e",
     "source": "https://hexagonmath.org/pdf/2612.02248v1",
     "url": "https://www.alphaxiv.org/abs/2612.quadratic-bound-squared-totients"
+  },
+  "joint-two-crossings": {
+    "sha256": "1e3895cdf2344c1eaab0b351abfcbe3ad1f51bae47d27000b47576bd8a9021d4",
+    "source": "https://github.com/sarveshkapre/discoveries/blob/main/collaborations/sunidhiashtekar/manuscripts/two-crossings/crossings.pdf",
+    "url": "https://www.alphaxiv.org/abs/2612.interior-crossing-sites-impossible"
+  },
+  "joint-union-closed": {
+    "sha256": "c95dd5924532b4481a2b653ff561ce5649cf841e4dd2010831d17ba83942ac54",
+    "source": "https://github.com/sarveshkapre/discoveries/blob/main/collaborations/sunidhiashtekar/manuscripts/union-closed/threshold.pdf",
+    "url": "https://www.alphaxiv.org/abs/2612.union-closed-ground-set-bounds"
   },
   "joint-wave-flux": {
     "sha256": "fa92d14899a3127dc0f52f899bd3cc6d9c0cc159f21802c784bc1f38b0253c61",
