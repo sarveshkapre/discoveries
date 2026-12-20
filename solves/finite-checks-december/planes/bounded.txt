@@ -1,0 +1,13 @@
+448 wirings; 15 ordered hosts; multiplicities by representative: {64: 84, 129: 42, 131: 105, 265: 6, 267: 14, 283: 62, 299: 115, 301: 20}
+Verified rectangle covers: {64: 2, 129: 6, 131: 4, 283: 8, 299: 6, 301: 8}
+Wiring 265: 4 orbits, 50 exceptional cells. Clean / one-error upper bounds at degree four: 28 / 29. At degree 6: 48 / 49.
+Wiring 267: 12 orbits, 114 exceptional cells. Clean / one-error upper bounds at degree four: 28 / 29. At degree 6: 48 / 49.
+Wiring 283: 16 orbits, 182 exceptional cells. Clean / one-error upper bounds at degree four: 26 / 27. At degree 5: 34 / 35.
+Wiring 301: 46 orbits, 294 exceptional cells. Clean / one-error upper bounds at degree four: 26 / 27. At degree 5: 34 / 35.
+Two errors, wiring 265: 63 orbits, 1579 patterns, maximum true-edge ceiling 50.
+Two errors, wiring 267: 553 orbits, 7567 patterns, maximum true-edge ceiling 50.
+{'q': 3, 'cells': 169, 'accepted_incidences': 28, 'false_positives': 0}
+{'q': 4, 'cells': 441, 'accepted_incidences': 38, 'false_positives': 0}
+{'q': 5, 'cells': 961, 'accepted_incidences': 48, 'false_positives': 0}
+Byte-identical: counts.tsv
+Byte-identical: two-errors.tsv

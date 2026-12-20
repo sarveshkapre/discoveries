@@ -133,8 +133,11 @@ def verify():
         directory = ROOT/record["directory"]
         require(key == f"{record['repository']}#{record['number']}", f"Source mismatch for {key}")
         require(re.fullmatch(r"[0-9a-f]{40}",record["commit"]), f"Unpinned source for {key}")
+        names = [artifact["name"] for artifact in record["files"]]
+        require(len(names) == len(set(names)), f"Duplicate local Lean file path for {key}")
         for artifact in record["files"]:
             path = directory/artifact["name"]
+            require(path.resolve().is_relative_to(directory.resolve()), f"Invalid archive path for {key}")
             require(path.name == Path(artifact["path"]).name and git_blob(path)==artifact["blob"], f"Git blob mismatch for {key}")
         for name in ("license","notice"):
             if name in record:

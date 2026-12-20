@@ -1,6 +1,6 @@
 # Cryptography
 
-70 public records. Each title opens the statement, evidence and review history.
+76 public records. Each title opens the statement, evidence and review history.
 
 ## Conditional result
 
@@ -70,8 +70,14 @@
 
 ## Proof submission
 
+- [Bound what joint compression of parity samples can preserve](<records/crypto-0100.md>) · Under review · 2026-12-15
+- [Give the preprocessor the circuit and update the space bound](<records/crypto-0099.md>) · Under review · 2026-12-15
+- [Bound the cost of hidden audits from random bit OT](<records/crypto-0079.md>) · Under review · 2026-12-15
+- [Test the one-quarter barrier for fixed directories](<records/crypto-0041.md>) · Under review · 2026-12-15
+- [Bound direct product success under a shared time limit](<records/crypto-0040.md>) · Under review · 2026-12-15
 - [A proposed counterexample for key agreement](<records/crypto-0020.md>) · Under review · 2026-12-15
 - [Stateless oracles and black-box hashing](<records/crypto-0019.md>) · Under review · 2026-12-15
+- [Bound formula size and local rounds from logarithmic independence](<records/crypto-0011.md>) · Under review · 2026-12-15
 - [Integer recovery from mixed quadratic measurements](<records/crypto-0045.md>) · Under review · 2026-12-13
 - [A counterexample to universal source overhead](<records/crypto-0102.md>) · Under review · 2026-11-29
 - [The eventual independence range of independently keyed AES](<records/crypto-0091.md>) · Under review · 2026-11-29

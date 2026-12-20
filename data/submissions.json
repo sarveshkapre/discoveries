@@ -3,8 +3,9 @@
     {
       "number": 191713,
       "title": "[batch] Golay subgroup distribution, splitting subspaces, and well-covered channel graphs",
-      "state": "open",
-      "created": "2026-12-04"
+      "state": "merged",
+      "created": "2026-12-04",
+      "merged": "2026-12-17"
     },
     {
       "number": 191630,
@@ -16,14 +17,16 @@
     {
       "number": 191500,
       "title": "[batch] A005434 exact counts for two basic-period residue classes",
-      "state": "open",
-      "created": "2026-12-04"
+      "state": "merged",
+      "created": "2026-12-04",
+      "merged": "2026-12-17"
     },
     {
       "number": 191410,
       "title": "[batch] A006946 exact de Bruijn independence number at length 20",
-      "state": "open",
-      "created": "2026-12-04"
+      "state": "merged",
+      "created": "2026-12-04",
+      "merged": "2026-12-17"
     },
     {
       "number": 191292,
@@ -798,6 +801,42 @@
     }
   ],
   "crypto-conjura/crypto-conjura.github.io": [
+    {
+      "number": 341,
+      "title": "c/0079: bound the cost of hidden audits from random bit OT",
+      "state": "open",
+      "created": "2026-12-15"
+    },
+    {
+      "number": 340,
+      "title": "c/0041: test the one-quarter barrier for fixed directories",
+      "state": "open",
+      "created": "2026-12-15"
+    },
+    {
+      "number": 339,
+      "title": "c/0099: give the preprocessor the circuit and update the space bound",
+      "state": "open",
+      "created": "2026-12-15"
+    },
+    {
+      "number": 338,
+      "title": "c/0100: bound what joint compression of parity samples can preserve",
+      "state": "open",
+      "created": "2026-12-15"
+    },
+    {
+      "number": 337,
+      "title": "c/0040: bound direct product success under a shared time limit",
+      "state": "open",
+      "created": "2026-12-15"
+    },
+    {
+      "number": 336,
+      "title": "c/0011: bound formula size and local rounds from logarithmic independence",
+      "state": "open",
+      "created": "2026-12-15"
+    },
     {
       "number": 335,
       "title": "c/0095: restore absolute overlap and count typical SBP fibers",

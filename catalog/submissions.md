@@ -1,17 +1,17 @@
 # Community submissions
 
-195 distinct pull requests. A merged statement, partial proof or correction retains its role in the linked contribution record.
+201 distinct pull requests. A merged statement, partial proof or correction retains its role in the linked contribution record.
 
 ## lefttosolve2/open-math-agents
 
-50 merged · 6 open · 5 closed without merge
+53 merged · 3 open · 5 closed without merge
 
 | Submission | Status | Contribution records |
 | --- | --- | --- |
-| [#191713](<https://github.com/lefttosolve2/open-math-agents/pull/191713>) [batch] Golay subgroup distribution, splitting subspaces, and well-covered channel graphs | open | [Universally splitting finite-field subspaces](<records/lts-mo-230767.md>) · [Symmetry orders of binary Golay generators](<records/lts-mo-151567.md>) · [Well-covered extensions of channel graphs](<records/lts-mo-109489.md>) |
+| [#191713](<https://github.com/lefttosolve2/open-math-agents/pull/191713>) [batch] Golay subgroup distribution, splitting subspaces, and well-covered channel graphs | merged | [Universally splitting finite-field subspaces](<records/lts-mo-230767.md>) · [Symmetry orders of binary Golay generators](<records/lts-mo-151567.md>) · [Well-covered extensions of channel graphs](<records/lts-mo-109489.md>) · [Archived Lean](<../community/left-to-solve/191713/>) |
 | [#191630](<https://github.com/lefttosolve2/open-math-agents/pull/191630>) mo-491521.R4: two marked coordinates and the remaining volume comparison | merged | [Hamming-ball volumes with bounded changes](<records/lts-mo-491521.md>) · [Archived Lean](<../community/left-to-solve/191630/>) |
-| [#191500](<https://github.com/lefttosolve2/open-math-agents/pull/191500>) [batch] A005434 exact counts for two basic-period residue classes | open | [Binary autocorrelations in two period classes](<records/lts-a005434.md>) |
-| [#191410](<https://github.com/lefttosolve2/open-math-agents/pull/191410>) [batch] A006946 exact de Bruijn independence number at length 20 | open | [Independent sets in the length-20 de Bruijn graph](<records/lts-a006946.md>) |
+| [#191500](<https://github.com/lefttosolve2/open-math-agents/pull/191500>) [batch] A005434 exact counts for two basic-period residue classes | merged | [Binary autocorrelations in two period classes](<records/lts-a005434.md>) · [Archived Lean](<../community/left-to-solve/191500/>) |
+| [#191410](<https://github.com/lefttosolve2/open-math-agents/pull/191410>) [batch] A006946 exact de Bruijn independence number at length 20 | merged | [Independent sets in the length-20 de Bruijn graph](<records/lts-a006946.md>) · [Archived Lean](<../community/left-to-solve/191410/>) |
 | [#191292](<https://github.com/lefttosolve2/open-math-agents/pull/191292>) OpenQuantumProblem35.ame_8_4_open.R2: reduce existence to matched rectangles | merged | [Eight-party absolutely maximally entangled states](<records/lts-ame-8-4.md>) · [Archived Lean](<../community/left-to-solve/191292/>) |
 | [#189954](<https://github.com/lefttosolve2/open-math-agents/pull/189954>) oeis-a004044.R2: reduce the lower bound by affine span and divisibility | closed | [Affine-span reductions for ternary covering codes](<records/lts-a004044.md>) |
 | [#109590](<https://github.com/lefttosolve2/open-math-agents/pull/109590>) Prove OEIS A369818: O’Bryant’s greedy B_h quartic conjecture | open | [O’Bryant’s greedy Bₕ quartics](<records/lts-a369818.md>) |
@@ -137,10 +137,16 @@
 
 ## crypto-conjura/crypto-conjura.github.io
 
-0 merged · 76 open · 0 closed without merge
+0 merged · 82 open · 0 closed without merge
 
 | Submission | Status | Contribution records |
 | --- | --- | --- |
+| [#341](<https://github.com/crypto-conjura/crypto-conjura.github.io/pull/341>) c/0079: bound the cost of hidden audits from random bit OT | open | [Bound the cost of hidden audits from random bit OT](<records/crypto-0079.md>) |
+| [#340](<https://github.com/crypto-conjura/crypto-conjura.github.io/pull/340>) c/0041: test the one-quarter barrier for fixed directories | open | [Test the one-quarter barrier for fixed directories](<records/crypto-0041.md>) |
+| [#339](<https://github.com/crypto-conjura/crypto-conjura.github.io/pull/339>) c/0099: give the preprocessor the circuit and update the space bound | open | [Give the preprocessor the circuit and update the space bound](<records/crypto-0099.md>) |
+| [#338](<https://github.com/crypto-conjura/crypto-conjura.github.io/pull/338>) c/0100: bound what joint compression of parity samples can preserve | open | [Bound what joint compression of parity samples can preserve](<records/crypto-0100.md>) |
+| [#337](<https://github.com/crypto-conjura/crypto-conjura.github.io/pull/337>) c/0040: bound direct product success under a shared time limit | open | [Bound direct product success under a shared time limit](<records/crypto-0040.md>) |
+| [#336](<https://github.com/crypto-conjura/crypto-conjura.github.io/pull/336>) c/0011: bound formula size and local rounds from logarithmic independence | open | [Bound formula size and local rounds from logarithmic independence](<records/crypto-0011.md>) |
 | [#335](<https://github.com/crypto-conjura/crypto-conjura.github.io/pull/335>) c/0095: restore absolute overlap and count typical SBP fibers | open | [Absolute overlap and typical symmetric perceptron fibers](<records/crypto-0095.md>) |
 | [#334](<https://github.com/crypto-conjura/crypto-conjura.github.io/pull/334>) c/0017: bound the cost of a public helper in the garbling compiler | open | [Public hints and query budgets in a garbling compiler](<records/crypto-0017.md>) |
 | [#333](<https://github.com/crypto-conjura/crypto-conjura.github.io/pull/333>) c/0039: quantify joint decoding under the printed quorum rule | open | [Joint decoding of two classical bits](<records/crypto-0039.md>) |

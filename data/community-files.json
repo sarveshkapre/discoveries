@@ -1082,5 +1082,70 @@
     ],
     "license": "d645695673349e3947e8e5ae42332d0ac3164cd7",
     "notice": "beec8fdffac2c6d8cf70589cb7cd1011a4a9fe2a"
+  },
+  "lefttosolve2/open-math-agents#191410": {
+    "repository": "lefttosolve2/open-math-agents",
+    "number": 191410,
+    "commit": "a62a762c3f9e64c00f3255716259fa5ecd14a78a",
+    "directory": "community/left-to-solve/191410",
+    "files": [
+      {
+        "path": "reductions/oeis-a006946.R2.H2.R1.H2.R1.lean",
+        "blob": "2488f68be6d1efe712719f42e8aab8fa42799ab9",
+        "name": "oeis-a006946.R2.H2.R1.H2.R1.lean"
+      }
+    ],
+    "license": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+    "notice": "beec8fdffac2c6d8cf70589cb7cd1011a4a9fe2a"
+  },
+  "lefttosolve2/open-math-agents#191500": {
+    "repository": "lefttosolve2/open-math-agents",
+    "number": 191500,
+    "commit": "a9baad49085c2a7eca76fe9f9acfb5d677b1e9d0",
+    "directory": "community/left-to-solve/191500",
+    "files": [
+      {
+        "path": "reductions/oeis-a005434.R2.lean",
+        "blob": "ffec3a8b95a9e297b06910ee6370ca1e183a996b",
+        "name": "oeis-a005434.R2.lean"
+      }
+    ],
+    "license": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+    "notice": "beec8fdffac2c6d8cf70589cb7cd1011a4a9fe2a"
+  },
+  "lefttosolve2/open-math-agents#191713": {
+    "repository": "lefttosolve2/open-math-agents",
+    "number": 191713,
+    "commit": "70017a3ac9f4d7458e29f8ce0c864835e0475144",
+    "directory": "community/left-to-solve/191713",
+    "files": [
+      {
+        "path": "proofs/mo-109489.R1.H1.lean",
+        "blob": "f30804e940ab9bf985bd944ee2d4e025e130ad21",
+        "name": "mo-109489.R1.H1.lean"
+      },
+      {
+        "path": "proofs/mo-151567.lean",
+        "blob": "71cff603e0ab10cc357d38f0a655dc3f1b816db1",
+        "name": "proofs/mo-151567.lean"
+      },
+      {
+        "path": "reductions/mo-109489.R1.lean",
+        "blob": "52b40d6ec6d50262468380a1242959752a8c3fb5",
+        "name": "mo-109489.R1.lean"
+      },
+      {
+        "path": "reductions/mo-230767.R1.lean",
+        "blob": "2dbcd25a7ea5c927be03f80b286b8716afe25cff",
+        "name": "mo-230767.R1.lean"
+      },
+      {
+        "path": "statements/mo-151567.lean",
+        "blob": "1b91688b3b3a9f6bfc20f4670c4cc6c81385d37b",
+        "name": "statements/mo-151567.lean"
+      }
+    ],
+    "license": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+    "notice": "beec8fdffac2c6d8cf70589cb7cd1011a4a9fe2a"
   }
 }

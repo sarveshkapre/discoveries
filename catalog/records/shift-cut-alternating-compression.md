@@ -19,3 +19,4 @@ Extremal combinatorics · 2026-12-12 · Formal proof
 - [Majer and Novaga, equations (1)–(2)](<https://arxiv.org/abs/2604.14671v2>)
 - [Flin et al., 2-Coloring Cycles in One Round](<https://arxiv.org/abs/2603.04235v2>)
 - [Earlier preprint v1](<https://github.com/sarveshkapre/discoveries/blob/4a9357897dd69d2e9802489aa3e67d0f0a279989/solves/nested-cycle-cuts/paper.pdf>)
+- [Hexagon preprint](<https://hexagonmath.org/2612.02739v1>)

@@ -1,0 +1,10 @@
+rows: 15 hosts; 39917148 frames; 5329969 nontrivial frames; 184561 distinct records.
+cliques: 15 hosts; 39917148 frames; 5329969 nontrivial frames; 184561 distinct records.
+Both generated tables agree: 70986cc9f3814a81001bc425c4e91a8b95a271c384a20d9c2c6740492f572afe
+Order 7, proposed ceiling 68: 184561 records; 13440 degree tests; 4914 profile tests; 6 needed reordered blocks; 0 unresolved frames.
+PASS: every frame has signed score at most 68.
+Twins: 6558 marked cases checked; 198 unmarked cases would lose score if forced to one representative.
+Order 2: 1024 incidence bounds checked against exact best line selections.
+Order 3: 114688 incidence bounds checked against exact best line selections.
+Order 7: 861184 incidence bounds checked against exact best line selections.
+Attaining construction: {'q': 7, 'cells': 3249, 'accepted_incidences': 68, 'false_positives': 0}
