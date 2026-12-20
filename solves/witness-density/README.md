@@ -2,6 +2,10 @@
 
 Sarvesh Kapre · 13 December 2026 · [Preprint v1](paper.pdf) · [BibTeX](citation.bib)
 
+[Palomar record](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-20-000167&version=1) · [Reviewed Lean project](https://github.com/sarveshkapre/discoveries/tree/5aad820b0739930514beccf33e9d8fbce44f1ae1/witness-density) · [Comparator configuration](proof/comparator.json)
+
+The three registered statements cover the upper estimate, a matching closed-walk construction and the sharp exponential rate. The unrestricted conjecture remains open.
+
 In a walk with steps of size one, how close can we get to witnessing every rise if the walk has to stay in a narrow strip? [AFTD, §5, 9 December 2026](https://rainwangphy.github.io/aftd-platform/blog/2026-12-09-arxiv-2612-03291-5/) asks for the exact exponential rate. The answer for the fraction left unwitnessed is **3/5**.
 
 ## Statement

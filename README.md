@@ -15,8 +15,8 @@ Mathematical proofs, counterexamples, exact bounds and cryptographic research by
 - **Witness reuse.** For Chardine’s inequality, the proof covers witnesses within 38 steps or windows needing at most three earlier starts. Any counterexample needs at least 52 steps. [Lean and finite checks](solves/witness-reuse/README.md)
 - **Unordered factorizations.** Under a square-divisor condition, the absolute Möbius value has just two possibilities. In a separate bound, four classes of terms cost at most 3445/4608 of the output weight. [Two-value law](solves/word-band/README.md) · [Column bound](solves/reverse-columns/README.md)
 
-- **Witness density in a strip.** The smallest possible fraction of unwitnessed rises decays with exponential base 3/5 as the strip widens. This answers AFTD’s rate question. Chardine’s conjecture remains open. [Preprint](solves/witness-density/paper.pdf) · [Lean proofs and verification](solves/witness-density/)
-- **One-round cycle coloring.** A rule using 24 random bits per vertex cuts more than 0.758841614915536 of the edges in expectation. A seven-bit example beats the exact supremum for the centered family. The unrestricted problem remains open. [Partial-result preprint](solves/nested-cycle-cuts/paper.pdf) · [Lean proofs and verification](solves/nested-cycle-cuts/)
+- **Witness density in a strip.** The smallest possible fraction of unwitnessed rises decays with exponential base 3/5 as the strip widens. This answers AFTD’s rate question. Chardine’s conjecture remains open. [Preprint](solves/witness-density/paper.pdf) · [Lean proofs and verification](solves/witness-density/) · [Palomar](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-20-000167&version=1)
+- **One-round cycle coloring.** A rule using 24 random bits per vertex cuts more than 0.758841614915536 of the edges in expectation. A seven-bit example beats the exact supremum for the centered family. The unrestricted problem remains open. [Partial-result preprint](solves/nested-cycle-cuts/paper.pdf) · [Lean proofs and verification](solves/nested-cycle-cuts/) · [Palomar](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-20-000169&version=1)
 - **Colored partitions.** Proved all six parts of Ulas–Żmija Conjecture 6.6 for positive color counts, with positive indices in part (5). Four-ary partition valuations are unbounded exactly when the color count is 6 modulo 8. [Preprint](https://hexagonmath.org/2612.00392v1) · [Lean proof](solves/colored-partition-valuations/proof/UlasZmijaConjecture66.lean)
 - **A 1,023-color counterexample.** Disproved Ulas–Żmija Conjecture 6.5. At this single color count, every finite odd-part valuation from 12 onward occurs infinitely often. [Paper](solves/colored-partition-valuations/paper.pdf) · [Lean proof](solves/colored-partition-valuations/proof/UlasZmijaConjecture65.lean)
 - **Exact divisibility formulas.** Proved Gawron–Miska–Ulas Conjecture 5.5 and extended the formula to every positive even color count. The seven-color formula gives new counterexamples to 5.6 at scales 5, 6, 7 and 9 for odd indices. [Preprint](https://hexagonmath.org/2612.00355v1) · [Lean proofs](solves/exact-dilation-valuations/proof/Solution.lean)
@@ -877,7 +877,7 @@ Preprint v1 · <a href="solves/cubic-euler-comparisons/README.md">Lean and verif
 <td width="50%" valign="top">
 <a href="solves/witness-density/paper.pdf"><img src="solves/witness-density/preview.png" alt="First page of The exact exponential rate of witness density in a strip" width="480"></a>
 <p><strong><a href="solves/witness-density/paper.pdf">The exact exponential rate of witness density in a strip</a></strong><br>
-Preprint v1 · <a href="solves/witness-density/README.md">Lean proofs and scope</a> · <a href="https://www.alphaxiv.org/abs/2612.witness-density-strip-exponential-rate">alphaXiv AI Track</a></p>
+Preprint v1 · <a href="solves/witness-density/README.md">Lean proofs and scope</a> · <a href="https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-20-000167&amp;version=1">Palomar</a> · <a href="https://www.alphaxiv.org/abs/2612.witness-density-strip-exponential-rate">alphaXiv AI Track</a></p>
 </td>
 <td width="50%" valign="top">
 <p><strong><a href="catalog/records/witness-density-strip-rate.md">How many rises can a narrow walk witness?</a></strong></p>
@@ -1136,7 +1136,7 @@ Preprint v1 · <a href="solves/greedy-bh-sequences/README.md">Lean proofs and re
 <td width="50%" valign="top">
 <a href="solves/nested-cycle-cuts/paper.pdf"><img src="solves/nested-cycle-cuts/preview.png" alt="First page of Nested cutoffs for one-round cycle coloring" width="480"></a>
 <p><strong><a href="solves/nested-cycle-cuts/paper.pdf">Nested cutoffs for one-round cycle coloring</a></strong><br>
-Preprint v2 · Partial result · <a href="solves/nested-cycle-cuts/README.md">Proofs and scope</a> · <a href="https://www.alphaxiv.org/abs/2612.nested-cutoffs-cycle-coloring">alphaXiv AI Track</a></p>
+Preprint v2 · Partial result · <a href="solves/nested-cycle-cuts/README.md">Proofs and scope</a> · <a href="https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-20-000169&amp;version=1">Palomar</a> · <a href="https://www.alphaxiv.org/abs/2612.nested-cutoffs-cycle-coloring">alphaXiv AI Track</a></p>
 </td>
 <td width="50%" valign="top">
 <p><strong>What the preprint proves</strong></p>

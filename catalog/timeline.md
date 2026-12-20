@@ -278,7 +278,7 @@ Dates follow the public contribution records. Pull-request opening and merge dat
 - [Counting partitions with a specified set of block minima](<records/kurkov-block-minima.md>) · Lean checked
 - [A six-term divisor calculation for squared reduced logarithms](<records/euler-reduced-log-comparison.md>) · Identities checked in Lean
 - [A three-point obstruction to the degree-ten polynomial method](<records/euler-degree-ten-obstruction.md>) · Lean checked over integers
-- [The exact exponential rate of witness density in a strip](<records/witness-density-strip-rate.md>) · Exact rate proved in Lean
+- [The exact exponential rate of witness density in a strip](<records/witness-density-strip-rate.md>) · Registered proof
 - [A forest derivation of the fixed-column asymptotic](<records/dyck-uduudu-fixed-column.md>) · Algebra checked in Lean
 - [A cubic from adjacent trees in an ordered forest](<records/dyck-uduudu-cubic.md>) · Lean and finite checks
 - [Comparing two ways to count maximal rook placements](<records/rook-gap-coefficient-comparison.md>) · Series identity in Lean

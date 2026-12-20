@@ -21,3 +21,4 @@ Extremal combinatorics · 2026-12-12 · Partial result
 - [Earlier construction and formal comparison](<https://github.com/suomela/2-coloring-1-round/tree/aa04b54db9a48d7a5084e263c147607af7744498/Distributed2Coloring/UpperBound/Recursive3Param>)
 - [Earlier preprint v1](<https://github.com/sarveshkapre/discoveries/blob/4a9357897dd69d2e9802489aa3e67d0f0a279989/solves/nested-cycle-cuts/paper.pdf>)
 - [Hexagon preprint](<https://hexagonmath.org/2612.02739v1>)
+- [Palomar](<https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-20-000169&version=1>)

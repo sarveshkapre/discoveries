@@ -174,6 +174,9 @@ small{font-size:.82rem}button{font:inherit;color:var(--link);background:none;bor
             rid = r['id']
             links = [f'<a href="{e(l["url"])}">{e(l["label"])}</a>' for l in r['links']
                      if re.search(r'Lean|preprint|^paper$|PR #|journal PDF|^Proof and scope|^Trial data|^Evidence|^Checks|^GitHub submission|^Research note|^Verification package|^Submitted witnesses|^Finite proof|^Progression proof|^Draft PR|^Certificates|^Computation|^Data and checks',l['label'],re.I)][:2]
+            # Keep the registration alongside the paper and proof, with its scope.
+            links.extend(f'<a href="{e(l["url"])}">{e(l["label"])}</a>' for l in r['links']
+                         if l['label'].startswith('Palomar') and l['url'].startswith('https://palomar-registry.org/entry.html?'))
             meta = ' · '.join([e(r['kind']),e(r['status']),*links])
             output.append(f'<li id="{rid}"><a href="{BASE}/blob/main/catalog/records/{rid}.md">{e(r["title"])}</a> — {e(r["result"])} <small>{meta}</small></li>')
         output.append('</ul></section>')
@@ -239,8 +242,19 @@ def main():
             raise ValueError('Reconcile site publication list')
         if {r['slug']: r['hexagon'] for r in editions if r.get('hexagon')} != read('data/preprints.json'):
             raise ValueError('Reconcile public preprints with the paper index')
+        registry = {r['url']: r for r in read(site/'content/contribution-registry.json')}
         for paper in editions:
             slug=paper['slug']
+            proof = read(f'solves/{slug}/source.json').get('registry')
+            if proof or paper.get('palomar'):
+                # A URL somewhere in the report cannot establish which paper it verifies.
+                record = registry.get(proof['url']) if proof else None
+                if (not record or proof['id'] != record['id'] or
+                        sorted(proof['statements']) != sorted(record['statements']) or
+                        paper.get('palomar') not in (None, proof['url'])):
+                    raise ValueError('Reconcile Palomar proof for '+slug)
+                paper['palomar'] = proof['url']
+                paper['palomarTheoremCount'] = len(record['statements'])
             if slug in alphaxiv:
                 paper['alphaXiv'] = alphaxiv[slug]
             else:
@@ -271,8 +285,7 @@ def main():
         if pending:
             raise ValueError('Reconcile site_pending for matching editions before publishing: ' + ', '.join(pending))
         outputs[site/'content/papers.json'] = encode(editions)
-        public_registry = {r['url'] for r in read(site/'content/contribution-registry.json')}
-        for url in public_registry:
+        for url in registry:
             if e(url) not in html:
                 raise ValueError('Missing Palomar record in report: ' + url)
         old=read(site/'content/contribution-catalog.json')

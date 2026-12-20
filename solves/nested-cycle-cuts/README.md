@@ -4,6 +4,10 @@
 
 Sarvesh Kapre · [Paper](paper.pdf) · [TeX](paper.tex) · [Lean replay](replay.txt) · [Cite this preprint](citation.bib)
 
+[Palomar record](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-20-000169&version=1) · [Reviewed Lean project](https://github.com/sarveshkapre/discoveries/tree/181eb88a7554550c32cb4843150161ceb82a984f/nested-cycle-cuts) · [Comparator configuration](proof/comparator.json)
+
+The registered statements cover the centered supremum, the exact cut probability of the 24-bit rule and its strict improvement. The unrestricted optimum remains open.
+
 [Paper and citation](https://sarveshkapre.com/papers/nested-cycle-cuts/) · [Lean software DOI 10.5281/zenodo.25146782](https://doi.org/10.5281/zenodo.25146782) · [Download the proof ZIP](https://zenodo.org/records/25146782/files/nested-cycle-cuts-v2.0.0.zip?download=1)
 
 How often can neighbors choose different colors when each vertex sees only its own independent random seed and its two neighbors’ seeds? On an oriented cycle of length at least four, a rule using 24 random bits per vertex cuts more than **0.758841614915536** of the edges in expectation. The exact optimum over all rules remains open.
