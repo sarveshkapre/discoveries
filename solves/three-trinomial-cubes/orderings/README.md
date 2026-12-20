@@ -27,3 +27,19 @@ gp -fq -s 256M verify_third_order.gp
 The Python checks find zero negative coefficients in every required positivity comparison. The first two checks report 799 and 3,014, then 1,419 and 5,324 positive coefficients. The third reports 455 in each internal comparison and 8,545 in each external comparison.
 
 The unrestricted 28-root question remains open.
+
+## Four-test extension
+
+Read the [two-test](two-test-counterexample.md) and [three-test](three-test-counterexample.md) obstructions, the [four inequalities](four-test-region.md), the [first sector](four-test-sector.md), the [extended sector](remaining-sector.md) and the [four-test obstruction](four-test-counterexample.md) in sequence. These supplements extend the original three-ordering archive.
+
+From this directory, run the following with Python 3 and PARI/GP. The checks use exact rational, integer and polynomial arithmetic. They supplement the written proofs.
+
+~~~sh
+set -e
+for file in verify_two_test_counterexample.py verify_three_test_counterexample.py verify_four_test_counterexample.py verify_four_test_region.py verify_remaining_sector.py; do
+  python3 -IB "$file"
+done
+for file in verify_three_test_counterexample.gp verify_four_test_counterexample.gp verify_four_test_vertices.gp verify_remaining_sector.gp; do
+  gp -fq -s 768M "$file"
+done
+~~~

@@ -21018,5 +21018,267 @@
         "url": "https://arxiv.org/abs/2612.19109"
       }
     ]
+  },
+  {
+    "id": "oeis-a396846-mod-three",
+    "title": "Powers of three in A396846",
+    "problem": "Which coefficients in Hanna’s sequence survive reduction modulo three?",
+    "result": "The residue of A396846(n) is 1 at powers of three and 0 everywhere else.",
+    "domain": "Mathematics",
+    "field": "Integer sequences",
+    "date": "2026-12-06",
+    "method": "Sarvesh Kapre directed the research. OpenAI Codex assisted with the reasoning, implementation and checks. The linked revision records dependencies and prior work.",
+    "kind": "Formal proof",
+    "status": "Lean and kernel checks reported for all indices. Separate recurrence check through 4,096",
+    "displayStatus": "Lean checked",
+    "prs": [],
+    "links": [
+      {
+        "label": "Original sequence",
+        "url": "https://oeis.org/A396846"
+      },
+      {
+        "label": "PR #27",
+        "url": "https://github.com/sarveshkapre/discoveries/pull/27"
+      },
+      {
+        "label": "Proof and scope",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/3fe4a25cd44f7ea54d8a8e7c676268b5d0072661/solves/hanna-factorial-limit/README.md"
+      },
+      {
+        "label": "Note",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/3fe4a25cd44f7ea54d8a8e7c676268b5d0072661/solves/hanna-factorial-limit/paper.tex"
+      }
+    ]
+  },
+  {
+    "id": "oeis-a397245-mod-three",
+    "title": "The residue two in A397245",
+    "problem": "When does the companion sequence have residue two modulo three?",
+    "result": "A397245(n) ≡ 2 (mod 3) exactly when n + 2 = 3ᵃ + 3ᵇ for nonnegative integers a < b.",
+    "domain": "Mathematics",
+    "field": "Integer sequences",
+    "date": "2026-12-06",
+    "method": "Sarvesh Kapre directed the research. OpenAI Codex assisted with the reasoning, implementation and checks. The linked revision records dependencies and prior work.",
+    "kind": "Formal proof",
+    "status": "Lean-checked criterion for residue two. The full classification of all residues has a separate written argument and a finite check through 4,096",
+    "displayStatus": "Lean checked",
+    "prs": [],
+    "links": [
+      {
+        "label": "Original sequence",
+        "url": "https://oeis.org/A397245"
+      },
+      {
+        "label": "PR #27",
+        "url": "https://github.com/sarveshkapre/discoveries/pull/27"
+      },
+      {
+        "label": "Proof and scope",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/3fe4a25cd44f7ea54d8a8e7c676268b5d0072661/solves/hanna-factorial-limit/README.md"
+      },
+      {
+        "label": "Note",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/3fe4a25cd44f7ea54d8a8e7c676268b5d0072661/solves/hanna-factorial-limit/paper.tex"
+      }
+    ]
+  },
+  {
+    "id": "oeis-a398589-preperiod",
+    "title": "The opening block in self-banning rows",
+    "problem": "Can a positive shift preserve the start of the initialized row at k > 2?",
+    "result": "For every k > 2 and p > 0, some t ≤ k satisfies r(t+p) ≠ r(t). In particular, the row cannot be periodic from its first term.",
+    "domain": "Mathematics",
+    "field": "Integer sequences",
+    "date": "2026-12-07",
+    "method": "Sarvesh Kapre directed the research. OpenAI Codex assisted with the reasoning, implementation and checks. The linked revision records dependencies and prior work.",
+    "kind": "Alternative proof",
+    "status": "Direct Lean proof and bridge to the catalog definition. The preperiod conclusion follows from prior work by Tyler B. Hughes. The eventual-periodicity proof is separate",
+    "displayStatus": "Alternative proof",
+    "prs": [],
+    "links": [
+      {
+        "label": "Original sequence",
+        "url": "https://oeis.org/A398589"
+      },
+      {
+        "label": "PR #28",
+        "url": "https://github.com/sarveshkapre/discoveries/pull/28"
+      },
+      {
+        "label": "Proof and scope",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/d2bff5ee10e7d55de62a91d2664fa1d33d58c718/solves/self-banning-preperiod/README.md"
+      },
+      {
+        "label": "Hughes’s earlier result",
+        "url": "https://mathdiscoveries.org/results/self-banning-rows-opening-run-departure"
+      },
+      {
+        "label": "Prior Lean record",
+        "url": "https://delphi.science/r/palomar/PALOMAR-2026-12-03-000038"
+      },
+      {
+        "label": "Eventual periodicity",
+        "url": "https://github.com/lefttosolve2/open-math-agents/pull/60555"
+      }
+    ]
+  },
+  {
+    "id": "oeis-a397244-mod-three",
+    "title": "Hanna’s generating series modulo three",
+    "problem": "What determines all coefficients of A397244 modulo three?",
+    "result": "Over the field of three elements the ordinary series satisfies C(x) = 1 + x + x³/C(x³). Thus a(n) is divisible by three if n > 1 and 3 does not divide n. The base-three digit block 111 also forces a zero residue.",
+    "domain": "Mathematics",
+    "field": "Integer sequences",
+    "date": "2026-12-11",
+    "method": "Sarvesh Kapre directed the research. OpenAI Codex assisted with the reasoning, implementation and checks. The linked revision records dependencies and prior work.",
+    "kind": "Formal proof",
+    "status": "Lean proof from the defining integer diagonal. The separate parity conjecture remains outside this claim",
+    "displayStatus": "Lean checked",
+    "prs": [],
+    "links": [
+      {
+        "label": "Original sequence",
+        "url": "https://oeis.org/A397244"
+      },
+      {
+        "label": "PR #29",
+        "url": "https://github.com/sarveshkapre/discoveries/pull/29"
+      },
+      {
+        "label": "Proof and scope",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/01174535963e1bf14b4856a2e54e88e17f08a9da/solves/hanna-a397244-mod-three/README.md"
+      }
+    ]
+  },
+  {
+    "id": "oeis-a397244-aligned-block-discrepancy",
+    "title": "Sharp imbalance in ternary blocks",
+    "problem": "How far apart can the counts of residues one and two be in an aligned block of A397244?",
+    "result": "On [h·3ᵏ,(h+1)·3ᵏ), the maximum absolute count difference over h ≥ 0 is 1 for k = 0, 1 + 2^(k−1) for odd k, and 2^(k−1) + 2^(k/2−1) for positive even k. The maxima occur at h = 0 for odd k and h = 8 for positive even k.",
+    "domain": "Mathematics",
+    "field": "Integer sequences",
+    "date": "2026-12-12",
+    "method": "Sarvesh Kapre directed the research. OpenAI Codex assisted with the reasoning, implementation and checks. The linked revision records dependencies and prior work.",
+    "kind": "Formal bound",
+    "status": "Lean replay passed for the aligned-block bound and attainment. The arbitrary-interval asymptotics remain a written deduction only",
+    "displayStatus": "Lean checked",
+    "prs": [],
+    "links": [
+      {
+        "label": "Original sequence",
+        "url": "https://oeis.org/A397244"
+      },
+      {
+        "label": "PR #30",
+        "url": "https://github.com/sarveshkapre/discoveries/pull/30"
+      },
+      {
+        "label": "Proof and scope",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/e319725dc6e01328ca39311b23405c2f6054a185/solves/hanna-a397244-mod-three/INTERVALS.md"
+      },
+      {
+        "label": "Lean CI",
+        "url": "https://github.com/sarveshkapre/discoveries/actions/runs/48918062988"
+      },
+      {
+        "label": "Base PR #29",
+        "url": "https://github.com/sarveshkapre/discoveries/pull/29"
+      }
+    ],
+    "reviewNote": "The last commit after the successful run changed only the artifact manifest. No independent kernel replay is claimed."
+  },
+  {
+    "id": "three-trinomial-cubes-sector",
+    "title": "A larger range for the 27-root bound",
+    "problem": "How far do four paired Rolle tests extend the 27-root bound in the ordering represented by (0,1,12), (2,13,14), (3,15,16)?",
+    "result": "Suppose the 30 labeled powers have the strict order of (0,1,12), (2,13,14), (3,15,16). Normalize the first triple to (0,1,T). For 3 < T ≤ 131/10 a nonzero sum of three cubed real trinomials has at most 27 positive roots counted with multiplicity.",
+    "field": "Real algebraic geometry",
+    "domain": "Mathematics",
+    "kind": "Partial result",
+    "status": "Written argument and exact arithmetic checks",
+    "date": "2026-12-05",
+    "method": "AI-assisted analysis of Rolle inequalities. The rational comparisons and polynomial signs were replayed with Python and PARI/GP.",
+    "links": [
+      {
+        "label": "Original questions",
+        "url": "https://github.com/NathanNT/pequalnp-proofs/blob/7899eeecc840bc735de49f344f83a2da5fad36dd/notes/note-sparse-root-bounds/paper/sparse-root-bounds.tex"
+      },
+      {
+        "label": "Proof and scope",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/main/solves/three-trinomial-cubes/orderings/remaining-sector.md"
+      },
+      {
+        "label": "Replay",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/main/solves/three-trinomial-cubes/orderings/verify_remaining_sector.py"
+      },
+      {
+        "label": "Polynomial checks",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/main/solves/three-trinomial-cubes/orderings/verify_remaining_sector.gp"
+      }
+    ],
+    "prs": []
+  },
+  {
+    "id": "three-trinomial-cubes-four-tests",
+    "title": "A limitation of four Rolle tests",
+    "problem": "Can the four fixed paired tests alone exclude 28 roots throughout this ordering?",
+    "result": "For (0,1,150000), (30,150066,150224), (240,150940,150980), all four designated Rolle products are below one. A fifth pair still excludes 28 positive roots at these supports. The counterexample concerns the four-test method alone.",
+    "field": "Real algebraic geometry",
+    "domain": "Mathematics",
+    "kind": "Counterexample",
+    "status": "Written argument and exact arithmetic checks",
+    "date": "2026-12-05",
+    "method": "AI-assisted analysis of Rolle inequalities. The rational comparisons and polynomial signs were replayed with Python and PARI/GP.",
+    "links": [
+      {
+        "label": "Original questions",
+        "url": "https://github.com/NathanNT/pequalnp-proofs/blob/7899eeecc840bc735de49f344f83a2da5fad36dd/notes/note-sparse-root-bounds/paper/sparse-root-bounds.tex"
+      },
+      {
+        "label": "Proof and scope",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/main/solves/three-trinomial-cubes/orderings/four-test-counterexample.md"
+      },
+      {
+        "label": "Replay",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/main/solves/three-trinomial-cubes/orderings/verify_four_test_counterexample.py"
+      },
+      {
+        "label": "Polynomial checks",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/main/solves/three-trinomial-cubes/orderings/verify_four_test_counterexample.gp"
+      }
+    ],
+    "prs": []
+  },
+  {
+    "id": "switkay-divisor-maxima",
+    "title": "Universal maximizers of weighted divisor sums",
+    "problem": "Do the universal maximizers form an initial segment of the proposed list in OEIS A328549?",
+    "result": "For every real k ≤ 0, some e > 0 depending on k makes n a global maximizer of σₖ(x)/xᵉ over positive integers, allowing ties, exactly for n in {1, 2, 6, 12, 60, 2520, 720720}. The exclusion of 120 and inclusion of 2520 contradict the initial-segment prediction.",
+    "field": "Number theory",
+    "domain": "Mathematics",
+    "kind": "Classification",
+    "status": "Joint preprint with complete Lean proof of Theorem 1",
+    "date": "2026-12-20",
+    "method": "Sunidhi Ashtekar and Sarvesh Kapre. The original preprint included five formal comparisons. A subsequent Lean proof and kernel replay cover both assertions of Theorem 1. The all-exponents question differs from the earlier list-completeness problem.",
+    "links": [
+      {
+        "label": "Original conjecture",
+        "url": "https://oeis.org/A328549"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/main/collaborations/switkay-divisor-maxima/paper.pdf"
+      },
+      {
+        "label": "Lean verification",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/main/collaborations/switkay-divisor-maxima/README.md#end-to-end-verification"
+      },
+      {
+        "label": "Independent check",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/main/collaborations/switkay-divisor-maxima/check.py"
+      }
+    ],
+    "prs": []
   }
 ]

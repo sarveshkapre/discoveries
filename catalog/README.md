@@ -1,21 +1,21 @@
 # Contribution catalog
 
-556 deduplicated records from the public research portfolio. One problem can have several submissions and several distinct results. A status applies to the claim described in its record. Entries with source references alone describe author-reported checks. A formal proof, an experiment and independent review are distinct forms of evidence.
+559 deduplicated records from the public research portfolio. One problem can have several submissions and several distinct results. A status applies to the claim described in its record. Entries with source references alone describe author-reported checks. A formal proof, an experiment and independent review are distinct forms of evidence.
 
-[Complexity (126)](<complexity.md>) · [Cryptography (76)](<cryptography.md>) · [Engineering (15)](<engineering.md>) · [Mathematics (339)](<mathematics.md>)
+[Complexity (126)](<complexity.md>) · [Cryptography (76)](<cryptography.md>) · [Engineering (15)](<engineering.md>) · [Mathematics (342)](<mathematics.md>)
 
 [Lean source index](<lean.md>) · [Chronological index](<timeline.md>) · [Community submissions](<submissions.md>) · [Software contribution history](<software-history.md>) · [Core records](<../data/records.json>) · [Open PR records](<../data/open-submissions.json>)
 
 | Contribution type | Records |
 | --- | ---: |
-| Partial result | 71 |
+| Partial result | 72 |
 | Research result | 58 |
 | Formalization | 44 |
 | Proof submission | 31 |
 | Closed attempt | 26 |
 | Computational experiment | 17 |
 | Formal proof | 12 |
-| Counterexample | 10 |
+| Counterexample | 11 |
 | Problem statement | 9 |
 | Replication | 8 |
 | Literature correction | 8 |
@@ -203,6 +203,7 @@
 | Statement comparison | 1 |
 | Alternative proof | 1 |
 | Formal bound | 1 |
+| Classification | 1 |
 | Conditional submission | 1 |
 | Qualified submission | 1 |
 

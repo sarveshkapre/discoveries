@@ -1,0 +1,15 @@
+{
+  "slug": "self-banning-preperiod",
+  "title": "Positive preperiod in the self-banning rows of OEIS A398589",
+  "records": [
+    "oeis-a398589-preperiod"
+  ],
+  "author": "Sarvesh Kapre",
+  "source": "https://oeis.org/A398589",
+  "category": "Alternative proof",
+  "verification": "Lean 4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "targets": [
+    "Proofs"
+  ]
+}

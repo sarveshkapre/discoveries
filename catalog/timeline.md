@@ -2,6 +2,10 @@
 
 Dates follow the public contribution records. Pull-request opening and merge dates are available in the [submission index](submissions.md).
 
+## 2026-12-20
+
+- [Universal maximizers of weighted divisor sums](<records/switkay-divisor-maxima.md>) · Joint preprint with complete Lean proof of Theorem 1
+
 ## 2026-12-19
 
 - [When the Seventh and Eighth Terms of the Greedy Bₕ Sequence Decrease](<records/greedy-order-decreases.md>) · Computer-assisted proof
@@ -316,20 +320,20 @@ Dates follow the public contribution records. Pull-request opening and merge dat
 - [A stronger lower bound for one-round cycle coloring](<records/cycle-cut-nested-bound.md>) · Lean-checked lower bound
 - [The exact supremum for centered nested cycle cutoffs](<records/cycle-cut-nested-optimum.md>) · Lean-checked family optimum
 - [Alternating compression for overlapping windows](<records/shift-cut-alternating-compression.md>) · Lean-checked finite theorem
-- [Sharp imbalance in ternary blocks](<records/oeis-a397244-aligned-block-discrepancy.md>) · Draft PR #30 depends on #29. Lean CI passed for the aligned-block bound and attainment. The arbitrary-interval asymptotics remain a written deduction only
+- [Sharp imbalance in ternary blocks](<records/oeis-a397244-aligned-block-discrepancy.md>) · Lean replay passed for the aligned-block bound and attainment. The arbitrary-interval asymptotics remain a written deduction only
 
 ## 2026-12-11
 
-- [Hanna’s generating series modulo three](<records/oeis-a397244-mod-three.md>) · Lean proof from the defining integer diagonal. The separate parity conjecture remains outside this claim. PR #29 is open
+- [Hanna’s generating series modulo three](<records/oeis-a397244-mod-three.md>) · Lean proof from the defining integer diagonal. The separate parity conjecture remains outside this claim
 
 ## 2026-12-07
 
-- [The opening block in self-banning rows](<records/oeis-a398589-preperiod.md>) · Direct Lean proof and bridge to the catalog definition. The preperiod conclusion follows from prior work by Tyler B. Hughes. The eventual-periodicity proof is separate. PR #28 is open
+- [The opening block in self-banning rows](<records/oeis-a398589-preperiod.md>) · Direct Lean proof and bridge to the catalog definition. The preperiod conclusion follows from prior work by Tyler B. Hughes. The eventual-periodicity proof is separate
 
 ## 2026-12-06
 
-- [Powers of three in A396846](<records/oeis-a396846-mod-three.md>) · Lean and kernel checks reported for all indices. Separate recurrence check through 4,096. PR #27 is open
-- [The residue two in A397245](<records/oeis-a397245-mod-three.md>) · Lean-checked criterion for residue two. The full classification of all residues has a separate written argument and a finite check through 4,096. PR #27 is open
+- [Powers of three in A396846](<records/oeis-a396846-mod-three.md>) · Lean and kernel checks reported for all indices. Separate recurrence check through 4,096
+- [The residue two in A397245](<records/oeis-a397245-mod-three.md>) · Lean-checked criterion for residue two. The full classification of all residues has a separate written argument and a finite check through 4,096
 
 ## 2026-12-05
 
@@ -344,6 +348,8 @@ Dates follow the public contribution records. Pull-request opening and merge dat
 - [Asymptotic cost under degree and rank restrictions](<records/circle-polynomial-encoders.md>) · Public argument under review
 - [Three exponent orderings with at most 27 positive roots](<records/three-trinomial-cubes-three-strict-orders.md>) · Public argument and exact arithmetic replay
 - [A counterexample to Mirzavaziri and Yaqubi’s Conjecture 8](<records/factorization-poset-sign.md>) · Checked with Lean and an independent integer calculation
+- [A larger range for the 27-root bound](<records/three-trinomial-cubes-sector.md>) · Written argument and exact arithmetic checks
+- [A limitation of four Rolle tests](<records/three-trinomial-cubes-four-tests.md>) · Written argument and exact arithmetic checks
 - [Complete common information between two recovery shares](<records/circle-recovery-common-information.md>) · Public argument under review
 - [A joint recovery view gives a 162/103 bound](<records/circle-joint-view-common-information.md>) · Public argument under review
 - [Residual dependence and a 20/13 circle bound](<records/circle-residual-dependence.md>) · Public argument under review

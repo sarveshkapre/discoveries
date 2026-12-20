@@ -35,9 +35,10 @@ def joint_index():
             url = path
         else:
             pdf = (ROOT/JOINT/path).resolve()
-            if not pdf.is_relative_to(ROOT/JOINT) or not pdf.is_file() or pdf.suffix != '.pdf':
+            joint_supplement = ROOT/'collaborations/switkay-divisor-maxima/paper.pdf'
+            if not (pdf.is_relative_to(ROOT/JOINT) or pdf == joint_supplement) or not pdf.is_file() or pdf.suffix != '.pdf':
                 raise ValueError(path)
-            url = f'{BASE}/blob/main/{JOINT}/'+quote(path)
+            url = f'{BASE}/blob/main/'+quote(pdf.relative_to(ROOT).as_posix())
         plain = lambda s: re.sub(r'\[([^]]+)\]\([^)]+\)',r'\1',s.strip()).replace('*','')
         references = []
         for label, href in re.findall(r'\[([^]]+)\]\((https://[^)]+)\)', status):
@@ -188,6 +189,9 @@ small{font-size:.82rem}button{font:inherit;color:var(--link);background:none;bor
                  if slug in software else '')
         if slug in alphaxiv:
             proof += f' · <a href="{e(alphaxiv[slug])}">alphaXiv AI Track</a>'
+        registry = read(source).get('registry') if source.is_file() else None
+        if registry:
+            proof += f' · <a href="{e(registry["url"])}">Palomar</a>'
         if slug in preprints:
             proof += f' · <a href="{e(preprints[slug])}">Hexagon</a>'
         output.append(f'<li><a href="{url}">{e(title)}</a> · <a href="{BASE}/blob/main/solves/{slug}/paper.pdf">PDF</a>{proof}</li>')
@@ -267,6 +271,10 @@ def main():
         if pending:
             raise ValueError('Reconcile site_pending for matching editions before publishing: ' + ', '.join(pending))
         outputs[site/'content/papers.json'] = encode(editions)
+        public_registry = {r['url'] for r in read(site/'content/contribution-registry.json')}
+        for url in public_registry:
+            if e(url) not in html:
+                raise ValueError('Missing Palomar record in report: ' + url)
         old=read(site/'content/contribution-catalog.json')
         existing={r['id']:r for r in old}
         canonical={r['id']:r for r in records}

@@ -6,9 +6,11 @@ Integer sequences · 2026-12-06 · Formal proof
 
 **Result.** A397245(n) ≡ 2 (mod 3) exactly when n + 2 = 3ᵃ + 3ᵇ for nonnegative integers a < b.
 
-**Verification.** Lean-checked criterion for residue two. The full classification of all residues has a separate written argument and a finite check through 4,096. PR #27 is open.
+**Verification.** Lean-checked criterion for residue two. The full classification of all residues has a separate written argument and a finite check through 4,096.
 
 **Method and credit.** Sarvesh Kapre directed the research. OpenAI Codex assisted with the reasoning, implementation and checks. The linked revision records dependencies and prior work.
+
+**In this archive.** [A factorial asymptotic for A396846](<../../solves/hanna-factorial-limit/>)
 
 ## Sources
 

@@ -2,7 +2,9 @@
   "slug": "hanna-factorial-limit",
   "title": "A factorial asymptotic for A396846",
   "records": [
-    "oeis-a396846-limit"
+    "oeis-a396846-limit",
+    "oeis-a396846-mod-three",
+    "oeis-a397245-mod-three"
   ],
   "author": "Sarvesh Kapre",
   "source": "https://oeis.org/A396846",
@@ -10,6 +12,12 @@
   "verification": "Lean 4.33.1",
   "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
   "targets": [
-    "GeneratingSeries"
-  ]
+    "GeneratingSeries",
+    "Congruences"
+  ],
+  "paper": {
+    "version": "v1.0.0 (congruence note)",
+    "source": "paper.tex",
+    "sha256": "14ed70bf66458367c46c9f146756bd5f993feb7c78da37cfa111f612b135e886"
+  }
 }
