@@ -2,6 +2,12 @@
 
 Dates follow the public contribution records. Pull-request opening and merge dates are available in the [submission index](submissions.md).
 
+## 2026-12-19
+
+- [When the Seventh and Eighth Terms of the Greedy Bₕ Sequence Decrease](<records/greedy-order-decreases.md>) · Computer-assisted proof
+- [Uniform Bounds and the First Oscillation in Greedy Bₕ\[g\] Sequences](<records/greedy-uniform-bounds.md>) · Computer-assisted proof
+- [The Cost of a Greedy Choice in a Bₕ\[g\] Sequence](<records/greedy-choice.md>) · Computer-assisted proof
+
 ## 2026-12-15
 
 - [The worst extra cost of a shared table](<records/shared-completion-rectangles.md>) · Lean proof
