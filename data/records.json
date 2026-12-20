@@ -10897,7 +10897,7 @@
     "kind": "Research result",
     "field": "Extremal combinatorics",
     "domain": "Mathematics",
-    "status": "Exact rate proved in Lean",
+    "status": "Registered proof",
     "date": "2026-12-13",
     "method": "AFTD posed the question in §5, gave the construction and identified the candidate factor 3/5. Counting a forced pair of rises in each witness window gives a universal bound. A sharper analysis of AFTD’s construction meets its exponential rate. Sarvesh Kapre directed the research. OpenAI Codex developed the argument, wrote the proofs and tests and drafted the preprint.",
     "links": [
@@ -10920,6 +10920,10 @@
       {
         "label": "Chardine, Conjecture 7.3",
         "url": "https://arxiv.org/abs/2612.03291"
+      },
+      {
+        "label": "Palomar",
+        "url": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-20-000167&version=1"
       }
     ],
     "prs": [],
@@ -12176,6 +12180,10 @@
       {
         "label": "Hexagon preprint",
         "url": "https://hexagonmath.org/2612.02739v1"
+      },
+      {
+        "label": "Palomar",
+        "url": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-20-000169&version=1"
       }
     ],
     "prs": [],
@@ -12220,6 +12228,10 @@
       {
         "label": "Hexagon preprint",
         "url": "https://hexagonmath.org/2612.02739v1"
+      },
+      {
+        "label": "Palomar (centered supremum)",
+        "url": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-20-000169&version=1"
       }
     ],
     "prs": [],

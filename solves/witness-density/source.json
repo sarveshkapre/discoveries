@@ -118,5 +118,17 @@
     "version": "v1",
     "edition": "Preprint v1, 13 December 2026",
     "sha256": "835f2f8ad628e38de8bcd8445807a877e652e245f7ec1b2d374c48baa09ba7d3"
+  },
+  "registry": {
+    "url": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-20-000167&version=1",
+    "id": "PALOMAR-2026-12-20-000167",
+    "version": 1,
+    "statements": [
+      "Strip.strip_upper",
+      "Strip.Build.realize",
+      "Strip.sharp"
+    ],
+    "source": "https://github.com/sarveshkapre/discoveries/tree/5aad820b0739930514beccf33e9d8fbce44f1ae1/witness-density",
+    "commit": "5aad820b0739930514beccf33e9d8fbce44f1ae1"
   }
 }
