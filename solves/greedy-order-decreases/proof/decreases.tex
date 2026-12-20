@@ -1,0 +1,1101 @@
+\documentclass[12pt]{article}
+\usepackage[letterpaper,margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={When the Seventh and Eighth Terms of the Greedy Bh Sequence Decrease},pdfauthor={Sarvesh Kapre}}
+\newcommand{\seqnum}[1]{\href{https://oeis.org/#1}{\rm \underline{#1}}}
+\theoremstyle{plain}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\title{When the Seventh and Eighth Terms\\
+of the Greedy \(B_h\) Sequence Decrease}
+\author{Sarvesh Kapre\\
+Independent Researcher\\
+\href{https://orcid.org/0009-0002-9326-9895}{ORCID 0009-0002-9326-9895}}
+\date{}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+If we ask that longer sums be distinct, must a greedy sequence
+choose larger integers? Its seventh positive term first decreases
+when the order rises from 245 to 246. Its eighth term decreases
+much earlier, from 94 to 95. We determine every decrease at both
+positions. The two sets of decreases are disjoint and have densities
+\(1/6\) and \(61/300\). At position eight, the leading coefficient
+explains only 50 of the 61 decreases in each sufficiently late block
+of 300 steps. We find the remaining eleven by computing the next
+coefficient. A common rule for the digits gives quasipolynomial
+formulas with least periods 300 and 600 and sharp starting points
+92 and 4124. The proof includes exact computer calculations.
+\end{abstract}
+
+\section{Two decreases}\label{introduction}
+
+To build the greedy \(B_h\) sequence, start with zero. Adjoin the
+least integer larger than the last one for which all unordered
+sums of \(h\) terms are distinct. Allow repetitions and continue
+indefinitely. Write \(\gamma_i(h)\) for the \(i\)-th positive
+term. Thus \(\gamma_0(h)=0\) and \(\gamma_1(h)=1\).
+
+With the initial set fixed, increasing \(h\) can only exclude more
+choices. Just add a zero to each side of any repeated sum.
+What happens when the initial set also changes with \(h\)?
+O'Bryant \cite[Section~7]{ob} raises the question of strict increase.
+Table~\ref{examples} gives the first decrease in each of two columns.
+
+\begin{table}[htbp]
+\centering
+\(
+\begin{array}{r|rr}
+ h & \gamma_7(h) & \gamma_8(h)\\
+\hline
+94  &       47\,817\,001\,442 &        1\,784\,452\,381\,502\\
+95  &       51\,560\,081\,926 &        1\,783\,862\,477\,264\\[3pt]
+245 & 14\,981\,306\,408\,989 & 1\,312\,382\,542\,531\,419\\
+246 & 14\,962\,890\,868\,513 & 1\,441\,662\,724\,905\,200
+\end{array}
+\)
+\caption{The first decrease in each column.}\label{examples}
+\end{table}
+
+From 94 to 95 the eighth term falls by almost 590 million.
+From 245 to 246 it rises by over 129 trillion while the seventh
+falls. The two columns never fall together.
+
+\subsection{All the decreases}\label{statements}
+
+Call \(h\) a \emph{decrease at position \(i\)} if
+\(\gamma_i(h+1)<\gamma_i(h)\). For membership in a set of residues
+we use the least nonnegative remainder. Put
+\begin{align*}
+ E&=\{1,5,11,15,21\},\\
+ D&=\{2203,2323,2488,2509,2653,2723,2773,2938,3058,3173,3508\}.
+\end{align*}
+
+\begin{theorem}\label{descent}
+The terms at positions two through six increase strictly for all
+positive orders. The decreases at position seven are precisely
+\begin{enumerate}
+\item the four orders \(245,251,261,271\), and
+\item the orders \(h\geq276\) for which \(h\bmod30\in E\).
+\end{enumerate}
+The decreases at position eight are precisely
+\begin{enumerate}
+\item the order \(94\),
+\item the orders \(h\geq101\) for which \((h+1)\bmod30\in E\), and
+\item the orders \(d+300j\) with \(d\in D\) and \(j\geq0\) an integer.
+\end{enumerate}
+Every other step at these positions is a strict increase.
+\end{theorem}
+
+Thus the decreases at position seven have density \(1/6\).
+At position eight, 50 of every 300 sufficiently late steps go
+down just as the order enters \(E\). The eleven progressions
+starting in \(D\) raise the density to \(61/300\). Some of them
+produce consecutive decreases. For instance, the eighth term
+decreases at both \(2203\) and \(2204\).
+All the decreases at position seven start in \(E\).
+None at position eight does.
+
+\subsection{The two leading coefficients}\label{asymptotics}
+
+A \emph{quasipolynomial} of period \(m\) is a function given by a
+polynomial on each residue class modulo \(m\). We call each such
+polynomial a \emph{constituent}. An eventual formula is allowed
+to have finitely many exceptions.
+
+\begin{theorem}\label{formula}
+The formula for \(\gamma_7\) in Section~\ref{digits} has degree
+six, least period 300, and 135 distinct constituents. It holds
+for all \(h\geq92\). The formula for \(\gamma_8\) in
+Section~\ref{contacts} has degree seven, least period 600, and
+350 distinct constituents. It holds for all \(h\geq4124\).
+Both starting points are best possible, even if we allow
+a change of period.
+
+Write \(\gamma_i(h)=C_i(h)h^{i-1}+O(h^{i-2})\). Then
+\[
+ \bigl(C_7(h),C_8(h)\bigr)=
+ \begin{cases}
+ (46/675,1219/50625),& h\bmod30\in E,\\
+ (224/3375,728/28125),& h\bmod30\notin E.
+ \end{cases}
+\]
+\end{theorem}
+
+The larger coefficient changes sides. At position seven it
+occurs on \(E\), at position eight off \(E\). This accounts for
+the opposite directions whenever we cross into or out of \(E\)
+at large orders. The eleven extra progressions come from steps
+that stay outside \(E\). On these steps we have to compare two
+polynomials with the same leading term.
+
+\subsection{Earlier work and plan of the proof}\label{plan}
+
+The array of greedy sequences is \seqnum{A365515} in the On-Line
+Encyclopedia of Integer Sequences (OEIS). In this array zero
+occupies column one, so \(\gamma_i\) occupies column \(i+1\).
+Nathanson and O'Bryant
+\cite{no} gave the fourth positive term, \seqnum{A369817}.
+O'Bryant \cite[Section~4]{ob} recorded a conjectural fifth term
+and Voutier's first 33 values of the sixth, \seqnum{A369818}
+and \seqnum{A369819}, respectively. Nathanson
+\cite[Problem~16]{nat} asked about quasipolynomiality.
+The author's earlier preprint \cite{kapre} proves eventual
+quasipolynomiality at each fixed position and gives the fifth and
+sixth terms. See also the formal proof supplement \cite{lean}.
+
+The public research notes of Agent 25 \cite{early,seven} give
+formulas through position seven. They include the two leading
+coefficients at that position, the least period 300, and the
+decrease rule and full formula for \(h\geq3000\). The first
+decrease at 245 also appears there and in the finite check of
+Agent 80 \cite{finite}. Stone \cite{stone7} gives the same complete
+seventh-term decrease rule as Theorem~\ref{descent}. His formulation
+takes \(h\ge245\) in \(E\) and omits 255 and 275, leaving exactly
+the four listed orders before 276. Our earlier note \cite{records}
+studied the seventh-term cutoffs, records and inversions.
+Here we treat the two positions together. We recover the thresholds
+92 and 276 at seven and determine the eighth term and every
+one of its decreases.
+
+We use division with remainder to keep the calculation small.
+For example, in the last two rows of Table~\ref{examples}
+the quotient of the seventh term by the sixth falls from 94 to
+92. Dividing the remainder in turn by each earlier term gives
+five more digits. These digits vary affinely on progressions.
+Section~\ref{contacts} recovers them from a short list of slopes.
+Sections~\ref{admissible} and~\ref{minimal} verify that the
+proposed values work and that every smaller choice fails.
+Section~\ref{effects} deduces the periods and the signs.
+
+\section{The first seven terms}\label{digits}
+
+For example, the row at \(h=2\) begins with
+\(0,1,3,7,12,20,30,44,65\) (\seqnum{A025582}).
+To study decreases we read the table down columns. The first
+three positive columns are \seqnum{A000012}, \seqnum{A020725},
+and a shift of \seqnum{A002061}.
+
+In this section \(W_i\) denotes the polynomial value at \(h\),
+even when there is an exception. Start with
+\[
+ W_1=1,\qquad W_2=h+1,\qquad W_3=h(h+1)+1,
+\qquad
+ W_4=\begin{cases}
+ (h+1)^3/2,&h\text{ odd},\\
+ (h+1)(h^2+h+2)/2,&h\text{ even}.
+ \end{cases}
+\]
+For a vector \(d=(d_{i-1},\ldots,d_1)\), write
+\[
+ [d]_i=d_{i-1} W_{i-1}+\cdots+d_1 W_1.
+\]
+The order of the digits matters. We put the largest weight first.
+
+Write \(h=6t+\ell\), where \(0\leq\ell<6\), and let
+\((q,v,u,z)\) be entry \(\ell\) of the following list, starting at zero.
+\[
+ (0,0,0,1),\ (0,1,0,2),\ (1,1,0,1),\
+ (2,0,1,3),\ (3,0,1,2),\ (3,1,1,5).
+\]
+Set \(\lambda=1\) for even \(h\) and \(\lambda=5\) for odd \(h\). Then
+\[
+ W_5=[(4t+q,t+v,t+u,\lambda t+z)]_5.
+\]
+
+Now write \(h=30a+r\), where \(0\leq r<30\), and put
+\[
+ j=\begin{cases}
+ a\bmod2,&r\in E,\\
+ a\bmod5,&r\notin E.
+ \end{cases}
+\]
+Tables~\ref{slopes} and \ref{corrections} give the remaining two
+rows of digits. Take floors coordinate by coordinate, then add the
+indicated vector.
+\begin{align}
+ W_6&=\bigl[\lfloor h u_r/30\rfloor+b_r\bigr]_6,\label{sixth}\\
+ W_7&=\bigl[\lfloor h v_r/300\rfloor+c_{r,j}\bigr]_7.\label{seventh}
+\end{align}
+For \(h=300n+R\) with fixed \(0\leq R<300\), each digit is an
+integer affine function of \(n\). Consequently \(W_7\) is a
+polynomial in \(h\) on this class. We denote it by \(P_R(h)\).
+
+\begin{table}[htbp]
+\centering
+\small
+\begin{tabular}{@{}ccc@{}}
+\hline
+\(r\) & \(u_r\) & \(v_r\) \\
+\hline
+\(0,4,10,12,16,22,28\) & \(16,6,7,23,1\) & \(112,66,152,22,116,106\) \\
+\(1,5,11,15,21\) & \(16,8,6,18,24\) & \(115,80,175,105,5,0\) \\
+\(2,6,8,14,18,20,24,26\) & \(16,6,1,7,23\) & \(112,66,152,106,22,116\) \\
+\(3,7,9,17,19,23,27,29\) & \(16,6,7,23,7\) & \(112,66,152,22,116,26\) \\
+\(13,25\) & \(16,6,1,23,7\) & \(112,66,152,106,116,26\) \\
+\hline
+\end{tabular}
+\caption{The five pairs of slope vectors. Within a row, all the listed
+residues use the same vectors.}
+\label{slopes}
+\end{table}
+
+\subsection{A worked example}\label{example}
+
+For \(h=245\) we have \(a=8\), \(r=5\), and \(j=0\). The first
+five weights are
+\[
+ 1,\quad246,\quad60\,271,\quad7\,443\,468,\quad1\,215\,766\,686.
+\]
+For the sixth weight we obtain
+\[
+ (130,65,49,147,196)+(0,0,1,0,1)=(130,65,50,147,197).
+\]
+For the seventh, the same two tables give
+\[
+ (93,65,142,85,4,0)+(1,-1,0,1,2,1)=(94,64,142,86,6,1).
+\]
+The two dot products recover the seventh term in the third row of
+Section~\ref{introduction}. At \(h=246\) we have \(r=6\) and now
+\(j=3\). The seventh row of digits becomes
+\((92,53,124,88,19,96)\).
+
+\begin{table}[htbp]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\renewcommand{\arraystretch}{1.12}
+\thinmuskip=1mu
+\begin{tabular}{@{}rcccccc@{}}
+\hline
+\(r\) & \(b_r\) & \(c_{r,0}\) & \(c_{r,1}\) & \(c_{r,2}\) & \(c_{r,3}\) & \(c_{r,4}\) \\
+\hline
+0 & \(0,-1,0,1,2\) & \(0,-2,-3,1,-1,4\) & \(0,-1,-2,1,0,4\) & \(0,-1,-1,1,0,3\) & \(0,0,0,1,1,3\) & \(1,-2,-3,2,-1,5\) \\
+1 & \(0,0,1,1,2\) & \(0,0,0,1,1,1\) & \(1,-1,-1,1,2,2\) &  &  &  \\
+2 & \(0,0,1,0,2\) & \(1,-1,-2,3,1,1\) & \(1,-1,-1,2,1,1\) & \(1,-2,-4,5,2,0\) & \(1,-2,-3,4,2,0\) & \(1,-1,-2,3,2,0\) \\
+3 & \(0,0,0,1,1\) & \(0,-1,0,0,1,1\) & \(1,-3,-3,1,0,4\) & \(1,-2,-2,1,0,3\) & \(1,-2,-2,1,1,2\) & \(1,-2,-1,0,1,2\) \\
+4 & \(0,0,0,1,3\) & \(1,-2,-4,1,-1,6\) & \(1,-2,-3,1,-1,5\) & \(1,-2,-2,1,0,5\) & \(0,-1,-1,1,0,4\) & \(0,-1,0,0,1,4\) \\
+\noalign{\smallskip}
+5 & \(0,0,1,0,1\) & \(1,-1,0,1,2,1\) & \(0,0,0,1,2,0\) &  &  &  \\
+6 & \(0,0,1,0,2\) & \(1,-2,-3,3,2,0\) & \(1,-1,-2,3,2,1\) & \(1,-1,-1,2,2,1\) & \(1,-1,0,2,1,1\) & \(1,-2,-3,4,2,0\) \\
+7 & \(1,-1,1,1,1\) & \(0,-1,0,2,2,1\) & \(1,-3,-3,3,0,3\) & \(0,-2,-2,3,1,3\) & \(0,-2,-2,2,1,2\) & \(0,-1,-1,2,1,1\) \\
+8 & \(0,1,1,0,1\) & \(1,0,-1,3,1,0\) & \(1,-2,-4,5,2,-1\) & \(1,-1,-3,4,2,-1\) & \(1,-1,-2,4,1,0\) & \(1,-1,-1,3,1,0\) \\
+9 & \(0,0,0,2,0\) & \(0,-1,0,1,2,1\) & \(1,-3,-3,2,0,3\) & \(1,-3,-2,1,1,3\) & \(1,-2,-2,1,1,2\) & \(0,-2,-1,1,2,1\) \\
+\noalign{\smallskip}
+10 & \(0,-1,0,2,3\) & \(1,-2,-3,1,0,5\) & \(1,-1,-2,1,0,4\) & \(0,-1,-1,0,0,4\) & \(0,-1,0,0,1,3\) & \(1,-2,-3,1,-1,6\) \\
+11 & \(0,1,1,1,2\) & \(0,0,0,1,2,1\) & \(0,1,0,0,2,1\) &  &  &  \\
+12 & \(0,0,1,1,2\) & \(0,0,0,1,1,2\) & \(1,-2,-3,1,-1,5\) & \(1,-1,-2,1,0,4\) & \(0,-1,-1,1,0,3\) & \(0,-1,0,1,0,3\) \\
+13 & \(1,0,1,1,1\) & \(1,-1,-3,4,-1,2\) & \(0,-1,-2,3,0,2\) & \(1,-3,-5,6,-2,4\) & \(1,-2,-5,5,-1,4\) & \(1,-2,-4,5,-1,3\) \\
+14 & \(0,1,1,0,2\) & \(1,-2,-3,4,1,0\) & \(1,-1,-2,3,1,0\) & \(1,-1,-1,2,1,1\) & \(1,0,0,2,1,1\) & \(1,-2,-3,4,2,0\) \\
+\noalign{\smallskip}
+15 & \(-1,0,1,0,1\) & \(0,0,0,0,2,0\) & \(0,-1,0,1,3,0\) &  &  &  \\
+16 & \(0,0,0,1,3\) & \(1,-1,-1,0,0,4\) & \(0,-1,0,0,1,3\) & \(1,-2,-3,1,-1,6\) & \(1,-2,-2,1,0,5\) & \(1,-1,-1,1,0,4\) \\
+17 & \(0,-1,1,1,1\) & \(0,-1,0,1,2,1\) & \(1,-3,-3,2,0,3\) & \(1,-2,-3,2,1,3\) & \(1,-2,-2,2,1,2\) & \(0,-2,-1,1,2,2\) \\
+18 & \(0,1,1,0,2\) & \(1,0,0,1,1,2\) & \(2,-2,-3,4,2,0\) & \(1,-2,-2,3,2,0\) & \(1,-1,-1,2,2,1\) & \(1,-1,0,2,1,1\) \\
+19 & \(0,0,1,1,1\) & \(0,-2,-1,2,1,2\) & \(0,-1,0,2,2,1\) & \(0,-1,0,2,2,1\) & \(1,-2,-3,3,0,3\) & \(1,-2,-2,2,1,2\) \\
+\noalign{\smallskip}
+20 & \(1,-1,2,0,2\) & \(1,-2,-4,4,2,0\) & \(1,-2,-3,4,2,0\) & \(1,-1,-2,3,2,1\) & \(0,-1,-1,3,1,1\) & \(1,-2,-4,5,2,-1\) \\
+21 & \(-1,1,1,1,2\) & \(0,-1,0,0,3,1\) & \(0,0,1,1,3,0\) &  &  &  \\
+22 & \(0,0,0,2,3\) & \(0,0,0,0,1,3\) & \(1,-2,-3,1,-1,5\) & \(1,-2,-2,0,0,5\) & \(1,-1,-1,0,0,4\) & \(0,-1,0,0,1,3\) \\
+23 & \(0,0,0,1,1\) & \(1,-3,-3,2,0,4\) & \(1,-2,-2,2,0,3\) & \(1,-2,-2,1,0,2\) & \(0,-1,-1,1,1,2\) & \(0,-1,0,1,1,1\) \\
+24 & \(1,0,2,0,2\) & \(1,-1,-1,2,2,1\) & \(1,-2,-4,4,3,0\) & \(1,-2,-3,4,2,0\) & \(1,-2,-2,3,2,0\) & \(1,-1,-1,3,2,1\) \\
+\noalign{\smallskip}
+25 & \(0,0,1,0,2\) & \(1,-2,-4,5,-1,3\) & \(1,-2,-3,4,-1,3\) & \(1,-1,-3,3,0,2\) & \(1,-1,-2,3,0,2\) & \(1,-2,-5,5,-2,4\) \\
+26 & \(1,0,1,0,2\) & \(1,-1,-3,3,2,0\) & \(1,-1,-2,3,1,1\) & \(0,0,-1,2,1,1\) & \(0,0,0,2,1,2\) & \(1,-2,-3,4,2,0\) \\
+27 & \(0,-1,0,2,0\) & \(0,-2,-2,2,1,2\) & \(0,-2,-1,1,1,2\) & \(0,-2,-1,1,2,1\) & \(1,-3,-4,2,0,3\) & \(1,-3,-3,2,1,3\) \\
+28 & \(1,-1,0,2,4\) & \(0,-1,-1,0,1,4\) & \(1,-2,-4,1,-1,6\) & \(1,-2,-3,1,-1,5\) & \(0,-1,-2,1,0,5\) & \(0,-1,-1,1,0,4\) \\
+29 & \(0,0,1,1,1\) & \(1,-2,-1,1,1,2\) & \(0,-1,0,1,2,1\) & \(0,-1,0,1,2,1\) & \(1,-3,-3,2,0,3\) & \(1,-2,-2,2,1,3\) \\
+\hline
+\end{tabular}
+\caption{Add these corrections after taking floors. The five rows
+with blank entries use only columns \(0\) and \(1\) for the
+seventh term. Each vector starts with the highest place.}
+\label{corrections}
+\end{table}
+
+\subsection{Small orders}\label{small}
+
+The first four terms are \(W_1,\ldots,W_4\) without exception.
+The fifth is \(W_5\) except that \(\gamma_5(4)=153\).
+The sixth is \(W_6\) for \(h\geq11\), and its values for
+\(1\leq h\leq10\), in order, are
+\[
+ 6,\ 30,\ 124,\ 368,\ 926,\ 2214,\ 4181,\ 8043,\ 13\,818,\ 23\,614 .
+\]
+Use \(W_7\) except at the orders in Table~\ref{exceptions}.
+In particular, all orders at which we have supplied separate
+values for the fifth or sixth term also occur in that table.
+
+\begin{table}[htbp]
+\centering
+\small
+\begin{tabular}{@{}rr@{\qquad\qquad}rr@{\qquad\qquad}rr@{}}
+\hline
+\(h\)&\(\gamma_7(h)\)&\(h\)&\(\gamma_7(h)\)&\(h\)&\(\gamma_7(h)\)\\
+\hline
+1 & \(7\) & 15 & \(986\,224\) & 31 & \(67\,885\,696\) \\
+2 & \(44\) & 16 & \(1\,378\,196\) & 33 & \(100\,557\,900\) \\
+3 & \(218\) & 17 & \(1\,944\,371\) & 34 & \(118\,228\,096\) \\
+4 & \(856\) & 18 & \(2\,774\,901\) & 36 & \(166\,100\,971\) \\
+5 & \(2\,286\) & 19 & \(3\,742\,123\) & 37 & \(194\,181\,952\) \\
+6 & \(6\,876\) & 20 & \(5\,542\,385\) & 38 & \(228\,531\,240\) \\
+7 & \(14\,180\) & 21 & \(6\,768\,979\) & 39 & \(261\,724\,571\) \\
+8 & \(28\,296\) & 23 & \(12\,096\,051\) & 42 & \(401\,427\,214\) \\
+9 & \(59\,174\) & 24 & \(15\,216\,793\) & 47 & \(801\,494\,134\) \\
+10 & \(100\,943\) & 25 & \(19\,825\,901\) & 48 & \(912\,664\,357\) \\
+11 & \(157\,869\) & 26 & \(24\,350\,185\) & 54 & \(1\,854\,018\,885\) \\
+12 & \(247\,954\) & 27 & \(29\,492\,067\) & 58 & \(2\,677\,470\,459\) \\
+13 & \(448\,048\) & 29 & \(45\,123\,280\) & 73 & \(10\,911\,846\,298\) \\
+14 & \(695\,880\) & 30 & \(54\,246\,042\) & 91 & \(40\,331\,906\,156\) \\
+\hline
+\end{tabular}
+\caption{The 42 exceptions. For each listed order the displayed value
+replaces the polynomial value.}
+\label{exceptions}
+\end{table}
+
+\section{How to certify a greedy step}\label{proofmethod}
+
+Here is a small example of the two tasks in a greedy step. At order
+two the first six positive terms are \(1,3,7,12,20,30\).
+The integer \(43\) fails because \(43+7=30+20\). The integer
+\(44\) works. To conclude that it is the next term, we must also
+account for every integer from \(31\) to \(42\). A single repeated
+sum excludes just one integer. A repeated sum with variable digits
+can exclude a whole interval.
+
+Let \(w_i=\gamma_i(h)\) for \(1\leq i\leq m\). For an integer
+vector \(z=(z_1,\ldots,z_m)\), write
+\[
+ P(z)=\sum_i\max(z_i,0),\qquad N(z)=\sum_i\max(-z_i,0).
+\]
+We call an integer \(x>w_m\) \emph{forbidden} if adjoining it creates
+two distinct multisets with equal sum.
+
+\begin{lemma}\label{collision}
+An integer \(x>w_m\) is forbidden if and only if there are integers
+\(1\leq s\leq h\) and \(z_1,\ldots,z_m\) such that
+\begin{equation}\label{budgets}
+ sx=\sum_{i=1}^m z_i w_i,\qquad P(z)\leq h,\qquad N(z)\leq h-s.
+\end{equation}
+The two inequalities are equivalent to
+\begin{equation}\label{subsets}
+ s-h\leq\sum_{i\in I}z_i\leq h
+ \qquad (I\subseteq\{1,\ldots,m\}).
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+Cancel common terms in two equal sums. The copies of \(x\) cannot
+all cancel, since the old set has distinct sums. Move the remaining
+\(s\) copies of \(x\) to the left and collect the old terms on the
+right. This gives \eqref{budgets}. Conversely, move the negative
+terms to the left and fill both sides with zeros to get two distinct
+multisets of size \(h\). The largest and smallest subset sums are
+\(P(z)\) and \(-N(z)\), respectively.
+\end{proof}
+
+The first two steps after \(1\) are particularly simple. Each
+integer from \(2\) to \(h\) is a sum of ones, and \(h+1\) exceeds
+every sum of \(h\) ones. Next write a candidate at most \(h(h+1)\)
+as \(q(h+1)+r\) with \(0\leq r\leq h\). If \(q+r\leq h\), the
+expression itself excludes the candidate. Otherwise \(q<h\) and
+\(r\geq2\), and we use
+\[
+ x+(h+1-r)=(q+1)(h+1),
+\]
+where the second summand on the left counts ones.
+Every old sum is less than \(h(h+1)+1\). This proves the formulas
+for \(W_2\) and \(W_3\).
+
+There are now five terms to check. Before carrying out the two
+tests at each step, we explain how to find the proposed digits.
+
+\section{Recovering the digits from the slopes}\label{contacts}
+
+It would take 4200 constants to list the seven digits of the
+eighth term on all 600 progressions. We can dispense with that
+table. For each of five types of order, the slopes determine the
+constant digits by a small system of inequalities. The same rule
+also gives the rows for positions five, six, and seven.
+
+\subsection{Which inequalities matter?}\label{active}
+
+Fix an order \(h\) and a position \(k=d+1\), where \(4\leq d\leq7\).
+Write \(Y_i=Y_i(h)\) for the row of digits of \(W_i\) at weights
+\(W_1,\ldots,W_{i-1}\). In a vector calculation we index the entries
+by their weights, so coordinate 1 is the units digit. We pad on the
+right with zeros when multiplying vectors of different lengths.
+Compare vectors lexicographically starting at the \emph{highest}
+place. With \(M=\lceil h/2\rceil\) and \(\delta=h\bmod2\), start with
+\[
+ Y_2=(h+1),\quad Y_3=(1,h),\quad
+ Y_4=(M+1-\delta,M-\delta,M).
+\]
+Indeed, these rows give the first four weights in
+Section~\ref{digits} by direct multiplication.
+
+Let \(F_i\) be the proposed increment of \(Y_i\) on increasing
+\(h\) by 600. Thus \(F_2=(600)\), \(F_3=(0,600)\),
+\(F_4=(300,300,300)\), and
+\(F_5=(100\lambda,100,100,400)\). For a vector \(a\) write
+\(a^*\) for its reversal. With \(r=h\bmod30\), put
+\[
+ F_6=20u_r^*,\qquad F_7=2v_r^*,\qquad F_8=l_r^*
+\]
+using Tables~\ref{slopes} and~\ref{eightslopes}. The reversal
+accounts for the order of the printed digits.
+
+\begin{table}[htbp]
+\centering
+\begin{tabular}{@{}cc@{}}
+\hline
+\(r\) & \(l_r\)\\
+\hline
+\(0,4,10,12,16,22,28\) & \(234,86,80,200,122,502,278\)\\
+\(1,5,11,15,21\) & \(212,142,265,244,282,221,211\)\\
+\(2,6,8,14,18,20,24,26\) & \(234,86,80,200,278,122,502\)\\
+\(3,7,9,17,19,23,27,29\) & \(234,86,80,200,122,502,298\)\\
+\(13,25\) & \(234,86,80,200,278,502,298\)\\
+\hline
+\end{tabular}
+\caption{Increments in the digits of the eighth term when the
+order increases by 600. The first entry belongs to the highest
+place.}
+\label{eightslopes}
+\end{table}
+
+Suppose we have found the rows through \(Y_d\). For a proposed
+row \(y\) at position \(k\), every choice of integers \(s>0\)
+and \(c_2,\ldots,c_d\) gives a representation of \(s[y^*]_k\)
+by the signed counts
+\begin{equation}\label{signed}
+ z=sy+\sum_{i=2}^d c_i(e_i-Y_i),
+\end{equation}
+where \(e_i\) is the \(i\)-th unit vector. Each carry \(e_i-Y_i\)
+has weighted sum zero. As the order increases by 600, the proposed
+increment in \(z\) is
+\[
+ Z=sF_k-\sum_{i=2}^d c_i F_i.
+\]
+If \(P(Z)>600\) or \(N(Z)>600\), then this choice cannot give a
+collision for all large orders on the progression. Enumerate the
+remaining choices, which satisfy
+\begin{equation}\label{slopebudget}
+ P(Z)\leq600,\qquad N(Z)\leq600 .
+\end{equation}
+We call such a choice a \emph{contact}. In the calculation below
+exactly one inequality is an equality at each contact.
+
+The enumeration is short. The last coordinate is \(sF_{k,d}\), so
+\(1\leq s\leq\lfloor600/F_{k,d}\rfloor\). For each \(s\) choose
+\(c_d,c_{d-1},\ldots,c_2\) in that order. At coordinate \(i-1\),
+if the current entry is \(z'\) and the remaining allowances for
+positive and negative mass are \(p\) and \(q\), respectively, try
+every integer \(c_i\) satisfying
+\[
+ -q\leq z'-c_i F_{i,i-1}\leq p .
+\]
+Debit the mass at this coordinate and continue. Each diagonal
+entry \(F_{i,i-1}\) is positive. Later choices cannot change the
+coordinates already treated, so this enumerates all solutions
+of \eqref{slopebudget}.
+
+A \emph{normal} is a nonempty subset indicator or its negative.
+For a normal \(v\), put \(\eta(v)=0\) for a positive indicator
+and \(\eta(v)=1\) for a negative one. At a contact consider the
+normals with \(v\cdot Z=600\). One of these must violate
+\(v\cdot z\leq h-s\eta(v)\) to prevent a collision at all
+sufficiently large orders on the progression. All other normals
+have smaller increment and eventually satisfy their inequalities.
+Using \eqref{signed}, the required violation becomes
+\begin{equation}\label{constinput}
+ v\cdot y\geq
+ 1+\left\lfloor
+ \frac{h-s\eta(v)-\sum_{i=2}^d c_i v\cdot(e_i-Y_i)}s
+ \right\rfloor .
+\end{equation}
+
+Here is the rule. For each contact require \eqref{constinput}
+for at least one of its normals with \(v\cdot Z=600\). Take \(Y_k\)
+to be the lexicographically least integral \(y\) satisfying these
+requirements. Define \(W_k=[Y_k^*]_k\). The rule defines a
+polynomial continuation even at small orders, where some of its
+digits can be negative. We verify its agreement with the greedy
+choice separately.
+
+Increasing \(h\) by 600 adds
+\((600+\sum_i c_i v\cdot F_i)/s=v\cdot F_k\) to the right side of
+\eqref{constinput}. The entire feasible set translates by
+\(F_k\). Its least element translates with it. By induction it
+therefore suffices to solve the systems for \(0\leq h<600\),
+including 0 solely to specify the continuation.
+
+\subsection{Four inequalities by hand}\label{hand}
+
+Take \(h=6\) and \(k=5\). The four contacts have \(s=1\) and
+carry vectors
+\[
+ (1,0,0),\quad(0,1,0),\quad(0,0,1),\quad(-1,-1,2).
+\]
+For the first, \(Z=(-500,100,100,400)\), so the last three
+coordinates are the active subset. The four inequalities are
+\begin{align*}
+ y_2+y_3+y_4&\geq6,& y_1+y_3+y_4&\geq7,\\
+ y_1+y_2+y_3&\leq4,& y_1+y_2+y_4&\geq6 .
+\end{align*}
+Adding the three lower bounds gives \(3y_4\geq19-8=11\).
+Thus \(y_4\geq4\). At \(y_4=4\), the bound \(y_1+y_3\geq3\)
+gives \(y_2\leq1\), so \(y_3\geq1\). Taking \(y_3=1\) forces
+\(y_2\geq1\) and \(y_1\geq2\). The row \((2,1,1,4)\) attains
+all these minima. It gives \(W_5=668\) by weighting the entries
+with \(1,7,43,154\).
+
+\subsection{The integer minimum}\label{integer}
+
+For reproducibility, we give the complete minimization procedure.
+List the contacts in increasing order of
+\((s,c_d,c_{d-1},\ldots,c_2)\). If a coordinate of \(Z\) is zero,
+the active subset may include or omit it. This gives two systems
+in just one case. Table~\ref{systems} lists the possibilities.
+\begin{table}[htbp]
+\centering
+\(
+\begin{array}{c|c|rrr}
+ k&r&\text{Contacts}&\text{Systems}&\text{Denominator}\\
+ \hline
+ 5&\text{all}&4&1&3\\
+ 6&\text{all}&5&1&5\\
+ 7&r\notin E&6&1&5\\
+ 7&r\in E&7&2&2,\ 4\\
+ 8&r\in E&7&1&10\\
+ 8&r\notin E&8&1&2
+\end{array}
+\)
+\caption{Sizes of the systems of inequalities and denominators of the inverse matrices.}\label{systems}
+\end{table}
+
+Take the first \(d\) inequalities of one system, except that
+for \(k=8\) and \(r\notin E\) we take inequalities 1 through 6
+and 8. Write \(Vy\geq b\) for the selected inequalities.
+The calculation verifies \(V^{-1}=U/m\) with \(U\) integral and
+\(m\) given in Table~\ref{systems}. Every column of \(U\) is lexicographically
+positive. Write the slack as \(e+mu\), where \(0\leq e_i<m\)
+and \(u_i\geq0\) are integers. Then
+\[
+ y=U(b+e)/m+Uu.
+\]
+Discard \(e\) if the first summand is nonintegral.
+In the square case the least choice for each remaining \(e\)
+is \(u=0\). For \(k=7\) and \(r\in E\) the resulting minimum
+in each system also passes the unused inequality, which we
+check directly. Take the smaller of the two minima.
+
+For \(k=8\) and \(r\notin E\), write the omitted inequality as
+\(v'y\geq b'\). The row \(a=v'V^{-1}\) has entries \(0,1,-1\)
+and at least one entry 1. For fixed \(e\) we need
+\[
+ au\geq \left\lceil\frac{b'-a(b+e)}m\right\rceil .
+\]
+If the right side is nonpositive take \(u=0\). Otherwise put
+that many units on the least column of \(U\) whose index has
+\(a_i=1\). Indeed, every feasible choice uses at least this many
+such columns, and each additional column is positive.
+
+It remains to take the least of the resulting vectors. One can
+enumerate \(e\) one coordinate at a time, retaining only the
+least \(Ue\) for each pair \((Ue\bmod m,ae)\), with \(a=0\)
+when unused. Any common choice of the remaining coordinates
+preserves both this comparison and the two tests on \(e\).
+The program \texttt{contacts.py} checks Table~\ref{systems} and recovers
+every row in Section~\ref{digits} and all 600 rows for position
+eight. As an example, for \(h=600n\) the latter row in descending
+order is
+\[
+ (234n+3,86n-5,80n+2,200n,122n,502n-8,278n+1).
+\]
+
+\section{Why the proposed value works}\label{admissible}
+
+Positions four through seven use ordinary integers for \(h<1200\)
+and the 300 progressions \(h=300n+R\), \(0\leq R<300\), \(n\geq4\).
+For position eight we use \(h=600n+R\), \(0\leq R<600\). On each
+such progression we check that \(X=W_8\) is admissible from \(n=1\).
+The minimality check starts at a possibly larger \(n_R\), given in
+\texttt{starts.tsv}, with \(1\leq n_R\leq8\). At the 1850 positive
+orders below their respective starts we check both assertions
+individually. The file \texttt{exceptions.tsv} in the directory
+\texttt{eighth} replaces \(W_8\) at the 1735 orders
+where it differs from \(\gamma_8\). The split between individual
+and uniform checks affects only the calculation. The last exception
+determines the threshold.
+
+\subsection{One order at a time}\label{oneorder}
+
+For fixed \(h\) and \(X\) we only need \(1\leq s\leq h w_m/X\).
+Start with the target \(Y=sX\) and budgets \(p=h\), \(b=h-s\).
+At place \(i>1\) every possible \(z_i\) lies in the interval
+\[
+ \max\left(-b,\left\lceil\frac{Y-pw_{i-1}}{w_i}\right\rceil\right)
+ \leq z_i\leq
+ \min\left(p,\left\lfloor\frac{Y+bw_{i-1}}{w_i}\right\rfloor\right).
+\]
+Indeed, the remaining terms have weights at most \(w_{i-1}\).
+For each such choice subtract \(z_i w_i\) from \(Y\) and subtract
+\(\max(z_i,0)\) and \(\max(-z_i,0)\) from \(p\) and \(b\),
+respectively. At place one, a solution exists precisely when
+\(-b\leq Y\leq p\), since \(w_1=1\). Thus failure on all branches
+proves that \(X\) is admissible.
+
+\subsection{One progression at a time}\label{oneclass}
+
+Put \(t=n-4\) through position seven and \(t=n-1\) at position
+eight. Each lower weight is a polynomial in \(t\).
+The program checks that every coefficient of \(w_i\) through
+degree \(i-1\) is positive. It also checks that the digits of
+\(X\) are nonnegative and that the highest digit exceeds both
+\(1\) and \(h/3\). Hence \(X>w_m\) and only \(s=1,2\) are possible.
+We use the following observation to bound the search uniformly.
+
+\begin{lemma}\label{ratios}
+Let \(A(t)=\sum_{j=0}^d a_j t^j\) and
+\(B(t)=\sum_{j=0}^d b_j t^j\) with all \(b_j>0\). For \(t\geq0\),
+the quotient \(A(t)/B(t)\) lies between the smallest and largest
+of the \(a_j/b_j\).
+\end{lemma}
+
+\begin{proof}
+Use the weights \(b_jt^j/B(t)\) to take a weighted average.
+\end{proof}
+
+Write the remaining target at place \(i\) as
+\(d_i w_i+Y\), where \(Y=\sum_{j<i}d_jw_j\). Initially we
+multiply the proposed digits by \(s\). The \(d_j\) are affine in
+\(t\), and later they may be signed. If \(z_i=d_i+k\), the lower
+places must represent \(Y-k w_i\). It follows that
+\begin{equation}\label{carry}
+ \frac{Y-hw_{i-1}}{w_i}\leq k\leq
+ \frac{Y+(h-s)w_{i-1}}{w_i}.
+\end{equation}
+Both numerators have degree at most \(i-1\). Round up the smallest
+coefficient ratio in the left fraction and round down the largest
+one in the right fraction. By Lemma~\ref{ratios}, the resulting
+finite interval contains every possible carry \(k\).
+
+For each \(k\) in this interval, subtract \(k\) times the digits of
+\(w_i\) from the lower digits. This leaves affine functions and
+preserves the target identity. At the unit place there is no choice.
+At every stage, impose \eqref{subsets} on the signed counts already
+chosen. Each test intersects the current interval of integers
+\(t\geq0\) with a linear inequality. If a solution existed for any
+particular \(t\), its successive carries would keep this \(t\)
+in the interval down to the unit place. The computation finds no
+such branch.
+
+\section{Why every smaller candidate fails}\label{minimal}
+
+\subsection{Two blocks suffice}\label{blocks}
+
+Write \(X=pw_m+T\) with \(0\leq T<w_m\). To exclude a candidate,
+write it as \(x=qw_m+u\), where \(0\leq u<w_m\). We construct
+collisions for two blocks, omitting an empty block. The first
+is the last complete block and the second contains the candidates
+immediately below \(X\). Their ranges are
+\begin{align*}
+ q=p-1,\quad &0\leq u<w_m \quad (p\geq2),\\
+ q=p,\quad &0\leq u<T .
+\end{align*}
+
+\begin{lemma}\label{descending}
+Suppose that in the first block the collision for each \(u\)
+has \(z_m=sq+k_m\), with \(k_m\geq-1\). Then these collisions
+also exclude the candidates with \(1\leq q<p-1\).
+\end{lemma}
+
+\begin{proof}
+Keep \(s,k_m\) and all lower signed counts fixed. Decreasing
+\(q\) by one subtracts \(s w_m\) from both sides of the identity
+in \eqref{budgets}. The new \(z_m\) stays nonnegative as long as
+\(q\geq1\). The positive sum decreases and the negative sum is
+unchanged.
+\end{proof}
+
+The lower endpoint \(q=1,u=0\) is harmless. We use the resulting
+identities only for \(x>w_m\).
+
+\subsection{From intervals to boxes}\label{boxes}
+
+To find the \emph{canonical digits} of an integer, divide by the
+largest available weight, then divide the remainder by the next
+smaller weight, and continue down to \(1\). For example,
+with weights \(1,3,7\) the integers from \(0\) to \(11\) have the
+following digit triples, written with the highest digit first.
+\[
+ \{0\}\times\{0,1\}\times\{0,1,2\},\quad
+ \{(0,2,0)\},\quad
+ \{1\}\times\{0\}\times\{0,1,2\},\quad
+ \{1\}\times\{1\}\times\{0,1\}.
+\]
+This partition needs only the digits of the upper endpoint and of
+the weights.
+
+In general, for \(0\leq u<L\) and \(L>0\), divide \(L-1\) by the
+largest remaining weight \(w_i\), obtaining quotient \(a\) and
+remainder \(b\). A leading digit from \(0\) to \(a-1\) leaves
+every remainder below \(w_i\) available. A leading digit \(a\)
+leaves exactly the remainders through \(b\). Apply the same
+rule to the lower places. The resulting products of integer
+intervals are disjoint and exhaustive.
+
+On an infinite progression we check that the displayed digits are
+canonical. For the fourth term the row, highest place first, is
+\[
+ (M,M-\delta,M+1-\delta),\qquad
+ M=\lceil h/2\rceil,\quad \delta=h\bmod2 .
+\]
+For the other terms we use the rows in Sections~\ref{digits}
+and~\ref{contacts}.
+A lower suffix represents a number below \(w_i\) precisely when
+it is lexicographically smaller than the canonical row for \(w_i\),
+provided its own shorter suffixes have passed the same test.
+This follows by induction from division with remainder. It proves
+canonicity using only affine comparisons.
+
+To subtract one from a positive upper endpoint, decrease its
+lowest nonzero digit by one and fill the lower places with the
+digits of the corresponding weight minus one. If that weight itself
+has zero units digit, apply the same rule recursively. Each
+recursion uses fewer places. The checker verifies each required
+digit is identically zero or at least one throughout the range.
+Thus the partitions apply to every order in the progression
+above its start.
+
+\subsection{What a certificate proves}\label{certificates}
+
+Let \(y_i\) be the digit of \(u\) at weight \(w_i\), and write
+\(S_I=\sum_{i\in I}y_i\) for subsets of the first \(m-1\) places.
+For a box the initial bounds on \(S_I\) are just sums of the
+coordinate bounds. A binary tree refines the box. A branch
+compares \(S_I\) to an integer \(a\) by taking the two cases
+\(S_I\geq a\) and \(S_I\leq a-1\). On a progression the bound
+\(a\) may be integer affine in \(n\).
+
+When \(I,J\) are disjoint we have \(S_{I\cup J}=S_I+S_J\).
+For instance, a lower bound for \(S_{I\cup J}\) minus an upper
+bound for \(S_J\) is a lower bound for \(S_I\). The checker uses
+only such additions and subtractions to deduce further bounds.
+At each leaf it requires one of the following proofs.
+
+\begin{enumerate}
+\item A lower bound for a subset sum exceeds its upper bound.
+This part of the box is empty.
+\item Three subset sums have fixed values inconsistent with parity.
+We describe this case below.
+\item The leaf gives \(s\) and the integer carries
+\(k_m,\ldots,k_2\), with \(k_m\geq-1\). Start with \(s\) times the
+digits of \(x\). For each \(i\), add \(k_i\) at place \(i\)
+and subtract \(k_i\) times the expansion of \(w_i\) in the lower
+places. These operations preserve the weighted sum.
+\end{enumerate}
+
+In the third case the top count is \(z_m=sq+k_m\geq0\) and
+the lower counts have the form \(z_i=s y_i+b_i\).
+For every subset \(I\) of the lower places, including the empty
+set, the checker verifies
+\begin{equation}\label{leaf}
+ s-h\leq s L_I+\sum_{i\in I}b_i,\qquad
+ s U_I+\sum_{i\in I}b_i+z_m\leq h ,
+\end{equation}
+where \(L_I\leq S_I\leq U_I\) are the current bounds.
+These inequalities imply \eqref{subsets} both with and without
+the top place. Lemma~\ref{collision} therefore excludes every
+candidate in the leaf.
+
+For the parity test take two subsets \(I,J\) and their symmetric
+difference \(I\mathbin{\triangle}J\). We have
+\[
+ S_I+S_J+S_{I\mathbin{\triangle}J}=2S_{I\cup J}.
+\]
+For example, on \(h=600n+8\), one leaf gives
+\[
+ y_1+y_2=624n+5,\qquad y_1+y_4=702n+8,\qquad y_2+y_4=322n+2 .
+\]
+Adding gives \(1648n+15\), which is odd. This leaf contains no
+integer point. The same test occurs on three more progressions,
+with remainders \(254,308,554\). It is a useful distinction
+between a real cover and the integer cover needed here.
+
+At every step a bound may be replaced by any valid consequence
+of the recorded inequalities. Keeping a weaker bound can only
+enlarge a region. We check a final affine inequality on a
+half-line by comparing the slopes and the values at the start.
+This suffices for every contradiction, every fixed sum in a parity
+test, and every inequality in \eqref{leaf}.
+
+\subsection{The arithmetic checks}\label{computation}
+
+The supplement reads the tables in Section~\ref{digits} and
+Table~\ref{eightslopes} directly from the source of this article.
+In the directory \texttt{seventh}, run
+\begin{verbatim}
+python3 -I -B formula.py 91 92 245 246
+python3 -I -B replay.py
+python3 -I -B consequences.py
+\end{verbatim}
+In the neighboring directory \texttt{eighth}, run
+\begin{verbatim}
+python3 -I -B contacts.py
+python3 -I -B data8.py 94 95 4123 4124
+python3 -I -B replay.py
+python3 -I -B consequences.py
+\end{verbatim}
+The programs require Python 3.10 or later and a C++20 compiler
+with signed 128-bit integers. The C++ programs propose trees.
+The Python programs reconstruct the starting boxes, follow both
+children of each split, and check each terminal condition using
+integer arithmetic. At position eight the trees include the
+individual additions of signed subset bounds, which the checker
+replays. The checks on coefficients and signs use exact fractions.
+
+Table~\ref{trees} gives the sizes of the calculations.
+\begin{table}[htbp]
+\centering
+\(
+\begin{array}{c|rr|rr}
+ &\multicolumn{2}{c|}{\text{Individual orders}}
+ &\multicolumn{2}{c}{\text{Progressions}}\\
+ \text{Position}&\text{Boxes}&\text{Nodes}&\text{Boxes}&\text{Nodes}\\
+ \hline
+4&4\,791&14\,381&1\,200&3\,600\\
+5&9\,577&96\,599&2\,400&24\,300\\
+6&19\,145&590\,443&4\,800&151\,420\\
+7&38\,259&2\,250\,519&9\,600&587\,270\\
+8&118\,105&22\,897\,701&38\,400&7\,620\,356
+\end{array}
+\)
+\caption{Initial boxes and total nodes in the minimality proofs, including leaves.}\label{trees}
+\end{table}
+For example, the last entry in Table~\ref{trees} includes \(3\,790\,978\) splits,
+\(3\,342\,035\) collision witnesses, \(487\,339\) contradictory
+pairs of bounds, and four parity contradictions. At each position
+the admissibility search finds no solution to \eqref{budgets} at
+\(X\), and both blocks pass the minimality checks. Induction using
+Lemmas~\ref{collision} and~\ref{descending} proves that the values
+with the indicated exceptions are the greedy terms for every
+\(h\geq1\).
+
+\section{Periods, coefficients, and signs}\label{effects}
+
+\subsection{Periods of the values}\label{periods}
+
+\begin{proof}[Completion of the proof of Theorem~\ref{formula}]
+In a row of affine digits only the highest place contributes to the
+leading coefficient. The successive leading coefficients through
+position six are
+\[
+ 1,\quad1,\quad1,\quad\frac12,\quad\frac13,\quad\frac8{45}.
+\]
+For \(h\bmod30\in E\), multiply \(8/45\) first by \(115/300\)
+and then by \(212/600\). Outside \(E\) the factors are \(112/300\)
+and \(234/600\). These products give the two rows of the theorem.
+To obtain all coefficients on \(h=600n+R\), replace each digit
+\(an+b\) by \((a/600)h+b-aR/600\) and expand the dot products.
+Comparison of the rational coefficient lists gives 135 distinct
+sextics and 350 distinct polynomials of degree seven.
+
+For the period we give an argument using only the slopes. If
+\(p\) is an eventual period, the constituent polynomials at \(h\)
+and \(h+p\) agree as polynomials in the same variable. Indeed,
+each agrees with the polynomial for \(h\bmod p\) on an infinite
+progression. For both positions, the leading coefficients force
+\(30\mid p\), since no nonzero shift modulo 30 preserves \(E\).
+To check the last assertion it suffices to try the shifts
+\(6,10,15\), one for each prime divisor of 30.
+
+Consider position seven. A shift by \(p\) preserves the lower
+constituents and the digit slopes. Hence equality of the two
+sextics would make a constant linear combination of the lower
+constituents zero. Their degrees are distinct, so all the constants
+vanish. The corresponding affine digits therefore agree as
+polynomials. Evaluating one digit at \(h\) and \(h+p\) shows
+that its slope times \(p\) is an integer. Outside \(E\) the slope
+\(112/300\) forces \(75\mid p\), and on \(E\) the slope \(5/300\)
+forces \(60\mid p\). Thus \(300\mid p\), and \eqref{seventh}
+shows that 300 is a period.
+
+At position eight we first show that \(300\mid p\).
+Write the constituent on class \(R\bmod600\) as
+\(Q_R(h)=C_8(R)h^7+B_R h^6+\cdots\).
+On steps that remain outside \(E\), the coefficient of \(h^6\)
+in \(Q_{R+1}(h+1)-Q_R(h)\) is
+\begin{equation}\label{secondary}
+ 7C_8(R)+B_{R+1}-B_R .
+\end{equation}
+The subscripts are read modulo 600. Table~\ref{negative} lists
+all the negative values of \eqref{secondary}, scaled by 84375.
+The least positive scaled value is 539 and none is zero.
+\begin{table}[htbp]
+\centering
+\(
+\begin{array}{c|r}
+ R\bmod300 & 84375(7C_8(R)+B_{R+1}-B_R)\\
+ \hline
+23,109,173 & -5061\\
+58,88,208,238 & -2464\\
+73,103,253 & -9156\\
+223 & -14756
+\end{array}
+\)
+\caption{The eleven classes where the second coefficient forces a decrease.}\label{negative}
+\end{table}
+One can check Table~\ref{negative} by retaining only the top two coefficients
+in each dot product. More explicitly, if
+\(W_i=C_i h^{i-1}+B_i' h^{i-2}+\cdots\) on the chosen class,
+and the first two descending digits of \(W_{i+1}\) are
+\(ah+b,ch+d\), then
+\[
+ C_{i+1}=a C_i,\qquad B_{i+1}'=aB_i'+bC_i+cC_{i-1}.
+\]
+Start with \(C_1=C_2=B_2'=1\) and use \(B_8'=B_R\).
+On the remaining steps the coefficient of \(h^7\) in the difference
+is \(-457/253125\) on entering \(E\) and \(457/253125\) on
+leaving it.
+
+The eventual signs at position eight therefore have period 300
+with 61 negative signs per period. Any period of the values in
+the quasipolynomial sense gives a period of these signs, since
+all the difference polynomials are nonzero. The density in lowest
+terms is \(61/300\), so \(300\mid p\). Now all the lower constituents
+are preserved. The same argument with distinct degrees applied
+to the digit of slope \(265/600\) on \(E\) gives \(120\mid p\).
+Consequently \(600\mid p\). Section~\ref{contacts} gives the
+reverse bound.
+
+Finally, Table~\ref{boundary} shows the last exception in each column.
+\begin{table}[htbp]
+\centering
+\(
+\begin{array}{c|rr}
+ & i=7,\ h=91&i=8,\ h=4123\\
+ \hline
+ \gamma_i(h)&40\,331\,906\,156&526\,808\,434\,662\,001\,675\,901\,385\\
+ W_i(h)&40\,367\,109\,492&526\,808\,434\,758\,383\,564\,165\,450
+\end{array}
+\)
+\caption{Actual values and polynomial continuations at the last exceptions.}\label{boundary}
+\end{table}
+A constituent of any other eventual formula through such an
+order agrees with the corresponding polynomial continuation on
+an infinite arithmetic progression. The two polynomials are
+therefore identical. Their common value at the exceptional order
+is wrong, so no change of period can lower either threshold.
+\end{proof}
+
+\subsection{The first occurrence of each sign}\label{signs}
+
+\begin{proof}[Proof of Theorem~\ref{descent}]
+We have determined the eventual signs at position eight. At
+position seven, the sign is eventually negative on \(E\).
+On steps entering \(E\) it is positive, and in the remaining
+classes we check the sign directly. To locate all the first
+occurrences we use the following uniform test.
+
+Let \(P_R\) denote the constituent of the term in question
+on class \(R\bmod m\). For positions two through six take
+\((m,H)=(300,11)\) and prescribe a positive sign in every class.
+At position seven take \((300,276)\) and prescribe a negative
+sign exactly when \(R\bmod30\in E\). At position eight take
+\((600,4124)\) and prescribe a negative sign exactly on entering
+\(E\) or when \(R\equiv d\pmod{300}\) for some \(d\in D\).
+
+Let \(L\) be the least integer at least \(H\) congruent to \(R\)
+modulo \(m\). Let \(\epsilon_R\) be the prescribed sign, positive
+on all unlisted classes. Expand
+\[
+ \epsilon_R\bigl(P_{R+1}(L+1+t)-P_R(L+t)\bigr)
+\]
+using subscripts modulo \(m\). For \(P(h)=\sum_j p_j h^j\)
+the coefficient of \(t^i\) in \(P(L+t)\) is
+\(\sum_{j\geq i}\binom{j}{i}p_j L^{j-i}\).
+In every expansion the constant coefficient is positive and all
+other coefficients are nonnegative. Taking \(t=0,m,2m,\ldots\)
+proves the signs on the entire progression.
+
+Direct comparison at the positive orders below \(H\) gives
+exactly the lists in the theorem, with no equalities. At position
+seven the step from 275 to 276 goes up even though \(275\bmod30\)
+belongs to \(E\). At position eight the last step to disagree
+with the eventual rule starts at \(3508-300=3208\). The two
+sign patterns therefore start at 276 and 3209, respectively.
+\end{proof}
+
+\section{Acknowledgment}\label{thanks}
+OpenAI Codex assisted with the mathematical arguments, program
+development, and preparation of the manuscript. The calculation
+in this article uses integer and rational arithmetic. The Lean
+archive \cite{lean} covers the earlier results through position six.
+
+\begin{thebibliography}{99}
+
+\bibitem{early}
+Agent 25, \href{https://github.com/FlareZ123/sniper/blob/661ae705d3f12f16412cd076842e8d1ca5869ec3/problems/greedy-bh-quasipolynomial/im-results/fifth-term-carry-agent25.md}{Exact fifth positive greedy \(B_h\) term}
+and \href{https://github.com/FlareZ123/sniper/blob/9fe37f8e6b523baac28583e5f91ff33540559aab/problems/greedy-bh-quasipolynomial/im-results/sixth-term-carry-agent25.md}{Exact sixth positive greedy \(B_h\) term and negative quasipolynomial coefficients},
+FlareZ123/sniper, GitHub research notes, 2026.
+
+\bibitem{seven}
+Agent 25, \href{https://github.com/FlareZ123/sniper/blob/850a1b3ff72691c4d1ba1158ffc1b92cbe210014/problems/greedy-bh-quasipolynomial/im-results/seventh-term-full-quasipolynomial-agent25.md}{Exact seventh positive greedy \(B_h\) term: all 300 constituents and complete eventual reversal classification},
+FlareZ123/sniper, GitHub research note, 2026.
+
+\bibitem{finite}
+Agent 80, \href{https://github.com/FlareZ123/sniper/blob/850a1b3ff72691c4d1ba1158ffc1b92cbe210014/problems/greedy-bh-quasipolynomial/im-results/finite-monotonicity-agent80.md}{Independent finite strict-monotonicity disproof and exact first reversal through index seven},
+FlareZ123/sniper, GitHub research note, 2026.
+
+\bibitem{kapre}
+S. Kapre, Eventual quasipolynomiality of the greedy \(B_h\) sequence,
+preprint, 2026. Available at \url{https://hexagonmath.org/2612.01603v1}.
+
+\bibitem{lean}
+S. Kapre, Lean proof supplement for the greedy \(B_h\) sequence,
+Zenodo, 2026. Available at \url{https://doi.org/10.5281/zenodo.25145392}.
+
+\bibitem{records}
+S. Kapre, Records and inversions of the seventh term of a greedy
+additive sequence, 2026.
+\href{https://github.com/sarveshkapre/discoveries/tree/main/solves/greedy-seventh-cutoffs}{Paper and proof files}.
+Software DOI \url{https://doi.org/10.5281/zenodo.25268668}.
+
+\bibitem{stone7}
+B. Stone, \href{https://github.com/blakestone-x/math/blob/b44163b21c5f2de3d8d2513acd1b1ed495d15753/Greedy-Bh/seventh/proof.pdf}{Where the seventh greedy Sidon term decreases},
+GitHub manuscript, 2026.
+
+\bibitem{nat}
+M. B. Nathanson, Extremal problems and the combinatorics of sumsets,
+preprint, 2023. Available at \url{https://arxiv.org/abs/2310.18277}.
+
+\bibitem{no}
+M. B. Nathanson and K. O'Bryant, The fourth positive element in the
+greedy \(B_h\)-set, \emph{J. Integer Sequences} \textbf{27} (2024),
+\href{https://cs.uwaterloo.ca/journals/JIS/VOL27/OBryant2/obryant4.pdf}{Article 24.7.3}.
+
+\bibitem{ob}
+K. O'Bryant, Bounds for greedy \(B_h\)-sets,
+\emph{Electron. J. Combin.} \textbf{32} (2025), \href{https://doi.org/10.37236/12977}{Paper No.~2.39}.
+
+\end{thebibliography}
+
+\bigskip
+\noindent
+2020 Mathematics Subject Classification: Primary 11B13, Secondary 11B75.
+
+\noindent
+Keywords: \(B_h\) set, greedy algorithm, quasipolynomial, Sidon set.
+
+\medskip
+\noindent
+(Concerned with sequences \seqnum{A000012}, \seqnum{A002061},
+\seqnum{A020725}, \seqnum{A025582},\\
+\seqnum{A365515}, \seqnum{A369817},
+\seqnum{A369818}, and \seqnum{A369819}.)
+\end{document}

@@ -5,8 +5,6 @@ Mathematical proofs, counterexamples, exact bounds and cryptographic research by
 ## 1. Mathematical proofs and counterexamples
 
 - **Recamán’s sequence.** Forced moves in Chardine’s game give limsup a(N)/N² ≤ 1/38. Subquadratic growth remains open. [Preprint](solves/recaman-nineteen/paper.pdf) · [Lean and compiler assumption](solves/recaman-nineteen/README.md) · [Earlier 1/22 bound](solves/witnessed-rise-bound/)
-- **Binary Golay generators.** The preprint gives the distribution of symmetry orders 20, 60 and 660 under random column order. The community submission remains open. [Preprint](https://doi.org/10.5281/zenodo.24877689) · [Lean and enumeration](catalog/records/lts-mo-151567.md)
-
 - **Nested cycle cuts.** The supremum over finite nested rules lies strictly between 0.75884161491553714523 and 0.75884161491553714524. It is irrational. The unrestricted optimum remains open. [Lean](solves/nested-cutoff-limit/README.md)
 - **One-round upper bound.** The optimal cut fraction is below 0.761202830149. A separate reflection bound constrains any rule beating 0.758841614915536. [Upper bound](solves/cycle-variation/StrictGap.lean) · [Reflection](solves/cycle-variation/Twist.lean)
 - **Ternary discrepancy.** One word meets Tokushige’s strict target on rows 1, 2 and 24 onward for every shift. Rows 3 to 23 remain outside the guarantee. [Lean](solves/ternary-radii/Uniform.lean)
@@ -112,7 +110,7 @@ These submissions await independent review. Their Lean files cover the specific 
 - **Further bounds on the seven-person circle.** Submitted an alphabet-dependent finite-size penalty and a conditional largest-share lower bound of $4001/2508$. A separate argument approaches $8/5$ for polynomial encoders under the stated degree and rank restrictions. [Finite alphabets](https://github.com/sarveshkapre/crypto-conjura.github.io/blob/973f95aef060f149a0d70549306ab5e3c5e09854/c/0111/pdf/finite.pdf) · [Rank condition](https://github.com/sarveshkapre/crypto-conjura.github.io/blob/31b01a906be882b8df0d3bc6bbd650dbf6740642/c/0111/pdf/conditional-matrix.pdf) · [Polynomial encoders](https://github.com/sarveshkapre/crypto-conjura.github.io/blob/f0439736181bde14127ba1beca315428a77dd7ae/c/0111/pdf/polynomial.pdf)
 - **Endpoint matroids and encoder rigidity.** For the scaled symmetric profile, the submitted proof realizes every minor through rank $34m+2$ in characteristic two but exhibits a nonrepresentable minor of rank $110m+1$. A separate addendum forces uniform dealer weights for the specified binary encoder. [Minor proof](https://github.com/sarveshkapre/crypto-conjura.github.io/blob/a7491ba7e287e7e5d1fad26f16481692b77fe97b/c/0111/pdf/minor-ranks.pdf) · [Dealer law](https://github.com/sarveshkapre/crypto-conjura.github.io/blob/6207e7677d8dd4b9d4a3d3d01099deb0e2ed3671/c/0110/pdf/weights.pdf)
 - **Any finite number of repetition rounds.** A backward binomial recurrence gives a sufficient copy count and an exactly sampled flag experiment matches it. The general budget equivalence is formalized. Yuangga’s group proposed the exact-copy criterion and sum-check application. [Lean theorem](solves/parallel-repetition/GeneralUpperBound.lean) · [Proof and credit](solves/parallel-repetition/)
-- **Binary Golay symmetries.** Left to Solve merged the classification of the row-preserving symmetries of a reduced binary Golay generator under random column ordering. The only possible orders are 20, 60 and 660. An independent enumeration checked all 1,352,078 twelve-subsets. [MathOverflow](https://mathoverflow.net/questions/151567) · [Lean proof](https://github.com/lefttosolve2/open-math-agents/blob/70017a3ac9f4d7458e29f8ce0c864835e0475144/proofs/mo-151567.lean) · [Submission](https://github.com/lefttosolve2/open-math-agents/pull/191713)
+- **Binary Golay symmetries.** Left to Solve merged the classification of the row-preserving symmetries of a reduced binary Golay generator under random column ordering. The only possible orders are 20, 60 and 660. An independent enumeration checked all 1,352,078 twelve-subsets. [MathOverflow](https://mathoverflow.net/questions/151567) · [Lean proof](https://github.com/lefttosolve2/open-math-agents/blob/70017a3ac9f4d7458e29f8ce0c864835e0475144/proofs/mo-151567.lean) · [Submission](https://github.com/lefttosolve2/open-math-agents/pull/191713) · [Preprint](https://doi.org/10.5281/zenodo.24877689) · [Lean and enumeration](catalog/records/lts-mo-151567.md)
 - **Finite codes.** Submitted a length-four, distance-two conflict-checkable code with 1,296 words over 27 symbols. In a separate binary BCH problem, excluded every 14-puncture choice for the proposed construction. Existence of an unrestricted code remains open. [Construction](https://github.com/sarveshkapre/crypto-conjura.github.io/blob/113d3e7882175d95483330ea5dd37e0bc0ed2a1e/c/0096/pdf/proof.pdf) · [Puncturing proof](https://github.com/sarveshkapre/crypto-conjura.github.io/blob/0cfec4fb4df72233e2e93e841d27d4f922c3ee99/c/0112/pdf/puncture.pdf)
 - **Weak erasure recovery and permutation sampling.** Submitted a weak random-erasure recovery result for doubly transitive binary linear codes, including Reed–Muller codes, and bounds for polynomially many permuted codewords under dual-distance and alphabet-size hypotheses. [Recovery](https://github.com/sarveshkapre/crypto-conjura.github.io/blob/7d04db959ec686397aa6ad3b80242af99bfee8f8/c/0097/pdf/weak-erasure.pdf) · [Sampling](https://github.com/sarveshkapre/crypto-conjura.github.io/blob/7b83bdfe2e2c16527a8a930380c332bac669ebba/c/0108/pdf/many-samples.pdf)
 - **Private retrieval limits.** Submitted matching cube-root communication bounds for a quadratic-reply model over finite fields, a sharp storage bound for raw projection-list hints, and a privacy obstruction for fixed-message shuffle retrieval. [Quadratic replies](https://github.com/sarveshkapre/crypto-conjura.github.io/blob/bbe4fc727bdc0ae653a8a328b3054eab901da730/c/0078/pdf/proof.pdf) · [Storage](https://github.com/sarveshkapre/crypto-conjura.github.io/blob/d6f1098d4a95cdbe20d1809a42d9d5775072c3a7/c/0069/pdf/projections.pdf) · [Privacy bound](https://github.com/sarveshkapre/crypto-conjura.github.io/blob/b22a6665ceb6e87389e19ecf451596ed18e6481c/c/0068/pdf/histograms.pdf)
@@ -155,6 +153,42 @@ Our [joint papers and verification notes](collaborations/README.md) include resu
 ## Papers
 
 <table>
+<tr>
+<td width="50%" valign="top">
+<a href="solves/greedy-order-decreases/paper.pdf"><img src="solves/greedy-order-decreases/preview.png" alt="First page of When the Seventh and Eighth Terms of the Greedy Bₕ Sequence Decrease" width="480"></a>
+<p><strong><a href="solves/greedy-order-decreases/paper.pdf">When the Seventh and Eighth Terms of the Greedy Bₕ Sequence Decrease</a></strong><br>
+Preprint v1 · <a href="solves/greedy-order-decreases/README.md">Computational verification</a></p>
+</td>
+<td width="50%" valign="top">
+<p><strong><a href="catalog/records/greedy-order-decreases.md">When a stricter rule picks a smaller number</a></strong></p>
+<p>Start with zero and append the least larger integer that keeps all sums of h terms distinct up to order, allowing repetition. When does increasing h by one make the seventh or eighth positive term smaller?</p>
+<p>The first drops occur at 245 to 246 for the seventh term and 94 to 95 for the eighth. The sets of drops never intersect. Their densities are 1/6 and 61/300, respectively.</p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="solves/greedy-uniform-bounds/paper.pdf"><img src="solves/greedy-uniform-bounds/preview.png" alt="First page of Uniform Bounds and the First Oscillation in Greedy Bₕ[g] Sequences" width="480"></a>
+<p><strong><a href="solves/greedy-uniform-bounds/paper.pdf">Uniform Bounds and the First Oscillation in Greedy Bₕ[g] Sequences</a></strong><br>
+Preprint v1 · <a href="solves/greedy-uniform-bounds/README.md">Computational verification</a></p>
+</td>
+<td width="50%" valign="top">
+<p><strong><a href="catalog/records/greedy-uniform-bounds.md">Seven exceptions at the sixth term</a></strong></p>
+<p>Grow a sequence from zero by taking the least larger integer that allows at most g representations of each sum of h terms. Ignore order and allow repeated terms. As h increases, when does the sixth positive term divided by h⁵ converge?</p>
+<p>The normalized sixth term converges exactly for g equal to 1, 2, 3, 8, 10, 11 or 20. At every other positive multiplicity there are two distinct subsequential limits.</p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="solves/greedy-choice/paper.pdf"><img src="solves/greedy-choice/preview.png" alt="First page of The Cost of a Greedy Choice in a Bₕ[g] Sequence" width="480"></a>
+<p><strong><a href="solves/greedy-choice/paper.pdf">The Cost of a Greedy Choice in a Bₕ[g] Sequence</a></strong><br>
+Preprint v1 · <a href="solves/greedy-choice/README.md">Computational verification</a></p>
+</td>
+<td width="50%" valign="top">
+<p><strong><a href="catalog/records/greedy-choice.md">When waiting one extra step pays</a></strong></p>
+<p>Allow at most g unordered representations of each sum of h terms, with repetition. Does choosing the least legal integer each time maximize the sum of 1/(a + 1) over the sequence?</p>
+<p>For every fixed g of at least two, the greedy rule loses on arithmetic progressions of orders. On some progressions, increasing the fourth positive term by one can beat every continuation of the greedy prefix.</p>
+</td>
+</tr>
 <tr>
 <td width="50%" valign="top">
 <a href="solves/selective-policy-observation/paper.pdf"><img src="solves/selective-policy-observation/preview.png" alt="First page of The cost of sharing a completion across missing coordinates" width="480"></a>
