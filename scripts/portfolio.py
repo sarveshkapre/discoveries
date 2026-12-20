@@ -114,7 +114,8 @@ small{font-size:.82rem}button{font:inherit;color:var(--link);background:none;bor
         source = ROOT / 'solves' / slug / 'source.json'
         if source.is_file() and read(source).get('site_pending'):
             url = f'{BASE}/tree/main/solves/{slug}/'
-        proof = (f' · <a href="https://doi.org/{software[slug]}">Lean archive</a>'
+        label = 'Code archive' if source.is_file() and read(source).get('software_kind') == 'code' else 'Lean archive'
+        proof = (f' · <a href="https://doi.org/{software[slug]}">{label}</a>'
                  if slug in software else '')
         if slug in preprints:
             proof += f' · <a href="{e(preprints[slug])}">Hexagon</a>'
@@ -170,6 +171,8 @@ def main():
                 if doi == paper.get('doi') or doi in (paper.get('journal') or {}).get('url',''):
                     raise ValueError('Check the separate paper citation for '+slug)
                 paper['softwareDoi'] = doi
+                if read(f'solves/{slug}/source.json').get('software_kind') == 'code':
+                    paper['softwareKind'] = 'code'
             current=paper['editions'][0]
             pdf=(ROOT/f'solves/{slug}/paper.pdf').read_bytes()
             if sha256(pdf).hexdigest()!=current['sha256']:
