@@ -6,7 +6,7 @@ from hashlib import sha256
 import json
 from pathlib import Path
 import re
-from urllib.parse import quote
+from urllib.parse import quote, unquote
 
 ROOT = Path(__file__).resolve().parents[1]
 BASE = 'https://github.com/sarveshkapre/discoveries'
@@ -70,19 +70,61 @@ def software_dois(papers):
     return software
 
 
-def alphaxiv_editions(papers):
+def alphaxiv_editions(papers, joint=()):
     """Only verified public AI Track pages for the exact archived PDF."""
     links = {}
+    rows = {row['url']: row for row in joint}
+    sources = set()
+    digests = set()
     for slug, entry in read('data/alphaxiv.json').items():
         url = entry['url']
-        if slug not in papers or not re.fullmatch(r'https://www[.]alphaxiv[.]org/abs/[0-9]{4}[.][A-Za-z0-9._-]+', url):
+        if not re.fullmatch(r'https://www[.]alphaxiv[.]org/abs/[0-9]{4}[.][A-Za-z0-9._-]+', url):
             raise ValueError('Check public alphaXiv edition for '+slug)
         if url in links.values():
             raise ValueError('Duplicate alphaXiv edition for '+slug)
-        if entry['sha256'] != sha256((ROOT/'solves'/slug/'paper.pdf').read_bytes()).hexdigest():
+        if not re.fullmatch('[0-9a-f]{64}', entry['sha256']):
+            raise ValueError('Invalid manuscript digest for '+slug)
+        if entry['sha256'] in digests:
+            raise ValueError('Duplicate manuscript PDF for '+slug)
+        digests.add(entry['sha256'])
+        if 'source' in entry:
+            source = entry['source']
+            if source not in rows or source in sources or not slug.startswith('joint-') or slug in papers:
+                raise ValueError('Review joint source for '+slug)
+            sources.add(source)
+            # One canonical preprint is hosted at a versioned Hexagon URL.
+            # The older local manuscript covers a different scope.
+            prefix = f'{BASE}/blob/main/{JOINT}/'
+            if source.startswith(prefix):
+                pdf = ROOT/JOINT/unquote(source[len(prefix):])
+                if entry['sha256'] != sha256(pdf.read_bytes()).hexdigest():
+                    raise ValueError('Reconcile joint edition for '+slug)
+            elif not re.fullmatch(r'https://hexagonmath[.]org/pdf/[0-9]{4}[.][0-9]+v[0-9]+', source):
+                raise ValueError('Require a pinned external edition')
+            rows[source].setdefault('references', []).append(dict(label='alphaXiv AI Track',url=url))
+        elif slug not in papers:
+            raise ValueError('Unknown manuscript '+slug)
+        elif entry['sha256'] != sha256((ROOT/'solves'/slug/'paper.pdf').read_bytes()).hexdigest():
             raise ValueError('Reconcile the alphaXiv version before replacing '+slug)
         links[slug] = url
     return links
+
+
+def edition_index(papers, joint, links):
+    lines = ['# alphaXiv editions', '',
+             'Each link opens the AI Track preprint. The original paper pages retain the proof scope, credits and review status.', '',
+             '## Sarvesh Kapre', '']
+    for slug, title in papers.items():
+        if slug in links:
+            lines.append(f'- [{title}]({links[slug]}) · [Paper and proofs](https://sarveshkapre.com/papers/{slug}/)')
+    joint_lines = []
+    for row in joint:
+        for ref in row.get('references', []):
+            if ref['label'] == 'alphaXiv AI Track':
+                joint_lines.append(f'- [{row["title"]}]({ref["url"]}) · [Source PDF]({row["url"]})')
+    if joint_lines:
+        lines.extend(['', '## Sunidhi Ashtekar and Sarvesh Kapre', '', *joint_lines])
+    return '\n'.join(lines)+'\n'
 
 
 def paper_gallery(md, links):
@@ -175,9 +217,10 @@ def main():
     if f'{len(joint)} coauthored' not in md:
         raise ValueError('Update the joint manuscript count')
     software = software_dois(papers)
-    alphaxiv = alphaxiv_editions(papers)
+    alphaxiv = alphaxiv_editions(papers, joint)
     html=report(records,prs,joint,papers,stamp,software,alphaxiv)
-    outputs={ROOT/'research-report.html':html, ROOT/'README.md':paper_gallery(md, alphaxiv)}
+    outputs={ROOT/'research-report.html':html, ROOT/'README.md':paper_gallery(md, {s:u for s,u in alphaxiv.items() if s in papers}),
+             ROOT/'ALPHAXIV.md':edition_index(papers, joint, alphaxiv)}
     if args.site:
         site=args.site.resolve()
         snapshot=read(site/'content/research-record.json')
