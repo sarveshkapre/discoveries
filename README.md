@@ -500,7 +500,7 @@ Preprint v1 · <a href="solves/decimal-doubling-cores/README.md">Lean and verifi
 <td width="50%" valign="top">
 <a href="solves/two-query-permutation-channels/paper.pdf"><img src="solves/two-query-permutation-channels/preview.png" alt="First page of Sharp information amplification in two-query permutation channels" width="480"></a>
 <p><strong><a href="solves/two-query-permutation-channels/paper.pdf">Sharp information amplification in two-query permutation channels</a></strong><br>
-Preprint v1 · <a href="solves/two-query-permutation-channels/README.md">Lean and verification</a></p>
+Preprint v1 · <a href="solves/two-query-permutation-channels/README.md">Lean and verification</a> · <a href="https://www.alphaxiv.org/abs/2612.information-amplification-permutation-channels">alphaXiv AI Track</a></p>
 </td>
 <td width="50%" valign="top">
 <p><strong><a href="catalog/records/permutation-adaptive-kl.md">When four lookups all lead to zero</a></strong></p>
@@ -604,7 +604,7 @@ Preprint v1 · <a href="solves/riffle-width-restrictions/README.md">Lean and ver
 <td width="50%" valign="top">
 <a href="solves/ten-input-graph-restrictions/paper.pdf"><img src="solves/ten-input-graph-restrictions/preview.png" alt="First page of Exact circuit sizes on every restriction of three graph functions" width="480"></a>
 <p><strong><a href="solves/ten-input-graph-restrictions/paper.pdf">Exact circuit sizes on every restriction of three graph functions</a></strong><br>
-Preprint v1 · <a href="solves/ten-input-graph-restrictions/README.md">Lean and verification</a></p>
+Preprint v1 · <a href="solves/ten-input-graph-restrictions/README.md">Lean and verification</a> · <a href="https://www.alphaxiv.org/abs/2612.graph-functions-restricted-circuit-complexity">alphaXiv AI Track</a></p>
 </td>
 <td width="50%" valign="top">
 <p><strong><a href="catalog/records/edge-function-all-restrictions.md">What one fixed input can save</a></strong></p>
@@ -877,7 +877,7 @@ Preprint v1 · <a href="solves/cubic-euler-comparisons/README.md">Lean and verif
 <td width="50%" valign="top">
 <a href="solves/witness-density/paper.pdf"><img src="solves/witness-density/preview.png" alt="First page of The exact exponential rate of witness density in a strip" width="480"></a>
 <p><strong><a href="solves/witness-density/paper.pdf">The exact exponential rate of witness density in a strip</a></strong><br>
-Preprint v1 · <a href="solves/witness-density/README.md">Lean proofs and scope</a></p>
+Preprint v1 · <a href="solves/witness-density/README.md">Lean proofs and scope</a> · <a href="https://www.alphaxiv.org/abs/2612.witness-density-strip-exponential-rate">alphaXiv AI Track</a></p>
 </td>
 <td width="50%" valign="top">
 <p><strong><a href="catalog/records/witness-density-strip-rate.md">How many rises can a narrow walk witness?</a></strong></p>
@@ -1154,19 +1154,19 @@ Preprint v2 · Partial result · <a href="solves/nested-cycle-cuts/README.md">Pr
 <td width="50%" valign="top">
 <a href="solves/riffle-rank-interpolation/paper.pdf"><img src="solves/riffle-rank-interpolation/preview.png" alt="First page of The two-block riffle-rank exponent in characteristic zero" width="480"></a>
 <p><strong><a href="solves/riffle-rank-interpolation/paper.pdf">The two-block riffle-rank exponent in characteristic zero</a></strong><br>
-<a href="solves/riffle-rank-interpolation/proof/">Lean sources</a> · <a href="solves/riffle-rank-interpolation/README.md">Scope and verification</a></p>
+<a href="solves/riffle-rank-interpolation/proof/">Lean sources</a> · <a href="solves/riffle-rank-interpolation/README.md">Scope and verification</a> · <a href="https://www.alphaxiv.org/abs/2612.two-block-riffle-rank-exponent">alphaXiv AI Track</a></p>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <a href="solves/truncated-square-shell/paper.pdf"><img src="solves/truncated-square-shell/preview.png" alt="First page of A Lean replication of Huang’s 37-cell shell" width="480"></a>
 <p><strong><a href="solves/truncated-square-shell/paper.pdf">A Lean replication of Huang’s 37-cell shell</a></strong><br>
-<a href="solves/truncated-square-shell/Shell.lean">Lean sources</a> · <a href="solves/truncated-square-shell/README.md">Scope and verification</a></p>
+<a href="solves/truncated-square-shell/Shell.lean">Lean sources</a> · <a href="solves/truncated-square-shell/README.md">Scope and verification</a> · <a href="https://www.alphaxiv.org/abs/2612.lean-huang-37-cell-shell">alphaXiv AI Track</a></p>
 </td>
 <td width="50%" valign="top">
 <a href="solves/riffle-rank-lower-bound/paper.pdf"><img src="solves/riffle-rank-lower-bound/preview.png" alt="First page of An all-field lower bound for two-block riffle rank on 32 symbols" width="480"></a>
 <p><strong><a href="solves/riffle-rank-lower-bound/paper.pdf">An all-field lower bound for two-block riffle rank on 32 symbols</a></strong><br>
-<a href="solves/riffle-rank-lower-bound/upstream/">Lean sources</a> · <a href="solves/riffle-rank-lower-bound/README.md">Scope and verification</a></p>
+<a href="solves/riffle-rank-lower-bound/upstream/">Lean sources</a> · <a href="solves/riffle-rank-lower-bound/README.md">Scope and verification</a> · <a href="https://www.alphaxiv.org/abs/2612.two-block-riffle-rank-lower-bound">alphaXiv AI Track</a></p>
 </td>
 </tr>
 <tr>
@@ -1202,7 +1202,7 @@ Preprint v2 · Partial result · <a href="solves/nested-cycle-cuts/README.md">Pr
 <td width="50%" valign="top">
 <a href="solves/csirmaz-duality/paper.pdf"><img src="solves/csirmaz-duality/preview.png" alt="First page of Duality can increase the complexity of perfect secret sharing" width="480"></a>
 <p><strong><a href="solves/csirmaz-duality/paper.pdf">Duality can increase the complexity of perfect secret sharing</a></strong><br>
-<a href="solves/csirmaz-duality/README.md">Preprint and verification</a> · <a href="solves/csirmaz-duality/formal/src/">Lean</a></p>
+<a href="solves/csirmaz-duality/README.md">Preprint and verification</a> · <a href="solves/csirmaz-duality/formal/src/">Lean</a> · <a href="https://www.alphaxiv.org/abs/2612.duality-perfect-secret-sharing-complexity">alphaXiv AI Track</a></p>
 </td>
 </tr>
 <tr>
@@ -1233,12 +1233,12 @@ Preprint v2 · Partial result · <a href="solves/nested-cycle-cuts/README.md">Pr
 <td width="50%" valign="top">
 <a href="solves/parallel-repetition/paper.pdf"><img src="solves/parallel-repetition/preview.png" alt="First page of Exact thresholds for round-by-round soundness under parallel repetition" width="480"></a>
 <p><strong><a href="solves/parallel-repetition/paper.pdf">Exact thresholds for round-by-round soundness under parallel repetition</a></strong><br>
-<a href="solves/parallel-repetition/GeneralUpperBound.lean">Lean theorem</a> · <a href="https://github.com/crypto-conjura/crypto-conjura.github.io/pull/294">Submission</a></p>
+<a href="solves/parallel-repetition/GeneralUpperBound.lean">Lean theorem</a> · <a href="https://github.com/crypto-conjura/crypto-conjura.github.io/pull/294">Submission</a> · <a href="https://www.alphaxiv.org/abs/2612.round-by-round-soundness-parallel-repetition">alphaXiv AI Track</a></p>
 </td>
 <td width="50%" valign="top">
 <a href="solves/pequalnp-batch-proofs/paper.pdf"><img src="solves/pequalnp-batch-proofs/preview.png" alt="First page of Replaying three finite Lean proofs from the PEqualNP archive" width="480"></a>
 <p><strong><a href="solves/pequalnp-batch-proofs/paper.pdf">Replaying three finite Lean proofs from the PEqualNP archive</a></strong><br>
-<a href="solves/pequalnp-batch-proofs/README.md">Archived submissions</a> · <a href="solves/pequalnp-batch-proofs/replay.txt">Independent replay</a></p>
+<a href="solves/pequalnp-batch-proofs/README.md">Archived submissions</a> · <a href="solves/pequalnp-batch-proofs/replay.txt">Independent replay</a> · <a href="https://www.alphaxiv.org/abs/2612.lean-proofs-pequalnp-archive">alphaXiv AI Track</a></p>
 </td>
 </tr>
 </table>

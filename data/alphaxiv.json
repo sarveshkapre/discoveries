@@ -67,6 +67,10 @@
     "sha256": "3ed12d0349fb03489430e3689b00c7e54bc1021fc35db085467b5c4e93aded39",
     "url": "https://www.alphaxiv.org/abs/2612.convolution-inverses-ratio-limits"
   },
+  "csirmaz-duality": {
+    "sha256": "71f9cb78527d8d5a1f384f1c505dd4181a631da47b4cd24b21fea41afe4d392b",
+    "url": "https://www.alphaxiv.org/abs/2612.duality-perfect-secret-sharing-complexity"
+  },
   "cubic-euler-comparisons": {
     "sha256": "002e7a7f599c2a454d2bd7af7019d28b708a33d80bc07cc952b17cdd033da77b",
     "url": "https://www.alphaxiv.org/abs/2612.divisor-convolution-euler-logarithms"
@@ -163,6 +167,61 @@
     "sha256": "992cef34967738ee8c54e8f263d5d4b45a411cad59ea952896a3941e6b595928",
     "url": "https://www.alphaxiv.org/abs/2612.iterated-duchon-supercongruences-counterexample"
   },
+  "joint-cofibrancy": {
+    "sha256": "1fca0db213917086603e27f47c41a58e7360052a37bcbbdd132c064356e31b21",
+    "source": "https://github.com/sarveshkapre/discoveries/blob/main/collaborations/sunidhiashtekar/manuscripts/cofibrancy/cofibrancy.pdf",
+    "url": "https://www.alphaxiv.org/abs/2612.universal-cofibrancy-cocountable-spaces"
+  },
+  "joint-coprime-successor-permutations": {
+    "sha256": "3a018a33a61b9e631ec8aaf87ef4386e81b7e9cd50828a7beb107e797b492d07",
+    "source": "https://github.com/sarveshkapre/discoveries/blob/main/collaborations/sunidhiashtekar/manuscripts/coprime-successor-permutations/permutations.pdf",
+    "url": "https://www.alphaxiv.org/abs/2612.coprime-square-successor-permutations"
+  },
+  "joint-digit-deletion": {
+    "sha256": "37a5448ac14362dfb5566880ef7da5b3b313b7f7bdb1d47500ff9b6a0c7857eb",
+    "source": "https://github.com/sarveshkapre/discoveries/blob/main/collaborations/sunidhiashtekar/manuscripts/digit-deletion/digits.pdf",
+    "url": "https://www.alphaxiv.org/abs/2612.decimal-deletion-convergence-proof"
+  },
+  "joint-graph-boundary": {
+    "sha256": "f0902154fcb160545ada20abcaa6a91cf9001654a545d8ec165b6d4d568e4562",
+    "source": "https://github.com/sarveshkapre/discoveries/blob/main/collaborations/sunidhiashtekar/manuscripts/graph-boundary/boundary.pdf",
+    "url": "https://www.alphaxiv.org/abs/2612.connected-set-large-boundary-second-graph"
+  },
+  "joint-hausdorff": {
+    "sha256": "e61b8afdca9fb5f6977cdb5cac43d5eab14223290744c98073a497b67d1524b7",
+    "source": "https://github.com/sarveshkapre/discoveries/blob/main/collaborations/sunidhiashtekar/manuscripts/hausdorff/ashtekar.pdf",
+    "url": "https://www.alphaxiv.org/abs/2612.hausdorff-space-graph-coloring-bases"
+  },
+  "joint-oblong-records": {
+    "sha256": "516e40d3e0d2effc1a53f2f6f68d2e48aa9c339aee42bf011f441f07be6260bc",
+    "source": "https://github.com/sarveshkapre/discoveries/blob/main/collaborations/sunidhiashtekar/manuscripts/oblong-records/records.pdf",
+    "url": "https://www.alphaxiv.org/abs/2612.oblong-divisor-records-prime-parents"
+  },
+  "joint-orientable-genus": {
+    "sha256": "1f7ea9c74c04ab9087bac10bc343ed2bfb79d1bb40c399369d0fbf92dda83418",
+    "source": "https://github.com/sarveshkapre/discoveries/blob/main/collaborations/sunidhiashtekar/manuscripts/orientable-genus/genus.pdf",
+    "url": "https://www.alphaxiv.org/abs/2612.rotation-certificates-four-partite-genus"
+  },
+  "joint-sequential": {
+    "sha256": "3ca20854e0e67754f3f333481bdbb66970a4af8413c00bbfdee3705ee753ce50",
+    "source": "https://github.com/sarveshkapre/discoveries/blob/main/collaborations/sunidhiashtekar/manuscripts/sequential/branches.pdf",
+    "url": "https://www.alphaxiv.org/abs/2612.countable-subsequential-space-k-network"
+  },
+  "joint-solvable-sylow": {
+    "sha256": "055542d2d91b9ae69e057f39562961fc3c9f7a725d8d94ea542218febd0c0623",
+    "source": "https://github.com/sarveshkapre/discoveries/blob/main/collaborations/sunidhiashtekar/manuscripts/solvable-sylow/threshold.pdf",
+    "url": "https://www.alphaxiv.org/abs/2612.derived-length-character-degree-threshold"
+  },
+  "joint-totients-2612-02248v1": {
+    "sha256": "fcf08d9a9fa8c1ce59e6e100fc7fc66733ec5bd9c67aa02feceec03d5e2ced6e",
+    "source": "https://hexagonmath.org/pdf/2612.02248v1",
+    "url": "https://www.alphaxiv.org/abs/2612.quadratic-bound-squared-totients"
+  },
+  "joint-wave-flux": {
+    "sha256": "fa92d14899a3127dc0f52f899bd3cc6d9c0cc159f21802c784bc1f38b0253c61",
+    "source": "https://github.com/sarveshkapre/discoveries/blob/main/collaborations/sunidhiashtekar/manuscripts/wave-flux/flux.pdf",
+    "url": "https://www.alphaxiv.org/abs/2612.flux-obstruction-degenerate-wave-equation"
+  },
   "kursungoz-profiles": {
     "sha256": "1a03571388b5a69b98855f3322f981d735bf1f0b3da95d16ebc26e2d0fc86d93",
     "url": "https://www.alphaxiv.org/abs/2612.component-profiles-growing-boxes-log-concavity"
@@ -199,6 +258,10 @@
     "sha256": "bb2906ec08f58485c9ab1c4cf1e193378fe318839a5826e84a2867780841271b",
     "url": "https://www.alphaxiv.org/abs/2612.earlier-pair-counting-return-barriers"
   },
+  "parallel-repetition": {
+    "sha256": "609107d26088c51faa01b7de384d3edc0692d5805ea44a7d89219d1cfd44253e",
+    "url": "https://www.alphaxiv.org/abs/2612.round-by-round-soundness-parallel-repetition"
+  },
   "parity-bruhat": {
     "sha256": "1dbbfa9067a0e6b6d4bc621e1a7ed4b76dc11e3d0609b9246cd7d5b8a13f24a7",
     "url": "https://www.alphaxiv.org/abs/2612.simultaneous-bruhat-comparisons-insertion"
@@ -206,6 +269,10 @@
   "path-word-supercongruences": {
     "sha256": "ed8e04eaa0ed09c33a52f79afee7da460e7925cb0cc4577e2c5b9317cf39aa7a",
     "url": "https://www.alphaxiv.org/abs/2612.shifted-coefficients-path-determinant"
+  },
+  "pequalnp-batch-proofs": {
+    "sha256": "6873d5e9aaef75d7b7c8f21d898fa755a6551cbb8bd3d53f896a2f9369301ccf",
+    "url": "https://www.alphaxiv.org/abs/2612.lean-proofs-pequalnp-archive"
   },
   "pigeonhole-resolution": {
     "sha256": "aeda16f1b4a72117fb849f88093ca92368cc48d36530177ca5680ba2a8108ff9",
@@ -247,6 +314,14 @@
     "sha256": "a189f75e8aacf5dd27a290c84744d9c0d93f63700c1b3a87332f00a393b4b833",
     "url": "https://www.alphaxiv.org/abs/2612.reversed-continued-fractions-logarithmic-growth"
   },
+  "riffle-rank-interpolation": {
+    "sha256": "7c98f7001915bf5c968b6836994e9e70c97602245dba599e21ffb6b7158ba3ef",
+    "url": "https://www.alphaxiv.org/abs/2612.two-block-riffle-rank-exponent"
+  },
+  "riffle-rank-lower-bound": {
+    "sha256": "877a5cf7fb94f54078f430fa00d35bd7599bcd3e2860d159975be601fc7f6dee",
+    "url": "https://www.alphaxiv.org/abs/2612.two-block-riffle-rank-lower-bound"
+  },
   "riffle-width-restrictions": {
     "sha256": "c20f78087766f9d861552bf9469fda0bbe1afda04f2161f0713dbc94d78d9b7e",
     "url": "https://www.alphaxiv.org/abs/2612.polynomial-reads-riffle-rank"
@@ -279,6 +354,10 @@
     "sha256": "b750870887c0ee5eb679dfbce882229818380ce7d81b894dbd95ce9c350bf67a",
     "url": "https://www.alphaxiv.org/abs/2612.block-minimum-masks-set-partitions"
   },
+  "ten-input-graph-restrictions": {
+    "sha256": "0975cea890d25f5ada3a189b6c2f8b6bbc65d651e6ccd483e3c9d1fc1616f028",
+    "url": "https://www.alphaxiv.org/abs/2612.graph-functions-restricted-circuit-complexity"
+  },
   "three-binomial-cube-multiplicities": {
     "sha256": "ed12a3ce9784d79146c012ea8771315456d74de1b1087833195efc667d369785",
     "url": "https://www.alphaxiv.org/abs/2612.multiplicity-three-cubed-binomials"
@@ -307,9 +386,21 @@
     "sha256": "c7acbcfd22f50b1987b033ac0c8a78a921c63da94cb6e5996a9b5eeef9035c60",
     "url": "https://www.alphaxiv.org/abs/2612.connected-shells-trihexagonal-tiling"
   },
+  "truncated-square-shell": {
+    "sha256": "967a33dcb8510ebb0a3b6436c96470e3149c97113626815ae995bedfcc06a47d",
+    "url": "https://www.alphaxiv.org/abs/2612.lean-huang-37-cell-shell"
+  },
+  "two-query-permutation-channels": {
+    "sha256": "fe6b2b257967b9734c19b20fd6a30c06179bbf021d108fad6c337b8504d35ac0",
+    "url": "https://www.alphaxiv.org/abs/2612.information-amplification-permutation-channels"
+  },
   "well-mixing-permutations": {
     "sha256": "f87fa44ac981bea5357849ecd235e17e779b5a39d7ea97f4edf452d9ffe14717",
     "url": "https://www.alphaxiv.org/abs/2612.well-mixing-permutations-latin-squares"
+  },
+  "witness-density": {
+    "sha256": "835f2f8ad628e38de8bcd8445807a877e652e245f7ec1b2d374c48baa09ba7d3",
+    "url": "https://www.alphaxiv.org/abs/2612.witness-density-strip-exponential-rate"
   },
   "witnessed-rise-bound": {
     "sha256": "69d57e36644065c56ec712f0d61d040fb80db7dd16f2e1842144a80b57940a53",
