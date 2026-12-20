@@ -2,7 +2,7 @@
 
 ## Sunidhi Ashtekar and Sarvesh Kapre
 
-**[Universal maximizers of weighted divisor sums](switkay-divisor-maxima/paper.pdf)** · Joint preprint, 20 December 2026. Exactly seven integers satisfy [Switkay’s condition](https://oeis.org/A328549). The list skips 120 and returns at 2520, disproving the proposed initial segment. [Proof, partial Lean verification and citation](switkay-divisor-maxima/README.md)
+**[Universal maximizers of weighted divisor sums](switkay-divisor-maxima/paper.pdf)** · Joint preprint, 20 December 2026. Exactly seven integers satisfy [Switkay’s condition](https://oeis.org/A328549). The list skips 120 and returns at 2520, disproving the proposed initial segment. [End-to-end Lean proof, replay and citation](switkay-divisor-maxima/README.md)
 
 For work in progress, start with the [research notes](working-notes/README.md), [question index](working-notes/QUESTIONS.md) or [ten studies](working-notes/STUDIES.md). The notes preserve drafts, negative results, search code and incomplete proof attempts. These have their own [inventory](working-notes/INVENTORY.md) and do not change the catalog counts.
 

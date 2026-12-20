@@ -4,7 +4,7 @@ Dates follow the public contribution records. Pull-request opening and merge dat
 
 ## 2026-12-20
 
-- [Universal maximizers of weighted divisor sums](<records/switkay-divisor-maxima.md>) · Joint preprint with partial Lean verification
+- [Universal maximizers of weighted divisor sums](<records/switkay-divisor-maxima.md>) · Joint preprint with complete Lean proof of Theorem 1
 
 ## 2026-12-19
 

@@ -148,7 +148,7 @@ These submissions await independent review. Their Lean files cover the specific 
 
 ## Collaboration with Sunidhi Ashtekar
 
-**[Universal maximizers of weighted divisor sums](collaborations/switkay-divisor-maxima/paper.pdf)** · Joint preprint, 20 December 2026. Exactly seven integers satisfy [Switkay’s condition](https://oeis.org/A328549). The list skips 120 and returns at 2520, disproving the proposed initial segment. [Proof, partial Lean verification and citation](collaborations/switkay-divisor-maxima/README.md)
+**[Universal maximizers of weighted divisor sums](collaborations/switkay-divisor-maxima/paper.pdf)** · Joint preprint, 20 December 2026. Exactly seven integers satisfy [Switkay’s condition](https://oeis.org/A328549). The list skips 120 and returns at 2520, disproving the proposed initial segment. [End-to-end Lean proof, replay and citation](collaborations/switkay-divisor-maxima/README.md)
 
 The [joint manuscript index](collaborations/sunidhiashtekar/manuscripts/README.md) lists 42 coauthored papers and verification notes, with sources, prior work and editorial status for each.
 

@@ -88,7 +88,7 @@
 
 ## Classification
 
-- [Universal maximizers of weighted divisor sums](<records/switkay-divisor-maxima.md>) · Joint preprint with partial Lean verification · 2026-12-20
+- [Universal maximizers of weighted divisor sums](<records/switkay-divisor-maxima.md>) · Joint preprint with complete Lean proof of Theorem 1 · 2026-12-20
 
 ## Closed attempt
 

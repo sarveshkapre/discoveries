@@ -21258,9 +21258,9 @@
     "field": "Number theory",
     "domain": "Mathematics",
     "kind": "Classification",
-    "status": "Joint preprint with partial Lean verification",
+    "status": "Joint preprint with complete Lean proof of Theorem 1",
     "date": "2026-12-20",
-    "method": "Sunidhi Ashtekar and Sarvesh Kapre. AI-assisted written proof, five Lean comparisons and independent arithmetic checks. The all-exponents question differs from the earlier list-completeness problem.",
+    "method": "Sunidhi Ashtekar and Sarvesh Kapre. The original preprint included five formal comparisons. A subsequent Lean proof and kernel replay cover both assertions of Theorem 1. The all-exponents question differs from the earlier list-completeness problem.",
     "links": [
       {
         "label": "Original conjecture",
@@ -21272,7 +21272,7 @@
       },
       {
         "label": "Lean verification",
-        "url": "https://github.com/sarveshkapre/discoveries/blob/main/collaborations/switkay-divisor-maxima/README.md#verification-scope"
+        "url": "https://github.com/sarveshkapre/discoveries/blob/main/collaborations/switkay-divisor-maxima/README.md#end-to-end-verification"
       },
       {
         "label": "Independent check",
