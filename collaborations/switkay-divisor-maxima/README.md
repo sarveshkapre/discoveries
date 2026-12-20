@@ -2,7 +2,7 @@
 
 **Sunidhi Ashtekar and Sarvesh Kapre** · Preprint v1 · 20 December 2026
 
-[Read the paper](paper.pdf) · [LaTeX](paper.tex) · [Lean](Comparison.lean) · [Independent arithmetic check](check.py) · [BibTeX](citation.bib) · [Checksums](SHA256SUMS)
+[Read the paper](paper.pdf) · [LaTeX](paper.tex) · [Complete proof](Proof.lean#L620-L652) · [Analytic lemma and certificates](Comparison.lean) · [Kernel replay](replay.txt) · [Independent arithmetic check](check.py) · [BibTeX](citation.bib) · [Checksums](SHA256SUMS)
 
 For each real $k\le 0$, can we choose a real $e>0$ so that $\sigma_k(x)/x^e$ reaches its global maximum over the positive integers at $x=n$? Ties are allowed. The exponent may depend on $k$.
 
@@ -16,32 +16,38 @@ The key step is Lemma 2. It reduces a continuum of inequalities to two tests. An
 - The fixed-parameter theory goes back to Ramanujan. The [ordinary highly composite intersection](https://oeis.org/A095921) includes 840. It fails the stronger zero test here. See [superior highly composite numbers](https://oeis.org/A002201) and the references in the paper.
 - The 20 December check covered the [entry and its comments](https://github.com/oeis/oeisdata/blob/main/seq/A328/A328549.seq), related OEIS entries, GitHub submissions and web searches for the question, the seven integers and generalized superior highly composite numbers. No earlier solution to the all-exponents question was located. Priority remains unconfirmed.
 
-## Verification scope
+## End-to-end verification
 
-The [Lean supplement](Comparison.lean) is a partial formalization. It uses Mathlib and no unchecked computation. All five printed axiom reports contained only `propext`, `Classical.choice` and `Quot.sound`.
+**20 December 2026.** The published v1 PDF describes the partial verification available at its release. The subsequent [complete proof](Proof.lean) imports the original [supplement](Comparison.lean) unchanged. The two files prove both assertions of Theorem 1 in Lean 4.33.1. The archive keeps the [original edition](https://github.com/sarveshkapre/discoveries/tree/e79c57fcf803a6f2fd67171271636858266dbec4/collaborations/switkay-divisor-maxima) intact.
 
-| Lean declaration in Switkay | Scope |
+| Declaration in Switkay | Mathematical content |
 | --- | --- |
-| `compare_slopes` | Lemma 2 for all positive parameters, stated using slopes of the two primitives. Includes the convexity and nested-interval arguments. |
-| `gap120` | The strict logarithmic inequality at parameter 10 on page 3. |
-| `tail` | Bertrand’s prime and the exponential inequality for every integer $h\ge6$. |
-| `positive_rows` | Exact LCMs and integer bounds at all primes through the next prime for the eight passing indices above 1. |
-| `negative_rows` | Strict reversed pairs of prime-power inequalities throughout the six excluded ranges. |
+| [classification](Proof.lean#L635-L647) | For each positive integer, equivalence of the real-exponent condition and membership in the explicit list. The statement uses the divisor sum directly. |
+| [two_tests](Proof.lean#L620-L632) | Equivalence with the universal property of the LCM together with the penalized divisor-count test. |
+| [gap](Proof.lean#L650-L652) | 120 fails and 2520 succeeds. |
+| [global_iff](Proof.lean#L53) and [fits_iff](Proof.lean) | Passage from the multiplicative objective to ordered local scores. |
+| [power_order](Proof.lean#L273) | A strict inversion of the prime powers violates the score ordering at some integer parameter, using explicit bounds. |
+| [compare_slopes](Comparison.lean#L121) and [endpoints](Proof.lean#L468) | The convex comparison and its application to arbitrary real parameters. |
+| [only_seven and all_seven](Proof.lean#L521-L607) | The bound for the infinite tail, the exact excluded intervals and every positive case. |
 
-The paper supplies the multiplicative reduction, asymptotic necessity, translation into slope and integer comparisons, and final classification. The full statement of Theorem 1 has no end-to-end Lean verification here. The independent Python program searches for rational separators from the LCMs, checks all 127 indices, and computes the three divisor sums for the gap example exactly.
+The [verification log](replay.txt) records a clean build with warnings treated as errors and a separate leanchecker replay of both modules. All eight printed axiom reports use only `propext`, `Classical.choice` and `Quot.sound`. No native decision procedure or custom axiom is used. The [Python check](check.py) independently reconstructs the finite table and the comparison of 60, 120 and 840. The formal proof is independent of the Python output.
 
 ### Reproduction
 
-Use Lean 4.33.1 with [Mathlib at 0df444a](https://github.com/leanprover-community/mathlib4/tree/0df444a360eaa60ab8c11dca51a86af692955474). From this folder with those dependencies on `LEAN_PATH`, run the following commands in a local working copy. Python requires version 3.9 or later.
+Use Lean 4.33.1 with [Mathlib at 0df444a](https://github.com/leanprover-community/mathlib4/tree/0df444a360eaa60ab8c11dca51a86af692955474). In a clean local copy of this directory, start with that prebuilt Mathlib and its dependencies on `LEAN_PATH`. The source files are self-contained apart from those libraries. Use Python 3.9 or later for the separate arithmetic test.
 
 ```sh
+set -e
 shasum -a 256 -c SHA256SUMS
 python3 -IB check.py
-lean -o Comparison.olean Comparison.lean
-LEAN_PATH=".:$LEAN_PATH" leanchecker Comparison
+export LEAN_PATH=".:$LEAN_PATH"
+for mod in Comparison Proof; do
+  lean -DwarningAsError=true -o "$mod.olean" "$mod.lean"
+  leanchecker "$mod"
+done
 ```
 
-The recorded run took 7.4 seconds for Lean and 10.8 seconds for replay with prebuilt dependencies. The Lean source has Git blob ID `cec5c7f4808d51acffc6efea00282b3b1eae590f`. The paper can be rebuilt with `tectonic paper.tex`. The checksums identify the distributed edition.
+Git blobs for the checked source files are `cec5c7f4808d51acffc6efea00282b3b1eae590f` (Comparison) and `67abb12ef8fd60470c3a6a111cbaa309dd0e25ca` (Proof). The original paper can be rebuilt with `tectonic paper.tex`. The checksums identify the distributed files.
 
 ### Contributions and review
 

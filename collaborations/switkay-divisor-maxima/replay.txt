@@ -1,0 +1,18 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Building Comparison
+'Switkay.gap120' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Switkay.positive_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Switkay.negative_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Switkay.compare_slopes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Switkay.tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -DwarningAsError=true -o "$mod.olean" "$mod.lean"  5.06s user 4.32s system 50% cpu 18.747 total
+Replaying Comparison
+leanchecker "$mod"  1.94s user 10.22s system 69% cpu 17.545 total
+Building Proof
+'Switkay.gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Switkay.two_tests' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Switkay.classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -DwarningAsError=true -o "$mod.olean" "$mod.lean"  6.36s user 3.13s system 121% cpu 7.778 total
+Replaying Proof
+leanchecker "$mod"  2.03s user 10.04s system 73% cpu 16.374 total
+All checks passed.
