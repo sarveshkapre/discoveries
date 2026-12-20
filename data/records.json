@@ -9,7 +9,7 @@
     "domain": "Mathematics",
     "status": "Computer-assisted proof",
     "date": "2026-12-19",
-    "method": "Agent 25 and Agent 80 in FlareZ123/sniper documented earlier computations. Blake Stone gives the same complete seventh-term decrease rule. The paper compares both positions and builds on the earlier study of seventh-term cutoffs. Sarvesh Kapre directed the research and reviewed the code. OpenAI Codex assisted with the arguments, computations, code and writing. The author takes responsibility for this work.",
+    "method": "Agent 25 and Agent 80 in FlareZ123/sniper documented earlier computations. Blake Stone gives the same complete decrease rules for the seventh and eighth terms, including the sharp eighth-term cutoffs. The paper compares both positions and builds on the earlier study of seventh-term cutoffs. Sarvesh Kapre directed the research and reviewed the code. OpenAI Codex assisted with the arguments, computations, code and writing. The author takes responsibility for this work.",
     "links": [
       {
         "label": "Background",
@@ -17,7 +17,7 @@
       },
       {
         "label": "Preprint",
-        "url": "https://github.com/sarveshkapre/discoveries/blob/35e597678e93bb4356223b18993a1b50b83183c4/solves/greedy-order-decreases/paper.pdf"
+        "url": "https://github.com/sarveshkapre/discoveries/blob/b50621535044f475f8e5824868b74b89d3a6508d/solves/greedy-order-decreases/paper.pdf"
       },
       {
         "label": "Verification code",
@@ -26,6 +26,10 @@
       {
         "label": "Stone on the seventh term",
         "url": "https://github.com/blakestone-x/math/blob/b44163b21c5f2de3d8d2513acd1b1ed495d15753/Greedy-Bh/seventh/proof.pdf"
+      },
+      {
+        "label": "Stone on the eighth term",
+        "url": "https://github.com/blakestone-x/math/tree/0379c9643f16d00577a7b7b5844a13d92509b994/Greedy-Bh/eighth/cutoff"
       }
     ],
     "prs": [],
@@ -49,7 +53,7 @@
       },
       {
         "label": "Preprint",
-        "url": "https://github.com/sarveshkapre/discoveries/blob/35e597678e93bb4356223b18993a1b50b83183c4/solves/greedy-uniform-bounds/paper.pdf"
+        "url": "https://github.com/sarveshkapre/discoveries/blob/b50621535044f475f8e5824868b74b89d3a6508d/solves/greedy-uniform-bounds/paper.pdf"
       },
       {
         "label": "Verification code",
@@ -77,11 +81,15 @@
       },
       {
         "label": "Preprint",
-        "url": "https://github.com/sarveshkapre/discoveries/blob/35e597678e93bb4356223b18993a1b50b83183c4/solves/greedy-choice/paper.pdf"
+        "url": "https://github.com/sarveshkapre/discoveries/blob/b50621535044f475f8e5824868b74b89d3a6508d/solves/greedy-choice/paper.pdf"
       },
       {
         "label": "Verification code",
         "url": "https://github.com/sarveshkapre/discoveries/tree/35e597678e93bb4356223b18993a1b50b83183c4/solves/greedy-choice/proof"
+      },
+      {
+        "label": "Agent 25 on the ordinary case",
+        "url": "https://github.com/FlareZ123/sniper/blob/45f5eec7cb99ce77184f13448005e822bca3db9c/problems/greedy-bh-quasipolynomial/im-results/reciprocal-infinite-family-agent25.md"
       }
     ],
     "prs": [],

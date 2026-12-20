@@ -5,16 +5,22 @@
     "greedy-choice"
   ],
   "author": "Sarvesh Kapre",
-  "source": "https://github.com/sarveshkapre/discoveries/tree/35e597678e93bb4356223b18993a1b50b83183c4/solves/greedy-choice",
-  "source_date": "2026-12-19",
+  "source": "https://github.com/sarveshkapre/discoveries/tree/b50621535044f475f8e5824868b74b89d3a6508d/solves/greedy-choice",
+  "source_date": "2026-12-20",
   "category": "Additive number theory",
   "verification": "Four Python programs check finite trials, independently enumerate the fifth terms, certify polytope covers and verify the cuts by integer rank.",
   "paper": {
+    "version": "v2",
+    "edition": "Second edition, December 20, 2026",
+    "sha256": "1ef775fb055101574e31c68a370f44ca5f43a6817e1e66ed30d665decdd70367",
+    "url": "https://github.com/sarveshkapre/discoveries/blob/b50621535044f475f8e5824868b74b89d3a6508d/solves/greedy-choice/paper.pdf"
+  },
+  "revision": "b50621535044f475f8e5824868b74b89d3a6508d",
+  "software_kind": "code",
+  "previous_paper": {
     "version": "v1",
     "edition": "Author preprint, December 19, 2026",
     "sha256": "1951e4341775e739482acdefb2a8e856d9f1afa10c82d2a8663a043202d3a4a3",
     "url": "https://github.com/sarveshkapre/discoveries/blob/35e597678e93bb4356223b18993a1b50b83183c4/solves/greedy-choice/paper.pdf"
-  },
-  "revision": "35e597678e93bb4356223b18993a1b50b83183c4",
-  "software_kind": "code"
+  }
 }

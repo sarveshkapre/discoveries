@@ -15,5 +15,5 @@ Number theory · 2026-12-19 · Number theory
 ## Sources
 
 - [Background](<https://doi.org/10.37236/12977>)
-- [Preprint](<https://github.com/sarveshkapre/discoveries/blob/35e597678e93bb4356223b18993a1b50b83183c4/solves/greedy-uniform-bounds/paper.pdf>)
+- [Preprint](<https://github.com/sarveshkapre/discoveries/blob/b50621535044f475f8e5824868b74b89d3a6508d/solves/greedy-uniform-bounds/paper.pdf>)
 - [Verification code](<https://github.com/sarveshkapre/discoveries/tree/35e597678e93bb4356223b18993a1b50b83183c4/solves/greedy-uniform-bounds/proof>)
