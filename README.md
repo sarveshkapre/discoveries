@@ -6,6 +6,8 @@ Mathematical proofs, counterexamples, exact bounds and cryptographic research by
 
 ## 1. Mathematical proofs and counterexamples
 
+- **Three cubed trinomials.** For one strict ordering of the 30 powers, [at most 27 positive roots](solves/three-trinomial-cubes/orderings/remaining-sector.md) occur for 3 < T ≤ 13.1. At T = 150000, [four proposed tests fail together](solves/three-trinomial-cubes/orderings/four-test-counterexample.md), but a fifth works. Attainability of 28 remains open.
+
 - **Recamán’s sequence.** Forced moves in Chardine’s game give limsup a(N)/N² ≤ 1/38. Subquadratic growth remains open. [Preprint](solves/recaman-nineteen/paper.pdf) · [Lean and compiler assumption](solves/recaman-nineteen/README.md) · [Earlier 1/22 bound](solves/witnessed-rise-bound/)
 - **Nested cycle cuts.** The supremum over finite nested rules lies strictly between 0.75884161491553714523 and 0.75884161491553714524. It is irrational. The unrestricted optimum remains open. [Lean](solves/nested-cutoff-limit/README.md)
 - **One-round upper bound.** The optimal cut fraction is below 0.761202830149. A separate reflection bound constrains any rule beating 0.758841614915536. [Upper bound](solves/cycle-variation/StrictGap.lean) · [Reflection](solves/cycle-variation/Twist.lean)
@@ -38,6 +40,10 @@ Mathematical proofs, counterexamples, exact bounds and cryptographic research by
 - **Online hypergrid contraction.** Submitted an online choice rule beating the conjectured constant at $B=1$ for every fixed aspect ratio, with a further bound at small aspect ratios. [Proof](https://github.com/sarveshkapre/crypto-conjura.github.io/blob/1d51b73e0280e19f8d08891e06b9a2438339c048/c/0094/pdf/proof.pdf) · [Submission](https://github.com/crypto-conjura/crypto-conjura.github.io/pull/269)
 
 ## 2. Integer sequences and community Lean proofs
+
+- **Hanna’s congruences.** The [A396846 and A397245 proofs](solves/hanna-factorial-limit/README.md) cover all indices for A396846 and the residue-two criterion for A397245. The remaining residues for A397245 have a written argument.
+- **A397244.** The [generating series modulo three](solves/hanna-a397244-mod-three/) yields a [sharp discrepancy on aligned ternary blocks](solves/hanna-a397244-mod-three/INTERVALS.md). Lean verifies the aligned bound and attainment. General interval estimates are written deductions.
+- **Self-banning rows.** For each start above two, every positive shift differs within the opening block. This [direct Lean proof](solves/self-banning-preperiod/) strengthens the witness and credits Tyler B. Hughes’s earlier work on the preperiod.
 
 - **Greedy sequences with bounded representations.** For fixed multiplicity bound $g\ge1$, term $k+1$ starting at zero is eventually quasipolynomial in the order $h$, of degree $k$ in every residue class. [Lean](solves/greedy-bounded-representations/README.md)
 - **Records of the seventh term.** The first drop occurs from 245 to 246. The seventh terms split into two increasing lists, and the last record from the lower list occurs at 2,100. [Paper](solves/greedy-seventh-cutoffs/paper.pdf) · [Checks](solves/greedy-seventh-cutoffs/README.md)
@@ -140,13 +146,11 @@ These submissions await independent review. Their Lean files cover the specific 
 
 [Model Atlas](catalog/engineering.md) covers language-model measurements, including the gap between ranking and free generation. [Lightfold](catalog/records/lightfold-phone-prefix.md) separates camera measurements from simulation. The [research report](https://sarveshkapre.com/research-report.html) lists the individual experiments alongside the mathematical records.
 
-[Open research submissions](https://github.com/sarveshkapre/discoveries/pulls?q=is%3Apr+is%3Aopen) include [Hanna’s congruences](https://github.com/sarveshkapre/discoveries/pull/27), [positive preperiods](https://github.com/sarveshkapre/discoveries/pull/28), [A397244 modulo three](https://github.com/sarveshkapre/discoveries/pull/29) and a [draft discrepancy bound](https://github.com/sarveshkapre/discoveries/pull/30). These proposals await review.
-
 ## Collaboration with Sunidhi Ashtekar
 
 **[Universal maximizers of weighted divisor sums](collaborations/switkay-divisor-maxima/paper.pdf)** · Joint preprint, 20 December 2026. Exactly seven integers satisfy [Switkay’s condition](https://oeis.org/A328549). The list skips 120 and returns at 2520, disproving the proposed initial segment. [Proof, partial Lean verification and citation](collaborations/switkay-divisor-maxima/README.md)
 
-The [joint manuscript index](collaborations/sunidhiashtekar/manuscripts/README.md) lists 41 coauthored papers and verification notes, with sources, prior work and editorial status for each.
+The [joint manuscript index](collaborations/sunidhiashtekar/manuscripts/README.md) lists 42 coauthored papers and verification notes, with sources, prior work and editorial status for each.
 
 Two earlier notes identify [the first two exceptions to a squared-totient bound](collaborations/sunidhiashtekar/manuscripts/squared-totients/README.md) and establish [a sharp threshold for large character degrees](collaborations/sunidhiashtekar/manuscripts/solvable-sylow/README.md).
 

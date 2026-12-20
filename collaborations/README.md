@@ -6,7 +6,7 @@
 
 For work in progress, start with the [research notes](working-notes/README.md), [question index](working-notes/QUESTIONS.md) or [ten studies](working-notes/STUDIES.md). The notes preserve drafts, negative results, search code and incomplete proof attempts. These have their own [inventory](working-notes/INVENTORY.md) and do not change the catalog counts.
 
-The [joint manuscript index](sunidhiashtekar/manuscripts/README.md) collects 41 papers and verification notes. Each entry identifies the mathematical question, the scope of its answer and earlier work. The papers describe how the authors used AI assistance.
+The [joint manuscript index](sunidhiashtekar/manuscripts/README.md) collects 42 papers and verification notes. Each entry identifies the mathematical question, the scope of its answer and earlier work. The papers describe how the authors used AI assistance.
 
 | Start here | What to inspect |
 | --- | --- |
