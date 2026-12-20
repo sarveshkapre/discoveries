@@ -247,7 +247,7 @@ Preprint v1 · <a href="solves/benchmark-measurements/README.md">Lean and verifi
 <td width="50%" valign="top">
 <a href="solves/consecutive-interval-lcms/paper.pdf"><img src="solves/consecutive-interval-lcms/preview.png" alt="First page of Separation and prime powers in disjoint blocks with equal least common multiples" width="480"></a>
 <p><strong><a href="solves/consecutive-interval-lcms/paper.pdf">Separation and prime powers in disjoint blocks with equal least common multiples</a></strong><br>
-Preprint v1 · <a href="solves/consecutive-interval-lcms/README.md">Lean and verification</a></p>
+Preprint v1 · <a href="solves/consecutive-interval-lcms/README.md">Lean and verification</a> · <a href="https://www.alphaxiv.org/abs/2612.disjoint-blocks-equal-least-common-multiples">alphaXiv AI Track</a></p>
 </td>
 <td width="50%" valign="top">
 <p><strong><a href="catalog/records/interval-lcm-height.md">How far apart must two equal LCMs be?</a></strong></p>
@@ -260,7 +260,7 @@ Preprint v1 · <a href="solves/consecutive-interval-lcms/README.md">Lean and ver
 <td width="50%" valign="top">
 <a href="solves/efl-thirteen-points/paper.pdf"><img src="solves/efl-thirteen-points/preview.png" alt="First page of A cyclic pair coloring for every linear space on thirteen points" width="480"></a>
 <p><strong><a href="solves/efl-thirteen-points/paper.pdf">A cyclic pair coloring for every linear space on thirteen points</a></strong><br>
-Preprint v1 · <a href="solves/efl-thirteen-points/README.md">Lean and verification</a></p>
+Preprint v1 · <a href="solves/efl-thirteen-points/README.md">Lean and verification</a> · <a href="https://www.alphaxiv.org/abs/2612.cyclic-pair-coloring-thirteen-points">alphaXiv AI Track</a></p>
 </td>
 <td width="50%" valign="top">
 <p><strong><a href="catalog/records/efl-thirteen-cyclic.md">Thirteen colors for thirteen points</a></strong></p>
@@ -299,7 +299,7 @@ Preprint v1 · <a href="solves/prime-field-orderings/README.md">Lean and verific
 <td width="50%" valign="top">
 <a href="solves/matching-block-completions/paper.pdf"><img src="solves/matching-block-completions/preview.png" alt="First page of Seven observed cycles admit a small circuit completion" width="480"></a>
 <p><strong><a href="solves/matching-block-completions/paper.pdf">Seven observed cycles admit a small circuit completion</a></strong><br>
-Preprint v1 · <a href="solves/matching-block-completions/README.md">Lean and verification</a></p>
+Preprint v1 · <a href="solves/matching-block-completions/README.md">Lean and verification</a> · <a href="https://www.alphaxiv.org/abs/2612.observed-cycles-small-circuit-completion">alphaXiv AI Track</a></p>
 </td>
 <td width="50%" valign="top">
 <p><strong><a href="catalog/records/matching-blocks-seven-cycle-completion.md">How much can a partial graph tell us?</a></strong></p>
@@ -325,7 +325,7 @@ Preprint v1 · <a href="solves/recaman-nineteen/README.md">Lean and verification
 <td width="50%" valign="top">
 <a href="solves/proofbox-accounting/paper.pdf"><img src="solves/proofbox-accounting/preview.png" alt="First page of Comparing delayed charges under a budget for extra capacity" width="480"></a>
 <p><strong><a href="solves/proofbox-accounting/paper.pdf">Comparing delayed charges under a budget for extra capacity</a></strong><br>
-Preprint v1 · <a href="solves/proofbox-accounting/README.md">Lean and verification</a></p>
+Preprint v1 · <a href="solves/proofbox-accounting/README.md">Lean and verification</a> · <a href="https://www.alphaxiv.org/abs/2612.delayed-charges-budget-extra-capacity">alphaXiv AI Track</a></p>
 </td>
 <td width="50%" valign="top">
 <p><strong><a href="catalog/records/proofbox-ledger.md">How much of an unused budget is really free?</a></strong></p>
@@ -559,7 +559,7 @@ Preprint v1 · <a href="solves/erdos-tree-orders/README.md">Lean and verificatio
 <td width="50%" valign="top">
 <a href="solves/trifferent-asymptotic-estimates/paper.pdf"><img src="solves/trifferent-asymptotic-estimates/preview.png" alt="First page of Independent sampling from sparse ternary linear blocks" width="480"></a>
 <p><strong><a href="solves/trifferent-asymptotic-estimates/paper.pdf">Independent sampling from sparse ternary linear blocks</a></strong><br>
-Preprint v1 · <a href="solves/trifferent-asymptotic-estimates/README.md">Lean and verification</a></p>
+Preprint v1 · <a href="solves/trifferent-asymptotic-estimates/README.md">Lean and verification</a> · <a href="https://www.alphaxiv.org/abs/2612.sparse-ternary-linear-blocks">alphaXiv AI Track</a></p>
 </td>
 <td width="50%" valign="top">
 <p><strong><a href="catalog/records/trifferent-graph-sampling.md">When four columns are enough</a></strong></p>
@@ -780,7 +780,7 @@ Preprint v1 · <a href="solves/connected-omission-extrema/README.md">Lean and ve
 <td width="50%" valign="top">
 <a href="solves/witnessed-rise-bound/paper.pdf"><img src="solves/witnessed-rise-bound/preview.png" alt="First page of A six-fifths bound for witnessed rises and the growth of Recamán’s sequence" width="480"></a>
 <p><strong><a href="solves/witnessed-rise-bound/paper.pdf">A six-fifths bound for witnessed rises and the growth of Recamán’s sequence</a></strong><br>
-Preprint v1 · <a href="solves/witnessed-rise-bound/README.md">Lean and verification</a></p>
+Preprint v1 · <a href="solves/witnessed-rise-bound/README.md">Lean and verification</a> · <a href="https://www.alphaxiv.org/abs/2612.witnessed-rises-recaman-sequence-growth">alphaXiv AI Track</a></p>
 </td>
 <td width="50%" valign="top">
 <p><strong><a href="catalog/records/recaman-witnessed-rises.md">How far can Recamán’s sequence climb?</a></strong></p>
@@ -858,7 +858,7 @@ Preprint v1 · <a href="solves/strongly-monotone-partition-masks/README.md">Lean
 <td width="50%" valign="top">
 <a href="solves/cubic-euler-comparisons/paper.pdf"><img src="solves/cubic-euler-comparisons/preview.png" alt="First page of A divisor convolution for squares of reduced Euler logarithms" width="480"></a>
 <p><strong><a href="solves/cubic-euler-comparisons/paper.pdf">A divisor convolution for squares of reduced Euler logarithms</a></strong><br>
-Preprint v1 · <a href="solves/cubic-euler-comparisons/README.md">Lean and verification</a></p>
+Preprint v1 · <a href="solves/cubic-euler-comparisons/README.md">Lean and verification</a> · <a href="https://www.alphaxiv.org/abs/2612.divisor-convolution-euler-logarithms">alphaXiv AI Track</a></p>
 </td>
 <td width="50%" valign="top">
 <p><strong><a href="catalog/records/euler-reduced-log-comparison.md">A divisibility trick that stops at sixth powers</a></strong></p>
@@ -884,7 +884,7 @@ Preprint v1 · <a href="solves/witness-density/README.md">Lean proofs and scope<
 <td width="50%" valign="top">
 <a href="solves/dyck-path-occurrences/paper.pdf"><img src="solves/dyck-path-occurrences/preview.png" alt="First page of Counting UDUUDU in Dyck paths with ordered forests" width="480"></a>
 <p><strong><a href="solves/dyck-path-occurrences/paper.pdf">Counting UDUUDU in Dyck paths with ordered forests</a></strong><br>
-Preprint v1 · <a href="solves/dyck-path-occurrences/README.md">Lean and verification</a></p>
+Preprint v1 · <a href="solves/dyck-path-occurrences/README.md">Lean and verification</a> · <a href="https://www.alphaxiv.org/abs/2612.dyck-path-pattern-ordered-forests">alphaXiv AI Track</a></p>
 </td>
 <td width="50%" valign="top">
 <p><strong><a href="catalog/records/dyck-uduudu-fixed-column.md">A six-step pattern hidden in a forest</a></strong></p>
@@ -897,7 +897,7 @@ Preprint v1 · <a href="solves/dyck-path-occurrences/README.md">Lean and verific
 <td width="50%" valign="top">
 <a href="solves/rook-gap-products/paper.pdf"><img src="solves/rook-gap-products/preview.png" alt="First page of Binary gaps and maximal rook placements on a triangle" width="480"></a>
 <p><strong><a href="solves/rook-gap-products/paper.pdf">Binary gaps and maximal rook placements on a triangle</a></strong><br>
-Preprint v1 · <a href="solves/rook-gap-products/README.md">Lean and verification</a></p>
+Preprint v1 · <a href="solves/rook-gap-products/README.md">Lean and verification</a> · <a href="https://www.alphaxiv.org/abs/2612.binary-gaps-maximal-rook-placements">alphaXiv AI Track</a></p>
 </td>
 <td width="50%" valign="top">
 <p><strong><a href="catalog/records/rook-gap-coefficient-comparison.md">How binary gaps count maximal rook placements</a></strong></p>
@@ -910,7 +910,7 @@ Preprint v1 · <a href="solves/rook-gap-products/README.md">Lean and verificatio
 <td width="50%" valign="top">
 <a href="solves/well-mixing-permutations/paper.pdf"><img src="solves/well-mixing-permutations/preview.png" alt="First page of Well-mixing permutations and pairs of Latin squares" width="480"></a>
 <p><strong><a href="solves/well-mixing-permutations/paper.pdf">Well-mixing permutations and pairs of Latin squares</a></strong><br>
-Preprint v1 · <a href="solves/well-mixing-permutations/README.md">Lean and verification</a></p>
+Preprint v1 · <a href="solves/well-mixing-permutations/README.md">Lean and verification</a> · <a href="https://www.alphaxiv.org/abs/2612.well-mixing-permutations-latin-squares">alphaXiv AI Track</a></p>
 </td>
 <td width="50%" valign="top">
 <p><strong><a href="catalog/records/well-mixing-latin-equivalence.md">When two mixing rules are the same</a></strong></p>
@@ -936,7 +936,7 @@ Preprint v1 · <a href="solves/abundant-powerful-density/README.md">Lean and ver
 <td width="50%" valign="top">
 <a href="solves/young-odd-polygon-faces/paper.pdf"><img src="solves/young-odd-polygon-faces/preview.png" alt="First page of Young’s polygon dissection for odd primes and orders with no small prime factors" width="480"></a>
 <p><strong><a href="solves/young-odd-polygon-faces/paper.pdf">Young’s polygon dissection for odd primes and orders with no small prime factors</a></strong><br>
-Preprint v1 · <a href="solves/young-odd-polygon-faces/README.md">Lean and verification</a></p>
+Preprint v1 · <a href="solves/young-odd-polygon-faces/README.md">Lean and verification</a> · <a href="https://www.alphaxiv.org/abs/2612.young-polygon-dissection-odd-primes">alphaXiv AI Track</a></p>
 </td>
 <td width="50%" valign="top">
 <p><strong><a href="catalog/records/young-odd-polygon-faces.md">When three lines meet in a polygon</a></strong></p>
@@ -949,7 +949,7 @@ Preprint v1 · <a href="solves/young-odd-polygon-faces/README.md">Lean and verif
 <td width="50%" valign="top">
 <a href="solves/fixed-lozenge-differences/paper.pdf"><img src="solves/fixed-lozenge-differences/preview.png" alt="First page of The exact gap in odd columns of triangular lozenge counts" width="480"></a>
 <p><strong><a href="solves/fixed-lozenge-differences/paper.pdf">The exact gap in odd columns of triangular lozenge counts</a></strong><br>
-Preprint v1 · <a href="solves/fixed-lozenge-differences/README.md">Lean and verification</a></p>
+Preprint v1 · <a href="solves/fixed-lozenge-differences/README.md">Lean and verification</a> · <a href="https://www.alphaxiv.org/abs/2612.odd-columns-triangular-lozenge-counts">alphaXiv AI Track</a></p>
 </td>
 <td width="50%" valign="top">
 <p><strong><a href="catalog/records/lozenge-attainable-stencils.md">Why the first board matters</a></strong></p>
@@ -962,7 +962,7 @@ Preprint v1 · <a href="solves/fixed-lozenge-differences/README.md">Lean and ver
 <td width="50%" valign="top">
 <a href="solves/mathar-interpolation/paper.pdf"><img src="solves/mathar-interpolation/preview.png" alt="First page of Verifying Mathar’s recurrence for Kimberling’s interpolation sequence" width="480"></a>
 <p><strong><a href="solves/mathar-interpolation/paper.pdf">Verifying Mathar’s recurrence for Kimberling’s interpolation sequence</a></strong><br>
-Preprint v1 · <a href="solves/mathar-interpolation/README.md">Lean and verification</a></p>
+Preprint v1 · <a href="solves/mathar-interpolation/README.md">Lean and verification</a> · <a href="https://www.alphaxiv.org/abs/2612.mathar-recurrence-kimberling-interpolation">alphaXiv AI Track</a></p>
 </td>
 <td width="50%" valign="top">
 <p><strong><a href="catalog/records/mathar-interpolation-recurrence.md">One false prediction and one true recurrence</a></strong></p>
@@ -975,7 +975,7 @@ Preprint v1 · <a href="solves/mathar-interpolation/README.md">Lean and verifica
 <td width="50%" valign="top">
 <a href="solves/cloitre-floor-recurrences/paper.pdf"><img src="solves/cloitre-floor-recurrences/preview.png" alt="First page of Periodic recurrences for Cloitre’s floor equation" width="480"></a>
 <p><strong><a href="solves/cloitre-floor-recurrences/paper.pdf">Periodic recurrences for Cloitre’s floor equation</a></strong><br>
-Preprint v1 · <a href="solves/cloitre-floor-recurrences/README.md">Lean proofs and verification</a></p>
+Preprint v1 · <a href="solves/cloitre-floor-recurrences/README.md">Lean proofs and verification</a> · <a href="https://www.alphaxiv.org/abs/2612.cloitre-floor-equation-recurrences">alphaXiv AI Track</a></p>
 </td>
 <td width="50%" valign="top">
 <p><strong><a href="catalog/records/oeis-a081097-recurrence.md">A repeating rule behind nested floors</a></strong></p>
@@ -988,7 +988,7 @@ Preprint v1 · <a href="solves/cloitre-floor-recurrences/README.md">Lean proofs 
 <td width="50%" valign="top">
 <a href="solves/six-row-grid-minima/paper.pdf"><img src="solves/six-row-grid-minima/preview.png" alt="First page of Exact deletion minima for unique Hamiltonian cycles on six-row grids" width="480"></a>
 <p><strong><a href="solves/six-row-grid-minima/paper.pdf">Exact deletion minima for unique Hamiltonian cycles on six-row grids</a></strong><br>
-Preprint v1 · <a href="solves/six-row-grid-minima/README.md">Lean proofs and verification</a></p>
+Preprint v1 · <a href="solves/six-row-grid-minima/README.md">Lean proofs and verification</a> · <a href="https://www.alphaxiv.org/abs/2612.six-row-grid-hamiltonian-cycles">alphaXiv AI Track</a></p>
 </td>
 <td width="50%" valign="top">
 <p><strong><a href="catalog/records/six-row-unique-cycle.md">How to leave one loop on a six-row grid</a></strong></p>
@@ -1001,7 +1001,7 @@ Preprint v1 · <a href="solves/six-row-grid-minima/README.md">Lean proofs and ve
 <td width="50%" valign="top">
 <a href="solves/composition-coefficient-ratios/paper.pdf"><img src="solves/composition-coefficient-ratios/preview.png" alt="First page of Consecutive coefficient ratios for a family of composition series" width="480"></a>
 <p><strong><a href="solves/composition-coefficient-ratios/paper.pdf">Consecutive coefficient ratios for a family of composition series</a></strong><br>
-Preprint v1 · <a href="solves/composition-coefficient-ratios/README.md">Lean proofs and verification</a></p>
+Preprint v1 · <a href="solves/composition-coefficient-ratios/README.md">Lean proofs and verification</a> · <a href="https://www.alphaxiv.org/abs/2612.composition-series-coefficient-ratios">alphaXiv AI Track</a></p>
 </td>
 <td width="50%" valign="top">
 <p><strong><a href="catalog/records/composition-a251572.md">Why three substitution rules give three different ratios</a></strong></p>
@@ -1203,24 +1203,24 @@ Preprint v2 · Partial result · <a href="solves/nested-cycle-cuts/README.md">Pr
 <td width="50%" valign="top">
 <a href="solves/factorization-poset-sign/paper.pdf"><img src="solves/factorization-poset-sign/preview.png" alt="First page of A Möbius-sign counterexample in a factorization poset" width="480"></a>
 <p><strong><a href="solves/factorization-poset-sign/paper.pdf">A Möbius-sign counterexample in a factorization poset</a></strong><br>
-<a href="solves/factorization-poset-sign/MobiusResult.lean">Lean certificate</a> · <a href="solves/factorization-poset-sign/verification.txt">Verification</a></p>
+<a href="solves/factorization-poset-sign/MobiusResult.lean">Lean certificate</a> · <a href="solves/factorization-poset-sign/verification.txt">Verification</a> · <a href="https://www.alphaxiv.org/abs/2612.mobius-sign-factorization-poset-counterexample">alphaXiv AI Track</a></p>
 </td>
 <td width="50%" valign="top">
 <a href="solves/iterated-duchon-transform/paper.pdf"><img src="solves/iterated-duchon-transform/preview.png" alt="First page of A counterexample to iterated Duchon supercongruences" width="480"></a>
 <p><strong><a href="solves/iterated-duchon-transform/paper.pdf">A counterexample to iterated Duchon supercongruences</a></strong><br>
-<a href="solves/iterated-duchon-transform/DuchonIteration.lean">Lean proof</a> · <a href="solves/iterated-duchon-transform/verify.py">Exact calculation</a></p>
+<a href="solves/iterated-duchon-transform/DuchonIteration.lean">Lean proof</a> · <a href="solves/iterated-duchon-transform/verify.py">Exact calculation</a> · <a href="https://www.alphaxiv.org/abs/2612.iterated-duchon-supercongruences-counterexample">alphaXiv AI Track</a></p>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <a href="solves/reversed-fractions/paper.pdf"><img src="solves/reversed-fractions/preview.png" alt="First page of Logarithmic growth of Havermann and Hanna’s reversed continued fractions" width="480"></a>
 <p><strong><a href="solves/reversed-fractions/paper.pdf">Logarithmic growth of Havermann and Hanna’s reversed continued fractions</a></strong><br>
-<a href="solves/reversed-fractions/Greedy.lean">Greedy construction</a> · <a href="solves/reversed-fractions/Growth.lean">Growth proof</a></p>
+<a href="solves/reversed-fractions/Greedy.lean">Greedy construction</a> · <a href="solves/reversed-fractions/Growth.lean">Growth proof</a> · <a href="https://www.alphaxiv.org/abs/2612.reversed-continued-fractions-logarithmic-growth">alphaXiv AI Track</a></p>
 </td>
 <td width="50%" valign="top">
 <a href="solves/convolution-ratio-limits/paper.pdf"><img src="solves/convolution-ratio-limits/preview.png" alt="First page of Ratio limits for the convolution inverses of the nonprimes and Thue–Morse sequence" width="480"></a>
 <p><strong><a href="solves/convolution-ratio-limits/paper.pdf">Ratio limits for the convolution inverses of the nonprimes and Thue–Morse sequence</a></strong><br>
-<a href="solves/convolution-ratio-limits/A225127.lean">Nonprime proof</a> · <a href="solves/convolution-ratio-limits/A225132.lean">Thue–Morse proof</a></p>
+<a href="solves/convolution-ratio-limits/A225127.lean">Nonprime proof</a> · <a href="solves/convolution-ratio-limits/A225132.lean">Thue–Morse proof</a> · <a href="https://www.alphaxiv.org/abs/2612.convolution-inverses-ratio-limits">alphaXiv AI Track</a></p>
 </td>
 </tr>
 <tr>
