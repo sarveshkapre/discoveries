@@ -11,6 +11,14 @@
     "sha256": "b743468d8b5f785241c4ef9fc8a625d1db8019378e149731df7ea1708daf13f3",
     "url": "https://www.alphaxiv.org/abs/2612.binomial-digit-descent"
   },
+  "arithmetic-graph-211": {
+    "sha256": "ba70ce1cb3b42097526e8ec5fac7ed64f5a570d011deab46687dc6e9732261f1",
+    "url": "https://www.alphaxiv.org/abs/2612.period-bound-arithmetic-graph-colorings"
+  },
+  "balanced-coloring-rows": {
+    "sha256": "11dee131eb7818f279ff4de5415760ed32a2d8fcf8c15764e1d6b4e3dc627de0",
+    "url": "https://www.alphaxiv.org/abs/2612.balanced-edge-colorings-local-bound"
+  },
   "benchmark-measurements": {
     "sha256": "641fc43f88efef0832e0bf2591071469ac8b78f8a0eb15c72b4c6494d5e3065e",
     "url": "https://www.alphaxiv.org/abs/2612.marked-labels-stopped-scores-polynomial-products"
@@ -43,6 +51,10 @@
     "sha256": "ceac9dfa278edf32d00fa2c2f32eeaacf4af908babba35b23c03e6217663baa4",
     "url": "https://www.alphaxiv.org/abs/2612.composition-series-coefficient-ratios"
   },
+  "connected-coloring-game": {
+    "sha256": "829948f9798159b6e111532205e42a7ef53cb7f5466aa8d9e00a654876d6388d",
+    "url": "https://www.alphaxiv.org/abs/2612.connected-play-graph-coloring-game"
+  },
   "connected-omission-extrema": {
     "sha256": "fa18469844bf8977b406154506f9154ae88ff580678417b760de5d4ce4602de9",
     "url": "https://www.alphaxiv.org/abs/2612.connected-map-count-omitted-arcs"
@@ -63,6 +75,10 @@
     "sha256": "734a0bf0bc5c8bd998c9dac3fcabbd4bbf9bb7d892bda9edecf6fe9c721275dc",
     "url": "https://www.alphaxiv.org/abs/2612.single-cycle-de-bruijn-position-maps"
   },
+  "decimal-doubling-cores": {
+    "sha256": "dc607feacf031624301825eb27a8ae7075f36232e06a6c68708499bfc8d0d10d",
+    "url": "https://www.alphaxiv.org/abs/2612.decimal-doubling-adjacent-digits-cutoffs"
+  },
   "dyck-path-occurrences": {
     "sha256": "fd1c0c1a5a2c77e1541d6de8668b6894037e37f7efc1012d97057b12f8dd8557",
     "url": "https://www.alphaxiv.org/abs/2612.dyck-path-pattern-ordered-forests"
@@ -75,9 +91,29 @@
     "sha256": "89546d6a58c33c1613c476a7239d4a224bdb3d9c9021dbfedee5401dbc484a69",
     "url": "https://www.alphaxiv.org/abs/2612.shifted-trinomial-product-positive-roots"
   },
+  "erdos-tree-orders": {
+    "sha256": "1b5d1b17ec2f5a94d72eb5e2aa9bdda750b5428413b9d066d4408717790809c4",
+    "url": "https://www.alphaxiv.org/abs/2612.erdos-problem-580-vertex-formulation"
+  },
   "erdos307-reciprocal-primes": {
     "sha256": "238f269e53742172f7cda259604142837932d63c61e0773644fca3d89ff390ae",
     "url": "https://www.alphaxiv.org/abs/2612.prime-reciprocal-sums-restrictions"
+  },
+  "erdos555-even-cycles": {
+    "sha256": "387658f13520bb37544aa750bc9d11f6b7e5fca7d3eec565edfb306f3f91f039",
+    "url": "https://www.alphaxiv.org/abs/2612.cyclic-coloring-even-cycle-period"
+  },
+  "erdos556-nine-cycle": {
+    "sha256": "8ba84eba35b2051f927296ebf9801c49148114b9bba94c3b39d65838edbe12d2",
+    "url": "https://www.alphaxiv.org/abs/2612.odd-cycles-recursive-coloring"
+  },
+  "erdos611-modular-width": {
+    "sha256": "1e03260508a171e8c983a1ea02e91e3d551b1b5ba99ff9b508c559d822274dc2",
+    "url": "https://www.alphaxiv.org/abs/2612.power-rounding-modular-width-transversals"
+  },
+  "eulerian-matrix-square": {
+    "sha256": "3ca9a38e337d6826f218f7f926ff17d2c53a0ee80b9343da9330036a7d45b525",
+    "url": "https://www.alphaxiv.org/abs/2612.squared-eulerian-triangle-interlacing"
   },
   "exact-dilation-valuations": {
     "sha256": "6301622a02e8cd935bf135f55ff0ada322736178b4dc7ca58f73eb67103b520d",
@@ -87,9 +123,17 @@
     "sha256": "a9e645a853112eb6aa7499fd8f03d378f1fb1f151e64d045aa24f988940878ae",
     "url": "https://www.alphaxiv.org/abs/2612.mobius-sign-factorization-poset-counterexample"
   },
+  "fang-subsequences": {
+    "sha256": "2ac7c54919805db21708a3fb2ef42c2827cdb483ee211cad7e51705aa375fb33",
+    "url": "https://www.alphaxiv.org/abs/2612.shortest-most-frequent-binary-subsequence"
+  },
   "fixed-lozenge-differences": {
     "sha256": "f7c2f55ad5b186af641c04954de6f22506ebafb81ce90a18bc75036611353877",
     "url": "https://www.alphaxiv.org/abs/2612.odd-columns-triangular-lozenge-counts"
+  },
+  "flow-direct-lift-threshold": {
+    "sha256": "14b05cad60825d3c5072087b214cf41521502119a6a501a1e2c982d00573bbba",
+    "url": "https://www.alphaxiv.org/abs/2612.modular-flow-lifting-thresholds"
   },
   "greedy-bh-sequences": {
     "sha256": "c7d810a10ec233764f14d48d1aa8996e022cf2a2e27f130ee3262fdc4fa9495a",
@@ -119,6 +163,14 @@
     "sha256": "992cef34967738ee8c54e8f263d5d4b45a411cad59ea952896a3941e6b595928",
     "url": "https://www.alphaxiv.org/abs/2612.iterated-duchon-supercongruences-counterexample"
   },
+  "kursungoz-profiles": {
+    "sha256": "1a03571388b5a69b98855f3322f981d735bf1f0b3da95d16ebc26e2d0fc86d93",
+    "url": "https://www.alphaxiv.org/abs/2612.component-profiles-growing-boxes-log-concavity"
+  },
+  "markstrom-covers": {
+    "sha256": "f60c8fa73faf6d422d0186e1045ed3d7a0117490c46ff42749f8da7bf59a6335",
+    "url": "https://www.alphaxiv.org/abs/2612.rooted-power-two-cycles-markstrom-covers"
+  },
   "matching-block-completions": {
     "sha256": "4cccab48d2629d0b8b9ab906de98bb6dd49994ad485ec2404b95222368103ea9",
     "url": "https://www.alphaxiv.org/abs/2612.observed-cycles-small-circuit-completion"
@@ -139,6 +191,18 @@
     "sha256": "50ee525d496115d2372fc0022d4de7e4a5f6f534e475155117b545b6597d5b1b",
     "url": "https://www.alphaxiv.org/abs/2612.binary-orthogonal-arrays-consecutive-strengths"
   },
+  "packing-4d-degree13": {
+    "sha256": "3d01d45256f263c2adaf1062f9b8d7f7817b92387687ce50a55beba22b524cfb",
+    "url": "https://www.alphaxiv.org/abs/2612.finite-degree-lattice-packing-certificates"
+  },
+  "pair-count-growth": {
+    "sha256": "bb2906ec08f58485c9ab1c4cf1e193378fe318839a5826e84a2867780841271b",
+    "url": "https://www.alphaxiv.org/abs/2612.earlier-pair-counting-return-barriers"
+  },
+  "parity-bruhat": {
+    "sha256": "1dbbfa9067a0e6b6d4bc621e1a7ed4b76dc11e3d0609b9246cd7d5b8a13f24a7",
+    "url": "https://www.alphaxiv.org/abs/2612.simultaneous-bruhat-comparisons-insertion"
+  },
   "path-word-supercongruences": {
     "sha256": "ed8e04eaa0ed09c33a52f79afee7da460e7925cb0cc4577e2c5b9317cf39aa7a",
     "url": "https://www.alphaxiv.org/abs/2612.shifted-coefficients-path-determinant"
@@ -150,6 +214,10 @@
   "pigeonhole-rup": {
     "sha256": "5d16eadf35f4d69532158bce9a99283f11d9d75334094410b4f5018378d2e050",
     "url": "https://www.alphaxiv.org/abs/2612.pigeonhole-rup-minimal-clauses"
+  },
+  "prime-field-orderings": {
+    "sha256": "9069be80bfb2884ac677a90d95d20a521004ad358bd7ea4db54c8a697cc37a10",
+    "url": "https://www.alphaxiv.org/abs/2612.opposite-pairs-distinct-partial-sums"
   },
   "proofbox-accounting": {
     "sha256": "43bb186379516f2b05e7f026e935ee89f077b8f627eb04d3069b0d9c4eaa0f94",
@@ -179,6 +247,10 @@
     "sha256": "a189f75e8aacf5dd27a290c84744d9c0d93f63700c1b3a87332f00a393b4b833",
     "url": "https://www.alphaxiv.org/abs/2612.reversed-continued-fractions-logarithmic-growth"
   },
+  "riffle-width-restrictions": {
+    "sha256": "c20f78087766f9d861552bf9469fda0bbe1afda04f2161f0713dbc94d78d9b7e",
+    "url": "https://www.alphaxiv.org/abs/2612.polynomial-reads-riffle-rank"
+  },
   "rook-gap-products": {
     "sha256": "660e5e234d81757a7f9854326c4cf262e47b66bc877682ff58abd7c773edd45d",
     "url": "https://www.alphaxiv.org/abs/2612.binary-gaps-maximal-rook-placements"
@@ -207,6 +279,10 @@
     "sha256": "b750870887c0ee5eb679dfbce882229818380ce7d81b894dbd95ce9c350bf67a",
     "url": "https://www.alphaxiv.org/abs/2612.block-minimum-masks-set-partitions"
   },
+  "three-binomial-cube-multiplicities": {
+    "sha256": "ed12a3ce9784d79146c012ea8771315456d74de1b1087833195efc667d369785",
+    "url": "https://www.alphaxiv.org/abs/2612.multiplicity-three-cubed-binomials"
+  },
   "three-sector-circulants": {
     "sha256": "1a371f808dce5601cd3db642b7e5c219b06a8cb64391ba4281e66b541154a37e",
     "url": "https://www.alphaxiv.org/abs/2612.three-quarters-circulant-digraphs"
@@ -214,6 +290,10 @@
   "tree-packing-theta": {
     "sha256": "98ad17f701d56f2027ec8777e84511c4a0afbf99c2666c0c8b5f5a13e6ed1ce4",
     "url": "https://www.alphaxiv.org/abs/2612.gaussian-mass-cutoff-root-lattice"
+  },
+  "triangle-free-cut-obstructions": {
+    "sha256": "02c0b20baac7202409af0fd45c8b545048b0805ea97d75dc0b709b9ae42a19bd",
+    "url": "https://www.alphaxiv.org/abs/2612.edge-bipartization-triangle-free-graphs"
   },
   "trifferent-asymptotic-estimates": {
     "sha256": "c16ee7716f52b46a4a71eeffba5f9302dcc4b8171d0281bd8a762f7ea22f009b",
