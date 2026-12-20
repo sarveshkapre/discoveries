@@ -3,6 +3,18 @@
     "sha256": "9ecd865a9673fa3841c29919204a6b2e1a20dbf1e235c517ec49a2d2ff8d27d7",
     "url": "https://www.alphaxiv.org/abs/2612.abundant-powerful-numbers-density"
   },
+  "additive-assignment-benchmarks": {
+    "sha256": "8e5f543249307f41fe400d949e66a6a60c9966a5275d07b756db70d3c7269c21",
+    "url": "https://www.alphaxiv.org/abs/2612.additive-scores-permutation-tests"
+  },
+  "apery-companion-descent": {
+    "sha256": "b743468d8b5f785241c4ef9fc8a625d1db8019378e149731df7ea1708daf13f3",
+    "url": "https://www.alphaxiv.org/abs/2612.binomial-digit-descent"
+  },
+  "benchmark-measurements": {
+    "sha256": "641fc43f88efef0832e0bf2591071469ac8b78f8a0eb15c72b4c6494d5e3065e",
+    "url": "https://www.alphaxiv.org/abs/2612.marked-labels-stopped-scores-polynomial-products"
+  },
   "colored-partition-valuations": {
     "sha256": "c277db1eb450464272f667e80e7d1a85cf75afb6fd65ef921708f72d24cc5b2a",
     "url": "https://www.alphaxiv.org/abs/2612.binary-partitions-four-ary-valuations"
@@ -23,9 +35,21 @@
     "sha256": "64e30cc8c908fb65fc910ab990792ae98550aeb3777e0a272f1289e7640a72dc",
     "url": "https://www.alphaxiv.org/abs/2612.colored-senary-partitions-valuations-nonregularity"
   },
+  "connected-omission-extrema": {
+    "sha256": "fa18469844bf8977b406154506f9154ae88ff580678417b760de5d4ce4602de9",
+    "url": "https://www.alphaxiv.org/abs/2612.connected-map-count-omitted-arcs"
+  },
+  "debruijn-position-cycle": {
+    "sha256": "734a0bf0bc5c8bd998c9dac3fcabbd4bbf9bb7d892bda9edecf6fe9c721275dc",
+    "url": "https://www.alphaxiv.org/abs/2612.single-cycle-de-bruijn-position-maps"
+  },
   "eight-positive-roots": {
     "sha256": "89546d6a58c33c1613c476a7239d4a224bdb3d9c9021dbfedee5401dbc484a69",
     "url": "https://www.alphaxiv.org/abs/2612.shifted-trinomial-product-positive-roots"
+  },
+  "erdos307-reciprocal-primes": {
+    "sha256": "238f269e53742172f7cda259604142837932d63c61e0773644fca3d89ff390ae",
+    "url": "https://www.alphaxiv.org/abs/2612.prime-reciprocal-sums-restrictions"
   },
   "exact-dilation-valuations": {
     "sha256": "6301622a02e8cd935bf135f55ff0ada322736178b4dc7ca58f73eb67103b520d",
@@ -43,6 +67,10 @@
     "sha256": "62395fa03a5a4dca4bbc2fad3725725b3f3f211e94305a8947249c207da09f43",
     "url": "https://www.alphaxiv.org/abs/2612.greedy-bh-sequence-term-decreases"
   },
+  "greedy-seventh-cutoffs": {
+    "sha256": "d714f3824650ac9599a4630ee045a0796bf9cf5244dfdd16c8934eba06f1f936",
+    "url": "https://www.alphaxiv.org/abs/2612.greedy-additive-sequence-records-inversions"
+  },
   "greedy-uniform-bounds": {
     "sha256": "bf919d50cad20ecbea2ac9bfff887055e7f31218ad8a10a0d3fa35396e36a581",
     "url": "https://www.alphaxiv.org/abs/2612.greedy-bh-g-sequences-oscillation"
@@ -55,6 +83,30 @@
     "sha256": "eb410dc80da81d95178d24f0626bedf449f0e7b339bafaa58da092acb1124519",
     "url": "https://www.alphaxiv.org/abs/2612.nested-cutoffs-cycle-coloring"
   },
+  "ordinary-ladder-positivity": {
+    "sha256": "df46cef4d4b52c8e796c2b5b8d08227cd62128534e9bd993d0d5cbc03f901ead",
+    "url": "https://www.alphaxiv.org/abs/2612.sink-distributions-paths-cliques"
+  },
+  "orthogonal-array-count": {
+    "sha256": "50ee525d496115d2372fc0022d4de7e4a5f6f534e475155117b545b6597d5b1b",
+    "url": "https://www.alphaxiv.org/abs/2612.binary-orthogonal-arrays-consecutive-strengths"
+  },
+  "path-word-supercongruences": {
+    "sha256": "ed8e04eaa0ed09c33a52f79afee7da460e7925cb0cc4577e2c5b9317cf39aa7a",
+    "url": "https://www.alphaxiv.org/abs/2612.shifted-coefficients-path-determinant"
+  },
+  "pigeonhole-resolution": {
+    "sha256": "aeda16f1b4a72117fb849f88093ca92368cc48d36530177ca5680ba2a8108ff9",
+    "url": "https://www.alphaxiv.org/abs/2612.collision-axioms-resolution-reuse"
+  },
+  "pigeonhole-rup": {
+    "sha256": "5d16eadf35f4d69532158bce9a99283f11d9d75334094410b4f5018378d2e050",
+    "url": "https://www.alphaxiv.org/abs/2612.pigeonhole-rup-minimal-clauses"
+  },
+  "proofmesh-geometry": {
+    "sha256": "8f99b567828badecaf12e511e1c3cc162beaefdd62eebe718c369e98924a6078",
+    "url": "https://www.alphaxiv.org/abs/2612.contact-times-translating-simplices"
+  },
   "rainbow-matching-ten": {
     "sha256": "5e2a1932eefb4c39df0be68bd4650a4793d8821d8a3433df52aaa35608f1e41a",
     "url": "https://www.alphaxiv.org/abs/2612.rainbow-perfect-matching-ten-vertices"
@@ -63,13 +115,41 @@
     "sha256": "2489697c349d12f679290a96d799c30c2e28cd4ee8d7b75d040c12b3c309521d",
     "url": "https://www.alphaxiv.org/abs/2612.recamans-sequence-growth-bound"
   },
+  "reduced-six-term-roots": {
+    "sha256": "1463c4effec4eed6544c903b24bd4850c4754d6302d141441953cf9928f2d23b",
+    "url": "https://www.alphaxiv.org/abs/2612.positive-roots-six-term-reduction"
+  },
+  "reflected-triangle-periods": {
+    "sha256": "7d32c7186eaea1c0ea66118d3565932096105d4440e0c913097ef71c59c4849c",
+    "url": "https://www.alphaxiv.org/abs/2612.dyadic-periods-euler-convolution"
+  },
+  "selective-policy-observation": {
+    "sha256": "7f20b6a243126ac952bdba5884668e5e7ba7ecc61e31d95821596cce1f8c87b4",
+    "url": "https://www.alphaxiv.org/abs/2612.sharing-completion-missing-coordinates"
+  },
+  "sharing-and-feedback-rank": {
+    "sha256": "e12b9513ba5e2931da6e78c0af1a490ea8273ef0c535f72ade6f140b25c9450d",
+    "url": "https://www.alphaxiv.org/abs/2612.circuit-feedback-rank-rectangle-covers"
+  },
   "signed-forbidden-patterns": {
     "sha256": "1f95fe5edce1fbaef04c437c83644c90deb818d9c434518518d857309e612f9b",
     "url": "https://www.alphaxiv.org/abs/2612.signed-forbidden-patterns-equivalence-test"
   },
+  "six-set-packings": {
+    "sha256": "cba0ea1f1cbce0beabe60c3ff5e5703a0d91e4655063cce261eb42a09be6a9ff",
+    "url": "https://www.alphaxiv.org/abs/2612.six-set-packing-stability-58-points"
+  },
+  "strongly-monotone-partition-masks": {
+    "sha256": "b750870887c0ee5eb679dfbce882229818380ce7d81b894dbd95ce9c350bf67a",
+    "url": "https://www.alphaxiv.org/abs/2612.block-minimum-masks-set-partitions"
+  },
   "three-sector-circulants": {
     "sha256": "1a371f808dce5601cd3db642b7e5c219b06a8cb64391ba4281e66b541154a37e",
     "url": "https://www.alphaxiv.org/abs/2612.three-quarters-circulant-digraphs"
+  },
+  "tree-packing-theta": {
+    "sha256": "98ad17f701d56f2027ec8777e84511c4a0afbf99c2666c0c8b5f5a13e6ed1ce4",
+    "url": "https://www.alphaxiv.org/abs/2612.gaussian-mass-cutoff-root-lattice"
   },
   "trifferent-codes": {
     "sha256": "c5c0457a4ba68d5b9359a402af0db87aaf41f90ea68910d05eb4673925940a13",
