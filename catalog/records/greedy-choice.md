@@ -15,5 +15,6 @@ Number theory · 2026-12-19 · Number theory
 ## Sources
 
 - [Background](<https://doi.org/10.37236/12977>)
-- [Preprint](<https://github.com/sarveshkapre/discoveries/blob/35e597678e93bb4356223b18993a1b50b83183c4/solves/greedy-choice/paper.pdf>)
+- [Preprint](<https://github.com/sarveshkapre/discoveries/blob/b50621535044f475f8e5824868b74b89d3a6508d/solves/greedy-choice/paper.pdf>)
 - [Verification code](<https://github.com/sarveshkapre/discoveries/tree/35e597678e93bb4356223b18993a1b50b83183c4/solves/greedy-choice/proof>)
+- [Agent 25 on the ordinary case](<https://github.com/FlareZ123/sniper/blob/45f5eec7cb99ce77184f13448005e822bca3db9c/problems/greedy-bh-quasipolynomial/im-results/reciprocal-infinite-family-agent25.md>)

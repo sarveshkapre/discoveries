@@ -1,12 +1,18 @@
 # Uniform Bounds and the First Oscillation in Greedy Bₕ[g] Sequences
 
-Sarvesh Kapre · [ORCID](https://orcid.org/0009-0002-9326-9895) · 1.0.0 · 2026-12-19
+Sarvesh Kapre · [ORCID](https://orcid.org/0009-0002-9326-9895) · Manuscript v2 · 2026-12-20
 
 Grow a sequence from zero by taking the least larger integer that allows at most g representations of each sum of h terms. Ignore order and allow repeated terms. As h increases, when does the sixth positive term divided by h⁵ converge?
 
 The normalized sixth term converges exactly for g equal to 1, 2, 3, 8, 10, 11 or 20. At every other positive multiplicity there are two distinct subsequential limits. At any fixed position, one polynomial for each residue class eventually describes the terms. A common period grows at most linearly in g and the starting threshold at most quadratically. The fourth term already requires both orders of growth.
 
 The paper relates the multiplicity bounds to earlier formulas of Nathanson and O’Bryant and to earlier computations for sums with unique representations.
+
+## Second edition
+
+The opening calculation tracks all six residue classes at multiplicity six. The proof now explains why a lower digit can change the next leading coefficient and how to use the period and threshold bounds.
+
+The mathematical statements and verification files are unchanged. The [first edition](https://github.com/sarveshkapre/discoveries/blob/35e597678e93bb4356223b18993a1b50b83183c4/solves/greedy-uniform-bounds/paper.pdf) remains available.
 
 ## Reproduce the computer checks
 

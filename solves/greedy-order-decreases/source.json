@@ -5,16 +5,22 @@
     "greedy-order-decreases"
   ],
   "author": "Sarvesh Kapre",
-  "source": "https://github.com/sarveshkapre/discoveries/tree/35e597678e93bb4356223b18993a1b50b83183c4/solves/greedy-order-decreases",
-  "source_date": "2026-12-19",
+  "source": "https://github.com/sarveshkapre/discoveries/tree/b50621535044f475f8e5824868b74b89d3a6508d/solves/greedy-order-decreases",
+  "source_date": "2026-12-20",
   "category": "Additive number theory",
   "verification": "Exact arithmetic and C++20 certificate generation with Python verification. The replay checks 300 and 600 progressions and 12 deliberately corrupted certificates. The eighth-term check also covers 1,850 individual orders.",
   "paper": {
+    "version": "v2",
+    "edition": "Second edition, December 20, 2026",
+    "sha256": "8e36edb5f145966a01bf92f4be5363cf97c9065aca0d675ec05a7c82fcfbd6d3",
+    "url": "https://github.com/sarveshkapre/discoveries/blob/b50621535044f475f8e5824868b74b89d3a6508d/solves/greedy-order-decreases/paper.pdf"
+  },
+  "revision": "b50621535044f475f8e5824868b74b89d3a6508d",
+  "software_kind": "code",
+  "previous_paper": {
     "version": "v1",
     "edition": "Author preprint, December 19, 2026",
     "sha256": "62395fa03a5a4dca4bbc2fad3725725b3f3f211e94305a8947249c207da09f43",
     "url": "https://github.com/sarveshkapre/discoveries/blob/35e597678e93bb4356223b18993a1b50b83183c4/solves/greedy-order-decreases/paper.pdf"
-  },
-  "revision": "35e597678e93bb4356223b18993a1b50b83183c4",
-  "software_kind": "code"
+  }
 }
