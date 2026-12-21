@@ -46,4 +46,6 @@ The core claims in `data/records.json`, [public submissions awaiting review](dat
 
 For a public AI Track preprint, compare the title, byline and manuscript against the archived edition. Add its public abstract URL and the uploaded PDF's SHA-256 to `data/alphaxiv.json` under the paper slug. Omit private uploads and pending submissions. Run `python3 scripts/portfolio.py --site PATH_TO_SITE --write` and repeat without `--write` to check the gallery, report and website. Preserve the original study ID, date, attribution and review status. A mirror adds no discovery or peer-review credit.
 
+For a standalone Zenodo paper outside `solves/`, include its exact `title` and `preprint_doi` alongside the URL and digest. The site check compares the citation and PDF with the manuscript page. Keep software DOIs separate.
+
 For joint papers, confirm the authors’ agreement and preserve byline order. Use a distinct `joint-` key and record the exact PDF URL from the joint bibliography in `source`. Verify externally hosted PDFs against the versioned source before adding their digest. The generator publishes the links in [the edition index](ALPHAXIV.md), the joint bibliography on the site and the report.

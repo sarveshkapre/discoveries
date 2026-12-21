@@ -72,7 +72,7 @@ def software_dois(papers):
     return software
 
 
-def alphaxiv_editions(papers, joint=()):
+def alphaxiv_editions(papers, joint, standalone):
     """Only verified public AI Track pages for the exact archived PDF."""
     links = {}
     rows = {row['url']: row for row in joint}
@@ -106,6 +106,12 @@ def alphaxiv_editions(papers, joint=()):
             elif not re.fullmatch(r'https://hexagonmath[.]org/pdf/[0-9]{4}[.][0-9]+v[0-9]+', source):
                 raise ValueError('Require a pinned external edition')
             rows[source].setdefault('references', []).append(dict(label='alphaXiv AI Track',url=url))
+        elif slug in standalone:
+            # A DOI preprint is cited separately from the solves/ gallery and software deposits.
+            if slug in papers or slug.startswith('joint-') or not re.fullmatch('[a-z0-9-]+', slug):
+                raise ValueError('Invalid standalone slug '+slug)
+            if not re.fullmatch(r'10[.]5281/zenodo[.][0-9]+', entry['preprint_doi']):
+                raise ValueError('Check preprint DOI for '+slug)
         elif slug not in papers:
             raise ValueError('Unknown manuscript '+slug)
         elif entry['sha256'] != sha256((ROOT/'solves'/slug/'paper.pdf').read_bytes()).hexdigest():
@@ -168,7 +174,7 @@ def paper_gallery(md, links, readings):
     return md
 
 
-def report(records, submissions, joint, papers, date, software, alphaxiv, readings):
+def report(records, submissions, joint, papers, date, software, alphaxiv, readings, standalone):
     headings = ['Mathematics and counterexamples','Sequences and community Lean proofs',
                 'Circuit and computational complexity','Cryptography and information theory',
                 'Experiments and engineering']
@@ -228,6 +234,10 @@ small{font-size:.82rem}button{font:inherit;color:var(--link);background:none;bor
         if slug in preprints:
             proof += f' · <a href="{e(preprints[slug])}">Hexagon</a>'
         output.append(f'<li><a href="{url}">{e(title)}</a> · <a href="{BASE}/blob/main/solves/{slug}/paper.pdf">PDF</a>{proof}</li>')
+    for slug, entry in standalone.items():
+        output.append(f'<li><a href="https://sarveshkapre.com/papers/{slug}/">{e(entry["title"])}</a>'
+                      f' · <a href="https://doi.org/{entry["preprint_doi"]}">Zenodo DOI</a>'
+                      f' · <a href="{e(alphaxiv[slug])}">alphaXiv AI Track</a></li>')
     output.append('<li><a href="https://doi.org/10.5281/zenodo.22922">Advanced Security Guard with PIR Sensor for Commercial and Residential Use</a> · Coauthored journal article, 2014</li></ul>')
     output.append(f'<h2 id="joint">Joint manuscripts and verification notes</h2><p>Sunidhi Ashtekar and Sarvesh Kapre · {len(joint)} works listed separately. <a href="{BASE}/blob/main/{JOINT}/README.md">Prior work, proofs and editorial history</a></p><ul>')
     for r in joint:
@@ -254,11 +264,17 @@ def main():
     if f'{len(joint)} coauthored' not in md:
         raise ValueError('Update the joint manuscript count')
     software = software_dois(papers)
-    alphaxiv = alphaxiv_editions(papers, joint)
+    standalone = {slug: v for slug, v in read('data/alphaxiv.json').items() if 'preprint_doi' in v}
+    dois = {'https://doi.org/'+v['preprint_doi'] for v in standalone.values()}
+    cited = {link['url'] for r in records for link in r['links'] if link['label']=='Zenodo preprint'}
+    if len(dois)!=len(standalone) or not dois <= cited or any('source' in v for v in standalone.values()):
+        raise ValueError('Check standalone preprint references against the catalog')
+    alphaxiv = alphaxiv_editions(papers, joint, standalone)
+    all_solo = papers | {slug: v['title'] for slug,v in standalone.items()}
     readings = reading_editions(papers)
-    html=report(records,prs,joint,papers,stamp,software,alphaxiv,readings)
+    html=report(records,prs,joint,papers,stamp,software,alphaxiv,readings,standalone)
     outputs={ROOT/'research-report.html':html, ROOT/'README.md':paper_gallery(md, {s:u for s,u in alphaxiv.items() if s in papers}, readings),
-             ROOT/'ALPHAXIV.md':edition_index(papers, joint, alphaxiv)}
+             ROOT/'ALPHAXIV.md':edition_index(all_solo, joint, alphaxiv)}
     if args.site:
         site=args.site.resolve()
         snapshot=read(site/'content/research-record.json')
@@ -268,6 +284,24 @@ def main():
             if states(snapshot[project])!=states(prs[repo]):
                 raise ValueError('Reconcile public PR snapshot for '+repo+' before release')
         snapshot['checked']=stamp
+        # DOI-only preprints use the same page template as coauthored papers.
+        path = site/'content/manuscript-editions.json'
+        manuscripts = read(path)
+        extras = {m['slug']: m for m in manuscripts if m.get('doi')}
+        if standalone.keys() - extras.keys():
+            raise ValueError('Missing standalone manuscript on site')
+        for slug, m in extras.items():
+            refs = [r for r in m.get('references', []) if r['label'] != 'alphaXiv AI Track']
+            if slug in standalone:
+                entry = standalone[slug]
+                pdf = site/'public/papers'/slug/'paper.pdf'
+                if (m['title'] != entry['title'] or m['doi'] != entry['preprint_doi']
+                        or m['record'] != 'https://doi.org/'+m['doi'] or m['sha256'] != entry['sha256']
+                        or sha256(pdf.read_bytes()).hexdigest() != entry['sha256']):
+                    raise ValueError('Check standalone preprint edition for '+slug)
+                refs.append(dict(label='alphaXiv AI Track',url=alphaxiv[slug]))
+            m['references'] = refs
+        outputs[path] = encode(manuscripts)
         editions = read(site/'content/papers.json')
         if len(editions)!=len(papers) or set(papers)!={p['slug'] for p in editions}:
             raise ValueError('Reconcile site publication list')
@@ -364,7 +398,7 @@ def main():
             p.write_text(content)
         elif not p.exists() or p.read_text()!=content:
             raise ValueError('Out of date: '+p.name)
-    print(f'{len(records)} catalog entries, {len(papers)} manuscripts and {len(joint)} joint works reconciled.')
+    print(f'{len(records)} catalog entries, {len(all_solo)} solo manuscripts and {len(joint)} joint works reconciled.')
 
 
 if __name__=='__main__':

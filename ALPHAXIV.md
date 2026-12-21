@@ -94,6 +94,7 @@ Each link opens the AI Track preprint. The original paper pages retain the proof
 - [Ratio limits for the convolution inverses of the nonprimes and Thue–Morse sequence](https://www.alphaxiv.org/abs/2612.convolution-inverses-ratio-limits) · [Paper and proofs](https://sarveshkapre.com/papers/convolution-ratio-limits/)
 - [Exact thresholds for round-by-round soundness under parallel repetition](https://www.alphaxiv.org/abs/2612.round-by-round-soundness-parallel-repetition) · [Paper and proofs](https://sarveshkapre.com/papers/parallel-repetition/)
 - [Replaying three finite Lean proofs from the PEqualNP archive](https://www.alphaxiv.org/abs/2612.lean-proofs-pequalnp-archive) · [Paper and proofs](https://sarveshkapre.com/papers/pequalnp-batch-proofs/)
+- [The subgroup-order distribution for a randomly reordered binary Golay generator](https://www.alphaxiv.org/abs/2612.golay-subgroup-order-distribution) · [Paper and proofs](https://sarveshkapre.com/papers/golay-generator/)
 
 ## Sunidhi Ashtekar and Sarvesh Kapre
 
