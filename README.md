@@ -1129,7 +1129,7 @@ Preprint v1 · <a href="solves/rainbow-matching-ten/README.md">Lean proofs and v
 <td width="50%" valign="top">
 <a href="solves/greedy-bh-sequences/paper.pdf"><img src="solves/greedy-bh-sequences/preview.png" alt="First page of Eventual quasipolynomiality of the greedy Bₕ sequence" width="480"></a>
 <p><strong><a href="solves/greedy-bh-sequences/paper.pdf">Eventual quasipolynomiality of the greedy Bₕ sequence</a></strong><br>
-Preprint v1 · <a href="solves/greedy-bh-sequences/README.md">Lean proofs and related work</a> · <a href="https://hexagonmath.org/2612.01603v1">Hexagon preprint</a> · <a href="solves/greedy-bh-sequences/reading-2026-12-20.pdf">Reading edition</a> · <a href="https://www.alphaxiv.org/abs/2612.greedy-bh-sequence-quasipolynomiality">alphaXiv AI Track</a></p>
+Preprint v1 · <a href="solves/greedy-bh-sequences/README.md">Lean proofs and related work</a> · <a href="https://hexagonmath.org/2612.01603v1">Hexagon preprint</a> · <a href="solves/greedy-bh-sequences/reading-2026-12-21.pdf">Reading edition</a> · <a href="https://www.alphaxiv.org/abs/2612.greedy-bh-sequence-quasipolynomiality">alphaXiv AI Track</a></p>
 </td>
 <td width="50%" valign="top">
 <p><strong>What the preprint proves</strong></p>
@@ -1178,7 +1178,7 @@ Preprint v2 · Partial result · <a href="solves/nested-cycle-cuts/README.md">Pr
 <td width="50%" valign="top">
 <a href="solves/colored-partition-valuations/paper.pdf"><img src="solves/colored-partition-valuations/preview.png" alt="First page of Odd parts of binary partitions and valuations of four-ary partitions" width="480"></a>
 <p><strong><a href="solves/colored-partition-valuations/paper.pdf">Odd parts of binary partitions and valuations of four-ary partitions</a></strong><br>
-<a href="https://hexagonmath.org/2612.00392v1">Hexagon preprint</a> · <a href="solves/colored-partition-valuations/proof/Solution.lean">Lean</a> · <a href="solves/colored-partition-valuations/reading-2026-12-20.pdf">Reading edition</a> · <a href="https://www.alphaxiv.org/abs/2612.binary-partitions-four-ary-valuations">alphaXiv AI Track</a> · <a href="https://mathworld.wolfram.com/ColoredBase-PowerPartition.html">MathWorld citation</a></p>
+<a href="https://hexagonmath.org/2612.00392v1">Hexagon preprint</a> · <a href="solves/colored-partition-valuations/proof/Solution.lean">Lean</a> · <a href="solves/colored-partition-valuations/reading-2026-12-21.pdf">Reading edition</a> · <a href="https://www.alphaxiv.org/abs/2612.binary-partitions-four-ary-valuations">alphaXiv AI Track</a> · <a href="https://mathworld.wolfram.com/ColoredBase-PowerPartition.html">MathWorld citation</a></p>
 </td>
 <td width="50%" valign="top">
 <a href="solves/exact-dilation-valuations/paper.pdf"><img src="solves/exact-dilation-valuations/preview.png" alt="First page of Exact dilation valuations for colored binary partitions" width="480"></a>
@@ -1190,19 +1190,19 @@ Preprint v2 · Partial result · <a href="solves/nested-cycle-cuts/README.md">Pr
 <td width="50%" valign="top">
 <a href="solves/initial-permutable-words/paper.pdf"><img src="solves/initial-permutable-words/preview.png" alt="First page of Parity and successive ratios of initial-permutable binary words" width="480"></a>
 <p><strong><a href="solves/initial-permutable-words/paper.pdf">Parity and successive ratios of initial-permutable binary words</a></strong><br>
-<a href="https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-29-000003&amp;version=1">Palomar</a> · <a href="solves/initial-permutable-words/proof/Solution.lean">Lean</a> · <a href="solves/initial-permutable-words/reading-2026-12-20.pdf">Reading edition</a> · <a href="https://www.alphaxiv.org/abs/2612.initial-permutable-binary-words">alphaXiv AI Track</a></p>
+<a href="https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-29-000003&amp;version=1">Palomar</a> · <a href="solves/initial-permutable-words/proof/Solution.lean">Lean</a> · <a href="solves/initial-permutable-words/reading-2026-12-21.pdf">Reading edition</a> · <a href="https://www.alphaxiv.org/abs/2612.initial-permutable-binary-words">alphaXiv AI Track</a></p>
 </td>
 <td width="50%" valign="top">
 <a href="solves/eight-positive-roots/paper.pdf"><img src="solves/eight-positive-roots/preview.png" alt="First page of Eight positive roots for a shifted product of two trinomials" width="480"></a>
 <p><strong><a href="solves/eight-positive-roots/paper.pdf">Eight positive roots for a shifted product of two trinomials</a></strong><br>
-<a href="https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-29-000034&amp;version=1">Palomar</a> · <a href="solves/eight-positive-roots/proof/Solution.lean">Lean</a> · <a href="solves/eight-positive-roots/reading-2026-12-20.pdf">Reading edition</a> · <a href="https://www.alphaxiv.org/abs/2612.shifted-trinomial-product-positive-roots">alphaXiv AI Track</a></p>
+<a href="https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-29-000034&amp;version=1">Palomar</a> · <a href="solves/eight-positive-roots/proof/Solution.lean">Lean</a> · <a href="solves/eight-positive-roots/reading-2026-12-21.pdf">Reading edition</a> · <a href="https://www.alphaxiv.org/abs/2612.shifted-trinomial-product-positive-roots">alphaXiv AI Track</a></p>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <a href="solves/trihexagonal-shell/paper.pdf"><img src="solves/trihexagonal-shell/preview.png" alt="First page of Connected shells in the trihexagonal tiling" width="480"></a>
 <p><strong><a href="solves/trihexagonal-shell/paper.pdf">Connected shells in the trihexagonal tiling</a></strong><br>
-<a href="solves/trihexagonal-shell/enclosure.svg">Construction</a> · <a href="solves/trihexagonal-shell/Shell.lean">Lean witness</a> · <a href="solves/trihexagonal-shell/reading-2026-12-20.pdf">Reading edition</a> · <a href="https://www.alphaxiv.org/abs/2612.connected-shells-trihexagonal-tiling">alphaXiv AI Track</a></p>
+<a href="solves/trihexagonal-shell/enclosure.svg">Construction</a> · <a href="solves/trihexagonal-shell/Shell.lean">Lean witness</a> · <a href="solves/trihexagonal-shell/reading-2026-12-21.pdf">Reading edition</a> · <a href="https://www.alphaxiv.org/abs/2612.connected-shells-trihexagonal-tiling">alphaXiv AI Track</a></p>
 </td>
 <td width="50%" valign="top">
 <a href="solves/csirmaz-duality/paper.pdf"><img src="solves/csirmaz-duality/preview.png" alt="First page of Duality can increase the complexity of perfect secret sharing" width="480"></a>
