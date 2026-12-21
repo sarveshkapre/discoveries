@@ -163,16 +163,22 @@ def reading_editions(papers):
     return copies
 
 
-def paper_gallery(md, links, readings):
+def paper_gallery(md, links, readings, preprints):
     md = re.sub(r' · <a href="solves/[a-z0-9-]+/reading-[0-9-]+[.]pdf">Reading edition</a>', '', md)
     # Keep all existing links, captions and credited work in each gallery cell.
     md = re.sub(r' · <a href="https://www[.]alphaxiv[.]org/abs/[^"]+">alphaXiv AI Track</a>', '', md)
-    for slug in sorted(links.keys() | readings.keys()):
+    for slug in sorted(links.keys() | readings.keys() | preprints.keys()):
         start = md.index(f'<img src="solves/{slug}/preview.png"')
         end = md.index('</p>', start)
         if end > md.index('</td>', start):
             raise ValueError('Check gallery cell for '+slug)
         extra = ''
+        # One older entry uses its Hexagon preprint as the primary link.
+        existing = re.findall(r'<a href="(https://hexagonmath[.]org/[^"]+)">', md[start:end])
+        if existing and existing != [preprints.get(slug)]:
+            raise ValueError('Reconcile Hexagon gallery link for '+slug)
+        if slug in preprints and not existing:
+            extra += f' · <a href="{e(preprints[slug])}">Hexagon preprint</a>'
         if slug in readings:
             extra += f' · <a href="{e(readings[slug])}">Reading edition</a>'
         if slug in links:
@@ -181,7 +187,7 @@ def paper_gallery(md, links, readings):
     return md
 
 
-def report(records, submissions, joint, papers, date, software, alphaxiv, readings, standalone):
+def report(records, submissions, joint, papers, date, software, alphaxiv, readings, standalone, preprints):
     headings = ['Mathematics and counterexamples','Sequences and community Lean proofs',
                 'Circuit and computational complexity','Cryptography and information theory',
                 'Experiments and engineering']
@@ -222,7 +228,6 @@ small{font-size:.82rem}button{font:inherit;color:var(--link);background:none;bor
             output.append(f'<li id="{rid}"><a href="{BASE}/blob/main/catalog/records/{rid}.md">{e(r["title"])}</a> — {e(r["result"])} <small>{meta}</small></li>')
         output.append('</ul></section>')
     output.append('<h2 id="papers">Papers and research notes</h2><ul>')
-    preprints = read('data/preprints.json')
     for slug,title in papers.items():
         url = f'https://sarveshkapre.com/papers/{slug}/'
         source = ROOT / 'solves' / slug / 'source.json'
@@ -279,8 +284,13 @@ def main():
     alphaxiv = alphaxiv_editions(papers, joint, standalone)
     all_solo = papers | {slug: v['title'] for slug,v in standalone.items()}
     readings = reading_editions(papers)
-    html=report(records,prs,joint,papers,stamp,software,alphaxiv,readings,standalone)
-    outputs={ROOT/'research-report.html':html, ROOT/'README.md':paper_gallery(md, {s:u for s,u in alphaxiv.items() if s in papers}, readings),
+    preprints = read('data/preprints.json')
+    if (preprints.keys() - papers.keys() or
+            any(not re.fullmatch(r'https://hexagonmath[.]org/\d{4}[.]\d{5}v[1-9]\d*', u) for u in preprints.values()) or
+            len({u.rsplit('v', 1)[0] for u in preprints.values()}) != len(preprints)):
+        raise ValueError('Check Hexagon paper identifiers and versions')
+    html=report(records,prs,joint,papers,stamp,software,alphaxiv,readings,standalone,preprints)
+    outputs={ROOT/'research-report.html':html, ROOT/'README.md':paper_gallery(md, {s:u for s,u in alphaxiv.items() if s in papers}, readings, preprints),
              ROOT/'ALPHAXIV.md':edition_index(all_solo, joint, alphaxiv)}
     if args.site:
         site=args.site.resolve()
@@ -312,11 +322,13 @@ def main():
         editions = read(site/'content/papers.json')
         if len(editions)!=len(papers) or set(papers)!={p['slug'] for p in editions}:
             raise ValueError('Reconcile site publication list')
-        if {r['slug']: r['hexagon'] for r in editions if r.get('hexagon')} != read('data/preprints.json'):
-            raise ValueError('Reconcile public preprints with the paper index')
         registry = {r['url']: r for r in read(site/'content/contribution-registry.json')}
         for paper in editions:
             slug=paper['slug']
+            if paper.get('hexagon') and paper['hexagon'] != preprints.get(slug):
+                raise ValueError('Reconcile Hexagon version for '+slug)
+            if slug in preprints:
+                paper['hexagon'] = preprints[slug]
             proof = read(f'solves/{slug}/source.json').get('registry')
             if proof or paper.get('palomar'):
                 # A URL somewhere in the report cannot establish which paper it verifies.
