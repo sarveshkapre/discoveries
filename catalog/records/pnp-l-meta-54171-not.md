@@ -8,6 +8,8 @@ Circuit complexity · 2026-11-28 · Closed attempt
 
 **Verification.** Closed without merge.
 
+**Community update.** PEqualNP withdrew the original question after accepting L-meta-60613, a separate proof that 9 gates do not suffice for this mask. [PEqualNP record](<https://pequalnp.com/desk/row?gap=L-meta-60613>) · [Checked Lean source](<https://github.com/open-goat/pequalnp-proofs/blob/4db4bf951404b36631eab8311508cfb712268273/lean/PEqualNP/Outside/L_meta_60613.lean>)
+
 **AI assistance.** The catalog has no result-specific disclosure.
 
 ## Sources

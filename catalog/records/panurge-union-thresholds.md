@@ -8,6 +8,8 @@ Combinatorics · 2026-12-20 · Formal proof
 
 **Verification.** Joint preprint with a Lean proof of the finite threshold theorem.
 
+**Community update.** Cameron-Lyons refuted the formal claim that for every c ≥ 1 a single polynomial works at every k. The joint results cover c = 6 and specified families for sufficiently large k. Review of the statement and novelty is pending. [Left to Solve](<https://lefttosolve.com/p/mo-233319>) · [Formal refutation](<https://lefttosolve.com/r/84004#proofs/mo-233319.lean>)
+
 **Method and credit.** Sunidhi Ashtekar and Sarvesh Kapre. A graph of missing pairs gives the bound for six. Counting extensions of faces gives the exact higher-rank result. Lean verifies minimality and sharpness for finite families. The paper treats the reduction from arbitrary ground sets in prose.
 
 ## Sources

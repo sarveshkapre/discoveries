@@ -506,20 +506,20 @@ Dates follow the public contribution records. Pull-request opening and merge dat
 - [A nine-gate lower-bound certificate for mask 291833](<records/pnp-l-meta-54233-not.md>) · Closed without merge
 - [A nine-gate lower-bound certificate for mask 291827](<records/pnp-l-meta-54231-not.md>) · Closed without merge
 - [A nine-gate lower-bound certificate for mask 275453](<records/pnp-l-meta-54183-not.md>) · Closed without merge
-- [A nine-gate lower-bound certificate for mask 841063](<records/pnp-l-meta-53543-not.md>) · Closed without merge
+- [An eleven-gate lower-bound certificate for mask 841063](<records/pnp-l-meta-53543-not.md>) · Closed without merge
 - [A nine-gate lower-bound certificate for mask 275447](<records/pnp-l-meta-54182-not.md>) · Closed without merge
-- [A nine-gate lower-bound certificate for mask 1965055](<records/pnp-l-meta-54128-not.md>) · Closed without merge
-- [A nine-gate lower-bound certificate for mask 1947647](<records/pnp-l-meta-54123-not.md>) · Closed without merge
-- [A nine-gate lower-bound certificate for mask 1939455](<records/pnp-l-meta-54120-not.md>) · Closed without merge
-- [A nine-gate lower-bound certificate for mask 275391](<records/pnp-l-meta-54179-not.md>) · Closed without merge
-- [A nine-gate lower-bound certificate for mask 271359](<records/pnp-l-meta-54159-not.md>) · Closed without merge
-- [A nine-gate lower-bound certificate for mask 1898495](<records/pnp-l-meta-54116-not.md>) · Closed without merge
-- [A nine-gate lower-bound certificate for mask 270847](<records/pnp-l-meta-54149-not.md>) · Closed without merge
-- [A nine-gate lower-bound certificate for mask 807935](<records/pnp-l-meta-54290-not.md>) · Closed without merge
-- [A nine-gate lower-bound certificate for mask 4028415](<records/pnp-l-meta-54132-not.md>) · Closed without merge
-- [A nine-gate lower-bound certificate for mask 1964015](<records/pnp-l-meta-54127-not.md>) · Closed without merge
-- [A nine-gate lower-bound certificate for mask 1897967](<records/pnp-l-meta-54115-not.md>) · Closed without merge
-- [A nine-gate lower-bound certificate for mask 274879](<records/pnp-l-meta-54169-not.md>) · Closed without merge
+- [An eight-gate lower-bound certificate for mask 1965055](<records/pnp-l-meta-54128-not.md>) · Closed without merge
+- [An eight-gate lower-bound certificate for mask 1947647](<records/pnp-l-meta-54123-not.md>) · Closed without merge
+- [An eight-gate lower-bound certificate for mask 1939455](<records/pnp-l-meta-54120-not.md>) · Closed without merge
+- [An eight-gate lower-bound certificate for mask 275391](<records/pnp-l-meta-54179-not.md>) · Closed without merge
+- [An eight-gate lower-bound certificate for mask 271359](<records/pnp-l-meta-54159-not.md>) · Closed without merge
+- [A seven-gate lower-bound certificate for mask 1898495](<records/pnp-l-meta-54116-not.md>) · Closed without merge
+- [A seven-gate lower-bound certificate for mask 270847](<records/pnp-l-meta-54149-not.md>) · Closed without merge
+- [An eight-gate lower-bound certificate for mask 807935](<records/pnp-l-meta-54290-not.md>) · Closed without merge
+- [An eight-gate lower-bound certificate for mask 4028415](<records/pnp-l-meta-54132-not.md>) · Closed without merge
+- [An eight-gate lower-bound certificate for mask 1964015](<records/pnp-l-meta-54127-not.md>) · Closed without merge
+- [An eight-gate lower-bound certificate for mask 1897967](<records/pnp-l-meta-54115-not.md>) · Closed without merge
+- [A seven-gate lower-bound certificate for mask 274879](<records/pnp-l-meta-54169-not.md>) · Closed without merge
 - [A 12-gate circuit for mask 327102](<records/pnp-l-meta-54451.md>) · Merged proof
 - [A 12-gate circuit for mask 904188](<records/pnp-l-meta-54513.md>) · Merged proof
 - [A monotone circuit for the graph in L-meta-52186](<records/pnp-l-meta-52186.md>) · Merged proof

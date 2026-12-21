@@ -8,6 +8,8 @@ After normalization, the terms increase from index two. The two end terms of the
 
 The [note (TeX)](paper.tex) proves Hanna’s mod-three conjectures for A396846 and [A397245](https://oeis.org/A397245). The first sequence is 1 at powers of three and 0 elsewhere. A397245 is 2 exactly when the index plus two is a sum of distinct powers of three. [Congruences.lean](Congruences.lean) verifies both stated conjectures for the original integer recurrence, with no index bound. The note also classifies when A397245 is 0 or 1. The [finite checker](check_congruences.py) checks the full classifications through 4,096; it is not used by either Lean proof.
 
+For A397245, [Volkopat’s earlier Lean proof](https://github.com/lefttosolve2/open-math-agents/pull/33222) covers both nonzero residues. [Left to Solve](https://lefttosolve.com/p/oeis-a397245) classifies it as a known result. The residue-two proof here is a separate formalization.
+
 The previously formalized mod-eight result is due to [TrureTuring](https://www.trureturing.org/research/oeis-a396846-logarithmic-quarter-normalization-mod-eight/) and is not claimed here.
 
 ## Replay the proof

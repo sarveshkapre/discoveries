@@ -8,6 +8,8 @@ Number theory · 2026-12-13 · Research result
 
 **Verification.** Lean-checked. Lean checks the increasing enumeration, the periodic rational coefficients and the nonzero coefficient on the oldest term. The order is prescribed. Minimality is a separate question.
 
+**Community update.** Left to Solve flagged the earlier proof by caa1982 as a mismatch with the question. It handles m = 5. This work addresses every nonsquare m ≥ 2. [Left to Solve](<https://lefttosolve.com/p/oeis-a081097>) · [Lean proof](<https://github.com/lefttosolve2/open-math-agents/pull/76426>)
+
 **Method and credit.** Benoit Cloitre posed the question. The earlier formal proof by caa1982 treats the explicit formulas for m = 5. Here the coefficients are rational and periodic in the index. Sarvesh Kapre directed this study. OpenAI Codex assisted with the mathematics, wrote the formal proofs and code, and drafted the manuscript.
 
 **In this archive.** [Periodic recurrences for Cloitre’s floor equation](<../../solves/cloitre-floor-recurrences/>)

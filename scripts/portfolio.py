@@ -194,7 +194,7 @@ def paper_gallery(md, links, readings, preprints, citations):
     return md
 
 
-def report(records, submissions, joint, papers, date, software, alphaxiv, readings, standalone, preprints, citations):
+def report(records, submissions, joint, papers, date, software, alphaxiv, readings, standalone, preprints, citations, credits):
     headings = ['Mathematics and counterexamples','Sequences and community Lean proofs',
                 'Circuit and computational complexity','Cryptography and information theory',
                 'Experiments and engineering']
@@ -218,7 +218,8 @@ small{font-size:.82rem}button{font:inherit;color:var(--link);background:none;bor
 <main id="top"><button type="button" onclick="const root=document.documentElement;root.dataset.theme=root.dataset.theme==='dark'?'light':'dark';try{localStorage.setItem('sarvesh-color-scheme',root.dataset.theme)}catch{}">Light / Dark</button>
 <a href="https://sarveshkapre.com/">Sarvesh Kapre</a><h1>Research contributions</h1>''',
         f'<p>{date} · {len(records)} catalog records · {sum(counts.values())} community PRs ({counts["merged"]} merged, {counts["open"]} open, {counts["closed"]} closed without merge).</p>',
-        '<p>Each title opens the question, attribution and review status. Where only the original sources are linked, the checks are author-reported. Several records can address one problem. A partial reduction leaves the general question open.</p>',
+        '<p>Each title opens the question, attribution and review status. Where only the original sources are linked, the checks are author-reported. Community updates describe the wider problem. The status beside each entry applies to Kapre’s contribution.</p>',
+        f'<p>{e(credits["summary"])} <a href="{e(credits["url"])}">Proof credits ({e(credits["date"])})</a></p>',
         '<nav>'+''.join(f'<a href="#group-{i}">{h}</a>' for i,h in enumerate(headings))+
         f'<a href="#papers">Papers</a><a href="#joint">Joint manuscripts</a><a href="{BASE}/pulls">Pending repository work</a></nav>']
     for i,h in enumerate(headings):
@@ -232,7 +233,11 @@ small{font-size:.82rem}button{font:inherit;color:var(--link);background:none;bor
             links.extend(f'<a href="{e(l["url"])}">{e(l["label"])}</a>' for l in r['links']
                          if l['label'].startswith('Palomar') and l['url'].startswith('https://palomar-registry.org/entry.html?'))
             meta = ' · '.join([e(r['kind']),e(r['status']),*links])
-            output.append(f'<li id="{rid}"><a href="{BASE}/blob/main/catalog/records/{rid}.md">{e(r["title"])}</a> — {e(r["result"])} <small>{meta}</small></li>')
+            update = ''
+            if follow := r.get('followUp'):
+                sources = ' · '.join(f'<a href="{e(l["url"])}">{e(l["label"])}</a>' for l in follow['links'])
+                update = f'<br><small><strong>Community update.</strong> {e(follow["text"])} {sources}</small>'
+            output.append(f'<li id="{rid}"><a href="{BASE}/blob/main/catalog/records/{rid}.md">{e(r["title"])}</a> — {e(r["result"])} <small>{meta}</small>{update}</li>')
         output.append('</ul></section>')
     output.append('<h2 id="papers">Papers and research notes</h2><ul>')
     for slug,title in papers.items():
@@ -275,7 +280,11 @@ def main():
     args=parser.parse_args()
     records=read('data/records.json')+read('data/open-submissions.json')
     prs=read('data/submissions.json')
-    stamp=read('upstream.json')['as_of']
+    upstream=read('upstream.json')
+    stamp=upstream['as_of']
+    credits=upstream['left_to_solve']
+    if credits['url'] != 'https://lefttosolve.com/a/sarveshkapre' or credits['date'] > stamp:
+        raise ValueError('Check the dated Left to Solve profile')
     joint=joint_index()
     md=(ROOT/'README.md').read_text()
     figures=re.findall(r'<img src="solves/([^/]+)/preview.png" alt="First page of ([^"]+)"',md)
@@ -302,7 +311,7 @@ def main():
     if (citations.keys() - preprints.keys() or
             any(not re.fullmatch(r'https://mathworld[.]wolfram[.]com/[A-Za-z-]+[.]html', u) for u in citations.values())):
         raise ValueError('Check MathWorld citations against the public preprints')
-    html=report(records,prs,joint,papers,stamp,software,alphaxiv,readings,standalone,preprints,citations)
+    html=report(records,prs,joint,papers,stamp,software,alphaxiv,readings,standalone,preprints,citations,credits)
     outputs={ROOT/'research-report.html':html, ROOT/'README.md':paper_gallery(md, {s:u for s,u in alphaxiv.items() if s in papers}, readings, preprints, citations),
              ROOT/'ALPHAXIV.md':edition_index(all_solo, joint, alphaxiv)}
     if args.site:
@@ -314,6 +323,7 @@ def main():
             if states(snapshot[project])!=states(prs[repo]):
                 raise ValueError('Reconcile public PR snapshot for '+repo+' before release')
         snapshot['checked']=stamp
+        outputs[site/'content/left-to-solve.json']=encode(credits)
         # DOI-only preprints use the same page template as coauthored papers.
         path = site/'content/manuscript-editions.json'
         manuscripts = read(path)
@@ -411,6 +421,8 @@ def main():
             prev=existing.get(key,{})
             r=canonical[key]
             row={**prev,**r}
+            if 'followUp' not in r:
+                row.pop('followUp',None)
             # Preserve landing pages, inline links and local display labels.
             links={l['url']:l for l in prev.get('links',[])}
             for link in r['links']:

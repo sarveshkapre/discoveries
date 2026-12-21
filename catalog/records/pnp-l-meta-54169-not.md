@@ -1,12 +1,14 @@
-# A nine-gate lower-bound certificate for mask 274879
+# A seven-gate lower-bound certificate for mask 274879
 
 Circuit complexity · 2026-11-28 · Closed attempt
 
-**Question.** Can a circuit with at most nine AND/OR gates compute this mask on the 24 promised row–column inputs?
+**Question.** Can a circuit with at most seven AND/OR gates compute this mask on the 24 promised row–column inputs?
 
-**Result.** The submission reports that the posted mask 274879 requires more than nine AND/OR gates, using a finite separating-pair search.
+**Result.** The submission reports that the posted mask 274879 requires more than seven AND/OR gates, using a finite separating-pair search.
 
 **Verification.** Closed without merge.
+
+**Community update.** PEqualNP withdrew the original question after accepting L-meta-60857, a separate proof that 7 gates do not suffice for this mask. [PEqualNP record](<https://pequalnp.com/desk/row?gap=L-meta-60857>) · [Checked Lean source](<https://github.com/open-goat/pequalnp-proofs/blob/4db4bf951404b36631eab8311508cfb712268273/lean/PEqualNP/Outside/L_meta_60857.lean>)
 
 **AI assistance.** The catalog has no result-specific disclosure.
 

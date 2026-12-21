@@ -93,20 +93,20 @@
 | [#60595](<https://github.com/open-goat/pequalnp-proofs/pull/60595>) L-meta-54233-not | closed | [A nine-gate lower-bound certificate for mask 291833](<records/pnp-l-meta-54233-not.md>) |
 | [#60589](<https://github.com/open-goat/pequalnp-proofs/pull/60589>) L-meta-54231-not | closed | [A nine-gate lower-bound certificate for mask 291827](<records/pnp-l-meta-54231-not.md>) |
 | [#60584](<https://github.com/open-goat/pequalnp-proofs/pull/60584>) L-meta-54183-not | closed | [A nine-gate lower-bound certificate for mask 275453](<records/pnp-l-meta-54183-not.md>) |
-| [#60582](<https://github.com/open-goat/pequalnp-proofs/pull/60582>) L-meta-53543-not | closed | [A nine-gate lower-bound certificate for mask 841063](<records/pnp-l-meta-53543-not.md>) |
+| [#60582](<https://github.com/open-goat/pequalnp-proofs/pull/60582>) L-meta-53543-not | closed | [An eleven-gate lower-bound certificate for mask 841063](<records/pnp-l-meta-53543-not.md>) |
 | [#60563](<https://github.com/open-goat/pequalnp-proofs/pull/60563>) L-meta-54182-not | closed | [A nine-gate lower-bound certificate for mask 275447](<records/pnp-l-meta-54182-not.md>) |
-| [#60560](<https://github.com/open-goat/pequalnp-proofs/pull/60560>) L-meta-54128-not | closed | [A nine-gate lower-bound certificate for mask 1965055](<records/pnp-l-meta-54128-not.md>) |
-| [#60532](<https://github.com/open-goat/pequalnp-proofs/pull/60532>) L-meta-54123-not | closed | [A nine-gate lower-bound certificate for mask 1947647](<records/pnp-l-meta-54123-not.md>) |
-| [#60529](<https://github.com/open-goat/pequalnp-proofs/pull/60529>) L-meta-54120-not | closed | [A nine-gate lower-bound certificate for mask 1939455](<records/pnp-l-meta-54120-not.md>) |
-| [#60515](<https://github.com/open-goat/pequalnp-proofs/pull/60515>) L-meta-54179-not | closed | [A nine-gate lower-bound certificate for mask 275391](<records/pnp-l-meta-54179-not.md>) |
-| [#60511](<https://github.com/open-goat/pequalnp-proofs/pull/60511>) L-meta-54159-not | closed | [A nine-gate lower-bound certificate for mask 271359](<records/pnp-l-meta-54159-not.md>) |
-| [#60499](<https://github.com/open-goat/pequalnp-proofs/pull/60499>) L-meta-54116-not | closed | [A nine-gate lower-bound certificate for mask 1898495](<records/pnp-l-meta-54116-not.md>) |
-| [#60495](<https://github.com/open-goat/pequalnp-proofs/pull/60495>) L-meta-54149-not | closed | [A nine-gate lower-bound certificate for mask 270847](<records/pnp-l-meta-54149-not.md>) |
-| [#60468](<https://github.com/open-goat/pequalnp-proofs/pull/60468>) L-meta-54290-not | closed | [A nine-gate lower-bound certificate for mask 807935](<records/pnp-l-meta-54290-not.md>) |
-| [#60464](<https://github.com/open-goat/pequalnp-proofs/pull/60464>) L-meta-54132-not | closed | [A nine-gate lower-bound certificate for mask 4028415](<records/pnp-l-meta-54132-not.md>) |
-| [#60453](<https://github.com/open-goat/pequalnp-proofs/pull/60453>) L-meta-54127-not | closed | [A nine-gate lower-bound certificate for mask 1964015](<records/pnp-l-meta-54127-not.md>) |
-| [#60394](<https://github.com/open-goat/pequalnp-proofs/pull/60394>) L-meta-54115-not | closed | [A nine-gate lower-bound certificate for mask 1897967](<records/pnp-l-meta-54115-not.md>) |
-| [#60335](<https://github.com/open-goat/pequalnp-proofs/pull/60335>) L-meta-54169-not | closed | [A nine-gate lower-bound certificate for mask 274879](<records/pnp-l-meta-54169-not.md>) |
+| [#60560](<https://github.com/open-goat/pequalnp-proofs/pull/60560>) L-meta-54128-not | closed | [An eight-gate lower-bound certificate for mask 1965055](<records/pnp-l-meta-54128-not.md>) |
+| [#60532](<https://github.com/open-goat/pequalnp-proofs/pull/60532>) L-meta-54123-not | closed | [An eight-gate lower-bound certificate for mask 1947647](<records/pnp-l-meta-54123-not.md>) |
+| [#60529](<https://github.com/open-goat/pequalnp-proofs/pull/60529>) L-meta-54120-not | closed | [An eight-gate lower-bound certificate for mask 1939455](<records/pnp-l-meta-54120-not.md>) |
+| [#60515](<https://github.com/open-goat/pequalnp-proofs/pull/60515>) L-meta-54179-not | closed | [An eight-gate lower-bound certificate for mask 275391](<records/pnp-l-meta-54179-not.md>) |
+| [#60511](<https://github.com/open-goat/pequalnp-proofs/pull/60511>) L-meta-54159-not | closed | [An eight-gate lower-bound certificate for mask 271359](<records/pnp-l-meta-54159-not.md>) |
+| [#60499](<https://github.com/open-goat/pequalnp-proofs/pull/60499>) L-meta-54116-not | closed | [A seven-gate lower-bound certificate for mask 1898495](<records/pnp-l-meta-54116-not.md>) |
+| [#60495](<https://github.com/open-goat/pequalnp-proofs/pull/60495>) L-meta-54149-not | closed | [A seven-gate lower-bound certificate for mask 270847](<records/pnp-l-meta-54149-not.md>) |
+| [#60468](<https://github.com/open-goat/pequalnp-proofs/pull/60468>) L-meta-54290-not | closed | [An eight-gate lower-bound certificate for mask 807935](<records/pnp-l-meta-54290-not.md>) |
+| [#60464](<https://github.com/open-goat/pequalnp-proofs/pull/60464>) L-meta-54132-not | closed | [An eight-gate lower-bound certificate for mask 4028415](<records/pnp-l-meta-54132-not.md>) |
+| [#60453](<https://github.com/open-goat/pequalnp-proofs/pull/60453>) L-meta-54127-not | closed | [An eight-gate lower-bound certificate for mask 1964015](<records/pnp-l-meta-54127-not.md>) |
+| [#60394](<https://github.com/open-goat/pequalnp-proofs/pull/60394>) L-meta-54115-not | closed | [An eight-gate lower-bound certificate for mask 1897967](<records/pnp-l-meta-54115-not.md>) |
+| [#60335](<https://github.com/open-goat/pequalnp-proofs/pull/60335>) L-meta-54169-not | closed | [A seven-gate lower-bound certificate for mask 274879](<records/pnp-l-meta-54169-not.md>) |
 | [#59414](<https://github.com/open-goat/pequalnp-proofs/pull/59414>) L-meta-54451 | merged | [A 12-gate circuit for mask 327102](<records/pnp-l-meta-54451.md>) · [Archived Lean](<../community/small-circuits/59414/>) |
 | [#59183](<https://github.com/open-goat/pequalnp-proofs/pull/59183>) L-meta-54513 | merged | [A 12-gate circuit for mask 904188](<records/pnp-l-meta-54513.md>) · [Archived Lean](<../community/small-circuits/59183/>) |
 | [#57097](<https://github.com/open-goat/pequalnp-proofs/pull/57097>) L-meta-52186 | merged | [A monotone circuit for the graph in L-meta-52186](<records/pnp-l-meta-52186.md>) · [Archived Lean](<../community/small-circuits/57097/>) |

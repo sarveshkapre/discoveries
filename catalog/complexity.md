@@ -13,7 +13,7 @@
 
 ## Closed attempt
 
-- [A nine-gate lower-bound certificate for mask 807935](<records/pnp-l-meta-54290-not.md>) · Closed without merge · 2026-11-28
+- [An eight-gate lower-bound certificate for mask 807935](<records/pnp-l-meta-54290-not.md>) · Closed without merge · 2026-11-28
 - [A nine-gate lower-bound certificate for mask 292587](<records/pnp-l-meta-54237-not.md>) · Closed without merge · 2026-11-28
 - [A nine-gate lower-bound certificate for mask 292463](<records/pnp-l-meta-54235-not.md>) · Closed without merge · 2026-11-28
 - [A nine-gate lower-bound certificate for mask 291833](<records/pnp-l-meta-54233-not.md>) · Closed without merge · 2026-11-28
@@ -21,21 +21,21 @@
 - [A nine-gate lower-bound certificate for mask 275453](<records/pnp-l-meta-54183-not.md>) · Closed without merge · 2026-11-28
 - [A nine-gate lower-bound certificate for mask 275447](<records/pnp-l-meta-54182-not.md>) · Closed without merge · 2026-11-28
 - [A nine-gate lower-bound certificate for mask 275443](<records/pnp-l-meta-54180-not.md>) · Closed without merge · 2026-11-28
-- [A nine-gate lower-bound certificate for mask 275391](<records/pnp-l-meta-54179-not.md>) · Closed without merge · 2026-11-28
+- [An eight-gate lower-bound certificate for mask 275391](<records/pnp-l-meta-54179-not.md>) · Closed without merge · 2026-11-28
 - [A nine-gate lower-bound certificate for mask 274941](<records/pnp-l-meta-54172-not.md>) · Closed without merge · 2026-11-28
 - [A nine-gate lower-bound certificate for mask 274939](<records/pnp-l-meta-54171-not.md>) · Closed without merge · 2026-11-28
-- [A nine-gate lower-bound certificate for mask 274879](<records/pnp-l-meta-54169-not.md>) · Closed without merge · 2026-11-28
-- [A nine-gate lower-bound certificate for mask 271359](<records/pnp-l-meta-54159-not.md>) · Closed without merge · 2026-11-28
-- [A nine-gate lower-bound certificate for mask 270847](<records/pnp-l-meta-54149-not.md>) · Closed without merge · 2026-11-28
-- [A nine-gate lower-bound certificate for mask 4028415](<records/pnp-l-meta-54132-not.md>) · Closed without merge · 2026-11-28
-- [A nine-gate lower-bound certificate for mask 1965055](<records/pnp-l-meta-54128-not.md>) · Closed without merge · 2026-11-28
-- [A nine-gate lower-bound certificate for mask 1964015](<records/pnp-l-meta-54127-not.md>) · Closed without merge · 2026-11-28
-- [A nine-gate lower-bound certificate for mask 1947647](<records/pnp-l-meta-54123-not.md>) · Closed without merge · 2026-11-28
-- [A nine-gate lower-bound certificate for mask 1939455](<records/pnp-l-meta-54120-not.md>) · Closed without merge · 2026-11-28
-- [A nine-gate lower-bound certificate for mask 1898495](<records/pnp-l-meta-54116-not.md>) · Closed without merge · 2026-11-28
-- [A nine-gate lower-bound certificate for mask 1897967](<records/pnp-l-meta-54115-not.md>) · Closed without merge · 2026-11-28
+- [A seven-gate lower-bound certificate for mask 274879](<records/pnp-l-meta-54169-not.md>) · Closed without merge · 2026-11-28
+- [An eight-gate lower-bound certificate for mask 271359](<records/pnp-l-meta-54159-not.md>) · Closed without merge · 2026-11-28
+- [A seven-gate lower-bound certificate for mask 270847](<records/pnp-l-meta-54149-not.md>) · Closed without merge · 2026-11-28
+- [An eight-gate lower-bound certificate for mask 4028415](<records/pnp-l-meta-54132-not.md>) · Closed without merge · 2026-11-28
+- [An eight-gate lower-bound certificate for mask 1965055](<records/pnp-l-meta-54128-not.md>) · Closed without merge · 2026-11-28
+- [An eight-gate lower-bound certificate for mask 1964015](<records/pnp-l-meta-54127-not.md>) · Closed without merge · 2026-11-28
+- [An eight-gate lower-bound certificate for mask 1947647](<records/pnp-l-meta-54123-not.md>) · Closed without merge · 2026-11-28
+- [An eight-gate lower-bound certificate for mask 1939455](<records/pnp-l-meta-54120-not.md>) · Closed without merge · 2026-11-28
+- [A seven-gate lower-bound certificate for mask 1898495](<records/pnp-l-meta-54116-not.md>) · Closed without merge · 2026-11-28
+- [An eight-gate lower-bound certificate for mask 1897967](<records/pnp-l-meta-54115-not.md>) · Closed without merge · 2026-11-28
 - [A nine-gate lower-bound certificate for mask 1881319](<records/pnp-l-meta-54107-not.md>) · Closed without merge · 2026-11-28
-- [A nine-gate lower-bound certificate for mask 841063](<records/pnp-l-meta-53543-not.md>) · Closed without merge · 2026-11-28
+- [An eleven-gate lower-bound certificate for mask 841063](<records/pnp-l-meta-53543-not.md>) · Closed without merge · 2026-11-28
 - [A monotone replacement for L-meta-46904](<records/pnp-l-meta-46904.md>) · Closed without merge · 2026-11-28
 - [A monotone replacement for L-meta-36953](<records/pnp-l-meta-36953.md>) · Closed without merge · 2026-11-28
 
