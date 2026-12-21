@@ -8,6 +8,8 @@ Circuit complexity · 2026-11-28 · Closed attempt
 
 **Verification.** Closed without merge.
 
+**Community update.** PEqualNP lists a checked Lean proof of the monotone replacement statement for L-meta-36953. Kapre’s PR closed without merging. [PEqualNP record](<https://pequalnp.com/desk/row?gap=L-meta-36953>) · [Checked Lean source](<https://github.com/open-goat/pequalnp-proofs/blob/4db4bf951404b36631eab8311508cfb712268273/lean/PEqualNP/Outside/L_meta_36953.lean>)
+
 **AI assistance.** The catalog has no result-specific disclosure.
 
 ## Sources

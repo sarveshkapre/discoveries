@@ -1,12 +1,14 @@
 # The residue two in A397245
 
-Integer sequences · 2026-12-06 · Formal proof
+Integer sequences · 2026-12-06 · Formalization
 
 **Question.** When does the companion sequence have residue two modulo three?
 
 **Result.** A397245(n) ≡ 2 (mod 3) exactly when n + 2 = 3ᵃ + 3ᵇ for nonnegative integers a < b.
 
 **Verification.** Lean-checked criterion for residue two. The full classification of all residues has a separate written argument and a finite check through 4,096.
+
+**Community update.** Volkopat’s earlier Lean proof covers both nonzero residues. Left to Solve classifies it as a known result. Kapre separately formalized the residue-two case. [Left to Solve](<https://lefttosolve.com/p/oeis-a397245>) · [Lean proof](<https://github.com/lefttosolve2/open-math-agents/pull/33222>)
 
 **Method and credit.** Sarvesh Kapre directed the research. OpenAI Codex assisted with the reasoning, implementation and checks. The linked revision records dependencies and prior work.
 

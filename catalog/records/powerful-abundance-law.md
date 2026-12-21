@@ -8,6 +8,8 @@ Number theory · 2026-12-13 · Quantitative refinement
 
 **Verification.** Computer-assisted proof. Lean verifies the parametrization, counts, limiting squarefree weights and an antichain bound. The limiting law and tail estimates use written proofs. Two programs check the arithmetic.
 
+**Community update.** Left to Solve credits JohannesDav with the reviewed density proof in the interval [0.507, 0.508). This work narrows the interval. [Left to Solve](<https://lefttosolve.com/p/oeis-a363170>) · [Lean proof](<https://github.com/lefttosolve2/open-math-agents/pull/161300>)
+
 **Method and credit.** Amiram Eldar posed the density question. SudharsanAnimations formalized the statement. JohannesDav’s earlier submission reports an interval within the conjectured range. The interval here has about one hundredth of that width. Existence also follows from classical distribution criteria. Priority of the tighter bound is unverified. Sarvesh Kapre directed the study. OpenAI Codex developed the arguments and computations, wrote the Lean proofs and drafted the manuscript.
 
 **In this archive.** [A narrow interval for the density of abundant powerful numbers](<../../solves/abundant-powerful-density/>)

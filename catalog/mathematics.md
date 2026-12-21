@@ -336,7 +336,6 @@
 - [Thirty quintics for the sixth positive greedy Bₕ term](<records/oeis-a369819-sixth.md>) · Lean-checked · 2026-12-12
 - [Every fixed term of the greedy Bₕ sequence](<records/greedy-bh-fixed-position.md>) · Lean-checked · 2026-12-12
 - [Hanna’s generating series modulo three](<records/oeis-a397244-mod-three.md>) · Lean proof from the defining integer diagonal. The separate parity conjecture remains outside this claim · 2026-12-11
-- [The residue two in A397245](<records/oeis-a397245-mod-three.md>) · Lean-checked criterion for residue two. The full classification of all residues has a separate written argument and a finite check through 4,096 · 2026-12-06
 - [Powers of three in A396846](<records/oeis-a396846-mod-three.md>) · Lean and kernel checks reported for all indices. Separate recurrence check through 4,096 · 2026-12-06
 - [Symmetry orders of binary Golay generators](<records/lts-mo-151567.md>) · Merged proof · 2026-12-04
 
@@ -354,6 +353,7 @@
 ## Formalization
 
 - [An infinite family of two-bounded trifferent codes](<records/trifferent-two-bounded-theta.md>) · Lean-checked · 2026-12-12
+- [The residue two in A397245](<records/oeis-a397245-mod-three.md>) · Lean-checked criterion for residue two. The full classification of all residues has a separate written argument and a finite check through 4,096 · 2026-12-06
 - [The greedy digit stream of A081088](<records/oeis-a081088-growth.md>) · Formal proof of previously reported sequence properties · 2026-12-05
 - [Blue beads on a ten-bead ring](<records/pnp-l-lib-19119.md>) · Proof landed in upstream archive batch · 2026-12-04
 - [Bethe–Hessian values on a 13-vertex graph](<records/pnp-l-lib-17691.md>) · Proof landed in upstream archive batch · 2026-12-04

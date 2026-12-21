@@ -10,11 +10,11 @@
 | --- | ---: |
 | Partial result | 72 |
 | Research result | 58 |
-| Formalization | 44 |
+| Formalization | 45 |
 | Proof submission | 31 |
 | Closed attempt | 26 |
 | Computational experiment | 17 |
-| Formal proof | 13 |
+| Formal proof | 12 |
 | Counterexample | 11 |
 | Problem statement | 9 |
 | Replication | 8 |
