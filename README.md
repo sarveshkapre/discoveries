@@ -453,7 +453,7 @@ Preprint v1 · <a href="solves/erdos556-nine-cycle/README.md">Lean and verificat
 <td width="50%" valign="top">
 <a href="solves/erdos555-even-cycles/paper.pdf"><img src="solves/erdos555-even-cycles/preview.png" alt="First page of The exact period of the largest cyclic coloring avoiding an even cycle" width="480"></a>
 <p><strong><a href="solves/erdos555-even-cycles/paper.pdf">The exact period of the largest cyclic coloring avoiding an even cycle</a></strong><br>
-Preprint v1 · <a href="solves/erdos555-even-cycles/README.md">Lean and verification</a> · <a href="https://www.alphaxiv.org/abs/2612.cyclic-coloring-even-cycle-period">alphaXiv AI Track</a></p>
+Preprint v1 · <a href="solves/erdos555-even-cycles/README.md">Lean and verification</a> · <a href="solves/erdos555-even-cycles/reading-2026-12-21.pdf">Reading edition</a> · <a href="https://www.alphaxiv.org/abs/2612.cyclic-coloring-even-cycle-period">alphaXiv AI Track</a></p>
 </td>
 <td width="50%" valign="top">
 <p><strong><a href="catalog/records/erdos555-cyclic-even.md">Why does the extra room repeat every 30 colors?</a></strong></p>
@@ -466,7 +466,7 @@ Preprint v1 · <a href="solves/erdos555-even-cycles/README.md">Lean and verifica
 <td width="50%" valign="top">
 <a href="solves/connected-coloring-game/paper.pdf"><img src="solves/connected-coloring-game/preview.png" alt="First page of An unbounded cost of connected play in the graph coloring game" width="480"></a>
 <p><strong><a href="solves/connected-coloring-game/paper.pdf">An unbounded cost of connected play in the graph coloring game</a></strong><br>
-Preprint v1 · <a href="solves/connected-coloring-game/README.md">Lean and verification</a> · <a href="https://www.alphaxiv.org/abs/2612.connected-play-graph-coloring-game">alphaXiv AI Track</a></p>
+Preprint v1 · <a href="solves/connected-coloring-game/README.md">Lean and verification</a> · <a href="solves/connected-coloring-game/reading-2026-12-21.pdf">Reading edition</a> · <a href="https://www.alphaxiv.org/abs/2612.connected-play-graph-coloring-game">alphaXiv AI Track</a></p>
 </td>
 <td width="50%" valign="top">
 <p><strong><a href="catalog/records/connected-game-corona-gap.md">How much can one rule cost in a coloring game?</a></strong></p>
@@ -1038,7 +1038,7 @@ Preprint v1 · <a href="solves/three-sector-circulants/README.md">Lean proofs an
 <td width="50%" valign="top">
 <a href="solves/colored-partitions-62/paper.pdf"><img src="solves/colored-partitions-62/preview.png" alt="First page of A Wolstenholme-prime obstruction to a colored partition valuation conjecture" width="480"></a>
 <p><strong><a href="solves/colored-partitions-62/paper.pdf">A Wolstenholme-prime obstruction to a colored partition valuation conjecture</a></strong><br>
-Preprint v1 · <a href="solves/colored-partitions-62/README.md">Lean proofs and verification</a> · <a href="https://hexagonmath.org/2612.02706v1">Hexagon preprint</a> · <a href="https://www.alphaxiv.org/abs/2612.wolstenholme-prime-colored-partition-valuation">alphaXiv AI Track</a> · <a href="https://mathworld.wolfram.com/ColoredBase-PowerPartition.html">MathWorld citation</a></p>
+Preprint v1 · <a href="solves/colored-partitions-62/README.md">Lean proofs and verification</a> · <a href="https://hexagonmath.org/2612.02706v1">Hexagon preprint</a> · <a href="solves/colored-partitions-62/reading-2026-12-21.pdf">Reading edition</a> · <a href="https://www.alphaxiv.org/abs/2612.wolstenholme-prime-colored-partition-valuation">alphaXiv AI Track</a> · <a href="https://mathworld.wolfram.com/ColoredBase-PowerPartition.html">MathWorld citation</a></p>
 </td>
 <td width="50%" valign="top">
 <p><strong><a href="catalog/records/uz-c62-wolstenholme.md">Why the prime 16,843 changes a partition count</a></strong></p>
@@ -1064,7 +1064,7 @@ Preprint v1 · <a href="solves/colored-partitions-63/README.md">Lean proofs and 
 <td width="50%" valign="top">
 <a href="solves/colored-partitions-61/paper.pdf"><img src="solves/colored-partitions-61/preview.png" alt="First page of Dilation congruences for colored binary partitions with extra unit colors" width="480"></a>
 <p><strong><a href="solves/colored-partitions-61/paper.pdf">Dilation congruences for colored binary partitions with extra unit colors</a></strong><br>
-Preprint v1 · <a href="solves/colored-partitions-61/README.md">Lean proofs and verification</a> · <a href="https://hexagonmath.org/2612.02731v1">Hexagon preprint</a> · <a href="https://www.alphaxiv.org/abs/2612.colored-binary-partition-congruences">alphaXiv AI Track</a> · <a href="https://mathworld.wolfram.com/ColoredBase-PowerPartition.html">MathWorld citation</a></p>
+Preprint v1 · <a href="solves/colored-partitions-61/README.md">Lean proofs and verification</a> · <a href="https://hexagonmath.org/2612.02731v1">Hexagon preprint</a> · <a href="solves/colored-partitions-61/reading-2026-12-21.pdf">Reading edition</a> · <a href="https://www.alphaxiv.org/abs/2612.colored-binary-partition-congruences">alphaXiv AI Track</a> · <a href="https://mathworld.wolfram.com/ColoredBase-PowerPartition.html">MathWorld citation</a></p>
 </td>
 <td width="50%" valign="top">
 <p><strong><a href="catalog/records/uz-c61-sharpness.md">An extra factor of two at every index</a></strong></p>
@@ -1214,7 +1214,7 @@ Preprint v2 · Partial result · <a href="solves/nested-cycle-cuts/README.md">Pr
 <td width="50%" valign="top">
 <a href="solves/factorization-poset-sign/paper.pdf"><img src="solves/factorization-poset-sign/preview.png" alt="First page of A Möbius-sign counterexample in a factorization poset" width="480"></a>
 <p><strong><a href="solves/factorization-poset-sign/paper.pdf">A Möbius-sign counterexample in a factorization poset</a></strong><br>
-<a href="solves/factorization-poset-sign/MobiusResult.lean">Lean certificate</a> · <a href="solves/factorization-poset-sign/verification.txt">Verification</a> · <a href="https://www.alphaxiv.org/abs/2612.mobius-sign-factorization-poset-counterexample">alphaXiv AI Track</a></p>
+<a href="solves/factorization-poset-sign/MobiusResult.lean">Lean certificate</a> · <a href="solves/factorization-poset-sign/verification.txt">Verification</a> · <a href="solves/factorization-poset-sign/reading-2026-12-21.pdf">Reading edition</a> · <a href="https://www.alphaxiv.org/abs/2612.mobius-sign-factorization-poset-counterexample">alphaXiv AI Track</a></p>
 </td>
 <td width="50%" valign="top">
 <a href="solves/iterated-duchon-transform/paper.pdf"><img src="solves/iterated-duchon-transform/preview.png" alt="First page of A counterexample to iterated Duchon supercongruences" width="480"></a>
