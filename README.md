@@ -271,7 +271,7 @@ Preprint v1 · <a href="solves/consecutive-interval-lcms/README.md">Lean and ver
 <td width="50%" valign="top">
 <a href="solves/efl-thirteen-points/paper.pdf"><img src="solves/efl-thirteen-points/preview.png" alt="First page of A cyclic pair coloring for every linear space on thirteen points" width="480"></a>
 <p><strong><a href="solves/efl-thirteen-points/paper.pdf">A cyclic pair coloring for every linear space on thirteen points</a></strong><br>
-Preprint v1 · <a href="solves/efl-thirteen-points/README.md">Lean and verification</a> · <a href="https://hexagonmath.org/2612.05255v1">Hexagon preprint</a> · <a href="https://www.alphaxiv.org/abs/2612.cyclic-pair-coloring-thirteen-points">alphaXiv AI Track</a></p>
+Preprint v1 · <a href="solves/efl-thirteen-points/README.md">Lean and verification</a> · <a href="https://hexagonmath.org/2612.05255v1">Hexagon preprint</a> · <a href="solves/efl-thirteen-points/reading-2026-12-21.pdf">Reading edition</a> · <a href="https://www.alphaxiv.org/abs/2612.cyclic-pair-coloring-thirteen-points">alphaXiv AI Track</a></p>
 </td>
 <td width="50%" valign="top">
 <p><strong><a href="catalog/records/efl-thirteen-cyclic.md">Thirteen colors for thirteen points</a></strong></p>
@@ -284,7 +284,7 @@ Preprint v1 · <a href="solves/efl-thirteen-points/README.md">Lean and verificat
 <td width="50%" valign="top">
 <a href="solves/erdos611-modular-width/paper.pdf"><img src="solves/erdos611-modular-width/preview.png" alt="First page of Sharp power rounding and transversals in graphs of bounded modular width" width="480"></a>
 <p><strong><a href="solves/erdos611-modular-width/paper.pdf">Sharp power rounding and transversals in graphs of bounded modular width</a></strong><br>
-Preprint v1 · <a href="solves/erdos611-modular-width/README.md">Lean and verification</a> · <a href="https://hexagonmath.org/2612.05257v1">Hexagon preprint</a> · <a href="https://www.alphaxiv.org/abs/2612.power-rounding-modular-width-transversals">alphaXiv AI Track</a></p>
+Preprint v1 · <a href="solves/erdos611-modular-width/README.md">Lean and verification</a> · <a href="https://hexagonmath.org/2612.05257v1">Hexagon preprint</a> · <a href="solves/erdos611-modular-width/reading-2026-12-21.pdf">Reading edition</a> · <a href="https://www.alphaxiv.org/abs/2612.power-rounding-modular-width-transversals">alphaXiv AI Track</a></p>
 </td>
 <td width="50%" valign="top">
 <p><strong><a href="catalog/records/erdos611-bounded-modular-width.md">Why the five-cycle changes the answer</a></strong></p>
@@ -843,7 +843,7 @@ Preprint v1 · <a href="solves/orthogonal-array-count/README.md">Lean and verifi
 <td width="50%" valign="top">
 <a href="solves/apery-companion-descent/paper.pdf"><img src="solves/apery-companion-descent/preview.png" alt="First page of A balance criterion for binomial digit descent" width="480"></a>
 <p><strong><a href="solves/apery-companion-descent/paper.pdf">A balance criterion for binomial digit descent</a></strong><br>
-Preprint v1 · <a href="solves/apery-companion-descent/README.md">Lean and verification</a> · <a href="https://hexagonmath.org/2612.05249v1">Hexagon preprint</a> · <a href="https://www.alphaxiv.org/abs/2612.binomial-digit-descent">alphaXiv AI Track</a></p>
+Preprint v1 · <a href="solves/apery-companion-descent/README.md">Lean and verification</a> · <a href="https://hexagonmath.org/2612.05249v1">Hexagon preprint</a> · <a href="solves/apery-companion-descent/reading-2026-12-21.pdf">Reading edition</a> · <a href="https://www.alphaxiv.org/abs/2612.binomial-digit-descent">alphaXiv AI Track</a></p>
 </td>
 <td width="50%" valign="top">
 <p><strong><a href="catalog/records/apery-product-balance.md">Two entries that decide every digit</a></strong></p>
@@ -1051,7 +1051,7 @@ Preprint v1 · <a href="solves/colored-partitions-62/README.md">Lean proofs and 
 <td width="50%" valign="top">
 <a href="solves/colored-partitions-63/paper.pdf"><img src="solves/colored-partitions-63/preview.png" alt="First page of Classifying one-step congruences for colored partitions" width="480"></a>
 <p><strong><a href="solves/colored-partitions-63/paper.pdf">Classifying one-step congruences for colored partitions</a></strong><br>
-Preprint v1 · <a href="solves/colored-partitions-63/README.md">Lean proofs and verification</a> · <a href="https://hexagonmath.org/2612.02736v1">Hexagon preprint</a> · <a href="https://www.alphaxiv.org/abs/2612.colored-partitions-one-step-congruences">alphaXiv AI Track</a> · <a href="https://mathworld.wolfram.com/ColoredBase-PowerPartition.html">MathWorld citation</a></p>
+Preprint v1 · <a href="solves/colored-partitions-63/README.md">Lean proofs and verification</a> · <a href="https://hexagonmath.org/2612.02736v1">Hexagon preprint</a> · <a href="solves/colored-partitions-63/reading-2026-12-21.pdf">Reading edition</a> · <a href="https://www.alphaxiv.org/abs/2612.colored-partitions-one-step-congruences">alphaXiv AI Track</a> · <a href="https://mathworld.wolfram.com/ColoredBase-PowerPartition.html">MathWorld citation</a></p>
 </td>
 <td width="50%" valign="top">
 <p><strong><a href="catalog/records/uz-c63-prefix.md">When eight checks settle infinitely many congruences</a></strong></p>
@@ -1077,7 +1077,7 @@ Preprint v1 · <a href="solves/colored-partitions-61/README.md">Lean proofs and 
 <td width="50%" valign="top">
 <a href="solves/colored-partitions-68/paper.pdf"><img src="solves/colored-partitions-68/preview.png" alt="First page of Unbounded valuations and nonregularity for a colored senary partition sequence" width="480"></a>
 <p><strong><a href="solves/colored-partitions-68/paper.pdf">Unbounded valuations and nonregularity for a colored senary partition sequence</a></strong><br>
-Preprint v1 · <a href="solves/colored-partitions-68/README.md">Lean proofs and verification</a> · <a href="https://hexagonmath.org/2612.02745v1">Hexagon preprint</a> · <a href="https://www.alphaxiv.org/abs/2612.colored-senary-partitions-valuations-nonregularity">alphaXiv AI Track</a> · <a href="https://mathworld.wolfram.com/ColoredBase-PowerPartition.html">MathWorld citation</a></p>
+Preprint v1 · <a href="solves/colored-partitions-68/README.md">Lean proofs and verification</a> · <a href="https://hexagonmath.org/2612.02745v1">Hexagon preprint</a> · <a href="solves/colored-partitions-68/reading-2026-12-21.pdf">Reading edition</a> · <a href="https://www.alphaxiv.org/abs/2612.colored-senary-partitions-valuations-nonregularity">alphaXiv AI Track</a> · <a href="https://mathworld.wolfram.com/ColoredBase-PowerPartition.html">MathWorld citation</a></p>
 </td>
 <td width="50%" valign="top">
 <p><strong><a href="catalog/records/uz-c68-six.md">A string of twos in base six</a></strong></p>
