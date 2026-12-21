@@ -167,10 +167,20 @@
     "sha256": "992cef34967738ee8c54e8f263d5d4b45a411cad59ea952896a3941e6b595928",
     "url": "https://www.alphaxiv.org/abs/2612.iterated-duchon-supercongruences-counterexample"
   },
+  "joint-affine-sylow": {
+    "sha256": "d946d2354d1b6e06e3a80d3962c5fdcc913ad1bb45b02115af227bcc8b51d906",
+    "source": "https://github.com/sarveshkapre/discoveries/blob/main/collaborations/sunidhiashtekar/manuscripts/affine-sylow/sylow.pdf",
+    "url": "https://www.alphaxiv.org/abs/2612.affine-groups-sylow-subgroups-character-degrees"
+  },
   "joint-analytic-spread": {
     "sha256": "b1d03032a323f9774ad19195f9de66dca433da7004dd390c9f6043b388c71047",
     "source": "https://github.com/sarveshkapre/discoveries/blob/main/collaborations/sunidhiashtekar/manuscripts/analytic-spread/spread.pdf",
     "url": "https://www.alphaxiv.org/abs/2612.coordinate-quotients-squarefree-monomial-ideals"
+  },
+  "joint-annulus-exit": {
+    "sha256": "8b7d4eece381c72980f28d4d3ca99ffb9a80380509885944b6017b07bbcff345",
+    "source": "https://github.com/sarveshkapre/discoveries/blob/main/collaborations/sunidhiashtekar/manuscripts/annulus-exit/occupation.pdf",
+    "url": "https://www.alphaxiv.org/abs/2612.brownian-occupation-time-exit-gap"
   },
   "joint-class-transpositions": {
     "sha256": "5778e34956ba2ef92e5e5611906bf88f868445efc464d55ae217e133fb6d3959",
@@ -196,6 +206,16 @@
     "sha256": "37a5448ac14362dfb5566880ef7da5b3b313b7f7bdb1d47500ff9b6a0c7857eb",
     "source": "https://github.com/sarveshkapre/discoveries/blob/main/collaborations/sunidhiashtekar/manuscripts/digit-deletion/digits.pdf",
     "url": "https://www.alphaxiv.org/abs/2612.decimal-deletion-convergence-proof"
+  },
+  "joint-divisor-commutation": {
+    "sha256": "e446e38ad74fdd51e84ac3011428fb047b504d22e5ca7a057839d6f6e8d911e7",
+    "source": "https://github.com/sarveshkapre/discoveries/blob/main/collaborations/sunidhiashtekar/manuscripts/divisor-commutation/compositions.pdf",
+    "url": "https://www.alphaxiv.org/abs/2612.divisor-sum-commutation-identities"
+  },
+  "joint-divisor-walk": {
+    "sha256": "6018c4a0f2be6c6fede08a50de086845f1c3f402405fe155f2b3378fdc4a2a7f",
+    "source": "https://github.com/sarveshkapre/discoveries/blob/main/collaborations/sunidhiashtekar/manuscripts/divisor-walk/recurrence.pdf",
+    "url": "https://www.alphaxiv.org/abs/2612.divisor-count-multiplicity-walk-recurrence"
   },
   "joint-e8-frames": {
     "sha256": "25a0af8c7ffd98c98f22d042d3e12ac10b1a165f963ff96563c5364f67ede7a5",
@@ -237,6 +257,16 @@
     "source": "https://github.com/sarveshkapre/discoveries/blob/main/collaborations/sunidhiashtekar/manuscripts/oblong-records/records.pdf",
     "url": "https://www.alphaxiv.org/abs/2612.oblong-divisor-records-prime-parents"
   },
+  "joint-oblong-square-tilings": {
+    "sha256": "11e58a207f66f114f5ad6c3e241482ee2154b48abefb5f5fc6d6c51f300e1d8d",
+    "source": "https://github.com/sarveshkapre/discoveries/blob/main/collaborations/sunidhiashtekar/manuscripts/oblong-square-tilings/oblongs.pdf",
+    "url": "https://www.alphaxiv.org/abs/2612.distinct-oblongs-square-tilings"
+  },
+  "joint-odd-abundant-half": {
+    "sha256": "0f3bb12ed879933c023c79da6fcdbc4de45c92be17539a27289277704204a35b",
+    "source": "https://github.com/sarveshkapre/discoveries/blob/main/collaborations/sunidhiashtekar/manuscripts/odd-abundant-half/intervals.pdf",
+    "url": "https://www.alphaxiv.org/abs/2612.divisor-sums-abundant-prime-power-extensions"
+  },
   "joint-orientable-genus": {
     "sha256": "1f7ea9c74c04ab9087bac10bc343ed2bfb79d1bb40c399369d0fbf92dda83418",
     "source": "https://github.com/sarveshkapre/discoveries/blob/main/collaborations/sunidhiashtekar/manuscripts/orientable-genus/genus.pdf",
@@ -257,6 +287,11 @@
     "source": "https://github.com/sarveshkapre/discoveries/blob/main/collaborations/sunidhiashtekar/manuscripts/prime-generators/generators.pdf",
     "url": "https://www.alphaxiv.org/abs/2612.reachable-primes-dyadic-bands"
   },
+  "joint-prime-pyramid": {
+    "sha256": "dd5eb8d369443db5e3379c16dfb38577a2742f70950049ed13cb3730c4ee0b6f",
+    "source": "https://github.com/sarveshkapre/discoveries/blob/main/collaborations/sunidhiashtekar/manuscripts/prime-pyramid/pyramid.pdf",
+    "url": "https://www.alphaxiv.org/abs/2612.balanced-deletions-prime-sum-graphs"
+  },
   "joint-prime-suffix": {
     "sha256": "167fc108a4e1e3fcba24450a2e844fa0a4a506be46e421bbf69afd813c36b7b9",
     "source": "https://github.com/sarveshkapre/discoveries/blob/main/collaborations/sunidhiashtekar/manuscripts/prime-suffix/primorial.pdf",
@@ -271,6 +306,16 @@
     "sha256": "9e1cdc4a263954cd364042f8c749df879370ce47cb5904f5c01185897cd6e9ba",
     "source": "https://github.com/sarveshkapre/discoveries/blob/main/collaborations/sunidhiashtekar/manuscripts/prime-toeplitz/permanent.pdf",
     "url": "https://www.alphaxiv.org/abs/2612.prime-bands-toeplitz-permanent"
+  },
+  "joint-primitive-root-sums": {
+    "sha256": "91ae6682b3ef3fae86f6d19cd180a77cbe7540f515b3e62d98c7301f961d884b",
+    "source": "https://github.com/sarveshkapre/discoveries/blob/main/collaborations/sunidhiashtekar/manuscripts/primitive-root-sums/sums.pdf",
+    "url": "https://www.alphaxiv.org/abs/2612.primitive-roots-ordinary-sum-product"
+  },
+  "joint-repunit-records": {
+    "sha256": "c5327514cb99de228f55e44c3d5df1a60ac195974efec8ae8b6bdc36f7678934",
+    "source": "https://github.com/sarveshkapre/discoveries/blob/main/collaborations/sunidhiashtekar/manuscripts/repunit-records/records.pdf",
+    "url": "https://www.alphaxiv.org/abs/2612.prime-factors-decimal-repunits-record"
   },
   "joint-sequential": {
     "sha256": "3ca20854e0e67754f3f333481bdbb66970a4af8413c00bbfdee3705ee753ce50",
@@ -301,6 +346,11 @@
     "sha256": "22b8cdd9e04c2d44032177aac658022f1b94ce6f3f9f96d62b0833655b0f3fc2",
     "source": "https://github.com/sarveshkapre/discoveries/blob/main/collaborations/sunidhiashtekar/manuscripts/three-factor-transfers/transfers.pdf",
     "url": "https://www.alphaxiv.org/abs/2612.fixed-transfers-consecutive-factors"
+  },
+  "joint-toeplitz-bands": {
+    "sha256": "cc339cb3ce511832f2eec82c245591f425280b7fba2c9baec410b76c4d948b9f",
+    "source": "https://github.com/sarveshkapre/discoveries/blob/main/collaborations/sunidhiashtekar/manuscripts/toeplitz-bands/bands.pdf",
+    "url": "https://www.alphaxiv.org/abs/2612.path-distance-matrix-band-permutations"
   },
   "joint-totients-2612-02248v1": {
     "sha256": "fcf08d9a9fa8c1ce59e6e100fc7fc66733ec5bd9c67aa02feceec03d5e2ced6e",
