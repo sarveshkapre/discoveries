@@ -14,5 +14,9 @@
   "declaration": "InitialPermutable.Swap.initial_permutable_growth",
   "module": "proof/A297789RootGrowth.lean",
   "verification": "Lean 4.33.1, 22 modules, grouped replay and one native_decide for the 256-coordinate integer certificate",
-  "manifest_sha256": "1b93af122c36b45e979ed6f2fcd07e7b9bc62bae31c77c1570001828d1eb9fc4"
+  "manifest_sha256": "1b93af122c36b45e979ed6f2fcd07e7b9bc62bae31c77c1570001828d1eb9fc4",
+  "archive": {
+    "url": "https://doi.org/10.5281/zenodo.25506458",
+    "sha256": "59e6c09f9fdad5a2d07727ad0820e212a9a37cc8dd6f891bd43ccf74699161d3"
+  }
 }

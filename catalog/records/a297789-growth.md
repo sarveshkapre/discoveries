@@ -17,3 +17,4 @@ Enumerative combinatorics · 2026-12-21 · Research result
 - [Counting sequence](<https://oeis.org/A297789>)
 - [Earlier dyadic identity](<https://math.stackexchange.com/a/2624346>)
 - [Growth proof and checks](<https://github.com/sarveshkapre/discoveries/tree/main/solves/initial-permutable-growth/proof>)
+- [Zenodo software archive](<https://doi.org/10.5281/zenodo.25506458>)
