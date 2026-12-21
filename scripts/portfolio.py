@@ -43,7 +43,12 @@ def joint_index():
         plain = lambda s: re.sub(r'\[([^]]+)\]\([^)]+\)',r'\1',s.strip()).replace('*','')
         references = []
         for label, href in re.findall(r'\[([^]]+)\]\((https://[^)]+)\)', status):
-            if re.fullmatch(r'https://(?:hexagonmath\.org/\d{4}\.\d+v\d+|github\.com/sunidhiashtekar/discoveries/tree/[a-f0-9]{40}/manuscripts/[a-z0-9/-]+|palomar-registry\.org/entry\.html\?id=PALOMAR-[0-9-]+&version=\d+)', href):
+            if label == 'Complete Lean proof':
+                proof = re.fullmatch(re.escape(BASE) + r'/tree/[a-f0-9]{40}/(collaborations/[a-z0-9-]+)', href)
+                if not proof or url != f'{BASE}/blob/main/{proof[1]}/paper.pdf':
+                    raise ValueError('Check the proof package for '+title)
+                references.append(dict(label=label, url=href))
+            elif re.fullmatch(r'https://(?:hexagonmath\.org/\d{4}\.\d+v\d+|github\.com/sunidhiashtekar/discoveries/tree/[a-f0-9]{40}/manuscripts/[a-z0-9/-]+|palomar-registry\.org/entry\.html\?id=PALOMAR-[0-9-]+&version=\d+)', href):
                 references.append(dict(label=label, url=href))
         rows.append(dict(title=title, url=url,
                          summary=plain(claim), status=plain(status.split(' [')[0]),
@@ -131,7 +136,9 @@ def edition_index(papers, joint, links):
     for row in joint:
         for ref in row.get('references', []):
             if ref['label'] == 'alphaXiv AI Track':
-                joint_lines.append(f'- [{row["title"]}]({ref["url"]}) · [Source PDF]({row["url"]})')
+                evidence = ''.join(f' · [{r["label"]}]({r["url"]})' for r in row['references']
+                                   if r['label'] == 'Complete Lean proof')
+                joint_lines.append(f'- [{row["title"]}]({ref["url"]}) · [Source PDF]({row["url"]}){evidence}')
     if joint_lines:
         lines.extend(['', '## Sunidhi Ashtekar and Sarvesh Kapre', '', *joint_lines])
     return '\n'.join(lines)+'\n'

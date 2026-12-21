@@ -16,3 +16,4 @@ Number theory · 2026-12-20 · Classification
 - [Preprint](<https://github.com/sarveshkapre/discoveries/blob/main/collaborations/switkay-divisor-maxima/paper.pdf>)
 - [Lean verification](<https://github.com/sarveshkapre/discoveries/blob/main/collaborations/switkay-divisor-maxima/README.md#end-to-end-verification>)
 - [Independent check](<https://github.com/sarveshkapre/discoveries/blob/main/collaborations/switkay-divisor-maxima/check.py>)
+- [alphaXiv AI Track](<https://www.alphaxiv.org/abs/2612.universal-maximizers-weighted-divisor-sums>)
