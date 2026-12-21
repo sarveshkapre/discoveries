@@ -1,4 +1,9 @@
 {
+  "abundant-powerful-density": {
+    "date": "2026-12-21",
+    "original": "9ecd865a9673fa3841c29919204a6b2e1a20dbf1e235c517ec49a2d2ff8d27d7",
+    "sha256": "ce8b279f38fdeb30dd8aa49942e82d092ef13fc7e37918124dc7d9e39a150915"
+  },
   "colored-partition-valuations": {
     "date": "2026-12-21",
     "original": "c277db1eb450464272f667e80e7d1a85cf75afb6fd65ef921708f72d24cc5b2a",
@@ -9,6 +14,11 @@
     "original": "89546d6a58c33c1613c476a7239d4a224bdb3d9c9021dbfedee5401dbc484a69",
     "sha256": "326513664eb01038c28d0ec9303d4751421d788658f78609fccac705c8773b84"
   },
+  "exact-dilation-valuations": {
+    "date": "2026-12-21",
+    "original": "6301622a02e8cd935bf135f55ff0ada322736178b4dc7ca58f73eb67103b520d",
+    "sha256": "1011bf7797deb0f571f40006902040359125d42355db6efdf78a3680bacabd46"
+  },
   "greedy-bh-sequences": {
     "date": "2026-12-21",
     "original": "c7d810a10ec233764f14d48d1aa8996e022cf2a2e27f130ee3262fdc4fa9495a",
@@ -18,6 +28,21 @@
     "date": "2026-12-21",
     "original": "76adab059de9e3398d56447089ca5aaf67cffdf3ab42b5014fdcc6ce6e7b3448",
     "sha256": "ac94309deabb03189ade986ffa32f164a0fe8dcfecd47e2e2be52e2fda0b4caa"
+  },
+  "nested-cycle-cuts": {
+    "date": "2026-12-21",
+    "original": "eb410dc80da81d95178d24f0626bedf449f0e7b339bafaa58da092acb1124519",
+    "sha256": "d55fb53846d523274bdc9499c1683ebe0e1cc623cca2904902a967d713831260"
+  },
+  "rainbow-matching-ten": {
+    "date": "2026-12-21",
+    "original": "5e2a1932eefb4c39df0be68bd4650a4793d8821d8a3433df52aaa35608f1e41a",
+    "sha256": "7a4893749227e3ac877bd29e35cf63380fc71a83653a3cdb2c8173df2ed79e37"
+  },
+  "three-sector-circulants": {
+    "date": "2026-12-21",
+    "original": "1a371f808dce5601cd3db642b7e5c219b06a8cb64391ba4281e66b541154a37e",
+    "sha256": "832e5a0a665df67a72d7e827a8c8a6ee2ce508400b5d1bfcfeaecfd1c323d7ef"
   },
   "trihexagonal-shell": {
     "date": "2026-12-21",
