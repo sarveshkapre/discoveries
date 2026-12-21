@@ -8,11 +8,11 @@
 
 For work in progress, start with the [research notes](working-notes/README.md), [question index](working-notes/QUESTIONS.md) or [ten studies](working-notes/STUDIES.md). The notes preserve drafts, negative results, search code and incomplete proof attempts. These have their own [inventory](working-notes/INVENTORY.md) and do not change the catalog counts.
 
-The [joint manuscript index](sunidhiashtekar/manuscripts/README.md) collects 43 papers and verification notes. Each entry identifies the mathematical question, the scope of its answer and earlier work. The papers describe how the authors used AI assistance.
+The [joint manuscript index](manuscripts.md) collects 43 papers and verification notes. Each entry identifies the mathematical question, the scope of its answer and earlier work. The papers describe how the authors used AI assistance.
 
 | Start here | What to inspect |
 | --- | --- |
-| [Squared totients](sunidhiashtekar/manuscripts/squared-totients/README.md) | The first two exceptions to the proposed quadratic bound in [A248035](https://oeis.org/A248035) are 33 and 482,254. The [revised paper](https://hexagonmath.org/2612.02248v1) establishes a(482,254) = 249,278,581,071 by exhaustive computation. [Verification](https://github.com/sunidhiashtekar/discoveries/tree/505635b329c749b26efc4059b6a68f9d83555796/manuscripts/squared-totients/minimum) Existence for every input remains open. |
+| [Squared totients](sunidhiashtekar/manuscripts/squared-totients/minimum/README.md) | The first two exceptions to the proposed quadratic bound in [A248035](https://oeis.org/A248035) are 33 and 482,254. The [revised paper](https://hexagonmath.org/2612.02248v1) establishes a(482,254) = 249,278,581,071 by exhaustive computation. [Verification](https://github.com/sunidhiashtekar/discoveries/tree/505635b329c749b26efc4059b6a68f9d83555796/manuscripts/squared-totients/minimum) · [Cited by Wolfram MathWorld](https://mathworld.wolfram.com/TotientFunction.html). Existence for every input remains open. |
 | [Large character degrees](sunidhiashtekar/manuscripts/solvable-sylow/README.md) | The paper proves a sharp 1/p threshold for a normal abelian Sylow subgroup at derived length at most three. At length four, counterexamples have ratios arbitrarily close to one. [Six programs](sunidhiashtekar/evidence/sylow-orders/README.md) check examples for the related question about minimum Sylow orders. |
 | [Coprime square-successor permutations](sunidhiashtekar/manuscripts/coprime-successor-permutations/permutations.pdf) | The positive-sign existence assertion of A229130, including the finite cases left by an earlier asymptotic argument. [Lean source](sunidhiashtekar/solves/left-to-solve/proofs/oeis-a229130.lean) |
 | [Three simultaneous divisor identities](sunidhiashtekar/manuscripts/divisor-commutation/README.md) | Two multipliers turn a form of Chen’s theorem into three equalities on the same infinite family. The supplement checks the arithmetic. |
@@ -22,13 +22,13 @@ The [joint manuscript index](sunidhiashtekar/manuscripts/README.md) collects 43 
 
 ## Contributed archive
 
-[Sunidhi Ashtekar’s complete archive](sunidhiashtekar/README.md) is a snapshot of [her public repository](https://github.com/sunidhiashtekar/discoveries/tree/33458aff752b963b54828c282e0c393d6117746d) on December 12, 2026. It also contains independent work by Sunidhi, papers with other coauthors, and community contributions. The author lists, citations, license notices and attribution in each item apply to that item. The two archives keep separate catalogs so overlapping results do not inflate either set of totals.
+[Sunidhi Ashtekar’s complete archive](sunidhiashtekar/README.md) is a snapshot of [her public repository](https://github.com/sunidhiashtekar/discoveries/tree/ae67c87fb16202fe177419a8192c717dbd0ef819) on December 15, 2026. It also contains independent work by Sunidhi, papers with other coauthors, and community contributions. The author lists, citations, license notices and attribution in each item apply to that item. The two archives keep separate catalogs so overlapping results do not inflate either set of totals.
 
 The snapshot includes Sunidhi’s independent [Class 110 preprint](https://hexagonmath.org/2612.01523v1), its [Lean proof](sunidhiashtekar/solves/inversion-gap-count/REPLAY.md), [Lean replay archive](sunidhiashtekar/solves/left-to-solve/README.md), [research catalog](sunidhiashtekar/catalog/README.md) and [citation metadata](sunidhiashtekar/CITATION.cff). The existing Zenodo DOI refers specifically to the earlier v1.0.0 release.
 
 ## Verify the snapshot
 
-From the root of the repository, check that the first command prints `e7456f0f3e6d76ee1bf7c5b8bde0974fd952edcc`, the Git tree of the pinned source. The two scripts check the separate catalogs and evidence. Individual mathematical packages have their own replay instructions.
+From the root of the repository, check that the first command prints `e5fb413bb7753b8a7d1097a5986defb91594028d`, the Git tree of the pinned source. The two scripts check the separate catalogs and evidence. Individual mathematical packages have their own replay instructions.
 
 ```sh
 git rev-parse HEAD:collaborations/sunidhiashtekar

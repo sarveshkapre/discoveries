@@ -152,7 +152,9 @@ These submissions await independent review. Their Lean files cover the specific 
 
 **[Universal maximizers of weighted divisor sums](collaborations/switkay-divisor-maxima/paper.pdf)** · Joint preprint, 20 December 2026. Exactly seven integers satisfy [Switkay’s condition](https://oeis.org/A328549). The list skips 120 and returns at 2520, disproving the proposed initial segment. [End-to-end Lean proof, replay and citation](collaborations/switkay-divisor-maxima/README.md) · [alphaXiv AI Track](https://www.alphaxiv.org/abs/2612.universal-maximizers-weighted-divisor-sums)
 
-The [joint manuscript index](collaborations/sunidhiashtekar/manuscripts/README.md) lists 43 coauthored papers and verification notes, with sources, prior work and editorial status for each.
+The [joint manuscript index](collaborations/manuscripts.md) lists 43 coauthored papers and verification notes, with sources, prior work and editorial status for each.
+
+**[Sums of squared totients](https://hexagonmath.org/2612.02248v1)** · At the second exception to the quadratic bound in [A248035](https://oeis.org/A248035), we established that a(482,254) = 249,278,581,071. Existence for every positive input remains open. [Verification package](collaborations/sunidhiashtekar/manuscripts/squared-totients/minimum/README.md) · [Cited by Wolfram MathWorld](https://mathworld.wolfram.com/TotientFunction.html)
 
 Two earlier notes identify [the first two exceptions to a squared-totient bound](collaborations/sunidhiashtekar/manuscripts/squared-totients/README.md) and establish [a sharp threshold for large character degrees](collaborations/sunidhiashtekar/manuscripts/solvable-sylow/README.md).
 
@@ -1035,7 +1037,7 @@ Preprint v1 · <a href="solves/three-sector-circulants/README.md">Lean proofs an
 <td width="50%" valign="top">
 <a href="solves/colored-partitions-62/paper.pdf"><img src="solves/colored-partitions-62/preview.png" alt="First page of A Wolstenholme-prime obstruction to a colored partition valuation conjecture" width="480"></a>
 <p><strong><a href="solves/colored-partitions-62/paper.pdf">A Wolstenholme-prime obstruction to a colored partition valuation conjecture</a></strong><br>
-Preprint v1 · <a href="solves/colored-partitions-62/README.md">Lean proofs and verification</a> · <a href="https://hexagonmath.org/2612.02706v1">Hexagon preprint</a> · <a href="https://www.alphaxiv.org/abs/2612.wolstenholme-prime-colored-partition-valuation">alphaXiv AI Track</a></p>
+Preprint v1 · <a href="solves/colored-partitions-62/README.md">Lean proofs and verification</a> · <a href="https://hexagonmath.org/2612.02706v1">Hexagon preprint</a> · <a href="https://www.alphaxiv.org/abs/2612.wolstenholme-prime-colored-partition-valuation">alphaXiv AI Track</a> · <a href="https://mathworld.wolfram.com/ColoredBase-PowerPartition.html">MathWorld citation</a></p>
 </td>
 <td width="50%" valign="top">
 <p><strong><a href="catalog/records/uz-c62-wolstenholme.md">Why the prime 16,843 changes a partition count</a></strong></p>
@@ -1048,7 +1050,7 @@ Preprint v1 · <a href="solves/colored-partitions-62/README.md">Lean proofs and 
 <td width="50%" valign="top">
 <a href="solves/colored-partitions-63/paper.pdf"><img src="solves/colored-partitions-63/preview.png" alt="First page of Classifying one-step congruences for colored partitions" width="480"></a>
 <p><strong><a href="solves/colored-partitions-63/paper.pdf">Classifying one-step congruences for colored partitions</a></strong><br>
-Preprint v1 · <a href="solves/colored-partitions-63/README.md">Lean proofs and verification</a> · <a href="https://hexagonmath.org/2612.02736v1">Hexagon preprint</a> · <a href="https://www.alphaxiv.org/abs/2612.colored-partitions-one-step-congruences">alphaXiv AI Track</a></p>
+Preprint v1 · <a href="solves/colored-partitions-63/README.md">Lean proofs and verification</a> · <a href="https://hexagonmath.org/2612.02736v1">Hexagon preprint</a> · <a href="https://www.alphaxiv.org/abs/2612.colored-partitions-one-step-congruences">alphaXiv AI Track</a> · <a href="https://mathworld.wolfram.com/ColoredBase-PowerPartition.html">MathWorld citation</a></p>
 </td>
 <td width="50%" valign="top">
 <p><strong><a href="catalog/records/uz-c63-prefix.md">When eight checks settle infinitely many congruences</a></strong></p>
@@ -1061,7 +1063,7 @@ Preprint v1 · <a href="solves/colored-partitions-63/README.md">Lean proofs and 
 <td width="50%" valign="top">
 <a href="solves/colored-partitions-61/paper.pdf"><img src="solves/colored-partitions-61/preview.png" alt="First page of Dilation congruences for colored binary partitions with extra unit colors" width="480"></a>
 <p><strong><a href="solves/colored-partitions-61/paper.pdf">Dilation congruences for colored binary partitions with extra unit colors</a></strong><br>
-Preprint v1 · <a href="solves/colored-partitions-61/README.md">Lean proofs and verification</a> · <a href="https://hexagonmath.org/2612.02731v1">Hexagon preprint</a> · <a href="https://www.alphaxiv.org/abs/2612.colored-binary-partition-congruences">alphaXiv AI Track</a></p>
+Preprint v1 · <a href="solves/colored-partitions-61/README.md">Lean proofs and verification</a> · <a href="https://hexagonmath.org/2612.02731v1">Hexagon preprint</a> · <a href="https://www.alphaxiv.org/abs/2612.colored-binary-partition-congruences">alphaXiv AI Track</a> · <a href="https://mathworld.wolfram.com/ColoredBase-PowerPartition.html">MathWorld citation</a></p>
 </td>
 <td width="50%" valign="top">
 <p><strong><a href="catalog/records/uz-c61-sharpness.md">An extra factor of two at every index</a></strong></p>
@@ -1074,7 +1076,7 @@ Preprint v1 · <a href="solves/colored-partitions-61/README.md">Lean proofs and 
 <td width="50%" valign="top">
 <a href="solves/colored-partitions-68/paper.pdf"><img src="solves/colored-partitions-68/preview.png" alt="First page of Unbounded valuations and nonregularity for a colored senary partition sequence" width="480"></a>
 <p><strong><a href="solves/colored-partitions-68/paper.pdf">Unbounded valuations and nonregularity for a colored senary partition sequence</a></strong><br>
-Preprint v1 · <a href="solves/colored-partitions-68/README.md">Lean proofs and verification</a> · <a href="https://hexagonmath.org/2612.02745v1">Hexagon preprint</a> · <a href="https://www.alphaxiv.org/abs/2612.colored-senary-partitions-valuations-nonregularity">alphaXiv AI Track</a></p>
+Preprint v1 · <a href="solves/colored-partitions-68/README.md">Lean proofs and verification</a> · <a href="https://hexagonmath.org/2612.02745v1">Hexagon preprint</a> · <a href="https://www.alphaxiv.org/abs/2612.colored-senary-partitions-valuations-nonregularity">alphaXiv AI Track</a> · <a href="https://mathworld.wolfram.com/ColoredBase-PowerPartition.html">MathWorld citation</a></p>
 </td>
 <td width="50%" valign="top">
 <p><strong><a href="catalog/records/uz-c68-six.md">A string of twos in base six</a></strong></p>
@@ -1175,12 +1177,12 @@ Preprint v2 · Partial result · <a href="solves/nested-cycle-cuts/README.md">Pr
 <td width="50%" valign="top">
 <a href="solves/colored-partition-valuations/paper.pdf"><img src="solves/colored-partition-valuations/preview.png" alt="First page of Odd parts of binary partitions and valuations of four-ary partitions" width="480"></a>
 <p><strong><a href="solves/colored-partition-valuations/paper.pdf">Odd parts of binary partitions and valuations of four-ary partitions</a></strong><br>
-<a href="https://hexagonmath.org/2612.00392v1">Hexagon preprint</a> · <a href="solves/colored-partition-valuations/proof/Solution.lean">Lean</a> · <a href="solves/colored-partition-valuations/reading-2026-12-20.pdf">Reading edition</a> · <a href="https://www.alphaxiv.org/abs/2612.binary-partitions-four-ary-valuations">alphaXiv AI Track</a></p>
+<a href="https://hexagonmath.org/2612.00392v1">Hexagon preprint</a> · <a href="solves/colored-partition-valuations/proof/Solution.lean">Lean</a> · <a href="solves/colored-partition-valuations/reading-2026-12-20.pdf">Reading edition</a> · <a href="https://www.alphaxiv.org/abs/2612.binary-partitions-four-ary-valuations">alphaXiv AI Track</a> · <a href="https://mathworld.wolfram.com/ColoredBase-PowerPartition.html">MathWorld citation</a></p>
 </td>
 <td width="50%" valign="top">
 <a href="solves/exact-dilation-valuations/paper.pdf"><img src="solves/exact-dilation-valuations/preview.png" alt="First page of Exact dilation valuations for colored binary partitions" width="480"></a>
 <p><strong><a href="solves/exact-dilation-valuations/paper.pdf">Exact dilation valuations for colored binary partitions</a></strong><br>
-<a href="https://sarveshkapre.com/papers/exact-dilation-valuations/">Submitted to Monatshefte für Mathematik</a> · <a href="solves/exact-dilation-valuations/proof/Solution.lean">Lean</a> · <a href="https://hexagonmath.org/2612.00355v1">Hexagon preprint</a> · <a href="https://www.alphaxiv.org/abs/2612.dilation-valuations-colored-binary-partitions">alphaXiv AI Track</a></p>
+<a href="https://sarveshkapre.com/papers/exact-dilation-valuations/">Submitted to Monatshefte für Mathematik</a> · <a href="solves/exact-dilation-valuations/proof/Solution.lean">Lean</a> · <a href="https://hexagonmath.org/2612.00355v1">Hexagon preprint</a> · <a href="https://www.alphaxiv.org/abs/2612.dilation-valuations-colored-binary-partitions">alphaXiv AI Track</a> · <a href="https://mathworld.wolfram.com/ColoredBase-PowerPartition.html">MathWorld citation</a></p>
 </td>
 </tr>
 <tr>

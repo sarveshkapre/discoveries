@@ -35,7 +35,7 @@ Preserve the upstream notices included with code. Paper licenses follow the cite
 
 ## Keeping the report and website aligned
 
-The core claims in `data/records.json`, [public submissions awaiting review](data/open-submissions.json) and the PR states in `data/submissions.json` drive the catalog and report. Preserve precise scope, negative results and author credit. The [joint manuscript index](collaborations/sunidhiashtekar/manuscripts/README.md) is a separate bibliography. The same theorem may occur in several places. Count each work in its own collection only.
+The core claims in `data/records.json`, [public submissions awaiting review](data/open-submissions.json) and the PR states in `data/submissions.json` drive the catalog and report. Preserve precise scope, negative results and author credit. The [joint manuscript index](collaborations/manuscripts.md) is a separate bibliography. The same theorem may occur in several places. Count each work in its own collection only.
 
 1. Refresh GitHub and Palomar metadata in a current website checkout with `npm run sync:contributions`. Compare the three upstream repositories against the register, including closed PRs. Review public paper editions, the joint index, and [pending archive proposals](https://github.com/sarveshkapre/discoveries/pulls). Keep new claims, revised attribution and unclear corrections for human review.
 2. Update reviewed records, PR states, evidence manifests, README highlights, pending links, thumbnails and the discovery stages together. Preserve upstream blob IDs, copyright notices, prior work and edition hashes. Set the dates in `upstream.json` to the actual check dates.

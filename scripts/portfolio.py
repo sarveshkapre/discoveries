@@ -10,7 +10,7 @@ from urllib.parse import quote, unquote
 
 ROOT = Path(__file__).resolve().parents[1]
 BASE = 'https://github.com/sarveshkapre/discoveries'
-JOINT = 'collaborations/sunidhiashtekar/manuscripts'
+JOINT = Path('collaborations/manuscripts.md')
 PROJECTS = {'left-to-solve':'lefttosolve2/open-math-agents','small-circuits':'open-goat/pequalnp-proofs',
             'crypto-conjura':'crypto-conjura/crypto-conjura.github.io'}
 
@@ -24,7 +24,7 @@ def encode(obj):
 
 
 def joint_index():
-    source = (ROOT/JOINT/'README.md').read_text()
+    source = (ROOT/JOINT).read_text()
     rows = []
     for line in source.splitlines():
         if not line.startswith('| ['):
@@ -34,10 +34,10 @@ def joint_index():
         if re.fullmatch(r'https://hexagonmath\.org/pdf/\d{4}\.\d+v\d+', path):
             url = path
         else:
-            pdf = (ROOT/JOINT/path).resolve()
+            pdf = (ROOT/JOINT.parent/path).resolve()
             joint_supplements = {ROOT/'collaborations'/name/'paper.pdf' for name in (
                 'switkay-divisor-maxima', 'panurge-union-thresholds')}
-            if not (pdf.is_relative_to(ROOT/JOINT) or pdf in joint_supplements) or not pdf.is_file() or pdf.suffix != '.pdf':
+            if not (pdf.is_relative_to(ROOT/JOINT.parent/"sunidhiashtekar/manuscripts") or pdf in joint_supplements) or not pdf.is_file() or pdf.suffix != '.pdf':
                 raise ValueError(path)
             url = f'{BASE}/blob/main/'+quote(pdf.relative_to(ROOT).as_posix())
         plain = lambda s: re.sub(r'\[([^]]+)\]\([^)]+\)',r'\1',s.strip()).replace('*','')
@@ -47,6 +47,10 @@ def joint_index():
                 proof = re.fullmatch(re.escape(BASE) + r'/tree/[a-f0-9]{40}/(collaborations/[a-z0-9-]+)', href)
                 if not proof or url != f'{BASE}/blob/main/{proof[1]}/paper.pdf':
                     raise ValueError('Check the proof package for '+title)
+                references.append(dict(label=label, url=href))
+            elif href == 'https://mathworld.wolfram.com/TotientFunction.html':
+                if url != 'https://hexagonmath.org/pdf/2612.02248v1':
+                    raise ValueError('Check the cited squared-totient edition')
                 references.append(dict(label=label, url=href))
             elif re.fullmatch(r'https://(?:hexagonmath\.org/\d{4}\.\d+v\d+|github\.com/sunidhiashtekar/discoveries/tree/[a-f0-9]{40}/manuscripts/[a-z0-9/-]+|palomar-registry\.org/entry\.html\?id=PALOMAR-[0-9-]+&version=\d+)', href):
                 references.append(dict(label=label, url=href))
@@ -163,7 +167,8 @@ def reading_editions(papers):
     return copies
 
 
-def paper_gallery(md, links, readings, preprints):
+def paper_gallery(md, links, readings, preprints, citations):
+    md = re.sub(r' · <a href="https://mathworld[.]wolfram[.]com/[A-Za-z-]+[.]html">MathWorld citation</a>', '', md)
     md = re.sub(r' · <a href="solves/[a-z0-9-]+/reading-[0-9-]+[.]pdf">Reading edition</a>', '', md)
     # Keep all existing links, captions and credited work in each gallery cell.
     md = re.sub(r' · <a href="https://www[.]alphaxiv[.]org/abs/[^"]+">alphaXiv AI Track</a>', '', md)
@@ -183,11 +188,13 @@ def paper_gallery(md, links, readings, preprints):
             extra += f' · <a href="{e(readings[slug])}">Reading edition</a>'
         if slug in links:
             extra += f' · <a href="{e(links[slug])}">alphaXiv AI Track</a>'
+        if slug in citations:
+            extra += f' · <a href="{e(citations[slug])}">MathWorld citation</a>'
         md = md[:end] + extra + md[end:]
     return md
 
 
-def report(records, submissions, joint, papers, date, software, alphaxiv, readings, standalone, preprints):
+def report(records, submissions, joint, papers, date, software, alphaxiv, readings, standalone, preprints, citations):
     headings = ['Mathematics and counterexamples','Sequences and community Lean proofs',
                 'Circuit and computational complexity','Cryptography and information theory',
                 'Experiments and engineering']
@@ -245,13 +252,15 @@ small{font-size:.82rem}button{font:inherit;color:var(--link);background:none;bor
             proof += f' · <a href="{e(registry["url"])}">Palomar</a>'
         if slug in preprints:
             proof += f' · <a href="{e(preprints[slug])}">Hexagon</a>'
+        if slug in citations:
+            proof += f' · <a href="{e(citations[slug])}">MathWorld citation</a>'
         output.append(f'<li><a href="{url}">{e(title)}</a> · <a href="{BASE}/blob/main/solves/{slug}/paper.pdf">PDF</a>{proof}</li>')
     for slug, entry in standalone.items():
         output.append(f'<li><a href="https://sarveshkapre.com/papers/{slug}/">{e(entry["title"])}</a>'
                       f' · <a href="https://doi.org/{entry["preprint_doi"]}">Zenodo DOI</a>'
                       f' · <a href="{e(alphaxiv[slug])}">alphaXiv AI Track</a></li>')
     output.append('<li><a href="https://doi.org/10.5281/zenodo.22922">Advanced Security Guard with PIR Sensor for Commercial and Residential Use</a> · Coauthored journal article, 2014</li></ul>')
-    output.append(f'<h2 id="joint">Joint manuscripts and verification notes</h2><p>Sunidhi Ashtekar and Sarvesh Kapre · {len(joint)} works listed separately. <a href="{BASE}/blob/main/{JOINT}/README.md">Prior work, proofs and editorial history</a></p><ul>')
+    output.append(f'<h2 id="joint">Joint manuscripts and verification notes</h2><p>Sunidhi Ashtekar and Sarvesh Kapre · {len(joint)} works listed separately. <a href="{BASE}/blob/main/{JOINT}">Prior work, proofs and editorial history</a></p><ul>')
     for r in joint:
         refs = ''.join(f' · <a href="{e(link["url"])}">{e(link["label"])}</a>' for link in r.get('references', []))
         output.append(f'<li><a href="{e(r["url"])}">{e(r["title"])}</a> — {e(r["summary"])} <small>{e(r["status"])}{refs}</small></li>')
@@ -289,8 +298,12 @@ def main():
             any(not re.fullmatch(r'https://hexagonmath[.]org/\d{4}[.]\d{5}v[1-9]\d*', u) for u in preprints.values()) or
             len({u.rsplit('v', 1)[0] for u in preprints.values()}) != len(preprints)):
         raise ValueError('Check Hexagon paper identifiers and versions')
-    html=report(records,prs,joint,papers,stamp,software,alphaxiv,readings,standalone,preprints)
-    outputs={ROOT/'research-report.html':html, ROOT/'README.md':paper_gallery(md, {s:u for s,u in alphaxiv.items() if s in papers}, readings, preprints),
+    citations = read('data/mathworld.json')
+    if (citations.keys() - preprints.keys() or
+            any(not re.fullmatch(r'https://mathworld[.]wolfram[.]com/[A-Za-z-]+[.]html', u) for u in citations.values())):
+        raise ValueError('Check MathWorld citations against the public preprints')
+    html=report(records,prs,joint,papers,stamp,software,alphaxiv,readings,standalone,preprints,citations)
+    outputs={ROOT/'research-report.html':html, ROOT/'README.md':paper_gallery(md, {s:u for s,u in alphaxiv.items() if s in papers}, readings, preprints, citations),
              ROOT/'ALPHAXIV.md':edition_index(all_solo, joint, alphaxiv)}
     if args.site:
         site=args.site.resolve()
@@ -329,6 +342,10 @@ def main():
                 raise ValueError('Reconcile Hexagon version for '+slug)
             if slug in preprints:
                 paper['hexagon'] = preprints[slug]
+            if paper.get('citedBy') and paper['citedBy'] != citations.get(slug):
+                raise ValueError('Reconcile MathWorld citation for '+slug)
+            if slug in citations:
+                paper['citedBy'] = citations[slug]
             proof = read(f'solves/{slug}/source.json').get('registry')
             if proof or paper.get('palomar'):
                 # A URL somewhere in the report cannot establish which paper it verifies.
