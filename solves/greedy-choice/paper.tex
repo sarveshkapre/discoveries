@@ -1,0 +1,1650 @@
+\documentclass[12pt]{article}
+\usepackage[letterpaper,margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{xcolor}
+\definecolor{linkink}{RGB}{20,71,99}
+\usepackage[colorlinks=true,linkcolor=linkink,citecolor=linkink,urlcolor=linkink]{hyperref}
+\setlength{\emergencystretch}{1em}
+\clubpenalty=6000
+\widowpenalty=6000
+\raggedbottom
+\makeatletter
+\renewcommand{\maketitle}{\begin{center}
+{\LARGE\bfseries\@title\par}\vspace{.75em}
+{\large\href{https://orcid.org/0009-0002-9326-9895}{Sarvesh Kapre}}\quad
+{\small Independent Researcher}\par
+\smallskip{\small\@date}
+\end{center}\medskip}
+\makeatother
+\hypersetup{pdftitle={The Cost of a Greedy Choice in a Bh[g] Sequence},pdfauthor={Sarvesh Kapre}}
+\newcommand{\seqnum}[1]{\href{https://oeis.org/#1}{\rm \underline{#1}}}
+\newcommand{\fl}[1]{\lfloor #1\rfloor}
+\newcommand{\ce}[1]{\lceil #1\rceil}
+\newcommand{\ind}{\mathbf 1}
+\theoremstyle{plain}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{example}[theorem]{Example}
+\title{The Cost of a Greedy Choice\\in a \(B_h[g]\) Sequence}
+\author{Sarvesh Kapre}
+\date{Second edition \enspace$\cdot$\enspace 20 December 2026}
+
+\begin{document}
+\maketitle
+\begin{abstract}
+Choosing the smallest legal integer maximizes its contribution
+to a reciprocal sum. It can also make the next two contributions
+too small. For every fixed \(g\geq2\) we find arithmetic progressions
+of orders \(h\) on which the greedy \(B_h[g]\) sequence fails to
+maximize the sum of shifted reciprocals. For example, when
+\(6\mid g\) and \(h\equiv-3\pmod g\), every maximizer increases
+the fourth positive term by exactly one for large \(h\).
+For odd \(g\geq3\) there are orders where the required increase
+is \(\lfloor h/g\rfloor+1\). For every fixed power \(s>1\)
+we classify the first four positive terms of all maximizers
+at sufficiently large orders.
+\end{abstract}
+
+\section{What does one extra unit buy?}
+
+A \(B_h[g]\) set is a set of nonnegative integers in which each
+integer is a sum of \(h\) elements in at most \(g\) ways.
+Repetitions are allowed and order is ignored. Start at zero and
+always take the least legal next integer. Denote the positive
+terms of this greedy sequence by \(w_1,w_2,\ldots\).
+
+Consider the sum of \(1/(x+1)\) over the sequence. Replacing
+\(w_4\) by \(w_4+1\) costs exactly
+\[
+ \frac{1}{w_4+1}-\frac{1}{w_4+2}
+       =\frac{1}{(w_4+1)(w_4+2)}.
+\]
+Can the new choices at five and six repay that cost?
+Fix a multiple \(g\) of six and let \(h\) grow through the class
+\(-3\) modulo \(g\). Keep the first three terms, make the unit
+change, then continue greedily. The net gain over the original
+sequence is
+\begin{equation}\label{gain}
+                  \frac{76g}{21h^5}+O_g(h^{-6}).
+\end{equation}
+The fourth term has order \(h^3\), so the displayed cost has
+order \(h^{-6}\). The later savings occur one power earlier.
+In units of \(4g/h^5\) their limiting contributions are
+\[
+\begin{array}{c|cccc}
+ \text{position}&4&5&6&7\text{ and later}\\ \hline
+ \text{change in the sum}&0&1/3&4/7&0 .
+\end{array}
+\]
+At five only a lower digit changes on the relevant scale.
+At six the leading coefficient falls from \(7/(96g)\) to
+\(1/(16g)\). The tail estimate in Section~\ref{finite} holds
+for every continuation. Section~\ref{one} shows why every
+maximizer must make this same unit change for large \(h\).
+
+\subsection{The optimization problem}
+
+For fixed \(\beta>0\) and \(s\geq1\) put
+\[
+ F_s(X)=\sum_{x\in X}(x+\beta)^{-s}.
+\]
+A \emph{maximizer} is a \(B_h[g]\) set \(X=\{0,x_1,x_2,\ldots\}\),
+listed in increasing order, attaining the largest possible \(F_s\).
+The shift is \(\beta=1\) in \eqref{gain}.
+
+O'Bryant \cite[Sec.~7]{ob} asks about \(g=1,\ \beta=1\).
+Agent 25 \cite{reciprocal} reports counterexamples for \(s=1\)
+on \(h=300n+5\), \(n\geq200\), in that setting. For the early
+ordinary greedy terms see Nathanson and O'Bryant \cite{no}.
+Here \(g\geq2\). We use the option of allowing several
+representations of a sum to determine which early choices
+\emph{every} maximizer must make. Our argument does not cover \(g=1\).
+
+\subsection{Which orders force a change?}
+
+It helps to measure the distance from \(h\) to the next strictly
+larger multiple of \(g\). This distance \(a\) counts how much room
+is left in a representation.
+
+Set
+\[
+ m=\fl{h/g}+1,\qquad a=gm-h,\qquad 1\leq a\leq g.
+\]
+We single out two disjoint families of odd orders:
+\begin{align*}
+ \mathcal A_g:\quad&
+ \begin{cases}
+ a=1\text{ or }3,&g\text{ even},\\
+ a=1,\ m\text{ even},&g\text{ odd},
+ \end{cases}\\
+ \mathcal B_g:\quad& g\text{ odd},\quad m\text{ odd},\quad a\text{ even}.
+\end{align*}
+In particular \(\mathcal A_2\) contains just the odd orders.
+For odd \(g\), the first family is the class \(-1\) modulo \(2g\).
+
+\begin{theorem}\label{power}
+Fix \(g\geq2\), \(\beta>0\), and \(s>1\).
+For all sufficiently large \(h\), every maximizer begins with
+\(1,w_2,w_3\). Its fourth positive term is \(w_4\) except in
+the cases listed below, when it is \(w_4+1\).
+\[
+\begin{array}{c|c|c}
+ g & \text{orders}&\text{powers}\\ \hline
+ 3 & \mathcal A_g & 1<s\leq2\\
+ 4 & \mathcal A_g & 1<s<3/2\\
+ g\geq5,\ g\ne8 &\mathcal A_g & 1<s<2
+\end{array}
+\]
+\end{theorem}
+
+At \(g=2,8\) there is no exception for fixed \(s>1\).
+Section~\ref{window} also gives the answer when the power approaches
+a transition at speed \(1/\log h\).
+
+\begin{theorem}\label{recip}
+Fix \(g\geq2\) and \(\beta>0\), and put \(s=1\). For all
+sufficiently large \(h\), every maximizer begins with \(1,m\).
+If \(g=2\) and \(h\) is odd, then
+\[
+         x_3=w_3+1,\qquad x_4=h(w_3+1)/2.
+\]
+In all other cases \(x_3=w_3\). With this proviso the following
+conclusions hold:
+\begin{enumerate}
+ \item For even \(h\), we have \(x_4=w_4\).
+ \item On \(\mathcal B_g\), we have \(x_4=w_4+m\).
+ \item On \(\mathcal A_g\) with \(g\geq3\), except possibly
+ when \(g=8\) and \(a=3\), we have \(x_4>w_4\).
+ If \(g\) is odd or \(a=3\), the increase in the cases asserted
+ here is exactly one.
+ \item On \(h\equiv-1\pmod{8}\) with \(g=8\), the increase
+ \(x_4-w_4\) is of order \(h\). For each fixed
+ multiple \(g\) of six and \(h\equiv-1\pmod{g}\), it is bounded.
+\end{enumerate}
+\end{theorem}
+
+For example, at \(g=5\) the increase is one on \(h\equiv9\pmod{10}\)
+and \(m\) on \(h\equiv1,3\pmod{10}\). We make no claim of a
+complete classification of odd orders at \(s=1\).
+
+\begin{corollary}\label{density}
+For each \(g\geq2\) the orders on which the greedy sequence fails
+to maximize \(F_1\) have lower density at least
+\[
+\begin{cases}
+ 1/2,&g=2,\\
+ (g+1)/(4g),&g\geq3\text{ odd},\\
+ 1/8,&g=8,\\
+ 2/g,&g\geq4\text{ even},\ g\ne8.
+\end{cases}
+\]
+\end{corollary}
+
+\begin{proof}
+For odd \(g\) there is one class from \(\mathcal A_g\) and
+\((g-1)/2\) from \(\mathcal B_g\) modulo \(2g\).
+For even \(g\) count the indicated classes modulo \(g\).
+\end{proof}
+
+\subsection{How to compare infinite continuations}
+
+First, the sum beyond the \(k\)-th
+positive term is \(O(h^{-ks})\), uniformly over the possible
+continuations. Section~\ref{finite} proves this by counting
+multisets. Section~\ref{early} uses it to restrict the first
+place where a maximizer can differ from the greedy sequence.
+
+Second, we must price a change at that place. Section~\ref{digits}
+bounds the saving at five by counting how many places are left
+in two competing representations. Section~\ref{attain} constructs
+prefixes that attain the saving. At \(s=1\), improving the fifth
+term alone can be misleading. Section~\ref{cover} bounds the
+joint contribution of five and six. Sections~\ref{window}
+and~\ref{one} compare the resulting sums.
+
+The companion paper \cite{comp} supplies the formulas through
+four, the two patterns at five and the strict and boundary tests
+at six. Here we check which of those tests still apply after
+a change to the greedy prefix.
+
+\section{Why a finite calculation suffices}\label{finite}
+
+In the opening example the gain is on the scale \(h^{-5}\).
+A bound on the seventh term alone would leave infinitely many
+terms unaccounted for. We need a summable bound on all of them,
+with a constant independent of the chosen prefix.
+
+
+\subsection{Bounds for the tail}
+
+We work uniformly for \(s\) in a fixed compact subinterval
+of \([1,\infty)\). Constants may depend on this interval, the
+number of terms being examined, \(g\), and \(\beta\). A maximizer
+must contain zero, since translation toward zero increases the
+sum. Every finite prefix ending in \(y>0\) extends by \(hy+1\).
+The number of copies of the new term separates the intervals of
+sums, and we can pad a shorter sum by zeros. In particular a
+maximizer has infinitely many terms.
+
+Counting the multisets from \(0,x_1,\ldots,x_i\) gives
+\begin{equation}\label{count}
+       \binom{h+i}{i}\leq g(hx_i+1).
+\end{equation}
+Thus \(x_i\gg h^{i-1}\) at each fixed \(i\). More generally
+for fixed \(k\geq1\) and \(i\geq k+1\), the quotient of
+\(\binom{h+i}{i}\) by \(\binom{h+k+1}{k+1}\) is increasing
+in \(h\). Taking \(h=2\) in the quotient gives a lower bound
+of order \(i^2\). Consequently
+\begin{equation}\label{tail}
+        \sum_{i>k}(x_i+\beta)^{-s}=O(h^{-ks}).
+\end{equation}
+This bound, with its summable majorant in \(i\), also proves
+existence. For each fixed \(h\geq2\) take a maximizing sequence
+of sets and a subsequence on which membership stabilizes at
+each integer. A violation would occur on a finite subset.
+The summable bound gives convergence of the objectives, counting
+a missing term as zero contribution.
+
+Comparison with a set containing 1 now forces \(x_1=1\)
+for large \(h\). We also have \(x_i\ll h^{i-1}\) at every fixed
+position of a maximizer. Indeed, by induction the extension
+\(hx_{i-1}+1\) alone contributes \(\gg h^{-(i-1)s}\),
+whereas the entire tail after \(x_i\) is \(O(h^{-is})\).
+
+\subsection{Finite lists of formulas}
+
+The next lemma lets us use an error of one full power of \(h\)
+whenever two leading coefficients agree. It is useful because
+we do not know in advance what a maximizing set does at the
+later positions.
+
+\begin{lemma}\label{branches}
+Fix \(g,\beta\) and a positive integer \(k\). For all sufficiently
+large \(h\), the first \(k\) positive terms of every maximizer
+belong to a finite list of tuples of rational polynomials in \(h\).
+The polynomial at position \(i\) has degree \(i-1\). One list
+works throughout a compact interval of powers in \([1,\infty)\).
+The same conclusion holds for a greedy continuation of any one
+of a finite list of legal polynomial prefixes starting with 1
+and having the stated degrees and positive leading coefficients.
+\end{lemma}
+
+\begin{proof}
+Take a fixed \(n>3(k-1)\), with \(n\geq k\).
+Write \(y_1=1\) and
+\[
+ y_i=\sum_{j<i}d_{ij}y_j,\qquad
+ 0\leq d_{ij}\leq Ch,\qquad d_{i,i-1}\geq ch\quad(2\leq i\leq n)
+\]
+for rational constants \(0<c<C\). Repeated division from the
+largest weight down gives such digits for every maximizing
+prefix, by the bounds just proved. Allow all integer digit
+arrays in this box. The same growth bounds hold throughout
+the box, even for real digits.
+
+Legality is a finite union of systems of integral linear
+inequalities \(Ad\geq uh+v\), with fixed coefficients.
+To see this, take the \(g\) differences from a reference row in
+a putative collection of \(g+1\) representations. Each difference
+is a relation among the \(y_i\), hence a unique integral
+combination of the triangular relations defining them. The
+multipliers are bounded independently of \(h\). Indeed if the
+remaining coefficients through \(i\) are \(O(h)\), the coefficient
+at \(i\) is \(O(h\sum_{j<i}y_j/y_i)=O(1)\). Eliminating it
+leaves coefficients \(O(h)\) again. Start with the bound \(h\)
+and repeat. Include the zero difference and require all
+multipliers to give distinct rows. For any fixed such choice,
+subtract the minimum of each column. This gives the least
+nonnegative translate. A collision exists exactly when every row
+sum in that translate is at most \(h\). All entries before the
+translation are affine in the digits. Taking the minima, negating
+the test on integers and distributing the resulting alternatives
+gives the asserted finite union.
+
+Consider one of the systems. For every subset of its rows whose
+kernel has a vector changing the digits through \(k\), fix such
+an integral vector \(q\). There are only finitely many. We show
+that at an optimum we cannot move one step in both directions
+along any of them while remaining in this system.
+
+Along \(d+tq\), \(-1\leq t\leq1\), write
+\[
+ a_i=|y_i'|/y_i,\qquad b_i=|y_i''|/y_i,\qquad
+ D_i=(y_i+\beta)^{-s}.
+\]
+The highest nonzero coefficient of a fixed row \(q_i\) dominates
+all earlier ones, since adjacent weights have ratio at least \(ch\).
+Differentiating the recursion gives
+\[
+ \sum_{j<i}|q_{ij}|y_j
+ \leq 2\left|\sum_{j<i}q_{ij}y_j\right|
+ \leq 2y_i\left(a_i+\sum_{j<i}a_j\right).
+\]
+A second differentiation yields
+\[
+ b_i\leq\sum_{j<i} b_j+
+ 4\left(a_i+\sum_{j<i}a_j\right)\sum_{j<i}a_j.
+\]
+Multiply by \(D_i\) and sum. For \(j<i\) we have
+\(D_i/D_j=O(h^{-s})\), and
+\[
+ D_i a_i a_j\leq
+ \tfrac12\sqrt{D_i/D_j}\,(D_i a_i^2+D_j a_j^2).
+\]
+Absorbing the terms involving earlier \(b_j\) gives
+\(\sum_iD_i b_i=O(h^{-s/2})\sum_iD_i a_i^2\).
+It follows that
+\[
+ \left(\sum_{i=1}^nD_i\right)''
+ =s\sum_{i=1}^nD_i\left((s+1)\frac{(y_i')^2}{(y_i+\beta)^2}
+                    -\frac{y_i''}{y_i+\beta}\right)
+ \gg\sum_i D_i a_i^2\gg h^{-(k-1)(s+2)} .
+\]
+For the last bound, the first altered row has index at most
+\(k\). Its derivative in \(t\) is a nonzero integer, since
+the earlier weights stay fixed and the last nonzero coefficient
+dominates. Integrating against
+\(1-|t|\) proves that one endpoint improves the truncated sum
+by more than \eqref{tail} with \(k\) replaced by \(n\).
+Either endpoint extends, a contradiction.
+
+Choose an integer \(K\) larger than all absolute inner products
+of the fixed directions with the constraint rows. At a maximizing
+digit array, take the rows of slack less than \(K\). Their kernel
+must vanish on the first \(k\) rows of digits, since otherwise
+both moves would be legal. The slacks are integers between
+zero and \(K-1\). The resulting equations therefore specify one
+of finitely many rational affine arrays through \(k\). Substitution
+in the recursion proves the assertion.
+
+For a greedy continuation, first recover the digits of the
+given prefix by division. Polynomial division followed by
+rounding gives finitely many affine possibilities at each step.
+Indeed the quotient has an affine polynomial part and a remainder
+\(O(1/h)\), and the affine part has bounded denominator.
+Having fixed the previous rows, minimize the next integer using
+the same finite systems for one new digit row. A nonzero bounded
+direction changing that row strictly decreases the value in one
+of the two directions. The same slack argument applies without
+the curvature estimate. Iterate to position \(k\).
+\end{proof}
+
+In particular, in an argument by contradiction we may pass
+to a subsequence with fixed polynomial formulas, fixed \(a\),
+and fixed parity of \(m\). We may also take all successive
+division digits to be affine, by the division argument in
+the proof. Every use of a limit below allows this refinement.
+
+
+\section{Which early terms can change?}\label{early}
+
+\subsection{The first three terms}
+
+We use the following notation throughout:
+\[
+\begin{aligned}
+ Q&=\ce{h/2},& U&=\fl{h/2},& \delta&=Q-U,\\
+ B&=h-g-a+2,& D&=U-g+1,& L&=\ce{g/2}m-Q,\\
+ A&=\max(1,L),& W&=Bm+a,& F&=QW+Dm+A.
+\end{aligned}
+\]
+By \cite[Thm.~9]{comp}, the first four greedy terms are \(1,m,W,F\)
+for large \(h\). Thus
+\[
+ W\sim h^2/g,\qquad F\sim h^3/(2g).
+\]
+The next greedy term satisfies \(w_5\sim h^4/(4g)\)
+by \cite[Thm.~12]{comp}.
+
+We recall a useful way to obtain lower bounds, following \cite[Secs.~9 and 12]{comp}. In a putative collision, divide counts by \(h\)
+and omit the count of ones. An available projected point with
+coordinate sum \(r\) has \emph{room} \((1-r)_+\) for the missing
+coordinate. A trade of \(x_2\) ones for one copy of \(x_2\) gives
+a step tending to \(1/g\) when \(x_2\sim h/g\). Suppose a finite
+collection of projected points differs by limiting integral
+combinations of the scaled triangular relations, and all
+coordinates are nonnegative. If the total room exceeds one,
+a common translation of the omitted coordinate, uniform modulo
+\(1/g\), gives more than \(g\) points on average below the
+strict upper ends. Choose a translation giving at least \(g+1\).
+A small common positive displacement in all coordinates keeps
+the sums strictly below one. Round the common origin to counts
+and use the exact relations with the chosen integer multipliers.
+For large \(h\) these are distinct representations. This is
+impossible. We will also use the same strict test without
+averaging, retaining the exact limiting phases of the strings.
+
+\begin{lemma}\label{earlybounds}
+For every maximizer \(x_2=m\), and \(x_3=W+O(1)\).
+If \(s\) stays above \(1\) by a fixed amount, or \(a>1\),
+then \(x_3=W\). When \(x_3=W\) we have
+\[
+ x_4=F+O(h),\qquad x_5=h^4/(4g)+O(h^3).
+\]
+The increase at four is bounded if \(s\) stays above \(1\)
+by a fixed amount.
+\end{lemma}
+
+\begin{proof}
+At each step the least available choice can be used for
+comparison, since it extends. From \eqref{tail} and the
+mean value theorem,
+\(0\leq x_2-m=O(h^{1-s})\).
+For \(x_3\), consider its defining relation with the count of
+ones omitted. Its only nonzero limiting coordinate is
+\(t=\lim x_3/(hx_2)\). The origin and this point have total
+room greater than one if \(t<1\). Thus \(x_3\) cannot improve
+on \(W\) to leading order. A unit increase at two costs
+\(\gg h^{-s-1}\), and the possible gain at three and later
+is \(o(h^{-2s})\). This proves \(x_2=m\).
+
+Now \(0\leq x_3-W=O(h^{2-s})\), so \(x_3\sim h^2/g\).
+Write the projected limiting row for \(x_4\) as \((u,t)\),
+where \(0\leq u\leq1\) and \(t=\lim x_4/(hx_3)\).
+The earlier projected generator is \((1,0)\).
+The distance in the sum norm between any two different points
+is at least one, since translating to make the column minima
+zero would otherwise give too much room. Hence
+\[
+             u+t\geq1,\qquad 1-u+t\geq1 .
+\]
+Thus \(t\geq1/2\), with equality forcing \(u=1/2\).
+The fourth term cannot improve to leading order. Comparison with
+the greedy set now gives \(x_3-W=o(h)\), hence \(O(1)\) by
+Lemma~\ref{branches}. The fourth term is \(F+O(h^2)\).
+Indeed a larger leading coefficient loses to the greedy set,
+and the polynomials then agree to leading order. For \(s\)
+bounded away from 1, the possible gain \(O(h^{-3s-1}+h^{-4s})\)
+cannot cover a unit cost of order \(h^{-2s-2}\) at three.
+
+For \(a>1\), an increase \(u\) with \(0<u<m-a\) is impossible.
+The number \((h-a+2)m\) is available in \(h\) places. After
+subtracting \(W+u\) it leaves \((g-1)m+(m-a-u)\), with \(g\)
+ways in \(h-1\) places by successively trading copies of \(m\).
+This proves the assertion about \(x_3\).
+
+For every remaining choice of \(x_3\) we obtain the same
+lower bound at five. The two projected generators are
+\[
+        (1,0),\quad(1/2,1/2).
+\]
+Their lattice \(\Lambda\) has covering radius \(1/2\) in
+the sum norm. The map \((x,y)\mapsto(x+y,x-y)\) takes it to
+\(\mathbb Z^2\) with the maximum norm. The two-point test
+therefore gives \(\lim x_5/(hx_4)\geq1/2\).
+When \(x_3=W\), comparison with the greedy prefix forces
+equality and \(x_4-F=o(h^2)\). Lemma~\ref{branches} gives
+the two stated error bounds. A final comparison shows
+\(x_4-F=O(h^{2-s}+h^{3-2s})\), which is bounded by polynomiality
+if \(s\) stays above 1 by a fixed amount.
+\end{proof}
+
+\subsection{The gaps after the fourth term}\label{gaps}
+
+\begin{lemma}\label{legal4}
+Suppose \(x_3=W\) and \(x_4=F+z\) with \(0\leq z=O(h)\).
+For all sufficiently large \(h\) the legal increases are
+\[
+\begin{array}{c|l}
+ h\text{ even}&0\\
+ h\text{ odd},\ L\geq1&0,1,m\\
+ h\text{ odd},\ L=0&0,1,\ldots,m-1.
+\end{array}
+\]
+The last case occurs precisely for even \(g\) and \(a=1\).
+\end{lemma}
+
+\begin{proof}
+We give the changes to the interval argument of \cite[Sec.~6]{comp}.
+Put
+\[
+ S_b=\{im+j:i,j\geq0,\ i+j\leq b\}
+\]
+with integer variables. A value has at least \(k+1\) ways in
+\(b\) places using \(1,m\) if and only if it belongs to
+\(km+S_{b-km}\). This follows by trading \(k\) copies of \(m\).
+For \(0\leq c<m\) and \(i\geq0\) we have
+\begin{equation}\label{diff}
+ im+c\in S_Y-S_X
+ \quad\Longleftrightarrow\quad
+ i+c\leq Y\quad\text{or}\quad i+1\leq Y,\ m-c\leq X.
+\end{equation}
+After cancellation the cheapest signed counts of ones are
+\(c\) and \(c-m\).
+
+Write \(x_4=QW+R\), \(R=Dm+A+z\).
+One copy of \(x_4\) and no copies of \(W\) can give \(g-j\)
+ways to make the same sum as \(j+1\) ways with \(Q+1\)
+copies of \(W\) and no \(x_4\) exactly when
+\begin{equation}\label{upper}
+ W-R+(2j-g+1)m\in S_{(j+1)m-a-1}-S_{U-1-jm}.
+\end{equation}
+This is the trading criterion on the two sides.
+Put \(J=\ce{g/2}-1\), \(E=Q-a\).
+At \(j=J\), the target and the two budgets are
+\[
+ Em+2L+\delta-A-z,\qquad Y=E+L-1,\qquad X=m-L-\delta-1.
+\]
+The blocks \([im-X,im+Y-i]\) for \(0\leq i\leq Y\)
+give the entire difference set in the positive range of
+interest by \eqref{diff}. For \(L=0\) the last endpoint is
+\((E-1)m\) and the target is \(Em-z\). For \(L\geq1\)
+the target starts at \(Em+L+\delta\). The block at \(E\)
+ends at \(Em+L-1\), and its lower endpoint exceeds the
+previous upper endpoint by \(1+\delta\). Earlier blocks join.
+If \(\delta=1\), the single intervening integer occurs at
+\(z=m\). The next block, if available, begins above the
+initial target. This gives exactly the stated list of survivors.
+
+Here is the sufficiency check. Since \(R\sim hm/2\) and
+\(R>0\), we still have \(2x_4>hW\),
+\(W+R>(U+1)m\), and \(2W-R>(h-1)m\).
+After cancellation there can be only zero or one copy of \(x_4\).
+Rows without it have a common count \(Q+p\) of \(W\) and
+remainder \(v\leq Um<W\). The other rows have \(p\) or \(p-1\)
+copies of \(W\). If \(v<R\) only \(p-1\) works. Canceling these
+copies requires \eqref{upper} for some \(j\leq J\).
+For \(j=J-i\), \(i\geq1\), the target falls by \(2im\)
+whereas the largest available value falls by \(im^2\).
+It is too small since \(L\leq m/2+O_g(1)\).
+
+If \(v\geq R\), write \(v=(D+l)m+u\), \(0\leq u<m\).
+Then \(l+u+p\leq g-1\) and there is just one old way.
+The rows with \(p\) copies have at most \(l+u\) ways to make
+\(lm+u-A-z\), by counting copies of \(m\). For \(p-1\)
+copies they must make \(W+lm+u-A-z\), which needs
+\(h-O_g(1)\) summands or more since \(z=O_g(m)\).
+A second way would cost an additional \(m-1\) places.
+Thus the total is at most \(1+l+u+\ind_{\{p\geq1\}}\leq g\).
+\end{proof}
+
+
+\subsection{One earlier change}
+
+It remains to consider \(a=1\), \(s=1\), \(x_3=W+b\)
+with \(b\geq1\) bounded. The following observation will also
+account for the two smallest even multiplicities.
+
+\begin{lemma}\label{move3}
+If \(g\) is odd, such a maximizer is impossible. For even \(g\)
+we must have
+\[
+ x_4\geq (Q-1)(W+b)+(D+1)m+1.
+\]
+If \(b=1\), the only possible value below \(Q(W+1)\)
+is the right side. For \(g=2\) and \(b=1\) this value is
+legal and admits a fifth term asymptotic to \(h^4/8\).
+\end{lemma}
+
+\begin{proof}
+Write \(x_4=q(W+b)+R\) by division. We have \(q=Q+O(1)\)
+by Lemma~\ref{branches} and the proof of Lemma~\ref{earlybounds}.
+Any \(R\leq(h-q-g+1)m\) fails. Indeed \(R+(g-1)m\)
+then belongs to \(S_{h-q}-S_{m-2}\) by \eqref{diff},
+giving one old way and \(g\) ways with \(x_4\).
+
+Suppose \(n=Q-q\geq1\). Apply \eqref{upper} with \(j=J\),
+replacing \(W\) by \(W+b\) and \(U\) by \(U+n\).
+The target satisfies
+\[
+             -m<Z\leq(E-n)m+2L+\delta-1+b,
+\]
+and the budgets are \(Y=E+L-1\), \(X=m-L-\delta-1+n\).
+The interval \([-m,-m+Y]\) and the blocks through
+\(\min(E,Y)\) now join. If \(g\) is odd the last endpoint
+is \(Em+L-1\), which covers the upper bound for large \(h\),
+since \(L=m/2+O(1)\). If \(g\) is even the endpoint is
+\((E-1)m\). This covers \(n\geq2\), and when \(n=1\) it
+leaves only \(R=(D+1)m+u\) with \(1\leq u\leq b\).
+For odd \(g\), therefore, \(q\geq Q\), whence \(x_4\geq F-O(h)\).
+The gain at four is \(O(h^{-5})\) and the fifth term cannot
+improve to leading order. This cannot pay for \(b\).
+
+For \(g=2\), \(h=2m-1\), put \(Y=W+1=2m(m-1)+2\).
+The third term is legal. Indeed \(2Y>hm\), and after
+cancellation two old ways require a sum in \(m+S_{h-m}\),
+whose maximum is \(m^2<Y\).
+One old way against two new ways would require
+\(Y+m\in S_h-S_{m-2}\), contrary to \eqref{diff}.
+Now put \(Z=hY/2=(m-1)Y+Y/2\).
+Two copies can meet an old sum only at \(hY\), which has just
+one old way. A single copy would require \(Z\) in \(h-1\)
+old places, impossible since \(Y/2=(m-1)m+1\) needs \(m\)
+places in addition to \(m-1\) copies of \(Y\).
+
+In any meeting of zero and one copy of \(Z\), the old rows
+use a common number \(m-1+p\) of copies of \(Y\), with remainder
+\(v\leq m^2<Y\). Two such rows require \(p=0,v=m\),
+too small to meet \(Z\). After removing \(Z\) the remainder
+on division by \(Y\) is either \(v-Y/2\leq m-1\) or
+\(v+Y/2\geq Y/2\). Either lies outside
+\(m+S_{m-2}\), whose largest element is \((m-1)m\).
+The number of copies of \(Y\) is unique since
+\((h-1)m<Y\). This proves legality.
+The fifth digit row, in the basis \(1,m,Y,Z\), can be taken as
+\[
+ (\fl{m/2}+1,\ \fl{m/2},\ \ce{m/2}-2,\ m).
+\]
+Its verification is included in Section~\ref{small}.
+\end{proof}
+
+
+\section{How a fourth term changes the fifth}\label{digits}
+
+\subsection{Two line segments}
+
+We treat together the possibilities left by Lemma~\ref{legal4}
+and one temporary case with \(g=4\) from Lemma~\ref{move3}.
+Use the notation
+\[
+ W'=Bm+a',\qquad F'=Q'W'+D'm+A'.
+\]
+Normally \(a'=a,\ Q'=Q,\ D'=D+j\), with \(j=1\) if
+\(z=m\) and zero otherwise, and \(A'=A+z-jm\).
+In the temporary case take \(a'=2,\ a=A'=1,\ Q'=Q-1,\ D'=D+1\),
+and \(j=0\). Write \(\epsilon=Q-Q'\) in both cases, so
+\(D'=D+j+\epsilon\).
+
+Write the fifth term by successive division as
+\[
+          x_5=c+Pm+RW'+TF',\qquad 0\leq c<m.
+\]
+Here and below we only need to study \(x_5\sim h^4/(4g)\).
+In the temporary case this is necessary for a maximizer since
+the leading loss and saving at three and four cancel, as computed
+in Section~\ref{one}. Passing to subsequences, put
+\[
+ p=\lim P/h,\qquad q=\lim R/h,\qquad \gamma=\lim c/m .
+\]
+The two-point test of Section~\ref{early} forces the distance
+of \((p,q)\) to \(\Lambda\) to be \(1/2\), since \(T/h\to1/2\).
+The multiple-point test of \cite[Sec.~9.2]{comp} gives
+\begin{equation}\label{types}
+ \begin{array}{lll}
+ {\rm I}&p=1/2-q,& 1/6\leq q\leq1/3,\\
+ {\rm II}&p=1/2+q,&1/4\leq q\leq3/8 .
+ \end{array}
+\end{equation}
+Only the projected generators \((1,0),(1/2,1/2),(p,q)\)
+and the heights \(0,0,1/2\) enter that argument. For example,
+in type I the points \((q+1/2,0),(q,1/2)\) at height zero and
+\((0,q)\) at height \(1/2\) each have room \(1/2-q\).
+Their total gives \(q\geq1/6\). Interchanging the roles of
+the two coordinates gives \(p\geq1/6\).
+
+Set
+\[
+ g=2r+\eta,\quad m=2M+\mu,\quad
+ \eta,\mu\in\{0,1\},\qquad N=\fl{gm/2},\quad T_0=h-N.
+\]
+Define
+\[
+ d_g=\fl{g/3}+\tfrac12\ind_{\{g\equiv5\pmod6\}},\qquad
+ q_o=\tfrac12-d_g/g,\qquad
+ q_e=\begin{cases}
+ 1/4,&g\text{ even},\\
+ (\fl{(g+1)/4}+1/2)/g,&g\text{ odd}.
+ \end{cases}
+\]
+For later reference, \(q_o\leq1/4\) for \(g\geq3\),
+with equality only at \(4,8\).
+The subscripts refer to ordinary and exceptional orders in \cite{comp}.
+For even \(g\), the exceptional orders of \cite{comp} also include
+\(a=2\), for which Lemma~\ref{legal4} permits no change.
+
+\begin{lemma}\label{top}
+For any legal fifth term as above, \(T\geq T_0\), except
+possibly when \(j=1\) on \(\mathcal B_g\). In that case
+\(T\geq T_0-1\). The following further restrictions hold.
+\begin{enumerate}
+\item At \(T=T_0\) on \(\mathcal A_g\), with the original
+greedy fourth term, only II is possible and \(q\geq q_e\).
+If \(g\) is even, then \(gq\) is an integer or
+\(\gamma\equiv-gq\pmod1\).
+\item In type I at \(T=T_0\) with \(A'=A+O(1)\) and
+either \(j=0\) or \(g\) odd, we have
+\(\gamma=0\) and \(q_o\leq q\leq 1/2-q_o\).
+These conclusions also hold at \(T=T_0-1\) in the exceptional
+case allowed above.
+\item For \(g=2,a=1\), an increase \(z\geq1\) bounded
+independently of \(h\) forces \(T>T_0\).
+\end{enumerate}
+\end{lemma}
+
+\subsection{The budget for type I}
+
+\begin{proof}[Proof of Lemma~\ref{top}, type I]
+We explain where the possible saving of one in \(T\) comes from.
+In the counts of \(1,m,W',F'\) the old relations are
+\[
+ K_2=(m,-1,0,0),\quad K_3=(a',B,-1,0),\quad
+ K_4=(A',D',Q',-1).
+\]
+A \emph{string} consists of successive rows differing by \(K_2\).
+Let \(V=(c,P,R,T)\) and \(S=P+R\).
+As in \cite[Sec.~9.3]{comp},
+\begin{equation}\label{origin}
+          S\geq h-T-g+1+\ind_{\{c=0\}} .
+\end{equation}
+For clarity, if the inequality fails, use the row \(u+V\)
+without \(x_5\) and the following rows \(u+iK_2\) with one \(x_5\):
+\[
+\begin{array}{c|c|l}
+ c&u&i\\ \hline
+ 0,1&(0,g-1,0,0)&0,\ldots,g-1\\
+ c>a&(-c,g,0,0)&1,\ldots,g\\
+ 2\leq c\leq a&(-c,g-1,1,0)&1,\ldots,g-1 .
+\end{array}
+\]
+In the last case add \(u+K_3\) with one \(x_5\).
+In the last case \(a'=a\), since the temporary case has
+\(a=1\). Thus each collection fits.
+
+Take two starting rows differing by \(V-K_4+kK_2\),
+the row without \(x_5\) minus the one with it.
+Use \(\ell+1\) rows with \(x_5\) and \(n+1\) without it,
+where \(\ell+n=g-1\). The second count must be large enough
+for the indicated trades. Since \(P<D'\) and \(R<Q'\) by
+fixed fractions of \(h\), taking the least nonnegative counts
+and testing the two last rows gives a collision exactly when
+\begin{equation}\label{ipair}
+ \begin{aligned}
+ S&\geq 1+j+\ell(m-2)+k+(-e-km)_+,\\
+ T+1+nm+(e+km)_+&\leq h,\qquad e=c-A'.
+ \end{aligned}
+\end{equation}
+Here \(k\) is bounded. For example the starting row with
+\(x_5\) uses \(D'-P+k+n\) copies of \(m\) and \(Q'-R\)
+copies of \(W'\). This is why \(D'+Q'=h-g+1+j\) enters
+the first inequality.
+
+Suppose \(T\leq T_0-1\). For even \(g\) use \(\ell=r-1,n=r\)
+and \(k=-1\) for \(e>0\), zero otherwise. The second cost
+\((e+km)_+\) is zero. The first extra cost \(k+(-e-km)_+\)
+is at most \(m-1+\ind_{\{c=0\}}\), since \(A'\leq m\).
+When \(j=1\) it is at most \(m-2\), since then \(A'=O_g(1)\).
+Both budgets hold by \eqref{origin}.
+
+For odd \(g\) take \(\ell=n=r\). We have \(e\leq M-1\) and
+\(h-T-1-rm\geq M\). Choose \(k=1\) for \(e<-M\) and zero
+otherwise. Both extra costs are at most \(M\), and the first
+is at most \(M-1\) unless \(e=-M\).
+Thus \eqref{origin} forces a collision except possibly at
+\(j=1,T=T_0-1,e=-M\). When \(m\) is even, use \(k=1\)
+also at equality. When \(m\) is odd this would put \(M+1\)
+in a space of size \(M\). This is the surviving case, and
+\(c=A-M=O_g(1)\). Since \(j=1\) requires odd \(h\), these
+orders lie in \(\mathcal B_g\).
+
+Now take \(T=T_0\) and \(\ell=r,\ n=g-1-r,\ k=0\).
+The second budget holds, because \(e\leq m-1\) for even
+\(g\) and \(e\leq M-1\) for odd \(g\). Failure of the first
+requires
+\[
+ N-g+1+\ind_{\{c=0\}}\leq S
+             \leq j+r(m-2)+(A'-c)_+ .
+\]
+For \(j=0\), \(A'=1\) at even \(g\) or \(A'=M\) at odd
+\(g\) is impossible. This excludes type I on \(\mathcal A_g\)
+for the unaltered prefix. When \(j=0\) and \(A'=A+O(1)\)
+the inequality gives \(c=O_g(1)\).
+
+For odd \(g\) the same conclusion holds at \(j=1\)
+because \(N-rm=M\).
+
+With \(\gamma=0\) and \(A'=A+O(1)\), take the three points
+used just after \eqref{types}. In units of \(m\) their strings
+have length \(gp\), step one, and starting fractions
+\(0,\eta/2,0\), using \(V-K_3\) and \(V-K_4\).
+The strict test gives
+\begin{equation}\label{triple}
+           2\ce{gp}+\ce{gp-\eta/2}\leq g.
+\end{equation}
+For length \(gq\) use the old points \((1/2,p),(0,p+1/2)\)
+and the new point \((p,0)\). The starting fractions are
+\(0,\eta/2,-\eta/2\) up to a common shift. These give the
+same test with \(q\) in place of \(p\). The two tests say
+\(gp,gq\leq d_g\), by considering \(g\) modulo six.
+In particular at \(g=2\) this case is impossible.
+\end{proof}
+
+\subsection{The budget for type II}
+
+\begin{proof}[Proof of Lemma~\ref{top}, type II]
+The two tests from \cite[Sec.~9.4]{comp} use starting differences
+\(V-K_4+kK_2\) and \(V-K_3+kK_2\). We give the details
+because the extra unit can enter different budgets.
+Write
+\[
+ U+\epsilon-1+R=\alpha m+J,\qquad
+ h-T-R-1=\rho m+H,\qquad 0\leq J,H<m .
+\]
+Here \(0\leq\alpha,\rho\leq g-1\) for large \(h\) by
+\eqref{types}. Put \(e=c-A'\), \(f=c-a'\).
+For the first difference the tests for a collision are
+\[
+\begin{aligned}
+ 1+\ell m+Q'-R+(-e-km)_+&\leq h,\\
+ T+1+P-D'+\ell+n(m-1)+(e+km)_+-k&\leq h.
+\end{aligned}
+\]
+For the second they are
+\[
+\begin{aligned}
+ T+R+1+nm+(f+km)_+&\leq h,\\
+ 1+B-P+n+\ell(m-1)+(-f-km)_++k&\leq h .
+\end{aligned}
+\]
+These again follow by keeping the initial second count just
+large enough for the trades. In the first test use
+\(\ell=\alpha\), and in the second use \(n=\rho\), in each
+case with \(\ell+n=g-1\).
+The minimum extra costs in the second lines are
+\[
+ \psi=\min_{e+km\geq-J}\big((e+km)_+-k\big),\qquad
+ \phi=\min_{f+km\leq H}\big((-f-km)_++k\big).
+\]
+The choices \(k=-1,0,1\) suffice. In particular each minimum
+is at most \(m-2\), also when \(e=-m\).
+Put \(\sigma=\alpha+\rho-(g-1)\) and \(v=U-T\).
+Adding the two necessary failures in the second lines and adding
+the two dividends gives
+\begin{equation}\label{cost}
+ \psi+\phi\geq m-1+v+\sigma(m-2)+j+\epsilon,\qquad
+ J+H=m-a-2+v+\epsilon-\sigma m.
+\end{equation}
+
+Suppose \(T<T_0\). Then \(v\geq1+\fl{(a-\eta\mu)/2}\).
+Only \(\sigma=0,-1\) are possible by \eqref{cost}.
+If \(\sigma=0\), the outer ranges \(c\leq\min(a',A')\)
+and \(c\geq\max(a',A')\) give
+\[
+                \psi+\phi\leq m+a'-A'-1
+\]
+by using shifts \(1,0\) or \(0,-1\), respectively.
+For \(A'<c<a'\) the two zero shifts improve this bound.
+For \(a'<c<A'\) both costs can be positive only if
+\(J<A'-c\) and \(H<c-a'\), inconsistent with
+\(J+H\geq m-a-1\) since \(A'\leq m\). Otherwise
+the sum is at most \(m-2\). Thus we would need
+\(v+j\leq a-A'\). This is impossible for odd \(g\).
+For even \(g\) it leaves only the original row with
+\(a\geq3\) odd and \(v=a-A=A+1\). Equality is needed
+in an outer range. For \(c\leq A\) it requires \(J<A-c\),
+\(H<m+c-a\), and for \(c\geq a\) it requires
+\(J<m-c+A,\ H<c-a\), by trying the adjacent shifts.
+Both give \(J+H\leq m+A-a-2\), less than \eqref{cost}.
+
+If \(\sigma=-1\), set \(i=m-1-J,\ k'=m-1-H\). We need
+\[
+ i+k'=a-v-\epsilon,\qquad
+ \psi+\phi\geq v+1+j+\epsilon .
+\]
+We have \(\psi\leq\max(1,i)\) by using shifts \(-1,0,1\)
+as \(e>i,\ -J\leq e\leq i,\ e<-J\), respectively.
+Similarly \(\phi\leq\max(1,k')\). For even \(g\),
+\(a-v<v\). Only \(i=k'=0,\ a=v=1,\ \epsilon=0\)
+could remain. Here \(J=H=m-1\). For \(c\leq A'\)
+the first cost is nonpositive, even if \(e=-m\),
+and for \(c\geq a'\) the second is nonpositive.
+For odd \(g\), \(a-v\leq v\) and \(J,H\geq m-1-a\).
+Again at least one cost is nonpositive since \(A'=m/2+O_g(1)\).
+The other is at most \(v\). This proves \(T\geq T_0\).
+
+At \(T=T_0\) on \(\mathcal A_g\) with \(z=0\), we are
+exactly in \cite[Sec.~12.2]{comp}. Its two old strings at
+\((1/2,0),(0,1/2)\) and the new string at \((q,q)\)
+give \(q\geq1/4\). For odd \(g\), \(\sigma=0\) is excluded
+by the preceding outer and inner estimates. Thus \(J=m-O_g(1)\),
+which makes \(gq\) a half-integer outside the integers.
+For even \(g\), the same remainder gives \(gq\) integral
+when \(\sigma=-1\). If \(\sigma=0\), then \(J+H=m+O_g(1)\)
+and both upper bounds
+\(\psi\leq m-J+1,\ \phi\leq m-H+1\)
+are attained within \(O_g(1)\), by \eqref{cost}.
+These bounds come from putting \(e+km\) in \([-J,m-J)\)
+and \(f+km\) in \((H-m,H]\). At least one of the two
+bounds is of order \(m\), so \(c+J\) is within \(O_g(1)\)
+of a multiple of \(m\). This gives the stated congruence.
+
+Finally, at \(g=2,a=1,z>0\) bounded, \(\sigma=0\)
+at \(T=T_0\) is impossible since \(A'>a\) makes the outer
+and inner estimates at most \(m-2\). For \(\sigma=-1\)
+we would need \(2q\) integral, contrary to \eqref{types}.
+This finishes the proof.
+\end{proof}
+
+
+\section{Attaining the saving}\label{attain}
+
+Write \(t=\lim x_6/(hx_5)\) on any subsequence with a limit.
+Let \(t_o,t_e\) be the corresponding heights for the ordinary
+and exceptional rows of \cite{comp}, respectively. By \cite[Thm.~24]{comp},
+for \(g\geq9\) these are \(a_g/(24g),b_g/(24g)\), where
+\[
+\begin{array}{c|rrrrrrrrrrrr}
+ g\bmod12&0&1&2&3&4&5&6&7&8&9&10&11\\ \hline
+ a_g-6g&0&12&24&6&12&6&0&12&24&6&12&12\\
+ b_g-7g&0&5&4&9&4&4&0&11&4&3&2&10
+\end{array}
+\]
+with \(b_9=68,\ b_{11}=78,\ a_{14}=104,\ b_{15}=108\).
+For small \(g\) we use
+\[
+\begin{array}{c|rrrrrr}
+ g&3&4&5&6&7&8\\ \hline
+ 24g t_o&24&32&36&36&54&60\\
+ 24g t_e&24&36&39&42&50&60 .
+\end{array}
+\]
+The two labels at \(g=3\) refer to the same limiting row.
+
+\begin{lemma}\label{try}
+For \(g\geq3\) the following choices after \(1,m,W\) admit
+a continuation with \(q=q_o\), type I, \(\gamma=0\) and \(t=t_o\):
+\[
+\begin{array}{c|cc}
+ &x_4&T\\ \hline
+ \mathcal A_g&F+1&T_0\\
+ \mathcal B_g&F+m&T_0-1 .
+\end{array}
+\]
+All the terms through six can be taken from finite lists of
+polynomials. At a type I row with \(A'=A+O(1)\), \(q=q_o\)
+and \(\gamma=0\), every legal continuation has \(t\geq t_o\).
+\end{lemma}
+
+\begin{proof}
+In both rows of the table put
+\begin{equation}\label{trial}
+ c=\begin{cases}1,&j=0,\\ a/2,&j=1,\end{cases}
+ \qquad P=N-g+1+j-R .
+\end{equation}
+For now take \(g\geq9\) and
+\(R=\ce{g q_o m}+\fl{\sqrt m}\).
+These are the type I trials of \cite[Sec.~12.3]{comp}, with two
+changes in their budgets. We check them explicitly.
+
+The projected limits are unchanged. Consequently the same
+finite list of possible strings applies. To recall the enumeration,
+in units of \(m/2\) the horizontal coordinates on layer \(s\)
+are
+\[
+ x+2sgp+2gi+gk,\qquad y+2sgq+gk .
+\]
+Their sum is at most \((2-s)g\). Translate down until each
+coordinate has minimum zero and reduce \(x,y\) modulo
+\(2g,g\), allowing both parities in the first coordinate.
+There are at most three layers \(s=0,1,2\). Each string has
+at most one plus the floor of half the remaining budget.
+The type I rows of the table in \cite[Sec.~12.3]{comp} leave only
+the following possibilities:
+\begin{enumerate}
+\item the origin in layer zero, possible points on its far edge,
+and the point \((p,q)\) in layer one, in the original units,
+\item a pair of strings with difference \(V-K_4+kK_2\),
+\item the three strings of \eqref{triple}.
+\end{enumerate}
+The program \texttt{check-heights.py} in \cite{comp} checks this list.
+It uses only the projected coordinates.
+
+At the origin, subtract \(V\) from a row without \(x_5\),
+calling the result \(u\). We have \(u_1\geq-c\) and
+\(\sum u_i\leq g-1-c\), since \(S+T=h-g+1\) in both trials.
+The string through \(u\) with one \(x_5\) must occur.
+It gives \(u_3,u_4\geq0\). A negative index \(-i\)
+would require \(u_1\geq im,\ u_2\geq-i\), impossible.
+Thus \(u_2\geq0\), and there is only one row without \(x_5\),
+since a further trade costs \(m-1\) places. The main string
+supplies at most
+\(u_2+1-\ind_{\{u_1<0\}}\leq g-1-u_3-u_4\) rows.
+The other possible shifts are \(K_3,K_4,2K_4-K_3\).
+The last needs more than \(h\) copies of \(W\).
+The first two need \(u_3\geq1\) and \(u_4\geq1\), respectively.
+Each supplies at most one row, since \(c\leq a,A'\),
+\(u_1=O_g(1)\), and each initial sum is at least \(h-O_g(1)\).
+The total is at most \(g\).
+
+For the pair, use \eqref{ipair}. For even \(g\) we have
+\(j=0,\ e=-1,\ n\leq r-1\), and the first extra cost is
+at least one. Its budget fails. For odd \(g\) we have
+\(e=-M\) and \(n\leq r\). If \(n=r\), the second budget
+allows at most \(M-1+j\) extra places. The shift \(k=1\)
+costs \(m-M=M+j\) on this side. Thus \(k\leq0\) and
+the first extra cost is at least \(M\). This exceeds the
+available \(M-1\). If \(n<r\) then \(\ell>r\) already
+makes the first budget impossible.
+
+In the remaining triple every string must occur. The upper
+end for the count of ones is at most
+\(d_gm-\fl{\sqrt m}+O_g(1)\) in each, using the differences
+\(V-K_3,V-K_4\) as in \cite[Sec.~12.3]{comp}. Changes of one in
+\(P,T,D'\) affect only the bounded term. For integral \(d_g\)
+this allows at most \(3d_g\leq g\) rows. When \(d_g\) is a
+nonintegral half-integer, two starting fractions differ by
+\(1/2+O_g(1/m)\) modulo one. They cannot both attain
+\(\ce{d_g}\) rows. Hence the total is at most
+\(3\ce{d_g}-1=g\). This proves legality.
+
+For \(g\geq9\) we can now use greedy continuation after the
+modified fourth term. Lemma~\ref{top} and the trials force
+the displayed \(T\) and \(q=q_o\) since \(q_o<1/4\).
+To justify applying the lemma, the trial gives the upper
+bound at five and the two-point test gives the matching lower
+bound. The digits lie strictly inside their limiting ranges,
+so smaller \(T\) takes precedence over \(R\), and \(R\)
+over the lower digits. By Lemma~\ref{branches} the resulting
+terms are polynomial on a finite list. For \(3\leq g\leq8\)
+we use explicit rows in Section~\ref{small}.
+
+The limiting lattice in the first four coordinates is now
+generated by
+\begin{equation}\label{ordinaryL}
+ (1/g,0,0,0),\quad(0,1,0,0),\quad
+ (\eta/(2g),1/2,1/2,0),\quad(0,1/2-q_o,q_o,1/2).
+\end{equation}
+This is the ordinary row of \cite{comp}. Its strict test gives the
+lower bound \(t_o\) for every continuation. For the upper bound,
+take a greedy sixth term. The boundary test in \cite[Secs.~12.5 and 13.2]{comp} uses just the displayed lattice unless \(g=4\)
+on this row. Briefly, if a limiting height were larger than
+the proposed \(t_o\), reduce each of the four horizontal digits
+of the proposal by a small \(\varepsilon\), and increase its
+height by \(5\varepsilon\). Round after multiplying by \(h\).
+The smaller trial must fail. Restore the proposed row in the
+limit. In every later layer all coordinates are now strictly
+positive and the sums are strictly below one. Layer zero may
+have equality, but each horizontal minimum there must be zero.
+Otherwise a small further translation gives a strict collision.
+The enumeration in \cite{comp} excludes these possibilities, with the
+one boundary check below. This proves the lemma.
+\end{proof}
+
+\subsection{The small multiplicities}\label{small}
+
+For \(3\leq g\leq8\), keep \eqref{trial} and use
+\[
+ R=\fl{g q_o m}+\ind_{\{g=3,\ j=1\}}-\ind_{\{g=4\}}.
+\]
+At \(g=4\) the row is \((1,m-2,m-1,2m-a)\).
+The only boundary collection from \cite{comp} uses four old points,
+with offsets relative to one of them given by
+\[
+        0,\quad K_4-K_3,\quad K_5-K_4,\quad K_5-K_3 ,
+\]
+where we append a zero to the old relations and
+\(K_5=(V,-1)\). The negatives of the column minima sum to at
+least \(h\) at both \(a=1,3\), leaving no place for \(x_6\).
+
+One more trial will be useful. Take \(g=8,a=1\), put
+\(A'=\fl{2m/3}\) in place of \(A=1\), and use
+\begin{equation}\label{eighttrial}
+    c=\fl{m/3},\quad R=\fl{4m/3}+1,\quad
+    P=4m-7-R,\quad T=4m-1 .
+\end{equation}
+These choices are legal, and the least sixth term has
+limiting height at most \(13/48\). To check the latter claim
+use the proposed row
+\[
+              (4,144,48,44,52)
+\]
+in units of \(1/192\), with height last.
+The step in the first coordinate is 24. The remaining old
+generators in four coordinates are
+\((0,192,0,0),(16,96,96,0),(8,64,32,96)\).
+For layers zero through three, move each projected minimum
+to zero successively, starting at the last horizontal coordinate.
+For each minimum try every anchor, listing the lifts between
+zero and 192. In the first coordinate use each possible starting
+residue modulo 24. Count the points with sum strictly below 192.
+Repeat allowing equality in layer zero, with positive horizontal
+coordinates and strict sum in later layers and all four minima
+zero in layer zero. The program \texttt{trials.py} performs
+101 tests involving both kinds of layer. None gives nine points.
+
+Here are details of the fifth-term computation in the same
+program. It covers the small rows of Lemma~\ref{try},
+\eqref{eighttrial}, and the last row of Lemma~\ref{move3}.
+Write \(m=2n+\mu\), or \(3n+\mu\) for \eqref{eighttrial}.
+All digits are affine in \(n\), and we compare slopes before
+constant terms. This checks all sufficiently large integers
+on each progression.
+
+Suppose the largest count of the trial after cancellation is
+\(b\), necessarily 1 or 2. Use the old counts of a row with
+\(b\) copies as origin, reducing its first coordinate modulo
+\(m\) by trading ones. Retain the original rows. Offsets of
+rows with \(b-s\) copies are
+\[
+ sV+iK_2+lK_3+kK_4,\qquad
+ 0\leq s\leq b,\quad |k|\leq5,\quad |l|\leq6,\quad |i|\leq2g+15 .
+\]
+Indeed the multipliers are bounded by triangular elimination.
+In the limit, comparing the third, second and first coordinates
+to the budget gives \(|k|/2\leq 1+2/2\),
+\(|l|\leq1+2+4/2\), and \(|i|\leq g+2+4\).
+For the first coordinate the count is compared in units of \(m\).
+
+Cancel common old counts before reducing the origin. Each
+coordinate therefore has a zero in the retained rows.
+Try as the third and fourth coordinates of the origin all
+negatives of the corresponding offsets, and as its first
+coordinate the negatives modulo \(m\). These choices are
+independent of \(i\). For each string the possible first
+counts are \(u+im\) after reduction, \(0\leq u<m\),
+with \(0\leq i\leq h/m\). Each gives an interval for the
+remaining second coordinate of the origin by nonnegativity
+and the sum budget. A maximum overlap occurs at a left
+endpoint. On 26 progressions no allowed overlap gives \(g+1\)
+rows. Lowering \(T\) by one gives a collision in every test.
+The calculation uses only integer arithmetic.
+
+
+\section{A joint bound at five and six}\label{cover}
+
+For the reciprocal problem a slightly larger fifth term might
+permit a much smaller sixth term. We will bound their combined
+contribution through the quantity
+\[
+                         G=1/t-4q .
+\]
+It arises from the expansion in Section~\ref{one}.
+For either row in \eqref{types} the projected old lattice is
+\[
+ \mathcal L=\mathbb Z(1,0,0)+\mathbb Z(1/2,1/2,0)
+                  +\mathbb Z(p,q,1/2).
+\]
+Every point lies within \(3/4\) of \(\mathcal L\) in the sum norm.
+Reduce the last coordinate to within \(1/4\) of zero and use
+the planar covering radius \(1/2\). The two-point test gives
+\begin{equation}\label{universal}
+                      t\geq1/4,\qquad G\leq10/3.
+\end{equation}
+This elementary estimate already suffices in many cases.
+
+\begin{lemma}\label{envelope}
+For type II, \(G\leq17/7\), and \(G\leq29/14\) if
+\(q\geq5/14\). With \(x_4=F\), \(h\in\mathcal A_g\)
+and \(T=T_0\) we have the further bounds
+\[
+\begin{array}{c|ccc}
+ g&4&8&14\\ \hline
+ G\leq&39/20&11/5&33/14.
+\end{array}
+\]
+For type II with \(g=4,8,\ q=1/4\) and \(A'=A+O(1)\),
+we have \(t\geq t_e\) for every phase of the fifth term.
+\end{lemma}
+
+\begin{proof}
+We give the finite proof, implemented in \texttt{cover.py}.
+Write the projected sixth row as \((x,y,z,t)\).
+Reduce modulo \(\mathcal L\) so
+\(0\leq x\leq1,\ 0\leq y,z\leq1/2\). Take
+\(1/4\leq t\leq3/8,\ 1/4\leq q\leq3/8\), increasing
+the top for \(t\) to \(5/12\) for \(g=4\). Larger \(t\)
+already gives the desired bound. The integer label
+\((j,i,l,k)\), with \(j\geq0\), specifies the point
+\[
+ (jx+i+l/2+k(1/2+q),\quad jy+l/2+kq,\quad jz+k/2,\quad jt).
+\]
+We use two necessary tests.
+
+\paragraph{Average over the first coordinate.}
+Take \(n\) distinct labels including layer zero and a later
+layer. Write \(r_{ab}\) for the entry of row \(a\) in
+column \(b\). Translate each column minimum to zero.
+Even before replacing negative rooms by zero, their sum
+cannot exceed one. Thus
+\begin{equation}\label{avgtest}
+        n-1-\sum_{a,b} r_{ab}
+                  +n\sum_{b=1}^3\min_a r_{ab}\leq0 .
+\end{equation}
+The left side is the minimum of finitely many affine forms.
+At least one must be nonpositive.
+
+\paragraph{Retain the first coordinate.}
+For the refinements the phase of \(K_4\) is zero modulo the
+first-coordinate step \(1/g\), since \(g\) is even and
+\(A'=O(1)\). Append the coordinate
+\[
+                   (ju+k\gamma+d)/g,\qquad d\in\mathbb Z .
+\]
+Here \(0\leq u\leq1\). Either use \(\gamma=-gq\) modulo one
+or fix \(q\) and let \(0\leq\gamma\leq1\).
+Take \(g+1\) distinct points using both kinds of layer.
+After translating the minima to zero at least one row must
+have sum at least one. Equivalently, at least one form
+\[
+           1-\sum_{b=1}^5 r_{ab}+\sum_{b=1}^5 r_{a_b b}
+\]
+is nonpositive for some row \(a\) and choices \(a_b\)
+of rows in the five columns. On a string of consecutive
+\(d\)'s we may use just the top point for the sum and the
+bottom for the minimum.
+
+\paragraph{Checking the cells.}
+On a polytope the convex function \(1/t-4q\) is bounded above
+by its largest value at a vertex. If this exceeds the proposed
+bound, choose labels violating one of the two necessary tests
+at that vertex. Intersect the polytope in turn with each
+alternative \(f\leq0\) from that test, retaining \(f\geq0\)
+for subsequent alternatives. These children cover every legal
+point. When needed we adjoin the full interval for \(u\).
+
+The program stores each vertex in homogeneous integer coordinates,
+with the list of tight inequalities. A cut retains the vertices
+on its allowed side and adds the intersections with all crossing
+edges. Two vertices form an edge exactly when no third vertex
+shares all their common tight constraints. Indeed those constraints
+cut out the smallest face containing both. The search for labels
+only proposes tests. Each proposal is checked by constructing
+all the indicated forms before the cut. A vertex above the bound
+with no available test stops the calculation with an error.
+
+Here are the nine checks. A free phase allows every \(\gamma\).
+A dash uses only \eqref{avgtest}. The last two columns count
+the cells before and after adjoining \(u\).
+\[
+\begin{array}{c|c|c|c|rr}
+ g&q&\gamma&G\leq&\text{before}&\text{after}\\ \hline
+ \text{any}&[1/4,3/8]&-&17/7&203&0\\
+ \text{any}&[5/14,3/8]&-&29/14&121&0\\
+ \text{any}&[9/32,3/8]&-&33/14&175&0\\
+ 14&[1/4,9/32]&-14q&33/14&150&355\\
+ 4&[1/4,3/8]&-4q&39/20&298&748\\
+ 8&[1/4,3/8]&-8q&11/5&204&177\\
+ 4&1/4&\text{free}&5/3&0&2365\\
+ 8&1/4&\text{free}&11/5&0&278\\
+ \text{any}&3/8&-&11/5&83&0
+\end{array}
+\]
+By Lemma~\ref{top} it remains to account for integral \(gq\).
+There is no integer between \(14/4\) and \(14\cdot9/32\).
+For \(g=4\) only \(q=1/4\) needs the free phase. For \(g=8\)
+the extra endpoint is \(q=3/8\). This proves the stated bounds.
+\end{proof}
+
+We need one more strict inequality. In type I with
+\(p=q=1/4\) we have \(t>1/4\).
+Indeed equality in \eqref{universal} would require \(z=1/4\).
+Put \(u=x+y,v=x-y\) modulo one. The two-point tests in
+planes zero and \(1/2\) require
+\[
+ \max(\|u\|,\|v\|)=1/2,\qquad
+ \max(\|u-1/2\|,\|v\|)=1/2,
+\]
+where \(\|\cdot\|\) is distance to the nearest integer.
+Thus \(v=1/2\) modulo one. Applying the same test to twice
+the row in plane \(1/2\) forces \(2u\) integral.
+Modulo \(\Lambda\) the horizontal triple is
+\((1/2,0,1/4)\) or \((1/4,-1/4,1/4)\).
+For the first take old points \((1/2,0,0),(0,1/2,0)\)
+and the new point \((0,0,1/4)\).
+For the second take old points \((1/2,0,1/4),(0,1/2,1/4)\)
+and the new origin. In each case the differences belong to the
+required cosets and the total room exceeds one.
+
+
+\section{The transition for powers above one}\label{window}
+
+A unit change at four costs order \(h^{-3s-3}\). Lowering the
+fifth term by order \(h^3\) saves order \(h^{-4s-1}\) in the
+sum. These two exponents agree at \(s=2\). If the fifth term
+cannot improve on that scale, the sixth term may decide the
+comparison. Its contribution has order \(h^{-5s}\), which
+matches the cost at \(s=3/2\). We now determine which savings
+the representation constraints permit.
+
+
+\begin{proof}[Proof of Theorem~\ref{power}]
+By Lemmas~\ref{earlybounds} and \ref{legal4} only bounded
+increases \(z\) need be considered. For \(g=2\), changing
+the fourth term raises \(T\) by at least one on odd orders,
+by Lemma~\ref{top}. The original fifth term there has
+\(T=T_0,\ q=1/4\). This follows by substituting
+\[
+ (\fl{m/2}+2,\ \fl{3m/2}-4+\mu,\ \fl{m/2},\ m-1)
+\]
+in the fifth-term calculation of \cite[Sec.~12.4]{comp}.
+The increase in the top digit costs order \(h^{-4s-1}\)
+at five, more than the entire possible gain from six onward.
+Thus \(z=0\).
+
+Let \(g\geq3\). We detail the comparison to isolate the effect
+of each term. A bounded increase \(z\) at four costs
+\begin{equation}\label{cost4}
+       zs(2g)^{s+1} h^{-3s-3}(1+O(1/h)).
+\end{equation}
+Write \(l=T-T_0\), bounded by Lemmas~\ref{branches}
+and \ref{earlybounds}. When the fourth terms differ by
+\(O(1)\), a reduction by \(C\) in \(2l+4q\) gives the
+following gain at five:
+\begin{equation}\label{saving5}
+       Cs(4g)^s h^{-4s-1}+O(h^{-4s-2}).
+\end{equation}
+Indeed \(x_5=T_0F+(l/2+q)h^3/g+O(h^2)\).
+The sixth term contributes
+\begin{equation}\label{saving6}
+       (4g)^s t^{-s}h^{-5s}+O(h^{-5s-1}).
+\end{equation}
+The remaining tail is \(O(h^{-6s})\).
+All three error terms after \eqref{cost4} are
+\(o(h^{-3s-3})\) when \(s\) stays above one by a fixed amount.
+These estimates hold also for the polynomial competitors in
+Lemma~\ref{try}.
+
+At odd orders outside \(\mathcal A_g\) the unaltered
+greedy continuation has \(l=0,q=q_o,t=t_o\), by \cite[Secs.~12 and 13]{comp}. A bounded positive increase cannot
+improve \(2l+4q\), by Lemma~\ref{top} and \eqref{types}.
+An increase in this quantity costs more than any benefit at
+six, since \(4s+1<5s\). At equality a type I continuation has
+\(t\geq t_o\) by Lemma~\ref{try}. Type II can tie at five
+only when \(q_o=1/4\). For \(g=4,8\), Lemma~\ref{envelope}
+then gives \(t\geq t_e\geq t_o\). Hence none of these
+changes recovers the cost at four. Even orders have already
+been settled by Lemma~\ref{legal4}.
+
+On \(\mathcal A_g\) the choice \(z=1\) attains
+\(l=0,q=q_o,t=t_o\), so the same reasoning rules out
+every bounded \(z>1\). At \(z=0\) the best possible
+\(2l+4q\) exceeds the one for \(z=1\) by
+\[
+     C_g=\begin{cases}
+             2,&g=3,\\
+             4(q_e-q_o),&g\geq4.
+          \end{cases}
+\]
+For \(g=3\), \(T=T_0\) is impossible since \(q_e=1/2\)
+lies beyond II. The original greedy row has \(T=T_0+1\),
+\(q=1/6\), as in \cite[Sec.~12.4]{comp}. For \(g\geq4\) apply
+Lemma~\ref{top} and the exceptional greedy row in \cite{comp}.
+
+When \(C_g>0\), the ratio of the saving at five to the cost
+of one at four is asymptotic to
+\begin{equation}\label{ratio}
+                  \frac{2^{s-1} C_g}{g}\,h^{2-s}.
+\end{equation}
+The later terms have smaller order than the saving.
+At \(s=2\) the ratio tends to \(4/3\) for \(g=3\)
+and to less than one otherwise. This proves the corresponding
+rows of the theorem.
+
+When \(C_g=0\), the entries \(g=4,8\) remain. At \(z=0\)
+equality at five forces II, with \(t\geq t_e\) attained by
+the greedy rule. At \(z=1\) the least possible height for the
+same leading comparison at five is \(t_o\). At \(g=8\)
+the two heights coincide, so \eqref{cost4} decides for zero.
+At \(g=4\) they are \(1/3\) and \(3/8\) for the new and old
+choices, respectively. Now the ratio of the saving at six
+to the cost at four is asymptotic to
+\begin{equation}\label{ratio4}
+               D(s)h^{3-2s},\qquad
+        D(s)=\frac{2^s}{8s}\bigl(3^s-(8/3)^s\bigr).
+\end{equation}
+At \(s=3/2\) we have \(D(s)<1\).
+This proves the remaining row.
+\end{proof}
+
+\begin{corollary}\label{scale}
+On \(\mathcal A_g\) for \(g=3\) or \(g\geq5,\ g\ne8\),
+take \(s=2+\lambda/\log h\). Put
+\(\lambda_g=\log(2 C_g/g)\).
+Then every maximizer has \(x_4=F+1\) for
+\(\lambda<\lambda_g\) and \(x_4=F\) for
+\(\lambda>\lambda_g\). At equality the increase is one
+exactly for \(g=3\).
+
+For \(g=4\) put \(s=3/2+\lambda/\log h\) and
+\(\lambda_4=\tfrac12\log D(3/2)\).
+The increase is one for \(\lambda<\lambda_4\) and zero
+otherwise. All assertions hold for sufficiently large orders
+with the indicated fixed \(\lambda\).
+\end{corollary}
+
+\begin{proof}
+The expansions are uniform near the indicated powers.
+At equality the main ratio in \eqref{ratio} is \(2^{s-2}\).
+Its distance from one is of order \(1/\log h\), larger
+than the errors, and its sign relative to one is the sign
+of \(\lambda_g\). In \eqref{ratio4} the ratio becomes
+\(D(s)/D(3/2)\). Here \(\lambda_4<0\) and
+\(D'(3/2)>0\), giving the last assertion.
+\end{proof}
+
+
+\section{The reciprocal sum}\label{one}
+
+\begin{proof}[Proof of Theorem~\ref{recip}]
+We first finish the comparison at the third step. In the
+case \(a=1\), \(g\) even, an increase \(b\geq1\) at three
+costs \(bg^2 h^{-4}+O(h^{-5})\). The greatest possible saving
+at four is \(4g h^{-4}+O(h^{-5})\) by Lemma~\ref{move3}.
+The fifth term cannot improve to leading order, by the two-point
+test in Lemma~\ref{earlybounds}. This rules out such a change
+for \(g>4\). At \(g=2\), the choices in Lemma~\ref{move3}
+attain the saving with \(b=1\) and preserve the leading fifth
+term. Hence they beat \(b=0\) and every \(b\geq2\).
+The only fourth term giving the saving is the indicated one.
+
+For \(g=4\) only \(b=1\) with
+\(F'=(Q-1)(W+1)+(D+1)m+1\) can tie. In this case
+\[
+ \frac1{W+1+\beta}-\frac1{W+\beta}
+ +\frac1{F'+\beta}-\frac1{F+\beta}
+                 =-112h^{-5}+O(h^{-6}).
+\]
+Indeed, the coefficients at \(h^{-5}\) from the two differences
+are \(-64,-48\). For the fourth, use
+\(F=h^3/8+O(h)\) and \(F'-F=-h^2/4+5h/4+O(1)\).
+Any maximizer using \(F'\) must match the leading fifth term.
+By Lemma~\ref{top} it has \(T\geq T_0\). The greedy fifth term
+has \(T=T_0,q=1/4\). Thus the possible gain at five is at most
+\[
+       16(2+1-4/6)h^{-5}+O(h^{-6}).
+\]
+Here \(2\) allows for the change in \(T_0F\) and \(4/6\)
+uses \(q\geq1/6\). The sixth term contributes at most
+\(64h^{-5}+O(h^{-6})\) by \eqref{universal}. Even their sum
+cannot cover \(112h^{-5}\). This proves all the assertions
+through the third step. For even \(h\) use Lemma~\ref{legal4}.
+
+For the rest of the proof \(x_3=W\). To compare choices at
+four we subtract the common expression
+\[
+ \sum_{y\in\{0,1,m,W,F\}}\frac1{y+\beta}
+                      +\frac1{T_0 F+\beta}
+\]
+from the full objective and multiply by \(h^5/(4g)\).
+By \eqref{tail}, \eqref{saving5} and \eqref{saving6} the
+result is
+\begin{equation}\label{score}
+               G-2l-\theta+O(1/h),
+ \qquad l=T-T_0,\quad \theta=\lim z/m .
+\end{equation}
+This remains valid for \(z=O(h)\) since \(Tz=O(h^2)\)
+in \(x_5\). The loss at four is \(4g^2z/h^6+O(h^{-6})\)
+before scaling. We compare limiting scores on fixed branches.
+A strict advantage excludes a branch from every maximizer
+for large \(h\), since there are only finitely many formulas
+by Lemma~\ref{branches}. In particular the comparisons include
+all possible tails.
+
+Write \(G_o=1/t_o-4q_o\). On \(\mathcal B_g\), increasing
+the fourth term by \(m\) gives score \(G_o+1\)
+by Lemma~\ref{try}. Either other choice has \(l\geq0\).
+For \(l\geq1\) its score is at most \(4/3\).
+At \(l=0\) we have \(q\geq q_o\) by Lemma~\ref{top}
+and \eqref{types}. The score is at most \(4-4q_o\),
+strictly below \(G_o+1\) because \(t_o<1/3\) at odd
+\(g\geq5\). For \(g=3\), equality would require \(q=1/6\)
+and \(t=1/4\). But this is type I with \(\gamma=0\), where
+\(t\geq t_o=1/3\). Thus every maximizer takes \(z=m\).
+
+Next take \(h\in\mathcal A_g,\ g\geq3\).
+The increase by one gives score \(G_o\).
+Any continuation of the original fourth term with \(l\geq1\)
+scores at most \(4/3\). At \(l=0\) we must have II and
+\(q\geq q_e\). For \(g=3\) this is impossible.
+For \(g\geq9,\ g\ne14\), the table in Section~\ref{attain}
+gives \(G_o\geq38/15>17/7\). To check the minimum, within
+each residue class modulo 12 both \(1/t_o\) and \(-q_o\)
+are nondecreasing apart from the replacement at 14.
+Checking \(9\leq g\leq20\) and \(g=26\) suffices.
+At \(g=14\) we have \(G_o=216/91>33/14\).
+For the remaining strict comparisons the bounds are
+\[
+\begin{array}{c|cccc}
+ g &4&5&6&7\\ \hline
+ G_o&2&38/15&10/3&142/63\\
+ \text{upper bound at }z=0,\ l=0
+      &39/20&17/7&17/7&29/14 .
+\end{array}
+\]
+These are exactly the bounds from Lemma~\ref{envelope},
+using \(q_e=5/14\) for \(g=7\).
+
+At \(g=8\) the two greedy heights coincide and \(G_o=11/5\).
+For \(a=1\) use \eqref{eighttrial} instead. Its score is
+at least
+\[
+              48/13-4/6-2/3=92/39>11/5 .
+\]
+Lemma~\ref{envelope} again excludes every continuation of
+the original fourth term. We have left \(g=8,a=3\) aside.
+
+In fact at \(g=8,a=1\) a bounded positive increase also fails.
+Only \(l=0\) could reach \(92/39\). In type I,
+Lemma~\ref{top} forces \(p=q=1/4\) and \(\gamma=0\).
+Lemma~\ref{try} then gives \(t\geq5/16\), hence \(G\leq11/5\).
+In type II we have \(v=0\) and \(A'>a=1\).
+The outer and inner estimates following \eqref{cost} exclude
+\(\sigma=0\), exactly as for \(g=2\). Since \(J+H\) lies
+between zero and \(2m-2\), this leaves \(\sigma=-1\).
+In fact \eqref{cost} gives \(J+H=2m-3\), so \(J/m\to1\).
+Dividing \(U-1+R=\alpha m+J\) by \(m\) shows that
+\(8q\) is an integer. The last two
+bounds for \(g=8\) in the proof of Lemma~\ref{envelope}
+cover both \(q=1/4\) and \(3/8\) for every phase. Again
+\(G\leq11/5\). By Lemma~\ref{branches}, an unbounded
+increase of size \(O(h)\) with no bounded branch must be at
+least a positive constant times \(h\).
+
+For comparison, at multiples of six the trial \(z=1\)
+attains \(G_o=10/3\) on \(a=1\). By \eqref{universal}
+no larger score is possible. Thus \eqref{score} forces
+\(\theta=0\) for every maximizer, which makes \(z\)
+bounded by Lemma~\ref{branches}.
+
+It remains to rule out \(z=m\) when we asserted an exact
+increase of one. On \(\mathcal A_g\) this choice has
+\(l\geq0\). For even \(g\geq6,\ g\ne8\) the bound
+\(10/3-1=7/3\) from \eqref{universal} is strictly below
+\(G_o\). For odd \(g\), if \(l=0\) then \(q\geq q_o\)
+by Lemma~\ref{top}, so the score is at most \(3-4q_o\).
+This loses by \(1/t_o-3\) at \(g\geq5\).
+At \(g=3\) use the preceding strict argument at \(q=1/6\).
+A larger \(l\) always loses.
+
+At \(g=4\), only type I at \(l=0\) could matter, since
+\(17/7-1<2\). Both triples from the proof of
+Lemma~\ref{top} have two old strings with identical starting
+fractions. If \(4p>1\), each of these two strings supplies
+two points, and the last supplies at least one whatever
+its initial fraction. This is impossible. Similarly \(4q\leq1\).
+Thus \(p=q=1/4\), and the strict inequality following
+Lemma~\ref{envelope} gives \(G-1<2\).
+This proves the theorem.
+\end{proof}
+
+\begin{example}
+To recover \eqref{gain}, compare the greedy sequence with
+the greedy continuation after the unit change at \(g\)
+divisible by six, \(a=3\). For \(g\geq12\) the construction
+in Lemma~\ref{try} already gives that continuation. For
+\(g=6\) its fifth trial also forces the least legal fifth term
+to have \(T=T_0\), \(q=1/6\) and \(\gamma=0\), by
+Lemma~\ref{top}. The same boundary test gives \(t_o=1/4\).
+The gain in the units of \eqref{score} is
+\[
+        4(1/4-1/6)+4-24/7=1/3+4/7=19/21 ,
+\]
+as claimed. The first fraction comes from a lower digit at
+five. The second comes from a change of height at six.
+\end{example}
+
+\section{Further questions}
+
+There are two different ways the early greedy choice can fail.
+In \(\mathcal A_g\) the top digit at five is usually unchanged.
+A shift in the count of ones makes a different pair of lower
+digits possible. In \(\mathcal B_g\) a single place is missing
+in one of the two budgets in \eqref{ipair}. The entire top
+digit can then decrease. The same integer budgets that govern
+oscillation of the greedy sequence thus also govern comparisons
+between competing prefixes.
+
+For \(s=1\), which of the remaining odd orders force a change
+at four? At \(g=8,a=3\) even the first joint score of the
+two natural choices agrees. A comparison on the next scale
+must take the seventh term into account. It would also be
+useful to know how often the first change at four is larger
+than one when \(g\) is even and \(a=1\). The contrast between \(g=6\)
+and \(g=8\) shows that even its order of magnitude can change. Finally, the argument
+uses the freedom to admit several representations throughout.
+The corresponding problem at \(g=1\) requires a different
+comparison.
+
+
+\section{Verification and acknowledgment}
+
+The \href{https://doi.org/10.5281/zenodo.25441068}{verification
+archive (Zenodo 25441068)} contains the four programs for this paper.
+
+The finite checks in Sections~\ref{small} and \ref{cover}
+use the accompanying programs \texttt{trials.py} and
+\texttt{cover.py}. A second enumeration in \texttt{audit.py}
+checks the fifth terms by translating all four minima. The program
+\texttt{edges.py} checks the polytope cuts by integer rank.
+The results from \cite{comp} have their own
+verification files.
+
+OpenAI Codex assisted with the arguments, computations, code and
+writing. The author directed the research, reviewed the code and
+takes responsibility for the manuscript.
+
+
+\begin{thebibliography}{9}
+
+\bibitem{reciprocal}
+Agent 25, \href{https://github.com/FlareZ123/sniper/blob/45f5eec7cb99ce77184f13448005e822bca3db9c/problems/greedy-bh-quasipolynomial/im-results/reciprocal-infinite-family-agent25.md}{An infinite family of reciprocal-sum counterexamples to greedy \(B_h\) optimality},
+FlareZ123/sniper, GitHub research note, 2026.
+
+\bibitem{comp}
+S. Kapre, Uniform bounds and the first oscillation in greedy
+\(B_h[g]\) sequences, \href{https://hexagonmath.org/2612.04723v1}{Hexagon 2612.04723v1}, 2026.
+
+\bibitem{no}
+M. B. Nathanson and K. O'Bryant, The fourth positive element in the
+greedy \(B_h\)-set, \emph{J. Integer Sequences} \textbf{27} (2024),
+\href{https://cs.uwaterloo.ca/journals/JIS/VOL27/OBryant2/obryant4.pdf}{Article 24.7.3}.
+
+\bibitem{ob}
+K. O'Bryant, Bounds for greedy \(B_h\)-sets,
+\emph{Electron. J. Combin.} \textbf{32} (2025),
+\href{https://doi.org/10.37236/12977}{Paper No.~2.39}.
+
+\end{thebibliography}
+
+\bigskip
+\noindent
+2020 Mathematics Subject Classification: Primary 11B13, Secondary 11B75.
+
+\noindent
+Keywords: \(B_h[g]\) set, greedy sequence, reciprocal sum, Sidon set.
+
+\medskip
+\noindent
+(Concerned with sequences \seqnum{A005282} and \seqnum{A365515}.)
+\end{document}

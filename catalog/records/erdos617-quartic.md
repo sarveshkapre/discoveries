@@ -22,3 +22,4 @@ Graph theory · 2026-12-15 · Balanced colorings
 - [Brouwer’s Theorem 2](<https://ir.cwi.nl/pub/6791/6791D.pdf>)
 - [Earlier finite symmetric cases](<https://github.com/OutBlade/erdos-notes/blob/main/notes/617-prime-symmetries.md>)
 - [Xia and Szeider](<https://arxiv.org/abs/2610.24484>)
+- [Archived proof supplement v1.0.0](<https://doi.org/10.5281/zenodo.25267826>)

@@ -191,7 +191,11 @@ def render():
         if not BRANCH_SLUG.fullmatch(rid) or not all(row[k] for k in ("title","result","problem","field","kind","status","links")):
             raise ValueError(rid)
         date.fromisoformat(row["date"])
-        for item in row["links"]:
+        follow = row.get("followUp")
+        if follow is not None:
+            if not follow["text"].strip() or not follow["links"] or any(not x["label"].strip() for x in follow["links"]):
+                raise ValueError(f"Incomplete community evidence for {rid}")
+        for item in row["links"] + (follow["links"] if follow else []):
             url = urlsplit(item["url"])
             if url.scheme != "https" or not url.hostname or url.username or url.password:
                 raise ValueError(f"Invalid public link in {rid}")
@@ -202,6 +206,8 @@ def render():
         parts = [f"# {row['title']}", f"{row['field']} · {row['date']} · {row['kind']}",
                  f"**Question.** {row['problem']}", f"**Result.** {row['result']}",
                  f"**Verification.** {row['status']}." + (" " + row["reviewNote"] if row.get("reviewNote") else "")]
+        if follow:
+            parts.append(f"**Community update.** {follow['text']} " + bullet_links(follow["links"]))
         if row.get("outcome"):
             parts.append(f"**Recorded outcome.** {row['outcome']}.")
         if row.get("method"):

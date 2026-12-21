@@ -18,3 +18,4 @@ Coding theory · 2026-12-12 · Computational witness
 - [Preprint](<https://github.com/sarveshkapre/discoveries/blob/affca0c87fb9e4ad41276e52463e2b3b0a1c3571/solves/trifferent-codes/paper.pdf>)
 - [Lean proof and replay](<https://github.com/sarveshkapre/discoveries/tree/affca0c87fb9e4ad41276e52463e2b3b0a1c3571/solves/trifferent-codes>)
 - [Shorter codes](<https://doi.org/10.1016/j.exco.2024.100139>)
+- [Hexagon preprint](<https://hexagonmath.org/2612.02743v1>)

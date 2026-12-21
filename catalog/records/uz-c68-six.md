@@ -17,3 +17,4 @@ Number theory · 2026-12-12 · Partial result
 - [Original question](<https://doi.org/10.1007/s11139-020-00256-z>)
 - [Preprint](<https://github.com/sarveshkapre/discoveries/blob/affca0c87fb9e4ad41276e52463e2b3b0a1c3571/solves/colored-partitions-68/paper.pdf>)
 - [Lean proof and replay](<https://github.com/sarveshkapre/discoveries/tree/affca0c87fb9e4ad41276e52463e2b3b0a1c3571/solves/colored-partitions-68>)
+- [Hexagon preprint](<https://hexagonmath.org/2612.02745v1>)

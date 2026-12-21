@@ -4,6 +4,8 @@ Sarvesh Kapre · December 15, 2026 · v1.0.0
 
 [Paper](paper.pdf) · [TeX](paper.tex) · [BibTeX](citation.bib) · [Proof files at a pinned revision](https://github.com/sarveshkapre/discoveries/tree/2cd6b0deedbf6feb90803b14f62f8ab0ca7b8957/solves/flow-direct-lift-threshold) · [Verification](replay.txt)
 
+Archived software DOI [10.5281/zenodo.25268666](https://doi.org/10.5281/zenodo.25268666) · [Download the proof ZIP](https://zenodo.org/records/25268666/files/flow-direct-lift-threshold-lean-v1.0.0.zip?download=1)
+
 For a nonzero modular flow step of increment c on a cycle C, impose lower bounds t and s on the edge cuts of G and G minus the edges of C. For 3 ≤ c ≤ k − 3 the shortest step without adjacent integer representatives has length 2A(c) + 2A(k − c), where A(j) is the larger of ⌈(k + s)/(j − 2)⌉ and ⌈(k + t)/j⌉. Simple bipartite graphs attain the bound with C induced. With both requirements zero, simple planar cubic graphs also attain it.
 
 At modulus seven and increment three the threshold rises from 22 to 32 when every cut has at least 20 edges, then to 38 if every cut must retain five edges outside the cycle. The obstruction concerns direct adjacency. No claim of disconnectedness follows.

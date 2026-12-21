@@ -1,0 +1,4187 @@
+\documentclass[12pt]{article}
+\usepackage[letterpaper,margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{xcolor}
+\definecolor{linkink}{RGB}{20,71,99}
+\usepackage[colorlinks=true,linkcolor=linkink,citecolor=linkink,urlcolor=linkink]{hyperref}
+\setlength{\emergencystretch}{1em}
+\clubpenalty=6000
+\widowpenalty=6000
+\raggedbottom
+\makeatletter
+\renewcommand{\maketitle}{\begin{center}
+{\LARGE\bfseries\@title\par}\vspace{.75em}
+{\large\href{https://orcid.org/0009-0002-9326-9895}{Sarvesh Kapre}}\quad
+{\small Independent Researcher}\par
+\smallskip{\small\@date}
+\end{center}\medskip}
+\makeatother
+\hypersetup{pdftitle={Uniform Bounds and the First Oscillation in Greedy Bh[g] Sequences},pdfauthor={Sarvesh Kapre}}
+\newcommand{\seqnum}[1]{\href{https://oeis.org/#1}{\rm \underline{#1}}}
+\theoremstyle{plain}
+\newtheorem{theorem}{Theorem}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{lemma}[theorem]{Lemma}
+\theoremstyle{definition}
+\newtheorem{example}[theorem]{Example}
+\DeclareMathOperator{\lcm}{lcm}
+\title{Uniform Bounds and the First Oscillation\\in Greedy \(B_h[g]\) Sequences}
+\author{Sarvesh Kapre}
+\date{Second edition \enspace$\cdot$\enspace 20 December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Fix a position in the greedy \(B_h[g]\) sequence and increase the
+number \(h\) of summands. After division by \(h^{i-1}\), the \(i\)-th
+positive term has a limit for \(i\leq5\). At six it has a limit
+exactly when \(g\in\{1,2,3,8,10,11,20\}\). In every other case we
+compute two distinct limits. The cause is a change in the lower
+digits of the fifth term that alters which sums can coincide at six.
+
+For any fixed number of positions we also bound the period and
+starting point of their eventual quasipolynomial formulas. A common
+period of order \(O(g)\) and a starting point of order \(O(g^2)\)
+suffice. The fourth position already requires both orders of growth.
+\end{abstract}
+
+\section{When does the sixth term settle down?}\label{question}
+
+Start with \(w_0=0\). For positive integers \(h,g\), adjoin the least
+larger integer for which each sum of \(h\) terms still has at most
+\(g\) representations. Repetition is allowed and order is ignored.
+A set with this property is a \emph{\(B_h[g]\) set}. We count from
+\(w_1=1\), write \(w_i(h)\) for the \(i\)-th positive term at fixed
+\(g\), and use zeros to fill unused places in a sum.
+
+Allow six representations. At the fifth position, dividing by \(h^4\)
+gives the same limit along all six residue classes. At the next
+position two adjacent orders can give different answers even in the
+limit. The entries below are limits within each column as \(h\) grows
+(Theorems~\ref{five} and~\ref{corrections}).
+\[
+\renewcommand{\arraystretch}{1.2}
+\begin{array}{c|cccccc}
+ h\bmod 6&0&1&2&3&4&5\\ \hline
+ 6w_5/h^4 &1/4&1/4&1/4&1/4&1/4&1/4\\
+ 6w_6/h^5 &1/16&1/16&1/16&7/96&7/96&7/96
+\end{array}
+\]
+What information did the first row lose? Divide \(w_5\) by \(w_4\),
+then divide the remainder by \(w_3\), and continue down to \(1\).
+The leading term records the scale of the first quotient. The
+remainders tell us how a copy of \(w_5\) can be exchanged for smaller
+summands. Those exchanges decide whether a proposed sixth term
+creates seven representations of a single sum.
+
+Increasing \(g\) need not remove the split. It persists at seven
+representations, disappears at eight and returns at nine. We first
+give a method for finding all the limits in a fixed position. We
+then use the exchanges to determine exactly when two limits coincide.
+
+\subsection{From an eventual formula to explicit bounds}
+
+For \(g=1\) this construction gives the ordinary greedy \(B_h\) set.
+Its rows appear in the On-Line Encyclopedia of Integer Sequences
+(OEIS) as \seqnum{A365515}. Column one consists of zeros. The first
+three positive terms, read as functions of \(h\), are \(1\), \(h+1\), and \(h(h+1)+1\).
+These give \seqnum{A000012}, \seqnum{A020725}, and a shift
+of \seqnum{A002061}. Nathanson and O'Bryant \cite{no}
+found the fourth positive term, \seqnum{A369817}. The next two
+columns are \seqnum{A369818} and \seqnum{A369819}.
+Nathanson \cite[Problem~16]{nat} asked about quasipolynomial formulas,
+and O'Bryant \cite[Sections~4 and~7]{ob} distinguished the behavior at
+small orders from the eventual behavior. This distinction matters.
+For instance, the eventual quartic for \(h\equiv4\pmod6\) gives
+\(172\) at \(h=4\), whereas the fifth positive term is \(153\)
+\cite{kapre}. For \(g>1\) we use the same least admissible integer
+rule. Cilleruelo \cite{cill} studied a different greedy construction
+with additional restrictions, with the order fixed and the position
+growing.
+
+A function is \emph{eventually quasipolynomial} with period \(M\)
+and threshold \(H\) if for each residue \(r\) modulo \(M\) a rational
+polynomial gives its values for all \(h\geq H\) in that class. We call
+each such polynomial a \emph{constituent}. A period need not be the
+least period. For \(g=1\), Agent 25 \cite{agent},
+Stone \cite{stone}, and an earlier preprint of the author \cite{kapre}
+obtained eventual quasipolynomiality with the exact degree using
+parametric Presburger arithmetic \cite{bgw}. Agent 25 also gave
+an effective argument for the digits using ordinary Presburger
+arithmetic. We give elementary numerical bounds for the period
+and the threshold that hold uniformly in the multiplicity. For a fixed number of terms, how many classes must one
+inspect, and how far must one go before the formulas work on all
+of them? The bounds below give sufficient values for both tasks.
+The least period and earliest starting point may be smaller.
+
+\begin{theorem}\label{main}
+For every \(k\geq2\) there are explicit positive integers
+\(P_k,H_k\), independent of \(g\), with the following property.
+For every \(g\geq1\), the terms \(w_1,\ldots,w_k\) have a common
+period and threshold
+\[
+ M=gP_k,\qquad H=g^2 H_k.
+\]
+Every constituent of \(w_i\) has degree \(i-1\) and positive leading
+coefficient. With absolute implied constants, the bounds satisfy
+\[
+ \log(2H_k)=O(k^2\log(k+1)),\qquad
+ \log\log(3P_k)=O(k^2\log(k+1)).
+\]
+For \(g=1\) we can replace \(P_k\) by a divisor \(P_k'\) with
+\(\log\log(3P_k')=O(k\log(k+1))\).
+\end{theorem}
+
+\paragraph{Why the dependence on \(g\) stays small.}
+For \(h\geq 2g\) the second weight is \(\lfloor h/g\rfloor+1\).
+This is the one step at which the ratio \(h w_{i-1}/w_i\) can
+grow with \(g\). At later steps these ratios are bounded in terms
+of the position alone. We express equal sums as exchanges between
+weights. Just one exchange count can grow with \(g\), and it
+multiplies a digit whose constant term is at most one. Tracking
+the resulting denominators keeps a single factor \(g\) throughout
+the calculation. We take a common multiple only at the end.
+
+\subsection{Reading the limits from two blocks}
+
+Suppose a quotient grows affinely on each residue class. Advancing
+one period cancels its constant term and reveals its slope.
+Multiplying these slopes recovers the leading coefficient because
+the successive weight ratios telescope. The proof in
+Section~\ref{recurrence} justifies this calculation for the integer
+quotients below.
+
+Here is a finite test for convergence. For each \(0\leq r<M\), put
+\(h_r=H+r\) and set
+\begin{equation}\label{sample}
+ J_i(r)=
+ \left\lfloor\frac{w_i(h_r+M)}{w_{i-1}(h_r+M)}\right\rfloor
+ -
+ \left\lfloor\frac{w_i(h_r)}{w_{i-1}(h_r)}\right\rfloor,\qquad
+ L_r=\prod_{i=2}^k\frac{J_i(r)}{M}.
+\end{equation}
+The empty product is \(1\). Thus the test uses two consecutive
+blocks of prefixes of length \(k\).
+
+\begin{corollary}\label{limits}
+On the progression \(h\equiv h_r\pmod M\),
+\[
+ \frac{w_k(h)}{h^{k-1}}=L_r+O_{g,k}(h^{-1}).
+\]
+The distinct \(L_r\) are all the limit points. Each has frequency
+equal to its multiplicity divided by \(M\). In particular, the
+normalized term converges if and only if the \(M\) integer products
+\(\prod_{i=2}^k J_i(r)\) agree.
+\end{corollary}
+
+For \(k\geq4\) neither dependence on \(g\) can be improved in order
+of magnitude. Theorem~\ref{fourformula} gives the fourth term with
+least eventual period \(\lcm(2,g)\). Its least starting point is
+\(g(g-1)+1\) for even \(g\), \(g^2+1\) for odd \(g>1\), and \(1\)
+for \(g=1\). A different argument, in Section~\ref{fifth},
+gives the leading term at position five. Its error bound allows
+the multiplicity to grow with the order.
+
+There is a stronger uniformity in the leading coefficients.
+At any fixed position their number stays bounded as \(g\)
+increases. It is eventually periodic, and each frequency is
+eventually of the form \(\rho+\sigma/g\) on residue classes
+of \(g\) (Theorem~\ref{multiplicities}). The key observation
+is that changing a digit can shorten one interval of
+representations and lengthen another by exactly the same
+amount. We give this argument in Section~\ref{rigidity}.
+
+\subsection{Where the two limits come from}
+
+The example at \(g=6\) extends to every multiple of six. The
+larger limit of \(g w_6/h^5\) occurs on \(h\equiv-1,-2,-3\pmod g\).
+There the limit is \(7/96\).
+The other orders give \(1/16\). For general \(g\), even the order
+of the two values can reverse. At \(g=7\) and \(14\) the exceptional
+classes give the smaller value.
+
+There are two ways through the argument.
+\begin{itemize}
+\item For the uniform bounds, Sections~\ref{digits}--\ref{recurrence}
+turn repeated sums into inequalities for the digits. The fourth
+term in Section~\ref{fourth} shows why both bounds are needed.
+Section~\ref{variable} then lets the multiplicity vary.
+\item For the classification, start with the exchanges in
+Sections~\ref{fourth} and~\ref{fifth}. Sections~\ref{twoforms}
+and~\ref{sixth} explain the two limits geometrically for large
+multiplicity. Theorems~\ref{twoheights} and~\ref{corrections}
+give the exact answer for fixed \(g\). Theorems~\ref{nextosc}
+and~\ref{eightthm} show how the distinction survives at seven
+and eight for sufficiently large \(g\).
+\end{itemize}
+
+\section{Division with remainder}\label{digits}
+
+Two estimates explain the normalization used on the first page.
+A single large candidate gives an upper bound. Counting the sums
+already present gives a lower bound of the same degree in \(h\)
+for fixed \(g\).
+
+
+The integer \(hw_i+1\) always works at the next step. Two sums with
+different numbers of copies of this integer lie in disjoint intervals.
+For a fixed number of copies, the old bound on representations applies
+after padding with zeros. Thus
+\begin{equation}\label{growth}
+ w_{i+1}\leq h w_i+1,\qquad w_i\leq 1+h+\cdots+h^{i-1}.
+\end{equation}
+There are \(\binom{h+i}{i}-1\) nonempty multisets of at most \(h\)
+positive terms from \(w_1,\ldots,w_i\). They give positive sums at
+most \(hw_i\), each at most \(g\) times. Hence
+\[
+ ghw_i\geq\binom{h+i}{i}-1\geq\frac{h^i}{i!}.
+\]
+For the last inequality, expand \((h+1)\cdots(h+i)\).
+
+Suppose \(h\geq2g\). Then \(w_2=\lfloor h/g\rfloor+1\). Indeed,
+\(g+1\) representations using \(0,1,x\) require two counts of \(x\)
+differing by at least \(g\), so \(gx\leq h\). Conversely, if
+\(gx\leq h\), the sum \(gx\) has such representations, using
+\(0,1,\ldots,g\) copies of \(x\). Iterating \(w_{i+1}\leq hw_i+1\)
+from this second term gives, for \(i\geq2\),
+\[
+ \frac{h^{i-1}}{g\,i!}\leq w_i\leq
+ h^{i-2}\left(\frac hg+1+\frac1{h-1}\right)
+ \leq\frac{2h^{i-1}}g.
+\]
+The factor \(g\) cancels in the ratios from the third term on.
+Thus
+\begin{equation}\label{ratio}
+ h w_{i-1}\leq R_i w_i,\qquad R_2=g,\qquad R_i=2i!\quad(i\geq3).
+\end{equation}
+
+For the rest of Sections~\ref{digits} and~\ref{collisions} take
+\(h\geq2g\) and \(d\geq2\). Fix a prefix \(w=(w_1,\ldots,w_d)\). To expand an integer \(x\geq0\),
+divide by \(w_d\), divide the remainder by \(w_{d-1}\), and continue
+down to \(w_1=1\). Call the quotients \(y_d,\ldots,y_1\) the
+\emph{canonical digits} of \(x\). We write \(y=(y_1,\ldots,y_d)\),
+so \(x=y\cdot w\). Compare vectors at the largest index where they
+differ, and write \(\prec\) for this order.
+
+For \(2\leq i\leq d\) let \(A_i\) be the expansion of \(w_i\) in
+the earlier weights, padded with zeros at and above \(i\). A
+nonnegative integer vector \(y\) is canonical precisely when
+\begin{equation}\label{canonical}
+ y_{<i}\prec A_{i,<i}\quad(2\leq i\leq d).
+\end{equation}
+Indeed, for one weight the claim is immediate. If all lower places are
+canonical, their comparison with \(A_{i,<i}\) says that their value is
+less than \(w_i\). This proves the criterion and, by the same induction,
+agreement of digit order with numerical order.
+
+Choose an integer \(S\) such that
+\begin{equation}\label{choice}
+ \frac{h w_d}{w_{d+1}}\leq S\leq 2(d+1)! .
+\end{equation}
+Such an integer exists by \eqref{ratio}. Taking the upper endpoint
+always works. Smaller choices improve the product bound
+in Section~\ref{recurrence}.
+
+For \(h\geq S(S+1)\), it suffices to look for the least admissible
+canonical vector satisfying
+\begin{equation}\label{range}
+ 0\leq y_i\leq h+1,\qquad e_d\prec y,\qquad
+ S y_d\geq h-S+1 ,
+\end{equation}
+where \(e_i\) denotes a unit vector. The true next term lies in the
+box by \(w_{i+1}\leq hw_i+1\). The last inequality is equivalent to
+\(y_d\geq\lfloor h/S\rfloor\), which follows for the true term from
+\eqref{choice}. For any such trial, \(sx\leq h w_d\) implies
+\(s\leq S\). In fact \((S+1)\lfloor h/S\rfloor>h\) in this range.
+
+\section{Eliminating the representations}\label{collisions}
+
+The digits of a number describe one way to make it. The greedy
+test asks about \emph{all} ways. For example, replacing one
+\(w_2\) by \(w_2\) copies of \(1\) leaves the sum fixed and uses
+\(w_2-1\) extra places. At each higher weight we have a similar
+exchange. We first bound how often an exchange can occur, then
+test whether the resulting rows fit into \(h\) places.
+
+
+A collision consists of \(g+1\) distinct representations of the same
+sum. Cancel the common copies of the trial \(x\) and pad with zeros.
+Write \(s_j\) for the remaining number of copies of \(x\) and \(a_j\)
+for the counts of the old positive terms in row \(j\), with
+\(0\leq j\leq g\). Number the rows so that \(s_0=0\).
+Some \(s_j\) must be positive. Since \(s_jx\leq a_0\cdot w\leq hw_d\),
+we have \(0\leq s_j\leq S\).
+
+The differences \(z_j=a_0-a_j\) satisfy
+\begin{equation}\label{basis}
+ z_j=s_jy+u_j,\qquad
+ u_j=\sum_{i=2}^d c_{ji}(e_i-A_i).
+\end{equation}
+We call the integers \(c_{ji}\) \emph{carries}. They are unique. To see this, eliminate the last
+coordinate of an integer vector in the kernel of the weight map by
+subtracting a multiple of \(e_d-A_d\). Continue downward. The first
+coordinate left over is zero since \(w_1=1\).
+
+\begin{lemma}\label{carry}
+In a collision the carries in \eqref{basis} satisfy
+\[
+ |c_{ji}|\leq D_i,\qquad
+ D_i=S+R_i+\sum_{\ell=i+1}^d D_\ell
+ \quad (i=d,d-1,\ldots,2).
+\]
+\end{lemma}
+
+\begin{proof}
+Take the weighted sum of the coordinates strictly below \(i\).
+For \(z_j\) the absolute value is at most \(hw_{i-1}\), since each
+of the two old rows uses at most \(h\) places. The corresponding
+part of \(y\) has value less than \(w_i\). In the sum for \(u_j\),
+indices below \(i\) contribute zero, index \(i\) contributes
+\(-c_{ji}w_i\), and each higher index contributes less than
+\(|c_{j\ell}|w_i\) in absolute value when its carry is nonzero.
+Divide by \(w_i\), apply \eqref{ratio}, and use descending induction.
+\end{proof}
+
+A \emph{pattern} consists of \(g+1\) distinct tuples
+\((s_j,c_{j2},\ldots,c_{jd})\) within these bounds. The first tuple
+is zero and some \(s_j\) is positive. For such a pattern define
+\(z_j\) by \eqref{basis}. The next lemma removes all the unknown
+representation counts at once.
+
+\begin{lemma}\label{maximum}
+Put \(b_i=\max_{0\leq j\leq g} z_{ji}\). A pattern gives a collision
+if and only if
+\begin{equation}\label{budget}
+ \sum_{i=1}^d (b_i-z_{ji})\leq h-s_j\quad(0\leq j\leq g).
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+The first row of old counts must dominate every \(z_j\), hence also
+\(b\). Choosing \(a_0=b\) minimizes every row simultaneously. If
+\eqref{budget} holds, take \(a_j=b-z_j\) and fill the unused places
+with zeros. All sums equal \(b\cdot w\). Two rows with the same
+\(s_j\) have distinct old counts by uniqueness in \eqref{basis}.
+Conversely, any collision gives distinct tuples and satisfies
+\eqref{budget}.
+\end{proof}
+
+\begin{example}\label{three}
+Take \(h=4\), \(g=2\), and the prefix \(0,1,3\). The trial \(6\)
+fails because
+\[
+ 3+3+3+0=6+3+0+0=6+1+1+1.
+\]
+Here \(s_1=s_2=1\), \(y=(0,2)\), \(z_1=(0,2)\), and \(z_2=(-3,3)\).
+The coordinatewise maximum is \(b=(0,3)\). A search requiring
+distinct copy counts would miss this collision.
+\end{example}
+
+For a fixed \(j\), the left side of \eqref{budget} is the maximum
+over all maps \(\sigma:\{1,\ldots,d\}\to\{0,\ldots,g\}\) of a sum
+obtained by selecting one row in each coordinate. Thus
+\eqref{budget} is equivalent to the inequalities
+\begin{equation}\label{comparison}
+ \sum_{i=1}^d(s_{\sigma(i)}-s_j)y_i
+ \leq h-s_j-\sum_{i=1}^d (u_{\sigma(i),i}-u_{ji})
+\end{equation}
+for every \(j,\sigma\). A trial is admissible exactly when for
+each pattern at least one of its inequalities fails. The normals
+on the left come from a fixed finite set. Only the right sides
+depend on the order \(h\) and the old digits.
+
+
+\section{Finding an integer minimum}\label{minimum}
+
+Consider a Boolean combination of comparisons \(a\cdot y\leq b\)
+in \(d\) integer variables. Here \(a\in\mathbb Z^d\) and
+\(|a_i|\leq S\). The right sides may be real. At a least feasible
+integer point, some comparisons must be close to equality.
+Otherwise one could move to an earlier integer point.
+
+\begin{lemma}\label{slack}
+Put \(K=d!S^d\), where \(S\geq1\). If \(y\) is the least feasible
+integer point in the order \(\prec\), the normals of comparisons
+with \(|a\cdot y-b|\leq K\) span \(\mathbb R^d\).
+\end{lemma}
+
+\begin{proof}
+Suppose their rank is \(r<d\). Select \(r\) independent rows and
+\(r\) columns giving a nonsingular submatrix. Add one more column.
+The alternating maximal minors of this \(r\) by \(r+1\) matrix,
+extended by zeros, give a nonzero integer vector \(v\) orthogonal to
+all the selected rows. For \(r=0\), take a unit vector. In both cases
+\[
+ |v_i|\leq r!S^r,\qquad
+ |a\cdot v|\leq dS r!S^r\leq K
+\]
+for every comparison. The comparisons close to equality do not
+change at \(y+v\) or \(y-v\). All others retain their truth values
+by the second bound. One of the two points precedes \(y\), a
+contradiction.
+\end{proof}
+
+\begin{example}\label{rounding}
+For \(2y\geq h\) in one variable the least integer is
+\(\lceil h/2\rceil\). The possible equations at the minimum
+are \(2y=h\) and \(2y=h+1\). The offset records the rounding.
+Integrality picks one equation on each parity class.
+Lemma~\ref{slack} gives a finite list of offsets for a whole system,
+even when its feasible set is disconnected.
+\end{example}
+
+For \(m\geq1\) write
+\[
+ \mathcal L(m)=\lcm(1,\ldots,m),\qquad
+ J_d^*=\left\lfloor\frac{(d+1)^{(d+1)/2}}{2^d}\right\rfloor.
+\]
+A square matrix of order \(d\) with entries in \(\{0,1\}\) has
+absolute determinant at most \(J_d^*\). Indeed, border the matrix
+\(A\) by forming
+\[
+ \begin{pmatrix}
+  1&\mathbf 1^{\mathsf T}\\
+  \mathbf 1&\mathbf 1\mathbf 1^{\mathsf T}-2A
+ \end{pmatrix}.
+\]
+Subtracting the first row from all the others gives determinant
+\((-2)^d\det A\). Hadamard's inequality gives the bound.
+
+\begin{lemma}\label{denominator}
+Use the comparisons in \eqref{canonical}, \eqref{range}, and
+\eqref{comparison}, expanding lexicographic tests into individual
+coordinate comparisons. Suppose the right sides are affine functions
+of \(h\) with coefficients in \(q^{-1}\mathbb Z\). Choose any
+\(d\) independent normals, make the comparisons equalities, and add
+integer offsets to their right sides. The solution is affine in
+\(h\) with a common denominator \(q\Delta\), where
+\(1\leq\Delta\leq K\) and
+\[
+ \Delta\mid F_d,\qquad
+ F_d=
+ \begin{cases}
+ \mathcal L(S)\mathcal L(J_d^*),& g=1,\\
+ \mathcal L(S^d J_d^*),& g>1.
+ \end{cases}
+\]
+\end{lemma}
+
+\begin{proof}
+Let \(A\) be the matrix of normals. The determinant expansion gives
+\(|\det A|\leq K\). In any row, the largest and smallest entries,
+including zero among the entries, differ by at most \(S\). For
+\eqref{comparison} this follows by subtracting the \emph{same}
+\(s_j\) in every coordinate. The other rows are multiples of unit
+vectors.
+
+After division by \(S\), each row belongs to the convex hull of the
+indicator vectors and their negatives. Indeed, write the positive
+part as its largest entry times a vector in the unit cube, and
+do the same for the negative part. The two multipliers sum to at
+most one. The unit cube is the convex hull of its vertices.
+Multilinearity in the rows therefore gives
+\(|\det A|\leq S^dJ_d^*\). Cramer's rule proves the assertion
+with \(\Delta=|\det A|\) for \(g>1\).
+
+For \(g=1\) each row is a nonzero signed integer multiple of an
+indicator vector. Divide each equation by that multiplier. If \(l\)
+is the least common multiple of the absolute multipliers and \(D\)
+is the absolute determinant after division, we can take
+\(\Delta=lD\). Indeed \(l\mid\mathcal L(S)\),
+\(D\mid\mathcal L(J_d^*)\), and \(lD\leq|\det A|\).
+\end{proof}
+
+\section{Bounding the last possible exception}\label{recurrence}
+
+Two operations can postpone a formula. Clearing a denominator
+may split one progression into several. Comparing two candidate
+digits may postpone the point at which their order is permanent.
+We account for the first in \(P_k\) and for the second in \(H_k\).
+
+
+We specify the bounds in Theorem~\ref{main}. For \(2\leq d<k\)
+evaluate the two expressions for \(F_d\) in
+Lemma~\ref{denominator} at \(S=2(d+1)!\). Denote the two values by
+\(F_d^*\) for \(g>1\) and \(F_d'\) for \(g=1\). Set
+\[
+ P_k=\prod_{d=2}^{k-1} F_d^*,\qquad
+ P_k'=\prod_{d=2}^{k-1} F_d' .
+\]
+The second product divides the first. Indeed the product of any
+integer at most \(S\) and any integer at most \(J_d^*\) divides
+\(\mathcal L(S^d J_d^*)\). Taking the least common multiple of
+these products gives the assertion. For the starting point put
+\begin{align}
+ \overline S&=2k!,\qquad R=2^{k-1}k!,\qquad
+ C=(10+2^{k+5}k)\overline S,\label{constant}\\
+ Q&=(k!)^kR^k,\qquad
+ B=\bigl(1+k!(C+k!)\bigr)^kR^{2k},\nonumber\\
+ H_k&=\max\{\overline S(\overline S+1),\,
+       1+Q^2(2k\overline S+C)B\}.\nonumber
+\end{align}
+The factors \(Q\) and \(B\) control the denominators and constant
+terms after we remove the dependence on \(g\).
+
+\begin{proof}[Proof of Theorem~\ref{main}]
+Fix \(h\geq g^2H_k\). For \(2\leq d<k\) choose
+\[
+ S_d=\left\lceil\frac{h w_d(h)}{w_{d+1}(h)}\right\rceil .
+\]
+This choice uses the very terms we seek. We use it to prove a
+uniform bound, so we do not need to predict its value at a new
+order. By \eqref{growth} the ratio inside the ceiling is at least
+\(1/2\). Multiplying the ratios before estimating them gives
+\begin{equation}\label{cancel}
+ \prod_{d=2}^{k-1} S_d
+ \leq \prod_{d=2}^{k-1}\frac{2h w_d(h)}{w_{d+1}(h)}
+ = (2h)^{k-2}\frac{w_2(h)}{w_k(h)}
+ \leq R .
+\end{equation}
+In the last step use \(w_2\leq2h/g\) and \(w_k\geq h^{k-1}/(gk!)\).
+
+\emph{Constructing affine formulas at one order.}
+We construct a list of affine functions in a variable \(t\) that
+give the true digits at \(t=h\). Let \(a\) be the unique integer
+in \([1,g]\) with \(g\mid h+a\). The first formula on the list is
+\((t+a)/g\) for \(w_2\). Start the denominator and intercept
+bounds at \(q_2=B_2=g\), retaining the sharper bound
+\(a/g\leq1\) for the first intercept. Suppose the digits through
+\(w_d\) have coefficients in \(q_d^{-1}\mathbb Z\) and intercepts
+of absolute value at most \(B_d\).
+
+Use \(S=S_d\) in \eqref{range} and in the collision test.
+Conditions \eqref{canonical}, \eqref{range}, and the exclusion
+of all patterns in \eqref{comparison} give a Boolean combination
+of linear comparisons. Write strict tests between integers as weak
+inequalities with a unit shift. Substitute the old affine formulas
+and use \(t\) for the order. The right sides are affine with
+coefficients in \(q_d^{-1}\mathbb Z\), and integral at \(t=h\).
+
+To bound the intercepts, observe that Lemma~\ref{carry} gives
+\[
+ \sum_{i=3}^d D_i\leq 2^{d-1}\overline S,\qquad
+ D_2\leq g+2^d\overline S .
+\]
+Only \(D_2\) depends on \(g\). Its contribution to the intercept
+of any coordinate of \(u_j\) is at most \(2D_2\), since the first
+intercept is at most one. Thus each comparison has right side
+with intercept of absolute value at most
+\[
+ S+B_d+5+2d\left(2D_2+(1+B_d)\sum_{i=3}^d D_i\right)
+ \leq C B_d ,
+\]
+using \(B_d\geq g\). The factor \(2d\) allows a difference of two
+entries at each of \(d\) coordinates.
+
+At \(t=h\) the true digit vector is the least feasible one.
+By Lemma~\ref{slack} it satisfies \(d\) independent equations
+obtained by adding integer offsets of absolute value at most
+\(K=d!S_d^d\) to comparison right sides. Keep these offsets fixed
+and solve the equations in the variable \(t\). By
+Lemma~\ref{denominator} the solution has affine coordinates with
+common denominator \(q_{d+1}=q_d\Delta\), where
+\(\Delta\leq K\) and \(\Delta\mid F_d^*\). Here we use
+\(S_d\leq2(d+1)!\) and the divisibility of least common multiples.
+For \(g=1\) we also have \(\Delta\mid F_d'\).
+The cofactor expansion bounds the new intercepts by
+\(d!S_d^{d-1}(C B_d+K)\). Thus we can take
+\[
+ B_{d+1}=\bigl(1+d!(C+d!)\bigr)S_d^{2d} B_d.
+\]
+By \eqref{cancel} this gives
+\[
+ q_k=gq,\qquad q\leq\prod_{d=2}^{k-1}d!S_d^d\leq Q,\qquad
+ q\mid P_k,\qquad B_k\leq gB .
+\]
+For \(g=1\) we may use \(P_k'\) throughout instead of \(P_k\).
+The bounds hold at every starting order \(h\geq g^2 H_k\).
+
+\emph{Comparing two orders.}
+All the proposed digits are integral when \(t\equiv h\pmod M\).
+Substitute the chosen affine vector into each comparison at its
+own step. The difference of the two sides has intercept of absolute
+value at most \((k\overline S+C)gB\). Two corresponding digits
+on lists constructed at \emph{different} orders have intercepts
+differing by at most \(2gB\). Their denominators divide \(gq\)
+and \(gq'\) with \(q,q'\leq Q\), respectively. Thus \(gqq'\)
+clears both denominators. In either kind of comparison a nonzero
+slope has absolute value at least \(1/(gQ^2)\). Hence
+\eqref{constant} fixes the sign of every such difference
+throughout \(t\geq g^2 H_k\). One factor \(g\) comes from the
+intercepts, and one from the slopes.
+
+The formula for \(w_2\) is the true one throughout its progression.
+Now take two orders \(h,h'\geq H\) in the same class modulo \(M\).
+Suppose their lists first differ at the digits of \(w_{d+1}\).
+All earlier formulas are identical. At both orders the earlier
+weights are therefore the true greedy prefix. At either order each
+of the two proposed vectors passes its own tests, since every
+comparison keeps its truth value. In particular each vector is
+admissible there. For this conclusion \eqref{range} suffices to
+bound the copy counts by its own \(S_d\), even at the other order.
+We need \eqref{choice} only to ensure that the true minimum was
+included at the order where the list was constructed.
+
+The same vector strictly precedes the other at both orders, by
+sign stability at the highest differing digit. But at one of those
+orders the later vector was the greedy choice. This contradiction
+proves that the lists coincide. It also explains why the use of
+the actual ratios in \eqref{cancel} is legitimate.
+
+Substituting the affine digits successively gives polynomials of
+degree at most \(i-1\) for \(w_i\). The counting bound in
+Section~\ref{digits} gives the exact degree and a positive leading
+coefficient. The assertion for \(w_1\) is immediate.
+
+Finally, \(\log\overline S\) and \(\log R\) are \(O(k\log(k+1))\).
+Equation~\eqref{constant} gives the asserted bound for \(\log(2H_k)\).
+Use \(\mathcal L(m)\leq m!\) and
+\(\log J_d^*=O(d\log(d+1))\) in the two products for the periods
+to get the remaining bounds.
+\end{proof}
+
+\begin{proof}[Proof of Corollary~\ref{limits}]
+On class \(r\) the top digit of \(w_i\) has slope \(J_i(r)/M\). The remainder is smaller than \(w_{i-1}\),
+so
+\[
+ \frac{w_i(h)}{h w_{i-1}(h)}=\frac{J_i(r)}{M}+O_{g,k}(h^{-1}).
+\]
+Multiplication from \(i=2\) to \(k\) proves the formula. Disjoint
+small intervals about the distinct limits eventually contain exactly
+the classes that approach them. Each class has natural density
+\(1/M\).
+\end{proof}
+
+In fact the same two blocks give every digit by affine interpolation.
+One can therefore recover all the constituent polynomials. To find
+the least period, check which divisors of \(M\) preserve the list
+of polynomials. If another period works, its greatest common divisor
+with \(M\) also works, since polynomials that agree on an infinite
+intersection of progressions are identical. Checking the finitely many
+orders below \(H\) against these polynomials gives the least threshold.
+
+The limits also measure the size of successive jumps. On the class
+through \(h_r\), with indices read cyclically,
+\[
+ \lim_{h\to\infty}\frac{w_k(h+1)-w_k(h)}{h^{k-1}}=L_{r+1}-L_r.
+\]
+A nonconstant cyclic list has both a rise and a fall. Thus failure of
+convergence forces jumps of both signs of order \(h^{k-1}\), each
+on a set of positive density. Smaller fluctuations require information
+about the other coefficients.
+
+
+\section{The first four positive terms}\label{fourth}
+
+The general bounds leave room for much shorter periods. At the
+fourth position a direct count gives the least one. This calculation
+also shows where the parity of \(h\) first enters independently of
+division by \(g\).
+
+\begin{theorem}\label{fourformula}
+Put \(T=g(g-1)\). For \(h>T\), write
+\[
+ m=\lfloor h/g\rfloor+1,\quad a=gm-h,\quad
+ Q=\lceil h/2\rceil,\quad U=\lfloor h/2\rfloor,\quad
+ L=\lceil g/2\rceil m-Q .
+\]
+The first three positive terms are
+\begin{equation}\label{thirdformula}
+ w_1=1,\qquad w_2=m,\qquad w_3=(h-g-a+2)m+a .
+\end{equation}
+The fourth positive term is
+\begin{equation}\label{fourtheq}
+ w_4=Qw_3+(U-g+1)m+A,\qquad
+ A=\begin{cases}
+ 1,&g>1\text{ odd and }h\in\{T+1,g^2\},\\
+ \max\{1,L\},&\text{otherwise}.
+ \end{cases}
+\end{equation}
+The least eventual periods of \(w_2,w_3,w_4\) are \(g,g\), and
+\(\lcm(2,g)\), respectively. The corresponding least starting
+points are \(g,T+1\), and
+\[
+ H_g=\begin{cases}
+  g^2+1,&g>1\text{ odd},\\
+  T+1,&\text{otherwise}.
+ \end{cases}
+\]
+The eventual formula at position four uses
+\(A=\max\{1,L\}\) throughout, after substituting \eqref{thirdformula}.
+\end{theorem}
+
+For \(g=1\) this gives the formula of Nathanson and O'Bryant
+\cite{no}. For \(g=2\) and \(h=2n+e\geq3\), where \(e\) is zero or one,
+the fourth term is \((n+e)w_3+n^2\). For example, at \(h=8\)
+the positive terms begin \(1,5,32,144\). For \(g=3\) we obtain
+\(1,4,30,165\) at \(h=10\). The preceding order illustrates
+the need for the two corrections in \eqref{fourtheq}. At \(h=9\)
+the eventual polynomial gives 126, whereas the greedy choice
+is 124. At the other exceptional order, \(h=7\), it gives 61
+in place of 60.
+
+The case \(h=g=1\) is immediate. In the rest of the proof, unless
+we expressly test a boundary, suppose \(h>T\) and \(h\geq2\).
+We use the elementary inequalities
+\begin{equation}\label{basic}
+ m\geq g,\qquad 1\leq a\leq\min(g,m-1),\qquad
+ h\geq2g+a-2,\qquad h\geq2g+2a-4 .
+\end{equation}
+Indeed, \(m=g\) forces \(a\leq g-1\). For \(g\geq4\) the last
+two inequalities follow from \(h\geq g(g-1)+1\). For \(g=3\)
+check \(h=7,8\) directly and use \(a\leq3\) above them.
+For \(g=1,2\) they follow by substitution.
+
+\subsection{Trading one large summand for ones}\label{trades}
+
+For \(t\geq0\) define
+\[
+ S_t=\{bm+c:b,c\in\mathbb Z_{\geq0},\ b+c\leq t\},
+\]
+and take \(S_t=\emptyset\) for \(t<0\).
+Among representations of \(bm+c\) with \(0\leq c<m\), the one
+with \(b\) copies of \(m\) uses the fewest places. Every other
+representation replaces some copies of \(m\) by ones. It follows
+that the values with at least \(j+1\) representations in \(t\)
+places are precisely
+\begin{equation}\label{trading}
+ jm+S_{t-jm}.
+\end{equation}
+Indeed the canonical representation needs \(b\geq j\) and
+\(b+c+j(m-1)\leq t\).
+
+For \(0\leq c<m\) and \(b,X,Y\geq0\) we also have
+\begin{equation}\label{difference}
+ bm+c\in S_Y-S_X
+ \quad\Longleftrightarrow\quad
+ \begin{cases}
+ b+c\leq Y,\quad\text{or}\\
+ b+1\leq Y\ \text{and}\ m-c\leq X .
+ \end{cases}
+\end{equation}
+After canceling common summands, the signed count of ones is
+congruent to \(c\) modulo \(m\). Among the nonnegative choices,
+\(c\) minimizes the positive cost. Among the negative choices,
+\(c-m\) minimizes both costs. This proves \eqref{difference}.
+
+\begin{proof}[Proof of \eqref{thirdformula}]
+With positive weights \(1,x\), having \(g+1\) representations forces
+the largest and smallest counts of \(x\) to differ by at least \(g\).
+After cancellation, \(gx\leq h\). Conversely, if \(gx\leq h\),
+the sum \(gx\) has \(g+1\) ways. Thus \(w_2=\max\{2,m\}\) for every \(h\geq1\).
+
+Consider a trial \(x>m\). One old representation and \(g\) ways
+using one \(x\) coexist exactly when
+\[
+ x+(g-1)m\in S_h-S_{m-a-1},
+\]
+by \eqref{trading}. In \eqref{difference} the second test here
+applies when \(b<h\) and \(c\geq a+1\). Hence the first missing
+positive integer is \((h-a+1)m+a\). Subtracting \((g-1)m\)
+gives \(W=(h-g-a+2)m+a\).
+
+By \eqref{basic}, \(h/2\leq h-g-a+2\), so \(2W>hm\).
+If a sum has \(g+1\) representations after adjoining \(W\),
+cancel common copies of \(W\). At least one representation now
+omits \(W\), and none uses it twice. If precisely \(j+1\) of
+these representations omit \(W\), then \(0\leq j<g\) and
+\eqref{trading} requires
+\[
+ W+(g-1-2j)m\in S_{h-jm}-S_{h-1-(g-1-j)m}.
+\]
+The case \(j=0\) is the missing difference just found. For \(j\geq1\)
+the left side exceeds \((h-jm)m\) by
+\((1-a+j(m-2))m+a>0\), since \(a\leq m-1\).
+Thus \(w_3=W\).
+\end{proof}
+
+\subsection{Where two intervals meet}\label{intervals}
+
+Write
+\[
+ H_0=h-g-a+2,\quad W=H_0m+a,\quad
+ b=U-g+1,\quad R_*=bm+A .
+\]
+The proposed fourth term is \(X_*=QW+R_*\). A trial below it
+has the form \(x=qW+R\), where \(1\leq q\leq Q\) and
+\(0\leq R<W\). We justify the upper bound on \(q\) below.
+We cover small \(R\) by a sum with \(q\) or
+\(q+1\) copies of \(W\). To cover large \(R\) we count backward
+from the next multiple of \(W\).
+
+\begin{lemma}\label{lowpart}
+If \(W<x=qW+R\) and \(R\leq(h-q-g+1)m\), the trial fails.
+\end{lemma}
+
+\begin{proof}
+Write \(R=cm+u\), \(0\leq u<m\). A sum with \(q\) copies of \(W\)
+and \(g\) other representations using one \(x\) and no \(W\)
+exists when
+\[
+ R+(g-1)m\in S_{h-q}-S_{m-a-1}.
+\]
+By \eqref{difference}, this works if \(c+u\leq h-q-g+1\), or
+if \(c\leq h-q-g\) and \(u\geq a+1\).
+The only remaining cases satisfy \(c\leq h-q-g\) and
+\(2\leq u\leq a\), so \(g\geq2\).
+
+Use the old sum \((q+1)W+(c+g-1)m\), with at most \(h\)
+summands. Subtracting \(x\) leaves
+\[
+ W+(g-1)m-u=(h-a+1)m+(a-u).
+\]
+The right side uses at most \(h-1\) places. The left side keeps
+one \(W\) and writes the rest as \((g-2)m+(m-u)\). Trading
+zero through \(g-2\) copies of \(m\) gives another \(g-1\) ways,
+each using at most \(1+(g-1)m-u\leq h-1\) places.
+\end{proof}
+
+Put \(J=\lceil g/2\rceil-1\), \(D=Q-a\), and
+\(\delta=2Q-h\). The identities
+\[
+ 2L=(2J+2-g)m+a-\delta,\qquad
+ W=(b+D+1)m+a
+\]
+give \(D\geq0\) and \(L\geq0\). For even \(g\) we have
+\(L+\delta=\lceil a/2\rceil\leq m-1\).
+For odd \(g\), the numbers \(m-a\) and \(\delta\) have the same
+parity. If \(m-a\geq2\), then
+\(2(L+\delta)=m+a+\delta\leq2m-2\).
+There is one boundary case. For odd \(g\) and \(m-a=1\),
+we have \(m=g\) or \(g+1\), hence
+\[
+ h=(g-1)m+1\in\{T+1,g^2\},\qquad
+ \delta=1,\quad L=m-1,\quad A=1 .
+\]
+Conversely these two orders give \(m-a=1\) for odd \(g>1\).
+In all cases \(1\leq A<m\), so \(R_*<W\), as required.
+
+For \(0\leq j<g\) set
+\begin{align*}
+ Z_j(R)&=W-R+(2j-g+1)m,\\
+ Y_j&=(j+1)m-a-1,\qquad X_j(q)=h-q-1-jm .
+\end{align*}
+By \eqref{trading} the condition
+\begin{equation}\label{uppertest}
+ Z_j(R)\in S_{Y_j}-S_{X_j(q)}
+\end{equation}
+gives \(j+1\) old ways with \(q+1\) copies of \(W\) and
+\(g-j\) ways using one \(x\) and no \(W\). Indeed the old sum is
+\((q+1)W+jm+v\) with \(v\in S_{X_j(q)}\). Subtracting \(x\)
+must give \((g-1-j)m+z\) with \(z\in S_{Y_j}\), which requires
+\(z-v=Z_j(R)\).
+
+\begin{lemma}\label{highpart}
+Every trial \(W<x<X_*\) outside Lemma~\ref{lowpart}
+satisfies \eqref{uppertest} with \(j=J\).
+\end{lemma}
+
+\begin{proof}
+Write \(n=Q-q\). For this choice of \(j\),
+\[
+ Y=Y_J=D+L-1,\qquad
+ X=X_J(q)=m-L-\delta-1+n .
+\]
+We have \(R\geq(b+n)m+1\), whence
+\begin{equation}\label{strip}
+ -m<Z_J(R)\leq (D-n)m+2L+\delta-1.
+\end{equation}
+For every \(0\leq i\leq Y\), the difference set \(S_Y-S_X\)
+contains every integer in
+\begin{equation}\label{blocks}
+ [im-X,\ im+Y-i].
+\end{equation}
+Use \(i\) copies of \(m\) on the positive side and put the ones on
+either side.
+
+First suppose \(n\geq1\). Then \(X\geq0\). If \(X\geq1\),
+the interval \([-m,-m+Y]\) also belongs to the difference set.
+If \(X=0\), we are in the boundary case just described and
+\(Z_J(R)=W-R>0\), so we may start at \(i=0\). The intervals
+join without an integer gap through \(i=\min(D,Y)\). In fact,
+for \(-1\leq i<D\) the required inequality is
+\(X+Y-i\geq m-1\), and \(X+Y-D+1=m-\delta-1+n\).
+If \(L\geq1\), the last right endpoint is \(Dm+L-1\), at least
+the upper bound in \eqref{strip} since \(L+\delta\leq m\).
+If \(L=0\), then \(Y=D-1\), and \((D-1)m\) suffices.
+
+Now suppose \(n=0\). Write \(R=bm+u\). Then \(1\leq u<A\),
+so \(L=A\geq2\). This excludes the boundary case and gives
+\(L+\delta\leq m-1\). We have
+\[
+ Z_J(R)=(D+1)m+(2L+\delta-u-m).
+\]
+The term in parentheses lies between \(-X\) and \(L-2\), by
+\(1\leq u\leq L-1\) and \(L+\delta\leq m-1\).
+This is exactly the interval in \eqref{blocks} with \(i=D+1\).
+\end{proof}
+
+
+\subsection{Why the next integer works}\label{admission}
+
+\begin{proof}[Proof of \eqref{fourtheq}]
+Lemmas~\ref{lowpart} and~\ref{highpart} exclude every smaller
+trial. We prove that \(X_*\) is admissible. We first locate
+the possible numbers of copies of \(W\). We have
+\begin{equation}\label{location}
+ Um<W,\qquad W+R_*>(U+1)m,\qquad 2W-R_*>(h-1)m .
+\end{equation}
+Indeed, \(H_0\geq U\) by \eqref{basic}. If \(b\geq1\), then
+\(R_*>m\). If \(b=0\), the only possibility here is \(g=2\),
+\(h=3\), and \(W=5\). This proves the first two inequalities.
+The last difference is
+\[
+ (Q-g-2a+4)m+2a-A .
+\]
+For \(g\geq6\), we have \(Q\geq3g-3\), so the coefficient
+of \(m\) is positive. For \(g\leq5\), it suffices to check \(Q\leq3g-4\),
+since \(a\leq g\). In this range the coefficient is nonnegative
+and vanishes only at
+\((g,h)=(2,4),(3,9),(4,16)\), where \(2a>A\).
+
+
+Suppose a sum has \(g+1\) representations. Cancel common copies
+of \(X_*\). Since \(2X_*>hW\), the rows now fall into two nonempty
+groups, those without \(X_*\) and those with one copy.
+An old row with at most \(Q-1\) copies of \(W\) has value at
+most \((Q-1)W+(U+1)m<X_*\), by \eqref{location}. Every old row therefore uses at least \(Q\) copies of \(W\).
+After we remove all its copies of \(W\), the remainder is at most
+\(Um<W\). Thus all old rows have the same number \(Q+p\) of
+copies of \(W\), for some \(p\geq0\). Write the common sum as
+\((Q+p)W+v\), with \(0\leq v\leq Um\).
+A new row with \(r\) copies of \(W\) must make
+\[
+ (p-r)W+v-R_*
+\]
+using \(1\) and \(m\). By \eqref{location} only \(p-r=0,1\)
+are possible.
+
+If \(v<R_*\), we have \(r=p-1\) and \(p\geq1\).
+Removing \(p-1\) copies of \(W\) from every row shows that
+\eqref{uppertest} must hold at \(q=Q\) and \(R=R_*\) for some
+\(j\). Indeed, take \(j+1\) to be the number of old rows.
+The budget \(X_j(Q)\geq0\) implies \(j\leq J\), since
+\(X_J(Q)=m-L-\delta-1<m\).
+At \(j=J\) the boundary case is impossible because
+\(X_J(Q)=-1\) there. Otherwise,
+\[
+ Z_J(R_*)=Dm+2L+\delta-A.
+\]
+If \(L=0\), then \(a=\delta=A=1\), so this value exceeds
+\(Y_Jm=(D-1)m\). Otherwise \(A=L\), and the remainder
+\(L+\delta<m\) exceeds \(Y_J-D=L-1\). Its complement
+\(m-L-\delta\) exceeds \(X_J(Q)\) by one. Both tests in
+\eqref{difference} fail.
+For \(j=J-i\) with \(i\geq1\), the target drops by \(2im\)
+but the largest available value \(Y_jm\) drops by \(im^2\).
+More explicitly,
+\[
+ Z_j(R_*)-Y_jm
+ =\bigl(i(m-2)-L+1\bigr)m+2L+\delta-A>0.
+\]
+Indeed \(L\leq m-1\), \(m\geq2\), and \(2L+\delta-A\geq0\).
+If the first coefficient vanishes, \(L=m-1\) and the remaining
+term is positive.
+
+Finally suppose \(v\geq R_*\). Write
+\(v=(b+l)m+u\) with \(l\geq0\) and \(0\leq u<m\).
+The old budget implies
+\[
+ l+u+p\leq g-1.
+\]
+Since \(v\geq R_*\) and \(A\geq1\), we have \(l+u\geq1\).
+There is just one old way. A trade would cost \(m-1\) additional
+places, too many since \(m\geq g\).
+
+Let \(e=1\) if \(u\geq A\), and \(e=0\) otherwise. For \(r=p\)
+the value left is \(lm+u-A\), which gives at most \(l+e\) ways
+by counting copies of \(m\). If there is at most one further way
+with \(r=p-1\), the total is at most
+\[
+ 1+l+e+\mathbf 1_{\{p\geq1\}}\leq g,
+\]
+since \(e\leq u\). Otherwise \(p\geq1\). For \(r=p-1\) the
+remaining value \(W+lm+u-A\) has canonical cost at least
+\(H_0+l+e\). Indeed, if \(a+u-A<0\), borrowing one \(m\)
+leaves at least one unit. If \(u\geq A\), the positive increment
+\(a+u-A\) costs at least one place.
+
+Two ways therefore require
+\[
+ H_0+l+e+m-1\leq h-p,\qquad
+ l+e\leq g+a-1-p-m\leq g-3.
+\]
+Three ways would require \(l+e\leq g+a-p-2m<0\), which is
+impossible. The total is at most \(1+(g-3)+2=g\).
+This contradiction proves admissibility.
+\end{proof}
+
+\subsection{The last exception and the period}\label{sharp}
+
+\begin{proof}[Proof of sharpness in Theorem~\ref{fourformula}]
+For \(g=1\) all three formulas start at order 1.
+For \(g>1\) the second term differs from \(m\) for the last time
+at \(h=g-1\). At \(h=T=g(g-1)\) we have \(m=a=g\), and the
+polynomial in \eqref{thirdformula} gives \(W=(h-2g+3)m\).
+In fact \(w_3=W+1\). To see this, choose \(j=1\) in the test for the
+third term. Every \(m<x\leq W\) satisfies
+\[
+ x+(g-3)m\in S_{h-m}-S_{m-1},
+\]
+since the difference contains all integers from \(0\) through
+\((h-m)m\) by \eqref{difference}. At \(W+1\) the test for \(j=0\)
+has an empty second set, and each test for \(j\geq1\) exceeds the
+largest possible difference. Indeed the excess is
+\((j-1)(m-2)m+1\). Also \(2(W+1)>hm\), as required to rule out
+two copies.
+
+For odd \(g>1\), the two corrections in \eqref{fourtheq} reduce
+the eventual values by \(m-2>0\). The last one is at \(h=g^2\).
+For even \(g\), return to \(h=T\). When \(g=2\) the eventual
+fourth term gives \(3\), which cannot be the fourth positive
+term. Suppose \(g\geq4\).
+Set \(c=(g-2)^2/2\). The proposed fourth term is
+\(X_*=Qw_3+cm\). Consider
+\[
+ (Q+1)w_3+(c+g-2)m=X_*+w_3+(g-2)m .
+\]
+The left side uses \(Q+c+g-1\leq h\) places. On the right,
+trade any number of the \(g-2\) copies of \(m\) for ones.
+This gives \(g-1\) ways with at most \(2+(g-2)m\leq h\)
+places. A further way replaces \(w_3+(g-2)m\) by
+\((h-g+1)m+1\). It uses \(h-g+3\leq h\) places including
+\(X_*\). Thus \(X_*\) is forbidden.
+
+For any eventual period, the constituent through the exceptional
+order must agree with our polynomial there, since the two agree
+along an infinite progression. This proves sharpness for every
+period.
+\end{proof}
+
+\begin{proof}[Proof of the period assertion in Theorem~\ref{fourformula}]
+The formula \(w_2=(h+a)/g\) has least period \(g\), since \(a\)
+runs through \(1,\ldots,g\). For the third term,
+\[
+ gW=h^2+(2-g)h+a(2-a).
+\]
+The function \(a\mapsto a(2-a)\) is strictly decreasing on the
+positive integers. Thus the least period is again \(g\).
+
+At position four we have period \(\lcm(2,g)\). In fact \(a\) depends
+only on \(h\bmod g\), and \(L\) is constant on each class if \(g\)
+is even and positive in the stated range if \(g\) is odd. Write
+\(\eta=1\) for odd \(g\) and \(\eta=0\) for even \(g\).
+The quadratic and linear coefficients of \(2g w_4\), respectively,
+are
+\[
+ 3-g+\delta,\qquad
+ a(3-a)+2-2g+(1-g)\delta+\eta .
+\]
+The first forces every period to be even. For \(g\geq3\) the
+value \(g(3-g)\) occurs only at \(a=g\) among \(1\leq a\leq g\).
+The second coefficient thus distinguishes the multiples of \(g\)
+within each parity class in which they occur. Translating a large
+multiple of \(g\) by any period shows that \(g\) divides that
+period. For \(g=1,2\) parity alone suffices.
+\end{proof}
+
+\section{A change at the fifth term}\label{fifth}
+
+The fourth term has the same leading coefficient after we multiply
+by \(g\), whatever the multiplicity. At the next step there is a
+sharp distinction between \(g=1\) and \(g=2\). The coefficient then
+stays the same for all larger \(g\).
+
+\begin{theorem}\label{five}
+Uniformly for \(h\geq1\) and \(g\geq2\), we have
+\[
+ w_3=\frac{h^2}{g}+O(h),\qquad
+ w_4=\frac{h^3}{2g}+O(h^2),\qquad
+ w_5=\frac{h^4}{4g}+O(h^3).
+\]
+In particular, \(g w_5/h^4\) tends to \(1/4\) whenever
+\(g\geq2\) and \(g=o(h)\). At \(g=1\) the corresponding limit
+is \(1/3\) \cite{kapre}.
+\end{theorem}
+
+One trade from \eqref{trading} will do much of the work.
+Replace a copy of \(w_2\) by ones. After a change of scale,
+this gives a string of points spaced \(1/g\) apart in one
+coordinate. We average along this coordinate for the lower bound.
+In the other direction we place the strings so that even the most
+unfavorable translate contains at most \(g\) points.
+
+\subsection{Strings of representations}\label{strings}
+
+Put \(\delta=g/h\). It suffices to work with \(\delta\) smaller
+than a fixed positive constant. Otherwise \(w_2=O(1)\) and
+\eqref{growth} gives all three estimates. All constants below are
+absolute. For \(2\leq d\leq4\) take the positive weights
+\(w_1,\ldots,w_d\). Divide their count vectors by \(h\). The region
+for a sum is then the simplex
+\[
+ \mathcal S(L)=\{x\in\mathbb R^d:x_i\geq0,\ \sum x_i\leq L\}
+ \qquad\text{with }L=1.
+\]
+When one place is reserved for a new term, take \(L=1-1/h\).
+
+The integer vectors \(K_i=A_i-e_i\), \(2\leq i\leq d\), form a
+basis of the relations among the weights, by \eqref{basis}.
+We use the following approximations, padding with zeros on the right.
+Put \(\theta=0\) for even \(g\) and \(\theta=1/(2g)\) for odd \(g\).
+\begin{equation}\label{models}
+ B_2=(1/g,0),\qquad B_3=(0,1,0),\qquad
+ B_4=(\theta,1/2,1/2,0).
+\end{equation}
+We shall verify in succession that
+\begin{equation}\label{modelerrors}
+ K_2/h=B_2+O(1/h),\qquad K_i/h=B_i+O(\delta)\quad(3\leq i\leq d).
+\end{equation}
+The first estimate follows from \(w_2=m\). At each step we use
+only estimates already established.
+
+Write \(\Lambda_d=\sum_{i=2}^d\mathbb Z B_i\). Given a trial
+\(X=\sum_{i=1}^d Y_iw_i\), choose \(y\) with bounded coordinates
+and \(Y/h=y+O(1/h)\). We use two families of points,
+\begin{equation}\label{families}
+ \Lambda_d,\qquad y+\Lambda_d.
+\end{equation}
+The first describes representations using one \(X\), the second
+representations omitting it. Indeed, adding \(Y\) to an old count
+vector replaces one \(X\) by old terms. A common translation is
+allowed.
+
+We record both directions of the comparison. Throughout the
+argument, bounded points and translations can be taken in a fixed
+box, for example with coordinates of absolute value at most 10.
+
+\begin{enumerate}
+\item If a common translate of the families has \(g+1\) points in
+\(\mathcal S(1-C\delta)\), meeting both families, then the trial
+fails, for a sufficiently large absolute \(C\).
+\item Conversely, if \(2X>hw_d\) and the trial fails, a common
+translate has \(g+1\) points in \(\mathcal S(1+C\delta)\), meeting
+both families. In this direction we may take the last coordinate
+of the translation to be zero.
+\end{enumerate}
+
+To prove these assertions, observe that the first \(d-1\) coordinates
+of \(gB_2,B_3,\ldots,B_d\) form a triangular matrix with diagonal
+entries at least \(1/2\) and bounded entries. Its inverse is bounded.
+By \eqref{modelerrors} the same holds for the actual scaled basis
+with its first vector multiplied by \(g\). Consequently bounded
+differences require \(O(g)\) copies of the first vector and \(O(1)\)
+copies of each other vector. Changing bases moves every point by
+\(O(\delta)\).
+
+For the first assertion, keep these integer coefficients and use
+the actual relations. Thus before translation the points have the
+form
+\[
+ \frac1h\biggl(sY+\sum_{i=2}^d c_iK_i\biggr),\qquad
+ s\in\{0,1\}.
+\]
+They represent the same sum after including \(1-s\) copies of \(X\).
+Round the common translation to the grid of
+mesh \(1/h\), increasing each coordinate by \(O(\delta)\) as
+needed to keep every count nonnegative. The loss in the sum of
+coordinates is \(O(\delta)\), including the place for \(X\).
+This produces \(g+1\) different representations of one integer.
+For the converse, cancel common copies of \(X\). The old set is
+valid, and \(2X>hw_d\), so both counts zero and one occur, and
+there are no others. Use a row containing \(X\) as origin. The
+differences have the asserted form in the actual basis. Change
+back to \eqref{models} and translate upwards by \(O(\delta)\)
+in the first \(d-1\) coordinates. In the last coordinate the
+model has only the two values \(0,y_d\), where we take \(y_d\)
+positive in all applications of the converse. Removing the
+nonnegative last coordinate of the original translation costs
+nothing. This proves the assertions.
+
+\subsection{Averaging gives three lower bounds}\label{averaging}
+
+Let \(\pi\) delete the first coordinate and use the norm
+\(\|z\|_1=\sum_i|z_i|\). For the greedy trial, take its canonical
+digits and \(y=Y/h\). For any such bounded representative
+\(v\in y+\Lambda_d\) we have
+\begin{equation}\label{twostrings}
+ \|\pi v\|_1\geq 1-2C\delta .
+\end{equation}
+Indeed, consider the two strings through \(0\) and \(v\) parallel
+to \(B_2\). Translate their projections until the minimum in
+each coordinate is zero. The two projected coordinate sums \(a,b\)
+now add to \(\|\pi v\|_1\). Put \(L=1-C\delta\).
+Averaging the remaining translation over an interval of length
+\(1/g\), the mean number of points in the simplex is
+\[
+       g\max(0,L-a)+g\max(0,L-b).
+\]
+This follows by integrating the indicator of an interval over
+one spacing. If \(a+b<1-2C\delta\), the mean exceeds \(g\).
+No one string can supply more than \(g\) points since \(L<1\).
+The first comparison gives a contradiction.
+
+Write \(T=y_d\). At \(d=2\), \eqref{twostrings} gives
+\(T\geq1-O(\delta)\), and \eqref{growth} gives the reverse bound
+up to \(O(1/h)\). The first digit of \(w_3\), divided by \(h\),
+is \(O(\delta)\). For \(h\leq g^2\) this follows from the digit
+bound \(m/h\leq 1/g+1/h\). For \(h>g^2\) the first digit is
+\(a\leq g\) by \eqref{thirdformula}. This proves
+\eqref{modelerrors} through \(i=3\).
+
+At \(d=3\) reduce the second coordinate modulo 1 to distance at
+most \(1/2\) from zero. Thus \(T\geq1/2-O(\delta)\).
+At \(d=4\), once \eqref{modelerrors} holds through \(i=4\),
+the same lower bound follows from a square grid. Indeed the
+lattice in coordinates two and three is generated by \((1,0)\)
+and \((1/2,1/2)\). The map
+\[
+        (x,z)\longmapsto(x+z,x-z)
+\]
+takes it onto \(\mathbb Z^2\) and takes the sum norm to the
+maximum norm. Rounding both coordinates gives a representative
+with sum norm at most \(1/2\) in these two slots.
+
+\subsection{Placing the strings}\label{placing}
+
+Choose \(\epsilon=(C+1)\delta\), taking \(\delta\) small enough
+that \(\epsilon<1/16\). Round the trial digits \(hy\) upwards.
+In the following two trials \(y_d=1/2+4\epsilon\), so \(2X>hw_d\).
+We shall show that in the enlarged simplex of the second comparison
+there is no translate with more than \(g\) points meeting both
+families. We call the first-coordinate interval left after fixing
+the other coordinates the room for a string. In an interval of
+length strictly less than \(a\), a string has at most
+\(\lceil ga\rceil\) points. Two strings whose first coordinates
+differ by \(1/(2g)\) modulo \(1/g\) interlace. If each has room
+less than \(a\), their combined count is at most \(\lceil2ga\rceil\).
+For instance, at \(g=3\) each of two strings with room just below
+\(1/2\) might contain two points. If one is displaced by \(1/6\),
+the two strings together have spacing \(1/6\). Four points would
+need room at least \(1/2\).
+
+At \(d=3\) take
+\[
+       y=(\theta,1/2-\epsilon,1/2+4\epsilon).
+\]
+Write \(u\in[0,1)\) for the residue of the translated first
+family in coordinate two. The second family needs a coordinate
+less than \(1/2-3\epsilon\). This is possible only if
+\(u\geq1/2+\epsilon\), by subtracting one. Each family now has
+just one possible string, with room less than \(1/2\).
+For even \(g\) each contains at most \(g/2\) points. For odd \(g\)
+they interlace. Thus \(T=1/2+O(\delta)\) for the greedy choice.
+In comparing with this trial, all digits below the top contribute
+\(O(1/h)\) to \(X/(hw_d)\), by the lower bounds on the preceding
+ratios.
+
+By \eqref{twostrings} the greedy second digit divided by \(h\)
+must now be \(1/2+O(\delta)\), since it is between 0 and
+\(1+O(1/h)\) and its distance to the nearest integer is at least
+\(1/2-O(\delta)\). The first digit divided by \(h\) is
+\(\theta+O(\delta)\). As before, for \(h\leq g^2\) use the bound
+\(m/h\). For \(h>g^2\) use \eqref{fourtheq}, in which
+\(A=\theta h+O(g)\) and the displayed digits are canonical.
+This proves the remaining estimate in \eqref{modelerrors}.
+
+At \(d=4\) take
+\[
+ y=(z,p,p,1/2+4\epsilon),\qquad p=1/4-\epsilon,\qquad
+ z=\begin{cases}1/(2g),&g\text{ even},\\0,&g\text{ odd}.\end{cases}
+\]
+In coordinates two and three, the first family lies on a half-grid.
+Write \(u,v\in[0,1/2)\) for the two residues. The points are
+\((u+i/2,v+j/2)\) with \(i+j\) of one fixed parity. The second
+family adds \((p,p)\). Its projected coordinates must have sum
+less than \(1/2-3\epsilon\), so each is below \(1/2\). There is
+only one possible pair. To reduce to it we subtract \(1/2\)
+from \(u+p\) or \(v+p\) whenever required. Each subtraction
+requires the corresponding residue to be at least
+\(1/4+\epsilon\).
+
+If the parity is even, zero subtractions give a sum at least
+\(2p>1/2-3\epsilon\). Thus both subtractions are required.
+Now \(u+v\geq1/2+2\epsilon\). The first family has only the pair
+\((u,v)\) available, and each family has room less than \(1/2\).
+For odd \(g\) the two strings interlace, since subtracting
+\((1/2,1/2)\) changes the first coordinate by \(-\theta\).
+For even \(g\) the separate counts suffice.
+
+If the parity is odd, there is one subtraction, so
+\(u+v\geq1/4+\epsilon\). The two possible pairs of the first
+family are \((u+1/2,v)\) and \((u,v+1/2)\). The second family's
+pair has sum \(u+v-2\epsilon\). Thus all three strings have
+room less than \(1/4\). For even \(g\geq4\) their total is at
+most \(3\lceil g/4\rceil\leq g\). For odd \(g\geq3\) the first
+two interlace, giving a total of at most
+\(\lceil g/2\rceil+\lceil g/4\rceil\leq g\).
+Finally, for \(g=2\) the first two have the same first-coordinate
+residue, and the third differs by \(1/4\). It cannot contribute
+when either of the first two does. This proves the upper bound.
+
+We have obtained successive ratios \(w_{d+1}/(h w_d)\) equal to
+\(1,1/2,1/2\), respectively, up to \(O(\delta)\). Multiplication
+starting with \(w_2=h/g+O(1)\) proves Theorem~\ref{five}.
+
+\section{Which multiplicities give a limit?}\label{variable}
+
+So far we have fixed \(g\) and varied \(h\). Now fix a
+position \(k\geq2\) and let \(g\) vary. Write \(N_k(g)\)
+for the number of limit points of \(w_k(h)/h^{k-1}\)
+as \(h\) tends to infinity. The period \(gP_k\) leaves
+room for \(gP_k\) different limits. At position four the
+period is already unbounded, yet \(N_4(g)=1\) for every
+\(g\). How many different leading coefficients can occur in
+a fixed column?
+
+\begin{theorem}\label{multiplicities}
+For every fixed \(k\), the function \(N_k(g)\) is bounded
+and eventually periodic in \(g\). More precisely, there is a
+computable modulus such that on each residue class, for all
+sufficiently large \(g\), one can list the distinct limits and
+their frequencies in the form
+\begin{equation}\label{limitsplit}
+ \frac{1}{g}\prod_{i=3}^k\left(\alpha_i+\frac{\beta_i}{g}\right),
+ \qquad
+ \rho+\frac{\sigma}{g},
+\end{equation}
+with a fixed finite list of rational constants.
+\end{theorem}
+
+There are two parts to the proof. First we describe how the
+digits depend on the parameters. This leaves open the possibility
+that a digit slope takes a new value at every remainder modulo
+\(g\). We then use the greedy rule. We change a digit and
+recover a forbidden sum by redistributing its representations
+among the intervals. This forces the limiting digits to lie in a finite set.
+
+The difficulty in varying \(g\) is that a collision has \(g+1\)
+rows. We can sometimes see several rows at once. For example, take
+\(g=3\) and \(h=9\). The last rejected trial before the fourth
+term is \(123\). To see why it fails, write
+\[
+ 131=5\cdot23+4\cdot4=123+u\cdot4+(8-4u)\cdot1
+ \qquad(0\leq u\leq2).
+\]
+The two endpoints \(u=0,2\) suffice to check that all three new
+rows have room for their summands. In the notation of \eqref{basis}
+the old row gives \(a_0=(0,4,5)\), the trial has \(y=(0,2,5)\),
+and the new rows have \(s=1\), \(c_3=0\), and \(c_2=2-u\).
+We use the same observation to describe arbitrarily many rows
+with a fixed number of integers.
+
+A set of integer tuples is \emph{Presburger definable} if a formula
+using addition, order, integer constants, logical connectives, and
+integer quantifiers describes it. Multiplication by a fixed integer
+and congruences to fixed moduli are allowed. A function is definable
+if its graph is. We use the fact that such a function is rational
+affine on each of finitely many pieces given by linear inequalities
+and congruences to fixed moduli \cite[Theorem~1]{cluckers}.
+
+For clarity, one can obtain this fact by eliminating one variable
+at a time. For an existential quantifier write the conditions as a
+finite disjunction of systems of inequalities and congruences.
+Split into residue classes to settle the congruences and substitute
+the prescribed residue plus a multiple of the modulus for the
+variable to be removed. The new variable has a finite list of lower
+and upper bounds, either list possibly empty. Round these bounds
+inward, splitting the other variables into further residue classes
+to make each rounded bound affine. An integer exists exactly when
+each lower bound is at most each upper bound and the conditions
+independent of that variable hold. Negation treats universal
+quantifiers. To recover a single output coordinate, leave it to
+the end. On every nonempty piece its largest lower bound and
+smallest upper bound must agree by uniqueness. Comparing the
+bounds gives the claimed finite description.
+
+\subsection{One interval for each type}\label{types}
+
+Take integers \(m,g,a\) with \(1\leq a\leq g<m\) and set
+\(h=gm-a\). We assume \(h\geq\overline S(\overline S+1)\),
+with \(\overline S=2k!\). This excludes only finitely many triples.
+Then \(h\geq2g\) and \(w_2=m\). Split every digit \(y_i\) as
+\begin{equation}\label{split}
+ y_i=mY_i+Z_i,\qquad 0\leq Y_i\leq g,\quad 0\leq Z_i<m .
+\end{equation}
+The range suffices since \(y_i\leq h+1\leq gm\).
+
+\begin{lemma}\label{splitgraph}
+The split digits of \(w_2,\ldots,w_k\) are Presburger definable
+functions of \((m,g,a)\).
+\end{lemma}
+
+\begin{proof}
+The digit for \(w_2\) splits as \((1,0)\). Suppose we have the split
+digits up to \(w_d\), where \(2\leq d<k\). Take \(S=2(d+1)!\)
+and consider a trial satisfying \eqref{canonical} and \eqref{range}.
+In a pattern, group rows by their \emph{type}
+\[
+ \tau=(s,c_3,\ldots,c_d).
+\]
+Lemma~\ref{carry} leaves a fixed finite list of types, independent
+of \(g\). Only \(c_2\) can range over an interval of increasing length.
+
+For each type present, keep the smallest and largest values
+\(\ell_\tau,u_\tau\) of \(c_2\) and insert all integers between
+them. This does not change the maximum in any coordinate of the
+vectors \(z_j\), since \(z_j\) is affine in \(c_2\) within a type.
+For the same reason the budget \eqref{budget} is tightest at an
+endpoint. Thus a collision exists exactly when we can choose a
+subset of types and intervals satisfying the following conditions.
+\begin{enumerate}
+\item The zero type has an interval containing zero, and some
+chosen type has \(s>0\).
+\item The endpoints satisfy
+\(-D_2\leq\ell_\tau\leq u_\tau\leq D_2\) and
+\(\sum_\tau(u_\tau-\ell_\tau+1)\geq g+1\).
+\item The endpoint rows satisfy \eqref{comparison}, with both
+\(j\) and the values of \(\sigma\) ranging over the endpoint rows.
+\end{enumerate}
+Indeed, the endpoint test gives \eqref{budget} for every inserted
+row. The construction in Lemma~\ref{maximum} then gives at least
+\(g+1\) distinct representations.
+
+We have bounded the number of variables. We must also eliminate
+products of variables. After \eqref{split} and \(h=gm-a\), each
+individual comparison has the form
+\[
+ mU+V\leq0 ,
+\]
+where \(U,V\) are integer affine functions of the parameters, the
+split digits, and the endpoints. In \eqref{basis} the only variable
+carry multiplies \(e_2-A_2=e_2-me_1\). All other carries are fixed
+by the types. This explains why no other products occur.
+Since \(g<m\), every endpoint has absolute value at most \(m\)
+plus a constant depending only on \(k\). Thus \(|V|\leq C_k m\)
+for a fixed positive integer \(C_k\). The comparison is equivalent
+to the finite disjunction
+\[
+ \bigvee_{b=-C_k}^{C_k}\bigl(U\leq b\ \text{ and }\ V\leq-bm\bigr).
+\]
+For the forward implication take \(b=\max\{U,-C_k\}\).
+
+We can therefore exclude all collisions by a Presburger formula.
+The order of two digits is the lexicographic order of their
+pairs in \eqref{split}. Requiring that no earlier canonical trial
+in the range passes the same test defines the greedy choice.
+This completes the induction.
+\end{proof}
+
+There is a short second proof of the dependence on \(g\) in
+Theorem~\ref{main}. Apply the finite affine description to all
+the split digits. In an inequality involving \(m\), the terms
+independent of \(m\) have absolute value at most a constant times
+\(g\), since \(1\leq a\leq g\). Thus for \(m\) above a fixed
+multiple of \(g\), only congruences can change the piece when
+\(m\) increases. On each resulting progression \(Y_i\) is bounded
+by \(g\), hence constant in \(m\), so \(mY_i+Z_i\) is affine in
+\(m\). A step of fixed size in \(m\) corresponds to a step of
+that size times \(g\) in \(h\). This recovers both orders of
+growth. The determinant argument in Section~\ref{recurrence}
+also controls the constants as \(k\) increases.
+
+\subsection{Moving a digit and keeping the representations}\label{rigidity}
+
+We prove the finiteness assertion needed to control the slopes.
+In this argument both \(g\) and \(m=\lfloor h/g\rfloor+1\)
+tend to infinity. Neither need grow faster than the other.
+
+A small example shows the cancellation. Take \(h=11\) and \(g=3\).
+The first three weights are \(1,4,37\). Both \(45\) and \(57\)
+are rejected as the next weight. Group the four representations
+of each sum by the number \(s\) of copies of the proposed weight.
+The entries in the table count only the weights \(1,4,37\), in
+that order.
+\[
+\begin{array}{c|c|c}
+ s & \text{sum }119\text{ with }45 & \text{sum }131\text{ with }57\\ \hline
+ 0 & (0,2,3),\ (4,1,3) & (0,5,3)\\
+ 1 & (0,0,2)           & (0,0,2)\\
+ 2 & (1,7,0)           & (1,4,0),\ (5,3,0)
+\end{array}
+\]
+One representation moves from the first group to the last.
+Count all the positive summands, including the \(s\) copies.
+The largest counts in the three groups are \(8,3,10\) in both
+columns. Here \(m=4\), and the change \(57-45\) adds
+\(m-1\) copies of the weight \(m\) to the trial. In the proof
+below the corresponding direction is \((q_2,q_3)=(1,0)\).
+
+\begin{lemma}\label{rigid}
+For fixed \(d\geq2\), let \(y\) be the canonical digits of
+\(w_{d+1}\). The possible subsequential limits of
+\((y_2,\ldots,y_d)/h\) as \(g,m\to\infty\) belong to a
+computable finite set of rational vectors.
+\end{lemma}
+
+\begin{proof}
+The first digit is less than \(m\), so \(y_1/h\to0\).
+Pass to a subsequence on which all the divided digits through
+position \(d+1\) converge. This is possible by \eqref{growth}.
+Write \(v_i=\lim y_i/h\) and \(p_{ji}=\lim A_{j,i}/h\)
+for \(2\leq i<j\leq d\). By induction the earlier rows \(p_j\)
+come from fixed finite rational lists. For \(d=2\) there are no
+such rows.
+
+\paragraph{A trial just below the greedy choice.}
+Take an integer vector \(q=(q_2,\ldots,q_d)\) whose last
+nonzero entry is positive. Write \(Q=\sum_{i=2}^d q_i\).
+We will choose \(q\) later. Put
+\begin{equation}\label{displacement}
+ D=m\sum_{i=2}^d q_i e_i-Qe_2,\qquad y'=y-D .
+\end{equation}
+The highest weight affected dominates all lower ones by
+\eqref{ratio}. Hence \(0<D\cdot w=O_q(mw_d)\).
+Since \(m/h\to0\), the integer \(y'\cdot w\) lies strictly
+between \(w_d\) and \(w_{d+1}\) for all large parameters.
+Its coefficients need not be canonical. By greediness it
+has a collision.
+
+We can use the same finite list of types for every fixed
+choice of \(q\), once the parameters are large enough.
+Indeed, we may take \(s\leq S'=4(d+1)!\) by \eqref{ratio}.
+For \(2\leq i\leq d\) the part of \(y'\cdot w\) below \(w_i\)
+has absolute value at most \(2w_i\). This holds for \(i=2\)
+since \(D_1=0\), and otherwise the change is
+\(O_q(mw_{i-1})=o(w_i)\). Thus in Lemma~\ref{carry}
+one may replace \(S\) in the carry bounds by \(2S'\).
+In particular \(c_2=O_d(g)\) and the other carries are bounded
+in terms of \(d\) alone.
+
+\paragraph{The room available to a type.}
+For any nonempty collection \(E\) of these types and any vector
+\(x=(x_2,\ldots,x_d)\), define
+\begin{align*}
+ Z_{\tau i}(x)&=s_\tau x_i-\sum_{j>i}c_{\tau j}p_{ji},
+ & B_i(x)&=\max_{\tau\in E} Z_{\tau i}(x),\\
+ r_\tau(x)&=1-\sum_{i=2}^d\big(B_i(x)-Z_{\tau i}(x)\big).
+\end{align*}
+Here \(s_\tau\) is the number of copies of the trial in a row
+of type \(\tau\). The function \(r_\tau\) measures the fraction
+of the \(h\) places left after paying for coordinates \(2\)
+through \(d\).
+
+For the true digits we have
+\begin{equation}\label{roomcapacity}
+ \sum_{\tau\in E}\max(0,r_\tau(v))\leq1 .
+\end{equation}
+Otherwise keep only types with positive room. Choose
+\(\epsilon>0\) so small that the numbers
+\(r_\tau(v)-\epsilon\) are positive and still sum to more than
+one. In \eqref{basis} use all the carries
+\(0\leq c_2\leq\lfloor g(r_\tau(v)-\epsilon)\rfloor\)
+for these types, with the true digits \(y\).
+Take the coordinatewise maximum \(b\) of the resulting vectors
+\(z\). In coordinates \(i\geq2\), \(z_i/h=Z_{\tau i}(v)+o(1)\)
+uniformly, since \(g/h\to0\). Thus \(b_i/h\leq B_i(v)+o(1)\).
+In the first coordinate \(b_1=O_d(m)\) and
+\(b_1-z_1\leq mc_2+O_d(m)\). Since \(mg/h\to1\), each row
+\(b-z\), together with its \(s_\tau\) copies of the new weight,
+uses at most \(h\) places. All these rows have sum \(b\cdot w\)
+and are distinct by \eqref{basis}. There are more than \(g\)
+of them, a contradiction.
+
+For the collision at \(y'\), fill the intervals as in
+Section~\ref{types} and pass to a subsequence with a fixed set
+\(E\) of occupied types. Write \([\ell_\tau,u_\tau]\) for
+the interval of carries \(c_2\). Pass again to a subsequence
+so that \((u_\tau-\ell_\tau)/g\to\lambda_\tau\) for each type.
+At its upper endpoint the first count is at least
+\(m(u_\tau-\ell_\tau)\), by comparison with the lower endpoint.
+The other divided counts tend to \(B_i(v)-Z_{\tau i}(v)\).
+Consequently
+\[
+ 0\leq\lambda_\tau\leq r_\tau(v),\qquad
+ \sum_{\tau\in E}\lambda_\tau\geq1 .
+\]
+The last inequality follows by counting the rows. Dividing
+by \(g\) makes the \(|E|\) extra endpoints negligible. By \eqref{roomcapacity} we have
+\(\lambda_\tau=r_\tau(v)\) for every type and
+\(\sum_{\tau\in E} r_\tau(v)=1\).
+Call any collection with nonnegative rooms and sum one
+\emph{tight} at \(v\).
+
+\paragraph{Choosing the direction.}
+For every tight collection, record the following affine equations
+at \(v\). Record all ties for the maximum in each coordinate.
+Choose one maximizing type \(\tau_i\) per coordinate and use
+\(Z_{\tau_i i}\) for \(B_i\). Record
+\(\sum_{\tau\in E}r_\tau=1\) and record \(r_\tau=0\)
+whenever \(r_\tau(v)=0\). These are equations from a fixed
+finite rational list.
+
+Suppose their common rank is less than \(d-1\). Choose a nonzero
+integer vector \(q\) in the kernel of their linear parts, with
+sign as in \eqref{displacement}. Use the collision already
+described for this \(q\). For its tight collection put
+\[
+ b_i^*=s_{\tau_i}q_i,\qquad b^*=\sum_{i=2}^d b_i^*,
+ \qquad \delta_\tau=s_\tau Q-b^* .
+\]
+The tie equations make \(b_i^*\) independent of the maximizer.
+The other equations say precisely that
+\begin{equation}\label{roomderivative}
+ \sum_{\tau\in E}\delta_\tau=0,\qquad
+ \delta_\tau=0\quad\text{if }r_\tau(v)=0 .
+\end{equation}
+
+\paragraph{Transferring the collision.}
+Return from \(y'\) to \(y\) and replace every interval by
+\[
+ [\ell_\tau,u_\tau+\delta_\tau].
+\]
+No interval disappears. At zero room its length is unchanged,
+and at positive room it tends to infinity. The total number of
+rows is unchanged by \eqref{roomderivative}.
+
+It remains to check the budgets exactly. Take \(b\) as the
+coordinatewise maximum before the change. Its first coordinate
+is taken at a lower endpoint and does not change. The second
+coordinate of \(z\) at the upper endpoint changes by
+\[
+ s_\tau(mq_2-Q)+\delta_\tau=ms_\tau q_2-b^* .
+\]
+In coordinate \(i>2\) the change is \(ms_\tau q_i\).
+A type strictly below the limiting maximum cannot become a
+maximizer, since the changes are \(o(h)\). All types tied at
+that maximum have the same change. Thus the new maxima in
+coordinates \(2,\ldots,d\) increase by \(mb_2^*-b^*\) and
+\(mb_i^*\) for \(i>2\), respectively. At the upper endpoint the
+first count increases by \(m\delta_\tau\). The sum of the other
+counts changes by \(m(b^*-s_\tau Q)=-m\delta_\tau\).
+This cancellation explains the correction \(-Qe_2\) in
+\eqref{displacement}.
+
+The upper endpoint uses the most places, since each step of
+\(c_2\) costs \(m-1\). Every new row therefore fits. The common
+sum is the dot product of the new maximum vector with \(w\).
+The rows remain distinct by uniqueness of the carries in
+\eqref{basis}. The new intervals need not contain the original
+zero row, since the maximum vector itself gives a common sum.
+This gives a collision for the true choice, which is impossible.
+The equations have full rank. Their finitely many possible
+full-rank subsystems give the asserted rational list.
+\end{proof}
+
+\subsection{Reading off the slopes}\label{slopes}
+
+Put \(P=P_k\), \(M=gP\), and \(H=g^2H_k\). The indices of
+\eqref{sample} have a useful rectangular arrangement given by
+\[
+ r=gj-a,\qquad 1\leq j\leq P,\quad 1\leq a\leq g .
+\]
+Indeed, \(h_r=g(H_k g+j)-a\). To follow the class through \(h_r\)
+we keep \(g,a\) fixed and increase \(m=H_k g+j\) in steps of \(P\).
+
+\begin{lemma}\label{affinejump}
+For each fixed \(j\) the jumps \(J_i(gj-a)\), \(2\leq i\leq k\),
+are rational affine functions of \((g,a)\) on a common finite
+partition given by linear inequalities and fixed congruences.
+\end{lemma}
+
+\begin{proof}
+Apply Lemma~\ref{splitgraph} to the top digit of \(w_i\). Take steps
+in \(m\) of a fixed multiple of \(P\) divisible by all the moduli
+in its finite description. For fixed \(g,a\), a linear inequality
+with a nonzero coefficient of \(m\) eventually has the truth value
+given by the sign of that coefficient. The other inequalities
+involve only \(g,a\). The congruences reduce to congruences in
+\(g,a\) by substituting the starting value \(H_k g+j\).
+We thus obtain the stated partition.
+
+Along the resulting progression the upper part \(Y\) of the digit
+is affine in \(m,g,a\) for all large \(m\). Since \(0\leq Y\leq g\),
+its coefficient of \(m\) vanishes. Write \(\lambda\) for the
+coefficient of \(m\) in the lower part \(Z\). Then the slope
+of \(mY+Z\) in \(m\) is \(Y+\lambda\). By the proof of
+Theorem~\ref{main} the digit is affine on the entire original
+progression. Its increment for a step of \(P\) is therefore
+\(P(Y+\lambda)\).
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{multiplicities}]
+For each \(j\) use the partition in Lemma~\ref{affinejump}.
+Split \(g,a\) into residue classes to settle the congruences.
+At fixed \(g\) each piece now consists of one arithmetic
+progression of possible \(a\)'s in an interval, possibly empty.
+After a further residue split in \(g\), rounding the endpoints
+to the progression gives affine bounds. The order of finitely
+many such bounds stabilizes for large \(g\). Thus the number of
+entries on a piece is eventually constant or grows linearly in
+\(g\).
+
+On a piece of growing length, write one of the jumps for
+\(i\geq3\) as
+\[
+ J_i(gj-a)=P(\alpha_i g+\theta_i a+\beta_i).
+\]
+Here \(P=P_k\). The limits of \(a/g\) fill a nondegenerate
+interval. For each pair \(g,a\) take \(m\) sufficiently large
+along the chosen progression that the divided top digit is
+within \(1/g\) of \(J_i/(gP)\). This is possible by the digit
+formula in Theorem~\ref{main}. If \(\theta_i\neq0\), the
+divided digit would have an interval of subsequential limits,
+contrary to Lemma~\ref{rigid}. Thus \(\theta_i=0\).
+On a piece of constant length each allowed \(a\) is itself
+affine in \(g\), giving the same form after substitution.
+
+Since \(J_2=P\), the products in Corollary~\ref{limits}
+now give exactly the first expression in \eqref{limitsplit}.
+Two such rational functions either agree identically or agree
+only finitely often. Combine the identical entries and divide
+their total number of residue classes, affine in \(g\), by
+\(gP\). This gives the stated frequencies. All the partitions
+and comparisons are effective.
+\end{proof}
+
+The same description gives more than the number of limits.
+For every nonnegative integer \(p\), the sum
+\[
+ \sum_{r=0}^{gP-1}\left(\prod_{i=2}^k J_i(r)\right)^p
+\]
+is eventually quasipolynomial in \(g\), with a common period
+independent of \(p\). Indeed, sum powers of a polynomial over the
+progressions in the proof. Each has affine endpoints on the chosen
+residue classes. Since \(J_2=P\) and \(0<J_i\leq gP\) by the top
+digit bounds, the degree is at most \(1+p(k-2)\).
+
+\section{Two possibilities for the fifth term}\label{twoforms}
+
+We look more closely at the fifth term. Its quotient on division by
+\(w_4\) will follow the same rule in the two cases below. The next
+two quotients follow different rules. To see why this matters, consider
+a representation that uses one copy of \(w_5\). When we replace
+it by smaller terms, these quotients tell us how many of each
+smaller term to put back.
+
+\begin{theorem}\label{firstosc}
+For sufficiently large \(g\) the first positive position at
+which \(w_i(h)/h^{i-1}\) fails to converge as \(h\to\infty\)
+is six. Call an order \(h\) exceptional if
+\[
+ \begin{cases}
+ h\equiv-1,-2,-3\pmod g,&g\text{ even},\\
+ h\equiv-1\pmod{2g},&g\text{ odd}.
+ \end{cases}
+\]
+There is an absolute constant \(C\) such that, for \(h>Cg^2\),
+\begin{equation}\label{clusters}
+ \frac{g w_6(h)}{h^5}=
+ \begin{cases}
+ 1/16+O(1/g),&h\text{ ordinary},\\
+ 7/96+O(1/g),&h\text{ exceptional}.
+ \end{cases}
+\end{equation}
+Here ordinary means that the order is outside the exceptional
+classes. For each sufficiently large \(g\) every limit point in
+\eqref{clusters} is the indicated constant plus \(b/g\), where
+\(b\) belongs to a fixed finite set of rational numbers. The number
+of distinct limit points is eventually periodic in \(g\).
+\end{theorem}
+
+We first prove the two limits in the range
+\begin{equation}\label{jointlimit}
+ h=gm-a,\qquad 1\leq a\leq g,\qquad
+ g\to\infty,\qquad m/g\to\infty .
+\end{equation}
+There is no restriction on how \(a\) varies with \(g\).
+All limits and assertions for large parameters in this section
+refer to \eqref{jointlimit}. The quantitative conclusions will
+follow at the end of Section~\ref{sixth}.
+
+Write \(g=2r+\eta,\ m=2M+\mu\), with
+\(\eta,\mu\in\{0,1\}\). Set
+\[
+ N=\lfloor gm/2\rfloor=rm+\eta M,\qquad T_0=h-N.
+\]
+Use \(Q,U,A\) from Theorem~\ref{fourformula}, so that
+\[
+ A=\max\{1,\eta M+\lfloor(a+\eta\mu)/2\rfloor\},\quad
+ B=h-g-a+2,\qquad D=U-g+1.
+\]
+The old weights after \(1\) are \(m,\ a+Bm,\ A+Dm+Qw_3\).
+For a trial \(X\) with canonical digits \(V\) write
+\[
+ V=(c,P,R,T),\qquad X=c+Pm+Rw_3+Tw_4.
+\]
+In particular \(0\leq c<m,\ 0\leq P\leq B,\ 0\leq R\leq Q\).
+
+\begin{lemma}\label{digitsfive}
+For \(X=w_5\) we have \(T=T_0\) for all sufficiently large
+parameters. Moreover,
+\[
+ (P/h,R/h)\longrightarrow
+ \begin{cases}
+ (1/3,1/6),&h\text{ ordinary},\\
+ (3/4,1/4),&h\text{ exceptional}.
+ \end{cases}
+\]
+\end{lemma}
+
+The proof has three steps. We first find two short line segments
+that contain all possible limits of the digit pair. We then count
+representations on two strings exactly, keeping the endpoints.
+Finally we construct trials that attain the smallest possible
+\(T\) and approach the left endpoint in \(R/h\) of the appropriate
+segment.
+
+\subsection{Counting along a string}\label{room}
+
+The old relations are
+\[
+ K_2=(m,-1,0,0),\quad K_3=(a,B,-1,0),\quad
+ K_4=(A,D,Q,-1).
+\]
+In a family of \(g+1\) equal sums, cancel the common copies of
+\(X\). Let \(b\) be the largest remaining number of copies.
+Layer \(s\) uses \(b-s\) copies, \(0\leq s\leq b\). Both extreme
+layers occur and \(b\geq1\), since the old prefix is admissible.
+Measured from the old part of a row in layer zero, the old counts
+in layer \(s\) have the form
+\begin{equation}\label{strrow}
+ sV+iK_2+jK_3+kK_4,\qquad i,j,k\in\mathbb Z.
+\end{equation}
+After a common translation the counts must be nonnegative and
+sum to at most \(h-b+s\). Fixing \(s,j,k\) gives a string. Its
+allowable indices \(i\) form an interval.
+
+Divide the counts by \(h\) and omit the first coordinate. If
+\((P,R,T)/h\to(p,q,t)\) and \(b\) stays bounded, then the
+limiting points after translation belong to the layers
+\begin{equation}\label{planar}
+ (x,y,z)+s(p,q,t)+(\Lambda,0),\qquad
+ \Lambda=\mathbb Z^2+\mathbb Z(1/2,1/2).
+\end{equation}
+Indeed \(gK_2/h,K_3/h,K_4/h\) tend to independent vectors.
+Bounded count differences after division give \(i=O(g)\) and
+\(j,k=O(1)\), so \(i/h\to0\). Pass to a subsequence where the
+occupied strings are fixed and the translation converges. Every
+occupied point \((x',y',z')\) has nonnegative coordinates with
+sum at most one. Its \emph{room} is the length available to
+the first coordinate,
+\[
+ (1-x'-y'-z')_+,\qquad u_+=\max(u,0).
+\]
+Consecutive first coordinates differ by \(m/h\sim1/g\). Thus a
+string contributes at most \(g\) times its limiting room plus
+\(o(g)\) rows. A collision requires total room at least one.
+We may decrease \(z\) to zero since layer zero occurs.
+
+Conversely, suppose a finite selection of nonnegative points
+of \eqref{planar} has total room strictly above one. Move each
+coordinate of the common translate up slightly, retaining the
+strict inequality. Take \(b\) to be the largest layer used.
+Use the prescribed multiples of \(K_3,K_4\) and round the common
+translation to the count grid. On each string use all first
+coordinates between zero and \(h\) times a slightly reduced room.
+This requires \(i=O(g)\), which affects the second divided
+coordinate by \(O(g/h)=o(1)\). The small margins absorb this
+change, the other approximation errors, and the \(b-s\) copies
+of \(X\). We obtain more than \(g\) representations of one sum.
+This strict test uses only finitely many layers, even if the
+maximum number of possible layers is unbounded.
+
+\subsection{The two segments}\label{segments}
+
+For \(X=w_5\), Theorem~\ref{five} gives \(T/h\to1/2\).
+Two points of layers zero and one can be translated to have
+coordinatewise minima zero. The sum of their coordinate sums
+is then their distance in the sum norm. A distance less than one
+would give total room greater than one. Thus
+\[
+ {\rm dist}_1((p,q),\Lambda)\geq1/2 .
+\]
+The map \((x,y)\mapsto(x+y,x-y)\) takes the sum norm to the
+maximum norm and \(\Lambda\) onto \(\mathbb Z^2\). Equality is
+necessary. In the rectangle \(0\leq p\leq1,\ 0\leq q\leq1/2\)
+one of \(p+q,p-q\) must be a half-integer. The possibilities,
+with the bounds on \(q\) proved below, are
+\begin{equation}\label{segmentslist}
+\begin{array}{lll}
+ {\rm I} & p=1/2-q, & 1/6\leq q\leq1/3,\\
+ {\rm II}& p=1/2+q, & 1/4\leq q\leq3/8 .
+\end{array}
+\end{equation}
+
+Write the horizontal points of the first layer as
+\((u+i/2,v+j/2)\), where \(0\leq u,v<1/2\) and \(i+j\) has
+a prescribed parity. Here and below the first layer is layer
+zero. Put \(d=u+v\). In layer zero the total room is \(1-d\)
+for even parity and \(2(1/2-d)_+\) for odd parity. A point of
+layer one with positive room must have both coordinates below
+\(1/2\). Hence there is at most one such point.
+
+In case I with even parity, subtracting no half units from
+\((u+p,v+q)\) gives zero room in layer one. Subtracting two
+requires \(u\geq q,\ v\geq p\) and gives total room \(2(1-d)\)
+in the two layers. With odd parity one subtraction requires
+\(u\geq q\) or \(v\geq p\). When layer one has positive room,
+the total is \(3(1/2-d)\). Taking \((u,v)=(q,0)\) and \((0,p)\)
+gives \(q,p\geq1/6\). The same test excludes the endpoints
+\(q=0,1/2\) by taking \(u=v=0\) with odd parity.
+
+In case II put \(s=1/2-q\). After reducing the first coordinate
+by \(1/2\), the offset is \((q,q)\) with parity reversed.
+For even original parity a positive contribution requires
+\(u\geq s\) or \(v\geq s\) and adds \(2s-d\) to \(1-d\).
+For odd original parity take \(u=v=0\). Layer zero already
+contributes one, so \((1/2-2q)_+=0\). Taking \(u=v=s\) now
+gives total room \(4q-1/2\), forcing \(q\leq3/8\).
+For general \(u,v\) the only possible positive contribution in
+this parity when \(q>1/4\) requires \(u,v\geq s\) and gives
+room \(3/2-2q-d\) in layer one.
+
+We record the equality cases for later use. With \(q\) strictly
+inside the indicated ranges, total room at least one and both
+layers present require even parity and
+\begin{equation}\label{equalityrooms}
+ \begin{array}{c|cc}
+ {\rm I}&(u,v)=(0,0)&(u,v)=(q,p)\\
+ {\rm II}&(u,v)=(0,s)&(u,v)=(s,0).
+ \end{array}
+\end{equation}
+Indeed the preceding sums give just these possibilities with
+positive room in layer one, apart from \((0,0)\) in I. If
+layer one has only zero room, layer zero requires \(u=v=0\).
+The minimum sum in layer one then exceeds \(1/2\) in both
+odd cases and in the even case II. At each nonzero pair in
+\eqref{equalityrooms} there is just one possible string in
+each layer, including the boundary.
+
+\subsection{Two exact tests in case I}\label{ipair}
+
+We now return to integer counts. To find a collision on two
+strings, take \(\ell+1\) and \(n+1\) consecutive rows with
+\(\ell+n=g-1\). Start each string at its least first coordinate.
+Given the difference of the two starting rows, translate them
+just enough to make every count nonnegative throughout. A step
+by \(K_2\) adds \(m-1\) to the count sum, so we need only check
+the last row of each string against its budget. Conversely, when
+a collision uses exactly two strings we can select consecutive
+rows in this way, since each string is an interval.
+
+First suppose \(X\) is admissible and its limiting digits are
+in case I. Put \(S=P+R\). We claim
+\begin{equation}\label{originbound}
+ S\geq h-T-g+1+\mathbf 1_{c=0}.
+\end{equation}
+Here are the representations if this fails. A row with one \(X\)
+has old counts \(u+iK_2\). Use the following origins and indices,
+together with the single old row \(u+V\) without \(X\).
+\[
+\begin{array}{c|c|c}
+ c&u&i\\ \hline
+ 0,1 &(0,g-1,0,0)&0,\ldots,g-1\\
+ c\geq a+1&(-c,g,0,0)&1,\ldots,g\\
+ 2\leq c\leq a&(-c,g-1,1,0)&1,\ldots,g-1
+\end{array}
+\]
+In the last line add the row \(u+K_3\) with one \(X\). Its old
+counts sum to \(h-c+1\leq h-1\). In every line the indicated
+rows fit. For instance, in the middle line the last row with
+\(X\) uses \(gm-c+1\leq h\) places.
+
+Next take starting rows with difference \(V-K_4+kK_2\), the row
+without \(X\) minus the one with \(X\). Write \(e=c-A\). The two
+budgets are
+\begin{equation}\label{ibudget}
+ S\geq1+\ell(m-2)+k+(-e-km)_+,\qquad
+ T+1+nm+(e+km)_+\leq h.
+\end{equation}
+Indeed \(P-D\) and \(R-Q\) are negative by fixed fractions of \(h\).
+The starting row with \(X\) therefore needs second and third
+counts \(D-P+k+n\) and \(Q-R\). Its first count must be at least
+\((-e-km)_+\). The starting row without \(X\) then has counts
+\(((e+km)_+,n,0,T+1)\). Here \(k=O(g)\), as holds for any
+actual pair, and bounded \(k\) will suffice for our constructions.
+
+If \(g\) is even and \(T<T_0\), take \(\ell=r-1,n=r\).
+Choose \(k=-1\) if \(e>0\) and \(k=0\) otherwise. Then
+\(k+(-e-km)_+\leq m-1\) and \((e+km)_+=0\).
+Both inequalities in \eqref{ibudget} follow from
+\eqref{originbound} and \(h-T\geq rm+1\). If \(T=T_0\)
+and \(A=1\), take \(\ell=r,n=r-1,k=0\). The extra cost
+in the first inequality is \(\mathbf 1_{c=0}\), so again both
+hold. This excludes case I at \(T=T_0\) for \(a=1,2,3\).
+
+If \(g\) is odd and \(T<T_0\), take \(\ell=n=r\). Now
+\(h-T-1-rm\geq M\) and \(e\leq M-1\). Choose \(k=1\) for
+\(e<-M\), and \(k=0\) otherwise. Both extra costs in
+\eqref{ibudget} are at most \(M\), so \eqref{originbound}
+again gives a collision. If \(T=T_0\) and \(A=M\), then \(a=1\)
+and \(m=2M\). We have \(h-T-1-rm=M-1\).
+Use \(\ell=n=r,k=0\). The first extra cost is at most
+\(M-1+\mathbf 1_{c=0}\) and the second at most \(M-1\).
+
+We have proved \(T\geq T_0\) in case I, with strict inequality
+at every exceptional order.
+
+\subsection{Two exact tests in case II}\label{iipair}
+
+This time \(P-D>0\) and \(R-Q<0\), both of order \(h\).
+We can place the second string on either side of the first.
+Define quotients and remainders by
+\[
+ U-1+R=\alpha m+J,\qquad h-T-R-1=\beta m+H,\qquad
+ 0\leq J,H<m .
+\]
+Both quotients lie strictly between \(0\) and \(g-1\) for large
+parameters, by \eqref{segmentslist}. Put \(e=c-A,\ f=c-a\).
+
+For difference \(V-K_4+kK_2\) the budgets are
+\begin{equation}\label{case4}
+\begin{aligned}
+ 1+\ell m+Q-R+(-e-km)_+ &\leq h,\\
+ T+1+P-D+\ell+n(m-1)+(e+km)_+-k &\leq h.
+\end{aligned}
+\end{equation}
+For difference \(V-K_3+kK_2\) they are
+\begin{equation}\label{case3}
+\begin{aligned}
+ T+R+1+nm+(f+km)_+ &\leq h,\\
+ 1+B-P+n+\ell(m-1)+(-f-km)_++k &\leq h .
+\end{aligned}
+\end{equation}
+In \eqref{case4} the row with \(X\) starts with \(\ell\) copies
+of \(m\), since the second count increases on passing to the other
+string. In \eqref{case3} the row without \(X\) starts with \(n\)
+copies of \(m\). This gives the displayed tests by taking the
+remaining counts as small as possible.
+
+Take \(\ell=\alpha\) in \eqref{case4} and \(n=\beta\)
+in \eqref{case3}. Subject to the first budget in each, the least
+extra costs in the second budgets are
+\[
+ \psi=\min_{e+km\geq-J}\big((e+km)_+-k\big),\qquad
+ \phi=\min_{f+km\leq H}\big((-f-km)_++k\big).
+\]
+Only \(k=-1,0,1\) need be considered, since \(|e|,|f|<m\).
+Both costs are at most \(m-2\). For instance, if \(e\geq0\)
+use \(k=0\) and \(e\leq m-2\). If \(e<0\) use \(k=1\).
+The argument for \(\phi\) reverses the signs.
+
+Suppose the trial is admissible and \(T<T_0\). Put
+\(\sigma=\alpha+\beta-(g-1)\) and \(v=U-T\). Both second budgets
+must fail by at least one. Adding them eliminates \(P\), while
+adding the dividends eliminates \(R\). We obtain
+\begin{equation}\label{costbounds}
+ \psi+\phi\geq m-1+v+\sigma(m-2),\qquad
+ J+H=m-a-2+v-\sigma m.
+\end{equation}
+Here \(v\geq 1+\lfloor(a-\eta\mu)/2\rfloor\).
+The first inequality excludes \(\sigma\geq1\), and the second
+excludes \(\sigma\leq-2\).
+
+Suppose first that \(\sigma=0\) and \(g\) is even.
+Then \(A\leq a\). The three choices of shift give the bounds
+\[
+\begin{array}{c|cc}
+ &\psi&\phi\\\hline
+ c\leq A&m+c-A-1&a-c\\
+ A<c<a&c-A&a-c\\
+ c\geq a&c-A&m-c+a-1 .
+\end{array}
+\]
+Thus \(\psi+\phi\leq m+a-A-1\). We need \(v\leq a-A\),
+which is possible only for odd \(a\geq3\) with \(v=a-A=A+1\).
+Equality must then hold in both bounds of an outer row.
+For \(c\leq A\) this requires \(J<A-c,\ H<m+c-a\).
+Otherwise \(k=0\) improves the first cost or \(k=1\) the
+second. For \(c\geq a\) it requires \(J<m-c+A,\ H<c-a\),
+by trying \(k=-1\) and \(k=0\), respectively. Either way
+\[
+ J+H\leq m+A-a-2<m-A-2,
+\]
+contrary to \eqref{costbounds}.
+
+For \(\sigma=0\) and odd \(g\), we have \(A>a\).
+If \(c\leq a\) or \(c\geq A\), the corresponding outer row
+still applies and gives \(\psi+\phi\leq m+a-A-1\).
+For \(a<c<A\), both costs can be positive only if
+\(J<A-c\) and \(H<c-a\). But \(J+H\geq m-a-1>A-a\).
+One cost vanishes and the other is at most \(m-2\), again
+too small.
+
+Finally suppose \(\sigma=-1\). Put \(j=m-1-J,\ k'=m-1-H\).
+Now \eqref{costbounds} requires
+\[
+ j+k'=a-v,\qquad \psi+\phi\geq v+1.
+\]
+In fact \(\psi\leq\max(1,j)\) and \(\phi\leq\max(1,k')\).
+For example, if \(e\geq j+1\) use shift \(-1\). For
+\(-J\leq e\leq j\) use zero, and for \(e<-J\) use one.
+Reverse the signs for the other bound. If \(g\) is even then
+\(a-v<v\). For \(j+k'\geq1\) the sum of the costs is at most
+\(a-v+1\), a contradiction. For \(j=k'=0\) it is at most two,
+leaving only \(a=v=1\). In that case \(e=f\) and one cost
+vanishes. For odd \(g\) we have \(a-v\leq v\). Also
+\(J,H\geq m-1-a\), so \(\psi=0\) for \(c\leq A\)
+and \(\phi=0\) for \(c\geq a\). These ranges cover all \(c\),
+giving a sum at most \(\max(1,a-v)\leq v\).
+This proves \(T\geq T_0\) in case II.
+
+\subsection{Trials attaining the bound}\label{realize}
+
+We give admissible trials with \(T=T_0\) for both kinds of order.
+For an ordinary order choose a fixed \(1/6<\rho<1/4\) and take
+\begin{equation}\label{ordinarytrial}
+ c=\begin{cases}1,&g\text{ even},\\ A-M,&g\text{ odd},\end{cases}
+ \qquad R=\lfloor\rho h\rfloor,\qquad P=N-g+1-R.
+\end{equation}
+Here \(1\leq c\leq a,\ c\leq A\), and in the even case \(A\geq2\).
+For an exceptional order choose \(1/4<\rho<3/8\).
+Put \(i=\lfloor\rho g\rfloor\) and take
+\begin{equation}\label{exceptiontrial}
+\begin{aligned}
+ c&=\eta(M+1),\\
+ R&=im+\lceil a/2\rceil+1+\eta(M-1),\\
+ P&=(r+i+\eta)m-g+1-2i-2\eta .
+\end{aligned}
+\end{equation}
+Both trials are canonical for large parameters, since the middle
+digits are strictly inside their ranges. Their limits are in I and
+II, respectively, with \(q=\rho\).
+
+Suppose there are failures along a sequence in \eqref{jointlimit}.
+Pass to a subsequence with convergent translations. Since
+\(X/(hw_4)\to1/2\), we have \(b\leq2\). If \(b=2\), layer two
+must have both horizontal coordinates zero in the limit, since it
+has height one. Layers one and zero then have horizontal offsets
+\(-(p,q)\) and \(-2(p,q)\) modulo \(\Lambda\). In case I the
+least nonnegative coordinate sums for these offsets are \(1/2\)
+and \(1\), respectively. In II they are \(3/2-2\rho\)
+and \(2-4\rho\). In both cases the total room is below one.
+Thus \(b=1\). Only the pairs in \eqref{equalityrooms} need to
+be checked.
+
+\paragraph{Ordinary orders.}
+At \((u,v)=(q,p)\) the only two strings have difference
+\(V-K_4+kK_2\). In \eqref{ibudget} we have \(S=N-g+1\).
+For even \(g\), \(n\leq r-1\), forcing \(\ell\geq r\).
+Since \(-m<e=1-A<0\), the first extra cost is at least one.
+This would require \(S\geq N-g+2\). For odd \(g\) we have
+\(e=-M,\ n\leq r\). At \(n=r\) the second budget forces
+\(k\leq0\), so the first extra cost is at least \(M\).
+For \(n<r\) the cost is at least one and \(\ell\geq r+1\).
+Again the first budget fails.
+
+At \((u,v)=(0,0)\) we must count the strings on the boundary
+as well. Take any row without \(X\) and subtract \(V\) from
+its counts, obtaining \(u=(u_1,u_2,u_3,u_4)\). Then
+\[
+ u_1\geq-c,\qquad \sum u_i\leq g-1-c .
+\]
+The string \(u+iK_2\) with one \(X\) must occur, since it
+supplies all the limiting room. In particular \(u_3,u_4\geq0\).
+A negative index \(-j\) would force \(u_1\geq jm,\ u_2\geq-j\),
+contradicting the sum bound. Hence \(u_2\geq0\) and
+\(u_1\leq g-1-c\). There is only one row without \(X\).
+Its first count is at most \(g-1<m\), and increasing it by \(m\)
+would cost \(m-1\) places with at most \(g-1\) free.
+
+The string through \(u\) contributes at most
+\[
+ u_2+1-\mathbf 1_{u_1<0}\leq g-1-u_3-u_4
+\]
+rows. The only other possible offsets before adding multiples
+of \(K_2\) are \(K_3,K_4,2K_4-K_3\), corresponding to the
+three nonzero points of \(\Lambda\) on the edge \(x+y=1\)
+in the first quadrant. The last would give third count
+\(u_3+2Q+1>h\). The first requires \(u_3\geq1\), and the
+second \(u_4\geq1\). Each supplies at most one row. Indeed,
+the initial first count is between zero and \(m-1\) by
+\eqref{ordinarytrial}, and the count sum is at least \(h-O(g)\).
+Here \(m/g\to\infty\). The total is at most \(g\).
+
+\paragraph{Exceptional orders.}
+At \((0,1/2-q)\) the only two strings have difference as in
+\eqref{case4}. At \((1/2-q,0)\) use \eqref{case3}. In both
+parities we have
+\[
+ \alpha=r+i,\qquad\beta=r-i-1.
+\]
+The first budgets require \(\ell\leq\alpha\) in \eqref{case4}
+and \(n\leq\beta\) in \eqref{case3}. Decreasing either index by
+one increases the corresponding second budget, before its extra
+cost, by \(m-2\).
+
+For even \(g\), put \(d=\lceil a/2\rceil\).
+Here \(J=0,\ H=m-d-2,\ e=-1,\ f=-a\).
+At \(\ell=\alpha\) the first budget in \eqref{case4} requires
+\(k\geq1\), so the extra cost is at least \(m-2\). The second
+budget needs at least \(h+2+d-m+(m-2)>h\) places. For
+\(\ell<\alpha\) the same lower bound holds since the cost
+is nonnegative. At \(n=\beta\) the first budget in \eqref{case3}
+requires \(k\leq0\) since \(H<m-a\) for \(a=1,2,3\).
+The extra cost is at least \(a\). This gives at least
+\(h+1-a+a=h+1\) places. Decreasing \(n\) cannot help, since
+\(m-2>a\).
+
+For odd \(g\) we have \(a=1,\ m=2M\), and
+\(J=m-1,\ H=m-2,\ e=1,\ f=M\).
+The extra costs in \eqref{case4} and \eqref{case3} are at least
+one and zero, respectively, for every \(k\). Substituting
+\(\ell=\alpha\) and \(n=\beta\) gives second budgets of at
+least \(h+1\) in both cases. This finishes the admissibility
+check.
+
+\begin{proof}[Conclusion of the proof of Lemma~\ref{digitsfive}]
+The two lower bounds and the two trials force \(T=T_0\).
+Among trials with this quotient, the greedy choice minimizes
+\(R\) first. For ordinary orders let \(\rho\) decrease to
+\(1/6\) in \eqref{ordinarytrial}. By \eqref{segmentslist}
+the only possible limit is the corresponding endpoint of I.
+For exceptional orders we have excluded I at \(T=T_0\).
+Let \(\rho\) decrease to \(1/4\) in \eqref{exceptiontrial}.
+This gives the desired endpoint of II.
+\end{proof}
+
+\section{The first oscillation}\label{sixth}
+
+The two pairs in Lemma~\ref{digitsfive} now enter as the last
+generator of a three-dimensional lattice. Two points will give
+the right answer in the ordinary case. We need a third point
+to distinguish the exceptional case.
+
+\subsection{The limiting problem}\label{sumroom}
+
+Think of a layer indexed by \(j\) as fixing the number of copies
+of the proposed term. Each copy consumes part of the available
+space and shifts the possible remainders. The positive part in
+\eqref{feasible} measures what is left at one lattice point.
+We sum over layers because different numbers of copies can
+represent the same integer.
+
+
+Fix one kind of order in \eqref{jointlimit} and take the corresponding
+pair \((p,q)\) in Lemma~\ref{digitsfive}. Put
+\[
+ L=\mathbb Z(1,0,0)+\mathbb Z(1/2,1/2,0)+\mathbb Z(p,q,1/2).
+\]
+For \(v\in\mathbb R^3,\ t\geq0\) call \((v,t)\) feasible if
+\begin{equation}\label{feasible}
+ \sum_{j\geq0}\ \sum_{\substack{x\in z+jv+L\\x\geq0}}
+ (1-jt-\|x\|_1)_+\leq1\qquad\text{for every }z\in\mathbb R^3 .
+\end{equation}
+The inequality \(x\geq0\) is coordinatewise. The left side is
+the total room from Section~\ref{room}, now with three horizontal
+coordinates and with layer \(j\) at height \(jt\).
+
+\begin{lemma}\label{minroom}
+In the limit \eqref{jointlimit} within the chosen kind of order,
+\(w_6/(hw_5)\) tends to the least feasible height \(t\).
+\end{lemma}
+
+\begin{proof}
+Take any subsequential limit of the canonical digits of \(w_6\)
+divided by \(h\). The first digit is negligible. Call the middle
+three limits \(v\) and the last \(t\). The last digit before
+scaling differs from \(w_6/w_5\) by less than one. The new relation
+is \(K_5=(c,P,R,T,-1)\), using the digits of \(w_5\).
+Together with \(gK_2,K_3,K_4\), after division by \(h\), it
+gives an independent limiting system. Omitting the first coordinate
+leaves precisely the three generators of \(L\), with a zero
+height coordinate, and the zero vector.
+
+If \eqref{feasible} fails, it fails on a finite selection, even
+if \(t=0\). The construction in Section~\ref{room} gives a
+collision. In detail, shift the common translate up slightly in
+the three horizontal coordinates and the height coordinate,
+retaining total room greater than one. Round to counts and use
+the old relations for the prescribed offsets in \(L\).
+The first-coordinate strings have spacing \(m/h\sim1/g\).
+The \(O(g)\) steps on each change the second divided coordinate
+by \(o(1)\), and all other offsets use fixed multipliers.
+Thus the available rows exceed \(g\) for large parameters.
+This proves feasibility of the limiting digits.
+
+Conversely suppose \((v,t)\) is feasible with \(t>0\).
+For small \(\epsilon>0\) take a trial with integer coefficients
+obtained by multiplying
+\[
+ \big(0,v-\epsilon(1,1,1),t+4\epsilon\big)
+\]
+by \(h\) and rounding. These coefficients need not be canonical.
+Even a negative coefficient among the first four is harmless.
+The contribution of these four divided by \(hw_5\) is \(O(1/h)\),
+so the trial exceeds \(w_5\) for large parameters.
+
+If such trials fail on a subsequence, the maximum number \(b\)
+of copies after cancellation is bounded, since a sum without the
+trial is at most \(hw_5\). As in \eqref{strrow}, the multipliers
+other than that of \(K_2\) are bounded, so we can fix the occupied
+strings and pass to a limiting translation. The count of first
+coordinates forces total room at least one. Set the translating
+height to zero, which can only increase the room. At least one
+occupied string has \(j>0\), even if its room is zero. Restoring
+\((v,t)\) increases its horizontal coordinates by \(j\epsilon\)
+each, and decreases its height by \(4j\epsilon\). Its room
+increases by \(j\epsilon\). Every other room is nondecreasing.
+This contradicts \eqref{feasible}.
+
+Every feasible height is positive by the distance bound just
+below. Letting \(\epsilon\) decrease to zero proves the lemma.
+\end{proof}
+
+\subsection{Why three points matter}\label{thirdpoint}
+
+As before, two points give the necessary condition
+\begin{equation}\label{pairtest}
+ {\rm dist}_1(jv,L)+jt\geq1\qquad(j\geq1).
+\end{equation}
+Translate the two points so their coordinatewise minima are zero.
+Their rooms before truncation then sum to two minus the left side.
+Every point is within \(3/4\) of \(L\) in the sum norm. First
+round its third coordinate to the nearest half-integer, then
+use the planar covering radius \(1/2\) of \(\Lambda\).
+Thus \(t\geq1/4\).
+
+Write \(v=(x,y,z)\) with \(0\leq z\leq1/2\), reducing modulo
+\(L\). Put \(s=x+y,\ d=x-y\), each taken modulo one.
+Write \(\|u\|\) for distance to the nearest integer. The distance
+to the points of \(L\) with third coordinate \(k/2\) is
+\begin{equation}\label{distance}
+ |z-k/2|+\max\{\|s-k(p+q)\|,\|d-k(p-q)\|\}.
+\end{equation}
+This is the same change of coordinates as in Section~\ref{segments}.
+
+For \((p,q)=(1/3,1/6)\), equality \(t=1/4\) requires \(z=1/4\).
+The maxima in \eqref{distance} for \(k=0,1\) must both equal
+\(1/2\). Thus \((s,d)\) equals \((0,1/2)\) or \((1/2,2/3)\)
+modulo one. In the latter case \(v\) is equivalent to
+\((7,-1,3)/12\). Take the layer-zero points
+\((0,0,6)/12,\ (2,4,0)/12\) and the layer-two point zero.
+They satisfy the indicated coset conditions and give total room
+\(3/2\). This leaves only \((9,3,3)/12\).
+
+Now let \((p,q)=(3/4,1/4)\). Suppose that \(t=1/4+\delta\)
+is feasible with \(0\leq\delta\leq1/24\).
+Write \(z=1/4+\zeta\) and choose \(s=1/2+\sigma\) modulo one
+with \(|\sigma|\leq1/2\). Applying \eqref{pairtest}
+to \(v\) in planes zero and one gives \(|\zeta|\leq\delta\) and
+\[
+ \max\{\|s\|,\|d\|\}\geq1/2-\delta-\zeta,\qquad
+ \max\{\|s\|,1/2-\|d\|\}\geq1/2-\delta+\zeta .
+\]
+The two terms involving \(d\) sum to \(1/2\) and cannot both
+reach their lower bounds. Hence \(|\sigma|\leq\delta+|\zeta|\).
+Apply \eqref{pairtest} to \(2v\) in plane one. Since
+\(\|2s\|\leq4\delta<1/2-2\delta-2|\zeta|\), we have
+\(\|2d\|\leq2(\delta+|\zeta|)\).
+Thus \(d\) lies within \(\delta+|\zeta|\) of either an integer
+or a nonintegral half-integer.
+
+In the half-integer case, after changing representatives, write
+\[
+ v=(1/2+u,w,1/4+\zeta),\qquad |u|+|w|\leq\delta+|\zeta|.
+\]
+We used \(|u|+|w|=\max\{|u+w|,|u-w|\}\).
+Take two points \((1/2,0,0),(0,1/2,0)\) of layer zero and
+the point \((u,w,1/4+\zeta)\) of layer one. With
+\(x_-=\max(-x,0)\), translate by \((u_-,w_-,0)\).
+Their rooms before truncation exceed one in total by
+\[
+ 1/2-\delta-\zeta-u-w-3(u_-+w_-)
+ \geq 1/2-6\delta>0,
+\]
+which is impossible.
+
+In the integer case write
+\[
+ v=(1/4+u,1/4+w,1/4+\zeta),\qquad
+ u+w=\sigma,\quad |u|+|w|\leq\delta+|\zeta|.
+\]
+Now the condition in plane zero forces \(|\sigma|\leq\delta+\zeta\).
+Take the three points
+\[
+ \underbrace{(1/2,0,1/4),\quad(0,1/2,1/4)}_{\text{layer zero}},
+ \qquad \underbrace{(u,w,\zeta)}_{\text{layer one}}.
+\]
+They are compatible since \((3/4,1/4,1/2)\) and
+\((1/4,3/4,1/2)\) belong to \(L\).
+Translate by \((u_-,w_-,-\zeta)\). The sum of the three rooms
+before truncation cannot exceed one. This gives
+\[
+ \begin{aligned}
+ 1/4 &\leq \delta+\sigma+3(u_-+w_-)-2\zeta\\
+     &=\delta+\tfrac32(|u|+|w|)-\tfrac12\sigma-2\zeta\\
+     &\leq3\delta+\tfrac32(|\zeta|-\zeta)\leq6\delta .
+ \end{aligned}
+\]
+Consequently \(t\geq7/24\). Equality forces \(\zeta=-\delta\),
+\(\sigma=0\) and \(|u|+|w|=2\delta\), giving
+\((7,5,5)/24\) or its image under exchange of the first two
+coordinates.
+
+\subsection{A finite sum for the upper bounds}\label{cosets}
+
+We verify \eqref{feasible} at the two proposed heights. Multiply
+all coordinates by \(n\) as in the table. All offsets are now
+integral, so rounding each coordinate of the translated origin
+down preserves every contributing point and can only increase
+its room. It suffices to compare integer translates modulo \(nL\).
+Write \((P,Q)=(np,nq),\ (a,b,c)=nv,\ H=nt\) in this calculation.
+\[
+\begin{array}{c|c|c|c|r|r|r}
+ n&(P,Q)&(a,b,c)&H&
+ \text{nonempty cosets}&\text{maximum}&\text{ties}\\ \hline
+ 12&(4,2)&(9,3,3)&3&357&12&15\\
+ 24&(18,6)&(7,5,5)&7&2629&24&9
+\end{array}
+\]
+For example, in the first line a point of layer two with scaled
+coordinates \((1,0,2)\) contributes \(12-6-3=3\). We give this
+amount to the coset of \((1,0,2)-2(9,3,3)\). Each point
+contributes to exactly one coset in this way. For completeness,
+the following Python code gives the last three columns. The
+function \texttt{divmod} returns a quotient and a nonnegative
+remainder. We reduce the third coordinate first, then the second,
+and finally the first.
+\begin{verbatim}
+def count(n,P,Q,a,b,c,H):
+    total = {}
+    for j in range((n-1)//H+1):
+        for z in range(n-j*H):
+            k,Z = divmod(z-j*c,n//2)
+            for y in range(n-j*H-z):
+                l,Y = divmod(y-j*b-k*Q,n//2)
+                for x in range(n-j*H-z-y):
+                    _,X = divmod(x-j*a-k*P-l*(n//2),n)
+                    key = (X,Y,Z)
+                    r = n-j*H-z-y-x
+                    total[key] = total.get(key,0)+r
+    vals = list(total.values())
+    return len(vals),max(vals),vals.count(max(vals))
+\end{verbatim}
+In each line the maximum is \(n\), which proves feasibility.
+Exchange of the first two coordinates preserves the second lattice.
+By Lemma~\ref{minroom} and the lower bounds,
+\begin{equation}\label{ratiosix}
+ \frac{w_6}{h w_5}\longrightarrow
+ \begin{cases}
+ 1/4,&h\text{ ordinary},\\
+ 7/24,&h\text{ exceptional}
+ \end{cases}
+ \quad\text{in the joint limit.}
+\end{equation}
+Multiplying by \(g w_5/h^4\to1/4\) gives the two limiting constants
+in \eqref{clusters}.
+
+\subsection{From the joint limit to fixed multiplicities}\label{quantitative}
+
+\begin{proof}[Conclusion of the proof of Theorem~\ref{firstosc}]
+If convergence at six held for arbitrarily large fixed \(g\), choose
+such \(g\) tending to infinity. For each choose an even \(m>g^2\)
+so large that \(g w_6/h^5\) at \(gm-1\) and \(gm-4\) differs
+by less than \(1/g\). The former order is exceptional, the latter
+ordinary. This contradicts \eqref{ratiosix}. The earlier terms
+converge after normalization by Theorems~\ref{fourformula}
+and~\ref{five}.
+
+To obtain the error term, take the top digit \(Y\) of \(w_6\).
+By Lemma~\ref{splitgraph} and the argument following its proof,
+for \(m\) larger than a fixed multiple of \(g\) each piece gives
+\[
+ Y=m(\alpha g+\beta a+\gamma)+O(g)
+\]
+with fixed rational coefficients. Indeed, the upper part in
+\eqref{split} is affine in \(g,a\) and the lower part is affine
+in \(g,a,m\). The pieces are specified by inequalities in \(g,a\)
+and congruences in \(g,a,m\). Split them also by the two kinds
+of order. As in Section~\ref{slopes}, after fixing the residues,
+the possible \(a\)'s run between affine endpoints in an arithmetic
+progression of fixed step. On each piece,
+\[
+ \frac{w_6}{h w_5}=\frac{\alpha g+\beta a+\gamma}{g}+O(g/h).
+\]
+Here the replacement of \(m\) by \(h/g\) costs \(O(g)\) in the
+digit, and the digit itself differs from \(w_6/w_5\) by less
+than one.
+
+If the progression has length growing linearly in \(g\), take
+its two endpoints and let \(m/g\) tend to infinity on each.
+The limits in \eqref{ratiosix} agree for the two endpoints,
+so \(\beta=0\). On a progression of bounded length, every
+possible \(a\) is itself affine in \(g\) after splitting into
+a finite number of cases. In either situation the displayed
+main term is the appropriate limit in \eqref{ratiosix} plus
+a fixed rational multiple of \(1/g\). There are only finitely
+many pieces. Multiply by the estimate of Theorem~\ref{five}
+and use \(g/h=O(1/g)\) to obtain \eqref{clusters}. At fixed
+\(g\), the error of order \(g/h\) tends to zero, so the list
+of possible corrections is exact for limit points.
+Theorem~\ref{multiplicities} also gives the eventual periodicity
+of the number of limit points.
+\end{proof}
+
+\begin{corollary}\label{rare}
+For all sufficiently large \(g\), the set of \(h\) with
+\(g w_6(h)/h^5>13/192\) has least eventual period
+\(\lcm(2,g)\) and density \(3/g\) for even \(g\), \(1/(2g)\)
+for odd \(g\). Furthermore,
+\[
+ g\left(\limsup_{h\to\infty}\frac{w_6(h)}{h^5}
+          -\liminf_{h\to\infty}\frac{w_6(h)}{h^5}\right)
+ =\frac1{96}+O(1/g).
+\]
+\end{corollary}
+
+\begin{proof}
+The cutoff is the midpoint of the two constants. By
+\eqref{clusters} the set eventually consists of precisely the
+exceptional orders. Each period has a single run of such orders,
+of length three or one, so its starting class must be preserved
+by any period. Both kinds occur infinitely often, giving the
+last assertion.
+\end{proof}
+
+The higher values become rare as the multiplicity grows, but
+the gap between the two groups persists on this scale.
+One can see its origin by going back to the digits of \(w_5\). At the orders \(gm-4\) and \(gm-1\) for even
+\(m\), the quotient \(T\) increases by just three. Yet the
+number \(R\) of copies of \(w_3\), divided by \(h\), changes
+from close to \(1/6\) to close to \(1/4\). Those copies
+determine which triples can fit at the next step.
+
+\section{One step further}\label{seventh}
+
+Does the larger sixth term make the next term larger or smaller?
+The ratio of successive terms is smaller on the exceptional
+orders. The decrease in this ratio cancels only part of the
+increase at six.
+
+\begin{theorem}\label{nextosc}
+For all sufficiently large \(g\) and \(h>C'g^2\), with an
+absolute constant \(C'\), we have
+\[
+ \begin{array}{c|cc}
+   & w_7/(hw_6)&g w_7/h^6\\ \hline
+ \text{ordinary} &1/3+O(1/g)&32/1536+O(1/g)\\
+ \text{exceptional} &5/16+O(1/g)&35/1536+O(1/g).
+ \end{array}
+\]
+In particular, \(w_7/h^6\) also fails to converge at every
+sufficiently large fixed multiplicity. Its number of limit
+points is eventually periodic in \(g\).
+\end{theorem}
+
+We give a finite proof. The only computational steps are summing
+integer lengths and eliminating four variables in systems of
+strict linear inequalities. We describe both steps so that the
+calculation can be repeated without the accompanying program.
+
+\subsection{The two lattices}\label{twolattices}
+
+At six the limiting horizontal vector was determined up to a
+lattice translation and, in the exceptional case, exchange of
+the first two coordinates. Translation of a new generator by
+an old lattice vector leaves the enlarged lattice unchanged.
+The exchange preserves the old lattice and the room in every
+sum. Thus we have only two lattices to consider at seven.
+Use the following integer scales \(n\). Each row in the right
+column gives the generators of the scaled lattice \(D\) in
+\(\mathbb R^4\), with trailing zeros omitted.
+\begin{equation}\label{fourbases}
+ \begin{array}{c|r|l}
+ &n&\text{generators}\\ \hline
+ \text{ordinary}&12&(12),\ (6,6),\ (4,2,6),\ (9,3,3,3)\\
+ \text{exceptional}&24&(24),\ (12,12),\ (18,6,12),\ (7,5,5,7)
+ \end{array}
+\end{equation}
+For \(y\in\mathbb R^4\) and \(a\geq0\), write
+\[
+ F_a(y)=\sum_{\substack{x\in y+D\\ x\geq0}}
+                    (n-a-\|x\|_1)_+ .
+\]
+In the joint limit \eqref{jointlimit}, the ratio \(w_7/(hw_6)\)
+tends to the least \(T/n\) for which some \(v\) satisfies
+\begin{equation}\label{fourroom}
+ \sum_{j\geq0}F_{jT}(z+jv)\leq n
+ \qquad\text{for every }z\in\mathbb R^4 .
+\end{equation}
+Indeed, take a subsequence on which the divided digits through
+seven have limits. The proof of Lemma~\ref{minroom} applies
+with an extra independent generator, since the last horizontal
+coordinate of that generator is positive. In the upper bound
+decrease all four horizontal coordinates by \(\epsilon\) and
+increase the height by \(5\epsilon\) before rounding. Positivity
+of the minimum follows already by taking \(v\) modulo the lattice
+and considering many layers of height zero. Two of their offsets
+must be arbitrarily close, contrary to the two-point test
+\eqref{pairtest}. The scaled lattice is therefore fixed within
+each kind of order.
+
+For the upper bounds, apply the coset sum of Section~\ref{cosets}
+with four coordinates. In the second line double all coordinates
+of the lattice in \eqref{fourbases} to keep the proposed offset
+and height integral. The last column counts the cosets attaining
+the maximum.
+\[
+\begin{array}{c|c|r|r|r|r}
+ \text{scale}&\text{offset}&\text{height}&
+ \text{nonempty cosets}&\text{maximum}&\text{ties}\\ \hline
+ 12&(8,0,5,1)&4&988&12&24\\
+ 48&(31,3,14,9)&15&226370&48&13
+\end{array}
+\]
+For instance, the first offset gives \(w_7/(hw_6)\) at most
+\(4/12\) in the limit.
+
+\subsection{One point in a later layer}\label{testlater}
+
+For the lower bounds we need only points in layer zero and a
+single point in layer \(j\), for \(j=1\) or \(2\). Place this
+point at \(e\geq0\). The translate of layer zero is then
+\(-jv+e+D\). By \eqref{fourroom},
+\begin{equation}\label{directional}
+ F_0(-jv+e)-\|e\|_1\leq jT .
+\end{equation}
+We show that \(T<4\) is impossible in the first lattice and
+\(T<15/2\) impossible in the second, at the scales of
+\eqref{fourbases}.
+
+Write \(-jv=c+u\) modulo \(D\), where \(c\) is an integer
+coset representative and \(0\leq u_i\leq1\).
+There are \(1296\) or \(24192\) possible \(c\)'s, given by
+the product of the four diagonal entries. We call the box
+belonging to \(c\) a cell. For each integer coset \(b\),
+list the positive lengths \(n-\|x\|_1\) at the nonnegative
+integer points of \(b+D\). Let \(R_a(b)\) be the sum of the
+largest \(a\) lengths, or \(-\infty\) if there are fewer than
+\(a\), where \(a\geq1\).
+
+Choose a subset \(S\) of the four coordinates. Choose an integer
+vector \(k\) positive on \(S\) and zero elsewhere. In
+\eqref{directional} put \(e_i=k_i-u_i\) on \(S\) and \(e_i=0\)
+elsewhere. The layer-zero points from \(c+k+D\) acquire just
+the fractions \(u_i\) outside \(S\). Their room, using the
+\(a\) selected lengths, is at least
+\(R_a(c+k)-a\sum_{i\notin S}u_i\). Consequently, if
+\(T<\tau\), then
+\begin{equation}\label{lengthcut}
+ B_{S,a}(c)+\sum_{i\in S}u_i-a\sum_{i\notin S}u_i<j\tau,
+ \qquad
+ B_{S,a}(c)=\max_k\big(R_a(c+k)-\|k\|_1\big).
+\end{equation}
+For example, at \(S=\{1,2\}\) we move to the next integers in
+the first two coordinates. A further move by one in either
+coordinate pays one unit and may give a longer list of available
+lengths. Inequality \eqref{lengthcut} keeps the best such choice.
+
+\subsection{Checking the inequalities}\label{lengthproof}
+
+Here is the full reduction for the finite check. In the following
+instructions \(e_i\) denotes an integer coordinate unit. All
+indices of the array \(B\) are reduced modulo \(D\) by division
+with remainder, from the last coordinate to the first.
+\begin{enumerate}
+\item List \(x\in\{0,\ldots,n-1\}^4\) with \(\sum x_i<n\),
+group by coset, and sort the lengths in decreasing order.
+For each \(S\) and \(a\) from one to the largest list size,
+start with \(B(c)=R_a(c+\sum_{i\in S}e_i)-|S|\).
+\item For \(d=n,n-1,\ldots,2\), visit each \(c\) with
+\(B(c)=d\). For each \(i\in S\) replace \(B(c-e_i)\) by
+\(\max(B(c-e_i),d-1)\). This computes every positive value
+of \(B_{S,a}\), since each additional backwards step costs
+one. Values at most zero impose no restriction in the interior,
+as \(j\tau\geq4\).
+\item Insert \eqref{lengthcut} for every positive value and
+test the strict inequalities in each cell. First discard a cell
+if one inequality fails even at its most favorable corner.
+Drop inequalities that hold throughout the interior. Eliminate
+the coordinates in any order. To eliminate one coordinate,
+compare every lower bound with every upper bound, carrying
+forward inequalities independent of that coordinate. Include
+the open box bounds. Any solution of finitely many strict
+inequalities on the closed cell would persist at an interior
+point.
+\end{enumerate}
+For \(j=1\) the last two columns count cells remaining after the
+corner test and after elimination.
+\[
+\begin{array}{c|c|r|r|r}
+ n&\tau&\text{cells}&\text{corner test}&\text{elimination}\\ \hline
+ 12&4&1296&57&0\\
+ 24&15/2&24192&466&56
+\end{array}
+\]
+This finishes the first calculation. In the second, split the
+\(56\) cells at \(u_i=1/2\) in each coordinate. Keep the
+\(195\) smaller boxes in which the first inequalities still
+have a solution. In such a box write \(2u=s+y\), with
+\(s\in\{0,1\}^4\) and \(0\leq y_i\leq1\). For \(j=2\) the
+new integer coset is \(2c+s\) and the fractions are \(y\).
+The \(195\) new cosets are distinct. Applying the same test
+with right side \(15\) leaves \(19\) after the corner test
+and \(16\) after elimination. In each remaining box substitute
+\(y=2u-s\) into these inequalities and combine them with the
+first ones. Elimination leaves zero boxes. The accompanying
+program \texttt{check-seventh.py} performs the calculations
+with integers.
+
+\begin{proof}[Conclusion of the proof of Theorem~\ref{nextosc}]
+The upper and lower bounds agree, giving the limiting ratios
+\(1/3\) and \(5/16\). Apply the last argument of
+Section~\ref{quantitative} to the top digit of \(w_7\).
+Each limiting ratio at fixed \(g\) is the corresponding joint
+limit plus one of finitely many rational multiples of \(1/g\).
+The error at finite \(h\) is \(O(g/h)\) for \(h>C'g^2\).
+Multiplication by the sixth-term estimates gives the two rows
+of the theorem. The two rows are distinct for all sufficiently
+large \(g\). Apply Theorem~\ref{multiplicities} once more.
+\end{proof}
+
+Thus the ratio of the two leading values changes from \(7/6\)
+at six to \(35/32\) at seven. In both cases the higher values
+occur at the same sparse set of orders.
+
+\section{When does the sixth term converge?}\label{exacttwo}
+
+The estimate in Theorem~\ref{firstosc} leaves two questions.
+Can the two groups meet for a small multiplicity? Can a group
+contain several limits? The answer to the first question is yes.
+We will see that the answer to the second is no.
+
+\begin{theorem}\label{twoheights}
+The sequence \(w_6(h)/h^5\) converges as \(h\to\infty\) if and only if
+\[
+                     g\in\{1,2,3,8,10,11,20\}.
+\]
+For every other multiplicity there are exactly two limit points,
+one on the exceptional orders of Theorem~\ref{firstosc} and the
+other on the ordinary orders. The exceptional orders give the
+smaller limit for \(g=7,14\) and the larger limit in all other
+cases of oscillation.
+\end{theorem}
+
+We prove the theorem by finding the two values explicitly.
+First we determine the limiting digits at five with \(g\) fixed.
+The order of the argument matters. We have to know which fifth
+term the greedy rule selects before we can determine how much
+room there is for the sixth.
+
+Use the notation of Section~\ref{twoforms}. Set
+\[
+ d_g=\lfloor g/3\rfloor+\tfrac12\mathbf 1_{g\equiv5\pmod6}.
+\]
+We give the digits in units of \(m\), reading the first one
+modulo one. A limit of zero in this column allows approach from
+either side on the circle.
+
+\begin{lemma}\label{fixeddigits}
+For fixed \(g\geq4\), the following table gives the limits of
+the digits of \(w_5\) as \(m\to\infty\). We write \(q_0\) for
+the limit of \(R/m\).
+\[
+\begin{array}{c|ccc}
+ & c/m &P/m & q_0\\ \hline
+ \text{ordinary} &0 & d_g & g/2-d_g\\
+ \text{exceptional, even }g & -g/4 & 3g/4 & g/4\\
+ \text{exceptional, odd }g & 1/2 & g/2+q_0 &
+       \lfloor(g+1)/4\rfloor+1/2
+\end{array}
+\]
+For \(g=3\) the ordinary row holds on all orders. For \(g=2\)
+the triple is \((1/2,1/2,1/2)\) for even \(h\) and
+\((1/2,3/2,1/2)\) for odd \(h\). In all cases \(T/m\to g/2\).
+\end{lemma}
+
+For example, take \(g=6l+5\). On ordinary orders \(d_g=2l+3/2\),
+so \(R/m\to l+1\). The extra half in \(d_g\) comes from two
+strings whose starting points differ by half a step.
+
+\subsection{Averaging at fixed multiplicity}\label{fixedaverage}
+
+Take \(g\geq2\). We may fix \(a\) and the parity of \(m\), and
+pass to a subsequence on which \(c/m,P/m,R/m\) have limits
+\(\gamma,p_0,q_0\), before reducing \(\gamma\) modulo one.
+By Theorem~\ref{five} we have \(T/h\to1/2\).
+The two segments in \eqref{segmentslist} still contain
+\((p_0/g,q_0/g)\). To see this, translate the first coordinate
+uniformly modulo \(1/g\). A projected string of room \(L\)
+then contributes \(gL\) points on average, counting points
+strictly below the upper end. Total room above one would
+therefore give at least \(g+1\) points for some translation.
+A small positive displacement in every coordinate preserves
+the strict upper bounds. Rounding the translation to the count
+grid now gives a collision as in Section~\ref{room}. Thus all
+the necessary room inequalities used in Section~\ref{segments}
+remain valid.
+
+The integer arguments of Sections~\ref{ipair} and~\ref{iipair}
+give \(T\geq T_0\) eventually, and exclude I at \(T=T_0\)
+on exceptional orders. In Section~\ref{iipair} it suffices that
+\(0\leq\alpha,\beta\leq g-1\). This follows even for \(g=2\),
+since the two dividends divided by \(m\) have limits strictly
+between zero and \(g\).
+
+We first treat \(g\geq9\). In the next subsection suppose that
+\(T=T_0\), and consider case I on ordinary orders and case II
+on exceptional orders. We justify this choice after constructing
+the trials. On ordinary orders a trial of type I with limiting
+\(R/m=g/2-d_g\) beats every choice of type II, since
+\(d_g>g/4\) for \(g\geq9\).
+
+\subsection{Restrictions on the digits}\label{fixedbounds}
+
+In case I on ordinary orders, use \eqref{ibudget} with
+\(\ell=r,\ n=g-1-r,\ k=0\). The second inequality holds.
+Indeed \(c-A\leq m-1\) for even \(g\), and \(c-A\leq M-1\)
+for odd \(g\). Failure of the first, together with
+\eqref{originbound}, gives
+\[
+ N-g+1\leq P+R\leq r(m-2)+(A-c)_+.
+\]
+This forces \(c=O(g)\) and \(p_0+q_0=g/2\).
+
+At the odd-parity translate \((q_0,0)\) in units of \(m\),
+take the two horizontal points \((g/2+q_0,0),(q_0,g/2)\)
+in layer zero and \((0,q_0)\) in layer one. The differences
+to the last point use \(V-K_3,V-K_4\), respectively.
+All three strings have length \(p_0\) for the first coordinate,
+with step one. Their first coordinates modulo one can be chosen as
+\(0,\eta/2,0\), respectively. Thus
+\begin{equation}\label{threefixed}
+ 2\lceil p_0\rceil+\lceil p_0-\eta/2\rceil\leq g.
+\end{equation}
+In fact count successive points starting at these coordinates
+and ending strictly before \(p_0\). If the count exceeded \(g\),
+a small common positive displacement in every coordinate would
+leave all the inequalities strict. Rounding the translate and
+using the exact old relations would then give a collision.
+This argument also works for any finite collection of points
+fitting with strict margins. Evaluating \eqref{threefixed} for
+the six residues of \(g\) gives \(p_0\leq d_g\).
+
+In case II on exceptional orders we use the two tests of
+Section~\ref{iipair}. Write \(d=\lceil a/2\rceil\).
+Here \(gm\) is even, \(A=1\) for even \(g\) and \(A=M\)
+for odd \(g\). Put \(v=U-T_0=\lfloor a/2\rfloor\).
+The inequalities \eqref{costbounds} still hold, since their
+derivation used only admissibility. More precisely the second
+budgets give
+\begin{equation}\label{intervalP}
+ (\alpha+1)m-d-2\alpha-\psi\ \leq P\ \leq
+ (g-1-\beta)(m-2)+1-a+\phi .
+\end{equation}
+As before, \(\sigma=0\) or \(-1\). In the latter case
+\(j=m-1-J,\ k'=m-1-H\) satisfy \(j+k'=d\),
+so both costs are bounded. In the former case
+\(J+H=m+O(1)\) and
+\[
+ \psi\leq m-J+1,\qquad \phi\leq m-H+1 .
+\]
+To see this, put \(e+km\) in \([-J,m-J)\) or
+\(f+km\) in \((H-m,H]\), respectively. Since the costs
+sum to at least \(m-1+v\), both bounds are sharp up to
+\(O(1)\). In particular \(c+J\) is within \(O(g)\) of a
+multiple of \(m\). Indeed if \(m-J\geq m/3\), the chosen
+\(e+km\) is within \(O(1)\) of \(m-J\). If \(m-H\geq m/3\),
+use \(f+km\) near \(H-m\) instead. This argument for the congruence assumes even \(g\), so \(A=1\).
+For odd \(g\), \(\sigma=0\) is impossible.
+The outer bounds in Section~\ref{iipair} give a sum at most
+\(m+a-A-1\) outside \(a<c<A\). Inside this interval,
+\(J+H=m-3>A-a\) makes one cost zero, and the other is at
+most \(m-2\).
+
+In both cases \(\psi=m-J+O(1)\) and the endpoints in
+\eqref{intervalP} differ by \(O(1)\). Thus
+\(P=\alpha m+J+O(g)=U+R+O(g)\), giving \(p_0-q_0=g/2\). Now take layer-zero points
+\((g/2,0),(0,g/2)\) and the layer-one point \((q_0,q_0)\).
+The first two strings, each of length \(g/2\), provide \(g\)
+points strictly below their upper ends for every common shift
+of the first coordinate. Their starting fractions are equal
+for even \(g\) and differ by \(1/2\) modulo one for odd \(g\).
+Choose the shift making the first coordinate of the last point
+zero. The strict-margin argument gives \(2q_0\geq g/2\).
+For odd \(g\), \(J=m-O(1)\) makes \(q_0\) a half-integer
+outside \(\mathbb Z\). Thus in each row of the table we have
+proved the stated lower bound for \(q_0\).
+
+\subsection{Attaining the endpoints}\label{fixedtrials}
+
+We give trials with \(T=T_0\) approaching the three lower bounds.
+Fix \(g\) and put \(b=\lfloor\sqrt m\rfloor\).
+On ordinary orders take \(c,P\) as in \eqref{ordinarytrial},
+using
+\[
+ R=\lceil (g/2-d_g)m\rceil+b.
+\]
+On exceptional orders put \(i=\lfloor(g+1)/4\rfloor\),
+\(\alpha=r+i\). For even \(g\) take
+\begin{equation}\label{evencase}
+ c=\lfloor(i+1-g/4)m\rfloor-b,\qquad
+ P=(\alpha+1)m-2\alpha-c,\qquad R=(i+1)m-c+d+1.
+\end{equation}
+There is one special choice. When \(g=4l\) and \(a=1\)
+replace \eqref{evencase} by
+\begin{equation}\label{edgecase}
+ (c,P,R)=(2,3lm-6l,lm-1).
+\end{equation}
+For odd \(g\) take
+\begin{equation}\label{oddcase}
+ c=M+1,\qquad P=(\alpha+1)m-2\alpha-2,\qquad R=im+M .
+\end{equation}
+
+We verify these trials for fixed \(g\geq9\). Suppose there are
+failures for arbitrarily large \(m\). Pass to a subsequence on
+which the occupied strings are fixed. There are at most three
+layers since \(X/(hw_4)\to1/2\). We can record each string by
+\((s,j,k)\) in \eqref{strrow}.
+
+Here is a short enumeration that also accounts for a string with
+only one row on the boundary. Use horizontal units of \(m/2\),
+and put \(p'=2p_0,\ q'=2q_0\) for the proposed limits.
+Decrease each of the two horizontal coordinates until its minimum
+is zero. Choose a representative \(0\leq x<2g,\ 0\leq y<g\)
+of the common translate. The points to retain are
+\[
+ X'=x+sp'+2gj+gk,\qquad Y'=y+sq'+gk,\qquad
+ L'=(2-s)g-X'-Y',
+\]
+with all three quantities nonnegative. It suffices to use
+\(s=0,1,2\), \(-2\leq k\leq2\), \(-4\leq j\leq2\), by the
+coordinate bounds. A zero in each coordinate gives
+\(x\equiv -sp'+eg\pmod{2g}\) and \(y\equiv-s'q'\pmod g\)
+for \(0\leq s,s'\leq2\) and \(e=0,1\).
+The number of rows on a string is at most
+\(1+\lfloor L'/2\rfloor\) eventually, since its step tends to two.
+
+Write \(O=\{(0,0,0),(0,1,0),(0,0,1),(0,-1,2)\}\).
+Retaining collections with both layer zero and a later layer
+and total upper bound at least \(g+1\) leaves only the
+following possibilities, some of which can be absent.
+\[
+\begin{array}{c|l}
+ \text{case}&\text{collection of strings}\\ \hline
+ \text{I}&O\cup\{(1,0,0)\}\\
+ \text{I and II}&\{(0,0,0),(1,0,-1)\}\\
+ \text{II}&\{(0,0,0),(1,-1,0)\}\\
+ \text{I and even II}&\{(0,0,0),(0,-1,1),(1,-1,0)\}\\
+ \text{even II}&O\cup\{(2,-1,-1)\}
+\end{array}
+\]
+For reproducibility, the function \texttt{patterns} in
+\texttt{check-heights.py} makes the indicated loops. On each
+progression of \(g\) modulo \(24\), all comparisons are affine
+after taking the indicated remainders. For a proposed quotient
+the program checks both remainder inequalities on the whole
+progression. Whenever a sign can change, it checks the first
+value separately and repeats on the tail. We give the counts
+with the sixth-term calculation in Section~\ref{twofinite}.
+
+This table bounds the available strings. In a row containing
+\(O\), its origin must occur, since all the other strings
+together provide at most four points. In the three-string
+row every string must occur. In I any two together supply at
+most \(2(d_g+1)\leq g\) rows. In even II the two old strings
+supply at most \(g\) rows in an actual collision by admissibility
+of the prefix, and either of them with the new one supplies
+at most \(g/2+2\). Thus the exact tests below include all
+possibilities.
+
+\paragraph{Ordinary orders.}
+The argument of Section~\ref{realize} at the old translates
+applies unchanged. Layer two was excluded by the table.
+The three-string row has translate \((q_0/g,0)\) with odd parity
+in the notation of Section~\ref{segments}.
+The three strings in \eqref{threefixed} must all occur.
+In each, the first coordinate is at most
+\[
+ d_gm-b+O(g).
+\]
+Indeed, in the string without \(X\) the third and fourth counts
+are at least \(R+1,T\) from the difference \(V-K_3\)
+up to a multiple of \(K_2\). In the two strings with \(X\)
+the sums of the second and third counts are at least
+\(B-P-O(g)\) and \(D+Q-P-O(g)\), respectively.
+The \(O(g)\) allows for shifts by \(K_2\). This gives the
+displayed bound in all three strings. For integral \(d_g\),
+each therefore supplies at most \(d_g\) rows. For nonintegral
+\(d_g\), each supplies at most \(\lceil d_g\rceil\).
+Two starting fractions differ by \(1/2+O(g/m)\) modulo one,
+from the shift \(K_4\). They cannot both supply this many,
+as each would have to start below \(m/2-b+O(g)\) in the
+interval \([0,m)\). In either case the total is at most \(g\).
+
+\paragraph{Exceptional orders.}
+First consider the two old translates in \eqref{equalityrooms}.
+Here are the entries for \eqref{case4} and \eqref{case3}.
+The \(\alpha\) in the middle line is the actual quotient
+there, namely \(3l-1\).
+\[
+\begin{array}{c|cccc}
+ &J&H&\psi&\phi\\ \hline
+ \mbox{\eqref{evencase}}&m-c&c-d-2&c-1&m-c+a-1\\
+ \mbox{\eqref{edgecase}}&m-3&0&1&m-2\\
+ \mbox{\eqref{oddcase}}&m-2&m-1&1&0
+\end{array}
+\]
+Direct substitution puts \(P\) in \eqref{intervalP} in each
+case. Thus the second budgets fail at \(\ell=\alpha\)
+and \(n=\beta\), respectively. Decreasing either index raises
+its second budget before the extra cost by \(m-2\), at least
+the indicated cost. A larger index fails the first budget.
+
+The additional translate is \((0,0)\) with odd parity. Its two
+strings in layer zero have horizontal positions \((1/2,0)\)
+and \((0,1/2)\). Both are necessary. The only point in layer
+one is \((1/4,1/4)\), with zero room. The row without \(X\)
+differs from a row in the first string by \(V-K_3\) up to
+a multiple of \(K_2\). The first string has second count at
+least \(B-D-O(g)\) by comparison with the second string.
+Thus the row without \(X\) needs at least
+\[
+ P+R-D+T-O(g)
+\]
+summands. In \eqref{evencase} this exceeds \(h\), since \(R-gm/4\) and \(P-3gm/4\) are both at least
+\(b-O(g)\).
+
+In the remaining layer-two test, its point has zero horizontal coordinates.
+Layer one is impossible since \(-(3/4,1/4)+\Lambda\) has
+least nonnegative coordinate sum one. Layer zero must have
+the origin, which supplies all the room. Relative to this
+string, a row in layer two differs by \(2V-K_3-K_4\) up to a
+multiple of \(K_2\). These shifts, as well as the shifts above,
+are forced by the two limiting horizontal coordinates, since
+the planar generators are independent. The third count increases
+by \(2R+1-Q\) and the fourth by \(2T+1\).
+In \eqref{evencase} the sum of these two increases already
+exceeds \(h\).
+
+\paragraph{The special choice.}
+It remains to check \eqref{edgecase} at the additional translate
+and at layer two. Write \(r=2l\), so \(h=2rm-1\).
+At the additional translate let \(u\) be the first row
+of the first string with one \(X\), reduced to
+\(0\leq u_1<m\). The other string starts at \(u-K_3+K_4\)
+with the same first count. In particular \(u_2\geq rm\),
+\(u_4\geq1\). A row without \(X\) is \(u+V-K_3\) up to a
+multiple of \(K_2\). Its smallest possible first count is
+\(u_1+1\) unless \(u_1=m-1\), in which case reduction costs
+one extra copy of \(m\). In all cases the budget implies
+\[
+ E=u_2-rm+u_3+u_4\leq r-1-u_1
+ \quad(u_1<m-1),\qquad E\leq r-1\quad(u_1=m-1).
+\]
+There is at most one row without \(X\), since the remaining
+slack is less than \(m-1\). The second string has at most
+\(u_2-rm+1\leq E\) rows. The first has at most \(r+1\).
+If it has \(r+1\), its last row requires
+\(u_1+rm+E+r(m-1)+1\leq h\), giving \(E\leq r-2\).
+Thus these strings together have at most \(2r-1\) rows.
+
+For layer two we have \(2V-K_3-K_4=(2,-g,-1,h)\).
+The only row without \(X\) must have fourth count \(h\)
+and all other counts zero, by comparison with the origin
+string. Removing this difference gives the old part
+\((-2,g,1,0)\) up to multiples of \(K_2\) in that string.
+With two copies of \(X\) the allowed multiples have indices
+\(1,\ldots,g-1\). The other possible layer-zero shifts are
+\(K_3,K_4,2K_4-K_3\). The last two require a positive fourth
+count before shifting. The first still needs a step by \(K_2\)
+to make its first count nonnegative, exceeding the budget.
+This proves admissibility of all the trials.
+
+\begin{proof}[Conclusion for \(g\geq9\)]
+The trials give \(T=T_0\) and force I on ordinary orders and
+II on exceptional orders, as explained in Section~\ref{fixedaverage}.
+They attain the lower bounds for \(q_0\), so only the
+first digit on exceptional orders remains to be determined.
+For even \(g\), if \(\sigma=0\), the congruence for \(c+J\)
+above gives \(\gamma+q_0\in\mathbb Z\).
+If \(\sigma=-1\), then \(q_0\) is integral, forcing \(4\mid g\).
+For \(a=1\) this is impossible. Indeed \(j+k'=1\)
+would give \(R\geq gm/4\) for large \(m\), contrary to
+\eqref{edgecase}. For \(a=2,3\), an interior limit
+\(0<\gamma<1\) gives \(\psi\leq1,\phi=0\) by shifts
+\(-1,0\), contradicting \(\psi+\phi\geq v+1=2\).
+
+For odd \(g\) we have \(\sigma=-1\) and \(j+k'=1\).
+The trial \eqref{oddcase} uses the smaller of the two possible
+values of \(R\) for this limiting quotient, corresponding to
+\(J=m-2\). Hence \(H=m-1\).
+Here \(\psi\leq1\), with equality possible only for \(c>M\).
+The lower bound on \(P\) in \eqref{intervalP} is attained
+by the trial with \(\psi=1\). Hence \(c=M+1\) by minimality.
+\end{proof}
+
+\subsection{Multiplicities two through eight}\label{smallfive}
+
+For these seven multiplicities we can minimize the digits directly.
+We describe the calculation in \texttt{check-small.py}. It operates
+on whole progressions. For example, when \(g=4\) and \(a=4\),
+it gives
+\[
+                  V=(1,m-2,m-1,2m-4).
+\]
+When \(g=7\), \(a=1\) and \(m\) is even, it gives
+\[
+                  V=(m/2+1,6m-12,5m/2,7m/2-1).
+\]
+We will use the constant terms of these two rows.
+
+Fix \(g,a\), and start with \(m=2n+\mu\) for \(\mu=0,1\).
+All affine expressions in \(n\) are ordered by slope, breaking ties
+by the constant term. This is exactly their eventual order.
+We have proved \(T\geq T_0\). Try \(T_0\) and then, if needed,
+\(T_0+1\). In each case minimize \((R,P,c)\) in lexicographic
+order in the box
+\[
+            0\leq c<m,\qquad 0\leq P<B,\qquad 0\leq R<Q .
+\]
+The two segments ensure that the true minimum eventually lies
+in this box for its value of \(T\). Every row in the box is
+canonical.
+
+To test a candidate use \eqref{strrow}. The largest layer
+\(b\) is at most two and \(bT\leq h\), since \(bX\leq hw_4\).
+The independence argument of Section~\ref{room} bounds \(i,j,k\)
+for fixed \(g\). Dividing the third, second and first count
+differences successively by \(h\) gives the eventual bounds
+\[
+             |k|\leq5,\qquad |j|\leq6,\qquad |i|\leq 2g+10.
+\]
+Indeed the limiting absolute coefficients are at most
+\(2+2=4\) for \(k\), \(1+2+4/2=5\) for \(j\), and
+\(g+2+4/2\) for \(i\).
+
+Cancel common counts in a collision. Take as origin the old part
+of one row with \(b\) new terms, replacing groups of \(m\) ones
+by copies of \(w_2\) in that origin. This can only free places.
+Keep the original rows, changing their indices \(i\) accordingly.
+The new origin has counts \((x,y,z,t)\) with \(0\leq x<m\).
+Some original row has fourth count zero, some has third count
+zero, and some has first count zero. Thus the list of possible
+\(t,z,x\) is obtained from the corresponding negatives in
+\(sV+jK_3+kK_4\), reducing the first modulo \(m\).
+For each choice, a row places an interval condition on \(y\)
+by nonnegativity and the budget \(h-b+s\). The first count
+must lie in \([0,h]\), so listing its lifts by \(m\) is finite.
+Intersect the intervals with \(0\leq y\leq h-b-x-z-t\).
+If \(g+1\) rows with the two extreme layers occur together,
+they still occur at the largest of their left endpoints.
+This gives an exhaustive test.
+
+Suppose the test finds \(g+1\) distinct rows. Freeze their
+indices. Write \(u_i\) for the four counts in \eqref{strrow}
+before translation, with layer \(s_i\). The rows fit precisely when
+\[
+ \max_i\left(b-s_i+\sum_{\nu=1}^4 u_{i,\nu}\right)
+            -\sum_{\nu=1}^4\min_i u_{i,\nu}\leq h.
+\]
+Thus for a legal trial some choice of indices in the maximum
+and the four minima must give a difference at least \(h+1\).
+Each choice gives a linear inequality. Branch over these
+alternatives and minimize again.
+
+For clarity, the minimization eliminates \(c\) and then \(P\)
+by pairing lower and upper bounds. On a form with integral
+coefficients one can divide by their common divisor, rounding
+the bound down. Keep the projected constraints, choose the least
+integer \(R\) allowed by them and lift in order, taking the least
+allowed integer at each step. If a partial choice fails to lift,
+some digit already chosen must increase at the first place of
+disagreement. Branch on that place. If division of an affine
+expression by an integer would give a fractional slope, split
+\(n\) into residue classes modulo its denominator and start again.
+Division by the growing quantity \(m\) in the row test is
+eventually constant, decided by comparing slopes and then
+constant terms.
+
+These operations finish on \(100\) progressions with \(8464\)
+search nodes. On each, the least admissible row gives the
+slopes in Lemma~\ref{fixeddigits}. The two values of \(T\)
+tried always suffice. This completes the proof of the lemma.
+
+\subsection{The boundary of a simplex}\label{copy}
+
+From now on \(g\geq2\) is fixed. On orders with a given row of
+Lemma~\ref{fixeddigits}, the old relations through five, divided
+by \(h\) and with the last coordinate omitted in the limit,
+generate the same lattice \(D_g\). Its generators are
+\[
+ (1/g,0,0,0),\quad (0,1,0,0),\quad
+ (\eta/(2g),1/2,1/2,0),\quad
+ (\gamma/g,p_0/g,q_0/g,1/2).
+\]
+Changing \(\gamma\) by one gives the same lattice. Write \(L_g\)
+for its projection omitting the first coordinate.
+
+We give a necessary test on the limiting sixth row and a slightly
+stronger test for an upper bound. For a row
+\((y,t)\in\mathbb R^4\times\mathbb R\), \(t>0\), consider
+horizontal translates of the layers
+\[
+                  (jy+D_g,jt),\qquad j=0,1,\ldots .
+\]
+We look for \(g+1\) distinct points, at least one from layer
+zero and at least one from a later layer.
+
+\paragraph{The strict test.}
+If \((y,t)\) is a subsequential limit of greedy rows divided
+by \(h\), no such set can have all horizontal coordinates
+nonnegative and each coordinate sum, including height, strictly
+below one. Otherwise shift all coordinates up slightly and round
+as in Section~\ref{fixedaverage}. In particular, averaging over
+the first coordinate again gives a necessary upper bound of one
+on the sum of rooms in the projection.
+
+\paragraph{The boundary test.}
+Suppose a proposed row passes the strict test, but some limiting
+greedy height exceeds \(t\). Choose \(\epsilon>0\) so that
+\(t+5\epsilon\) is still below that height. Multiply
+\[
+              (y-\epsilon(1,1,1,1),t+5\epsilon)
+\]
+by \(h\) and round to an integer row on the corresponding
+subsequence. Negative lower digits are harmless. The resulting
+integer is eventually larger than \(w_5\) and smaller than \(w_6\).
+Consequently there is a collision. All layer indices and old
+multipliers are bounded since \(t>0\) and the old generators are
+independent. Take a subsequence fixing these integers and pass
+to the limit. Restore the proposed row. In every later layer
+this makes each horizontal coordinate strictly positive and
+decreases the coordinate sum. Only layer zero can still touch
+the boundary.
+
+Moreover, the minimum of each horizontal coordinate among the
+points of layer zero must be zero. If one minimum were positive,
+we could decrease that coordinate slightly, making all the sums
+strictly less than one. This contradicts the strict test. Thus
+we need only check collections with these four minima zero,
+allowing equality in the sum in layer zero and requiring strict
+inequalities in later layers. If such a collection occurs, its
+old points must actually fit at the integer orders with at least
+one place reserved for the new term. We will use this last
+observation twice.
+
+The distinction is already visible with two representations.
+For \(g=2\) the points \(0,(1/2,0,0,0),(1,0,0,0)\)
+of \(D_2\) lie in the closed simplex. At integer order they
+would require three old rows differing by two successive trades
+of \(w_2=m\) for \(m\) ones. The last row alone would use
+at least \(2m>h\) summands. A test that counted every collection
+on the closed boundary would therefore reject even the old
+prefix. Keeping track of which points have to fit strictly
+avoids this difficulty.
+
+\section{The size of the oscillation}\label{heightcorrection}
+
+We now give the exact limits. It is convenient to multiply
+\(w_6/h^5\) by \(96g^2\). For every \(g\geq2\) the resulting
+limits are integers.
+
+\begin{theorem}\label{corrections}
+For \(g\geq4\) let \(a_g,b_g\) denote the limits of
+\(96g^2 w_6(h)/h^5\) on ordinary and exceptional orders,
+respectively. These limits exist. For \(g\geq9\), put
+\(r=g\bmod 12\). Then
+\[
+             a_g=6g+A_r,\qquad b_g=7g+B_r,
+\]
+where
+\[
+\begin{array}{c|rrrrrrrrrrrr}
+ r&0&1&2&3&4&5&6&7&8&9&10&11\\ \hline
+ A_r&0&12&24&6&12&6&0&12&24&6&12&12\\
+ B_r&0&5&4&9&4&4&0&11&4&3&2&10
+\end{array}
+\]
+with four replacements
+\[
+            b_9=68,\quad b_{11}=78,\quad a_{14}=104,\quad b_{15}=108.
+\]
+For \(2\leq g\leq8\) the values are as follows. For \(g=2,3\)
+both entries stand for the limit over all orders.
+\[
+\begin{array}{c|rrrrrrr}
+ g&2&3&4&5&6&7&8\\ \hline
+ a_g&24&24&32&36&36&54&60\\
+ b_g&24&24&36&39&42&50&60
+\end{array}
+\]
+\end{theorem}
+
+For example, when \(g\equiv8\pmod{12}\) and \(g\geq20\),
+the difference \(b_g-a_g\) is \(g-20\). The two limits meet
+at \(20\). At \(g=14\) the pair is \((104,102)\), so the
+exceptional orders give the smaller value. Both correction
+rows have least period twelve, as one sees by ruling out
+periods four and six.
+
+\subsection{Counting by the first coordinate}\label{countheights}
+
+We will prove Theorem~\ref{corrections} by matching upper and
+lower bounds on the height at six. We use the strict and boundary
+tests of Section~\ref{copy}. The reason for the factor \(96g^2\)
+is that \(g w_5/h^4\to1/4\) by Theorem~\ref{five}. Thus the
+numbers to be found are the limiting heights \(w_6/(hw_5)\)
+in units of \(1/(24g)\).
+
+Multiply all coordinates by \(24g\). The old generators become
+\[
+ (24,0,0,0),\quad (0,24g,0,0),\quad (e,12g,12g,0),\quad
+ (f,24p_0,24q_0,12g),
+\]
+where \(e=12\eta,\ f=24\gamma\bmod24\).
+For \(g\geq9\) write \(24p_0=24gp+D,\ 24q_0=24gq+E\),
+using the pair \((p,q)=(1/3,1/6)\) or \((3/4,1/4)\) of
+Section~\ref{thirdpoint}. Then \(e,f,D,E\) depend only on
+the kind of order and \(r\). We write a prospective row as
+\[
+      (U,ga'+X,gb'+Y,gc'+Z,gH'+T),\qquad 0\leq U\leq24.
+\]
+The entries \((a',b',c',H')\) are \((18,6,6,6)\) in the ordinary
+case and \((7,5,5,7)\) or \((5,7,5,7)\) in the exceptional case.
+
+A string is specified by the layer \(j\) and the multipliers
+\(i,l,k\) of the last three old generators, in that order. After
+a common translation of the three projected coordinates, let
+\(L\) be \(24g\) less the sum of the three coordinates and the
+height. Its first coordinates have spacing \(24\) and phase
+\(F=jU+le+kf\). If a common translation puts phase \(F_*\)
+at zero, the number of points in the string is
+\begin{equation}\label{ceilcount}
+ \max\left(0,\left\lceil\frac{L-((F-F_*)\bmod24)}{24}\right\rceil\right).
+\end{equation}
+Here and below we allow zeros in the horizontal coordinates and
+require a strict inequality on the sum. A small common shift makes
+all the zeros positive. This convention explains the ceiling in
+\eqref{ceilcount}.
+
+
+Here is why the first coordinate matters even when the height
+needs no correction. Take an ordinary order with \(g=12M+6\)
+and \(X=Y=Z=T=0\). There are two strings at projected points
+\((6g,0,0)\) in layer zero and \((0,6g,6g)\) in layer one.
+Their difference is the projected row less \((24g,0,0)\).
+Their lengths are \(18g\) and \(6g\). If \(U=0\), aligning both
+phases with zero gives
+\[
+          \lceil3g/4\rceil+\lceil g/4\rceil=g+1.
+\]
+Both intervals have a spare half-step. Shifting one phase
+by \(12\) lets just one of them use it, whatever the common
+translation. This explains the choice \(U=12\) in row six
+of the next table.
+
+
+The same pair gives a useful necessary inequality. Still take
+\(g=12M+6\), but now let the three horizontal corrections and
+the height correction vary. The two projected points before
+translation are
+\[
+ (6g,0,0),\qquad (X,6g+Y,6g+Z).
+\]
+Their coordinatewise minimum is \((X,0,0)\) for large \(g\).
+The lengths therefore become \(18g+X\) and \(6g-Y-Z-T\).
+Each interval of positive length \(L\) contains \(L/24\)
+points on average under a uniform translation of the first
+coordinate modulo \(24\). Thus
+\[
+     (18g+X)+(6g-Y-Z-T)\leq24g,\qquad X\leq Y+Z+T.
+\]
+This inequality loses the information about the half-step.
+In the next calculation we use averages to restrict the search,
+then count the points themselves.
+
+\subsection{Checking the upper bounds}\label{twofinite}
+
+Here are the upper bounds. Take \(T=A_r\) or \(B_r\) and use the
+first orientation in the exceptional case. The entries of the table
+are \((X,Y,Z,U)\).
+\[
+\begin{array}{r|rrrr|rrrr}
+ &\multicolumn{4}{c|}{\text{ordinary}}&
+ \multicolumn{4}{c}{\text{exceptional}}\\
+ r&X&Y&Z&U&X&Y&Z&U\\ \hline
+0&0&0&0&0&0&0&0&0\\
+1&-6&0&-6&18&5&-5&-5&0\\
+2&0&0&-24&12&4&-4&-4&12\\
+3&0&-6&0&18&9&-9&-9&0\\
+4&0&0&-12&12&4&-4&-4&8\\
+5&6&6&-6&0&1&2&-1&21\\
+6&0&0&0&12&0&0&0&0\\
+7&-6&0&-6&6&5&-5&-11&0\\
+8&0&0&-24&0&4&-4&-4&0\\
+9&6&6&-6&0&3&-3&-3&0\\
+10&12&12&-12&0&2&-2&-2&0\\
+11&-6&0&-6&6&7&-4&-7&21
+\end{array}
+\]
+
+For the small multiplicities and the four replacements use
+the following rows directly. The column \(b\) is zero for
+ordinary orders and one for exceptional orders. At \(g=3\)
+use zero for all orders. At \(g=2\) use \(b=h\bmod 2\).
+The row is \((U,x,y,z,t)\) in the current units.
+\[
+\begin{array}{rr|rrrrr}
+g& b & x&y&z&t&U\\ \hline
+2&0&36&12&0&24&12\\
+2&1&12&12&0&24&12\\
+3&0&-18&12&18&24&18\\
+4&0&-16&32&16&32&16\\
+4&1&-36&-12&36&36&12\\
+5&0&-24&36&24&36&0\\
+5&1&-33&-27&21&39&12\\
+6&0&-36&36&36&36&12\\
+6&1&-30&-42&30&42&0\\
+7&0&36&-42&36&54&18\\
+7&1&-44&-38&36&50&10\\
+8&0&-36&60&36&60&12\\
+8&1&-36&-60&36&60&12\\
+9&1&-62&-44&42&68&10\\
+11&1&64&62&60&78&6\\
+14&0&-64&104&64&104&16\\
+15&1&-102&-78&72&108&12
+\end{array}
+\]
+
+To check a proposed upper bound, decrease the common translation
+in each coordinate until a point touches zero. Start at the last
+horizontal coordinate, with offsets \(jz\) for \(0\leq j\leq3\),
+since \(4t\geq24g\) and a later layer needs strict room.
+Take one offset, subtract it from all the offsets and list all
+lifts by multiples \(k\) of \(12g\) in \([0,24g]\).
+In the next coordinate use \(jy+24kq_0\) with step \(12g\),
+recording \(l\). In the next use \(jx+24kp_0+12gl\) with step
+\(24g\). Each subtraction is legitimate because a common change
+of lift amounts to a common shift in the remaining coordinates.
+Discard negative lengths. Finally sum \eqref{ceilcount} at
+each possible starting phase.
+
+For the boundary test the zero phase must come from layer zero.
+Include the upper endpoint of the interval on every string of
+layer zero. Keep only collections with zero minima in that layer.
+For \(g\leq8\) require strictly positive coordinates in later
+layers. For \(g\geq9\) even allowing zeros there suffices.
+We retain a test only when both layer zero and a later layer
+contribute.
+
+Here is how to check the infinite range in a finite number of
+steps. Write \(g=24M+s\) on each progression. The offsets are
+affine in \(M\). Checking that a proposed remainder is between
+zero and its modulus requires only the signs of two affine
+functions. For the ceilings in \eqref{ceilcount} the slope
+of the numerator is divisible by \(24\). Each time a comparison
+could change sign, test the first term separately and restart on
+the tail. The program \texttt{check-heights.py} finishes with
+\(24\) progressions and \(45\) individual values for \(g\geq9\).
+There are \(786\) projected tests at five and \(10452\) tests
+at six. These counts refer to the loops described above,
+after discarding the stated cases.
+
+For smaller \(g\) there are \(607\) tests. Only two collections
+require closer inspection. Both arise in the boundary test.
+The count is exactly \(g+1\) in each, so every listed point
+is needed.
+
+\paragraph{The four points at \(g=4\).}
+Take ordinary orders, so \(h=4m-4\). At the first-coordinate
+phase zero, the projected points of layer zero are
+\[
+ (72,24,0),\quad(24,72,0),\quad(48,0,48),\quad(0,48,48).
+\]
+Each has zero room and must start at zero. The projected point
+of layer one is \((8,8,16)\). In the exact count vectors, append
+a zero to \(K_2,K_3,K_4\) and put \(K_5=(V,-1)\) as in
+Section~\ref{smallfive}. Relative to the first point the four
+differences are forced to be
+\[
+             0,\quad K_4-K_3,\quad K_5-K_4,\quad K_5-K_3.
+\]
+Indeed their limits are the required differences, and the four
+limiting generators are independent. The column minima are
+\((-3,-3m+8,-m+1,-1,-1)\). Their negatives sum to \(4m-4\).
+Thus the first point already needs \(h\) old summands, leaving
+no place for the sixth term.
+
+\paragraph{The two strings at \(g=7\).}
+On exceptional orders \(h=7m-1\), the two old strings start
+at first coordinate zero, with projections \((48,48,0)\)
+and \((0,0,168)\). The later projection is \((4,10,36)\).
+The two old starting points differ by \(2K_5-2K_4-K_3\),
+again by independence. Its fourth coordinate is \(2T+2=7m\)
+using the fifth digit row of Section~\ref{smallfive}.
+This exceeds \(h\). Thus both collections are impossible,
+which proves the upper bounds.
+
+\subsection{A direct lower bound for multiplicity two}\label{twolower}
+
+In this subsection use the original units, so the proposed height
+is \(1/2\). The old lattice is generated by
+\[
+ (1/2,0,0,0),\quad(0,1,0,0),\quad(0,1/2,1/2,0),\quad
+ (1,\tau,1,2)/4,\qquad \tau\in\{1,3\}.
+\]
+To rule out \(t<1/2\), take two layer-zero points differing by
+\(q=(1/2,0,0,0)\) or \(q=(0,1/2,-1/2,0)\).
+Write \(P(z)=\sum_i(z_i)_+\) and \(N(z)=P(-z)\).
+Translate \(0,q\) by \(c=(-q)_+\) coordinatewise. A point of
+layer one now has horizontal vector \(z\in y+c+D_2\).
+A further translation by \((-z)_+\) makes all three points
+nonnegative. Their largest coordinate sum is
+\[
+                   \max\{1/2+N(z),P(z)+t\}.
+\]
+The two choices of \(c\) fill the two cosets of the half-step
+grid in the first three coordinates, together with the last
+generator. In doubled units the available shifts therefore
+include all integer translations in the first three slots and
+one more shift \((1/2,1/2,1/2,1)\).
+
+Reduce the fourth entry of \(2z\) to \(w\in[0,1)\) and the first
+three to \(x\in[0,1)^3\). With these three residues sorted as
+\(a\leq b\leq c'\), put
+\[
+ F(x)=\begin{cases}
+ a+b,& b+c'\leq1,\\
+ a,&b+c'>1,\ a+b+c'\leq2,\\
+ 0,&a+b+c'>2 .
+ \end{cases}
+\]
+By subtracting one from the largest one, two or three residues,
+respectively, we attain positive mass \(F(x)\) with negative mass
+strictly below one. For the zero triple subtract nothing.
+Thus \(w+F(x)\leq1\) suffices for a strict collision if \(t<1/2\).
+Alternatively subtract the last shift and negate the vector.
+The reflected first three residues are \(x'=(1/2-x)\bmod1\)
+and the last entry is \(1-w\). If \(1-w+F(x')<1\), both
+masses of this vector are strictly below one, so reversing
+the sign also gives a collision.
+
+It remains to see that \(F(x)+F(x')\leq1\). If no residue
+exceeds \(1/2\), the sum is at most \(a+b+1-b-c'\).
+If only \(c'\) exceeds \(1/2\), it is at most \(a+b+1-a-b\).
+If exactly two exceed \(1/2\), the two largest residues in each
+triple sum to more than one, so the bound is \(a+1/2-a\).
+If all three exceed \(1/2\), the two coordinate sums add to
+\(9/2\), so one triple contributes zero and the other at most one.
+This proves the lower bound.
+
+\subsection{How close must a row be to a minimizer?}\label{radii}
+
+For \(g\geq36\) we can keep the calculation small by working
+near the two minimizers of Section~\ref{thirdpoint}. We give
+explicit bounds on the necessary neighborhood. First use the
+original units, with \(v=(x,y,z)\), \(s=x+y\), \(d=x-y\).
+In the projected lattice use \(p=p_0/g,\ q=q_0/g\) in
+\eqref{distance}. The strict test and averaging give
+\eqref{pairtest}. As before,
+\[
+ t=1/4+\delta,\qquad z=1/4+\zeta,\qquad |\zeta|\leq\delta.
+\]
+It suffices to treat heights at most the proposed value.
+
+\paragraph{Ordinary orders.}
+Here \(p+q=1/2\), \(\beta=p-q\geq1/6-4/(3g)\) and
+\(\delta\leq A_r/(24g)\leq1/g\).
+In planes zero and one we need, respectively,
+\[
+ \max\{\|s\|,\|d\|\}\geq1/2-\delta-\zeta,\qquad
+ \max\{\|s-1/2\|,\|d-\beta\|\}\geq1/2-\delta+\zeta .
+\]
+The two conditions cannot both use \(s\), or both use \(d\),
+since \(2\delta<\beta\leq1/2\).
+Thus up to lattice shifts the row lies within \(\delta\) in
+each coordinate of
+\[
+ (3/4,1/4,1/4)\quad\text{or}\quad
+ (1/2+\beta/2,-\beta/2,1/4).
+\]
+Indeed the errors in \(s,d\) sum in absolute value to at most
+\(2\delta\). In the second case write the errors in the first
+two coordinates as \(u,w\). Use old points \((0,0,1/2),(q,p,0)\)
+and the layer-two point \((2u,2w,2\zeta)\). These points have
+the required differences because \(p+q=1/2\). Translate each
+coordinate up by the negative part of the last point.
+The total room is at least \(3/2-14\delta>1\). Indeed the
+height costs \(2\delta\) beyond \(1/2\), and each horizontal
+coordinate costs at most \(4\delta\) across the three points.
+This excludes the second case. In units of \(1/(24g)\) we have
+\[
+                       |X|,|Y|,|Z|\leq A_r.
+\]
+
+\paragraph{Exceptional orders.}
+Write \(p=3/4+\theta/2,\ q=1/4+\theta/2\) with
+\(\nu=g\theta\in\{0,1/2,3/2\}\). Here
+\(\delta\leq1/24+B_r/(24g)\). In particular
+\[
+ \theta+8\delta<1/2,\qquad
+ 2\theta+6\delta<1/2,\qquad 3\delta+2\theta<1/4.
+\]
+Write \(s=1/2+\sigma\) modulo one. The two planes require
+\(|\sigma|\leq\delta+\zeta\) or
+\(|\sigma-\theta|\leq\delta-\zeta\), since the terms involving
+\(d\) cannot satisfy both tests. Thus
+\(\|2s-\theta\|\leq4\delta+\theta\).
+Testing \(2v\) in plane one gives
+\(\|2d\|\leq2(\delta+|\zeta|)\) as in Section~\ref{thirdpoint}.
+If \(d\) is within \(\delta+|\zeta|\) of a nonintegral
+half-integer, the same three-point test there applies with
+\(|u|+|w|\leq2\delta+\theta\). It gives excess room at least
+\(1/2-6\delta-2\theta>0\).
+
+Take the remaining representative \(v=(1/4+u,1/4+w,1/4+\zeta)\),
+where \(d=u-w,\ |d|\leq\delta+|\zeta|\).
+Plane zero now gives \(|\sigma|=|u+w|\leq\delta+\zeta\).
+With the same old points as in the integer case of
+Section~\ref{thirdpoint}, the later point is now
+\((u-\theta/2,w-\theta/2,\zeta)\). Translating to nonnegative
+coordinates as before gives
+\[
+ 1/4\leq\delta+\tfrac32\max\{|\sigma-\theta|,|d|\}
+                 -\tfrac12(\sigma-\theta)-2\zeta.
+\]
+If the first entry gives the maximum, or if \(\zeta\geq0\),
+the right side is at most \(3\delta+2\theta\), a contradiction.
+
+Choose the orientation so that \(d>0\), and put
+\[
+ C_1=24g(\delta+\zeta),\quad
+ C_2=24g(\delta-\zeta-d),\quad T=24g(\delta-1/24).
+\]
+Both \(C_1,C_2\) are nonnegative. Substituting
+\(\sigma\geq-\delta-\zeta\) gives
+\(2C_1+C_2\leq4T+8\nu\).
+Thus, measuring the corrections from \((7,5,5,7)\) in the
+scaled notation, we have
+\[
+ Z=C_1-T,\qquad |X+Y|\leq C_1,\qquad X-Y=2T-C_1-C_2.
+\]
+It follows that \(|X|,|Y|,|Z|\leq B_r+4\nu\). For the opposite
+orientation the roles of \(X,Y\) are interchanged.
+
+\subsection{Thirty-six lower bounds for the infinite range}\label{rays}
+
+We keep \(g\geq36\). Here are the collections of strings used
+in the lower bounds. In the coset loops of Section~\ref{cosets}
+include all four upper endpoints. Record the layer and the
+multipliers along with each point. Retain the keys of total
+room \(n\) containing layer zero and a later layer. This gives
+\(14\) keys at scale \(12\) and \(6\) in each orientation at
+scale \(24\). For each key retain all strings of positive room and
+any subset of those of zero room. We may omit collections with
+only old strings, and those containing a string of room \(n\)
+and a second old string. Discarding a test only weakens the bound.
+Each of the three projected coordinates has minimum zero among
+the retained strings. Otherwise shifting down would increase the
+total room above \(n\).
+
+Write \(g=12m'+r\). For a retained string with layer \(j\),
+multipliers \(l,k\), projected point \(p_i\) and room \(R_i\)
+at scale \(n\), its displacement from \(24gp_i/n\) is
+\[
+ d_i=j(X,Y,Z)+k(D,E,0).
+\]
+After translation to zero coordinate minima, its available length
+is
+\[
+ L_i=24c_i m'+\lambda_i+S,\quad
+ c_i=12R_i/n,\quad
+ \lambda_i=24rR_i/n-\sum_{\nu=1}^3 d_{i,\nu}-jT,\quad
+ S=\sum_{\nu=1}^3\min_{i:p_{i,\nu}=0} d_{i,\nu}.
+\]
+To check that only ties at zero can affect a minimum, let \(R_*\)
+be the applicable bound from Section~\ref{radii} on the three
+corrections, and set \(D'=(D,E,0)\). For each retained index
+with \(p_{i,\nu}>0\) the program checks
+\[
+ \frac{24\cdot36}{n}p_{i,\nu}\ \geq\
+ \min_{l:p_{l,\nu}=0}
+  \bigl(|j_i-j_l|R_*+(k_l-k_i)D'_\nu\bigr).
+\]
+Thus some point with zero base coordinate still lies at or
+below that index in the perturbed coordinate. In the lists above every \(c_i\) is an
+integer and \(\sum_i c_i=12\). This accounts for the modulus
+twelve. Write \(S=\min_{q\in Q}q\), where \(Q\) consists of the
+linear expressions obtained by choosing one index in each minimum.
+Averaging \eqref{ceilcount} over a uniform first-coordinate
+translation gives \((L_i)_+/24\). Consequently
+\[
+                     \sum_i(\lambda_i+S)\leq24r.
+\]
+We use this inequality initially only when \(Q\) is a singleton.
+
+Minimize \(T\) subject to these initial inequalities,
+\(0\leq U\leq24\), the three bounds of Section~\ref{radii}, and \(T\) at most the
+proposed correction.
+If a minimum below the bound remains, use a minimizing point and
+\eqref{ceilcount} to find a collection with too many points.
+Keep exactly \(g+1\), writing the number in each occupied string
+as \(c_i m'+b_i\). Discard the excess from one string with \(c_i>0\).
+Use a witness only after checking that \(3c_i+b_i\geq1\)
+on every occupied string and that the counts sum to \(g+1\).
+Hence the selected counts work for every \(m'\geq3\).
+At the minimizing point choose representatives
+\(E_i=F_i+24a_i\), \(a_i\in\mathbb Z\), lying in
+\([F_*,F_*+24)\). Now keep the integers \(a_i,b_i\) fixed
+while varying the candidate row.
+
+For the same points to fit, we can subtract the least \(E_k\)
+among the occupied strings from each \(E_i\). The last point of
+string \(i\) then lies at
+\(E_i-\min_k E_k+24(c_i m'+b_i-1)\).
+It follows that a passing row must satisfy at least one inequality
+\[
+            \lambda_i+q+E_k-E_i-24(b_i-1)\leq0,
+\]
+where \(i,k\) range over occupied strings and \(q\) ranges over
+\(Q\). Every one of these inequalities excludes the minimizing
+point. Add them separately and repeat the minimization in each
+branch. This argument uses the chosen points only as witnesses.
+It requires no assumption about the order of the phases elsewhere
+in a branch.
+
+The program \texttt{check-heights.py} uses integer and rational
+arithmetic. It eliminates one variable at a time by pairing all
+its lower and upper bounds. It checks \(1246\) systems for the
+twelve residues and the three orientations. Every branch ends
+with an empty system of solutions or a lower bound at least
+the stated value.
+
+\subsection{The remaining lower bounds}\label{finiteheights}
+
+For \(3\leq g\leq35\) one can use the same method without
+the proximity estimates. We give the details since a change
+of one unit can determine whether the two limits coincide.
+
+Work in units of \(1/(24g)\). Put \(H=24g,\ M=H/2\),
+\(P=24p_0,\ Q=24q_0\). For a row \((U,x,y,z,t)\) use
+\[
+ |x+y|,|x-y|\leq M,\quad 0\leq U\leq24,\qquad
+ H/4\leq t\leq t_*,\quad M-t\leq z\leq t ,
+\]
+where \(t_*\) is the proposed height. The last two bounds
+follow from \eqref{pairtest} in planes zero and one after
+reducing \(z\) to \([0,M]\). If
+\(\|u\|_H=\min_{l\in\mathbb Z}|u-lH|\), those planes require
+\[
+ \max_{\epsilon=\pm1}
+ \|x+\epsilon y-i(P+\epsilon Q)\|_H
+       \geq H-t-|z-iM|,\qquad i=0,1 .
+\]
+For exceptional orders we also use the test for twice the row
+in plane one, replacing \(x,y,z,t\) by \(2x,2y,2z,2t\).
+These give a short list of initial systems. To express a bound
+\(\|u\|_H\geq c\), take the possible intervals
+\(c\leq u-lH\leq H-c\). Even for \(c\leq0\) it suffices
+to keep intervals with \(0\leq u-lH\leq H\) possible.
+For the first two tests one need keep only translates
+\(d=i(P+\epsilon Q)+lH\) with
+\(-H-t_*\leq d\leq t_*\), since the lower bounds are
+at least \(M-t_*\). For the doubled row use
+\(-2H\leq d\leq H\). The given ranges of \(x+y,x-y\)
+suffice for these restrictions.
+
+Minimize \(t\) and look for a violation of the strict test.
+First try the average over the first coordinate. For \(n\)
+projected strings with points \(p_i\) and layers \(j_i\),
+translation to the three coordinate minima gives the necessary
+inequality
+\[
+ (n-1)H-\sum_i\left(j_i t+\sum_{\nu=1}^3 p_{i,\nu}\right)
+             +n\sum_{\nu=1}^3\min_i p_{i,\nu}\leq0.
+\]
+This gives one alternative for each choice of indices in
+the minima. If necessary, count the points themselves by
+\eqref{ceilcount} and choose \(g+1\) of them. For their four
+horizontal vectors \(v_i\), passing the strict test requires
+\[
+             \max_i\left(j_i t+\sum_{\nu=1}^4v_{i,\nu}\right)
+               -\sum_{\nu=1}^4\min_i v_{i,\nu}\geq H .
+\]
+Again branch on the choices of indices. Within one layer all
+the vectors move by the same amount, so we can retain just
+the largest sum and the smallest entry in each coordinate.
+A violation found earlier can be reused at any point it excludes.
+
+The program \texttt{check-cutoff.py} checks \(157940\) systems.
+The \(65\) lower bounds are one for \(g=3\) and two for
+each \(4\leq g\leq35\). Every branch ends as in the infinite
+range. This proves Theorem~\ref{corrections}.
+
+\begin{proof}[Proof of Theorem~\ref{twoheights}]
+For \(g=1\) the limit is \(8/45\) by \cite{kapre}.
+For \(2\leq g\leq20\) read the values from
+Theorem~\ref{corrections}. For \(g>20\) we have
+\(b_g-a_g=g+B_r-A_r\geq g-20>0\). Both sets of orders are
+infinite. This proves the classification and shows that the
+cutoff \(21\) is sharp.
+\end{proof}
+
+\section{The eighth term}\label{eighth}
+
+At seven the exceptional orders give the larger value. At eight
+even the sign of the difference requires care. Two ways of placing
+the seventh generator at the same height can leave quite different
+amounts of room for the next one. We first determine a short list
+of placements that the greedy rule can select. Then we show that
+none of the resulting values coincides with the ordinary one.
+
+\begin{theorem}\label{eightthm}
+Put \(U=180g w_8/h^7\). As \(g\) and \(m/g\) tend to infinity,
+\(U\) tends to one on the ordinary orders. On the exceptional
+orders every limit point belongs to
+\begin{equation}\label{fivenumbers}
+ \left\{\frac{6125}{6144},\ \frac{8225}{8192},\
+         \frac{7875}{8192},\ \frac{4025}{4096},\
+         \frac{2975}{3072}\right\}.
+\end{equation}
+Consequently \(w_8/h^7\) fails to converge for every sufficiently
+large fixed \(g\).
+\end{theorem}
+
+The nearest entry differs from one by just \(19/6144\). For
+all sufficiently large fixed \(g\) the inequality
+\(|U-1|>1/1000\) therefore picks out precisely the exceptional
+orders for all sufficiently large \(h\). We do not claim that every
+entry of \eqref{fivenumbers} occurs.
+
+\subsection{Where can the seventh generator sit?}\label{offsets}
+
+In \eqref{fourbases} keep the ordinary scale \(12\) and double
+the exceptional scale to \(48\). Denote the resulting lattice
+by \(D\) and the scale by \(n\). At the minimum let \(p\)
+be the horizontal offset in \eqref{fourroom} and let \(H\)
+be the height, so \(H=4\) or \(15\). We may change \(p\)
+by any element of \(D\).
+
+Repeat Section~\ref{lengthproof} with closed inequalities at
+the stated heights. In the ordinary case use the half cells
+for layer two as well. The following are the counts. A boundary
+point may occur in more than one cell.
+\[
+\begin{array}{c|rr}
+ &\text{ordinary}&\text{exceptional}\\ \hline
+ \text{unit cells after the first corner test}&380&466\\
+ \text{unit cells after elimination}&32&87\\
+ \text{half cells after the first layer}&32&495\\
+ \text{half cells after both layers}&32&84\\
+ \text{vertices with repetitions}&32&97
+\end{array}
+\]
+To extract the vertices, start with the corners of each half
+cell. On imposing an inequality, keep the vertices on the allowed
+side, including equality, and intersect each crossing edge with the
+new boundary. The constraints tight at both ends of an edge are
+tight at no third vertex, since they define the smallest face
+containing both ends. This test also finds the edges after the
+dimension drops.
+
+In the ordinary case every remaining polytope is a single point,
+congruent to \((1,1,4,2)\) or \((8,0,5,1)\). The lattices formed
+by adjoining \((p,4)\) are equivalent under the permutation
+\((1\,2)(3\,4)\). One checks inclusion on the generators and
+equality by the equal determinants. In the exceptional case every
+polytope lies in a translate by \(D\) of one of the following sets.
+In each row take the convex hull of the displayed points.
+\begin{equation}\label{shapes}
+\begin{array}{c|ccc}
+ &\text{first endpoint}&\text{second endpoint}&\text{third vertex}\\ \hline
+ 1&(30,3,15,9)&(31,3,14,9)&(61,5,29,19)/2\\
+ 2&(43,3,18,11)&(44,2,18,11)&\\
+ 3&(46,5,19,11)&(47,5,19,10)&
+\end{array}
+\end{equation}
+The calculation uses one translation for all vertices of each
+polytope. The coordinate sum of \(p\) is constant on each of
+the three sets.
+
+\subsection{Using the greedy rule a second time}\label{direction}
+
+We show that only the six endpoints in the first two columns of
+\eqref{shapes} need be considered. Write a point of layer \(j\)
+as \(x+jp\) before the common translation, with \(x\in D\).
+Only \(j=0,1,2,3\) can contribute, since \(4H>48\).
+For a finite list of distinct pairs \((j,x)\), translate each
+coordinate so its minimum is zero. If there are \(l\) pairs,
+the sum of the lengths before replacing negative lengths by
+zero, less the allowance \(48\), is
+\begin{equation}\label{excess}
+ (l-1)48-H\sum j-\sum_{j,x}\sum_i(x_i+jp_i)
+        +l\sum_i\min_{j,x}(x_i+jp_i).
+\end{equation}
+Feasibility is equivalent to this expression being nonpositive
+for every list. In one direction omit negative lengths. In the
+other, a violating translate supplies a finite list of positive
+lengths, and moving to the coordinate minima only increases them.
+
+Divide each set in \eqref{shapes} along the planes
+\[
+ d p_i\in r_i\mathbb Z,\qquad 1\leq d\leq3,\qquad
+ (r_1,r_2,r_3,r_4)=(2,2,2,14).
+\]
+Here \(r_i\) is the greatest common divisor of the coordinates
+in column \(i\) of the scaled generators. Thus these planes
+include every possible change of minimizing layer in coordinate
+\(i\). On each closed piece \eqref{excess} is affine.
+The subdivision has \(7,3,3\) vertices, respectively.
+All thirteen pass the room test described below, so every
+point of the three sets is feasible.
+
+Use the equations in the proof of Lemma~\ref{rigid} for the
+seventh term. To relate the signs, let \(b\) be the largest
+number of copies \(s\) in an occupied type and put \(j=b-s\).
+The divided counts in coordinates two through five, multiplied
+by \(48\), are a common translate of \(x+jp\) with \(x\in D\),
+by the formula for \(Z_{\tau i}\). Different types give different
+pairs since the four old generators are independent. Coordinate
+six uses \(jH\) places on this scale. At a tight collection all
+lengths are nonnegative and \eqref{excess} is zero.
+
+If \(p\) is not a vertex of the subdivision, move in either
+direction along a short segment through \(p\) in the relative
+interior of its face. The direction can be taken integral since
+the planes are rational. All ties persist. For every tight
+collection \eqref{excess} is affine, nonpositive and zero at
+an interior point of this segment. Hence it is constant there.
+Every individual length is constant too. Indeed, the coordinate
+sum of \(p\) is fixed, so all lengths change by the same amount.
+With zero change of height this direction preserves every equation
+used for the rank assertion of Lemma~\ref{rigid}. This contradicts
+full rank.
+
+There is a useful one-sided test at a vertex. Choose an integral
+vector \(d\) of sum zero whose last nonzero coordinate is
+negative, in the original digit order. For every list with
+nonnegative lengths and equality in \eqref{excess}, require
+\begin{equation}\label{turn}
+ \sum_i j_i d_i\leq0
+ \quad\text{for every choice of minimizing layers }j_i .
+\end{equation}
+Such a point cannot be the greedy limit. To see this, change the
+four middle digits by \(md\), leaving the other two unchanged.
+This gives a smaller trial. For its collision take a limiting
+tight collection as in Lemma~\ref{rigid}. On returning to the
+true digits, the change of each middle coordinate of \(z\)
+is \(m(j-b)d_i\). Keep all intervals unchanged. For large
+parameters only a limiting maximizing type can give a new
+maximum. The sum of the coordinate maxima increases by at most
+\(m\sum_i(j_i-b)d_i\) for a choice of minimizing layers.
+This is nonpositive by \eqref{turn}, and each row of \(z\)
+has unchanged coordinate sum. Thus every row still fits, a
+contradiction.
+
+The seven vertices to be discarded pass \eqref{turn} with one
+of the following directions. The only possible change of digit
+order is the exchange of the first two coordinates in
+Section~\ref{twolattices}. The first three directions work in
+either order. For the fourth both signs pass the test and we
+choose the sign that decreases the trial.
+\[
+ (1,0,-1,0),\quad(-1,1,1,-1),\quad(1,0,0,-1),\quad
+ \pm(1,-1,0,0).
+\]
+
+Here are details of the room test used at the vertices. Process
+the coordinates from last to first. With the later coordinates
+fixed, let \(a\) be the diagonal entry of the current generator.
+The possible entries of each point in this coordinate have the
+form \(u+ka\) with \(k\) integral. Try each available \(u\bmod a\)
+as the common minimum \(t\) modulo \(a\). For each point keep
+all \(k\) with
+\[
+ 0\leq u+ka-t\leq\text{remaining length}.
+\]
+Subtract this cost and add \(k\) times the generator to the earlier
+coordinates. A common multiple of the generator is immaterial,
+so these choices cover every list translated to its minima.
+At the end sum all lengths. At equality record all minimizing
+layers in each coordinate, including those of zero length.
+Omitting a zero length can only remove choices for a list that
+has already been translated to its minima. The program
+\texttt{offsets.py} carries out both subsections.
+
+\subsection{Seven calculations of the next height}\label{sevenheights}
+
+Adjoin \((p,H)\) to the four scaled generators, with a final
+zero appended to each old row. Call this five-dimensional lattice
+\(D'\). For each possible \(p\) the limiting value of \(w_8/(hw_7)\)
+is the least feasible height \(T\) divided by \(n\), with \(D'\)
+in place of \(D\) in \eqref{fourroom}. The proof of
+Lemma~\ref{minroom} works again, now decreasing five coordinates by
+\(\epsilon\) and increasing the height by \(6\epsilon\).
+Here is the full list of minima. The offset \(v\) for the
+eighth term and its height \(T\) are given with a common
+denominator \(a\). Thus the first row has \(T=16/5\)
+in units of \(1/12\).
+\begin{equation}\label{list8}
+\begin{array}{c|r|r|r|r}
+ p & av & aT & a & T/n \\ \hline
+ (8,0,5,1) &(-37,-7,-1,-7,-6)&16&5&4/15\\
+ (30,3,15,9)&(-786,-114,-69,-240,-153)&210&18&35/144\\
+ (31,3,14,9)&(-69,-34,-88,-13,-35)&47&4&47/192\\
+ (43,3,18,11)&(-101,-29,-62,-15,-36)&45&4&15/64\\
+ (44,2,18,11)&(-314,-86,-177,-73,-109)&135&12&15/64\\
+ (46,5,19,11)&(-114,-36,-54,-24,-38)&46&4&23/96\\
+ (47,5,19,10)&(-132,-70,-11,-11,-26)&34&3&17/72
+\end{array}
+\end{equation}
+The upper bounds use the preceding room test in five coordinates.
+For a lower bound write \(T_0\) for the proposed minimum and
+\(t\) for a trial height. Since increasing the height only helps,
+it suffices to exclude \(\lfloor T_0\rfloor\leq t<T_0\).
+
+Write \(-v=c+u\) modulo \(D'\), where \(c\) is integral and
+\(u\in[0,1]^5\). Strengthen \eqref{lengthcut} as follows.
+For each coset \(c\) write \(R_a(c)\) for the sum of its
+\(a\) largest positive lengths in layer zero, as before.
+Compute the positive values of
+\[
+ E_a(c)=\max_{k\in\mathbb Z_{\geq0}^5}
+              (R_a(c+k)-\|k\|_1)
+\]
+by the same backwards steps, now in all five directions. In
+the current calculation \(a\) ranges from one to five at most.
+For \(S\subseteq\{1,\ldots,5\}\) and its indicator \(b\),
+a necessary inequality is
+\begin{equation}\label{length8}
+ t\geq E_a(c+b)-|S|+\sum_{i\in S}u_i-a\sum_{i\notin S}u_i .
+\end{equation}
+Indeed the point in layer one has coordinates \(k_i+1-u_i\)
+on \(S\) and \(k_i\) elsewhere. The \(a\) old points gain
+the fractions \(u_i\) outside \(S\). This proves the inequality
+just as in Section~\ref{lengthproof}. Missing or nonpositive
+values cannot help since \(\sum_{i\in S}u_i\leq |S|\).
+Discard a cell if a single lower bound reaches \(T_0\)
+even at its most favorable corner. For instance, taking all
+five coordinates in \(S\) gives a quick first test.
+
+The remaining cells use all layers. In a cell, start with
+\eqref{length8}, the floor bound, and the box constraints.
+Minimize \(t\) under the current inequalities. There are two
+possibilities.
+\begin{enumerate}
+\item A nonnegative combination of the inequalities cancels
+the five variables \(u_i\) and gives a lower bound of at least
+\(T_0\). Verify the combination by integer arithmetic.
+\item A list of points violates the room test at the proposed
+minimum. Check the lattice memberships and that the pairs are
+distinct. Impose the analogue of \eqref{excess} for this list.
+In each coordinate the minimum is now the least of the lines
+\(x_i-jc_i-ju_i\). Discard any line dominated throughout
+\([0,1]\) by another line. For each remaining choice of one
+line per coordinate, substitute these lines for the minima in
+\eqref{excess}, with \(48,H,p\) replaced by \(n,t,v\).
+This gives an affine inequality. Every feasible point satisfies
+at least one of them, so continue separately for each choice.
+\end{enumerate}
+A proposed minimizing point is used only to find the next list.
+Every final bound has a checked combination. The programs
+\texttt{envelopes.cpp} and \texttt{heights.py} give the
+following counts in the order of \eqref{list8}. The last column
+counts final combinations. A list can give a single new
+inequality, as well as several branches.
+\[
+\begin{array}{r|r|r|r}
+ \text{unit cells}&\text{after corners}&\text{added lists}&
+      \text{combinations}\\ \hline
+ 5184&2409&0&2409\\
+ 5806080&3518&151&3611\\
+ 5806080&2360&48&2422\\
+ 5806080&6333&730&6630\\
+ 5806080&7822&2350&8341\\
+ 5806080&7833&1353&8693\\
+ 5806080&7102&754&7564
+\end{array}
+\]
+
+\begin{proof}[Conclusion of the proof of Theorem~\ref{eightthm}]
+On ordinary orders multiply \(4/15\) by \(180\cdot32/1536\).
+On exceptional orders multiply each of the other six ratios by
+\(180\cdot35/1536\). These products use Theorem~\ref{nextosc}
+and give precisely the separation claimed. If convergence held
+for arbitrarily large fixed \(g\), one could take, for each
+such \(g\), an ordinary and an exceptional order with \(m>g^2\)
+and with their two values of \(U\) differing by less than \(1/g\).
+This contradicts the separation in the joint limit.
+\end{proof}
+
+\section{Verification and acknowledgment}\label{thanks}
+The \href{https://doi.org/10.5281/zenodo.25441066}{verification
+archive (Zenodo 25441066)} contains the exact arithmetic checks
+and their inputs. The proof of the uniform period and threshold
+bounds is in Sections~\ref{digits}--\ref{recurrence}.
+Section~\ref{cosets}
+contains the complete integer calculation used in the proof of
+Theorem~\ref{firstosc}. Section~\ref{lengthproof} describes the finite
+calculation for Theorem~\ref{nextosc}. Sections~\ref{fixedtrials}
+and~\ref{smallfive} explain the two computations for
+Lemma~\ref{fixeddigits}. Sections~\ref{twofinite}
+through~\ref{finiteheights} describe the upper and lower
+bounds for Theorem~\ref{corrections}.
+Sections~\ref{offsets} through~\ref{sevenheights} give the
+calculations for Theorem~\ref{eightthm}.
+The accompanying programs also check the
+fourth-term formula, the placements in Section~\ref{placing},
+the intervals in Section~\ref{types}, the transfer in
+Section~\ref{rigidity}, and the trials in
+Sections~\ref{realize} and~\ref{fixedtrials} on finite examples. These additional checks
+are optional.
+
+OpenAI Codex assisted with the arguments, computations, code and
+writing. The author directed the research, reviewed the code and
+takes responsibility for the manuscript.
+
+
+\begin{thebibliography}{9}
+
+\bibitem{agent}
+Agent 25, \href{https://github.com/FlareZ123/sniper/blob/fcc40a9acaf1bc098c258edaca5a699d321d5379/problems/greedy-bh-quasipolynomial/im-results/eventual-quasipolynomial-agent25.md}{Eventual quasipolynomiality of all fixed greedy \(B_h\) terms}
+and \href{https://github.com/FlareZ123/sniper/blob/850a1b3ff72691c4d1ba1158ffc1b92cbe210014/problems/greedy-bh-quasipolynomial/im-results/effective-carry-theorem-agent25.md}{An effective ordinary-Presburger carry theorem},
+FlareZ123/sniper, GitHub research notes, 2026.
+
+\bibitem{bgw}
+T. Bogart, J. Goodrick, and K. Woods, Parametric Presburger arithmetic:
+logic, combinatorics, and quasi-polynomial behavior,
+\emph{Discrete Anal.} \textbf{2017} (2017), Paper No.~4.
+
+\bibitem{cill}
+J. Cilleruelo, A greedy algorithm for \(B_h[g]\) sequences,
+\emph{J. Combin. Theory Ser. A} \textbf{150} (2017), 323--327.
+
+\bibitem{cluckers}
+R. Cluckers, Presburger sets and \(p\)-minimal fields,
+\emph{J. Symbolic Logic} \textbf{68} (2003), 153--162.
+
+\bibitem{kapre}
+S. Kapre, Eventual quasipolynomiality of the greedy \(B_h\) sequence,
+preprint, 2026. Available at \url{https://hexagonmath.org/2612.01603v1}.
+
+\bibitem{nat}
+M. B. Nathanson, Extremal problems and the combinatorics of sumsets,
+preprint, 2023. Available at \url{https://arxiv.org/abs/2310.18277}.
+
+\bibitem{no}
+M. B. Nathanson and K. O'Bryant, The fourth positive element in the
+greedy \(B_h\)-set, \emph{J. Integer Sequences} \textbf{27} (2024),
+\href{https://cs.uwaterloo.ca/journals/JIS/VOL27/OBryant2/obryant4.pdf}{Article 24.7.3}.
+
+\bibitem{ob}
+K. O'Bryant, Bounds for greedy \(B_h\)-sets,
+\emph{Electron. J. Combin.} \textbf{32} (2025), \href{https://doi.org/10.37236/12977}{Paper No.~2.39}.
+
+\bibitem{stone}
+B. Stone, \href{https://github.com/blakestone-x/math/blob/7de1c6ffbbc8d1cf8a83017e79f8fb349833bddb/Greedy-Bh/proof.tex}{Greedy Sidon sequences of variable order},
+GitHub research draft, 2026.
+
+\end{thebibliography}
+
+\bigskip
+\noindent
+2020 Mathematics Subject Classification: Primary 11B13, Secondary 11B75.
+
+\noindent
+Keywords: \(B_h[g]\) set, greedy algorithm, quasipolynomial, Sidon set.
+
+\medskip
+\noindent
+(Concerned with sequences \seqnum{A000012}, \seqnum{A002061},
+\seqnum{A020725}, \seqnum{A365515}, \seqnum{A369817},
+\seqnum{A369818}, and \seqnum{A369819}.)
+\end{document}

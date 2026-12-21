@@ -20,3 +20,4 @@ Graph theory · 2026-12-15 · Cyclic colorings
 - [Pancyclicity theorem](<https://doi.org/10.1002/jgt.21708>)
 - [Subspace covers](<https://arxiv.org/abs/0803.2746>)
 - [Even-cycle constructions](<https://www.combinatorics.org/ojs/index.php/eljc/article/download/v12i1n13/pdf/>)
+- [Archived proof supplement v1.0.0](<https://doi.org/10.5281/zenodo.25268388>)

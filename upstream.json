@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-15",
+  "as_of": "2026-12-21",
   "discoveries": "https://sarveshkapre.com/discoveries/",
   "portfolio": "https://sarveshkapre.com/contributions/",
   "community_sources": [
@@ -14,7 +14,12 @@
   "unmerged_submission_sources": "evidence/submissions/manifest.json",
   "artifact_hashes": "data/artifacts.sha256",
   "package_metadata": "solves/*/source.json",
-  "catalog_as_of": "2026-12-15",
+  "catalog_as_of": "2026-12-21",
   "report": "research-report.html",
-  "open_submission_data": "data/open-submissions.json"
+  "open_submission_data": "data/open-submissions.json",
+  "left_to_solve": {
+    "date": "2026-12-21",
+    "url": "https://lefttosolve.com/a/sarveshkapre",
+    "summary": "Left to Solve credits 24 Lean proofs. Of these, 19 await statement review, three formalize known results, one concerns a misstated problem and one proves a reduction step. The project lists zero confirmed original open-problem solves."
+  }
 }

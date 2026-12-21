@@ -4,6 +4,8 @@ Sarvesh Kapre · December 15, 2026 · v1.0.0
 
 [Paper](paper.pdf) · [TeX](paper.tex) · [BibTeX](citation.bib) · [Proof files at a pinned revision](https://github.com/sarveshkapre/discoveries/tree/fd03fd4f158c8385f4acf09ffa57b96dbd5d848c/solves/reflected-triangle-periods) · [Verification](replay.txt)
 
+Archived software DOI [10.5281/zenodo.25269011](https://doi.org/10.5281/zenodo.25269011) · [Download the proof ZIP](https://zenodo.org/records/25269011/files/reflected-triangle-periods-lean-v1.0.0.zip?download=1)
+
 For A386381, put B(m) = a(2m + 2)/4ᵐ. Its least period modulo 2ᵏ is 2^max(2,k) for every k ≥ 1. The sequence extends to a continuously differentiable function on the 2-adic integers, with two residue classes on which it preserves distances.
 
 Lean proves the period and slope estimates from the initial terms and coefficient congruences. The recurrence, coefficient analysis and interpolation are written proofs. Direct checks run through m = 2,048.

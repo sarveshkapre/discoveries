@@ -6,9 +6,11 @@ Integer sequences · 2026-12-06 · Formal proof
 
 **Result.** The residue of A396846(n) is 1 at powers of three and 0 everywhere else.
 
-**Verification.** Lean and kernel checks reported for all indices. Separate recurrence check through 4,096. PR #27 is open.
+**Verification.** Lean and kernel checks reported for all indices. Separate recurrence check through 4,096.
 
 **Method and credit.** Sarvesh Kapre directed the research. OpenAI Codex assisted with the reasoning, implementation and checks. The linked revision records dependencies and prior work.
+
+**In this archive.** [A factorial asymptotic for A396846](<../../solves/hanna-factorial-limit/>)
 
 ## Sources
 

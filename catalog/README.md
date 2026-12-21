@@ -1,35 +1,36 @@
 # Contribution catalog
 
-541 deduplicated records from the public research portfolio. One problem can have several submissions and several distinct results. A status applies to the claim described in its record. Entries with source references alone describe author-reported checks. A formal proof, an experiment and independent review are distinct forms of evidence.
+560 deduplicated records from the public research portfolio. One problem can have several submissions and several distinct results. A status applies to the claim described in its record. Entries with source references alone describe author-reported checks. A formal proof, an experiment and independent review are distinct forms of evidence.
 
-[Complexity (126)](<complexity.md>) · [Cryptography (70)](<cryptography.md>) · [Engineering (15)](<engineering.md>) · [Mathematics (330)](<mathematics.md>)
+[Complexity (126)](<complexity.md>) · [Cryptography (76)](<cryptography.md>) · [Engineering (15)](<engineering.md>) · [Mathematics (343)](<mathematics.md>)
 
 [Lean source index](<lean.md>) · [Chronological index](<timeline.md>) · [Community submissions](<submissions.md>) · [Software contribution history](<software-history.md>) · [Core records](<../data/records.json>) · [Open PR records](<../data/open-submissions.json>)
 
 | Contribution type | Records |
 | --- | ---: |
-| Partial result | 70 |
+| Partial result | 72 |
 | Research result | 58 |
-| Formalization | 44 |
-| Proof submission | 26 |
+| Formalization | 45 |
+| Proof submission | 31 |
 | Closed attempt | 26 |
-| Formal proof | 11 |
-| Computational experiment | 11 |
-| Counterexample | 10 |
+| Computational experiment | 17 |
+| Formal proof | 12 |
+| Counterexample | 11 |
 | Problem statement | 9 |
 | Replication | 8 |
 | Literature correction | 8 |
-| Computational result | 7 |
 | Interval LCMs | 6 |
 | Partial theorem | 6 |
 | Proposed bound | 6 |
 | Alternate proof | 6 |
+| Computational result | 6 |
 | Written theorem | 5 |
 | Hypergraph coloring | 4 |
 | Graph transversals | 4 |
 | Distinct partial sums | 4 |
 | Formal verification | 4 |
 | Restricted computation | 4 |
+| Number theory | 3 |
 | Lattice packing | 3 |
 | Support obstruction | 3 |
 | Finite classification | 3 |
@@ -202,6 +203,7 @@
 | Statement comparison | 1 |
 | Alternative proof | 1 |
 | Formal bound | 1 |
+| Classification | 1 |
 | Conditional submission | 1 |
 | Qualified submission | 1 |
 

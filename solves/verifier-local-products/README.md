@@ -4,6 +4,8 @@ Sarvesh Kapre · December 15, 2026 · v1.0.0
 
 [Paper](paper.pdf) · [TeX](paper.tex) · [BibTeX](citation.bib) · [Proof files at a pinned revision](https://github.com/sarveshkapre/discoveries/tree/31149437731714de308924ff0d0a117ea309107b/solves/verifier-local-products) · [Verification](replay.txt)
 
+Archived software DOI [10.5281/zenodo.25269420](https://doi.org/10.5281/zenodo.25269420) · [Download the proof ZIP](https://zenodo.org/records/25269420/files/verifier-local-products-lean-v1.0.0.zip?download=1)
+
 A classical search reads independent coordinates and chooses local tests with disjoint supports. Their expected product is at most exp(P/e) times the product of the best individual expectations at the same query budget. Only the P adaptive queries before the final fixed batch count toward the loss.
 
 Seven Lean files check parts of the inequalities and reductions. The two scripts test 300 extended trees, 12 couplings and 120 cases at equal budgets. The oracle simulation and the applications are written proofs.

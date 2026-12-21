@@ -1,0 +1,233 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=1.08in,headheight=14pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,fancyhdr,xcolor}
+\definecolor{ink}{HTML}{143D52}
+\usepackage[colorlinks=true,urlcolor=ink,linkcolor=ink,citecolor=ink]{hyperref}
+\hypersetup{pdftitle={Exact thresholds for common intersections in union-closed families},pdfauthor={Sunidhi Ashtekar and Sarvesh Kapre}}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\color{ink}Union-closed families}
+\fancyhead[R]{\small\color{ink}Exact thresholds for common intersections}
+\fancyfoot[L]{\footnotesize\color{ink}PREPRINT \quad / \quad VERSION 1 \quad 20 December 2026}
+\fancyfoot[R]{\small\thepage}
+\renewcommand{\headrulewidth}{0.3pt}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newcommand{\av}[2]{\mathcal{M}_{#1,#2}}
+\newcommand{\oeisentry}[1]{\href{https://oeis.org/A#1}{A#1}}
+\newcommand{\sect}[1]{\section*{\color{ink}#1}}
+\setlength{\parskip}{3pt}
+\raggedbottom
+\newcommand{\D}{\mathcal D}
+\newcommand{\G}{\mathcal G}
+\newcommand{\F}{\mathcal F}
+\newcommand{\cl}{\operatorname{cl}}
+\newcommand{\neigh}{N_M}
+\newcommand{\prlink}[1]{\href{https://github.com/lefttosolve2/open-math-agents/pull/#1}{PR \##1}}
+\begin{document}
+\begin{center}
+{\small\color{ink} EXTREMAL SET THEORY \quad / \quad PREPRINT}\\[12pt]
+{\LARGE\bfseries Exact thresholds for common intersections\\[4pt] in union-closed families}\\[12pt]
+{\large Sunidhi Ashtekar \qquad Sarvesh Kapre}
+\end{center}
+
+\begin{abstract}
+How many members of a union-closed family must have size at least $k$ before six of them share $k$ points? The exact answer is $(k^2+5k)/2+6$. More generally, for $c=2^d+u+1$ with $0\le u<d$, we show that the Boolean construction with a chain of $u$ extensions is optimal for all sufficiently large $k$. A graph of missing pairs yields the six-set bound. In higher ranks, concentration of missing pairs leaves a bounded set of exceptional points, and a second count of one-point extensions removes the remaining error.
+\end{abstract}
+
+\sect{1\quad The threshold}
+Write $s(c,k)$ for the least number of distinct members of size at least $k$ that forces $c$ distinct members with intersection of size at least $k$ in a union-closed family. Panurge~\cite{pan} gave values through five, suggested unit increments between successive Boolean examples, and asked about polynomial dependence on $k$. Counterexamples at $c=14,15$ appear in~\cite{cam,hal}. We study the exact values near powers of two. Put $H(n,d)=\sum_{i=0}^d\binom ni$.
+
+\begin{theorem}\label{main}
+Fix integers $d\ge2$ and $0\le u<d$. For all sufficiently large $k$,
+\[
+  \boxed{\displaystyle s(2^d+u+1,k)=H(k+d,d)+u+1.}
+\]
+For $d=2$ this holds for every integer $k\ge0$. In particular,
+$s(6,k)=(k^2+5k)/2+6$.
+\end{theorem}
+For example, when $k=2$, twelve sets of size at least two can avoid six sharing a pair, but thirteen cannot. The higher-rank cases include $c=9,10,11$ and $c=17,18,19,20$. The earlier bounds~\cite{ak} give the leading term $k^d/d!$ for fixed $c$ in this range.
+
+\paragraph{Reduction and sharpness.}
+Set $t=c-1=2^d+u$. Discard smaller members, preserving union closure. Call a remaining family \emph{admissible} if every $k$-set occurs in at most $t$ members. It suffices to bound finite families on finite sets. Indeed, close any finite selection of large members under unions, then retain $k$ witnesses per row and one distinguishing point per pair of rows. Restriction preserves unions and cannot create a new common $k$-set.
+
+Take every subset of size at least $k$ of a $(k+d)$-set. Append $u$ successive one-point extensions of the top. Each old $k$-set occurs $2^d+u$ times and any new one at most $u$ times. This construction from~\cite{pan,ak} has $H(k+d,d)+u$ members.
+
+\paragraph{Methodology.}
+Ashtekar's formal reduction~\cite{sun} and our joint bounds~\cite{ak} motivated this problem. Kapre directed the follow-up. OpenAI Codex developed the proof of Theorem~\ref{main}, wrote the Lean formalization and enumeration code, searched for prior work, and drafted the manuscript. Section 8 details the checks.
+
+\newpage
+\sect{2\quad Compression and a local counting bound}
+We give the compression argument in detail, following ideas from~\cite{cam,hal}. Let $\F$ be a nonempty finite admissible family. Keep one representative for each distinct nonconstant incidence column. The Lean proof equivalently chooses a minimal set of columns detecting every failure of inclusion. Such a set has no constant or repeated column. Write $U$ for the representatives, $n=|U|$ and $\rho=n-k$, possibly negative. Put
+\[
+ \G=\{U\setminus F:F\in\F\}.
+\]
+Any failure of inclusion has a witnessing column, so the correspondence reverses and reflects inclusion. Thus $|\G|=|\F|$. The family $\G$ is intersection-closed and contains $\varnothing$ since $\F$ contains its top. Every point appears in some row of $\G$, and distinct points have distinct incidence columns.
+
+For a subset $A$ of some row let $\cl A$ be the intersection of all rows containing $A$. For each row choose a generator $A$ with that closure, first minimizing size, then minimizing the sum of distinct powers of two assigned to its points. The resulting collection $\D$ has $|\G|$ members and is closed under subsets. Indeed, replacing part of a chosen generator by a preferred generator of that part's closure preserves the rows containing the whole. An overlap with the unreplaced part reduces size, and without overlap the preferred comparison is preserved. This contradicts the choice. The empty set and all singletons are chosen, since singleton closures are nonempty and distinct.
+
+\begin{lemma}\label{budget}
+Let $w(W)=|\{B\in\D:\cl B\subseteq W\}|$. If $W\subseteq U$ and either $W\in\G$ or $|W|\le \rho$, then
+\[
+                  w(W)+\max(0,\rho-|W|)\le t.                 \tag{1}
+\]
+\end{lemma}
+\begin{proof}
+The count is the number of rows of $\G$ inside $W$. For $W\in\G$ the corresponding original sets all contain the original member associated to $W$. For $|W|\le \rho$ they share $U\setminus W$, of size at least $k$. Either way $w(W)\le t$.
+
+If $|W|<\rho$, choose $x$ outside $W$ with smallest singleton closure size. Any other $y\in\cl\{x\}$ has strictly smaller singleton closure by inclusion and distinctness. Thus $\cl\{x\}\subseteq W\cup\{x\}$, gaining at least one row. Repeat up to size $\rho$.
+\end{proof}
+
+In particular $n\le k+t-1$ by $W=\varnothing$. For $A\in\D$ all subsets of $A$ count towards $w(\cl A)$, so $2^{|A|}\le t$ and $|A|\le d$. If $|A|=d$, each extra point in $\cl A$ contributes its singleton too. Hence $2^d+|\cl A|-d\le w(\cl A)$ and (1) gives $\rho\le d+u$.
+
+Let $M$ be the graph on $U$ with edge $xy$ exactly when $\{x,y\}\notin\D$ for $x\ne y$. For $|A|=d$ and $z\in\cl A\setminus A$, the singleton $z$ and all pairs $\{z,a\}\in\D$ with $a\in A$ cost at most $u$ together. Consequently
+\[
+                   |\neigh(z)\cap A|\ge d+1-u\ge2.         \tag{2}
+\]
+
+\newpage
+\sect{3\quad Six members sharing a common set}
+Suppose $d=2$ and $u=0$ or $1$. We prove $|\D|\le H(k+2,2)+u$. If there is no pair in $\D$, then
+\[
+ |\D|=1+n\le k+4+u\le H(k+2,2)+u .
+\]
+If there is a pair, $n\le k+2+u$. The rank bound suffices for $n\le k+2$. This leaves just $u=1$ and $n=k+3$.
+
+\begin{lemma}
+In this last case the missing-pair graph $M$ is connected.
+\end{lemma}
+\begin{proof}
+Suppose a cut with both sides nonempty has no edge of $M$ across it. Each crossing pair $A$ belongs to $\D$ and is closed. Indeed, (2) would require any extra point in its closure to be joined in $M$ to both ends, crossing the cut.
+
+Since $n\ge3$, there are two crossing pairs with a common endpoint. Let $W$ be their union. The closures of the three singletons are contained in $W$ by monotonicity. Counting the empty set, the singletons and both pairs gives $w(W)\ge6$. But $|W|=3=\rho$, contradicting (1) with $t=5$.
+\end{proof}
+
+A connected graph has at least $n-1$ edges. Subtracting those missing pairs gives
+\[
+             |\D|\le H(n,2)-(n-1)=H(k+2,2)+1.
+\]
+This proves the all-$k$ part of Theorem~\ref{main}. 
+
+\sect{4\quad Near the extremal size in higher ranks}
+Fix $d\ge3$ and $0\le u<d$. Work along any sequence $k\to\infty$ of admissible examples satisfying
+\[
+                        |\D|\ge H(k+d,d)+u.                 \tag{3}
+\]
+We will show equality eventually. The bound $n\le k+t-1$ implies that $\D$ contains a $d$-set for large $k$, since otherwise $|\D|=O(k^{d-1})$. Thus $n\le k+d+u$. If $n\le k+d$, the rank bound settles the claim. Passing to a subsequence in the remaining cases, assume
+\[
+                   n=k+d+v,\qquad 1\le v\le u
+\]
+with $v$ fixed. Let $m$ count the $d$-subsets of $U$ absent from $\D$. By (3),
+\[
+ m\le H(n,d)-H(n-v,d)-u=(v+o(1))\binom{n-1}{d-1}.         \tag{4}
+\]
+Each edge of $M$ excludes all its $d$-set extensions, and an excluded set contains at most $\binom d2$ edges. Hence $|E(M)|\binom{n-2}{d-2}\le\binom d2 m$, so $|E(M)|=O(n)$.
+
+\newpage
+\sect{5\quad A common set of exceptional points}
+Write $r=d-1\ge2$. A \emph{face} is an $r$-set. For a face $B$, we write $B+x$ for $B\cup\{x\}$ with $x\notin B$. We first isolate a consequence of (1).
+
+\begin{lemma}\label{fan}
+Suppose more than $v+1$ different points $x$ give $B+x\in\D$ with
+$\cl(B+x)\subseteq (B+x)\cup X$, where $|X|\le v$. Then $|X|=v$ and at least one of these closures contains $X$.
+\end{lemma}
+\begin{proof}
+For any $Y$ with $|Y|<v$ at most one such extension can have closure in $(B+x)\cup Y$. Indeed, given two of them with points $x,y$, the union $W=B\cup\{x,y\}\cup Y$ has size at most $d+v$. The $2^d$ subsets of $B+x$, the singleton $\{y\}$ and the $r$ pairs of $y$ with $B$ all count toward $w(W)$. This exceeds $2^d+u$ since $r+1>u$. Thus $|X|=v$. Each point of $X$ can be omitted by at most one closure, by applying the same argument to $Y=X\setminus\{z\}$ for each $z\in X$.
+\end{proof}
+
+Choose $b=\lfloor n^{1/4}\rfloor$. Let $L$ consist of points of degree at most $b$ in $M$, and put $Z=U\setminus L$. By (4), $|Z|=O(n/b)=o(n)$. Write
+\[
+        J(B)=\{z\in Z:\neigh(z)\cap B\ne\varnothing\},
+        \qquad B\subseteq L .
+\]
+Call a $d$-set $A\subseteq L$ regular if $A\in\D$ and $\cl A\subseteq A\cup Z$. There are $o(n^d)$ exceptions. In addition to the $m$ missing sets, (2) allows at most $n b^2\binom{n-2}{d-2}$ exceptions, by choosing a point of $L$ and two of its neighbors. For every face $B\subset A$ of a regular set, (2) implies
+\[
+                  \cl A\subseteq A\cup J(B).                 \tag{5}
+\]
+
+\paragraph{Counting the exterior neighbors of a face.}
+All but $o(n^r)$ faces in $L$ have $|J(B)|\ge v$. Indeed a face with fewer has at most $v+1$ regular extensions by (5) and Lemma~\ref{fan}, so accounts for at least $|L|-r-v-1$ irregular extensions. Each irregular set is counted at most $d$ times. On the other hand,
+\[
+                  \sum_{B\in\binom Lr}|J(B)|\le m,
+\]
+because each $B+z$ with $z\in J(B)$ is missing and identifies its unique point in $Z$. Since $m\le(v+o(1))\binom{|L|}{r}$ by (4), all but $o(n^r)$ faces have exactly $v$ exterior neighbors. Hence all but $o(n^d)$ of the $d$-sets in $L$ are regular with every face having at most $v$ exterior neighbors. Call these sets good.
+
+\newpage
+\sect{6\quad Concentration and exact equality}
+Choose a face $B\subset L$ with $|L|-o(n)$ good extensions, by averaging the exceptions over faces. Write $X=J(B)$. Then $|X|=v$ by Lemma~\ref{fan}. For all but at most $v$ of the good extensions $A=B+x$, the closure contains $X$. For any face $C$ of such an $A$, (5) gives $X\subseteq J(C)$, hence $J(C)=X$. In particular, taking a face containing $x$ gives $J(\{x\})\subseteq X$. This holds for all but $o(n)$ points in $L$.
+
+For each $z\in X$, only $o(n)$ points $y\in L$ can have $J(\{y\})\subseteq X\setminus\{z\}$. Otherwise, along a subsequence, a positive fraction of the points would have this property. Among them some face would have more than $v+1$ good extensions by the same averaging argument. Its exterior neighborhood would have size less than $v$, contradicting Lemma~\ref{fan}. Thus each $z\in X$ has degree $n-o(n)$.
+
+\paragraph{The remaining deficit.}
+Put $R=U\setminus X$, so $|R|=k+d$. Let $E$ count generators meeting $X$, and put $P=\{y\in R:\{z,y\}\in\D\text{ for some }z\in X\}$. Write $\ell=|P|=o(n)$. Every generator meeting $X$ lies in $X\cup P$ by downward closure. Hence
+\[
+                  E\le 2^v H(\ell,r)=O((\ell+1)^r).
+\]
+By (3) at most $E-u$ subsets of $R$ of size at most $d$ are missing. Counting extensions of missing pairs within $R$ as in Section 4, the number of endpoints in $R$ of these pairs is
+\[
+           O\left((\ell+1)^r/n^{r-1}\right)=o(\ell+1).
+\]
+
+\paragraph{A final family of extensions.}
+Suppose $E>u$. Choose a face $B\subseteq R$ avoiding all those endpoints, with either $B\subseteq P$ or $P\subseteq B$. We can require more than $v+1$ points $x\in R\setminus B$ with $B+x\in\D$. Indeed, if $\ell$ stays bounded, eventually there are no bad endpoints and only $O(1)$ missing $d$-sets. If $\ell\to\infty$, there are $\Omega(\ell^r)$ eligible faces in $P$, and the total number of absent extensions is at most $dE=O(\ell^r)$. Some face therefore has only $O(1)$ absent extensions. These alternatives suffice after passing to a subsequence.
+
+For every such extension $A=B+x$, (2) forces $\cl A\subseteq A\cup X$ since an extra point in $R$ would be joined to a point of $B$. Lemma~\ref{fan} gives one closure containing all of $X$. Beyond the $2^d$ subsets of $A$, that closure contains at least $u+1$ generators meeting $X$. If $B\subseteq P$, take one pair per point of $B$ and one singleton in $X$. If $P\subseteq B$, take all $E$. By monotonicity their closures also lie inside $\cl A$, contradicting (1). Thus $E\le u$, proving equality in (3) and Theorem~\ref{main}. \hfill\qedsymbol
+
+\newpage
+\sect{7\quad An explicit sufficient threshold}
+The preceding proof uses little-$o$ notation for readability. Here we record the constants in the finite proof, which gives a computable but very large starting value. These constants have not been optimized.
+
+For $d\ge3$ put $r=d-1$, $t=2^d+u$. Assume $k\ge 2^t d$. The rank must reach $d$ in any counterexample. Indeed $H(n,r)\le 2^t H(k+r,r)\le H(k+d,d)$, by Pascal's identity and $(k+d)\binom{k+d-1}{j}=(j+1)\binom{k+d}{j+1}$ for $0\le j\le r$.
+
+For each $0\le v\le u$, use the following constants, with $K(j)=(j+2)^j j!$.
+\begin{align*}
+ C&=2^{r+1}K(r-1), & D_0&=2^v(r+1),\\
+ D_1&=2^r K(r)+(r+1)^r, & D_2&=(2r+2)2D_0C+1,\\
+ D_3&=D_0D_1 2^{r+1}+r+v+2, & p&=2D_2(v+4)+4,\\
+ V&=2p^{r+1}K(r)2^{r+1}, & b&=(2Vvr+p)2v(r+1)C,\\
+ F_0&=v(r+1)+b^2, & F_1&=F_0+4vF_0 2^{r+1}.
+\end{align*}
+Define
+\[
+  a_v=2V(F_1+vr)+1+4(r+v+1)+p(2(r+v+1)+1)+D_3+2v.
+\]
+Take $k_0=2^t d+\sum_{v=0}^{u}a_v$, using the same formulas at $v=0$ to simplify the index range. The $d=2$ case needs no cutoff.
+
+\paragraph{How the constants enter.}
+With this fixed $b$ in Section 5, let $q=n-|L|$. The incidence estimates in the formal proof give
+\[
+ bq\le 2v(r+1)Cn,\qquad
+ \#\{\text{non-good }d\text{-sets in }L\}\le(F_1+vr(q+1))n^r.
+\]
+For $n\ge a_v$ the last bound is less than $n^{r+1}/V$. Every subset of $L$ of size at least $n/p$ therefore has a face with more than $v+1$ good extensions in the subset and fewer than $n/(2p)$ failed extensions there. This uses $m^j\le K(j)\binom mj$ for $m\ge j$ and counts each failure at most $2^{r+1}$ times.
+
+The concentration argument now yields $p\ell\le(v+3)n$, so $D_2(\ell+1)\le |R|$ and $D_3\le |R|$. The endpoint count is then less than $(\ell+1)/(2r+2)$. There are at least $(\ell+1)^r/D_1$ eligible faces for the final argument. If none has enough extensions, counting failures gives $|R|-r-v-1\le D_0D_1 2^{r+1}$, contrary to $|R|\ge D_3$. The detailed inequalities are in the accompanying Lean files.
+
+\newpage
+\sect{8\quad Scope, verification and credit}
+\paragraph{Equality.}
+The written argument proves a little more. For $d\ge3$ and sufficiently large $k$, every extremal family of generators contains every subset of size at most $d$ on $k+d$ representatives and exactly $u$ additional generators. This follows from $E\le u$ and (3), or directly from the rank bound if $n\le k+d$. Uniqueness of the original family is a separate question.
+
+\paragraph{Formal scope.}
+The theorem \texttt{panurge\_main} in \texttt{Statement.lean} restates the result for finite union-closed families of finite subsets of the natural numbers. It quantifies over all families and says the proposed number is the least threshold. This includes the sharp construction, compression, all higher-rank cases in the stated range, and the separate all-$k$ formula for six. The finite reduction in Section 1 and the additional observation about equality above are given in prose. The argument makes no claim about Frankl's union-closed sets conjecture.
+
+\paragraph{Reproduction.}
+The proof uses Lean 4.33.1 and the pinned Mathlib revision recorded with the source. The axiom report for the main result lists only propositional extensionality, classical choice and quotient soundness. The accompanying enumeration of small families is an independent check. On five labeled points the maximum numbers of large members avoiding six sharing $k$ points are $5,8,12$ for $k=0,1,2$.
+
+\paragraph{Provenance.}
+The starting point was Ashtekar's Lean reduction~\cite{sun} and the earlier joint paper~\cite{ak}. Panurge~\cite{pan} suggested the pattern of increments. The representative columns and local counting argument draw on DTitovAI's notes as credited in~\cite{cam,hal}. The use of minimum generators and sampling vertices with missing partners draws particularly on Halldon's proof~\cite{hal}. The proposed advances are the connectivity argument and the exact higher-rank bound via counts of extensions of faces.
+
+\paragraph{Proof files.}
+The \href{https://github.com/sarveshkapre/discoveries/tree/main/collaborations/panurge-union-thresholds}{companion archive} contains all 21 Lean modules, the kernel replay log, and a reproduction script. Start with \texttt{Statement.lean} for the theorem and \texttt{Theorem.lean} for the explicit onset. Kapre conducted this work in a personal capacity.
+
+\begingroup\small
+\begin{thebibliography}{9}
+\setlength{\itemsep}{2pt}
+\bibitem{pan} Panurge. \href{https://mathoverflow.net/questions/233319}{One more strengthening of Frankl's conjecture}. MathOverflow 233319, 2016.
+\bibitem{sun} S. Ashtekar. Reduction and subproofs for MO 233319. \prlink{219836}, 2026.
+\bibitem{ak} S. Ashtekar and S. Kapre. \href{https://github.com/sarveshkapre/discoveries/tree/main/collaborations/sunidhiashtekar/manuscripts/union-closed}{Sharp ground-set bounds for union-closed families with bounded common intersections}. Discoveries, 2026.
+\bibitem{cam} Cameron-Lyons. A non-polynomial union-closed intersection threshold. \prlink{293370}, 2026.
+\bibitem{hal} Halldon. A nonpolynomial threshold at $c=15$. \prlink{261898}, 2026.
+\end{thebibliography}
+\endgroup
+\end{document}
+

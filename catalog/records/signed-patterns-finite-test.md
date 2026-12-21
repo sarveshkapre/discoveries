@@ -17,3 +17,4 @@ Graph theory · 2026-12-12 · Research result
 - [Original question](<https://mathoverflow.net/q/514947>)
 - [Preprint](<https://github.com/sarveshkapre/discoveries/blob/affca0c87fb9e4ad41276e52463e2b3b0a1c3571/solves/signed-forbidden-patterns/paper.pdf>)
 - [Lean proof and replay](<https://github.com/sarveshkapre/discoveries/tree/affca0c87fb9e4ad41276e52463e2b3b0a1c3571/solves/signed-forbidden-patterns>)
+- [Hexagon preprint](<https://hexagonmath.org/2612.02737v1>)

@@ -4,6 +4,8 @@ Sarvesh Kapre · December 15, 2026 · v1.0.0
 
 [Paper](paper.pdf) · [TeX](paper.tex) · [BibTeX](citation.bib) · [Proof files at a pinned revision](https://github.com/sarveshkapre/discoveries/tree/fd03fd4f158c8385f4acf09ffa57b96dbd5d848c/solves/connected-omission-extrema) · [Verification](replay.txt)
 
+Archived software DOI [10.5281/zenodo.25268184](https://doi.org/10.5281/zenodo.25268184) · [Download the proof ZIP](https://zenodo.org/records/25268184/files/connected-omission-extrema-lean-v1.0.0.zip?download=1)
+
 Each vertex forbids itself and one more target. When at least n − 3 vertices forbid the same target, the paper gives the exact second connected-map count and all shapes attaining it. The same shapes come second without that restriction for 5 ≤ n ≤ 15 and, using Mapika’s estimate, for n ≥ 10¹⁴.
 
 Lean verifies the comparison and tie cases from the counting formulas. An independent enumeration covers 654,286 shapes over orders 3 to 15. The unrestricted second value at orders 16 through 10¹⁴ − 1 is left open.

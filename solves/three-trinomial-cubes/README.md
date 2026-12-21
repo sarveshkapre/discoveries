@@ -26,3 +26,7 @@ python3 -I check_single_pair.py
 ```
 
 The [replay transcript](verification.txt) includes the five Python runs and all three PARI/GP runs. The [source manifest](source.json) identifies the original question, the public proof replies and the digest of the released archive. Mathematical priority beyond these sources and attainability of 28 in the unrestricted problem remain open.
+
+## Extending the fourth ordering
+
+The [sector proof](orderings/remaining-sector.md) covers 3 < T ≤ 131/10, with additional regions beyond it. A [counterexample to the four tests](orderings/four-test-counterexample.md) explains why their conjunction cannot settle this ordering. The witness admits a fifth exclusion. The general question of 28 roots remains open. [Exact checks](orderings/README.md#four-test-extension)

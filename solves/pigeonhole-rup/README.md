@@ -4,6 +4,8 @@ Sarvesh Kapre · December 15, 2026 · v1.0.0
 
 [Paper](paper.pdf) · [TeX](paper.tex) · [BibTeX](citation.bib) · [Proof files at a pinned revision](https://github.com/sarveshkapre/discoveries/tree/0cc0f93aecfd320698fb1d9d4e4d787d855e6a71/solves/pigeonhole-rup) · [Verification](replay.txt)
 
+Archived software DOI [10.5281/zenodo.25269002](https://doi.org/10.5281/zenodo.25269002) · [Download the proof ZIP](https://zenodo.org/records/25269002/files/pigeonhole-rup-lean-v1.0.0.zip?download=1)
+
 For m pigeons and n holes with m > n ≥ 3, every minimal first RUP clause other than a collision consists of pinned holes and nested bans. The maximum width is n(n−1)/2. With one extra pigeon, dividing the count by n!(n+1)! gives a limit near 1.66807.
 
 Lean checks the 14- and 16-step traces, the two stopping tests and the width inequalities. The classification and asymptotic count have written proofs. The exact shortest length remains undetermined here.

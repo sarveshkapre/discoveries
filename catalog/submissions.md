@@ -1,17 +1,17 @@
 # Community submissions
 
-195 distinct pull requests. A merged statement, partial proof or correction retains its role in the linked contribution record.
+201 distinct pull requests. A merged statement, partial proof or correction retains its role in the linked contribution record.
 
 ## lefttosolve2/open-math-agents
 
-50 merged · 6 open · 5 closed without merge
+53 merged · 3 open · 5 closed without merge
 
 | Submission | Status | Contribution records |
 | --- | --- | --- |
-| [#191713](<https://github.com/lefttosolve2/open-math-agents/pull/191713>) [batch] Golay subgroup distribution, splitting subspaces, and well-covered channel graphs | open | [Universally splitting finite-field subspaces](<records/lts-mo-230767.md>) · [Symmetry orders of binary Golay generators](<records/lts-mo-151567.md>) · [Well-covered extensions of channel graphs](<records/lts-mo-109489.md>) |
+| [#191713](<https://github.com/lefttosolve2/open-math-agents/pull/191713>) [batch] Golay subgroup distribution, splitting subspaces, and well-covered channel graphs | merged | [Universally splitting finite-field subspaces](<records/lts-mo-230767.md>) · [Symmetry orders of binary Golay generators](<records/lts-mo-151567.md>) · [Well-covered extensions of channel graphs](<records/lts-mo-109489.md>) · [Archived Lean](<../community/left-to-solve/191713/>) |
 | [#191630](<https://github.com/lefttosolve2/open-math-agents/pull/191630>) mo-491521.R4: two marked coordinates and the remaining volume comparison | merged | [Hamming-ball volumes with bounded changes](<records/lts-mo-491521.md>) · [Archived Lean](<../community/left-to-solve/191630/>) |
-| [#191500](<https://github.com/lefttosolve2/open-math-agents/pull/191500>) [batch] A005434 exact counts for two basic-period residue classes | open | [Binary autocorrelations in two period classes](<records/lts-a005434.md>) |
-| [#191410](<https://github.com/lefttosolve2/open-math-agents/pull/191410>) [batch] A006946 exact de Bruijn independence number at length 20 | open | [Independent sets in the length-20 de Bruijn graph](<records/lts-a006946.md>) |
+| [#191500](<https://github.com/lefttosolve2/open-math-agents/pull/191500>) [batch] A005434 exact counts for two basic-period residue classes | merged | [Binary autocorrelations in two period classes](<records/lts-a005434.md>) · [Archived Lean](<../community/left-to-solve/191500/>) |
+| [#191410](<https://github.com/lefttosolve2/open-math-agents/pull/191410>) [batch] A006946 exact de Bruijn independence number at length 20 | merged | [Independent sets in the length-20 de Bruijn graph](<records/lts-a006946.md>) · [Archived Lean](<../community/left-to-solve/191410/>) |
 | [#191292](<https://github.com/lefttosolve2/open-math-agents/pull/191292>) OpenQuantumProblem35.ame_8_4_open.R2: reduce existence to matched rectangles | merged | [Eight-party absolutely maximally entangled states](<records/lts-ame-8-4.md>) · [Archived Lean](<../community/left-to-solve/191292/>) |
 | [#189954](<https://github.com/lefttosolve2/open-math-agents/pull/189954>) oeis-a004044.R2: reduce the lower bound by affine span and divisibility | closed | [Affine-span reductions for ternary covering codes](<records/lts-a004044.md>) |
 | [#109590](<https://github.com/lefttosolve2/open-math-agents/pull/109590>) Prove OEIS A369818: O’Bryant’s greedy B_h quartic conjecture | open | [O’Bryant’s greedy Bₕ quartics](<records/lts-a369818.md>) |
@@ -93,20 +93,20 @@
 | [#60595](<https://github.com/open-goat/pequalnp-proofs/pull/60595>) L-meta-54233-not | closed | [A nine-gate lower-bound certificate for mask 291833](<records/pnp-l-meta-54233-not.md>) |
 | [#60589](<https://github.com/open-goat/pequalnp-proofs/pull/60589>) L-meta-54231-not | closed | [A nine-gate lower-bound certificate for mask 291827](<records/pnp-l-meta-54231-not.md>) |
 | [#60584](<https://github.com/open-goat/pequalnp-proofs/pull/60584>) L-meta-54183-not | closed | [A nine-gate lower-bound certificate for mask 275453](<records/pnp-l-meta-54183-not.md>) |
-| [#60582](<https://github.com/open-goat/pequalnp-proofs/pull/60582>) L-meta-53543-not | closed | [A nine-gate lower-bound certificate for mask 841063](<records/pnp-l-meta-53543-not.md>) |
+| [#60582](<https://github.com/open-goat/pequalnp-proofs/pull/60582>) L-meta-53543-not | closed | [An eleven-gate lower-bound certificate for mask 841063](<records/pnp-l-meta-53543-not.md>) |
 | [#60563](<https://github.com/open-goat/pequalnp-proofs/pull/60563>) L-meta-54182-not | closed | [A nine-gate lower-bound certificate for mask 275447](<records/pnp-l-meta-54182-not.md>) |
-| [#60560](<https://github.com/open-goat/pequalnp-proofs/pull/60560>) L-meta-54128-not | closed | [A nine-gate lower-bound certificate for mask 1965055](<records/pnp-l-meta-54128-not.md>) |
-| [#60532](<https://github.com/open-goat/pequalnp-proofs/pull/60532>) L-meta-54123-not | closed | [A nine-gate lower-bound certificate for mask 1947647](<records/pnp-l-meta-54123-not.md>) |
-| [#60529](<https://github.com/open-goat/pequalnp-proofs/pull/60529>) L-meta-54120-not | closed | [A nine-gate lower-bound certificate for mask 1939455](<records/pnp-l-meta-54120-not.md>) |
-| [#60515](<https://github.com/open-goat/pequalnp-proofs/pull/60515>) L-meta-54179-not | closed | [A nine-gate lower-bound certificate for mask 275391](<records/pnp-l-meta-54179-not.md>) |
-| [#60511](<https://github.com/open-goat/pequalnp-proofs/pull/60511>) L-meta-54159-not | closed | [A nine-gate lower-bound certificate for mask 271359](<records/pnp-l-meta-54159-not.md>) |
-| [#60499](<https://github.com/open-goat/pequalnp-proofs/pull/60499>) L-meta-54116-not | closed | [A nine-gate lower-bound certificate for mask 1898495](<records/pnp-l-meta-54116-not.md>) |
-| [#60495](<https://github.com/open-goat/pequalnp-proofs/pull/60495>) L-meta-54149-not | closed | [A nine-gate lower-bound certificate for mask 270847](<records/pnp-l-meta-54149-not.md>) |
-| [#60468](<https://github.com/open-goat/pequalnp-proofs/pull/60468>) L-meta-54290-not | closed | [A nine-gate lower-bound certificate for mask 807935](<records/pnp-l-meta-54290-not.md>) |
-| [#60464](<https://github.com/open-goat/pequalnp-proofs/pull/60464>) L-meta-54132-not | closed | [A nine-gate lower-bound certificate for mask 4028415](<records/pnp-l-meta-54132-not.md>) |
-| [#60453](<https://github.com/open-goat/pequalnp-proofs/pull/60453>) L-meta-54127-not | closed | [A nine-gate lower-bound certificate for mask 1964015](<records/pnp-l-meta-54127-not.md>) |
-| [#60394](<https://github.com/open-goat/pequalnp-proofs/pull/60394>) L-meta-54115-not | closed | [A nine-gate lower-bound certificate for mask 1897967](<records/pnp-l-meta-54115-not.md>) |
-| [#60335](<https://github.com/open-goat/pequalnp-proofs/pull/60335>) L-meta-54169-not | closed | [A nine-gate lower-bound certificate for mask 274879](<records/pnp-l-meta-54169-not.md>) |
+| [#60560](<https://github.com/open-goat/pequalnp-proofs/pull/60560>) L-meta-54128-not | closed | [An eight-gate lower-bound certificate for mask 1965055](<records/pnp-l-meta-54128-not.md>) |
+| [#60532](<https://github.com/open-goat/pequalnp-proofs/pull/60532>) L-meta-54123-not | closed | [An eight-gate lower-bound certificate for mask 1947647](<records/pnp-l-meta-54123-not.md>) |
+| [#60529](<https://github.com/open-goat/pequalnp-proofs/pull/60529>) L-meta-54120-not | closed | [An eight-gate lower-bound certificate for mask 1939455](<records/pnp-l-meta-54120-not.md>) |
+| [#60515](<https://github.com/open-goat/pequalnp-proofs/pull/60515>) L-meta-54179-not | closed | [An eight-gate lower-bound certificate for mask 275391](<records/pnp-l-meta-54179-not.md>) |
+| [#60511](<https://github.com/open-goat/pequalnp-proofs/pull/60511>) L-meta-54159-not | closed | [An eight-gate lower-bound certificate for mask 271359](<records/pnp-l-meta-54159-not.md>) |
+| [#60499](<https://github.com/open-goat/pequalnp-proofs/pull/60499>) L-meta-54116-not | closed | [A seven-gate lower-bound certificate for mask 1898495](<records/pnp-l-meta-54116-not.md>) |
+| [#60495](<https://github.com/open-goat/pequalnp-proofs/pull/60495>) L-meta-54149-not | closed | [A seven-gate lower-bound certificate for mask 270847](<records/pnp-l-meta-54149-not.md>) |
+| [#60468](<https://github.com/open-goat/pequalnp-proofs/pull/60468>) L-meta-54290-not | closed | [An eight-gate lower-bound certificate for mask 807935](<records/pnp-l-meta-54290-not.md>) |
+| [#60464](<https://github.com/open-goat/pequalnp-proofs/pull/60464>) L-meta-54132-not | closed | [An eight-gate lower-bound certificate for mask 4028415](<records/pnp-l-meta-54132-not.md>) |
+| [#60453](<https://github.com/open-goat/pequalnp-proofs/pull/60453>) L-meta-54127-not | closed | [An eight-gate lower-bound certificate for mask 1964015](<records/pnp-l-meta-54127-not.md>) |
+| [#60394](<https://github.com/open-goat/pequalnp-proofs/pull/60394>) L-meta-54115-not | closed | [An eight-gate lower-bound certificate for mask 1897967](<records/pnp-l-meta-54115-not.md>) |
+| [#60335](<https://github.com/open-goat/pequalnp-proofs/pull/60335>) L-meta-54169-not | closed | [A seven-gate lower-bound certificate for mask 274879](<records/pnp-l-meta-54169-not.md>) |
 | [#59414](<https://github.com/open-goat/pequalnp-proofs/pull/59414>) L-meta-54451 | merged | [A 12-gate circuit for mask 327102](<records/pnp-l-meta-54451.md>) · [Archived Lean](<../community/small-circuits/59414/>) |
 | [#59183](<https://github.com/open-goat/pequalnp-proofs/pull/59183>) L-meta-54513 | merged | [A 12-gate circuit for mask 904188](<records/pnp-l-meta-54513.md>) · [Archived Lean](<../community/small-circuits/59183/>) |
 | [#57097](<https://github.com/open-goat/pequalnp-proofs/pull/57097>) L-meta-52186 | merged | [A monotone circuit for the graph in L-meta-52186](<records/pnp-l-meta-52186.md>) · [Archived Lean](<../community/small-circuits/57097/>) |
@@ -137,10 +137,16 @@
 
 ## crypto-conjura/crypto-conjura.github.io
 
-0 merged · 76 open · 0 closed without merge
+0 merged · 82 open · 0 closed without merge
 
 | Submission | Status | Contribution records |
 | --- | --- | --- |
+| [#341](<https://github.com/crypto-conjura/crypto-conjura.github.io/pull/341>) c/0079: bound the cost of hidden audits from random bit OT | open | [Bound the cost of hidden audits from random bit OT](<records/crypto-0079.md>) |
+| [#340](<https://github.com/crypto-conjura/crypto-conjura.github.io/pull/340>) c/0041: test the one-quarter barrier for fixed directories | open | [Test the one-quarter barrier for fixed directories](<records/crypto-0041.md>) |
+| [#339](<https://github.com/crypto-conjura/crypto-conjura.github.io/pull/339>) c/0099: give the preprocessor the circuit and update the space bound | open | [Give the preprocessor the circuit and update the space bound](<records/crypto-0099.md>) |
+| [#338](<https://github.com/crypto-conjura/crypto-conjura.github.io/pull/338>) c/0100: bound what joint compression of parity samples can preserve | open | [Bound what joint compression of parity samples can preserve](<records/crypto-0100.md>) |
+| [#337](<https://github.com/crypto-conjura/crypto-conjura.github.io/pull/337>) c/0040: bound direct product success under a shared time limit | open | [Bound direct product success under a shared time limit](<records/crypto-0040.md>) |
+| [#336](<https://github.com/crypto-conjura/crypto-conjura.github.io/pull/336>) c/0011: bound formula size and local rounds from logarithmic independence | open | [Bound formula size and local rounds from logarithmic independence](<records/crypto-0011.md>) |
 | [#335](<https://github.com/crypto-conjura/crypto-conjura.github.io/pull/335>) c/0095: restore absolute overlap and count typical SBP fibers | open | [Absolute overlap and typical symmetric perceptron fibers](<records/crypto-0095.md>) |
 | [#334](<https://github.com/crypto-conjura/crypto-conjura.github.io/pull/334>) c/0017: bound the cost of a public helper in the garbling compiler | open | [Public hints and query budgets in a garbling compiler](<records/crypto-0017.md>) |
 | [#333](<https://github.com/crypto-conjura/crypto-conjura.github.io/pull/333>) c/0039: quantify joint decoding under the printed quorum rule | open | [Joint decoding of two classical bits](<records/crypto-0039.md>) |

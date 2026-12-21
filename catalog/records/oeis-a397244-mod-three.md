@@ -6,9 +6,11 @@ Integer sequences · 2026-12-11 · Formal proof
 
 **Result.** Over the field of three elements the ordinary series satisfies C(x) = 1 + x + x³/C(x³). Thus a(n) is divisible by three if n > 1 and 3 does not divide n. The base-three digit block 111 also forces a zero residue.
 
-**Verification.** Lean proof from the defining integer diagonal. The separate parity conjecture remains outside this claim. PR #29 is open.
+**Verification.** Lean proof from the defining integer diagonal. The separate parity conjecture remains outside this claim.
 
 **Method and credit.** Sarvesh Kapre directed the research. OpenAI Codex assisted with the reasoning, implementation and checks. The linked revision records dependencies and prior work.
+
+**In this archive.** [The modulo-three generating series of OEIS A397244](<../../solves/hanna-a397244-mod-three/>)
 
 ## Sources
 

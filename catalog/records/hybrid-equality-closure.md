@@ -20,3 +20,4 @@ Cryptography · 2026-12-15 · Classical implication
 - [Connolly et al. on binding](<https://eprint.iacr.org/2025/1397>)
 - [CFRG editor draft, Section 6.4.2](<https://cfrg.github.io/draft-irtf-cfrg-hybrid-kems/rglc-fixes/draft-irtf-cfrg-hybrid-kems.html>)
 - [Analysis by Stebila and Steckel](<https://github.com/ProofFrog/examples/blob/main/applications/cfrg-hybrid-kems/REPORT-CFRG-20260722.md>)
+- [Archived proof supplement v1.0.0](<https://doi.org/10.5281/zenodo.25268780>)

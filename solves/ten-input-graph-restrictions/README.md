@@ -4,6 +4,8 @@ Sarvesh Kapre · December 15, 2026 · v1.0.0
 
 [Paper](paper.pdf) · [TeX](paper.tex) · [BibTeX](citation.bib) · [Proof files at a pinned revision](https://github.com/sarveshkapre/discoveries/tree/d7b272a1343b091a56d3b7857a3e973de2f1a286/solves/ten-input-graph-restrictions) · [Verification](replay.txt)
 
+Archived software DOI [10.5281/zenodo.25269261](https://doi.org/10.5281/zenodo.25269261) · [Download the proof ZIP](https://zenodo.org/records/25269261/files/ten-input-graph-restrictions-lean-v1.0.0.zip?download=1)
+
 Select vertices of a graph and ask whether both ends of an edge are selected. For three ten-vertex graphs I determine the exact circuit size after any partial assignment. One formula covers all 177,147 cases.
 
 Fixing one or more inputs leaves maxima of 14, 15 and 15 gates. Lean certifies 446 restricted lower bounds and a further nine-vertex calculation. A Python verifier checks the reductions to 168 graphs.

@@ -4,6 +4,8 @@ Sarvesh Kapre · December 15, 2026 · v1.0.0
 
 [Paper](paper.pdf) · [TeX](paper.tex) · [BibTeX](citation.bib) · [Proof files at a pinned revision](https://github.com/sarveshkapre/discoveries/tree/e03411be15f5652b0f4019d95c9c7cb767920327/solves/erdos307-reciprocal-primes) · [Verification](replay.txt)
 
+Archived software DOI [10.5281/zenodo.25268392](https://doi.org/10.5281/zenodo.25268392) · [Download the proof ZIP](https://zenodo.org/records/25268392/files/erdos307-reciprocal-primes-lean-v1.0.0.zip?download=1)
+
 If two prime reciprocal sums multiply to one and the union contains 60 primes, the 59 smallest already have reciprocal sum greater than two. A separate parity certificate gives a lower bound of 1,414 primes when every prime is odd.
 
 Rust and Python agree on the eight final supports in the bounded case. All fail an exact residue test. Lean proves the algebraic bounds and the all-odd result, which uses eight compiler-backed checks. General existence remains open here.

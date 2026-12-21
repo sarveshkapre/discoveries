@@ -2,6 +2,23 @@
 
 Dates follow the public contribution records. Pull-request opening and merge dates are available in the [submission index](submissions.md).
 
+## 2026-12-20
+
+- [Universal maximizers of weighted divisor sums](<records/switkay-divisor-maxima.md>) · Joint preprint with complete Lean proof of Theorem 1
+- [Exact thresholds for common intersections in union-closed families](<records/panurge-union-thresholds.md>) · Joint preprint with a Lean proof of the finite threshold theorem
+
+## 2026-12-19
+
+- [When the Seventh and Eighth Terms of the Greedy Bₕ Sequence Decrease](<records/greedy-order-decreases.md>) · Computer-assisted proof
+- [Uniform Bounds and the First Oscillation in Greedy Bₕ\[g\] Sequences](<records/greedy-uniform-bounds.md>) · Computer-assisted proof
+- [The Cost of a Greedy Choice in a Bₕ\[g\] Sequence](<records/greedy-choice.md>) · Computer-assisted proof
+- [Signed binomial coefficients at three](<records/ternary-coefficient-tests.md>) · Finite checks
+- [Paired factorials at the prime three](<records/paired-factorial-tests.md>) · Finite checks
+- [Binary digits of powers of odd integers](<records/binary-digit-tests.md>) · Finite checks
+- [Moments of geometric polynomial coefficients](<records/geometric-moment-tests.md>) · Finite checks
+- [A five-dimensional construction at length 27](<records/jet-valuation-tests.md>) · Finite checks
+- [Equality cases and representation graphs in small cyclic groups](<records/odd-cyclic-tests.md>) · Finite checks
+
 ## 2026-12-15
 
 - [The worst extra cost of a shared table](<records/shared-completion-rectangles.md>) · Lean proof
@@ -230,6 +247,12 @@ Dates follow the public contribution records. Pull-request opening and merge dat
 - [Joint decoding of two classical bits](<records/crypto-0039.md>) · Under review
 - [Public hints and query budgets in a garbling compiler](<records/crypto-0017.md>) · Under review
 - [Absolute overlap and typical symmetric perceptron fibers](<records/crypto-0095.md>) · Under review
+- [Bound formula size and local rounds from logarithmic independence](<records/crypto-0011.md>) · Under review
+- [Bound direct product success under a shared time limit](<records/crypto-0040.md>) · Under review
+- [Bound what joint compression of parity samples can preserve](<records/crypto-0100.md>) · Under review
+- [Give the preprocessor the circuit and update the space bound](<records/crypto-0099.md>) · Under review
+- [Test the one-quarter barrier for fixed directories](<records/crypto-0041.md>) · Under review
+- [Bound the cost of hidden audits from random bit OT](<records/crypto-0079.md>) · Under review
 
 ## 2026-12-13
 
@@ -256,7 +279,7 @@ Dates follow the public contribution records. Pull-request opening and merge dat
 - [Counting partitions with a specified set of block minima](<records/kurkov-block-minima.md>) · Lean checked
 - [A six-term divisor calculation for squared reduced logarithms](<records/euler-reduced-log-comparison.md>) · Identities checked in Lean
 - [A three-point obstruction to the degree-ten polynomial method](<records/euler-degree-ten-obstruction.md>) · Lean checked over integers
-- [The exact exponential rate of witness density in a strip](<records/witness-density-strip-rate.md>) · Exact rate proved in Lean
+- [The exact exponential rate of witness density in a strip](<records/witness-density-strip-rate.md>) · Registered proof
 - [A forest derivation of the fixed-column asymptotic](<records/dyck-uduudu-fixed-column.md>) · Algebra checked in Lean
 - [A cubic from adjacent trees in an ordered forest](<records/dyck-uduudu-cubic.md>) · Lean and finite checks
 - [Comparing two ways to count maximal rook placements](<records/rook-gap-coefficient-comparison.md>) · Series identity in Lean
@@ -298,20 +321,20 @@ Dates follow the public contribution records. Pull-request opening and merge dat
 - [A stronger lower bound for one-round cycle coloring](<records/cycle-cut-nested-bound.md>) · Lean-checked lower bound
 - [The exact supremum for centered nested cycle cutoffs](<records/cycle-cut-nested-optimum.md>) · Lean-checked family optimum
 - [Alternating compression for overlapping windows](<records/shift-cut-alternating-compression.md>) · Lean-checked finite theorem
-- [Sharp imbalance in ternary blocks](<records/oeis-a397244-aligned-block-discrepancy.md>) · Draft PR #30 depends on #29. Lean CI passed for the aligned-block bound and attainment. The arbitrary-interval asymptotics remain a written deduction only
+- [Sharp imbalance in ternary blocks](<records/oeis-a397244-aligned-block-discrepancy.md>) · Lean replay passed for the aligned-block bound and attainment. The arbitrary-interval asymptotics remain a written deduction only
 
 ## 2026-12-11
 
-- [Hanna’s generating series modulo three](<records/oeis-a397244-mod-three.md>) · Lean proof from the defining integer diagonal. The separate parity conjecture remains outside this claim. PR #29 is open
+- [Hanna’s generating series modulo three](<records/oeis-a397244-mod-three.md>) · Lean proof from the defining integer diagonal. The separate parity conjecture remains outside this claim
 
 ## 2026-12-07
 
-- [The opening block in self-banning rows](<records/oeis-a398589-preperiod.md>) · Direct Lean proof and bridge to the catalog definition. The preperiod conclusion follows from prior work by Tyler B. Hughes. The eventual-periodicity proof is separate. PR #28 is open
+- [The opening block in self-banning rows](<records/oeis-a398589-preperiod.md>) · Direct Lean proof and bridge to the catalog definition. The preperiod conclusion follows from prior work by Tyler B. Hughes. The eventual-periodicity proof is separate
 
 ## 2026-12-06
 
-- [Powers of three in A396846](<records/oeis-a396846-mod-three.md>) · Lean and kernel checks reported for all indices. Separate recurrence check through 4,096. PR #27 is open
-- [The residue two in A397245](<records/oeis-a397245-mod-three.md>) · Lean-checked criterion for residue two. The full classification of all residues has a separate written argument and a finite check through 4,096. PR #27 is open
+- [Powers of three in A396846](<records/oeis-a396846-mod-three.md>) · Lean and kernel checks reported for all indices. Separate recurrence check through 4,096
+- [The residue two in A397245](<records/oeis-a397245-mod-three.md>) · Lean-checked criterion for residue two. The full classification of all residues has a separate written argument and a finite check through 4,096
 
 ## 2026-12-05
 
@@ -326,6 +349,8 @@ Dates follow the public contribution records. Pull-request opening and merge dat
 - [Asymptotic cost under degree and rank restrictions](<records/circle-polynomial-encoders.md>) · Public argument under review
 - [Three exponent orderings with at most 27 positive roots](<records/three-trinomial-cubes-three-strict-orders.md>) · Public argument and exact arithmetic replay
 - [A counterexample to Mirzavaziri and Yaqubi’s Conjecture 8](<records/factorization-poset-sign.md>) · Checked with Lean and an independent integer calculation
+- [A larger range for the 27-root bound](<records/three-trinomial-cubes-sector.md>) · Written argument and exact arithmetic checks
+- [A limitation of four Rolle tests](<records/three-trinomial-cubes-four-tests.md>) · Written argument and exact arithmetic checks
 - [Complete common information between two recovery shares](<records/circle-recovery-common-information.md>) · Public argument under review
 - [A joint recovery view gives a 162/103 bound](<records/circle-joint-view-common-information.md>) · Public argument under review
 - [Residual dependence and a 20/13 circle bound](<records/circle-residual-dependence.md>) · Public argument under review
@@ -334,11 +359,11 @@ Dates follow the public contribution records. Pull-request opening and merge dat
 ## 2026-12-04
 
 - [Hamming-ball volumes with bounded changes](<records/lts-mo-491521.md>) · Merged reduction
-- [Universally splitting finite-field subspaces](<records/lts-mo-230767.md>) · Under review
-- [Symmetry orders of binary Golay generators](<records/lts-mo-151567.md>) · Under review
-- [Well-covered extensions of channel graphs](<records/lts-mo-109489.md>) · Under review
-- [Independent sets in the length-20 de Bruijn graph](<records/lts-a006946.md>) · Under review
-- [Binary autocorrelations in two period classes](<records/lts-a005434.md>) · Under review
+- [Universally splitting finite-field subspaces](<records/lts-mo-230767.md>) · Merged reduction
+- [Symmetry orders of binary Golay generators](<records/lts-mo-151567.md>) · Merged proof
+- [Well-covered extensions of channel graphs](<records/lts-mo-109489.md>) · Merged reduction
+- [Independent sets in the length-20 de Bruijn graph](<records/lts-a006946.md>) · Merged reduction
+- [Binary autocorrelations in two period classes](<records/lts-a005434.md>) · Merged reduction
 - [Blue beads on a ten-bead ring](<records/pnp-l-lib-19119.md>) · Proof landed in upstream archive batch
 - [Bethe–Hessian values on a 13-vertex graph](<records/pnp-l-lib-17691.md>) · Proof landed in upstream archive batch
 - [A 12-gate circuit for a six-input truth table](<records/pnp-l-lib-17302.md>) · Proof landed in upstream archive batch
@@ -481,20 +506,20 @@ Dates follow the public contribution records. Pull-request opening and merge dat
 - [A nine-gate lower-bound certificate for mask 291833](<records/pnp-l-meta-54233-not.md>) · Closed without merge
 - [A nine-gate lower-bound certificate for mask 291827](<records/pnp-l-meta-54231-not.md>) · Closed without merge
 - [A nine-gate lower-bound certificate for mask 275453](<records/pnp-l-meta-54183-not.md>) · Closed without merge
-- [A nine-gate lower-bound certificate for mask 841063](<records/pnp-l-meta-53543-not.md>) · Closed without merge
+- [An eleven-gate lower-bound certificate for mask 841063](<records/pnp-l-meta-53543-not.md>) · Closed without merge
 - [A nine-gate lower-bound certificate for mask 275447](<records/pnp-l-meta-54182-not.md>) · Closed without merge
-- [A nine-gate lower-bound certificate for mask 1965055](<records/pnp-l-meta-54128-not.md>) · Closed without merge
-- [A nine-gate lower-bound certificate for mask 1947647](<records/pnp-l-meta-54123-not.md>) · Closed without merge
-- [A nine-gate lower-bound certificate for mask 1939455](<records/pnp-l-meta-54120-not.md>) · Closed without merge
-- [A nine-gate lower-bound certificate for mask 275391](<records/pnp-l-meta-54179-not.md>) · Closed without merge
-- [A nine-gate lower-bound certificate for mask 271359](<records/pnp-l-meta-54159-not.md>) · Closed without merge
-- [A nine-gate lower-bound certificate for mask 1898495](<records/pnp-l-meta-54116-not.md>) · Closed without merge
-- [A nine-gate lower-bound certificate for mask 270847](<records/pnp-l-meta-54149-not.md>) · Closed without merge
-- [A nine-gate lower-bound certificate for mask 807935](<records/pnp-l-meta-54290-not.md>) · Closed without merge
-- [A nine-gate lower-bound certificate for mask 4028415](<records/pnp-l-meta-54132-not.md>) · Closed without merge
-- [A nine-gate lower-bound certificate for mask 1964015](<records/pnp-l-meta-54127-not.md>) · Closed without merge
-- [A nine-gate lower-bound certificate for mask 1897967](<records/pnp-l-meta-54115-not.md>) · Closed without merge
-- [A nine-gate lower-bound certificate for mask 274879](<records/pnp-l-meta-54169-not.md>) · Closed without merge
+- [An eight-gate lower-bound certificate for mask 1965055](<records/pnp-l-meta-54128-not.md>) · Closed without merge
+- [An eight-gate lower-bound certificate for mask 1947647](<records/pnp-l-meta-54123-not.md>) · Closed without merge
+- [An eight-gate lower-bound certificate for mask 1939455](<records/pnp-l-meta-54120-not.md>) · Closed without merge
+- [An eight-gate lower-bound certificate for mask 275391](<records/pnp-l-meta-54179-not.md>) · Closed without merge
+- [An eight-gate lower-bound certificate for mask 271359](<records/pnp-l-meta-54159-not.md>) · Closed without merge
+- [A seven-gate lower-bound certificate for mask 1898495](<records/pnp-l-meta-54116-not.md>) · Closed without merge
+- [A seven-gate lower-bound certificate for mask 270847](<records/pnp-l-meta-54149-not.md>) · Closed without merge
+- [An eight-gate lower-bound certificate for mask 807935](<records/pnp-l-meta-54290-not.md>) · Closed without merge
+- [An eight-gate lower-bound certificate for mask 4028415](<records/pnp-l-meta-54132-not.md>) · Closed without merge
+- [An eight-gate lower-bound certificate for mask 1964015](<records/pnp-l-meta-54127-not.md>) · Closed without merge
+- [An eight-gate lower-bound certificate for mask 1897967](<records/pnp-l-meta-54115-not.md>) · Closed without merge
+- [A seven-gate lower-bound certificate for mask 274879](<records/pnp-l-meta-54169-not.md>) · Closed without merge
 - [A 12-gate circuit for mask 327102](<records/pnp-l-meta-54451.md>) · Merged proof
 - [A 12-gate circuit for mask 904188](<records/pnp-l-meta-54513.md>) · Merged proof
 - [A monotone circuit for the graph in L-meta-52186](<records/pnp-l-meta-52186.md>) · Merged proof

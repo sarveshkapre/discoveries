@@ -4,6 +4,8 @@ Sarvesh Kapre · December 15, 2026 · v1.0.0
 
 [Paper](paper.pdf) · [TeX](paper.tex) · [BibTeX](citation.bib) · [Proof files at a pinned revision](https://github.com/sarveshkapre/discoveries/tree/2eaa1697f3b8bfcb34c8d936cbcd9b436707047d/solves/packing-4d-degree13) · [Verification](replay.txt)
 
+Archived software DOI [10.5281/zenodo.25268905](https://doi.org/10.5281/zenodo.25268905) · [Download the proof ZIP](https://zenodo.org/records/25268905/files/packing-4d-degree13-lean-v1.0.0.zip?download=1)
+
 A finite set of lattice shells gives a uniform positive gap above π²/16 for the Gaussian lattice three-point certificates with a fixed sum-of-squares degree on the coordinate axes. At level 13 the density gap exceeds 1.5 × 10⁻²⁰. At that same level, revised feasible points give the upper bounds 0.616858174837933 and 0.616858081527365, rounded upward.
 
 Six Lean modules check the shell convolution, interpolation, arithmetic and the gap from the retained-shell inequality. Arb verifies 964 and 990 equations with 20 and 25 positive-definite blocks at 768, 896 and 1,024 bits. Both changes are smaller than the paper’s printed precision.

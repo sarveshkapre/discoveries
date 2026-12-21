@@ -6,7 +6,7 @@ Secret sharing · 2026-12-05 · Research result
 
 **Result.** A connected access structure on 175 participants has infimum 1. Its connected dual has infimum at least 1926/1925. This disproves Conjecture 1. Attainment of the primal infimum and the exact dual optimum remain open.
 
-**Verification.** Lean checked. Local reconstruction and kernel replay of all 64 modules. Independent human peer review and historical priority remain unconfirmed. Submitted to Designs, Codes and Cryptography on December 5, 2026. The technical check was in progress that day.
+**Verification.** Lean checked. Local reconstruction and kernel replay of all 64 modules. Independent human peer review and historical priority remain unconfirmed. Author preprint. The December 5 journal submission is closed.
 
 **Recorded outcome.** Counterexample to Conjecture 1.
 
@@ -21,3 +21,4 @@ Secret sharing · 2026-12-05 · Research result
 - [Lean sources](<https://github.com/sarveshkapre/discoveries/tree/main/solves/csirmaz-duality/formal/src>)
 - [Replay](<https://github.com/sarveshkapre/discoveries/blob/main/solves/csirmaz-duality/formal/replay.log>)
 - [Prior statistical separation](<https://eprint.iacr.org/2025/368>)
+- [Subsequent work by Xuyang Peng](<https://hexagonmath.org/2612.02757v1>)

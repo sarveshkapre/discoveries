@@ -23,3 +23,4 @@ Number theory · 2026-12-15 · Decimal doubling
 - [hafidh561’s reduction](<https://github.com/lefttosolve2/open-math-agents/pull/184566>)
 - [PianothShaveck’s proof](<https://github.com/lefttosolve2/open-math-agents/pull/139983>)
 - [Transfer by sunidhiashtekar](<https://github.com/lefttosolve2/open-math-agents/pull/220692>)
+- [Archived proof supplement v1.0.0](<https://doi.org/10.5281/zenodo.25268189>)

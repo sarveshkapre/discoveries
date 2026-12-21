@@ -19,3 +19,4 @@ Combinatorics · 2026-12-15 · Combinatorics
 - [Lean proofs](<https://github.com/sarveshkapre/discoveries/tree/67e6bd752101c4eff4e7bdc9cea71a8496726588/solves/kursungoz-profiles>)
 - [Davis’s proposed unimodality proof](<https://itsdavis.com/solved-conjectures/results/kursungoz-generalized-q-bessel/>)
 - [Gessel’s q-exponential formula](<https://doi.org/10.1016/0012-365X(82)90189-3>)
+- [Archived proof supplement v1.0.0](<https://doi.org/10.5281/zenodo.25268778>)

@@ -18,3 +18,4 @@ Number theory · 2026-12-12 · Counterexample
 - [Preprint](<https://github.com/sarveshkapre/discoveries/blob/affca0c87fb9e4ad41276e52463e2b3b0a1c3571/solves/colored-partitions-62/paper.pdf>)
 - [Lean proof and replay](<https://github.com/sarveshkapre/discoveries/tree/affca0c87fb9e4ad41276e52463e2b3b0a1c3571/solves/colored-partitions-62>)
 - [McIntosh on Wolstenholme primes](<https://doi.org/10.4064/aa-71-4-381-389>)
+- [Hexagon preprint 2612.02706v1](<https://hexagonmath.org/2612.02706v1>)
