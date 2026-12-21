@@ -96,6 +96,7 @@ Each link opens the AI Track preprint. The original paper pages retain the proof
 
 ## Sunidhi Ashtekar and Sarvesh Kapre
 
+- [Exact thresholds for common intersections in union-closed families](https://www.alphaxiv.org/abs/2612.union-closed-common-intersection-thresholds) · [Source PDF](https://github.com/sarveshkapre/discoveries/blob/main/collaborations/panurge-union-thresholds/paper.pdf)
 - [A sharp derived-length threshold for a question on large character degrees](https://www.alphaxiv.org/abs/2612.derived-length-character-degree-threshold) · [Source PDF](https://github.com/sarveshkapre/discoveries/blob/main/collaborations/sunidhiashtekar/manuscripts/solvable-sylow/threshold.pdf)
 - [The first two exceptions to a quadratic bound for sums of squared totients](https://www.alphaxiv.org/abs/2612.quadratic-bound-squared-totients) · [Source PDF](https://hexagonmath.org/pdf/2612.02248v1)
 - [Two bases in a Hausdorff space](https://www.alphaxiv.org/abs/2612.hausdorff-space-graph-coloring-bases) · [Source PDF](https://github.com/sarveshkapre/discoveries/blob/main/collaborations/sunidhiashtekar/manuscripts/hausdorff/ashtekar.pdf)

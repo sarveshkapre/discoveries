@@ -96,9 +96,11 @@ def alphaxiv_editions(papers, joint=()):
             sources.add(source)
             # One canonical preprint is hosted at a versioned Hexagon URL.
             # The older local manuscript covers a different scope.
-            prefix = f'{BASE}/blob/main/{JOINT}/'
+            # joint_index has already validated the exact local file, including
+            # coauthored papers outside the original manuscript directory.
+            prefix = f'{BASE}/blob/main/collaborations/'
             if source.startswith(prefix):
-                pdf = ROOT/JOINT/unquote(source[len(prefix):])
+                pdf = ROOT/'collaborations'/unquote(source[len(prefix):])
                 if entry['sha256'] != sha256(pdf.read_bytes()).hexdigest():
                     raise ValueError('Reconcile joint edition for '+slug)
             elif not re.fullmatch(r'https://hexagonmath[.]org/pdf/[0-9]{4}[.][0-9]+v[0-9]+', source):
