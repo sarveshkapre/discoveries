@@ -41,6 +41,7 @@ Each link opens the AI Track preprint. The original paper pages retain the proof
 - [Exact circuit sizes on every restriction of three graph functions](https://www.alphaxiv.org/abs/2612.graph-functions-restricted-circuit-complexity) · [Paper and proofs](https://sarveshkapre.com/papers/ten-input-graph-restrictions/)
 - [Two ranks from the wiring of a circuit with feedback](https://www.alphaxiv.org/abs/2612.circuit-feedback-rank-rectangle-covers) · [Paper and proofs](https://sarveshkapre.com/papers/sharing-and-feedback-rank/)
 - [Two restrictions on products of prime reciprocal sums](https://www.alphaxiv.org/abs/2612.prime-reciprocal-sums-restrictions) · [Paper and proofs](https://sarveshkapre.com/papers/erdos307-reciprocal-primes/)
+- [Adaptive search for local witnesses at equal query budgets](https://www.alphaxiv.org/abs/2612.adaptive-search-local-witnesses) · [Paper and proofs](https://sarveshkapre.com/papers/verifier-local-products/)
 - [Three positive roots in a six-term reduction](https://www.alphaxiv.org/abs/2612.positive-roots-six-term-reduction) · [Paper and proofs](https://sarveshkapre.com/papers/reduced-six-term-roots/)
 - [A Gaussian mass cutoff for the root lattice](https://www.alphaxiv.org/abs/2612.gaussian-mass-cutoff-root-lattice) · [Paper and proofs](https://sarveshkapre.com/papers/tree-packing-theta/)
 - [Minimal first clauses in pigeonhole RUP proofs](https://www.alphaxiv.org/abs/2612.pigeonhole-rup-minimal-clauses) · [Paper and proofs](https://sarveshkapre.com/papers/pigeonhole-rup/)

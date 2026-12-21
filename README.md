@@ -658,7 +658,7 @@ Preprint v1 · <a href="solves/hybrid-binding-composition/README.md">Lean and ve
 <td width="50%" valign="top">
 <a href="solves/verifier-local-products/paper.pdf"><img src="solves/verifier-local-products/preview.png" alt="First page of Adaptive search for local witnesses at equal query budgets" width="480"></a>
 <p><strong><a href="solves/verifier-local-products/paper.pdf">Adaptive search for local witnesses at equal query budgets</a></strong><br>
-Preprint v1 · <a href="solves/verifier-local-products/README.md">Lean and verification</a></p>
+Preprint v1 · <a href="solves/verifier-local-products/README.md">Lean and verification</a> · <a href="https://www.alphaxiv.org/abs/2612.adaptive-search-local-witnesses">alphaXiv AI Track</a></p>
 </td>
 <td width="50%" valign="top">
 <p><strong><a href="catalog/records/verifier-fractional-local-product.md">What does it cost to choose the next question?</a></strong></p>
