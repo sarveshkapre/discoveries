@@ -1,0 +1,50 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+checking A297789Words
+'InitialPermutable.balanced_iff_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InitialPermutable.dyadic_parents_equal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InitialPermutable.triple_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+checking A297789Counting
+checking A297789Upper
+'InitialPermutable.upper_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+checking A297789Growth
+'InitialPermutable.no_ratio_limit_of_growth_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+checking A297789Extension
+checking A297789Dyadic
+'InitialPermutable.dyadic_subsequence' depends on axioms: [propext, Classical.choice, Quot.sound]
+checking A297789
+'InitialPermutable.conjecture_false' depends on axioms: [propext, Classical.choice, Quot.sound]
+checking SwapCode
+checking Diagrams
+checking Boundary
+checking Entropy
+checking RootLimit
+'InitialPermutable.Swap.growth_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InitialPermutable.Swap.roots_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+checking StateSpace
+checking Horizontal
+checking Vertical
+checking Column
+checking Matrices
+checking PressureBounds
+checking TreeCheck
+'InitialPermutable.Swap.inequalities' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ certificate._native.native_decide.ax_1_1]
+checking GrowthTheorem
+'InitialPermutable.Swap.integer_margins' depends on axioms: [propext]
+'InitialPermutable.Swap.growth_theorem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ certificate._native.native_decide.ax_1_1]
+checking Spectral
+'InitialPermutable.Swap.spectral_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+checking A297789RootGrowth
+'InitialPermutable.Swap.growth_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InitialPermutable.Swap.matrix_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InitialPermutable.Swap.spectral_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InitialPermutable.Swap.initial_permutable_growth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ certificate._native.native_decide.ax_1_1]
+Verified all 22 source modules.

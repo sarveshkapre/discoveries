@@ -2,6 +2,10 @@
 
 Dates follow the public contribution records. Pull-request opening and merge dates are available in the [submission index](submissions.md).
 
+## 2026-12-21
+
+- [Exponential growth of initial-permutable binary words](<records/a297789-growth.md>) · Lean proof with a native integer certificate
+
 ## 2026-12-20
 
 - [Universal maximizers of weighted divisor sums](<records/switkay-divisor-maxima.md>) · Joint preprint with complete Lean proof of Theorem 1
