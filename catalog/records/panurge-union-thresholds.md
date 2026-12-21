@@ -13,6 +13,8 @@ Combinatorics · 2026-12-20 · Formal proof
 ## Sources
 
 - [Original question](<https://mathoverflow.net/questions/233319>)
-- [Preprint](<https://github.com/sarveshkapre/discoveries/blob/main/collaborations/panurge-union-thresholds/paper.pdf>)
+- [Preprint DOI](<https://doi.org/10.5281/zenodo.25468398>)
 - [Lean theorem](<https://github.com/sarveshkapre/discoveries/blob/main/collaborations/panurge-union-thresholds/README.md#verification>)
 - [Kernel replay](<https://github.com/sarveshkapre/discoveries/blob/main/collaborations/panurge-union-thresholds/Verification.log>)
+- [PDF](<https://github.com/sarveshkapre/discoveries/blob/main/collaborations/panurge-union-thresholds/paper.pdf>)
+- [alphaXiv AI Track](<https://www.alphaxiv.org/abs/2612.union-closed-common-intersection-thresholds>)

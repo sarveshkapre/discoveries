@@ -21310,8 +21310,8 @@
         "url": "https://mathoverflow.net/questions/233319"
       },
       {
-        "label": "Preprint",
-        "url": "https://github.com/sarveshkapre/discoveries/blob/main/collaborations/panurge-union-thresholds/paper.pdf"
+        "label": "Preprint DOI",
+        "url": "https://doi.org/10.5281/zenodo.25468398"
       },
       {
         "label": "Lean theorem",
@@ -21320,6 +21320,14 @@
       {
         "label": "Kernel replay",
         "url": "https://github.com/sarveshkapre/discoveries/blob/main/collaborations/panurge-union-thresholds/Verification.log"
+      },
+      {
+        "label": "PDF",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/main/collaborations/panurge-union-thresholds/paper.pdf"
+      },
+      {
+        "label": "alphaXiv AI Track",
+        "url": "https://www.alphaxiv.org/abs/2612.union-closed-common-intersection-thresholds"
       }
     ],
     "prs": []

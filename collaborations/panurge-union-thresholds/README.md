@@ -2,7 +2,7 @@
 
 Sunidhi Ashtekar and Sarvesh Kapre · Preprint v1 · 20 December 2026
 
-[Paper](paper.pdf) · [LaTeX](paper.tex) · [Lean theorem](Statement.lean) · [Replay log](Verification.log) · [BibTeX](citation.bib)
+[DOI 10.5281/zenodo.25468398](https://doi.org/10.5281/zenodo.25468398) · [alphaXiv AI Track](https://www.alphaxiv.org/abs/2612.union-closed-common-intersection-thresholds) · [Abstract](https://sarveshkapre.com/papers/panurge-union-thresholds/) · [Paper](paper.pdf) · [LaTeX](paper.tex) · [Lean theorem](Statement.lean) · [Replay log](Verification.log) · [BibTeX](citation.bib)
 
 ## What is proved
 
