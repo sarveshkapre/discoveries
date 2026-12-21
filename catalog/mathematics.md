@@ -1,6 +1,6 @@
 # Mathematics
 
-343 public records. Each title opens the statement, evidence and review history.
+344 public records. Each title opens the statement, evidence and review history.
 
 ## Accounting
 
@@ -673,6 +673,7 @@
 
 ## Research result
 
+- [Exponential growth of initial-permutable binary words](<records/a297789-growth.md>) · Lean proof with a native integer certificate · 2026-12-21
 - [The exact exponential rate of witness density in a strip](<records/witness-density-strip-rate.md>) · Registered proof · 2026-12-13
 - [Exact deletion minima for a unique cycle on six-row grids](<records/six-row-unique-cycle.md>) · Lean-checked · 2026-12-13
 - [Periodic affine recurrences of every prescribed order from two onward](<records/oeis-a081097-recurrence.md>) · Lean-checked · 2026-12-13

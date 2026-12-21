@@ -1,5 +1,33 @@
 [
   {
+    "id": "a297789-growth",
+    "title": "Exponential growth of initial-permutable binary words",
+    "problem": "Do the nth roots of the initial-permutable binary word counts converge despite oscillations in the successive ratios?",
+    "field": "Enumerative combinatorics",
+    "domain": "Mathematics",
+    "result": "For length 2n−1 up to complementation, the nth root tends to λ with 1.624 < λ < 1.628. One reserved column closes the free boundary of a swap diagram at every height.",
+    "kind": "Research result",
+    "status": "Lean proof with a native integer certificate",
+    "date": "2026-12-21",
+    "method": "Sarvesh Kapre selected the problem and directed the investigation. OpenAI Codex developed the growth argument and implemented the proof and numerical checks. The proof uses the original odd-prefix definition. The earlier dyadic identity is due to Li-yao Xia.",
+    "links": [
+      {
+        "label": "Counting sequence",
+        "url": "https://oeis.org/A297789"
+      },
+      {
+        "label": "Earlier dyadic identity",
+        "url": "https://math.stackexchange.com/a/2624346"
+      },
+      {
+        "label": "Growth proof and checks",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/main/solves/initial-permutable-growth/proof"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "The earlier Palomar registration concerns the parity and ratio work. No journal decision or independent review is claimed for this result."
+  },
+  {
     "id": "greedy-order-decreases",
     "title": "When the Seventh and Eighth Terms of the Greedy Bₕ Sequence Decrease",
     "problem": "Start with zero and append the least larger integer that keeps all sums of h terms distinct up to order, allowing repetition. When does increasing h by one make the seventh or eighth positive term smaller?",

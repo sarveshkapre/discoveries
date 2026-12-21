@@ -1,0 +1,11 @@
+name = "InitialPermutableGrowth"
+defaultTargets = ["Proofs"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "0df444a360eaa60ab8c11dca51a86af692955474"
+
+[[lean_lib]]
+name = "Proofs"
+roots = ["A297789Words", "A297789Counting", "A297789Upper", "A297789Growth", "A297789Extension", "A297789Dyadic", "A297789", "SwapCode", "Diagrams", "Boundary", "Entropy", "RootLimit", "StateSpace", "Horizontal", "Vertical", "Column", "Matrices", "PressureBounds", "TreeCheck", "GrowthTheorem", "Spectral", "A297789RootGrowth"]

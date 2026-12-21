@@ -2,6 +2,8 @@
 
 Paper · Palomar registration
 
+[Growth theorem and Lean proof](../initial-permutable-growth/README.md) · The separate growth result explains why the nth roots converge even though the successive ratios oscillate.
+
 ## Successive ratios of initial-permutable binary words
 
 **Question.** Does the ratio of consecutive terms of OEIS A297789 tend to two?

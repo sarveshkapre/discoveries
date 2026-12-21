@@ -1,0 +1,18 @@
+{
+  "slug": "initial-permutable-growth",
+  "title": "Exponential growth of initial-permutable binary words",
+  "records": [
+    "a297789-growth"
+  ],
+  "author": "Sarvesh Kapre",
+  "category": "Formal proof",
+  "source": "https://github.com/sarveshkapre/initial-permutable-words/tree/6446712634265f0a3a6f9cd2c3359ea564a298b7",
+  "base_module_count": 7,
+  "source_scope": "Seven unchanged modules for the original count and earlier results. The other fifteen modules formalize the growth theorem.",
+  "edition": "1.0.0",
+  "date": "2026-12-21",
+  "declaration": "InitialPermutable.Swap.initial_permutable_growth",
+  "module": "proof/A297789RootGrowth.lean",
+  "verification": "Lean 4.33.1, 22 modules, grouped replay and one native_decide for the 256-coordinate integer certificate",
+  "manifest_sha256": "1b93af122c36b45e979ed6f2fcd07e7b9bc62bae31c77c1570001828d1eb9fc4"
+}
