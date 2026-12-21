@@ -934,7 +934,7 @@ Preprint v1 · <a href="solves/well-mixing-permutations/README.md">Lean and veri
 <td width="50%" valign="top">
 <a href="solves/abundant-powerful-density/paper.pdf"><img src="solves/abundant-powerful-density/preview.png" alt="First page of A narrow interval for the density of abundant powerful numbers" width="480"></a>
 <p><strong><a href="solves/abundant-powerful-density/paper.pdf">A narrow interval for the density of abundant powerful numbers</a></strong><br>
-Preprint v1 · <a href="solves/abundant-powerful-density/README.md">Lean and verification</a> · <a href="https://hexagonmath.org/2612.01908v1">Hexagon preprint</a> · <a href="https://www.alphaxiv.org/abs/2612.abundant-powerful-numbers-density">alphaXiv AI Track</a></p>
+Preprint v1 · <a href="solves/abundant-powerful-density/README.md">Lean and verification</a> · <a href="https://hexagonmath.org/2612.01908v1">Hexagon preprint</a> · <a href="solves/abundant-powerful-density/reading-2026-12-21.pdf">Reading edition</a> · <a href="https://www.alphaxiv.org/abs/2612.abundant-powerful-numbers-density">alphaXiv AI Track</a></p>
 </td>
 <td width="50%" valign="top">
 <p><strong><a href="catalog/records/powerful-abundance-law.md">How often a powerful number is abundant</a></strong></p>
@@ -1025,7 +1025,7 @@ Preprint v1 · <a href="solves/composition-coefficient-ratios/README.md">Lean pr
 <td width="50%" valign="top">
 <a href="solves/three-sector-circulants/paper.pdf"><img src="solves/three-sector-circulants/preview.png" alt="First page of Sharp orders for three-quarters circulant digraphs" width="480"></a>
 <p><strong><a href="solves/three-sector-circulants/paper.pdf">Sharp orders for three-quarters circulant digraphs</a></strong><br>
-Preprint v1 · <a href="solves/three-sector-circulants/README.md">Lean proofs and verification</a> · <a href="https://hexagonmath.org/2612.02286v1">Hexagon preprint</a> · <a href="https://www.alphaxiv.org/abs/2612.three-quarters-circulant-digraphs">alphaXiv AI Track</a></p>
+Preprint v1 · <a href="solves/three-sector-circulants/README.md">Lean proofs and verification</a> · <a href="https://hexagonmath.org/2612.02286v1">Hexagon preprint</a> · <a href="solves/three-sector-circulants/reading-2026-12-21.pdf">Reading edition</a> · <a href="https://www.alphaxiv.org/abs/2612.three-quarters-circulant-digraphs">alphaXiv AI Track</a></p>
 </td>
 <td width="50%" valign="top">
 <p><strong><a href="catalog/records/three-sector-even-steps.md">How far can two steps take you around a circle?</a></strong></p>
@@ -1116,7 +1116,7 @@ Preprint v1 · <a href="solves/trifferent-codes/README.md">Lean proofs and verif
 <td width="50%" valign="top">
 <a href="solves/rainbow-matching-ten/paper.pdf"><img src="solves/rainbow-matching-ten/preview.png" alt="First page of A rainbow perfect matching on ten vertices with eight spanning colors" width="480"></a>
 <p><strong><a href="solves/rainbow-matching-ten/paper.pdf">A rainbow perfect matching on ten vertices with eight spanning colors</a></strong><br>
-Preprint v1 · <a href="solves/rainbow-matching-ten/README.md">Lean proofs and verification</a> · <a href="https://hexagonmath.org/2612.02738v1">Hexagon preprint</a> · <a href="https://www.alphaxiv.org/abs/2612.rainbow-perfect-matching-ten-vertices">alphaXiv AI Track</a></p>
+Preprint v1 · <a href="solves/rainbow-matching-ten/README.md">Lean proofs and verification</a> · <a href="https://hexagonmath.org/2612.02738v1">Hexagon preprint</a> · <a href="solves/rainbow-matching-ten/reading-2026-12-21.pdf">Reading edition</a> · <a href="https://www.alphaxiv.org/abs/2612.rainbow-perfect-matching-ten-vertices">alphaXiv AI Track</a></p>
 </td>
 <td width="50%" valign="top">
 <p><strong><a href="catalog/records/rainbow-matching-ten-eight.md">Why eight colors force a perfect matching on ten vertices</a></strong></p>
@@ -1141,7 +1141,7 @@ Preprint v1 · <a href="solves/greedy-bh-sequences/README.md">Lean proofs and re
 <td width="50%" valign="top">
 <a href="solves/nested-cycle-cuts/paper.pdf"><img src="solves/nested-cycle-cuts/preview.png" alt="First page of Nested cutoffs for one-round cycle coloring" width="480"></a>
 <p><strong><a href="solves/nested-cycle-cuts/paper.pdf">Nested cutoffs for one-round cycle coloring</a></strong><br>
-Preprint v2 · Partial result · <a href="solves/nested-cycle-cuts/README.md">Proofs and scope</a> · <a href="https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-20-000169&amp;version=1">Palomar</a> · <a href="https://hexagonmath.org/2612.02739v1">Hexagon preprint</a> · <a href="https://www.alphaxiv.org/abs/2612.nested-cutoffs-cycle-coloring">alphaXiv AI Track</a></p>
+Preprint v2 · Partial result · <a href="solves/nested-cycle-cuts/README.md">Proofs and scope</a> · <a href="https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-20-000169&amp;version=1">Palomar</a> · <a href="https://hexagonmath.org/2612.02739v1">Hexagon preprint</a> · <a href="solves/nested-cycle-cuts/reading-2026-12-21.pdf">Reading edition</a> · <a href="https://www.alphaxiv.org/abs/2612.nested-cutoffs-cycle-coloring">alphaXiv AI Track</a></p>
 </td>
 <td width="50%" valign="top">
 <p><strong>What the preprint proves</strong></p>
@@ -1183,7 +1183,7 @@ Preprint v2 · Partial result · <a href="solves/nested-cycle-cuts/README.md">Pr
 <td width="50%" valign="top">
 <a href="solves/exact-dilation-valuations/paper.pdf"><img src="solves/exact-dilation-valuations/preview.png" alt="First page of Exact dilation valuations for colored binary partitions" width="480"></a>
 <p><strong><a href="solves/exact-dilation-valuations/paper.pdf">Exact dilation valuations for colored binary partitions</a></strong><br>
-<a href="https://sarveshkapre.com/papers/exact-dilation-valuations/">Submitted to Monatshefte für Mathematik</a> · <a href="solves/exact-dilation-valuations/proof/Solution.lean">Lean</a> · <a href="https://hexagonmath.org/2612.00355v1">Hexagon preprint</a> · <a href="https://www.alphaxiv.org/abs/2612.dilation-valuations-colored-binary-partitions">alphaXiv AI Track</a> · <a href="https://mathworld.wolfram.com/ColoredBase-PowerPartition.html">MathWorld citation</a></p>
+<a href="https://sarveshkapre.com/papers/exact-dilation-valuations/">Submitted to Monatshefte für Mathematik</a> · <a href="solves/exact-dilation-valuations/proof/Solution.lean">Lean</a> · <a href="https://hexagonmath.org/2612.00355v1">Hexagon preprint</a> · <a href="solves/exact-dilation-valuations/reading-2026-12-21.pdf">Reading edition</a> · <a href="https://www.alphaxiv.org/abs/2612.dilation-valuations-colored-binary-partitions">alphaXiv AI Track</a> · <a href="https://mathworld.wolfram.com/ColoredBase-PowerPartition.html">MathWorld citation</a></p>
 </td>
 </tr>
 <tr>
