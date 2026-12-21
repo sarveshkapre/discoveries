@@ -5,6 +5,7 @@ Dates follow the public contribution records. Pull-request opening and merge dat
 ## 2026-12-20
 
 - [Universal maximizers of weighted divisor sums](<records/switkay-divisor-maxima.md>) · Joint preprint with complete Lean proof of Theorem 1
+- [Exact thresholds for common intersections in union-closed families](<records/panurge-union-thresholds.md>) · Joint preprint with a Lean proof of the finite threshold theorem
 
 ## 2026-12-19
 

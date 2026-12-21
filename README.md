@@ -148,9 +148,11 @@ These submissions await independent review. Their Lean files cover the specific 
 
 ## Collaboration with Sunidhi Ashtekar
 
+**[Exact thresholds for common intersections in union-closed families](collaborations/panurge-union-thresholds/paper.pdf)** · Joint preprint, 20 December 2026. How many members of a union-closed family of sets must have size at least k before six share k points? The exact answer is (k² + 5k)/2 + 6. For k = 2, twelve sets can avoid six sharing a pair, but thirteen cannot. [Lean proof and citation](collaborations/panurge-union-thresholds/README.md)
+
 **[Universal maximizers of weighted divisor sums](collaborations/switkay-divisor-maxima/paper.pdf)** · Joint preprint, 20 December 2026. Exactly seven integers satisfy [Switkay’s condition](https://oeis.org/A328549). The list skips 120 and returns at 2520, disproving the proposed initial segment. [End-to-end Lean proof, replay and citation](collaborations/switkay-divisor-maxima/README.md)
 
-The [joint manuscript index](collaborations/sunidhiashtekar/manuscripts/README.md) lists 42 coauthored papers and verification notes, with sources, prior work and editorial status for each.
+The [joint manuscript index](collaborations/sunidhiashtekar/manuscripts/README.md) lists 43 coauthored papers and verification notes, with sources, prior work and editorial status for each.
 
 Two earlier notes identify [the first two exceptions to a squared-totient bound](collaborations/sunidhiashtekar/manuscripts/squared-totients/README.md) and establish [a sharp threshold for large character degrees](collaborations/sunidhiashtekar/manuscripts/solvable-sylow/README.md).
 

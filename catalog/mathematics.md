@@ -1,6 +1,6 @@
 # Mathematics
 
-342 public records. Each title opens the statement, evidence and review history.
+343 public records. Each title opens the statement, evidence and review history.
 
 ## Accounting
 
@@ -329,6 +329,7 @@
 
 ## Formal proof
 
+- [Exact thresholds for common intersections in union-closed families](<records/panurge-union-thresholds.md>) · Joint preprint with a Lean proof of the finite threshold theorem · 2026-12-20
 - [Prime slopes up to arbitrary symbol permutations](<records/well-mixing-prime-slopes.md>) · Lean verified · 2026-12-13
 - [A three-point obstruction to the degree-ten polynomial method](<records/euler-degree-ten-obstruction.md>) · Lean checked over integers · 2026-12-13
 - [Alternating compression for overlapping windows](<records/shift-cut-alternating-compression.md>) · Lean-checked finite theorem · 2026-12-12

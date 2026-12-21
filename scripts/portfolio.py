@@ -35,8 +35,9 @@ def joint_index():
             url = path
         else:
             pdf = (ROOT/JOINT/path).resolve()
-            joint_supplement = ROOT/'collaborations/switkay-divisor-maxima/paper.pdf'
-            if not (pdf.is_relative_to(ROOT/JOINT) or pdf == joint_supplement) or not pdf.is_file() or pdf.suffix != '.pdf':
+            joint_supplements = {ROOT/'collaborations'/name/'paper.pdf' for name in (
+                'switkay-divisor-maxima', 'panurge-union-thresholds')}
+            if not (pdf.is_relative_to(ROOT/JOINT) or pdf in joint_supplements) or not pdf.is_file() or pdf.suffix != '.pdf':
                 raise ValueError(path)
             url = f'{BASE}/blob/main/'+quote(pdf.relative_to(ROOT).as_posix())
         plain = lambda s: re.sub(r'\[([^]]+)\]\([^)]+\)',r'\1',s.strip()).replace('*','')
