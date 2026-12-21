@@ -167,7 +167,7 @@ Our [joint papers and verification notes](collaborations/README.md) include resu
 <td width="50%" valign="top">
 <a href="solves/greedy-order-decreases/paper.pdf"><img src="solves/greedy-order-decreases/preview.png" alt="First page of When the Seventh and Eighth Terms of the Greedy Bₕ Sequence Decrease" width="480"></a>
 <p><strong><a href="solves/greedy-order-decreases/paper.pdf">When the Seventh and Eighth Terms of the Greedy Bₕ Sequence Decrease</a></strong><br>
-Preprint v2 · <a href="solves/greedy-order-decreases/README.md">Computational verification</a> · <a href="https://www.alphaxiv.org/abs/2612.greedy-bh-sequence-term-decreases">alphaXiv AI Track</a></p>
+Preprint v2 · <a href="solves/greedy-order-decreases/README.md">Computational verification</a> · <a href="https://hexagonmath.org/2612.04722v2">Hexagon preprint</a> · <a href="https://www.alphaxiv.org/abs/2612.greedy-bh-sequence-term-decreases">alphaXiv AI Track</a></p>
 </td>
 <td width="50%" valign="top">
 <p><strong><a href="catalog/records/greedy-order-decreases.md">When a stricter rule picks a smaller number</a></strong></p>
@@ -179,7 +179,7 @@ Preprint v2 · <a href="solves/greedy-order-decreases/README.md">Computational v
 <td width="50%" valign="top">
 <a href="solves/greedy-uniform-bounds/paper.pdf"><img src="solves/greedy-uniform-bounds/preview.png" alt="First page of Uniform Bounds and the First Oscillation in Greedy Bₕ[g] Sequences" width="480"></a>
 <p><strong><a href="solves/greedy-uniform-bounds/paper.pdf">Uniform Bounds and the First Oscillation in Greedy Bₕ[g] Sequences</a></strong><br>
-Preprint v2 · <a href="solves/greedy-uniform-bounds/README.md">Computational verification</a> · <a href="https://www.alphaxiv.org/abs/2612.greedy-bh-g-sequences-oscillation">alphaXiv AI Track</a></p>
+Preprint v2 · <a href="solves/greedy-uniform-bounds/README.md">Computational verification</a> · <a href="https://hexagonmath.org/2612.04723v2">Hexagon preprint</a> · <a href="https://www.alphaxiv.org/abs/2612.greedy-bh-g-sequences-oscillation">alphaXiv AI Track</a></p>
 </td>
 <td width="50%" valign="top">
 <p><strong><a href="catalog/records/greedy-uniform-bounds.md">Seven exceptions at the sixth term</a></strong></p>
@@ -191,7 +191,7 @@ Preprint v2 · <a href="solves/greedy-uniform-bounds/README.md">Computational ve
 <td width="50%" valign="top">
 <a href="solves/greedy-choice/paper.pdf"><img src="solves/greedy-choice/preview.png" alt="First page of The Cost of a Greedy Choice in a Bₕ[g] Sequence" width="480"></a>
 <p><strong><a href="solves/greedy-choice/paper.pdf">The Cost of a Greedy Choice in a Bₕ[g] Sequence</a></strong><br>
-Preprint v2 · <a href="solves/greedy-choice/README.md">Computational verification</a> · <a href="https://www.alphaxiv.org/abs/2612.greedy-choice-bh-sequences">alphaXiv AI Track</a></p>
+Preprint v2 · <a href="solves/greedy-choice/README.md">Computational verification</a> · <a href="https://hexagonmath.org/2612.04724v2">Hexagon preprint</a> · <a href="https://www.alphaxiv.org/abs/2612.greedy-choice-bh-sequences">alphaXiv AI Track</a></p>
 </td>
 <td width="50%" valign="top">
 <p><strong><a href="catalog/records/greedy-choice.md">When waiting one extra step pays</a></strong></p>
@@ -255,7 +255,7 @@ Preprint v1 · <a href="solves/benchmark-measurements/README.md">Lean and verifi
 <td width="50%" valign="top">
 <a href="solves/consecutive-interval-lcms/paper.pdf"><img src="solves/consecutive-interval-lcms/preview.png" alt="First page of Separation and prime powers in disjoint blocks with equal least common multiples" width="480"></a>
 <p><strong><a href="solves/consecutive-interval-lcms/paper.pdf">Separation and prime powers in disjoint blocks with equal least common multiples</a></strong><br>
-Preprint v1 · <a href="solves/consecutive-interval-lcms/README.md">Lean and verification</a> · <a href="https://www.alphaxiv.org/abs/2612.disjoint-blocks-equal-least-common-multiples">alphaXiv AI Track</a></p>
+Preprint v1 · <a href="solves/consecutive-interval-lcms/README.md">Lean and verification</a> · <a href="https://hexagonmath.org/2612.05245v1">Hexagon preprint</a> · <a href="https://www.alphaxiv.org/abs/2612.disjoint-blocks-equal-least-common-multiples">alphaXiv AI Track</a></p>
 </td>
 <td width="50%" valign="top">
 <p><strong><a href="catalog/records/interval-lcm-height.md">How far apart must two equal LCMs be?</a></strong></p>
@@ -268,7 +268,7 @@ Preprint v1 · <a href="solves/consecutive-interval-lcms/README.md">Lean and ver
 <td width="50%" valign="top">
 <a href="solves/efl-thirteen-points/paper.pdf"><img src="solves/efl-thirteen-points/preview.png" alt="First page of A cyclic pair coloring for every linear space on thirteen points" width="480"></a>
 <p><strong><a href="solves/efl-thirteen-points/paper.pdf">A cyclic pair coloring for every linear space on thirteen points</a></strong><br>
-Preprint v1 · <a href="solves/efl-thirteen-points/README.md">Lean and verification</a> · <a href="https://www.alphaxiv.org/abs/2612.cyclic-pair-coloring-thirteen-points">alphaXiv AI Track</a></p>
+Preprint v1 · <a href="solves/efl-thirteen-points/README.md">Lean and verification</a> · <a href="https://hexagonmath.org/2612.05255v1">Hexagon preprint</a> · <a href="https://www.alphaxiv.org/abs/2612.cyclic-pair-coloring-thirteen-points">alphaXiv AI Track</a></p>
 </td>
 <td width="50%" valign="top">
 <p><strong><a href="catalog/records/efl-thirteen-cyclic.md">Thirteen colors for thirteen points</a></strong></p>
@@ -281,7 +281,7 @@ Preprint v1 · <a href="solves/efl-thirteen-points/README.md">Lean and verificat
 <td width="50%" valign="top">
 <a href="solves/erdos611-modular-width/paper.pdf"><img src="solves/erdos611-modular-width/preview.png" alt="First page of Sharp power rounding and transversals in graphs of bounded modular width" width="480"></a>
 <p><strong><a href="solves/erdos611-modular-width/paper.pdf">Sharp power rounding and transversals in graphs of bounded modular width</a></strong><br>
-Preprint v1 · <a href="solves/erdos611-modular-width/README.md">Lean and verification</a> · <a href="https://www.alphaxiv.org/abs/2612.power-rounding-modular-width-transversals">alphaXiv AI Track</a></p>
+Preprint v1 · <a href="solves/erdos611-modular-width/README.md">Lean and verification</a> · <a href="https://hexagonmath.org/2612.05257v1">Hexagon preprint</a> · <a href="https://www.alphaxiv.org/abs/2612.power-rounding-modular-width-transversals">alphaXiv AI Track</a></p>
 </td>
 <td width="50%" valign="top">
 <p><strong><a href="catalog/records/erdos611-bounded-modular-width.md">Why the five-cycle changes the answer</a></strong></p>
@@ -294,7 +294,7 @@ Preprint v1 · <a href="solves/erdos611-modular-width/README.md">Lean and verifi
 <td width="50%" valign="top">
 <a href="solves/prime-field-orderings/paper.pdf"><img src="solves/prime-field-orderings/preview.png" alt="First page of Opposite pairs and distinct partial sums in a prime field" width="480"></a>
 <p><strong><a href="solves/prime-field-orderings/paper.pdf">Opposite pairs and distinct partial sums in a prime field</a></strong><br>
-Preprint v1 · <a href="solves/prime-field-orderings/README.md">Lean and verification</a> · <a href="https://www.alphaxiv.org/abs/2612.opposite-pairs-distinct-partial-sums">alphaXiv AI Track</a></p>
+Preprint v1 · <a href="solves/prime-field-orderings/README.md">Lean and verification</a> · <a href="https://hexagonmath.org/2612.05248v1">Hexagon preprint</a> · <a href="https://www.alphaxiv.org/abs/2612.opposite-pairs-distinct-partial-sums">alphaXiv AI Track</a></p>
 </td>
 <td width="50%" valign="top">
 <p><strong><a href="catalog/records/partial-sums-four-unpaired.md">What a missing opposite tells us</a></strong></p>
@@ -632,7 +632,7 @@ Preprint v1 · <a href="solves/sharing-and-feedback-rank/README.md">Lean and ver
 <td width="50%" valign="top">
 <a href="solves/erdos307-reciprocal-primes/paper.pdf"><img src="solves/erdos307-reciprocal-primes/preview.png" alt="First page of Two restrictions on products of prime reciprocal sums" width="480"></a>
 <p><strong><a href="solves/erdos307-reciprocal-primes/paper.pdf">Two restrictions on products of prime reciprocal sums</a></strong><br>
-Preprint v1 · <a href="solves/erdos307-reciprocal-primes/README.md">Lean and verification</a> · <a href="https://www.alphaxiv.org/abs/2612.prime-reciprocal-sums-restrictions">alphaXiv AI Track</a></p>
+Preprint v1 · <a href="solves/erdos307-reciprocal-primes/README.md">Lean and verification</a> · <a href="https://hexagonmath.org/2612.05251v1">Hexagon preprint</a> · <a href="https://www.alphaxiv.org/abs/2612.prime-reciprocal-sums-restrictions">alphaXiv AI Track</a></p>
 </td>
 <td width="50%" valign="top">
 <p><strong><a href="catalog/records/erdos307-bounded-pair-sector.md">When the largest prime cannot rescue the sum</a></strong></p>
@@ -684,7 +684,7 @@ Preprint v1 · <a href="solves/reduced-six-term-roots/README.md">Lean and verifi
 <td width="50%" valign="top">
 <a href="solves/tree-packing-theta/paper.pdf"><img src="solves/tree-packing-theta/preview.png" alt="First page of A Gaussian mass cutoff for the root lattice" width="480"></a>
 <p><strong><a href="solves/tree-packing-theta/paper.pdf">A Gaussian mass cutoff for the root lattice</a></strong><br>
-Preprint v1 · <a href="solves/tree-packing-theta/README.md">Lean and verification</a> · <a href="https://www.alphaxiv.org/abs/2612.gaussian-mass-cutoff-root-lattice">alphaXiv AI Track</a></p>
+Preprint v1 · <a href="solves/tree-packing-theta/README.md">Lean and verification</a> · <a href="https://hexagonmath.org/2612.05238v1">Hexagon preprint</a> · <a href="https://www.alphaxiv.org/abs/2612.gaussian-mass-cutoff-root-lattice">alphaXiv AI Track</a></p>
 </td>
 <td width="50%" valign="top">
 <p><strong><a href="catalog/records/lattice-normalized-root-threshold.md">What the shortest lattice vectors miss</a></strong></p>
@@ -736,7 +736,7 @@ Preprint v1 · <a href="solves/six-set-packings/README.md">Lean and verification
 <td width="50%" valign="top">
 <a href="solves/path-word-supercongruences/paper.pdf"><img src="solves/path-word-supercongruences/preview.png" alt="First page of Sharp divisibility for shifted coefficients of a path determinant" width="480"></a>
 <p><strong><a href="solves/path-word-supercongruences/paper.pdf">Sharp divisibility for shifted coefficients of a path determinant</a></strong><br>
-Preprint v1 · <a href="solves/path-word-supercongruences/README.md">Lean and verification</a> · <a href="https://www.alphaxiv.org/abs/2612.shifted-coefficients-path-determinant">alphaXiv AI Track</a></p>
+Preprint v1 · <a href="solves/path-word-supercongruences/README.md">Lean and verification</a> · <a href="https://hexagonmath.org/2612.05253v1">Hexagon preprint</a> · <a href="https://www.alphaxiv.org/abs/2612.shifted-coefficients-path-determinant">alphaXiv AI Track</a></p>
 </td>
 <td width="50%" valign="top">
 <p><strong><a href="catalog/records/path-words-singular-runs.md">When five neighboring pairs save a factor of five</a></strong></p>
@@ -840,7 +840,7 @@ Preprint v1 · <a href="solves/orthogonal-array-count/README.md">Lean and verifi
 <td width="50%" valign="top">
 <a href="solves/apery-companion-descent/paper.pdf"><img src="solves/apery-companion-descent/preview.png" alt="First page of A balance criterion for binomial digit descent" width="480"></a>
 <p><strong><a href="solves/apery-companion-descent/paper.pdf">A balance criterion for binomial digit descent</a></strong><br>
-Preprint v1 · <a href="solves/apery-companion-descent/README.md">Lean and verification</a> · <a href="https://www.alphaxiv.org/abs/2612.binomial-digit-descent">alphaXiv AI Track</a></p>
+Preprint v1 · <a href="solves/apery-companion-descent/README.md">Lean and verification</a> · <a href="https://hexagonmath.org/2612.05249v1">Hexagon preprint</a> · <a href="https://www.alphaxiv.org/abs/2612.binomial-digit-descent">alphaXiv AI Track</a></p>
 </td>
 <td width="50%" valign="top">
 <p><strong><a href="catalog/records/apery-product-balance.md">Two entries that decide every digit</a></strong></p>
@@ -918,7 +918,7 @@ Preprint v1 · <a href="solves/rook-gap-products/README.md">Lean and verificatio
 <td width="50%" valign="top">
 <a href="solves/well-mixing-permutations/paper.pdf"><img src="solves/well-mixing-permutations/preview.png" alt="First page of Well-mixing permutations and pairs of Latin squares" width="480"></a>
 <p><strong><a href="solves/well-mixing-permutations/paper.pdf">Well-mixing permutations and pairs of Latin squares</a></strong><br>
-Preprint v1 · <a href="solves/well-mixing-permutations/README.md">Lean and verification</a> · <a href="https://www.alphaxiv.org/abs/2612.well-mixing-permutations-latin-squares">alphaXiv AI Track</a></p>
+Preprint v1 · <a href="solves/well-mixing-permutations/README.md">Lean and verification</a> · <a href="https://hexagonmath.org/2612.05254v1">Hexagon preprint</a> · <a href="https://www.alphaxiv.org/abs/2612.well-mixing-permutations-latin-squares">alphaXiv AI Track</a></p>
 </td>
 <td width="50%" valign="top">
 <p><strong><a href="catalog/records/well-mixing-latin-equivalence.md">When two mixing rules are the same</a></strong></p>
@@ -931,7 +931,7 @@ Preprint v1 · <a href="solves/well-mixing-permutations/README.md">Lean and veri
 <td width="50%" valign="top">
 <a href="solves/abundant-powerful-density/paper.pdf"><img src="solves/abundant-powerful-density/preview.png" alt="First page of A narrow interval for the density of abundant powerful numbers" width="480"></a>
 <p><strong><a href="solves/abundant-powerful-density/paper.pdf">A narrow interval for the density of abundant powerful numbers</a></strong><br>
-Preprint v1 · <a href="solves/abundant-powerful-density/README.md">Lean and verification</a> · <a href="https://www.alphaxiv.org/abs/2612.abundant-powerful-numbers-density">alphaXiv AI Track</a></p>
+Preprint v1 · <a href="solves/abundant-powerful-density/README.md">Lean and verification</a> · <a href="https://hexagonmath.org/2612.01908v1">Hexagon preprint</a> · <a href="https://www.alphaxiv.org/abs/2612.abundant-powerful-numbers-density">alphaXiv AI Track</a></p>
 </td>
 <td width="50%" valign="top">
 <p><strong><a href="catalog/records/powerful-abundance-law.md">How often a powerful number is abundant</a></strong></p>
@@ -1022,7 +1022,7 @@ Preprint v1 · <a href="solves/composition-coefficient-ratios/README.md">Lean pr
 <td width="50%" valign="top">
 <a href="solves/three-sector-circulants/paper.pdf"><img src="solves/three-sector-circulants/preview.png" alt="First page of Sharp orders for three-quarters circulant digraphs" width="480"></a>
 <p><strong><a href="solves/three-sector-circulants/paper.pdf">Sharp orders for three-quarters circulant digraphs</a></strong><br>
-Preprint v1 · <a href="solves/three-sector-circulants/README.md">Lean proofs and verification</a> · <a href="https://www.alphaxiv.org/abs/2612.three-quarters-circulant-digraphs">alphaXiv AI Track</a></p>
+Preprint v1 · <a href="solves/three-sector-circulants/README.md">Lean proofs and verification</a> · <a href="https://hexagonmath.org/2612.02286v1">Hexagon preprint</a> · <a href="https://www.alphaxiv.org/abs/2612.three-quarters-circulant-digraphs">alphaXiv AI Track</a></p>
 </td>
 <td width="50%" valign="top">
 <p><strong><a href="catalog/records/three-sector-even-steps.md">How far can two steps take you around a circle?</a></strong></p>
@@ -1035,7 +1035,7 @@ Preprint v1 · <a href="solves/three-sector-circulants/README.md">Lean proofs an
 <td width="50%" valign="top">
 <a href="solves/colored-partitions-62/paper.pdf"><img src="solves/colored-partitions-62/preview.png" alt="First page of A Wolstenholme-prime obstruction to a colored partition valuation conjecture" width="480"></a>
 <p><strong><a href="solves/colored-partitions-62/paper.pdf">A Wolstenholme-prime obstruction to a colored partition valuation conjecture</a></strong><br>
-Preprint v1 · <a href="solves/colored-partitions-62/README.md">Lean proofs and verification</a> · <a href="https://www.alphaxiv.org/abs/2612.wolstenholme-prime-colored-partition-valuation">alphaXiv AI Track</a></p>
+Preprint v1 · <a href="solves/colored-partitions-62/README.md">Lean proofs and verification</a> · <a href="https://hexagonmath.org/2612.02706v1">Hexagon preprint</a> · <a href="https://www.alphaxiv.org/abs/2612.wolstenholme-prime-colored-partition-valuation">alphaXiv AI Track</a></p>
 </td>
 <td width="50%" valign="top">
 <p><strong><a href="catalog/records/uz-c62-wolstenholme.md">Why the prime 16,843 changes a partition count</a></strong></p>
@@ -1048,7 +1048,7 @@ Preprint v1 · <a href="solves/colored-partitions-62/README.md">Lean proofs and 
 <td width="50%" valign="top">
 <a href="solves/colored-partitions-63/paper.pdf"><img src="solves/colored-partitions-63/preview.png" alt="First page of Classifying one-step congruences for colored partitions" width="480"></a>
 <p><strong><a href="solves/colored-partitions-63/paper.pdf">Classifying one-step congruences for colored partitions</a></strong><br>
-Preprint v1 · <a href="solves/colored-partitions-63/README.md">Lean proofs and verification</a> · <a href="https://www.alphaxiv.org/abs/2612.colored-partitions-one-step-congruences">alphaXiv AI Track</a></p>
+Preprint v1 · <a href="solves/colored-partitions-63/README.md">Lean proofs and verification</a> · <a href="https://hexagonmath.org/2612.02736v1">Hexagon preprint</a> · <a href="https://www.alphaxiv.org/abs/2612.colored-partitions-one-step-congruences">alphaXiv AI Track</a></p>
 </td>
 <td width="50%" valign="top">
 <p><strong><a href="catalog/records/uz-c63-prefix.md">When eight checks settle infinitely many congruences</a></strong></p>
@@ -1061,7 +1061,7 @@ Preprint v1 · <a href="solves/colored-partitions-63/README.md">Lean proofs and 
 <td width="50%" valign="top">
 <a href="solves/colored-partitions-61/paper.pdf"><img src="solves/colored-partitions-61/preview.png" alt="First page of Dilation congruences for colored binary partitions with extra unit colors" width="480"></a>
 <p><strong><a href="solves/colored-partitions-61/paper.pdf">Dilation congruences for colored binary partitions with extra unit colors</a></strong><br>
-Preprint v1 · <a href="solves/colored-partitions-61/README.md">Lean proofs and verification</a> · <a href="https://www.alphaxiv.org/abs/2612.colored-binary-partition-congruences">alphaXiv AI Track</a></p>
+Preprint v1 · <a href="solves/colored-partitions-61/README.md">Lean proofs and verification</a> · <a href="https://hexagonmath.org/2612.02731v1">Hexagon preprint</a> · <a href="https://www.alphaxiv.org/abs/2612.colored-binary-partition-congruences">alphaXiv AI Track</a></p>
 </td>
 <td width="50%" valign="top">
 <p><strong><a href="catalog/records/uz-c61-sharpness.md">An extra factor of two at every index</a></strong></p>
@@ -1074,7 +1074,7 @@ Preprint v1 · <a href="solves/colored-partitions-61/README.md">Lean proofs and 
 <td width="50%" valign="top">
 <a href="solves/colored-partitions-68/paper.pdf"><img src="solves/colored-partitions-68/preview.png" alt="First page of Unbounded valuations and nonregularity for a colored senary partition sequence" width="480"></a>
 <p><strong><a href="solves/colored-partitions-68/paper.pdf">Unbounded valuations and nonregularity for a colored senary partition sequence</a></strong><br>
-Preprint v1 · <a href="solves/colored-partitions-68/README.md">Lean proofs and verification</a> · <a href="https://www.alphaxiv.org/abs/2612.colored-senary-partitions-valuations-nonregularity">alphaXiv AI Track</a></p>
+Preprint v1 · <a href="solves/colored-partitions-68/README.md">Lean proofs and verification</a> · <a href="https://hexagonmath.org/2612.02745v1">Hexagon preprint</a> · <a href="https://www.alphaxiv.org/abs/2612.colored-senary-partitions-valuations-nonregularity">alphaXiv AI Track</a></p>
 </td>
 <td width="50%" valign="top">
 <p><strong><a href="catalog/records/uz-c68-six.md">A string of twos in base six</a></strong></p>
@@ -1087,7 +1087,7 @@ Preprint v1 · <a href="solves/colored-partitions-68/README.md">Lean proofs and 
 <td width="50%" valign="top">
 <a href="solves/signed-forbidden-patterns/paper.pdf"><img src="solves/signed-forbidden-patterns/preview.png" alt="First page of A finite equivalence test for signed forbidden patterns" width="480"></a>
 <p><strong><a href="solves/signed-forbidden-patterns/paper.pdf">A finite equivalence test for signed forbidden patterns</a></strong><br>
-Preprint v1 · <a href="solves/signed-forbidden-patterns/README.md">Lean proofs and verification</a> · <a href="https://www.alphaxiv.org/abs/2612.signed-forbidden-patterns-equivalence-test">alphaXiv AI Track</a></p>
+Preprint v1 · <a href="solves/signed-forbidden-patterns/README.md">Lean proofs and verification</a> · <a href="https://hexagonmath.org/2612.02737v1">Hexagon preprint</a> · <a href="https://www.alphaxiv.org/abs/2612.signed-forbidden-patterns-equivalence-test">alphaXiv AI Track</a></p>
 </td>
 <td width="50%" valign="top">
 <p><strong><a href="catalog/records/signed-patterns-finite-test.md">When two forbidden lists describe the same graphs</a></strong></p>
@@ -1100,7 +1100,7 @@ Preprint v1 · <a href="solves/signed-forbidden-patterns/README.md">Lean proofs 
 <td width="50%" valign="top">
 <a href="solves/trifferent-codes/paper.pdf"><img src="solves/trifferent-codes/preview.png" alt="First page of Two certificates for trifferent codes" width="480"></a>
 <p><strong><a href="solves/trifferent-codes/paper.pdf">Two certificates for trifferent codes</a></strong><br>
-Preprint v1 · <a href="solves/trifferent-codes/README.md">Lean proofs and verification</a> · <a href="https://www.alphaxiv.org/abs/2612.trifferent-codes-certificates">alphaXiv AI Track</a></p>
+Preprint v1 · <a href="solves/trifferent-codes/README.md">Lean proofs and verification</a> · <a href="https://hexagonmath.org/2612.02743v1">Hexagon preprint</a> · <a href="https://www.alphaxiv.org/abs/2612.trifferent-codes-certificates">alphaXiv AI Track</a></p>
 </td>
 <td width="50%" valign="top">
 <p><strong><a href="catalog/records/trifferent-two-bounded-theta.md">How three words can certify a whole code family</a></strong></p>
@@ -1113,7 +1113,7 @@ Preprint v1 · <a href="solves/trifferent-codes/README.md">Lean proofs and verif
 <td width="50%" valign="top">
 <a href="solves/rainbow-matching-ten/paper.pdf"><img src="solves/rainbow-matching-ten/preview.png" alt="First page of A rainbow perfect matching on ten vertices with eight spanning colors" width="480"></a>
 <p><strong><a href="solves/rainbow-matching-ten/paper.pdf">A rainbow perfect matching on ten vertices with eight spanning colors</a></strong><br>
-Preprint v1 · <a href="solves/rainbow-matching-ten/README.md">Lean proofs and verification</a> · <a href="https://www.alphaxiv.org/abs/2612.rainbow-perfect-matching-ten-vertices">alphaXiv AI Track</a></p>
+Preprint v1 · <a href="solves/rainbow-matching-ten/README.md">Lean proofs and verification</a> · <a href="https://hexagonmath.org/2612.02738v1">Hexagon preprint</a> · <a href="https://www.alphaxiv.org/abs/2612.rainbow-perfect-matching-ten-vertices">alphaXiv AI Track</a></p>
 </td>
 <td width="50%" valign="top">
 <p><strong><a href="catalog/records/rainbow-matching-ten-eight.md">Why eight colors force a perfect matching on ten vertices</a></strong></p>
@@ -1126,7 +1126,7 @@ Preprint v1 · <a href="solves/rainbow-matching-ten/README.md">Lean proofs and v
 <td width="50%" valign="top">
 <a href="solves/greedy-bh-sequences/paper.pdf"><img src="solves/greedy-bh-sequences/preview.png" alt="First page of Eventual quasipolynomiality of the greedy Bₕ sequence" width="480"></a>
 <p><strong><a href="solves/greedy-bh-sequences/paper.pdf">Eventual quasipolynomiality of the greedy Bₕ sequence</a></strong><br>
-Preprint v1 · <a href="solves/greedy-bh-sequences/README.md">Lean proofs and related work</a> · <a href="solves/greedy-bh-sequences/reading-2026-12-20.pdf">Reading edition</a> · <a href="https://www.alphaxiv.org/abs/2612.greedy-bh-sequence-quasipolynomiality">alphaXiv AI Track</a></p>
+Preprint v1 · <a href="solves/greedy-bh-sequences/README.md">Lean proofs and related work</a> · <a href="https://hexagonmath.org/2612.01603v1">Hexagon preprint</a> · <a href="solves/greedy-bh-sequences/reading-2026-12-20.pdf">Reading edition</a> · <a href="https://www.alphaxiv.org/abs/2612.greedy-bh-sequence-quasipolynomiality">alphaXiv AI Track</a></p>
 </td>
 <td width="50%" valign="top">
 <p><strong>What the preprint proves</strong></p>
@@ -1138,7 +1138,7 @@ Preprint v1 · <a href="solves/greedy-bh-sequences/README.md">Lean proofs and re
 <td width="50%" valign="top">
 <a href="solves/nested-cycle-cuts/paper.pdf"><img src="solves/nested-cycle-cuts/preview.png" alt="First page of Nested cutoffs for one-round cycle coloring" width="480"></a>
 <p><strong><a href="solves/nested-cycle-cuts/paper.pdf">Nested cutoffs for one-round cycle coloring</a></strong><br>
-Preprint v2 · Partial result · <a href="solves/nested-cycle-cuts/README.md">Proofs and scope</a> · <a href="https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-20-000169&amp;version=1">Palomar</a> · <a href="https://www.alphaxiv.org/abs/2612.nested-cutoffs-cycle-coloring">alphaXiv AI Track</a></p>
+Preprint v2 · Partial result · <a href="solves/nested-cycle-cuts/README.md">Proofs and scope</a> · <a href="https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-20-000169&amp;version=1">Palomar</a> · <a href="https://hexagonmath.org/2612.02739v1">Hexagon preprint</a> · <a href="https://www.alphaxiv.org/abs/2612.nested-cutoffs-cycle-coloring">alphaXiv AI Track</a></p>
 </td>
 <td width="50%" valign="top">
 <p><strong>What the preprint proves</strong></p>
@@ -1180,7 +1180,7 @@ Preprint v2 · Partial result · <a href="solves/nested-cycle-cuts/README.md">Pr
 <td width="50%" valign="top">
 <a href="solves/exact-dilation-valuations/paper.pdf"><img src="solves/exact-dilation-valuations/preview.png" alt="First page of Exact dilation valuations for colored binary partitions" width="480"></a>
 <p><strong><a href="solves/exact-dilation-valuations/paper.pdf">Exact dilation valuations for colored binary partitions</a></strong><br>
-<a href="https://sarveshkapre.com/papers/exact-dilation-valuations/">Submitted to Monatshefte für Mathematik</a> · <a href="solves/exact-dilation-valuations/proof/Solution.lean">Lean</a> · <a href="https://www.alphaxiv.org/abs/2612.dilation-valuations-colored-binary-partitions">alphaXiv AI Track</a></p>
+<a href="https://sarveshkapre.com/papers/exact-dilation-valuations/">Submitted to Monatshefte für Mathematik</a> · <a href="solves/exact-dilation-valuations/proof/Solution.lean">Lean</a> · <a href="https://hexagonmath.org/2612.00355v1">Hexagon preprint</a> · <a href="https://www.alphaxiv.org/abs/2612.dilation-valuations-colored-binary-partitions">alphaXiv AI Track</a></p>
 </td>
 </tr>
 <tr>
