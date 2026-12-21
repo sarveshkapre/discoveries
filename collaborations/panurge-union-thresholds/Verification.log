@@ -1,0 +1,86 @@
+
+--- verified.log ---
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Building Six
+'Panurge.System.six_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+Replaying Six
+Building Columns
+Replaying Columns
+Building Closure
+Replaying Closure
+Building Generators
+Replaying Generators
+Building Sharp
+Replaying Sharp
+Building Upper
+'Panurge.six_works' depends on axioms: [propext, Classical.choice, Quot.sound]
+Replaying Upper
+Building Exact
+'Panurge.six' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Panurge.Works : ℕ → ℕ → ℕ → Prop :=
+fun c k s => ∀ (F : Family), Closed F → s ≤ #({A ∈ F | k ≤ #A}) → ∃ T ⊆ F, #T = c ∧ ∃ K, k ≤ #K ∧ ∀ A ∈ T, K ⊆ A
+Replaying Exact
+All modules replayed.
+
+--- powers.log ---
+Building Layers
+replaying Layers
+Building Powers
+'Panurge.five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Panurge.power_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Powers
+
+--- middle.log ---
+Building Local
+Building Count
+Building Holes
+Building Round
+Building Rounding
+Building Light
+Building Density
+replaying Density
+replaying Light
+replaying Rounding
+replaying Round
+replaying Holes
+replaying Count
+replaying Local
+Middle replay complete
+
+--- last.log ---
+Building Core
+Building Gather
+Building Finish
+replaying Finish
+replaying Gather
+replaying Core
+Last replay complete
+
+--- theorem.log ---
+Building Theorem
+'Panurge.exact_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Panurge.eventual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Panurge.six' depends on axioms: [propext, Classical.choice, Quot.sound]
+Panurge.exact_threshold (d u k : ℕ) (hd : 2 ≤ d) (hu : u < d) (hk : onset d u ≤ k) :
+  IsLeast {s | Works (2 ^ d + u + 1) k s} (H (k + d) d + u + 1)
+Panurge.eventual (d u : ℕ) (hd : 2 ≤ d) (hu : u < d) :
+  ∃ k₀, ∀ k ≥ k₀, IsLeast {s | Works (2 ^ d + u + 1) k s} (∑ i ∈ range (d + 1), (k + d).choose i + u + 1)
+Panurge.six (k : ℕ) : IsLeast {s | Works 6 k s} ((k ^ 2 + 5 * k) / 2 + 6)
+Building Statement
+def forcesCommon : ℕ → ℕ → ℕ → Prop :=
+fun c k s =>
+  ∀ (F : Finset (Finset ℕ)),
+    (∀ A ∈ F, ∀ B ∈ F, A ∪ B ∈ F) → s ≤ #({A ∈ F | k ≤ #A}) → ∃ T ⊆ F, #T = c ∧ ∃ K, k ≤ #K ∧ ∀ A ∈ T, K ⊆ A
+panurge_main :
+  (∀ (d u : ℕ),
+      2 ≤ d →
+        u < d →
+          ∃ k₀,
+            ∀ k ≥ k₀, IsLeast {s | forcesCommon (2 ^ d + u + 1) k s} (∑ i ∈ range (d + 1), (k + d).choose i + u + 1)) ∧
+    (∀ u < 2,
+        ∀ (k : ℕ), IsLeast {s | forcesCommon (2 ^ 2 + u + 1) k s} (∑ i ∈ range (2 + 1), (k + 2).choose i + u + 1)) ∧
+      ∀ (k : ℕ), IsLeast {s | forcesCommon 6 k s} ((k ^ 2 + 5 * k) / 2 + 6)
+'panurge_main' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Statement
+replaying Theorem
+Final replay complete
