@@ -128,19 +128,44 @@ def edition_index(papers, joint, links):
     return '\n'.join(lines)+'\n'
 
 
-def paper_gallery(md, links):
+def reading_editions(papers):
+    """Pair each optional reading copy with the original it explains."""
+    copies = {}
+    for slug, entry in read('data/reading-editions.json').items():
+        if slug not in papers or not re.fullmatch(r'[a-z0-9-]+', slug):
+            raise ValueError('Unknown reading edition: '+slug)
+        date = entry['date']
+        if not re.fullmatch(r'[0-9]{4}-[0-9]{2}-[0-9]{2}', date):
+            raise ValueError('Check reading edition date for '+slug)
+        original = ROOT/'solves'/slug/'paper.pdf'
+        copy = original.with_name(f'reading-{date}.pdf')
+        if (sha256(original.read_bytes()).hexdigest() != entry['original'] or
+                sha256(copy.read_bytes()).hexdigest() != entry['sha256'] or
+                entry['original'] == entry['sha256']):
+            raise ValueError('Recheck reading edition against its source for '+slug)
+        copies[slug] = copy.relative_to(ROOT).as_posix()
+    return copies
+
+
+def paper_gallery(md, links, readings):
+    md = re.sub(r' · <a href="solves/[a-z0-9-]+/reading-[0-9-]+[.]pdf">Reading edition</a>', '', md)
     # Keep all existing links, captions and credited work in each gallery cell.
     md = re.sub(r' · <a href="https://www[.]alphaxiv[.]org/abs/[^"]+">alphaXiv AI Track</a>', '', md)
-    for slug, url in links.items():
+    for slug in sorted(links.keys() | readings.keys()):
         start = md.index(f'<img src="solves/{slug}/preview.png"')
         end = md.index('</p>', start)
         if end > md.index('</td>', start):
             raise ValueError('Check gallery cell for '+slug)
-        md = md[:end] + f' · <a href="{e(url)}">alphaXiv AI Track</a>' + md[end:]
+        extra = ''
+        if slug in readings:
+            extra += f' · <a href="{e(readings[slug])}">Reading edition</a>'
+        if slug in links:
+            extra += f' · <a href="{e(links[slug])}">alphaXiv AI Track</a>'
+        md = md[:end] + extra + md[end:]
     return md
 
 
-def report(records, submissions, joint, papers, date, software, alphaxiv):
+def report(records, submissions, joint, papers, date, software, alphaxiv, readings):
     headings = ['Mathematics and counterexamples','Sequences and community Lean proofs',
                 'Circuit and computational complexity','Cryptography and information theory',
                 'Experiments and engineering']
@@ -190,6 +215,8 @@ small{font-size:.82rem}button{font:inherit;color:var(--link);background:none;bor
         label = 'Code archive' if source.is_file() and read(source).get('software_kind') == 'code' else 'Lean archive'
         proof = (f' · <a href="https://doi.org/{software[slug]}">{label}</a>'
                  if slug in software else '')
+        if slug in readings:
+            proof = f' · <a href="{BASE}/blob/main/{readings[slug]}">Reading edition</a>' + proof
         if slug in alphaxiv:
             proof += f' · <a href="{e(alphaxiv[slug])}">alphaXiv AI Track</a>'
         registry = read(source).get('registry') if source.is_file() else None
@@ -225,8 +252,9 @@ def main():
         raise ValueError('Update the joint manuscript count')
     software = software_dois(papers)
     alphaxiv = alphaxiv_editions(papers, joint)
-    html=report(records,prs,joint,papers,stamp,software,alphaxiv)
-    outputs={ROOT/'research-report.html':html, ROOT/'README.md':paper_gallery(md, {s:u for s,u in alphaxiv.items() if s in papers}),
+    readings = reading_editions(papers)
+    html=report(records,prs,joint,papers,stamp,software,alphaxiv,readings)
+    outputs={ROOT/'research-report.html':html, ROOT/'README.md':paper_gallery(md, {s:u for s,u in alphaxiv.items() if s in papers}, readings),
              ROOT/'ALPHAXIV.md':edition_index(papers, joint, alphaxiv)}
     if args.site:
         site=args.site.resolve()
@@ -268,6 +296,18 @@ def main():
                 paper['softwareDoi'] = doi
                 if read(f'solves/{slug}/source.json').get('software_kind') == 'code':
                     paper['softwareKind'] = 'code'
+            # A reading copy must never become the bibliographic PDF.
+            if slug in readings:
+                copy = ROOT/readings[slug]
+                path = f'/papers/{slug}/{slug}-{copy.name}'
+                target = site/('public'+path)
+                if args.write and not target.exists():
+                    target.write_bytes(copy.read_bytes())
+                if not target.is_file() or target.read_bytes() != copy.read_bytes():
+                    raise ValueError('Check reading PDF on site for '+slug)
+                paper['readingEdition'] = path
+            else:
+                paper.pop('readingEdition', None)
             current=paper['editions'][0]
             pdf=(ROOT/f'solves/{slug}/paper.pdf').read_bytes()
             if sha256(pdf).hexdigest()!=current['sha256']:
