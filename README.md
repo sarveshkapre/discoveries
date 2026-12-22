@@ -401,7 +401,7 @@ Preprint v1 · <a href="solves/arithmetic-graph-211/README.md">Lean and verifica
 <td width="50%" valign="top">
 <a href="solves/fang-subsequences/paper.pdf"><img src="solves/fang-subsequences/preview.png" alt="First page of A linear excess over half for the shortest most frequent binary subsequence" width="480"></a>
 <p><strong><a href="solves/fang-subsequences/paper.pdf">A linear excess over half for the shortest most frequent binary subsequence</a></strong><br>
-Preprint v1 · <a href="solves/fang-subsequences/README.md">Lean and verification</a> · <a href="https://www.alphaxiv.org/abs/2612.shortest-most-frequent-binary-subsequence">alphaXiv AI Track</a></p>
+Preprint v1 · <a href="solves/fang-subsequences/README.md">Lean and verification</a> · <a href="solves/fang-subsequences/reading-2026-12-21.pdf">Reading edition</a> · <a href="https://www.alphaxiv.org/abs/2612.shortest-most-frequent-binary-subsequence">alphaXiv AI Track</a></p>
 </td>
 <td width="50%" valign="top">
 <p><strong><a href="catalog/records/fang-shortening.md">When the most frequent subsequence needs more than half</a></strong></p>
@@ -440,7 +440,7 @@ Preprint v1 · <a href="solves/balanced-coloring-rows/README.md">Lean and verifi
 <td width="50%" valign="top">
 <a href="solves/erdos556-nine-cycle/paper.pdf"><img src="solves/erdos556-nine-cycle/preview.png" alt="First page of Odd cycles through one more vertex in a recursive coloring" width="480"></a>
 <p><strong><a href="solves/erdos556-nine-cycle/paper.pdf">Odd cycles through one more vertex in a recursive coloring</a></strong><br>
-Preprint v1 · <a href="solves/erdos556-nine-cycle/README.md">Lean and verification</a> · <a href="https://www.alphaxiv.org/abs/2612.odd-cycles-recursive-coloring">alphaXiv AI Track</a></p>
+Preprint v1 · <a href="solves/erdos556-nine-cycle/README.md">Lean and verification</a> · <a href="solves/erdos556-nine-cycle/reading-2026-12-21.pdf">Reading edition</a> · <a href="https://www.alphaxiv.org/abs/2612.odd-cycles-recursive-coloring">alphaXiv AI Track</a></p>
 </td>
 <td width="50%" valign="top">
 <p><strong><a href="catalog/records/erdos556-standard-extension.md">How many nine-cycles go through the new vertex?</a></strong></p>
@@ -531,7 +531,7 @@ Preprint v1 · <a href="solves/parity-bruhat/README.md">Lean and verification</a
 <td width="50%" valign="top">
 <a href="solves/markstrom-covers/paper.pdf"><img src="solves/markstrom-covers/preview.png" alt="First page of Rooted power-of-two cycles in covers of the Markström graph" width="480"></a>
 <p><strong><a href="solves/markstrom-covers/paper.pdf">Rooted power-of-two cycles in covers of the Markström graph</a></strong><br>
-Preprint v1 · <a href="solves/markstrom-covers/README.md">Lean and verification</a> · <a href="https://www.alphaxiv.org/abs/2612.rooted-power-two-cycles-markstrom-covers">alphaXiv AI Track</a></p>
+Preprint v1 · <a href="solves/markstrom-covers/README.md">Lean and verification</a> · <a href="solves/markstrom-covers/reading-2026-12-21.pdf">Reading edition</a> · <a href="https://www.alphaxiv.org/abs/2612.rooted-power-two-cycles-markstrom-covers">alphaXiv AI Track</a></p>
 </td>
 <td width="50%" valign="top">
 <p><strong><a href="catalog/records/markstrom-abelian-sharp.md">A short cycle through every vertex</a></strong></p>
@@ -830,7 +830,7 @@ Preprint v1 · <a href="solves/greedy-seventh-cutoffs/README.md">Lean and verifi
 <td width="50%" valign="top">
 <a href="solves/orthogonal-array-count/paper.pdf"><img src="solves/orthogonal-array-count/preview.png" alt="First page of Binary orthogonal arrays at consecutive strengths" width="480"></a>
 <p><strong><a href="solves/orthogonal-array-count/paper.pdf">Binary orthogonal arrays at consecutive strengths</a></strong><br>
-Preprint v1 · <a href="solves/orthogonal-array-count/README.md">Lean and verification</a> · <a href="https://www.alphaxiv.org/abs/2612.binary-orthogonal-arrays-consecutive-strengths">alphaXiv AI Track</a></p>
+Preprint v1 · <a href="solves/orthogonal-array-count/README.md">Lean and verification</a> · <a href="solves/orthogonal-array-count/reading-2026-12-21.pdf">Reading edition</a> · <a href="https://www.alphaxiv.org/abs/2612.binary-orthogonal-arrays-consecutive-strengths">alphaXiv AI Track</a></p>
 </td>
 <td width="50%" valign="top">
 <p><strong><a href="catalog/records/array-adjacent-strengths.md">When one more column gives one more array</a></strong></p>
@@ -999,7 +999,7 @@ Preprint v1 · <a href="solves/cloitre-floor-recurrences/README.md">Lean proofs 
 <td width="50%" valign="top">
 <a href="solves/six-row-grid-minima/paper.pdf"><img src="solves/six-row-grid-minima/preview.png" alt="First page of Exact deletion minima for unique Hamiltonian cycles on six-row grids" width="480"></a>
 <p><strong><a href="solves/six-row-grid-minima/paper.pdf">Exact deletion minima for unique Hamiltonian cycles on six-row grids</a></strong><br>
-Preprint v1 · <a href="solves/six-row-grid-minima/README.md">Lean proofs and verification</a> · <a href="https://www.alphaxiv.org/abs/2612.six-row-grid-hamiltonian-cycles">alphaXiv AI Track</a></p>
+Preprint v1 · <a href="solves/six-row-grid-minima/README.md">Lean proofs and verification</a> · <a href="solves/six-row-grid-minima/reading-2026-12-21.pdf">Reading edition</a> · <a href="https://www.alphaxiv.org/abs/2612.six-row-grid-hamiltonian-cycles">alphaXiv AI Track</a></p>
 </td>
 <td width="50%" valign="top">
 <p><strong><a href="catalog/records/six-row-unique-cycle.md">How to leave one loop on a six-row grid</a></strong></p>

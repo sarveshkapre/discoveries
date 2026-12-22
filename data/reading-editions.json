@@ -54,6 +54,11 @@
     "original": "387658f13520bb37544aa750bc9d11f6b7e5fca7d3eec565edfb306f3f91f039",
     "sha256": "894d6d34540a09a6c9833d1359a45ec0c2e34c7fb3b91d10fa715da4fd6bceca"
   },
+  "erdos556-nine-cycle": {
+    "date": "2026-12-21",
+    "original": "8ba84eba35b2051f927296ebf9801c49148114b9bba94c3b39d65838edbe12d2",
+    "sha256": "be223cc49cb4b6f7c730fe9d919d9407c078e7d6cddc80116ae466a9327f11c9"
+  },
   "erdos611-modular-width": {
     "date": "2026-12-21",
     "original": "1e03260508a171e8c983a1ea02e91e3d551b1b5ba99ff9b508c559d822274dc2",
@@ -69,6 +74,11 @@
     "original": "a9e645a853112eb6aa7499fd8f03d378f1fb1f151e64d045aa24f988940878ae",
     "sha256": "78b5db4352acc715eb6581fbf645ab0827f682e1dfe80d05a97fb8222ee96fee"
   },
+  "fang-subsequences": {
+    "date": "2026-12-21",
+    "original": "2ac7c54919805db21708a3fb2ef42c2827cdb483ee211cad7e51705aa375fb33",
+    "sha256": "8793f8bb5d44d022102448d997ac880df95ce0ad1fef84ea0f1044002e96e81a"
+  },
   "greedy-bh-sequences": {
     "date": "2026-12-21",
     "original": "c7d810a10ec233764f14d48d1aa8996e022cf2a2e27f130ee3262fdc4fa9495a",
@@ -79,15 +89,30 @@
     "original": "76adab059de9e3398d56447089ca5aaf67cffdf3ab42b5014fdcc6ce6e7b3448",
     "sha256": "ac94309deabb03189ade986ffa32f164a0fe8dcfecd47e2e2be52e2fda0b4caa"
   },
+  "markstrom-covers": {
+    "date": "2026-12-21",
+    "original": "f60c8fa73faf6d422d0186e1045ed3d7a0117490c46ff42749f8da7bf59a6335",
+    "sha256": "eb8e4f31c8a54b7712e64657d74127bb14bcdf68b27ebb36940ff726d0a59382"
+  },
   "nested-cycle-cuts": {
     "date": "2026-12-21",
     "original": "eb410dc80da81d95178d24f0626bedf449f0e7b339bafaa58da092acb1124519",
     "sha256": "d55fb53846d523274bdc9499c1683ebe0e1cc623cca2904902a967d713831260"
   },
+  "orthogonal-array-count": {
+    "date": "2026-12-21",
+    "original": "50ee525d496115d2372fc0022d4de7e4a5f6f534e475155117b545b6597d5b1b",
+    "sha256": "6d41212f9a10833e861c017c29010ace53a5c2f6cfa6a294086a9cf1886e9799"
+  },
   "rainbow-matching-ten": {
     "date": "2026-12-21",
     "original": "5e2a1932eefb4c39df0be68bd4650a4793d8821d8a3433df52aaa35608f1e41a",
     "sha256": "7a4893749227e3ac877bd29e35cf63380fc71a83653a3cdb2c8173df2ed79e37"
+  },
+  "six-row-grid-minima": {
+    "date": "2026-12-21",
+    "original": "c2a2f56c753c7cac43514a84f7965b1e8145171bdee9853af0782fffabfb1a27",
+    "sha256": "12c245b18b198229fb9ea28e604c5f51f069cf80711399128f281000ee53b44a"
   },
   "three-sector-circulants": {
     "date": "2026-12-21",
