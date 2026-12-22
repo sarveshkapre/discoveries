@@ -9,6 +9,11 @@
     "original": "b743468d8b5f785241c4ef9fc8a625d1db8019378e149731df7ea1708daf13f3",
     "sha256": "06901247e380f5423d4ec7f574b6cd9c80f7d883100178bf75bea4d03b581c97"
   },
+  "balanced-coloring-rows": {
+    "date": "2026-12-21",
+    "original": "11dee131eb7818f279ff4de5415760ed32a2d8fcf8c15764e1d6b4e3dc627de0",
+    "sha256": "c105ce5f52a4e0ab0c775c181c091a1e75253b755bf301a7e629e6be637c6a68"
+  },
   "colored-partition-valuations": {
     "date": "2026-12-21",
     "original": "c277db1eb450464272f667e80e7d1a85cf75afb6fd65ef921708f72d24cc5b2a",
@@ -48,6 +53,11 @@
     "date": "2026-12-21",
     "original": "89546d6a58c33c1613c476a7239d4a224bdb3d9c9021dbfedee5401dbc484a69",
     "sha256": "326513664eb01038c28d0ec9303d4751421d788658f78609fccac705c8773b84"
+  },
+  "erdos307-reciprocal-primes": {
+    "date": "2026-12-21",
+    "original": "238f269e53742172f7cda259604142837932d63c61e0773644fca3d89ff390ae",
+    "sha256": "e79bcd23282a3a451394c45c7a3e8fe59b06f6767723db8c8190093b3637d47e"
   },
   "erdos555-even-cycles": {
     "date": "2026-12-21",
@@ -99,10 +109,20 @@
     "original": "eb410dc80da81d95178d24f0626bedf449f0e7b339bafaa58da092acb1124519",
     "sha256": "d55fb53846d523274bdc9499c1683ebe0e1cc623cca2904902a967d713831260"
   },
+  "ordinary-ladder-positivity": {
+    "date": "2026-12-21",
+    "original": "df46cef4d4b52c8e796c2b5b8d08227cd62128534e9bd993d0d5cbc03f901ead",
+    "sha256": "be1c66c128e07f2c5120d346fa7b2a60ac4e050ee12750556568cba1bb1425fe"
+  },
   "orthogonal-array-count": {
     "date": "2026-12-21",
     "original": "50ee525d496115d2372fc0022d4de7e4a5f6f534e475155117b545b6597d5b1b",
     "sha256": "6d41212f9a10833e861c017c29010ace53a5c2f6cfa6a294086a9cf1886e9799"
+  },
+  "parity-bruhat": {
+    "date": "2026-12-21",
+    "original": "1dbbfa9067a0e6b6d4bc621e1a7ed4b76dc11e3d0609b9246cd7d5b8a13f24a7",
+    "sha256": "9584491251638c4052548092aff053bef12887ea2107bd56e2df5433f561f2b4"
   },
   "rainbow-matching-ten": {
     "date": "2026-12-21",
@@ -123,5 +143,10 @@
     "date": "2026-12-21",
     "original": "c7acbcfd22f50b1987b033ac0c8a78a921c63da94cb6e5996a9b5eeef9035c60",
     "sha256": "d44815e57d709ca8d73fdf3abc91bcc3a407d82e01be295d334bfed2f84f6695"
+  },
+  "young-odd-polygon-faces": {
+    "date": "2026-12-21",
+    "original": "756c338a37c2bf59557ecd5dfabf6d990edf9f9f9930193577495692e8ca9729",
+    "sha256": "c8e9b5db9956cec5babe70d54e457cfb986b145f446ba2b9916d3ab92d49d47e"
   }
 }
