@@ -427,7 +427,7 @@ Preprint v1 · <a href="solves/eulerian-matrix-square/README.md">Lean and verifi
 <td width="50%" valign="top">
 <a href="solves/balanced-coloring-rows/paper.pdf"><img src="solves/balanced-coloring-rows/preview.png" alt="First page of A quadratic local bound for balanced edge colorings" width="480"></a>
 <p><strong><a href="solves/balanced-coloring-rows/paper.pdf">A quadratic local bound for balanced edge colorings</a></strong><br>
-Preprint v1 · <a href="solves/balanced-coloring-rows/README.md">Lean and verification</a> · <a href="https://www.alphaxiv.org/abs/2612.balanced-edge-colorings-local-bound">alphaXiv AI Track</a></p>
+Preprint v1 · <a href="solves/balanced-coloring-rows/README.md">Lean and verification</a> · <a href="solves/balanced-coloring-rows/reading-2026-12-21.pdf">Reading edition</a> · <a href="https://www.alphaxiv.org/abs/2612.balanced-edge-colorings-local-bound">alphaXiv AI Track</a></p>
 </td>
 <td width="50%" valign="top">
 <p><strong><a href="catalog/records/erdos617-quartic.md">What one extra point forces in a balanced coloring</a></strong></p>
@@ -518,7 +518,7 @@ Preprint v1 · <a href="solves/two-query-permutation-channels/README.md">Lean an
 <td width="50%" valign="top">
 <a href="solves/parity-bruhat/paper.pdf"><img src="solves/parity-bruhat/preview.png" alt="First page of Simultaneous Bruhat comparisons by inserting large letters" width="480"></a>
 <p><strong><a href="solves/parity-bruhat/paper.pdf">Simultaneous Bruhat comparisons by inserting large letters</a></strong><br>
-Preprint v1 · <a href="solves/parity-bruhat/README.md">Lean and verification</a> · <a href="https://www.alphaxiv.org/abs/2612.simultaneous-bruhat-comparisons-insertion">alphaXiv AI Track</a></p>
+Preprint v1 · <a href="solves/parity-bruhat/README.md">Lean and verification</a> · <a href="solves/parity-bruhat/reading-2026-12-21.pdf">Reading edition</a> · <a href="https://www.alphaxiv.org/abs/2612.simultaneous-bruhat-comparisons-insertion">alphaXiv AI Track</a></p>
 </td>
 <td width="50%" valign="top">
 <p><strong><a href="catalog/records/bruhat-poset-completion.md">How many extra letters make the whole chain work?</a></strong></p>
@@ -635,7 +635,7 @@ Preprint v1 · <a href="solves/sharing-and-feedback-rank/README.md">Lean and ver
 <td width="50%" valign="top">
 <a href="solves/erdos307-reciprocal-primes/paper.pdf"><img src="solves/erdos307-reciprocal-primes/preview.png" alt="First page of Two restrictions on products of prime reciprocal sums" width="480"></a>
 <p><strong><a href="solves/erdos307-reciprocal-primes/paper.pdf">Two restrictions on products of prime reciprocal sums</a></strong><br>
-Preprint v1 · <a href="solves/erdos307-reciprocal-primes/README.md">Lean and verification</a> · <a href="https://hexagonmath.org/2612.05251v1">Hexagon preprint</a> · <a href="https://www.alphaxiv.org/abs/2612.prime-reciprocal-sums-restrictions">alphaXiv AI Track</a></p>
+Preprint v1 · <a href="solves/erdos307-reciprocal-primes/README.md">Lean and verification</a> · <a href="https://hexagonmath.org/2612.05251v1">Hexagon preprint</a> · <a href="solves/erdos307-reciprocal-primes/reading-2026-12-21.pdf">Reading edition</a> · <a href="https://www.alphaxiv.org/abs/2612.prime-reciprocal-sums-restrictions">alphaXiv AI Track</a></p>
 </td>
 <td width="50%" valign="top">
 <p><strong><a href="catalog/records/erdos307-bounded-pair-sector.md">When the largest prime cannot rescue the sum</a></strong></p>
@@ -765,7 +765,7 @@ Preprint v1 · <a href="solves/reflected-triangle-periods/README.md">Lean and ve
 <td width="50%" valign="top">
 <a href="solves/ordinary-ladder-positivity/paper.pdf"><img src="solves/ordinary-ladder-positivity/preview.png" alt="First page of Realizing sink distributions by paths of cliques" width="480"></a>
 <p><strong><a href="solves/ordinary-ladder-positivity/paper.pdf">Realizing sink distributions by paths of cliques</a></strong><br>
-Preprint v1 · <a href="solves/ordinary-ladder-positivity/README.md">Lean and verification</a> · <a href="https://www.alphaxiv.org/abs/2612.sink-distributions-paths-cliques">alphaXiv AI Track</a></p>
+Preprint v1 · <a href="solves/ordinary-ladder-positivity/README.md">Lean and verification</a> · <a href="solves/ordinary-ladder-positivity/reading-2026-12-21.pdf">Reading edition</a> · <a href="https://www.alphaxiv.org/abs/2612.sink-distributions-paths-cliques">alphaXiv AI Track</a></p>
 </td>
 <td width="50%" valign="top">
 <p><strong><a href="catalog/records/clique-path-inverse-sink-law.md">Building a graph from its sink probabilities</a></strong></p>
@@ -947,7 +947,7 @@ Preprint v1 · <a href="solves/abundant-powerful-density/README.md">Lean and ver
 <td width="50%" valign="top">
 <a href="solves/young-odd-polygon-faces/paper.pdf"><img src="solves/young-odd-polygon-faces/preview.png" alt="First page of Young’s polygon dissection for odd primes and orders with no small prime factors" width="480"></a>
 <p><strong><a href="solves/young-odd-polygon-faces/paper.pdf">Young’s polygon dissection for odd primes and orders with no small prime factors</a></strong><br>
-Preprint v1 · <a href="solves/young-odd-polygon-faces/README.md">Lean and verification</a> · <a href="https://www.alphaxiv.org/abs/2612.young-polygon-dissection-odd-primes">alphaXiv AI Track</a></p>
+Preprint v1 · <a href="solves/young-odd-polygon-faces/README.md">Lean and verification</a> · <a href="solves/young-odd-polygon-faces/reading-2026-12-21.pdf">Reading edition</a> · <a href="https://www.alphaxiv.org/abs/2612.young-polygon-dissection-odd-primes">alphaXiv AI Track</a></p>
 </td>
 <td width="50%" valign="top">
 <p><strong><a href="catalog/records/young-odd-polygon-faces.md">When three lines meet in a polygon</a></strong></p>
