@@ -22,13 +22,13 @@ The [joint manuscript index](manuscripts.md) collects 43 papers and verification
 
 ## Contributed archive
 
-[Sunidhi Ashtekar’s complete archive](sunidhiashtekar/README.md) is a snapshot of [her public repository](https://github.com/sunidhiashtekar/discoveries/tree/37a29a9b27972fe9fc6a57efc8a84a2354090188) on December 23, 2026. It also contains independent work by Sunidhi, papers with other coauthors, and community contributions. The author lists, citations, license notices and attribution in each item apply to that item. The two archives keep separate catalogs so overlapping results do not inflate either set of totals.
+[Sunidhi Ashtekar’s complete archive](sunidhiashtekar/README.md) is a snapshot of [her public repository](https://github.com/sunidhiashtekar/discoveries/tree/19b4271ae42f223e3f4f0fdb124c758467562e3a) on December 23, 2026. It also contains independent work by Sunidhi, papers with other coauthors, and community contributions. The author lists, citations, license notices and attribution in each item apply to that item. The two archives keep separate catalogs so overlapping results do not inflate either set of totals.
 
 The snapshot includes Sunidhi’s independent [Class 110 preprint](https://hexagonmath.org/2612.01523v1), its [Lean proof](sunidhiashtekar/solves/inversion-gap-count/REPLAY.md) and [Palomar registration 44](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-15-000044&version=1), [Lean replay archive](sunidhiashtekar/solves/left-to-solve/README.md), [research catalog](sunidhiashtekar/catalog/README.md) and [citation metadata](sunidhiashtekar/CITATION.cff). The existing Zenodo DOI refers specifically to the earlier v1.0.0 release.
 
 ## Verify the snapshot
 
-From the root of the repository, check that the first command prints `48f5498246060edebfa382e92fa30f44fd39862a`, the Git tree of the pinned source. The two scripts check the separate catalogs and evidence. Individual mathematical packages have their own replay instructions.
+From the root of the repository, check that the first command prints `39e264b104e31dee39745bab264d6551bdf28b77`, the Git tree of the pinned source. The two scripts check the separate catalogs and evidence. Individual mathematical packages have their own replay instructions.
 
 ```sh
 git rev-parse HEAD:collaborations/sunidhiashtekar
