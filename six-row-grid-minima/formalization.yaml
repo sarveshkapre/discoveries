@@ -1,0 +1,74 @@
+version: "v0.4"
+project:
+  name: "Exact deletion minima for unique Hamiltonian cycles on six-row grids"
+  description: "The minimum number of vertices to delete from a six-row grid of length n to leave a unique Hamiltonian cycle is 2⌊n/5⌋ + 2 from n = 16 onward. A finite certificate gives all earlier values from n = 2. The bounds include constructions attaining the minima."
+  authors:
+    - "Sarvesh Kapre"
+  responsible_maintainers:
+    - "Sarvesh Kapre"
+  license: "MIT"
+sources:
+  -
+    title: "Exact deletion minima for unique Hamiltonian cycles on six-row grids"
+    id: "https://github.com/sarveshkapre/discoveries/blob/a3c1ae76ca79cbb7a7d11ca54f7ce9653e7175e4/solves/six-row-grid-minima/paper.pdf"
+    relationship: "formalizes"
+    authors:
+      - "Sarvesh Kapre"
+    type: "paper"
+  -
+    title: "Unique loop on a rectangular grid"
+    id: "https://math.stackexchange.com/questions/5109188/minimum-number-of-forbidden-cells-for-a-unique-loop-on-m-times-n-grid"
+    relationship: "background"
+    authors:
+      - "Maxime Jaccon"
+  -
+    title: "Finite grid data"
+    id: "https://gist.github.com/TomasSirgedas/e3b991bc50bde1d7bb4538c549d2782c"
+    relationship: "background"
+    authors:
+      - "Tomas Sirgedas"
+  -
+    title: "Earlier width classification"
+    id: "https://collective-evidence-79c148.workspace-350227.chatgpt.site/grid-classification/grid_width_classification.html"
+    relationship: "background"
+related_formalizations:
+  -
+    id: "https://github.com/sarveshkapre/discoveries/tree/a3c1ae76ca79cbb7a7d11ca54f7ce9653e7175e4/solves/six-row-grid-minima"
+    relationship: "adapts"
+    note: "Source development for this port. The Challenge extracts its definitions and theorem signatures, and the Solution imports the adapted proofs."
+classification:
+  arxiv:
+    - "math.CO"
+automation:
+  methods:
+    -
+      method: "agent"
+      framework: "OpenAI Codex"
+      tool_setup: "Lean 4.36.0, local statement comparison and kernel replay."
+  notes: "Sarvesh Kapre directed the investigation. OpenAI Codex assisted with the mathematical work, formalization and preparation of this Lean port. Upstream contributions are identified separately. Historical model versions and inference costs are not asserted."
+status:
+  scope: "Undirected cycles are identified by their edge sets. Only width six is treated. Maxime Jaccon posed the problem, Rob Pratt and Tomas Sirgedas supplied finite results, and an earlier collective project gave a linear lower bound for several widths."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+    - "propext"
+    - "Classical.choice"
+    - "Quot.sound"
+  main_results:
+    -
+      declaration: "GridWidthSix.literal_exact_grid_minimum"
+      file: "GridWidthSixLiteralExact.lean"
+      sorry_count: 0
+    -
+      declaration: "GridWidthSix.literal_exact_all_lengths"
+      file: "GridWidthSixLiteralExact.lean"
+      sorry_count: 0
+    -
+      declaration: "GridWidthSix.literal_short_values"
+      file: "GridWidthSixLiteralExact.lean"
+      sorry_count: 0
+fidelity:
+  divergences: "Undirected cycles are identified by their edge sets. Only width six is treated. Maxime Jaccon posed the problem, Rob Pratt and Tomas Sirgedas supplied finite results, and an earlier collective project gave a linear lower bound for several widths."
+review:
+  status: "agent-reviewed"
+  notes: "The agent compared the formal targets against the source development and prepared separate statements. This account does not claim anonymous peer review, independent expert endorsement or priority."
