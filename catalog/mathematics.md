@@ -1,6 +1,6 @@
 # Mathematics
 
-345 public records. Each title opens the statement, evidence and review history.
+350 public records. Each title opens the statement, evidence and review history.
 
 ## Accounting
 
@@ -165,6 +165,7 @@
 
 ## Counterexample
 
+- [A square divisor of a primorial-weighted Bernoulli sum](<records/bernoulli-square.md>) · Lean proof from the rational definition and an independent modular check · 2026-12-26
 - [A six-term polynomial with five positive roots](<records/six-term-five-root-example.md>) · Signs and Sturm sequence · 2026-12-15
 - [Two failures with a placement on every board](<records/lozenge-attainable-stencils.md>) · Lean with 6 native checks · 2026-12-13
 - [A Wolstenholme-prime obstruction to Conjecture 6.2](<records/uz-c62-wolstenholme.md>) · Lean-checked · 2026-12-12
@@ -677,6 +678,10 @@
 
 ## Research result
 
+- [Three multiplicities for squares on the chords of a regular polygon](<records/square-lengths.md>) · Written proof with a Lean classification after geometric reduction · 2026-12-26
+- [Off-centre regular polygons carried by chords of a regular polygon](<records/regular-polygons.md>) · Written proof with six finite classifications checked in Lean · 2026-12-26
+- [Equilateral triangles on integer spheres up to cubic symmetry](<records/lattice-triangles.md>) · Written proof with independent enumeration through n = 5,000 · 2026-12-26
+- [Bounded and logarithmic errors in greedy sequences avoiding sums](<records/greedy-sums.md>) · Written proof with Lean checks of the sharp bounds, automaticity and explicit examples · 2026-12-26
 - [Exponential growth of initial-permutable binary words](<records/a297789-growth.md>) · Lean proof with a native integer certificate · 2026-12-21
 - [The exact exponential rate of witness density in a strip](<records/witness-density-strip-rate.md>) · Registered proof · 2026-12-13
 - [Exact deletion minima for a unique cycle on six-row grids](<records/six-row-unique-cycle.md>) · Lean-checked · 2026-12-13

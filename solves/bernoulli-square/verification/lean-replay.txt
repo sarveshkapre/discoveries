@@ -1,0 +1,25 @@
+Lean 4.33.1, mathlib 0df444a360eaa60ab8c11dca51a86af692955474
+Each line after a module name gives the SHA-256 digest of that source.
+
+BernCore  400ae307927a403c7bb7d9bd7d9abe66b4be0201a542ea6ae11a74260c59df11
+replaying BernCore
+compile and replay exit status 0
+
+BernData  12e70c1a60c216e6a9e019f9338298f19919e5a3d45ae4546f710289173d33f3
+replaying BernData
+compile and replay exit status 0
+
+BernRows  d1a760b9639e3fa31bc09f194a865ee6d6e40aed126c229d6f35768cf74b9e6b
+replaying BernRows
+compile and replay exit status 0
+
+BernFinal  82ac8ee69f5bc1fa4a63ffa4a8ef5bb8cdf4870a52993499ce5cda8edff7f09b
+'PrimBern.witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimBern.conjecture_false' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying BernFinal
+compile and replay exit status 0
+
+BernResidue  28be63fe52d221a3617764ca6d6d30a267ba57219e0bc0762deb0e9986769a42
+'PrimBern.valuation_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying BernResidue
+compile and replay exit status 0

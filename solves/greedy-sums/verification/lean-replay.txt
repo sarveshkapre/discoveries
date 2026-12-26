@@ -1,0 +1,85 @@
+Lean 4.33.1, mathlib 0df444a360eaa60ab8c11dca51a86af692955474
+Each line after a module name gives the SHA-256 digest of that source.
+
+JumpCore  696381721099e07411602ac1a39068f3c5dc35daf804f391c857899d3c40f58c
+replaying JumpCore
+compile and replay exit status 0
+
+JumpWindow  ad0a8a55559820bbb3f3384fa27f07de50338386d83bd7220abe56386e63d7f4
+replaying JumpWindow
+compile and replay exit status 0
+
+JumpBound  8e35ad68a4ea3f13f3f35a3225ed4052e43abee42ee458f2e99e9ca80ba50f0a
+replaying JumpBound
+compile and replay exit status 0
+
+JumpAutomatic  fdbd1e3b6ecef9cb6d97d9692efd4a7fa0037fa5de3821bfca5d5ee99ea999c8
+replaying JumpAutomatic
+compile and replay exit status 0
+
+JumpAudit  a14da697acde2a50c76e0190dd181cd086029f828dcf92542785c5bd1c69fadd
+structure Jump.Greedy (d : ℕ) (a : ℕ → ℕ) : Prop
+number of parameters: 2
+fields:
+  Jump.Greedy.zero : a 0 = 0
+  Jump.Greedy.step : ∀ (n : ℕ), a n < a (n + 1)
+  Jump.Greedy.avoid : ∀ (n j : ℕ), 0 < j → j + d < n → a n ≠ a j + a (j + d)
+  Jump.Greedy.least : ∀ (n x : ℕ), a n < x → x < a (n + 1) → ∃ j, 0 < j ∧ j + d < n + 1 ∧ x = a j + a (j + d)
+constructor:
+  Jump.Greedy.mk {d : ℕ} {a : ℕ → ℕ} (zero : a 0 = 0) (step : ∀ (n : ℕ), a n < a (n + 1))
+    (avoid : ∀ (n j : ℕ), 0 < j → j + d < n → a n ≠ a j + a (j + d))
+    (least : ∀ (n x : ℕ), a n < x → x < a (n + 1) → ∃ j, 0 < j ∧ j + d < n + 1 ∧ x = a j + a (j + d)) : Greedy d a
+def Jump.BinaryAutomatic : (ℕ → ℕ) → Prop :=
+fun f => ∃ Q x run step out, (∀ (n : ℕ) (b : Fin 2), run (2 * n + ↑b) = step (run n) b) ∧ ∀ (n : ℕ), f n = out (run n)
+Jump.greedy_term (d : ℕ) : Greedy d (term d)
+Jump.unique {d : ℕ} {a b : ℕ → ℕ} (ha : Greedy d a) (hb : Greedy d b) : a = b
+Jump.sharp {d : ℕ} {a : ℕ → ℕ} (hd : 0 < d) (ha : Greedy d a) :
+  (∀ n > 0, a n ≤ (3 * n - 1) / 2 ∧ (3 * n - 1) / 2 ≤ a n + d / 2) ∧ (3 * (d + 1) - 1) / 2 = a (d + 1) + d / 2
+Jump.pair_bound {d j : ℕ} {a : ℕ → ℕ} (hd : 0 < d) (ha : Greedy d a) (hj : 0 < j) :
+  3 * j ≤ a j + a (j + d) ∧ a j + a (j + d) < 3 * j + d
+Jump.automatic {d : ℕ} {a : ℕ → ℕ} (hd : 0 < d) (ha : Greedy d a) : BinaryAutomatic (deficit a)
+'Jump.greedy_term' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Jump.unique' depends on axioms: [propext, Quot.sound]
+'Jump.trapped' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Jump.pair_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Jump.sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Jump.automatic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'universal' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying JumpAudit
+compile and replay exit status 0
+
+Progression  b499db0a93dc468448dd31d4f86e24be7f9a71ef37a31fc824ced0ce2ef5f169
+replaying Progression
+compile and replay exit status 0
+
+ProgressionWindow  5868732dedf87df8b2c88517c4a7c0ffe96a8bcf2476a88a771b43613f1f0b35
+replaying ProgressionWindow
+compile and replay exit status 0
+
+ProgressionBound  0a3d985c4af1e40293909d5c0f1e28ea2e823f87f52fc51c2a236fd6030a3495
+'Progression.bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Progression.three_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying ProgressionBound
+compile and replay exit status 0
+
+ProgressionSharp  4dd1659b70a38f64d9184fb016e0d484662a126643041b0ac7c69f037d982633
+'Progression.all_progressions' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying ProgressionSharp
+compile and replay exit status 0
+
+ThreeOffsets  aceef32ffc9ca8b5e542601d18254abd907729d5858de1fc7b3df14576367a5f
+replaying ThreeOffsets
+compile and replay exit status 0
+
+OffsetWord  3648820ba8b6b782449c13a002ac0ed97e78c211ab44961691771182e87f1b0d
+replaying OffsetWord
+compile and replay exit status 0
+
+OffsetCert  f4f84df3fd4fbb9bc08b76eebc4f4e0b74cec5298f3b456c2aea6b95c17124e7
+replaying OffsetCert
+compile and replay exit status 0
+
+OffsetPath  36f980db869ecf267ca6ddb2f3cc86783fba16e76927e732c99a1954c8d3285b
+'ThreeOffsets.logarithmic' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying OffsetPath
+compile and replay exit status 0

@@ -168,6 +168,66 @@ Our [joint papers and verification notes](collaborations/README.md) include resu
 <table>
 <tr>
 <td width="50%" valign="top">
+<a href="solves/regular-polygons/paper.pdf"><img src="solves/regular-polygons/preview.png" alt="First page of Off-centre regular polygons carried by chords of a regular polygon" width="480"></a>
+<p><strong><a href="solves/regular-polygons/paper.pdf">Off-centre regular polygons carried by chords of a regular polygon</a></strong><br>
+Author preprint · <a href="solves/regular-polygons/README.md">Evidence and scope</a></p>
+</td>
+<td width="50%" valign="top">
+<p><strong><a href="catalog/records/regular-polygons.md">Why seven sides are possible away from the centre</a></strong></p>
+<p>Which regular polygons with at least five sides can be traced off-centre along the chords of a regular N-gon?</p>
+<p>For six or more sides, only heptagons occur, exactly when 84 divides N. They have three types up to symmetry. A one-parameter family and nine exceptions account for the pentagons.</p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="solves/greedy-sums/paper.pdf"><img src="solves/greedy-sums/preview.png" alt="First page of Bounded and logarithmic errors in greedy sequences avoiding sums" width="480"></a>
+<p><strong><a href="solves/greedy-sums/paper.pdf">Bounded and logarithmic errors in greedy sequences avoiding sums</a></strong><br>
+Author preprint · <a href="solves/greedy-sums/README.md">Evidence and scope</a></p>
+</td>
+<td width="50%" valign="top">
+<p><strong><a href="catalog/records/greedy-sums.md">How far behind can the greedy sequence fall?</a></strong></p>
+<p>Skip sums of earlier terms at fixed relative positions. How far can the resulting sequence fall below the reference sequence?</p>
+<p>For two positions a distance d apart the exact maximum deficit is ⌊d/2⌋ and the deficit is 2-automatic. All arithmetic progressions have bounded error. A finite test detects logarithmic growth in the general case.</p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="solves/square-lengths/paper.pdf"><img src="solves/square-lengths/preview.png" alt="First page of Three multiplicities for squares on the chords of a regular polygon" width="480"></a>
+<p><strong><a href="solves/square-lengths/paper.pdf">Three multiplicities for squares on the chords of a regular polygon</a></strong><br>
+Author preprint · <a href="solves/square-lengths/README.md">Evidence and scope</a></p>
+</td>
+<td width="50%" valign="top">
+<p><strong><a href="catalog/records/square-lengths.md">Three possible counts for a square of given size</a></strong></p>
+<p>How many squares of each side length lie on the sides and diagonals of a regular 4n-gon?</p>
+<p>There are n(n+1)/2 distinct side lengths. Each occurs n, 4n or 12n times. The exceptional equalities also give the conjectured total count.</p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="solves/lattice-triangles/paper.pdf"><img src="solves/lattice-triangles/preview.png" alt="First page of Equilateral triangles on integer spheres up to cubic symmetry" width="480"></a>
+<p><strong><a href="solves/lattice-triangles/paper.pdf">Equilateral triangles on integer spheres up to cubic symmetry</a></strong><br>
+Author preprint · <a href="solves/lattice-triangles/README.md">Evidence and scope</a></p>
+</td>
+<td width="50%" valign="top">
+<p><strong><a href="catalog/records/lattice-triangles.md">Counting triangles up to a symmetry of the cube</a></strong></p>
+<p>How many unordered equilateral triangles in the three-dimensional integer lattice have centre zero and squared radius 2n?</p>
+<p>A divisor formula counts the triangles for every n. It gives the primitive count and the number up to signed coordinate permutations, with two symmetry corrections. Earlier work already implied which radii occur.</p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="solves/bernoulli-square/paper.pdf"><img src="solves/bernoulli-square/preview.png" alt="First page of A square divisor of a primorial-weighted Bernoulli sum" width="480"></a>
+<p><strong><a href="solves/bernoulli-square/paper.pdf">A square divisor of a primorial-weighted Bernoulli sum</a></strong><br>
+Author preprint · <a href="solves/bernoulli-square/README.md">Evidence and scope</a></p>
+</td>
+<td width="50%" valign="top">
+<p><strong><a href="catalog/records/bernoulli-square.md">A square factor at index 1589</a></strong></p>
+<p>Are all terms of Luschny’s primorial-weighted Bernoulli sum squarefree from index 7 onwards?</p>
+<p>No. The term at index 1589 is divisible by 1709² and is nonzero modulo 1709³. The related sign variant A403965 remains outside this result.</p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 <a href="solves/online-path-cycle/paper.pdf"><img src="solves/online-path-cycle/preview.png" alt="First page of Closing the path at no extra cost: Optimal online secret sharing on P6 and C7" width="480"></a>
 <p><strong><a href="solves/online-path-cycle/paper.pdf">Closing the path at no extra cost: Optimal online secret sharing on P6 and C7</a></strong><br>
 Author preprint · <a href="solves/online-path-cycle/README.md">Evidence and scope</a></p>

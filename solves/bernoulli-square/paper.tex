@@ -1,0 +1,122 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=1in,top=0.94in,bottom=0.96in,headheight=15pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,fancyhdr,xcolor}
+\definecolor{ink}{HTML}{183E54}
+\usepackage[colorlinks=true,urlcolor=ink,linkcolor=ink,citecolor=ink]{hyperref}
+\hypersetup{pdfauthor={Sarvesh Kapre},pdftitle={A square divisor of a primorial-weighted Bernoulli sum}}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\color{ink}A square divisor of a Bernoulli sum}
+\fancyhead[R]{\small\color{ink}Number theory}
+\fancyfoot[L]{\footnotesize\color{ink}PREPRINT 1 \quad 26 December 2026}
+\fancyfoot[R]{\small\thepage}
+\renewcommand{\headrulewidth}{0.3pt}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{prop}[theorem]{Proposition}
+\newtheorem{cor}[theorem]{Corollary}
+\newcommand{\fl}[1]{\left\lfloor #1\right\rfloor}
+\newcommand{\ceil}[1]{\left\lceil #1\right\rceil}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\R}{\mathbb R}
+\newcommand{\N}{\mathbb N}
+\newcommand{\doi}[1]{\href{https://doi.org/#1}{\textnormal{#1}}}
+\newcommand{\oeis}[1]{\href{https://oeis.org/A#1}{A#1}}
+\setlength{\parskip}{1pt}
+\widowpenalty=10000\clubpenalty=10000
+\setlength{\emergencystretch}{1.8em}
+\raggedbottom
+\begin{document}
+\thispagestyle{plain}
+\begin{center}
+{\small\color{ink} \MakeUppercase{Number theory} \quad / \quad PREPRINT 1}\\[12pt]
+{\LARGE\bfseries A square divisor of a\\[2pt]primorial-weighted Bernoulli sum}\\[11pt]
+{\large Sarvesh Kapre}\\[4pt]
+{\small 26 December 2026}
+\end{center}
+
+\begin{abstract}
+At index $1589$ of Luschny's sequence \oeis{403966}, the prime $1709$ occurs with exponent two. A modular calculation and an exact certificate in Lean disprove the proposed squarefreeness.
+\end{abstract}
+
+\section{The counterexample}
+
+Write $P_n=\prod_{p\le n}p$, where the product is over primes and $P_0=P_1=1$. Let $B_k(x)$ be the Bernoulli polynomials, with $B_1(1)=1/2$. Luschny's sequence \oeis{403966} \cite{L} is
+\[
+ A(n)=P_n\sum_{k=0}^{n-1} P_k B_k(1).
+\]
+The first few terms are $0,1,3,11,11,49,49,493,493,-977,-977$. The two appearances of $7^2$ help explain the cutoff in the conjecture that $A(n)$ is squarefree for $n\ge7$.
+
+\begin{theorem}
+The integer $A(1589)$ satisfies
+\[
+ A(1589)\equiv 806\,107\,956=276\cdot 1709^2
+       \pmod{1709^3}.
+\]
+Consequently $1709^2\mid A(1589)$ and $1709^3\nmid A(1589)$.
+The term at index $1590$ is the same integer.
+\end{theorem}
+
+The equality of the two terms follows because $1590$ is composite and $B_{1589}(1)=0$. The sign convention matters. The companion sequence \oeis{403965} uses $B_1(0)=-1/2$ and differs by $P_n$ for $n\ge2$. The calculation here leaves its squarefreeness question open.
+
+\subsection*{Which primes can occur?}
+
+For completeness, we justify the coprimality recorded in \cite{L}. The von Staudt--Clausen theorem \cite[\S24.10(i)]{dlmf} gives, for even $k\ge2$,
+\[
+ B_k(1)+\sum_{p-1\mid k}\frac1p\ \in\Z ,
+\]
+where the sum runs over primes. The denominator of each $B_k(1)$ for $k<n$ therefore divides $P_n$, including $k=0,1$. This proves integrality. Fix any prime $p\le n$. In the sum defining $A(n)$, indices $k\ge p$ carry the extra factor $p$ in $P_k$. At indices $k<p-1$ the denominator is prime to $p$. Only $k=p-1$ contributes modulo $p$, giving
+\[
+ A(n)\equiv -\frac{P_n}{p}P_{p-1}\not\equiv0\pmod p .
+\]
+The signs agree for $p=2$. Thus each prime divisor exceeds the index.
+
+\section{Two ways to check the integer}
+
+\paragraph{Small residues.}
+Take $N=1589$, $p=1709$, and $q=p^3=4\,991\,443\,829$. Trial division through $41$ proves $p$ prime. All denominators in the following calculation are units modulo $q$. The difference table of Akiyama and Tanigawa \cite{K} produces $B_k(1)$ in its first cell. The modular calculation uses zero-based indices and runs the inner loop backwards.
+\begin{center}
+\begin{minipage}{.88\linewidth}\small
+\obeylines
+$P\gets1,\quad S\gets0,\quad v\gets[\,]$
+\smallskip
+\textbf{for} $k=0,\ldots,1588$ \textbf{do}
+\quad \textbf{if} $k$ is prime \textbf{then} $P\gets P k\bmod q$
+\quad append $(k+1)^{-1}\bmod q$ to $v$
+\quad \textbf{for} $j=k,k-1,\ldots,1$ \textbf{do}
+\qquad $v_{j-1}\gets j(v_{j-1}-v_j)\bmod q$
+\quad $S\gets (S+P v_0)\bmod q$
+\smallskip
+\textbf{return} $P S\bmod q$
+\end{minipage}
+\end{center}
+Since $1589=7\cdot227$, the final $P$ is $P_{1589}$ as well as $P_{1588}$. The last two nonzero updates appear below.
+\begin{center}
+\begin{tabular}{@{}rrrrr@{}}
+\toprule
+$k$ & $P$ & $v_0$ & $S$ & $P S\bmod q$\\
+\midrule
+1586 & $4\,738\,962\,977$ & $3\,811\,615\,503$ & $655\,632\,780$ & $2\,852\,503\,424$\\
+1588 & $4\,738\,962\,977$ & $2\,199\,434\,863$ & $4\,249\,590\,855$ & $806\,107\,956$\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\paragraph{Exact integer certificate.}
+Set $D=P_N$. The accompanying Lean proof checks signed integers $b_j$ through the identities
+\[
+ \sum_{j=0}^{k}\binom{k+1}{j}b_j=(k+1)D,\qquad 0\le k<N.
+\]
+The addition formula and $B_{k+1}(2)-B_{k+1}(1)=k+1$ give the same equations for $D B_j(1)$. The diagonal coefficient is $k+1$, so induction proves $b_j=D B_j(1)$. The remaining calculation is the integer sum $\sum_{j<N}P_j b_j$.
+
+Starting with Mathlib's polynomial definition, \textnormal{PrimBern.valuation\_two} in Lean checks primality, the residue and the exact exponent. The proof checks every generated integer by kernel reduction. The script \textnormal{verify966.py} reproduces both calculations.
+
+\paragraph{AI assistance.}
+OpenAI Codex found and verified the witness, wrote the Lean proofs and drafted this note.
+
+\small
+\begin{thebibliography}{3}\setlength{\itemsep}{1pt}
+\bibitem{L} Peter Luschny, OEIS \oeis{403966} and \oeis{403965}, December 2026.
+\bibitem{dlmf} NIST Digital Library of Mathematical Functions, \href{https://dlmf.nist.gov/24.4}{\S24.4} and \href{https://dlmf.nist.gov/24.10.E1}{Eq.~24.10.1}.
+\bibitem{K} M. Kaneko, \href{https://cs.uwaterloo.ca/journals/JIS/VOL3/KANEKO/AT-kaneko.pdf}{The Akiyama--Tanigawa algorithm for Bernoulli numbers}, \emph{J. Integer Seq.} \textbf{3} (2000), Article 00.2.9.
+\end{thebibliography}
+\end{document}

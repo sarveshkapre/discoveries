@@ -4,6 +4,11 @@ Dates follow the public contribution records. Pull-request opening and merge dat
 
 ## 2026-12-26
 
+- [Off-centre regular polygons carried by chords of a regular polygon](<records/regular-polygons.md>) · Written proof with six finite classifications checked in Lean
+- [Bounded and logarithmic errors in greedy sequences avoiding sums](<records/greedy-sums.md>) · Written proof with Lean checks of the sharp bounds, automaticity and explicit examples
+- [Three multiplicities for squares on the chords of a regular polygon](<records/square-lengths.md>) · Written proof with a Lean classification after geometric reduction
+- [Equilateral triangles on integer spheres up to cubic symmetry](<records/lattice-triangles.md>) · Written proof with independent enumeration through n = 5,000
+- [A square divisor of a primorial-weighted Bernoulli sum](<records/bernoulli-square.md>) · Lean proof from the rational definition and an independent modular check
 - [Closing the path at no extra cost: Optimal online secret sharing on P6 and C7](<records/online-path-cycle.md>) · Lean checks the common dealer and both optima. The equality case has a written proof and separate rational certificates. Near equality is a written deduction. No formula for longer cycles is claimed.
 - [Divisibility thresholds for colored binary partitions](<records/binary-partition-thresholds.md>) · Author review and comparison with Żmija (2023) remain pending. No priority claim is made. Some finite Lean checks use native evaluation. The finite test does not give a closed classification for all powers.
 

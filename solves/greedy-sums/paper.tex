@@ -1,0 +1,299 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=1.08in,top=1.02in,bottom=1.08in,headheight=15pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,fancyhdr,xcolor}
+\definecolor{ink}{HTML}{183E54}
+\usepackage[colorlinks=true,urlcolor=ink,linkcolor=ink,citecolor=ink]{hyperref}
+\hypersetup{pdfauthor={Sarvesh Kapre},pdftitle={Bounded and logarithmic errors in greedy sequences avoiding sums}}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\color{ink}Greedy sums at fixed positions}
+\fancyhead[R]{\small\color{ink}Combinatorics on words}
+\fancyfoot[L]{\footnotesize\color{ink}PREPRINT 1 \quad 26 December 2026}
+\fancyfoot[R]{\small\thepage}
+\renewcommand{\headrulewidth}{0.3pt}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{prop}[theorem]{Proposition}
+\newtheorem{cor}[theorem]{Corollary}
+\newcommand{\fl}[1]{\left\lfloor #1\right\rfloor}
+\newcommand{\ceil}[1]{\left\lceil #1\right\rceil}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\R}{\mathbb R}
+\newcommand{\N}{\mathbb N}
+\newcommand{\doi}[1]{\href{https://doi.org/#1}{\textnormal{#1}}}
+\newcommand{\oeis}[1]{\href{https://oeis.org/A#1}{A#1}}
+\setlength{\parskip}{2pt}
+\widowpenalty=10000\clubpenalty=10000
+\setlength{\emergencystretch}{1.8em}
+\raggedbottom
+\begin{document}
+\thispagestyle{plain}
+\begin{center}
+{\small\color{ink} \MakeUppercase{Combinatorics on words} \quad / \quad PREPRINT 1}\\[12pt]
+{\LARGE\bfseries Bounded and logarithmic errors in\\[3pt] greedy sequences avoiding sums}\\[11pt]
+{\large Sarvesh Kapre}\\[4pt]
+{\small 26 December 2026}
+\end{center}
+
+\begin{abstract}
+Choose positive integers in increasing order, skipping the sums of terms at fixed relative positions. For two positions a distance $d$ apart, the largest deficit from the sequence $1,2,4,5,7,8,\ldots$ is exactly $\lfloor d/2\rfloor$. The deficit is a $2$-automatic sequence. The argument shifts the trial index in a discrete maximum by $d$ and compares two overlapping intervals. It gives a sharp bound for every arithmetic progression of positions, including progressions in a single residue class. For an arbitrary list of $s\ge3$ positions we give a finite test for bounded error. In the unbounded case the test computes both extreme logarithmic growth rates. At positions $0,1,3$ the rates are $\pm 1/4$ in base three.
+\end{abstract}
+
+\section{The first skipped integer}
+
+Consider the rule that skips every sum $a(k)+a(k+4)$. The first five terms have to be $1,2,3,4,5$. The next candidate, $6$, is already the sum $1+5$. The next sum is $2+7=9$. Continuing in this way gives
+\[
+\begin{array}{c|rrrrrrrrrrrr}
+n     &1&2&3&4&5&6&7&8&9&10&11&12\\
+\hline
+a(n)  &1&2&3&4&5&7&8&10&12&13&15&16\\
+\end{array}
+\]
+At the fifth term the sequence is two units behind the nonmultiples of three. Can it ever fall further behind?
+
+Let $U=(u_1,\ldots,u_s)$ be a list of nonnegative integer offsets with $s\ge2$, minimum $0$ and maximum $b$. Repetitions are allowed. Starting at $1$, take the least integer larger than the last term that is not a value of
+\[
+ f(k)=\sum_{i=1}^s a(k+u_i), \qquad k\ge1,
+\]
+formed from the terms already taken. Write
+\[
+ P=\sum_i u_i,\qquad D(k)=f(k)-(s+1)k,\qquad
+ \Delta(n)=n+\fl{\frac{n-1}{s}}-a(n).
+\]
+Here the reference sequence for $\Delta$ lists the positive integers not divisible by $s+1$.
+
+\begin{theorem}\label{thm:progression}
+Let $U=(0,d,\ldots,(s-1)d)$ with $d\ge1$. For all $k,n\ge1$,
+\[
+ 0\le D(k)\le P-1,\qquad
+ 0\le \Delta(n)\le \fl{\frac{P+s-2}{s}}.
+\]
+The second upper bound is attained at $n=P+s-1$. The sequence $\Delta$ is $s$-automatic. In particular, for two summands its maximum is $\lfloor d/2\rfloor$.
+\end{theorem}
+
+Thanh proved the density $s/(s+1)$ and an $O(\log n)$ error for nonnegative coefficients \cite[Thm.~2.9]{Thanh}. His complete-residue argument gives bounds when the $u_i$ run through the residues modulo $s$. For pairs this covers odd $d$. Theorems 2.21 and 2.22 of \cite{Thanh} treat multiples of four through $32$ and twice an odd integer, respectively. The first uncovered jump is $36$. One window of $2d$ terms controls all later windows.
+
+For $d=1$, Sardesai \cite{Sardesai} determines the equality intervals in the consecutive-sum problem. We ask here what happens when the positions are spread out. Theorem~\ref{thm:progression} answers Conjecture 1.21 and the pair question in Conjectures 1.24 and 2.20(a) of \cite{Thanh}, the latter also posed in \cite[\S4]{II}. It also gives a counterexample to Conjecture 2.20(b). For $U=(0,3,6)$ the three positions coincide modulo three, yet $D$ is bounded. Replace $6$ by $1$ and the behavior changes completely.
+
+\begin{theorem}\label{thm:test}
+For any fixed $U$ with $s\ge3$ one can compute a nonnegative rational $\lambda$ such that
+\[
+  \limsup_{n\to\infty}\frac{D(n)}{\log_s n}=\lambda,\qquad
+  \liminf_{n\to\infty}\frac{D(n)}{\log_s n}=-\lambda .
+\]
+If $\lambda=0$, then $D$ is bounded and its exact minimum and maximum are computable. Hence one can decide whether $\Delta(n)\ge0$ for every $n$. For $U=(0,1,3)$ one has $\lambda=1/4$.
+\end{theorem}
+
+\section{A pair of inverse counting functions}
+
+Set $H(n)=a(n)-n$ for $n\ge1$ and $H(0)=0$. Every skipped integer is a sum. Conversely, $f(k)>a(k+b)$, so all its summands are available before it can be taken. The values $f(k)$ increase strictly, and in fact $f(k+1)-f(k)\ge s$. Thus $f(k)$ is the $k$th skipped integer and $H$ counts the skipped integers below $a(n)$. There are exactly
+\begin{equation}\label{eq:rank}
+ T(k)=f(k)-k=(s-1)k+P+\sum_i H(k+u_i)=sk+D(k)
+\end{equation}
+retained integers below $f(k)$. In particular
+\begin{equation}\label{eq:inverse}
+ k\le H(n)\quad\Longleftrightarrow\quad T(k)<n
+ \qquad(k\ge1,\ n\ge0).
+\end{equation}
+The first sum is $s+P$, since it exceeds $b+1$. We have $T(1)=s+P-1$, the increments of $H$ are $0$ or $1$, and the gaps of $T$ lie between $s-1$ and $2s-1$.
+
+Write $S(n)=\sum_{i=1}^n H(i)$ and $Q(k)=\sum_{i=1}^k T(i)$, with empty sums zero. Counting the pairs $(i,j)$ with $T(j)<i\le n$ gives
+\begin{equation}\label{eq:area}
+ S(n)=\sum_{j\ge1}\max(0,n-T(j))=\max_{k\ge0}\{nk-Q(k)\}.
+\end{equation}
+The maximum is attained at $k=H(n)$. This remains true if $T(H(n)+1)=n$, when there is a tie.
+
+\section{The window comparison}
+
+Throughout this section $u_i=(i-1)d$. Summing \eqref{eq:rank} over $k+1,\ldots,k+d$ joins $s$ adjacent blocks into a single interval. Explicitly,
+\begin{equation}\label{eq:bridge}
+ Q(k+d)-Q(k)=(s-1)\left(dk+\frac{d(d+1)}2\right)+dP+S(k+sd)-S(k).
+\end{equation}
+This is why the shift in the maximizing index will be $d$, even when all the positions are divisible by $s$. Define
+\[
+ B(n)=S(n+sd)-S(n)-dn,\qquad
+ C=sd^2-(s-1)\frac{d(d+1)}2-dP .
+\]
+\begin{lemma}\label{lem:trap}
+For every $n\ge0$ one has $C-B(0)\le B(n)\le B(0)$.
+\end{lemma}
+\begin{proof}
+Put $F(n,k)=nk-Q(k)$. Equation \eqref{eq:bridge} reads
+\[
+ F(n+sd,k+d)-F(n,k)-dn=C-B(k).
+\]
+Choose $k=H(n)$ to maximize the second term. Maximizing the first one can only enlarge the difference. Hence $B(n)\ge C-B(H(n))$. At $n=0$ this gives the initial lower bound.
+
+Now take $n>0$ and suppose the result holds at smaller indices. Since $T(j)\ge j$, we have $H(n)<n$ and the lower bound follows. If $H(n+sd)=k+d$ for some $k\ge0$, this choice maximizes the first term and gives $B(n)\le C-B(k)$. Here $T(k+d)\ge k+sd$, since $T(j)\ge j+P$ and $P\ge(s-1)d$. By \eqref{eq:inverse}, $k<n$. This proves the upper bound in this case. Otherwise $H(n+sd)<d$ and
+\[
+ B(n)-B(n-1)=H(n+sd)-H(n)-d<0 .
+\]
+This completes the induction.
+\end{proof}
+
+\subsection{Three or more summands}
+For $s\ge3$, $P=ds(s-1)/2\ge sd$. The first window is entirely zero. Group the entries of $B(k-1)$ according to where they lie in their respective blocks of length $d$. Monotonicity gives
+\[
+ 0\ge B(k-1)\ge d\left(\sum_i H(k+u_i)-k+1\right)=d(D(k)-P+1).
+\]
+Thus $T(k)<sk+P$. Putting $k=H(n)+1$ in \eqref{eq:inverse} now yields
+\begin{equation}\label{eq:low}
+ n+1\le sH(n)+s+P,\qquad H(n)\ge \fl{\frac{n-P}{s}} .
+\end{equation}
+Sum the first inequality over $n=k+u_i$ to get $D(k)\ge P/s-(s-1)$. This is nonnegative for $d\ge2$. For $d=1$ use the second inequality instead. The sum of $\lfloor(k+i-P)/s\rfloor$ for $0\le i<s$ is exactly $k-P$.
+
+\subsection{Two summands}
+Now $P=d$ and $C=d(d-1)/2$. The first window can have positive entries in its second half. We use both ends of the comparison.
+
+Since $H(d+1)=0$ and $H$ has steps at most one, $H(d+j)\le j-1$ for $j\ge1$. Thus $B(0)\le C$ and Lemma~\ref{lem:trap} gives $B(n)\ge0$. On the other hand,
+\[
+ B(k-1)=\sum_{t=0}^{d-1}\big(H(k+t)+H(k+d+t)-k+1\big)\le d D(k)
+\]
+by bounding each of the two increments over $t$ by $t$. Hence $D(k)\ge0$.
+
+For the other direction we need a better estimate of $B(0)$. For $1\le j\le d$ we have $T(j)\le d+2j-1$, so $H(d+j)\ge\lfloor j/2\rfloor$. Apply this lower bound with $r=H(d+j)\le j-1$ in place of $j$. If $r>0$, then
+\[
+ d+r+\lfloor r/2\rfloor\le T(r)<d+j,\qquad
+ r\le\fl{\frac{2j-1}{3}}.
+\]
+The bound on $r$ also holds for $r=0$. Consequently
+\begin{equation}\label{eq:strict}
+ B(0)\le \sum_{t=0}^{d-1}\fl{\frac{2t+1}{3}}
+       < d+2\sum_{t=0}^{d-1}\fl{\frac{t}{3}} .
+\end{equation}
+Indeed, the differences of the two floor expressions, the second taken twice, repeat $0,1,1$.
+
+For $k\le d+1$, $H(k)=0$ and $H(k+d)\le k-1$, so $D(k)\le d-1$. For $k\ge d+1$, $H(k+t)-H(k)\ge\lfloor t/3\rfloor$. This follows from \eqref{eq:inverse} because successive cuts are at most three apart and $T(1)=d+1$. Apply this at both $k$ and $k+d$. If $D(k)\ge d$, the sum for $B(k-1)$ would give
+\[
+ B(k-1)\ge d+2\sum_{t=0}^{d-1}\fl{\frac{t}{3}}>B(0),
+\]
+contrary to Lemma~\ref{lem:trap}.
+
+\subsection{The sharp deficit}
+In both cases we have $sk\le T(k)<sk+P$. By inversion,
+\[
+ \fl{\frac{n-P}{s}}\le H(n)\le\fl{\frac{n-1}{s}}.
+\]
+The difference of the floors is at most $\lceil(P-1)/s\rceil$. At $n=s+P-1$ there have been no skips, so equality is attained.
+
+\subsection{Reading the index in base \texorpdfstring{$s$}{s}}
+A sequence is $s$-automatic if a finite automaton reading the base-$s$ expansion of the index from left to right can output its value. It is worth specifying the input here. Thanh's Theorem 1.9 \cite{Thanh} concerns membership in the greedy set. Here we compute the deficit at a given \emph{index}.
+
+Put $E(n)=n-sH(n)$. For $n\ge1$ we have $1\le E(n)\le P+s-1$ and $\Delta(n)=\lfloor(E(n)-1)/s\rfloor$. Store the word of $E$-values at indices $n-R$ through $n+R$, where $R=3(P+b+s+1)$. Keep separate states for $0\le n<R$, with output zero at the sentinel $0$. There are only finitely many states.
+
+For a digit $v$ and $|t|\le R$, let $y=sn+v+t$. The possible values of $H(y)=n+r$ satisfy
+\[
+ \fl{\frac{v+t-P}{s}}\le r\le\fl{\frac{v+t-1}{s}} .
+\]
+When $n\ge R$, all these candidates are positive and $|r+u_i|\le R$. For $j=n+r$, \eqref{eq:rank} gives
+\[
+ sT(j)=s^2j+(s+1)P-\sum_i E(j+u_i).
+\]
+In testing $T(j)<y$ the term $s^2n$ cancels. The largest successful $r$ therefore depends only on the stored word, $v$ and $t$. It gives $E(y)=v+t-sr$. This constructs the next word, finishing the proof of Theorem~\ref{thm:progression}.
+
+\section{Arbitrary positions}
+
+We prove Theorem~\ref{thm:test}. The offsets need no longer be equally spaced. Take $s\ge3$ and $R=\max(1,2b)$. A positive index $n$ has children
+\begin{equation}\label{eq:children}
+ m=T(n)+1+h,\qquad 0\le h<T(n+1)-T(n).
+\end{equation}
+They are precisely the indices with $H(m)=n$. All indices from $1$ through $T(1)$ are roots, and every other index has a unique parent strictly smaller than itself.
+
+\subsection{A finite word gives the children}
+
+Write $w(n)=(w_0,\ldots,w_{R-1})$ with $w_j=H(n+j+1)-H(n+j)$. Each letter is zero or one. From $w(n)$ we can read
+\[
+ g_j=T(n+j+1)-T(n+j)=s-1+\sum_i w_{j+u_i},
+ \qquad 0\le j<R-b.
+\]
+In the string
+\begin{equation}\label{eq:word}
+ 0^{g_0-1}1\;0^{g_1-1}1\;\cdots\;0^{g_{R-b-1}-1}1\;0
+\end{equation}
+start at offset $h$ (counting from zero) and take $R$ letters. This is the child's word $v=w(m)$, since $H$ increases by one exactly as an index crosses a cut. The last extra zero is legitimate because every gap is at least two. The length after deleting $h\le g_0-1$ letters is at least $2(R-b)$, which suffices.
+
+Writing $V(t)=v_0+\cdots+v_{t-1}$, we have $H(m+t)=n+V(t)$ for $0\le t\le R$. Substitute into \eqref{eq:rank} at $m$ to obtain
+\begin{equation}\label{eq:flip}
+ D(m)=e-D(n),\qquad e=P-1-h+\sum_i V(u_i).
+\end{equation}
+Thus the words alone determine the directed graph of children and the integer $e$ on each edge. The starting words and values come from a finite prefix ending at $T(1)+R$. Every path from a root is realized, since each edge prescribes an allowed child at \emph{every} occurrence of the source word. This last point is essential when we repeat a cycle.
+
+\subsection{Alternating sums around cycles}
+
+Replace each word by two copies with signs $\sigma=1,-1$. Start at sign $1$. An edge from $w$ to $v$ now leads from $(w,\sigma)$ to $(v,-\sigma)$ with weight $-\sigma e$. By \eqref{eq:flip} the new weight is the change in $\sigma D$. Discard vertices unreachable from the starting words.
+
+Take $\lambda$ to be the maximum absolute mean weight of a simple directed cycle. This is a finite calculation. There is at least one cycle, since each word has a child. A path of length $\ell$ can be decomposed by removing simple cycles until a simple path remains. Hence
+\[
+ |D(n)|\le\lambda\ell+O_U(1)
+\]
+at depth $\ell$. If $\lambda=0$, deletion of cycles preserves the endpoint and the signed value exactly. Enumeration of simple paths from the roots then gives the entire range. If $\lambda>0$, follow a path to a maximizing cycle and repeat the cycle. The sign returns to its starting value on each circuit. The extreme rate in the opposite direction occurs one edge later by \eqref{eq:flip}.
+
+It remains to relate the path length to the index. On any path the index at depth $j$ is at least $2^j$, by \eqref{eq:rank}. Equation \eqref{eq:children} and the path bound give $m=sn+O_U(j+1)$ for the next index. Hence the difference of $\log_s m-\log_s n$ from $1$ is $O_U((j+1)2^{-j})$. These errors sum to a bounded quantity uniformly over paths. Therefore $\ell=\log_s n+O_U(1)$, which gives the stated limits.
+
+Finally, $D(k)\ge0$ for all $k$ is equivalent to $\Delta(n)\ge0$ for all $n$ by inversion. In detail, $T(k)\ge sk$ implies $sH(n)\le n-1$ for positive $n$. If $T(k)<sk$, choose $n=T(k)+1$, where $H(n)=k$ and $n\le sk$. The test thus decides the pointwise upper bound as well.
+
+\section{The three offsets 0, 1 and 3}
+
+Thanh's Example 2.19 gives an index where the pointwise upper bound fails. The following four edges explain why the failure can be arbitrarily large. In this example $P=4$, $R=6$. Starting at $n=4$ we have $w=001010$ and $D=1$. The edge labels below are $(h,e)$.
+\[
+ \mathrm{001010}\xrightarrow{(0,4)}\mathrm{010001}
+ \xrightarrow{(0,4)}\mathrm{001001}
+ \xrightarrow{(1,4)}\mathrm{100100}
+ \xrightarrow{(1,3)}\mathrm{001010}.
+\]
+For instance the first word gives $g_0,g_1,g_2=2,4,3$.
+The first six letters of \eqref{eq:word} are $\mathrm{010001}$, so $V(1)=0$ and $V(3)=1$. This gives $e=4$. One circuit carries $D$ through
+\[
+ D,\quad 4-D,\quad D,\quad 4-D,\quad D-1.
+\]
+The resulting two families of indices have errors $1-i$ and $3+i$ after $i$ circuits and one further edge for the second family. Hence $\lambda\ge1/4$.
+
+\begin{table}[ht]
+\centering
+\small
+\begin{tabular}{@{}crr@{\qquad\quad}crr@{\qquad\quad}crr@{}}
+\toprule
+$w$ & $p$ & $q$ & $w$ & $p$ & $q$ & $w$ & $p$ & $q$\\
+\midrule
+\textnormal{000001} & 0 & 0 & \textnormal{001010} & 19 & 4 & \textnormal{100100} & 17 & 6 \\
+\textnormal{000010} & 0 & 0 & \textnormal{010001} & 19 & 4 & \textnormal{100101} & 15 & 6 \\
+\textnormal{000100} & 19 & 2 & \textnormal{010010} & 17 & 6 & \textnormal{101000} & 19 & 2 \\
+\textnormal{000101} & 17 & 4 & \textnormal{010100} & 15 & 8 & \textnormal{101001} & 19 & 4 \\
+\textnormal{001000} & 21 & 0 & \textnormal{010101} & 0 & 0 & \textnormal{101010} & 0 & 0 \\
+\textnormal{001001} & 19 & 2 & \textnormal{100010} & 19 & 4 &   &    &    \\
+\bottomrule
+\end{tabular}
+\caption{Potentials for the two signs of the error. Each word records six forward increments of $H$.}
+\label{tab:potential}
+\end{table}
+
+For the upper bound, Table~\ref{tab:potential} contains the six root words and is closed under \eqref{eq:word}. On every edge from $w$ to $v$ of label $(h,e)$,
+\[
+ q(w)+4e\le1+p(v),\qquad p(w)-4e\le1+q(v).
+\]
+These finite checks can be made directly using \eqref{eq:word} and \eqref{eq:flip}. They are also checked by the Lean kernel. Induction starting at the roots gives
+\[
+ 4D\le\ell+12+p(w),\qquad -4D\le\ell+12+q(w).
+\]
+This proves $\lambda\le1/4$, completing Theorem~\ref{thm:test}.
+
+The three-term rule with offsets $0,3,6$ has $1\le D\le8$ by \eqref{eq:low} and the window comparison. Neither triple fills the residue classes modulo three. Their different growth rates show why the residue test alone misses part of the distinction.
+
+\section{Verification and scope}
+
+The companion Lean 4.33.1 development starts from the greedy rule, including the minimality of each choice. The main statements are as follows.
+
+\begin{itemize}
+\item \textnormal{universal} in \textnormal{JumpAudit} proves the pair inequalities, sharpness, uniqueness and binary automaticity. The formal state uses the smaller radius $2d+2$.
+\item \textnormal{Progression.all\_progressions} proves the inequalities, sharpness and uniqueness for $s\ge3$. The statement \textnormal{Progression.three\_six} isolates the counterexample to the prediction of unbounded error.
+\item \textnormal{ThreeOffsets.logarithmic} verifies the finite table, upper bounds at an integer scale $k$ with $3^k\le3n$ and $n\le3^{k+3}$, and the two witness families at indices at most $3^{4i+3}$ and $3^{4i+4}$. These inequalities imply the two limits by taking logarithms. The limit passage, the general graph criterion and the automaticity argument for $s\ge3$ are given here in ordinary mathematics.
+\end{itemize}
+
+\paragraph{AI assistance.}
+OpenAI Codex identified the questions in Thanh's work, developed the arguments, wrote the Lean proofs and test programs, and drafted the text. The formal checks apply to the statements identified above.
+
+\begin{thebibliography}{9}
+\bibitem{Thanh} Ho\`ang Xu\^an Thanh, \emph{Greedy Sequences Avoiding Linear Expressions. Results, Proofs, Data and Open Problems}, version of 19 December 2026, Chapters 1--2. \doi{10.5281/zenodo.25410610}.
+\bibitem{II} Ho\`ang Xu\^an Thanh, \emph{Greedy Sequences Avoiding Linear Expressions, Part II}, 12 December 2026, \S4. \doi{10.5281/zenodo.25130320}.
+\bibitem{Sardesai} K. Sardesai, \emph{Equality intervals for greedy sequences avoiding consecutive sums}, preprint, 2026. \href{https://hexagonmath.org/2612.02505v1}{Hexagon 2612.02505v1}.
+\end{thebibliography}
+\end{document}

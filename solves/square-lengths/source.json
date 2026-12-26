@@ -1,0 +1,31 @@
+{
+  "slug": "square-lengths",
+  "title": "Three multiplicities for squares on the chords of a regular polygon",
+  "records": [
+    "square-lengths"
+  ],
+  "author": "Sarvesh Kapre",
+  "source": "https://oeis.org/A402844",
+  "source_date": "2026-11",
+  "source_credit": "P. T. Giavarina dos Santos, OEIS A402844",
+  "verification": "The normalized angle list, the integer case analysis and the arithmetic count are checked in Lean. SquareLengths.lean verifies that each exceptional tuple has a unique smaller basic interval and that the interval determines its tuple. The geometric equivalence, the cyclotomic reduction to two cases and the symmetry multiplicities are supplied by the paper.",
+  "paper": {
+    "title": "Three multiplicities for squares on the chords of a regular polygon",
+    "date": "2026-12-26",
+    "sha256": "e9c3c12204625d76030c70e25ec0f210708eee2cf331bd8845d6edb46a076207",
+    "pages": 5,
+    "version": "v1",
+    "license": "CC-BY-4.0"
+  },
+  "site_pending": true,
+  "software_license": "Apache-2.0",
+  "archive_sha256": "c2341e9ac2b2eaf0c4bf449761c985517fda0a6bc21d311c33e4e7784a9cb637",
+  "lean": "4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "targets": [
+    "SquareCount",
+    "SquareGrid",
+    "SquareLengths",
+    "SquareTypes"
+  ]
+}

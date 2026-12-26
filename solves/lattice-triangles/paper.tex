@@ -1,0 +1,201 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=1.08in,top=1.02in,bottom=1.08in,headheight=15pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,fancyhdr,xcolor}
+\definecolor{ink}{HTML}{183E54}
+\usepackage[colorlinks=true,urlcolor=ink,linkcolor=ink,citecolor=ink]{hyperref}
+\hypersetup{pdfauthor={Sarvesh Kapre},pdftitle={Equilateral triangles on integer spheres up to cubic symmetry}}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\color{ink}Centred lattice triangles}
+\fancyhead[R]{\small\color{ink}Lattice geometry}
+\fancyfoot[L]{\footnotesize\color{ink}PREPRINT 1 \quad 26 December 2026}
+\fancyfoot[R]{\small\thepage}
+\renewcommand{\headrulewidth}{0.3pt}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{prop}[theorem]{Proposition}
+\newtheorem{cor}[theorem]{Corollary}
+\newcommand{\fl}[1]{\left\lfloor #1\right\rfloor}
+\newcommand{\ceil}[1]{\left\lceil #1\right\rceil}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\R}{\mathbb R}
+\newcommand{\N}{\mathbb N}
+\newcommand{\doi}[1]{\href{https://doi.org/#1}{\textnormal{#1}}}
+\newcommand{\oeis}[1]{\href{https://oeis.org/A#1}{A#1}}
+\setlength{\parskip}{2pt}
+\widowpenalty=10000\clubpenalty=10000
+\setlength{\emergencystretch}{1.8em}
+\raggedbottom
+\begin{document}
+\thispagestyle{plain}
+\begin{center}
+{\small\color{ink} \MakeUppercase{Lattice geometry} \quad / \quad PREPRINT 1}\\[12pt]
+{\LARGE\bfseries Equilateral triangles on integer spheres\\[3pt] up to cubic symmetry}\\[11pt]
+{\large Sarvesh Kapre}\\[4pt]
+{\small 26 December 2026}
+\end{center}
+
+\begin{abstract}
+How many equilateral triangles centred at the origin have vertices in $\Z^3$ at squared distance $2n$? We give a divisor formula for unordered triangles, evaluate its primitive part, and count the orbits under all signed coordinate permutations. The last count has just two corrections. The four planes perpendicular to body diagonals contribute at every represented norm. The other correction is supported on squares and three times squares. We also give the first two terms in the summatory formulas. The argument uses the index of a rotation lattice and the classical count of primitive normals.
+\end{abstract}
+
+\section{A symmetry correction}
+At $n=9$ there are $32$ triangles, of which eight lie in planes perpendicular to the body diagonals of a cube. The other $24$ come from the twelve planes with normal of type $(1,1,5)$. In each of those planes a reflection preserves the triangle. In all there are just two orbits. At $n=25$ there are $56$ triangles and again two orbits, but now one orbit has the full size $48$.
+
+Write $A(n)$ for the number of sets
+\[
+ \{u,v,w\}\subset\Z^3,\qquad u+v+w=0,\qquad
+ |u|^2=|v|^2=|w|^2=2n,\qquad n\ge1,
+\]
+and $O(n)$ for their number up to signed coordinate permutations. Both counts treat the vertices as unlabelled. The action fixes the centre. We allow reflections. Elgamal \cite{oeis} proposed a support criterion and a squarefree formula for $A(n)$ and observed the factor eight.
+
+Use the real nonprincipal character $\chi$ modulo $3$, so $\chi(3)=0$ and $\chi(2)=-1$. Set
+\[
+ h(m)=\sum_{a\mid m}\chi(a),\qquad
+ g(d)=d\prod_{p\mid d}\left(1-\frac{\chi(p)}p\right),\qquad
+ D(n)=\{d>0:d\text{ odd},\ d^2\mid n\}.
+\]
+For odd $d$ put $\Gamma(d)=0$ if some prime divisor is $5$ or $7$ modulo $8$. Otherwise put $\Gamma(d)=2^{\omega(3d)-1}$, where $\omega$ counts distinct prime divisors. In particular $\Gamma(1)=1$. Let $I(n)$ be $1$ if $n$ is a square or three times a square, and $0$ otherwise.
+\begin{theorem}\label{main}
+For every positive integer $n$,
+\begin{align}
+ A(n)&=8\sum_{d\in D(n)}g(d)h(n/d^2),\label{all}\\
+ 48O(n)&=A(n)+16h(n)+24 I(n)\sum_{d\in D(n)}\Gamma(d).\label{orb}
+\end{align}
+\end{theorem}
+The classical Eisenstein norm formula gives $6h(n)$ representations by $x^2+xy+y^2$ \cite[(3)]{hirsch}. In particular $h(n)>0$ precisely when every prime $2\bmod 3$ occurs to an even exponent. This condition is unchanged on removing a square. Equation \eqref{all} proves the support assertion, the observed divisibility, and the squarefree prediction $A(n)=8h(n)$. The support also follows from the known characterization of integer equilateral triangles \cite{ion,ch}. Indeed the side length is $\sqrt{6n}$ and $3$ is an Eisenstein norm. Conversely a representation of $n$ gives a triangle by cyclically permuting $(x,y,-x-y)$.
+
+The parametrizations of Ionascu and of Chandler and Ionascu \cite{ion,ch} describe the integer triangles through a given vertex. Our starting point is a lattice centred at the origin. Its index gives the scale directly. We include the details to distinguish the count in a single plane from the contribution of its stabilizer.
+
+\section{The lattice in a plane}
+An ordering of the vertices gives $u\cdot v=-n$ and $|u\times v|^2=3n^2$. Divide the oriented normal $u\times v$ by the gcd of its coordinates to obtain $m$. Thus $|m|^2=3d^2$ for a positive rational $d$. The denominator in lowest terms has square dividing $3$, so $d$ is integral. If $d$ were even, reduction modulo four would force all components of $m$ even. Reduction modulo eight now shows all three components are odd.
+
+Fix such a primitive $m$ and write $L=m^\perp\cap\Z^3$. On $m^\perp$ the map
+\[
+ R x=\frac{-x+(m\times x)/d}{2}
+\]
+is a rotation through $120^\circ$. Reversing $m$ exchanges $R$ and $R^2$. The three vertices with first vertex $x$ are $x,Rx,R^2x$, irrespective of which orientation we choose. They belong to $\Z^3$ precisely when $x$ belongs to
+\[
+ T_m=\{x\in L:m\times x\equiv0\pmod d\}.
+\]
+Indeed $R^2x=-x-Rx$. Once $d$ divides $m\times x$, the parity in $Rx$ is automatic. The components of $x$ sum to an even integer and $m\times x\equiv x\bmod 2$. This also gives $RT_m=T_m$.
+
+\begin{lemma}\label{lat}
+The lattice $T_m$ has a basis $b,Rb$ with $|b|^2=2d^2$. There are $2h(n/d^2)$ unordered triangles in this plane if $d^2\mid n$, and none otherwise.
+\end{lemma}
+\begin{proof}
+Choose $t\in\Z^3$ with $m\cdot t=1$. A basis of $L$ together with $t$ is a basis of $\Z^3$, so $L$ has area $\sqrt3 d$. Reduction modulo $d$ identifies $L/dL$ with the kernel of the dot product with $m$ on $(\Z/d\Z)^3$. To lift a residue, subtract a multiple of $dt$. The kernel has size $d^2$. Within it the cross product with $m$ vanishes precisely on the $d$ multiples of $m$, since
+\[
+ t\times(m\times x)=m(t\cdot x)-x,\qquad m\cdot m=3d^2.
+\]
+This gives $[L:T_m]=d$ and area $\sqrt3 d^2$.
+
+Take a shortest nonzero vector $b$ of $T_m$. Rounding both real coefficients in the basis $b,Rb$ leaves a remainder of length at most $\sqrt3\,|b|/2$. For a lattice point the remainder must vanish. The area is therefore $\sqrt3\,|b|^2/2$, which proves the length assertion. The norm form is $2d^2(x^2-xy+y^2)$. Each triangle contributes exactly three possible first vertices, giving the count by the Eisenstein norm formula.
+\end{proof}
+There are $8g(d)$ primitive signed, ordered normals of length $\sqrt3 d$ for odd $d$ \cite[(4)]{io}. Here the quadratic symbol $(-3/p)$ equals $\chi(p)$ for odd primes, including $3$. Opposite normals give one plane. Multiplication of the $4g(d)$ planes by the count in Lemma~\ref{lat} proves \eqref{all}.
+
+
+\section{Counting the fixed triangles}
+By the orbit counting lemma, $48O(n)$ is the sum, over all planes and all group elements preserving that plane, of the number of triangles they fix there. Each triangle spans a unique plane. In every plane the identity contributes its full count and central inversion contributes zero. If $m$ has three distinct absolute coordinates these are the whole plane stabilizer. No coordinate is zero.
+
+After sign changes and a permutation, every remaining plane has normal $m=(a,a,c)$ with $a,c>0$, $\gcd(a,c)=1$ and
+\[
+ 2a^2+c^2=3d^2.
+\]
+There are $\Gamma(d)$ such positive pairs \cite[(3)]{io}. Here is a direct way to see the count, including $d=1$. In the norm-Euclidean ring $\Z[\sqrt{-2}]$, a prime $5$ or $7\bmod 8$ is inert, so its presence would contradict primitivity. Euclidean division follows by rounding the two coefficients. For each split prime dividing $3d$, primitivity forces all its factors in $c+a\sqrt{-2}$ to come from just one of the two conjugate primes above it. The choices are independent. The units are $\pm1$ and neither coefficient can vanish. Passing to positive coefficients therefore divides the $2^{1+\omega(3d)}$ signed possibilities by four. This proves the assertion.
+
+Suppose first $a\ne c$. There are twelve planes per pair, from three choices of the exceptional coordinate and four sign choices up to simultaneous reversal. In one such plane the only elements left to consider are the swap $\tau$ of the first two coordinates and $-\tau$. On the plane each acts as a reflection. A triangle fixed as a set by a reflection has a unique fixed vertex. Conversely each allowed vertex on the axis determines a triangle since reflection interchanges the two rotations of that vertex.
+
+For $\tau$ the axis has primitive generator $(c,c,-2a)$, and for $-\tau$ it has primitive generator $(1,-1,0)$. In fact
+\[
+ m\times(c,c,-2a)=3d^2(-1,1,0),\qquad
+ m\times(1,-1,0)=(c,c,-2a).
+\]
+The first generator belongs to $T_m$. The second must be multiplied by $d$ to give a generator in $T_m$, since $\gcd(c,2a)=1$. The resulting squared lengths are $6d^2$ and $2d^2$. For $d^2\mid n$ exactly two vertices are fixed across the two axes when $I(n)=1$, and none otherwise. The correction is $24I(n)$ per pair.
+
+The case $a=c$ forces $a=c=d=1$. There are four planes. In the plane of $(1,1,1)$ the stabilizer consists of the six permutations and their negatives. The two $3$-cycles act by $R$ and $R^2$ and preserve all $2h(n)$ triangles. Their negatives preserve none. The three transpositions with their negatives have the axes just computed, contributing $6I(n)$ per plane. Combining these four planes with the preceding ones gives \eqref{orb}, since $\Gamma(1)=1$.
+
+\section{Primitive triangles}
+Call a triangle primitive if the gcd of its nine coordinates is one, and denote the corresponding counts by $A_0,O_0$. This condition is invariant under the group. It differs from primitivity of the normal, which we imposed in every plane.
+
+\begin{cor}\label{prim}
+The function $A_0/8$ is multiplicative and vanishes at all even arguments. For odd primes $p$, with $c=\chi(p)$, its local values are
+\[
+ \frac{A_0(p^{2k+1})}{8}=(1+c)p^k\quad(k\ge0),\qquad
+ \frac{A_0(p^{2k})}{8}=(p+c^2)p^{k-1}\quad(k\ge1).
+\]
+Furthermore, writing $\mu$ for the M\"obius function,
+\[
+ 48O_0(n)= A_0(n)
+  +16\sum_{r^2\mid n}\mu(r)h(n/r^2)
+  +24\sum_{\substack{d\in D(n)\\ n/d^2\in\{1,3\}}}\Gamma(d).
+\]
+\end{cor}
+\begin{proof}
+Removing the common divisor of all coordinates gives $A(n)=\sum_{r^2\mid n}A_0(n/r^2)$ and the same relation for $O$. In the sum for $A/8$ both functions are multiplicative, with the factor at $2$ for $g$ omitted. For odd $p$ the generating function at $p$ is
+\[
+ \left(1+\sum_{j\ge1}(p-c)p^{j-1}t^{2j}\right)
+ \frac1{(1-t)(1-ct)}
+ =\frac{1-ct^2}{(1-pt^2)(1-t)(1-ct)}.
+\]
+Multiplying by $1-t^2$ gives
+\[
+ 1+\frac{(1+c)t+(p+c^2)t^2}{1-pt^2}
+\]
+for $c=0,1,-1$. At $2$ the original series is $1/(1-t^2)$. These are the claimed local values. Inverting the analogous relation for orbits leaves just the scales $1$ and $3$ in the reflection term, since $I(k)=\sum_{r^2\mid k}[k/r^2\in\{1,3\}]$.
+\end{proof}
+
+\section{The mean count}
+The reflection correction is sparse. The rotations on the four exceptional planes contribute to the second term even after averaging. Let $L(s)=L(s,\chi)$, let $\gamma$ denote Euler's constant, and put
+\[
+ U(s)=\frac{1-2^{1-2s}}{(1+2^{-2s})L(2s)},\qquad
+ C=\frac{L(1)}{5L(2)},\qquad
+ B=C\left(3\gamma-1+\frac{L'(1)}{L(1)}+\frac{U'(1)}{U(1)}\right).
+\]
+\begin{prop}
+For $X\ge2$, with both sums over positive integers,
+\begin{align*}
+ \sum_{n\le X} A(n)&=8CX\log X+8BX+O(X^{3/4}\log X),\\
+ \sum_{n\le X} O(n)&=\tfrac16 CX\log X+
+ \left(\tfrac16 B+\tfrac13 L(1)\right)X+O(X^{3/4}\log X).
+\end{align*}
+\end{prop}
+\begin{proof}
+Set $b(d^2)=g(d)$ for odd $d$, and $b(m)=0$ elsewhere. The Dirichlet series of $b$ and $h$ are
+\[
+ G(s)=\zeta(2s-1)U(s),\qquad H(s)=\zeta(s)L(s)\qquad(\Re s>1).
+\]
+For $b$, expand $g(d)=\sum_{er=d}\mu(e)\chi(e)r$ and sum the odd integers $r\le\sqrt X/e$. Their sum is $X/(4e^2)+O(\sqrt X/e)$ for $e\le\sqrt X$. Extending the main sum to all odd $e$ gives
+\[
+ \sum_{m\le X} b(m)=\beta X+O(\sqrt X\log(2X)),\qquad
+ \beta=U(1)/2=1/(5L(2)).
+\]
+For $h$ the divisor hyperbola split at $\sqrt X$, using the bounded partial sums of $\chi$, gives $\sum_{m\le X}h(m)=\eta X+O(\sqrt X)$ with $\eta=L(1)$.
+
+For clarity, if $f=b,h$, write $a_f$ for its mean and $c_f$ for the constant term at $s=1$ of its Dirichlet series. Partial summation gives
+\[
+ \sum_{m\le Y}\frac{f(m)}m=a_f\log Y+c_f+O(Y^{-1/2}\log(2Y)).
+\]
+Indeed the contribution of the summatory error $E(t)$ to $c_f$ is $\int_1^\infty E(t)t^{-2}\,dt$ in addition to $a_f$. The displayed series give $c_b=2\gamma\beta+U'(1)/2$ and $c_h=\gamma\eta+L'(1)$. Split the convolution of $b$ with $h$ at $Y=\sqrt X$. The two ranges contribute
+\[
+ \eta X\sum_{m\le Y}b(m)/m+\beta X\sum_{m\le Y}h(m)/m
+\]
+up to $O(X^{3/4}\log X)$, since each sum of $f(m)/\sqrt m$ up to $Y$ is $O(\sqrt Y)$. Subtracting the overlap removes $\beta\eta X$ to the same accuracy. This gives the stated $C$ and $B$.
+
+Finally the sum of the reflection terms in \eqref{orb} is $O(\sqrt X\log^2(2X))$, by summing $\sqrt X\,\Gamma(d)/d$ up to $\sqrt X$ and bounding $\Gamma(d)$ by the number of divisors of $d$. The rotation term has sum $16\eta X+O(\sqrt X)$. Substitution proves the second estimate.
+\end{proof}
+
+\paragraph{Computational check.}
+The program \textnormal{sphere.cpp} lists the integer vectors on each sphere. It pairs vectors with dot product $-n$, forms the third by subtraction from zero and compares all $48$ images after sorting the vertices. For $1\le n\le5000$ it finds $67\,536$ sets, $2\,524$ orbits and $1\,572$ primitive orbits. It checks the counts at every $n$ and separately by normal length before taking orbits. The proofs above are independent of this calculation.
+
+\paragraph{AI assistance.}
+OpenAI Codex developed the arguments, wrote the checks and drafted the text.
+
+\small
+\begin{thebibliography}{9}\setlength{\itemsep}{2pt}
+\bibitem{ch} R. Chandler and E. J. Ionascu, \href{https://arxiv.org/abs/0710.0708}{A characterization of all equilateral triangles in $\Z^3$}, \emph{Integers} \textbf{8} (2008), A19.
+\bibitem{oeis} M. Elgamal, OEIS \oeis{401850}, November 2026.
+\bibitem{hirsch} M. D. Hirschhorn, \href{https://web.maths.unsw.edu.au/~mikeh/webpapers/paper54.pdf}{Three classical results on representations of a number}, equation (3).
+\bibitem{ion} E. J. Ionascu, \href{https://cs.uwaterloo.ca/journals/JIS/VOL10/Ionascu/ionascu2.html}{A parametrization of equilateral triangles having integer coordinates}, \emph{J. Integer Seq.} \textbf{10} (2007), Article 07.6.7.
+\bibitem{io} E. J. Ionascu and R. A. Obando, \href{https://math.colgate.edu/~integers/a9self/a9self.pdf}{Cubes in $\{0,1,\ldots,N\}^3$}, \emph{Integers} \textbf{12A} (2012), A9, equations (3)--(4).
+\end{thebibliography}
+\end{document}
