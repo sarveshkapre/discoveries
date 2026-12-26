@@ -1,0 +1,80 @@
+version: "v0.4"
+project:
+  name: "Alternating digraph connectivity and the bipartite incidence graph"
+  description: "For each directed adjacency matrix of order at least two, connectivity of its bipartite incidence graph is equivalent to strong connectivity of both common-neighbor relations. The corresponding counts agree."
+  authors:
+    - "Sarvesh Kapre"
+  responsible_maintainers:
+    - "Sarvesh Kapre"
+  license: "Apache-2.0"
+sources:
+  -
+    title: "OEIS A005333"
+    id: "https://oeis.org/A005333"
+    relationship: "formalizes"
+    authors:
+      - "Lorenzo Sauras Altuzarra"
+    type: "other"
+  -
+    title: "Common-neighbor relation products, Section 2"
+    id: "https://doi.org/10.1016/j.dam.2018.12.023"
+    relationship: "background"
+    authors:
+      - "Broere"
+      - "Imrich"
+      - "Kalinowski"
+      - "Piłśniak"
+    type: "paper"
+related_formalizations:
+  -
+    id: "https://github.com/sarveshkapre/discoveries/blob/a3c1ae76ca79cbb7a7d11ca54f7ce9653e7175e4/community/left-to-solve/49982/oeis-a005333.lean"
+    relationship: "adapts"
+    note: "The formal statement from the public archive. Its placeholder has been replaced by an explicit proposition. The separate proof by Sarvesh Kapre is licensed here under Apache 2.0."
+  -
+    id: "https://github.com/lefttosolve2/open-math-agents/pull/49982"
+    relationship: "other"
+    note: "Statement and discussion by Sarvesh Kapre. The status of this pull request is separate from the proof in this project."
+  -
+    id: "https://github.com/lefttosolve2/open-math-agents/blob/b5498b6c27db7b7c774e5175ff026e96e24636f3/proofs/oeis-a005333.lean"
+    relationship: "other"
+    note: "A separate solution to the same counting problem. This port also extracts the criterion for each individual matrix."
+  -
+    id: "https://github.com/lefttosolve2/open-math-agents/pull/50615"
+    relationship: "other"
+    note: "The related public contribution by @Genbox. No proof code from this separate submission is imported here."
+  -
+    id: "https://lefttosolve.com/p/oeis-a005333"
+    relationship: "other"
+    note: "Kapre contributed the formal statement. This package includes a pointwise equivalence. Genbox gave a separate proof of the count."
+classification:
+  arxiv:
+    - "math.CO"
+automation:
+  methods:
+    -
+      method: "agent"
+      framework: "OpenAI Codex"
+      tool_setup: "Lean 4.36.0, local statement comparison and kernel replay."
+  notes: "Sarvesh Kapre directed the investigation. OpenAI Codex assisted with the mathematical work, formalization and preparation of this Lean port. Upstream contributions are identified separately. Historical model versions and inference costs are not asserted."
+status:
+  scope: "This is the pointwise equivalence and counting consequence for the stated matrix and relation conventions in the conjecture of Lorenzo Sauras Altuzarra. A separate proof of the counting statement is cited."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+    - "propext"
+    - "Classical.choice"
+    - "Quot.sound"
+  main_results:
+    -
+      declaration: "OMA.solution"
+      file: "Development.lean"
+      sorry_count: 0
+    -
+      declaration: "OMA.S_oeis_a005333.connected_iff"
+      file: "Development.lean"
+      sorry_count: 0
+fidelity:
+  divergences: "This is the pointwise equivalence and counting consequence for the stated matrix and relation conventions in the conjecture of Lorenzo Sauras Altuzarra. A separate proof of the counting statement is cited."
+review:
+  status: "agent-reviewed"
+  notes: "The agent compared the formal targets against the source development and prepared separate statements. This account does not claim anonymous peer review, independent expert endorsement or priority."

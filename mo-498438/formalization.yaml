@@ -1,0 +1,72 @@
+version: "v0.4"
+project:
+  name: "An orientation obstruction in a connected regular bipartite graph"
+  description: "A connected bipartite graph of degree eight with 128 vertices on each side admits at most 144 vertices of indegree at least seven in any orientation. The edge-count bound would give 146."
+  authors:
+    - "Sarvesh Kapre"
+  responsible_maintainers:
+    - "Sarvesh Kapre"
+  license: "Apache-2.0"
+sources:
+  -
+    title: "MathOverflow 498438"
+    id: "https://mathoverflow.net/questions/498438"
+    relationship: "formalizes"
+    type: "web discussion"
+related_formalizations:
+  -
+    id: "https://github.com/sarveshkapre/discoveries/blob/a3c1ae76ca79cbb7a7d11ca54f7ce9653e7175e4/community/left-to-solve/44428/mo-498438.lean"
+    relationship: "adapts"
+    note: "The formal statement from the public archive. Its placeholder has been replaced by an explicit proposition. The separate proof by Sarvesh Kapre is licensed here under Apache 2.0."
+  -
+    id: "https://github.com/lefttosolve2/open-math-agents/pull/44428"
+    relationship: "other"
+    note: "Statement and discussion by Sarvesh Kapre. The status of this pull request is separate from the proof in this project."
+  -
+    id: "https://github.com/lefttosolve2/open-math-agents/blob/b5498b6c27db7b7c774e5175ff026e96e24636f3/proofs/mo-498438.lean"
+    relationship: "other"
+    note: "The separate formalization uses disconnected components. This proof includes connectedness and the stronger bound for its graph."
+  -
+    id: "https://github.com/lefttosolve2/open-math-agents/pull/45650"
+    relationship: "other"
+    note: "The related public contribution by @Genbox. No proof code from this separate submission is imported here."
+  -
+    id: "https://lefttosolve.com/p/mo-498438"
+    relationship: "other"
+    note: "The merged contribution was a statement. The proof here supplies a connected construction. Genbox gave a separate refutation of the orientation claim."
+classification:
+  arxiv:
+    - "math.CO"
+automation:
+  methods:
+    -
+      method: "agent"
+      framework: "OpenAI Codex"
+      tool_setup: "Lean 4.36.0, local statement comparison and kernel replay."
+  notes: "Sarvesh Kapre directed the investigation. OpenAI Codex assisted with the mathematical work, formalization and preparation of this Lean port. Upstream contributions are identified separately. Historical model versions and inference costs are not asserted."
+status:
+  scope: "This settles the fixed-part-size follow-up to MathOverflow 498438. The construction connects sixteen blocks by cyclically reassigning edges. It does not impose the hypercube graph structure. Earlier examples in the discussion and the separate Lean proof used disconnected graphs."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+    - "propext"
+    - "Classical.choice"
+    - "Quot.sound"
+  main_results:
+    -
+      declaration: "OMA.disproof"
+      file: "Development.lean"
+      sorry_count: 0
+    -
+      declaration: "MO498438.strong_upper_bound"
+      file: "Development.lean"
+      sorry_count: 0
+    -
+      declaration: "MO498438.connected_counterexample"
+      file: "Development.lean"
+      sorry_count: 0
+fidelity:
+  divergences: "This settles the fixed-part-size follow-up to MathOverflow 498438. The construction connects sixteen blocks by cyclically reassigning edges. It does not impose the hypercube graph structure. Earlier examples in the discussion and the separate Lean proof used disconnected graphs."
+review:
+  status: "agent-reviewed"
+  notes: "The agent compared the formal targets against the source development and prepared separate statements. This account does not claim anonymous peer review, independent expert endorsement or priority."

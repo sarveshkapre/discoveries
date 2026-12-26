@@ -1,0 +1,44 @@
+name: Palomar full mechanical checks
+'on':
+  push:
+    branches: ["palomar/comparison-notes"]
+permissions:
+  contents: read
+jobs:
+  verify:
+    strategy:
+      fail-fast: false
+      max-parallel: 2
+      matrix:
+        include:
+          - request_id: "a2eb7c784326"
+            options: "{\"project_path\":\"mo-109489\",\"comparator_config_path\":\"mo-109489/comparator.json\",\"authorization_relationship\":\"I am a responsible author or maintainer\"}"
+          - request_id: "31382ed87034"
+            options: "{\"project_path\":\"mo-498438\",\"comparator_config_path\":\"mo-498438/comparator.json\",\"authorization_relationship\":\"I am a responsible author or maintainer\"}"
+          - request_id: "51234a269dfb"
+            options: "{\"project_path\":\"oeis-a005333\",\"comparator_config_path\":\"oeis-a005333/comparator.json\",\"authorization_relationship\":\"I am a responsible author or maintainer\"}"
+          - request_id: "f5489a108f94"
+            options: "{\"project_path\":\"oeis-a136564\",\"comparator_config_path\":\"oeis-a136564/comparator.json\",\"authorization_relationship\":\"I am a responsible author or maintainer\"}"
+          - request_id: "cfd2b615e33c"
+            options: "{\"project_path\":\"oeis-a291775\",\"comparator_config_path\":\"oeis-a291775/comparator.json\",\"authorization_relationship\":\"I am a responsible author or maintainer\"}"
+          - request_id: "91b8e926fba8"
+            options: "{\"project_path\":\"oeis-a333574\",\"comparator_config_path\":\"oeis-a333574/comparator.json\",\"authorization_relationship\":\"I am a responsible author or maintainer\"}"
+          - request_id: "93aca536badf"
+            options: "{\"project_path\":\"oeis-a333603\",\"comparator_config_path\":\"oeis-a333603/comparator.json\",\"authorization_relationship\":\"I am a responsible author or maintainer\"}"
+          - request_id: "c2ec8fad72af"
+            options: "{\"project_path\":\"oeis-a359859\",\"comparator_config_path\":\"oeis-a359859/comparator.json\",\"authorization_relationship\":\"I am a responsible author or maintainer\"}"
+          - request_id: "6494d43b62c9"
+            options: "{\"project_path\":\"oeis-a364281\",\"comparator_config_path\":\"oeis-a364281/comparator.json\",\"authorization_relationship\":\"I am a responsible author or maintainer\"}"
+          - request_id: "7f42285e0cbd"
+            options: "{\"project_path\":\"oeis-a386251\",\"comparator_config_path\":\"oeis-a386251/comparator.json\",\"authorization_relationship\":\"I am a responsible author or maintainer\"}"
+          - request_id: "4990c2f2a661"
+            options: "{\"project_path\":\"oeis-a397551\",\"comparator_config_path\":\"oeis-a397551/comparator.json\",\"authorization_relationship\":\"I am a responsible author or maintainer\"}"
+    uses: PalomarRegistry/PalomarSubmission/.github/workflows/submission.yml@e6254aed82dfc3bace3b4a7109c2c29a1cca56e8
+    with:
+      repository: ${{ github.repository }}
+      commit: ${{ github.sha }}
+      pipeline_commit: "e6254aed82dfc3bace3b4a7109c2c29a1cca56e8"
+      request_id: ${{ matrix.request_id }}
+      mode: full
+      execution_profile: palomar-standard-v1
+      options: ${{ matrix.options }}

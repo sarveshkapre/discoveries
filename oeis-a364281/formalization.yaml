@@ -1,0 +1,71 @@
+version: "v0.4"
+project:
+  name: "An exponential limit for distinct cycle lengths"
+  description: "For the distinct-length count weighted by the number of ways to order the labels, the ratio to n! tends to the base of the natural logarithm. The proof bounds the loss from repeated lengths in an ordered composition."
+  authors:
+    - "Sarvesh Kapre"
+  responsible_maintainers:
+    - "Sarvesh Kapre"
+  license: "Apache-2.0"
+sources:
+  -
+    title: "OEIS A364281"
+    id: "https://oeis.org/A364281"
+    relationship: "formalizes"
+    authors:
+      - "Alois P. Heinz"
+      - "Václav Kotešovec"
+    type: "other"
+related_formalizations:
+  -
+    id: "https://github.com/sarveshkapre/discoveries/blob/a3c1ae76ca79cbb7a7d11ca54f7ce9653e7175e4/evidence/lean/files/6b721d5f75a10458a8b7c15c01e6a9b9ad8cce31/oeis-a364281.lean"
+    relationship: "adapts"
+    note: "The formal statement from the public archive. Its placeholder has been replaced by an explicit proposition. The separate proof by Sarvesh Kapre is licensed here under Apache 2.0."
+  -
+    id: "https://github.com/lefttosolve2/open-math-agents/pull/45010"
+    relationship: "other"
+    note: "Statement and discussion by Sarvesh Kapre. The status of this pull request is separate from the proof in this project."
+  -
+    id: "https://github.com/lefttosolve2/open-math-agents/blob/b5498b6c27db7b7c774e5175ff026e96e24636f3/proofs/oeis-a364281.lean"
+    relationship: "other"
+    note: "The other proof uses a permutation formulation and discusses the distinct-length sum from the earlier submission."
+  -
+    id: "https://github.com/lefttosolve2/open-math-agents/pull/63174"
+    relationship: "other"
+    note: "The related public contribution by @RoaringRagnar. No proof code from this separate submission is imported here."
+  -
+    id: "https://lefttosolve.com/p/oeis-a364281"
+    relationship: "other"
+    note: "Kapre’s statement submission closed without merging. This package checks the displayed sum. RoaringRagnar gave the accepted proof of the marked-cycle asymptotic."
+classification:
+  arxiv:
+    - "math.CO"
+automation:
+  methods:
+    -
+      method: "agent"
+      framework: "OpenAI Codex"
+      tool_setup: "Lean 4.36.0, local statement comparison and kernel replay."
+  notes: "Sarvesh Kapre directed the investigation. OpenAI Codex assisted with the mathematical work, formalization and preparation of this Lean port. Upstream contributions are identified separately. Historical model versions and inference costs are not asserted."
+status:
+  scope: "The formal result concerns the displayed sum in the conjecture of Václav Kotešovec for the sequence of Alois P. Heinz. It does not formalize the bijection to permutations. The separate permutation formulation is cited for comparison."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+    - "propext"
+    - "Classical.choice"
+    - "Quot.sound"
+  main_results:
+    -
+      declaration: "OMA.solution"
+      file: "Development.lean"
+      sorry_count: 0
+    -
+      declaration: "KapreA364281.distinctCount_loss"
+      file: "Development.lean"
+      sorry_count: 0
+fidelity:
+  divergences: "The formal result concerns the displayed sum in the conjecture of Václav Kotešovec for the sequence of Alois P. Heinz. It does not formalize the bijection to permutations. The separate permutation formulation is cited for comparison."
+review:
+  status: "agent-reviewed"
+  notes: "The agent compared the formal targets against the source development and prepared separate statements. This account does not claim anonymous peer review, independent expert endorsement or priority."

@@ -1,0 +1,74 @@
+version: "v0.4"
+project:
+  name: "Ladder path counts and equality positions in a partition array"
+  description: "The count of Hamiltonian paths with the specified endpoints on the ladder is strictly increasing. Its positive-index range consists exactly of the values selected by Hurt’s square-root criterion in the partition array."
+  authors:
+    - "Sarvesh Kapre"
+  responsible_maintainers:
+    - "Sarvesh Kapre"
+  license: "Apache-2.0"
+sources:
+  -
+    title: "OEIS A333574"
+    id: "https://oeis.org/A333574"
+    relationship: "formalizes"
+    authors:
+      - "Wesley Ivan Hurt"
+    type: "other"
+related_formalizations:
+  -
+    id: "https://github.com/sarveshkapre/discoveries/blob/a3c1ae76ca79cbb7a7d11ca54f7ce9653e7175e4/community/left-to-solve/47691/oeis-a333574.lean"
+    relationship: "adapts"
+    note: "The formal statement from the public archive. Its placeholder has been replaced by an explicit proposition. The separate proof by Sarvesh Kapre is licensed here under Apache 2.0."
+  -
+    id: "https://github.com/lefttosolve2/open-math-agents/pull/47691"
+    relationship: "other"
+    note: "Statement and discussion by Sarvesh Kapre. The status of this pull request is separate from the proof in this project."
+  -
+    id: "https://github.com/lefttosolve2/open-math-agents/blob/b5498b6c27db7b7c774e5175ff026e96e24636f3/proofs/oeis-a333574.lean"
+    relationship: "other"
+    note: "A separate solution of the same public statement. This port also extracts the exact count and strict growth."
+  -
+    id: "https://github.com/lefttosolve2/open-math-agents/pull/52547"
+    relationship: "other"
+    note: "The related public contribution by @xor2k. No proof code from this separate submission is imported here."
+  -
+    id: "https://lefttosolve.com/p/oeis-a333574"
+    relationship: "other"
+    note: "Kapre contributed the formal statement. This package also checks an explicit count and monotonicity. Left to Solve accepted xor2k’s separate proof of the ladder identity."
+classification:
+  arxiv:
+    - "math.CO"
+automation:
+  methods:
+    -
+      method: "agent"
+      framework: "OpenAI Codex"
+      tool_setup: "Lean 4.36.0, local statement comparison and kernel replay."
+  notes: "Sarvesh Kapre directed the investigation. OpenAI Codex assisted with the mathematical work, formalization and preparation of this Lean port. Upstream contributions are identified separately. Historical model versions and inference costs are not asserted."
+status:
+  scope: "Each path is represented by its edge set with fixed endpoints. An explicit count for n at least two and its monotonicity are separate targets. Another proof on the same public statement is linked below."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+    - "propext"
+    - "Classical.choice"
+    - "Quot.sound"
+  main_results:
+    -
+      declaration: "OMA.solution"
+      file: "Development.lean"
+      sorry_count: 0
+    -
+      declaration: "Hurt.count_general"
+      file: "Development.lean"
+      sorry_count: 0
+    -
+      declaration: "Hurt.ladder_increasing"
+      file: "Development.lean"
+      sorry_count: 0
+fidelity:
+  divergences: "Each path is represented by its edge set with fixed endpoints. An explicit count for n at least two and its monotonicity are separate targets. Another proof on the same public statement is linked below."
+review:
+  status: "agent-reviewed"
+  notes: "The agent compared the formal targets against the source development and prepared separate statements. This account does not claim anonymous peer review, independent expert endorsement or priority."

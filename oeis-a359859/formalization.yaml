@@ -1,0 +1,79 @@
+version: "v0.4"
+project:
+  name: "The two-row grid circle count and its exceptional column"
+  description: "The number of distinct circles in Shannon’s two-row grid equals four times A001859 at n − 1 for n at least two. At n = 1 the count is two, contradicting the proposed all-positive formula."
+  authors:
+    - "Sarvesh Kapre"
+  responsible_maintainers:
+    - "Sarvesh Kapre"
+  license: "Apache-2.0"
+sources:
+  -
+    title: "OEIS A359859"
+    id: "https://oeis.org/A359859"
+    relationship: "formalizes"
+    authors:
+      - "Scott R. Shannon"
+    type: "other"
+  -
+    title: "OEIS A001859"
+    id: "https://oeis.org/A001859"
+    relationship: "background"
+    type: "other"
+related_formalizations:
+  -
+    id: "https://github.com/sarveshkapre/discoveries/blob/a3c1ae76ca79cbb7a7d11ca54f7ce9653e7175e4/community/left-to-solve/49436/oeis-a359859.lean"
+    relationship: "adapts"
+    note: "The formal statement from the public archive. Its placeholder has been replaced by an explicit proposition. The separate proof by Sarvesh Kapre is licensed here under Apache 2.0."
+  -
+    id: "https://github.com/lefttosolve2/open-math-agents/pull/49436"
+    relationship: "other"
+    note: "Statement and discussion by Sarvesh Kapre. The status of this pull request is separate from the proof in this project."
+  -
+    id: "https://github.com/lefttosolve2/open-math-agents/blob/b5498b6c27db7b7c774e5175ff026e96e24636f3/proofs/oeis-a359859.lean"
+    relationship: "other"
+    note: "A separate disproof treats one column. The substantive additional target here is the formula at every other positive width."
+  -
+    id: "https://github.com/lefttosolve2/open-math-agents/pull/61166"
+    relationship: "other"
+    note: "The related public contribution by @3e3dev. No proof code from this separate submission is imported here."
+  -
+    id: "https://lefttosolve.com/p/oeis-a359859"
+    relationship: "other"
+    note: "Kapre contributed a statement and a correction. The proof here treats widths at least two separately. Left to Solve found a mismatch between the statement refuted by 3e3dev and the original question."
+classification:
+  arxiv:
+    - "math.CO"
+automation:
+  methods:
+    -
+      method: "agent"
+      framework: "OpenAI Codex"
+      tool_setup: "Lean 4.36.0, local statement comparison and kernel replay."
+  notes: "Sarvesh Kapre directed the investigation. OpenAI Codex assisted with the mathematical work, formalization and preparation of this Lean port. Upstream contributions are identified separately. Historical model versions and inference costs are not asserted."
+status:
+  scope: "Circles are counted by center and squared radius. The corrected formula includes all widths from two onward. The separate counterexample at one column is cited below."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+    - "propext"
+    - "Classical.choice"
+    - "Quot.sound"
+  main_results:
+    -
+      declaration: "OMA.disproof"
+      file: "Development.lean"
+      sorry_count: 0
+    -
+      declaration: "Shannon.corrected"
+      file: "Development.lean"
+      sorry_count: 0
+    -
+      declaration: "Shannon.single_column"
+      file: "Development.lean"
+      sorry_count: 0
+fidelity:
+  divergences: "Circles are counted by center and squared radius. The corrected formula includes all widths from two onward. The separate counterexample at one column is cited below."
+review:
+  status: "agent-reviewed"
+  notes: "The agent compared the formal targets against the source development and prepared separate statements. This account does not claim anonymous peer review, independent expert endorsement or priority."

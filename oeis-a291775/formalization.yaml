@@ -1,0 +1,66 @@
+version: "v0.4"
+project:
+  name: "Domination numbers for the Sierpiński carpet graphs"
+  description: "For each refinement level n at least two, the domination number in the finite Sierpiński carpet graph with side adjacency is 2^(3n − 2) + 2, attained by an independent dominating set."
+  authors:
+    - "Sarvesh Kapre"
+  responsible_maintainers:
+    - "Sarvesh Kapre"
+  license: "Apache-2.0"
+sources:
+  -
+    title: "OEIS A291775"
+    id: "https://oeis.org/A291775"
+    relationship: "formalizes"
+    authors:
+      - "Allan Bickle"
+    type: "other"
+related_formalizations:
+  -
+    id: "https://github.com/sarveshkapre/discoveries/blob/a3c1ae76ca79cbb7a7d11ca54f7ce9653e7175e4/community/left-to-solve/51307/oeis-a291775.lean"
+    relationship: "adapts"
+    note: "The formal statement from the public archive. Its placeholder has been replaced by an explicit proposition. The separate proof by Sarvesh Kapre is licensed here under Apache 2.0."
+  -
+    id: "https://github.com/lefttosolve2/open-math-agents/pull/51307"
+    relationship: "other"
+    note: "Statement and discussion by Sarvesh Kapre. The status of this pull request is separate from the proof in this project."
+  -
+    id: "https://github.com/lefttosolve2/open-math-agents/blob/b5498b6c27db7b7c774e5175ff026e96e24636f3/proofs/oeis-a291775.lean"
+    relationship: "other"
+    note: "A separate formal proof of the same numerical formula on the public statement."
+  -
+    id: "https://github.com/lefttosolve2/open-math-agents/pull/77207"
+    relationship: "other"
+    note: "The related public contribution by @k-irona. No proof code from this separate submission is imported here."
+  -
+    id: "https://lefttosolve.com/p/oeis-a291775"
+    relationship: "other"
+    note: "Kapre contributed the formal statement. This package credits Allan Bickle for the upper construction. Left to Solve accepted k-irona’s separate proof."
+classification:
+  arxiv:
+    - "math.CO"
+automation:
+  methods:
+    -
+      method: "agent"
+      framework: "OpenAI Codex"
+      tool_setup: "Lean 4.36.0, local statement comparison and kernel replay."
+  notes: "Sarvesh Kapre directed the investigation. OpenAI Codex assisted with the mathematical work, formalization and preparation of this Lean port. Upstream contributions are identified separately. Historical model versions and inference costs are not asserted."
+status:
+  scope: "The upper construction is credited to Allan Bickle. The result treats finite refinements with the specified adjacency rule, and a separate Lean solution is cited. No claim of priority over other proofs is intended."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+    - "propext"
+    - "Classical.choice"
+    - "Quot.sound"
+  main_results:
+    -
+      declaration: "OMA.solution"
+      file: "Development.lean"
+      sorry_count: 0
+fidelity:
+  divergences: "The upper construction is credited to Allan Bickle. The result treats finite refinements with the specified adjacency rule, and a separate Lean solution is cited. No claim of priority over other proofs is intended."
+review:
+  status: "agent-reviewed"
+  notes: "The agent compared the formal targets against the source development and prepared separate statements. This account does not claim anonymous peer review, independent expert endorsement or priority."

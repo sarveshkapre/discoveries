@@ -1,0 +1,70 @@
+version: "v0.4"
+project:
+  name: "Mathar’s order-18 recurrence on the seven-row grid"
+  description: "For every nonnegative index, the seven-row completion counts at odd widths satisfy the order-18 recurrence proposed by R. J. Mathar for OEIS A333603."
+  authors:
+    - "Sarvesh Kapre"
+  responsible_maintainers:
+    - "Sarvesh Kapre"
+  license: "Apache-2.0"
+sources:
+  -
+    title: "Mathar’s order-18 recurrence on the seven-row grid"
+    id: "https://github.com/sarveshkapre/discoveries/blob/a3c1ae76ca79cbb7a7d11ca54f7ce9653e7175e4/catalog/records/lts-a333603.md"
+    relationship: "formalizes"
+    authors:
+      - "Sarvesh Kapre"
+    type: "other"
+  -
+    title: "OEIS A333603"
+    id: "https://oeis.org/A333603"
+    relationship: "background"
+related_formalizations:
+  -
+    id: "https://github.com/lefttosolve2/open-math-agents/blob/32d6ff082dd80b4a20d0fd3ff2b8a9f4eda65b3c/statements/oeis-a333603.lean"
+    relationship: "adapts"
+    note: "The proposition is reproduced with its definitions and no placeholder proof."
+  -
+    id: "https://github.com/sarveshkapre/open-math-agents/blob/d6efb7f8ee5f443b5949c35b9b7852ada034c908/proofs/oeis-a333603.lean"
+    relationship: "adapts"
+    note: "Port of the submitted proof by Sarvesh Kapre, with AI assistance."
+  -
+    id: "https://github.com/lefttosolve2/open-math-agents/pull/51159"
+    relationship: "other"
+    note: "The submission and its review history. No upstream acceptance is claimed."
+  -
+    id: "https://github.com/lefttosolve2/open-math-agents/blob/32d6ff082dd80b4a20d0fd3ff2b8a9f4eda65b3c/proofs/oeis-a333603.lean"
+    relationship: "other"
+    note: "A different proof file is present in the upstream repository. This comparison uses the submitted version."
+  -
+    id: "https://lefttosolve.com/p/oeis-a333603"
+    relationship: "other"
+    note: "The 45-state proof in Kapre’s PR 51159 remains open. Left to Solve accepted a different proof by bigdegenenergy."
+classification:
+  arxiv:
+    - "math.CO"
+automation:
+  methods:
+    -
+      method: "agent"
+      framework: "OpenAI Codex"
+      tool_setup: "Lean 4.36.0, local statement comparison and kernel replay."
+  notes: "Sarvesh Kapre directed the investigation. OpenAI Codex assisted with the mathematical work, formalization and preparation of this Lean port. Upstream contributions are identified separately. Historical model versions and inference costs are not asserted."
+status:
+  scope: "The sequence uses the paired boundary states in the merged formal statement. The correspondence with paths from the upper left to the lower left is described in that statement. The target compares the recurrence for precisely those counts."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+    - "propext"
+    - "Classical.choice"
+    - "Quot.sound"
+  main_results:
+    -
+      declaration: "OMA.solution"
+      file: "Development.lean"
+      sorry_count: 0
+fidelity:
+  divergences: "The sequence uses the paired boundary states in the merged formal statement. The correspondence with paths from the upper left to the lower left is described in that statement. The target compares the recurrence for precisely those counts."
+review:
+  status: "agent-reviewed"
+  notes: "The agent compared the formal targets against the source development and prepared separate statements. This account does not claim anonymous peer review, independent expert endorsement or priority."

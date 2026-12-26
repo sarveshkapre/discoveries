@@ -1,0 +1,70 @@
+version: "v0.4"
+project:
+  name: "A finite obstruction to the repeated Pascal subset-sum identity"
+  description: "The identity proposed for primitive supports and repeated Pascal subset sums fails at a finite row."
+  authors:
+    - "Sarvesh Kapre"
+  responsible_maintainers:
+    - "Sarvesh Kapre"
+  license: "Apache-2.0"
+sources:
+  -
+    title: "A finite obstruction to the repeated Pascal subset-sum identity"
+    id: "https://github.com/sarveshkapre/discoveries/blob/a3c1ae76ca79cbb7a7d11ca54f7ce9653e7175e4/catalog/records/lts-a397551.md"
+    relationship: "formalizes"
+    authors:
+      - "Sarvesh Kapre"
+    type: "other"
+  -
+    title: "OEIS A397551"
+    id: "https://oeis.org/A397551"
+    relationship: "background"
+  -
+    title: "Earlier counterexample"
+    id: "https://github.com/the-omega-institute/trureturing/blob/637aeb8f28c609e20049ecdf2828145882a1fdee/Library/Words/oeis2026triage0911b.md"
+    relationship: "background"
+  -
+    title: "Priority review"
+    id: "https://github.com/lefttosolve2/open-math-agents/issues/185271"
+    relationship: "background"
+related_formalizations:
+  -
+    id: "https://github.com/lefttosolve2/open-math-agents/blob/32d6ff082dd80b4a20d0fd3ff2b8a9f4eda65b3c/statements/oeis-a397551.lean"
+    relationship: "adapts"
+    note: "Left to Solve statement at the proof revision. Its proposition is reproduced explicitly, omitting the upstream placeholder proof."
+  -
+    id: "https://github.com/lefttosolve2/open-math-agents/blob/32d6ff082dd80b4a20d0fd3ff2b8a9f4eda65b3c/proofs/oeis-a397551.lean"
+    relationship: "adapts"
+    note: "Sarvesh Kapre’s submitted proof, ported to the Lean module system."
+  -
+    id: "https://lefttosolve.com/p/oeis-a397551"
+    relationship: "other"
+    note: "This is a formal replication of the earlier row-35 calculation. The public priority review credits the prior computation."
+classification:
+  arxiv:
+    - "math.CO"
+automation:
+  methods:
+    -
+      method: "agent"
+      framework: "OpenAI Codex"
+      tool_setup: "Lean 4.36.0, local statement comparison and kernel replay."
+  notes: "Sarvesh Kapre directed the investigation. OpenAI Codex assisted with the mathematical work, formalization and preparation of this Lean port. Upstream contributions are identified separately. Historical model versions and inference costs are not asserted."
+status:
+  scope: "Felix Huber proposed the identity. An earlier public computation already refuted it. This entry concerns a formal verification of the failure and makes no claim of priority. The proof was merged upstream. The catalog recorded a separate problem-alignment check as pending."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+    - "propext"
+    - "Classical.choice"
+    - "Quot.sound"
+  main_results:
+    -
+      declaration: "OMA.disproof"
+      file: "Development.lean"
+      sorry_count: 0
+fidelity:
+  divergences: "Felix Huber proposed the identity. An earlier public computation already refuted it. This entry concerns a formal verification of the failure and makes no claim of priority. The proof was merged upstream. The catalog recorded a separate problem-alignment check as pending."
+review:
+  status: "agent-reviewed"
+  notes: "The agent compared the formal targets against the source development and prepared separate statements. This account does not claim anonymous peer review, independent expert endorsement or priority."
