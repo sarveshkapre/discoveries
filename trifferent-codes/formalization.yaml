@@ -1,0 +1,69 @@
+version: "v0.4"
+project:
+  name: "Two constructions of trifferent codes"
+  description: "Every three distinct words of a trifferent code show all three symbols at some common coordinate. An ordered construction gives 10t words of length 4t + 2 for positive t. A separate length-ten code has 30 words."
+  authors:
+    - "Sarvesh Kapre"
+  responsible_maintainers:
+    - "Sarvesh Kapre"
+  license: "MIT"
+sources:
+  -
+    title: "Two certificates for trifferent codes"
+    id: "https://github.com/sarveshkapre/discoveries/blob/a3c1ae76ca79cbb7a7d11ca54f7ce9653e7175e4/solves/trifferent-codes/paper.pdf"
+    relationship: "formalizes"
+    authors:
+      - "Sarvesh Kapre"
+    type: "paper"
+  -
+    title: "Bounds on Trifferent Codes, section 6.1"
+    id: "https://repository.tudelft.nl/record/uuid:57a405cf-c3f2-4aa2-afd0-7c2840a9c8b6"
+    relationship: "formalizes"
+    authors:
+      - "N. N. Amarnani"
+related_formalizations:
+  -
+    id: "https://github.com/sarveshkapre/discoveries/tree/a3c1ae76ca79cbb7a7d11ca54f7ce9653e7175e4/solves/trifferent-codes"
+    relationship: "adapts"
+    note: "Source development for this port. The Challenge extracts its definitions and theorem signatures, and the Solution imports the adapted proofs."
+  -
+    id: "https://doi.org/10.5281/zenodo.25146878"
+    relationship: "builds-on"
+    note: "Archived release of the earlier development. This registry edition uses Lean 4.36.0 and separate statement and proof modules."
+classification:
+  arxiv:
+    - "math.CO"
+    - "cs.IT"
+automation:
+  methods:
+    -
+      method: "agent"
+      framework: "OpenAI Codex"
+      tool_setup: "Lean 4.36.0, local statement comparison and kernel replay."
+  notes: "Sarvesh Kapre directed the study and reports reviewing the full mathematical argument. OpenAI Codex developed arguments, wrote Lean proofs and assisted with writing and porting. Earlier work is cited separately."
+status:
+  scope: "The ordered construction is due to N. N. Amarnani. The targets give constructions and padding, with no upper bound or claim that the 30-word example is optimal or first."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+    - "propext"
+    - "Classical.choice"
+    - "Quot.sound"
+  main_results:
+    -
+      declaration: "Trifferent30.exists_thirty_words_length_ten"
+      file: "Code30.lean"
+      sorry_count: 0
+    -
+      declaration: "ThetaFamily.certified_family"
+      file: "ThetaFamily_Verified.lean"
+      sorry_count: 0
+    -
+      declaration: "ThetaFamily.certified_all_lengths"
+      file: "ThetaFamily_Verified.lean"
+      sorry_count: 0
+fidelity:
+  divergences: "The ordered construction is due to N. N. Amarnani. The targets give constructions and padding, with no upper bound or claim that the 30-word example is optimal or first."
+review:
+  status: "self-assessed"
+  notes: "The author reports following and reviewing the mathematical argument. The agent compared the formal targets against the source development and prepared separate statements. This account does not claim anonymous peer review, independent expert endorsement or priority."

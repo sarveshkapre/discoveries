@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "GridWidthSix.literal_exact_grid_minimum",
+    "GridWidthSix.literal_exact_all_lengths",
+    "GridWidthSix.literal_short_values"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

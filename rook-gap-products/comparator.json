@@ -1,0 +1,15 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "KurkovA290615.cube_with_unique_sequence",
+    "KurkovA290615.adjacent_cancellation",
+    "KurkovA290615.finite_total_cancellation",
+    "KurkovA290615.formal_series_equality"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

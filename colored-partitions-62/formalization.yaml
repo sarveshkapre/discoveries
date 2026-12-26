@@ -1,0 +1,62 @@
+version: "v0.4"
+project:
+  name: "A Wolstenholme-prime obstruction to a colored partition valuation conjecture"
+  description: "For the Ulas and Żmija colored partition sequence at p = 16843, parameter one and index one, the dilation difference is divisible by p⁴. The prediction of exactly three factors of p therefore fails, even with the exceptional color class excluded."
+  authors:
+    - "Sarvesh Kapre"
+  responsible_maintainers:
+    - "Sarvesh Kapre"
+  license: "MIT"
+sources:
+  -
+    title: "A Wolstenholme-prime obstruction to a colored partition valuation conjecture"
+    id: "https://github.com/sarveshkapre/discoveries/blob/a3c1ae76ca79cbb7a7d11ca54f7ce9653e7175e4/solves/colored-partitions-62/paper.pdf"
+    relationship: "formalizes"
+    authors:
+      - "Sarvesh Kapre"
+    type: "paper"
+  -
+    title: "Colored partitions, Conjecture 6.2"
+    id: "https://doi.org/10.1007/s11139-020-00256-z"
+    relationship: "background"
+    authors:
+      - "Maciej Ulas"
+      - "Błażej Żmija"
+related_formalizations:
+  -
+    id: "https://github.com/sarveshkapre/discoveries/tree/a3c1ae76ca79cbb7a7d11ca54f7ce9653e7175e4/solves/colored-partitions-62"
+    relationship: "adapts"
+    note: "Source development for this port. The Challenge extracts its definitions and theorem signatures, and the Solution imports the adapted proofs."
+  -
+    id: "https://doi.org/10.5281/zenodo.25146707"
+    relationship: "builds-on"
+    note: "Archived release of the earlier development. This registry edition uses Lean 4.36.0 and separate statement and proof modules."
+classification:
+  arxiv:
+    - "math.NT"
+    - "math.CO"
+automation:
+  methods:
+    -
+      method: "agent"
+      framework: "OpenAI Codex"
+      tool_setup: "Lean 4.36.0, local statement comparison and kernel replay."
+  notes: "Sarvesh Kapre directed the study and reports reviewing the full mathematical argument. OpenAI Codex developed arguments, wrote Lean proofs and assisted with writing and porting. Earlier work is cited separately."
+status:
+  scope: "This is a counterexample to Conjecture 6.2. The formula in the paper for the leading residue at all primes at least five is separate."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+    - "propext"
+    - "Classical.choice"
+    - "Quot.sound"
+  main_results:
+    -
+      declaration: "BinaryDilation.UlasZmija62.conjecture_6_2_false"
+      file: "UlasZmija62.lean"
+      sorry_count: 0
+fidelity:
+  divergences: "This is a counterexample to Conjecture 6.2. The formula in the paper for the leading residue at all primes at least five is separate."
+review:
+  status: "self-assessed"
+  notes: "The author reports following and reviewing the mathematical argument. The agent compared the formal targets against the source development and prepared separate statements. This account does not claim anonymous peer review, independent expert endorsement or priority."

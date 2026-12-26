@@ -1,0 +1,16 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "ReducedEuler.square_profile",
+    "ReducedEuler.fourth_profile",
+    "ReducedEuler.odd_profile",
+    "ReducedEuler.annihilator",
+    "ReducedEuler.sixth_obstruction"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

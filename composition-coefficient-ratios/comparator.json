@@ -1,0 +1,16 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "CompositionRatios.existsUnique_original_series",
+    "CompositionRatios.ratio_limit",
+    "CompositionRatios.ratio_a251572",
+    "CompositionRatios.ratio_a251581",
+    "CompositionRatios.ratio_a251582"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

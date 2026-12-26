@@ -1,0 +1,85 @@
+version: "v0.4"
+project:
+  name: "Equivalence and prime-field slopes for well-mixing permutations"
+  description: "A permutation of a finite square is well mixing precisely when each forward coordinate forms a Latin square. The equivalence on permutations matches relabeling rows, columns and both symbols, transposing and exchanging the squares. In the family sending (x, y) to (x + y, x + ry) over a prime field, admissible slopes are equivalent precisely when equal or reciprocal."
+  authors:
+    - "Sarvesh Kapre"
+  responsible_maintainers:
+    - "Sarvesh Kapre"
+  license: "MIT"
+sources:
+  -
+    title: "Equivalence and prime-field slopes for well-mixing permutations"
+    id: "https://github.com/sarveshkapre/discoveries/blob/665ad3f04ae7a9c9c7b56507e3b881ccee55e9b6/solves/well-mixing-permutations/paper.pdf"
+    relationship: "formalizes"
+    authors:
+      - "Sarvesh Kapre"
+    type: "paper"
+  -
+    title: "Counting well-mixing permutations"
+    id: "https://mathoverflow.net/questions/454973"
+    relationship: "background"
+    authors:
+      - "Joseph Van Name"
+  -
+    title: "Small-order enumeration of orthogonal Latin squares"
+    id: "https://arxiv.org/abs/1406.3681"
+    relationship: "background"
+    authors:
+      - "Judith Egan"
+      - "Ian M. Wanless"
+  -
+    title: "Earlier formal statement on small orders"
+    id: "https://github.com/lefttosolve2/open-math-agents/pull/151361"
+    relationship: "background"
+    authors:
+      - "Marcus Buffett"
+related_formalizations:
+  -
+    id: "https://github.com/sarveshkapre/discoveries/blob/665ad3f04ae7a9c9c7b56507e3b881ccee55e9b6/solves/well-mixing-permutations/README.md"
+    relationship: "adapts"
+    note: "Original Lean proof and stated limits. This port uses public module imports and an independent comparison statement on Lean 4.36.0."
+classification:
+  arxiv:
+    - "math.CO"
+automation:
+  methods:
+    -
+      method: "agent"
+      framework: "OpenAI Codex"
+      tool_setup: "Lean 4.36.0, local statement comparison and kernel replay."
+  notes: "Sarvesh Kapre directed the investigation. OpenAI Codex assisted with the mathematical work, formalization and preparation of this Lean port. Upstream contributions are identified separately. Historical model versions and inference costs are not asserted."
+status:
+  scope: "The mixing construction uses nonzero slopes different from one. The classification concerns this family only. The total number of classes, small-order enumeration and any claim of historical priority are outside the formal proof."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+    - "propext"
+    - "Classical.choice"
+    - "Quot.sound"
+  main_results:
+    -
+      declaration: "WellMixingCounts.wellMixing_iff"
+      file: "LatinBridge.lean"
+      sorry_count: 0
+    -
+      declaration: "WellMixingCounts.isotopic_iff"
+      file: "LatinBridge.lean"
+      sorry_count: 0
+    -
+      declaration: "WellMixingCounts.slope_classification"
+      file: "PrimeMix.lean"
+      sorry_count: 0
+    -
+      declaration: "WellMixingCounts.finSlope_mixes"
+      file: "PrimeMix.lean"
+      sorry_count: 0
+    -
+      declaration: "WellMixingCounts.finSlope_isotopic"
+      file: "PrimeMix.lean"
+      sorry_count: 0
+fidelity:
+  divergences: "The mixing construction uses nonzero slopes different from one. The classification concerns this family only. The total number of classes, small-order enumeration and any claim of historical priority are outside the formal proof."
+review:
+  status: "agent-reviewed"
+  notes: "The agent compared the formal targets against the source development and prepared separate statements. This account does not claim anonymous peer review, independent expert endorsement or priority."

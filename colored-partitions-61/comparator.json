@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "BinaryDilation.UlasZmija61.stronger_divisibility",
+    "BinaryDilation.UlasZmija61.conjecture_6_1_sharpness_false"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

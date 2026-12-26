@@ -1,0 +1,7 @@
+module
+
+public import InterpolationRecurrence
+
+#print axioms InterpolationRecurrence.mathar_recurrence
+#print axioms InterpolationRecurrence.term_succ_eq
+#print axioms InterpolationRecurrence.ratio_tendsto_four

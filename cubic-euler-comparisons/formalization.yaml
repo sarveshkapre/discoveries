@@ -1,0 +1,99 @@
+version: "v0.4"
+project:
+  name: "Divisor profiles and a degree-ten obstruction"
+  description: "Three exact integer identities describe the divisor difference operator. A three-point evaluation shows that a family of symmetric polynomials of degree ten can produce no nonzero multiple of the target monomial."
+  authors:
+    - "Sarvesh Kapre"
+  responsible_maintainers:
+    - "Sarvesh Kapre"
+  license: "MIT"
+sources:
+  -
+    title: "A divisor convolution for squares of reduced Euler logarithms"
+    id: "https://github.com/sarveshkapre/discoveries/blob/09637739d44317d8a3f5797ea71a13477390cbf6/solves/cubic-euler-comparisons/paper.pdf"
+    relationship: "formalizes"
+    authors:
+      - "Sarvesh Kapre"
+    type: "paper"
+  -
+    title: "OEIS A023871"
+    id: "https://oeis.org/A023871"
+    relationship: "background"
+    type: "other"
+  -
+    title: "Divisor convolution, Theorem 1"
+    id: "https://people.math.carleton.ca/~williams/papers/pdf/249.pdf"
+    relationship: "background"
+    authors:
+      - "Huard"
+      - "Ou"
+      - "Spearman"
+      - "Williams"
+    type: "paper"
+  -
+    title: "Reduction to reduced logarithms"
+    id: "https://github.com/rbajaj5/a183068-supercongruence/blob/main/related-results/EulerProductCubicCartierMoments.md"
+    relationship: "background"
+    authors:
+      - "Rishi Bajaj"
+    type: "other"
+  -
+    title: "Euler-product congruences"
+    id: "https://doi.org/10.5281/zenodo.23696124"
+    relationship: "background"
+    authors:
+      - "Lien-Hung Su"
+    type: "paper"
+related_formalizations:
+  -
+    id: "https://github.com/sarveshkapre/discoveries/tree/09637739d44317d8a3f5797ea71a13477390cbf6/solves/cubic-euler-comparisons"
+    relationship: "adapts"
+    note: "Public proof sources adapted to the module system for Lean 4.36.0. The original statements are listed separately."
+  -
+    id: "https://github.com/lefttosolve2/open-math-agents/pull/13674"
+    relationship: "other"
+    note: "Hennyrick supplied a prior Lean proof for A023871."
+classification:
+  arxiv:
+    - "math.NT"
+automation:
+  methods:
+    -
+      method: "agent"
+      framework: "OpenAI Codex"
+      tool_setup: "Lean 4.36.0, local statement comparison and kernel replay."
+  notes: "Sarvesh Kapre directed the investigation. OpenAI Codex assisted with the mathematical work, formalization and preparation of this Lean port. Upstream contributions are identified separately. Historical model versions and inference costs are not asserted."
+status:
+  scope: "The obstruction is confined to the displayed polynomial family. The divisor specialization, reduced-logarithm argument and Euler-product congruences are outside the Lean statements."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+    - "propext"
+    - "Classical.choice"
+    - "Quot.sound"
+  main_results:
+    -
+      declaration: "ReducedEuler.square_profile"
+      file: "DivisorProfiles.lean"
+      sorry_count: 0
+    -
+      declaration: "ReducedEuler.fourth_profile"
+      file: "DivisorProfiles.lean"
+      sorry_count: 0
+    -
+      declaration: "ReducedEuler.odd_profile"
+      file: "DivisorProfiles.lean"
+      sorry_count: 0
+    -
+      declaration: "ReducedEuler.annihilator"
+      file: "DivisorProfiles.lean"
+      sorry_count: 0
+    -
+      declaration: "ReducedEuler.sixth_obstruction"
+      file: "DivisorProfiles.lean"
+      sorry_count: 0
+fidelity:
+  divergences: "The obstruction is confined to the displayed polynomial family. The divisor specialization, reduced-logarithm argument and Euler-product congruences are outside the Lean statements."
+review:
+  status: "agent-reviewed"
+  notes: "The agent compared the formal targets against the source development and prepared separate statements. This account does not claim anonymous peer review, independent expert endorsement or priority."

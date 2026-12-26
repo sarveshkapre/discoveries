@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "InterpolationRecurrence.mathar_recurrence",
+    "InterpolationRecurrence.term_succ_eq",
+    "InterpolationRecurrence.ratio_tendsto_four"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

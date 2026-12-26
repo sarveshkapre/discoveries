@@ -1,0 +1,15 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "A130145.arrays_count",
+    "StrengthPair.signWeight",
+    "StrengthPair.countStep",
+    "StrengthPair.markedWeight"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

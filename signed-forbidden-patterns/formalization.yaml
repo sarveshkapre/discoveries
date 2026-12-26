@@ -1,0 +1,84 @@
+version: "v0.4"
+project:
+  name: "A finite equivalence test for signed forbidden patterns"
+  description: "A signed graph pattern prescribes edges and nonedges and may leave pairs free. Two finite lists define the same avoidance class on arbitrary simple graphs exactly when they agree on graphs no larger than the largest pattern. Minimal induced obstructions give a canonical test."
+  authors:
+    - "Sarvesh Kapre"
+  responsible_maintainers:
+    - "Sarvesh Kapre"
+  license: "MIT"
+sources:
+  -
+    title: "A finite equivalence test for signed forbidden patterns"
+    id: "https://github.com/sarveshkapre/discoveries/blob/a3c1ae76ca79cbb7a7d11ca54f7ce9653e7175e4/solves/signed-forbidden-patterns/paper.pdf"
+    relationship: "formalizes"
+    authors:
+      - "Sarvesh Kapre"
+    type: "paper"
+  -
+    title: "Equivalence of forbidden patterns, MathOverflow 514947"
+    id: "https://mathoverflow.net/q/514947"
+    relationship: "background"
+    authors:
+      - "bailandiMO"
+related_formalizations:
+  -
+    id: "https://github.com/sarveshkapre/discoveries/tree/a3c1ae76ca79cbb7a7d11ca54f7ce9653e7175e4/solves/signed-forbidden-patterns"
+    relationship: "adapts"
+    note: "Source development for this port. The Challenge extracts its definitions and theorem signatures, and the Solution imports the adapted proofs."
+  -
+    id: "https://doi.org/10.5281/zenodo.25146840"
+    relationship: "builds-on"
+    note: "Archived release of the earlier development. This registry edition uses Lean 4.36.0 and separate statement and proof modules."
+classification:
+  arxiv:
+    - "math.CO"
+automation:
+  methods:
+    -
+      method: "agent"
+      framework: "OpenAI Codex"
+      tool_setup: "Lean 4.36.0, local statement comparison and kernel replay."
+  notes: "Sarvesh Kapre directed the study and reports reviewing the full mathematical argument. OpenAI Codex developed arguments, wrote Lean proofs and assisted with writing and porting. Earlier work is cited separately."
+status:
+  scope: "The deletion and strict-completion rules can leave distinct terminal lists. A two-vertex example rules out uniqueness for these rules. No efficiency bound for enumerating all completions is asserted."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+    - "propext"
+    - "Classical.choice"
+    - "Quot.sound"
+  main_results:
+    -
+      declaration: "ForbiddenPatterns.finite_criterion"
+      file: "ForbiddenPatterns.lean"
+      sorry_count: 0
+    -
+      declaration: "ForbiddenPatterns.inclusion_criterion"
+      file: "ForbiddenPatterns.lean"
+      sorry_count: 0
+    -
+      declaration: "ForbiddenPatterns.canonical_criterion"
+      file: "ForbiddenPatterns.lean"
+      sorry_count: 0
+    -
+      declaration: "ForbiddenPatterns.noncanonical"
+      file: "ForbiddenPatterns.lean"
+      sorry_count: 0
+    -
+      declaration: "ForbiddenPatterns.wildcard_irreducible"
+      file: "ForbiddenPatterns.lean"
+      sorry_count: 0
+    -
+      declaration: "ForbiddenPatterns.specified_irreducible"
+      file: "ForbiddenPatterns.lean"
+      sorry_count: 0
+    -
+      declaration: "ForbiddenPatterns.deletion_not_confluent"
+      file: "ForbiddenPatterns.lean"
+      sorry_count: 0
+fidelity:
+  divergences: "The deletion and strict-completion rules can leave distinct terminal lists. A two-vertex example rules out uniqueness for these rules. No efficiency bound for enumerating all completions is asserted."
+review:
+  status: "self-assessed"
+  notes: "The author reports following and reviewing the mathematical argument. The agent compared the formal targets against the source development and prepared separate statements. This account does not claim anonymous peer review, independent expert endorsement or priority."

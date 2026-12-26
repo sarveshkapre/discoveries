@@ -1,0 +1,85 @@
+version: "v0.4"
+project:
+  name: "Binary gaps, a factorial cube and a pairwise cancellation identity"
+  description: "The binary recurrence for A290615 has exactly one solution. At the alternating binary arguments (4^n − 1) divided by 3 using natural division, it gives the cube of the factorial of the integer part of (n + 1)/2. Pairing successive odd and even blocks gives an equality of finite sums of power series."
+  authors:
+    - "Sarvesh Kapre"
+  responsible_maintainers:
+    - "Sarvesh Kapre"
+  license: "MIT"
+sources:
+  -
+    title: "Binary gaps, a factorial cube and a pairwise cancellation identity"
+    id: "https://github.com/sarveshkapre/discoveries/blob/665ad3f04ae7a9c9c7b56507e3b881ccee55e9b6/solves/rook-gap-products/paper.pdf"
+    relationship: "formalizes"
+    authors:
+      - "Sarvesh Kapre"
+    type: "paper"
+  -
+    title: "A290615 and the original questions"
+    id: "https://oeis.org/A290615"
+    relationship: "background"
+    authors:
+      - "Kurkov"
+  -
+    title: "Earlier cube formula"
+    id: "https://mathoverflow.net/a/404182"
+    relationship: "background"
+    authors:
+      - "Peter Taylor"
+  -
+    title: "Earlier gap product"
+    id: "https://mathoverflow.net/a/405996"
+    relationship: "background"
+    authors:
+      - "Max Alekseyev"
+  -
+    title: "Partial sums by bit length"
+    id: "https://mathoverflow.net/a/406085"
+    relationship: "background"
+related_formalizations:
+  -
+    id: "https://github.com/sarveshkapre/discoveries/blob/665ad3f04ae7a9c9c7b56507e3b881ccee55e9b6/solves/rook-gap-products/README.md"
+    relationship: "adapts"
+    note: "Original Lean proof and stated limits. This port uses public module imports and an independent comparison statement on Lean 4.36.0."
+classification:
+  arxiv:
+    - "math.CO"
+    - "math.NT"
+automation:
+  methods:
+    -
+      method: "agent"
+      framework: "OpenAI Codex"
+      tool_setup: "Lean 4.36.0, local statement comparison and kernel replay."
+  notes: "Sarvesh Kapre directed the investigation. OpenAI Codex assisted with the mathematical work, formalization and preparation of this Lean port. Upstream contributions are identified separately. Historical model versions and inference costs are not asserted."
+status:
+  scope: "The formal proof establishes uniqueness, the cube formula and the paired algebraic identity. The interpretation in terms of maximal rook placements is a written argument. Earlier formulas of Peter Taylor and Max Alekseyev already imply the conjectured identities."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+    - "propext"
+    - "Classical.choice"
+    - "Quot.sound"
+  main_results:
+    -
+      declaration: "KurkovA290615.cube_with_unique_sequence"
+      file: "GapWeights.lean"
+      sorry_count: 0
+    -
+      declaration: "KurkovA290615.adjacent_cancellation"
+      file: "GapSeries.lean"
+      sorry_count: 0
+    -
+      declaration: "KurkovA290615.finite_total_cancellation"
+      file: "GapSeries.lean"
+      sorry_count: 0
+    -
+      declaration: "KurkovA290615.formal_series_equality"
+      file: "GapSeries.lean"
+      sorry_count: 0
+fidelity:
+  divergences: "The formal proof establishes uniqueness, the cube formula and the paired algebraic identity. The interpretation in terms of maximal rook placements is a written argument. Earlier formulas of Peter Taylor and Max Alekseyev already imply the conjectured identities."
+review:
+  status: "agent-reviewed"
+  notes: "The agent compared the formal targets against the source development and prepared separate statements. This account does not claim anonymous peer review, independent expert endorsement or priority."

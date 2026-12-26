@@ -1,0 +1,16 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "WellMixingCounts.wellMixing_iff",
+    "WellMixingCounts.isotopic_iff",
+    "WellMixingCounts.slope_classification",
+    "WellMixingCounts.finSlope_mixes",
+    "WellMixingCounts.finSlope_isotopic"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

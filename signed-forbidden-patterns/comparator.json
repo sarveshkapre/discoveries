@@ -1,0 +1,18 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "ForbiddenPatterns.finite_criterion",
+    "ForbiddenPatterns.inclusion_criterion",
+    "ForbiddenPatterns.canonical_criterion",
+    "ForbiddenPatterns.noncanonical",
+    "ForbiddenPatterns.wildcard_irreducible",
+    "ForbiddenPatterns.specified_irreducible",
+    "ForbiddenPatterns.deletion_not_confluent"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

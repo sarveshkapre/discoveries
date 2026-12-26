@@ -1,0 +1,62 @@
+version: "v0.4"
+project:
+  name: "Periodic recurrences for Cloitre’s floor equation"
+  description: "The increasing enumeration of positive solutions of Cloitre’s floor equation satisfies affine recurrences of every prescribed order at least two for any nonsquare integer parameter m ≥ 2. A common period works for the rational coefficients, including when the order is m."
+  authors:
+    - "Sarvesh Kapre"
+  responsible_maintainers:
+    - "Sarvesh Kapre"
+  license: "MIT"
+sources:
+  -
+    title: "Periodic recurrences for Cloitre’s floor equation"
+    id: "https://github.com/sarveshkapre/discoveries/blob/a3c1ae76ca79cbb7a7d11ca54f7ce9653e7175e4/solves/cloitre-floor-recurrences/paper.pdf"
+    relationship: "formalizes"
+    authors:
+      - "Sarvesh Kapre"
+    type: "paper"
+  -
+    title: "OEIS A081097"
+    id: "https://oeis.org/A081097"
+    relationship: "background"
+related_formalizations:
+  -
+    id: "https://github.com/sarveshkapre/discoveries/tree/a3c1ae76ca79cbb7a7d11ca54f7ce9653e7175e4/solves/cloitre-floor-recurrences"
+    relationship: "adapts"
+    note: "Source development for this port. The Challenge extracts its definitions and theorem signatures, and the Solution imports the adapted proofs."
+  -
+    id: "https://github.com/lefttosolve2/open-math-agents/pull/76426"
+    relationship: "other"
+    note: "Earlier fixed case m = 5 by caa1982."
+classification:
+  arxiv:
+    - "math.NT"
+automation:
+  methods:
+    -
+      method: "agent"
+      framework: "OpenAI Codex"
+      tool_setup: "Lean 4.36.0, local statement comparison and kernel replay."
+  notes: "Sarvesh Kapre directed the investigation. OpenAI Codex assisted with the mathematical work, formalization and preparation of this Lean port. Upstream contributions are identified separately. Historical model versions and inference costs are not asserted."
+status:
+  scope: "The coefficient on the oldest term is nonzero. No minimality or constant-coefficient assertion is made. Benoit Cloitre posed the question and caa1982 gave the earlier fixed-case formulas for m = 5."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+    - "propext"
+    - "Classical.choice"
+    - "Quot.sound"
+  main_results:
+    -
+      declaration: "Cloitre.periodic_all_orders"
+      file: "Recurrence.lean"
+      sorry_count: 0
+    -
+      declaration: "Cloitre.periodic_order_m"
+      file: "Recurrence.lean"
+      sorry_count: 0
+fidelity:
+  divergences: "The coefficient on the oldest term is nonzero. No minimality or constant-coefficient assertion is made. Benoit Cloitre posed the question and caa1982 gave the earlier fixed-case formulas for m = 5."
+review:
+  status: "agent-reviewed"
+  notes: "The agent compared the formal targets against the source development and prepared separate statements. This account does not claim anonymous peer review, independent expert endorsement or priority."

@@ -1,0 +1,66 @@
+version: "v0.4"
+project:
+  name: "A sharpness counterexample for colored binary partitions"
+  description: "With 30 colors for unit parts and 15 for larger powers of two, the difference between the partition counts at 4n and n is divisible by 2 raised to 7 + ν₂(n) for every positive n. This rules out the proposed infinitely many sharp values in Conjecture 6.1."
+  authors:
+    - "Sarvesh Kapre"
+  responsible_maintainers:
+    - "Sarvesh Kapre"
+  license: "MIT"
+sources:
+  -
+    title: "Dilation congruences for colored binary partitions with extra unit colors"
+    id: "https://github.com/sarveshkapre/discoveries/blob/a3c1ae76ca79cbb7a7d11ca54f7ce9653e7175e4/solves/colored-partitions-61/paper.pdf"
+    relationship: "formalizes"
+    authors:
+      - "Sarvesh Kapre"
+    type: "paper"
+  -
+    title: "Colored partitions, Conjecture 6.1"
+    id: "https://doi.org/10.1007/s11139-020-00256-z"
+    relationship: "background"
+    authors:
+      - "Maciej Ulas"
+      - "Błażej Żmija"
+related_formalizations:
+  -
+    id: "https://github.com/sarveshkapre/discoveries/tree/a3c1ae76ca79cbb7a7d11ca54f7ce9653e7175e4/solves/colored-partitions-61"
+    relationship: "adapts"
+    note: "Source development for this port. The Challenge extracts its definitions and theorem signatures, and the Solution imports the adapted proofs."
+  -
+    id: "https://doi.org/10.5281/zenodo.25146689"
+    relationship: "builds-on"
+    note: "Archived release of the earlier development. This registry edition uses Lean 4.36.0 and separate statement and proof modules."
+classification:
+  arxiv:
+    - "math.NT"
+    - "math.CO"
+automation:
+  methods:
+    -
+      method: "agent"
+      framework: "OpenAI Codex"
+      tool_setup: "Lean 4.36.0, local statement comparison and kernel replay."
+  notes: "Sarvesh Kapre directed the study and reports reviewing the full mathematical argument. OpenAI Codex developed arguments, wrote Lean proofs and assisted with writing and porting. Earlier work is cited separately."
+status:
+  scope: "The comparison uses m = 15. The wider residue classes treated in the manuscript are outside these two targets."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+    - "propext"
+    - "Classical.choice"
+    - "Quot.sound"
+  main_results:
+    -
+      declaration: "BinaryDilation.UlasZmija61.stronger_divisibility"
+      file: "UlasZmija61.lean"
+      sorry_count: 0
+    -
+      declaration: "BinaryDilation.UlasZmija61.conjecture_6_1_sharpness_false"
+      file: "UlasZmija61.lean"
+      sorry_count: 0
+fidelity:
+  divergences: "The comparison uses m = 15. The wider residue classes treated in the manuscript are outside these two targets."
+review:
+  status: "self-assessed"
+  notes: "The author reports following and reviewing the mathematical argument. The agent compared the formal targets against the source development and prepared separate statements. This account does not claim anonymous peer review, independent expert endorsement or priority."

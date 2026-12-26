@@ -1,0 +1,87 @@
+version: "v0.4"
+project:
+  name: "Consecutive coefficient ratios for a family of composition series"
+  description: "For the normalized composition equation with substitution αx² + βx³ and positive weights, let 0 < r < 1 satisfy αr + βr² = 1. The consecutive coefficient ratio tends to 1/r. The three specializations give the golden ratio, 2 and 1 + √2."
+  authors:
+    - "Sarvesh Kapre"
+  responsible_maintainers:
+    - "Sarvesh Kapre"
+  license: "MIT"
+sources:
+  -
+    title: "Consecutive coefficient ratios for a family of composition series"
+    id: "https://github.com/sarveshkapre/discoveries/blob/a3c1ae76ca79cbb7a7d11ca54f7ce9653e7175e4/solves/composition-coefficient-ratios/paper.pdf"
+    relationship: "formalizes"
+    authors:
+      - "Sarvesh Kapre"
+    type: "paper"
+  -
+    title: "OEIS A251572"
+    id: "https://oeis.org/A251572"
+    relationship: "background"
+  -
+    title: "OEIS A251581"
+    id: "https://oeis.org/A251581"
+    relationship: "background"
+  -
+    title: "OEIS A251582"
+    id: "https://oeis.org/A251582"
+    relationship: "background"
+related_formalizations:
+  -
+    id: "https://github.com/sarveshkapre/discoveries/tree/a3c1ae76ca79cbb7a7d11ca54f7ce9653e7175e4/solves/composition-coefficient-ratios"
+    relationship: "adapts"
+    note: "Source development for this port. The Challenge extracts its definitions and theorem signatures, and the Solution imports the adapted proofs."
+  -
+    id: "https://github.com/lefttosolve2/open-math-agents/pull/49090"
+    relationship: "builds-on"
+    note: "Kapre’s A251582 development includes the general proof and all three limits."
+  -
+    id: "https://github.com/lefttosolve2/open-math-agents/pull/66455"
+    relationship: "other"
+    note: "CydeWeys applied this method to A251581."
+classification:
+  arxiv:
+    - "math.CA"
+    - "math.CO"
+automation:
+  methods:
+    -
+      method: "agent"
+      framework: "OpenAI Codex"
+      tool_setup: "Lean 4.36.0, local statement comparison and kernel replay."
+  notes: "Sarvesh Kapre directed the investigation. OpenAI Codex assisted with the mathematical work, formalization and preparation of this Lean port. Upstream contributions are identified separately. Historical model versions and inference costs are not asserted."
+status:
+  scope: "The theorem requires the stated root and positive weights. Paul D. Hanna posed these three sequence questions. The results already occur together in the A251582 proof. CydeWeys used the argument for A251581."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+    - "propext"
+    - "Classical.choice"
+    - "Quot.sound"
+  main_results:
+    -
+      declaration: "CompositionRatios.existsUnique_original_series"
+      file: "CompositionSeries.lean"
+      sorry_count: 0
+    -
+      declaration: "CompositionRatios.ratio_limit"
+      file: "CompositionRatios.lean"
+      sorry_count: 0
+    -
+      declaration: "CompositionRatios.ratio_a251572"
+      file: "CompositionOEIS.lean"
+      sorry_count: 0
+    -
+      declaration: "CompositionRatios.ratio_a251581"
+      file: "CompositionOEIS.lean"
+      sorry_count: 0
+    -
+      declaration: "CompositionRatios.ratio_a251582"
+      file: "CompositionOEIS.lean"
+      sorry_count: 0
+fidelity:
+  divergences: "The theorem requires the stated root and positive weights. Paul D. Hanna posed these three sequence questions. The results already occur together in the A251582 proof. CydeWeys used the argument for A251581."
+review:
+  status: "agent-reviewed"
+  notes: "The agent compared the formal targets against the source development and prepared separate statements. This account does not claim anonymous peer review, independent expert endorsement or priority."

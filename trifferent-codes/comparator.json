@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "Trifferent30.exists_thirty_words_length_ten",
+    "ThetaFamily.certified_family",
+    "ThetaFamily.certified_all_lengths"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

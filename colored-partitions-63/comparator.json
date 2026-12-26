@@ -1,0 +1,15 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "CompositePartitions.primeDilation_congruence_iff_prefix",
+    "CompositePartitions.primeDilation_congruence_iff_colorResidue",
+    "CompositePartitions.ulasZmija_problem63",
+    "CompositePartitions.printedExponent_example_fails"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

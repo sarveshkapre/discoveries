@@ -1,0 +1,56 @@
+name: Palomar full mechanical checks
+'on':
+  push:
+    branches: ["palomar/kapre-mit"]
+permissions:
+  contents: read
+jobs:
+  verify:
+    strategy:
+      fail-fast: false
+      max-parallel: 2
+      matrix:
+        include:
+          - request_id: "b5f5ff3ead45"
+            options: "{\"project_path\":\"cloitre-floor-recurrences\",\"comparator_config_path\":\"cloitre-floor-recurrences/comparator.json\",\"authorization_relationship\":\"I am a responsible author or maintainer\"}"
+          - request_id: "69248c12875b"
+            options: "{\"project_path\":\"colored-partitions-61\",\"comparator_config_path\":\"colored-partitions-61/comparator.json\",\"authorization_relationship\":\"I am a responsible author or maintainer\"}"
+          - request_id: "d2263cfdb23a"
+            options: "{\"project_path\":\"colored-partitions-62\",\"comparator_config_path\":\"colored-partitions-62/comparator.json\",\"authorization_relationship\":\"I am a responsible author or maintainer\"}"
+          - request_id: "7b75de41adee"
+            options: "{\"project_path\":\"colored-partitions-63\",\"comparator_config_path\":\"colored-partitions-63/comparator.json\",\"authorization_relationship\":\"I am a responsible author or maintainer\"}"
+          - request_id: "c982c35324e0"
+            options: "{\"project_path\":\"colored-partitions-68\",\"comparator_config_path\":\"colored-partitions-68/comparator.json\",\"authorization_relationship\":\"I am a responsible author or maintainer\"}"
+          - request_id: "4479843ecd9e"
+            options: "{\"project_path\":\"composition-coefficient-ratios\",\"comparator_config_path\":\"composition-coefficient-ratios/comparator.json\",\"authorization_relationship\":\"I am a responsible author or maintainer\"}"
+          - request_id: "a62c32bc09ca"
+            options: "{\"project_path\":\"cubic-euler-comparisons\",\"comparator_config_path\":\"cubic-euler-comparisons/comparator.json\",\"authorization_relationship\":\"I am a responsible author or maintainer\"}"
+          - request_id: "ef77fea8679c"
+            options: "{\"project_path\":\"greedy-bh-sequences\",\"comparator_config_path\":\"greedy-bh-sequences/comparator.json\",\"authorization_relationship\":\"I am a responsible author or maintainer\"}"
+          - request_id: "f88b20acdeaf"
+            options: "{\"project_path\":\"mathar-interpolation\",\"comparator_config_path\":\"mathar-interpolation/comparator.json\",\"authorization_relationship\":\"I am a responsible author or maintainer\"}"
+          - request_id: "b07a1b02d65d"
+            options: "{\"project_path\":\"orthogonal-array-count\",\"comparator_config_path\":\"orthogonal-array-count/comparator.json\",\"authorization_relationship\":\"I am a responsible author or maintainer\"}"
+          - request_id: "581c4b3eb2a2"
+            options: "{\"project_path\":\"rook-gap-products\",\"comparator_config_path\":\"rook-gap-products/comparator.json\",\"authorization_relationship\":\"I am a responsible author or maintainer\"}"
+          - request_id: "e242b2ada3b2"
+            options: "{\"project_path\":\"signed-forbidden-patterns\",\"comparator_config_path\":\"signed-forbidden-patterns/comparator.json\",\"authorization_relationship\":\"I am a responsible author or maintainer\"}"
+          - request_id: "cdb5c94464c9"
+            options: "{\"project_path\":\"six-row-grid-minima\",\"comparator_config_path\":\"six-row-grid-minima/comparator.json\",\"authorization_relationship\":\"I am a responsible author or maintainer\"}"
+          - request_id: "7a28c38122eb"
+            options: "{\"project_path\":\"strongly-monotone-partition-masks\",\"comparator_config_path\":\"strongly-monotone-partition-masks/comparator.json\",\"authorization_relationship\":\"I am a responsible author or maintainer\"}"
+          - request_id: "582767d7e67c"
+            options: "{\"project_path\":\"three-sector-circulants\",\"comparator_config_path\":\"three-sector-circulants/comparator.json\",\"authorization_relationship\":\"I am a responsible author or maintainer\"}"
+          - request_id: "c5ae7806790f"
+            options: "{\"project_path\":\"trifferent-codes\",\"comparator_config_path\":\"trifferent-codes/comparator.json\",\"authorization_relationship\":\"I am a responsible author or maintainer\"}"
+          - request_id: "f766bbacf7b9"
+            options: "{\"project_path\":\"well-mixing-permutations\",\"comparator_config_path\":\"well-mixing-permutations/comparator.json\",\"authorization_relationship\":\"I am a responsible author or maintainer\"}"
+    uses: PalomarRegistry/PalomarSubmission/.github/workflows/submission.yml@e6254aed82dfc3bace3b4a7109c2c29a1cca56e8
+    with:
+      repository: ${{ github.repository }}
+      commit: ${{ github.sha }}
+      pipeline_commit: "e6254aed82dfc3bace3b4a7109c2c29a1cca56e8"
+      request_id: ${{ matrix.request_id }}
+      mode: full
+      execution_profile: palomar-standard-v1
+      options: ${{ matrix.options }}

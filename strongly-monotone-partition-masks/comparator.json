@@ -1,0 +1,15 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "KurkovA092920.card_partition_split",
+    "KurkovA092920.binCount_eq_aux",
+    "KurkovA092920.aux_recurrence",
+    "KurkovA092920.a092920"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

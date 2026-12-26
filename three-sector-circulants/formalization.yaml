@@ -1,0 +1,66 @@
+version: "v0.4"
+project:
+  name: "Sharp orders for three-quarters circulant digraphs"
+  description: "From zero in a cyclic group take two steps with integer coefficients of total absolute value at most k, excluding pairs of strictly negative coefficients. For every positive integer k the largest order covered is ⌊(9k² + 22k + 9)/8⌋. The proposed even-radius families attain it."
+  authors:
+    - "Sarvesh Kapre"
+  responsible_maintainers:
+    - "Sarvesh Kapre"
+  license: "MIT"
+sources:
+  -
+    title: "Sharp orders for three-quarters circulant digraphs"
+    id: "https://github.com/sarveshkapre/discoveries/blob/a3c1ae76ca79cbb7a7d11ca54f7ce9653e7175e4/solves/three-sector-circulants/paper.pdf"
+    relationship: "formalizes"
+    authors:
+      - "Sarvesh Kapre"
+    type: "paper"
+  -
+    title: "Three-quarters circulants, Conjecture 2.3"
+    id: "https://arxiv.org/abs/2609.33718"
+    relationship: "background"
+    authors:
+      - "Dalfó"
+      - "Fiol"
+      - "Reyes"
+related_formalizations:
+  -
+    id: "https://github.com/sarveshkapre/discoveries/tree/a3c1ae76ca79cbb7a7d11ca54f7ce9653e7175e4/solves/three-sector-circulants"
+    relationship: "adapts"
+    note: "Source development for this port. The Challenge extracts its definitions and theorem signatures, and the Solution imports the adapted proofs."
+  -
+    id: "https://doi.org/10.5281/zenodo.25146625"
+    relationship: "builds-on"
+    note: "Archived release of the earlier development. This registry edition uses Lean 4.36.0 and separate statement and proof modules."
+classification:
+  arxiv:
+    - "math.CO"
+automation:
+  methods:
+    -
+      method: "agent"
+      framework: "OpenAI Codex"
+      tool_setup: "Lean 4.36.0, local statement comparison and kernel replay."
+  notes: "Sarvesh Kapre directed the study and reports reviewing the full mathematical argument. OpenAI Codex developed arguments, wrote Lean proofs and assisted with writing and porting. Earlier work is cited separately."
+status:
+  scope: "The targets cover the sharp extremum and the even-radius constructions. The paper gives a separate written classification of all extremizers."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+    - "propext"
+    - "Classical.choice"
+    - "Quot.sound"
+  main_results:
+    -
+      declaration: "ThreeQuarter.exact_maximum_all"
+      file: "SectorFinal.lean"
+      sorry_count: 0
+    -
+      declaration: "ThreeQuarter.conjecture_2_3"
+      file: "SectorFinal.lean"
+      sorry_count: 0
+fidelity:
+  divergences: "The targets cover the sharp extremum and the even-radius constructions. The paper gives a separate written classification of all extremizers."
+review:
+  status: "self-assessed"
+  notes: "The author reports following and reviewing the mathematical argument. The agent compared the formal targets against the source development and prepared separate statements. This account does not claim anonymous peer review, independent expert endorsement or priority."

@@ -1,0 +1,74 @@
+version: "v0.4"
+project:
+  name: "A finite test for one-step colored partition congruences"
+  description: "For an odd prime p, positive color parameter m and precision K ≥ 1, a dilation congruence modulo pᴷ holds at every positive index exactly when it holds through (p − 1)(K − 1). At this precision the answer depends only on m modulo p raised to K − 1."
+  authors:
+    - "Sarvesh Kapre"
+  responsible_maintainers:
+    - "Sarvesh Kapre"
+  license: "MIT"
+sources:
+  -
+    title: "Classifying one-step congruences for colored partitions"
+    id: "https://github.com/sarveshkapre/discoveries/blob/a3c1ae76ca79cbb7a7d11ca54f7ce9653e7175e4/solves/colored-partitions-63/paper.pdf"
+    relationship: "formalizes"
+    authors:
+      - "Sarvesh Kapre"
+    type: "paper"
+  -
+    title: "Colored partitions, Problem 6.3"
+    id: "https://doi.org/10.1007/s11139-020-00256-z"
+    relationship: "background"
+    authors:
+      - "Maciej Ulas"
+      - "Błażej Żmija"
+related_formalizations:
+  -
+    id: "https://github.com/sarveshkapre/discoveries/tree/a3c1ae76ca79cbb7a7d11ca54f7ce9653e7175e4/solves/colored-partitions-63"
+    relationship: "adapts"
+    note: "Source development for this port. The Challenge extracts its definitions and theorem signatures, and the Solution imports the adapted proofs."
+  -
+    id: "https://doi.org/10.5281/zenodo.25146727"
+    relationship: "builds-on"
+    note: "Archived release of the earlier development. This registry edition uses Lean 4.36.0 and separate statement and proof modules."
+classification:
+  arxiv:
+    - "math.NT"
+    - "math.CO"
+automation:
+  methods:
+    -
+      method: "agent"
+      framework: "OpenAI Codex"
+      tool_setup: "Lean 4.36.0, local statement comparison and kernel replay."
+  notes: "Sarvesh Kapre directed the study and reports reviewing the full mathematical argument. OpenAI Codex developed arguments, wrote Lean proofs and assisted with writing and porting. Earlier work is cited separately."
+status:
+  scope: "The targets include the criterion for the printed exponent of Problem 6.3 and its failure at p = 5, m = 24 and k = 5. The explanation of the numerical table uses a separate written argument."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+    - "propext"
+    - "Classical.choice"
+    - "Quot.sound"
+  main_results:
+    -
+      declaration: "CompositePartitions.primeDilation_congruence_iff_prefix"
+      file: "FiniteClassification.lean"
+      sorry_count: 0
+    -
+      declaration: "CompositePartitions.primeDilation_congruence_iff_colorResidue"
+      file: "FiniteClassification.lean"
+      sorry_count: 0
+    -
+      declaration: "CompositePartitions.ulasZmija_problem63"
+      file: "FiniteClassification.lean"
+      sorry_count: 0
+    -
+      declaration: "CompositePartitions.printedExponent_example_fails"
+      file: "FiniteClassification.lean"
+      sorry_count: 0
+fidelity:
+  divergences: "The targets include the criterion for the printed exponent of Problem 6.3 and its failure at p = 5, m = 24 and k = 5. The explanation of the numerical table uses a separate written argument."
+review:
+  status: "self-assessed"
+  notes: "The author reports following and reviewing the mathematical argument. The agent compared the formal targets against the source development and prepared separate statements. This account does not claim anonymous peer review, independent expert endorsement or priority."
