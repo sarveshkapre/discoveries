@@ -173,6 +173,14 @@
     "sha256": "1f1e21b82dd40c1493a91e9849ba6bec3aa5f1140d9c1efa4fb7e7e5a591f581",
     "url": "https://www.alphaxiv.org/abs/2612.greedy-bh-g-sequences-oscillation"
   },
+  "hanna-a397244-mod-three": {
+    "sha256": "c48c47f4d7c276aa9e94de03bbfb1d1376016131a0ada0706748800f46148751",
+    "url": "https://www.alphaxiv.org/abs/2612.ternary-residue-imbalance-automaton"
+  },
+  "hanna-mod-three": {
+    "sha256": "0f444819072cf1f10a157843d097c767a7f56b2da450589be35adf41d1abdc8d",
+    "url": "https://www.alphaxiv.org/abs/2612.hanna-logarithmic-recurrence-modulo-three"
+  },
   "initial-permutable-words": {
     "sha256": "76adab059de9e3398d56447089ca5aaf67cffdf3ab42b5014fdcc6ce6e7b3448",
     "url": "https://www.alphaxiv.org/abs/2612.initial-permutable-binary-words"
@@ -419,6 +427,10 @@
   "nested-cycle-cuts": {
     "sha256": "eb410dc80da81d95178d24f0626bedf449f0e7b339bafaa58da092acb1124519",
     "url": "https://www.alphaxiv.org/abs/2612.nested-cutoffs-cycle-coloring"
+  },
+  "online-path-cycle": {
+    "sha256": "6a6b52ffce3ad710da837f6d5d0e3f1659bbc199612d11a44d94431b99e5d78d",
+    "url": "https://www.alphaxiv.org/abs/2612.online-secret-sharing-path-cycle"
   },
   "ordinary-ladder-positivity": {
     "sha256": "df46cef4d4b52c8e796c2b5b8d08227cd62128534e9bd993d0d5cbc03f901ead",
