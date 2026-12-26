@@ -4,11 +4,14 @@ Each link opens the AI Track preprint. The original paper pages retain the proof
 
 ## Sarvesh Kapre
 
-- [Off-centre regular polygons carried by chords of a regular polygon](https://www.alphaxiv.org/abs/2612.off-centre-regular-polygons-chords) · [Paper and proofs](https://github.com/sarveshkapre/discoveries/tree/main/solves/regular-polygons/)
-- [Bounded and logarithmic errors in greedy sequences avoiding sums](https://www.alphaxiv.org/abs/2612.greedy-sequences-avoiding-sums) · [Paper and proofs](https://github.com/sarveshkapre/discoveries/tree/main/solves/greedy-sums/)
-- [Three multiplicities for squares on the chords of a regular polygon](https://www.alphaxiv.org/abs/2612.square-lengths-regular-polygon-chords) · [Paper and proofs](https://github.com/sarveshkapre/discoveries/tree/main/solves/square-lengths/)
-- [Equilateral triangles on integer spheres up to cubic symmetry](https://www.alphaxiv.org/abs/2612.equilateral-triangles-integer-spheres) · [Paper and proofs](https://github.com/sarveshkapre/discoveries/tree/main/solves/lattice-triangles/)
-- [A square divisor of a primorial-weighted Bernoulli sum](https://www.alphaxiv.org/abs/2612.primorial-bernoulli-sum-square-divisor) · [Paper and proofs](https://github.com/sarveshkapre/discoveries/tree/main/solves/bernoulli-square/)
+- [Off-centre regular polygons carried by chords of a regular polygon](https://www.alphaxiv.org/abs/2612.off-centre-regular-polygons-chords) · [Paper and proofs](https://sarveshkapre.com/papers/regular-polygons/)
+- [Bounded and logarithmic errors in greedy sequences avoiding sums](https://www.alphaxiv.org/abs/2612.greedy-sequences-avoiding-sums) · [Paper and proofs](https://sarveshkapre.com/papers/greedy-sums/)
+- [Three multiplicities for squares on the chords of a regular polygon](https://www.alphaxiv.org/abs/2612.square-lengths-regular-polygon-chords) · [Paper and proofs](https://sarveshkapre.com/papers/square-lengths/)
+- [Equilateral triangles on integer spheres up to cubic symmetry](https://www.alphaxiv.org/abs/2612.equilateral-triangles-integer-spheres) · [Paper and proofs](https://sarveshkapre.com/papers/lattice-triangles/)
+- [A square divisor of a primorial-weighted Bernoulli sum](https://www.alphaxiv.org/abs/2612.primorial-bernoulli-sum-square-divisor) · [Paper and proofs](https://sarveshkapre.com/papers/bernoulli-square/)
+- [Closing the path at no extra cost: Optimal online secret sharing on P6 and C7](https://www.alphaxiv.org/abs/2612.online-secret-sharing-path-cycle) · [Paper and proofs](https://sarveshkapre.com/papers/online-path-cycle/)
+- [Two modulo-three classifications for Hanna’s logarithmic recurrence](https://www.alphaxiv.org/abs/2612.hanna-logarithmic-recurrence-modulo-three) · [Paper and proofs](https://sarveshkapre.com/papers/hanna-mod-three/)
+- [The largest residue imbalance in a ternary block](https://www.alphaxiv.org/abs/2612.ternary-residue-imbalance-automaton) · [Paper and proofs](https://sarveshkapre.com/papers/hanna-a397244-mod-three/)
 - [When the Seventh and Eighth Terms of the Greedy Bₕ Sequence Decrease](https://www.alphaxiv.org/abs/2612.greedy-bh-sequence-term-decreases) · [Paper and proofs](https://sarveshkapre.com/papers/greedy-order-decreases/)
 - [Uniform Bounds and the First Oscillation in Greedy Bₕ[g] Sequences](https://www.alphaxiv.org/abs/2612.greedy-bh-g-sequences-oscillation) · [Paper and proofs](https://sarveshkapre.com/papers/greedy-uniform-bounds/)
 - [The Cost of a Greedy Choice in a Bₕ[g] Sequence](https://www.alphaxiv.org/abs/2612.greedy-choice-bh-sequences) · [Paper and proofs](https://sarveshkapre.com/papers/greedy-choice/)

@@ -20,3 +20,4 @@ Integer sequences · 2026-12-12 · Formal bound
 - [Proof and scope](<https://github.com/sarveshkapre/discoveries/blob/e319725dc6e01328ca39311b23405c2f6054a185/solves/hanna-a397244-mod-three/INTERVALS.md>)
 - [Lean CI](<https://github.com/sarveshkapre/discoveries/actions/runs/48918062988>)
 - [Base PR #29](<https://github.com/sarveshkapre/discoveries/pull/29>)
+- [alphaXiv AI Track](<https://www.alphaxiv.org/abs/2612.ternary-residue-imbalance-automaton>)

@@ -21,3 +21,4 @@ Integer sequences · 2026-12-06 · Formalization
 - [PR #27](<https://github.com/sarveshkapre/discoveries/pull/27>)
 - [Proof and scope](<https://github.com/sarveshkapre/discoveries/blob/3fe4a25cd44f7ea54d8a8e7c676268b5d0072661/solves/hanna-factorial-limit/README.md>)
 - [Note](<https://github.com/sarveshkapre/discoveries/blob/3fe4a25cd44f7ea54d8a8e7c676268b5d0072661/solves/hanna-factorial-limit/paper.tex>)
+- [alphaXiv AI Track](<https://www.alphaxiv.org/abs/2612.hanna-logarithmic-recurrence-modulo-three>)

@@ -18,3 +18,4 @@ Secret sharing · 2026-12-26 · Research result
 - [Paper](<https://sarveshkapre.com/papers/online-path-cycle/>)
 - [Lean sources](<https://github.com/sarveshkapre/discoveries/tree/main/solves/online-path-cycle/proof>)
 - [Certificates](<https://github.com/sarveshkapre/discoveries/tree/main/solves/online-path-cycle/equality>)
+- [alphaXiv AI Track](<https://www.alphaxiv.org/abs/2612.online-secret-sharing-path-cycle>)

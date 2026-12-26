@@ -33,7 +33,8 @@
       }
     ],
     "prs": [],
-    "reviewNote": "Author preprint. The complete mathematical argument includes the six small computations of the paper. Lean verifies the normalized finite residue classification for sides 5 through 10. The geometry, cyclotomic and frequency arguments and the transition back from the table to the counts are given in the paper. The arithmetic checks and all-mode tests use exact integer polynomial coefficients."
+    "reviewNote": "Author preprint. The complete mathematical argument includes the six small computations of the paper. Lean verifies the normalized finite residue classification for sides 5 through 10. The geometry, cyclotomic and frequency arguments and the transition back from the table to the counts are given in the paper. The arithmetic checks and all-mode tests use exact integer polynomial coefficients.",
+    "paperSlug": "regular-polygons"
   },
   {
     "id": "greedy-sums",
@@ -69,7 +70,8 @@
       }
     ],
     "prs": [],
-    "reviewNote": "Author preprint. JumpAudit.lean gives universal, the exact maximum, pointwise inequalities and binary automaticity for every positive jump. ProgressionSharp.lean gives Progression.all_progressions for three or more summands. ProgressionBound.lean isolates the counterexample at 0,3,6. OffsetPath.lean gives ThreeOffsets.logarithmic, with the level bounds and witnesses for 0,1,3."
+    "reviewNote": "Author preprint. JumpAudit.lean gives universal, the exact maximum, pointwise inequalities and binary automaticity for every positive jump. ProgressionSharp.lean gives Progression.all_progressions for three or more summands. ProgressionBound.lean isolates the counterexample at 0,3,6. OffsetPath.lean gives ThreeOffsets.logarithmic, with the level bounds and witnesses for 0,1,3.",
+    "paperSlug": "greedy-sums"
   },
   {
     "id": "square-lengths",
@@ -105,7 +107,8 @@
       }
     ],
     "prs": [],
-    "reviewNote": "Author preprint. The normalized angle list, the integer case analysis and the arithmetic count are checked in Lean. SquareLengths.lean verifies that each exceptional tuple has a unique smaller basic interval and that the interval determines its tuple. The geometric equivalence, the cyclotomic reduction to two cases and the symmetry multiplicities are supplied by the paper."
+    "reviewNote": "Author preprint. The normalized angle list, the integer case analysis and the arithmetic count are checked in Lean. SquareLengths.lean verifies that each exceptional tuple has a unique smaller basic interval and that the interval determines its tuple. The geometric equivalence, the cyclotomic reduction to two cases and the symmetry multiplicities are supplied by the paper.",
+    "paperSlug": "square-lengths"
   },
   {
     "id": "lattice-triangles",
@@ -141,7 +144,8 @@
       }
     ],
     "prs": [],
-    "reviewNote": "Author preprint. The mathematical proof is in the paper. The C++ test lists every triangle in each shell independently and reduces it under every signed permutation. It uses no parametrization to identify the solutions. The resulting arithmetic and orbit counts agree for 1 through 5,000."
+    "reviewNote": "Author preprint. The mathematical proof is in the paper. The C++ test lists every triangle in each shell independently and reduces it under every signed permutation. It uses no parametrization to identify the solutions. The resulting arithmetic and orbit counts agree for 1 through 5,000.",
+    "paperSlug": "lattice-triangles"
   },
   {
     "id": "bernoulli-square",
@@ -177,7 +181,8 @@
       }
     ],
     "prs": [],
-    "reviewNote": "Author preprint. The main declarations are PrimBern.conjecture_false in BernFinal.lean and PrimBern.valuation_two in BernResidue.lean. The certificate checks the prime, signed integer value, residue and exact exponent at index 1589 directly from the rational polynomial definition."
+    "reviewNote": "Author preprint. The main declarations are PrimBern.conjecture_false in BernFinal.lean and PrimBern.valuation_two in BernResidue.lean. The certificate checks the prime, signed integer value, residue and exact exponent at index 1589 directly from the rational polynomial definition.",
+    "paperSlug": "bernoulli-square"
   },
   {
     "id": "online-path-cycle",
@@ -207,6 +212,10 @@
       {
         "label": "Certificates",
         "url": "https://github.com/sarveshkapre/discoveries/tree/main/solves/online-path-cycle/equality"
+      },
+      {
+        "label": "alphaXiv AI Track",
+        "url": "https://www.alphaxiv.org/abs/2612.online-secret-sharing-path-cycle"
       }
     ],
     "prs": [],
@@ -22208,8 +22217,13 @@
       {
         "label": "Note",
         "url": "https://github.com/sarveshkapre/discoveries/blob/3fe4a25cd44f7ea54d8a8e7c676268b5d0072661/solves/hanna-factorial-limit/paper.tex"
+      },
+      {
+        "label": "alphaXiv AI Track",
+        "url": "https://www.alphaxiv.org/abs/2612.hanna-logarithmic-recurrence-modulo-three"
       }
-    ]
+    ],
+    "paperSlug": "hanna-mod-three"
   },
   {
     "id": "oeis-a397245-mod-three",
@@ -22244,6 +22258,10 @@
       {
         "label": "Note",
         "url": "https://github.com/sarveshkapre/discoveries/blob/3fe4a25cd44f7ea54d8a8e7c676268b5d0072661/solves/hanna-factorial-limit/paper.tex"
+      },
+      {
+        "label": "alphaXiv AI Track",
+        "url": "https://www.alphaxiv.org/abs/2612.hanna-logarithmic-recurrence-modulo-three"
       }
     ],
     "followUp": {
@@ -22258,7 +22276,8 @@
           "url": "https://github.com/lefttosolve2/open-math-agents/pull/33222"
         }
       ]
-    }
+    },
+    "paperSlug": "hanna-mod-three"
   },
   {
     "id": "oeis-a398589-preperiod",
@@ -22329,8 +22348,13 @@
       {
         "label": "Proof and scope",
         "url": "https://github.com/sarveshkapre/discoveries/blob/01174535963e1bf14b4856a2e54e88e17f08a9da/solves/hanna-a397244-mod-three/README.md"
+      },
+      {
+        "label": "alphaXiv AI Track",
+        "url": "https://www.alphaxiv.org/abs/2612.ternary-residue-imbalance-automaton"
       }
-    ]
+    ],
+    "paperSlug": "hanna-a397244-mod-three"
   },
   {
     "id": "oeis-a397244-aligned-block-discrepancy",
@@ -22369,9 +22393,14 @@
       {
         "label": "Base PR #29",
         "url": "https://github.com/sarveshkapre/discoveries/pull/29"
+      },
+      {
+        "label": "alphaXiv AI Track",
+        "url": "https://www.alphaxiv.org/abs/2612.ternary-residue-imbalance-automaton"
       }
     ],
-    "reviewNote": "The last commit after the successful run changed only the artifact manifest. No independent kernel replay is claimed."
+    "reviewNote": "The last commit after the successful run changed only the artifact manifest. No independent kernel replay is claimed.",
+    "paperSlug": "hanna-a397244-mod-three"
   },
   {
     "id": "three-trinomial-cubes-sector",

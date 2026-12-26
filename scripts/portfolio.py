@@ -136,6 +136,30 @@ def alphaxiv_editions(papers, joint, standalone):
     return links
 
 
+def preprint_dois(papers, records, alphaxiv, reserved):
+    """Keep the cited edition separate from its software and other deposits."""
+    catalog = {r['id']: r['links'] for r in records}
+    by_slug = {}
+    for slug, title in papers.items():
+        folder = ROOT/'solves'/slug
+        source = read(folder/'source.json')
+        edition = source.get('paper', {})
+        if 'alphaxiv' in edition and edition['alphaxiv'] != alphaxiv.get(slug):
+            raise ValueError('Check the archived alphaXiv URL for '+slug)
+        doi = edition.get('doi')
+        if doi is None:
+            continue
+        if (not re.fullmatch(r'10[.]5281/zenodo[.][0-9]+', doi) or doi in reserved or doi in by_slug.values()
+                or edition['title'] != title or edition['sha256'] != sha256((folder/'paper.pdf').read_bytes()).hexdigest()
+                or 'doi = {'+doi+'}' not in (folder/'citation.bib').read_text()):
+            raise ValueError('Reconcile the preprint DOI and archived edition for '+slug)
+        link = dict(label='Zenodo preprint', url='https://doi.org/'+doi)
+        if not source['records'] or any(link not in catalog[key] for key in source['records']):
+            raise ValueError('Check the preprint DOI in the catalog for '+slug)
+        by_slug[slug] = doi
+    return by_slug
+
+
 def paper_url(slug):
     source = ROOT / 'solves' / slug / 'source.json'
     if source.is_file() and read(source).get('site_pending'):
@@ -208,7 +232,7 @@ def paper_gallery(md, links, readings, preprints, citations):
     return md
 
 
-def report(records, submissions, joint, papers, date, software, alphaxiv, readings, standalone, preprints, citations, credits):
+def report(records, submissions, joint, papers, date, software, alphaxiv, readings, standalone, preprints, citations, credits, paper_dois):
     headings = ['Mathematics and counterexamples','Sequences and community Lean proofs',
                 'Circuit and computational complexity','Cryptography and information theory',
                 'Experiments and engineering']
@@ -262,6 +286,8 @@ small{font-size:.82rem}button{font:inherit;color:var(--link);background:none;bor
                  if slug in software else '')
         if slug in readings:
             proof = f' · <a href="{BASE}/blob/main/{readings[slug]}">Reading edition</a>' + proof
+        if slug in paper_dois:
+            proof += f' · <a href="https://doi.org/{paper_dois[slug]}">Preprint DOI</a>'
         if slug in alphaxiv:
             proof += f' · <a href="{e(alphaxiv[slug])}">alphaXiv AI Track</a>'
         registry = read(source).get('registry') if source.is_file() else None
@@ -312,6 +338,10 @@ def main():
     if len(dois)!=len(standalone) or not dois <= cited or any('source' in v for v in standalone.values()):
         raise ValueError('Check standalone preprint references against the catalog')
     alphaxiv = alphaxiv_editions(papers, joint, standalone)
+    reserved = set(software.values()) | {v['preprint_doi'] for v in standalone.values()}
+    reserved.update(ref['url'].removeprefix('https://doi.org/') for row in joint
+                    for ref in row.get('references', []) if ref['label'] == 'Preprint DOI')
+    paper_dois = preprint_dois(papers, records, alphaxiv, reserved)
     all_solo = papers | {slug: v['title'] for slug,v in standalone.items()}
     readings = reading_editions(papers)
     preprints = read('data/preprints.json')
@@ -325,7 +355,7 @@ def main():
         raise ValueError('Check MathWorld citations against the public preprints')
     edition_date = max([stamp, *(r['date'] for r in records),
                         *(entry['date'] for entry in read('data/reading-editions.json').values())])
-    html=report(records,prs,joint,papers,edition_date,software,alphaxiv,readings,standalone,preprints,citations,credits)
+    html=report(records,prs,joint,papers,edition_date,software,alphaxiv,readings,standalone,preprints,citations,credits,paper_dois)
     outputs={ROOT/'research-report.html':html, ROOT/'README.md':paper_gallery(md, {s:u for s,u in alphaxiv.items() if s in papers}, readings, preprints, citations),
              ROOT/'ALPHAXIV.md':edition_index(all_solo, joint, alphaxiv)}
     if args.site:
@@ -384,6 +414,10 @@ def main():
                 paper['alphaXiv'] = alphaxiv[slug]
             else:
                 paper.pop('alphaXiv', None)
+            if paper.get('doi') and paper['doi'] != paper_dois.get(slug):
+                raise ValueError('Reconcile the site preprint DOI for '+slug)
+            if slug in paper_dois:
+                paper['doi'] = paper_dois[slug]
             doi = software.get(slug)
             if paper.get('softwareDoi') and paper['softwareDoi'] != doi:
                 raise ValueError('Reconcile the software DOI for '+slug)
