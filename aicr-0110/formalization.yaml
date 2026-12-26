@@ -1,0 +1,73 @@
+version: "v0.4"
+project:
+  name: "Eight-for-five circle sharing over the field of 101 elements"
+  description: "For seven seats on a circle, five consecutive seats can recover five field elements from eight elements per seat. For every unauthorized subset, the observation fibers for different secrets are equivalent. A companion lemma gives sufficient conditions forcing uniform dealer weights."
+  authors:
+    - "Sarvesh Kapre"
+  responsible_maintainers:
+    - "Sarvesh Kapre"
+  license: "MIT"
+sources:
+  -
+    title: "Eight-for-five circle encoders over two fields"
+    id: "https://github.com/sarveshkapre/discoveries/blob/a3c1ae76ca79cbb7a7d11ca54f7ce9653e7175e4/catalog/records/crypto-0110.md"
+    relationship: "formalizes"
+    authors:
+      - "Sarvesh Kapre"
+    note: "The comparison covers only the declarations identified in this project."
+    type: "other"
+  -
+    title: "AICR 0110"
+    id: "https://aicr.info/c/0110/"
+    relationship: "background"
+  -
+    title: "Source paper for AICR 0110"
+    id: "https://doi.org/10.1007/s10623-025-01651-7"
+    relationship: "background"
+  -
+    title: "Rigidity of the binary dealer distribution"
+    id: "https://github.com/sarveshkapre/crypto-conjura.github.io/blob/6207e7677d8dd4b9d4a3d3d01099deb0e2ed3671/c/0110/pdf/weights.pdf"
+    relationship: "adapts"
+    note: "Only the indicated implications are compared."
+  -
+    title: "AICR public submission 0110"
+    id: "https://github.com/crypto-conjura/crypto-conjura.github.io/pull/259"
+    relationship: "background"
+related_formalizations:
+  -
+    id: "https://github.com/sarveshkapre/crypto-conjura.github.io/tree/f23493bdf862532c702901a68972b952ed895263/c/0110/lean"
+    relationship: "adapts"
+    note: "Original Lean files proposed in the public AICR contribution. The MIT notice for the AICR contributors is preserved."
+classification:
+  arxiv:
+    - "cs.CR"
+    - "cs.IT"
+automation:
+  methods:
+    -
+      method: "agent"
+      framework: "OpenAI Codex"
+      tool_setup: "Lean 4.36.0, local statement comparison and kernel replay."
+  notes: "Sarvesh Kapre directed the investigation. OpenAI Codex assisted with the mathematical work, formalization and preparation of this Lean port. Upstream contributions are identified separately. Historical model versions and inference costs are not asserted."
+status:
+  scope: "The comparison includes the construction over the field of 101 elements and a conditional weight-rigidity theorem. For the latter, spanning, privacy factorization and joint injectivity are hypotheses. It does not verify these premises for the specific binary matrix. Julsgaard previously established the 8/5 optimum."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+    - "propext"
+    - "Classical.choice"
+    - "Quot.sound"
+  main_results:
+    -
+      declaration: "CircleSharing.eightForFive"
+      file: "Proof.lean"
+      sorry_count: 0
+    -
+      declaration: "CircleSharing.weights_constant_of_private_views"
+      file: "WeightRigidity.lean"
+      sorry_count: 0
+fidelity:
+  divergences: "The comparison includes the construction over the field of 101 elements and a conditional weight-rigidity theorem. For the latter, spanning, privacy factorization and joint injectivity are hypotheses. It does not verify these premises for the specific binary matrix. Julsgaard previously established the 8/5 optimum."
+review:
+  status: "agent-reviewed"
+  notes: "The agent compared the formal targets against the source development and prepared separate statements. This account does not claim anonymous peer review, independent expert endorsement or priority."
