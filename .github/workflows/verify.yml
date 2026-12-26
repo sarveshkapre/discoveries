@@ -1,0 +1,24 @@
+name: Palomar full mechanical checks
+'on':
+  push:
+    branches: ["palomar/aicr-mit"]
+permissions:
+  contents: read
+jobs:
+  verify:
+    strategy:
+      fail-fast: false
+      max-parallel: 2
+      matrix:
+        include:
+          - request_id: "980c56e1e6f2"
+            options: "{\"project_path\":\"line-fitting-mod-prime\",\"comparator_config_path\":\"line-fitting-mod-prime/comparator.json\",\"authorization_relationship\":\"I am a responsible author or maintainer\"}"
+    uses: PalomarRegistry/PalomarSubmission/.github/workflows/submission.yml@e6254aed82dfc3bace3b4a7109c2c29a1cca56e8
+    with:
+      repository: ${{ github.repository }}
+      commit: ${{ github.sha }}
+      pipeline_commit: "e6254aed82dfc3bace3b4a7109c2c29a1cca56e8"
+      request_id: ${{ matrix.request_id }}
+      mode: full
+      execution_profile: palomar-standard-v1
+      options: ${{ matrix.options }}

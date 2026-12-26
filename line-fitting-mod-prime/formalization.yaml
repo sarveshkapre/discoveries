@@ -1,0 +1,80 @@
+version: "v0.4"
+project:
+  name: "Integer and rational lines under reduction modulo a prime"
+  description: "One signed integer line can fit at most one of (0,1) and (2,2), while one modular line fits both for every odd modulus at least three. On the grid through n, affine fitting over the rationals and over a prime field agree for p > n², including weighted agreement thresholds."
+  authors:
+    - "Sarvesh Kapre"
+  responsible_maintainers:
+    - "Sarvesh Kapre"
+  license: "MIT"
+sources:
+  -
+    title: "Integer and rational lines under reduction modulo a prime"
+    id: "https://github.com/sarveshkapre/discoveries/blob/a3c1ae76ca79cbb7a7d11ca54f7ce9653e7175e4/solves/line-fitting-mod-prime/paper.pdf"
+    relationship: "formalizes"
+    authors:
+      - "Sarvesh Kapre"
+    type: "paper"
+  -
+    title: "AICR 0074, positive-gap formulation"
+    id: "https://aicr.info/c/0074/"
+    relationship: "background"
+  -
+    title: "Definition 5.36 and Conjecture 5.37"
+    id: "https://eprint.iacr.org/2025/1722"
+    relationship: "background"
+    authors:
+      - "Doerner"
+      - "Haitner"
+      - "Ishai"
+      - "Makriyannis"
+related_formalizations:
+  -
+    id: "https://github.com/sarveshkapre/discoveries/tree/a3c1ae76ca79cbb7a7d11ca54f7ce9653e7175e4/solves/line-fitting-mod-prime"
+    relationship: "adapts"
+    note: "Source development for this port. The Challenge extracts its definitions and theorem signatures, and the Solution imports the adapted proofs."
+classification:
+  arxiv:
+    - "math.NT"
+    - "cs.CR"
+automation:
+  methods:
+    -
+      method: "agent"
+      framework: "OpenAI Codex"
+      tool_setup: "Lean 4.36.0, local statement comparison and kernel replay."
+  notes: "Sarvesh Kapre directed the investigation. OpenAI Codex assisted with the mathematical work, formalization and preparation of this Lean port. Upstream contributions are identified separately. Historical model versions and inference costs are not asserted."
+status:
+  scope: "The two-point counterexample addresses the positive-gap convention of AICR 0074. The printed Definition 5.36 uses the opposite subtraction order. The sharp normalized gap 1 − 1/(n+1) concerns nonnegative integer coefficients and a nonempty input set."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+    - "propext"
+    - "Classical.choice"
+    - "Quot.sound"
+  main_results:
+    -
+      declaration: "LineFitting.two_point_gap"
+      file: "LineFitting.lean"
+      sorry_count: 0
+    -
+      declaration: "LineFitting.affine_fit_iff"
+      file: "GridIncidence.lean"
+      sorry_count: 0
+    -
+      declaration: "LineFitting.weighted_agreement_iff"
+      file: "GridIncidence.lean"
+      sorry_count: 0
+    -
+      declaration: "LineFitting.normalized_gap_le"
+      file: "NonnegativeGap.lean"
+      sorry_count: 0
+    -
+      declaration: "LineFitting.decreasing_attains"
+      file: "NonnegativeGap.lean"
+      sorry_count: 0
+fidelity:
+  divergences: "The two-point counterexample addresses the positive-gap convention of AICR 0074. The printed Definition 5.36 uses the opposite subtraction order. The sharp normalized gap 1 − 1/(n+1) concerns nonnegative integer coefficients and a nonempty input set."
+review:
+  status: "agent-reviewed"
+  notes: "The agent compared the formal targets against the source development and prepared separate statements. This account does not claim anonymous peer review, independent expert endorsement or priority."

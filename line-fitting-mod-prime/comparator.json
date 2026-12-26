@@ -1,0 +1,16 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "LineFitting.two_point_gap",
+    "LineFitting.affine_fit_iff",
+    "LineFitting.weighted_agreement_iff",
+    "LineFitting.normalized_gap_le",
+    "LineFitting.decreasing_attains"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}
