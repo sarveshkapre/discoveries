@@ -1,0 +1,32 @@
+Lean 4.33.1, mathlib 0df444a360eaa60ab8c11dca51a86af692955474
+Each line after a module name gives the SHA-256 digest of that source.
+
+Pentagon  c83575219d37af2df76d7ba1a312a4bcbaed7a12d7de2966c54fca910b9f780e
+'Pentagon.classification' depends on axioms: [propext, Quot.sound]
+replaying Pentagon
+compile and replay exit status 0
+
+GridSix  a91e67334fb68a5c06d7a529b8e2365fe01d91b9dcbfeaf96d3c7d71f9b34791
+'GridSix.classification' depends on axioms: [propext, Quot.sound]
+replaying GridSix
+compile and replay exit status 0
+
+GridSeven  967dc958d72bfd9f05ba3a5eb7cd70f4886cc0923c05f4d99de89285ca68490b
+'GridSeven.classification' depends on axioms: [propext, Quot.sound]
+replaying GridSeven
+compile and replay exit status 0
+
+GridEight  bc2b7f747b311f4ee20285e71899d2f30192d18fcd4893c76a72547c77125f5a
+'GridEight.classification' depends on axioms: [propext, Quot.sound]
+replaying GridEight
+compile and replay exit status 0
+
+GridNine  d1a83c1626fd907fb396b13aebecd5a1caec044b1b9246f5556d7c2928cb7eba
+'GridNine.classification' depends on axioms: [propext, Quot.sound]
+replaying GridNine
+compile and replay exit status 0
+
+GridTen  fa100dcb1330c162ca2c597756f77244978e4cd2549aec6e850432db7fe9b438
+'GridTen.classification' depends on axioms: [propext, Quot.sound]
+replaying GridTen
+compile and replay exit status 0

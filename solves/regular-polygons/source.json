@@ -1,0 +1,33 @@
+{
+  "slug": "regular-polygons",
+  "title": "Off-centre regular polygons carried by chords of a regular polygon",
+  "records": [
+    "regular-polygons"
+  ],
+  "author": "Sarvesh Kapre",
+  "source": "https://oeis.org/A401089",
+  "source_date": "2026-11",
+  "source_credit": "P. T. Giavarina dos Santos, OEIS A401089",
+  "verification": "The complete mathematical argument includes the six small computations of the paper. Lean verifies the normalized finite residue classification for sides 5 through 10. The geometry, cyclotomic and frequency arguments and the transition back from the table to the counts are given in the paper. The arithmetic checks and all-mode tests use exact integer polynomial coefficients.",
+  "paper": {
+    "title": "Off-centre regular polygons carried by chords of a regular polygon",
+    "date": "2026-12-26",
+    "sha256": "1ed70942ed7b719a7c8fdd1829a8ed31449c52fe35e09939ef9598e5590dc936",
+    "pages": 7,
+    "version": "v1",
+    "license": "CC-BY-4.0"
+  },
+  "site_pending": true,
+  "software_license": "Apache-2.0",
+  "archive_sha256": "2e39f43e6dccc72e573f11985874fb7c9e28b23f97dea6d12329803f951b13e2",
+  "lean": "4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "targets": [
+    "GridEight",
+    "GridNine",
+    "GridSeven",
+    "GridSix",
+    "GridTen",
+    "Pentagon"
+  ]
+}

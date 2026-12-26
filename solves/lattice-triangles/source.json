@@ -1,0 +1,24 @@
+{
+  "slug": "lattice-triangles",
+  "title": "Equilateral triangles on integer spheres up to cubic symmetry",
+  "records": [
+    "lattice-triangles"
+  ],
+  "author": "Sarvesh Kapre",
+  "source": "https://oeis.org/A401850",
+  "source_date": "2026-11",
+  "source_credit": "M. Elgamal, OEIS A401850",
+  "verification": "The mathematical proof is in the paper. The C++ test lists every triangle in each shell independently and reduces it under every signed permutation. It uses no parametrization to identify the solutions. The resulting arithmetic and orbit counts agree for 1 through 5,000.",
+  "paper": {
+    "title": "Equilateral triangles on integer spheres up to cubic symmetry",
+    "date": "2026-12-26",
+    "sha256": "8e6b3b45d302f1f3f81fd6d66b17f7f0c3b5c64b82d8e3d7f17ff331d9a918de",
+    "pages": 5,
+    "version": "v1",
+    "license": "CC-BY-4.0"
+  },
+  "site_pending": true,
+  "software_license": "Apache-2.0",
+  "archive_sha256": "1ad507e5e6ca9a7d0adbd99bcaed459d9685ef130f227ba37e4a8eb9f4e44499",
+  "software_kind": "code"
+}

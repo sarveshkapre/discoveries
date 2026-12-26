@@ -1,0 +1,26 @@
+Lean 4.33.1, mathlib 0df444a360eaa60ab8c11dca51a86af692955474
+Each line after a module name gives the SHA-256 digest of that source.
+
+SquareGrid  3b81d31c3028c90665a8d5415b1267cc6a56c65982bbccaf4c41e5273508d7c3
+'SquareGrid.exact' depends on axioms: [propext, Quot.sound]
+replaying SquareGrid
+compile and replay exit status 0
+
+SquareTypes  dd6224d4a92a9899be8a40b7d338dbbae61d68ea73d9d4052879e7c8929b9bf7
+'SquareTypes.characterization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareTypes.all_asymmetric' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SquareTypes
+compile and replay exit status 0
+
+SquareCount  5c7a5b7aaf88e8a090c9f109af7f702d2ac593d8b222bf983215388dbb4e8f1a
+'SquareTypes.formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareTypes.mem_extras' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareTypes.no_extras' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SquareCount
+compile and replay exit status 0
+
+SquareLengths  ad9cb1e31504392676fd8726a445a0f89400a75830d48264050daf98f611bc52
+'SquareTypes.unique_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareTypes.attached_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SquareLengths
+compile and replay exit status 0

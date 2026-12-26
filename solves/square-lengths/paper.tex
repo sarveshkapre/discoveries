@@ -1,0 +1,186 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=1.08in,top=1.02in,bottom=1.08in,headheight=15pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,fancyhdr,xcolor}
+\definecolor{ink}{HTML}{183E54}
+\usepackage[colorlinks=true,urlcolor=ink,linkcolor=ink,citecolor=ink]{hyperref}
+\hypersetup{pdfauthor={Sarvesh Kapre},pdftitle={Three multiplicities for squares on the chords of a regular polygon}}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\color{ink}Square sizes on chords}
+\fancyhead[R]{\small\color{ink}Combinatorial geometry}
+\fancyfoot[L]{\footnotesize\color{ink}PREPRINT 1 \quad 26 December 2026}
+\fancyfoot[R]{\small\thepage}
+\renewcommand{\headrulewidth}{0.3pt}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{prop}[theorem]{Proposition}
+\newtheorem{cor}[theorem]{Corollary}
+\newcommand{\fl}[1]{\left\lfloor #1\right\rfloor}
+\newcommand{\ceil}[1]{\left\lceil #1\right\rceil}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\R}{\mathbb R}
+\newcommand{\N}{\mathbb N}
+\newcommand{\doi}[1]{\href{https://doi.org/#1}{\textnormal{#1}}}
+\newcommand{\oeis}[1]{\href{https://oeis.org/A#1}{A#1}}
+\setlength{\parskip}{2pt}
+\widowpenalty=10000\clubpenalty=10000
+\setlength{\emergencystretch}{1.8em}
+\raggedbottom
+\begin{document}
+\thispagestyle{plain}
+\begin{center}
+{\small\color{ink} \MakeUppercase{Combinatorial geometry} \quad / \quad PREPRINT 1}\\[12pt]
+{\LARGE\bfseries Three multiplicities for squares on the chords\\[2pt] of a regular polygon}\\[11pt]
+{\large Sarvesh Kapre}\\[4pt]
+{\small 26 December 2026}
+\end{center}
+
+\begin{abstract}
+The sides and diagonals of a regular $4n$-gon carry squares of exactly $n(n+1)/2$ side lengths. Each length occurs either $n$, $4n$ or $12n$ times. The most frequent lengths come from one trigonometric family and four exceptional equalities. Their enumeration proves the formula conjectured by Giavarina dos Santos for the total number of squares. The proof separates a sum of at most eight roots of unity into conjugate classes and reduces the remaining equalities to a list of six.
+\end{abstract}
+
+\section{Two intervals of the same length}
+In a regular $24$-gon on the unit circle with a vertex at $(1,0)$, take the intervals
+\[
+ A=[0,\sin 15^\circ],\qquad B=[\sin45^\circ,\sin75^\circ].
+\]
+They have the same length. Both $A\times A$ and $B\times A$ are squares with all four sides on chords. The latter reaches the vertex $(\cos15^\circ,\sin15^\circ)$. In contrast, $B\times B$ extends outside the circle. This gives one size of square with two symmetry classes. Among the $21$ sizes in the $24$-gon, this is the only one for which that happens.
+
+Let $S(n)$ count all squares carried by the sides and diagonals of a regular $4n$-gon. We count a square once, irrespective of how many other diagonals cross its edges. Its sides may end at outer vertices. Write $[P]$ for the indicator of a statement and put
+\[
+ E(n)=[3\mid n]\fl{n/6}+4[15\mid n].
+\]
+
+\begin{theorem}\label{sizes}
+For $n\ge1$, the side lengths occur with the following multiplicities.
+\[
+\begin{array}{c|ccc}
+\text{number of squares of one length}& n&4n&12n\\ \hline
+\text{number of lengths} & n&\binom n2-E(n)&E(n)
+\end{array}
+\]
+There are $n(n+1)/2$ lengths and $n(n+1)/2+E(n)$ orbits under all symmetries of the polygon. In particular
+\[
+ S(n)=n^2(2n-1)+8n[3\mid n]\fl{n/6}+32n[15\mid n].
+\]
+\end{theorem}
+For instance $S(6)=6\cdot6+14\cdot24+72=444$. The last formula is the conjecture in \cite{dos}, checked there through $n=60$. The term with the floor combines its two cases for multiples of three. Giavarina dos Santos also explains why no other outer orders can carry a square. An odd number of vertices precludes perpendicular chords. For $N$ twice an odd number the automorphism taking a primitive $2N$-th root to its negative changes the sign of one of the two interval lengths while leaving the other fixed, since the endpoints defining the two pairs of chords have opposite index parities.
+
+\section{Intervals in perpendicular directions}
+Put $N=4n$ and $\theta=\pi/N$, with vertices at angles $2u\theta$. Each unordered perpendicular pair of normal directions has a unique representative $m\theta$ with $0\le m<2n$. Use this normal for the first coordinate and its positive quarter-turn for the second.
+
+A chord perpendicular to the first normal joins the vertices indexed by $u$ and $m-u$ modulo $N$. Its level is $\cos((2u-m)\theta)$. Folding the angle into $(0,\pi)$ excludes coincident endpoints and shows that the levels are exactly
+\[
+ s(i)=\sin(i\theta),\qquad -2n<i<2n,\qquad i\equiv m\pmod2.
+\]
+Each level determines its chord. A quarter-turn gives the same levels for the other coordinate.
+
+Reflect an interval of levels if needed to write it as $[-s(j),s(i)]$ with $-i<j\le i$. This form is unique, with two choices of reflection unless $j=i$. Write the other interval in the same way using $k,l$ and interchange coordinates so $i\ge k$. A square is now equivalent to
+\begin{equation}\label{eq}
+ s(i)+s(j)=s(k)+s(l),\qquad i+k\le2n,
+\end{equation}
+where all four indices have the same parity. Indeed the furthest corner has squared norm $s(i)^2+s(k)^2$. The supporting line meets the closed disk in exactly the required chord, so the corner test suffices even at equality.
+
+Call an interval \emph{basic} if $1\le i\le n$. Its product with itself always works. For each $i$ there are $i$ possible $j$, one with $j=i$. If $i=k$ then $j=l$ by monotonicity. When $i>k$ we must have $j<l$.
+
+\section{Four unequal indices}
+\begin{lemma}\label{forms}
+The solutions of \eqref{eq} with $i>k$ are the following, with no overlap:
+\begin{align}
+ &(4n/3+k,\ k-4n/3,\ k,\ 0),\qquad
+    3\mid n,\quad k\text{ even},\quad 0<k\le n/3,\label{fam}\\
+ &\frac{N}{30}(9,-5,3,0),\quad
+   \frac{N}{30}(9,-3,5,0),\quad
+   \frac{N}{30}(9,0,5,3),\quad
+   \frac{N}{30}(11,-5,3,1),\qquad 15\mid n.\label{exc}
+\end{align}
+\end{lemma}
+
+We give the reduction in detail. One can also obtain the short relations below from Poonen and Rubinstein's classification of minimal vanishing sums \cite[Table~1]{pr}. For these four angles a separation by prime factors suffices.
+
+Take the signed angles
+\[
+ (i,j,-k,-l)\theta.
+\]
+All lie strictly between $-90^\circ$ and $90^\circ$. The first has uniquely largest absolute value. There is no opposite pair by $-i<j<l\le k<i$ and $-k<l$, and at most one angle vanishes. Omit any zero. For each remaining angle $u$ include the two roots with arguments $\pm(90^\circ-u)$. Their sum is $2\sin u$. We have six or eight roots with sum zero, closed under conjugation, with no real root and no antipodal pair. Multiplicities are allowed.
+
+\subsection{Separating conjugate classes}
+Write $\mu_b$ for the group of $b$-th roots of unity. In any vanishing sum of at most eight roots, each class modulo $\mu_{210}$ sums to zero. To see this, start with a common order $D$ divisible by $210$. Remove a prime $p$ whenever $210\mid D/p$. If $p^2\mid D$, the extension from $\mathbb Q(\mu_{D/p})$ to $\mathbb Q(\mu_D)$ has degree $p$. Grouping terms by the power of a primitive $D$-th root modulo $p$ gives $p$ separate zero sums. Otherwise $p\ge11$. Group by powers of a primitive $p$-th root. Its minimal polynomial over $\mathbb Q(\mu_{D/p})$ is $1+X+\cdots+X^{p-1}$, so the coefficients are equal, and at least one is zero. Iteration gives the assertion.
+
+If a class differs from its conjugate, the two classes are the same size, at most four. A zero sum of four unit complex numbers consists of opposite pairs, because a nonzero sum of two units determines the unordered pair. Thus the size must be three and the class an equilateral triple. Two further roots could only be an opposite pair. We have exactly a triangle and its conjugate.
+
+When all occupied classes are fixed by conjugation, each root has square in $\mu_{210}$, hence belongs to $\mu_{420}$. Write each as $\xi^s z$, with $\xi=\exp(2\pi\mathrm i/7)$ and $z\in\mu_{60}$. The seven sums of the coefficients $z$ are equal, again by the cyclotomic degree. If they vanish, either a nonzero class and its conjugate give the triangle case as above or every root belongs to $\mu_{60}$.
+
+Otherwise the class $s=0$ has at least two terms, as it is conjugation invariant and has no real root. The other six classes each have one. The common coefficient is a real unit, hence $1$ or $-1$. Up to negation we have the six nonidentity seventh roots and the two roots $\exp(\pm\pi\mathrm i/3)$ summing to one. Choosing the sign to put the largest absolute angle first and positive gives signed angles
+\[
+ \left(\frac{450}{7},-\frac{270}{7},-30,\frac{90}{7}\right)
+ \quad\text{in degrees, up to order}.
+\]
+Then $k\theta\ge30^\circ$, contrary to $i\theta+k\theta\le90^\circ$.
+
+\subsection{The triangle case}
+After choosing one of the conjugate triples, the three arguments in the upper half-plane are $t,120^\circ-t,120^\circ+t$ with $0<t<60^\circ$. The endpoints would include a real root. Thus the signed angles are $90^\circ-t,t-30^\circ,-30^\circ-t$. We cannot have $t=30^\circ$ since zero was omitted, and $t>30^\circ$ gives the largest absolute angle a negative sign. Writing $x=30^\circ-t$, we recover the four angles
+\[
+ 60^\circ+x,\quad x-60^\circ,\quad -x,\quad 0,\qquad 0<x<30^\circ .
+\]
+The choice $k\theta=60^\circ-x$ violates the corner test. Hence $k\theta=x$, $l=0$ and $j\theta=x-60^\circ$. The corner test becomes $x\le15^\circ$. In indices this gives \eqref{fam}, including its parity condition. Conversely
+$\sin(60^\circ+x)+\sin(x-60^\circ)=\sin x$.
+
+\subsection{The grid of six-degree angles}
+All remaining signed angles are multiples of $6^\circ$. This includes a zero if one was omitted. Put
+\[
+ (a,b,c,d)=(15,15,15,15)-\frac{30}{N}(i,j,k,l),\qquad
+ H(v)=X^v+X^{60-v},
+\]
+where $X=\exp(2\pi\mathrm i/60)$. The complete test is
+\begin{align*}
+ 1\le a<c\le d<b<30,\qquad
+ a+b<30,\quad c+d<30,\quad a+c\ge15,\\
+ H(a)+H(b)=H(c)+H(d).
+\end{align*}
+For an easily reproducible enumeration, reduce the $29$ polynomials modulo
+\[
+ \Phi_{60}(X)=X^{16}+X^{14}-X^{10}-X^8-X^6+X^2+1.
+\]
+Store the resulting coefficient vectors with their indices. For each $a<c<b$ passing the first tests, look up the vector $H(a)+H(b)-H(c)$ and test its index $d$. This gives
+\[
+\begin{array}{c|c}
+ (a,b,c,d)&30(i,j,k,l)/N\\ \hline
+ (3,23,13,15)&(12,-8,2,0)\\
+ (4,24,14,15)&(11,-9,1,0)\\
+ (4,20,12,14)&(11,-5,3,1)\\
+ (6,15,10,12)&(9,0,5,3)\\
+ (6,18,10,15)&(9,-3,5,0)\\
+ (6,20,12,15)&(9,-5,3,0)
+\end{array}
+\]
+The first two rows are already in the triangle case. For each other row integrality requires $30\mid N$, equivalent here to $15\mid n$. Then $N/30$ is even, so parity is automatic. Each row passes the exact equality test. This proves Lemma~\ref{forms}.
+
+For an independent check of exhaustiveness, specialize at $X=16$ modulo $\Phi_{60}(16)$. Every equality survives this specialization. The file \textnormal{SquareGrid.lean} verifies that exactly the same six rows pass the residue test. This direction requires no assumption that the specialization is injective on arbitrary sums.
+
+\section{Why only three multiplicities occur}
+\begin{proof}[Proof of Theorem~\ref{sizes}]
+The key fact in the list is $k\le n<i$. Equal lengths must also come from intervals of the same parity. To see this take $Z=\exp(\pi\mathrm i/N)$. Since $\gcd(N+1,2N)=1$, the map $Z\mapsto-Z$ extends to a field automorphism. It multiplies $s(i)=\cos((2n-i)\theta)$ by $(-1)^i$. Both terms of an interval length acquire the same sign, so equality of positive lengths forces the two signs to agree.
+
+Consequently two different basic intervals cannot have the same length. Their product would satisfy both parity and the corner test and yield a row with $i\le n$, which the list excludes. Every square uses at least one basic interval, so the number of lengths is
+\[
+ \sum_{i=1}^n i=n(n+1)/2.
+\]
+Moreover, each exceptional row uses a different basic interval. In \eqref{fam} the pair $(k,l)$ is $(k,0)$ with $k\le n/3$. In \eqref{exc} the four pairs are distinct, with $k\ge 2n/5$. In every row $l<k$ and $j<i$. Thus the $E(n)$ exceptions each add one new partner to a different asymmetric basic interval.
+
+Fix a basic interval. Its parity allows $n$ choices of the unordered perpendicular normal pair. When $j=i$ it is symmetric, so its product with itself gives $n$ squares of this size. There are $n$ such sizes. Each other basic interval has two reflection choices on each axis, for $4n$ squares. If it has an exceptional partner, there are also two ways to order the intervals and two independent signs, giving $8n$ more.
+
+For completeness these choices also give the orbits. A rotation by $2\theta$ acts transitively on the $n$ normal pairs of a fixed parity. The stabilizer of a pair contains both axial reflections and a quarter-turn, so it realizes every sign choice and interchange. A symmetry preserves the normalized unordered pair of intervals. Thus each basic interval contributes one orbit, and each exception one additional orbit. Summing the multiplicities proves the count.
+\end{proof}
+
+\paragraph{Verification.}
+The four Lean files check the small residue enumeration, the integer case analysis from the triangle and grid alternatives, the exceptional count, the uniqueness of the attached basic interval, and the total after assigning multiplicities. The geometric translation, the separation of the roots and the symmetry argument are proved in the text. The independent program \textnormal{chords.py} starts from the actual vertex pairs and tests lengths in the cyclotomic ring. For $85$ outer sizes, including $N=840$, it recovers the exceptional rows and the full length distribution. The additional program \textnormal{square\_grid.py} checks both the $60$-th and $420$-th root grids and the $100$ orders $N=6,10,\ldots,402$.
+
+\paragraph{AI assistance.}
+OpenAI Codex developed the arguments, wrote the Lean files and the enumerations, and drafted this paper.
+
+\small
+\begin{thebibliography}{9}\setlength{\itemsep}{2pt}
+\bibitem{dos} P. T. Giavarina dos Santos, OEIS \oeis{402844}, November 2026.
+\bibitem{pr} B. Poonen and M. Rubinstein, \href{https://doi.org/10.1137/S0895480195281246}{The number of intersection points made by the diagonals of a regular polygon}, \emph{SIAM J. Discrete Math.} \textbf{11} (1998), 135--156.
+\end{thebibliography}
+\end{document}

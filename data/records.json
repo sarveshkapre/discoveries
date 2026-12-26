@@ -1,5 +1,145 @@
 [
   {
+    "id": "regular-polygons",
+    "title": "Off-centre regular polygons carried by chords of a regular polygon",
+    "problem": "Which regular polygons with at least five sides can be traced off-centre along the chords of a regular N-gon?",
+    "field": "Discrete geometry",
+    "domain": "Mathematics",
+    "result": "For six or more sides, only heptagons occur, exactly when 84 divides N. They have three types up to symmetry. A one-parameter family and nine exceptions account for the pentagons.",
+    "kind": "Research result",
+    "status": "Written proof with six finite classifications checked in Lean",
+    "date": "2026-12-26",
+    "method": "Sarvesh Kapre directed the investigation and reviewed the preprint. OpenAI Codex developed the proof, illustrated the three heptagons, implemented the finite checks and drafted the paper.",
+    "links": [
+      {
+        "label": "P. T. Giavarina dos Santos, OEIS A401089",
+        "url": "https://oeis.org/A401089"
+      },
+      {
+        "label": "Author preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/main/solves/regular-polygons/paper.pdf"
+      },
+      {
+        "label": "Proof and verification files",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/main/solves/regular-polygons"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "Author preprint. The complete mathematical argument includes the six small computations of the paper. Lean verifies the normalized finite residue classification for sides 5 through 10. The geometry, cyclotomic and frequency arguments and the transition back from the table to the counts are given in the paper. The arithmetic checks and all-mode tests use exact integer polynomial coefficients."
+  },
+  {
+    "id": "greedy-sums",
+    "title": "Bounded and logarithmic errors in greedy sequences avoiding sums",
+    "problem": "Skip sums of earlier terms at fixed relative positions. How far can the resulting sequence fall below the reference sequence?",
+    "field": "Combinatorics on words",
+    "domain": "Mathematics",
+    "result": "For two positions a distance d apart the exact maximum deficit is ⌊d/2⌋ and the deficit is 2-automatic. All arithmetic progressions have bounded error. A finite test detects logarithmic growth in the general case.",
+    "kind": "Research result",
+    "status": "Written proof with Lean checks of the sharp bounds, automaticity and explicit examples",
+    "date": "2026-12-26",
+    "method": "Sarvesh Kapre directed the investigation and reviewed the preprint. OpenAI Codex identified the questions in Thanh’s book, developed the proofs, wrote the Lean modules and test programs and drafted the paper.",
+    "links": [
+      {
+        "label": "Hoàng Xuân Thanh, Chapters 1 and 2",
+        "url": "https://doi.org/10.5281/zenodo.25410610"
+      },
+      {
+        "label": "Author preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/main/solves/greedy-sums/paper.pdf"
+      },
+      {
+        "label": "Proof and verification files",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/main/solves/greedy-sums"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "Author preprint. JumpAudit.lean gives universal, the exact maximum, pointwise inequalities and binary automaticity for every positive jump. ProgressionSharp.lean gives Progression.all_progressions for three or more summands. ProgressionBound.lean isolates the counterexample at 0,3,6. OffsetPath.lean gives ThreeOffsets.logarithmic, with the level bounds and witnesses for 0,1,3."
+  },
+  {
+    "id": "square-lengths",
+    "title": "Three multiplicities for squares on the chords of a regular polygon",
+    "problem": "How many squares of each side length lie on the sides and diagonals of a regular 4n-gon?",
+    "field": "Combinatorial geometry",
+    "domain": "Mathematics",
+    "result": "There are n(n+1)/2 distinct side lengths. Each occurs n, 4n or 12n times. The exceptional equalities also give the conjectured total count.",
+    "kind": "Research result",
+    "status": "Written proof with a Lean classification after geometric reduction",
+    "date": "2026-12-26",
+    "method": "Sarvesh Kapre directed the investigation and reviewed the preprint. OpenAI Codex developed the geometric and arithmetic arguments, wrote the Lean files and enumerations and drafted the paper.",
+    "links": [
+      {
+        "label": "P. T. Giavarina dos Santos, OEIS A402844",
+        "url": "https://oeis.org/A402844"
+      },
+      {
+        "label": "Author preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/main/solves/square-lengths/paper.pdf"
+      },
+      {
+        "label": "Proof and verification files",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/main/solves/square-lengths"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "Author preprint. The normalized angle list, the integer case analysis and the arithmetic count are checked in Lean. SquareLengths.lean verifies that each exceptional tuple has a unique smaller basic interval and that the interval determines its tuple. The geometric equivalence, the cyclotomic reduction to two cases and the symmetry multiplicities are supplied by the paper."
+  },
+  {
+    "id": "lattice-triangles",
+    "title": "Equilateral triangles on integer spheres up to cubic symmetry",
+    "problem": "How many unordered equilateral triangles in the three-dimensional integer lattice have centre zero and squared radius 2n?",
+    "field": "Lattice geometry",
+    "domain": "Mathematics",
+    "result": "A divisor formula counts the triangles for every n. It gives the primitive count and the number up to signed coordinate permutations, with two symmetry corrections. Earlier work already implied which radii occur.",
+    "kind": "Research result",
+    "status": "Written proof with independent enumeration through n = 5,000",
+    "date": "2026-12-26",
+    "method": "Sarvesh Kapre directed the investigation and reviewed the preprint. OpenAI Codex developed the count, wrote the enumeration and drafted the paper. The support criterion follows from earlier work by Ionascu.",
+    "links": [
+      {
+        "label": "M. Elgamal, OEIS A401850",
+        "url": "https://oeis.org/A401850"
+      },
+      {
+        "label": "Author preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/main/solves/lattice-triangles/paper.pdf"
+      },
+      {
+        "label": "Proof and verification files",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/main/solves/lattice-triangles"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "Author preprint. The mathematical proof is in the paper. The C++ test lists every triangle in each shell independently and reduces it under every signed permutation. It uses no parametrization to identify the solutions. The resulting arithmetic and orbit counts agree for 1 through 5,000."
+  },
+  {
+    "id": "bernoulli-square",
+    "title": "A square divisor of a primorial-weighted Bernoulli sum",
+    "problem": "Are all terms of Luschny’s primorial-weighted Bernoulli sum squarefree from index 7 onwards?",
+    "field": "Number theory",
+    "domain": "Mathematics",
+    "result": "No. The term at index 1589 is divisible by 1709² and is nonzero modulo 1709³. The related sign variant A403965 remains outside this result.",
+    "kind": "Counterexample",
+    "status": "Lean proof from the rational definition and an independent modular check",
+    "date": "2026-12-26",
+    "method": "Sarvesh Kapre directed the investigation and reviewed the preprint. OpenAI Codex found the counterexample, checked it by two methods, wrote the Lean proof and drafted the note.",
+    "links": [
+      {
+        "label": "Peter Luschny, OEIS A403966",
+        "url": "https://oeis.org/A403966"
+      },
+      {
+        "label": "Author preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/main/solves/bernoulli-square/paper.pdf"
+      },
+      {
+        "label": "Proof and verification files",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/main/solves/bernoulli-square"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "Author preprint. The main declarations are PrimBern.conjecture_false in BernFinal.lean and PrimBern.valuation_two in BernResidue.lean. The certificate checks the prime, signed integer value, residue and exact exponent at index 1589 directly from the rational polynomial definition."
+  },
+  {
     "id": "online-path-cycle",
     "title": "Closing the path at no extra cost: Optimal online secret sharing on P6 and C7",
     "problem": "Can the last participant close a six-vertex path into a cycle without increasing the largest share?",

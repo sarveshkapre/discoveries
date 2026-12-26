@@ -1,0 +1,284 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=1.08in,top=1.02in,bottom=1.08in,headheight=15pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,graphicx,booktabs,fancyhdr,xcolor}
+\definecolor{ink}{HTML}{183E54}
+\usepackage[colorlinks=true,urlcolor=ink,linkcolor=ink,citecolor=ink]{hyperref}
+\hypersetup{pdfauthor={Sarvesh Kapre},pdftitle={Off-centre regular polygons carried by chords of a regular polygon}}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\color{ink}Regular polygons carried by chords}
+\fancyhead[R]{\small\color{ink}Discrete geometry}
+\fancyfoot[L]{\footnotesize\color{ink}PREPRINT 1 \quad 26 December 2026}
+\fancyfoot[R]{\small\thepage}
+\renewcommand{\headrulewidth}{0.3pt}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{prop}[theorem]{Proposition}
+\newtheorem{cor}[theorem]{Corollary}
+\newcommand{\fl}[1]{\left\lfloor #1\right\rfloor}
+\newcommand{\ceil}[1]{\left\lceil #1\right\rceil}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\R}{\mathbb R}
+\newcommand{\N}{\mathbb N}
+\newcommand{\doi}[1]{\href{https://doi.org/#1}{\textnormal{#1}}}
+\newcommand{\oeis}[1]{\href{https://oeis.org/A#1}{A#1}}
+\setlength{\parskip}{2pt}
+\widowpenalty=10000\clubpenalty=10000
+\setlength{\emergencystretch}{1.8em}
+\raggedbottom
+\newcommand{\C}{\mathbb C}
+\newcommand{\ii}{\mathrm i}
+\newcommand{\cis}[1]{e^{\ii #1}}
+\newcommand{\vp}{\varphi}
+\newcommand{\uu}{\mu}
+\newcommand{\I}[1]{[#1]}
+\begin{document}
+\thispagestyle{plain}
+\begin{center}
+{\small\color{ink} \MakeUppercase{Discrete geometry} \quad / \quad PREPRINT 1}\\[12pt]
+{\LARGE\bfseries Off-centre regular polygons carried by\\[3pt] chords of a regular polygon}\\[11pt]
+{\large Sarvesh Kapre}\\[4pt]
+{\small 26 December 2026}
+\end{center}
+
+\begin{abstract}
+Draw every segment joining two vertices of a regular $N$-gon. Which regular polygons can we trace on these segments away from the original centre? Among polygons with six or more sides only heptagons occur, and they occur precisely when $84$ divides $N$. We find three configurations up to symmetry and give a count for every $N$. Pentagons admit one moving family and nine exceptional configurations. Their count proves a conjecture of Giavarina dos Santos. The proof separates roots of unity by their prime-power parts. A change of primitive root excludes eleven or more sides. Six bounded computations complete the classification.
+\end{abstract}
+
+\begin{center}
+\includegraphics[width=.99\linewidth]{heptagons.pdf}
+
+\small The three heptagons in a regular $84$-gon. The darker dot marks the original centre.\\
+Each thin segment joins two vertices. The coloured edges trace the heptagon.
+\end{center}
+
+\section{The exceptional heptagons}
+The first heptagon has a vertex at an outer vertex. In the other two examples, two sides lie on diameters. Those sides are adjacent only in the rightmost example, where the heptagon has a vertex at the original centre. We will recover these examples from the arithmetic of their supporting lines.
+
+A regular convex $k$-gon is \emph{carried} by a regular $N$-gon if each of its edges lies on a side or diagonal of the $N$-gon. An edge may run through several intersections. We allow coincidence with an outer side and count a polygon just once, with no marked vertex. Write $P_k(N)$ for the count. A polygon is \emph{central} if the centres coincide.
+
+\begin{theorem}\label{large}
+For $k\ge6$, every carried $k$-gon is central except for the three heptagons above and their images under symmetries of the outer polygon, present exactly when $84\mid N$. If $k\nmid N$, then $P_k(N)=0$. For $N=kn$, with brackets denoting the indicator,
+\[
+ P_k(kn)=n\ceil{\frac{(k-2)n}{2}}+21n\,\I{k=7,\ 12\mid n}.
+\]
+\end{theorem}
+\begin{theorem}\label{pent}
+For pentagons $P_5(N)=0$ unless $5\mid N$, and
+\[
+ P_5(5n)=
+ \begin{cases}
+  n(3n+1)/2 & n\text{ odd},\\
+  4n^2 & n\equiv2,4\pmod6,\\
+  4n^2+25n & n\equiv6\pmod{12},\\
+  4n^2+45n & n\equiv0\pmod{12}.
+ \end{cases}
+\]
+\end{theorem}
+Theorem~\ref{pent} is the conjecture in \cite{oeisp}. Giavarina dos Santos counted the central pentagons and checked the formula through $n=43$ and at $n=84$. Our use of short sums of roots of unity is related to the approach of Poonen and Rubinstein \cite{pr} to the different problem of counting intersections. Here it is the sparsity of the Fourier spectrum of a regular polygon that bounds the number of sides.
+
+\section{Support numbers}
+Place the outer vertices at $\exp(2\pi\ii u/N)$ for $u\in\Z/N\Z$ and put $\delta=\pi/N$. A chord has a unit normal at angle $m\delta$ with $m$ integral. Its two endpoints are at angles $(m\pm l)\delta$ where
+\[
+ 0<l<N,\qquad l\equiv m\pmod 2.
+\]
+Its signed support number relative to this normal is $\cos(l\delta)$. These data describe exactly one chord. The next outward normal of a regular $k$-gon differs in angle by $2\pi/k$, so $2N/k$ must be an integer. Index the supports cyclically by $j\in\Z/k\Z$. Write
+\[
+ \zeta=\exp(2\pi\ii/k),\quad \beta_j=l_j\delta,\quad
+ w_j=\exp(\ii\beta_j),\quad h_j=\cos\beta_j,\qquad
+ V=\operatorname{span}_{\C}\{1,\zeta^j,\zeta^{-j}\}.
+\]
+Here each spanning vector is indexed by $j$. The parity rule is $l_j\equiv m+2Nj/k\pmod 2$.
+
+For a regular polygon of inradius $\rho$ and arbitrary centre, the support numbers are exactly
+\begin{equation}\label{harm}
+ h_j=\rho+u\zeta^j+\bar u\zeta^{-j},\qquad \rho>0 .
+\end{equation}
+Indeed the last two terms give the projection of the centre on the normal. Thus $h\in V$ and $\rho$ is its mean. Conversely these lines trace the required polygon if their consecutive intersections lie on their chords. With $\alpha=2\pi/k$ this last condition is
+\begin{equation}\label{meet}
+ |\beta_j-\beta_{j+1}|\le\alpha,\qquad
+ \alpha\le\beta_j+\beta_{j+1}\le 2\pi-\alpha .
+\end{equation}
+For example, the squared distance of the intersection from the origin is $(h_j^2+h_{j+1}^2-2h_j h_{j+1}\cos\alpha)/\sin^2\alpha$. Requiring it to be at most one says $\cos(\beta_j+\beta_{j+1})\le\cos\alpha\le\cos(\beta_j-\beta_{j+1})$. Convexity of the disk then gives the whole edges.
+
+If all supports are equal, the parity rule requires $k\mid N$. When $N=kn$ we take $0\le m<2n$ to avoid marking a side. For each fixed support tuple with one common parity there are precisely $n$ such choices of $m$. For a central polygon the common $l$ runs from $n$ to just below $N/2$, so the central contribution is $n\ceil{(k-2)n/2}$. We now assume $u\ne0$ in \eqref{harm}.
+
+
+\section{What happens when a root can move}
+Each nonzero vector in $V$ has at most two zero entries. Multiplying it by $\zeta^j$ gives the values of a polynomial of degree at most two at distinct points. We use the same observation for the squared moduli of its entries, which have frequencies from $-2$ to $2$.
+
+\begin{lemma}\label{move}
+Suppose $k\ge5$ and there is a nonzero $v\in V$ whose entries are chosen independently from $\{0,w_j,w_j^{-1}\}$. Then $k=5$. Up to a cyclic shift the supports are
+\begin{equation}\label{curve}
+ \big(0,\cos(\theta-72^\circ),\cos(\theta-36^\circ),
+ \cos(\theta+36^\circ),\cos(\theta+72^\circ)\big),
+ \qquad |\theta|\le18^\circ .
+\end{equation}
+\end{lemma}
+\begin{proof}
+Write $S$ for the support of $v$. Its cardinality is at least $k-2$. The vector $h-\Re v$ vanishes on $S$, so it is zero. In particular the mean of $v$ has positive real part.
+
+If $|S|\ge5$, the polynomial of degree at most four representing $\zeta^{2j}(|v_j|^2-1)$ has at least five roots. Thus a Laurent polynomial $A+Bz+C/z$ has constant modulus one on the whole unit circle. It is a monomial, since otherwise the highest nonzero frequency of its squared modulus comes from the two extreme coefficients alone. The constant case gives a central polygon, and either other monomial gives mean zero.
+
+If $k=6$, the only remaining possibility is two zeros and four entries of modulus one. Rotate the angular coordinate to place the zeros at $\pm s\pi/6$, $s=1,2,3$. Then $v$ is a scalar multiple of $\cos t-\cos(s\pi/6)$ as a function of angle $t$. For $s=1$ the other cosine values include $0$ and $-\sqrt3/2$, at different distances from $\sqrt3/2$. For $s=2$ they include $1$ and $-1$, at different distances from $1/2$. For $s=3$ the mean is zero.
+
+For $k=5$ the two sums
+\[
+ \sum_{j\in S}\zeta^{2j}v_j=0,\qquad
+ \sum_{j\in S}\zeta^{2j}\overline{v_j}=0
+\]
+vanish. Three unit complex numbers summing to zero form an equilateral triple. With $|S|=3$, taking the ratio of terms at two different indices in each sum and multiplying would make $\zeta^{4(j-l)}$ a cube root of unity. This is impossible.
+
+We are left with four indices, which we take to be $1,2,3,4$. Four unit complex numbers of sum zero form two antipodal pairs. Indeed a pair with nonzero sum is determined up to order by that sum. The matchings for the two sums have no edge in common, by the same ratio argument. Their union is a four-cycle. At vertex $j$ put $e^{\ii t_j}=v_j$ if its outgoing edge is from the first matching and $e^{\ii t_j}=\overline{v_j}$ otherwise. Its incoming edge uses $e^{-\ii t_j}$. Thus
+\[
+ t_j+t_l\equiv 180^\circ+144^\circ(l-j)\pmod{360^\circ}
+\]
+on every directed edge $j\to l$, using the two matchings alternately. Taking the alternating sum shows that the two opposite pairs have equal index sums modulo five. They are $\{1,4\}$ and $\{2,3\}$. We may traverse the cycle as $1,2,4,3$. Starting with $t_1=\theta-72^\circ$ gives exactly the cosines in \eqref{curve}.
+
+The sum of the five supports is $\sqrt5\cos\theta$, so take $|\theta|<90^\circ$. The two chords adjacent to the zero support give $|\theta|\le54^\circ$ by \eqref{meet}. For the next pair on one side the angles are $72^\circ-\theta$ and $|36^\circ-\theta|$. Their sum must be at least $72^\circ$, forcing $\theta\le18^\circ$. The other side gives $\theta\ge-18^\circ$. Conversely the matchings give the two required Fourier equations for the tuple \eqref{curve}, and these bounds give all five incidences.
+\end{proof}
+
+\par\penalty-100\vspace{0pt plus .25in}
+\begin{cor}\label{movingcount}
+The family \eqref{curve} contributes $5n^2/2$ pentagons for even $n$ and none for odd $n$.
+\end{cor}
+\begin{proof}
+The zero support requires $l_0=5n/2$, so $n$ is even. In units of $\delta$ the five angles are
+\[
+ (5n/2,\ 2n-r,\ n-r,\ n+r,\ 2n+r),
+ \qquad -n/2\le r\le n/2,\quad r\equiv n/2\pmod2 .
+\]
+There are $n/2+1$ integer parameters. In the interior the zero position determines the shift, and then the second angle determines $r$. The two endpoints are cyclic shifts of one another, with two adjacent zeros of $h$. There are consequently $5n/2$ different tuples after all shifts. Each allows $n$ choices of first normal.
+\end{proof}
+
+\section{Bounding the orders of the roots}
+Put
+\[
+ B=\begin{cases}\operatorname{lcm}(k,30)& k=5,6,\\
+ \operatorname{lcm}(k,6)& k\ge7.\end{cases}
+\]
+We will show that the remaining angles are multiples of $2\pi/(2B)$, however large $N$ may be.
+
+\begin{lemma}\label{order}
+For a noncentral polygon outside \eqref{curve}, every $w_j$ is a $2B$-th root of unity.
+\end{lemma}
+\begin{proof}
+Let $D$ be the least common multiple of $B$ and the orders of all the $w_j$. A vector belongs to $V$ precisely when its sums against $\zeta^{rj}$ vanish for $2\le r\le k-2$. Apply this to $2h=(w_j+w_j^{-1})_j$. We separate the terms of each equation by cosets in the group $\uu_D$ of $D$-th roots of unity.
+
+First let $p$ be odd with $p^2\mid D$ and $pB\mid D$. Since $B\mid D/p$, all the coefficients $\zeta^{rj}$ belong to $\mathbb Q(\uu_{D/p})$. A primitive $D$-th root has degree $p$ over this field, by the cyclotomic degree formula. The sums in each of the $p$ cosets of $\uu_{D/p}$ therefore vanish separately. Choose a coset of order $p$ in the quotient that occurs among the $w_j$. Such a coset exists by the definition of $D$. It is distinct from its inverse. The vector formed by keeping just the terms in that coset is a nonzero $v$ as in Lemma~\ref{move}, a contradiction.
+
+The same argument applies if $4B\mid D$, now using $\uu_{D/4}$. Indeed $D$ is divisible by eight, the relative degree is four, and some $w_j$ represents a generator of the quotient of order four. Thus the exponent of two can exceed that in $B$ by at most one.
+
+It remains to exclude an odd prime $p\mid D$, $p\nmid B$ that occurs only once. Write $D=pE$ and choose a primitive $p$-th root $\xi$. Uniquely express each of the two terms at position $j$ as $\xi^s z$ with $z\in\uu_E$. Form vectors $U_s$ by summing the $z$'s at each position for that $s$. Since the minimal polynomial of $\xi$ over $\mathbb Q(\uu_E)$ is $1+X+\cdots+X^{p-1}$, the Fourier equations imply
+\[
+ U_s-U_t\in V\qquad\text{for every }s,t\pmod p.
+\]
+If any class is empty, an occupied nonzero class gives $\xi^sU_s\in V$ as in Lemma~\ref{move}. Otherwise partition the indices into $(p+1)/2$ nonempty parts according to the unordered pair $\{s,-s\}$. For representatives of different parts, $U_s-U_t$ is supported in the union of the two parts and is nonzero. At least one part has nonzero representative, on which its vector has unit entries. Hence every two parts together have size at least $k-2$.
+
+If $p\ge7$, the smallest two parts together have size at most $k/2<k-2$. If $p=5$ we have $k\ge7$, and each of the three parts has size at most two by taking its complement. Both are impossible. This proves $D\mid 2B$.
+\end{proof}
+
+\begin{lemma}\label{none}
+There is no noncentral example with $k\ge11$.
+\end{lemma}
+\begin{proof}
+Let $p$ be the first prime at least five that does not divide $k$. Then $2p\le k$. This holds for $p=5$, and for $p=7$ since then $k$ is a multiple of five at least fifteen. Otherwise the preceding prime $q$ satisfies $5q\mid k$ and $p<2q$ by Bertrand's postulate.
+
+The automorphism of $\mathbb Q(\uu_{2B})$ raising roots to their $p$-th powers sends $h_j$ to $T_p(h_j)=\cos(p\beta_j)$, with $T_p$ the Chebyshev polynomial. The coefficients in \eqref{harm} belong to this field by Fourier inversion. The transformed vector has only the frequencies $0,p,-p$ modulo $k$. But in $T_p(\rho+uz+\bar u/z)$ the coefficient of $z^{p-1}$ is
+\[
+ 2^{p-1}p\rho u^{p-1}\ne0,
+\]
+since the next lower degree in $T_p$ is $p-2$. No other exponent between $-p$ and $p$ is congruent to $p-1$ modulo $k$. This is a contradiction.
+\end{proof}
+
+\section{Six finite grids}
+Let $m=2B$ for this section, and $t=m/k$. Write $\beta_j=2\pi a_j/m$ with $1\le a_j<m/2$. We include both signs of the mean and discard mean zero. We can shift or reverse the list, and complement all entries by $a\mapsto m/2-a$. This last operation negates the supports and preserves \eqref{meet}. Choose a normalization with
+\begin{equation}\label{normal}
+ a_0\le a_j\le m/2-a_0\quad\text{for every }j,\qquad a_1\le a_{k-1}.
+\end{equation}
+A tuple can have more than one normalization. We count its images only after recovering all tuples.
+
+Let $X$ be a primitive $m$-th root and $H(i)=X^i+X^{-i}$. The three frequencies in \eqref{harm} give the recurrence
+\begin{equation}\label{recur}
+ H(a_{j+3})=H(a_j)+(1+H(t))\big(H(a_{j+2})-H(a_{j+1})\big).
+\end{equation}
+Indeed the characteristic polynomial has roots $1,\zeta,\zeta^{-1}$. Thus the first three entries suffice. Equation \eqref{recur} for $0\le j\le k-4$ also suffices for membership in $V$ by this same characteristic polynomial.
+
+\begin{lemma}\label{grid}
+After normalization the nonconstant tuples with nonzero mean satisfying \eqref{meet} have the following counts.
+\[
+\begin{array}{c|rrrrrr}
+ k&5&6&7&8&9&10\\ \hline
+ m&60&60&84&48&36&60\\
+ \text{number of rows}&13&0&3&0&0&0
+\end{array}
+\]
+The three heptagon rows, in the order of the figure, are
+\[
+ (6,6,14,21,24,21,14),\quad(6,12,21,28,28,21,12),\quad
+ (12,14,18,21,21,18,14).
+\]
+Four of the pentagon rows are in \eqref{curve}. The other nine are displayed below.
+\end{lemma}
+
+\begin{proof}
+Here are full reproduction instructions for the finite enumeration. Work in $\Z[X]/(\Phi_m(X))$ with the usual cyclotomic polynomial. Represent each element by its coefficient vector of degree less than $\vp(m)$. Distinct indices $1\le i<m/2$ have distinct $H(i)$, by monotonicity of cosine. Make a reverse lookup from each of these vectors to its index.
+\begin{enumerate}\setlength{\itemsep}{1pt}
+\item Loop over $1\le a_0\le\fl{m/4}$ and $1\le a_1,a_2<m/2$.
+\item Starting with these three indices, append each next entry from \eqref{recur} by reverse lookup. Discard the row if the lookup fails.
+\item Keep exactly the rows satisfying \eqref{normal} and, for cyclic neighbours $a,b$,
+\[
+ |a-b|\le t,\qquad t\le a+b\le m-t.
+\]
+Discard constant rows and those with $\sum H(a_j)=0$.
+\end{enumerate}
+The largest loop has $21\cdot41^2=35\,301$ initial triples. The accompanying program \textnormal{grids.py} gives the rows, and also checks all excluded Fourier frequencies on each survivor. For $k=5$ the four rows in the moving family are
+\[
+ (3,9,15,15,9),\quad(4,8,14,15,10),\quad
+ (5,7,13,15,11),\quad(6,6,12,15,12).
+\]
+The others are grouped in the table by the least $n$ at which the chords exist, as determined below.
+\begin{center}
+\begin{tabular}{cl}
+\toprule
+Least $n$ & Indices $a_j$ in units of $2\pi/60$\\
+\midrule
+$6$ & $(4,12,22,22,12)$, $(6,6,10,12,10)$, $(6,6,16,22,16)$\\
+    & $(6,12,20,20,12)$, $(9,13,19,19,13)$\\[2pt]
+$12$ & $(6,6,15,20,15)$, $(6,10,15,15,10)$\\
+     & $(10,10,15,18,15)$, $(10,12,15,15,12)$\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+There is a second check in Lean. It evaluates at $X=b$ modulo $\Phi_m(b)$, with $b=16$ for pentagons and $32$ otherwise. The multiplication in \eqref{recur} for pentagons can equivalently use the stored values of $(1+H(t))H(i)$, with $H(a_4)=H(a_2)+(1+H(t))(H(a_0)-H(a_1))$ since $(1+H(t))^2=2+H(t)$. Every exact equality implies the residue equality. The $H(i)$ remain distinct, checked by a left inverse in each file.
+
+For the exclusion of zero mean we also need the reverse implication for the sum. The remainders of $X^i+X^{m-i}$ have coefficients of absolute value at most two on these grids. This small bound can be checked by starting from $1$, multiplying successively by $X$ and subtracting the leading coefficient times $\Phi_m$ after each step. The program checks the bound for every $i$. Writing $s=\vp(m)$, we have
+\[
+ 2k\frac{b^s-1}{b-1}<\Phi_m(b),\qquad 2k<b.
+\]
+Thus a sum of $k$ remainders evaluating to zero modulo $\Phi_m(b)$ evaluates to the integer zero. Reducing modulo $b$ and dividing by $b$ successively gives zero in every coefficient. This proves that the modular test cannot lose a nonzero mean. Lean checks the finite residue classification by kernel reduction. The pentagon file includes the nine constant rows $6$ through $14$ before they are discarded.
+\end{proof}
+
+\section{From the rows to the count}
+In each exceptional row, reversal is a cyclic shift. The displayed rows have disjoint orbits under shifts, reversal and complementation, as one checks by reading the lists. Each row has $k$ distinct shifts since $5$ and $7$ are prime. Complementation changes the sign of the nonzero mean. Thus exactly $k$ tuples in each orbit give positive inradius.
+
+For the heptagons $N=7n$, and for the pentagons $N=5n$. In both tables the chord indices must be $l_j=na_j/6$, all integral with one common parity. Each row contains an entry prime to three, so $3\mid n$. For the four all-even rows the entries after division by two have mixed parity, forcing $n/3$ even. The all-odd row forces $6\mid n$ by integrality. In each of these five cases $6\mid n$ is sufficient. For a mixed row, integrality first forces $6\mid n$, and common parity then requires and suffices that $12\mid n$. This accounts for the remaining four pentagon rows and all three heptagon rows.
+
+All three heptagon rows as written have positive mean. For instance the second has support sum $\cos(\pi/7)+2\cos(2\pi/7)-1>0$. In each row the first three entries determine the other four by \eqref{recur}.
+
+Each exceptional row contributes $kn$ polygons when it occurs. Rotating by one vertex of the outer polygon shifts the initial normal by $2\delta$. After $n$ such rotations the tuple shifts by one place, so each row gives one orbit of polygons. For $N=84$ and any heptagon row in Lemma~\ref{grid}, take initial normal angle zero. The endpoints of chord $j$ have vertex indices $12j-a_j$ and $12j+a_j$ modulo $84$. This constructs the three examples directly.
+
+Together with the central count and Corollary~\ref{movingcount}, these contributions prove Theorems~\ref{large} and~\ref{pent}.
+
+\paragraph{Checks and scope.}
+The six Lean modules certify the normalized finite residue lists. The geometry, cyclotomic reduction, coefficient bounds and counting arguments are given here. The independent program \textnormal{pentagons.py} checks the pentagon count for $52$ outer sizes. For $17$ of these it also builds chords from their endpoints and tests interlacing.
+
+\paragraph{AI assistance.}
+OpenAI Codex developed the arguments, wrote the proofs and programs, drew the figure and drafted the paper.
+
+\small
+\begin{thebibliography}{9}\setlength{\itemsep}{2pt}
+\bibitem{oeisp} P. T. Giavarina dos Santos, OEIS \oeis{401089}, November 2026.
+\bibitem{pr} B. Poonen and M. Rubinstein, \href{https://doi.org/10.1137/S0895480195281246}{The number of intersection points made by the diagonals of a regular polygon}, \emph{SIAM J. Discrete Math.} \textbf{11} (1998), 135--156.
+\end{thebibliography}
+\end{document}
