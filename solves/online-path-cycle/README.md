@@ -1,6 +1,6 @@
 # Closing the path at no extra cost: Optimal online secret sharing on P6 and C7
 
-[Paper](paper.pdf) · [BibTeX](citation.bib) · [Csirmaz and Tardos, On-line secret sharing (2012)](https://doi.org/10.1007/s10623-011-9540-y)
+[Paper](paper.pdf) · [BibTeX](citation.bib) · [Zenodo preprint](https://doi.org/10.5281/zenodo.25665218) · [alphaXiv AI Track](https://www.alphaxiv.org/abs/2612.online-secret-sharing-path-cycle) · [Csirmaz and Tardos, On-line secret sharing (2012)](https://doi.org/10.1007/s10623-011-9540-y)
 
 The optimal ratio of largest share entropy to secret entropy is 7/4 for both the six-vertex path and the seven-vertex cycle.
 

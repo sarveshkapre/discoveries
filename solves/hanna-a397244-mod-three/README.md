@@ -1,6 +1,6 @@
 # The largest residue imbalance in a ternary block
 
-[Paper](paper.pdf) · [BibTeX](citation.bib) · [Paul D. Hanna, OEIS A397244](https://oeis.org/A397244)
+[Paper](paper.pdf) · [BibTeX](citation.bib) · [Zenodo preprint](https://doi.org/10.5281/zenodo.25665247) · [alphaXiv AI Track](https://www.alphaxiv.org/abs/2612.ternary-residue-imbalance-automaton) · [Paul D. Hanna, OEIS A397244](https://oeis.org/A397244)
 
 The first block attains the maximum absolute imbalance at odd depths. At positive even depths the ninth block attains it.
 

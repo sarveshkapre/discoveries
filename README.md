@@ -230,7 +230,7 @@ Author preprint · <a href="solves/bernoulli-square/README.md">Evidence and scop
 <td width="50%" valign="top">
 <a href="solves/online-path-cycle/paper.pdf"><img src="solves/online-path-cycle/preview.png" alt="First page of Closing the path at no extra cost: Optimal online secret sharing on P6 and C7" width="480"></a>
 <p><strong><a href="solves/online-path-cycle/paper.pdf">Closing the path at no extra cost: Optimal online secret sharing on P6 and C7</a></strong><br>
-Author preprint · <a href="solves/online-path-cycle/README.md">Evidence and scope</a> · <a href="https://www.alphaxiv.org/abs/2612.online-secret-sharing-path-cycle">alphaXiv AI Track</a></p>
+Author preprint · <a href="solves/online-path-cycle/README.md">Evidence and scope</a> · <a href="https://doi.org/10.5281/zenodo.25665218">Zenodo preprint</a> · <a href="https://www.alphaxiv.org/abs/2612.online-secret-sharing-path-cycle">alphaXiv AI Track</a></p>
 </td>
 <td width="50%" valign="top">
 <p><strong><a href="catalog/records/online-path-cycle.md">Can one share serve both ends of a path?</a></strong></p>
@@ -254,7 +254,7 @@ Preprint · Author review pending · <a href="solves/binary-partition-thresholds
 <td width="50%" valign="top">
 <a href="solves/hanna-mod-three/paper.pdf"><img src="solves/hanna-mod-three/preview.png" alt="First page of Two modulo-three classifications for Hanna’s logarithmic recurrence" width="480"></a>
 <p><strong><a href="solves/hanna-mod-three/paper.pdf">Two modulo-three classifications for Hanna’s logarithmic recurrence</a></strong><br>
-Research note · <a href="solves/hanna-mod-three/README.md">Evidence and scope</a> · <a href="https://www.alphaxiv.org/abs/2612.hanna-logarithmic-recurrence-modulo-three">alphaXiv AI Track</a></p>
+Research note · <a href="solves/hanna-mod-three/README.md">Evidence and scope</a> · <a href="https://doi.org/10.5281/zenodo.25665280">Zenodo preprint</a> · <a href="https://www.alphaxiv.org/abs/2612.hanna-logarithmic-recurrence-modulo-three">alphaXiv AI Track</a></p>
 </td>
 <td width="50%" valign="top">
 <p><strong><a href="catalog/records/oeis-a397245-mod-three.md">Add two, then read the ternary digits</a></strong></p>
@@ -266,7 +266,7 @@ Research note · <a href="solves/hanna-mod-three/README.md">Evidence and scope</
 <td width="50%" valign="top">
 <a href="solves/hanna-a397244-mod-three/paper.pdf"><img src="solves/hanna-a397244-mod-three/preview.png" alt="First page of The largest residue imbalance in a ternary block" width="480"></a>
 <p><strong><a href="solves/hanna-a397244-mod-three/paper.pdf">The largest residue imbalance in a ternary block</a></strong><br>
-Research note · <a href="solves/hanna-a397244-mod-three/README.md">Evidence and scope</a> · <a href="https://www.alphaxiv.org/abs/2612.ternary-residue-imbalance-automaton">alphaXiv AI Track</a></p>
+Research note · <a href="solves/hanna-a397244-mod-three/README.md">Evidence and scope</a> · <a href="https://doi.org/10.5281/zenodo.25665247">Zenodo preprint</a> · <a href="https://www.alphaxiv.org/abs/2612.ternary-residue-imbalance-automaton">alphaXiv AI Track</a></p>
 </td>
 <td width="50%" valign="top">
 <p><strong><a href="catalog/records/oeis-a397244-aligned-block-discrepancy.md">How losing a term increases an imbalance</a></strong></p>

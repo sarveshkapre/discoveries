@@ -21,3 +21,4 @@ Integer sequences · 2026-12-12 · Formal bound
 - [Lean CI](<https://github.com/sarveshkapre/discoveries/actions/runs/48918062988>)
 - [Base PR #29](<https://github.com/sarveshkapre/discoveries/pull/29>)
 - [alphaXiv AI Track](<https://www.alphaxiv.org/abs/2612.ternary-residue-imbalance-automaton>)
+- [Zenodo preprint](<https://doi.org/10.5281/zenodo.25665247>)

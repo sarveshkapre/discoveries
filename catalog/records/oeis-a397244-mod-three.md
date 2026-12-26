@@ -19,3 +19,4 @@ Integer sequences · 2026-12-11 · Formal proof
 - [PR #29](<https://github.com/sarveshkapre/discoveries/pull/29>)
 - [Proof and scope](<https://github.com/sarveshkapre/discoveries/blob/01174535963e1bf14b4856a2e54e88e17f08a9da/solves/hanna-a397244-mod-three/README.md>)
 - [alphaXiv AI Track](<https://www.alphaxiv.org/abs/2612.ternary-residue-imbalance-automaton>)
+- [Zenodo preprint](<https://doi.org/10.5281/zenodo.25665247>)
