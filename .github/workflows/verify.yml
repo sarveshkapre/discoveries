@@ -1,0 +1,30 @@
+name: Palomar full mechanical checks
+'on':
+  push:
+    branches: ["palomar/finite-constructions"]
+permissions:
+  contents: read
+jobs:
+  verify:
+    strategy:
+      fail-fast: false
+      max-parallel: 2
+      matrix:
+        include:
+          - request_id: "9b49619c81dd"
+            options: "{\"project_path\":\"aicr-0075\",\"comparator_config_path\":\"aicr-0075/comparator.json\",\"authorization_relationship\":\"I am a responsible author or maintainer\"}"
+          - request_id: "e356e48d3e2a"
+            options: "{\"project_path\":\"aicr-0076\",\"comparator_config_path\":\"aicr-0076/comparator.json\",\"authorization_relationship\":\"I am a responsible author or maintainer\"}"
+          - request_id: "fc26da9c5f65"
+            options: "{\"project_path\":\"aicr-0096\",\"comparator_config_path\":\"aicr-0096/comparator.json\",\"authorization_relationship\":\"I am a responsible author or maintainer\"}"
+          - request_id: "c7ef9edf108e"
+            options: "{\"project_path\":\"aicr-0110\",\"comparator_config_path\":\"aicr-0110/comparator.json\",\"authorization_relationship\":\"I am a responsible author or maintainer\"}"
+    uses: PalomarRegistry/PalomarSubmission/.github/workflows/submission.yml@e6254aed82dfc3bace3b4a7109c2c29a1cca56e8
+    with:
+      repository: ${{ github.repository }}
+      commit: ${{ github.sha }}
+      pipeline_commit: "e6254aed82dfc3bace3b4a7109c2c29a1cca56e8"
+      request_id: ${{ matrix.request_id }}
+      mode: full
+      execution_profile: palomar-standard-v1
+      options: ${{ matrix.options }}

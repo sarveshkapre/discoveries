@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "PerfectAnonymous.perfectUniformSharing",
+    "PerfectAnonymous.share_card",
+    "PerfectAnonymous.seed_card"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

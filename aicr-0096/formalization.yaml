@@ -1,0 +1,64 @@
+version: "v0.4"
+project:
+  name: "A four-coordinate conflict-checkable code"
+  description: "A code of length four over coordinate alphabets of size 27 has 1,296 words and minimum distance two. Pair compatibility is exact, and every pairwise consistent partial assignment extends to a codeword."
+  authors:
+    - "Sarvesh Kapre"
+  responsible_maintainers:
+    - "Sarvesh Kapre"
+  license: "MIT"
+sources:
+  -
+    title: "Conflict-checkable codes beyond the half-Singleton bound"
+    id: "https://github.com/sarveshkapre/discoveries/blob/a3c1ae76ca79cbb7a7d11ca54f7ce9653e7175e4/catalog/records/crypto-0096.md"
+    relationship: "formalizes"
+    authors:
+      - "Sarvesh Kapre"
+    note: "The comparison covers only the declarations identified in this project."
+    type: "other"
+  -
+    title: "AICR 0096"
+    id: "https://aicr.info/c/0096/"
+    relationship: "background"
+  -
+    title: "Source paper for AICR 0096"
+    id: "https://eprint.iacr.org/2023/627"
+    relationship: "background"
+  -
+    title: "AICR public submission 0096"
+    id: "https://github.com/crypto-conjura/crypto-conjura.github.io/pull/262"
+    relationship: "background"
+related_formalizations:
+  -
+    id: "https://github.com/sarveshkapre/crypto-conjura.github.io/tree/113d3e7882175d95483330ea5dd37e0bc0ed2a1e/c/0096/lean"
+    relationship: "adapts"
+    note: "Original Lean files proposed in the public AICR contribution. The MIT notice for the AICR contributors is preserved."
+classification:
+  arxiv:
+    - "cs.IT"
+    - "math.CO"
+automation:
+  methods:
+    -
+      method: "agent"
+      framework: "OpenAI Codex"
+      tool_setup: "Lean 4.36.0, local statement comparison and kernel replay."
+  notes: "Sarvesh Kapre directed the investigation. OpenAI Codex assisted with the mathematical work, formalization and preparation of this Lean port. Upstream contributions are identified separately. Historical model versions and inference costs are not asserted."
+status:
+  scope: "The bound and extension properties concern this explicit finite code. There is no general asymptotic claim."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+    - "propext"
+    - "Classical.choice"
+    - "Quot.sound"
+  main_results:
+    -
+      declaration: "FourTriples.interiorConflictCheckable"
+      file: "Statement.lean"
+      sorry_count: 0
+fidelity:
+  divergences: "The bound and extension properties concern this explicit finite code. There is no general asymptotic claim."
+review:
+  status: "agent-reviewed"
+  notes: "The agent compared the formal targets against the source development and prepared separate statements. This account does not claim anonymous peer review, independent expert endorsement or priority."

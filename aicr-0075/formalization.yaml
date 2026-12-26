@@ -1,0 +1,64 @@
+version: "v0.4"
+project:
+  name: "Weak privacy for threshold sharing with sublogarithmic alphabets"
+  description: "For every n at least two, threshold n−1 sharing of a bit with weak privacy is possible with logarithmic alphabet cost bounded by a function sublogarithmic in n."
+  authors:
+    - "Sarvesh Kapre"
+  responsible_maintainers:
+    - "Sarvesh Kapre"
+  license: "MIT"
+sources:
+  -
+    title: "Weakly private threshold sharing with five symbols"
+    id: "https://github.com/sarveshkapre/discoveries/blob/a3c1ae76ca79cbb7a7d11ca54f7ce9653e7175e4/catalog/records/crypto-0075.md"
+    relationship: "formalizes"
+    authors:
+      - "Sarvesh Kapre"
+    note: "The comparison covers only the declarations identified in this project."
+    type: "other"
+  -
+    title: "AICR 0075"
+    id: "https://aicr.info/c/0075/"
+    relationship: "background"
+  -
+    title: "Source paper for AICR 0075"
+    id: "https://eprint.iacr.org/2025/1978"
+    relationship: "background"
+  -
+    title: "AICR public submission 0075"
+    id: "https://github.com/crypto-conjura/crypto-conjura.github.io/pull/258"
+    relationship: "background"
+related_formalizations:
+  -
+    id: "https://github.com/sarveshkapre/crypto-conjura.github.io/tree/7d00d96f845ab7def2e6780bbfc0427bed3f281b/c/0075/lean"
+    relationship: "adapts"
+    note: "Original Lean files proposed in the public AICR contribution. The MIT notice for the AICR contributors is preserved."
+classification:
+  arxiv:
+    - "cs.CR"
+    - "cs.IT"
+automation:
+  methods:
+    -
+      method: "agent"
+      framework: "OpenAI Codex"
+      tool_setup: "Lean 4.36.0, local statement comparison and kernel replay."
+  notes: "Sarvesh Kapre directed the investigation. OpenAI Codex assisted with the mathematical work, formalization and preparation of this Lean port. Upstream contributions are identified separately. Historical model versions and inference costs are not asserted."
+status:
+  scope: "The construction uses five symbols. The compared existence theorem uses the weak privacy definition with a positive factor for each scheme. It does not assert a uniform privacy factor over n. The problem comes from Beimel, Ishai, Kushilevitz and Li."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+    - "propext"
+    - "Classical.choice"
+    - "Quot.sound"
+  main_results:
+    -
+      declaration: "AICR0075.sublogThresholdSharing"
+      file: "Proof.lean"
+      sorry_count: 0
+fidelity:
+  divergences: "The construction uses five symbols. The compared existence theorem uses the weak privacy definition with a positive factor for each scheme. It does not assert a uniform privacy factor over n. The problem comes from Beimel, Ishai, Kushilevitz and Li."
+review:
+  status: "agent-reviewed"
+  notes: "The agent compared the formal targets against the source development and prepared separate statements. This account does not claim anonymous peer review, independent expert endorsement or priority."

@@ -1,0 +1,76 @@
+version: "v0.4"
+project:
+  name: "Perfect anonymous three-out-of-five sharing"
+  description: "A bit can be recovered from any three of five seats by a decoder that sees only shares. Uniform random seeds give exact pair and singleton distributions. The share and seed spaces have sizes 2^24 and 2^48."
+  authors:
+    - "Sarvesh Kapre"
+  responsible_maintainers:
+    - "Sarvesh Kapre"
+  license: "MIT"
+sources:
+  -
+    title: "An anonymous three-out-of-five scheme in Lean"
+    id: "https://github.com/sarveshkapre/discoveries/blob/a3c1ae76ca79cbb7a7d11ca54f7ce9653e7175e4/catalog/records/crypto-0076.md"
+    relationship: "formalizes"
+    authors:
+      - "Sarvesh Kapre"
+    note: "The comparison covers only the declarations identified in this project."
+    type: "other"
+  -
+    title: "AICR 0076"
+    id: "https://aicr.info/c/0076/"
+    relationship: "background"
+  -
+    title: "Source paper for AICR 0076"
+    id: "https://eprint.iacr.org/2025/1984"
+    relationship: "background"
+  -
+    title: "Cited theorem for AICR 0076"
+    id: "https://eprint.iacr.org/2026/2145"
+    relationship: "background"
+  -
+    title: "AICR public submission 0076"
+    id: "https://github.com/crypto-conjura/crypto-conjura.github.io/pull/261"
+    relationship: "background"
+related_formalizations:
+  -
+    id: "https://github.com/sarveshkapre/crypto-conjura.github.io/tree/d8520e81ee6fd6486fcf7dab570af8ae55dab07b/c/0076/lean"
+    relationship: "adapts"
+    note: "Original Lean files proposed in the public AICR contribution. The MIT notice for the AICR contributors is preserved."
+classification:
+  arxiv:
+    - "cs.CR"
+    - "cs.IT"
+automation:
+  methods:
+    -
+      method: "agent"
+      framework: "OpenAI Codex"
+      tool_setup: "Lean 4.36.0, local statement comparison and kernel replay."
+  notes: "Sarvesh Kapre directed the investigation. OpenAI Codex assisted with the mathematical work, formalization and preparation of this Lean port. Upstream contributions are identified separately. Historical model versions and inference costs are not asserted."
+status:
+  scope: "This is a verified construction. Con, Li and Mazor previously established existence with smaller six-bit shares. No optimality claim is made."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+    - "propext"
+    - "Classical.choice"
+    - "Quot.sound"
+  main_results:
+    -
+      declaration: "PerfectAnonymous.perfectUniformSharing"
+      file: "Statement.lean"
+      sorry_count: 0
+    -
+      declaration: "PerfectAnonymous.share_card"
+      file: "PerfectAnonymous.lean"
+      sorry_count: 0
+    -
+      declaration: "PerfectAnonymous.seed_card"
+      file: "PerfectAnonymous.lean"
+      sorry_count: 0
+fidelity:
+  divergences: "This is a verified construction. Con, Li and Mazor previously established existence with smaller six-bit shares. No optimality claim is made."
+review:
+  status: "agent-reviewed"
+  notes: "The agent compared the formal targets against the source development and prepared separate statements. This account does not claim anonymous peer review, independent expert endorsement or priority."
