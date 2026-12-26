@@ -224,7 +224,7 @@ small{font-size:.82rem}button{font:inherit;color:var(--link);background:none;bor
 <script>try{if(localStorage.getItem('sarvesh-color-scheme')==='dark')document.documentElement.dataset.theme='dark'}catch{}</script>
 <main id="top"><button type="button" onclick="const root=document.documentElement;root.dataset.theme=root.dataset.theme==='dark'?'light':'dark';try{localStorage.setItem('sarvesh-color-scheme',root.dataset.theme)}catch{}">Light / Dark</button>
 <a href="https://sarveshkapre.com/">Sarvesh Kapre</a><h1>Research contributions</h1>''',
-        f'<p>{date} · {len(records)} catalog records · {sum(counts.values())} community PRs ({counts["merged"]} merged, {counts["open"]} open, {counts["closed"]} closed without merge).</p>',
+        f'<p>{date} · {len(records)} catalog records · {sum(counts.values())} community PRs as of {read("upstream.json")["as_of"]} ({counts["merged"]} merged, {counts["open"]} open, {counts["closed"]} closed without merge).</p>',
         '<p>Each title opens the question, attribution and review status. Where only the original sources are linked, the checks are author-reported. Community updates describe the wider problem. The status beside each entry applies to Kapre’s contribution.</p>',
         f'<p>{e(credits["summary"])} <a href="{e(credits["url"])}">Proof credits ({e(credits["date"])})</a></p>',
         '<nav>'+''.join(f'<a href="#group-{i}">{h}</a>' for i,h in enumerate(headings))+
@@ -318,7 +318,9 @@ def main():
     if (citations.keys() - preprints.keys() or
             any(not re.fullmatch(r'https://mathworld[.]wolfram[.]com/[A-Za-z-]+[.]html', u) for u in citations.values())):
         raise ValueError('Check MathWorld citations against the public preprints')
-    html=report(records,prs,joint,papers,stamp,software,alphaxiv,readings,standalone,preprints,citations,credits)
+    edition_date = max([stamp, *(r['date'] for r in records),
+                        *(entry['date'] for entry in read('data/reading-editions.json').values())])
+    html=report(records,prs,joint,papers,edition_date,software,alphaxiv,readings,standalone,preprints,citations,credits)
     outputs={ROOT/'research-report.html':html, ROOT/'README.md':paper_gallery(md, {s:u for s,u in alphaxiv.items() if s in papers}, readings, preprints, citations),
              ROOT/'ALPHAXIV.md':edition_index(all_solo, joint, alphaxiv)}
     if args.site:

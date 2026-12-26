@@ -1,0 +1,17 @@
+{
+  "slug": "binary-partition-thresholds",
+  "title": "Divisibility thresholds for colored binary partitions",
+  "records": [
+    "binary-partition-thresholds"
+  ],
+  "author": "Sarvesh Kapre",
+  "source": "https://doi.org/10.1007/s00605-017-1041-2",
+  "verification": "Author review and comparison with Żmija (2023) remain pending. No priority claim is made. Some finite Lean checks use native evaluation. The finite test does not give a closed classification for all powers.",
+  "paper": {
+    "title": "Divisibility thresholds for colored binary partitions",
+    "date": "2026-12-26",
+    "sha256": "b4d4eb117bbe6c91d5e810346b9b61ae7b25e6ff2b5534b08a0023b0944ecbf1",
+    "pages": 16,
+    "version": "v1.0.0"
+  }
+}

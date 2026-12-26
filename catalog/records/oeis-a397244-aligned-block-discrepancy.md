@@ -14,6 +14,7 @@ Integer sequences · 2026-12-12 · Formal bound
 
 ## Sources
 
+- [Paper](<https://sarveshkapre.com/papers/hanna-a397244-mod-three/>)
 - [Original sequence](<https://oeis.org/A397244>)
 - [PR #30](<https://github.com/sarveshkapre/discoveries/pull/30>)
 - [Proof and scope](<https://github.com/sarveshkapre/discoveries/blob/e319725dc6e01328ca39311b23405c2f6054a185/solves/hanna-a397244-mod-three/INTERVALS.md>)

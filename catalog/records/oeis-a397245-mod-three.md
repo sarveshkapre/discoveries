@@ -12,10 +12,11 @@ Integer sequences · 2026-12-06 · Formalization
 
 **Method and credit.** Sarvesh Kapre directed the research. OpenAI Codex assisted with the reasoning, implementation and checks. The linked revision records dependencies and prior work.
 
-**In this archive.** [A factorial asymptotic for A396846](<../../solves/hanna-factorial-limit/>)
+**In this archive.** [A factorial asymptotic for A396846](<../../solves/hanna-factorial-limit/>) · [Two modulo-three classifications for Hanna’s logarithmic recurrence](<../../solves/hanna-mod-three/>)
 
 ## Sources
 
+- [Paper](<https://sarveshkapre.com/papers/hanna-mod-three/>)
 - [Original sequence](<https://oeis.org/A397245>)
 - [PR #27](<https://github.com/sarveshkapre/discoveries/pull/27>)
 - [Proof and scope](<https://github.com/sarveshkapre/discoveries/blob/3fe4a25cd44f7ea54d8a8e7c676268b5d0072661/solves/hanna-factorial-limit/README.md>)

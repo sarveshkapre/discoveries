@@ -2,6 +2,11 @@
 
 Dates follow the public contribution records. Pull-request opening and merge dates are available in the [submission index](submissions.md).
 
+## 2026-12-26
+
+- [Closing the path at no extra cost: Optimal online secret sharing on P6 and C7](<records/online-path-cycle.md>) · Lean checks the common dealer and both optima. The equality case has a written proof and separate rational certificates. Near equality is a written deduction. No formula for longer cycles is claimed.
+- [Divisibility thresholds for colored binary partitions](<records/binary-partition-thresholds.md>) · Author review and comparison with Żmija (2023) remain pending. No priority claim is made. Some finite Lean checks use native evaluation. The finite test does not give a closed classification for all powers.
+
 ## 2026-12-21
 
 - [Exponential growth of initial-permutable binary words](<records/a297789-growth.md>) · Lean proof with a native integer certificate

@@ -1,5 +1,75 @@
 [
   {
+    "id": "online-path-cycle",
+    "title": "Closing the path at no extra cost: Optimal online secret sharing on P6 and C7",
+    "problem": "Can the last participant close a six-vertex path into a cycle without increasing the largest share?",
+    "field": "Secret sharing",
+    "domain": "Cryptography",
+    "result": "The optimal ratio of largest share entropy to secret entropy is 7/4 for both the six-vertex path and the seven-vertex cycle.",
+    "kind": "Research result",
+    "status": "Lean checks the common dealer and both optima. The equality case has a written proof and separate rational certificates. Near equality is a written deduction. No formula for longer cycles is claimed.",
+    "displayStatus": "Lean and written proof",
+    "date": "2026-12-26",
+    "method": "Sarvesh Kapre directed the research. OpenAI Codex assisted with the construction, proofs, formalization and writing.",
+    "links": [
+      {
+        "label": "Problem source",
+        "url": "https://doi.org/10.1007/s10623-011-9540-y"
+      },
+      {
+        "label": "Paper",
+        "url": "https://sarveshkapre.com/papers/online-path-cycle/"
+      },
+      {
+        "label": "Lean sources",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/main/solves/online-path-cycle/proof"
+      },
+      {
+        "label": "Certificates",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/main/solves/online-path-cycle/equality"
+      }
+    ],
+    "prs": [],
+    "paperSlug": "online-path-cycle"
+  },
+  {
+    "id": "binary-partition-thresholds",
+    "title": "Divisibility thresholds for colored binary partitions",
+    "problem": "How many factors of two can divide a count of partitions into powers of two when each part comes in c colors?",
+    "field": "Number theory",
+    "domain": "Mathematics",
+    "result": "Exactly 137 colors give a maximum of five factors of two. The paper classifies avoidance of powers of two through 512.",
+    "kind": "Preprint",
+    "status": "Author review and comparison with Żmija (2023) remain pending. No priority claim is made. Some finite Lean checks use native evaluation. The finite test does not give a closed classification for all powers.",
+    "displayStatus": "Author review pending",
+    "date": "2026-12-26",
+    "method": "Sarvesh Kapre directed the research. Codex developed the arguments, conducted the literature search, wrote the code and drafted the text.",
+    "links": [
+      {
+        "label": "Problem source",
+        "url": "https://doi.org/10.1007/s00605-017-1041-2"
+      },
+      {
+        "label": "Paper",
+        "url": "https://sarveshkapre.com/papers/binary-partition-thresholds/"
+      },
+      {
+        "label": "Lean sources",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/main/solves/binary-partition-thresholds/blocks"
+      },
+      {
+        "label": "Threshold checks",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/main/solves/binary-partition-thresholds/threshold"
+      },
+      {
+        "label": "Żmija (2023)",
+        "url": "https://doi.org/10.1007/s10474-023-01382-y"
+      }
+    ],
+    "prs": [],
+    "paperSlug": "binary-partition-thresholds"
+  },
+  {
     "id": "a297789-growth",
     "title": "Exponential growth of initial-permutable binary words",
     "problem": "Do the nth roots of the initial-permutable binary word counts converge despite oscillations in the successive ratios?",
@@ -26,6 +96,10 @@
       {
         "label": "Zenodo software archive",
         "url": "https://doi.org/10.5281/zenodo.25506458"
+      },
+      {
+        "label": "Reading edition",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/main/solves/initial-permutable-words/reading-2026-12-26.pdf"
       }
     ],
     "prs": [],
@@ -21852,6 +21926,10 @@
     "prs": [],
     "links": [
       {
+        "label": "Paper",
+        "url": "https://sarveshkapre.com/papers/hanna-mod-three/"
+      },
+      {
         "label": "Original sequence",
         "url": "https://oeis.org/A396846"
       },
@@ -21883,6 +21961,10 @@
     "displayStatus": "Lean checked",
     "prs": [],
     "links": [
+      {
+        "label": "Paper",
+        "url": "https://sarveshkapre.com/papers/hanna-mod-three/"
+      },
       {
         "label": "Original sequence",
         "url": "https://oeis.org/A397245"
@@ -21969,6 +22051,10 @@
     "prs": [],
     "links": [
       {
+        "label": "Paper",
+        "url": "https://sarveshkapre.com/papers/hanna-a397244-mod-three/"
+      },
+      {
         "label": "Original sequence",
         "url": "https://oeis.org/A397244"
       },
@@ -21996,6 +22082,10 @@
     "displayStatus": "Lean checked",
     "prs": [],
     "links": [
+      {
+        "label": "Paper",
+        "url": "https://sarveshkapre.com/papers/hanna-a397244-mod-three/"
+      },
       {
         "label": "Original sequence",
         "url": "https://oeis.org/A397244"

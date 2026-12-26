@@ -1,0 +1,484 @@
+\documentclass[12pt,letterpaper]{article}
+\usepackage[letterpaper,left=1.12in,right=1.12in,top=.84in,bottom=.93in,footskip=30pt]{geometry}
+\usepackage{amsmath,amssymb,microtype,booktabs,xcolor,tikz}
+\usepackage[hidelinks]{hyperref}
+\definecolor{ink}{RGB}{25,38,51}
+\definecolor{sea}{RGB}{0,98,100}
+\definecolor{quiet}{RGB}{68,83,95}
+\definecolor{wash}{RGB}{231,244,241}
+\definecolor{hair}{RGB}{172,195,194}
+\hypersetup{pdftitle={Closing the path at no extra cost: Optimal online secret sharing on P6 and C7},pdfauthor={Sarvesh Kapre},pdfsubject={Research preprint}}
+\setlength\parindent{0pt}
+\setlength\parskip{5.2pt}
+\setlength\emergencystretch{1.8em}
+\linespread{1.023}
+\raggedbottom
+\renewcommand{\sffamily}{\fontencoding{T1}\fontfamily{lmss}\selectfont}
+\makeatletter
+\def\ps@paper{\def\@oddhead{}\def\@evenhead{}\def\@oddfoot{\vbox{\hsize\textwidth\color{hair}\hrule height .4pt\vskip 5pt\hbox to\textwidth{\sffamily\footnotesize\color{quiet}Sarvesh Kapre\quad / \quad Online secret sharing\hfil Preprint\quad\textcolor{sea}{\bfseries\thepage}}}}\let\@evenfoot\@oddfoot}
+\makeatother
+\pagestyle{paper}
+\newcommand{\kicker}[1]{{\sffamily\bfseries\small\color{sea}#1}}
+\newcommand{\startpage}[3]{\clearpage\pdfbookmark[1]{#3}{p#1-\thepage}\kicker{#1\quad / \quad #2}\par\vspace{1pt}{\LARGE\bfseries #3\par}\vspace{2pt}}
+\newcommand{\sub}[1]{\par\vspace{3pt}{\large\bfseries #1\par}\nopagebreak}
+\newcommand{\lead}[1]{\textbf{\color{sea}#1}\enspace}
+\newcommand{\fig}[2]{\par{\small\color{quiet}\textbf{\color{sea}Figure #1.}\enspace #2\par}}
+\newcommand{\fin}{\unskip\nobreak\hfill\textcolor{sea}{\rule{5pt}{5pt}}}
+\newcommand{\FF}{\mathbb F_{67}}
+\newcommand{\take}{\operatorname{take}}
+\newcommand{\midp}{\mid}
+\newcommand{\src}[1]{\hyperlink{ref#1}{\textcolor{sea}{[#1]}}}
+\newcommand{\doi}[1]{\mbox{\href{https://doi.org/#1}{\textcolor{sea}{DOI~#1}}}}
+\newcommand{\ct}{\hyperlink{refct}{\textcolor{sea}{[1]}}}
+\newcommand{\pic}[1]{\par{\centering\begin{tikzpicture}[x=1cm,y=1cm]#1\end{tikzpicture}\par}}
+\tikzset{old/.style={circle,draw=ink,line width=.85pt,inner sep=0pt,minimum size=20pt,fill=white,font=\sffamily\bfseries},
+new/.style={old,draw=sea,fill=sea,text=white},
+wait/.style={old,draw=sea,dashed,fill=wash,text=sea},
+line/.style={draw=ink,line width=1pt,line cap=round},
+late/.style={line,draw=sea,line width=1.3pt,dash pattern=on 4pt off 2.6pt},
+tag/.style={font=\sffamily\small,text=quiet},
+lab/.style={font=\sffamily\small\bfseries,text=sea}}
+\begin{document}\color{ink}
+\setlength{\abovedisplayskip}{5pt}\setlength{\belowdisplayskip}{5pt}
+\setlength{\abovedisplayshortskip}{3pt}\setlength{\belowdisplayshortskip}{3pt}
+\pdfbookmark[1]{The result}{result}
+\kicker{SECRET SHARING \quad / \quad ONLINE ALGORITHMS}\hfill{\small\sffamily 25 December 2026}
+\par\vspace{7pt}
+{\fontsize{24}{28}\selectfont\bfseries Closing the path at no extra cost\par}
+{\Large Optimal online secret sharing on $P_6$ and $C_7$\par}
+\vspace{2pt}
+{\large Sarvesh Kapre\par}
+\vspace{5pt}
+\lead{Abstract.} A dealer knows the shape of a graph but sees its vertices one at a time. Each arrival reveals its edges to earlier vertices and must receive a permanent share immediately. Neighbors must recover the secret together. A group with no neighboring pair must learn nothing. Csirmaz and Tardos proved a lower bound of $7/4$ on the ratio of maximum share entropy to secret entropy for the six-vertex path. We attain this bound on the seven-vertex cycle. A single linear dealer gives each participant seven field elements for a secret of four. Stopping after six arrivals gives an optimal path scheme. When the first four arrivals form disjoint edges, we determine the correlation that optimality forces between their shares. We verify both optima in Lean.
+
+\sub{Can one share serve both ends of a path?}
+Six people already hold shares. The numbers show when they arrived. How can the seventh person complete both dashed edges with a single share?
+\pic{
+\draw[line] (0,0)--(10,0);
+\draw[late] (0,0) .. controls (0,-1.31) and (2.7,-1.31) .. (5,-1.31)
+ .. controls (7.3,-1.31) and (10,-1.31) .. (10,0);
+\foreach \i/\n in {0/2,1/1,2/6,3/3,4/4,5/5} \node[old] at (2*\i,0) {\n};
+\node[new] at (5,-1.31){7};
+\node[lab] at (5,-.62){one share for both ends};
+}
+\fig{1}{Both $\{2,7\}$ and $\{5,7\}$ must recover the secret. Even together, $\{1,3,7\}$ must learn nothing. The dashed edges appear last.}
+
+At arrival 2 the dealer knew that 1 and 2 were neighbors. Which of them, if either, would need to recover the secret with 7?
+
+\lead{Theorem 1.} Let $o(G)$ be the infimum over finite perfect online schemes of the ratio of share entropy to secret entropy, maximized over people and orders. Then
+\[
+ \boxed{\quad o(P_6)=o(C_7)=\frac74.\quad}
+\]
+Both minima are attained over $\FF$. The lower bound covers nonlinear schemes.
+
+\lead{Why these graphs?} They are the smallest path and cycle for which hiding the final positions raises the cost above $3/2$ \ct. Append a vertex joining the ends of any six-vertex path. The first six reports stay the same, so a cycle dealer also serves the path. The challenge is to finish the cycle.
+
+\lead{The saving.} Four separate numbers for each side would take eight slots. We use three for each side and one for both. The difficulty is to keep two nonneighbors from using the same numbers to recover a secret value.
+
+\startpage{1}{INTRODUCTION}{What can two nonneighbors work out?}
+Rewind Figure~1 by two arrivals. Call the participants $A$ through $G$ in arrival order, so the path in the figure reads $B,A,F,C,D,E$. The first five have already received their shares. Now $F$ joins $A$ to $C$, and $G$ joins $B$ to $E$.
+\pic{
+\draw[line] (0,0)--(1.65,0) (0,-1.9)--(1.65,-1.9)--(3.3,-1.9);
+\foreach \x/\y/\n in {0/0/A,1.65/0/B,0/-1.9/C,1.65/-1.9/D,3.3/-1.9/E}
+  \node[old] at (\x,\y) {\n};
+\node[tag] at (1.65,-.89){after five};
+\draw[->,line,draw=quiet] (3.73,-.9)--(4.78,-.9);
+\begin{scope}[xshift=6.55cm]
+\draw[line] (0,0)--(2,0) (0,-1.9)--(2,-1.9)--(4,-1.9);
+\draw[late] (0,0)--(-1,-.95)--(0,-1.9) (2,0)--(3.95,0)--(4,-1.9);
+\foreach \x/\y/\n in {0/0/A,2/0/B,0/-1.9/C,2/-1.9/D,4/-1.9/E}
+  \node[old] at (\x,\y) {\n};
+\node[new] at (-1,-.95){F};\node[new] at (3.95,0){G};
+\node[lab] at (1.73,-.91){$F,G$ have no edge};
+\end{scope}
+}
+\fig{2}{Only $D$ can join $F$ and $G$ without creating a neighboring pair. Every other earlier participant is adjacent to one of them.}
+
+\sub{The tempting copy}
+Focus on one number $m$ that neighbors need to recover. Suppose $A$ holds 11 and $B$ holds 40. They subtract to get $m=29$. What should $F$ and $G$ receive?
+
+Give $F$ a copy of 40 so that $A,F$ can subtract. Give $G$ a copy of 11 so that $B,G$ can do the same. Both pairs succeed. So do $F,G$, who must learn nothing.
+
+\sub{Keep the 40. Hide the 11.}
+Suppose $B$ and $C$ already share a random number $w=17$. Give $G$ the sum $17+11=28$ in place of 11. Now $B$ can remove the 17. The group $D,F,G$ lacks it.
+\begin{center}
+\renewcommand{\arraystretch}{1.16}
+\begin{tabular}{@{}cll@{}}\toprule
+\textbf{Pair} & \textbf{Entries they see} & \textbf{What subtraction gives}\\\midrule
+$A,F$ & $11,\ 40$ & $40-11=29$\\
+$B,G$ & $40,\ 17,\ 28$ & $40-(28-17)=29$\\
+$F,G$ & $40,\ 28$ & $40-28=12=m-w$\\\bottomrule
+\end{tabular}
+\end{center}
+\lead{Could $m$ be 10 instead?} Yes. If $A$ holds 30 and $w=65$, then $30+10=40$ and $65+30=95$. We reduce modulo 67, so $95-67=28$. Again $F,G$ see 40 and 28.
+
+The dealer draws two random numbers $U,w$, called \emph{pads}. Both are uniform modulo 67 and independent of each other and the secret. Then $A$ holds $U$ and $B$ holds $V=U+m$. For any $m$, exactly one pair of pads gives $(V,w+U)=(40,28)$, namely $U=40-m$ and $w=m-12$. The same reasoning works for any observed pair. All pad pairs are equally likely, so these two entries reveal nothing. Section~8 checks the full shares, including $D$'s.
+
+\lead{Why recover one number?} The four secret numbers are the coefficients of a polynomial $L$ of degree at most three. Four values at distinct points determine it. Here $L(t)=3+2t+t^2+t^3$ and $m=L(5)=163\equiv29\pmod{67}$.
+
+\startpage{1}{PRELIMINARIES AND PRIOR WORK}{What the dealer knows}
+\lead{The model.} We follow Csirmaz and Tardos \ct, \S2.2. The dealer knows the graph up to relabeling. An arrival reports precisely its edges to earlier arrivals, identified by arrival number. A history records the time and all these reports, including empty reports. The dealer is never told a position.
+
+The secret $S$ and the shares for all possible histories are finite random variables with one joint law, with $H(S)>0$. The history alone selects the next variable. In particular, two possible continuations of the same history use \emph{the same earlier variables}. Nothing can be reassigned.
+
+For each completed order, write $X_T$ for the shares held by a set $T$. Perfect sharing means
+\[
+ \begin{aligned}
+ H(S\mid X_T)&=0 &&\text{if $T$ contains an edge,}\\
+ I(S;X_T)&=0 &&\text{if $T$ is independent.}
+ \end{aligned}
+\]
+These conditions concern one order at a time. We do not pool shares from incompatible futures. We measure Shannon entropies and mutual information in units of $H(S)$. Let $t$ be the largest normalized share entropy over all participants and orders. The infimum of $t$ is $o(G)$.
+
+\sub{The same edges, different information}
+If the final positions are known, the access rule is the case $k=2$ of the line and circle structures discussed by Herranz and Sáez \src{2}, \S\S3--4. The cost is $3/2$ for both graphs here. In evolving sharing, the dealer may lack even a bound on the population. Francati and Venturi \src{3} study computational security in that setting. Here the graph is fixed and privacy is exact.
+
+Csirmaz and Tardos \ct, Theorem~1.2 and Appendix, give the separation from the offline case and the $7/4$ lower bound. For $C_7$, substitute maximum degree $d=2$ and order $n=7$ in their general graph bound (Theorem~6.2). This gives $o(C_7)\le d-1/(2dn)=2-1/28$. Our construction reduces the cycle cost to $7/4$. Thus on each of these two graphs the exact price of hidden positions is $7/4-3/2=1/4$.
+
+\sub{What makes the last share possible?}
+In Stinson's star-cover construction \src{4}, two leaves can hold copies of one random symbol. The dealer gives the center a secret value minus that symbol. Either leaf can then recover the value with the center. Csirmaz and Tardos \ct, \S6, already place shared symbols in advance for a possible common neighbor. We keep track of which endpoints can still need one. When the first four arrivals form two edges, a direct copy can fail as on page~2. The sums in Sections~6 and~7 let the dealer wait for the sixth report before deciding how to finish. The key example is the fifth share in Section~7. Its two signed terms work whichever end of the old edge is needed next.
+
+\startpage{2}{THE LOWER BOUND}{Three futures for the same four shares}
+In this section letters stand for participants and their shares. We write $CD$ for the pair $(C,D)$ in entropy expressions. We adapt the Appendix of \ct. In place of averaging over symmetries, we keep the actual first four shares fixed.
+
+\lead{Lemma 2 (Csirmaz and Tardos).} Every online scheme for $P_6$ costs at least $7/4$.
+
+\emph{Proof.} Fix any history in which the first four arrivals form two disjoint edges. Call the edges $AB$ and $CD$, with no restriction on who arrived first. Each row gives a possible final path in \emph{position order}. The fifth and sixth arrivals $X,Y$ may receive different shares in different rows.
+\pic{
+\foreach \y/\seq/\txt in {0/{B,A,X,C,D,Y}/{$I(A;C)\ge 2-t$},-.86/{B,A,X,D,C,Y}/{$I(A;D)\ge 2-t$},-1.72/{A,B,X,C,D,Y}/{$H(CD\mid A)\ge 3$}}{
+\draw[line] (0,\y)--(1.25,\y) (3.75,\y)--(5,\y);
+\draw[late] (1.25,\y)--(3.75,\y) (5,\y)--(6.25,\y);
+\foreach \n [count=\i from 0] in \seq {\node[old,minimum size=17pt,font=\sffamily\small] at (1.25*\i,\y){\n};}
+\node[new,minimum size=17pt,font=\sffamily\small] at (2.5,\y){X};
+\node[tag,anchor=west] at (7,\y){\txt};}}
+\fig{3}{How much uncertainty remains in $C,D$ once we know $A$? The first two rows give an upper bound. The third gives a lower bound on the very same quantity.}
+
+\lead{One unit of overlap.} If $Q$ learns nothing and $QU$ and $QV$ each recover $S$, then $U$ and $V$ have at least one unit of information in common given $Q$. Indeed, $Q,U$ determine $S$, so $I(U;V\mid Q)\ge I(S;V\mid Q)=1$.
+
+\lead{Rows 1 and 2.} Write $P,R$ for the two neighbors of $X$. The rule gives $I(P;R\mid X)\ge1$. Also $H(X\mid PR)\ge1$ since $PR$ learns nothing and $PRX$ recovers. Thus
+\[
+ H(P)+H(R)\ge H(P\mid X)+H(R\mid X)
+ \ge H(PR\mid X)+1\ge H(PR)+2-t .
+\]
+The last step uses $H(PR\mid X)=H(PR)+H(X\mid PR)-H(X)$. Hence $I(P;R)\ge2-t$. Applying this first to $A,C$ and then to $A,D$ gives
+\[
+ H(CD\mid A)\le H(C\mid A)+H(D\mid A)\le 2t-2(2-t)=4t-4 .
+\]
+
+\lead{Row 3.} Reveal $X$, then $Y$. The chain rule splits the uncertainty into three parts.
+\[
+ H(CD\mid A)=I(CD;X\mid A)+I(CD;Y\mid AX)+H(CD\mid AXY).
+\]
+The first term is at least $I(D;X\mid AC)\ge1$ since $AC$ has no edge and either $D$ or $X$ completes one. The second is at least $I(C;Y\mid AXD)\ge1$ since $AXD$ has no edge and either $C$ or $Y$ completes one. Finally $AXY$ learns nothing and $CD$ recovers, so the last term is at least one. Thus $3\le4t-4$, giving $t\ge7/4$.\fin
+
+\startpage{2}{EQUALITY IN THE LOWER BOUND}{What must two nonneighbors share?}
+At the fourth arrival, $A$ and $C$ have no edge. Their joint view must say nothing about the secret. Yet if they are to have a common neighbor later, their shares must already say something about \emph{each other}.
+
+\lead{Corollary 3.} Fix any history of two disjoint edges $AB$ and $CD$ after four arrivals on $P_6$ or $C_7$. In every scheme of cost $7/4$,
+\[
+ H(A)=H(B)=H(C)=H(D)=\tfrac74,\qquad
+ I(A;C)=\tfrac14,\qquad I(C;D\mid A)=0 .
+\]
+The same conclusions hold under any exchange of the edges or of their endpoints. No linearity assumption is needed.
+
+\emph{Proof.} The three paths in Figure~3 are still available on the cycle by joining their endpoints at the seventh arrival. Lemma~2 gives
+\[
+ 3\le H(CD\mid A)\le H(C\mid A)+H(D\mid A)\le 4t-4 .
+\]
+At $t=7/4$ the two ends are equal. The middle inequality is therefore tight, giving $I(C;D\mid A)=0$. Each summand in the sum is at most $2t-2=3/2$, so both must be $3/2$. In particular,
+\[
+ \tfrac32=H(C\mid A)=H(C)-I(A;C)\le\tfrac74-\tfrac14 .
+\]
+A smaller $H(C)$ or a larger $I(A;C)$ would make this impossible. Relabel the two edges in the argument, leaving the arrival history unchanged. This gives all the stated identities.\fin
+
+\sub{Why prepare before the fifth arrival?}
+Suppose the dealer handled the edges separately and made $A$ and $C$ independent. Then the first row of Figure~3 would give $0\ge 2-t$. Even this one pair would force the cost up to at least two.
+
+For a four-symbol uniform secret the required correlation has the entropy of one symbol. We realize it by placing a different shared pad on each pair across the two edges. Here is the view from $A$.
+\pic{
+\foreach \i/\w in {0/1,1/1,2/1,3/1,4/1,5/1,6/1}
+  \draw[draw=hair,fill=wash] (1.83*\i,0) rectangle +(1.72,.79);
+\foreach \i/\lab in {0/U_1,1/U_2,2/U_3,3/U_4,4/p_{AC},5/p_{AD},6/a}
+  \node at (1.83*\i+.86,.395) {$\lab$};
+\foreach \x/\y/\txt in {0/7.21/{paired with $B$},7.32/9.04/{with $C$},9.15/10.87/{with $D$},10.98/12.7/{private}}
+ {\draw[draw=sea,line width=.8pt] (\x,-.08)--(\y,-.08);
+  \node[tag,font=\sffamily\footnotesize] at ({(\x+\y)/2},-.39){\txt};}
+}
+The four $U_i$ have complementary entries at $B$ (Section~6). For instance, $A$ and $C$ both see $p_{AC}$. This gives $I(A;C)=1/4$ while $I(S;AC)=0$. The identities fix the amount of correlation. They leave open how to realize it.
+
+\lead{Near equality.} If $t=7/4+\delta$ with $\delta\ge0$, then $H(C\mid A)\ge 3-(2t-2)$ by the same chain. Combining this with $H(C)\le t$ and the first row of Figure~3 gives
+\[
+ \tfrac14-\delta\le I(A;C)\le 3t-5=\tfrac14+3\delta .
+\]
+\startpage{3}{THE CONSTRUCTION}{How seven slots serve two neighbors}
+Write the secret as four independent uniform elements of $\FF$. Regard them as the coefficients of a polynomial $L$ of degree at most three. Four evaluations at distinct points determine $L$, since the difference of two such polynomials cannot have four roots unless it vanishes. The aim is to let each edge recover four such values.
+
+\lead{One label, two versions.} Sample 49 independent uniform pads $R_j$, independent of the secret, with labels $4\le j\le52$. The ordinary versions of label $j$ are
+\[
+                 R_j \qquad\text{and}\qquad R_j+L(j).
+\]
+An edge holding opposite versions can subtract. In an unqualified group all holders of a label should see the same version. Conditional on any secret, the group's distinct versions are then independent uniform numbers. Repetitions change nothing. We call this the \emph{one-version rule}.
+
+\pic{
+\foreach \x/\n in {0/P,8/R} {\node[old] at (\x,0){\n};}
+\node[new] at (4,0){X};
+\draw[line] (.38,0)--(3.6,0) (4.4,0)--(7.62,0);
+\node[lab] at (0,.69){$R_j$};\node[lab] at (4,.69){$R_j+L(j)$};\node[lab] at (8,.69){$R_j$};
+\foreach \x in {0,1,2,3,4,5,6} {
+\draw[draw=sea,fill=wash] (1.6+.7*\x,-1.04) rectangle +(0.6,.48);}
+\fill[sea] (3.7,-1.04) rectangle +(.6,.48);
+\node[tag] at (2.6,-1.39){three for $P$};\node[tag] at (5.4,-1.39){three for $R$};
+}
+\fig{4}{One shared pad makes the middle slot useful on both edges. Without it four evaluations on each side would take eight slots. The outer participants see identical copies.}
+
+\sub{The first five arrivals}
+Use the following rule unless the first four form two disjoint edges. In that event switch to Section~6 at arrival five. A \emph{private} label has exactly one holder. A \emph{pair} label has exactly the two indicated holders. Process neighbors in arrival order and choose the lowest available labels of each requested type.
+
+\lead{1. Serve both.} If the newcomer has two earlier neighbors, use the opposite version of their common pair label, as in Figure~4. Each neighbor now needs $k=3$ further values. With one neighbor set $k=4$. With none, go straight to Step 3.
+
+\lead{2. Serve each.} For an isolated neighbor use $k$ of its private labels. Otherwise the neighbor has one old neighbor of its own. If it has $f$ private labels, use $\max(2,k-f)$ pair labels on that old edge and fill the rest from its private labels. In every case give the newcomer the version opposite to the neighbor's.
+
+\lead{3. Prepare for later.} With fewer than two earlier neighbors, copy one private pad from each endpoint of every untouched component. Count an isolated vertex once. Fill unused slots with fresh pads. Number all slots consecutively from 4 to 52 in arrival order. A fresh pad takes its slot number as its label.
+
+Two neighbors use $1+3+3$ slots. One uses four, leaving three for reserves. With no neighbor we copy at most four pads. Section~4 checks that these labels exist.
+
+\startpage{4}{THE RESERVES}{Why the dealer never runs out}
+Before arrival seven, two earlier neighbors must be endpoints in different components. Joining ends of one path would close the cycle too soon. When the later of two such endpoints arrived, it copied a pad from the earlier one in Step 3. That pair label stays untouched while the endpoints remain in separate components. A newcomer with two earlier neighbors is internal and needs no reserve.
+
+Step 2 also preserves privacy. When an old edge is extended, the new endpoint takes the other old endpoint's version. Those two holders are nonneighbors and agree. The middle vertex holds the opposite version. A label with three holders is never selected again by these steps.
+
+\sub{Counting at an endpoint}
+Record $(f,g)$, the number of private labels and the number of pair labels on the incident edge. For an isolated vertex put $g=0$. Here $3+1$ means a three-vertex path and an isolated vertex. Each entry is a coordinatewise lower bound for the indicated component, in the order shown.
+\begin{center}\small
+\renewcommand{\arraystretch}{1.09}
+\begin{tabular}{@{}lll@{}}\toprule
+\textbf{Arrivals} & \textbf{Component sizes} & \textbf{Endpoint bounds}\\\midrule
+$1,2,3$ & $j$ isolated vertices & $(8-j,0)$ at each\\
+$2,3,4$ & one edge and $j=0,1,2$ isolates & $(3-j,4)$ and $(6-j,0)$ if any\\
+$3$ & $3$ & $(3,2)$\\
+$4$ & $4$ & $(2,2)$\\
+ & $3+1$ & $(2,2),\ (4,0)$\\
+ & $2+2$ & $(1,4)$ on both edges\\\midrule
+$5$ & $5$ & $(1,2)$ with $f+g\ge4$\\
+ & $4+1$ & $(1,2),\ (3,0)$\\
+ & $3+2$ & $(1,2),\ (0,4)$\\\bottomrule
+\end{tabular}
+\end{center}
+\lead{Checking the table.} Copying a private label lowers $f$ by one. Extending a two-vertex component with $u$ of its four edge labels leaves $4-u$ at the far end. A new endpoint with one old neighbor has three free slots before reserves. These counts give the first two rows directly. A three-path comes from extending an edge or joining two isolates. Its ends have three private labels and respectively at least two or three incident labels.
+
+A four-path arises by extending a three-path or joining an edge to an isolate. In the latter case the far end keeps two edge labels and the isolate turns three of five private labels into incident labels. For $3+1$, either add an isolate to a three-path, extend the edge of $2+1$, or join two of three isolates. Each end retains two private and at least two incident labels. In $2+2$ each vertex holds four edge labels and two cross-pair labels, leaving one private label. We turn to arrival five.
+
+
+\startpage{4}{THE RESERVES, CONTINUED}{Five arrivals leave three shapes}
+Deleting the last two vertices of a cycle leaves at most two path components. Set aside the case of two disjoint edges after four arrivals. The picture lists every transition from the remaining four-person histories. A dot represents a participant and an edge represents a known adjacency.
+\pic{
+\foreach \x/\txt in {0/{After four},7.3/{After five}} \node[lab] at (\x+1.7,.72){\txt};
+\foreach \y/\skipi/\skipii/\labela/\skipr/\labelb in {0/9/9/4/9/5,-1/2/9/{3+1}/3/{4+1},-2/1/2/{2+1+1}/2/{3+2}}{
+\node[tag,anchor=east] at (-.35,\y){$\labela$};\node[tag,anchor=west] at (11,\y){$\labelb$};
+\foreach \i in {0,1,2}{\ifnum\i=\skipi\else\ifnum\i=\skipii\else\draw[line] (.95*\i,\y)--(.95*\i+.95,\y);\fi\fi}
+\foreach \i in {0,1,2,3} {\ifnum\i=\skipr\else\draw[line] (7.3+.83*\i,\y)--(8.13+.83*\i,\y);\fi}
+\foreach \i in {0,...,3}\fill[ink] (.95*\i,\y) circle (3.4pt);
+\foreach \i in {0,...,4}\fill[sea] (7.3+.83*\i,\y) circle (3.4pt);}
+\foreach \a/\b in {0/0,0/1,1/0,1/1,1/2,2/1,2/2}
+  \draw[->,draw=sea,line width=.8pt] (3.28,-\a)--(6.84,-\b);
+}
+\fig{5}{For instance, from $3+1$ the newcomer can join the two components, extend the path or extend the isolate. These three choices give all three rows on the right.}
+
+\lead{A single path.} Extending a four-path leaves its far end unchanged. The new end has three private labels and at least two incident ones. Joining $3+1$ leaves the far end of the three-path unchanged. The isolate uses three of at least four private labels and keeps at least one. Those three used labels become incident labels. In either case each end has a private label and at least four labels in total.
+
+\lead{A four-path and an isolate.} A new isolate beside a four-path copies one private pad from each end, leaving at least one at each. Extending the path in $3+1$ costs the isolate one reserve. Finally, joining the edge to an isolate in $2+1+1$ uses two of the four edge labels and one private label at the chosen edge endpoint. The far end keeps two edge labels and its private label. The joined isolate retains one private label and gains three incident labels. These are the bounds in the table.
+
+\lead{A three-path and an edge.} Joining the two isolates of $2+1+1$ leaves the old edge alone. Both ends of the new path retain one private label and gain three incident labels. Alternatively, extend the isolate $Z$ in $3+1$. Both old path ends give up one private label for a reserve. The new endpoint uses four slots on $Z$ and two on reserves, leaving one private pad.
+
+Only $Z$ can now have no private pad. In that event it had exactly four before the extension. Its other three labels were shared, one with each vertex of the three-path. Indeed, while $Z$ is isolated, each other vertex can share at most one label with it, and no third holder can join that label. In particular $Z$ has a common pad with the middle vertex. This is the spare randomness we will need in the last case of Section~5.
+
+\startpage{5}{THE FINAL TWO SHARES}{Closing each of the three shapes}
+Once the sixth participant arrives, the graph is a path. Its two ends determine the last two edges. We can therefore prescribe both remaining shares as soon as we see the sixth arrival.
+
+Write $p_{ij}$ for the plain pad shared by nonneighbors $i,j$. Write $v^+$ for $v+L(q)$ at a fresh point $q$ in $\{53,\ldots,66\}$. Use a different point for each plus sign written as a superscript in a run. The largest count is nine in Section~6. Assign points by the fixed rule on page~14. The proof uses only distinctness.
+
+Let $\take(T,k)$ give $k$ versions opposite to those held by endpoint $T$. Use its private labels first, then its incident pair labels, in increasing label order within each class. For an incident label, copy the old neighbor's version.
+
+\sub{One path of five}
+The sixth participant $F$ extends end $B$. The last, $G$, joins $F$ to the other end $C$. Let $b,c$ be the first private pads of $B,C$ and let $r,s$ be fresh pads. Issue
+\[
+\begin{aligned}
+ F &: \quad \take(B,4),\ c,\ r,\ s,\\
+ G &: \quad c^+,\ \take(C,3)\text{ skipping }c,\ b,\ r^+,\ s^+ .
+\end{aligned}
+\]
+The four values for $FG$ come from $c,b,r,s$. In particular $F$ got the opposite version of $b$, while $G$ gets $b$ itself. Each old end gets four values with its new neighbor. For $b$ the two identical copies are at $B,G$, both adjacent to $F$. For $c$ the copies are at $C,F$, both adjacent to $G$. Thus the one-version rule still holds.
+
+\sub{A four-path and an isolated vertex $Z$}
+Each newcomer joins $Z$ to one end $T$. Give it
+\[
+           (p_{ZT})^+,\quad \take(Z,3),\quad \take(T,3).
+\]
+Repeat the same three versions from $Z$ for both newcomers. Each edge gets the common evaluation and three more. The newcomers can see identical copies together, but neither can join $Z$ in an unqualified group.
+
+\sub{An edge $AB$ and a path $C$--$M$--$E$}
+Name the two new pairs of neighbors $A,C$ and $B,E$. For the connector joining $A,C$ use
+\[
+ (p_{AC})^+,\quad a^+,\quad\text{two of $B$'s versions on $AB$},\quad \take(C,3).
+\]
+Swap $A,B$ and $C,E$ for the second connector. Allocate the first two edge labels to the earlier of $A,B$ and the last two to the other, using opposite versions. The common term serves both sides, giving each four values. Here $a$ is a private pad of $A$ if possible. Otherwise put $a=p_{AM}+p_{AE}$. An unqualified group with this connector excludes $A$ and cannot contain both $M,E$. At least one summand stays hidden, even with the other connector present. All other labels obey the one-version rule.
+
+
+\startpage{6}{TWO DISJOINT EDGES}{When one arrival joins both edges}
+Return to the four-person history that forced the lower bound. The edges are $AB$ and $CD$. At each vertex the seven slots now have a particularly simple description. Each row below is a share, with entries grouped for reading. Relabeling participants in the proof changes no share.
+\begin{center}
+\renewcommand{\arraystretch}{1.13}
+\begin{tabular}{@{}clcc@{}}\toprule
+ & \textbf{Four edge entries} & \textbf{Two shared pads} & \textbf{Private pad}\\\midrule
+$A$ & $U_1,\ U_2,\ U_3,\ U_4$ & $p_{AC},\ p_{AD}$ & $a$\\
+$B$ & $V_1,\ V_2,\ V_3,\ V_4$ & $p_{BC},\ p_{BD}$ & $b$\\
+$C$ & $W_1,\ W_2,\ W_3,\ W_4$ & $p_{AC},\ p_{BC}$ & $c$\\
+$D$ & $Z_1,\ Z_2,\ Z_3,\ Z_4$ & $p_{AD},\ p_{BD}$ & $d$\\\bottomrule
+\end{tabular}
+\end{center}
+In label order, $U_i,V_i$ are opposite versions of one pad. Likewise $W_i,Z_i$ are opposite versions of another. Their differences give the corresponding evaluations up to a known sign. The fifth participant $E$ must either join the edges or extend one of them. An isolated $E$ would leave three components with just two arrivals to come.
+
+\sub{A bridge at the fifth arrival}
+Name the two neighbors of $E$ in arrival order $A,D$. Issue
+\[
+ E:\quad (p_{AD})^+,\ a^+,\ d^+,\ V_1,\ V_2,\ W_1,\ W_2 .
+\]
+Each edge gets the common evaluation, a private evaluation and two from the old edge. The sixth participant $F$ must extend one end. Call that end $B$, interchanging the pairs if needed. This swaps $A,D$ and $B,C$ in our description. Each marked point stays with its original pad.
+\pic{
+\draw[line] (0,0)--(5.6,0);
+\draw[late] (-1.4,0)--(0,0) (5.6,0)--(7,0) (-1.4,0) .. controls (-1.4,-1.32) and (7,-1.32) .. (7,0);
+\foreach \i/\n in {0/B,1/A,2/E,3/D,4/C}\node[old] at (1.4*\i,0){\n};
+\node[new] at (-1.4,0){F};\node[new] at (7,0){G};
+\node[lab] at (2.8,-.63){$F,G$ are neighbors};}
+\fig{6}{The two new participants may share fresh pads $r,s$ in opposite versions. No unqualified group contains both.}
+
+Give the last two participants the following shares.
+\[
+\begin{aligned}
+ F &: (p_{BC}+p_{BD})^+,\ b^+,\ U_3,\ U_4,\ c,\ r,\ s,\\
+ G &: c^+,\ (p_{AC}+p_{BC})^+,\ Z_3,\ Z_4,\ b,\ r^+,\ s^+ .
+\end{aligned}
+\]
+$B$ and $C$ can each remove both summands in their respective sums. Each gets four evaluations. The pair $F,G$ uses $c,b,r,s$. With $F$ in an unqualified group, $B$ is absent and at most one of $C,D$ is present. Thus at least one summand is a pad seen nowhere else in the group. For $G$, exclude $C$ and at least one of $A,B$. The other entries obey the one-version rule.
+
+\startpage{7}{TWO DISJOINT EDGES}{When one arrival extends a single edge}
+Now suppose $E$ extends $CD$ at $D$. This is the example on page 2. Each of the last two participants will connect the untouched edge $AB$ to an end of $CDE$. At arrival five the dealer cannot yet tell which member of $AB$ will connect to $C$.
+
+\sub{A choice that can wait}
+Write $x=p_{AD}$, $y=p_{BD}$, $z=p_{AC}$ and $w=p_{BC}$. Put $\varepsilon=1$ if $A$ arrived before $B$ and $\varepsilon=-1$ otherwise. With two fresh pads $r,s$, give
+\[
+ E:\quad x+\varepsilon U_1,\quad y-\varepsilon V_1,\quad d^+,\quad W_1,\quad W_2,\quad r,\quad s .
+\]
+Issue the first two entries in the arrival order of their owners on $AB$. In words, add the earlier participant's version to its shared pad and subtract the later one's version from its pad. Exchanging the names $A,B$ reverses the sign of $\varepsilon$ and exchanges the displayed terms. The actual ordered share stays the same.
+
+$D$ knows $x,y$. Adding the two entries and removing the pads gives
+\[
+ (x+\varepsilon U_1)+(y-\varepsilon V_1)-(x+y)=\varepsilon(U_1-V_1).
+\]
+This supplies the fourth evaluation on $DE$ alongside the three from $d,W_1,W_2$.
+
+\sub{The two remaining shares}
+Arrival six determines the missing edges. Choose the names so that $A$ and $C$ have a common new neighbor. As in Figure~2, let $F$ join $A,C$ and let $G$ join $B,E$. Either may arrive first. Issue the appropriate row at each arrival.
+\[
+\begin{aligned}
+ F &: \quad z^+,\ a^+,\ \textcolor{sea}{V_2},\ V_4,\ c^+,\ Z_3,\ Z_4,\\
+ G &: \quad y-\varepsilon U_1,\ \textcolor{sea}{w+U_2},\ U_3,\ b^+,\ d,\ r^+,\ s^+ .
+\end{aligned}
+\]
+\lead{Recovery.} Here are the four comparisons for each new edge. A comparison of two versions always gives a value of $L$ up to sign.
+\begin{center}\small
+\renewcommand{\arraystretch}{1.21}
+\begin{tabular}{@{}cl@{}}\toprule
+\textbf{Edge} & \textbf{How the four evaluations are obtained}\\\midrule
+$AF$ & Compare $z,a,U_2,U_4$ with the first four entries of $F$.\\
+$CF$ & Compare $z,c,W_3,W_4$ with entries $1,5,6,7$ of $F$.\\
+$BG$ & Remove $y,w$, undo the sign, compare with $V_1,V_2,V_3$, then use $b$.\\
+$EG$ & Subtract the terms containing $y$. Compare $d^+,r,s$ with $d,r^+,s^+$.\\\bottomrule
+\end{tabular}
+\end{center}
+These comparisons use four distinct points on each edge. In the running example, $U_2=R_5$, $V_2=R_5+L(5)$ and $w=R_{15}$. Setting $R_5=11$ and $R_{15}=17$ recovers the three comparisons on page 2. If we removed $w$, the nonneighbors $F,G$ would learn $L(5)$ just by subtracting.
+
+\startpage{8}{PRIVACY AND OPTIMALITY}{What can three participants see?}
+In the cyclic order $A,B,G,E,D,C,F$, the largest unqualified groups have size three. Three chosen vertices need a gap after each, leaving one extra empty vertex. The gaps thus have sizes $1,1,2$ in some order. Rotating the long gap gives seven triples. Every smaller unqualified group extends to one, since two nonneighbors and their neighbors cover at most six vertices.
+
+\sub{The group that could have exposed the secret}
+The only unqualified triple containing both $F$ and $G$ is $DFG$. Since $D$ knows $y$, the group can recover $U_1$ from the first entry of $G$. Its other ordinary $AB$ entries are $V_2,U_3,V_4$. These all have different labels. Only $w+U_2$ reuses one of those four labels. Neither $B$ nor $C$ belongs to this triple, so $w$ appears nowhere else in its view. Even after fixing the secret and all other pads, this entry is uniform.
+
+\lead{Checking the other triples.} A term called hidden below contains a uniform pad that occurs nowhere else in the group's view. This makes it uniform even given the secret and all the other entries. A term the group can already compute adds no information.
+\begin{center}\small
+\renewcommand{\arraystretch}{1.17}
+\begin{tabular}{@{}cl@{}}\toprule
+\textbf{Triple} & \textbf{Reduction of the mixed entries}\\\midrule
+$ACE$ & $A$ knows $x,U_1$. The term $y-\varepsilon V_1$ is hidden by $y$.\\
+$BCE$ & $B$ knows $y,V_1$. The term $x+\varepsilon U_1$ is hidden by $x$.\\
+$ACG$ & $A,C$ know $U_2,w$. The term $y-\varepsilon U_1$ is hidden by $y$.\\
+$ADG$ & $A,D$ know $U_1,y$. The term $w+U_2$ is hidden by $w$.\\
+$BDF$ & $F$ copies $V_2,V_4$ from $B$ and $Z_3,Z_4$ from $D$. No mixed entry occurs.\\
+$BEF$ & As for $BCE$, $x$ is hidden. $F$ uses $Z_3,Z_4$ and $E$ uses $W_1,W_2$.\\\bottomrule
+\end{tabular}
+\end{center}
+After these reductions each label occurs in at most one version in each view. Thus the conditional distribution of every unqualified view is the same for every secret. This completes the privacy proof.
+
+\sub{One dealer, two optima}
+Each share has entropy at most $7\log 67$ and the secret has entropy $4\log 67$. Given any arrival order on $P_6$, append a last participant adjacent to its two ends. All earlier reports, hence all earlier shares, stay unchanged. The qualified groups among those six participants are exactly the same in both graphs. Restricting a cycle scheme therefore gives a path scheme of at most the same cost. With Lemma~2 this yields
+\[
+          \tfrac74\ \le\ o(P_6)\ \le\ o(C_7)\ \le\ \tfrac74 .
+\]
+The construction attains both bounds. This proves Theorem~1.\fin
+
+\startpage{9}{VERIFICATION}{What the formal proof checks}
+Can the dealer see too much? Can a group learn too much? The two questions require different checks.
+
+\sub{The dealer's information}
+Write the arrival numbers around the completed cycle. Rotate the list so the last arrival comes last. There are $6!=720$ remaining lists, retaining both orientations. Rotation is a device for checking the proof. The dealer receives only the arrival time and the set of already reported edges, each recorded by its two arrival numbers. An arrival with no new edge still counts.
+
+In the Lean namespace \texttt{Seven.History}, the theorem \texttt{same\_information} identifies table addresses with sets of reports at a fixed time, in both directions. The theorem \texttt{whole\_cycle} transfers the checked policy to the original seating, preserving the access rule for every group.
+
+\sub{Recovery and privacy as matrix identities}
+Stack a group's shares into one column $MS+NR$, with secret vector $S$ and uniform pad vector $R$. A decoder $D$ on each edge satisfies $DM=I_4$ and $DN=0$. A maximal unqualified group has a single matrix $Q$ satisfying $NQ=M$ for the whole group. To see why this suffices, replace a secret $s$ by $t$ and translate the pads.
+\[
+ Mt+N\bigl(r+Q(s-t)\bigr)=Mt+Nr+M(s-t)=Ms+Nr .
+\]
+Translation pairs equally likely pad vectors bijectively. Every entry of the group's view is unchanged. Using a different translation for each member would prove too little.
+
+\lead{One construction in Lean.} The declaration \texttt{Unified.one\_dealer} proves that a single policy over $\FF$ serves both graphs with identical first six share variables. The theorem \texttt{Unified.exact\_values} gives the two infima. The namespace \texttt{Unified.Opening} connects the six displayed entries to the table via \texttt{issue}. The theorem \texttt{issued\_pair} identifies the two entries observed by $F,G$ with the output of the bijection on page~2.
+
+\sub{What remains outside the formal proof}
+Lean checks the finite table. A separate program compared the implemented dealer with that table on all $7!$ orders and 913 nonempty histories. The correspondence between the written recipe and the program requires human inspection. Corollary~3 and the near-equality estimate are deductions on paper. Separate rational certificates check the exact equality case. See \texttt{proof/Audit.lean} for the main declarations and \texttt{equality/check.py} for the certificates.
+
+\startpage{9}{REPRODUCIBILITY AND REFERENCES}{How to reconstruct the dealer}
+\lead{Conventions for the table.} Number the seven slots of each arrival consecutively from 4 through 52 across the whole run. Every fresh pad, including $r$ or $s$, uses the number of its slot at first issue. A copy keeps its original label. At the first four arrivals and in the ordinary fifth step, process the requests in Section~3 in order, breaking ties by arrival time and then by increasing label. In Section~5 both connectors select labels from the state after arrival five.
+
+The numbers below specify the point $q$ in each $v^+=v+L(q)$. Within a share, read the marked entries from left to right. An empty cell requires no such point. The last row names roles, so $G$ may arrive before $F$.
+\par\smallskip
+{\centering\small
+\renewcommand{\arraystretch}{1.16}
+\begin{tabular}{@{}lccc@{}}
+\toprule
+\textbf{Case} & $E$ & $F$ & $G$\\\midrule
+\S5, one path & & & $53,54,55$\\
+\S5, path and isolate & & $59$ & $60$\\
+\S5, edge and three-path & & $59,62$ & $60,63$\\
+\S6, bridge & $53,54,55$ & $56,57$ & $58,59,60,61$\\
+\S7, extension & $53$ & $54,55,56$ & $57,58,59$\\
+\bottomrule
+\end{tabular}\par}
+\smallskip
+In the first three rows $F$ is arrival six and $G$ arrival seven. Ordinary opposite versions use their original points $4,\ldots,52$ throughout. For instance, in the first row $F$ takes the ordinary opposite of $b$, whereas $G$ receives $c+L(53)$.
+
+\lead{Scope.} The last two shares can be planned together because deleting the last vertex of the cycle leaves a path with two known ends. For a longer cycle this still holds, but the reserve counts in Section~4 cover only the histories needed here. They give no general formula for longer paths or cycles.
+
+\sub{References}
+{\small\raggedright
+\hypertarget{refct}{}[1] L. Csirmaz and G. Tardos. \emph{On-line secret sharing}. Designs, Codes and Cryptography \textbf{63} (2012), 127--147. \doi{10.1007/s10623-011-9540-y}.
+Numbering follows the \href{https://arxiv.org/pdf/1402.1368}{\textcolor{sea}{author version}}, especially \S2.2, \S\S5--6 and the Appendix.
+
+\hypertarget{ref2}{}[2] J. Herranz and G. Sáez. \emph{$(k,n)$-Consecutive access structures}. Designs, Codes and Cryptography \textbf{93} (2025), 3543--3563. \doi{10.1007/s10623-025-01651-7}.
+
+\hypertarget{ref3}{}[3] D. Francati and D. Venturi. \emph{Evolving secret sharing revisited: computational security and succinctness}. Designs, Codes and Cryptography \textbf{93} (2025), 3809--3861. \doi{10.1007/s10623-025-01658-0}.
+
+\hypertarget{ref4}{}[4] D. R. Stinson. \emph{Decomposition constructions for secret-sharing schemes}. IEEE Transactions on Information Theory \textbf{40} (1994), 118--125.
+\par}
+\vspace{2pt}
+{\small\color{quiet}\emph{AI assistance.} OpenAI Codex assisted with the construction, proof development, verification code, Lean formalization and writing.\par}
+\end{document}

@@ -1,0 +1,13 @@
+# Two modulo-three classifications for Hanna’s logarithmic recurrence
+
+[Paper](paper.pdf) · [BibTeX](citation.bib) · [Paul D. Hanna, OEIS A396846 and A397245](https://oeis.org/A396846)
+
+A396846 is 1 at powers of three and 0 elsewhere modulo three. For A397245, a shift by two reveals the residue.
+
+Volkopat’s earlier proof covers both nonzero companion residues. The separate Lean files here check A396846 and the residue-two criterion for A397245. The written argument treats every residue.
+
+[Source](paper.tex) · [A397245](https://oeis.org/A397245) · [Earlier proof by Volkopat](https://github.com/lefttosolve2/open-math-agents/pull/33222) · [Lean statements and replay instructions](../hanna-factorial-limit/README.md)
+
+The formalization is shared with the existing sequence package. The factorial limit is a different result.
+
+Sarvesh Kapre directed the study with assistance from OpenAI Codex.

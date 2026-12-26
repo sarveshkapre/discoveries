@@ -1,6 +1,6 @@
 # Mathematics
 
-344 public records. Each title opens the statement, evidence and review history.
+345 public records. Each title opens the statement, evidence and review history.
 
 ## Accounting
 
@@ -598,6 +598,10 @@
 ## Positive predecessors
 
 - [Each repeated positive predecessor adds at least two](<records/pair-count-positive-growth.md>) · Lean proof · 2026-12-15
+
+## Preprint
+
+- [Divisibility thresholds for colored binary partitions](<records/binary-partition-thresholds.md>) · Author review and comparison with Żmija (2023) remain pending. No priority claim is made. Some finite Lean checks use native evaluation. The finite test does not give a closed classification for all powers. · 2026-12-26
 
 ## Problem statement
 

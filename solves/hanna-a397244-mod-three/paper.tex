@@ -1,0 +1,159 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,margin=1in]{geometry}
+\usepackage{amsmath,amssymb,booktabs,fancyhdr,xcolor,microtype}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={The largest residue imbalance in a ternary block},pdfauthor={Sarvesh Kapre}}
+\definecolor{slate}{RGB}{57,81,94}
+\setlength{\headheight}{14pt}\setlength{\footskip}{21pt}
+\pagestyle{fancy}\fancyhf{}\renewcommand{\headrulewidth}{0pt}
+\fancyfoot[L]{\small\color{slate}Sarvesh Kapre \quad / \quad Research note \quad 25 December 2026}
+\fancyfoot[R]{\small\color{slate}\thepage}
+\newcommand{\cc}[2]{[x^{#1}]\,#2}
+\newcommand{\F}{\mathbb F_3}
+\newcommand{\base}{https://github.com/sarveshkapre/discoveries/tree/main/solves/hanna-a397244-mod-three}
+\begin{document}
+\begin{center}
+{\Large\bfseries The largest residue imbalance in a ternary block\par}
+\smallskip Sarvesh Kapre
+\end{center}
+\begin{abstract}
+Reduce Paul Hanna's sequence A397244 modulo three. Among aligned blocks of
+length $3^k$, the initial block contains the most nonzero terms, allowing
+ties. But it need not have the largest difference between the counts of
+ones and twos. We compute that maximum exactly. The first block suffices
+at odd depths. At positive even depths the ninth block attains it. Three
+signed differences in a ten-state automaton explain the change.
+\end{abstract}
+\section{Two ways to compare nine terms}
+Here are two blocks of residues. In the second block a two disappears.
+There are fewer nonzero terms, yet the imbalance grows.
+\[
+\begin{array}{c|ccccccccc|cc}
+\text{Indices}&\multicolumn{9}{c|}{\text{Residues}}&\text{Nonzero}&
+\text{Ones minus twos}\\\hline
+0,\ldots,8&1&1&0&1&0&0&2&0&0&4&2\\
+72,\ldots,80&1&0&0&1&0&0&1&0&0&3&3
+\end{array}
+\]
+For $h,k\ge0$, let $I(h,k)$ consist of the integers from $h3^k$ up to
+but excluding $(h+1)3^k$. Write $S(I)$ and $D(I)$ for the two counts at
+right. These blocks share a fixed high part $h$ in base three. Their
+$k$ low digits vary freely.
+\paragraph{Theorem.} For $N_k=S(I(0,k))$ we have
+\[
+ \max_{h\ge0} S(I(h,k))=N_k,\qquad
+ \max_{h\ge0}|D(I(h,k))|=
+ \begin{cases}1& k=0,\\
+ 1+2^{k-1}& k\text{ odd},\\
+ 2^{k-1}+2^{k/2-1}& k>0\text{ even}.
+ \end{cases}
+\]
+In the last two cases equality holds with positive sign at $h=0$
+and $h=8$, respectively. The second row above is the first case
+where the maximizing choice changes.
+\paragraph{The input.}
+For the integer generating series $F=\sum a_nx^n$ of
+\href{https://oeis.org/A397244}{Hanna's A397244}, we use $a_0=a_1=1$
+and the defining relation
+\[
+ 2n\cc{n}{F^{2n}}=(2n-1)\cc{n}{F^{2n+1}}\qquad(n>1).
+\]
+The coefficient of $a_n$ on subtracting the right side is
+$(2n)^2-(2n-1)(2n+1)=1$. Thus reduction modulo three still determines
+every coefficient. We will obtain them by reading digits from right to left.
+\newpage
+\section{From the diagonal to ten states}
+In $\F[[x]]$ define $C=1+x+x^3/C(x^3)$. This determines the next
+coefficient using only earlier ones. Put $R=1/C$ and $G=1+xR$,
+so $C=x+G^3$ since cubing replaces $x$ by $x^3$.
+\paragraph{Why this is the desired series.}
+Let $H_m=\cc{m}{GC^{2m}}$. For $m>0$ this equals the coefficient
+of $x^m$ in $C^{2m}+x C^{2m-1}$. With $m=3j+d$, expand using
+$C=x+G^3$ and keep powers congruent to $d$ modulo three. The two
+contributions are
+\[
+\begin{array}{c|cc}
+ d & \cc{m}{C^{2m}} & \cc{m-1}{C^{2m-1}}\\\hline
+ 0 & \cc{j}{C^{2j}} & \cc{j-1}{C^{2j-1}}\\
+ 1 & 2H_j & H_j\\
+ 2 & 0 & 0
+\end{array}
+\]
+For example, at $d=0$ the second column of coefficients uses the
+$x^2$ term of $C^2$ in $C^{6j-1}=(C^{2j-1})^3 C^2$.
+Thus $H_{3j}=H_j$ for $j>0$, and both other cases vanish.
+This proves $H_m=0$ for every $m>0$.
+For $n=3j$, the right coefficient in Hanna's relation is $H_j$,
+and the left multiplier vanishes. For $n=3j+1>1$ the left
+coefficient is $2H_j$ and the right power is a cube. For $n=3j+2$
+the left coefficient vanishes and the right multiplier is zero.
+As the initial terms agree, $C=F\bmod3$.
+\paragraph{Reading a digit.}
+For $U=\sum u_nx^n$, let $L_dU=\sum u_{3n+d}x^n$.
+Start in $C$. Apply $L_d$ at each digit, lowest first, then read the
+constant term, with $2$ recorded as $-1$. Write $A=G^2R$ and $B=-GR$.
+\[
+\begin{array}{c|ccc|r@{\qquad}c|ccc|r}
+U&L_0&L_1&L_2&u_0&U&L_0&L_1&L_2&u_0\\\hline
+ C&G&1&0&1 & B&-A&0&R&-1\\
+ G&G&A&B&1 & -B&A&0&-R&1\\
+ 1&1&0&0&1 & R&A&B&R&1\\
+ 0&0&0&0&0 & -A&-A&B&-R&-1\\
+ A&A&-B&R&1 & -R&-A&-B&-R&-1
+\end{array}
+\]
+Indeed $R=C^2R^3$ gives the row $(A,B,R)$ and $R^2=CR^3$
+gives $(GR,R,0)$. Substituting in $A=R-xR^2+x^2R^3$ and
+$B=-R-xR^2$ gives the remaining rows by linearity.
+A zero state stays zero. Every other state already contributes to
+$S$ when $h=0$, proving the nonzero maximum.
+\newpage
+\section{Why the ninth block wins at even depths}
+Run the table on all $3^k$ low words, $k\ge1$. Exactly one word
+reaches $G$ and one reaches $1$. For each of $A,B,R$, subtract
+the number reaching its negative from the number reaching it. Call
+these differences $p,q,r$. Opposite states cancel for every high part.
+Reading one further low digit in all three ways gives
+\[
+ (p',q',r')=(1+p-q+r,\ 1-p+r,\ p+q+r).
+\]
+After one digit the triple is $(0,0,0)$ and after two it is $(1,1,0)$.
+The two-step map is $(1+3p+r,2q,2+p+3r)$, so all three differences stay
+nonnegative. Summing the first and last coordinates and iterating the
+middle coordinate twice gives
+\[
+ p+r=2^{k-1}-1,\qquad
+ q=\begin{cases}0&k\text{ odd},\\2^{k/2-1}&k\text{ even}.\end{cases}
+\]
+For $h=0$, the output sum is $2+p-q+r$. For $h>0$, state $1$ dies at
+the first nonzero digit, so the absolute value is at most $1+p+q+r$.
+The digits $22$ of $h=8$ send each of $G,A,B,R$ to $R$, whose output
+is positive. Hence that bound is attained. The difference between the
+two candidate maxima is $1-2q$, which changes sign with parity.
+Singletons give the remaining case.
+\paragraph{Beyond aligned blocks.}
+Write $U_k$ for the total number of visits to $\pm A,\pm R$ after $k$
+digits, and $V_k$ for visits to $\pm B$. For $k\ge1$ the table gives
+\[
+ U_{k+1}=1+2U_k+2V_k,\quad V_{k+1}=1+U_k,\quad N_k=2+U_k+V_k.
+\]
+Thus $N_1=2$, $N_2=4$ and $N_{k+2}-1=2(N_{k+1}-1)+2(N_k-1)$.
+The roots $1\pm\sqrt3$ give $N_k=\Theta((1+\sqrt3)^k)$.
+Any interval of $L\ge1$ consecutive nonnegative integers splits into
+maximal aligned blocks. At each size their parents cross one of the two
+endpoints, leaving at most two such parents, each with at most two whole
+children. Summing geometric series through $k=\lfloor\log_3 L\rfloor$ gives
+\[
+ S=O(L^{\log_3(1+\sqrt3)}),\qquad |D|=O(L^{\log_3 2}).
+\]
+The first blocks at odd depths show that neither exponent can be lowered.
+\paragraph{Sources and scope.}
+The \href{\base}{published proof files} check the digit rule from the
+integer relation and the sharp aligned discrepancy in Lean. The interval
+estimates here are written deductions. See
+\href{https://arxiv.org/abs/1310.8635}{Rowland and Yassawi} on coefficient
+automata and \href{https://doi.org/10.1007/s00453-019-00631-3}{Heuberger and Krenn}
+on regular sequences. The \href{https://the-omega-institute.github.io/trureturing-mdbook/Problems/oeis-a397244-quadratic-power-diagonal-fibbinary-parity.html}{parity question} is separate.
+Sarvesh Kapre directed the work. OpenAI Codex assisted with the reasoning,
+formalization, checks and writing.
+\end{document}

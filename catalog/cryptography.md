@@ -1,6 +1,6 @@
 # Cryptography
 
-76 public records. Each title opens the statement, evidence and review history.
+77 public records. Each title opens the statement, evidence and review history.
 
 ## Conditional result
 
@@ -108,6 +108,7 @@
 
 ## Research result
 
+- [Closing the path at no extra cost: Optimal online secret sharing on P6 and C7](<records/online-path-cycle.md>) · Lean checks the common dealer and both optima. The equality case has a written proof and separate rational certificates. Near equality is a written deduction. No formula for longer cycles is claimed. · 2026-12-26
 - [Csirmaz’s conjecture on perfect secret-sharing duality](<records/csirmaz-connected-perfect.md>) · Lean checked · 2026-12-05
 
 ## Statement comparison
