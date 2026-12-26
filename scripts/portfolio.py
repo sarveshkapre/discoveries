@@ -48,6 +48,13 @@ def joint_index():
                 if not proof or url != f'{BASE}/blob/main/{proof[1]}/paper.pdf':
                     raise ValueError('Check the proof package for '+title)
                 references.append(dict(label=label, url=href))
+            elif label == 'Preprint DOI':
+                match = re.fullmatch(r'https://doi\.org/(10\.5281/zenodo\.\d+)', href)
+                if not match or path.startswith('https:') or pdf not in joint_supplements:
+                    raise ValueError('Check joint preprint DOI for '+title)
+                if 'doi = {'+match[1]+'}' not in pdf.with_name('citation.bib').read_text():
+                    raise ValueError('Joint DOI differs from the paper citation for '+title)
+                references.append(dict(label=label, url=href))
             elif href == 'https://mathworld.wolfram.com/TotientFunction.html':
                 if url != 'https://hexagonmath.org/pdf/2612.02248v1':
                     raise ValueError('Check the cited squared-totient edition')
@@ -228,7 +235,7 @@ small{font-size:.82rem}button{font:inherit;color:var(--link);background:none;bor
         for r in items:
             rid = r['id']
             links = [f'<a href="{e(l["url"])}">{e(l["label"])}</a>' for l in r['links']
-                     if re.search(r'Lean|preprint|^paper$|PR #|journal PDF|^Proof and scope|^Trial data|^Evidence|^Checks|^GitHub submission|^Research note|^Verification package|^Submitted witnesses|^Finite proof|^Progression proof|^Draft PR|^Certificates|^Computation|^Data and checks',l['label'],re.I)][:2]
+                     if re.search(r'Lean|preprint|^paper$|PR #|journal PDF|^Proof and scope|^Trial data|^Evidence|^Checks|^GitHub submission|^Research note|^Verification package|^Submitted witnesses|^Finite proof|^Progression proof|^Draft PR|^Certificates|^Computation|^Data and checks|^Growth proof and checks$|^Zenodo software archive$',l['label'],re.I)][:2]
             # Keep the registration alongside the paper and proof, with its scope.
             links.extend(f'<a href="{e(l["url"])}">{e(l["label"])}</a>' for l in r['links']
                          if l['label'].startswith('Palomar') and l['url'].startswith('https://palomar-registry.org/entry.html?'))
