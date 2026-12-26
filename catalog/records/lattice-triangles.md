@@ -17,3 +17,5 @@ Lattice geometry · 2026-12-26 · Research result
 - [M. Elgamal, OEIS A401850](<https://oeis.org/A401850>)
 - [Author preprint](<https://github.com/sarveshkapre/discoveries/blob/main/solves/lattice-triangles/paper.pdf>)
 - [Proof and verification files](<https://github.com/sarveshkapre/discoveries/tree/main/solves/lattice-triangles>)
+- [Zenodo preprint](<https://doi.org/10.5281/zenodo.25661841>)
+- [alphaXiv AI Track](<https://www.alphaxiv.org/abs/2612.equilateral-triangles-integer-spheres>)

@@ -2,7 +2,7 @@
 
 Preprint 1 • 26 December 2026 • Sarvesh Kapre
 
-[Paper](paper.pdf) · [LaTeX](paper.tex) · [BibTeX](citation.bib) · [Hoàng Xuân Thanh, Chapters 1 and 2](https://doi.org/10.5281/zenodo.25410610)
+[Paper](paper.pdf) · [LaTeX](paper.tex) · [BibTeX](citation.bib) · [Zenodo preprint](https://doi.org/10.5281/zenodo.25661837) · [alphaXiv AI Track](https://www.alphaxiv.org/abs/2612.greedy-sequences-avoiding-sums) · [Hoàng Xuân Thanh, Chapters 1 and 2](https://doi.org/10.5281/zenodo.25410610)
 
 For two positions a distance d apart the exact maximum deficit is ⌊d/2⌋ and the deficit is 2-automatic. All arithmetic progressions have bounded error. A finite test detects logarithmic growth in the general case.
 

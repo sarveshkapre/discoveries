@@ -23,6 +23,10 @@
     "sha256": "641fc43f88efef0832e0bf2591071469ac8b78f8a0eb15c72b4c6494d5e3065e",
     "url": "https://www.alphaxiv.org/abs/2612.marked-labels-stopped-scores-polynomial-products"
   },
+  "bernoulli-square": {
+    "sha256": "31f69698a36a12c47722866b4ff20da96398c0dd7a33594412ac19320f8d08f2",
+    "url": "https://www.alphaxiv.org/abs/2612.primorial-bernoulli-sum-square-divisor"
+  },
   "cloitre-floor-recurrences": {
     "sha256": "f3800439a5cc156f40b1acf4572216066bc66efa3b57d72017bce76b830af24f",
     "url": "https://www.alphaxiv.org/abs/2612.cloitre-floor-equation-recurrences"
@@ -160,6 +164,10 @@
   "greedy-seventh-cutoffs": {
     "sha256": "d714f3824650ac9599a4630ee045a0796bf9cf5244dfdd16c8934eba06f1f936",
     "url": "https://www.alphaxiv.org/abs/2612.greedy-additive-sequence-records-inversions"
+  },
+  "greedy-sums": {
+    "sha256": "7e3cce422778e645e798774b303becb08487456fea9d2d88cdd56fc4aff44c36",
+    "url": "https://www.alphaxiv.org/abs/2612.greedy-sequences-avoiding-sums"
   },
   "greedy-uniform-bounds": {
     "sha256": "1f1e21b82dd40c1493a91e9849ba6bec3aa5f1140d9c1efa4fb7e7e5a591f581",
@@ -392,6 +400,10 @@
     "sha256": "1a03571388b5a69b98855f3322f981d735bf1f0b3da95d16ebc26e2d0fc86d93",
     "url": "https://www.alphaxiv.org/abs/2612.component-profiles-growing-boxes-log-concavity"
   },
+  "lattice-triangles": {
+    "sha256": "8e6b3b45d302f1f3f81fd6d66b17f7f0c3b5c64b82d8e3d7f17ff331d9a918de",
+    "url": "https://www.alphaxiv.org/abs/2612.equilateral-triangles-integer-spheres"
+  },
   "markstrom-covers": {
     "sha256": "f60c8fa73faf6d422d0186e1045ed3d7a0117490c46ff42749f8da7bf59a6335",
     "url": "https://www.alphaxiv.org/abs/2612.rooted-power-two-cycles-markstrom-covers"
@@ -476,6 +488,10 @@
     "sha256": "7d32c7186eaea1c0ea66118d3565932096105d4440e0c913097ef71c59c4849c",
     "url": "https://www.alphaxiv.org/abs/2612.dyadic-periods-euler-convolution"
   },
+  "regular-polygons": {
+    "sha256": "1ed70942ed7b719a7c8fdd1829a8ed31449c52fe35e09939ef9598e5590dc936",
+    "url": "https://www.alphaxiv.org/abs/2612.off-centre-regular-polygons-chords"
+  },
   "reversed-fractions": {
     "sha256": "a189f75e8aacf5dd27a290c84744d9c0d93f63700c1b3a87332f00a393b4b833",
     "url": "https://www.alphaxiv.org/abs/2612.reversed-continued-fractions-logarithmic-growth"
@@ -515,6 +531,10 @@
   "six-set-packings": {
     "sha256": "cba0ea1f1cbce0beabe60c3ff5e5703a0d91e4655063cce261eb42a09be6a9ff",
     "url": "https://www.alphaxiv.org/abs/2612.six-set-packing-stability-58-points"
+  },
+  "square-lengths": {
+    "sha256": "e9c3c12204625d76030c70e25ec0f210708eee2cf331bd8845d6edb46a076207",
+    "url": "https://www.alphaxiv.org/abs/2612.square-lengths-regular-polygon-chords"
   },
   "strongly-monotone-partition-masks": {
     "sha256": "b750870887c0ee5eb679dfbce882229818380ce7d81b894dbd95ce9c350bf67a",

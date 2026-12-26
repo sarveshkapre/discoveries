@@ -136,13 +136,20 @@ def alphaxiv_editions(papers, joint, standalone):
     return links
 
 
+def paper_url(slug):
+    source = ROOT / 'solves' / slug / 'source.json'
+    if source.is_file() and read(source).get('site_pending'):
+        return f'{BASE}/tree/main/solves/{slug}/'
+    return f'https://sarveshkapre.com/papers/{slug}/'
+
+
 def edition_index(papers, joint, links):
     lines = ['# alphaXiv editions', '',
              'Each link opens the AI Track preprint. The original paper pages retain the proof scope, credits and review status.', '',
              '## Sarvesh Kapre', '']
     for slug, title in papers.items():
         if slug in links:
-            lines.append(f'- [{title}]({links[slug]}) · [Paper and proofs](https://sarveshkapre.com/papers/{slug}/)')
+            lines.append(f'- [{title}]({links[slug]}) · [Paper and proofs]({paper_url(slug)})')
     joint_lines = []
     for row in joint:
         for ref in row.get('references', []):
@@ -248,10 +255,8 @@ small{font-size:.82rem}button{font:inherit;color:var(--link);background:none;bor
         output.append('</ul></section>')
     output.append('<h2 id="papers">Papers and research notes</h2><ul>')
     for slug,title in papers.items():
-        url = f'https://sarveshkapre.com/papers/{slug}/'
         source = ROOT / 'solves' / slug / 'source.json'
-        if source.is_file() and read(source).get('site_pending'):
-            url = f'{BASE}/tree/main/solves/{slug}/'
+        url = paper_url(slug)
         label = 'Code archive' if source.is_file() and read(source).get('software_kind') == 'code' else 'Lean archive'
         proof = (f' · <a href="https://doi.org/{software[slug]}">{label}</a>'
                  if slug in software else '')

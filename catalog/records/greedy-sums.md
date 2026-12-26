@@ -17,3 +17,5 @@ Combinatorics on words · 2026-12-26 · Research result
 - [Hoàng Xuân Thanh, Chapters 1 and 2](<https://doi.org/10.5281/zenodo.25410610>)
 - [Author preprint](<https://github.com/sarveshkapre/discoveries/blob/main/solves/greedy-sums/paper.pdf>)
 - [Proof and verification files](<https://github.com/sarveshkapre/discoveries/tree/main/solves/greedy-sums>)
+- [Zenodo preprint](<https://doi.org/10.5281/zenodo.25661837>)
+- [alphaXiv AI Track](<https://www.alphaxiv.org/abs/2612.greedy-sequences-avoiding-sums>)

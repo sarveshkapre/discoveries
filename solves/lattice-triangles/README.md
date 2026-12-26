@@ -2,7 +2,7 @@
 
 Preprint 1 • 26 December 2026 • Sarvesh Kapre
 
-[Paper](paper.pdf) · [LaTeX](paper.tex) · [BibTeX](citation.bib) · [M. Elgamal, OEIS A401850](https://oeis.org/A401850)
+[Paper](paper.pdf) · [LaTeX](paper.tex) · [BibTeX](citation.bib) · [Zenodo preprint](https://doi.org/10.5281/zenodo.25661841) · [alphaXiv AI Track](https://www.alphaxiv.org/abs/2612.equilateral-triangles-integer-spheres) · [M. Elgamal, OEIS A401850](https://oeis.org/A401850)
 
 A divisor formula counts the triangles for every n. It gives the primitive count and the number up to signed coordinate permutations, with two symmetry corrections. Earlier work already implied which radii occur.
 

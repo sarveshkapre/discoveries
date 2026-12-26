@@ -2,7 +2,7 @@
 
 Preprint 1 • 26 December 2026 • Sarvesh Kapre
 
-[Paper](paper.pdf) · [LaTeX](paper.tex) · [BibTeX](citation.bib) · [P. T. Giavarina dos Santos, OEIS A402844](https://oeis.org/A402844)
+[Paper](paper.pdf) · [LaTeX](paper.tex) · [BibTeX](citation.bib) · [Zenodo preprint](https://doi.org/10.5281/zenodo.25661835) · [alphaXiv AI Track](https://www.alphaxiv.org/abs/2612.square-lengths-regular-polygon-chords) · [P. T. Giavarina dos Santos, OEIS A402844](https://oeis.org/A402844)
 
 There are n(n+1)/2 distinct side lengths. Each occurs n, 4n or 12n times. The exceptional equalities also give the conjectured total count.
 

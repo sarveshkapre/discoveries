@@ -2,7 +2,7 @@
 
 Preprint 1 • 26 December 2026 • Sarvesh Kapre
 
-[Paper](paper.pdf) · [LaTeX](paper.tex) · [BibTeX](citation.bib) · [Peter Luschny, OEIS A403966](https://oeis.org/A403966)
+[Paper](paper.pdf) · [LaTeX](paper.tex) · [BibTeX](citation.bib) · [Zenodo preprint](https://doi.org/10.5281/zenodo.25661839) · [alphaXiv AI Track](https://www.alphaxiv.org/abs/2612.primorial-bernoulli-sum-square-divisor) · [Peter Luschny, OEIS A403966](https://oeis.org/A403966)
 
 No. The term at index 1589 is divisible by 1709² and is nonzero modulo 1709³. The related sign variant A403965 remains outside this result.
 

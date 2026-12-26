@@ -17,3 +17,5 @@ Discrete geometry · 2026-12-26 · Research result
 - [P. T. Giavarina dos Santos, OEIS A401089](<https://oeis.org/A401089>)
 - [Author preprint](<https://github.com/sarveshkapre/discoveries/blob/main/solves/regular-polygons/paper.pdf>)
 - [Proof and verification files](<https://github.com/sarveshkapre/discoveries/tree/main/solves/regular-polygons>)
+- [Zenodo preprint](<https://doi.org/10.5281/zenodo.25661814>)
+- [alphaXiv AI Track](<https://www.alphaxiv.org/abs/2612.off-centre-regular-polygons-chords>)
