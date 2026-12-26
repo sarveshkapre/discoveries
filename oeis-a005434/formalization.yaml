@@ -1,0 +1,78 @@
+version: "v0.4"
+project:
+  name: "Two exact residue classes for binary autocorrelation counts"
+  description: "For basic period p at least three, j equal to one or two, and nonnegative k, the number of autocorrelations of length p + (p − j) + kp with basic period p equals the unrestricted count at length p − j. Extension by one period is described by an injective transformation of period sets."
+  authors:
+    - "Sarvesh Kapre"
+  responsible_maintainers:
+    - "Sarvesh Kapre"
+  license: "Apache-2.0"
+sources:
+  -
+    title: "OEIS A005434"
+    id: "https://oeis.org/A005434"
+    relationship: "formalizes"
+    authors:
+      - "Eric Rowland"
+    type: "other"
+  -
+    title: "Period sets and primitive words"
+    id: "https://doi.org/10.1016/S0097-3165(03)00123-7"
+    relationship: "background"
+    authors:
+      - "Rivals"
+      - "Rahmann"
+    type: "paper"
+  -
+    title: "Period sets and primitive words"
+    id: "https://doi.org/10.1051/ita:2002005"
+    relationship: "background"
+    authors:
+      - "Carpi"
+      - "de Luca"
+    type: "paper"
+related_formalizations:
+  -
+    id: "https://github.com/lefttosolve2/open-math-agents/blob/b5498b6c27db7b7c774e5175ff026e96e24636f3/statements/oeis-a005434.lean"
+    relationship: "adapts"
+    note: "The formal question is by @Dugongue. The comparison selects the residue counts from the proof before either conditional tail hypothesis is used."
+  -
+    id: "https://github.com/lefttosolve2/open-math-agents/pull/191500"
+    relationship: "other"
+    note: "The underlying submission by Sarvesh Kapre. The comparison selects the results stated here and makes no assumption of acceptance."
+  -
+    id: "https://github.com/lefttosolve2/open-math-agents/blob/a9baad49085c2a7eca76fe9f9acfb5d677b1e9d0/reductions/oeis-a005434.R2.lean"
+    relationship: "adapts"
+    note: "Source of the Lean declarations in oeis-a005434.R2.lean. Adaptations separate the proved results and the remaining hypotheses and convert imports to Lean 4.36 modules."
+  -
+    id: "https://github.com/lefttosolve2/open-math-agents/pull/141095"
+    relationship: "other"
+    note: "Earlier binary realization and counting arguments by @Brean0."
+classification:
+  arxiv:
+    - "math.CO"
+automation:
+  methods:
+    -
+      method: "agent"
+      framework: "OpenAI Codex"
+      tool_setup: "Lean 4.36.0, local statement comparison and kernel replay."
+  notes: "Sarvesh Kapre directed the investigation. OpenAI Codex assisted with the mathematical work, formalization and preparation of this Lean port. Upstream contributions are identified separately. Historical model versions and inference costs are not asserted."
+status:
+  scope: "This is an unconditional extract of the basic-period argument. Rowland’s global inequality is outside the result. It credits @Brean0’s prior counting and realization arguments and the earlier period-set literature."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+    - "propext"
+    - "Classical.choice"
+    - "Quot.sound"
+  main_results:
+    -
+      declaration: "OMA.R_oeis_a005434_R2.residue_families"
+      file: "Residues.lean"
+      sorry_count: 0
+fidelity:
+  divergences: "This is an unconditional extract of the basic-period argument. Rowland’s global inequality is outside the result. It credits @Brean0’s prior counting and realization arguments and the earlier period-set literature."
+review:
+  status: "agent-reviewed"
+  notes: "The agent compared the formal targets against the source development and prepared separate statements. This account does not claim anonymous peer review, independent expert endorsement or priority."

@@ -1,0 +1,74 @@
+version: "v0.4"
+project:
+  name: "Symmetry orders for binary Golay generators"
+  description: "For a binary generator with linearly independent rows, the number of preserving permutation pairs and the frequencies of basis orders admit counting formulas. For the length-23 Golay generator the orders 20, 60 and 660 occur with probabilities 957/1292, 2137/9044 and 52/2261. All other orders have probability zero."
+  authors:
+    - "Sarvesh Kapre"
+  responsible_maintainers:
+    - "Sarvesh Kapre"
+  license: "Apache-2.0"
+sources:
+  -
+    title: "Symmetry orders for binary Golay generators"
+    id: "https://github.com/sarveshkapre/discoveries/blob/a3c1ae76ca79cbb7a7d11ca54f7ce9653e7175e4/catalog/records/lts-mo-151567.md"
+    relationship: "formalizes"
+    authors:
+      - "Sarvesh Kapre"
+    type: "other"
+  -
+    title: "Certain subgroup of automorphism groups of binary codes"
+    id: "https://mathoverflow.net/questions/151567"
+    relationship: "formalizes"
+    authors:
+      - "Victor S. Miller"
+    type: "web discussion"
+related_formalizations:
+  -
+    id: "https://github.com/sarveshkapre/open-math-agents/blob/70017a3ac9f4d7458e29f8ce0c864835e0475144/statements/mo-151567.lean"
+    relationship: "adapts"
+    note: "The proposition is reproduced with its definitions and no placeholder proof."
+  -
+    id: "https://github.com/sarveshkapre/open-math-agents/blob/70017a3ac9f4d7458e29f8ce0c864835e0475144/proofs/mo-151567.lean"
+    relationship: "adapts"
+    note: "Port of the submitted proof by Sarvesh Kapre, with AI assistance."
+  -
+    id: "https://github.com/lefttosolve2/open-math-agents/pull/191713"
+    relationship: "other"
+    note: "The submission and its review history. No upstream acceptance is claimed."
+  -
+    id: "https://github.com/lefttosolve2/open-math-agents/blob/32d6ff082dd80b4a20d0fd3ff2b8a9f4eda65b3c/proofs/mo-151567.lean"
+    relationship: "other"
+    note: "A different proof file is present in the upstream repository. This comparison uses the submitted version."
+  -
+    id: "https://lefttosolve.com/p/mo-151567"
+    relationship: "other"
+    note: "This package checks Kapre’s Golay calculation. Left to Solve credits AlexxRussell with the general formula for matrix order counts."
+classification:
+  arxiv:
+    - "math.CO"
+    - "cs.IT"
+automation:
+  methods:
+    -
+      method: "agent"
+      framework: "OpenAI Codex"
+      tool_setup: "Lean 4.36.0, local statement comparison and kernel replay."
+  notes: "Sarvesh Kapre directed the investigation. OpenAI Codex assisted with the mathematical work, formalization and preparation of this Lean port. Upstream contributions are identified separately. Historical model versions and inference costs are not asserted."
+status:
+  scope: "The random experiment uses all permutations of the 23 coordinates, including those whose first twelve columns are dependent. The theorem concerns the exact distribution in the rank-increase formulation of Miller’s experiment."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+    - "propext"
+    - "Classical.choice"
+    - "Quot.sound"
+  main_results:
+    -
+      declaration: "OMA.solution"
+      file: "Development.lean"
+      sorry_count: 0
+fidelity:
+  divergences: "The random experiment uses all permutations of the 23 coordinates, including those whose first twelve columns are dependent. The theorem concerns the exact distribution in the rank-increase formulation of Miller’s experiment."
+review:
+  status: "agent-reviewed"
+  notes: "The agent compared the formal targets against the source development and prepared separate statements. This account does not claim anonymous peer review, independent expert endorsement or priority."

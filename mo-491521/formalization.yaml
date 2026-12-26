@@ -1,0 +1,94 @@
+version: "v0.4"
+project:
+  name: "Hamming volumes with two marked coordinates and a uniform contribution"
+  description: "Below half the word length, the all-ones center dominates every center with two marked coordinates. At the middle radius for odd lengths, every center has equal volume. For general marks, the all-ones center wins the comparison restricted to constant assignments on those positions."
+  authors:
+    - "Sarvesh Kapre"
+  responsible_maintainers:
+    - "Sarvesh Kapre"
+  license: "Apache-2.0"
+sources:
+  -
+    title: "MathOverflow 491521"
+    id: "https://mathoverflow.net/questions/491521"
+    relationship: "formalizes"
+    authors:
+      - "Hailin Wang"
+    type: "web discussion"
+related_formalizations:
+  -
+    id: "https://github.com/lefttosolve2/open-math-agents/blob/b5498b6c27db7b7c774e5175ff026e96e24636f3/statements/mo-491521.lean"
+    relationship: "adapts"
+    note: "The formal statement is by @sarrazola. Earlier approaches to radii and changes are credited to @Rainbows4Blood."
+  -
+    id: "https://github.com/lefttosolve2/open-math-agents/pull/191630"
+    relationship: "other"
+    note: "The underlying submission by Sarvesh Kapre. The comparison selects the results stated here and makes no assumption of acceptance."
+  -
+    id: "https://github.com/lefttosolve2/open-math-agents/blob/4bb0533b111aadf28eceee93a21cbe0a701467a8/reductions/mo-491521.R4.lean"
+    relationship: "adapts"
+    note: "Source of the Lean declarations in mo-491521.R4.lean. Adaptations separate the proved results and the remaining hypotheses and convert imports to Lean 4.36 modules."
+  -
+    id: "https://github.com/sarveshkapre/open-math-agents/blob/05f7fada5ef44228fcd8ebdb58a86ad3550e3f0b/proofs/mo-491521.R4.H1.lean"
+    relationship: "adapts"
+    note: "Source of the Lean declarations in mo-491521.R4.H1.lean. Adaptations separate the proved results and the remaining hypotheses and convert imports to Lean 4.36 modules."
+  -
+    id: "https://github.com/sarveshkapre/open-math-agents/blob/f1a40887da5a1dc2de548c5be0b4ea792c6c9830/proofs/mo-491521.R4.H2.lean"
+    relationship: "adapts"
+    note: "Source of the Lean declarations in mo-491521.R4.H2.lean. Adaptations separate the proved results and the remaining hypotheses and convert imports to Lean 4.36 modules."
+  -
+    id: "https://github.com/lefttosolve2/open-math-agents/pull/159606"
+    relationship: "other"
+    note: "An earlier reduction by @Rainbows4Blood."
+  -
+    id: "https://github.com/lefttosolve2/open-math-agents/pull/165898"
+    relationship: "other"
+    note: "An earlier reduction by @Rainbows4Blood."
+  -
+    id: "https://github.com/lefttosolve2/open-math-agents/pull/181231"
+    relationship: "other"
+    note: "An earlier reduction by @Rainbows4Blood."
+  -
+    id: "https://lefttosolve.com/p/mo-491521"
+    relationship: "other"
+    note: "This package checks Kapre’s reduction. dzako proved H1 and H2, and samuelkahessay proved H3. mariebks supplied a separate full proof, shortened by lee-young-jik. Those later proofs are outside this package."
+classification:
+  arxiv:
+    - "math.CO"
+automation:
+  methods:
+    -
+      method: "agent"
+      framework: "OpenAI Codex"
+      tool_setup: "Lean 4.36.0, local statement comparison and kernel replay."
+  notes: "Sarvesh Kapre directed the investigation. OpenAI Codex assisted with the mathematical work, formalization and preparation of this Lean port. Upstream contributions are identified separately. Historical model versions and inference costs are not asserted."
+status:
+  scope: "Hailin Wang’s question asks for the full comparison under a bound on adjacent changes. The two marked-coordinate and uniform-assignment results are unconditional. The last implication isolates the remaining mixed-assignment comparison H3. No proof of H3 or claim to the full inequality is included."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+    - "propext"
+    - "Classical.choice"
+    - "Quot.sound"
+  main_results:
+    -
+      declaration: "Boundary.twoMarks"
+      file: "Boundary.lean"
+      sorry_count: 0
+    -
+      declaration: "HammingPins.middle_le"
+      file: "Boundary.lean"
+      sorry_count: 0
+    -
+      declaration: "UniformPins.uniform_count"
+      file: "Uniform.lean"
+      sorry_count: 0
+    -
+      declaration: "HammingComparison.remaining"
+      file: "Join.lean"
+      sorry_count: 0
+fidelity:
+  divergences: "Hailin Wang’s question asks for the full comparison under a bound on adjacent changes. The two marked-coordinate and uniform-assignment results are unconditional. The last implication isolates the remaining mixed-assignment comparison H3. No proof of H3 or claim to the full inequality is included."
+review:
+  status: "agent-reviewed"
+  notes: "The agent compared the formal targets against the source development and prepared separate statements. This account does not claim anonymous peer review, independent expert endorsement or priority."

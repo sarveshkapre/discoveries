@@ -1,0 +1,34 @@
+name: Palomar full mechanical checks
+'on':
+  push:
+    branches: ["palomar/scoped-community-checks"]
+permissions:
+  contents: read
+jobs:
+  verify:
+    strategy:
+      fail-fast: false
+      max-parallel: 2
+      matrix:
+        include:
+          - request_id: "e4753907ebff"
+            options: "{\"project_path\":\"mo-151567\",\"comparator_config_path\":\"mo-151567/comparator.json\",\"authorization_relationship\":\"I am a responsible author or maintainer\"}"
+          - request_id: "af2bd1503401"
+            options: "{\"project_path\":\"mo-491521\",\"comparator_config_path\":\"mo-491521/comparator.json\",\"authorization_relationship\":\"I am a responsible author or maintainer\"}"
+          - request_id: "1ca934db89c9"
+            options: "{\"project_path\":\"oeis-a004044\",\"comparator_config_path\":\"oeis-a004044/comparator.json\",\"authorization_relationship\":\"I am a responsible author or maintainer\"}"
+          - request_id: "b0c6f3e2be77"
+            options: "{\"project_path\":\"oeis-a005434\",\"comparator_config_path\":\"oeis-a005434/comparator.json\",\"authorization_relationship\":\"I am a responsible author or maintainer\"}"
+          - request_id: "7465317fe768"
+            options: "{\"project_path\":\"oeis-a186997\",\"comparator_config_path\":\"oeis-a186997/comparator.json\",\"authorization_relationship\":\"I am a responsible author or maintainer\"}"
+          - request_id: "37cc03ad5a11"
+            options: "{\"project_path\":\"oeis-a398367\",\"comparator_config_path\":\"oeis-a398367/comparator.json\",\"authorization_relationship\":\"I am a responsible author or maintainer\"}"
+    uses: PalomarRegistry/PalomarSubmission/.github/workflows/submission.yml@e6254aed82dfc3bace3b4a7109c2c29a1cca56e8
+    with:
+      repository: ${{ github.repository }}
+      commit: ${{ github.sha }}
+      pipeline_commit: "e6254aed82dfc3bace3b4a7109c2c29a1cca56e8"
+      request_id: ${{ matrix.request_id }}
+      mode: full
+      execution_profile: palomar-standard-v1
+      options: ${{ matrix.options }}

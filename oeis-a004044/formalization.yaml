@@ -1,0 +1,66 @@
+version: "v0.4"
+project:
+  name: "An affine-slice lower bound for ternary covering codes"
+  description: "At lengths n satisfying 2n = 3^m + 1 for positive m at most n, a ternary radius-one covering code contained in a fiber of a surjective additive map to the ternary field has at least 3^(n − m) words. The proof first bounds a sumset cover by its smallest error fiber."
+  authors:
+    - "Sarvesh Kapre"
+  responsible_maintainers:
+    - "Sarvesh Kapre"
+  license: "Apache-2.0"
+sources:
+  -
+    title: "OEIS A004044"
+    id: "https://oeis.org/A004044"
+    relationship: "formalizes"
+    authors:
+      - "Thomas Ordowski"
+    type: "other"
+related_formalizations:
+  -
+    id: "https://github.com/lefttosolve2/open-math-agents/blob/b5498b6c27db7b7c774e5175ff026e96e24636f3/statements/oeis-a004044.lean"
+    relationship: "adapts"
+    note: "The problem was formalized by @mbilenko03. This extract keeps the slice argument from a closed proposal and includes the prior ball-size lemma with its original attribution."
+  -
+    id: "https://github.com/lefttosolve2/open-math-agents/pull/189954"
+    relationship: "other"
+    note: "The underlying submission by Sarvesh Kapre. The comparison selects the results stated here and makes no assumption of acceptance."
+  -
+    id: "https://github.com/lefttosolve2/open-math-agents/blob/803f84edc22fcabe31327beb7022b37aded608bb/reductions/oeis-a004044.R2.lean"
+    relationship: "adapts"
+    note: "Source of the Lean declarations in oeis-a004044.R2.lean. Adaptations separate the proved results and the remaining hypotheses and convert imports to Lean 4.36 modules."
+  -
+    id: "https://github.com/lefttosolve2/open-math-agents/pull/9141"
+    relationship: "other"
+    note: "Earlier reduction by @ZedingZhang providing the ball-size lemma."
+classification:
+  arxiv:
+    - "math.CO"
+automation:
+  methods:
+    -
+      method: "agent"
+      framework: "OpenAI Codex"
+      tool_setup: "Lean 4.36.0, local statement comparison and kernel replay."
+  notes: "Sarvesh Kapre directed the investigation. OpenAI Codex assisted with the mathematical work, formalization and preparation of this Lean port. Upstream contributions are identified separately. Historical model versions and inference costs are not asserted."
+status:
+  scope: "Only the affine case of Thomas Ordowski’s problem is compared. The theorem is formulated over ZMod 3. The full-span problem and the proposed further reductions are excluded. The ball-size lemma was adapted from @ZedingZhang."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+    - "propext"
+    - "Classical.choice"
+    - "Quot.sound"
+  main_results:
+    -
+      declaration: "OMA.R_oeis_a004044_R2.surjective_slice"
+      file: "Slicing.lean"
+      sorry_count: 0
+    -
+      declaration: "OMA.R_oeis_a004044_R2.affine_lower"
+      file: "Slicing.lean"
+      sorry_count: 0
+fidelity:
+  divergences: "Only the affine case of Thomas Ordowski’s problem is compared. The theorem is formulated over ZMod 3. The full-span problem and the proposed further reductions are excluded. The ball-size lemma was adapted from @ZedingZhang."
+review:
+  status: "agent-reviewed"
+  notes: "The agent compared the formal targets against the source development and prepared separate statements. This account does not claim anonymous peer review, independent expert endorsement or priority."

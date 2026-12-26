@@ -1,0 +1,15 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "Boundary.twoMarks",
+    "HammingPins.middle_le",
+    "UniformPins.uniform_count",
+    "HammingComparison.remaining"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

@@ -1,0 +1,68 @@
+module
+
+public import Mathlib
+
+@[expose] public section
+
+-- Adapted for Lean modules. The parent statement is a proposition, with no proof assumed.
+
+/-!
+# Volume Inequality in Hamming Ball with Total Variation Constraint
+
+Source: https://mathoverflow.net/questions/491521
+Credit: @sarrazola
+
+For every binary vector `y ∈ {0,1}^n`, every `0 ≤ k ≤ n - 1` and every `0 ≤ d < n / 2`,
+
+  #{x ∈ {0,1}^n : ‖∇x‖₀ ≤ k, H(x, y) ≤ d} ≤ #{x ∈ {0,1}^n : ‖∇x‖₀ ≤ k, H(x, 1) ≤ d},
+
+where `∇x = (x₂ - x₁, x₃ - x₂, …, xₙ - xₙ₋₁)` is the first-order difference, `‖·‖₀` counts the
+nonzero entries, `H` is the Hamming distance and `1` is the all-ones vector.
+
+Binary vectors are functions `Fin n → Fin 2` (coordinate `i` is `x i`, indices start at `0`).
+`‖∇x‖₀` is the number of indices `i` with `i + 1 < n` and `x i ≠ x (i + 1)` (`jumps x` below).
+Since `d` is a natural number, `d < n / 2` is written `2 * d < n`.
+-/
+
+namespace OMA.S_mo_491521
+
+/-- `‖∇x‖₀`: the number of positions `i` (with `i + 1 < n`) where `x (i + 1) - x i ≠ 0`. -/
+def jumps {n : ℕ} (x : Fin n → Fin 2) : ℕ :=
+  (Finset.univ.filter (fun i : Fin n => ∃ j : Fin n, j.val = i.val + 1 ∧ x i ≠ x j)).card
+
+/-- `#{x ∈ {0,1}^n : ‖∇x‖₀ ≤ k, H(x, y) ≤ d}`. -/
+def volume (n k d : ℕ) (y : Fin n → Fin 2) : ℕ :=
+  (Finset.univ.filter (fun x : Fin n → Fin 2 => jumps x ≤ k ∧ hammingDist x y ≤ d)).card
+
+abbrev RegistryClaim : Prop := ∀ (n k d : ℕ) (y : Fin n → Fin 2), k ≤ n - 1 → 2 * d < n →
+    volume n k d y ≤ volume n k d (fun _ => 1)
+
+end OMA.S_mo_491521
+
+/-
+Left to Solve (https://lefttosolve.com)
+Copyright 2026 Guillaume Baud and the Left to Solve contributors.
+
+Licensing of this repository
+----------------------------
+- Source code of the site, the desk and the tools, and every Lean file in proofs/,
+  reductions/ and statements/: Apache License 2.0 (see LICENSE). Each Lean proof
+  remains credited to the GitHub account named in its header.
+- Problem texts and metadata in data/ and content/ that are taken from the OEIS,
+  MathOverflow or Mathematics Stack Exchange: Creative Commons Attribution-ShareAlike
+  4.0 International (CC BY-SA 4.0), the licence of those sources. Each problem keeps a
+  link to its source page.
+- Formal statements imported from google-deepmind/formal-conjectures: Apache License 2.0,
+  Copyright The Formal Conjectures Authors.
+- Problem descriptions from erdosproblems.com, the Open Problem Garden, arXiv papers and
+  other sources remain the property of their authors; this repository quotes them with a
+  link to the source.
+- Sponsor names and logos in public/sponsor-logos/ are trademarks of their owners and are
+  not covered by these licences.
+
+Earlier contributions
+---------------------
+Proofs and other files merged before 29 November 2026 were submitted without an explicit licence line. They are
+published here under the same terms as above; any author who disagrees can ask for their file to be removed by
+opening an issue.
+-/
