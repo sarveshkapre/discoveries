@@ -22,3 +22,4 @@ Number theory · 2026-11-29 · Research result
 - [Palomar](<https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-29-000012&version=1>)
 - [Paper page](<https://sarveshkapre.com/papers/colored-partition-valuations/>)
 - [Open Math Agents catalog proposal](<https://github.com/lefttosolve2/open-math-agents/issues/39197>)
+- [Archived proof supplement v1.0.0](<https://doi.org/10.5281/zenodo.25656976>)

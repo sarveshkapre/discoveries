@@ -2,6 +2,8 @@
 
 Paper · Palomar registration
 
+Archived software DOI [10.5281/zenodo.25657270](https://doi.org/10.5281/zenodo.25657270) · [Download the proof ZIP](https://zenodo.org/records/25657270/files/initial-permutable-words.zip?download=1)
+
 [Growth theorem and Lean proof](../initial-permutable-growth/README.md) · The separate growth result explains why the nth roots converge even though the successive ratios oscillate.
 
 ## Successive ratios of initial-permutable binary words

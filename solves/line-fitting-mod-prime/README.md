@@ -4,6 +4,8 @@ The points (0, 1) and (2, 2) would force an integer line to have slope 1/2. An i
 
 The [one-page paper](paper.pdf), [TeX](paper.tex) and [Python checker](verify.py) reproduce Sarvesh Kapre’s November 2026 submission. The paper distinguishes nonnegative integer, signed integer and rational coefficients. For nonnegative integer coefficients the largest possible improvement is 1 − 1/(n+1) when all primes in the average exceed n. For rational coefficients the best agreement on the grid is preserved for every prime p > n², including randomized outputs. [Original submission and review status](https://github.com/crypto-conjura/crypto-conjura.github.io/pull/267)
 
+Archived software DOI [10.5281/zenodo.25657439](https://doi.org/10.5281/zenodo.25657439) · [Download the proof ZIP](https://zenodo.org/records/25657439/files/line-fitting-mod-prime.zip?download=1)
+
 ## Formal proofs
 
 | File | What Lean checks |

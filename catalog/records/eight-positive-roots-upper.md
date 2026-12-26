@@ -23,3 +23,4 @@ Real algebraic geometry · 2026-11-29 · Research result
 - [Matching example](<https://github.com/open-goat/pequalnp-proofs/pull/13871>)
 - [Public submission](<https://github.com/open-goat/pequalnp-proofs/discussions/27603#discussioncomment-19938691>)
 - [Paper page](<https://sarveshkapre.com/papers/eight-positive-roots/>)
+- [Archived proof supplement v1.0.0](<https://doi.org/10.5281/zenodo.25657190>)

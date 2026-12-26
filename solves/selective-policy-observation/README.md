@@ -4,6 +4,8 @@ Sarvesh Kapre · December 15, 2026 · v1.0.0
 
 [Paper](paper.pdf) · [TeX](paper.tex) · [BibTeX](citation.bib) · [Proof files at a pinned revision](https://github.com/sarveshkapre/discoveries/tree/1e70555aed7439a1f636525d63f080198c835028/solves/selective-policy-observation) · [Verification](replay.txt)
 
+Archived software DOI [10.5281/zenodo.25657334](https://doi.org/10.5281/zenodo.25657334) · [Download the proof ZIP](https://zenodo.org/records/25657334/files/selective-policy-observation.zip?download=1)
+
 A partially filled grid admits many ways to complete the entries. Charge a nonconstant line its length. How much extra cost can arise when every direction must use the same completion?
 
 Four totals give the exact binary answer on any rectangle. For n rows and m columns, both at least two, the largest possible extra cost is nm if the dimensions have a common factor greater than one. Otherwise it is nm − 1. A separate comparison certifies 101 extra lookups across 166 finite grids.

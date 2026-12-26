@@ -4,6 +4,8 @@ Sarvesh Kapre · December 15, 2026 · v1.0.0
 
 [Paper](paper.pdf) · [TeX](paper.tex) · [BibTeX](citation.bib) · [Proof files at a pinned revision](https://github.com/sarveshkapre/discoveries/tree/02ef3cfeef9c83dd628ff037170a4cc2b78b3b2d/solves/proofmesh-geometry) · [Verification](replay.txt)
 
+Archived software DOI [10.5281/zenodo.25657305](https://doi.org/10.5281/zenodo.25657305) · [Download the proof ZIP](https://zenodo.org/records/25657305/files/proofmesh-geometry.zip?download=1)
+
 Two simplices translate relative to one another. In a fixed barycentric formulation, how many inequalities suffice to prove the first and last times that two of their points meet a coordinatewise tolerance?
 
 In dimension d, one endpoint can require 2d + 1 rows. Certifying both together can require 4d + 2. Proving the window empty can require 2d + 2. Rational examples attain all three bounds, even for exact contact. The counts depend on which constraints are included.

@@ -20,3 +20,4 @@ Algebraic complexity · 2026-11-26 · Partial result
 - [All-field lower bound and replay](<https://github.com/sarveshkapre/pequalnp-proofs/blob/56d1363f55875f041c64595301b4594c0606c8c9/notes/riffle-rank-lower-bound/DYADIC.md>)
 - [Problem source](<https://github.com/open-goat/pequalnp-proofs/blob/f0ba75d581affddd034144e392d7ffaa2f87b3a2/lean/PEqualNP/Defs/RiffleRank.lean>)
 - [Lean artifact](<https://github.com/sarveshkapre/pequalnp-proofs/blob/17e38960bb0b9b17af70b3505300fb9449f52d1e/notes/riffle-rank-lower-bound/QuotientIncidence.lean>)
+- [Riffle rank · supporting code v1.0.0](<https://doi.org/10.5281/zenodo.25657396>)

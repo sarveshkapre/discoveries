@@ -23,3 +23,4 @@ Combinatorics · 2026-12-15 · Discrete optimization
 - [Hypergraph cuts](<https://arxiv.org/abs/2001.02817>)
 - [Rough sets](<https://doi.org/10.1007/BF01001956>)
 - [Realizability](<https://doi.org/10.1109/IRI.2019.00047>)
+- [Archived proof supplement v1.0.0](<https://doi.org/10.5281/zenodo.25657334>)

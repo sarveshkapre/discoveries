@@ -23,3 +23,4 @@ Number theory · 2026-11-29 · Research result
 - [Paper page](<https://sarveshkapre.com/papers/exact-dilation-valuations/>)
 - [Rødseth and Sellers, Binary Partitions Revisited, equation (1)](<https://www.d.umn.edu/~jsellers/p20.pdf>)
 - [Open Math Agents catalog proposal](<https://github.com/lefttosolve2/open-math-agents/issues/39647>)
+- [Archived proof supplement v1.0.0](<https://doi.org/10.5281/zenodo.25657245>)
