@@ -17,3 +17,5 @@ Number theory · 2026-12-26 · Counterexample
 - [Peter Luschny, OEIS A403966](<https://oeis.org/A403966>)
 - [Author preprint](<https://github.com/sarveshkapre/discoveries/blob/main/solves/bernoulli-square/paper.pdf>)
 - [Proof and verification files](<https://github.com/sarveshkapre/discoveries/tree/main/solves/bernoulli-square>)
+- [Zenodo preprint](<https://doi.org/10.5281/zenodo.25661839>)
+- [alphaXiv AI Track](<https://www.alphaxiv.org/abs/2612.primorial-bernoulli-sum-square-divisor>)

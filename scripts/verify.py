@@ -121,9 +121,26 @@ def verify_lean_sources(submissions):
     return len(seen)
 
 
+def verify_pending_papers():
+    index = (ROOT/"ALPHAXIV.md").read_text()
+    report = (ROOT/"research-report.html").read_text()
+    editions = json.loads((ROOT/"data/alphaxiv.json").read_text())
+    for source in (ROOT/"solves").glob("*/source.json"):
+        if not json.loads(source.read_text()).get("site_pending"):
+            continue
+        slug = source.parent.name
+        pending = f"https://sarveshkapre.com/papers/{slug}/"
+        archive = f"https://github.com/sarveshkapre/discoveries/tree/main/solves/{slug}/"
+        require(pending not in index and pending not in report, f"Premature site link for {slug}")
+        if slug in editions:
+            pair = f']({editions[slug]["url"]}) · [Paper and proofs]({archive})'
+            require(pair in index, f"Missing public proof link for {slug}")
+
+
 def verify():
     subprocess.run([sys.executable, "-I", "-B", str(ROOT/"scripts/catalog.py")], check=True)
     subprocess.run([sys.executable, "-I", "-B", str(ROOT/"scripts/portfolio.py")], check=True)
+    verify_pending_papers()
     archive = json.loads((ROOT/"data/community-files.json").read_text())
     submissions = json.loads((ROOT/"data/submissions.json").read_text())
     lean_sources = verify_lean_sources(submissions)

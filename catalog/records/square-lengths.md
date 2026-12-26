@@ -17,3 +17,5 @@ Combinatorial geometry · 2026-12-26 · Research result
 - [P. T. Giavarina dos Santos, OEIS A402844](<https://oeis.org/A402844>)
 - [Author preprint](<https://github.com/sarveshkapre/discoveries/blob/main/solves/square-lengths/paper.pdf>)
 - [Proof and verification files](<https://github.com/sarveshkapre/discoveries/tree/main/solves/square-lengths>)
+- [Zenodo preprint](<https://doi.org/10.5281/zenodo.25661835>)
+- [alphaXiv AI Track](<https://www.alphaxiv.org/abs/2612.square-lengths-regular-polygon-chords>)

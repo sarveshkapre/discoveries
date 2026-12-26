@@ -2,7 +2,7 @@
 
 Preprint 1 • 26 December 2026 • Sarvesh Kapre
 
-[Paper](paper.pdf) · [LaTeX](paper.tex) · [BibTeX](citation.bib) · [P. T. Giavarina dos Santos, OEIS A401089](https://oeis.org/A401089)
+[Paper](paper.pdf) · [LaTeX](paper.tex) · [BibTeX](citation.bib) · [Zenodo preprint](https://doi.org/10.5281/zenodo.25661814) · [alphaXiv AI Track](https://www.alphaxiv.org/abs/2612.off-centre-regular-polygons-chords) · [P. T. Giavarina dos Santos, OEIS A401089](https://oeis.org/A401089)
 
 For six or more sides, only heptagons occur, exactly when 84 divides N. They have three types up to symmetry. A one-parameter family and nine exceptions account for the pentagons.
 

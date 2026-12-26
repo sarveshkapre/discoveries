@@ -170,7 +170,7 @@ Our [joint papers and verification notes](collaborations/README.md) include resu
 <td width="50%" valign="top">
 <a href="solves/regular-polygons/paper.pdf"><img src="solves/regular-polygons/preview.png" alt="First page of Off-centre regular polygons carried by chords of a regular polygon" width="480"></a>
 <p><strong><a href="solves/regular-polygons/paper.pdf">Off-centre regular polygons carried by chords of a regular polygon</a></strong><br>
-Author preprint · <a href="solves/regular-polygons/README.md">Evidence and scope</a></p>
+Author preprint · <a href="solves/regular-polygons/README.md">Evidence and scope</a> · <a href="https://doi.org/10.5281/zenodo.25661814">Zenodo preprint</a> · <a href="https://www.alphaxiv.org/abs/2612.off-centre-regular-polygons-chords">alphaXiv AI Track</a></p>
 </td>
 <td width="50%" valign="top">
 <p><strong><a href="catalog/records/regular-polygons.md">Why seven sides are possible away from the centre</a></strong></p>
@@ -182,7 +182,7 @@ Author preprint · <a href="solves/regular-polygons/README.md">Evidence and scop
 <td width="50%" valign="top">
 <a href="solves/greedy-sums/paper.pdf"><img src="solves/greedy-sums/preview.png" alt="First page of Bounded and logarithmic errors in greedy sequences avoiding sums" width="480"></a>
 <p><strong><a href="solves/greedy-sums/paper.pdf">Bounded and logarithmic errors in greedy sequences avoiding sums</a></strong><br>
-Author preprint · <a href="solves/greedy-sums/README.md">Evidence and scope</a></p>
+Author preprint · <a href="solves/greedy-sums/README.md">Evidence and scope</a> · <a href="https://doi.org/10.5281/zenodo.25661837">Zenodo preprint</a> · <a href="https://www.alphaxiv.org/abs/2612.greedy-sequences-avoiding-sums">alphaXiv AI Track</a></p>
 </td>
 <td width="50%" valign="top">
 <p><strong><a href="catalog/records/greedy-sums.md">How far behind can the greedy sequence fall?</a></strong></p>
@@ -194,7 +194,7 @@ Author preprint · <a href="solves/greedy-sums/README.md">Evidence and scope</a>
 <td width="50%" valign="top">
 <a href="solves/square-lengths/paper.pdf"><img src="solves/square-lengths/preview.png" alt="First page of Three multiplicities for squares on the chords of a regular polygon" width="480"></a>
 <p><strong><a href="solves/square-lengths/paper.pdf">Three multiplicities for squares on the chords of a regular polygon</a></strong><br>
-Author preprint · <a href="solves/square-lengths/README.md">Evidence and scope</a></p>
+Author preprint · <a href="solves/square-lengths/README.md">Evidence and scope</a> · <a href="https://doi.org/10.5281/zenodo.25661835">Zenodo preprint</a> · <a href="https://www.alphaxiv.org/abs/2612.square-lengths-regular-polygon-chords">alphaXiv AI Track</a></p>
 </td>
 <td width="50%" valign="top">
 <p><strong><a href="catalog/records/square-lengths.md">Three possible counts for a square of given size</a></strong></p>
@@ -206,7 +206,7 @@ Author preprint · <a href="solves/square-lengths/README.md">Evidence and scope<
 <td width="50%" valign="top">
 <a href="solves/lattice-triangles/paper.pdf"><img src="solves/lattice-triangles/preview.png" alt="First page of Equilateral triangles on integer spheres up to cubic symmetry" width="480"></a>
 <p><strong><a href="solves/lattice-triangles/paper.pdf">Equilateral triangles on integer spheres up to cubic symmetry</a></strong><br>
-Author preprint · <a href="solves/lattice-triangles/README.md">Evidence and scope</a></p>
+Author preprint · <a href="solves/lattice-triangles/README.md">Evidence and scope</a> · <a href="https://doi.org/10.5281/zenodo.25661841">Zenodo preprint</a> · <a href="https://www.alphaxiv.org/abs/2612.equilateral-triangles-integer-spheres">alphaXiv AI Track</a></p>
 </td>
 <td width="50%" valign="top">
 <p><strong><a href="catalog/records/lattice-triangles.md">Counting triangles up to a symmetry of the cube</a></strong></p>
@@ -218,7 +218,7 @@ Author preprint · <a href="solves/lattice-triangles/README.md">Evidence and sco
 <td width="50%" valign="top">
 <a href="solves/bernoulli-square/paper.pdf"><img src="solves/bernoulli-square/preview.png" alt="First page of A square divisor of a primorial-weighted Bernoulli sum" width="480"></a>
 <p><strong><a href="solves/bernoulli-square/paper.pdf">A square divisor of a primorial-weighted Bernoulli sum</a></strong><br>
-Author preprint · <a href="solves/bernoulli-square/README.md">Evidence and scope</a></p>
+Author preprint · <a href="solves/bernoulli-square/README.md">Evidence and scope</a> · <a href="https://doi.org/10.5281/zenodo.25661839">Zenodo preprint</a> · <a href="https://www.alphaxiv.org/abs/2612.primorial-bernoulli-sum-square-divisor">alphaXiv AI Track</a></p>
 </td>
 <td width="50%" valign="top">
 <p><strong><a href="catalog/records/bernoulli-square.md">A square factor at index 1589</a></strong></p>
