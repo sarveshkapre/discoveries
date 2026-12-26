@@ -4,6 +4,8 @@ Sarvesh Kapre · December 15, 2026 · v1.0.0
 
 [Paper](paper.pdf) · [TeX](paper.tex) · [BibTeX](citation.bib) · [Proof files at a pinned revision](https://github.com/sarveshkapre/discoveries/tree/ab734e69f86c7f07f2a6d3963dc36871cec6a238/solves/efl-thirteen-points) · [Verification](replay.txt)
 
+Archived software DOI [10.5281/zenodo.25649717](https://doi.org/10.5281/zenodo.25649717) · [Download the proof ZIP](https://zenodo.org/records/25649717/files/efl-thirteen-points.zip?download=1)
+
 Every pairwise balanced design on thirteen points admits a numbering modulo thirteen such that each two-point block can be colored by the sum of its labels. The larger blocks can use the same thirteen colors without any repeated color at a point. This gives a computational proof of the thirteen-point case of Erdős–Faber–Lovász.
 
 The program checked a coloring on all 8,764,098,353 design classes and balanced extension and deletion counts in 482 cells. A separate two-point extension calculation reproduced the labeled total. Twelve Lean modules verify the reduction, conditional transfer and a signed matching identity. The enumerations run outside Lean.

@@ -20,3 +20,4 @@ Combinatorics · 2026-12-15 · Graph transversals
 - [Davis on bounded width](<https://itsdavis.com/solved-conjectures/docs/bollobas-erdos-tuza-research/>)
 - [Davis on unrestricted graphs](<https://itsdavis.com/solved-conjectures/results/erdos-611-clique-transversals/linear-transversals/>)
 - [Cooper and Hollars](<https://arxiv.org/abs/2607.15486>)
+- [Archived proof supplement v1.0.0](<https://doi.org/10.5281/zenodo.25649731>)

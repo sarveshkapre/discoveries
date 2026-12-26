@@ -22,3 +22,4 @@ Probability · 2026-12-15 · Random maps
 - [Ipsen and Selee](<https://doi.org/10.1137/090752948>)
 - [Fluri and coauthors](<https://arxiv.org/abs/2607.18538>)
 - [FIPS 203](<https://doi.org/10.6028/NIST.FIPS.203>)
+- [Archived proof supplement v1.0.0](<https://doi.org/10.5281/zenodo.25649690>)

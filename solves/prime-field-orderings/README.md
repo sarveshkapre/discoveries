@@ -4,6 +4,8 @@ Sarvesh Kapre · December 15, 2026 · v1.0.0
 
 [Paper](paper.pdf) · [TeX](paper.tex) · [BibTeX](citation.bib) · [Proof files at a pinned revision](https://github.com/sarveshkapre/discoveries/tree/69443d52964e5c9a688dae9f628287b606f43c2b/solves/prime-field-orderings) · [Verification](replay.txt)
 
+Archived software DOI [10.5281/zenodo.25649749](https://doi.org/10.5281/zenodo.25649749) · [Download the proof ZIP](https://zenodo.org/records/25649749/files/prime-field-orderings.zip?download=1)
+
 A counterexample over an odd prime field reduces to a zero-sum set without increasing its size or its number of unpaired elements. Lin’s constructions give valid orderings for at most four unpaired elements. A determinant bound that counts opposite pairs separately gives the five-unpaired case through size 21 for primes above 600,917.
 
 Six Lean modules cover the reduction, the two-step criterion, a periodic extension lemma and the projected row bound. A separate verifier checked 69,074,944 prime-47 orderings in a specified family.

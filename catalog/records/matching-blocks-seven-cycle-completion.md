@@ -17,3 +17,4 @@ Combinatorics · 2026-12-15 · Circuit bounds
 - [Degree-five problem](<https://github.com/open-goat/pequalnp-proofs/discussions/33154>)
 - [Preprint](<https://github.com/sarveshkapre/discoveries/blob/8a2d2e1b86c50fb921e90715d70db49734915e07/solves/matching-block-completions/paper.pdf>)
 - [Lean proofs](<https://github.com/sarveshkapre/discoveries/tree/fe1ec8a2b620e5648e868ab74191194ffbda2d65/solves/matching-block-completions>)
+- [Archived proof supplement v1.0.0](<https://doi.org/10.5281/zenodo.25649745>)

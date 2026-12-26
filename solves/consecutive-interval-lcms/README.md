@@ -4,6 +4,8 @@ Sarvesh Kapre · December 15, 2026 · v1.0.0
 
 [Paper](paper.pdf) · [TeX](paper.tex) · [BibTeX](citation.bib) · [Proof files at a pinned revision](https://github.com/sarveshkapre/discoveries/tree/1202c9a89464ea0ac358c9cff6cd02ddbecec596/solves/consecutive-interval-lcms) · [Verification](replay.txt)
 
+Archived software DOI [10.5281/zenodo.25649700](https://doi.org/10.5281/zenodo.25649700) · [Download the proof ZIP](https://zenodo.org/records/25649700/files/consecutive-interval-lcms.zip?download=1)
+
 Suppose two disjoint blocks of k consecutive positive integers have equal least common multiples. A computational argument gives a distance of at least 17k + 2 between their starts. Every fraction s/t between the smallest and largest cross-block ratios, written in lowest terms with the later number above the earlier one, must have s + t at least 19.
 
 The key step removes the terms that match exactly after scaling. The remaining product retains a factorial bound. Fourteen Lean modules check the arithmetic reduction. Two finite implementations agree. The estimates about primes and the executable computations are external inputs. The general conjecture remains open.
