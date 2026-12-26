@@ -1,0 +1,60 @@
+version: "v0.4"
+project:
+  name: "A rainbow perfect matching on ten vertices with eight spanning colors"
+  description: "Suppose that in a simple graph on ten vertices every vertex meets an edge of each of eight colors. There exist five disjoint edges of distinct colors. A reduction to 42 cases and contradiction certificates establishes this finite case."
+  authors:
+    - "Sarvesh Kapre"
+  responsible_maintainers:
+    - "Sarvesh Kapre"
+  license: "MIT"
+sources:
+  -
+    title: "A rainbow perfect matching on ten vertices with eight spanning colors"
+    id: "https://github.com/sarveshkapre/discoveries/blob/a3c1ae76ca79cbb7a7d11ca54f7ce9653e7175e4/solves/rainbow-matching-ten/paper.pdf"
+    relationship: "formalizes"
+    authors:
+      - "Sarvesh Kapre"
+    type: "paper"
+  -
+    title: "Rainbow matching problem, MathOverflow 396913"
+    id: "https://mathoverflow.net/q/396913"
+    relationship: "background"
+    authors:
+      - "Alex Ravsky"
+related_formalizations:
+  -
+    id: "https://github.com/sarveshkapre/discoveries/tree/a3c1ae76ca79cbb7a7d11ca54f7ce9653e7175e4/solves/rainbow-matching-ten"
+    relationship: "adapts"
+    note: "Source development for this port. The Challenge extracts its definitions and theorem signatures, and the Solution imports the adapted proofs."
+  -
+    id: "https://doi.org/10.5281/zenodo.25146806"
+    relationship: "builds-on"
+    note: "Archived release of the earlier development. This registry edition uses Lean 4.36.0 and separate statement and proof modules."
+classification:
+  arxiv:
+    - "math.CO"
+automation:
+  methods:
+    -
+      method: "agent"
+      framework: "OpenAI Codex"
+      tool_setup: "Lean 4.36.0, local statement comparison and kernel replay."
+  notes: "Sarvesh Kapre directed the study and reports reviewing the full mathematical argument. OpenAI Codex developed arguments, wrote Lean proofs and assisted with writing and porting. Earlier work is cited separately."
+status:
+  scope: "The graph has ten vertices. The general question for arbitrary even order remains separate."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+    - "propext"
+    - "Classical.choice"
+    - "Quot.sound"
+  main_results:
+    -
+      declaration: "RainbowTen.rainbow_perfect_matching_of_eight_spanning_colors"
+      file: "RainbowTen.lean"
+      sorry_count: 0
+fidelity:
+  divergences: "The graph has ten vertices. The general question for arbitrary even order remains separate."
+review:
+  status: "self-assessed"
+  notes: "The author reports following and reviewing the mathematical argument. The agent compared the formal targets against the source development and prepared separate statements. This account does not claim anonymous peer review, independent expert endorsement or priority."

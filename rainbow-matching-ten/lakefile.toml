@@ -1,0 +1,11 @@
+name = "RegistryRainbowMatchingTen"
+defaultTargets = ["Proofs"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
+
+[[lean_lib]]
+name = "Proofs"
+roots = ["Challenge", "Solution", "Anchor", "Encoding", "Enumerate", "GraphBridge", "ListCNF", "Literal", "NormalizationData", "Normalize", "Origin", "Permute", "RainbowTen", "RankedCNF", "Reduction", "Rup", "SlicedCertificates.Case0_0", "SlicedCertificates.Case0_1", "SlicedCertificates.Case0_10", "SlicedCertificates.Case0_11", "SlicedCertificates.Case0_12", "SlicedCertificates.Case0_13", "SlicedCertificates.Case0_14", "SlicedCertificates.Case0_15", "SlicedCertificates.Case0_16", "SlicedCertificates.Case0_17", "SlicedCertificates.Case0_18", "SlicedCertificates.Case0_19", "SlicedCertificates.Case0_2", "SlicedCertificates.Case0_20", "SlicedCertificates.Case0_21", "SlicedCertificates.Case0_22", "SlicedCertificates.Case0_23", "SlicedCertificates.Case0_24", "SlicedCertificates.Case0_25", "SlicedCertificates.Case0_26", "SlicedCertificates.Case0_27", "SlicedCertificates.Case0_28", "SlicedCertificates.Case0_3", "SlicedCertificates.Case0_4", "SlicedCertificates.Case0_5", "SlicedCertificates.Case0_6", "SlicedCertificates.Case0_7", "SlicedCertificates.Case0_8", "SlicedCertificates.Case0_9", "SlicedCertificates.Case1_0", "SlicedCertificates.Case1_1", "SlicedCertificates.Case1_10", "SlicedCertificates.Case1_11", "SlicedCertificates.Case1_12", "SlicedCertificates.Case1_2", "SlicedCertificates.Case1_3", "SlicedCertificates.Case1_4", "SlicedCertificates.Case1_5", "SlicedCertificates.Case1_6", "SlicedCertificates.Case1_7", "SlicedCertificates.Case1_8", "SlicedCertificates.Case1_9"]

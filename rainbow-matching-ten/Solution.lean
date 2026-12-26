@@ -1,0 +1,5 @@
+module
+
+public import RainbowTen
+
+#print axioms RainbowTen.rainbow_perfect_matching_of_eight_spanning_colors
