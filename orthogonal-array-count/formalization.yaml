@@ -1,0 +1,79 @@
+version: "v0.4"
+project:
+  name: "Odd-index orthogonal arrays and a recurrence on strength parameters"
+  description: "For strength two, four columns and odd index at least three, actual isomorphism classes have the displayed count by colored partitions. Separate marked-gap and sign identities give a recurrence on the weight parameters."
+  authors:
+    - "Sarvesh Kapre"
+  responsible_maintainers:
+    - "Sarvesh Kapre"
+  license: "MIT"
+sources:
+  -
+    title: "Binary orthogonal arrays at consecutive strengths"
+    id: "https://github.com/sarveshkapre/discoveries/blob/09637739d44317d8a3f5797ea71a13477390cbf6/solves/orthogonal-array-count/paper.pdf"
+    relationship: "formalizes"
+    authors:
+      - "Sarvesh Kapre"
+    type: "paper"
+  -
+    title: "OEIS A130145"
+    id: "https://oeis.org/A130145"
+    relationship: "background"
+    type: "other"
+  -
+    title: "Classification of binary orthogonal arrays"
+    id: "https://doi.org/10.1214/009053606000001325"
+    relationship: "background"
+    authors:
+      - "John Stufken"
+      - "Boxin Tang"
+    type: "paper"
+related_formalizations:
+  -
+    id: "https://github.com/sarveshkapre/discoveries/tree/09637739d44317d8a3f5797ea71a13477390cbf6/solves/orthogonal-array-count"
+    relationship: "adapts"
+    note: "Public proof sources adapted to the module system for Lean 4.36.0. The original statements are listed separately."
+  -
+    id: "https://github.com/lefttosolve2/open-math-agents/pull/51035"
+    relationship: "other"
+    note: "Earlier formal proof of the four-column special case by julianibarz. This project includes a different proof and the marked parameter recurrence."
+classification:
+  arxiv:
+    - "math.CO"
+automation:
+  methods:
+    -
+      method: "agent"
+      framework: "OpenAI Codex"
+      tool_setup: "Lean 4.36.0, local statement comparison and kernel replay."
+  notes: "Sarvesh Kapre directed the investigation. OpenAI Codex assisted with the mathematical work, formalization and preparation of this Lean port. Upstream contributions are identified separately. Historical model versions and inference costs are not asserted."
+status:
+  scope: "The higher-strength interpretation uses the written classification argument. The four-column count previously had a proof by julianibarz. Colin Barker gave an empirical series and Sean A. Irvine stated the partial-sum conjecture."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+    - "propext"
+    - "Classical.choice"
+    - "Quot.sound"
+  main_results:
+    -
+      declaration: "A130145.arrays_count"
+      file: "A130145Classification.lean"
+      sorry_count: 0
+    -
+      declaration: "StrengthPair.signWeight"
+      file: "StrengthPair.lean"
+      sorry_count: 0
+    -
+      declaration: "StrengthPair.countStep"
+      file: "StrengthPair.lean"
+      sorry_count: 0
+    -
+      declaration: "StrengthPair.markedWeight"
+      file: "MarkedGaps.lean"
+      sorry_count: 0
+fidelity:
+  divergences: "The higher-strength interpretation uses the written classification argument. The four-column count previously had a proof by julianibarz. Colin Barker gave an empirical series and Sean A. Irvine stated the partial-sum conjecture."
+review:
+  status: "agent-reviewed"
+  notes: "The agent compared the formal targets against the source development and prepared separate statements. This account does not claim anonymous peer review, independent expert endorsement or priority."
