@@ -1,0 +1,24 @@
+name: Palomar full mechanical checks
+'on':
+  push:
+    branches: ["palomar/finite-code-index"]
+permissions:
+  contents: read
+jobs:
+  verify:
+    strategy:
+      fail-fast: false
+      max-parallel: 2
+      matrix:
+        include:
+          - request_id: "b6dddb2ed1c4"
+            options: "{\"project_path\":\"aicr-0096\",\"comparator_config_path\":\"aicr-0096/comparator.json\",\"authorization_relationship\":\"I am a responsible author or maintainer\"}"
+    uses: PalomarRegistry/PalomarSubmission/.github/workflows/submission.yml@e6254aed82dfc3bace3b4a7109c2c29a1cca56e8
+    with:
+      repository: ${{ github.repository }}
+      commit: ${{ github.sha }}
+      pipeline_commit: "e6254aed82dfc3bace3b4a7109c2c29a1cca56e8"
+      request_id: ${{ matrix.request_id }}
+      mode: full
+      execution_profile: palomar-standard-v1
+      options: ${{ matrix.options }}
