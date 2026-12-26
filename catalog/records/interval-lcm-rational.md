@@ -22,3 +22,4 @@ Number theory · 2026-12-15 · Interval LCMs
 - [Solitude1312](<https://github.com/Solitude1312/open-math-agents/blob/14746001da4bb7e1cb0ea836cab14216a8872676/research/erdos-2026-12-02/677/LCMApproximants.md>)
 - [Thomas Julsgaard](<https://aixiv.online/abs/2612.03214>)
 - [Ethan Cheung Wang](<https://isitsolved.com/journal/2612.01470/erdos-677-theorem-g-exclusions-to-2176-000-000-k-7-and-220>)
+- [Archived proof supplement v1.0.0](<https://doi.org/10.5281/zenodo.25649700>)

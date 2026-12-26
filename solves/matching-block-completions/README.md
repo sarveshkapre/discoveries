@@ -4,6 +4,8 @@ Sarvesh Kapre · December 15, 2026 · v1.0.0
 
 [Paper](paper.pdf) · [TeX](paper.tex) · [BibTeX](citation.bib) · [Proof files at a pinned revision](https://github.com/sarveshkapre/discoveries/tree/fe1ec8a2b620e5648e868ab74191194ffbda2d65/solves/matching-block-completions) · [Verification](replay.txt)
 
+Archived software DOI [10.5281/zenodo.25649745](https://doi.org/10.5281/zenodo.25649745) · [Download the proof ZIP](https://zenodo.org/records/25649745/files/matching-block-completions.zip?download=1)
+
 Each shore of a bipartite graph has eight groups of m points. Five perfect matchings leave each row group. In the cyclic family, any prescribed blocks of cycle rank at most seven admit a completion using at most 36m − 1 binary monotone gates when exactly one row and one column are selected.
 
 Four Lean modules check the exchange argument, the conditional filter, reachability and fibre assembly. Two C++ connectivity tests give the same 13 passes. The circuit library and its exhaustive truth tables are checked outside Lean.

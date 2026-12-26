@@ -4,6 +4,8 @@ Sarvesh Kapre · December 15, 2026 · v1.0.0
 
 [Paper](paper.pdf) · [TeX](paper.tex) · [BibTeX](citation.bib) · [Proof files at a pinned revision](https://github.com/sarveshkapre/discoveries/tree/f24213c0814357a876d8c043d41b7d0192558e15/solves/benchmark-measurements) · [Verification](replay.txt)
 
+Archived software DOI [10.5281/zenodo.25649690](https://doi.org/10.5281/zenodo.25649690) · [Download the proof ZIP](https://zenodo.org/records/25649690/files/benchmark-measurements.zip?download=1)
+
 A random map sends M inputs to M boxes. Every two inputs land independently and uniformly. A separate experiment marks boxes with three-wise independence. We determine the limiting minimum chance of hitting a mark, bound the finite error and describe the maps that approach the minimum. Two further examples concern early stopping and signed polynomial products.
 
 The limiting hit probability reaches one half at an expected 1.5 marks. The optimal occupancy pattern changes at 23/14. For a 17-of-20 stopping rule, an explicit pair of populations requires 83,159 records to tell apart with 75% accuracy. Five random signed products suffice to identify every fixed wrap sign with probability above 95%.

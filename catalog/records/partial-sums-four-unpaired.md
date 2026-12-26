@@ -21,3 +21,4 @@ Combinatorics · 2026-12-15 · Distinct partial sums
 - [Lin on unpaired elements](<https://github.com/oscar030406/math-conjecture-blitz/blob/acd18fd8338d0d486c06b76bf417a5734298b9d5/alspach-strong-sequenceability/docs/three-unpaired.md>)
 - [Lin, Section 9](<https://aixiv.online/abs/2611.03107>)
 - [Kuang and Wang](<https://arxiv.org/abs/2612.02209>)
+- [Archived proof supplement v1.0.0](<https://doi.org/10.5281/zenodo.25649749>)

@@ -22,3 +22,4 @@ Combinatorics · 2026-12-15 · Score interactions
 - [Kemperman on uniqueness](<https://msp.org/pjm/1991/148-2/pjm-v148-n2-p06-p.pdf>)
 - [Latin critical sets](<https://doi.org/10.3934/math.2021017>)
 - [Banakh and Gavrylkiv](<https://arxiv.org/abs/1704.02471>)
+- [Archived proof supplement v1.0.0](<https://doi.org/10.5281/zenodo.25649651>)

@@ -23,3 +23,4 @@ Combinatorics · 2026-12-15 · Hypergraph coloring
 - [McKay](<https://doi.org/10.1006/jagm.1997.0898>)
 - [Mousa](<https://arxiv.org/abs/2612.14521>)
 - [Labeled spaces](<https://oeis.org/A056642>)
+- [Archived proof supplement v1.0.0](<https://doi.org/10.5281/zenodo.25649717>)

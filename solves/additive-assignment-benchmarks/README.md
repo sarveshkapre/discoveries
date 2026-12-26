@@ -4,6 +4,8 @@ Sarvesh Kapre · December 15, 2026 · v1.0.0
 
 [Paper](paper.pdf) · [TeX](paper.tex) · [BibTeX](citation.bib) · [Proof files at a pinned revision](https://github.com/sarveshkapre/discoveries/tree/ec5bf1dfa5ec8013667c57b51c023e84143590ee/solves/additive-assignment-benchmarks) · [Verification](replay.txt)
 
+Archived software DOI [10.5281/zenodo.25649651](https://doi.org/10.5281/zenodo.25649651) · [Download the proof ZIP](https://zenodo.org/records/25649651/files/additive-assignment-benchmarks.zip?download=1)
+
 One table gives a score for each query and label. Each permutation gets its own adjustment for every label, shared across all queries. We determine the sharp distributional bound for the number of correct answers and the information cost of selecting a table.
 
 A single table attains the longest increasing subsequence bound at every threshold. Two tables attain the union bound through six labels. At seven, the optimum lies between 20,436 and 20,664 of 35,280. We also classify all balanced four-label panels and give exact small designs for incomplete pairwise comparisons.

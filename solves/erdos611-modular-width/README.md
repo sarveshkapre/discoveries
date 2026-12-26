@@ -4,6 +4,8 @@ Sarvesh Kapre · December 15, 2026 · v1.0.0
 
 [Paper](paper.pdf) · [TeX](paper.tex) · [BibTeX](citation.bib) · [Proof files at a pinned revision](https://github.com/sarveshkapre/discoveries/tree/8bfe58d0686a1b75b893f904f10e0abe272de29b/solves/erdos611-modular-width) · [Verification](replay.txt)
 
+Archived software DOI [10.5281/zenodo.25649731](https://doi.org/10.5281/zenodo.25649731) · [Download the proof ZIP](https://zenodo.org/records/25649731/files/erdos611-modular-width.zip?download=1)
+
 Among r items of weights below one, a random set can always stay strictly below unit weight and include item j with probability at least 1 − wⱼᵖ for p = log₂(r/(r−1)). This exponent is sharp. For graphs of modular width at most r, both τiᵖ and iτᵖ are at most the graph order, where i is the size of a smallest maximal independent set and τ the minimum number of vertices meeting them all.
 
 Sixteen Lean modules check the packing argument, the sharp exponent and the induction for abstract trees. Two exact computations and matching constructions determine both optimal graph exponents through width nine.
