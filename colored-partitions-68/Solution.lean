@@ -1,0 +1,7 @@
+module
+
+public import ModularIteration
+public import Regularity
+
+#print axioms CompositePartitions.baseSixOne_valuation_unbounded
+#print axioms CompositePartitions.baseSixOne_valuation_not_regular
