@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "FusionFanoLower.no_local_profile_three_of_steiner_seven",
+    "FusionFanoLower.fano_mixed_lower_bound",
+    "FusionFanoLower.fano_full_lower_bound"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

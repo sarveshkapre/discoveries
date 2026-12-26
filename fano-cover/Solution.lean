@@ -1,0 +1,7 @@
+module
+
+public import FusionFanoLower
+
+#print axioms FusionFanoLower.no_local_profile_three_of_steiner_seven
+#print axioms FusionFanoLower.fano_mixed_lower_bound
+#print axioms FusionFanoLower.fano_full_lower_bound
