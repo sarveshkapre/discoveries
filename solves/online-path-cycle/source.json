@@ -1,0 +1,17 @@
+{
+  "slug": "online-path-cycle",
+  "title": "Closing the path at no extra cost: Optimal online secret sharing on P6 and C7",
+  "records": [
+    "online-path-cycle"
+  ],
+  "author": "Sarvesh Kapre",
+  "source": "https://doi.org/10.1007/s10623-011-9540-y",
+  "verification": "Lean checks the common dealer and both optima. The equality case has a written proof and separate rational certificates. Near equality is a written deduction. No formula for longer cycles is claimed.",
+  "paper": {
+    "title": "Closing the path at no extra cost: Optimal online secret sharing on P6 and C7",
+    "date": "2026-12-26",
+    "sha256": "6a6b52ffce3ad710da837f6d5d0e3f1659bbc199612d11a44d94431b99e5d78d",
+    "pages": 14,
+    "version": "v1.0.0"
+  }
+}

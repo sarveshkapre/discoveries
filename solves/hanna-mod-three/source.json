@@ -1,0 +1,18 @@
+{
+  "slug": "hanna-mod-three",
+  "title": "Two modulo-three classifications for Hanna’s logarithmic recurrence",
+  "records": [
+    "oeis-a396846-mod-three",
+    "oeis-a397245-mod-three"
+  ],
+  "author": "Sarvesh Kapre",
+  "source": "https://oeis.org/A396846",
+  "verification": "Volkopat’s earlier proof covers both nonzero companion residues. The separate Lean files here check A396846 and the residue-two criterion for A397245. The written argument treats every residue.",
+  "paper": {
+    "title": "Two modulo-three classifications for Hanna’s logarithmic recurrence",
+    "date": "2026-12-26",
+    "sha256": "0f444819072cf1f10a157843d097c767a7f56b2da450589be35adf41d1abdc8d",
+    "pages": 2,
+    "version": "v1.0.0"
+  }
+}

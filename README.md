@@ -168,6 +168,54 @@ Our [joint papers and verification notes](collaborations/README.md) include resu
 <table>
 <tr>
 <td width="50%" valign="top">
+<a href="solves/online-path-cycle/paper.pdf"><img src="solves/online-path-cycle/preview.png" alt="First page of Closing the path at no extra cost: Optimal online secret sharing on P6 and C7" width="480"></a>
+<p><strong><a href="solves/online-path-cycle/paper.pdf">Closing the path at no extra cost: Optimal online secret sharing on P6 and C7</a></strong><br>
+Author preprint · <a href="solves/online-path-cycle/README.md">Evidence and scope</a></p>
+</td>
+<td width="50%" valign="top">
+<p><strong><a href="catalog/records/online-path-cycle.md">Can one share serve both ends of a path?</a></strong></p>
+<p>Can the last participant close a six-vertex path into a cycle without increasing the largest share?</p>
+<p>The optimal ratio of largest share entropy to secret entropy is 7/4 for both the six-vertex path and the seven-vertex cycle. Lean checks the common dealer and both optima. The equality case has a written proof and separate rational certificates. Near equality is a written deduction. No formula for longer cycles is claimed.</p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="solves/binary-partition-thresholds/paper.pdf"><img src="solves/binary-partition-thresholds/preview.png" alt="First page of Divisibility thresholds for colored binary partitions" width="480"></a>
+<p><strong><a href="solves/binary-partition-thresholds/paper.pdf">Divisibility thresholds for colored binary partitions</a></strong><br>
+Preprint · Author review pending · <a href="solves/binary-partition-thresholds/README.md">Evidence and scope</a></p>
+</td>
+<td width="50%" valign="top">
+<p><strong><a href="catalog/records/binary-partition-thresholds.md">Why 137 colors stand out</a></strong></p>
+<p>How many factors of two can divide a count of partitions into powers of two when each part comes in c colors?</p>
+<p>Exactly 137 colors give a maximum of five factors of two. The paper classifies avoidance of powers of two through 512. Author review and comparison with Żmija (2023) remain pending. No priority claim is made. Some finite Lean checks use native evaluation. The finite test does not give a closed classification for all powers.</p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="solves/hanna-mod-three/paper.pdf"><img src="solves/hanna-mod-three/preview.png" alt="First page of Two modulo-three classifications for Hanna’s logarithmic recurrence" width="480"></a>
+<p><strong><a href="solves/hanna-mod-three/paper.pdf">Two modulo-three classifications for Hanna’s logarithmic recurrence</a></strong><br>
+Research note · <a href="solves/hanna-mod-three/README.md">Evidence and scope</a></p>
+</td>
+<td width="50%" valign="top">
+<p><strong><a href="catalog/records/oeis-a397245-mod-three.md">Add two, then read the ternary digits</a></strong></p>
+<p>Which terms of Hanna’s sequences A396846 and A397245 remain nonzero modulo three?</p>
+<p>A396846 is 1 at powers of three and 0 elsewhere modulo three. For A397245, a shift by two reveals the residue. Volkopat’s earlier proof covers both nonzero companion residues. The separate Lean files here check A396846 and the residue-two criterion for A397245. The written argument treats every residue.</p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="solves/hanna-a397244-mod-three/paper.pdf"><img src="solves/hanna-a397244-mod-three/preview.png" alt="First page of The largest residue imbalance in a ternary block" width="480"></a>
+<p><strong><a href="solves/hanna-a397244-mod-three/paper.pdf">The largest residue imbalance in a ternary block</a></strong><br>
+Research note · <a href="solves/hanna-a397244-mod-three/README.md">Evidence and scope</a></p>
+</td>
+<td width="50%" valign="top">
+<p><strong><a href="catalog/records/oeis-a397244-aligned-block-discrepancy.md">How losing a term increases an imbalance</a></strong></p>
+<p>In aligned blocks of A397244, how large can the difference between the counts of ones and twos be modulo three?</p>
+<p>The first block attains the maximum absolute imbalance at odd depths. At positive even depths the ninth block attains it. Lean checks the aligned-block bound and its attainment. The deductions about arbitrary intervals are written arguments.</p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 <a href="solves/greedy-order-decreases/paper.pdf"><img src="solves/greedy-order-decreases/preview.png" alt="First page of When the Seventh and Eighth Terms of the Greedy Bₕ Sequence Decrease" width="480"></a>
 <p><strong><a href="solves/greedy-order-decreases/paper.pdf">When the Seventh and Eighth Terms of the Greedy Bₕ Sequence Decrease</a></strong><br>
 Preprint v2 · <a href="solves/greedy-order-decreases/README.md">Computational verification</a> · <a href="https://hexagonmath.org/2612.04722v2">Hexagon preprint</a> · <a href="https://www.alphaxiv.org/abs/2612.greedy-bh-sequence-term-decreases">alphaXiv AI Track</a></p>
@@ -765,7 +813,7 @@ Preprint v1 · <a href="solves/reflected-triangle-periods/README.md">Lean and ve
 <td width="50%" valign="top">
 <a href="solves/ordinary-ladder-positivity/paper.pdf"><img src="solves/ordinary-ladder-positivity/preview.png" alt="First page of Realizing sink distributions by paths of cliques" width="480"></a>
 <p><strong><a href="solves/ordinary-ladder-positivity/paper.pdf">Realizing sink distributions by paths of cliques</a></strong><br>
-Preprint v1 · <a href="solves/ordinary-ladder-positivity/README.md">Lean and verification</a> · <a href="solves/ordinary-ladder-positivity/reading-2026-12-21.pdf">Reading edition</a> · <a href="https://www.alphaxiv.org/abs/2612.sink-distributions-paths-cliques">alphaXiv AI Track</a></p>
+Preprint v1 · <a href="solves/ordinary-ladder-positivity/README.md">Lean and verification</a> · <a href="solves/ordinary-ladder-positivity/reading-2026-12-26.pdf">Reading edition</a> · <a href="https://www.alphaxiv.org/abs/2612.sink-distributions-paths-cliques">alphaXiv AI Track</a></p>
 </td>
 <td width="50%" valign="top">
 <p><strong><a href="catalog/records/clique-path-inverse-sink-law.md">Building a graph from its sink probabilities</a></strong></p>
@@ -830,7 +878,7 @@ Preprint v1 · <a href="solves/greedy-seventh-cutoffs/README.md">Lean and verifi
 <td width="50%" valign="top">
 <a href="solves/orthogonal-array-count/paper.pdf"><img src="solves/orthogonal-array-count/preview.png" alt="First page of Binary orthogonal arrays at consecutive strengths" width="480"></a>
 <p><strong><a href="solves/orthogonal-array-count/paper.pdf">Binary orthogonal arrays at consecutive strengths</a></strong><br>
-Preprint v1 · <a href="solves/orthogonal-array-count/README.md">Lean and verification</a> · <a href="solves/orthogonal-array-count/reading-2026-12-21.pdf">Reading edition</a> · <a href="https://www.alphaxiv.org/abs/2612.binary-orthogonal-arrays-consecutive-strengths">alphaXiv AI Track</a></p>
+Preprint v1 · <a href="solves/orthogonal-array-count/README.md">Lean and verification</a> · <a href="solves/orthogonal-array-count/reading-2026-12-26.pdf">Reading edition</a> · <a href="https://www.alphaxiv.org/abs/2612.binary-orthogonal-arrays-consecutive-strengths">alphaXiv AI Track</a></p>
 </td>
 <td width="50%" valign="top">
 <p><strong><a href="catalog/records/array-adjacent-strengths.md">When one more column gives one more array</a></strong></p>
@@ -1190,12 +1238,12 @@ Preprint v2 · Partial result · <a href="solves/nested-cycle-cuts/README.md">Pr
 <td width="50%" valign="top">
 <a href="solves/initial-permutable-words/paper.pdf"><img src="solves/initial-permutable-words/preview.png" alt="First page of Parity and successive ratios of initial-permutable binary words" width="480"></a>
 <p><strong><a href="solves/initial-permutable-words/paper.pdf">Parity and successive ratios of initial-permutable binary words</a></strong><br>
-<a href="https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-29-000003&amp;version=1">Palomar</a> · <a href="solves/initial-permutable-words/proof/Solution.lean">Lean</a> · <a href="solves/initial-permutable-words/reading-2026-12-21.pdf">Reading edition</a> · <a href="https://www.alphaxiv.org/abs/2612.initial-permutable-binary-words">alphaXiv AI Track</a></p>
+<a href="https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-29-000003&amp;version=1">Palomar</a> · <a href="solves/initial-permutable-words/proof/Solution.lean">Lean</a> · <a href="solves/initial-permutable-words/reading-2026-12-26.pdf">Reading edition</a> · <a href="https://www.alphaxiv.org/abs/2612.initial-permutable-binary-words">alphaXiv AI Track</a></p>
 </td>
 <td width="50%" valign="top">
 <a href="solves/eight-positive-roots/paper.pdf"><img src="solves/eight-positive-roots/preview.png" alt="First page of Eight positive roots for a shifted product of two trinomials" width="480"></a>
 <p><strong><a href="solves/eight-positive-roots/paper.pdf">Eight positive roots for a shifted product of two trinomials</a></strong><br>
-<a href="https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-29-000034&amp;version=1">Palomar</a> · <a href="solves/eight-positive-roots/proof/Solution.lean">Lean</a> · <a href="solves/eight-positive-roots/reading-2026-12-21.pdf">Reading edition</a> · <a href="https://www.alphaxiv.org/abs/2612.shifted-trinomial-product-positive-roots">alphaXiv AI Track</a></p>
+<a href="https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-29-000034&amp;version=1">Palomar</a> · <a href="solves/eight-positive-roots/proof/Solution.lean">Lean</a> · <a href="solves/eight-positive-roots/reading-2026-12-26.pdf">Reading edition</a> · <a href="https://www.alphaxiv.org/abs/2612.shifted-trinomial-product-positive-roots">alphaXiv AI Track</a></p>
 </td>
 </tr>
 <tr>

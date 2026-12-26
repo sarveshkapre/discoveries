@@ -1,15 +1,15 @@
 # Contribution catalog
 
-561 deduplicated records from the public research portfolio. One problem can have several submissions and several distinct results. A status applies to the claim described in its record. Entries with source references alone describe author-reported checks. A formal proof, an experiment and independent review are distinct forms of evidence.
+563 deduplicated records from the public research portfolio. One problem can have several submissions and several distinct results. A status applies to the claim described in its record. Entries with source references alone describe author-reported checks. A formal proof, an experiment and independent review are distinct forms of evidence.
 
-[Complexity (126)](<complexity.md>) · [Cryptography (76)](<cryptography.md>) · [Engineering (15)](<engineering.md>) · [Mathematics (344)](<mathematics.md>)
+[Complexity (126)](<complexity.md>) · [Cryptography (77)](<cryptography.md>) · [Engineering (15)](<engineering.md>) · [Mathematics (345)](<mathematics.md>)
 
 [Lean source index](<lean.md>) · [Chronological index](<timeline.md>) · [Community submissions](<submissions.md>) · [Software contribution history](<software-history.md>) · [Core records](<../data/records.json>) · [Open PR records](<../data/open-submissions.json>)
 
 | Contribution type | Records |
 | --- | ---: |
 | Partial result | 72 |
-| Research result | 59 |
+| Research result | 60 |
 | Formalization | 45 |
 | Proof submission | 31 |
 | Closed attempt | 26 |
@@ -56,6 +56,7 @@
 | Enumeration | 2 |
 | Conditional construction | 2 |
 | Verification | 2 |
+| Preprint | 1 |
 | Discrete optimization | 1 |
 | Convex geometry | 1 |
 | Verified geometry | 1 |

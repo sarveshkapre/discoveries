@@ -1,4 +1,14 @@
-# The modulo-three generating series of OEIS A397244
+# The largest residue imbalance in a ternary block
+
+[Paper](paper.pdf) · [BibTeX](citation.bib) · [Paul D. Hanna, OEIS A397244](https://oeis.org/A397244)
+
+The first block attains the maximum absolute imbalance at odd depths. At positive even depths the ninth block attains it.
+
+Lean checks the aligned-block bound and its attainment. The deductions about arbitrary intervals are written arguments.
+
+[Source](paper.tex) · [Aligned blocks and intervals](INTERVALS.md)
+
+## The modulo-three generating series of OEIS A397244
 
 For Paul D. Hanna's [A397244](https://oeis.org/A397244), write `C` for the
 ordinary generating series reduced modulo three. Then
