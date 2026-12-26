@@ -1,0 +1,16 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "PlaneBound.four_size",
+    "PlaneBound.five_required",
+    "PlaneBound.repeat_four",
+    "PlaneDesk.four_for_desk",
+    "PlaneDesk.five_for_monotone"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

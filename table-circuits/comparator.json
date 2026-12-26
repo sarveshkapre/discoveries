@@ -1,0 +1,21 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "PEqualNP.Outside.CircuitCopies",
+    "PEqualNP.Outside.CopyDeskCensus",
+    "PEqualNP.Outside.FormulaGap",
+    "PEqualNP.Outside.MissingMatching",
+    "PEqualNP.Outside.OriginalCopyFamily",
+    "PEqualNP.Outside.ThreeMissing",
+    "PEqualNP.Outside.TightFamily",
+    "PEqualNP.Outside.TwinDeskBatch",
+    "PEqualNP.Outside.TwinReduction",
+    "PEqualNP.Outside.TwinTable"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

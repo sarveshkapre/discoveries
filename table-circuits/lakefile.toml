@@ -1,0 +1,11 @@
+name = "RegistryTableCircuits"
+defaultTargets = ["Proofs"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
+
+[[lean_lib]]
+name = "Proofs"
+roots = ["Challenge", "Solution", "Model", "PEqualNP.MetaComplexity.Helpers.RepInduced", "PEqualNP.MetaComplexity.Helpers.RepReads", "PEqualNP.MetaComplexity.Helpers.Shannon", "PEqualNP.Outside.CircuitCopies", "PEqualNP.Outside.CopyDeskCensus", "PEqualNP.Outside.FormulaGap", "PEqualNP.Outside.L_meta_6158", "PEqualNP.Outside.MissingMatching", "PEqualNP.Outside.OriginalCopyFamily", "PEqualNP.Outside.ThreeMissing", "PEqualNP.Outside.TightFamily", "PEqualNP.Outside.TwinDeskBatch", "PEqualNP.Outside.TwinReduction", "PEqualNP.Outside.TwinTable"]

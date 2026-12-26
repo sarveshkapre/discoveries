@@ -1,0 +1,95 @@
+version: "v0.4"
+project:
+  name: "Copying, formulas and missing matchings in table circuits"
+  description: "Ten statements on monotone table circuits cover copying rows and columns, weighted formula costs, exact costs for missing matchings and two overlapping finite table censuses."
+  authors:
+    - "Sarvesh Kapre"
+  responsible_maintainers:
+    - "Sarvesh Kapre"
+  license: "Apache-2.0"
+sources:
+  -
+    title: "Exact gate counts for table circuits"
+    id: "https://github.com/sarveshkapre/discoveries/blob/a3c1ae76ca79cbb7a7d11ca54f7ce9653e7175e4/solves/table-circuits/source/README.md"
+    relationship: "formalizes"
+    authors:
+      - "Sarvesh Kapre"
+    type: "other"
+  -
+    title: "PEqualNP table-circuit definitions, helpers and the six-cycle theorem"
+    id: "https://github.com/open-goat/pequalnp-proofs/tree/e6bfe1a56efc768d244627b78f175b18de1acd6f/lean/PEqualNP"
+    relationship: "background"
+related_formalizations:
+  -
+    id: "https://github.com/sarveshkapre/discoveries/tree/a3c1ae76ca79cbb7a7d11ca54f7ce9653e7175e4/solves/table-circuits"
+    relationship: "adapts"
+    note: "Source development for this port. The Challenge extracts its definitions and theorem signatures, and the Solution imports the adapted proofs."
+  -
+    id: "https://github.com/open-goat/pequalnp-proofs/tree/e6bfe1a56efc768d244627b78f175b18de1acd6f/lean/PEqualNP"
+    relationship: "adapts"
+    note: "The module port uses the indicated project definitions and helpers and the proof of L_meta_6158 by BastianMIllan."
+classification:
+  arxiv:
+    - "cs.CC"
+    - "math.CO"
+automation:
+  methods:
+    -
+      method: "agent"
+      framework: "OpenAI Codex"
+      tool_setup: "Lean 4.36.0, local statement comparison and kernel replay."
+  notes: "Sarvesh Kapre directed the investigation. OpenAI Codex assisted with the mathematical work, formalization and preparation of this Lean port. Upstream contributions are identified separately. Historical model versions and inference costs are not asserted."
+status:
+  scope: "The model tests a single active row and column. The two dated lists overlap. The proofs use project definitions, restriction and read lemmas, and the six-cycle proof by BastianMIllan. Earlier work includes circuits by Bolitow and MrMaleficus, bounds by Zigler and Willakone, the obstruction of Errornesttorn and constructions with negation by Willakone and edmoreno."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+    - "propext"
+    - "Classical.choice"
+    - "Quot.sound"
+  main_results:
+    -
+      declaration: "PEqualNP.Outside.CircuitCopies"
+      file: "PEqualNP/Outside/CircuitCopies.lean"
+      sorry_count: 0
+    -
+      declaration: "PEqualNP.Outside.CopyDeskCensus"
+      file: "PEqualNP/Outside/CopyDeskCensus.lean"
+      sorry_count: 0
+    -
+      declaration: "PEqualNP.Outside.FormulaGap"
+      file: "PEqualNP/Outside/FormulaGap.lean"
+      sorry_count: 0
+    -
+      declaration: "PEqualNP.Outside.MissingMatching"
+      file: "PEqualNP/Outside/MissingMatching.lean"
+      sorry_count: 0
+    -
+      declaration: "PEqualNP.Outside.OriginalCopyFamily"
+      file: "PEqualNP/Outside/OriginalCopyFamily.lean"
+      sorry_count: 0
+    -
+      declaration: "PEqualNP.Outside.ThreeMissing"
+      file: "PEqualNP/Outside/ThreeMissing.lean"
+      sorry_count: 0
+    -
+      declaration: "PEqualNP.Outside.TightFamily"
+      file: "PEqualNP/Outside/TightFamily.lean"
+      sorry_count: 0
+    -
+      declaration: "PEqualNP.Outside.TwinDeskBatch"
+      file: "PEqualNP/Outside/TwinDeskBatch.lean"
+      sorry_count: 0
+    -
+      declaration: "PEqualNP.Outside.TwinReduction"
+      file: "PEqualNP/Outside/TwinReduction.lean"
+      sorry_count: 0
+    -
+      declaration: "PEqualNP.Outside.TwinTable"
+      file: "PEqualNP/Outside/TwinTable.lean"
+      sorry_count: 0
+fidelity:
+  divergences: "The model tests a single active row and column. The two dated lists overlap. The proofs use project definitions, restriction and read lemmas, and the six-cycle proof by BastianMIllan. Earlier work includes circuits by Bolitow and MrMaleficus, bounds by Zigler and Willakone, the obstruction of Errornesttorn and constructions with negation by Willakone and edmoreno."
+review:
+  status: "agent-reviewed"
+  notes: "The agent compared the formal targets against the source development and prepared separate statements. This account does not claim anonymous peer review, independent expert endorsement or priority."

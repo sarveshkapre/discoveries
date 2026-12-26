@@ -1,0 +1,90 @@
+version: "v0.4"
+project:
+  name: "A 64-gate lower bound with at most four residual incidences on the order-three plane"
+  description: "Consider the graph function of the 52 incidences between the 13 points and 13 lines of the projective plane of order three. If a minimum AND/OR circuit in top form leaves at most four incidences residual, it uses at least 64 gates. In particular, a monotone circuit of size at most 63 and fan-in at most two would yield a minimum top form with at least five residual incidences."
+  authors:
+    - "Sarvesh Kapre"
+  responsible_maintainers:
+    - "Sarvesh Kapre"
+  license: "Apache-2.0"
+sources:
+  -
+    title: "The full order-three projective plane"
+    id: "https://github.com/sarveshkapre/pequalnp-proofs/blob/8ad50440ecd2520a5e3c727f7b1a19f079cac700/research/L-meta-17625/README.md#the-full-order-three-projective-plane"
+    relationship: "formalizes"
+    authors:
+      - "Sarvesh Kapre"
+    type: "other"
+  -
+    title: "Question on residual edges and repeated reads"
+    id: "https://github.com/open-goat/pequalnp-proofs/discussions/21642#discussioncomment-19908366"
+    relationship: "background"
+    authors:
+      - "Amritpal Nijjar"
+    type: "web discussion"
+related_formalizations:
+  -
+    id: "https://github.com/sarveshkapre/pequalnp-proofs/blob/8ad50440ecd2520a5e3c727f7b1a19f079cac700/research/L-meta-17625/plane/PlaneDesk.lean"
+    relationship: "adapts"
+    note: "The four-incidence development in PlaneBound and PlaneDesk. This port adapts the imports and exposes definitions in Lean 4.36.0."
+  -
+    id: "https://github.com/open-goat/pequalnp-proofs/pull/12606"
+    relationship: "builds-on"
+    note: "Robert Penner’s reduction treated the case of at most three residual incidences."
+  -
+    id: "https://github.com/open-goat/pequalnp-proofs/pull/22541"
+    relationship: "other"
+    note: "A related plane bound assumes a weighted budget of at most three."
+  -
+    id: "https://github.com/open-goat/pequalnp-proofs/pull/11107"
+    relationship: "builds-on"
+    note: "The routing arguments use Myles Li’s work for the eleven-vertex problem and its cited predecessors."
+  -
+    id: "https://github.com/open-goat/pequalnp-proofs/tree/e6bfe1a56efc768d244627b78f175b18de1acd6f/lean/PEqualNP"
+    relationship: "builds-on"
+    note: "Definitions and upstream lemmas on circuit normalization, routing and graph functions. The original source files are cited at this revision."
+classification:
+  arxiv:
+    - "cs.CC"
+    - "math.CO"
+automation:
+  methods:
+    -
+      method: "agent"
+      framework: "OpenAI Codex"
+      tool_setup: "Lean 4.36.0, local statement comparison and kernel replay."
+  notes: "Sarvesh Kapre directed the investigation. OpenAI Codex assisted with the mathematical work, formalization and preparation of this Lean port. Upstream contributions are identified separately. Historical model versions and inference costs are not asserted."
+status:
+  scope: "The lower bound requires the stated condition on the residual incidences in a least top form. The argument includes the four-edge star. It does not decide the unrestricted 63-gate question or include the separate six-incidence certificate computation."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+    - "propext"
+    - "Classical.choice"
+    - "Quot.sound"
+  main_results:
+    -
+      declaration: "PlaneBound.four_size"
+      file: "PlaneBound.lean"
+      sorry_count: 0
+    -
+      declaration: "PlaneBound.five_required"
+      file: "PlaneBound.lean"
+      sorry_count: 0
+    -
+      declaration: "PlaneBound.repeat_four"
+      file: "PlaneBound.lean"
+      sorry_count: 0
+    -
+      declaration: "PlaneDesk.four_for_desk"
+      file: "PlaneDesk.lean"
+      sorry_count: 0
+    -
+      declaration: "PlaneDesk.five_for_monotone"
+      file: "PlaneDesk.lean"
+      sorry_count: 0
+fidelity:
+  divergences: "The lower bound requires the stated condition on the residual incidences in a least top form. The argument includes the four-edge star. It does not decide the unrestricted 63-gate question or include the separate six-incidence certificate computation."
+review:
+  status: "agent-reviewed"
+  notes: "The agent compared the formal targets against the source development and prepared separate statements. This account does not claim anonymous peer review, independent expert endorsement or priority."

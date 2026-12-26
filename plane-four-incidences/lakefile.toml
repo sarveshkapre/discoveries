@@ -1,0 +1,11 @@
+name = "RegistryPlaneFourIncidences"
+defaultTargets = ["Proofs"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
+
+[[lean_lib]]
+name = "Proofs"
+roots = ["Challenge", "Solution", "FourEdges", "GraphModel", "PEqualNP.Outside.L_meta_1491", "PEqualNP.Outside.L_meta_4181", "PEqualNP.Outside.L_meta_5869", "PEqualNP.Outside.L_meta_7465", "PEqualNP.Outside.L_meta_8005", "PEqualNP.Outside.L_meta_8103", "PEqualNP.Outside.L_meta_8567", "PlaneBound", "PlaneBudget", "PlaneDesk", "RepeatCharge", "ResidualDegree", "RoutingThree", "SourceBudget", "StarGeometry", "StarGrowth", "StarPromotions"]

@@ -1,0 +1,26 @@
+name: Palomar full mechanical checks
+'on':
+  push:
+    branches: ["palomar/circuit-model-checks"]
+permissions:
+  contents: read
+jobs:
+  verify:
+    strategy:
+      fail-fast: false
+      max-parallel: 2
+      matrix:
+        include:
+          - request_id: "bb3c654367e9"
+            options: "{\"project_path\":\"plane-four-incidences\",\"comparator_config_path\":\"plane-four-incidences/comparator.json\",\"authorization_relationship\":\"I am a responsible author or maintainer\"}"
+          - request_id: "2a8a7f83177d"
+            options: "{\"project_path\":\"table-circuits\",\"comparator_config_path\":\"table-circuits/comparator.json\",\"authorization_relationship\":\"I am a responsible author or maintainer\"}"
+    uses: PalomarRegistry/PalomarSubmission/.github/workflows/submission.yml@e6254aed82dfc3bace3b4a7109c2c29a1cca56e8
+    with:
+      repository: ${{ github.repository }}
+      commit: ${{ github.sha }}
+      pipeline_commit: "e6254aed82dfc3bace3b4a7109c2c29a1cca56e8"
+      request_id: ${{ matrix.request_id }}
+      mode: full
+      execution_profile: palomar-standard-v1
+      options: ${{ matrix.options }}
