@@ -1,0 +1,76 @@
+version: "v0.4"
+project:
+  name: "Prescribing the block minima of strongly monotone partitions"
+  description: "A deletion bijection gives a weighted recurrence for each prescribed set of block minima. Encoding the minima as a binary mask identifies the auxiliary sequence and gives the total count for A092920."
+  authors:
+    - "Sarvesh Kapre"
+  responsible_maintainers:
+    - "Sarvesh Kapre"
+  license: "MIT"
+sources:
+  -
+    title: "Block-minimum masks for strongly monotone set partitions"
+    id: "https://github.com/sarveshkapre/discoveries/blob/09637739d44317d8a3f5797ea71a13477390cbf6/solves/strongly-monotone-partition-masks/paper.pdf"
+    relationship: "formalizes"
+    authors:
+      - "Sarvesh Kapre"
+    type: "paper"
+  -
+    title: "OEIS A092920"
+    id: "https://oeis.org/A092920"
+    relationship: "background"
+    authors:
+      - "Mikhail Kurkov"
+    type: "other"
+  -
+    title: "Earlier proof for the total count"
+    id: "https://github.com/kolinhuang0427/open-math-results/blob/5697c5af6a422ea6ded896ee2808414308178443/targets/oeis-A092920/PROOF.md"
+    relationship: "background"
+    authors:
+      - "Kolin Huang"
+    type: "other"
+related_formalizations:
+  -
+    id: "https://github.com/sarveshkapre/discoveries/tree/09637739d44317d8a3f5797ea71a13477390cbf6/solves/strongly-monotone-partition-masks"
+    relationship: "adapts"
+    note: "Public proof sources adapted to the module system for Lean 4.36.0. The original statements are listed separately."
+classification:
+  arxiv:
+    - "math.CO"
+automation:
+  methods:
+    -
+      method: "agent"
+      framework: "OpenAI Codex"
+      tool_setup: "Lean 4.36.0, local statement comparison and kernel replay."
+  notes: "Sarvesh Kapre directed the investigation. OpenAI Codex assisted with the mathematical work, formalization and preparation of this Lean port. Upstream contributions are identified separately. Historical model versions and inference costs are not asserted."
+status:
+  scope: "Mikhail Kurkov proposed the formula. Kolin Huang proved the total count by generating functions and continued fractions. The additional structural claim here is at fixed block minima."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+    - "propext"
+    - "Classical.choice"
+    - "Quot.sound"
+  main_results:
+    -
+      declaration: "KurkovA092920.card_partition_split"
+      file: "PartitionSplit.lean"
+      sorry_count: 0
+    -
+      declaration: "KurkovA092920.binCount_eq_aux"
+      file: "BinaryMasks.lean"
+      sorry_count: 0
+    -
+      declaration: "KurkovA092920.aux_recurrence"
+      file: "BinaryMasks.lean"
+      sorry_count: 0
+    -
+      declaration: "KurkovA092920.a092920"
+      file: "MaskCount.lean"
+      sorry_count: 0
+fidelity:
+  divergences: "Mikhail Kurkov proposed the formula. Kolin Huang proved the total count by generating functions and continued fractions. The additional structural claim here is at fixed block minima."
+review:
+  status: "agent-reviewed"
+  notes: "The agent compared the formal targets against the source development and prepared separate statements. This account does not claim anonymous peer review, independent expert endorsement or priority."
