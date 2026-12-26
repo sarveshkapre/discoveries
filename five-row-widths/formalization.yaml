@@ -1,0 +1,70 @@
+version: "v0.4"
+project:
+  name: "Widths that permit a three-versus-four sharing gap with five rows"
+  description: "A five-row board admits a circuit of minimum cost three and formula minimum four exactly when its width is at least seven. Requiring all column neighbourhoods to be distinct changes this to the interval from seven through twenty-two."
+  authors:
+    - "Sarvesh Kapre"
+  responsible_maintainers:
+    - "Sarvesh Kapre"
+  license: "Apache-2.0"
+sources:
+  -
+    title: "Widths that permit a three-versus-four sharing gap with five rows"
+    id: "https://github.com/sarveshkapre/pequalnp-proofs/tree/f34365b412bd7952c3c026971c16ec8b72061f2e/lean/PEqualNP/FiveRows"
+    relationship: "formalizes"
+    authors:
+      - "Sarvesh Kapre"
+    type: "other"
+  -
+    title: "Star model, quadrangle and rank bounds"
+    id: "https://github.com/open-goat/pequalnp-proofs/discussions/19729"
+    relationship: "background"
+    authors:
+      - "pjscruggs"
+    type: "web discussion"
+related_formalizations:
+  -
+    id: "https://github.com/sarveshkapre/pequalnp-proofs/tree/f34365b412bd7952c3c026971c16ec8b72061f2e/lean/PEqualNP/FiveRows"
+    relationship: "adapts"
+    note: "Adaptation of the cited proof revision to the Lean module system. The challenge selects the original standalone statements."
+  -
+    id: "https://github.com/pjscruggs/pequalnp-proofs/blob/7da7d81614b93ea808c11ac27f27136942fec385/notes/star-intersection-atlas/TwoIntersections.lean"
+    relationship: "builds-on"
+    note: "The two-gate classification is due to pjscruggs."
+  -
+    id: "https://github.com/sarveshkapre/pequalnp-proofs/blob/a4cb83d5c019ce69715de84fbeece5a6b8b62579/lean/PEqualNP/Atlas56/FullClassification.lean"
+    relationship: "builds-on"
+    note: "The twenty-four shared sources match the five-by-six formalization byte for byte. The targets here concern all widths."
+classification:
+  arxiv:
+    - "cs.CC"
+    - "math.CO"
+automation:
+  methods:
+    -
+      method: "agent"
+      framework: "OpenAI Codex"
+      tool_setup: "Lean 4.36.0, local statement comparison and kernel replay."
+  notes: "Sarvesh Kapre directed the investigation. OpenAI Codex assisted with the mathematical work, formalization and preparation of this Lean port. Upstream contributions are identified separately. Historical model versions and inference costs are not asserted."
+status:
+  scope: "These are existence results for each width in the star model. They build on the earlier five-by-six classification and the quadrangle of pjscruggs."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+    - "propext"
+    - "Classical.choice"
+    - "Quot.sound"
+  main_results:
+    -
+      declaration: "PEqualNP.FiveRows.AllWidths"
+      file: "PEqualNP/FiveRows/AllWidths.lean"
+      sorry_count: 0
+    -
+      declaration: "PEqualNP.FiveRows.DistinctWidths"
+      file: "PEqualNP/FiveRows/DistinctWidths.lean"
+      sorry_count: 0
+fidelity:
+  divergences: "These are existence results for each width in the star model. They build on the earlier five-by-six classification and the quadrangle of pjscruggs."
+review:
+  status: "agent-reviewed"
+  notes: "The agent compared the formal targets against the source development and prepared separate statements. This account does not claim anonymous peer review, independent expert endorsement or priority."

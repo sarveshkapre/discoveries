@@ -1,0 +1,63 @@
+version: "v0.4"
+project:
+  name: "A six-by-six separation between circuits and formulas"
+  description: "A concrete six-by-six board requires exactly three paid gates with reuse and four in a formula. The zero sets start from rectangles, with intersections free and unions counted. By complementation this corresponds to charging intersections in the original model."
+  authors:
+    - "Sarvesh Kapre"
+  responsible_maintainers:
+    - "Sarvesh Kapre"
+  license: "Apache-2.0"
+sources:
+  -
+    title: "A six-by-six separation between circuits and formulas"
+    id: "https://github.com/sarveshkapre/discoveries/blob/a3c1ae76ca79cbb7a7d11ca54f7ce9653e7175e4/catalog/records/discussion-small-sharing-width.md"
+    relationship: "formalizes"
+    authors:
+      - "Sarvesh Kapre"
+    type: "other"
+  -
+    title: "Original problem for A six-by-six separation between circuits and formulas"
+    id: "https://github.com/open-goat/pequalnp-proofs/discussions/23239"
+    relationship: "background"
+  -
+    title: "Public result for A six-by-six separation between circuits and formulas"
+    id: "https://github.com/open-goat/pequalnp-proofs/discussions/23239#discussioncomment-19912880"
+    relationship: "formalizes"
+  -
+    title: "Related result for A six-by-six separation between circuits and formulas"
+    id: "https://github.com/open-goat/pequalnp-proofs/discussions/23239#discussioncomment-19913958"
+    relationship: "background"
+related_formalizations:
+  -
+    id: "https://github.com/sarveshkapre/pequalnp-proofs/blob/40673918766addef3b9a4ff4d449dfcae2e24bac/lean/PEqualNP/SixSharing/SixSharing.lean"
+    relationship: "adapts"
+    note: "The original development at its public commit. This port includes the local imports used by the proofs, introduces Lean module headers and extracts independent theorem statements."
+classification:
+  arxiv:
+    - "cs.CC"
+    - "math.CO"
+automation:
+  methods:
+    -
+      method: "agent"
+      framework: "OpenAI Codex"
+      tool_setup: "Lean 4.36.0, local statement comparison and kernel replay."
+  notes: "Sarvesh Kapre directed the investigation. OpenAI Codex assisted with the mathematical work, formalization and preparation of this Lean port. Upstream contributions are identified separately. Historical model versions and inference costs are not asserted."
+status:
+  scope: "The statement checks this witness and the two exact costs. It uses the two-gate classification attributed to pjscruggs. The smallest-side and five-row classifications in the broader discussion are outside this comparison."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+    - "propext"
+    - "Classical.choice"
+    - "Quot.sound"
+  main_results:
+    -
+      declaration: "SixSharing.exact_circuit_formula_gap"
+      file: "PEqualNP/SixSharing/SixSharing.lean"
+      sorry_count: 0
+fidelity:
+  divergences: "The statement checks this witness and the two exact costs. It uses the two-gate classification attributed to pjscruggs. The smallest-side and five-row classifications in the broader discussion are outside this comparison."
+review:
+  status: "agent-reviewed"
+  notes: "The agent compared the formal targets against the source development and prepared separate statements. This account does not claim anonymous peer review, independent expert endorsement or priority."

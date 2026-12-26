@@ -1,0 +1,11 @@
+name = "RegistryBoardClassification"
+defaultTargets = ["Proofs"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
+
+[[lean_lib]]
+name = "Proofs"
+roots = ["Challenge", "Solution", "PEqualNP.Atlas56.Classification", "PEqualNP.Atlas56.Cover", "PEqualNP.Atlas56.Data", "PEqualNP.Atlas56.Finite", "PEqualNP.Atlas56.FullClassification", "PEqualNP.Atlas56.QuadrangleBaseUnion", "PEqualNP.Atlas56.QuadrangleFormulaCatalog", "PEqualNP.Atlas56.QuadrangleFormulaExclusions", "PEqualNP.Atlas56.QuadrangleFormulaForests", "PEqualNP.Atlas56.QuadrangleHandoff", "PEqualNP.Atlas56.QuadranglePadding", "PEqualNP.Atlas56.QuadranglePartialFooling", "PEqualNP.Atlas56.QuadrangleSharedFinite", "PEqualNP.Atlas56.QuadrangleSharedFiniteData", "PEqualNP.Atlas56.QuadrangleSharedReduction", "PEqualNP.Atlas56.QuadrangleSquareObstruction", "PEqualNP.Atlas56.QuadrangleStructural", "PEqualNP.Atlas56.Semantics", "PEqualNP.Atlas56.ThreeIntersections", "PEqualNP.Atlas56.ThreeIntersectionsFormula", "PEqualNP.Atlas56.ThreeIntersectionsQuadrangle", "PEqualNP.Atlas56.ThreeIntersectionsRepresentation", "PEqualNP.Atlas56.ThreeIntersectionsSharingGap", "PEqualNP.Atlas56.TwoIntersections"]

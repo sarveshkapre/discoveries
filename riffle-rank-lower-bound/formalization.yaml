@@ -1,0 +1,100 @@
+version: "v0.4"
+project:
+  name: "Two-block riffle rank and optimal dyadic dictionaries"
+  description: "Shortening and dyadic cuts lower-bound the number of terms representing equality in the two-block riffle model over every field. On 32 symbols the dyadic argument requires at least 89 terms. For k independent targets and identity size t times 2^(k−1), the exact minimum width is t times (2^k − 1). On four symbols the rank is eight in characteristic other than two."
+  authors:
+    - "Sarvesh Kapre"
+  responsible_maintainers:
+    - "Sarvesh Kapre"
+  license: "Apache-2.0"
+sources:
+  -
+    title: "Two-block riffle rank on 32 symbols"
+    id: "https://github.com/sarveshkapre/discoveries/blob/a3c1ae76ca79cbb7a7d11ca54f7ce9653e7175e4/solves/riffle-rank-lower-bound/paper.pdf"
+    relationship: "formalizes"
+    authors:
+      - "Sarvesh Kapre"
+    type: "paper"
+  -
+    title: "Riffle Rank, Definition 3.1"
+    id: "https://users.cs.duke.edu/~br148/riffle-rank.pdf"
+    relationship: "background"
+    authors:
+      - "Benjamin Rossman"
+  -
+    title: "Overlapping-decoder reduction, Theorem 3.3"
+    id: "https://arxiv.org/abs/1501.06419"
+    relationship: "background"
+    authors:
+      - "Mirandola"
+      - "Zémor"
+  -
+    title: "Related bounds"
+    id: "https://github.com/open-goat/pequalnp-proofs/discussions/26249"
+    relationship: "background"
+related_formalizations:
+  -
+    id: "https://github.com/sarveshkapre/discoveries/tree/a3c1ae76ca79cbb7a7d11ca54f7ce9653e7175e4/solves/riffle-rank-lower-bound"
+    relationship: "adapts"
+    note: "Source development for this port. The Challenge extracts its definitions and theorem signatures, and the Solution imports the adapted proofs."
+  -
+    id: "https://github.com/sarveshkapre/pequalnp-proofs/tree/09f14ae39e894fbee892775dd9399b19c12df1f5/notes/riffle-rank-lower-bound"
+    relationship: "adapts"
+    note: "The six original proof modules match the archived fork by Git blob hash. This project combines the shortening, rectangular, simplex, square and four-symbol results."
+classification:
+  arxiv:
+    - "math.CO"
+    - "cs.CC"
+automation:
+  methods:
+    -
+      method: "agent"
+      framework: "OpenAI Codex"
+      tool_setup: "Lean 4.36.0, local statement comparison and kernel replay."
+  notes: "Sarvesh Kapre directed the investigation. OpenAI Codex assisted with the mathematical work, formalization and preparation of this Lean port. Upstream contributions are identified separately. Historical model versions and inference costs are not asserted."
+status:
+  scope: "The 32-symbol bound of 93 in the paper uses a written reduction for overlapping decoders via Mirandola and Zémor. The formal comparison gives 89. The four-symbol equality here assumes that two is nonzero. The binary-field case and the six-target translated-cube checks are separate. The PEqualNP definition is retained. The discussion credits tomatotomata for related upper bounds."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+    - "propext"
+    - "Classical.choice"
+    - "Quot.sound"
+  main_results:
+    -
+      declaration: "RiffleLower.pair_dyadic"
+      file: "ThreeLinear.lean"
+      sorry_count: 0
+    -
+      declaration: "RiffleLower.pair_log_lower"
+      file: "ThreeLinear.lean"
+      sorry_count: 0
+    -
+      declaration: "RiffleLower.pair_dyadic_32"
+      file: "ThreeLinear.lean"
+      sorry_count: 0
+    -
+      declaration: "RiffleLower.pair_lower_all_fields"
+      file: "ThreeLinear.lean"
+      sorry_count: 0
+    -
+      declaration: "RiffleLower.pair_lower_near_three"
+      file: "ThreeLinear.lean"
+      sorry_count: 0
+    -
+      declaration: "RiffleLower.rectangular_dyadic"
+      file: "ThreeLinear.lean"
+      sorry_count: 0
+    -
+      declaration: "RiffleLower.simplex_optimal"
+      file: "SimplexOptimal.lean"
+      sorry_count: 0
+    -
+      declaration: "RiffleLower.four_exact_of_two_ne_zero"
+      file: "FourSymbols.lean"
+      sorry_count: 0
+fidelity:
+  divergences: "The 32-symbol bound of 93 in the paper uses a written reduction for overlapping decoders via Mirandola and Zémor. The formal comparison gives 89. The four-symbol equality here assumes that two is nonzero. The binary-field case and the six-target translated-cube checks are separate. The PEqualNP definition is retained. The discussion credits tomatotomata for related upper bounds."
+review:
+  status: "agent-reviewed"
+  notes: "The agent compared the formal targets against the source development and prepared separate statements. This account does not claim anonymous peer review, independent expert endorsement or priority."

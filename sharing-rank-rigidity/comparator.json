@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "PEqualNP.SharingRank.Rigidity",
+    "PEqualNP.SharingRank.NoFlatFamily",
+    "PEqualNP.SharingRank.ExactFamily"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

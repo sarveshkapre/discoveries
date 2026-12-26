@@ -1,0 +1,66 @@
+version: "v0.4"
+project:
+  name: "Real rank and the cost of sharing an intersection"
+  description: "If the output of a k-gate program differs from its canonical flat expression, the real rank of the zero-cell matrix is at most 3^k minus two. For every k at least three there is a finite square example at this bound with circuit cost k and formula cost k+1."
+  authors:
+    - "Sarvesh Kapre"
+  responsible_maintainers:
+    - "Sarvesh Kapre"
+  license: "Apache-2.0"
+sources:
+  -
+    title: "Real rank and the cost of sharing an intersection"
+    id: "https://github.com/sarveshkapre/pequalnp-proofs/blob/67ff702514e53dbcc397068ca5c91014a4a9d70e/notes/star-intersection-atlas/sharing-rank/REPLAY.md"
+    relationship: "formalizes"
+    authors:
+      - "Sarvesh Kapre"
+    type: "other"
+  -
+    title: "Star model, quadrangle and rank bounds"
+    id: "https://github.com/open-goat/pequalnp-proofs/discussions/19729"
+    relationship: "background"
+    authors:
+      - "pjscruggs"
+    type: "web discussion"
+related_formalizations:
+  -
+    id: "https://github.com/sarveshkapre/pequalnp-proofs/tree/7fa107e37fad8b028af6b1050f5fb8ae68bd076d/lean/PEqualNP/SharingRank"
+    relationship: "adapts"
+    note: "Adaptation of the cited proof revision to the Lean module system. The challenge selects the original standalone statements."
+classification:
+  arxiv:
+    - "cs.CC"
+    - "math.CO"
+automation:
+  methods:
+    -
+      method: "agent"
+      framework: "OpenAI Codex"
+      tool_setup: "Lean 4.36.0, local statement comparison and kernel replay."
+  notes: "Sarvesh Kapre directed the investigation. OpenAI Codex assisted with the mathematical work, formalization and preparation of this Lean port. Upstream contributions are identified separately. Historical model versions and inference costs are not asserted."
+status:
+  scope: "The general bound of 3^k is due to pjscruggs. This comparison covers the refinement and the witness family over the real numbers. Feedback circuits, general fields and Boolean rank are outside the statements."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+    - "propext"
+    - "Classical.choice"
+    - "Quot.sound"
+  main_results:
+    -
+      declaration: "PEqualNP.SharingRank.Rigidity"
+      file: "PEqualNP/SharingRank/Rigidity.lean"
+      sorry_count: 0
+    -
+      declaration: "PEqualNP.SharingRank.NoFlatFamily"
+      file: "PEqualNP/SharingRank/NoFlatFamily.lean"
+      sorry_count: 0
+    -
+      declaration: "PEqualNP.SharingRank.ExactFamily"
+      file: "PEqualNP/SharingRank/ExactFamily.lean"
+      sorry_count: 0
+fidelity:
+  divergences: "The general bound of 3^k is due to pjscruggs. This comparison covers the refinement and the witness family over the real numbers. Feedback circuits, general fields and Boolean rank are outside the statements."
+review:
+  status: "agent-reviewed"
+  notes: "The agent compared the formal targets against the source development and prepared separate statements. This account does not claim anonymous peer review, independent expert endorsement or priority."

@@ -1,0 +1,82 @@
+version: "v0.4"
+project:
+  name: "A four-pair lower bound for fusion covers of the Fano plane"
+  description: "Every mixed or full fusion cover of the given Fano incidence matrix uses at least four pairs. A local profile obstruction is shown for seven-point systems with separating triples and unique lines through pairs."
+  authors:
+    - "Sarvesh Kapre"
+  responsible_maintainers:
+    - "Sarvesh Kapre"
+  license: "Apache-2.0"
+sources:
+  -
+    title: "A four-pair lower bound for fusion covers of the Fano plane"
+    id: "https://github.com/sarveshkapre/discoveries/blob/a3c1ae76ca79cbb7a7d11ca54f7ce9653e7175e4/catalog/records/pnp-guide-mixed-plane-tests.md"
+    relationship: "formalizes"
+    authors:
+      - "Sarvesh Kapre"
+    type: "other"
+  -
+    title: "Research guide for A four-pair lower bound for fusion covers of the Fano plane"
+    id: "https://sarveshkapre.com/projects/p-vs-np/testing-a-plane-from-both-sides/"
+    relationship: "formalizes"
+  -
+    title: "Original problem for A four-pair lower bound for fusion covers of the Fano plane"
+    id: "https://github.com/open-goat/pequalnp-proofs/discussions/19729"
+    relationship: "background"
+  -
+    title: "Public result for A four-pair lower bound for fusion covers of the Fano plane"
+    id: "https://github.com/open-goat/pequalnp-proofs/discussions/19729#discussioncomment-19929035"
+    relationship: "formalizes"
+  -
+    title: "Fusion and canonical semifilters"
+    id: "https://arxiv.org/abs/2503.14117"
+    relationship: "background"
+    authors:
+      - "Cavalar"
+      - "Oliveira"
+  -
+    title: "Earlier signed-profile observation"
+    id: "https://github.com/open-goat/pequalnp-proofs/discussions/19729#discussioncomment-19913262"
+    relationship: "background"
+related_formalizations:
+  -
+    id: "https://github.com/sarveshkapre/pequalnp-proofs/blob/2a5de9cf5c2de1e1745c0a524e5f99a700d74a8b/notes/star-intersection-atlas/fano-pg3-mixed-covers/lean/FusionFanoLower.lean"
+    relationship: "adapts"
+    note: "The original development at its public commit. This port includes the local imports used by the proofs, introduces Lean module headers and extracts independent theorem statements."
+classification:
+  arxiv:
+    - "cs.CC"
+    - "math.CO"
+automation:
+  methods:
+    -
+      method: "agent"
+      framework: "OpenAI Codex"
+      tool_setup: "Lean 4.36.0, local statement comparison and kernel replay."
+  notes: "Sarvesh Kapre directed the investigation. OpenAI Codex assisted with the mathematical work, formalization and preparation of this Lean port. Upstream contributions are identified separately. Historical model versions and inference costs are not asserted."
+status:
+  scope: "The argument uses the canonical semifilter model of Cavalar and Oliveira and the earlier signed-profile observation linked below. This checks lower bounds only. The constructions and the separate order-three plane calculation are outside these comparisons."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+    - "propext"
+    - "Classical.choice"
+    - "Quot.sound"
+  main_results:
+    -
+      declaration: "FusionFanoLower.no_local_profile_three_of_steiner_seven"
+      file: "FusionFanoLower.lean"
+      sorry_count: 0
+    -
+      declaration: "FusionFanoLower.fano_mixed_lower_bound"
+      file: "FusionFanoLower.lean"
+      sorry_count: 0
+    -
+      declaration: "FusionFanoLower.fano_full_lower_bound"
+      file: "FusionFanoLower.lean"
+      sorry_count: 0
+fidelity:
+  divergences: "The argument uses the canonical semifilter model of Cavalar and Oliveira and the earlier signed-profile observation linked below. This checks lower bounds only. The constructions and the separate order-three plane calculation are outside these comparisons."
+review:
+  status: "agent-reviewed"
+  notes: "The agent compared the formal targets against the source development and prepared separate statements. This account does not claim anonymous peer review, independent expert endorsement or priority."

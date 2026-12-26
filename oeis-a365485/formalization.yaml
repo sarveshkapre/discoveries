@@ -1,0 +1,67 @@
+version: "v0.4"
+project:
+  name: "Divisor counts along nondecreasing subsequences"
+  description: "For the divisor-count sequence on the integers from 1 through 10ⁿ, the maximum length of a nondecreasing subsequence divided by 10ⁿ cannot converge to a nonzero constant."
+  authors:
+    - "Sarvesh Kapre"
+  responsible_maintainers:
+    - "Sarvesh Kapre"
+  license: "Apache-2.0"
+sources:
+  -
+    title: "Divisor counts along nondecreasing subsequences"
+    id: "https://github.com/sarveshkapre/discoveries/blob/a3c1ae76ca79cbb7a7d11ca54f7ce9653e7175e4/catalog/records/lts-a365485.md"
+    relationship: "formalizes"
+    authors:
+      - "Sarvesh Kapre"
+    type: "other"
+  -
+    title: "OEIS A365485"
+    id: "https://oeis.org/A365485"
+    relationship: "background"
+  -
+    title: "OEIS A365399"
+    id: "https://oeis.org/A365399"
+    relationship: "background"
+related_formalizations:
+  -
+    id: "https://github.com/lefttosolve2/open-math-agents/blob/90795c85f33935bad769df7ead826dd10ae52243/statements/oeis-a365485.lean"
+    relationship: "adapts"
+    note: "Left to Solve statement at the proof revision. Its proposition is reproduced explicitly, omitting the upstream placeholder proof."
+  -
+    id: "https://github.com/lefttosolve2/open-math-agents/blob/90795c85f33935bad769df7ead826dd10ae52243/proofs/oeis-a365485.lean"
+    relationship: "adapts"
+    note: "Sarvesh Kapre’s submitted proof, ported to the Lean module system."
+  -
+    id: "https://github.com/HeRunming/erdos-kac-lean/tree/60a2004452b6610ea69302b31bf66bd8365ff60e"
+    relationship: "adapts"
+    note: "Runming He’s Erdős–Kac development supplies the probabilistic input. The license and original credits remain in Development.lean."
+classification:
+  arxiv:
+    - "math.NT"
+    - "math.CO"
+automation:
+  methods:
+    -
+      method: "agent"
+      framework: "OpenAI Codex"
+      tool_setup: "Lean 4.36.0, local statement comparison and kernel replay."
+  notes: "Sarvesh Kapre directed the investigation. OpenAI Codex assisted with the mathematical work, formalization and preparation of this Lean port. Upstream contributions are identified separately. Historical model versions and inference costs are not asserted."
+status:
+  scope: "The proof derives convergence to zero. The recorded comparison is the negation of the proposed nonzero limit along powers of ten. Sudharsan Rajendiran is credited in the formal statement. The proof adapts the Erdős–Kac development by Runming He, whose upstream team used FolioCert Prove and Claude Opus 5.5. The proof was merged upstream. The catalog recorded a separate problem-alignment check as pending."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+    - "propext"
+    - "Classical.choice"
+    - "Quot.sound"
+  main_results:
+    -
+      declaration: "OMA.disproof"
+      file: "Development.lean"
+      sorry_count: 0
+fidelity:
+  divergences: "The proof derives convergence to zero. The recorded comparison is the negation of the proposed nonzero limit along powers of ten. Sudharsan Rajendiran is credited in the formal statement. The proof adapts the Erdős–Kac development by Runming He, whose upstream team used FolioCert Prove and Claude Opus 5.5. The proof was merged upstream. The catalog recorded a separate problem-alignment check as pending."
+review:
+  status: "agent-reviewed"
+  notes: "The agent compared the formal targets against the source development and prepared separate statements. This account does not claim anonymous peer review, independent expert endorsement or priority."

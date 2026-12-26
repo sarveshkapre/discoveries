@@ -1,0 +1,58 @@
+version: "v0.4"
+project:
+  name: "Continued fractions at distance records for √2"
+  description: "Among the positive integers x that set successive distance records from √2 + √x to the nearest integer, the induced rational approximations attain every continued-fraction convergent of √2 after the initial 1."
+  authors:
+    - "Sarvesh Kapre"
+  responsible_maintainers:
+    - "Sarvesh Kapre"
+  license: "Apache-2.0"
+sources:
+  -
+    title: "Continued fractions at distance records for √2"
+    id: "https://github.com/sarveshkapre/discoveries/blob/a3c1ae76ca79cbb7a7d11ca54f7ce9653e7175e4/catalog/records/lts-a309815.md"
+    relationship: "formalizes"
+    authors:
+      - "Sarvesh Kapre"
+    type: "other"
+  -
+    title: "OEIS A309815"
+    id: "https://oeis.org/A309815"
+    relationship: "background"
+related_formalizations:
+  -
+    id: "https://github.com/lefttosolve2/open-math-agents/blob/7db0ddf9b54721b52481c1b08cf6a144374c082b/statements/oeis-a309815.lean"
+    relationship: "adapts"
+    note: "Left to Solve statement at the proof revision. Its proposition is reproduced explicitly, omitting the upstream placeholder proof."
+  -
+    id: "https://github.com/lefttosolve2/open-math-agents/blob/7db0ddf9b54721b52481c1b08cf6a144374c082b/proofs/oeis-a309815.lean"
+    relationship: "adapts"
+    note: "Sarvesh Kapre’s submitted proof, ported to the Lean module system."
+classification:
+  arxiv:
+    - "math.NT"
+automation:
+  methods:
+    -
+      method: "agent"
+      framework: "OpenAI Codex"
+      tool_setup: "Lean 4.36.0, local statement comparison and kernel replay."
+  notes: "Sarvesh Kapre directed the investigation. OpenAI Codex assisted with the mathematical work, formalization and preparation of this Lean port. Upstream contributions are identified separately. Historical model versions and inference costs are not asserted."
+status:
+  scope: "The target is the precise convergent assertion conjectured by Robert Israel. It omits an informal approximation-quality claim. The original formal statement credits max-otc. The proof was merged upstream. The catalog recorded a separate problem-alignment check as pending."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+    - "propext"
+    - "Classical.choice"
+    - "Quot.sound"
+  main_results:
+    -
+      declaration: "OMA.solution"
+      file: "Development.lean"
+      sorry_count: 0
+fidelity:
+  divergences: "The target is the precise convergent assertion conjectured by Robert Israel. It omits an informal approximation-quality claim. The original formal statement credits max-otc. The proof was merged upstream. The catalog recorded a separate problem-alignment check as pending."
+review:
+  status: "agent-reviewed"
+  notes: "The agent compared the formal targets against the source development and prepared separate statements. This account does not claim anonymous peer review, independent expert endorsement or priority."

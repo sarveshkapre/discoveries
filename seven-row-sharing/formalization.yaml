@@ -1,0 +1,72 @@
+version: "v0.4"
+project:
+  name: "Two seven-by-seven witnesses for savings from shared intersections"
+  description: "With unions of row and column stars free, each of two explicit graphs has circuit cost three and formula cost four. The first graph has no four-cycle. The second is a tree. Both costs are stated on the zero sets of the same matrices as the respective graph properties."
+  authors:
+    - "Sarvesh Kapre"
+  responsible_maintainers:
+    - "Sarvesh Kapre"
+  license: "Apache-2.0"
+sources:
+  -
+    title: "Two seven-by-seven witnesses for savings from shared intersections"
+    id: "https://github.com/sarveshkapre/pequalnp-proofs/blob/d4f317a2e82cf9421d66311ac73006d71e830ae4/notes/star-intersection-atlas/forest-sharing/README.md"
+    relationship: "formalizes"
+    authors:
+      - "Sarvesh Kapre"
+    type: "other"
+  -
+    title: "Star-intersection model and the sharing question"
+    id: "https://github.com/open-goat/pequalnp-proofs/discussions/23239"
+    relationship: "background"
+    type: "web discussion"
+related_formalizations:
+  -
+    id: "https://github.com/sarveshkapre/pequalnp-proofs/tree/d4f317a2e82cf9421d66311ac73006d71e830ae4/lean/PEqualNP/ForestSharing"
+    relationship: "adapts"
+    note: "Module-system port of the pinned Lean proofs with separate standalone statements and original notices retained."
+  -
+    id: "https://github.com/pjscruggs/pequalnp-proofs/blob/7da7d81614b93ea808c11ac27f27136942fec385/notes/star-intersection-atlas/TwoIntersections.lean"
+    relationship: "builds-on"
+    note: "The two-intersection classification is due to pjscruggs. The included SixSharing files retain the earlier classification and its extension to three gates."
+  -
+    id: "https://github.com/sarveshkapre/pequalnp-proofs/tree/4d9459b728c5df44552957836e6f7df3461c19e7/notes/star-intersection-atlas/c4-free-sharing"
+    relationship: "adapts"
+    note: "The earlier seven-row witness and its dependencies have identical Git blob hashes in the later tree development."
+  -
+    id: "https://github.com/sarveshkapre/pequalnp-proofs/tree/aee10584644a7ea1a60706a18cba658e980df159/notes/star-intersection-atlas/three-intersection-sharing"
+    relationship: "builds-on"
+    note: "The three-gate normal forms are from the earlier sharing development with ChatGPT Pro."
+classification:
+  arxiv:
+    - "cs.CC"
+    - "math.CO"
+automation:
+  methods:
+    -
+      method: "agent"
+      framework: "OpenAI Codex"
+      tool_setup: "Lean 4.36.0, local statement comparison and kernel replay."
+  notes: "Sarvesh Kapre directed the investigation. OpenAI Codex assisted with the mathematical work, formalization and preparation of this Lean port. Upstream contributions are identified separately. Historical model versions and inference costs are not asserted."
+status:
+  scope: "These are two individual 7 by 7 witnesses. No minimum tree order, deletion claim or four-versus-five example is included. The zero-set formulation interchanges unions and intersections."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+    - "propext"
+    - "Classical.choice"
+    - "Quot.sound"
+  main_results:
+    -
+      declaration: "PEqualNP.C4FreeSharing.ExactGap"
+      file: "PEqualNP/C4FreeSharing/ExactGap.lean"
+      sorry_count: 0
+    -
+      declaration: "PEqualNP.ForestSharing.ExactGap"
+      file: "PEqualNP/ForestSharing/ExactGap.lean"
+      sorry_count: 0
+fidelity:
+  divergences: "These are two individual 7 by 7 witnesses. No minimum tree order, deletion claim or four-versus-five example is included. The zero-set formulation interchanges unions and intersections."
+review:
+  status: "agent-reviewed"
+  notes: "The agent compared the formal targets against the source development and prepared separate statements. This account does not claim anonymous peer review, independent expert endorsement or priority."

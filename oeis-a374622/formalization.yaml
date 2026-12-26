@@ -1,0 +1,66 @@
+version: "v0.4"
+project:
+  name: "Maximum orders and generating series of mixed chordal rings"
+  description: "For mixed chordal rings of diameter at least three, the predicted order is both attainable and maximal. A formal power series identity gives the generating function with the specified initial terms."
+  authors:
+    - "Sarvesh Kapre"
+  responsible_maintainers:
+    - "Sarvesh Kapre"
+  license: "Apache-2.0"
+sources:
+  -
+    title: "Maximum orders and generating series of mixed chordal rings"
+    id: "https://github.com/sarveshkapre/discoveries/blob/a3c1ae76ca79cbb7a7d11ca54f7ce9653e7175e4/catalog/records/lts-a374622.md"
+    relationship: "formalizes"
+    authors:
+      - "Sarvesh Kapre"
+    type: "other"
+  -
+    title: "OEIS A374622"
+    id: "https://oeis.org/A374622"
+    relationship: "background"
+  -
+    title: "Reyes, Dalfó, and Fiol, Conjecture 2"
+    id: "https://doi.org/10.3390/sym16091135"
+    relationship: "background"
+related_formalizations:
+  -
+    id: "https://github.com/lefttosolve2/open-math-agents/blob/32d6ff082dd80b4a20d0fd3ff2b8a9f4eda65b3c/statements/oeis-a374622.lean"
+    relationship: "adapts"
+    note: "Left to Solve statement at the proof revision. Its proposition is reproduced explicitly, omitting the upstream placeholder proof."
+  -
+    id: "https://github.com/lefttosolve2/open-math-agents/blob/32d6ff082dd80b4a20d0fd3ff2b8a9f4eda65b3c/proofs/oeis-a374622.lean"
+    relationship: "adapts"
+    note: "Sarvesh Kapre’s submitted proof, ported to the Lean module system."
+classification:
+  arxiv:
+    - "math.CO"
+automation:
+  methods:
+    -
+      method: "agent"
+      framework: "OpenAI Codex"
+      tool_setup: "Lean 4.36.0, local statement comparison and kernel replay."
+  notes: "Sarvesh Kapre directed the investigation. OpenAI Codex assisted with the mathematical work, formalization and preparation of this Lean port. Upstream contributions are identified separately. Historical model versions and inference costs are not asserted."
+status:
+  scope: "The graph follows the directed ring and two-way chord convention in Definition 7 of Reyes, Dalfó and Fiol. The odd-diameter case was known. The even cases concern their second conjecture. A separate theorem treats their third conjecture for multirings of diameter 2r with r odd, where the maximum order is 2(r² + 1). The proof was merged upstream. The catalog recorded a separate problem-alignment check as pending."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+    - "propext"
+    - "Classical.choice"
+    - "Quot.sound"
+  main_results:
+    -
+      declaration: "OMA.solution"
+      file: "Development.lean"
+      sorry_count: 0
+    -
+      declaration: "MixedRing.multi_exact_odd_radius"
+      file: "Development.lean"
+      sorry_count: 0
+fidelity:
+  divergences: "The graph follows the directed ring and two-way chord convention in Definition 7 of Reyes, Dalfó and Fiol. The odd-diameter case was known. The even cases concern their second conjecture. A separate theorem treats their third conjecture for multirings of diameter 2r with r odd, where the maximum order is 2(r² + 1). The proof was merged upstream. The catalog recorded a separate problem-alignment check as pending."
+review:
+  status: "agent-reviewed"
+  notes: "The agent compared the formal targets against the source development and prepared separate statements. This account does not claim anonymous peer review, independent expert endorsement or priority."

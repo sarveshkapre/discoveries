@@ -1,0 +1,11 @@
+name = "RegistryResidualEdges"
+defaultTargets = ["Proofs"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
+
+[[lean_lib]]
+name = "Proofs"
+roots = ["Challenge", "Solution", "ActiveOr", "CentreSeparation", "CentreSwitch", "CentreTransfer", "ExtremalCover", "ExtremalRouting", "FiveFacts", "FiveRows", "FiveSchedule", "GeneralThree", "GraphModel", "KernelProp", "MatchCaseAAOO", "MatchCaseAOAO", "MatchCaseAOOA", "MatchCaseOAAO", "MatchCaseOAOA", "MatchCaseOOAA", "MatchExclusion", "MatchOrders", "MatchProjected", "MatchWindow", "MatchingBridge", "MatchingGateOrder", "MatchingKernel", "MatchingLabels", "MatchingPhysical", "MatchingPorts", "MatchingRows", "MatchingTerminals", "MatchingTransfer", "NormalizeTips", "OrdinaryExtremal", "P4PortLift", "P4Ports", "PEqualNP.Outside.L_meta_1491", "PEqualNP.Outside.L_meta_7465", "PEqualNP.Outside.L_meta_8005", "PEqualNP.Outside.L_meta_8103", "PathBits", "PathConclusion", "PathGeometry", "PathPhysical", "PathPromotion", "PathRemainder", "PathSchedule", "PathSearch", "PathSearchDefs", "PathWins", "PhysicalPortMasks", "PhysicalSchedule", "PhysicalScheduleProjection", "PhysicalTopSelectors", "PrivateMatching", "ProjectedSchedule", "ProjectedTops", "ProjectionCrossAAOO", "ProjectionCrossAOAO", "ProjectionCrossAOOA", "ProjectionCrossOAAO", "ProjectionCrossOAOA", "ProjectionCrossOOAA", "ProjectionExclusion", "ProjectionGeometry", "ProjectionInsideAAOO", "ProjectionInsideAOAO", "ProjectionInsideAOOA", "ProjectionInsideOAAO", "ProjectionInsideOAOA", "ProjectionInsideOOAA", "ProjectionOutsideAAOO", "ProjectionOutsideAOAO", "ProjectionOutsideAOOA", "ProjectionOutsideOAAO", "ProjectionOutsideOAOA", "ProjectionOutsideOOAA", "ProtectedTriple", "Realizability", "RepeatCharge", "ResidualDegree", "SelectorBits", "SharedSwitch", "SourceBudget", "StarGrowth", "SwitchCore", "ThreeBranches", "ThreeDisjoint", "ThreeMatchingBound", "ThreeMatchingReduction", "TwoTouching"]

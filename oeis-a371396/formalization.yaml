@@ -1,0 +1,70 @@
+version: "v0.4"
+project:
+  name: "Maximum order of chordal rings of even diameter"
+  description: "For r at least two, the largest order of a chordal ring in the specified bipartite model at diameter 2r is 6r² − 2r."
+  authors:
+    - "Sarvesh Kapre"
+  responsible_maintainers:
+    - "Sarvesh Kapre"
+  license: "Apache-2.0"
+sources:
+  -
+    title: "Maximum order of chordal rings of even diameter"
+    id: "https://github.com/sarveshkapre/discoveries/blob/a3c1ae76ca79cbb7a7d11ca54f7ce9653e7175e4/catalog/records/lts-a371396.md"
+    relationship: "formalizes"
+    authors:
+      - "Sarvesh Kapre"
+    type: "other"
+  -
+    title: "OEIS A371396"
+    id: "https://oeis.org/A371396"
+    relationship: "background"
+  -
+    title: "Chordal rings and mixed graphs, Conjecture 1"
+    id: "https://doi.org/10.3390/sym16091135"
+    relationship: "background"
+    authors:
+      - "Reyes"
+      - "Dalfó"
+      - "Fiol"
+related_formalizations:
+  -
+    id: "https://github.com/lefttosolve2/open-math-agents/blob/32d6ff082dd80b4a20d0fd3ff2b8a9f4eda65b3c/statements/oeis-a371396.lean"
+    relationship: "adapts"
+    note: "Left to Solve statement at the proof revision. Its proposition is reproduced explicitly, omitting the upstream placeholder proof."
+  -
+    id: "https://github.com/lefttosolve2/open-math-agents/blob/d17b81f69c7bc5a22d8056362fdc108cfaa0ef1e/proofs/oeis-a371396.lean"
+    relationship: "adapts"
+    note: "Sarvesh Kapre’s submitted proof, ported to the Lean module system."
+  -
+    id: "https://github.com/lefttosolve2/open-math-agents/blob/32d6ff082dd80b4a20d0fd3ff2b8a9f4eda65b3c/proofs/oeis-a371396.lean"
+    relationship: "other"
+    note: "A later upstream version differs from the original. This comparison uses Sarvesh Kapre’s submitted proof against the pinned upstream statement."
+classification:
+  arxiv:
+    - "math.CO"
+automation:
+  methods:
+    -
+      method: "agent"
+      framework: "OpenAI Codex"
+      tool_setup: "Lean 4.36.0, local statement comparison and kernel replay."
+  notes: "Sarvesh Kapre directed the investigation. OpenAI Codex assisted with the mathematical work, formalization and preparation of this Lean port. Upstream contributions are identified separately. Historical model versions and inference costs are not asserted."
+status:
+  scope: "The vertex labeling follows the formal statement for A371396 and Conjecture 1 of Reyes, Dalfó and Fiol. This result concerns undirected chordal rings. The proof was merged upstream. The catalog recorded a separate problem-alignment check as pending."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+    - "propext"
+    - "Classical.choice"
+    - "Quot.sound"
+  main_results:
+    -
+      declaration: "OMA.solution"
+      file: "Development.lean"
+      sorry_count: 0
+fidelity:
+  divergences: "The vertex labeling follows the formal statement for A371396 and Conjecture 1 of Reyes, Dalfó and Fiol. This result concerns undirected chordal rings. The proof was merged upstream. The catalog recorded a separate problem-alignment check as pending."
+review:
+  status: "agent-reviewed"
+  notes: "The agent compared the formal targets against the source development and prepared separate statements. This account does not claim anonymous peer review, independent expert endorsement or priority."

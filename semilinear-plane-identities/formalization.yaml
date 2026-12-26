@@ -1,0 +1,68 @@
+version: "v0.4"
+project:
+  name: "Routing, trace shear and an order-nine incidence example"
+  description: "Four statements give variable-shift routing using complementary wires, an explicit order-nine example with a failure of Desargues, an invertible trace shear with a nonvanishing coefficient conclusion, and a permutation argument for coefficients on fibres."
+  authors:
+    - "Sarvesh Kapre"
+  responsible_maintainers:
+    - "Sarvesh Kapre"
+  license: "Apache-2.0"
+sources:
+  -
+    title: "Routing, trace shear and an order-nine incidence example"
+    id: "https://github.com/sarveshkapre/pequalnp-proofs/blob/cb23288828ff000144a37d87f1886b24c0502749/notes/star-intersection-atlas/semilinear-planes/THEOREM.md"
+    relationship: "formalizes"
+    authors:
+      - "Sarvesh Kapre"
+    type: "other"
+  -
+    title: "Star-intersection model and sharing examples"
+    id: "https://github.com/open-goat/pequalnp-proofs/discussions/23239"
+    relationship: "background"
+    type: "web discussion"
+related_formalizations:
+  -
+    id: "https://github.com/sarveshkapre/pequalnp-proofs/tree/be060b2b804e481833dfc3305771acd2f3d3ee34/lean/PEqualNP/PlaneSharing"
+    relationship: "adapts"
+    note: "Adapted from these pinned Lean sources using public imports, exposed definitions and standalone challenge statements."
+classification:
+  arxiv:
+    - "cs.CC"
+    - "math.CO"
+automation:
+  methods:
+    -
+      method: "agent"
+      framework: "OpenAI Codex"
+      tool_setup: "Lean 4.36.0, local statement comparison and kernel replay."
+  notes: "Sarvesh Kapre directed the investigation. OpenAI Codex assisted with the mathematical work, formalization and preparation of this Lean port. Upstream contributions are identified separately. Historical model versions and inference costs are not asserted."
+status:
+  scope: "The full asymptotic separation and the infinite family of Hall planes with dense differences require additional written arguments. The finite geometric example concerns order nine."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+    - "propext"
+    - "Classical.choice"
+    - "Quot.sound"
+  main_results:
+    -
+      declaration: "PEqualNP.PlaneSharing.VariableShift"
+      file: "PEqualNP/PlaneSharing/VariableShift.lean"
+      sorry_count: 0
+    -
+      declaration: "PEqualNP.PlaneSharing.TwistedNine"
+      file: "PEqualNP/PlaneSharing/TwistedNine.lean"
+      sorry_count: 0
+    -
+      declaration: "PEqualNP.PlaneSharing.DenseDifferences"
+      file: "PEqualNP/PlaneSharing/DenseDifferences.lean"
+      sorry_count: 0
+    -
+      declaration: "PEqualNP.PlaneSharing.NormCoefficient"
+      file: "PEqualNP/PlaneSharing/NormCoefficient.lean"
+      sorry_count: 0
+fidelity:
+  divergences: "The full asymptotic separation and the infinite family of Hall planes with dense differences require additional written arguments. The finite geometric example concerns order nine."
+review:
+  status: "agent-reviewed"
+  notes: "The agent compared the formal targets against the source development and prepared separate statements. This account does not claim anonymous peer review, independent expert endorsement or priority."

@@ -1,0 +1,86 @@
+version: "v0.4"
+project:
+  name: "Removing a single inversion from two eight-input edge predicates"
+  description: "For two explicit graphs on eight vertices, every fan-in-two circuit for the edge predicate using at most one NOT gate has an AND and OR replacement with at most as many gates."
+  authors:
+    - "Sarvesh Kapre"
+  responsible_maintainers:
+    - "Sarvesh Kapre"
+  license: "Apache-2.0"
+sources:
+  -
+    title: "A monotone circuit for the graph in L-meta-52186"
+    id: "https://github.com/sarveshkapre/discoveries/blob/a3c1ae76ca79cbb7a7d11ca54f7ce9653e7175e4/catalog/records/pnp-l-meta-52186.md"
+    relationship: "formalizes"
+    authors:
+      - "Sarvesh Kapre"
+    type: "other"
+  -
+    title: "PEqualNP question l-meta-52186"
+    id: "https://pequalnp.com/desk/row?gap=L-meta-52186"
+    relationship: "background"
+  -
+    title: "A monotone circuit for the graph in L-meta-60215"
+    id: "https://github.com/sarveshkapre/discoveries/blob/a3c1ae76ca79cbb7a7d11ca54f7ce9653e7175e4/catalog/records/pnp-l-meta-60215.md"
+    relationship: "formalizes"
+    authors:
+      - "Sarvesh Kapre"
+    type: "other"
+  -
+    title: "PEqualNP question l-meta-60215"
+    id: "https://pequalnp.com/desk/row?gap=L-meta-60215"
+    relationship: "background"
+related_formalizations:
+  -
+    id: "https://github.com/sarveshkapre/pequalnp-proofs/blob/4a9f043862028a7dcbbceb6b7718b7b364d0763b/lean/PEqualNP/Outside/L_meta_52186.lean"
+    relationship: "adapts"
+    note: "Earlier submitted proof of PEqualNP.Outside.L_meta_52186. The comparison preserves the theorem statement. Source catalog status is merged proof."
+  -
+    id: "https://github.com/sarveshkapre/pequalnp-proofs/blob/b394d647ade8f2b77d231a93c77ddae155c20669/lean/PEqualNP/Outside/L_meta_60215.lean"
+    relationship: "adapts"
+    note: "Earlier submitted proof of PEqualNP.Outside.L_meta_60215. The comparison preserves the theorem statement. Source catalog status is merged proof."
+  -
+    id: "https://github.com/open-goat/pequalnp-proofs/pull/56482"
+    relationship: "builds-on"
+    note: "Earlier PEqualNP proof method credited in the original submission."
+  -
+    id: "https://github.com/open-goat/pequalnp-proofs/pull/56524"
+    relationship: "builds-on"
+    note: "Earlier PEqualNP proof method credited in the original submission."
+  -
+    id: "https://github.com/sarveshkapre/pequalnp-proofs/tree/7334cc4b8c855bd7974c231dfee77b166850b7d6/lean/PEqualNP/Defs"
+    relationship: "adapts"
+    note: "Circuit definitions extracted from the upstream Apache-licensed model."
+classification:
+  arxiv:
+    - "cs.CC"
+    - "math.CO"
+automation:
+  methods:
+    -
+      method: "agent"
+      framework: "OpenAI Codex"
+      tool_setup: "Lean 4.36.0, local statement comparison and kernel replay."
+  notes: "Sarvesh Kapre directed the investigation. OpenAI Codex assisted with the mathematical work, formalization and preparation of this Lean port. Upstream contributions are identified separately. Historical model versions and inference costs are not asserted."
+status:
+  scope: "The predicate detects whether the chosen vertices contain an edge. The restriction limits the total number of NOT gates. These statements use the inversion checker of ChihweiLHBird and earlier witness constructions including RobinAllenson’s."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+    - "propext"
+    - "Classical.choice"
+    - "Quot.sound"
+  main_results:
+    -
+      declaration: "PEqualNP.Outside.L_meta_52186"
+      file: "Instances/L_meta_52186.lean"
+      sorry_count: 0
+    -
+      declaration: "PEqualNP.Outside.L_meta_60215"
+      file: "Instances/L_meta_60215.lean"
+      sorry_count: 0
+fidelity:
+  divergences: "The predicate detects whether the chosen vertices contain an edge. The restriction limits the total number of NOT gates. These statements use the inversion checker of ChihweiLHBird and earlier witness constructions including RobinAllenson’s."
+review:
+  status: "agent-reviewed"
+  notes: "The agent compared the formal targets against the source development and prepared separate statements. This account does not claim anonymous peer review, independent expert endorsement or priority."

@@ -1,0 +1,65 @@
+version: "v0.4"
+project:
+  name: "Interpolation bounds for two-block riffle rank in characteristic zero"
+  description: "For the two-block equality tensor, packing the alphabet into a grid followed by interpolation gives exact decompositions of order n raised to 1 + ε for any fixed positive ε in characteristic zero. An integer-power estimate expresses the bounds without real asymptotic notation."
+  authors:
+    - "Sarvesh Kapre"
+  responsible_maintainers:
+    - "Sarvesh Kapre"
+  license: "Apache-2.0"
+sources:
+  -
+    title: "The two-block riffle-rank exponent in characteristic zero"
+    id: "https://github.com/sarveshkapre/discoveries/blob/a3c1ae76ca79cbb7a7d11ca54f7ce9653e7175e4/solves/riffle-rank-interpolation/paper.pdf"
+    relationship: "formalizes"
+    authors:
+      - "Sarvesh Kapre"
+    type: "paper"
+  -
+    title: "Riffle Rank, Definition 3.1"
+    id: "https://users.cs.duke.edu/~br148/riffle-rank.pdf"
+    relationship: "background"
+    authors:
+      - "Benjamin Rossman"
+  -
+    title: "Riffle-rank discussion and related bounds"
+    id: "https://github.com/open-goat/pequalnp-proofs/discussions/26249"
+    relationship: "background"
+related_formalizations:
+  -
+    id: "https://github.com/sarveshkapre/discoveries/tree/a3c1ae76ca79cbb7a7d11ca54f7ce9653e7175e4/solves/riffle-rank-interpolation"
+    relationship: "adapts"
+    note: "Source development for this port. The Challenge extracts its definitions and theorem signatures, and the Solution imports the adapted proofs."
+classification:
+  arxiv:
+    - "math.CO"
+    - "cs.CC"
+automation:
+  methods:
+    -
+      method: "agent"
+      framework: "OpenAI Codex"
+      tool_setup: "Lean 4.36.0, local statement comparison and kernel replay."
+  notes: "Sarvesh Kapre directed the investigation. OpenAI Codex assisted with the mathematical work, formalization and preparation of this Lean port. Upstream contributions are identified separately. Historical model versions and inference costs are not asserted."
+status:
+  scope: "The compared declarations give the packed construction and estimates for positive integer denominators. The argument depends on characteristic zero. A uniform linear upper bound remains open. The definition of riffle rank comes from PEqualNP."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+    - "propext"
+    - "Classical.choice"
+    - "Quot.sound"
+  main_results:
+    -
+      declaration: "PackedRiffle.pair_bound"
+      file: "PairBound.lean"
+      sorry_count: 0
+    -
+      declaration: "PackedRiffle.pair_exponent_one"
+      file: "PairBound.lean"
+      sorry_count: 0
+fidelity:
+  divergences: "The compared declarations give the packed construction and estimates for positive integer denominators. The argument depends on characteristic zero. A uniform linear upper bound remains open. The definition of riffle rank comes from PEqualNP."
+review:
+  status: "agent-reviewed"
+  notes: "The agent compared the formal targets against the source development and prepared separate statements. This account does not claim anonymous peer review, independent expert endorsement or priority."

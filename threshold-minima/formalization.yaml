@@ -1,0 +1,128 @@
+version: "v0.4"
+project:
+  name: "Four ten-gate minima for six-input functions"
+  description: "Four explicit Boolean truth tables on six variables have circuit size ten over AND, OR and NOT gates of fan-in at most two. Both the ten-gate constructions and the exclusions of smaller circuits quantify over the full truth tables."
+  authors:
+    - "Sarvesh Kapre"
+  responsible_maintainers:
+    - "Sarvesh Kapre"
+  license: "Apache-2.0"
+sources:
+  -
+    title: "A ten-gate minimum for L-meta-76925"
+    id: "https://github.com/sarveshkapre/discoveries/blob/a3c1ae76ca79cbb7a7d11ca54f7ce9653e7175e4/catalog/records/pnp-l-meta-76925.md"
+    relationship: "formalizes"
+    authors:
+      - "Sarvesh Kapre"
+    type: "other"
+  -
+    title: "PEqualNP question l-meta-76925"
+    id: "https://pequalnp.com/desk/row?gap=L-meta-76925"
+    relationship: "background"
+  -
+    title: "A ten-gate minimum for L-meta-77011"
+    id: "https://github.com/sarveshkapre/discoveries/blob/a3c1ae76ca79cbb7a7d11ca54f7ce9653e7175e4/catalog/records/pnp-l-meta-77011.md"
+    relationship: "formalizes"
+    authors:
+      - "Sarvesh Kapre"
+    type: "other"
+  -
+    title: "PEqualNP question l-meta-77011"
+    id: "https://pequalnp.com/desk/row?gap=L-meta-77011"
+    relationship: "background"
+  -
+    title: "A ten-gate minimum for L-meta-77233"
+    id: "https://github.com/sarveshkapre/discoveries/blob/a3c1ae76ca79cbb7a7d11ca54f7ce9653e7175e4/catalog/records/pnp-l-meta-77233.md"
+    relationship: "formalizes"
+    authors:
+      - "Sarvesh Kapre"
+    type: "other"
+  -
+    title: "PEqualNP question l-meta-77233"
+    id: "https://pequalnp.com/desk/row?gap=L-meta-77233"
+    relationship: "background"
+  -
+    title: "A ten-gate minimum for L-meta-77401"
+    id: "https://github.com/sarveshkapre/discoveries/blob/a3c1ae76ca79cbb7a7d11ca54f7ce9653e7175e4/catalog/records/pnp-l-meta-77401.md"
+    relationship: "formalizes"
+    authors:
+      - "Sarvesh Kapre"
+    type: "other"
+  -
+    title: "PEqualNP question l-meta-77401"
+    id: "https://pequalnp.com/desk/row?gap=L-meta-77401"
+    relationship: "background"
+related_formalizations:
+  -
+    id: "https://github.com/sarveshkapre/pequalnp-proofs/blob/18607a18ccdd5a9001a0a794dcc89a08510e33eb/lean/PEqualNP/Outside/V_meta_76925__k10.lean"
+    relationship: "adapts"
+    note: "Earlier submitted proof of PEqualNP.Outside.V_meta_76925__k10. The comparison preserves the theorem statement. Source catalog status is merged proof."
+  -
+    id: "https://github.com/sarveshkapre/pequalnp-proofs/blob/a956e680677a01c03335bbad24f6fb0b595bd398/lean/PEqualNP/Outside/V_meta_77011__k10.lean"
+    relationship: "adapts"
+    note: "Earlier submitted proof of PEqualNP.Outside.V_meta_77011__k10. The comparison preserves the theorem statement. Source catalog status is merged proof."
+  -
+    id: "https://github.com/sarveshkapre/pequalnp-proofs/blob/cb8390edc32d90cd10cb5a5edc62202baab0ea51/lean/PEqualNP/Outside/V_meta_77233__k10.lean"
+    relationship: "adapts"
+    note: "Earlier submitted proof of PEqualNP.Outside.V_meta_77233__k10. The comparison preserves the theorem statement. Source catalog status is merged proof."
+  -
+    id: "https://github.com/sarveshkapre/pequalnp-proofs/blob/82b20537fcc0dc6e15dfa6a36eda2352c27f5d74/lean/PEqualNP/Outside/V_meta_77401__k10.lean"
+    relationship: "adapts"
+    note: "Earlier submitted proof of PEqualNP.Outside.V_meta_77401__k10. The comparison preserves the theorem statement. Source catalog status is merged proof."
+  -
+    id: "https://github.com/open-goat/pequalnp-proofs/pull/11274"
+    relationship: "builds-on"
+    note: "Earlier PEqualNP proof method credited in the original submission."
+  -
+    id: "https://github.com/open-goat/pequalnp-proofs/pull/16139"
+    relationship: "builds-on"
+    note: "Earlier PEqualNP proof method credited in the original submission."
+  -
+    id: "https://github.com/sarveshkapre/pequalnp-proofs/tree/7334cc4b8c855bd7974c231dfee77b166850b7d6/lean/PEqualNP/Defs"
+    relationship: "adapts"
+    note: "Circuit definitions extracted from the upstream Apache-licensed model."
+  -
+    id: "https://github.com/sarveshkapre/pequalnp-proofs/blob/18607a18ccdd5a9001a0a794dcc89a08510e33eb/lean/PEqualNP/MetaComplexity/Helpers/Shannon.lean"
+    relationship: "builds-on"
+    note: "The helper definitions for legal gates and evaluating wire lists match the same source blob in all four original commits."
+classification:
+  arxiv:
+    - "cs.CC"
+    - "math.CO"
+automation:
+  methods:
+    -
+      method: "agent"
+      framework: "OpenAI Codex"
+      tool_setup: "Lean 4.36.0, local statement comparison and kernel replay."
+  notes: "Sarvesh Kapre directed the investigation. OpenAI Codex assisted with the mathematical work, formalization and preparation of this Lean port. Upstream contributions are identified separately. Historical model versions and inference costs are not asserted."
+status:
+  scope: "These are four individual size certificates. Inputs are free. The restriction proofs use the PEqualNP support, gate elimination, parity and permutation arguments. No broader optimality classification is claimed."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+    - "propext"
+    - "Classical.choice"
+    - "Quot.sound"
+  main_results:
+    -
+      declaration: "PEqualNP.Outside.V_meta_76925__k10"
+      file: "Instances/V_meta_76925__k10.lean"
+      sorry_count: 0
+    -
+      declaration: "PEqualNP.Outside.V_meta_77011__k10"
+      file: "Instances/V_meta_77011__k10.lean"
+      sorry_count: 0
+    -
+      declaration: "PEqualNP.Outside.V_meta_77233__k10"
+      file: "Instances/V_meta_77233__k10.lean"
+      sorry_count: 0
+    -
+      declaration: "PEqualNP.Outside.V_meta_77401__k10"
+      file: "Instances/V_meta_77401__k10.lean"
+      sorry_count: 0
+fidelity:
+  divergences: "These are four individual size certificates. Inputs are free. The restriction proofs use the PEqualNP support, gate elimination, parity and permutation arguments. No broader optimality classification is claimed."
+review:
+  status: "agent-reviewed"
+  notes: "The agent compared the formal targets against the source development and prepared separate statements. This account does not claim anonymous peer review, independent expert endorsement or priority."

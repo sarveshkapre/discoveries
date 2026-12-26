@@ -1,0 +1,11 @@
+name = "RegistrySharingRankRigidity"
+defaultTargets = ["Proofs"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
+
+[[lean_lib]]
+name = "Proofs"
+roots = ["Challenge", "Solution", "PEqualNP.SharingRank.Ceiling", "PEqualNP.SharingRank.Circuit", "PEqualNP.SharingRank.Construction", "PEqualNP.SharingRank.Count", "PEqualNP.SharingRank.Encoding", "PEqualNP.SharingRank.ExactFamily", "PEqualNP.SharingRank.FamilyRank", "PEqualNP.SharingRank.Flat", "PEqualNP.SharingRank.Formula", "PEqualNP.SharingRank.Lower", "PEqualNP.SharingRank.NoFlatFamily", "PEqualNP.SharingRank.Records", "PEqualNP.SharingRank.Rigidity", "PEqualNP.SharingRank.Upper", "PEqualNP.SharingRank.Witness"]

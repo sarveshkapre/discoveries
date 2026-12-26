@@ -1,0 +1,15 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "PEqualNP.PlaneSharing.VariableShift",
+    "PEqualNP.PlaneSharing.TwistedNine",
+    "PEqualNP.PlaneSharing.DenseDifferences",
+    "PEqualNP.PlaneSharing.NormCoefficient"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

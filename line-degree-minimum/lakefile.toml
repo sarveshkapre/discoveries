@@ -1,0 +1,11 @@
+name = "RegistryLineDegreeMinimum"
+defaultTargets = ["Proofs"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
+
+[[lean_lib]]
+name = "Proofs"
+roots = ["Challenge", "Solution", "CircuitModel", "L_meta_2216_partial", "PEqualNP.Outside.L_meta_2420"]

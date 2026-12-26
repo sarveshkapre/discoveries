@@ -1,0 +1,19 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "RiffleLower.pair_dyadic",
+    "RiffleLower.pair_log_lower",
+    "RiffleLower.pair_dyadic_32",
+    "RiffleLower.pair_lower_all_fields",
+    "RiffleLower.pair_lower_near_three",
+    "RiffleLower.rectangular_dyadic",
+    "RiffleLower.simplex_optimal",
+    "RiffleLower.four_exact_of_two_ne_zero"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

@@ -1,0 +1,67 @@
+version: "v0.4"
+project:
+  name: "The unique five-by-six quadrangle obstruction"
+  description: "For five-by-six boards the row and column permutations of one quadrangle are exactly the boards that require four paid unions on their zero sets. All other boards have a formula with three paid unions. Intersections are free."
+  authors:
+    - "Sarvesh Kapre"
+  responsible_maintainers:
+    - "Sarvesh Kapre"
+  license: "Apache-2.0"
+sources:
+  -
+    title: "The unique five-by-six quadrangle obstruction"
+    id: "https://github.com/sarveshkapre/discoveries/blob/a3c1ae76ca79cbb7a7d11ca54f7ce9653e7175e4/catalog/records/pnp-guide-quadrangle.md"
+    relationship: "formalizes"
+    authors:
+      - "Sarvesh Kapre"
+    type: "other"
+  -
+    title: "Research guide for The unique five-by-six quadrangle obstruction"
+    id: "https://sarveshkapre.com/projects/p-vs-np/the-price-of-reuse/"
+    relationship: "formalizes"
+  -
+    title: "Original problem for The unique five-by-six quadrangle obstruction"
+    id: "https://github.com/open-goat/pequalnp-proofs/discussions/19729"
+    relationship: "background"
+  -
+    title: "Public result for The unique five-by-six quadrangle obstruction"
+    id: "https://github.com/open-goat/pequalnp-proofs/discussions/19729#discussioncomment-19913424"
+    relationship: "formalizes"
+related_formalizations:
+  -
+    id: "https://github.com/sarveshkapre/pequalnp-proofs/blob/a4cb83d5c019ce69715de84fbeece5a6b8b62579/lean/PEqualNP/Atlas56/FullClassification.lean"
+    relationship: "adapts"
+    note: "The original development at its public commit. This port includes the local imports used by the proofs, introduces Lean module headers and extracts independent theorem statements."
+  -
+    id: "https://github.com/sarveshkapre/pequalnp-proofs/blob/931bd355d05b1660f34fa87d3e1082a8fc4f96cf/lean/PEqualNP/Quadrangle/LowerBound.lean"
+    relationship: "builds-on"
+    note: "Earlier formalization of pjscruggs’s specific quadrangle lower bound. The present comparison checks the classification using its separate structural proof."
+classification:
+  arxiv:
+    - "cs.CC"
+    - "math.CO"
+automation:
+  methods:
+    -
+      method: "agent"
+      framework: "OpenAI Codex"
+      tool_setup: "Lean 4.36.0, local statement comparison and kernel replay."
+  notes: "Sarvesh Kapre directed the investigation. OpenAI Codex assisted with the mathematical work, formalization and preparation of this Lean port. Upstream contributions are identified separately. Historical model versions and inference costs are not asserted."
+status:
+  scope: "The quadrangle witness is due to pjscruggs. The theorem covers its full orbit and every other five-by-six board. Cost in the complementary circuit model counts intersections. No unrestricted complexity lower bound is claimed."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+    - "propext"
+    - "Classical.choice"
+    - "Quot.sound"
+  main_results:
+    -
+      declaration: "PEqualNP.Atlas56.FullClassification"
+      file: "PEqualNP/Atlas56/FullClassification.lean"
+      sorry_count: 0
+fidelity:
+  divergences: "The quadrangle witness is due to pjscruggs. The theorem covers its full orbit and every other five-by-six board. Cost in the complementary circuit model counts intersections. No unrestricted complexity lower bound is claimed."
+review:
+  status: "agent-reviewed"
+  notes: "The agent compared the formal targets against the source development and prepared separate statements. This account does not claim anonymous peer review, independent expert endorsement or priority."

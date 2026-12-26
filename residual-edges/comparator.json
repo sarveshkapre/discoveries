@@ -1,0 +1,15 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "DisjointEdgeBound.two_touching_and_one_separate",
+    "DisjointEdgeBound.failure_requires_three_disjoint",
+    "ThreeMatchingBound.pairwise_disjoint",
+    "ThreeMatchingBound.all_three"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

@@ -1,0 +1,71 @@
+version: "v0.4"
+project:
+  name: "The maximum signed incidence score with three intersections"
+  description: "On a finite projective plane of order q at least sixteen, a circuit with free unions of point and line stars and up to three paid intersections has maximum score 10q − 2. The score subtracts false positives from true positives. A three-gate construction attains it with no false positives."
+  authors:
+    - "Sarvesh Kapre"
+  responsible_maintainers:
+    - "Sarvesh Kapre"
+  license: "Apache-2.0"
+sources:
+  -
+    title: "The maximum signed incidence score with three intersections"
+    id: "https://github.com/sarveshkapre/discoveries/blob/a3c1ae76ca79cbb7a7d11ca54f7ce9653e7175e4/catalog/records/pnp-guide-three-intersection-gain.md"
+    relationship: "formalizes"
+    authors:
+      - "Sarvesh Kapre"
+    type: "other"
+  -
+    title: "Research guide for The maximum signed incidence score with three intersections"
+    id: "https://sarveshkapre.com/projects/p-vs-np/three-intersections-on-a-plane/"
+    relationship: "formalizes"
+  -
+    title: "Original problem for The maximum signed incidence score with three intersections"
+    id: "https://github.com/open-goat/pequalnp-proofs/discussions/19729"
+    relationship: "background"
+  -
+    title: "Public result for The maximum signed incidence score with three intersections"
+    id: "https://github.com/open-goat/pequalnp-proofs/discussions/19729#discussioncomment-19929446"
+    relationship: "formalizes"
+  -
+    title: "Related result for The maximum signed incidence score with three intersections"
+    id: "https://github.com/open-goat/pequalnp-proofs/discussions/19729#discussioncomment-19932071"
+    relationship: "background"
+related_formalizations:
+  -
+    id: "https://github.com/sarveshkapre/pequalnp-proofs/blob/b78e2d07f907783d707957b1d592d8b4d40d4a08/lean/PEqualNP/ThreeGateGain/Exact.lean"
+    relationship: "adapts"
+    note: "The original development at its public commit. This port includes the local imports used by the proofs, introduces Lean module headers and extracts independent theorem statements."
+classification:
+  arxiv:
+    - "cs.CC"
+    - "math.CO"
+automation:
+  methods:
+    -
+      method: "agent"
+      framework: "OpenAI Codex"
+      tool_setup: "Lean 4.36.0, local statement comparison and kernel replay."
+  notes: "Sarvesh Kapre directed the investigation. OpenAI Codex assisted with the mathematical work, formalization and preparation of this Lean port. Upstream contributions are identified separately. Historical model versions and inference costs are not asserted."
+status:
+  scope: "The construction applies already at order three. The optimality proof requires order at least sixteen. The two-intersection formula is outside this comparison."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+    - "propext"
+    - "Classical.choice"
+    - "Quot.sound"
+  main_results:
+    -
+      declaration: "GainRealize.attained"
+      file: "PEqualNP/ThreeGateGain/GainRealize.lean"
+      sorry_count: 0
+    -
+      declaration: "PEqualNP.ThreeGateGain.exact_maximum"
+      file: "PEqualNP/ThreeGateGain/Exact.lean"
+      sorry_count: 0
+fidelity:
+  divergences: "The construction applies already at order three. The optimality proof requires order at least sixteen. The two-intersection formula is outside this comparison."
+review:
+  status: "agent-reviewed"
+  notes: "The agent compared the formal targets against the source development and prepared separate statements. This account does not claim anonymous peer review, independent expert endorsement or priority."

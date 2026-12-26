@@ -1,0 +1,91 @@
+version: "v0.4"
+project:
+  name: "Two exact circuit sizes for singleton and pair promises"
+  description: "For a promise input containing one or two marked positions, accept precisely the singletons 0 and 1 and the pair {0, 2}. With AND, OR and NOT gates of fan-in at most two, the exact minimum is seven gates on five positions and eight on six."
+  authors:
+    - "Sarvesh Kapre"
+  responsible_maintainers:
+    - "Sarvesh Kapre"
+  license: "Apache-2.0"
+sources:
+  -
+    title: "Two exact circuit sizes for singleton and pair promises"
+    id: "https://github.com/sarveshkapre/discoveries/blob/a3c1ae76ca79cbb7a7d11ca54f7ce9653e7175e4/catalog/records/pnp-guide-mask-69.md"
+    relationship: "formalizes"
+    authors:
+      - "Sarvesh Kapre"
+    type: "other"
+  -
+    title: "Research guide for Two exact circuit sizes for singleton and pair promises"
+    id: "https://sarveshkapre.com/projects/p-vs-np/a-seven-gate-certificate/"
+    relationship: "formalizes"
+  -
+    title: "Original problem for Two exact circuit sizes for singleton and pair promises"
+    id: "https://pequalnp.com/desk/row?gap=L-meta-23714"
+    relationship: "background"
+  -
+    title: "Public result for Two exact circuit sizes for singleton and pair promises"
+    id: "https://github.com/open-goat/pequalnp-proofs/discussions/33097#discussioncomment-19931756"
+    relationship: "formalizes"
+  -
+    title: "Prior independent results for the five-input minimum"
+    id: "https://github.com/open-goat/pequalnp-proofs/discussions/33097#discussioncomment-19932662"
+    relationship: "background"
+  -
+    title: "Six-input promise problem"
+    id: "https://pequalnp.com/desk/row?gap=L-meta-24241"
+    relationship: "formalizes"
+related_formalizations:
+  -
+    id: "https://github.com/sarveshkapre/pequalnp-proofs/blob/03b10d06c8c7b5e7338a137be5946515b4303258/notes/circuit-field-notes/finite-certificates/mask-69/Refutation.lean"
+    relationship: "adapts"
+    note: "The original development at its public commit. This port includes the local imports used by the proofs, introduces Lean module headers and extracts independent theorem statements."
+  -
+    id: "https://github.com/open-goat/pequalnp-proofs/blob/e6bfe1a56efc768d244627b78f175b18de1acd6f/lean/PEqualNP/MetaComplexity/Helpers/Elim.lean"
+    relationship: "builds-on"
+    note: "The gate elimination adapts the PEqualNP Shannon, Support and Elim arguments. Both upper-bound gate lists come from the desk."
+  -
+    id: "https://github.com/sarveshkapre/pequalnp-proofs/blob/03b10d06c8c7b5e7338a137be5946515b4303258/notes/circuit-field-notes/finite-certificates/mask-69/SixPoints.lean"
+    relationship: "adapts"
+    note: "The six-input reduction and verification of the supplied construction."
+classification:
+  arxiv:
+    - "cs.CC"
+    - "math.CO"
+automation:
+  methods:
+    -
+      method: "agent"
+      framework: "OpenAI Codex"
+      tool_setup: "Lean 4.36.0, local statement comparison and kernel replay."
+  notes: "Sarvesh Kapre directed the investigation. OpenAI Codex assisted with the mathematical work, formalization and preparation of this Lean port. Upstream contributions are identified separately. Historical model versions and inference costs are not asserted."
+status:
+  scope: "The submitted work formalizes both lower bounds and verifies the two supplied constructions. The five-input minimum was reported independently in the earlier public discussion. Both upper-bound gate lists are credited to their respective desk problems. No condition is imposed outside the promise."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+    - "propext"
+    - "Classical.choice"
+    - "Quot.sound"
+  main_results:
+    -
+      declaration: "Mask69.no_six"
+      file: "Refutation.lean"
+      sorry_count: 0
+    -
+      declaration: "FivePointMask69.seven_suffice"
+      file: "SevenGates.lean"
+      sorry_count: 0
+    -
+      declaration: "SixPointMask133.no_seven"
+      file: "SixPoints.lean"
+      sorry_count: 0
+    -
+      declaration: "SixPointMask133.eight_suffice"
+      file: "SixPoints.lean"
+      sorry_count: 0
+fidelity:
+  divergences: "The submitted work formalizes both lower bounds and verifies the two supplied constructions. The five-input minimum was reported independently in the earlier public discussion. Both upper-bound gate lists are credited to their respective desk problems. No condition is imposed outside the promise."
+review:
+  status: "agent-reviewed"
+  notes: "The agent compared the formal targets against the source development and prepared separate statements. This account does not claim anonymous peer review, independent expert endorsement or priority."

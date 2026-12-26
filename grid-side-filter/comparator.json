@@ -1,0 +1,15 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "GridResult.exact_clean_minimum",
+    "GridSideWitness.exact_one_side_minimum",
+    "GridSideWitness.kinds_required",
+    "GridSideWitness.fires_is_filtered"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

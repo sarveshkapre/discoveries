@@ -1,0 +1,11 @@
+name = "RegistrySevenRowSharing"
+defaultTargets = ["Proofs"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
+
+[[lean_lib]]
+name = "Proofs"
+roots = ["Challenge", "Solution", "PEqualNP.C4FreeSharing.C4Finite", "PEqualNP.C4FreeSharing.C4Gap", "PEqualNP.C4FreeSharing.C4Profiles", "PEqualNP.C4FreeSharing.ExactGap", "PEqualNP.ForestSharing.ExactGap", "PEqualNP.ForestSharing.ForestCounterexample", "PEqualNP.ForestSharing.ForestFinite", "PEqualNP.ForestSharing.ForestGap", "PEqualNP.ForestSharing.ForestGraph", "PEqualNP.SixSharing.SixFormulaCheck", "PEqualNP.SixSharing.ThreeIntersections", "PEqualNP.SixSharing.ThreeIntersectionsFormula", "PEqualNP.SixSharing.ThreeIntersectionsSharingGap", "PEqualNP.SixSharing.TwoIntersections"]

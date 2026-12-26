@@ -1,0 +1,71 @@
+version: "v0.4"
+project:
+  name: "A formula bound for forests in terms of the matching number"
+  description: "For a finite acyclic graph with cross-edge matching number at most m, choose integers 0 < h < d such that m is at most the binomial coefficient d choose h. The corresponding star formula can be built with 2(d−1) intersections."
+  authors:
+    - "Sarvesh Kapre"
+  responsible_maintainers:
+    - "Sarvesh Kapre"
+  license: "Apache-2.0"
+sources:
+  -
+    title: "A formula bound for forests in terms of the matching number"
+    id: "https://github.com/sarveshkapre/pequalnp-proofs/blob/f09b97070d895f0dfdff87a63ca79a1a9d38923c/notes/star-intersection-atlas/four-gate-sharing/matching-bound/README.md"
+    relationship: "formalizes"
+    authors:
+      - "Sarvesh Kapre"
+    type: "other"
+  -
+    title: "Star-intersection model and sharing examples"
+    id: "https://github.com/open-goat/pequalnp-proofs/discussions/23239"
+    relationship: "background"
+    type: "web discussion"
+  -
+    title: "Antichain construction"
+    id: "https://github.com/pjscruggs/pequalnp-proofs/blob/42423ae1a3fa6fcf725671b247fe7d18ab2b2d00/notes/star-intersection-atlas/larger-planes.md"
+    relationship: "background"
+    authors:
+      - "pjscruggs"
+    type: "other"
+related_formalizations:
+  -
+    id: "https://github.com/sarveshkapre/pequalnp-proofs/tree/f09b97070d895f0dfdff87a63ca79a1a9d38923c/lean/PEqualNP/SparseSharing"
+    relationship: "adapts"
+    note: "Adapted from these pinned Lean sources using public imports, exposed definitions and standalone challenge statements."
+  -
+    id: "https://github.com/pjscruggs/pequalnp-proofs/blob/7da7d81614b93ea808c11ac27f27136942fec385/notes/star-intersection-atlas/TwoIntersections.lean"
+    relationship: "builds-on"
+    note: "The earlier circuit framework and two-gate classification are due to pjscruggs."
+  -
+    id: "https://github.com/sarveshkapre/pequalnp-proofs/blob/988b680d249ffb31e141fa4269f5f73907fcf1a4/notes/star-intersection-atlas/sparse-sharing/README.md"
+    relationship: "builds-on"
+    note: "The proof uses the rooting lemma of the earlier forest simulation."
+classification:
+  arxiv:
+    - "cs.CC"
+    - "math.CO"
+automation:
+  methods:
+    -
+      method: "agent"
+      framework: "OpenAI Codex"
+      tool_setup: "Lean 4.36.0, local statement comparison and kernel replay."
+  notes: "Sarvesh Kapre directed the investigation. OpenAI Codex assisted with the mathematical work, formalization and preparation of this Lean port. Upstream contributions are identified separately. Historical model versions and inference costs are not asserted."
+status:
+  scope: "The Lean theorem is stated on the complement of the cross edges of a simple graph on two finite shores. It supplies an upper bound for all allowed d and h without claiming optimality."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+    - "propext"
+    - "Classical.choice"
+    - "Quot.sound"
+  main_results:
+    -
+      declaration: "PEqualNP.SparseSharing.MatchingBound"
+      file: "PEqualNP/SparseSharing/MatchingBound.lean"
+      sorry_count: 0
+fidelity:
+  divergences: "The Lean theorem is stated on the complement of the cross edges of a simple graph on two finite shores. It supplies an upper bound for all allowed d and h without claiming optimality."
+review:
+  status: "agent-reviewed"
+  notes: "The agent compared the formal targets against the source development and prepared separate statements. This account does not claim anonymous peer review, independent expert endorsement or priority."

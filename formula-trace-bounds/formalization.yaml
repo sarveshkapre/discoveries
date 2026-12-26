@@ -1,0 +1,64 @@
+version: "v0.4"
+project:
+  name: "Complementation by separators and an integer trace bound for formula forests"
+  description: "The separator argument factors the complement of an acyclic circuit. For formula forests with k gates and t nonleaf gates the number n of syntactic rejection certificates satisfies n times 4^t at most 2^k times 3^t. A local equivalence explains how selected requirements can move into a suffix label."
+  authors:
+    - "Sarvesh Kapre"
+  responsible_maintainers:
+    - "Sarvesh Kapre"
+  license: "Apache-2.0"
+sources:
+  -
+    title: "Complementation by separators and an integer trace bound for formula forests"
+    id: "https://github.com/sarveshkapre/pequalnp-proofs/blob/d35043f978fe56442add92930e1f93160999bef3/notes/star-intersection-atlas/paid-depth/structure/REPLAY.md"
+    relationship: "formalizes"
+    authors:
+      - "Sarvesh Kapre"
+    type: "other"
+  -
+    title: "Star-intersection model and sharing examples"
+    id: "https://github.com/open-goat/pequalnp-proofs/discussions/23239"
+    relationship: "background"
+    type: "web discussion"
+related_formalizations:
+  -
+    id: "https://github.com/sarveshkapre/pequalnp-proofs/tree/ed2ef8e56e017d9e6b939f79d2ecdc5e70746eae/lean/PEqualNP/PaidDepth"
+    relationship: "adapts"
+    note: "Adapted from these pinned Lean sources using public imports, exposed definitions and standalone challenge statements."
+classification:
+  arxiv:
+    - "cs.CC"
+    - "math.CO"
+automation:
+  methods:
+    -
+      method: "agent"
+      framework: "OpenAI Codex"
+      tool_setup: "Lean 4.36.0, local statement comparison and kernel replay."
+  notes: "Sarvesh Kapre directed the investigation. OpenAI Codex assisted with the mathematical work, formalization and preparation of this Lean port. Upstream contributions are identified separately. Historical model versions and inference costs are not asserted."
+status:
+  scope: "The comparison covers three structural statements. It does not cover the asymptotic cost law, the balanced ordering argument or the treewidth corollaries."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+    - "propext"
+    - "Classical.choice"
+    - "Quot.sound"
+  main_results:
+    -
+      declaration: "PEqualNP.PaidDepth.SeparatorComplement"
+      file: "PEqualNP/PaidDepth/SeparatorComplement.lean"
+      sorry_count: 0
+    -
+      declaration: "PEqualNP.PaidDepth.FormulaTraceBound"
+      file: "PEqualNP/PaidDepth/FormulaTraceBound.lean"
+      sorry_count: 0
+    -
+      declaration: "PEqualNP.PaidDepth.MatchedPrefix"
+      file: "PEqualNP/PaidDepth/MatchedPrefix.lean"
+      sorry_count: 0
+fidelity:
+  divergences: "The comparison covers three structural statements. It does not cover the asymptotic cost law, the balanced ordering argument or the treewidth corollaries."
+review:
+  status: "agent-reviewed"
+  notes: "The agent compared the formal targets against the source development and prepared separate statements. This account does not claim anonymous peer review, independent expert endorsement or priority."

@@ -1,0 +1,15 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "Mask69.no_six",
+    "FivePointMask69.seven_suffice",
+    "SixPointMask133.no_seven",
+    "SixPointMask133.eight_suffice"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

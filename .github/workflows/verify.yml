@@ -1,0 +1,94 @@
+name: Palomar full mechanical checks
+'on':
+  push:
+    branches: ["palomar/apache-2"]
+permissions:
+  contents: read
+jobs:
+  verify:
+    strategy:
+      fail-fast: false
+      max-parallel: 2
+      matrix:
+        include:
+          - request_id: "861a14a2ce43"
+            options: "{\"project_path\":\"board-classification\",\"comparator_config_path\":\"board-classification/comparator.json\",\"authorization_relationship\":\"I am a responsible author or maintainer\"}"
+          - request_id: "1ac136fe0d4b"
+            options: "{\"project_path\":\"board-sharing\",\"comparator_config_path\":\"board-sharing/comparator.json\",\"authorization_relationship\":\"I am a responsible author or maintainer\"}"
+          - request_id: "566c67646c04"
+            options: "{\"project_path\":\"eight-input-graphs\",\"comparator_config_path\":\"eight-input-graphs/comparator.json\",\"authorization_relationship\":\"I am a responsible author or maintainer\"}"
+          - request_id: "29b934e94a13"
+            options: "{\"project_path\":\"fano-cover\",\"comparator_config_path\":\"fano-cover/comparator.json\",\"authorization_relationship\":\"I am a responsible author or maintainer\"}"
+          - request_id: "15e93e02e5cc"
+            options: "{\"project_path\":\"five-row-widths\",\"comparator_config_path\":\"five-row-widths/comparator.json\",\"authorization_relationship\":\"I am a responsible author or maintainer\"}"
+          - request_id: "c0acd00dd4d9"
+            options: "{\"project_path\":\"forest-circuit-simulation\",\"comparator_config_path\":\"forest-circuit-simulation/comparator.json\",\"authorization_relationship\":\"I am a responsible author or maintainer\"}"
+          - request_id: "d50d4be843fb"
+            options: "{\"project_path\":\"forest-matching-bound\",\"comparator_config_path\":\"forest-matching-bound/comparator.json\",\"authorization_relationship\":\"I am a responsible author or maintainer\"}"
+          - request_id: "5bd4485af366"
+            options: "{\"project_path\":\"formula-trace-bounds\",\"comparator_config_path\":\"formula-trace-bounds/comparator.json\",\"authorization_relationship\":\"I am a responsible author or maintainer\"}"
+          - request_id: "3354723fb75b"
+            options: "{\"project_path\":\"grid-side-filter\",\"comparator_config_path\":\"grid-side-filter/comparator.json\",\"authorization_relationship\":\"I am a responsible author or maintainer\"}"
+          - request_id: "96d1c05b35c4"
+            options: "{\"project_path\":\"incidence-gain\",\"comparator_config_path\":\"incidence-gain/comparator.json\",\"authorization_relationship\":\"I am a responsible author or maintainer\"}"
+          - request_id: "895b1d3a1ec8"
+            options: "{\"project_path\":\"line-degree-minimum\",\"comparator_config_path\":\"line-degree-minimum/comparator.json\",\"authorization_relationship\":\"I am a responsible author or maintainer\"}"
+          - request_id: "28c031377414"
+            options: "{\"project_path\":\"mask-minima\",\"comparator_config_path\":\"mask-minima/comparator.json\",\"authorization_relationship\":\"I am a responsible author or maintainer\"}"
+          - request_id: "0e491e95ee4e"
+            options: "{\"project_path\":\"oeis-a092687\",\"comparator_config_path\":\"oeis-a092687/comparator.json\",\"authorization_relationship\":\"I am a responsible author or maintainer\"}"
+          - request_id: "9329d4d4adde"
+            options: "{\"project_path\":\"oeis-a107055\",\"comparator_config_path\":\"oeis-a107055/comparator.json\",\"authorization_relationship\":\"I am a responsible author or maintainer\"}"
+          - request_id: "eafb8f582a7c"
+            options: "{\"project_path\":\"oeis-a143020\",\"comparator_config_path\":\"oeis-a143020/comparator.json\",\"authorization_relationship\":\"I am a responsible author or maintainer\"}"
+          - request_id: "3875a44821ae"
+            options: "{\"project_path\":\"oeis-a186425\",\"comparator_config_path\":\"oeis-a186425/comparator.json\",\"authorization_relationship\":\"I am a responsible author or maintainer\"}"
+          - request_id: "62f4b76bed1b"
+            options: "{\"project_path\":\"oeis-a280352\",\"comparator_config_path\":\"oeis-a280352/comparator.json\",\"authorization_relationship\":\"I am a responsible author or maintainer\"}"
+          - request_id: "8a9c4e9c3435"
+            options: "{\"project_path\":\"oeis-a309815\",\"comparator_config_path\":\"oeis-a309815/comparator.json\",\"authorization_relationship\":\"I am a responsible author or maintainer\"}"
+          - request_id: "15eee080f5df"
+            options: "{\"project_path\":\"oeis-a326294\",\"comparator_config_path\":\"oeis-a326294/comparator.json\",\"authorization_relationship\":\"I am a responsible author or maintainer\"}"
+          - request_id: "1e3d109a8378"
+            options: "{\"project_path\":\"oeis-a362722\",\"comparator_config_path\":\"oeis-a362722/comparator.json\",\"authorization_relationship\":\"I am a responsible author or maintainer\"}"
+          - request_id: "57c464250962"
+            options: "{\"project_path\":\"oeis-a362723\",\"comparator_config_path\":\"oeis-a362723/comparator.json\",\"authorization_relationship\":\"I am a responsible author or maintainer\"}"
+          - request_id: "984dc269edfc"
+            options: "{\"project_path\":\"oeis-a362732\",\"comparator_config_path\":\"oeis-a362732/comparator.json\",\"authorization_relationship\":\"I am a responsible author or maintainer\"}"
+          - request_id: "358ba98a61df"
+            options: "{\"project_path\":\"oeis-a362733\",\"comparator_config_path\":\"oeis-a362733/comparator.json\",\"authorization_relationship\":\"I am a responsible author or maintainer\"}"
+          - request_id: "599d8cf3c957"
+            options: "{\"project_path\":\"oeis-a365029\",\"comparator_config_path\":\"oeis-a365029/comparator.json\",\"authorization_relationship\":\"I am a responsible author or maintainer\"}"
+          - request_id: "1528bc539e2f"
+            options: "{\"project_path\":\"oeis-a365485\",\"comparator_config_path\":\"oeis-a365485/comparator.json\",\"authorization_relationship\":\"I am a responsible author or maintainer\"}"
+          - request_id: "24e75970f9b3"
+            options: "{\"project_path\":\"oeis-a367558\",\"comparator_config_path\":\"oeis-a367558/comparator.json\",\"authorization_relationship\":\"I am a responsible author or maintainer\"}"
+          - request_id: "28f9926be81a"
+            options: "{\"project_path\":\"oeis-a371396\",\"comparator_config_path\":\"oeis-a371396/comparator.json\",\"authorization_relationship\":\"I am a responsible author or maintainer\"}"
+          - request_id: "791b8edde725"
+            options: "{\"project_path\":\"oeis-a374622\",\"comparator_config_path\":\"oeis-a374622/comparator.json\",\"authorization_relationship\":\"I am a responsible author or maintainer\"}"
+          - request_id: "ea502233b647"
+            options: "{\"project_path\":\"paid-depth-bounds\",\"comparator_config_path\":\"paid-depth-bounds/comparator.json\",\"authorization_relationship\":\"I am a responsible author or maintainer\"}"
+          - request_id: "258922333c1f"
+            options: "{\"project_path\":\"residual-edges\",\"comparator_config_path\":\"residual-edges/comparator.json\",\"authorization_relationship\":\"I am a responsible author or maintainer\"}"
+          - request_id: "80e00f0b9957"
+            options: "{\"project_path\":\"riffle-rank-interpolation\",\"comparator_config_path\":\"riffle-rank-interpolation/comparator.json\",\"authorization_relationship\":\"I am a responsible author or maintainer\"}"
+          - request_id: "028d45c07ad4"
+            options: "{\"project_path\":\"riffle-rank-lower-bound\",\"comparator_config_path\":\"riffle-rank-lower-bound/comparator.json\",\"authorization_relationship\":\"I am a responsible author or maintainer\"}"
+          - request_id: "e3fcf696c2bb"
+            options: "{\"project_path\":\"semilinear-plane-identities\",\"comparator_config_path\":\"semilinear-plane-identities/comparator.json\",\"authorization_relationship\":\"I am a responsible author or maintainer\"}"
+          - request_id: "107dbb4c0e9d"
+            options: "{\"project_path\":\"seven-row-sharing\",\"comparator_config_path\":\"seven-row-sharing/comparator.json\",\"authorization_relationship\":\"I am a responsible author or maintainer\"}"
+          - request_id: "9b815c3a4549"
+            options: "{\"project_path\":\"sharing-rank-rigidity\",\"comparator_config_path\":\"sharing-rank-rigidity/comparator.json\",\"authorization_relationship\":\"I am a responsible author or maintainer\"}"
+          - request_id: "936b6df15baa"
+            options: "{\"project_path\":\"threshold-minima\",\"comparator_config_path\":\"threshold-minima/comparator.json\",\"authorization_relationship\":\"I am a responsible author or maintainer\"}"
+    uses: PalomarRegistry/PalomarSubmission/.github/workflows/submission.yml@e6254aed82dfc3bace3b4a7109c2c29a1cca56e8
+    with:
+      repository: ${{ github.repository }}
+      commit: ${{ github.sha }}
+      pipeline_commit: "e6254aed82dfc3bace3b4a7109c2c29a1cca56e8"
+      request_id: ${{ matrix.request_id }}
+      mode: full
+      execution_profile: palomar-standard-v1
+      options: ${{ matrix.options }}

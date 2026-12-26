@@ -1,0 +1,87 @@
+version: "v0.4"
+project:
+  name: "An exact one-sided clean-gate bound for a six-row grid"
+  description: "For a specified grid of six points and eleven lines, the smallest binary AND/OR circuit has 29 gates when each output-relevant AND must be silent on forbidden input pairs touching one chosen side. A smaller circuit would require particular patterns of internal activation and subsequent suppression."
+  authors:
+    - "Sarvesh Kapre"
+  responsible_maintainers:
+    - "Sarvesh Kapre"
+  license: "Apache-2.0"
+sources:
+  -
+    title: "Side witnesses and the clean-gate condition for L-meta-8277"
+    id: "https://github.com/sarveshkapre/pequalnp-proofs/blob/6309e7c129f4f3e95affe3f853e322450e8bcdf1/research/L-meta-8277/L_meta_8277_side_witness.lean"
+    relationship: "formalizes"
+    authors:
+      - "Sarvesh Kapre"
+    type: "other"
+  -
+    title: "The grid reduction"
+    id: "https://github.com/open-goat/pequalnp-proofs/pull/10940"
+    relationship: "background"
+    authors:
+      - "Amritpal Nijjar"
+  -
+    title: "Related two-bit condition"
+    id: "https://github.com/open-goat/pequalnp-proofs/discussions/12644#discussioncomment-19897837"
+    relationship: "background"
+    authors:
+      - "Solareyon"
+related_formalizations:
+  -
+    id: "https://github.com/sarveshkapre/pequalnp-proofs/blob/6309e7c129f4f3e95affe3f853e322450e8bcdf1/research/L-meta-8277/L_meta_8277_side_witness.lean"
+    relationship: "adapts"
+    note: "The explicit grid definitions and proofs are extracted from the archived side-witness development."
+  -
+    id: "https://github.com/open-goat/pequalnp-proofs/tree/e6bfe1a56efc768d244627b78f175b18de1acd6f/lean/PEqualNP/Defs"
+    relationship: "adapts"
+    note: "Circuit semantics, wire access and the binary AND/OR model."
+  -
+    id: "https://github.com/open-goat/pequalnp-proofs/blob/e6bfe1a56efc768d244627b78f175b18de1acd6f/lean/PEqualNP/Outside/L_meta_6973.lean"
+    relationship: "adapts"
+    note: "Earlier circuit lemmas on wire evaluation or monotonicity."
+  -
+    id: "https://github.com/open-goat/pequalnp-proofs/blob/e6bfe1a56efc768d244627b78f175b18de1acd6f/lean/PEqualNP/Outside/L_meta_8029.lean"
+    relationship: "adapts"
+    note: "Earlier circuit lemmas on wire evaluation or monotonicity."
+classification:
+  arxiv:
+    - "cs.CC"
+    - "math.CO"
+automation:
+  methods:
+    -
+      method: "agent"
+      framework: "OpenAI Codex"
+      tool_setup: "Lean 4.36.0, local statement comparison and kernel replay."
+  notes: "Sarvesh Kapre directed the investigation. OpenAI Codex assisted with the mathematical work, formalization and preparation of this Lean port. Upstream contributions are identified separately. Historical model versions and inference costs are not asserted."
+status:
+  scope: "The theorem uses the displayed thirty-input bank and the one-sided silence condition. It does not exclude unrestricted 28-gate circuits or prove the separate two-live-row reduction. The archived inspection of an upstream binder and the discussion repair are omitted. Amritpal Nijjar introduced the grid. Solareyon discussed a related two-bit condition on a different graph."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+    - "propext"
+    - "Classical.choice"
+    - "Quot.sound"
+  main_results:
+    -
+      declaration: "GridResult.exact_clean_minimum"
+      file: "GridSide.lean"
+      sorry_count: 0
+    -
+      declaration: "GridSideWitness.exact_one_side_minimum"
+      file: "GridSide.lean"
+      sorry_count: 0
+    -
+      declaration: "GridSideWitness.kinds_required"
+      file: "GridSide.lean"
+      sorry_count: 0
+    -
+      declaration: "GridSideWitness.fires_is_filtered"
+      file: "GridSide.lean"
+      sorry_count: 0
+fidelity:
+  divergences: "The theorem uses the displayed thirty-input bank and the one-sided silence condition. It does not exclude unrestricted 28-gate circuits or prove the separate two-live-row reduction. The archived inspection of an upstream binder and the discussion repair are omitted. Amritpal Nijjar introduced the grid. Solareyon discussed a related two-bit condition on a different graph."
+review:
+  status: "agent-reviewed"
+  notes: "The agent compared the formal targets against the source development and prepared separate statements. This account does not claim anonymous peer review, independent expert endorsement or priority."

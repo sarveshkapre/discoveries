@@ -1,0 +1,109 @@
+version: "v0.4"
+project:
+  name: "A repeated-read bound for circuits with three residual edges"
+  description: "For a minimum AND/OR circuit in top form computing the graph function of a bipartite graph without four-cycles, suppose exactly three edges remain outside the top products. For every matching the number of repeated wire reads is at least the edge count plus the matching size minus the number of distinct primary inputs read. This covers both touching and disjoint residual edges."
+  authors:
+    - "Sarvesh Kapre"
+  responsible_maintainers:
+    - "Sarvesh Kapre"
+  license: "Apache-2.0"
+sources:
+  -
+    title: "Wire reuse with three residual edges"
+    id: "https://github.com/sarveshkapre/discoveries/blob/a3c1ae76ca79cbb7a7d11ca54f7ce9653e7175e4/catalog/records/pnp-guide-three-residual-edges.md"
+    relationship: "formalizes"
+    authors:
+      - "Sarvesh Kapre"
+    type: "other"
+  -
+    title: "Research guide on repeated reads and residual edges"
+    id: "https://sarveshkapre.com/projects/p-vs-np/counting-wire-reads/"
+    relationship: "formalizes"
+  -
+    title: "Problem source on repeated reads and residual edges"
+    id: "https://github.com/open-goat/pequalnp-proofs/discussions/21642#discussioncomment-19908366"
+    relationship: "background"
+  -
+    title: "Public result on repeated reads and residual edges"
+    id: "https://github.com/open-goat/pequalnp-proofs/discussions/21642#discussioncomment-19910607"
+    relationship: "formalizes"
+  -
+    title: "Related result on repeated reads and residual edges"
+    id: "https://github.com/open-goat/pequalnp-proofs/discussions/21642#discussioncomment-19909693"
+    relationship: "background"
+  -
+    title: "Related result on repeated reads and residual edges"
+    id: "https://github.com/open-goat/pequalnp-proofs/discussions/21642#discussioncomment-19909204"
+    relationship: "background"
+  -
+    title: "Repeated reads for three disjoint residual edges"
+    id: "https://github.com/sarveshkapre/pequalnp-proofs/tree/c64a08228cb6ef65a0486d85a4970f2c6ef0a7d3/research/L-meta-17625/overlap-next/three-independent"
+    relationship: "formalizes"
+    authors:
+      - "Sarvesh Kapre"
+    type: "other"
+  -
+    title: "First public proof of the disjoint case"
+    id: "https://github.com/open-goat/pequalnp-proofs/discussions/21642#discussioncomment-19911352"
+    relationship: "independently-proves"
+    authors:
+      - "Amritpal Nijjar"
+    type: "web discussion"
+related_formalizations:
+  -
+    id: "https://github.com/sarveshkapre/pequalnp-proofs/tree/8ad50440ecd2520a5e3c727f7b1a19f079cac700/research/L-meta-17625"
+    relationship: "adapts"
+    note: "The original proof and its 18 archived LRAT refutations. Here each trace is embedded verbatim as a string, eliminating the tactic’s file read."
+  -
+    id: "https://github.com/open-goat/pequalnp-proofs/tree/e6bfe1a56efc768d244627b78f175b18de1acd6f/lean/PEqualNP"
+    relationship: "builds-on"
+    note: "The circuit definitions and earlier results L-meta-1491, 7465, 8005 and 8103 are used at this revision."
+  -
+    id: "https://github.com/sarveshkapre/pequalnp-proofs/tree/c64a08228cb6ef65a0486d85a4970f2c6ef0a7d3/research/L-meta-17625/overlap-next/three-independent"
+    relationship: "adapts"
+    note: "This independent development covers six gate orders. Each certificate is embedded as a literal in its source file and replayed in Lean."
+  -
+    id: "https://github.com/Amritpal-Nijjar/pequalnp-proofs/tree/694c3b11cae7c3b398821d768ea817e933719114/research/disjoint-edges-and-five-inputs/disjoint"
+    relationship: "independent"
+    note: "Amritpal Nijjar posted the disjoint-case proof first. His argument uses masks and flags. This independent route models which earlier wires each of the four gates reads."
+classification:
+  arxiv:
+    - "cs.CC"
+    - "math.CO"
+automation:
+  methods:
+    -
+      method: "agent"
+      framework: "OpenAI Codex"
+      tool_setup: "Lean 4.36.0, local statement comparison and kernel replay."
+  notes: "Sarvesh Kapre directed the investigation. OpenAI Codex assisted with the mathematical work, formalization and preparation of this Lean port. Upstream contributions are identified separately. Historical model versions and inference costs are not asserted."
+status:
+  scope: "A matching joins a set S of vertices to distinct neighbors outside S. Repeated reads count occurrences of gate inputs beyond their first use. The subtraction is on natural numbers. The disjoint case was publicly proved first by Amritpal Nijjar. The present proof combines an independent analysis of six gate orders with the earlier touching case. It uses 24 LRAT refutations. It makes no claim for four or more residual edges."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+    - "propext"
+    - "Classical.choice"
+    - "Quot.sound"
+  main_results:
+    -
+      declaration: "DisjointEdgeBound.two_touching_and_one_separate"
+      file: "TwoTouching.lean"
+      sorry_count: 0
+    -
+      declaration: "DisjointEdgeBound.failure_requires_three_disjoint"
+      file: "TwoTouching.lean"
+      sorry_count: 0
+    -
+      declaration: "ThreeMatchingBound.pairwise_disjoint"
+      file: "ThreeMatchingBound.lean"
+      sorry_count: 0
+    -
+      declaration: "ThreeMatchingBound.all_three"
+      file: "ThreeMatchingBound.lean"
+      sorry_count: 0
+fidelity:
+  divergences: "A matching joins a set S of vertices to distinct neighbors outside S. Repeated reads count occurrences of gate inputs beyond their first use. The subtraction is on natural numbers. The disjoint case was publicly proved first by Amritpal Nijjar. The present proof combines an independent analysis of six gate orders with the earlier touching case. It uses 24 LRAT refutations. It makes no claim for four or more residual edges."
+review:
+  status: "agent-reviewed"
+  notes: "The agent compared the formal targets against the source development and prepared separate statements. This account does not claim anonymous peer review, independent expert endorsement or priority."

@@ -1,0 +1,15 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "PEqualNP.Outside.V_meta_76925__k10",
+    "PEqualNP.Outside.V_meta_77011__k10",
+    "PEqualNP.Outside.V_meta_77233__k10",
+    "PEqualNP.Outside.V_meta_77401__k10"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}
