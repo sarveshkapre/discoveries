@@ -19,3 +19,4 @@ Discrete mathematics · 2026-11-29 · Proof submission
 - [Source paper](<https://eprint.iacr.org/2025/1722>)
 - [Research note](<https://github.com/sarveshkapre/crypto-conjura.github.io/blob/c44bfa2a21c972ae9fae21854aed82b8cbd4687d/c/0074/pdf/proof.pdf>)
 - [Lean proofs and paper](<https://github.com/sarveshkapre/discoveries/tree/main/solves/line-fitting-mod-prime>)
+- [Archived proof supplement v1.0.0](<https://doi.org/10.5281/zenodo.25657439>)

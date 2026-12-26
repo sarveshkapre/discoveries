@@ -2,6 +2,8 @@
 
 Sarvesh Kapre proves that exact equality on 32 symbols requires at least 93 terms in the two-block riffle model over every field. Whether 93 suffice is open. The [paper](paper.pdf) and its [TeX source](paper.tex) present the argument first posted in the [November 2026 archive](https://github.com/sarveshkapre/pequalnp-proofs/tree/09f14ae39e894fbee892775dd9399b19c12df1f5/notes/riffle-rank-lower-bound).
 
+Archived software DOI [10.5281/zenodo.25657396](https://doi.org/10.5281/zenodo.25657396) · [Download the proof ZIP](https://zenodo.org/records/25657396/files/riffle-rank-lower-bound.zip?download=1)
+
 ## Reproduce the result
 
 From this directory, run the exact integer checks with Python 3 and its standard library.

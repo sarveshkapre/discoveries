@@ -2,6 +2,8 @@
 
 Paper · Palomar registration
 
+Archived software DOI [10.5281/zenodo.25657190](https://doi.org/10.5281/zenodo.25657190) · [Download the proof ZIP](https://zenodo.org/records/25657190/files/eight-positive-roots.zip?download=1)
+
 ## Eight positive roots for a shifted product of trinomials
 
 **Question.** Can a nonzero polynomial 1 + fg have nine distinct positive roots when each factor has at most three terms?

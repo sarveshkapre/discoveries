@@ -6,6 +6,8 @@ For every field of characteristic zero and every fixed \(\varepsilon>0\), an exa
 
 [Read the two-page paper](paper.pdf) · [LaTeX source](paper.tex)
 
+Archived software DOI [10.5281/zenodo.25657388](https://doi.org/10.5281/zenodo.25657388) · [Download the proof ZIP](https://zenodo.org/records/25657388/files/riffle-rank-interpolation.zip?download=1)
+
 ## Reproduce the result
 
 Run these commands from this directory with Lean’s elan toolchain manager, a C toolchain and Python 3.

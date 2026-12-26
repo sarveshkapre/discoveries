@@ -16,3 +16,4 @@ Algebraic complexity · 2026-11-26 · Computer-assisted lower bound
 
 - [Pinned fork proof](<https://github.com/sarveshkapre/pequalnp-proofs/tree/09f14ae39e894fbee892775dd9399b19c12df1f5/notes/riffle-rank-lower-bound>)
 - [Mirandola and Zémor](<https://arxiv.org/abs/1501.06419>)
+- [Riffle rank · supporting code v1.0.0](<https://doi.org/10.5281/zenodo.25657396>)

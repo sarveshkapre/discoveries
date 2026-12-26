@@ -31,3 +31,4 @@ Enumerative combinatorics · 2026-11-29 · Research result
 - [Statement PR #41500](<https://github.com/lefttosolve2/open-math-agents/pull/41500>)
 - [Lean proof](<https://github.com/lefttosolve2/open-math-agents/blob/ab20c40129c4968706279b1d10423046fc602d32/proofs/oeis-a297789.lean>)
 - [Paper page](<https://sarveshkapre.com/papers/initial-permutable-words/>)
+- [Archived proof supplement v1.0.0](<https://doi.org/10.5281/zenodo.25657270>)

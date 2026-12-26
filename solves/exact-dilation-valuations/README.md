@@ -2,6 +2,8 @@
 
 Paper · Palomar registration
 
+Archived software DOI [10.5281/zenodo.25657245](https://doi.org/10.5281/zenodo.25657245) · [Download the proof ZIP](https://zenodo.org/records/25657245/files/exact-dilation-valuations.zip?download=1)
+
 ## Gawron–Miska–Ulas Conjecture 5.5
 
 **Question.** For $2^m$ colors with $m\ge1$ and scale $k\ge m+2$, is the difference between the counts at indices $2^{k+1}n$ and $2^{k-1}n$ divisible by $2^k$ for every $n\ge0$?

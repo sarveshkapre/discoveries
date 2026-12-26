@@ -2,6 +2,8 @@
 
 Paper · Palomar registration
 
+Archived software DOI [10.5281/zenodo.25656976](https://doi.org/10.5281/zenodo.25656976) · [Download the proof ZIP](https://zenodo.org/records/25656976/files/colored-partition-valuations.zip?download=1)
+
 ## Ulas–Żmija Conjecture 6.6
 
 **Question.** Which positive color counts make the valuations of four-ary partition counts unbounded?
