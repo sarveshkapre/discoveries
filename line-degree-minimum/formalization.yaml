@@ -1,0 +1,67 @@
+version: "v0.4"
+project:
+  name: "A restricted circuit minimum for punctured plane incidence"
+  description: "A two-output monotone circuit on twelve points and thirteen lines needs exactly 62 gates when the line-degree at both designated wires is at most one. The main output detects a selected incidence. When that output is false, the second must report whether any of four distinguished lines is selected."
+  authors:
+    - "Sarvesh Kapre"
+  responsible_maintainers:
+    - "Sarvesh Kapre"
+  license: "Apache-2.0"
+sources:
+  -
+    title: "A restricted circuit minimum for punctured plane incidence"
+    id: "https://github.com/sarveshkapre/discoveries/blob/a3c1ae76ca79cbb7a7d11ca54f7ce9653e7175e4/catalog/records/pnp-guide-restricted-point-line.md"
+    relationship: "formalizes"
+    authors:
+      - "Sarvesh Kapre"
+    type: "other"
+  -
+    title: "Research guide for A restricted circuit minimum for punctured plane incidence"
+    id: "https://sarveshkapre.com/projects/p-vs-np/one-missed-input/"
+    relationship: "formalizes"
+  -
+    title: "Original problem for A restricted circuit minimum for punctured plane incidence"
+    id: "https://pequalnp.com/desk/row?gap=L-meta-2216"
+    relationship: "background"
+  -
+    title: "Public result for A restricted circuit minimum for punctured plane incidence"
+    id: "https://github.com/open-goat/pequalnp-proofs/discussions/21642#discussioncomment-19905587"
+    relationship: "formalizes"
+related_formalizations:
+  -
+    id: "https://github.com/sarveshkapre/pequalnp-proofs/blob/7334cc4b8c855bd7974c231dfee77b166850b7d6/research/L-meta-2216/L_meta_2216_partial.lean"
+    relationship: "adapts"
+    note: "The original development at its public commit. This port includes the local imports used by the proofs, introduces Lean module headers and extracts independent theorem statements."
+  -
+    id: "https://github.com/sarveshkapre/pequalnp-proofs/blob/7334cc4b8c855bd7974c231dfee77b166850b7d6/lean/PEqualNP/Outside/L_meta_2420.lean"
+    relationship: "builds-on"
+    note: "Upstream full-plane lower bound, used in the reduction and included in the proof tree. The reattachment follows the earlier R_meta_650_517 and L_meta_2217 arguments."
+classification:
+  arxiv:
+    - "cs.CC"
+    - "math.CO"
+automation:
+  methods:
+    -
+      method: "agent"
+      framework: "OpenAI Codex"
+      tool_setup: "Lean 4.36.0, local statement comparison and kernel replay."
+  notes: "Sarvesh Kapre directed the investigation. OpenAI Codex assisted with the mathematical work, formalization and preparation of this Lean port. Upstream contributions are identified separately. Historical model versions and inference costs are not asserted."
+status:
+  scope: "The lower bound uses the credited full-plane result and two-gate reattachment. It applies only to the stated degree restriction. A general 61-gate circuit is outside this claim."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+    - "propext"
+    - "Classical.choice"
+    - "Quot.sound"
+  main_results:
+    -
+      declaration: "PuncturedPlane.exact_linear_minimum"
+      file: "L_meta_2216_partial.lean"
+      sorry_count: 0
+fidelity:
+  divergences: "The lower bound uses the credited full-plane result and two-gate reattachment. It applies only to the stated degree restriction. A general 61-gate circuit is outside this claim."
+review:
+  status: "agent-reviewed"
+  notes: "The agent compared the formal targets against the source development and prepared separate statements. This account does not claim anonymous peer review, independent expert endorsement or priority."
