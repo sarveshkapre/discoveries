@@ -17,3 +17,5 @@ Spectral graph theory · 2026-12-26 · Research result
 - [Bencs, van Dijk and Guo, Open Problem 6.3](<https://arxiv.org/abs/2610.17078v1>)
 - [Author preprint](<https://github.com/sarveshkapre/discoveries/blob/main/solves/sustainable-trees/paper.pdf>)
 - [Proof and verification files](<https://github.com/sarveshkapre/discoveries/tree/main/solves/sustainable-trees>)
+- [Paper and references](<https://sarveshkapre.com/papers/sustainable-trees/>)
+- [alphaXiv AI Track](<https://www.alphaxiv.org/abs/2612.attachment-vertex-sustainable-trees>)

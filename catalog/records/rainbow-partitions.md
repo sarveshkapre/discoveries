@@ -17,3 +17,5 @@ Extremal combinatorics · 2026-12-26 · Research result
 - [Janjić, Kamčev and Tukara, Question 6.1](<https://arxiv.org/abs/2612.30376v1>)
 - [Author preprint](<https://github.com/sarveshkapre/discoveries/blob/main/solves/rainbow-partitions/paper.pdf>)
 - [Proof and verification files](<https://github.com/sarveshkapre/discoveries/tree/main/solves/rainbow-partitions>)
+- [Paper and references](<https://sarveshkapre.com/papers/rainbow-partitions/>)
+- [alphaXiv AI Track](<https://www.alphaxiv.org/abs/2612.exact-anti-ramsey-set-partitions>)

@@ -17,3 +17,5 @@ Probability and partitions · 2026-12-26 · Research result
 - [Jovovic, OEIS A403226](<https://oeis.org/A403226>)
 - [Author preprint](<https://github.com/sarveshkapre/discoveries/blob/main/solves/distinct-multiplicities/paper.pdf>)
 - [Proof and verification files](<https://github.com/sarveshkapre/discoveries/tree/main/solves/distinct-multiplicities>)
+- [Paper and references](<https://sarveshkapre.com/papers/distinct-multiplicities/>)
+- [alphaXiv AI Track](<https://www.alphaxiv.org/abs/2612.distinct-multiplicities-random-partitions>)

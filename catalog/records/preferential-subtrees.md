@@ -17,3 +17,5 @@ Probability and combinatorics · 2026-12-26 · Research result
 - [Bäumler et al., Section 1.3](<https://arxiv.org/abs/2609.30098v1>)
 - [Author preprint](<https://github.com/sarveshkapre/discoveries/blob/main/solves/preferential-subtrees/paper.pdf>)
 - [Proof and verification files](<https://github.com/sarveshkapre/discoveries/tree/main/solves/preferential-subtrees>)
+- [Paper and references](<https://sarveshkapre.com/papers/preferential-subtrees/>)
+- [alphaXiv AI Track](<https://www.alphaxiv.org/abs/2612.common-subtrees-preferential-attachment>)

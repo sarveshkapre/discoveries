@@ -22,10 +22,19 @@
       {
         "label": "Proof and verification files",
         "url": "https://github.com/sarveshkapre/discoveries/tree/main/solves/distinct-multiplicities"
+      },
+      {
+        "label": "Paper and references",
+        "url": "https://sarveshkapre.com/papers/distinct-multiplicities/"
+      },
+      {
+        "label": "alphaXiv AI Track",
+        "url": "https://www.alphaxiv.org/abs/2612.distinct-multiplicities-random-partitions"
       }
     ],
     "prs": [],
-    "reviewNote": "Author preprint. The paper proves two uniform point estimates, the requested far-right asymptotic and the limiting law for the count of ones under this constraint. The shift and exceptional cases of Lemma 2 have Lean proofs in multiplicity coordinates. The analytic estimates are conventional mathematics. The earlier weak limit is attributed to Part III of the ProveIt report."
+    "reviewNote": "Author preprint. The paper proves two uniform point estimates, the requested far-right asymptotic and the limiting law for the count of ones under this constraint. The shift and exceptional cases of Lemma 2 have Lean proofs in multiplicity coordinates. The analytic estimates are conventional mathematics. The earlier weak limit is attributed to Part III of the ProveIt report.",
+    "paperSlug": "distinct-multiplicities"
   },
   {
     "id": "rainbow-partitions",
@@ -50,10 +59,19 @@
       {
         "label": "Proof and verification files",
         "url": "https://github.com/sarveshkapre/discoveries/tree/main/solves/rainbow-partitions"
+      },
+      {
+        "label": "Paper and references",
+        "url": "https://sarveshkapre.com/papers/rainbow-partitions/"
+      },
+      {
+        "label": "alphaXiv AI Track",
+        "url": "https://www.alphaxiv.org/abs/2612.exact-anti-ramsey-set-partitions"
       }
     ],
     "prs": [],
-    "reviewNote": "Author preprint. A proposed complete solution of Janjić, Kamčev and Tukara, Question 6.1, and classification for r at least eight. Orders through seven are earlier results. The two Lean modules verify the representative charge from the stated rules and the small arithmetic checks at nine and eleven. The rest is a conventional proof, with reproducible exact integer and rational checks. No claim of first priority or peer review."
+    "reviewNote": "Author preprint. A proposed complete solution of Janjić, Kamčev and Tukara, Question 6.1, and classification for r at least eight. Orders through seven are earlier results. The two Lean modules verify the representative charge from the stated rules and the small arithmetic checks at nine and eleven. The rest is a conventional proof, with reproducible exact integer and rational checks. No claim of first priority or peer review.",
+    "paperSlug": "rainbow-partitions"
   },
   {
     "id": "sustainable-trees",
@@ -78,10 +96,19 @@
       {
         "label": "Proof and verification files",
         "url": "https://github.com/sarveshkapre/discoveries/tree/main/solves/sustainable-trees"
+      },
+      {
+        "label": "Paper and references",
+        "url": "https://sarveshkapre.com/papers/sustainable-trees/"
+      },
+      {
+        "label": "alphaXiv AI Track",
+        "url": "https://www.alphaxiv.org/abs/2612.attachment-vertex-sustainable-trees"
       }
     ],
     "prs": [],
-    "reviewNote": "Author preprint. Candidate solution of Open Problem 6.3 from Bencs, van Dijk and Guo, arXiv:2610.17078v1. The earlier Omega Institute public working notes (trureturing issue 20211) give the leaf bijection and positive lower limit. The manuscript proves a common attachment result for all finite connected graphs, the exact limiting fraction and a geometric limit for the number of deletions. Lean checks the block algebra, the integer comparison for walk counts, and the first-return recovery step. It does not verify the complete spectral or counting argument. No claim of peer review or priority."
+    "reviewNote": "Author preprint. Candidate solution of Open Problem 6.3 from Bencs, van Dijk and Guo, arXiv:2610.17078v1. The earlier Omega Institute public working notes (trureturing issue 20211) give the leaf bijection and positive lower limit. The manuscript proves a common attachment result for all finite connected graphs, the exact limiting fraction and a geometric limit for the number of deletions. Lean checks the block algebra, the integer comparison for walk counts, and the first-return recovery step. It does not verify the complete spectral or counting argument. No claim of peer review or priority.",
+    "paperSlug": "sustainable-trees"
   },
   {
     "id": "shifted-census",
@@ -106,10 +133,19 @@
       {
         "label": "Proof and verification files",
         "url": "https://github.com/sarveshkapre/discoveries/tree/main/solves/shifted-census"
+      },
+      {
+        "label": "Paper and references",
+        "url": "https://sarveshkapre.com/papers/shifted-census/"
+      },
+      {
+        "label": "alphaXiv AI Track",
+        "url": "https://www.alphaxiv.org/abs/2612.shifted-young-diagram-rank-census"
       }
     ],
     "prs": [],
-    "reviewNote": "Author preprint. Candidate solution to the shape interpretation of the second assertion of Worley Problem 2. The same project answers both depth questions of Walker and Ahmed, Remark 7.1. Credit for tree rigidity belongs to the earlier papers. Two fillings of a fixed diagram cannot be distinguished. There is no claim here for ordinary Young tableaux.\n\nTheorem 1 is Shift.shifted_census (ShiftMain.lean), with the full row distribution in Shift.row_census. Theorem 2 and the uniform bounds use Shift.linear_depth, Shift.sibling_bound, Shift.long_siblings, Shift.first_difference, Shift.sharp_example and Shift.every_size. Shift.three_counts is the three-rank formula. The secondary growth-rate estimate of Proposition 8 has a written proof only. See Sections 1 and 8 for the conventions, scope and earlier work. No claim of peer review or priority."
+    "reviewNote": "Author preprint. Candidate solution to the shape interpretation of the second assertion of Worley Problem 2. The same project answers both depth questions of Walker and Ahmed, Remark 7.1. Credit for tree rigidity belongs to the earlier papers. Two fillings of a fixed diagram cannot be distinguished. There is no claim here for ordinary Young tableaux.\n\nTheorem 1 is Shift.shifted_census (ShiftMain.lean), with the full row distribution in Shift.row_census. Theorem 2 and the uniform bounds use Shift.linear_depth, Shift.sibling_bound, Shift.long_siblings, Shift.first_difference, Shift.sharp_example and Shift.every_size. Shift.three_counts is the three-rank formula. The secondary growth-rate estimate of Proposition 8 has a written proof only. See Sections 1 and 8 for the conventions, scope and earlier work. No claim of peer review or priority.",
+    "paperSlug": "shifted-census"
   },
   {
     "id": "preferential-subtrees",
@@ -134,10 +170,19 @@
       {
         "label": "Proof and verification files",
         "url": "https://github.com/sarveshkapre/discoveries/tree/main/solves/preferential-subtrees"
+      },
+      {
+        "label": "Paper and references",
+        "url": "https://sarveshkapre.com/papers/preferential-subtrees/"
+      },
+      {
+        "label": "alphaXiv AI Track",
+        "url": "https://www.alphaxiv.org/abs/2612.common-subtrees-preferential-attachment"
       }
     ],
     "prs": [],
-    "reviewNote": "Author preprint. A proposed negative answer to the ordinary preferential attachment question of Bäumler et al., §1.3, third bullet. PA.polynomial_gap in PAMain.lean proves Theorem 1 for degree attachment against any fixed comparison tree of the same order. The planted tree and edge laws are finite recursions. PAGraph.lean specifies the unrooted matching model. See the final section for the correspondence with ordinary graphs. The remaining cases of Theorem 1 and all of Theorem 2 have written proofs only. The earlier disproof for uniform attachment and the canonical matching and Galton–Watson precedents are credited in the paper."
+    "reviewNote": "Author preprint. A proposed negative answer to the ordinary preferential attachment question of Bäumler et al., §1.3, third bullet. PA.polynomial_gap in PAMain.lean proves Theorem 1 for degree attachment against any fixed comparison tree of the same order. The planted tree and edge laws are finite recursions. PAGraph.lean specifies the unrooted matching model. See the final section for the correspondence with ordinary graphs. The remaining cases of Theorem 1 and all of Theorem 2 have written proofs only. The earlier disproof for uniform attachment and the canonical matching and Galton–Watson precedents are credited in the paper.",
+    "paperSlug": "preferential-subtrees"
   },
   {
     "id": "regular-polygons",

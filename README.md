@@ -170,7 +170,7 @@ Our [joint papers and verification notes](collaborations/README.md) include resu
 <td width="50%" valign="top">
 <a href="solves/distinct-multiplicities/paper.pdf"><img src="solves/distinct-multiplicities/preview.png" alt="First page of A local law for the sum of distinct multiplicities in a random partition" width="480"></a>
 <p><strong><a href="solves/distinct-multiplicities/paper.pdf">A local law for the sum of distinct multiplicities in a random partition</a></strong><br>
-Author preprint · <a href="solves/distinct-multiplicities/README.md">Evidence and scope</a></p>
+Author preprint · <a href="solves/distinct-multiplicities/README.md">Evidence and scope</a> · <a href="https://www.alphaxiv.org/abs/2612.distinct-multiplicities-random-partitions">alphaXiv AI Track</a></p>
 </td>
 <td width="50%" valign="top">
 <p><strong><a href="catalog/records/distinct-multiplicities.md">A local law for distinct multiplicities</a></strong></p>
@@ -182,7 +182,7 @@ Author preprint · <a href="solves/distinct-multiplicities/README.md">Evidence a
 <td width="50%" valign="top">
 <a href="solves/rainbow-partitions/paper.pdf"><img src="solves/rainbow-partitions/preview.png" alt="First page of The exact anti-Ramsey number for set partitions" width="480"></a>
 <p><strong><a href="solves/rainbow-partitions/paper.pdf">The exact anti-Ramsey number for set partitions</a></strong><br>
-Author preprint · <a href="solves/rainbow-partitions/README.md">Evidence and scope</a></p>
+Author preprint · <a href="solves/rainbow-partitions/README.md">Evidence and scope</a> · <a href="https://www.alphaxiv.org/abs/2612.exact-anti-ramsey-set-partitions">alphaXiv AI Track</a></p>
 </td>
 <td width="50%" valign="top">
 <p><strong><a href="catalog/records/rainbow-partitions.md">Colouring set partitions without a rainbow</a></strong></p>
@@ -194,7 +194,7 @@ Author preprint · <a href="solves/rainbow-partitions/README.md">Evidence and sc
 <td width="50%" valign="top">
 <a href="solves/sustainable-trees/paper.pdf"><img src="solves/sustainable-trees/preview.png" alt="First page of A common attachment vertex and the limiting proportion of sustainable trees" width="480"></a>
 <p><strong><a href="solves/sustainable-trees/paper.pdf">A common attachment vertex and the limiting proportion of sustainable trees</a></strong><br>
-Author preprint · <a href="solves/sustainable-trees/README.md">Evidence and scope</a></p>
+Author preprint · <a href="solves/sustainable-trees/README.md">Evidence and scope</a> · <a href="https://www.alphaxiv.org/abs/2612.attachment-vertex-sustainable-trees">alphaXiv AI Track</a></p>
 </td>
 <td width="50%" valign="top">
 <p><strong><a href="catalog/records/sustainable-trees.md">One best vertex for every attachment</a></strong></p>
@@ -206,7 +206,7 @@ Author preprint · <a href="solves/sustainable-trees/README.md">Evidence and sco
 <td width="50%" valign="top">
 <a href="solves/shifted-census/paper.pdf"><img src="solves/shifted-census/preview.png" alt="First page of Recovering a shifted Young diagram from its rank census" width="480"></a>
 <p><strong><a href="solves/shifted-census/paper.pdf">Recovering a shifted Young diagram from its rank census</a></strong><br>
-Author preprint · <a href="solves/shifted-census/README.md">Evidence and scope</a></p>
+Author preprint · <a href="solves/shifted-census/README.md">Evidence and scope</a> · <a href="https://www.alphaxiv.org/abs/2612.shifted-young-diagram-rank-census">alphaXiv AI Track</a></p>
 </td>
 <td width="50%" valign="top">
 <p><strong><a href="catalog/records/shifted-census.md">How much do extension counts remember?</a></strong></p>
@@ -218,7 +218,7 @@ Author preprint · <a href="solves/shifted-census/README.md">Evidence and scope<
 <td width="50%" valign="top">
 <a href="solves/preferential-subtrees/paper.pdf"><img src="solves/preferential-subtrees/preview.png" alt="First page of Common subtrees of preferential attachment trees" width="480"></a>
 <p><strong><a href="solves/preferential-subtrees/paper.pdf">Common subtrees of preferential attachment trees</a></strong><br>
-Author preprint · <a href="solves/preferential-subtrees/README.md">Evidence and scope</a></p>
+Author preprint · <a href="solves/preferential-subtrees/README.md">Evidence and scope</a> · <a href="https://www.alphaxiv.org/abs/2612.common-subtrees-preferential-attachment">alphaXiv AI Track</a></p>
 </td>
 <td width="50%" valign="top">
 <p><strong><a href="catalog/records/preferential-subtrees.md">How much of two growing trees can match?</a></strong></p>

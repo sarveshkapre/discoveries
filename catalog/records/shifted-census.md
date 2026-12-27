@@ -19,3 +19,5 @@ Theorem 1 is Shift.shifted_census (ShiftMain.lean), with the full row distributi
 - [Worley, Problem 2](<https://arxiv.org/abs/2509.25446v3>)
 - [Author preprint](<https://github.com/sarveshkapre/discoveries/blob/main/solves/shifted-census/paper.pdf>)
 - [Proof and verification files](<https://github.com/sarveshkapre/discoveries/tree/main/solves/shifted-census>)
+- [Paper and references](<https://sarveshkapre.com/papers/shifted-census/>)
+- [alphaXiv AI Track](<https://www.alphaxiv.org/abs/2612.shifted-young-diagram-rank-census>)
