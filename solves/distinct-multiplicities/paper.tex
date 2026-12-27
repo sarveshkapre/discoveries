@@ -1,0 +1,295 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=1.08in,top=1.02in,bottom=1.08in,headheight=15pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,fancyhdr,xcolor}
+\definecolor{ink}{HTML}{183E54}
+\usepackage[colorlinks=true,urlcolor=ink,linkcolor=ink,citecolor=ink]{hyperref}
+\hypersetup{pdfauthor={Sarvesh Kapre},pdftitle={A local law for the sum of distinct multiplicities in a random partition}}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\color{ink}Distinct multiplicities}
+\fancyhead[R]{\small\color{ink}Random partitions}
+\fancyfoot[L]{\footnotesize\color{ink}PREPRINT 1 \quad 26 December 2026}
+\fancyfoot[R]{\small\thepage}
+\renewcommand{\headrulewidth}{0.3pt}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{prop}[theorem]{Proposition}
+\newtheorem{cor}[theorem]{Corollary}
+\newcommand{\fl}[1]{\left\lfloor #1\right\rfloor}
+\newcommand{\ceil}[1]{\left\lceil #1\right\rceil}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\R}{\mathbb R}
+\newcommand{\N}{\mathbb N}
+\newcommand{\doi}[1]{\href{https://doi.org/#1}{\textnormal{#1}}}
+\newcommand{\oeis}[1]{\href{https://oeis.org/A#1}{A#1}}
+\setlength{\parskip}{2pt}
+\widowpenalty=10000\clubpenalty=10000
+\setlength{\emergencystretch}{1.8em}
+\raggedbottom
+\begin{document}
+\thispagestyle{plain}
+\begin{center}
+{\small\color{ink} \MakeUppercase{Random partitions} \quad / \quad PREPRINT 1}\\[12pt]
+{\LARGE\bfseries A local law for the sum of distinct multiplicities\\[3pt]in a random partition}\\[11pt]
+{\large Sarvesh Kapre}\\[4pt]
+{\small 26 December 2026}
+\end{center}
+
+\newcommand{\E}{\mathbb E}
+\newcommand{\Prob}{\mathbb P}
+\newcommand{\ind}{\mathrm{1}}
+\newcommand{\vx}{\tfrac12\log(1/t)}
+\newcommand{\ggl}{\exp(-e^{-x})}
+\begin{abstract}
+The part sizes of a partition have multiplicities. Add each positive multiplicity once, however many sizes have it. We give a uniform local limit theorem for this sum. A second normalization follows the point probabilities far into the right tail, where the ordinary local limit loses relative precision. In particular, the number of partitions of $2n$ for which the sum is $n$ is asymptotic to
+\[
+ \frac{\sqrt{\pi}\, e^{3(1-\gamma)/2}}{4\cdot 2^{1/4}3^{3/4}}\,
+ n^{-5/4}\exp\bigl(\pi\sqrt{2n/3}\bigr),
+\]
+as conjectured by Jovovic. We also determine the conditional fluctuations of the number of ones. The proof removes the ones and shifts every other part down by one. Repeated multiplicities then change the size constraint by a concentrated random correction.
+\end{abstract}
+
+\section{Two scales for a point probability}
+In $5+5+3+3+1$ the multiplicities are $2,2,1$. Their distinct values sum to $3$. Write $B(N,m)$ for the number of partitions of $N$ giving the sum $m$, and $p(N)$ for the total number. The empty partition gives $0$.
+
+For positive $r$ put
+\[
+ t_r=\frac{\pi}{\sqrt{6r}},\qquad d=\frac32(\gamma-1),\qquad
+ x(t,m)=tm-\frac12\log(1/t)+d,
+\]
+where $\gamma$ is Euler's constant. Let $G(x)=\exp(-e^{-x})$ and $g(x)=e^{-x}G(x)$. Unless specified otherwise, $m$ runs over all nonnegative integers.
+\begin{theorem}\label{thm}
+As $N\to\infty$,
+\begin{equation}\label{usual}
+ \sup_m \left|\frac{B(N,m)}{t_Np(N)}-g(x(t_N,m))\right|\longrightarrow 0 .
+\end{equation}
+As $n\to\infty$,
+\begin{equation}\label{shift}
+ \sup_m\left|\frac{B(n+m,m)}{e^{-d}\sqrt{t_n}\,p(n)}
+                -G(x(t_n,m))\right|\longrightarrow 0 .
+\end{equation}
+\end{theorem}
+The second estimate gives a relative asymptotic whenever $x(t_n,m)$ is bounded below. In particular $B(n+m,m)\sim e^{-d}\sqrt{t_n}\,p(n)$ if $x(t_n,m)\to+\infty$. At $m=n$, the Hardy--Ramanujan formula \cite{hr} gives the equivalent in the abstract, the question in \oeis{403226} \cite{jov}. The exponential scale here is $p(n)$ even though we are counting partitions of $2n$.
+
+The distinction between a weak limit and this tail is substantial. The ProveIt report \cite{pv}, Part III, already proves a Gumbel limit with this centering. Its auxiliary local estimate is for a sum of part sizes. A related paper \cite{cai} studies the process of power sums near exponent $1/2$. Our concern is a single lattice value of the sum at exponent one. Even a uniform absolute error in \eqref{usual} could obscure the entire diagonal in Jovovic's question. The shift in \eqref{shift} keeps that diagonal visible. We prove the two estimates together.
+
+\section{Removing the ones}
+Remove the $y$ ones of a partition and subtract one from each surviving part. Denote the new partition by $\mu$, with multiplicities $M_j$ for sizes $j\ge1$. Write
+\[
+ S=\sum jM_j,\quad T=\sum M_j,\quad
+ V=\{0\}\cup\{M_j:j\ge1\},\quad L=\sum_{r\in V}r,
+ \qquad D=T-L,\quad A=S+D.
+\]
+The inverse operation adds one to each part of $\mu$ and appends $y$ ones. In our example $\mu=4+4+2+2$, so $S=12$, $T=4$, $L=2$ and $A=14$.
+\begin{lemma}\label{split}
+For $n,m\ge0$, a pair $(\mu,y)$ contributes to $B(n+m,m)$ precisely in one of the following disjoint ways.
+\begin{enumerate}
+\item $L<m$, $y=m-L\notin V$ and $A=n$.
+\item $L=m$, $y\in V$ and $A+y=n$.
+\end{enumerate}
+The second case is impossible if $m>n$. At $m=n$ it gives just the partition into twos.
+\end{lemma}
+\begin{proof}
+The size is $S+T+y$. The sum is $L+y$ in the first case and $L$ in the second. Since $A\ge S\ge T\ge L$, equality $A+y=L$ requires $y=0$ and $S=T$. All parts of $\mu$ are then ones, which gives the assertion including the empty partition.
+\end{proof}
+
+Put $q=e^{-t}$ for $t>0$ and $P(q)=\prod_{j\ge1}(1-q^j)^{-1}$. Use the independent geometric variables of the usual partition model \cite{fr},
+\[
+ \Prob(M_j=r)=(1-q^j)q^{jr},\qquad r=0,1,\dots .
+\]
+Thus $\mu$ has probability $q^S/P(q)$ and is almost surely finite. We will use two weights
+\begin{equation}\label{weights}
+ c_t=\vx+d,\qquad H=e^{c_t-tD},\qquad K=q^T/t .
+\end{equation}
+With $x=x(t,m)$ the identities
+\[
+ \frac{q^{m+D}}t=e^{-x}H,\qquad \frac{q^{T+y}}t=q^yK
+\]
+give the two normalizations. In particular, when $L<m$, $e^{-x}H=q^{m-L}K\le K$. This inequality will control very small $m$.
+
+\section{How much the repetitions cost}
+\begin{lemma}\label{loss}
+As $t\downarrow0$, $tD-c_t\to0$ in probability and $H\to1$ in $L^1$. Both $H$ and $K$ have bounded moments of every fixed positive integral order.
+\end{lemma}
+\begin{proof}
+For integer $a\ge1$, $\E q^{aT}=\prod_{j=1}^{a}(1-q^j)\le a!t^a$ by cancellation. This proves the bound for $K$.
+
+For $r\ge1$ write $N_r=\#\{j:M_j=r\}$ and
+\[
+ \mu_r=\E N_r=\frac1{e^{tr}-1}-\frac1{e^{t(r+1)}-1}
+ \le\frac1{tr(r+1)} .
+\]
+The bound follows by integrating $1/(4\sinh^2(u/2))\le u^{-2}$. Then
+\[
+ D=\sum_{r\ge1}r(N_r-1)_+,\qquad
+ \E (N_r-1)_+=\mu_r-\Prob(N_r>0)\le\frac12\mu_r^2 ,
+\]
+where the last inequality counts pairs of independent occurrences. Thus the contribution to $\E(tD)$ above $r=B/\sqrt t$ is $O(B^{-2})$ for fixed $B\ge1$. Up to this cutoff,
+$tr\mu_r=1/(r+1)+O(t^2r)$, by differentiating the regular part of $(e^u-1)^{-1}-u^{-1}$. The sum is $\log(B/\sqrt t)+\gamma-1+o(1)$.
+
+If $r\sqrt t\to s>0$, then $\mu_r\to s^{-2}$ and the largest probability of one occurrence is at most $1/(r+1)$, by maximizing $(1-z)z^r$. The independent product for no occurrences tends to $\exp(-1/s^2)$. Consequently
+\[
+ \sum_{r\le B/\sqrt t} tr\,\Prob(N_r>0)
+  \longrightarrow \int_0^B s(1-e^{-1/s^2})\,ds
+  =\log B+\frac{1-\gamma}2+o_{B\to\infty}(1).
+\]
+Indeed the integrands of the step sums are bounded near zero by $s+O(\sqrt t)$. Twice the integral equals
+$B^2(1-e^{-1/B^2})+\int_{1/B^2}^\infty e^{-u}\,du/u$ by parts. The constant follows from $\Gamma'(1)=-\gamma$ by one more integration by parts. Taking $t\downarrow0$ and then $B\to\infty$ yields $\E(tD)=c_t+o(1)$.
+
+For concentration put $R=\lfloor t^{-3/4}\rfloor$ and let $F$ be $tD$ restricted to $r\le R$. The omitted part is nonnegative with expectation $O(1/(tR^2))$. First use finitely many $M_j$ and reveal them in order. Changing the next coordinate from $0$ to $r$ changes $F$ by at most $tr\ind_{\{1\le r\le R\}}$, even with every other coordinate fixed. The same bound holds for the conditional mean as a function of this coordinate. Its centered martingale increment is therefore bounded in absolute value by $2tR$, with conditional variance at most
+\[
+ v_j=\sum_{r=1}^R t^2r^2\Prob(M_j=r),\qquad
+ \sum_j v_j=\sum_{r=1}^R t^2r^2\mu_r\le tR .
+\]
+Here we bounded the variance by the mean square distance from the value at zero. Taylor's formula for the exponential at each step gives, for any fixed real $a$,
+\[
+  \E \exp(a(F-\E F))\le \prod_j(1+C_a v_j)
+     \le \exp(C_a tR)
+\]
+for small $t$. Truncation can be removed by monotone convergence of means and Fatou's lemma. The variance bound also passes to the limit. It follows that $tD-c_t\to0$ in probability. Since $tD\ge F$ and $\E F=c_t+o(1)$, the same bound with $a<0$ gives bounded moments of $H$ and hence $L^1$ convergence.
+\end{proof}
+
+\section{A continuous limit and a lattice estimate}
+Write
+\[
+ b_t=\frac{\pi^2}{6t^2},\qquad \sigma^2=\frac{\pi^2}3,\qquad
+ \phi(z)=\frac{\exp(-z^2/(2\sigma^2))}{\sigma\sqrt{2\pi}},
+ \qquad U=tL-\vx+d .
+\]
+\begin{lemma}\label{joint}
+The pair $(t^{3/2}(A-b_t),U)$ converges in law to independent variables with density $\phi$ and distribution function $G$, respectively.
+\end{lemma}
+\begin{proof}
+For $S$ the geometric moments give
+\[
+ \E S=b_t+O(t^{-1}),\qquad
+ t^3\operatorname{Var}(S)\longrightarrow
+ \int_0^\infty\frac{u^2e^{-u}}{(1-e^{-u})^2}\,du=\sigma^2 .
+\]
+For the mean, the Riemann sum of the decreasing function $u/(e^u-1)$ has error at most $t$ after multiplication by the mesh. Both integrals follow by expanding in exponentials. The sum of third absolute centered moments of $jM_j$ is $O(t^{-4})$, by summing a constant times $j^3q^j/(1-q^j)^3$. This gives the normal limit by Lyapunov's theorem, truncating the sum at $t^{-2}$ if necessary since the remaining mean and variance are exponentially small.
+
+Conjugating $\mu$ preserves its probability and interchanges its number of parts and its largest part. Thus
+\[
+ \Prob(T\le k)=\prod_{j>k}(1-q^j).
+\]
+At $k=\lfloor(\log(1/t)+z)/t\rfloor$, $\sum_{j>k}q^j\to e^{-z}$ and $\sum_{j>k}q^{2j}\to0$. This gives the classical Gumbel scaling of the number of parts \cite{el} in the present independent model.
+
+To see independence, fix $J$. The first $J$ terms contribute variance $O(Jt)$ to $t^{3/2}S$. The terms after $J$ contribute variance at most $\sum_{j>J}j^{-2}$ to $tT$. Replacing each discarded block by its mean leaves two independent variables. For fixed Fourier arguments the error in the joint characteristic function is bounded by a constant times $\sqrt{Jt}+J^{-1/2}$, and the same holds for the product of marginals. First let $t\downarrow0$, then $J\to\infty$. Finally $t^{3/2}D\to0$ and $U=tT-\log(1/t)+o_{\Prob}(1)$ by Lemma~\ref{loss}.
+\end{proof}
+
+The same independent variables that smooth the size distribution can be used after the shift. The useful point is that the sum $L$ stays fixed as these variables vary.
+
+Let $I$ be the integers in $[1/t,2/t]$. Reveal every variable outside $I$. In $I$ reveal only whether $M_j\le1$ and the value when it exceeds one. Denote this information by $\mathcal F$. Let $E$ be the event that a multiplicity one occurs among the indices in $[3/t,4/t]$. Its complement has probability at most $e^{-c/t}$, since each of those indices has probability bounded below of giving one. On $E$ the set $V$ and $L$ are determined by $\mathcal F$. Write
+\[
+ f_t(\theta)=\min\{\theta^2/t^3,1/t\}.
+\]
+\begin{lemma}\label{smooth}
+For $W=1,H$ or $K$ and $|\theta|\le\pi$,
+\[
+ \big|\E(W Z e^{i\theta A})\big|\le C\|Z\|_{4/3}\exp(-c f_t(\theta))
+\]
+if $Z$ is $\mathcal F$-measurable and vanishes off $E$. The estimate also holds with $A$ replaced by $S$.
+\end{lemma}
+\begin{proof}
+Conditionally, the unrevealed variables are independent Bernoulli variables with odds $q^j$. On $E$, a change from zero to one adds $j+1$ to $A$ and $j$ to $S$. For either weight $H,K$ it multiplies the weight by $q$. After normalization of the conditional weighted law, the odds become $q^{j+1}$. All these Bernoulli probabilities stay bounded away from zero and one. With $\delta=1$ for $A$ and $0$ for $S$, the conditional absolute characteristic function with the weight is bounded by
+\[
+ \E(W\mid\mathcal F)\,R_\theta,\qquad
+ R_\theta=\exp\left(-c_0\sum_{j\in I}
+ \ind_{\{M_j\le1\}}\sin^2((j+\delta)\theta/2)\right)
+\]
+on $E$. This follows by squaring the modulus of one Bernoulli factor. The indicators in this bound are independent before conditioning, with probabilities bounded below. Therefore
+\[
+ \E R_\theta^8\le \exp\left(-c_1\sum_{j\in I}\sin^2((j+\delta)\theta/2)\right)
+ \le \exp(-c_2 f_t(\theta)).
+\]
+For $|\theta|\le t/2$ the last estimate uses the linear lower bound for sine near zero. For $t/2\le|\theta|\le 10t$ use uniform Riemann sums for $\int_1^2\sin^2(au/2)\,du$, positive on $1/2\le a\le10$. For $10t\le|\theta|\le\pi$ the sum of cosines has absolute value at most $\pi/|\theta|$ by the geometric series. Apply H\"older's inequality with exponents $4/3,8,8$, using conditional Jensen and Lemma~\ref{loss}.
+\end{proof}
+
+Two consequences will be used. Here and below an event involving $V$ alone may be intersected with $E$ to make it measurable. For any such event $F$ and any set of integer targets $\mathcal B$ determined by $V$, Fourier inversion gives
+\begin{equation}\label{anti}
+ \E\big[W\ind_F\sum_{k\in\mathcal B}\ind_{\{A=k\}}\big]
+ \le Ct^{3/2}\big\||\mathcal B|\ind_F\big\|_{4/3}+O(e^{-c'/t})
+\end{equation}
+when $|\mathcal B|\le 1+|V|$. On $E$ take $Z=\ind_{E\cap F}\sum_{k\in\mathcal B}e^{-ik\theta}$, then integrate. Off $E$ at most one distinct target can be hit, and Cauchy--Schwarz suffices.
+
+The other consequence is the uniform estimate
+\begin{equation}\label{jointlocal}
+ t^{-3/2}\E[H\ind_{\{A=n,L<m\}}]
+       =\phi(t^{3/2}(n-b_t))G(x(t,m))+o(1).
+\end{equation}
+Indeed, at $\theta=t^{3/2}v$ the centered integrand tends to
+$e^{-\sigma^2v^2/2}G(x)$ if $x(t,m)\to x$ in the extended real line. This follows from Lemma~\ref{joint}, continuity and tightness of the limiting law, and $\E|H-1|\to0$. For $|v|\le t^{-1/2}$ Lemma~\ref{smooth} gives an integrable Gaussian bound on $E$. The rest of the integration range has length $O(t^{-3/2})$ and an exponentially small bound. The same small error covers $E^c$. The inverse Fourier phase containing $n$ has modulus one, so convergence in $L^1(dv)$ proves the estimate uniformly in $n$. Every sequence of thresholds has a subsequence converging in the extended real line, giving uniformity in $m$. The identical argument for $S$ without weight or threshold gives
+\begin{equation}\label{plain}
+ \Prob(S=k)=q^k p(k)/P(q)
+ =t^{3/2}\big(\phi(t^{3/2}(k-b_t))+o(1)\big)
+\end{equation}
+uniformly in $k\ge0$.
+
+\section{When the removed multiplicity was already present}
+The sum $L$ itself must have small atoms. Revealing just three small sizes last will suffice.
+\begin{lemma}\label{atom}
+Uniformly in $m$,
+\[
+ \Prob(L=m)=O(t),\quad
+ \Prob(m-L\in V)=O(t^{1/3}),\quad
+ \big\||V|\ind_{\{L=m\}}\big\|_{4/3}=O(t^{1/12}).
+\]
+\end{lemma}
+\begin{proof}
+Except on an event smaller than any power of $t$ we have $T\le t^{-4/3}$. Indeed the product for the largest part gives $\Prob(T>k)\le q^{k+1}/(1-q)$, which also bounds every fixed tail moment beyond this cutoff by a superpolynomially small quantity after summation. As $|V|(|V|-1)/2\le T$, we may restrict to $|V|\le C t^{-2/3}$. The same tail bound applies to the support and number of parts after deleting any subset of the first three coordinates.
+
+Call $i\in\{1,2,3\}$ free if $M_i$ is positive and unique among all the coordinates. Each atom of $M_i$ has probability at most $3t$. Condition on all the other variables. With $i$ free we have $L=L'+M_i$, where $L'$ is fixed. Thus $L=m$ specifies at most one value. The condition $m-L\in V$ gives at most $|V'|+1$ values, with $V'$ the other support including zero. The extra possibility is $m-L'=2M_i$. A union bound over $i$ gives the first two estimates whenever a free coordinate exists.
+
+For the remaining event condition on the variables after the third. Each of the first three values must belong to that outside support including zero, or belong to an equality group of size at least two among the three. A specified outside membership costs at most $Ct^{1/3}$. A group of size $a\ge2$ costs at most $(3t)^{a-1}$ by conditioning on its first member. For a fixed pattern these bounds multiply on disjoint coordinates, giving $O(t)$ in total after summing the finitely many patterns. Finally $t^{-2/3}\Prob(L=m)^{3/4}=O(t^{1/12})$, which proves the last bound.
+\end{proof}
+
+\section{Putting the two normalizations together}
+Set $n=N-m\ge0$, $z=t^{3/2}(n-b_t)$ and
+\[
+ R_t(n,m)=\frac{q^{n+m}B(n+m,m)}{P(q)\,t^{5/2}} .
+\]
+By Lemma~\ref{split} the exact expression for $e^x R_t(n,m)$ is
+\[
+ t^{-3/2}\E\left[H\left(
+ \ind_{\{A=n,L<m,m-L\notin V\}}
+ +\ind_{\{L=m\}}\sum_{y\in V}q^y\ind_{\{A=n-y\}}
+ \right)\right].
+\]
+The second term is $o(1)$ uniformly by \eqref{anti} and Lemma~\ref{atom}. The loss from excluding $m-L\in V$ in the first term is likewise $o(1)$, with the single target $n$. It follows from \eqref{jointlocal} that
+\begin{equation}\label{firstlaw}
+ e^x R_t(n,m)=\phi(z)G(x)+o(1).
+\end{equation}
+Taking $t=t_n$ gives $z=0$. As $e^x q^m=e^d\sqrt t$, the left side is exactly
+$\bigl(\Prob(S=n)/t^{3/2}\bigr)\,B(n+m,m)/(e^{-d}\sqrt t\,p(n))$. Dividing by the first factor and using \eqref{plain} proves \eqref{shift}.
+
+On any range $x\ge -B$ with fixed $B$, \eqref{firstlaw} gives $R_t(n,m)=\phi(z)g(x)+o(1)$. If $x\to-\infty$, bound the first weight $e^{-x}H$ by $K$ on $L<m$, and use $q^yK$ in the second term. By \eqref{anti},
+\[
+ 0\le R_t(n,m)\le C\Prob(U<x)^{3/4}+O(t^{1/12})+o(1)\longrightarrow0
+\]
+by tightness. This proves the unweighted estimate uniformly as well. At $t=t_N$, $z=-t^{3/2}m\to0$ whenever $x$ is bounded. Outside large compact $x$ intervals, $g(x)$ is uniformly small. Divide by \eqref{plain} at $k=N$. Values $m>N$ have zero count and $x\to+\infty$ uniformly there. This completes the proof of Theorem~\ref{thm}.
+
+\section{How many ones are responsible?}
+The shift also identifies what a typical partition counted on the diagonal looks like. Almost half its total size comes from ones. More precisely, their number has a reflected Gumbel fluctuation.
+\begin{cor}\label{cond}
+Let $n\to\infty$, $t=t_n$ and $x=x(t,m)\to a\in\R\cup\{+\infty\}$. Choose a partition uniformly among those counted by $B(n+m,m)$ and let $Y$ count its ones. For every fixed real $u$,
+\[
+ \Prob(x-tY\le u)\longrightarrow
+ \frac{G(\min\{a,u\})}{G(a)},\qquad G(+\infty)=1.
+\]
+In particular, at $m=n$ the variable $t_n(n-Y)-\tfrac12\log(1/t_n)+d$ has the standard Gumbel limit and $Y/n\to1$ in probability.
+\end{cor}
+\begin{proof}
+By \eqref{firstlaw} with $z=0$ the denominator in that normalization tends to $\phi(0)G(a)>0$. The second case of Lemma~\ref{split} still contributes $o(1)$ under any restriction. In the first case $x-tY=U$. In \eqref{jointlocal} intersect $L<m$ with $U\le u$. This reduces the integer threshold to the smaller of $m$ and $\lfloor(u+\tfrac12\log(1/t)-d)/t\rfloor+1$, which is positive for small $t$. The limiting numerator is $\phi(0)G(\min\{a,u\})$. The last assertion follows from $\log(1/t_n)=o(nt_n)$.
+\end{proof}
+
+\paragraph{Checks and attribution.}
+The exact split and the exceptional diagonal case have a separate Lean proof. Independent finite enumerations agree on every cell through size 50. At $n=500$ the tabulated count in \cite{jov} is about $0.861$ times the equivalent, so the asymptotic is a poor substitute for a finite count at that size. The analytic argument is given here on paper. OpenAI Codex developed the argument, wrote the manuscript and prepared the formal and numerical checks under the author's direction.
+
+\begin{thebibliography}{9}
+\bibitem{cai} QingCaiA, \emph{An entire Gaussian limit for distinct multiplicities in random partitions}, 12 December 2026. \doi{10.5281/zenodo.25113625}.
+\bibitem{el} P.~Erd\H os and J.~Lehner, The distribution of the number of summands in the partitions of a positive integer, \emph{Duke Math. J.} 8 (1941), 335--345. \doi{10.1215/S0012-7094-41-00826-8}.
+\bibitem{fr} B.~Fristedt, The structure of random partitions of large integers, \emph{Trans. Amer. Math. Soc.} 337 (1993), 703--735. \doi{10.1090/S0002-9947-1993-1094553-1}.
+\bibitem{hr} G.~H.~Hardy and S.~Ramanujan, Asymptotic formulae in combinatory analysis, \emph{Proc. London Math. Soc.} (2) 17 (1918), 75--115. \doi{10.1112/plms/s2-17.1.75}.
+\bibitem{jov} V.~Jovovic, \oeis{403226}, \emph{The On-Line Encyclopedia of Integer Sequences}, 4 December 2026. Conjecture and \href{https://oeis.org/A403226/b403226.txt}{table} consulted 26 December 2026.
+\bibitem{pv} ProveIt, \href{https://github.com/VladimirReshetnikov/ProveIt/blob/4163d271d0d7f44df80e3e89b5fca28ea66f0b59/SetTheory/Cardinals/docs/reports/generating-functions-and-asymptotics/oeis-sequence-asymptotics/a373271-distinct-multiplicity-values/article.tex}{\emph{Distinct multiplicity values in integer partitions (OEIS A373271 and A373273)}}, combined reports 197 and 198 and Part III, 7 October 2026. See the corollary on weight one and the reservoir local limit theorem.
+\end{thebibliography}
+\end{document}

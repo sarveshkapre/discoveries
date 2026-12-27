@@ -1,0 +1,633 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=1.08in,top=1.02in,bottom=1.08in,headheight=15pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,fancyhdr,xcolor}
+\definecolor{ink}{HTML}{183E54}
+\usepackage[colorlinks=true,urlcolor=ink,linkcolor=ink,citecolor=ink]{hyperref}
+\hypersetup{pdfauthor={Sarvesh Kapre},pdftitle={A common attachment vertex and the limiting proportion of sustainable trees}}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\color{ink}A common attachment vertex}
+\fancyhead[R]{\small\color{ink}Spectral graph theory}
+\fancyfoot[L]{\footnotesize\color{ink}PREPRINT 1 \quad 26 December 2026}
+\fancyfoot[R]{\small\thepage}
+\renewcommand{\headrulewidth}{0.3pt}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{prop}[theorem]{Proposition}
+\newtheorem{cor}[theorem]{Corollary}
+\newcommand{\fl}[1]{\left\lfloor #1\right\rfloor}
+\newcommand{\ceil}[1]{\left\lceil #1\right\rceil}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\R}{\mathbb R}
+\newcommand{\N}{\mathbb N}
+\newcommand{\doi}[1]{\href{https://doi.org/#1}{\textnormal{#1}}}
+\newcommand{\oeis}[1]{\href{https://oeis.org/A#1}{A#1}}
+\setlength{\parskip}{2pt}
+\widowpenalty=10000\clubpenalty=10000
+\setlength{\emergencystretch}{1.8em}
+\raggedbottom
+\begin{document}
+\thispagestyle{plain}
+\begin{center}
+{\small\color{ink} \MakeUppercase{Spectral graph theory} \quad / \quad PREPRINT 1}\\[12pt]
+{\LARGE\bfseries A common attachment vertex and the limiting\\[3pt]proportion of sustainable trees}\\[11pt]
+{\large Sarvesh Kapre}\\[4pt]
+{\small 26 December 2026}
+\end{center}
+
+\newcommand{\spc}{\lambda}
+\newcommand{\ee}{\mathrm e}
+\newcommand{\pr}{\mathbb P}
+\newcommand{\ex}{\mathbb E}
+\newcommand{\bb}{\mathcal B}
+\newcommand{\htree}{\mathcal T}
+\newcommand{\TT}{\mathcal T}
+\newcommand{\vv}{\mathrm{v}}
+\begin{abstract}
+A tree is sustainable if each edge can be replaced by a different edge
+without disconnecting the tree or decreasing its adjacency spectral radius.
+For unlabelled unrooted trees the proportion of sustainable ones tends to
+$1-\rho=0.661678\ldots$, where $\rho$ is Otter's radius.
+This answers Open Problem 6.3 of Bencs, van Dijk and Guo.
+The main step concerns a different experiment. Attach a connected rooted graph by
+identifying its root with one vertex of a random tree. With probability
+tending to one there is a unique best vertex, the same for every
+nontrivial attachment. Short walks determine the winner. Along the path
+between two competing vertices, the walk counts at one end recover a
+sequence of independent leaf counts under a limiting law. This makes
+ties rare. A resolvent comparison then reduces failure of sustainability
+to the loss of a single leaf.
+\end{abstract}
+
+\section{Which end of the tree should receive a leaf?}
+Attaching a leaf to one end of a path prolongs it. Attaching the leaf near
+the middle changes its spectral radius more. A natural guess for a general
+tree is to attach at a vertex with largest Perron coordinate. Even the
+choice of root in a three-vertex attachment can change the answer
+(Section~\ref{sec:example}). For almost all trees the guess works,
+simultaneously for every choice of the attachment.
+
+All graphs are finite, simple and undirected. Write $\lambda(T)$ for the
+spectral radius of the adjacency matrix. A principal vertex maximizes the
+positive Perron vector. Write $\htree_n$ for the set of isomorphism classes
+of unrooted trees of order $n$, $t_n=|\htree_n|$, and let $T_n$ be uniform
+on this set. Identify the root $y$ of a connected graph $Y$ with a vertex $v$
+of $T$ to form $T_v(Y,y)$. An attachment is nontrivial if $|Y|\ge2$.
+
+\begin{theorem}\label{universal}
+With probability tending to one, $T_n$ has a unique principal vertex $v$.
+It has maximum degree, and for every nontrivial connected rooted graph $(Y,y)$,
+\[
+   \lambda\big((T_n)_v(Y,y)\big)>
+   \lambda\big((T_n)_w(Y,y)\big) \qquad (w\ne v).
+\]
+The attachment may have cycles and its order may depend on $T_n$.
+\end{theorem}
+
+\noindent
+Uniqueness is literal, even among vertices in the same automorphism orbit.
+This distinction matters for edge replacement.
+
+An edge $e$ of $T$ is \emph{indispensable} if every replacement of $e$
+by a non-edge of the original tree that gives a tree strictly lowers
+$\lambda$. A replacement giving an isomorphic tree is allowed. A tree is
+\emph{sustainable} if it has no indispensable edge \cite{bdg}. Given a
+tree of order at least three, remove a leaf on an indispensable edge if
+possible, and repeat. Write $J$ for the number of deletions, stopping
+also at order two. The isomorphism class of the result at each step is
+well defined, as we will see.
+
+\begin{theorem}\label{main}
+If $\rho=0.3383218\ldots$ is the radius of convergence of the ordinary
+generating function for unlabelled rooted trees, then
+\[
+ \lim_{n\to\infty}\pr(T_n\text{ is sustainable})=1-\rho.
+\]
+The law of $J(T_n)$ converges in total variation to the geometric law
+$\pr(J=k)=(1-\rho)\rho^k$ for $k=0,1,\ldots$.
+\end{theorem}
+
+Bencs, van Dijk and Guo \cite[Proposition 6.2]{bdg} obtained an upper
+limit of $1-\rho^2$ for the proportion and asked for the limit and for
+a positive lower limit. Their Problem 6.4 asks how the attachment
+vertex depends on the root and the Perron vector. Section~\ref{sec:resp}
+gives a finite test. Theorem~\ref{universal} says that the dependence on
+the rooted graph disappears in probability.
+
+The public notes \cite{omega} already give a positive lower limit and
+isolate the two errors in the proposed limit. We use their reduction.
+Let $B_n$ count the classes in $\htree_n$ with a tie for the best
+attachment of one leaf. Let $I_n$ count the nonsustainable classes
+having no indispensable leaf edge. If $s_n$ counts the sustainable classes,
+then for $n\ge3$
+\begin{equation}\label{bijection}
+       t_n-s_n=t_{n-1}-B_{n-1}+I_n .
+\end{equation}
+For completeness, move one endpoint of an edge toward a principal
+vertex on the same side of the cut. Whenever that endpoint changes,
+the Rayleigh quotient at the old Perron vector does not decrease.
+In case of equality the vector fails the new eigenvector equation
+at the vacated endpoint, so the increase in spectral radius is strict.
+Thus every indispensable edge meets every principal vertex.
+A leaf cannot be principal for $n\ge3$, since $\lambda>1$.
+All indispensable leaf edges therefore share a vertex and are
+interchangeable. Deleting one recovers a tree with a unique best place
+for that leaf. Conversely attaching a leaf at a unique best vertex
+makes its edge indispensable. This proves~\eqref{bijection}.
+
+The two errors will vanish separately. To control $B_n$ we distinguish
+high-degree vertices by finitely many integers. To control $I_n$ we
+compare two diagonal entries after a leaf is deleted. Neither argument
+requires a bound on the gap between the two largest eigenvalues.
+
+\section{The response at a vertex}\label{sec:resp}
+For a vertex $v$ write $C$ for the adjacency matrix of $T-v$ and $b$
+for the incidence column of its neighbours. For $L\ge\lambda(T)$ put
+\[
+ x=(LI-C)^{-1}b,\qquad W_v^T(L)=b^{\top}x .
+\]
+These quantities exist also at equality, since the spectral radius
+decreases strictly on deleting $v$. We suppress $T$ when there is no
+ambiguity. The inverse has nonnegative entries by its geometric series.
+For $L>\lambda(T)$ the resolvent $G_T(L)=(LI-A_T)^{-1}$ satisfies
+\begin{equation}\label{Schur}
+ (G_T)_{vv}=\frac{1}{L-W_v(L)}, \qquad
+ x_i=(G_T)_{iv}/(G_T)_{vv}\quad (i\ne v).
+\end{equation}
+At $L=\lambda(T)$, $W_v(L)=L$ at \emph{every} vertex. Now $x$ is the
+Perron vector off $v$ normalized to equal one at $v$. Hence
+$0\le x_i\le1$ in either of the following circumstances.
+\begin{itemize}
+\item $L>\lambda(T)$ and $W_v(L)$ is maximal, by positive definiteness
+and Cauchy--Schwarz in~\eqref{Schur}.
+\item $L=\lambda(T)$ and $v$ is principal.
+\end{itemize}
+We call such a vertex a winner at $L$.
+
+For connected $Y$ we define $W_y^Y$ by the same formula. Even when
+$Y-y$ is disconnected the inverse exists above $\lambda(Y)$.
+Here is a test for an individual tree $T$. Assume $T,Y$ have order
+at least two. There is a unique $L>\max(\lambda(T),\lambda(Y))$ with
+\begin{equation}\label{envelope}
+       L-\max_{w\in T}W_w^T(L)=W_y^Y(L).
+\end{equation}
+The maximizers on the left are precisely the best attachment sites.
+Indeed, at each fixed site the equation without the maximum follows
+by eliminating all other vertices in the Perron equations of the joined
+tree. Its root lies above the two original radii by strict inclusion.
+The responses are decreasing and the left side is strictly increasing.
+Taking the largest of the roots proves the assertion. For a one-vertex
+$Y$ all sites tie.
+
+In particular one may precompute a finite list of intervals and
+exceptional values for $T$. By Cramer's rule the competing functions
+for $L>\lambda(T)$ are the polynomials $\det(LI-A_{T-v})$ divided by
+the same positive determinant. Group identical polynomials and split
+the ray at the real roots of their nonzero pairwise differences.
+The maximizing set is constant in each open interval. Comparisons in
+\eqref{envelope} at the endpoints above $\lambda(Y)$ locate the answer,
+including ties. Only $W_y^Y$ has to be computed for a new attachment.
+
+
+\subsection{How short walks break ties}
+For the same $b,C,x$ define
+\[
+  a_j(v)=b^{\top}C^{2j}b,\qquad
+  Z_j(v,L)=b^{\top}C^{2j}x \qquad(j\ge0).
+\]
+The first sequence consists of integers, beginning with $d_v=\deg v$.
+The second begins with $W_v(L)$. There are no odd walks between
+neighbours of $v$ in $T-v$. Applying $Lx=b+Cx$ twice yields
+\begin{equation}\label{digits}
+       L^2 Z_j=L a_j+Z_{j+1}.
+\end{equation}
+
+\begin{lemma}\label{round}
+If $v$ wins at $L$ and $Z_{j+1}(v,L)<L$ for $0\le j\le m$, its vector
+$(a_0,\ldots,a_m)$ is lexicographically greatest among all vertices.
+\end{lemma}
+\begin{proof}
+Compare with $w$ starting at $Z_0(v,L)\ge Z_0(w,L)$.
+At any step with $Z_j(v,L)\ge Z_j(w,L)$, the inequality
+$a_j(v)<a_j(w)$ would require $Z_{j+1}(v,L)\ge L$, since
+$Z_{j+1}(w,L)\ge0$. A strict win decides the comparison. Equal integers
+pass the inequality on to the next step by~\eqref{digits}.
+\end{proof}
+
+Let $M_r(v)$ be the number of vertices at distances $2$ through $r$
+from $v$. For a winner, every coordinate of $x$ is at most one, so
+\begin{equation}\label{loss}
+ Z_1\le b^{\top}C^2{\mathrm{1}}
+      =\sum_{\operatorname{dist}(v,u)=2} d_u=M_3(v),\qquad
+        L(\Delta-d_v)\le M_3(v),
+\end{equation}
+where $\Delta$ is maximum degree. Indeed, the sum counts each
+distance-two vertex once through its parent, and every distance-three
+vertex once through its own parent. At a vertex of degree $\Delta$,
+\eqref{digits} gives $L W\ge\Delta$, and the same holds at a winner.
+We also have $L\ge\sqrt{\Delta}$ by considering a star.
+
+For fixed $m$, all the $Z_{j+1}$ in Lemma~\ref{round} are bounded by
+a function of $M_{2m+3}(v)$ alone. A walk of positive length starting
+at a neighbour inside $T-v$ cannot start at a leaf of $T$. There are
+at most $M_2(v)$ other neighbours and the walks in question stay inside
+the indicated ball. If that ball has $M_{2m+3}=K$, the number of
+available vertices after omitting $v$ and its leaf neighbours is at
+most $2K$. For instance $(1+2K)^{2m+3}$ bounds all these sums.
+The exclusion of the many leaf neighbours is essential.
+
+\section{Counting neighbourhoods without choosing a random root}
+We record the enumeration details since a vertex in a uniform rooted
+tree would weight the unrooted classes differently. An object with a
+distinguished vertex counts a vertex \emph{orbit}. A pair of ordered,
+distinct, distinguished vertices counts an orbit of ordered pairs.
+For upper bounds on existence, each class exhibiting the event
+contributes at least one.
+
+Let $R(z)$ count unlabelled rooted trees. Otter's formulas \cite{otter}
+give, with $u=(1-z/\rho)^{1/2}$,
+\begin{align}
+ R(z)&=z\exp\left(\sum_{k\ge1}R(z^k)/k\right)
+     =1-a u+\tfrac13a^2u^2+O(u^3),\qquad a>0,\label{ot}\\
+ \sum_{n\ge1}t_n z^n&=R(z)-\tfrac12 R(z)^2+\tfrac12 R(z^2),
+\notag\\
+ t_n&\sim\frac{a^3}{4\sqrt{\pi}}n^{-5/2}\rho^{-n}.
+ \label{free}
+\end{align}
+The expansion is convergent in $u$ near $\rho$, with regular continuation
+across the rest of the circle. These are the usual square-root expansions
+for P\'olya trees \cite{git}. We use singularity transfer
+\cite[Chapter VI]{fs}. In particular a function analytic in the same
+dented neighbourhood and regular in $u$ has coefficients
+$O(\rho^{-j}(1+j)^{-3/2})$. A leading term $c/u$ instead gives
+$c\rho^{-j}/\sqrt{\pi j}$ asymptotically when $c>0$.
+
+\subsection{Charging one vertex for each branch}
+Let $\mathcal R$ be the set of rooted tree types. For a rooted
+tree $P$ write $h_r(P)$ for its number of vertices at depths
+$1,\ldots,r-1$, with the root at depth zero. For fixed $r\ge2$ put
+\[
+ B_r(z,q)=\prod_{\substack{P\in\mathcal R\\ |P|\ge2}}
+ \big(1-z^{|P|-1}q^{h_r(P)}\big)^{-1},\qquad B(z)=B_r(z,1).
+\]
+To encode a vertex of degree $d$, pay $z^{d+1}$ for the vertex and
+the roots of its branches. Record the multiset of nontrivial branches
+in $B_r$. The number of omitted leaves is $d$ minus the number of
+recorded branches. Dropping the constraint that this be nonnegative
+only increases the count. The exponent of $q$ is precisely $M_r$ on
+actual trees.
+
+\begin{lemma}\label{tail}
+For fixed $r$ and some $q>1$ the coefficients of $B_r(z,q)$ are
+$O(\rho^{-j}(1+j)^{-3/2})$. In particular, for $0\le d\le n/2$,
+\[
+ \pr\big(\exists v\colon d_v=d,\ M_r(v)\ge k\big)
+       \le C_r n\rho^d q^{-k}.
+\]
+The chance of any degree exceeding $n/2$ tends to zero.
+\end{lemma}
+\begin{proof}
+Choose $q>1$ with $q\rho<\sqrt{\rho}$.
+Let $R_i(z,q)$ mark by $q$ the vertices of depth less than $i$ in a
+rooted tree, so $R_0=R$ and the multiset formula gives
+\[
+ R_i(z,q)=qz\exp\left(\sum_{k\ge1} R_{i-1}(z^k,q^k)/k\right).
+\]
+For $|z|$ slightly larger than $\rho$ the terms with $k\ge2$ are
+bounded in absolute value by $R((q|z|)^k)/k$ including the divisor,
+and their sum is analytic. Induction gives a convergent expansion
+in $u$ for every fixed $i$. In $\log B_r$ the term with $k=1$ is
+$R_r(z,q)/(qz)-1$. The remaining terms are analytic by the same
+argument, using
+$\sum_{|P|\ge2}(q|z|)^{k(|P|-1)}=O((q|z|)^k)$ uniformly for $k\ge2$.
+Thus $B_r$ has the required expansion and continuation. Transfer gives
+the first bound. Multiply by $z^{d+1}$, charge $q^{-k}$ and divide by
+$t_n$ to get the second. For $d>n/2$ the coarser bound
+$O(n^{5/2}\rho^d)$ is summable with vanishing total.
+\end{proof}
+
+\subsection{The largest degrees}
+Fix an integer $C_0>0$ and put
+\[
+       D=\left\lfloor\log_{1/\rho}n\right\rfloor-C_0 .
+\]
+We need only the lower tail estimate
+\begin{equation}\label{lower}
+   \lim_{C_0\to\infty}\limsup_{n\to\infty}\pr(\Delta<D)=0 .
+\end{equation}
+It follows from the maximum degree theorem of Goh and Schmutz
+\cite{gs}. The following short derivation also gives the two-point
+enumeration used below.
+
+Write $H(z)=B(z)/(1-z)$ and let $X$ be the number of vertex orbits
+of degree at least $D$. The series $z^{D+1}H(z)$ encodes a marked
+vertex with the nonnegativity condition on omitted leaves dropped.
+Invalid markings have more than $D$ nontrivial branches, hence
+total $h_2$ at least $D$. Their coefficient is at most
+$q^{-D}[z^{n-D-1}]B_2(z,q)/(1-z)$. This is negligible by
+Lemma~\ref{tail} and the same transfer. In $\log B(z)$ the only
+nonanalytic contribution is from $R(z)/z$, so the coefficient of $u$
+in $H$ is $-aH(\rho)/\rho$. It follows from~\eqref{free} that
+\begin{equation}\label{EX}
+     \ex X\sim \mu_n,\qquad
+     \mu_n=\frac{2H(\rho)}{a^2} n\rho^D .
+\end{equation}
+
+For two ordered distinct marks, remove the path edges between them.
+Each internal vertex of the path now carries a rooted tree. Each
+endpoint has at least $D-1$ branches off the path, so its factor is
+bounded coefficientwise by $z^D H(z)$. The order of the marks orients
+the path and the encoding determines the marked tree. The resulting
+upper bound for the pair series is
+\begin{equation}\label{path}
+      z^{2D}\frac{H(z)^2}{1-R(z)} .
+\end{equation}
+Every ordered pair of different vertex orbits yields at least one
+ordered-pair orbit. Consequently
+\[
+ \ex[X(X-1)]\le \frac{[z^{n-2D}]H(z)^2/(1-R(z))}{t_n}
+       \sim \left(\frac{2H(\rho)}{a^2} n\rho^D\right)^2.
+\]
+Here $n-2D\sim n$, and the expansion after removal of the monomial is
+independent of $n$. Thus $\operatorname{Var}X\le\mu_n+o(1)$ for fixed
+$C_0$. Since $n\rho^D\ge\rho^{-C_0}$, Chebyshev's inequality proves
+\eqref{lower}.
+
+
+\section{Separating the two ends of a path}
+Here is the second use of~\eqref{path}. In the following lemma $C_0$
+is fixed before $m$ is chosen.
+
+\begin{lemma}\label{collision}
+For $D$ as above,
+\[
+ \lim_{m\to\infty}\limsup_{n\to\infty}
+ \pr\left(\begin{array}{c}
+ \exists v\ne w,\ d_v,d_w\ge D,\ \text{with}\\
+ a_j(v)=a_j(w)\text{ for }1\le j\le m
+ \end{array}\right)=0 .
+\]
+\end{lemma}
+\begin{proof}
+Count ordered-pair orbits, including pairs in the same vertex orbit.
+Fix $m\ge1$. Paths with fewer than $2m$ internal vertices contribute
+at most the coefficient of
+$z^{2D}H^2\sum_{k=0}^{2m-1} R^k$. Divided by $t_n$ this is
+$O_m(n\rho^{2D})=o(1)$.
+
+On a longer path expose the two endpoint decorations and the first
+$m$ internal decorations from each end. Use the relaxed encoding
+\eqref{path}, so after removing $z^{2D}$ the series for the exposed
+pieces and the middle are respectively
+\[
+       E(z)=H(z)^2 R(z)^{2m},\qquad U(z)=\frac1{1-R(z)}.
+\]
+For each fixed tuple $e$ of exposed pieces, including the two
+nonnegative excesses of the degrees above $D$, write $|e|$ for its
+cost in $E$. Put $N=n-2D$. Its probability among these relaxed
+encodings is
+\[
+   \frac{[z^{N-|e|}]U(z)}{[z^N]E(z)U(z)}
+      \longrightarrow \frac{\rho^{|e|}}{E(\rho)} .
+\]
+The limiting masses sum to one, so the convergence on this countable
+set holds in total variation. To see this, take a finite set carrying
+all but an arbitrarily small limiting mass and use pointwise
+convergence on that set.
+
+For $1\le j\le m$, $a_j(v)$ counts walks of length $2j$ in $T-v$
+that start and end at one neighbour of $v$. Such walks never change
+branches. They cannot use an isolated leaf neighbour, and they see
+at most $j$ steps beyond the first edge. In the path branch this can
+include the next path vertex beyond the $m$th internal vertex, but
+only as a point of immediate reversal. Its decorations are invisible.
+So the exposed pieces determine all the tested integers, independently
+of the middle and the omitted leaves. This also defines the tests
+on invalid encodings by ignoring any deficit of omitted leaves.
+
+Under the limiting mass function the internal decorations are
+independent with probability $\rho^{|P|}$ per rooted type $P$, since
+$R(\rho)=1$. In a decoration the number of leaf children is independent
+of the non-leaf multiset, with probabilities $(1-\rho)\rho^k$ for
+$k\ge0$. This follows by factoring out the repeated one-vertex type.
+Keep everything fixed except the leaf counts $X_1,\ldots,X_m$
+at the first $m$ internal vertices from $v$. They leave all the
+opposite tests unchanged. Even on the shortest path considered,
+the distance from $w$ to one of these leaves is at least $m+2$.
+
+Now $a_j(v)$ depends on $X_j$ with coefficient exactly one once
+$X_1,\ldots,X_{j-1}$ are given. A walk reaching such a leaf from the
+first internal vertex needs $j$ outward steps and $j$ back. There is
+just one route in each direction. It cannot see any later leaf.
+Successive equalities specify at most one vector $(X_1,\ldots,X_m)$,
+so the probability of agreement is at most $(1-\rho)^m$.
+
+Finally the total number of relaxed long encodings divided by $t_n$
+is asymptotic to $\mu_n^2$ by~\eqref{path} and $R(\rho)=1$. Its upper
+limit is bounded independently of $m$ for fixed $C_0$. Multiply by
+the agreement probability and let $m$ increase.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{universal}]
+Work on $\Delta\ge D$. With probability tending to one no vertex with
+$d<D$ satisfies $M_3\ge (D-d)\sqrt D$. Indeed Lemma~\ref{tail}
+bounds the probability by
+\[
+    O(n\rho^D)\sum_{j\ge1}\left(\rho^{-1}q^{-\sqrt D}\right)^j=o(1).
+\]
+Equation~\eqref{loss} now puts every possible winner at degree
+at least $D$. For each fixed $r$, the maximum of $M_r$ over these
+high-degree vertices is tight by the same lemma, summing over $d\ge D$.
+Thus with probability tending to one all of them have a leaf
+neighbour and every neighbour has degree $o(\sqrt D)$, since it is
+at most $1+M_2$. In particular \eqref{loss} forces every winner to
+have degree $\Delta$.
+
+Fix $m$. The bound after~\eqref{loss} and tightness for $r=2m+3$
+give $Z_{j+1}<\sqrt D$ for all $j\le m$ at every winner with probability
+tending to one. The bounds are simultaneous over the whole parameter
+ray. By Lemma~\ref{round} any two winners, possibly at different $L$,
+have the same initial integers. Lemma~\ref{collision} excludes this
+for distinct vertices with arbitrarily high probability. More explicitly,
+choose $C_0$ to make the error in~\eqref{lower} small, then choose $m$
+in Lemma~\ref{collision}, and only then let $n$ grow.
+There is a single winner, including at the Perron endpoint.
+Equation~\eqref{envelope} proves the attachment assertion.
+\end{proof}
+
+\section{Removing internal obstructions}
+For disjoint trees $A,B$ join $u\in A$ and $v\in B$ by one edge,
+and let the resulting radius be $L$. Write $R=G_A(L)$ and $S=G_B(L)$
+in this section. The joining equation is
+\[
+                      R_{uu} S_{vv}=1 .
+\]
+Indeed, the two parts of the Perron vector are multiples of the indicated
+resolvent columns. The product of diagonal entries for any two candidate
+endpoints decreases strictly in the spectral parameter, and equals one
+at their joined radius. Thus the original edge is indispensable exactly
+when $u$ and $v$ are the unique diagonal maximizers in their respective
+components at $L$. The same criterion applies to a one-vertex component,
+whose resolvent is $1/L$.
+
+\begin{lemma}\label{leaf}
+Suppose $v$ has a leaf neighbour $\ell$ in a tree $T$, and $vu$ is
+an indispensable non-leaf edge. Normalize the Perron vector $p$ by
+$p_v=1$. If $p_u\le 1/2$ then $v\ell$ is indispensable.
+\end{lemma}
+\begin{proof}
+Use the notation of the joining equation with $u\in A$ and $v,\ell\in B$.
+Set $h=R_{uu}=p_u$, so $S_{vv}=1/h$. The equation at $u$ gives
+$Lh\ge1$. Write $Q=G_{T-\ell}(L)$.
+We claim that
+\begin{equation}\label{two}
+ Q_{ww}=\begin{cases}
+ R_{ww}+L R_{wu}^2 & w\in A,\\
+ S_{ww}+(Lh-1)h S_{wv}^2 & w\in B-\ell.
+ \end{cases}
+\end{equation}
+To compute column $w$, denote its two restrictions by $x,y$, extending
+$y$ to the missing leaf by $y_\ell=y_v/L$. With $e^A_w,e^B_w$ the
+restrictions of the unit vector, the equations are
+\[
+      x=R(e^A_w+y_v e_u),\qquad
+      y=S(e^B_w+(x_u-y_v/L)e_v).
+\]
+Taking coordinates $u,v$ and using $h S_{vv}=1$ gives
+$y_v=L R_{uw}$ for $w\in A$ and $y_v=Lh S_{vw}$ otherwise.
+Substitution proves~\eqref{two}.
+
+At $v$ the value is $L$. On $A$, positive definiteness and maximality
+give $R_{wu}^2\le R_{ww}h\le h^2$, so
+$Q_{ww}\le h+Lh^2\le 1/2+L/4<L$. On $B-\ell$ we have
+$S_{wv}^2\le S_{ww}S_{vv}\le S_{vv}^2$ and the multiplier is
+nonnegative. The diagonal term alone is strictly smaller when $w\ne v$.
+Thus $v$ uniquely maximizes the diagonal after deletion.
+Reattaching $\ell$ anywhere else strictly lowers the spectral radius.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{main}]
+The principal vertex $v$ has a leaf neighbour with probability tending
+to one by the neighbourhood estimates in the proof of
+Theorem~\ref{universal}. Uniformly over neighbours $u$, with $p_v=1$,
+\[
+     p_u\le \deg(u)/\lambda(T_n)\le(1+M_2(v))/\sqrt{\Delta}
+                \longrightarrow 0\quad\text{in probability}.
+\]
+Every indispensable edge meets $v$. Lemma~\ref{leaf} gives
+$I_n=o(t_n)$, and Theorem~\ref{universal} gives $B_n=o(t_n)$.
+Equation~\eqref{bijection} and $t_{n-1}/t_n\to\rho$ give the limit.
+
+For fixed $k\ge1$, the classes allowing at least $k$ deletions are
+obtained from order $n-k$ by $k$ successive unique best leaf
+attachments. Each step is injective on its domain. The number of
+starting classes excluded is at most $\sum_{j=n-k}^{n-1}B_j$.
+This is $o(t_{n-k})$ for fixed $k$. Hence
+$\pr(J(T_n)\ge k)\to\rho^k$. The limiting point masses sum to one,
+which gives total variation convergence as before.
+\end{proof}
+
+
+\section{A change of root and finite checks}\label{sec:example}
+
+Start with a claw with centre $v$ and neighbours $a,b,c$. Give $a$
+one new leaf and each of $b,c$ three new leaves. This is our tree $T$.
+For this example put $x=L^{-2}$ and $F_U=\det(I-\sqrt{x}\,A_U)$.
+Expanding at the leaves gives
+\[
+\begin{array}{ll}
+ F_T=1-10x+29x^2-24x^3,& F_{T-v}=1-7x+15x^2-9x^3,\\
+ F_{T-b}=F_{T-c}=1-6x+7x^2,& F_{T-a}=1-8x+15x^2 .
+\end{array}
+\]
+We have $4<\lambda(T)^2<6$. The lower bound follows from a proper
+star and the upper one from
+$W_v(L)/L=1/(L^2-1)+2/(L^2-3)$ at $L^2=6$.
+
+For $L>\lambda(T)$ we maximize $F_{T-w}$ over sites $w$. A leaf
+$\ell$ loses to its neighbour $z$. Indeed
+$G_{\ell\ell}=1/L+G_{zz}/L^2<G_{zz}$ by~\eqref{Schur}, since
+$W_z(L)\ge2/L$. Also $F_{T-a}<F_{T-b}$, as $x<1/4$.
+The difference
+\[
+    F_{T-v}-F_{T-b}=-x(1-8x+9x^2)
+\]
+changes sign at $L_*^2=4+\sqrt{7}$. Below $L_*$, $v$ wins alone.
+Above it $b$ and $c$ tie for first. Now
+\[
+ L_*(L_*-W_v(L_*))=\tfrac12(1+\sqrt7).
+\]
+Take $Y$ to be a three-vertex path. Rooting it at an end gives
+$L_*W_y^Y(L_*)=L_*^2/(L_*^2-1)$, less than the displayed value.
+Rooting it in the middle gives $2$, which is larger.
+By~\eqref{envelope} the first choice selects $v$, the second $b,c$.
+
+\paragraph{Enumeration.}
+The following counts illustrate the two errors in~\eqref{bijection}.
+Here $D_n$ counts the trees with an indispensable leaf edge.
+Counts through order twelve appear in \cite{omega}.
+\begin{center}
+\begin{tabular}{r|rrrrr}
+$n$&$t_n$&$s_n$&$D_n$&$I_n$&$B_{n-1}$\\\hline
+8&23&11&10&2&1\\
+9&47&25&19&3&4\\
+10&106&53&44&9&3\\
+11&235&123&96&16&10\\
+12&551&286&226&39&9\\
+13&1301&691&527&83&24\\
+14&3159&1682&1275&202&26\\
+15&7741&4182&3093&466&66\\
+16&19320&10522&7666&1132&75\\
+17&48629&26781&19132&2716&188\\
+18&123867&68817&48390&6660&239\\
+19&317955&178311&123290&16354&577\\
+\end{tabular}
+\end{center}
+
+We generate one tree of each class by giving a centroid an unordered
+multiset of rooted branches of order at most $n/2$. When there are two
+centroids we keep one ordering of the two rooted halves. To compare
+sites on either side of a cut we compare the corresponding deleted
+cofactors at the first positive root of $F_T$. In preorder the last
+vertex of any induced forest has at most one earlier neighbour, so
+leaf expansion computes the polynomials over the integers. Positivity
+of all leading principal minors at the lower endpoint of a dyadic
+interval, and of all but the negative last minor at the upper endpoint,
+certifies isolation. Indeed the number of negative eigenvalues of
+$I-\sqrt{x}\,A_T$ increases by one there and cannot decrease for
+$x>0$. The root is simple. We certify signs by interval bounds and
+equalities by a common polynomial factor changing sign in the interval.
+The code also checks all pairs of replacement sites directly up to
+order ten. A second check counts optimal sites by comparing the new
+characteristic polynomials after leaf attachment through order fourteen.
+The totals match $t_n-B_n=D_{n+1}$.
+
+\paragraph{Verification and authorship.}
+The accompanying Lean files check the algebra of the two blocks
+in~\eqref{two} and the inequalities used there, the recurrence
+and comparison for walk counts, and the recovery of the path data
+from the first-return series. The graph interpretations, enumeration
+and limit argument are written proofs.
+OpenAI Codex developed the arguments, wrote the Lean files and exact
+enumerators, and drafted the manuscript under the author's
+direction.
+
+\begingroup\small
+\begin{thebibliography}{9}\setlength{\itemsep}{3pt}
+\bibitem{bdg} F.~Bencs, M.~van Dijk and K.~Guo,
+\emph{Sustainable trees}, \href{https://arxiv.org/abs/2610.17078v1}{arXiv:2610.17078v1},
+12 October 2026, Section 6.
+\bibitem{fs} P.~Flajolet and R.~Sedgewick,
+\emph{Analytic Combinatorics}, Cambridge University Press, 2009.
+\bibitem{git} B.~Gittenberger,
+\href{https://www.dmg.tuwien.ac.at/bgitten/preprints/largedeg.pdf}{Nodes of large degree in random trees and forests}, preprint, Section~2.1.
+\bibitem{gs} W.~M.~Y. Goh and E.~Schmutz,
+Unlabeled trees: Distribution of the maximum degree,
+\emph{Random Structures Algorithms} 5 (1994), 411--440.
+\doi{10.1002/rsa.3240050304}.
+\bibitem{omega} The Omega Institute, trureturing,
+\href{https://github.com/the-omega-institute/trureturing/issues/20211}{public working notes on sustainable trees, issue 20211}, including the leaf correspondence, counts and positive lower limit. Accessed 26 December 2026.
+\bibitem{otter} R.~Otter, The number of trees, \emph{Ann. Math.}
+49 (1948), 583--599. \doi{10.2307/1969046}.
+\end{thebibliography}
+\endgroup
+\end{document}

@@ -168,6 +168,66 @@ Our [joint papers and verification notes](collaborations/README.md) include resu
 <table>
 <tr>
 <td width="50%" valign="top">
+<a href="solves/distinct-multiplicities/paper.pdf"><img src="solves/distinct-multiplicities/preview.png" alt="First page of A local law for the sum of distinct multiplicities in a random partition" width="480"></a>
+<p><strong><a href="solves/distinct-multiplicities/paper.pdf">A local law for the sum of distinct multiplicities in a random partition</a></strong><br>
+Author preprint · <a href="solves/distinct-multiplicities/README.md">Evidence and scope</a></p>
+</td>
+<td width="50%" valign="top">
+<p><strong><a href="catalog/records/distinct-multiplicities.md">A local law for distinct multiplicities</a></strong></p>
+<p>How often does the sum of the distinct positive multiplicities in a partition of 2n equal n?</p>
+<p>The far-tail estimate gives the leading constant proposed by Jovovic and a conditional fluctuation law for the number of ones.</p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="solves/rainbow-partitions/paper.pdf"><img src="solves/rainbow-partitions/preview.png" alt="First page of The exact anti-Ramsey number for set partitions" width="480"></a>
+<p><strong><a href="solves/rainbow-partitions/paper.pdf">The exact anti-Ramsey number for set partitions</a></strong><br>
+Author preprint · <a href="solves/rainbow-partitions/README.md">Evidence and scope</a></p>
+</td>
+<td width="50%" valign="top">
+<p><strong><a href="catalog/records/rainbow-partitions.md">Colouring set partitions without a rainbow</a></strong></p>
+<p>How many colours can we use on the nonempty proper subsets of a set if every partition into two or more parts must repeat a colour?</p>
+<p>The proposed bound is sharp from order five. The new range starts at eight, where the proof also classifies the extremal colourings.</p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="solves/sustainable-trees/paper.pdf"><img src="solves/sustainable-trees/preview.png" alt="First page of A common attachment vertex and the limiting proportion of sustainable trees" width="480"></a>
+<p><strong><a href="solves/sustainable-trees/paper.pdf">A common attachment vertex and the limiting proportion of sustainable trees</a></strong><br>
+Author preprint · <a href="solves/sustainable-trees/README.md">Evidence and scope</a></p>
+</td>
+<td width="50%" valign="top">
+<p><strong><a href="catalog/records/sustainable-trees.md">One best vertex for every attachment</a></strong></p>
+<p>What proportion of unlabelled unrooted trees allow every edge to be replaced without decreasing the spectral radius?</p>
+<p>The limiting proportion is 1 − ρ, about 66.17%, where ρ is Otter’s radius. Almost every tree has one best vertex for all nontrivial connected rooted attachments.</p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="solves/shifted-census/paper.pdf"><img src="solves/shifted-census/preview.png" alt="First page of Recovering a shifted Young diagram from its rank census" width="480"></a>
+<p><strong><a href="solves/shifted-census/paper.pdf">Recovering a shifted Young diagram from its rank census</a></strong><br>
+Author preprint · <a href="solves/shifted-census/README.md">Evidence and scope</a></p>
+</td>
+<td width="50%" valign="top">
+<p><strong><a href="catalog/records/shifted-census.md">How much do extension counts remember?</a></strong></p>
+<p>Can the numbers of ways to add successive boxes recover a shifted Young diagram of unknown size?</p>
+<p>The counts determine the strict partition. For the unlabelled extension tree, depth 5M suffices when the largest part is at most M.</p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="solves/preferential-subtrees/paper.pdf"><img src="solves/preferential-subtrees/preview.png" alt="First page of Common subtrees of preferential attachment trees" width="480"></a>
+<p><strong><a href="solves/preferential-subtrees/paper.pdf">Common subtrees of preferential attachment trees</a></strong><br>
+Author preprint · <a href="solves/preferential-subtrees/README.md">Evidence and scope</a></p>
+</td>
+<td width="50%" valign="top">
+<p><strong><a href="catalog/records/preferential-subtrees.md">How much of two growing trees can match?</a></strong></p>
+<p>Can preferential attachment trees share a common subtree of nearly linear size?</p>
+<p>With high probability the largest match loses a fixed power of the tree size. The bound holds uniformly against any prescribed tree of the same order.</p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 <a href="solves/regular-polygons/paper.pdf"><img src="solves/regular-polygons/preview.png" alt="First page of Off-centre regular polygons carried by chords of a regular polygon" width="480"></a>
 <p><strong><a href="solves/regular-polygons/paper.pdf">Off-centre regular polygons carried by chords of a regular polygon</a></strong><br>
 Author preprint · <a href="solves/regular-polygons/README.md">Evidence and scope</a> · <a href="https://doi.org/10.5281/zenodo.25661814">Zenodo preprint</a> · <a href="https://www.alphaxiv.org/abs/2612.off-centre-regular-polygons-chords">alphaXiv AI Track</a></p>

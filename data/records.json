@@ -1,5 +1,145 @@
 [
   {
+    "id": "distinct-multiplicities",
+    "title": "A local law for the sum of distinct multiplicities in a random partition",
+    "problem": "How often does the sum of the distinct positive multiplicities in a partition of 2n equal n?",
+    "field": "Probability and partitions",
+    "domain": "Mathematics",
+    "result": "The far-tail estimate gives the leading constant proposed by Jovovic and a conditional fluctuation law for the number of ones.",
+    "kind": "Research result",
+    "status": "Written local limit proof with the partition reduction checked in Lean",
+    "date": "2026-12-26",
+    "method": "Sarvesh Kapre directed the investigation and approved the preprint. OpenAI Codex developed the arguments, wrote the Lean proofs and checks, and drafted the paper under the author’s direction.",
+    "links": [
+      {
+        "label": "Jovovic, OEIS A403226",
+        "url": "https://oeis.org/A403226"
+      },
+      {
+        "label": "Author preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/main/solves/distinct-multiplicities/paper.pdf"
+      },
+      {
+        "label": "Proof and verification files",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/main/solves/distinct-multiplicities"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "Author preprint. The paper proves two uniform point estimates, the requested far-right asymptotic and the limiting law for the count of ones under this constraint. The shift and exceptional cases of Lemma 2 have Lean proofs in multiplicity coordinates. The analytic estimates are conventional mathematics. The earlier weak limit is attributed to Part III of the ProveIt report."
+  },
+  {
+    "id": "rainbow-partitions",
+    "title": "The exact anti-Ramsey number for set partitions",
+    "problem": "How many colours can we use on the nonempty proper subsets of a set if every partition into two or more parts must repeat a colour?",
+    "field": "Extremal combinatorics",
+    "domain": "Mathematics",
+    "result": "The proposed bound is sharp from order five. The new range starts at eight, where the proof also classifies the extremal colourings.",
+    "kind": "Research result",
+    "status": "Written proof and exact computations with the collision bound and two exceptional cases checked in Lean",
+    "date": "2026-12-26",
+    "method": "Sarvesh Kapre directed the investigation and approved the preprint. OpenAI Codex developed the arguments, wrote the Lean proofs and checks, and drafted the paper under the author’s direction.",
+    "links": [
+      {
+        "label": "Janjić, Kamčev and Tukara, Question 6.1",
+        "url": "https://arxiv.org/abs/2612.30376v1"
+      },
+      {
+        "label": "Author preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/main/solves/rainbow-partitions/paper.pdf"
+      },
+      {
+        "label": "Proof and verification files",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/main/solves/rainbow-partitions"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "Author preprint. A proposed complete solution of Janjić, Kamčev and Tukara, Question 6.1, and classification for r at least eight. Orders through seven are earlier results. The two Lean modules verify the representative charge from the stated rules and the small arithmetic checks at nine and eleven. The rest is a conventional proof, with reproducible exact integer and rational checks. No claim of first priority or peer review."
+  },
+  {
+    "id": "sustainable-trees",
+    "title": "A common attachment vertex and the limiting proportion of sustainable trees",
+    "problem": "What proportion of unlabelled unrooted trees allow every edge to be replaced without decreasing the spectral radius?",
+    "field": "Spectral graph theory",
+    "domain": "Mathematics",
+    "result": "The limiting proportion is 1 − ρ, about 66.17%, where ρ is Otter’s radius. Almost every tree has one best vertex for all nontrivial connected rooted attachments.",
+    "kind": "Research result",
+    "status": "Written spectral and counting proofs with block, walk and recovery lemmas checked in Lean",
+    "date": "2026-12-26",
+    "method": "Sarvesh Kapre directed the investigation and approved the preprint. OpenAI Codex developed the arguments, wrote the Lean proofs and checks, and drafted the paper under the author’s direction.",
+    "links": [
+      {
+        "label": "Bencs, van Dijk and Guo, Open Problem 6.3",
+        "url": "https://arxiv.org/abs/2610.17078v1"
+      },
+      {
+        "label": "Author preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/main/solves/sustainable-trees/paper.pdf"
+      },
+      {
+        "label": "Proof and verification files",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/main/solves/sustainable-trees"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "Author preprint. Candidate solution of Open Problem 6.3 from Bencs, van Dijk and Guo, arXiv:2610.17078v1. The earlier Omega Institute public working notes (trureturing issue 20211) give the leaf bijection and positive lower limit. The manuscript proves a common attachment result for all finite connected graphs, the exact limiting fraction and a geometric limit for the number of deletions. Lean checks the block algebra, the integer comparison for walk counts, and the first-return recovery step. It does not verify the complete spectral or counting argument. No claim of peer review or priority."
+  },
+  {
+    "id": "shifted-census",
+    "title": "Recovering a shifted Young diagram from its rank census",
+    "problem": "Can the numbers of ways to add successive boxes recover a shifted Young diagram of unknown size?",
+    "field": "Algebraic combinatorics",
+    "domain": "Mathematics",
+    "result": "The counts determine the strict partition. For the unlabelled extension tree, depth 5M suffices when the largest part is at most M.",
+    "kind": "Research result",
+    "status": "Both reconstruction theorems and the depth examples checked in Lean, with a separate written growth estimate",
+    "date": "2026-12-26",
+    "method": "Sarvesh Kapre directed the investigation and approved the preprint. OpenAI Codex developed the arguments, wrote the Lean proofs and checks, and drafted the paper under the author’s direction.",
+    "links": [
+      {
+        "label": "Worley, Problem 2",
+        "url": "https://arxiv.org/abs/2509.25446v3"
+      },
+      {
+        "label": "Author preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/main/solves/shifted-census/paper.pdf"
+      },
+      {
+        "label": "Proof and verification files",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/main/solves/shifted-census"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "Author preprint. Candidate solution to the shape interpretation of the second assertion of Worley Problem 2. The same project answers both depth questions of Walker and Ahmed, Remark 7.1. Credit for tree rigidity belongs to the earlier papers. Two fillings of a fixed diagram cannot be distinguished. There is no claim here for ordinary Young tableaux.\n\nTheorem 1 is Shift.shifted_census (ShiftMain.lean), with the full row distribution in Shift.row_census. Theorem 2 and the uniform bounds use Shift.linear_depth, Shift.sibling_bound, Shift.long_siblings, Shift.first_difference, Shift.sharp_example and Shift.every_size. Shift.three_counts is the three-rank formula. The secondary growth-rate estimate of Proposition 8 has a written proof only. See Sections 1 and 8 for the conventions, scope and earlier work. No claim of peer review or priority."
+  },
+  {
+    "id": "preferential-subtrees",
+    "title": "Common subtrees of preferential attachment trees",
+    "problem": "Can preferential attachment trees share a common subtree of nearly linear size?",
+    "field": "Probability and combinatorics",
+    "domain": "Mathematics",
+    "result": "With high probability the largest match loses a fixed power of the tree size. The bound holds uniformly against any prescribed tree of the same order.",
+    "kind": "Research result",
+    "status": "Ordinary preferential attachment bound checked in Lean, with written proofs of the extensions and exponent formula",
+    "date": "2026-12-26",
+    "method": "Sarvesh Kapre directed the investigation and approved the preprint. OpenAI Codex developed the arguments, wrote the Lean proofs and checks, and drafted the paper under the author’s direction.",
+    "links": [
+      {
+        "label": "Bäumler et al., Section 1.3",
+        "url": "https://arxiv.org/abs/2609.30098v1"
+      },
+      {
+        "label": "Author preprint",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/main/solves/preferential-subtrees/paper.pdf"
+      },
+      {
+        "label": "Proof and verification files",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/main/solves/preferential-subtrees"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "Author preprint. A proposed negative answer to the ordinary preferential attachment question of Bäumler et al., §1.3, third bullet. PA.polynomial_gap in PAMain.lean proves Theorem 1 for degree attachment against any fixed comparison tree of the same order. The planted tree and edge laws are finite recursions. PAGraph.lean specifies the unrooted matching model. See the final section for the correspondence with ordinary graphs. The remaining cases of Theorem 1 and all of Theorem 2 have written proofs only. The earlier disproof for uniform attachment and the canonical matching and Galton–Watson precedents are credited in the paper."
+  },
+  {
     "id": "regular-polygons",
     "title": "Off-centre regular polygons carried by chords of a regular polygon",
     "problem": "Which regular polygons with at least five sides can be traced off-centre along the chords of a regular N-gon?",

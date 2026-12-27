@@ -1,0 +1,19 @@
+# The exact anti-Ramsey number for set partitions
+
+Extremal combinatorics · 2026-12-26 · Research result
+
+**Question.** How many colours can we use on the nonempty proper subsets of a set if every partition into two or more parts must repeat a colour?
+
+**Result.** The proposed bound is sharp from order five. The new range starts at eight, where the proof also classifies the extremal colourings.
+
+**Verification.** Written proof and exact computations with the collision bound and two exceptional cases checked in Lean. Author preprint. A proposed complete solution of Janjić, Kamčev and Tukara, Question 6.1, and classification for r at least eight. Orders through seven are earlier results. The two Lean modules verify the representative charge from the stated rules and the small arithmetic checks at nine and eleven. The rest is a conventional proof, with reproducible exact integer and rational checks. No claim of first priority or peer review.
+
+**Method and credit.** Sarvesh Kapre directed the investigation and approved the preprint. OpenAI Codex developed the arguments, wrote the Lean proofs and checks, and drafted the paper under the author’s direction.
+
+**In this archive.** [The exact anti-Ramsey number for set partitions](<../../solves/rainbow-partitions/>)
+
+## Sources
+
+- [Janjić, Kamčev and Tukara, Question 6.1](<https://arxiv.org/abs/2612.30376v1>)
+- [Author preprint](<https://github.com/sarveshkapre/discoveries/blob/main/solves/rainbow-partitions/paper.pdf>)
+- [Proof and verification files](<https://github.com/sarveshkapre/discoveries/tree/main/solves/rainbow-partitions>)

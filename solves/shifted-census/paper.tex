@@ -1,0 +1,570 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=1.08in,top=1.02in,bottom=1.08in,headheight=15pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,fancyhdr,xcolor}
+\definecolor{ink}{HTML}{183E54}
+\usepackage[colorlinks=true,urlcolor=ink,linkcolor=ink,citecolor=ink]{hyperref}
+\hypersetup{pdfauthor={Sarvesh Kapre},pdftitle={Recovering a shifted Young diagram from its rank census}}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\color{ink}Shifted diagrams from rank counts}
+\fancyhead[R]{\small\color{ink}Algebraic combinatorics}
+\fancyfoot[L]{\footnotesize\color{ink}PREPRINT 1 \quad 26 December 2026}
+\fancyfoot[R]{\small\thepage}
+\renewcommand{\headrulewidth}{0.3pt}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{prop}[theorem]{Proposition}
+\newtheorem{cor}[theorem]{Corollary}
+\newcommand{\fl}[1]{\left\lfloor #1\right\rfloor}
+\newcommand{\ceil}[1]{\left\lceil #1\right\rceil}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\R}{\mathbb R}
+\newcommand{\N}{\mathbb N}
+\newcommand{\doi}[1]{\href{https://doi.org/#1}{\textnormal{#1}}}
+\newcommand{\oeis}[1]{\href{https://oeis.org/A#1}{A#1}}
+\setlength{\parskip}{2pt}
+\widowpenalty=10000\clubpenalty=10000
+\setlength{\emergencystretch}{1.8em}
+\raggedbottom
+\begin{document}
+\thispagestyle{plain}
+\begin{center}
+{\small\color{ink} \MakeUppercase{Algebraic combinatorics} \quad / \quad PREPRINT 1}\\[12pt]
+{\LARGE\bfseries Recovering a shifted Young diagram \\[4pt]from its rank census}\\[11pt]
+{\large Sarvesh Kapre}\\[4pt]
+{\small 26 December 2026}
+\end{center}
+
+\newcommand{\CalC}{\mathcal C}
+\newcommand{\vC}{C_\lambda}
+\newcommand{\vP}{P_\lambda}
+\newcommand{\es}{\varepsilon}
+\newcommand{\cu}{\mathcal U}
+\newcommand{\cD}{\mathcal D}
+\newcommand{\sk}{\mathcal S}
+\newcommand{\vT}{\mathcal T}
+\newcommand{\wed}{\wedge}
+\newcommand{\cc}[1]{\langle #1 \rangle}
+\newcommand{\ind}{\mathbf 1}
+\begin{abstract}
+Starting with a strict partition, count the ways to add $k$ boxes one at
+a time while keeping all parts distinct. These counts, for $k=0,1,\ldots$,
+determine the starting partition, even if its size is unknown. This
+settles the shape version of the rank-census question in Worley's
+Problem~2. The main step recovers the number of paths ending with
+each possible number of rows. A jump of prime length detects parity.
+Two such jumps give the next moment of the row count, with leading
+coefficient~$5$. If the unlabelled tree itself is available, depth $5M$
+suffices for shapes with largest part at most $M$. An infinite family
+of siblings first differs by one path at a depth linear in the size
+of the parent. Both reconstruction theorems and the examples are
+formalized in Lean.
+\end{abstract}
+
+\section{What the counts remember}
+
+The shapes $(9,4)$ and $(8,5)$ can each be reached by adding a box
+to $(8,4)$. Both offer three choices for the next box, and each of the
+three choices again offers three. At the next step their counts split,
+$28$ against $27$. The missing path would have grown the second row of
+$(8,5)$ three times, making the two rows equal. The question is whether
+two different shapes could keep matching each other's counts forever.
+
+Write a strict partition as $\lambda=(\lambda_1>\cdots>\lambda_l>0)$.
+Its shifted diagram has cells $(i,j)$ with $1\le i\le l$ and
+$i\le j<i+\lambda_i$. A cover lengthens an existing row by one
+or adds a last row of length one, provided strictness is preserved.
+We allow the empty diagram. Let $\vT_\lambda$ be the rooted tree of
+paths of covers starting at $\lambda$, ordered by extension. Put
+\[
+ C_\lambda(k)=\#\{\text{vertices of }\vT_\lambda\text{ at depth }k\}.
+\]
+Two different paths to the same diagram count twice. Write $P_\lambda(k,r)$
+for the number of these paths ending with $r$ rows.
+
+\begin{theorem}\label{rank}
+If $C_\lambda(k)=C_\mu(k)$ for every $k\ge0$, then
+$P_\lambda(k,r)=P_\mu(k,r)$ for every $k,r$, and $\lambda=\mu$.
+\end{theorem}
+
+Worley asks about the subtree below a shifted standard tableau
+\cite[Problem~2]{worley}. Filling the added boxes with successive
+integers identifies that subtree with $\vT_\lambda$ for its shape
+$\lambda$. The distinction between a tableau and its shape matters.
+In shape $(3,1)$ the last two entries may occupy $(1,3)$ and $(2,2)$
+in either order. Those two tableaux have the same subtree. The theorem
+gives precisely what can be recovered.
+
+Turcotte \cite[\S5]{tur} checked the census through size $60$ and
+explained why the usual exponential factor for ordinary tableaux
+does not carry over. Walker and Ahmed \cite{wa} and Degans \cite{degans}
+proved rigidity of the shifted tree. Their arguments recognize a staircase
+from its single child and read a tree of downward paths inside it.
+This uses the incidence of successive ranks. Degans explicitly leaves
+the rank-census question open \cite[Remark~7]{degans}. In fact the
+shapes $(3)$ and $(2,1)$ already have the same downward counts and
+different upward counts.
+
+There is a separate quantitative question when the edges are visible.
+Depth $d$ includes the root and the next $d$ levels. We count edges
+from the root, without including the original size of the diagram.
+
+\begin{theorem}\label{depth}
+Among strict partitions with largest part at most $M$, the rooted
+unlabelled tree through depth $5M$ determines the partition. For each
+$b\ge2$ the two children
+\[
+ (2b+1,b),\qquad (2b,b+1)
+\]
+of $(2b,b)$ have isomorphic trees through depth $b-2$. At depth
+$b-1$ the first has exactly one more vertex than the second.
+\end{theorem}
+
+This answers both questions in \cite[Remark~7.1]{wa}. Separation
+depth is unbounded, and it is at most $5(n+1)$ for siblings whose
+parent has size $n$. In fact, writing $D(n)$ for the worst sibling separation depth,
+we have for every $n\ge 6$
+\[
+    \fl{(n-1)/3}\le D(n)\le 5(n+1).
+\]
+The linear bound concerns the tree with its edges. The proof of
+Theorem~\ref{rank} uses ranks that can be much farther apart.
+
+The starting point for both arguments is an exterior algebra in which
+a forbidden collision of rows contributes zero. We first use powers of
+two to recognize edges. To do without the edges we work modulo large
+odd primes and keep track of the signs discarded in characteristic two.
+
+\section{Growth and the finite tree}
+
+Work over the integers in the exterior algebra on $e_0,e_1,\ldots$.
+Send $\lambda$ to the increasing word
+\[
+ w=e_{a_1}\wed\cdots\wed e_{a_l},\qquad
+ a_i=\lambda_{l+1-i}-1 .
+\]
+Write $1$ for the empty word. We suppress wedge signs where convenient.
+Let $E_i$ denote left multiplication by $e_i$, and let $D_s$ be the
+derivation sending $e_i$ to $e_{i+s}$. Here derivations use the ordinary
+Leibniz rule with no sign. The growth operator is
+\[
+                         U=D_1+E_0.
+\]
+A unit advance cannot pass another letter. It either preserves order
+or produces a duplicate, which vanishes. The same is true of inserting
+$e_0$ at the beginning. Thus $U^k w$ records every path of length $k$
+with its endpoint. Write $\cc{x}$ for the sum of the coefficients of
+$x$ in the increasing basis, so $\cc{U^k w}=C_\lambda(k)$.
+
+\begin{lemma}\label{dyadic}
+Let $Q$ be a power of two, strictly larger than every part of $\lambda$.
+Then $C_\lambda(Q)\equiv 1+l\pmod 2$.
+\end{lemma}
+\begin{proof}
+In characteristic two, $D_s^2=D_{2s}$, since the terms advancing two
+different letters occur twice. Also $E_i^2=0$ and
+$D_s E_i-E_iD_s=E_{i+s}$. Squaring repeatedly gives
+\[
+              U^Q\equiv D_Q+E_{Q-1}\pmod 2.
+\]
+Each of the $l$ advances gives a word without a collision. So does the
+insertion, since $Q-1$ is greater than all the letters. Signs disappear
+modulo two.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{depth}]
+Suppose $M>0$, and take the smallest power of two $Q>2M$.
+Every vertex through depth $M$ has largest part at most $2M$.
+From depth $M+Q\le5M$ we can therefore read the parity of its
+number of rows by counting its descendants $Q$ levels below it.
+An edge within the first $M$ levels adds a row exactly when the
+parity changes.
+
+Consequently, for every word of at most $M$ operators chosen from
+$D_1,E_0$, we can evaluate the sum of coefficients after applying
+that word to $w$. Just count the paths with the prescribed edge types,
+reading the operators from right to left. By linearity and
+\[
+                    E_{i+1}=D_1E_i-E_iD_1,
+\]
+we know $\cc{E_i w}$ for $0\le i<M$. This number is zero if row
+length $i+1$ is present, and is $1$ or $-1$ otherwise. This recovers
+all the parts. For $M=0$ there is only the empty diagram.
+
+For the lower bound, retain the two longest rows and call the remaining
+rows the tail. For the first $b-2$ steps, match each move of a long
+row with the corresponding move in the other tree, and each tail
+move with the identical tail move. No tail can reach a long row,
+and the long rows cannot collide. This gives an isomorphism at
+every depth through $b-2$. At step $b-1$ a tail is still too short
+to meet a long row. The only forbidden extra move occurs after growing
+the second row at every step in $(2b,b+1)$. At that point it would
+reach $2b$.
+
+For $n=3b+1$ or $3b+2$, take the parent $(n-b,b)$. The gap
+between the two long rows of either child is at least $b$, and
+the shorter long row has length at least $b$. The same matching
+works through depth $b-1$. Together with the case $n=3b$ this
+gives the stated lower bound for every $n\ge6$.
+\end{proof}
+
+\section{A jump of odd prime length}
+
+For $p=2m+1$ define the two-form $A$ and the operator $B$ by
+\begin{equation}\label{bar}
+ A=2\sum_{i=0}^{m-1}(-1)^{i+1}e_i e_{p-2-i},
+ \qquad B=D_p+E_{p-1}+L_A ,
+\end{equation}
+where $L_A$ is left multiplication by $A$. The three moves increase
+one part, insert a part $p$, or insert two parts summing to $p$.
+They are the reverses of the three familiar bar removals in the
+projective Murnaghan--Nakayama rule \cite[\S2]{clifford}.
+We give a short proof in the normalization appropriate for unweighted
+growth.
+
+\begin{lemma}\label{prime}
+For $p$ an odd prime, $U^p\equiv B\pmod p$.
+\end{lemma}
+\begin{proof}
+Use ordinary commutators, and let $R_i$ be right multiplication by $e_i$.
+Then $[U,R_i]=R_{i+1}$. In characteristic $p$, taking $p$ successive
+commutators with $U$ is the same as taking a commutator with $U^p$,
+by the binomial theorem. Hence
+\[
+               [U^p,R_i]=R_{i+p}=[B,R_i].
+\]
+An operator commuting with all the $R_i$ acts by left multiplication
+by its value at $1$. Thus $U^p-B=L_v$ for $v=(U^p-B)1$ over the
+field of $p$ elements.
+
+We next check that $[U,B]=0$. The terms from $[D_1,E_{p-1}]$
+and $[E_0,D_p]$ cancel. The commutator $[E_0,E_{p-1}]$ is left
+multiplication by $2e_0e_{p-1}$. In $D_1 A$ consecutive terms cancel,
+leaving $-2e_0e_{p-1}$ at the first end and a repeated $e_m$ at
+the other. All remaining commutators vanish.
+It follows, by applying $[U,L_v]$ to $1$, that
+\[
+                      D_1v+e_0v-ve_0=0.
+\]
+There is no constant term in $v$. If $v\ne0$, choose a basis word
+in its support with largest possible final letter $j$. Advancing
+that letter to $j+1$ gives a term no other word or operation can
+produce. This contradiction proves the lemma.
+\end{proof}
+
+\section{What survives after summing the coefficients}
+
+For a function $f\colon\N\to\Z$, let $\cc{x}_f$ sum the coefficients
+of the increasing words of $x$, weighting a word of length $r$ by
+$f(r)$. Use the abbreviations
+\[
+ o=l\bmod 2,\qquad \es=(-1)^l,\qquad c=(-1)^m,\qquad
+ S=c-\es,\qquad f_j=f(l+j).
+\]
+In this section $p=2m+1$ need not be prime. Assume that the letters
+of $w$ are strictly less than $m$.
+
+\begin{lemma}\label{jumps}
+The weighted sums of one and two jumps depend on $w$ only through
+its length. More precisely,
+\begin{align}
+ \cc{Bw}_f
+   &= o f_0+\es f_1+S f_2, \label{one}\\
+ \cc{B^2w}_f
+   &= l f_0+f_1+2co f_2+2\es S f_3
+       +\bigl(S^2-4(m-l)\bigr)f_4 . \label{two}
+\end{align}
+\end{lemma}
+
+\begin{proof}
+Write $D=D_p$, $E=E_{p-1}$ and $F=L_A$. When $D$ advances the
+$i$th letter, the sign is $s_i=(-1)^{l-i}$, since the advanced
+letter goes to the end. Their sum is $o$. The new letter from $E$
+crosses all $l$ letters, giving $\es$.
+
+For $0\le i<m$ put $b_i=p-2-i$. If $i$ occurs in $w$, the
+$i$th term of $Fw$ vanishes. Otherwise its signed contribution is
+\[
+       t_i=2(-1)^{i+1}\es\,(-1)^{\#\{a\text{ in }w:a<i\}} .
+\]
+The letter $b_i$ accounts for $\es$. The remaining sign alternates
+over the missing indices, starting with a minus sign. There are
+$m-l$ missing indices, so $\sum t_i=c-\es=S$. This proves~\eqref{one}.
+
+For clarity, the following table gives the unweighted sum for each
+piece of $B^2$. The row is the left operator, applied last. Each
+entry takes weight $f_j$ for the total number $j$ of inserted letters.
+\[
+\begin{array}{c|ccc}
+  &D&E&F\\ \hline
+D & l & 1-o & o(c+\es)+1-\es\\
+E & o & 0 & \es S\\
+F & o(c+\es) & \es S & S^2-4(m-l)
+\end{array}
+\]
+
+For $D^2$ the same letter is advanced twice with total contribution
+$o$. Two different letters $i,j$ advance with sign $-s_i s_j$,
+since they keep their relative order. The sum over ordered pairs
+is $l-o^2$. For $ED$, the new letter crosses $l-1$ old letters
+and stops before the advanced one, giving $-\es o=o$. The identity
+$DE=ED+E_{2p-1}$ gives $o+\es=1-o$.
+
+For $F^2$, two different surviving pairs are nested. Sorting one
+past the other changes the sign twice, so their contribution is
+the product $t_i t_j$. Repetitions vanish and the missing diagonal
+is $4(m-l)$. Also $E^2=0$ and $EF=FE$, with coefficient sum
+$\es S$ since $E$ crosses two extra letters.
+
+To evaluate $FD$, fix an advanced letter. It now lies beyond
+all the pairs. On the $l-1$ remaining letters the pair sum is
+$c+\es$, independent of which letter was advanced. Summing the
+signs of the advances gives $o(c+\es)$. The empty word gives zero
+as well. Finally $DF-FD=L_{D A}$. Here it is important to include
+indices $i$ already present in $w$. Indeed
+\[
+  \cc{(e_{i+p}e_{b_i}+e_i e_{b_i+p})w}
+                    =-1+\cc{e_i e_{b_i}w}.
+\]
+The first word has two large letters in reverse order. In the second,
+moving $b_i$ farther right changes no comparisons. Multiplication by
+$2(-1)^{i+1}$ and summation give $-(c-1)+S=1-\es$.
+This fills the table. In the $f_2$ column of the resulting expression,
+$2o(c+\es)+1-\es=2co$, proving~\eqref{two}.
+\end{proof}
+
+The term $-4(m-l)$ in~\eqref{two} is decisive. It counts repeated
+pairs that are forbidden in the exterior algebra. It contributes
+four of the five copies of the next moment.
+
+\section{Recovering the row distribution}
+
+For the rest of the proof of Theorem~\ref{rank} assume the two
+censuses are equal. For a fixed $k$ let
+\[
+         \Delta_k f=\sum_{l\ge0}
+         \big(P_\lambda(k,l)-P_\mu(k,l)\big)f(l).
+\]
+Call $f$ known if $\Delta_k f=0$ for every $k$. Known weights
+form an additive group, and the constant function $1$ is known.
+Denote the right sides of~\eqref{one} and~\eqref{two}, as functions
+of $l$, by $J_m f$ and $K_m f$.
+
+\begin{lemma}\label{lift}
+Let $f$ be known, and let $T_m$ be either $J_m$ or $K_m$.
+If $T_m f=a g+h_m$ for all $m$, with $a$ a fixed nonzero
+integer and $h_m$ known for every $m$, then $g$ is known.
+\end{lemma}
+\begin{proof}
+Fix $k$ first. Choose any odd prime $p=2m+1$ large enough that
+the letters at level $k$ on both sides are smaller than $m$.
+For $s=1$ or $2$, sum the weighted counts at level $k+sp$
+by first taking $k$ steps. Lemmas~\ref{prime} and~\ref{jumps}
+give
+\[
+                0=\Delta_{k+sp} f\equiv\Delta_k T_m f
+                  = a\Delta_k g\pmod p
+\]
+for the corresponding $T_m$. This integer is independent of $p$.
+Since the primes are unbounded, it vanishes.
+\end{proof}
+
+We claim that $l^d$ and $o l^d$ are known for all $d\ge0$.
+Suppose first that $l^d$ is known together with both kinds of
+weights in lower degrees. For $f(l)=l^d$, expansion in~\eqref{one}
+gives
+\[
+              J_m f=(o+c)l^d+\text{lower powers of }l
+\]
+with coefficients in the integer span of $1,o$ for fixed $m$.
+Lemma~\ref{lift} gives $o l^d$. This works also for $d=0$ and
+starts the induction.
+
+Now expand~\eqref{two} for the same $f$. Since $\es=1-2o$
+and $\es^2=c^2=1$, the only terms of degree $d+1$ come from
+\[
+              l\cdot l^d+4l(l+4)^d=5l^{d+1}
+                     +\text{terms of degree at most }d.
+\]
+All remaining coefficients again belong to the span of $1,o$.
+Lemma~\ref{lift} gives $l^{d+1}$. The order of these two deductions
+ensures that an unknown parity moment is never used.
+
+At each depth the two distributions have finite support. To isolate
+a row count $r$, take the polynomial $\prod_{j\ne r}(X-j)$ over
+all other row counts in their combined support. It annihilates all
+terms but the one at $r$ and has a nonzero value there. Equality of
+moments now gives equality of the two distributions.
+
+
+\paragraph{The first moment in three counts.}
+Write $R(k)=\sum_r rP_\lambda(k,r)$. For $f=1$ the two projections
+reduce to $o+c$ and $5l+1+2co-4m$. Subtract twice $c$ times
+the first from the second and use $2m+1=p$. The parity terms cancel,
+giving
+\begin{equation}\label{three}
+  5R(k)\equiv C_\lambda(k+2p)-2c C_\lambda(k+p)-C_\lambda(k)\pmod p
+\end{equation}
+whenever all parts at level $k$ are at most $m$.
+
+Take a hidden diagram whose largest part is at most four, and use
+$p=13$, $c=1$. For the test diagram $(4,2)$ the data modulo $13$ are
+\[
+\begin{array}{c|rrr}
+ k & C_\lambda(k)& C_\lambda(k+13)& C_\lambda(k+26)\\ \hline
+0 & 1 & 1 & 0\\
+2 & 7 & 11 & 2
+\end{array}
+\]
+with $C_\lambda(2)=7$ exactly. Equation~\eqref{three} at zero gives
+two initial rows. The seven paths at level two have either two or
+three rows, since inserting two new rows requires at least three
+steps. So $14\le R(2)\le21$. Its residue is $5$, forcing
+$R(2)=18$. Exactly four paths end with three rows.
+
+\section{First appearances}
+
+Let $l$ be the starting number of rows, now known from level zero.
+Write $h_i=a_i-i+1$, so that $0\le h_1\le\cdots\le h_l$.
+Let $H(d)$ be the first depth at which $l+d$ rows occur.
+
+\begin{lemma}\label{first}
+For $d\ge0$,
+\[
+                 H(d)=\binom{d+1}{2}+\sum_{i=1}^{l}(d-h_i)_+ ,
+ \qquad x_+=\max(x,0).
+\]
+\end{lemma}
+\begin{proof}
+With $d$ extra rows, the new rows contain the staircase of size
+$\binom{d+1}{2}$. The $i$th shortest old row has length at least
+$d+i$, requiring at least $(d-h_i)_+$ added boxes. The lower
+bound is attained by taking the rowwise maximum of the old
+diagram and the staircase with $l+d$ rows. This diagram is strict.
+Lengthen old rows from longest to shortest, then create the new
+rows from longest to shortest, completing each before starting
+the next.
+\end{proof}
+
+\begin{proof}[Conclusion of the proof of Theorem~\ref{rank}]
+The common row distributions give the same $H(d)$ for the two
+shapes. The difference
+\[
+             H(d+1)-H(d)-(d+1)=\#\{i:h_i\le d\}
+\]
+recovers the multiset of the $h_i$ and hence their increasing order,
+allowing ties. This recovers $a_i=h_i+i-1$ and all the parts.
+\end{proof}
+
+For example, $(9,4)$ has $h=(3,7)$ and $(8,5)$ has $h=(4,6)$.
+They first reach six rows at depths $11$ and $10$ respectively.
+This test need not be the earliest difference of the original
+censuses. With a known bound $M$, it suffices to examine
+$0\le d\le M$ since each $h_i<M$.
+
+\section{How many ranks suffice?}
+
+There is a quantitative version of the moment argument. A single
+very large prime would suffice at each stage, but iterating this
+choice gives a poor bound. Several smaller primes do the same job.
+
+\begin{prop}\label{finite}
+For $M\ge1$, the census through depth $(M+1)^{O(M)}$ separates all
+strict partitions with largest part at most $M$.
+\end{prop}
+\begin{proof}
+By Lemma~\ref{first} we only need the row distributions for
+$k\le H(M)\le \binom{M+1}{2}+M^2$. At these levels a diagram has
+at most $2M^2+M$ boxes and therefore at most $2M$ rows. Thus the
+first $2M$ powers, together with $1$, suffice to interpolate the
+needed distributions.
+
+For an arbitrary intermediate depth $k$, both nonnegative moments
+of degree $d$ are bounded by $(M+k+1)^{k+d}$. There are at most
+$M+k+1$ choices per step, and at most $M+k$ rows. Put
+$x=M+k+d+10$. The product of the primes in
+\[
+                     2x<p\le A x\log x
+\]
+exceeds $x^x$ for a suitable absolute $A$. Indeed the product of
+the primes at most $y$ has logarithm at least $c_0 y$ for all
+large $y$, with $c_0>0$. To see this, compare $\binom{2n}{n}$
+with $4^n/(2n+1)$ for $n=\fl{y/2}$. Each prime power at most
+$2n$ contributes at most one to the corresponding prime exponent
+by the factorial formula. Powers beyond the first therefore cost
+at most $\sqrt y\log y$ in the logarithm. Remove the primes at
+most $2x$, losing at most $2x\log(2x)$, and increase $A$ if needed.
+
+Use the projections modulo each such prime. They are valid since
+every part at depth $k$ is at most $M+k$. In the order
+$1,o,l,ol,l^2,ol^2,\ldots$, the moment being sought has coefficient
+$1$ or $5$. All other moments required at depths $k$, $k+p$ or
+$k+2p$ are earlier in the order, and $p>5$. Thus we can compute
+each residue of the desired moment and hence the moment itself.
+
+Along any branch of this recursion there are at most $4M+1$
+reductions. Each replaces $x$ by a number at most $A' x\log x$.
+Starting from $x=O((M+1)^2)$ gives $\log x=O(M\log(M+1))$ at
+every stage. Indeed $z=\log x$ first satisfies
+$z'\le 2z+O(1)$, so $\log z=O(M)$ and hence $z=O((M+1)^2)$
+by summing $z'-z\le\log z+O(1)$. Substituting this last bound in
+the same inequality gives the stated estimate.
+\end{proof}
+
+\section{Formal verification}
+
+The accompanying Lean 4.33.1 development uses lists of nonnegative
+integers. A legal start is any strictly increasing list. The function
+\emph{kids} filters the single insertion and the one-letter increases
+for strictness. The function \emph{layer} concatenates the lists
+from all legal continuations, retaining path multiplicities.
+The formal analogue of an exterior vector is an alternating test
+function on arbitrary words. Computations therefore use the
+transposed operators.
+
+The theorem \emph{Shift.shifted\_census} in \emph{ShiftMain}
+assumes only strictness and equality of all the list lengths
+of the two level sequences. The intermediate theorem
+\emph{Shift.row\_census} gives equality of row frequencies.
+For Theorem~\ref{depth}, \emph{Twin} recursively pairs child lists
+up to an arbitrary permutation. Theorems \emph{Shift.linear\_depth},
+\emph{Shift.long\_siblings}, \emph{Shift.sharp\_example} and
+\emph{Shift.first\_difference} give the upper bound, the sibling
+construction and the exact first difference.
+\emph{Shift.sibling\_bound} and \emph{Shift.every\_size} record
+the estimates at a fixed parent size. Equation~\eqref{three}
+is \emph{Shift.three\_counts}. The quantitative estimate
+in Proposition~\ref{finite} is a separate written proof.
+
+All twenty-one modules were compiled and replayed with Lean's kernel
+checker. The package pins the Mathlib revision, reports the standard
+axioms used and includes two independent enumeration scripts.
+One script applies the signed operators to ordinary decreasing
+partitions. The other reconstructs all $128$ subsets of
+$\{1,\ldots,7\}$ from unlabelled trees truncated at depth $23$.
+
+\paragraph{AI assistance.}
+OpenAI Codex developed the arguments, wrote the formalization and
+checks, and drafted the manuscript under the author's direction.
+
+\begingroup\small
+\begin{thebibliography}{9}\setlength{\itemsep}{3pt}
+\bibitem{clifford} P.~Clifford, \emph{Minimal bar tableaux},
+\href{https://arxiv.org/abs/math/0311418}{arXiv:math/0311418} (2003),
+Sections 2 and 5.
+\bibitem{degans} M.~Degans, \emph{Isomorphic subtrees in the tree of
+shifted standard Young tableaux}, preprint (2026),
+\doi{10.5281/zenodo.25393679}.
+\bibitem{tur} H.~Turcotte,
+\href{https://github.com/hturcotte1/syt-tree-automorphisms/blob/9f613a28087447cb59aa0b7387ef40ca66534956/results.md}{The tree of standard Young tableaux: automorphisms and the rank census},
+working notes (2026), Section 5.
+\bibitem{wa} M.~Walker and A.~Ahmed,
+\emph{The tree of shifted standard Young tableaux has no nontrivial
+automorphisms}, preprint (2026), \doi{10.5281/zenodo.25366369}.
+\bibitem{worley} D.~R.~Worley, \emph{On the combinatorics of tableaux ---
+a notebook of open problems},
+\href{https://arxiv.org/abs/2509.25446v3}{arXiv:2509.25446v3}, Problem 2.
+See also the \href{https://theworld.com/~worley/Math/problem-notebook.pdf}{author's edition}
+of 9 November 2026.
+\end{thebibliography}
+\endgroup
+\end{document}

@@ -1,0 +1,7 @@
+bound 7 depth 23 shapes exactly recovered 128
+(5, 2) (4, 3) first difference 1 counts 3 2
+(7, 3) (6, 4) first difference 2 counts 9 8
+(9, 4) (8, 5) first difference 3 counts 28 27
+(11, 5) (10, 6) first difference 4 counts 91 90
+(13, 6) (12, 7) first difference 5 counts 308 307
+exact first differences passed for all 2 <= b <= 20
