@@ -19,7 +19,7 @@ Dates follow the public contribution records. Pull-request opening and merge dat
 - [Equilateral triangles on integer spheres up to cubic symmetry](<records/lattice-triangles.md>) · Written proof with independent enumeration through n = 5,000
 - [A square divisor of a primorial-weighted Bernoulli sum](<records/bernoulli-square.md>) · Lean proof from the rational definition and an independent modular check
 - [Closing the path at no extra cost: Optimal online secret sharing on P6 and C7](<records/online-path-cycle.md>) · Lean checks the common dealer and both optima. The equality case has a written proof and separate rational certificates. Near equality is a written deduction. No formula for longer cycles is claimed.
-- [Divisibility thresholds for colored binary partitions](<records/binary-partition-thresholds.md>) · Author review and comparison with Żmija (2023) remain pending. No priority claim is made. Some finite Lean checks use native evaluation. The finite test does not give a closed classification for all powers.
+- [Divisibility thresholds for colored binary partitions](<records/binary-partition-thresholds.md>) · A full comparison with Żmija (2023) remains open. We make no priority claim. Full author review is pending. Some finite Lean checks use native evaluation. The explicit classifications stop at 512
 
 ## 2026-12-21
 

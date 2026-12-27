@@ -6,12 +6,18 @@
   ],
   "author": "Sarvesh Kapre",
   "source": "https://doi.org/10.1007/s00605-017-1041-2",
-  "verification": "Author review and comparison with Żmija (2023) remain pending. No priority claim is made. Some finite Lean checks use native evaluation. The finite test does not give a closed classification for all powers.",
+  "verification": "A full comparison with Żmija (2023) remains open. We make no priority claim. Full author review is pending. Some finite Lean checks use native evaluation. The explicit classifications stop at 512.",
   "paper": {
     "title": "Divisibility thresholds for colored binary partitions",
-    "date": "2026-12-26",
-    "sha256": "b4d4eb117bbe6c91d5e810346b9b61ae7b25e6ff2b5534b08a0023b0944ecbf1",
+    "date": "2026-12-27",
+    "sha256": "fe371b556d1f0bf5c28848d831c9487004867ffdc0727a166ed5b69c47f9483f",
     "pages": 16,
-    "version": "v1.0.0"
+    "version": "v2.0.0",
+    "alphaxiv": "https://www.alphaxiv.org/abs/2612.colored-binary-partitions-divisibility-thresholds"
+  },
+  "previous_version": {
+    "version": "v1.0.0",
+    "sha256": "b4d4eb117bbe6c91d5e810346b9b61ae7b25e6ff2b5534b08a0023b0944ecbf1",
+    "url": "https://sarveshkapre.com/papers/binary-partition-thresholds/binary-partition-thresholds-v1.0.0.pdf"
   }
 }
