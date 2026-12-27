@@ -1,0 +1,1996 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=1.11in,top=1.03in,bottom=1.06in,headheight=15pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,fancyhdr,xcolor,tikz}
+\definecolor{ink}{HTML}{14374A}
+\definecolor{sea}{HTML}{05665C}
+\definecolor{warm}{HTML}{98441C}
+\definecolor{pale}{HTML}{E1EFEE}
+\definecolor{grayink}{HTML}{48616C}
+\usepackage[colorlinks=true,urlcolor=sea,linkcolor=ink,citecolor=sea]{hyperref}
+\hypersetup{pdfauthor={Sarvesh Kapre},
+ pdftitle={Fluctuations of the largest common subtree of two uniform attachment trees},
+ pdfsubject={Nonconcentration, growth rates and small deviations},
+ pdfkeywords={uniform attachment, random recursive tree, common subtree, limit law, Lean}}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\color{ink}Fluctuations of the largest common subtree}
+\fancyhead[R]{\small\color{ink}Sarvesh Kapre}
+\fancyfoot[L]{\footnotesize\color{ink}Probability and combinatorics\quad / \quad 27 December 2026}
+\fancyfoot[R]{\small\thepage}
+\renewcommand{\headrulewidth}{.35pt}
+\setlength{\parskip}{2pt}
+\setlength{\emergencystretch}{1.4em}
+\widowpenalty=10000\clubpenalty=10000\raggedbottom
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{prop}[theorem]{Proposition}
+\newtheorem{cor}[theorem]{Corollary}
+\newcommand{\E}{\mathbb E}
+\newcommand{\Prob}{\mathbb P}
+\newcommand{\R}{\mathbb R}
+\newcommand{\N}{\mathbb N}
+\newcommand{\floor}[1]{\lfloor #1\rfloor}
+\newcommand{\ceil}[1]{\lceil #1\rceil}
+\newcommand{\norm}[2]{\lVert #1\rVert_{#2}}
+\newcommand{\ep}{\varepsilon}
+\newcommand{\good}{\mathcal G}
+\newcommand{\pkg}{\href{https://github.com/sarveshkapre/discoveries/tree/main/solves/tree-fluctuations}{companion files}}
+\newcommand{\smallhead}[1]{\par\medskip\noindent{\bfseries\color{ink}#1}\enspace}
+\newcommand{\ctr}[1]{\smallskip\par\noindent\hspace*{.04\linewidth}\begin{minipage}{.92\linewidth}\small #1\end{minipage}\smallskip\par}
+\tikzset{tree/.style={line cap=round,line join=round,draw=ink,line width=.8pt},
+dot/.style={circle,draw=ink,fill=white,minimum size=5.5pt,inner sep=0pt,line width=.8pt},
+old/.style={circle,draw=ink,fill=ink,minimum size=6.1pt,inner sep=0pt},
+centre/.style={circle,draw=ink,fill=white,minimum size=10pt,inner sep=0pt,line width=1.1pt},
+boldedge/.style={line cap=round,line join=round,draw=sea,line width=2pt}}
+\begin{document}
+\thispagestyle{plain}
+\begin{center}
+{\small\color{ink} PROBABILITY AND COMBINATORICS}\\[10pt]
+{\LARGE\bfseries Fluctuations of the largest common subtree\\[3pt]
+of two uniform attachment trees}\\[10pt]
+{\large Sarvesh Kapre}\\[3pt]
+{\small 27 December 2026}
+\end{center}
+\begin{abstract}
+Two trees grow independently. Each new vertex attaches to a uniformly
+chosen older vertex. Bäumler and coauthors ask whether the order of
+their largest common subtree, divided by its mean, converges to a
+constant. We rule this out. On a set of sizes of lower logarithmic
+density arbitrarily close to one, we also describe the joint support
+of the optimum with and without a root constraint. After division by
+the rooted mean, every subsequential limit on these sizes gives positive probability
+to every open region allowed by the ordering of the scores. It also
+places positive mass along the diagonal, where the scores agree.
+A separate result holds along all sizes. When we prescribe growth
+exponents for both scores, only the free exponent determines the
+leading power in the negative log probability. We estimate both tails
+and leave convergence in law open.
+Lean verifies nonconcentration, the growth exponent and the
+logarithmic asymptotics of all real mixed moments.
+\end{abstract}
+
+\section{Can the roots matter at large sizes?}
+
+A common subtree is a connected graph that occurs in both trees.
+An edge must map to an edge. We may forget the birth labels, permute
+siblings and choose where to put the match. Write $X_n$ for the largest
+number of vertices we can match in two trees of order $n$. Write $R_n$
+for the same maximum when the first vertices born must correspond.
+
+\begin{center}
+\begin{tikzpicture}[tree,x=.94cm,y=.75cm,font=\small]
+\foreach \x in {0,4.5}{
+ \draw (\x,0)--++(1,0)--++(1,0);
+ \foreach \a in {0,1,2} \node[dot] at (\x+\a,0) {};}
+\draw[boldedge] (1,0)--(2,0) (4.5,0)--(5.5,0);
+\foreach \x in {1,4.5}{
+ \node[centre] at (\x,0) {};
+ \node[old] at (\x,0) {};
+ \node[above=4pt,font=\footnotesize] at (\x,0) {root};}
+\foreach \x in {2,5.5} \node[old] at (\x,0) {};
+\node at (1,-.65) {centre};
+\node at (5.5,-.65) {end};
+\end{tikzpicture}
+\end{center}
+\ctr{\textbf{Figure 1.} With the roots paired we can keep the dark edge
+and its endpoints. The third vertex cannot follow. Without the rings the
+two pictures show the same three-vertex path.}
+
+Each of the two root positions occurs with probability $1/2$. Thus
+$R_3$ is equally likely to be two or three, while $X_3$ is always
+three. Could the freedom to move the match smooth out the randomness
+even on very large trees?
+
+It cannot. Imagine that both trees happen to have many large branches
+at the root. We can match those branches separately and join the
+results at the root. The surprise is how much this can buy. Even
+this restricted strategy can beat any fixed multiple of the average
+score of a player who can start \emph{anywhere}.
+
+\newpage
+\subsection{A question about the mean}
+
+Bäumler et al.~\cite[\S1.3]{BK} ask whether $X_n/\E X_n$ tends to a
+constant or has a nontrivial limiting distribution. Their Figure~4 shows
+a spread of scores for $R_n$ in 1,000 trials at $n=10{,}000$. We show why
+some spread must persist for both scores. Set $r_n=\E R_n$ and
+$x_n=\E X_n$. Plainly $1\le R_n\le X_n\le n$.
+
+\begin{theorem}[Large matches]\label{big}
+For every $L>0$ and $\eta>0$ there are $\delta>0$ and integers $H\ge1$,
+$B\ge2$ with the following property. For every sufficiently large $J$,
+at least $(1-\eta)J$ of the first $J$ intervals
+\[
+     [HB^j,HB^{j+1}),\qquad j=0,1,\ldots,J-1,
+\]
+satisfy $\Prob(R_n>Lx_n)\ge\delta$ for \emph{every} integer $n$ in
+the interval. In particular, neither $R_n/r_n$ nor $X_n/x_n$
+converges in probability to any constant.
+\end{theorem}
+
+Indeed, both ratios exceed $L$ on the displayed event. The theorem
+allows us to take $L$ larger than any proposed limit. The probability
+$\delta$ can be very small. Its independence of $n$ is the point.
+
+\smallhead{The idea in one calculation.}
+Say the two roots have $k$ large branches apiece, each of size at least
+$s$. Pair those branches before looking inside. Their expected total
+reward is at least $k r_s$. For any fixed $k$, there is a positive
+chance of getting this arrangement with $n$ of order $ks$. Now suppose
+the best free match on that scale has mean at most
+$C k^a r_s$ for some $a<1$. The ratio of the two estimates is
+\[
+             \frac{k r_s}{C k^a r_s}=\frac{k^{1-a}}{C}.
+\]
+Choose $k$ large. Two difficulties remain. We have to control an optimum
+that can start \emph{anywhere}, and we have to stop a few unusually
+large trees from accounting for the entire conditional mean. One
+moment estimate will do both jobs.
+
+\begin{theorem}[Scale]\label{scale}
+For the number
+\[
+       \gamma=\sup_{s\ge1}\frac{\log(r_s/4)}{\log(2s)}
+             \ \in (0,1),
+\]
+and every $\ep>0$, $\Prob(n^{\gamma-\ep}<R_n\le X_n<n^{\gamma+\ep})
+\to1$. For every fixed real $p>0$ and $Y_n=R_n$ or $X_n$,
+\[
+       \E Y_n^p\le C_p n^{\gamma p},
+       \qquad
+       \lim_{n\to\infty}\frac{\log \E Y_n^p}{\log n}=\gamma p .
+\]
+\end{theorem}
+
+The formula uses only finite tree averages. The factors $2$ and $4$ allow
+for extra vertices and the chance that an extension fails. The argument
+will explain why neither affects the exponent.
+
+\newpage
+\subsection{How rare is a different exponent?}
+
+As a first test, ask for a match of size about $n^{(1+\gamma)/2}$.
+This exponent is halfway from the typical one to a perfect match.
+One might expect the event to be much rarer if we also insist that
+the rooted score stay small. At the scale of powers in the exponential
+cost, there is no extra charge. This holds along \emph{all} sizes.
+
+Write $P_{n,\rho}(z,w)$ for the probability of
+\[
+  n^{z-\rho}<R_n<n^{z+\rho},\qquad
+  n^{w-\rho}<X_n<n^{w+\rho}.
+\]
+Use $\log(1-\log P)$ to measure the power in the cost. For instance,
+if $P=\exp(-n^{1/2+o(1)})$, then $\log(1-\log P)/\log n\to1/2$.
+The added one allows $P$ close to one.
+
+\begin{theorem}[Joint deviations at all sizes]\label{powerscore}
+For $0\le z\le w\le1$ and any $\rho>0$,
+\[
+ \lim_{n\to\infty}\frac{\log(1-\log P_{n,\rho}(z,w))}{\log n}
+       =\min_{\substack{0\le v\le1\\ |v-w|\le\rho}} I(v),
+ \qquad
+ I(v)=
+ \begin{cases}
+   1-v/\gamma, & v\le\gamma,\\
+   (v-\gamma)/(1-\gamma), & v\ge\gamma .
+ \end{cases}
+\]
+When $z=w$ the same limit holds if we require $R_n=X_n$ as well.
+For $z+\rho<\gamma$ and $w=\gamma$ we have the finer estimate
+$-\log P_{n,\rho}(z,w)=\Theta((\log n)^2)$.
+\end{theorem}
+
+\begin{center}
+\begin{tikzpicture}[tree,font=\footnotesize,x=1cm,y=.81cm]
+\draw[->] (0,0)--(7,0) node[right] {$v$};
+\draw[->] (0,0)--(0,2.9) node[above] {$I(v)$};
+\draw[dashed,grayink] (0,2.4)--(6.35,2.4)--(6.35,0);
+\draw[boldedge] (0,2.4)--(4.85,0)--(6.35,2.4);
+\draw[grayink,dashed] (0,1.2) node[left] {$1/2$}--(5.6,1.2)--(5.6,0);
+\foreach \a/\b in {0/2.4,2.425/1.2,4.85/0,5.6/1.2,6.35/2.4}
+  \node[old] at (\a,\b) {};
+\node[left=2pt] at (0,2.4) {$1$};
+\node[below=3pt] at (0,0) {$0$};
+\node[below=3pt] at (4.85,0) {$\gamma$};
+\node[below=3pt] at (6.35,0) {$1$};
+\draw[grayink,dashed] (2.425,1.2)--(2.425,0);
+\end{tikzpicture}
+\end{center}
+\ctr{\textbf{Two ways to pay the same cost.} The midpoints of the
+two sloping segments are $\gamma/2$ and $(1+\gamma)/2$. At both
+targets the limiting power as $\rho$ decreases to zero is $1/2$.
+The horizontal spacing is schematic.}
+
+Section~\ref{allexponents} proves the theorem. The main idea is to
+put a large match at unequal depths in the two trees. It then has
+little effect on a match starting at the roots. We will also get,
+for \emph{all real} $p,q$,
+\[
+          \lim_{n\to\infty}
+          \frac{\log\E[R_n^p X_n^q]}{\log n}=\gamma(p+q).
+\]
+
+
+\newpage
+\subsection{How much can moving the roots help?}
+
+Theorem~\ref{scale} gives both scores the same power of $n$. It leaves
+room for a large difference on a single pair of trees. We can measure
+that difference even without knowing whether either normalized score
+converges in law.
+
+A set $\good$ of sizes has lower logarithmic density at least $1-\eta$ if
+\[
+         \liminf_{N\to\infty}\frac1{\log N}
+             \sum_{\substack{n\le N\\n\in\good}}\frac1n\ge1-\eta .
+\]
+In this count the interval from a thousand to two thousand carries
+about the same weight as the interval from a million to two million.
+
+\begin{theorem}[Two different lower tails]\label{tails}
+For every $\eta>0$ there are such a set $\good$ and a finite $K>0$
+with $x_n\le C r_n$ on $\good$. The following estimates hold uniformly
+as $y\to\infty$ for $n\in\good$ with $n\ge y^K$.
+\[
+\begin{array}{@{}ll@{}}
+\toprule
+\text{Event }E & -\log\Prob(E)\\
+\midrule
+ R_n>y x_n \ \text{or, separately, } X_n>y r_n
+       & y^{\,1/(1-\gamma)+o(1)} \\[4pt]
+ R_n\le r_n/y & \Theta((\log y)^2) \\[4pt]
+ X_n\le x_n/y & y^{\,1/\gamma+o(1)} \\[4pt]
+ X_n>y R_n & \Theta((\log y)^2)\\
+\bottomrule
+\end{array}
+\]
+\end{theorem}
+
+The first row also applies to each score compared with its own mean,
+by inclusion. In the last row the two scores come from the \emph{same}
+trees. For example, the chance that the best free match beats the best
+rooted match by a factor $y$ falls faster than any inverse power of $y$
+and slower than $\exp(-y^\ep)$ for any $\ep>0$.
+
+\smallhead{Why the lower tails differ.}
+If the first tree starts with a long thin chain, a root-preserving
+match has to follow the chain one level at a time. The second tree
+has very little of its mass left in any one deep branch. A free
+match can simply start at the far end of the chain. To make even that
+escape unprofitable, we force one tree to start as a star and the
+other as a path. Section~\ref{star} shows exactly how this limits
+the use of later growth.
+
+\smallhead{One more observation.}
+A large advantage for the free match is possible. Is \emph{no}
+advantage also possible with appreciable probability? For the two
+paths in Figure~1 this amounts to asking whether their roots happen
+to agree. For large trees there are many places a free match can
+start. Nevertheless, we can force every best match to pair the roots.
+
+\newpage
+\subsection{Which pairs of scores can occur?}
+
+Use a common unit for the two scores,
+\[
+                 Z_n=R_n/r_n,\qquad V_n=X_n/r_n.
+\]
+The only evident restriction after rescaling is $0\le Z_n\le V_n$.
+The next result shows how to approach \emph{any} point in this region.
+
+\begin{theorem}[Joint range and exact ties]\label{joint}
+Take $\good$ as in Theorem~\ref{tails}. There is a finite $K$ such
+that, for every $\ep>0$, all sufficiently large $t$ and all
+$n\in\good$ with $n\ge t^K$, the following holds. Put
+$\delta=t^{-\gamma}$. For any $0\le u\le v\le t^{1-\gamma}$,
+\[
+   \Prob\big(u<Z_n<u+\delta,\ v<V_n<v+\delta\big)
+          \ge \exp(-t^{1+\ep}).
+\]
+If $u=v$, we may require in addition that every optimal free match
+pairs the two roots. In particular $R_n=X_n$ on that event.
+\end{theorem}
+
+\begin{center}
+\begin{tikzpicture}[tree,x=.91cm,y=.91cm,font=\footnotesize]
+\fill[pale] (0,0)--(0,3.7)--(3.7,3.7)--cycle;
+\draw[->] (0,0)--(4.1,0) node[right] {rooted};
+\draw[->] (0,0)--(0,4.1) node[above] {free};
+\draw[boldedge] (0,0)--(3.7,3.7);
+\filldraw[fill=white,draw=warm,line width=1pt] (.86,2.53) rectangle (1.48,3.15);
+\draw[grayink,dashed] (.86,0) node[below] {$u$}--(.86,2.53)--(0,2.53) node[left] {$v$};
+\draw[grayink] (1.48,2.84)--(4.45,3.48)
+       node[right,align=left] {any small square\\inside the region};
+\draw[grayink] (2.1,2.1)--(4.45,1.55) node[right,align=left] {positive probability\\of an exact tie};
+\draw[warm,line width=2pt] (1.91,1.91)--(2.29,2.29);
+\end{tikzpicture}
+\end{center}
+\ctr{\textbf{Figure 2.} Both axes use the rooted mean. Shading shows
+support, not a density. Every segment of positive length on the
+diagonal also receives mass in the limit.}
+
+The probability estimate is uniform, even as the square shrinks and
+its target moves. The power one in the cost is sharp. At the origin
+we need a small free match. At the far end of the diagonal we need
+a large rooted match. In both cases Theorem~\ref{tails} gives a cost
+$t^{1+o(1)}$ in negative log probability.
+
+\begin{cor}[Possible limits]\label{law}
+Along $\good$, the pairs $(Z_n,V_n)$ have subsequential weak limits.
+Each limit has positive coordinates almost surely and support
+$\{(u,v):0\le u\le v\}$. Its restriction to the diagonal has support
+the whole diagonal in this region. The marginal laws are different
+even after each is divided by its own mean. Mixed moments of all
+real orders converge along each weakly convergent subsequence.
+\end{cor}
+
+\newpage
+\subsection{Context and route through the proof}
+
+The size exponent and its strict gap below one are prior results.
+The public Lean proof in \cite{oma} obtains the gap by assigning
+weights to pairs of branches. Stone gives an independent entropy proof
+\cite{stoneu}. We use the former idea in Lemma~\ref{saving} to make
+our proof self-contained. The continuous-time argument in \cite{pa}
+gives existence of an exponent, including the uniform case. The
+size-ordering paper \cite{rank} puts it strictly between $0.93$ and
+$0.99$ and proves an optimal uniform exponential-moment power at
+scale $n^\gamma$. That power concerns an upper bound over \emph{all}
+sizes. Even the event that two small trees agree exactly can obstruct
+a stronger bound. Here the lower estimates persist as $n$ goes to
+infinity, and use the actual means.
+
+The model matters. In the conditioned Bienaym\'e setting of
+Angel et al.~\cite{angel}, three paths explain the leading order under
+their moment assumptions. Here the paths help us keep track of the
+two root locations. The matched branches hanging off them can be
+much larger than the paths themselves. Related work on the geometry of
+uniform attachment matches is described in the abstract of He
+\cite{he3}. We could verify only the metadata and abstract of that item.
+
+\smallhead{How to read the proof.}
+For nonconcentration, read Sections~\ref{families}--\ref{records}.
+Everything there takes place on finite trees. The proof of the tail
+estimates starts in Section~\ref{regular}. It needs a comparison with
+earlier sizes, an upper bound uniform in the moment order, and two
+different ways to keep a match small. Section~\ref{hubs} builds a
+tree with two adjustable groups of branches to prove
+Theorem~\ref{joint}. Section~\ref{allexponents} returns to all sizes. The final section describes
+the scope of the Lean proof and the separate checks on small trees.
+
+\section{Two ways to take a tree apart}\label{families}
+
+Write $T_n$ for a uniform attachment tree with $n$ vertices. Each
+vertex after the first chooses its parent independently and uniformly
+from earlier vertices. All $(n-1)!$ parent lists are equally likely.
+Use $R(T,U)$ and $X(T,U)$ for the rooted and free optima, and
+$R_{i,j},X_{i,j}$ for their values on independent trees of orders
+$i,j$. Write $r(i,j)=\E R_{i,j}$, so $r(n,n)=r_n$.
+Subscripts $n$ alone indicate two equal sizes. Growth never reduces
+either optimum. All logarithms are natural. Positive constants
+$c,C$ may change from one occurrence to the next.
+
+\subsection{Stop when the first few vertices have arrived}
+
+Stop at $k$ vertices, the \emph{seed}. At a later size $n$, cut all
+the edges of this seed. The remaining components, one per seed vertex,
+are its \emph{families}. Each consists of a vertex and all later
+vertices for which it was the last seed ancestor. Even when one seed
+vertex descends from another, their families are disjoint.
+
+\begin{lemma}[Fresh families]\label{urn}
+Conditional on the seed, the $k$ family sizes are a uniform ordered
+composition of $n$ into positive parts. Given these sizes, the families
+are independent uniform attachment trees of their respective orders.
+\end{lemma}
+\begin{proof}
+If the sizes are $a_i$, the new vertices can be assigned to families
+in $(n-k)!/\prod_i(a_i-1)!$ ways. Each assignment leaves
+$\prod_i(a_i-1)!$ choices of local parent lists. The two factors
+cancel, and for each assignment all tuples of local lists occur equally.
+\end{proof}
+
+\begin{center}
+\begin{tikzpicture}[tree,x=1cm,y=.66cm,font=\footnotesize]
+\foreach \x in {0,7.1}{
+ \draw (\x-.9,0)--(\x-.9,-1) (\x+.9,0)--(\x+1.35,-1)
+       (\x+.9,0)--(\x+.45,-1)--(\x+.45,-2) (\x,1)--(\x-.05,0);
+ \foreach \a/\b in {-.9/-1,1.35/-1,.45/-1,.45/-2,-.05/0}
+      \node[dot] at (\x+\a,\b) {};
+}
+\draw[boldedge] (0,1)--(-.9,0) (0,1)--(.9,0);
+\draw[grayink,densely dashed] (7.1,.75)--(6.45,.03) (7.1,.75)--(7.75,.03);
+\foreach \x in {0,7.1}{
+ \foreach \a/\b/\lab in {0/1/1,-.9/0/2,.9/0/3}{
+    \node[old] at (\x+\a,\b) {};
+    \node[above=2pt] at (\x+\a,\b) {\lab};}}
+\draw[->] (2.3,-.35)--(4.8,-.35) node[midway,above] {cut seed edges};
+\node at (0,-2.65) {eight vertices};
+\node at (7.1,-2.65) {family sizes $(2,2,4)$};
+\end{tikzpicture}
+\end{center}
+\ctr{\textbf{Figure 3.} Vertices 2 and 3 are children of 1. The
+later child of 1 stays with 1 when we cut the two thick edges.}
+
+A useful consequence is that if $s$ specified families must all have
+size less than $h$, then
+\begin{equation}\label{tiny}
+       \Prob(\text{all }s\text{ are small})\le (kh/n)^s .
+\end{equation}
+For $s<k$, any prescribed $s$ sizes have probability at most
+$\binom{n-1-s}{k-1-s}/\binom{n-1}{k-1}\le(k/n)^s$.
+There are at most $h^s$ lists. For $s=k$ the event is impossible
+unless $kh>n$. This calculation is useful precisely because the
+sizes are dependent. With $n=5$ and $k=3$ the probability that one
+specified family is a singleton is $1/2$. For two it is $1/6$.
+
+\subsection{Cut a branch at the root}\label{marks}
+
+For a child $v$ of the root let $T_v$ be its descendant tree, including
+$v$. Write $T\setminus T_v$ for the remaining tree, with the old root.
+For any function $f$ of two trees and a tree $T$ of order $n$,
+\begin{equation}\label{cut}
+   \E\sum_{v} f(T_v,T\setminus T_v)
+    =\sum_{i=1}^{n-1}\frac1i\,\E f(T_i,T'_{n-i}),
+\end{equation}
+where $T$ has the uniform attachment law and the primes indicate
+independent copies. Indeed, choose any $i$ of the $n-1$ nonroot
+labels, join their earliest vertex to the root, and choose independent
+parent lists on the two sets. This counts every marked branch once.
+Its weight is $\binom{n-1}{i}(i-1)!(n-i-1)!/(n-1)!=1/i$.
+
+The first child gives another useful cut. Its branch size is uniform
+on $\{1,\ldots,n-1\}$ by Lemma~\ref{urn} with $k=2$. Conditional on
+this size, both pieces are fresh. Repeating in the remainder reveals
+all root branches, in birth order. In particular, given their sizes,
+their shapes are independent. Formula~\eqref{cut} sums over
+\emph{every} child. It does not give the law of the best one.
+
+\section{A finite formula for the exponent}\label{index}
+
+\begin{lemma}[Growing a match]\label{multiply}
+For $m\ge1$ and $n\ge2$,
+\begin{equation}\label{gain}
+             r_{2mn}\ge \tfrac14\,r_m r_n .
+\end{equation}
+For $i\le I$ and $j\le J$, all positive,
+\begin{equation}\label{one}
+       r(I,J)\ge \big[1+(1-i/I)(1-j/J)\big]\,r(i,j).
+\end{equation}
+\end{lemma}
+\begin{proof}
+Choose a rooted match at order $n$ and grow both trees to $2mn$.
+At each matched pair, each family has size at least $m$ with
+probability at least $1/2$ by~\eqref{tiny}. The two sides are
+independent. On success match the first $m$ vertices in each
+family, keeping the old vertex at its root. The family matches are
+disjoint, and the old matched edges join them into one tree. The
+expected return per old pair is at least $r_m/4$, counting that
+pair just once. This proves~\eqref{gain}.
+
+For~\eqref{one}, each matched vertex in the first seed has a direct
+new child with probability at least $1-i/I$. Indeed, for $I>i$ the
+probability of missing it is $\prod_{\ell=i}^{I-1}(1-1/\ell)$.
+The other side works the same way. Match one new child when both have
+one. The expectations add even though different old vertices need
+not succeed independently.
+\end{proof}
+
+We need a strict gap below linear growth. The following short version
+of the argument of \cite{oma} suffices. The weights let us sum
+over all choices of children after taking a high power.
+
+\begin{lemma}[A strict saving]\label{saving}
+There exist $d<1$ and $C<\infty$ such that $r_n\le Cn^d$.
+\end{lemma}
+\begin{proof}
+Take a large integer $p$, put $s=p/2-1/4$, and prove
+$\E R_{n,m}^p\le C(nm)^s$ by induction. In a rooted match, assign a
+pair of root branches of relative sizes $x=i/n,y=j/m$ the weight
+$w=(x+y)/2$. Give the root pair weight $(1/n+1/m)/2$.
+The selected weights sum to at most one. By convexity, the $p$th
+power of the total score is at most the sum of the individual
+$p$th powers divided by $w^{p-1}$, with the analogous root term.
+We can now include all pairs of branches.
+
+The root costs at most $(nm)^{(p-1)/2}$. Applying~\eqref{cut} in
+both trees, the inductive cost of all other terms divided by $C(nm)^s$
+is at most
+\[
+       \frac1{nm}\sum_{i<n,\,j<m} (xy)^{-3/4}
+          \left(\frac{2\sqrt{xy}}{x+y}\right)^{p-1}.
+\]
+Here and below branch sizes start at one. Off $|x-y|<\delta$, the
+parenthesis is at most $(1-\delta^2/4)^{1/2}$. The average of
+$x^{-3/4}$ on the grid is at most $4$ by integration. In the strip,
+the sum in $y$ divided by $m$ is at most $4(2\delta+1/m)^{1/4}$,
+using the same integral from zero. First choose $\delta$ small,
+then $m$ sufficiently large, then $p$ large so the total is at most
+$1/2$. For the finitely many smaller values of $m$ use $R_{n,m}\le m$.
+Taking $C$ large closes the induction. Thus $d=2s/p<1$ works.
+\end{proof}
+
+\subsection{The best repeatable gain}
+
+Say that $b$ is attainable if for some integer $B\ge2$,
+\begin{equation}\label{dilation}
+                  r_{Bn}\ge B^b r_n\qquad(n\ge2).
+\end{equation}
+By~\eqref{one} a doubling earns a factor at least $5/4$.
+Every attainable $b$ is at most $d$ by iteration and Lemma~\ref{saving}.
+Let $\gamma$ be the supremum of these $b$. By~\eqref{gain} each
+$\log(r_m/4)/\log(2m)$ is attainable. Consequently
+\begin{equation}\label{sharp}
+               r_m\le 4(2m)^\gamma .
+\end{equation}
+For any $0<b<\gamma$, iterating~\eqref{dilation} and using monotonicity
+between consecutive powers gives $r_n\ge c_b n^b$. Taking $m$ large
+in the finite formula shows its supremum is indeed $\gamma$.
+
+We shall use one further consequence of iteration. Uniformly for
+$2\le m\le n$, as $n/m\to\infty$,
+\begin{equation}\label{backward}
+          r_n/r_m \ \ge\ (n/m)^{\gamma-o(1)}.
+\end{equation}
+For each $b<\gamma$ close to $\gamma$, just iterate until the next
+factor $B$ would take $m$ past $n$. We do not have the reverse
+inequality at every size. That is why the choice of scales will matter.
+
+\section{Controlling the match wherever it begins}\label{box}
+
+We need high moments at the scale of an \emph{actual mean}. A bound by
+a power of $n$ alone is insufficient because $r_n/n^\gamma$ might
+decrease to zero. Fix $\gamma<a<1$ and put
+\begin{equation}\label{env}
+        A_N=N^a\max_{s\ge N}\frac{r_s}{s^a}.
+\end{equation}
+The maximum exists by~\eqref{sharp}. Thus $r_N\le A_N\le C N^\gamma$
+and $A_M\le(M/N)^a A_N$ for $M\ge N$. Call $N$ a \emph{record}
+when $A_N=r_N$. Every maximizing $s$ in~\eqref{env} is a record.
+
+\begin{lemma}[Unequal orders]\label{rectangle}
+For some $b>0$ depending on $a$ and every fixed $p>0$,
+\begin{equation}\label{rectbound}
+       \norm{X_{i,j}}p \le C_p A_N\left(\frac{ij}{N^2}\right)^b
+               \qquad(1\le i,j\le N).
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+\emph{First obtain decay in the smaller size.}
+Assume $i\le j$ and replace $j$ by $N$. If we grow only the smaller
+tree we get no guaranteed gain in~\eqref{one}. Instead expand it by
+a large factor $K+1$ and the other by just $1+t$, where
+$t=\floor{N/K}/N$. Choose $K$ so that $c=(K/(K+1))^2>a$.
+For $N\ge 2K$ we have $1/(2K)\le t\le1/K$ and
+\[
+ \frac{r((K+1)i,(1+t)N)}{((1+t)N)^a}
+ \ \ge\ \frac{1+ct}{1+at}\frac{r(i,N)}{N^a}.
+\]
+The quotient on the right is at least a fixed $F>1$. Take
+$d=\floor{\log(N/i)/\log(K+1)}$ steps of this kind, adapting $t$
+at each step. The first order still fits in the original $N$ and
+the second has increased. By~\eqref{env} the final normalized mean
+is at most $A_N/N^a$. It follows that
+\[
+      r(i,j)\le F^{-d}A_N\le F A_N (i/N)^{2b}
+         \le F A_N(ij/N^2)^b,\qquad 2b=\log F/\log(K+1).
+\]
+We may decrease $b$ and enlarge the constant for $N<2K$. Denote the
+resulting bound by $W(i,j)=C A_N(ij/N^2)^b$. In particular $W\ge1$.
+
+\emph{Use the mean once and a high moment everywhere else.}
+For a possible pair of children write $V$ for the rooted score in
+the branches, $Y$ for the rooted score after removing the branches.
+For any integer $p\ge2$,
+\begin{equation}\label{increment}
+ R^p\le 1+\sum_{\text{all pairs}}\big[(V+Y)^p-Y^p\big]
+ \le 1+\sum_{\text{all pairs}}\big[2V^p+C_p VY^{p-1}\big].
+\end{equation}
+For the first inequality list the pairs in a winning match and add
+their contributions one at a time, starting from one. Before adding
+a pair the partial score is at most $Y$. The increment increases in
+the partial score. Adding all the unused pairs on the right can only
+help. For the second inequality divide by $Y^p$ and bound
+$((1+t)^p-1-2t^p)/t$ from above on $t>0$.
+
+Fix $N$. Let $M$ be the maximum of $\norm{R_{i,j}}p/W(i,j)$ on
+the square. Apply~\eqref{cut} on both sides to~\eqref{increment}.
+For sizes $h<i,k<j$ the two scores $V,Y$ in the resulting expectation
+are independent. The ratio of the weights of the branch and the
+whole is $(h/i)^b(k/j)^b$. The weight of the remainder is at most
+the original weight. For $u>0$ we have
+\begin{equation}\label{powers}
+       \sum_{h<i} (h/i)^u/h\le 1/u .
+\end{equation}
+This is an integral comparison for $x^{u-1}$, using the interval
+on the appropriate side of each grid point. At a maximizing pair
+we get
+\[
+       M^p \le 1+\frac{2M^p}{(bp)^2}+\frac{C_p M^{p-1}}{b^2}.
+\]
+In the last term we used $\E V\le W(h,k)$. If $bp\ge 4$ the
+inequality bounds $M$ independently of $N$.
+
+\emph{Allow both roots to move.}
+Let $T_v$ now denote the descendant tree at any vertex $v$, and
+$|v|$ its depth. Iterating~\eqref{cut} and~\eqref{powers} gives
+\begin{equation}\label{depth}
+       \E\sum_{|v|=d}(|T_v|/i)^u\le u^{-d}
+           \quad\text{in a tree of order }i .
+\end{equation}
+Conditional on the sizes at this depth their shapes are fresh. This
+follows by applying the root partition description level by level.
+
+In any common subtree, look at the two vertices closest to the two
+host roots, one in each image. Pull them back to the common tree.
+The path between them goes down in the first host and up in the
+second. Off that path, the two orientations agree. After cutting the
+path edges, each remaining piece is therefore a rooted match. No two
+positions have the same depth pair.
+
+\begin{center}
+\begin{tikzpicture}[tree,x=1.36cm,y=.61cm,font=\footnotesize]
+\foreach \i in {0,1,2}{
+ \draw[->,sea,thick] (\i+.12,.14)--(\i+.88,.14);
+ \draw[<-,warm,thick] (\i+.12,-.14)--(\i+.88,-.14);}
+\foreach \i/\j in {0/3,1/2,2/1,3/0}{
+ \draw (\i,0)--(\i,-.68)--(\i-.24,-1.15)
+                   (\i,-.68)--(\i+.24,-1.15);
+ \node[dot] at (\i,0) {};
+ \node at (\i,.66) {$(\i,\j)$};}
+\node[anchor=east,align=right] at (-.35,0) {nearest to\\first root};
+\node[anchor=west,align=left] at (3.35,0) {nearest to\\second root};
+\end{tikzpicture}
+\end{center}
+\ctr{\textbf{Figure 4.} Depths relative to the two nearest vertices.
+Cut the arrows to obtain four rooted matches. If the nearest vertices
+coincide, just one piece remains.}
+
+Thus, using zero for an empty maximum,
+\[
+          X(T,U)\le\sum_{d,e\ge0}
+               \max_{|v|=d,\,|w|=e} R(T_v,U_w).
+\]
+The $p$th power of a maximum is at most the sum of the $p$th powers.
+By independence of the two hosts and~\eqref{depth}, the norm of
+each maximum is at most $M W(i,j)(bp)^{-(d+e)/p}$. Summing the
+norms proves~\eqref{rectbound} for large integers $p$. Smaller orders
+follow by monotonicity of power means.
+\end{proof}
+
+The next proof separates what can be gained by trying more branches
+from what can be gained by inspecting more of one branch.
+
+\begin{proof}[Proof of Theorem~\ref{scale}]
+Lemma~\ref{rectangle} and $A_n\le C n^\gamma$ give the upper moments.
+Markov's inequality gives the upper bound in probability.
+
+Fix $a'<\gamma$. For every $d>0$ and all large $s$,
+\begin{equation}\label{weak}
+                 \Prob(R_s>s^{a'})\ge s^{-d}.
+\end{equation}
+Indeed $r_s=s^{\gamma+o(1)}$. The contribution of values exceeding
+$s^{a'}$ to the mean is at least $r_s/2$. Apply Cauchy--Schwarz
+and $\E R_s^2\le C s^{2\gamma}$.
+
+For a fixed threshold $z$ put $p_s=\Prob(R_s>z)$. Mark the branch
+containing a uniform nonroot vertex in each of two trees of size
+$Bs$. By~\eqref{cut}, the size $i$ of each marked branch is uniform
+from $1$ to $Bs-1$. The factor $i$ cancels $1/i$. With probability
+at least $(1-2/B)^2$, all four pieces have order at least $s$.
+Given their sizes, the two branches and the two remainders now give
+independent chances to beat $z$. Either success is enough, so
+\begin{equation}\label{twice}
+           p_{Bs}\ge(1-2/B)^2 p_s(2-p_s).
+\end{equation}
+
+For a desired error $\ep\in(0,1)$ choose an integer $B$ so large that
+$D=(1-2/B)^2(1+\ep)>1$. Until success passes $1-\ep$, every
+multiplication by $B$ earns a factor of at least $D$.
+For $0<b'<a'<\gamma$ choose $\theta<1$ with $\theta a'>b'$,
+take $s=\ceil{n^\theta}$ and $z=n^{b'}$. There are
+$\floor{\log(n/s)/\log B}$ rounds. By~\eqref{weak} their total gain
+times the initial probability would exceed one if the target were
+never passed, by choosing $d$ sufficiently small. Monotonicity in
+both sizes finishes the lower bound in probability. This lower bound
+also gives the lower moment exponent at every positive real order.
+\end{proof}
+
+\section{A positive chance on most scales}\label{records}
+
+\begin{proof}[Proof of Theorem~\ref{big}]
+Take $0<\eta<1$, choose $b<\gamma$ so close that
+$(1-\eta)(a-b)<a-\gamma$, and choose $B$ as in~\eqref{dilation}.
+Set $t_j=2B^j$ and
+\[
+          F(t)=\log\max_{s\ge t}\frac{r_s}{s^a}.
+\]
+The drop $F(t_j)-F(t_{j+1})$ is at most $(a-b)\log B$. Indeed,
+if $s$ realizes the first maximum, then $Bs$ is a candidate for the
+second. The drop is zero unless $[t_j,t_{j+1})$ contains a record.
+On the other hand, $F(t_J)\le C-(a-\gamma)J\log B$ by~\eqref{sharp}.
+Adding the drops proves that at least $(1-\eta)J$ of the first $J$
+intervals contain a record for all large $J$.
+
+Take such an interval and any record $s$ in it. Fix a positive
+integer $k$ for the moment. For
+\[
+          3Bk t_j\le n<3Bk t_{j+1}
+          \quad\text{we have}\quad 3ks\le n<3B^2ks .
+\]
+Since $s$ is a record, $A_n\le (3B^2k)^a r_s$.
+By Lemma~\ref{rectangle}, $x_n\le C(3B^2k)^a r_s$. Choose $k$
+so large that $k r_s/2>Lx_n$ throughout this interval.
+
+In each tree request that its first $k$ root branches have sizes
+in $[s,2s)$. Each successive uniform cut has at least $s$ choices
+among at most $n$, with room left for all the remaining cuts. The
+probability of the request on both sides is at least $(3B^2k)^{-2k}$.
+Match the first $s$ vertices of corresponding branches. Conditional on
+the sizes, the sum has mean $k r_s$ and second moment at most
+$C k^2 r_s^2$ by Lemma~\ref{rectangle} at the record $s$. Thus it
+exceeds half its mean with probability at least $1/(4C)$ by
+Cauchy--Schwarz. This proves the claim with $H=6Bk$.
+\end{proof}
+
+In particular the variance of each score divided by the square of its
+own mean is bounded away from zero on the intervals in
+Theorem~\ref{big} with $L=2$. The proof used the actual mean at
+a record. Replacing it by its logarithmic growth rate alone would
+not have given a constant probability.
+
+\section{Looking backward from a typical size}\label{regular}
+
+To study rare events we need the comparison with earlier sizes for
+many different values of $k$ at once. The following elementary fact
+is useful when a growth law has an exponent but its slowly changing
+factor is unknown.
+
+\begin{lemma}[Two-sided control on most scales]\label{density}
+For every $\eta>0$ there is a set $\good$ of lower logarithmic density
+at least $1-\eta$ such that for every $\ep>0$ there is $C_\ep$ with
+\begin{equation}\label{regularity}
+ \left|\log(r_m/r_n)-\gamma\log(m/n)\right|
+       \le \ep|\log(m/n)|+C_\ep
+       \qquad(n\in\good,\ m\ge1).
+\end{equation}
+In particular, $r_n\le x_n\le C A_n\le C' r_n$ on $\good$.
+\end{lemma}
+
+\begin{proof}
+Work at powers of two. For $j\ge0$ set
+\[
+         D_j=\log(4\cdot 2^\gamma)+j\gamma\log 2-\log r_{2^j}.
+\]
+By~\eqref{sharp} this is nonnegative. By~\eqref{backward} and the
+bound $r_n\ge c_b n^b$ for $b<\gamma$, for every $\lambda>0$,
+\begin{equation}\label{slope}
+        D_{j+h}-D_j\le \lambda h+C_\lambda \qquad (j,h\ge0).
+\end{equation}
+The cost can rise only slowly on long intervals. We bound the number
+of endpoints of long intervals on which it drops quickly.
+
+Fix $u,\rho>0$. Mark both ends of every interval $[i,i+h]$ with
+$h\ge H$ and $D_i-D_{i+h}>uh$. We claim that $H$ can be chosen
+so at most $\rho N$ points of $[0,N]$ are marked, for every integer
+$N\ge1$. Taking $\lambda=u/2$ in~\eqref{slope} and $H$ sufficiently
+large gives $h\le i$ for these intervals, since $uh<D_i$. Thus
+all intervals meeting $[0,N]$ end by $2N$.
+
+From this finite collection keep disjoint intervals greedily in
+decreasing order of length. Each discarded interval meets one at
+least as long, so the intervals kept, enlarged threefold about their
+centres, cover the marked points. Say the retained lengths sum to
+$S$ and there are $q\ge1$ of them. The total drop is at most $D_0$
+plus the sum of the rises on the intervening gaps, including the first
+gap. Using~\eqref{slope} again,
+\[
+            uS\le D_0+2\lambda N+q C_\lambda,
+            \qquad q\le S/H.
+\]
+First take $\lambda$ sufficiently small and then $H$ large enough
+to absorb $D_0+q C_\lambda$ into $uS/2$. The enlarged intervals
+cover at most $4S\le\rho N$ integers, as claimed.
+
+Repeat for $u=1/j$, $\rho=\eta\,2^{-j}$, $j=1,2,\ldots$.
+Keep the indices never marked. For such an index $i$ the difference
+$|D_\ell-D_i|$ is $o(|\ell-i|)$ uniformly as $|\ell-i|\to\infty$.
+Indeed~\eqref{slope} controls rises and the marking rule controls
+drops, with $i$ at either end. For bounded distances the difference
+is uniformly bounded too, by bracketing $r_{2^\ell}$ between its
+values at two more distant indices and using monotonicity. Finitely
+many initial indices cause no problem.
+
+Let $\good$ contain all integers in $[2^i,2^{i+1})$ for the kept
+indices. Each block has harmonic weight $\log 2+O(2^{-i})$.
+This gives the claimed density. Bracket $m,n$ by powers of two to
+obtain~\eqref{regularity}. Taking $\ep<a-\gamma$ gives
+$A_n\le C r_n$ from~\eqref{env}, and Lemma~\ref{rectangle} bounds $x_n$.
+\end{proof}
+
+\begin{cor}[Earlier records]\label{earlier}
+Let $n\in\good$, $h\to\infty$ and $h\le\log n$. There is a record
+$m$ for which, uniformly in this range,
+\[
+                 \log(n/m)=h+o(h),\qquad
+                 r_m/r_n=\exp\{-\gamma h+o(h)\}.
+\]
+\end{cor}
+\begin{proof}
+Take $s=\ceil{ne^{-h}}$ and let $m\ge s$ realize $A_s$.
+Write $v=\log(m/s)$. By maximality $\log(r_m/r_s)\ge av$.
+Applying~\eqref{regularity} to $m$ and to $s$, both from $n$, gives
+\[
+          (a-\gamma)v\le \ep(2h+v)+2C_\ep .
+\]
+Since $\ep$ is arbitrary, $v=o(h)$. Another application of
+\eqref{regularity} proves the assertion about the means.
+\end{proof}
+
+From now on $\good$ is fixed. Constants may depend on $\eta$ and the
+set chosen. In the proofs of Theorems~\ref{tails} and~\ref{joint} we take $K$ large
+enough that all uses of $h$ fit below $\log n$ and all integer parts
+in the constructions have room. We specify the required margins as
+we go.
+
+\section{The cost of a large match}\label{right}
+
+The constant $C_p$ in Lemma~\ref{rectangle} may depend very badly
+on $p$. We need a bound that keeps working when $p$ grows.
+The key is to run the trees for a random number of births. We can
+then trade the cost of a rare large population for control of a high
+moment at a smaller scale.
+
+\begin{lemma}[A change of scale]\label{powerp}
+For integers $1\le p\le n/2$,
+\[
+        \norm{X_n}p\le C p\,A_{\ceil{n/p}} .
+\]
+\end{lemma}
+
+\begin{proof}
+\emph{Randomize the sizes.}
+Give each vertex its own independent rate-one Poisson process of
+births from the time it appears. At size $j$ the next parent is
+uniform, independent of the waiting time of rate $j$. Thus at time
+$t$ the tree conditional on its order $N_t$ has the usual uniform
+attachment law. The size is geometric,
+\[
+        \Prob(N_t=k)=e^{-t}(1-e^{-t})^{k-1},\qquad k\ge1 .
+\]
+Indeed these probabilities solve $p_k'=(k-1)p_{k-1}-kp_k$
+successively from $p_1(0)=1$, and sum to one.
+
+Write $\mathcal R(t,u)$ and $\mathcal X(t,u)$ for scores in two
+independent processes at times $t,u$. Fix an integer $M\ge1$. For
+$0\le t,u\le\log M$ define
+\[
+             D(t,u)=A_M\big(e^{t+u}/M^2\big)^b
+\]
+with $b$ as in Lemma~\ref{rectangle}. For each \emph{fixed} $j\ge1$,
+\begin{equation}\label{geombound}
+          \norm{\mathcal R(t,u)}j\le C_jD(t,u).
+\end{equation}
+To see this, condition on sizes $i,k$ and apply~\eqref{rectbound}
+at $N=\max(M,i,k)$. Since $A_N\le(N/M)^a A_M$, the ratio of the
+conditional norm to $D(t,u)$ is at most
+\[
+        C_j(1+i e^{-t}+k e^{-u})^a(i e^{-t} k e^{-u})^b .
+\]
+The scaled geometric variables have uniformly bounded moments of
+every fixed order by their exponential tails. This proves~\eqref{geombound}.
+In particular $D(t,u)\ge c_0>0$.
+
+\emph{Get an exponential moment at the root.}
+Set
+\[
+     M_j=\sup_{0\le t,u\le\log M}
+           \frac{\E(\mathcal R(t,u)/D(t,u))^j}{j!},
+          \qquad M_0=1.
+\]
+We will bound $\sum_j M_j z^j$ at some $z>0$ independent of $M$.
+Use the first inequality of~\eqref{increment}. In a sum over a
+marked child born at time $x$, the remaining births at the root
+have their original Poisson law and the marked child starts a
+fresh process. This integral identity follows by conditioning on
+the number $m$ of births up to time $t$. The $m$ unordered times
+are uniform and the factor $m$ for the mark changes $t^m/m!$
+to $t\cdot t^{m-1}/(m-1)!$. The same argument applies with
+independent child trees as marks.
+
+Use the identity in both trees. When the marked times are $x,y$,
+the branch score has scale $D(t,u)e^{-b(x+y)}$, and the remainder
+has scale $D(t,u)$. The binomial expansion, divided by $p!$, gives
+\begin{equation}\label{expansion}
+        M_p\le \frac{c_0^{-p}}{p!}
+                 +\sum_{j=1}^p\frac{M_j M_{p-j}}{(bj)^2}.
+\end{equation}
+The denominator comes from integrating $e^{-bj(x+y)}$ over the
+positive quadrant.
+
+Choose $\delta>0$ with $\delta\sum_{j\ge1}(bj)^{-2}<1/4$.
+For $p$ large, the term with $j=p$ costs at most $M_p/4$.
+Choose $B$ large so that $M_p\le\delta B^p$ for the finitely many
+smaller positive $p$ by~\eqref{geombound}, and so that the first term
+is at most $\delta B^p/4$ for all $p\ge1$.
+Induction in~\eqref{expansion} proves $M_p\le\delta B^p$ for all
+positive $p$. Hence for a fixed small $\lambda>0$,
+\begin{equation}\label{mgf}
+              \E\exp\{2\lambda\mathcal R(t,u)/D(t,u)\}\le 2 .
+\end{equation}
+
+\emph{Free the roots.}
+We give the details because summing the estimates of
+Lemma~\ref{rectangle} over depths would now lose powers of $p$.
+Use Figure~4. For any pair of oppositely ordered paths of length
+$\ell$ let the birth times of the vertices at position $i$ be
+$x_i,y_i$, absolute times in their respective trees. Thus $x_i$
+increases and $y_i$ decreases. Write $d,e$ for the depths of
+the first vertex in the first tree and the last in the second.
+At each position delete the continuing child, if any, in each
+downward path. Let $W_i$ be the rooted optimum of the two remaining
+descendant trees divided by $D(t-x_i,u-y_i)$. The normalized value
+of this path pair is
+\[
+                V=\sum_{i=0}^{\ell} e^{-b(x_i+y_i)} W_i.
+\]
+The maximum of $V$ bounds $\mathcal X(t,u)/D(t,u)$ from above.
+
+In the expectation of a sum over all these paths, mark successive
+children using the Poisson identity above. Each path edge contributes
+an integral over its positive waiting time, subject to the final time
+budget. After marking, the off-path trees at different positions
+are independent with their original laws for the remaining times.
+They use disjoint birth processes after the marked children have
+been removed. This is an identity for a \emph{sum}, with no claim
+about the law given the optimizing paths.
+
+\smallhead{Pay only for the endpoints.}
+Choose an integer $J$ with $bJ\ge 4$. Call a term of $V$ active if it
+is at least $2^{-(d+i)/(2J)}$. All inactive terms together cost at
+most a fixed constant. Trim to the first and last active positions
+if any. Restoring the outside child at an endpoint cannot reduce
+its score, and the depth used in the threshold stays the same.
+It therefore suffices to sum over paths with active endpoints.
+
+For $\ell>0$ their indicator is at most
+\[
+        2^{d+\ell/2} e^{-bJ(x_\ell+y_0)} W_0^J W_\ell^J.
+\]
+This follows by multiplying the two endpoint tests, taking the
+$J$th power and dropping two factors at most one.
+For $\ell=0$ use $2^{d/2}e^{-bJ(x_0+y_0)} W_0^J$.
+Multiply either bound by $\exp(\lambda V)\le\prod_i\exp(\lambda W_i)$.
+In the marked sum~\eqref{mgf} bounds each interior expectation by
+two and the expectations at the endpoints by a constant, since
+$w^J e^{\lambda w}\le C e^{2\lambda w}$ for $w\ge0$.
+The exponent $x_\ell+y_0$ counts each waiting time on both paths,
+including the two initial routes from the roots, exactly once.
+Extending each integral to infinity now costs $1/(bJ)$ per edge.
+The total is bounded by
+\[
+ C\sum_{d,e\ge0}\left[
+   \frac{2^{d/2}}{(bJ)^{d+e}}
+     +\sum_{\ell\ge1}
+     \frac{2^{d+\ell/2}2^{\ell-1}}{(bJ)^{d+e+2\ell}}\right]<\infty .
+\]
+Since a maximum is bounded by a sum, allowing also for the inactive
+terms gives a uniform exponential moment for $\mathcal X(t,u)/D(t,u)$.
+
+\emph{Return to exactly $n$ vertices.}
+Set $t=u=\log(n/p)$ and $M=\ceil{n/p}$. The probability that both
+sizes reach $n$ is $(1-p/n)^{2(n-1)}\ge e^{-4p}$.
+It is independent of the two parent histories. By monotonicity and
+the exponential moment just proved,
+\[
+          e^{-4p}\E X_n^p\le\E\mathcal X(t,t)^p
+                          \le p! (C A_M)^p .
+\]
+Take $p$th roots to finish.
+\end{proof}
+
+For $n\in\good$ and $1\le M\le n$,~\eqref{regularity} gives, for any
+$0<\ep<\min(\gamma,a-\gamma)$,
+\begin{equation}\label{smallenv}
+               A_M\le C_\ep r_n(M/n)^{\gamma-\ep}.
+\end{equation}
+Indeed the bound on $r_s/s^a$ decreases from $M$ to $n$ using exponent
+$\gamma-\ep$ and from $n$ onwards using $\gamma+\ep$.
+
+\begin{proof}[Upper tail in Theorem~\ref{tails}]
+Lemma~\ref{powerp} and~\eqref{smallenv} give
+$\norm{X_n}p\le C_\ep r_n p^{1-\gamma+\ep}$ for $p\le n/2$.
+Choose
+\[
+         p=\floor{(y/(2C_\ep))^{1/(1-\gamma+\ep)}}.
+\]
+For $n\ge y^K$ with $K>1/(1-\gamma)$ this is at most $n/2$ for
+large $y$. Markov's inequality gives $\Prob(X_n>y r_n)\le2^{-p}$.
+Let $\ep$ decrease to zero.
+\end{proof}
+
+\subsection{How to create many trials}\label{trials}
+
+Take a record $m$, choose an absolute large $D$ and set
+$k=\floor{n/(Dm)}$. In the next uses, both $k$ and $m$ grow.
+Reveal the two seeds at size $k$, keeping the later families hidden.
+
+\begin{lemma}[Extending seed pairs]\label{trialslemma}
+Choose $s$ pairs of seed vertices before revealing the families,
+using each vertex at most once. Except with probability at most
+$C e^{-cs}$, at least $cs$ of the pairs earn a rooted match of
+size at least $c r_m$ each in their two families.
+The estimate is uniform conditional on the two seeds.
+\end{lemma}
+
+\begin{proof}
+If fewer than half the pairs have both sizes at least $m$, on one
+side at least a quarter of the specified families are too small.
+By~\eqref{tiny} and a union bound, this costs at most
+$2\cdot2^sD^{-s/4}$. Choose $D$ so large that this decays exponentially.
+In the surviving pairs use just the first $m$ vertices. Their rooted
+scores are independent conditional on all sizes by Lemma~\ref{urn},
+and each beats $r_m/2$ with probability at least a fixed $c>0$
+by the second moment at a record. The binomial lower-tail bound
+finishes the proof.
+\end{proof}
+
+If the seed pairs form a rooted match, the successes can be joined
+along that match. The failed seed pairs can stay as single vertices.
+For a free match, any \emph{one} successful pair suffices, with no
+assumption about how the seed vertices are related.
+
+\begin{proof}[Lower bound on the probability in the first row of Theorem~\ref{tails}]
+Fix $\ep>0$ small and use Corollary~\ref{earlier} with
+$h=(1/(1-\gamma)+\ep)\log y$. We have $k=\exp\{h+o(h)\}$.
+The chance that both seeds have the same rooted shape is at least
+$4^{-k}$. Indeed there are at most $4^k$ possible shapes, as one can
+encode a plane tree by its contour steps. Apply Cauchy--Schwarz to
+the shape probabilities.
+
+Match all $k$ seed vertices. Conditional on this event, with
+probability at least $1/2$ for large $y$, Lemma~\ref{trialslemma} gives
+\[
+             R_n\ge c k r_m
+                = r_n\exp\{(1-\gamma)h+o(h)\}>y x_n .
+\]
+Here and in the remaining proofs $K$ can be chosen with fixed slack
+over the indicated coefficients of $\log y$, uniformly for small
+$\ep$. Letting $\ep$ decrease to zero proves the required order.
+\end{proof}
+
+\section{When even a small match is hard to find}\label{small}
+
+A free match can try all $k$ pairs $(i,i)$ of seed vertices in birth
+order. This immediately gives
+\begin{equation}\label{freeleft}
+              \Prob(X_n\le c r_m)\le C e^{-c' k}
+\end{equation}
+by Lemma~\ref{trialslemma}, decreasing $c$ if necessary. To use the
+same idea with prescribed roots we need compatible pairs. A short
+path with many extra children is enough.
+
+\begin{lemma}[Common comb]\label{comb}
+Two independent seeds of order $k$ have a rooted match of order at
+least $c\log^2 k$, except with probability at most $C e^{-c\log^2 k}$.
+\end{lemma}
+
+\begin{center}
+\begin{tikzpicture}[tree,x=1.08cm,y=.75cm,font=\footnotesize]
+\draw[boldedge] (0,0)--(6,0);
+\foreach \x in {0,1,3,5,6}{
+   \draw (\x,0)--(\x-.28,-1.03) (\x,0)--(\x,-1.03)
+                (\x,0)--(\x+.28,-1.03);
+   \foreach \y in {-.28,0,.28} \node[dot] at (\x+\y,-1.03) {};}
+\foreach \x in {0,1,...,6} \node[old] at (\x,0) {};
+\node[above=2pt] at (0,0) {root};
+\node[above=2pt] at (3,0) {early path};
+\node[below=4pt] at (3,-1.03) {later children at positions good on both sides};
+\end{tikzpicture}
+\end{center}
+\ctr{\textbf{Figure 5.} The old path keeps the match connected.
+The later children supply most of the pairs. Positions with too few
+new children in one seed can be skipped when adding teeth.}
+
+\begin{proof}
+First find a root path with $\ell=\floor{c_1\log k}$ vertices
+in a single tree by time $q=\floor{\sqrt{k}}$. To see why this
+usually works, start with $p=\ceil{\log^2 k}$ seed vertices at an
+even earlier time. By~\eqref{tiny} with total size $q$, the probability
+that at least half their families have size below $k^{1/3}$ is at most
+\[
+                2^p(pk^{1/3}/q)^{p/2}\le e^{-c p}.
+\]
+Given their sizes, the remaining families give independent attempts.
+In a uniform attachment tree of order $m$ the depth of the last
+vertex has the law of $\sum_{i=1}^{m-1}\mathrm{Bernoulli}(1/i)$
+with independent summands. Indeed its generating function obeys
+$g_1=1$, $g_m=z\sum_{i<m}g_i/(m-1)$, giving
+$g_{m+1}=(1+(z-1)/m)g_m$. For $m\ge k^{1/3}$ the mean is at least
+$(\log k)/3$ and the variance at most the mean. Take $c_1$ small.
+Each attempt succeeds with probability at least $1/2$ for large $k$.
+A successful path extends to the original root. The chance of failure
+is at most $C e^{-c\log^2 k}$.
+
+Fix such a path using only the first $q$ vertices. For any specified
+$\ceil{\ell/4}$ of its vertices, the total number of their new direct
+children between $q$ and $k$ is a sum of independent indicators of
+mean $\ceil{\ell/4}\sum_{j=q}^{k-1}1/j$. This is at least
+$c_2\log^2 k$. If every one of those vertices has fewer than
+$c_3\log k$ new children, for small enough $c_3$ the sum is below
+half its mean. Use the exponential lower-tail bound and sum over at
+most $2^\ell$ choices. Except with probability $C e^{-c\log^2 k}$,
+fewer than a quarter of the path positions are deficient. In both
+trees together at least half the positions therefore have enough
+children to match. Keep the paths and match the teeth.
+\end{proof}
+
+Apply Lemma~\ref{trialslemma} at the resulting seed pairs to obtain
+\begin{equation}\label{rootleft}
+              \Prob(R_n\le c r_m)\le C e^{-c'\log^2 k}.
+\end{equation}
+For $0<\ep<1/\gamma$ take $h=(1/\gamma-\ep)\log y$ in
+Corollary~\ref{earlier}. Then $c r_m>x_n/y$ for all sufficiently
+large $y$, and $k=y^{1/\gamma-\ep+o(1)}$. Equations~\eqref{freeleft}
+and~\eqref{rootleft} give the upper bounds on both small-match
+probabilities in Theorem~\ref{tails}.
+
+\subsection{A thin start can spoil a rooted match}
+
+Consider the first child of the root, then its first child, and so on.
+At each step set aside the current vertex and everything that does
+not descend from its first child. A rooted match must visit the vertices
+of this chain in order, or stop early. Its main chance to collect
+a large score is to reach the far end. By then it must be deep inside
+the other tree.
+
+\begin{proof}[Lower bound on $\Prob(R_n\le r_n/y)$]
+Fix an integer $p$ with $bp>1$, using $b$ from Lemma~\ref{rectangle}.
+Take $\ell=\ceil{H\log y}$ and $\tau=y^{-D'}$, where $D',H$ are
+large constants. In the first tree require each of the first $\ell$
+cuts just described to set aside at most a fraction $\tau$ of the
+current order. Before each cut the current order $q$ is at least
+$(1-\ell\tau)n\ge n/2$. The first-child rule in Section~\ref{marks}
+gives success probability $\floor{\tau q}/(q-1)\ge\tau/2$, for
+$K>D'+1$ and $y$ large. The whole event costs at most order
+$(\log y)^2$ in negative log probability.
+
+Condition on the sizes along this construction. Write $A_i$ for the
+tree set aside at step $i$, numbering from zero, and $A_\ell$ for
+the terminal tree. They are fresh uniform attachment trees, all but
+the last of size at most $\tau n$. With $B$ the second tree,
+\[
+         R_n\le \sum_{i=0}^{\ell}\max_{|v|=i} R(A_i,B_v).
+\]
+Indeed, if the match reaches step $i$, it sends that vertex to depth
+$i$ in $B$. Its intersection with $A_i$ is a rooted match there.
+By~\eqref{rectbound} and~\eqref{depth}, the conditional $p$-norm
+of the summand is at most
+$C_p A_n (|A_i|/n)^b(bp)^{-i/p}$. Hence the conditional norm of
+the whole sum is at most
+\[
+     C'_p r_n\big[\tau^b+(bp)^{-\ell/p}\big].
+\]
+Here we used $n\in\good$. Choose $bD'>1$ and $H\log(bp)>p$.
+The bound is at most $r_n/(2y)$ for large $y$. With conditional
+probability at least half the score is at most $r_n/y$. Thus
+\[
+         \Prob(R_n\le r_n/y)\ge\tfrac12(\tau/2)^\ell
+                          \ge e^{-C(\log y)^2}.\qedhere
+\]
+\end{proof}
+
+\section{A star against a path}\label{star}
+
+The same thin start leaves a nearly full tree at the end. A free
+match may begin there. We need a restriction that works wherever
+it begins.
+
+Suppose that the first $k$ vertices of $A$ form a star with centre
+$c$ and those of $B$ form a path in birth order. Cut the seed edges
+as in Figure~3 and write $A_i,B_j$ for the two lists of families.
+We first argue deterministically.
+
+\begin{lemma}[Two sides of a path]\label{three}
+For these seeds and \emph{any} later growth,
+\begin{equation}\label{bothsides}
+       X(A,B)\le \max_j X(A,B_j)+2\max_i X(A_i,B).
+\end{equation}
+\end{lemma}
+
+\begin{center}
+\begin{tikzpicture}[tree,x=.98cm,y=.78cm,font=\footnotesize]
+\foreach \x/\y in {-1.25/.92,1.25/.92,-.6/-1.37,.6/-1.37}{
+  \draw (0,0)--(\x,\y);
+  \node[old] at (\x,\y) {};}
+\draw[boldedge] (0,0)--(-1.6,-.48);
+\draw[boldedge,warm] (0,0)--(1.6,-.48);
+\node[old] at (-1.6,-.48) {};
+\node[old] at (1.6,-.48) {};
+\node[centre] at (0,0) {};
+\node[above=4pt] at (0,0) {$c$};
+\node at (0,-2) {star seed};
+\fill[pale,rounded corners=4pt] (6.15,-1.48) rectangle (7.55,1.18);
+\draw[boldedge] (4.3,0)--(6.85,0);
+\draw[boldedge,warm] (6.85,0)--(9.4,0);
+\foreach \x in {4.3,5.15,6,6.85,7.7,8.55,9.4}
+  \node[old] at (\x,0) {};
+\draw (6.85,0)--(6.52,-.6)--(7.07,-1.07)
+      (6.85,0)--(7.26,-.6);
+\node[dot] at (6.52,-.6) {};
+\node[dot] at (7.26,-.6) {};
+\node[centre] at (7.07,-1.07) {};
+\node[right=4pt] at (7.07,-1.07) {$w$};
+\node at (6.85,.67) {$B_j$};
+\node at (5.15,.67) {left};
+\node at (8.55,.67) {right};
+\node at (6.85,-2) {path seed};
+\end{tikzpicture}
+\end{center}
+\ctr{\textbf{Figure 6.} Locate the image $w$ of the centre. Removing
+its whole family leaves at most two sides. Each used side has to
+fit in one family of the star. The two sides need not use different
+families.}
+
+\begin{proof}
+A match avoiding $c$ lies in one $A_i$. Otherwise let $c$ map
+to $w\in B_j$. The intersection with $B_j$ costs at most the
+first maximum. Outside $B_j$ there are at most two components.
+The match in each is connected, since two connected subsets of a
+tree have connected intersection if they meet. Its preimage avoids
+$c$ and so lies in one $A_i$. This proves~\eqref{bothsides}.
+With $k=3$ and singleton families the match has size three and
+both maxima are one. Neither side can be dropped.
+\end{proof}
+
+\begin{lemma}[Cost after growing the seeds]\label{local}
+Take at most $k$ families on each side, all of sizes at most $M$.
+Join some on one side into a star or a path $D$ by their seed edges.
+Write $T_i$ for the individual families on the other side. Conditional
+on these sizes and this choice of edges, for every fixed sufficiently
+large integer $p$,
+\begin{equation}\label{after}
+         \norm{\max_i X(T_i,D)}p\le C_p k^{2/p} A_M .
+\end{equation}
+Here the edges are prescribed without inspecting family shapes.
+In particular the same norm bound, with a larger constant, holds
+for $X(A,B)$ in Lemma~\ref{three}.
+\end{lemma}
+
+\begin{proof}
+The shapes are independent by Lemma~\ref{urn}. To keep the notation
+of~\eqref{bothsides}, write $B$ for $D$ in the path case and $A$
+for $D$ in the star case. In either case label the families on
+each side by their seed vertices.
+
+\smallhead{A path matched inside a family.}
+Write $F(T)=\max_j X(T,B_j)$. For a tree $T$ from the first side,
+\[
+        X(T,B)\le F(T)+2\sum_{d\ge1}\max_{|v|=d} F(T_v).
+\]
+Indeed, a match missing the path lies in one $B_j$. Otherwise the
+used seed vertices form an interval. In $T$ their images form a
+simple path. At its highest vertex the piece in the corresponding
+family may extend upward, so charge it to $F(T)$. At every other
+vertex $v$ the upward edge has already been used by the path.
+The piece can therefore cost at most $F(T_v)$. There are at most
+two such vertices at any depth.
+
+Set $T=A_i$ and maximize over $i$. The $p$-norm of the maximum at
+depth $d$, including $d=0$, is at most
+\[
+                C_p k^{2/p} A_M (bp)^{-d/p}.
+\]
+To see this, bound the $p$th power by a sum over $i,j,v$.
+Condition on the sizes at depth $d$ in $A_i$. Each pair costs
+at most $(C_p A_M)^p (|(A_i)_v|/M)^{bp}$ in expectation
+by~\eqref{rectbound}. Apply~\eqref{depth}. The geometric sum
+converges for $bp>1$.
+
+\smallhead{A star matched inside a family.}
+Now put $G(T)=\max_i X(A_i,T)$ for $T$ from the second side.
+If the centre is used and maps to $w$, at most one branch can
+use the edge from $w$ to its parent. All other branches use
+different children of $w$. Thus, writing $v\succ w$ for an
+immediate child,
+\begin{equation}\label{childsum}
+     X(A,T)\le 1+G(T)+\max_{w\in T}\sum_{v\succ w}G(T_v).
+\end{equation}
+This also covers matches missing the centre.
+
+Suppose $|T_w|=q$ and its child orders are $q_v$. Conditional on
+these sizes, the $p$-norm of the sum at $w$ is at most
+\[
+       C_p k^{1/p} A_M (q/M)^b\sum_{v\succ w}(q_v/q)^b .
+\]
+This uses the triangle inequality and the maximum over $i$ as before.
+The last power sum has bounded $p$-norm given $q$, uniformly in $q$.
+In fact expose the children in birth order by successive first-child
+cuts. If $Q_0=q$ and $Q_h$ is the order left after $h$ cuts, setting
+it to zero after exhaustion, then
+\[
+       \E Q_h^{bp}\le \rho^h q^{bp},\qquad
+             \rho=(1+2^{-bp})/2<1.
+\]
+Each cut leaves at most half the current order with probability at
+least half. The $h$th branch has order at most $Q_{h-1}$, so the
+claim follows by summing the norms of $(Q_{h-1}/q)^b$.
+
+At a fixed depth $d$ sum the $p$th powers over $w$ and over the
+choice $T=B_j$. By~\eqref{depth} we again get a norm bound
+$C_p k^{2/p}A_M(bp)^{-d/p}$. Sum over $d$. The term $G(T)$
+itself obeys the depth-zero bound. Apply~\eqref{bothsides}.
+\end{proof}
+
+\section{Two adjustable stars}\label{hubs}
+
+A star and a path limit the score no matter where a match begins.
+To raise the score by a chosen amount, let the path grow some
+branches. For the rooted score add them at the root. For a second
+chance available only to the free score, add them at the next vertex.
+
+\subsection{A deterministic construction}
+
+Fix two lists of $k$ families. Make $A$ a star of families as before,
+centred at $c$. Give $B$ two adjacent centres, the root $d_0$ and
+the next vertex $d_1$. Split the next $2s$ seed vertices in birth order
+into two groups of $s=\floor{(k-2)/2}$. Attach the first $j_i$ vertices
+of group $i$ directly to $d_i$, for $i=0,1$. The unused seed vertices,
+including any last odd one, form a path in birth order starting
+just below $d_0$. All these parent lists are possible. Keep each
+family attached at its seed vertex.
+
+\begin{center}
+\begin{minipage}{\linewidth}
+\centering
+\begin{tikzpicture}[tree,x=.91cm,y=.72cm,font=\footnotesize]
+\foreach \i in {0,1,...,10}{
+   \draw (-.25,0)--++({360*\i/11}:1.43)
+            node[old] {};}
+\node[centre,minimum size=14pt] at (-.25,0) {$c$};
+\draw (4.2,.35)--(8,.35);
+\draw[boldedge] (4.2,.35)--(3.45,-1)--(4.45,-1)--(5.45,-1)--(6.45,-1);
+\foreach \x in {3.45,4.45,5.45,6.45} \node[old] at (\x,-1) {};
+\foreach \x in {3.5,4.9} {
+   \draw (4.2,.35)--(\x,1.51) node[old] {};}
+\foreach \x/\y in {7.22/1.51,8.65/1.51,9.2/.15,8.45/-.92}{
+   \draw (8,.35)--(\x,\y) node[old] {};}
+\node[centre] at (4.2,.35) {};
+\node[centre] at (8,.35) {};
+\node[below right=1pt] at (4.2,.35) {$d_0$};
+\node[below left=1pt] at (8,.35) {$d_1$};
+\node at (-.25,-2.07) {one centre};
+\node at (6.28,-2.07) {two centres and the unused path};
+\end{tikzpicture}
+\par\raggedright
+\ctr{\textbf{Figure 7.} Only seed edges are drawn. A rooted match
+pairs $c$ with $d_0$. A free match may pair it with $d_1$ instead.
+Each seed vertex carries a whole tree.}
+\end{minipage}
+\end{center}
+
+Cut the edge between the centres and the edge to the unused path,
+if present. Denote the three resulting trees by $B^0,B^1,P$, with
+scores against an empty $P$ set to zero. For each $i$, let $F_i(j_i)$
+be the best sum of rooted scores obtained by pairing the $j_i$
+outer families of the star $B^i$ with distinct outer families of $A$.
+Do not count the centres. For these choices let
+\[
+  L=\max\left\{\max_b X(A,B_b),\
+     \max_{a,\,D\in\{B^0,B^1,P\}} X(A_a,D)\right\}.
+\]
+Here lower indices still refer to individual families.
+
+\begin{lemma}[The effect of the two centres]\label{tune}
+Writing $F_i=F_i(j_i)$,
+\[
+\begin{aligned}
+    F_0+1&\le R(A,B)\le F_0+7L,\\
+    \max(F_0,F_1)+1&\le X(A,B)\le\max(F_0,F_1)+7L .
+\end{aligned}
+\]
+If $F_0>F_1+7L$, every best free match pairs $c$ with $d_0$.
+\end{lemma}
+
+\begin{proof}
+Identifying $c$ with $d_i$ realizes $1+F_i$. For the upper bounds,
+restrict any match to each of the three pieces in $B$. The path piece
+costs at most $3L$ by Lemma~\ref{three}, whose proof allows different
+seed sizes.
+
+In $B^i$ a piece that misses either centre costs at most $L$, since
+it uses just one family on that side. If both centres occur but
+do not correspond, cut an edge on the path between their two
+positions in the match. The two pieces cost at most $L$ each.
+When the centres do correspond, every paired edge leading into two
+outer families contributes to an assignment bounded by $F_i$.
+All other vertices lie in one of the two centre families, costing
+at most $L$ each for the two intersections. The bound is $F_i+2L$.
+Only one of the two stars can have its centre paired with $c$.
+Adding $3L+2L+2L$ proves the assertions.
+\end{proof}
+
+The crucial fact is that $F_i(0)=0$ and increasing $j_i$ by one
+changes $F_i$ by at most $\max_b X(A,B_b)$. Indeed remove the new
+pair from an optimal assignment. We can therefore tune the two
+scores in small steps, provided the single-family terms are small
+and the full groups earn enough.
+
+\smallhead{A case one can check by hand.}
+Take $k=22$ singleton families on each side, $j_0=10$ and $j_1=0$.
+Here $F_0=10$, $F_1=0$ and $L=1$. The first tree is a star.
+In the second tree the root has ten outer neighbours, a neighbour
+$d_1$ and a neighbour on the path. Its degree is twelve and every
+other degree is at most two. Both scores are thirteen, and every
+best match pairs the roots. Swapping the two group sizes gives the
+second centre degree eleven and the root degree two. The free score
+is then twelve while the rooted score is just three.
+
+\subsection{How to choose the two numbers of branches}
+
+\begin{proof}[Proof of Theorem~\ref{joint}]
+Fix a small $0<\xi<\min(1,\ep/2)$ and apply Corollary~\ref{earlier}
+at $h=(1+\xi)\log t$. As in Section~\ref{trials}, take
+$k=\floor{n/(Dm)}$ for the resulting record $m$. Then
+\[
+       k=t^{1+\xi+o(1)},\qquad
+       k r_m=r_n t^{(1+\xi)(1-\gamma)+o(1)} .
+\]
+We can take $K>5$ here so that $n\ge10 k^2$ for large $t$.
+
+\smallhead{Reveal the families first.}
+Lemma~\ref{urn} says that their joint law is independent of both seed
+histories. Require every family to have between $n/(2k)$ and $2n/k$
+vertices. This has probability at least $\exp(-C k\log k)$.
+For each tree let the first $k-1$ orders vary between $\floor{n/k}$
+and $\floor{n/k}+\floor{n/(4k^2)}$. The last order then lies between
+$3n/(4k)$ and $n/k+k$. There are at least $(n/(4k^2))^{k-1}$
+such compositions out of at most $n^{k-1}$.
+
+Condition on any such sizes. Every family has at least $m$ vertices.
+For each group pair its full $s$ outer families with $s$ specified
+distinct outer families on the other side. In each pair the first
+$m$ vertices give a score at least $r_m/2$ with probability bounded
+away from zero by the second moment at the record $m$. Within a group
+the trials are independent. Thus with probability tending to one both
+$F_i(s)$ are at least $c k r_m$, which exceeds $2r_n t^{1-\gamma}$
+for large $t$. Independence between the two groups is unnecessary.
+
+\smallhead{Bound the error for all choices at once.}
+For any fixed $j_0,j_1$, Lemma~\ref{local} gives
+$\norm{L}p\le C_p k^{2/p} A_{\ceil{2n/k}}$.
+Let $L_*$ be the largest $L$ over all choices. There are at most
+$k^2$ choices. Taking a sum of $p$th powers and using~\eqref{smallenv},
+\[
+      \norm{L_*}p\le C_{p,\lambda} r_n k^{-\gamma+\lambda+4/p}
+\]
+for any small $\lambda>0$. Choose $\lambda$ small and $p$ large
+so that $(1+\xi)(\gamma-\lambda-4/p)>\gamma$.
+Then with probability tending to one $L_*\le r_n\delta/32$.
+This bound is obtained before choosing either group size.
+
+\smallhead{Choose the seed histories last.}
+On these good lists of families, take $j_0$ at the first crossing
+of $r_n(u+\delta/3)$ by $F_0$ and $j_1$ at the first crossing of
+$r_n(v+\delta/3)$ by $F_1$. Each overshoot is at most $L_*$.
+Lemma~\ref{tune} puts the two normalized scores in the requested
+intervals. If $u=v$, take $j_1=0$ instead. Then $F_0>7L_*$, so
+every optimal free match pairs the two roots.
+
+The probability of the two prescribed parent lists, given the
+families, is $1/((k-1)!)^2$. We have counted one possibility in
+the original experiment for each good pair of lists. The conditional
+probability of good lists given the required sizes was at least half
+for large $t$. The total probability is at least
+$\exp(-C' k\log k)\ge\exp(-t^{1+\ep})$, as claimed.
+\end{proof}
+
+\smallhead{The remaining small-match estimate.}
+Take $u=v=0$ and $t=y^{1/\gamma}$ in Theorem~\ref{joint}. Then
+$X_n<r_n/y\le x_n/y$ on the specified event. This gives the lower
+bound for the probability in the third row of Theorem~\ref{tails},
+increasing $K$ by a fixed factor. In fact it gives this cost even if
+we require the two optima to agree.
+
+\subsection{Forcing a particular pair}
+
+The same construction lets us choose where a free match must go.
+This works even after we see a fixed initial part of both trees.
+
+\begin{cor}[Prescribed vertices]\label{fixedpair}
+Fix the two initial parent lists through any fixed order $q$
+and choose a vertex $c$ of the first seed and a vertex $d$ of
+the second. For $0\le u<v$ and all large $n\in\good$, conditional
+on those lists, with probability bounded away from zero
+\[
+       u<X_n/r_n<v
+       \quad\text{and every optimal free match pairs $c$ with $d$.}
+\]
+The unit $r_n$ is still the unconditional rooted mean. Thus even
+after observing both seeds one cannot rule out any prescribed pair
+of their vertices as a compulsory part of the optimum.
+\end{cor}
+
+\begin{proof}
+Continue to size $k$ as in the proof of Theorem~\ref{joint},
+using fixed large $t$. In $A$ attach every further seed vertex
+to $c$. In $B$ attach the first $j$ further vertices to $d$ and
+make the rest a path beginning just below $d$.
+After removing the original $q-1$ seed edges in each tree and the
+edge to the path, there are a star on each side, the path, and
+$q-1$ single families on each side.
+
+Restrict a match to each pair of these pieces. Each restriction
+is connected when nonempty. Let $L_*$ now bound all single-family
+comparisons with the stars, the path and other families, for all $j$.
+The previous moment bound still applies with constants depending on
+$q$. There are only $k$ choices of $j$. The star against the path
+costs at most $3L_*$. Thus all contributions except the two stars
+against each other cost at most $C_q L_*$. Between the stars,
+Lemma~\ref{tune}'s cut argument gives cost at most $2L_*$ without
+the required pairing, and between $1+F(j)$ and $F(j)+2L_*$ for
+the best match with it, using the same assignment as before.
+
+Take $t$ large enough that $t^{1-\gamma}>v$ and all the indicated
+errors, including one increment of $F$, are below
+$(v-u)r_n/4$ in total on the good event. Stop when $F$ first
+reaches $(u+v)r_n/2$. The full group has $k-q$ arms, so it reaches
+this threshold with the same probability estimate as before.
+For fixed $t$, $k$ is bounded independently of $n$, since
+$m\ge ne^{-h}$ in Corollary~\ref{earlier}. The two required seed continuations still
+have probability bounded below, conditional on the initial lists.
+\end{proof}
+
+\subsection{The ratio on the same pair of trees}
+
+For the upper bound on $\Prob(X_n>yR_n)$ use
+\[
+ \{X_n>yR_n\}\subset
+   \{R_n\le r_n/\sqrt y\}\cup\{X_n>\sqrt y\,r_n\}.
+\]
+For a lower bound, subtract the probability of a small free match
+from that of an even smaller rooted match,
+\[
+  \Prob(X_n>yR_n)\ge
+       \Prob(R_n\le r_n/y^2)-\Prob(X_n\le x_n/y).
+\]
+The first term is at least $\exp(-C\log^2 y)$ and the second is much
+smaller. No independence is used. Taking $K$ twice as large as needed
+for the preceding rows proves the last row of Theorem~\ref{tails}.
+
+\section{Deviations at every size}\label{allexponents}
+
+So far our distributional estimates use sizes where the mean has
+good local growth. For Theorem~\ref{powerscore} we can work at every
+size. We have room to lose $n^{o(1)}$ in the scores.
+
+\subsection{The cost forced by one score}
+
+Let $0<v<\gamma$. Choose $v<v'<\gamma$ and use
+$m=\ceil{n^{v'/\gamma}}$ and $k=\floor{n/(Dm)}$ as in
+Lemma~\ref{trialslemma}. We no longer need a record.
+By Theorem~\ref{scale}, $\Prob(R_m>n^v)$ tends to one.
+The small-family calculation in that lemma and the same independent
+trials give, for $n$ large,
+\begin{equation}\label{powerleft}
+   \Prob(X_n\le n^v)\le C e^{-ck},\qquad
+   \Prob(R_n\le n^v)\le C e^{-c(\log n)^2}.
+\end{equation}
+For $X_n$ use all $k$ disjoint pairs. For $R_n$ use the common comb
+in Lemma~\ref{comb}, which has at least $c\log^2 k$ positions
+except on the stated error event. One successful extension suffices.
+As $v'$ decreases to $v$, the power of $n$ in $k$ tends to $I(v)$.
+
+For $\gamma<v<1$, Lemma~\ref{powerp} gives
+$\norm{X_n}p\le C n^\gamma p^{1-\gamma}$ for $p\le n/2$,
+using $A_M\le C M^\gamma$. Take $p=\floor{c n^{I(v)}}$ for
+small $c>0$. Then
+\begin{equation}\label{powerright}
+                    \Prob(X_n\ge n^v)\le 2^{-p}.
+\end{equation}
+These two inequalities give the lower bound on the cost in
+Theorem~\ref{powerscore}. Use $v=w+\rho$ when $w+\rho<\gamma$,
+and $v=w-\rho$ when $w-\rho>\gamma$. Otherwise the proposed lower
+bound is zero.
+
+\smallhead{All real moment orders.}
+For every fixed sufficiently small $\lambda>0$, outside an event
+of probability at most $C_\lambda e^{-c_\lambda(\log n)^2}$ both
+scores are between $n^{\gamma-\lambda}$ and $n^{\gamma+\lambda}$.
+On this event of high probability the product $R_n^p X_n^q$ lies
+between the powers of $n$ with exponents
+$\gamma(p+q)\pm\lambda(|p|+|q|)$. On the exceptional event it is
+at most $n^{|p|+|q|}$. Letting $\lambda$ decrease to zero proves
+the moment limit in the introduction.
+
+\subsection{Paying for the free score once}
+
+Fix $0<z<w<1$. Write
+\[
+       \alpha=I(w),\qquad k=\floor{n^\alpha},\qquad
+       M=\ceil{n/k},\qquad \beta=\gamma(1-\alpha).
+\]
+Families of order comparable to $M$ have typical rooted score
+$n^{\beta+o(1)}$. We use the following two arrangements of $k$
+families on each side.
+\[
+\begin{array}{@{}lll@{}}
+ \toprule
+ \text{Target} & \text{Main pieces} & \text{Free exponent}\\
+ \midrule
+ w\le\gamma & \text{path against star} & \beta=w\\
+ w>\gamma & \text{star against star} & \alpha+\beta=w\\
+ \bottomrule
+\end{array}
+\]
+In the first row one good family pair earns enough and the geometry
+prevents a much larger score. In the second row we can collect $k$
+family scores. When $w=\gamma$ we have just one family on each side.
+
+We arrange these pieces at different depths so that a rooted match
+cannot use them. Instead it can collect a score of order
+$n^{z+o(1)}$ from two smaller pieces. Here and below a random score
+has exponent $a$ if its logarithm divided by $\log n$ tends to $a$
+in probability under the stated conditioning.
+
+\begin{center}
+\begin{tikzpicture}[tree,x=1cm,y=.63cm,font=\footnotesize]
+\foreach \x/\t/\l in {0/A/3,6/B/1}{
+ \draw (\x,0)--(\x-1.17,-1.37);
+ \node[dot] at (\x-1.17,-1.37) {};
+ \node[below=1pt] at (\x-1.17,-1.37) {smaller $\t_0$};
+ \draw[boldedge] (\x,0)--(\x+1,-1)--(\x+1,-\l-.77);
+ \node[centre] at (\x,0) {};
+ \node[above=2pt] at (\x,0) {root};
+ \node[old] at (\x+1,-\l-.77) {};
+ \node[below=4pt] at (\x+1,-\l-.77) {main $\t_1$};}
+\node[right=3pt] at (1,-2.25) {$3L$};
+\node[right=3pt] at (7,-1.18) {$L$};
+\draw[grayink,densely dashed] (1.25,-3.71) to[bend right=6] (6.85,-1.8);
+\end{tikzpicture}
+\end{center}
+\ctr{\textbf{Figure 8.} The dashed line pairs the roots of the
+main pieces in a free match. A rooted match has to keep depths equal.
+The first main piece is below the entire second tree. The second is
+below the smaller piece on the first side. The numbers on the two
+stems count edges.}
+
+\smallhead{The two smaller pieces.}
+If $z\le\beta$, take one family of order $\floor{n^{z/\gamma}/8}$
+on each side. For $z>\beta$, take a star of
+$j=\floor{n^{z-\beta}}$ families of order $\floor{n/(8k)}$
+on each side. This second case requires $w>\gamma$, and $j=o(k)$.
+Both smaller pieces have order $o(n)$. In the single-family case
+this follows from $z<w$ when $\alpha=0$.
+
+\smallhead{Building two actual trees.}
+Give each root two branches. Attach the smaller piece by one edge.
+Attach the main piece by a bare stem of $3L$ edges in $A$ and
+$L$ edges in $B$, where $L=\ceil{20\log n}$. Give the root and
+the interior vertices of each stem singleton families. Divide
+the remaining order after reserving the smaller piece as evenly as
+possible among the $k$ families of the main piece. Their orders
+are comparable to $M$ and at most $M$.
+
+To realize each tree, prescribe this entire seed in any order with
+parents first. The seed has $O(k+\log n)$ vertices. Its particular
+parent list costs at most $O((k+\log n)\log n)$ in negative log
+probability. By Lemma~\ref{urn} the same bound suffices to prescribe
+the composition of $n$. The families are now fresh.
+
+\smallhead{Why the depths separate the two problems.}
+With probability tending to one every family has height below $L/3$.
+Indeed, in a tree of order $m$ the expectation of
+$\sum_v 2^{|v|}$ is $m(m+1)/2$, since the next step multiplies its
+conditional mean by $1+2/m$. Apply Markov's inequality and sum over
+at most $2n$ families. Thus the height of $B$ is below $3L$, since
+$B_1$ is a star of families. The vertices of $A_0$ have depth less
+than $L$. No rooted match can reach $A_1$, nor can $A_0$ meet $B_1$
+in a rooted match. Apart from $O(L)$ vertices on the stems and at
+the roots, only $A_0$ against $B_0$ can contribute. Conversely any
+rooted match of those two pieces extends to the original roots.
+
+\smallhead{Checking the exponents.}
+For a pair of ordinary families of comparable orders $m$ tending to
+infinity, Theorem~\ref{scale} sandwiches the rooted score between
+the scores for the smaller and larger common order under growth.
+When matching two stars of $l$ such families we may pair corresponding
+families at their roots. For any fixed $\lambda>0$ the expected
+fraction of pairs failing to earn $m^{\gamma-\lambda}$ tends to
+zero, uniformly when the orders lie between two fixed positive
+multiples of $m$. A fixed multiplicative change in $m$ can be
+absorbed by first using $\lambda/2$. Thus with high probability at
+least half succeed, even for growing $l$.
+
+For an upper bound at order $M$, Lemma~\ref{local} with arbitrarily
+large fixed $p$ and $A_M\le C M^\gamma$ bounds the maximum
+single-family score against an entire star or path by
+$n^{\beta+\lambda}$ with probability tending to one, for every
+$\lambda>0$. In fact $k^{2/p}\le n^{2/p}$ and we may take
+$2/p<\lambda$. This also bounds a star against a path by
+Lemma~\ref{three}, up to a constant.
+
+The rooted score of the smaller pieces therefore has exponent $z$.
+For single families use their own orders in Theorem~\ref{scale}.
+For stars sum at most $j$ single-family upper bounds and use the
+corresponding pairs for a lower bound. The stems do not change that
+exponent.
+
+The two main pieces alone attain free exponent at least $w$, by
+one family pair or all $k$ corresponding pairs as in the table.
+For the upper bound restrict a free match to the four pairs of
+pieces and count at most $O(L)$ other vertices. If $w\le\gamma$,
+the smaller pieces are single families, and all four comparisons
+cost at most $C n^{\beta+\lambda}$. If $w>\gamma$, each comparison
+costs at most $k n^{\beta+\lambda}$ by summing over families on
+one side. Intersections are connected whenever nonempty. These are
+the required bounds.
+
+\subsection{Finishing the deviation estimate}
+
+For any fixed open exponent box about $(z,w)$ the construction
+succeeds with probability at least
+\[
+                  \tfrac12\exp\{-C(n^{I(w)}+\log n)\log n\}
+\]
+for all large $n$. In the original box of radius $\rho$ take
+interior points $0<z'<w'<1$ whose $I(w')$ approach the minimum
+in Theorem~\ref{powerscore}. Such points exist by approximating the
+closest permitted $w'$ to $\gamma$ and taking $z'$ just inside
+the allowed interval below it. This proves the upper bound on the
+cost, including boundary cases. For $w=\gamma$ and $z+\rho<\gamma$
+use $w'=\gamma$ itself, so $k=1$. The cost is $O(\log^2 n)$ and
+\eqref{powerleft} gives the matching lower bound.
+
+\smallhead{Exact ties.}
+When the targets coincide there is a shorter construction with no
+stems. For any interior common target $v>\gamma$ use two stars of
+$k=\floor{n^{I(v)}}$ families, balanced in order. Pairing the
+centres attains exponent $v$. By the cut argument in
+Lemma~\ref{tune}, missing the pairing costs at most twice the largest
+single-family comparison, of exponent at most $\gamma(1-I(v))<v$.
+Thus every optimum pairs the roots with high conditional probability.
+
+For a target $0<v<\gamma$, choose a small $\xi>0$ and put
+$\beta=v-\xi$, $k=\floor{n^{1-\beta/\gamma}}$. In the construction
+of Section~\ref{hubs} take $j_0=\floor{n^\xi}$ and $j_1=0$.
+Since $\xi<1-\beta/\gamma$ there are enough arms. Prescribe all
+family orders as evenly as possible. Then $F_0$ has exponent $v$ by
+the same lower and upper estimates, while $L$ in Lemma~\ref{tune}
+has exponent at most $\beta$ in the sense of the upper bound above.
+Thus the roots must pair. The cost power is at most
+$1-\beta/\gamma$, which approaches $I(v)$ as $\xi$ decreases.
+Taking interior targets $v\ne\gamma$ in the common interval finishes
+the proof of Theorem~\ref{powerscore}.
+
+
+
+\newpage
+\section{What a limiting law would have to look like}
+
+\begin{proof}[Proof of Corollary~\ref{law}]
+Theorem~\ref{tails} and $1\le x_n/r_n\le C$ give
+\[
+   \Prob\big(\max(Z_n,V_n,1/Z_n,1/V_n)>y\big)
+                    \le C\exp(-c\log^2 y)
+\]
+for all $y\ge2$ and $n\in\good$. Indeed, for $y>n^{1/K}$ use
+the theorem at $n^{1/K}$ instead, increasing $K$ to at least one.
+Each variable is at most $n$, and for $y\le n$ we have
+$\log(n^{1/K})\ge(\log y)/K$. A larger $C$ covers bounded sizes.
+
+This gives tightness in $(0,\infty)^2$ and uniform integrability
+of every product $Z_n^s V_n^t$ for real $s,t$. For instance,
+its square is bounded by the above maximum to the power
+$2(|s|+|t|)$. Thus mixed moments pass to the limit, including the
+means.
+
+Let $(Z,V)$ be any such limit. It lies in the closed region of
+Figure~2. Take a point of that region and an open neighborhood in
+$\R^2$. In Theorem~\ref{joint} fix $t$ large enough that the closed
+square with this lower left corner and side $t^{-\gamma}$ lies
+inside the neighborhood, and that the point is in range. The lower
+probability bound passes to this closed square by weak convergence.
+For a point on the diagonal use just the closed diagonal segment
+inside it. This proves both support claims, including at the origin.
+
+Write $W=V/\E V$. Along this subsequence $x_n/r_n\to\E V$, so
+$W$ is the limit of $X_n/x_n$. By Theorem~\ref{tails},
+\[
+\begin{aligned}
+ -\log\Prob(Z>y),\quad -\log\Prob(W>y)
+                & = y^{1/(1-\gamma)+o(1)},\\
+ -\log\Prob(Z\le 1/y) & = \Theta(\log^2 y),\\
+ -\log\Prob(W\le 1/y) & = y^{1/\gamma+o(1)} .
+\end{aligned}
+\]
+For example, at fixed $y$ bound the probability of $Z\le1/y$
+from above using the open set $Z<2/y$ and from below using the
+closed set $Z\le1/(2y)$. The weak convergence inequalities apply
+before we let $y$ increase. The other cases work the same way.
+This distinguishes the two marginal laws even in units of their
+own means.
+\end{proof}
+
+\smallhead{An atom and a strict gain.}
+The ratio $V/Z$ has support $[1,\infty)$, an atom at one and
+$-\log\Prob(V>yZ)=\Theta(\log^2 y)$. The last claim follows from
+the last row of Theorem~\ref{tails} by the same open and closed set
+argument. Also $x_n/r_n\ge 1+c$ for large $n\in\good$. Simply use
+Theorem~\ref{joint} with $u=1,v=3$ and fixed large $t$ to bound
+$\E(V_n-Z_n)$ from below.
+
+\smallhead{Two remaining questions.}
+Can one compare $r_m/r_n$ to $(m/n)^\gamma$ up to constants at
+\emph{all} large sizes? And is there just one joint limiting law?
+The first would remove the scale selection from the tail estimates.
+It would still leave a question about how the optimum depends on
+the randomness in the early branches.
+
+\newpage
+\section{What is verified in Lean}\label{verification}
+
+The \pkg{} contain a proof of Theorems~\ref{big} and~\ref{scale} in
+Lean 4.33.1 with Mathlib. The proof starts with the finite experiment.
+Its averages count parent choices with multiplicity, so a shape made
+by many histories has the corresponding weight. There is no assumption
+about a limiting random tree or its distribution.
+
+\smallhead{How to identify the score.}
+The formal tree stores a list of children. A rooted match can pair
+any two children, remove both, and continue. Thus the list need not
+be matched in order. For the free score,
+\texttt{Variation.Graph.Shared} asks for drawings of both hosts in
+one simple graph with a common connected set of the requested size.
+Each drawing is induced. A common subtree gives such drawings by
+identifying its vertices and giving every other vertex a private
+label. Conversely the shared set gives the same edges in each
+drawing. A connected subgraph of a tree already contains every host
+edge between its vertices.
+
+\smallhead{Where to start reading.}
+Open \texttt{Variation.lean}. The theorem
+\texttt{typical\_blocks} uses the actual mean of
+\texttt{Graph.size}, the maximum from the preceding paragraph.
+Its upper bound chooses a downward path in the first tree.
+At each vertex it allows a fresh best path in the second and sums the
+rooted scores. This relaxes the opposite orientations in Figure~4
+but still uses each depth pair at most once. The rooted score is a
+lower bound. The same argument covers a second score defined by two oppositely oriented
+paths. No equality between the two free scores is needed in Lean.
+
+The file \texttt{Variation/BasePower.lean} proves the finite formula
+for $\gamma$. The theorem \texttt{interval\_likely} gives the
+simultaneous bounds in probability, and \texttt{free\_moments} and
+\texttt{rooted\_moments} give the power bound for all sufficiently
+large sizes and the log moment limits at all real $p>0$.
+The finitely many earlier sizes can be covered by increasing $C_p$.
+
+\smallhead{Negative powers without sharp tails.}
+The formal proof takes a shorter route to \texttt{mixed\_moments}.
+For any integer $h>0$, there are $B\ge2$ and $\delta>0$ such that,
+for every fixed threshold $z$ and $f_m=\Prob(R_m\le z)$,
+\[
+         f_s\le\delta\quad\Longrightarrow\quad
+         f_n\le (Bs/n)^h \quad(n\ge1).
+\]
+Here is the idea of \texttt{amplify\_from}. Cut one child from each
+root. If the two children and both remainders have at least
+$i=\floor{n/B}$ vertices each, a failure requires both the child
+pair and the remainder pair to fail. Summing over marks gives at
+most $(n/i)^2 f_i^2$. This uses independence \emph{within} a cut.
+The square leaves a spare factor $f_i\le\delta$ for $n\ge Bs$.
+
+What if a tree has no such cut? A giant child leaves fewer than $i$
+vertices. Test that child against every child of the opposite root.
+If all children are small instead, discard a child chosen with
+probability proportional to its order. In both cases the short range
+of possible orders contributes a factor $O(1/B)$. The file
+\texttt{ChildBudget.lean} shows that the search over the opposite
+children preserves the inductive bound up to a factor depending only
+on $h$. Choose $B$ first, then $\delta$.
+
+For $b<\gamma$, take $z=n^b$ and $s=\ceil{n^\theta}$ with
+$0<\theta<1$ and $\theta\gamma>b$. Theorem~\ref{scale} makes $f_s$
+small. Since $h$ was arbitrary, the lower tail falls faster than
+every inverse power. Together with the positive moments this proves
+\texttt{rapid\_window}, enough to handle both signs of both powers.
+
+\newpage
+\smallhead{Independent small cases.}
+The accompanying Python programs count all $97{,}828$ ordered pairs
+of rooted shapes of the same size through nine vertices. They compare the shapes left after
+deleting leaves and, through eight vertices, check both optima again
+by a recursive algorithm. A separate test checks
+Lemma~\ref{three} on $14{,}640$ pairs of family lists through seven
+vertices. Equality occurs in 78 cases. The two-centre bounds are checked on
+$108{,}016$ examples through eight vertices.
+
+The program \texttt{stems.py} solves a further $55{,}909$ pairs with
+unequal stems. One can predict the exact rooted score. Write $h(T)$
+for height in edges. Under the depth conditions in Figure~8,
+\[
+ R=1+\max\big\{R(A_0,B_0)+L+h(B_1),\
+                    2+h(A_0)+h(B_0)\big\}.
+\]
+Indeed, the roots each have two children. Match the two small
+pieces to one another, or match each to a stem. In either case
+the opposite bare stem is long enough to copy a longest path.
+The program checks both options against a direct optimization over
+the entire pair of trees.
+
+\smallhead{Scope.}
+These finite tests check the interpretation and examples.
+Theorems~\ref{powerscore}, \ref{tails} and~\ref{joint} and
+Corollaries~\ref{law} and~\ref{fixedpair} rely on the written proofs.
+
+\smallhead{AI assistance.}
+Sarvesh Kapre directed the research. OpenAI Codex selected the
+question, developed the arguments, wrote the Lean proofs and the
+independent checks, and drafted the manuscript.
+
+\begingroup\small
+\begin{thebibliography}{99}\setlength{\itemsep}{3pt}
+\bibitem{BK}
+J.~Bäumler, C.~Kerriou, B.~Lodewijks, J.~Martin, E.~Powierski,
+M.~Z.~Rácz and A.~Sridhar,
+\emph{On the largest common subtree of uniform attachment trees},
+\href{https://arxiv.org/abs/2609.30098v1}{arXiv:2609.30098v1} (2026).
+
+\bibitem{oma}
+mattk7, with earlier contributions credited to kenja-b and
+perturbedmuffin,
+\href{https://github.com/lefttosolve2/open-math-agents/pull/122274}{Lean disproof
+of Conjecture 1.1 for uniform attachment}, open-math-agents,
+PR 122274 (2026). See the
+\href{https://github.com/lefttosolve2/open-math-agents/issues/182965}{statement review}.
+
+\bibitem{stoneu}
+B.~Stone,
+\href{https://github.com/blakestone-x/math/blob/a6e0038d22ab0cc0d5df4a317cb65550cdfbbc5d/Archive/Independent-Rediscoveries/Baumler-UA-Polynomial-Gap-Independent-Entropy-Proof-20261224/paper.tex}{\emph{An independent entropy proof of the polynomial upper-bound gap for common subtrees of uniform attachment trees}}, archived manuscript, 24 December 2026.
+
+\bibitem{pa}
+S.~Kapre,
+\href{https://www.alphaxiv.org/abs/2612.common-subtrees-preferential-attachment}{\emph{Common
+subtrees of preferential attachment trees}}, revision 2 (2026).
+See also the \href{https://github.com/sarveshkapre/discoveries/blob/1e94e2fb1e60f592da57f8d10e9dfc1925284c81/solves/preferential-subtrees/GROWTH.md}{growth supplement}.
+
+\bibitem{he3}
+Z.~He, \emph{Diameter and degree of largest common uniform-attachment
+subtrees}, \href{https://api.datacite.org/dois/10.5281/zenodo.25126165}{DataCite
+abstract, 10.5281/zenodo.25126165} (2026).
+
+\bibitem{rank}
+S.~Kapre,
+\href{https://www.alphaxiv.org/abs/2612.uniform-attachment-tree-matching}{\emph{Matching
+uniform attachment trees by branch size}}, preprint (2026).
+
+\bibitem{angel}
+O.~Angel, C.~Atamanchuk, A.~Brandenberger, S.~Donderwinkel
+and R.~Khanfir,
+\emph{The largest common subtree of two random trees},
+\href{https://arxiv.org/abs/2601.00119v1}{arXiv:2601.00119v1} (2025).
+\end{thebibliography}
+\endgroup
+\end{document}

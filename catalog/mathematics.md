@@ -1,6 +1,6 @@
 # Mathematics
 
-356 public records. Each title opens the statement, evidence and review history.
+357 public records. Each title opens the statement, evidence and review history.
 
 ## Accounting
 
@@ -678,6 +678,7 @@
 
 ## Research result
 
+- [Fluctuations of the largest common subtree of two uniform attachment trees](<records/tree-fluctuations.md>) · Lean checks nonconcentration, the growth exponent and the log moment formula for all real powers. The sharper tail estimates and the description of possible limit laws have written proofs · 2026-12-27
 - [Matching uniform attachment trees by branch size](<records/ranked-branches.md>) · Lean checks the existence of a rooted match of size at least n^0.92 with high probability. The observable algorithms, optimal exponents and tail bounds have written proofs with separate numerical checks · 2026-12-27
 - [A common attachment vertex and the limiting proportion of sustainable trees](<records/sustainable-trees.md>) · Written spectral and counting proofs with block, walk and recovery lemmas checked in Lean · 2026-12-26
 - [Three multiplicities for squares on the chords of a regular polygon](<records/square-lengths.md>) · Written proof with a Lean classification after geometric reduction · 2026-12-26

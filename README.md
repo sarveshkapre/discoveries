@@ -6,6 +6,7 @@ Mathematical proofs, counterexamples, exact bounds and cryptographic research by
 
 ## 1. Mathematical proofs and counterexamples
 
+- **Uniform attachment.** [Fluctuations of the largest common subtree](solves/tree-fluctuations/paper.pdf) rules out convergence to a constant for the best match divided by its mean. [Lean proof](solves/tree-fluctuations/Variation.lean) · [A three-vertex example](solves/tree-fluctuations/README.md)
 - **Uniform attachment.** [Matching branches by size](solves/ranked-branches/paper.pdf) answers the question of Bäumler et al. A common rooted subtree reaches n^0.92 with high probability. [Lean proof](solves/ranked-branches/Ranked.lean) · [Where three swaps help](solves/ranked-branches/README.md)
 - **Three cubed trinomials.** For one strict ordering of the 30 powers, [at most 27 positive roots](solves/three-trinomial-cubes/orderings/remaining-sector.md) occur for 3 < T ≤ 13.1. At T = 150000, [four proposed tests fail together](solves/three-trinomial-cubes/orderings/four-test-counterexample.md), but a fifth works. Attainability of 28 remains open.
 
@@ -167,6 +168,18 @@ Our [joint papers and verification notes](collaborations/README.md) include resu
 ## Papers
 
 <table>
+<tr>
+<td width="50%" valign="top">
+<a href="solves/tree-fluctuations/paper.pdf"><img src="solves/tree-fluctuations/preview.png" alt="First page of Fluctuations of the largest common subtree of two uniform attachment trees" width="480"></a>
+<p><strong><a href="solves/tree-fluctuations/paper.pdf">Fluctuations of the largest common subtree of two uniform attachment trees</a></strong><br>
+Author preprint · <a href="solves/tree-fluctuations/README.md">Evidence and scope</a></p>
+</td>
+<td width="50%" valign="top">
+<p><strong><a href="catalog/records/tree-fluctuations.md">Can moving the roots smooth out the randomness?</a></strong></p>
+<p>Let two trees grow independently, with each new vertex attaching to a uniformly chosen older vertex. Does the largest tree common to both settle down to a constant when we divide its size by its mean?</p>
+<p>No. Even with the roots fixed, the match can exceed any fixed multiple of the average free score with probability bounded away from zero on a sequence of sizes.</p>
+</td>
+</tr>
 <tr>
 <td width="50%" valign="top">
 <a href="solves/ranked-branches/paper.pdf"><img src="solves/ranked-branches/preview.png" alt="First page of Matching uniform attachment trees by branch size" width="480"></a>
