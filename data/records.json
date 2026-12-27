@@ -5,91 +5,115 @@
     "problem": "Can a signed linear rule with coefficient sum at least two force arbitrarily long gaps in an infinite greedy sequence?",
     "field": "Combinatorics on words",
     "domain": "Mathematics",
-    "result": "A packing argument bounds the gaps and gives a finite test for whether the sequence stops.",
+    "result": "A packing argument bounds the gaps for every surviving rule with sum at least two. This proves Conjecture 1.17 and gives 1.18 by Thanh’s Theorem 1.9.",
     "kind": "Research result",
     "status": "Public working draft awaiting independent review",
     "date": "2026-12-27",
-    "method": "Sarvesh Kapre directed the investigation. OpenAI Codex developed the argument, wrote the checks and drafted the note.",
+    "method": "Sarvesh Kapre directed the investigation. OpenAI Codex developed the arguments, formalized them and wrote the checks and exposition.",
     "links": [
       {
         "label": "Problem source",
         "url": "https://doi.org/10.5281/zenodo.25410610"
       },
       {
-        "label": "Proof and scope",
+        "label": "Proofs and replay instructions",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/main/solves/signed-greedy/"
+      },
+      {
+        "label": "Lean sources and kernel checks",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/main/solves/signed-greedy/lean/"
+      },
+      {
+        "label": "Earlier proof and scope",
         "url": "https://sarveshkapre.com/research/greedy-rules/#gaps"
       },
       {
-        "label": "Replay",
+        "label": "Earlier replay",
         "url": "https://sarveshkapre.com/research/greedy-rules/#checks"
       },
       {
-        "label": "Lean source",
+        "label": "Earlier lean source",
         "url": "https://sarveshkapre.com/research/greedy-rules/signed-greedy-lean.zip"
       }
     ],
     "prs": [],
-    "reviewNote": "Lean checked the single-rule bounded-gap theorem. The extensions and automaticity have written arguments. Independent review is pending."
+    "reviewNote": "Lean verifies the single-rule bound. The stopping test and the deduction of automaticity are written arguments."
   },
   {
     "id": "signed-greedy-sum-one",
-    "title": "When greedy gaps eventually repeat",
-    "problem": "Which sum-one rules force the gaps to repeat from some point onward?",
+    "title": "A sum-one greedy sequence whose gaps grow without bound",
+    "problem": "Must the gaps eventually repeat in every infinite run of one linear rule with coefficient sum one?",
     "field": "Combinatorics on words",
     "domain": "Mathematics",
-    "result": "Every two-term rule whose coefficients add to one has eventually repeating gaps. A divisibility condition extends the proof to longer rules.",
+    "result": "No. For (−15, 13, 2, 16, −12, −3) the gaps include 50 × 5^j for every j ≥ 0. This disproves Conjecture 1.20. A divisibility condition still guarantees periodicity, including for every two-term rule.",
     "kind": "Research result",
     "status": "Public working draft awaiting independent review",
     "date": "2026-12-27",
-    "method": "Sarvesh Kapre directed the investigation. OpenAI Codex developed the argument, wrote the checks and drafted the note.",
+    "method": "Sarvesh Kapre directed the investigation. OpenAI Codex developed the arguments, formalized them and wrote the checks and exposition.",
     "links": [
       {
         "label": "Problem source",
         "url": "https://doi.org/10.5281/zenodo.25410610"
       },
       {
-        "label": "Proof and scope",
+        "label": "Proofs and replay instructions",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/main/solves/signed-greedy/"
+      },
+      {
+        "label": "Lean sources and kernel checks",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/main/solves/signed-greedy/lean/"
+      },
+      {
+        "label": "Earlier proof and scope",
         "url": "https://sarveshkapre.com/research/greedy-rules/#sum-one"
       },
       {
-        "label": "Lean source",
+        "label": "Earlier lean source",
         "url": "https://sarveshkapre.com/research/greedy-rules/signed-greedy-lean.zip"
       },
       {
-        "label": "Kernel replay",
+        "label": "Earlier kernel replay",
         "url": "https://sarveshkapre.com/research/greedy-rules/lean-replay.txt"
       }
     ],
     "prs": [],
-    "reviewNote": "Lean checked the divisibility theorem, both two-term cases and the bound for backward steps. The unrestricted conjecture remains open here."
+    "reviewNote": "The new counterexample resolves the question left open in the earlier note. Lean verifies the prescribed start, survival, jumps, failure of periodicity and nonconvergence of the counting ratio. The exact density endpoints have a written proof. The least possible length remains open."
   },
   {
     "id": "signed-greedy-period",
     "title": "The exact period of a greedy gap pattern",
-    "problem": "Why does the gap sequence for (−t, t + 1) repeat from the start when t + 2 is a power of two?",
+    "problem": "Why does the gap sequence for (−t, t + 1) repeat from the start when t + 2 = 2^e and e ≥ 2?",
     "field": "Combinatorics on words",
     "domain": "Mathematics",
-    "result": "Tracking where each gap crosses out a number explains the repeating pattern and rules out shorter periods.",
+    "result": "The gap word in Thanh’s Conjecture 6.11 repeats from the first gap. Its length is the least period for every e ≥ 2.",
     "kind": "Research result",
     "status": "Public working draft awaiting independent review",
     "date": "2026-12-27",
-    "method": "Sarvesh Kapre directed the investigation. OpenAI Codex developed the argument, wrote the checks and drafted the note.",
+    "method": "Sarvesh Kapre directed the investigation. OpenAI Codex developed the arguments, formalized them and wrote the checks and exposition.",
     "links": [
       {
         "label": "Problem source",
         "url": "https://doi.org/10.5281/zenodo.25410610"
       },
       {
-        "label": "Proof and scope",
+        "label": "Proofs and replay instructions",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/main/solves/signed-greedy/"
+      },
+      {
+        "label": "Lean sources and kernel checks",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/main/solves/signed-greedy/lean/"
+      },
+      {
+        "label": "Earlier proof and scope",
         "url": "https://sarveshkapre.com/research/greedy-rules/#period"
       },
       {
-        "label": "Replay",
+        "label": "Earlier replay",
         "url": "https://sarveshkapre.com/research/greedy-rules/#checks"
       }
     ],
     "prs": [],
-    "reviewNote": "A separate simulation agrees for three periods at each exponent from 2 through 11, including every mark carried across a boundary."
+    "reviewNote": "Lean checks the exact word, period, minimality and span for all exponents in the conjecture. The earlier project note gives simulations for exponents 2 through 11."
   },
   {
     "id": "tree-fluctuations",

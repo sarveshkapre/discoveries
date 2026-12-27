@@ -1,0 +1,16 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Compiling Density
+Compiling AuditDensity
+def SignedGreedy.Six.countTo : (ℕ → ℤ) → ℕ → ℕ :=
+fun a x => {i ∈ Finset.range x | a i ≤ ↑x}.card
+SignedGreedy.Six.separate {a : ℕ → ℤ} (g : Greedy rule a) (k : ℕ) :
+  ∃ x y, k < x ∧ k < y ∧ 5 * countTo a x ≤ 2 * x ∧ 9 * y ≤ 20 * countTo a y
+SignedGreedy.Six.no_density {a : ℕ → ℤ} (g : Greedy rule a) (L : ℝ) :
+  ¬Filter.Tendsto (fun x => ↑(countTo a x) / ↑x) Filter.atTop (nhds L)
+'SignedGreedy.Six.separate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedGreedy.Six.no_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+Replaying Density
+replaying Density
+Replaying AuditDensity
+replaying AuditDensity
+Density modules compiled and replayed.

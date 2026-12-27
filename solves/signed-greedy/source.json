@@ -1,0 +1,74 @@
+{
+  "slug": "signed-greedy",
+  "title": "Unbounded gaps in greedy sequences avoiding linear expressions",
+  "records": [
+    "signed-greedy-gaps",
+    "signed-greedy-sum-one",
+    "signed-greedy-period"
+  ],
+  "category": "Mathematics",
+  "author": "Sarvesh Kapre",
+  "date": "2026-12-27",
+  "source": "https://doi.org/10.5281/zenodo.25410610",
+  "source_date": "2026-12-19",
+  "source_credit": "Hoàng Xuân Thanh, v2.1, Definition 1.1, Conjectures 1.17, 1.18, 1.20 and 6.11.",
+  "source_pdf_md5": "ae38c27fabf6438beca5f4d184b12200",
+  "contributions": "Sarvesh Kapre directed the investigation. OpenAI Codex developed the arguments, code and exposition.",
+  "verification": "Compiled all 35 modules with warnings treated as errors and replayed them with leanchecker. The density endpoints, stopping criterion and consequence for automaticity have written proofs. The period tables are separate computations. No claim of historical priority, minimum length or independent peer review.",
+  "lean": "4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "theorems": {
+    "1.17": [
+      "SignedGreedy.bounded_of_total_ge_two"
+    ],
+    "1.18": "Consequence of 1.17 and Thanh’s Theorem 1.9. No Lean claim for this implication.",
+    "1.20": [
+      "SignedGreedy.Six.exact_jumps",
+      "SignedGreedy.Six.counterexample",
+      "SignedGreedy.Six.conjecture120_false",
+      "SignedGreedy.Six.no_density",
+      "SignedGreedy.periodic_of_pivot"
+    ],
+    "6.11": [
+      "SignedGreedy.Dyadic.survives",
+      "SignedGreedy.Dyadic.conjecture611"
+    ]
+  },
+  "lean_blobs": {
+    "lean/Applications.lean": "6b96f7832ce4bb579e89ec9e3918443a4e56344b",
+    "lean/Audit.lean": "4f3322a46cc55cbafd96db618d22cddcca170895",
+    "lean/Audit120.lean": "e7f5aa78784e0a602ab1fc112a17325a225d1b68",
+    "lean/Audit611.lean": "e4627535d9de0a7edd61d74edfec80d07d257c41",
+    "lean/AuditDensity.lean": "f0e2e797e8c74a27230a1c894c56bb0ecbbbda7e",
+    "lean/Bounded.lean": "099a7f6e4623f4ba14fcb399e006f9bb86644168",
+    "lean/Count.lean": "626c1b4ff6a65a3de3cde91b9b84a157a08d04ae",
+    "lean/Counterexample.lean": "27cf499cbbd0ae4b9498df1592c78662c39b004c",
+    "lean/Density.lean": "76df9e5437c8b58372668818fb96d87c13366329",
+    "lean/Dyadic.lean": "06f770cbb2bbe633ef06976a37faa11c7479d42d",
+    "lean/DyadicSize.lean": "af84799f067be1e2575f214c8e0ad281c3a25aea",
+    "lean/Emits.lean": "4807d6e41b3159e806cbbe552c54b441e66ca0f8",
+    "lean/Enter.lean": "56321410629dabd65406d12012ebd80d10b4b7e7",
+    "lean/ExitSix.lean": "8cfd2eb83038e1ceda193102ab0f16fafd38863b",
+    "lean/Frame.lean": "2d15fd73cdf01a6a2af395e4ff2bd7ccbf8311bc",
+    "lean/Growth.lean": "e46fea46d85e9b78ff47062647e9f6a29a9b22be",
+    "lean/Jump.lean": "e46e4f0629ff3108c435d23ac8b1bc6d3617626f",
+    "lean/Locality.lean": "7e4df9488acb26759b0222f781998d2177f92849",
+    "lean/Middle.lean": "0d14b2d92cc1384a9dadee4b45b991d80ae6828d",
+    "lean/Packing.lean": "8ed067eed01a85093dbc4c27e85212ebbb058786",
+    "lean/Pair.lean": "f44dbca2a92c674547297fea94fb3f1485ccdbfe",
+    "lean/Periodic.lean": "797a06afefb9c1548ebf0194d183e5779756db79",
+    "lean/Residue.lean": "00b910c01410c17d4bdd01a53bd275feb35bfbc1",
+    "lean/RowLaw.lean": "3fc4cdfe04e1c131094364a657f2ccafc0e75960",
+    "lean/RowTrace.lean": "a48d9d87ef73b426534c4f5bb9cb207db7567244",
+    "lean/Rows.lean": "b205c7d1b2007682eb4d65e73da3545386eb9d2d",
+    "lean/Rule.lean": "a81614fb0bbcacc293947e6c26fec5c710efe4a8",
+    "lean/SeedBridge.lean": "3bf2a029498e806b774789c63a7371ed90113917",
+    "lean/Six.lean": "563545f237638e8a4c10587f7c1e50c6a61697da",
+    "lean/Stages.lean": "69173a389399a814522f8a3a2ef1f07cd83e2935",
+    "lean/Survival.lean": "95da4c74535ad4e75a31789d6a6d4fff7036e15b",
+    "lean/Unit.lean": "16f05755807b8c66a468eee7b08bfadc166a362b",
+    "lean/WordBridge.lean": "c50698826cddeadf01a71ae7520a4424fdb35602",
+    "lean/WordDefs.lean": "d6e7a5fea0486510b90f4587fdcbdafe1cf018b0",
+    "lean/WordMin.lean": "8221f8842d9f0b9b4cf0e56aac5a48e583cb55c4"
+  }
+}

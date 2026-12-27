@@ -1,0 +1,18 @@
+Python 3.14.0
+prefix OK 213 [446, 447, 448, 450, 500] 492
+stage 1 OK, a(592)=1498, preceding gap 250
+stage 2 OK, a(2471)=6496, preceding gap 1250
+stage 3 OK, a(11850)=31494, preceding gap 6250
+stage 4 OK, a(58729)=156492, preceding gap 31250
+stage 5 OK, a(293108)=781490, preceding gap 156250
+stage 6 OK, a(1464987)=3906488, preceding gap 781250
+Python 3.9.6
+All three trial tables and the final gap coefficients agree.
+Original convention: 213 terms, last six [444, 446, 447, 448, 450, 500] max mark 492
+n = 1 positive term index 592 positive value 1498 gap 250
+n = 2 positive term index 2471 positive value 6496 gap 1250
+n = 3 positive term index 11850 positive value 31494 gap 6250
+n = 4 positive term index 58729 positive value 156492 gap 31250
+n = 5 positive term index 293108 positive value 781490 gap 156250
+All 293108 terms and all intervening rejections agree with the predicted pattern.
+This is a finite check. The all-block induction is in Counterexample.md.

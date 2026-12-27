@@ -680,7 +680,7 @@
 ## Research result
 
 - [Fluctuations of the largest common subtree of two uniform attachment trees](<records/tree-fluctuations.md>) · Lean checks nonconcentration, the growth exponent and the log moment formula for all real powers. The sharper tail estimates and the description of possible limit laws have written proofs · 2026-12-27
-- [When greedy gaps eventually repeat](<records/signed-greedy-sum-one.md>) · Public working draft awaiting independent review · 2026-12-27
+- [A sum-one greedy sequence whose gaps grow without bound](<records/signed-greedy-sum-one.md>) · Public working draft awaiting independent review · 2026-12-27
 - [The exact period of a greedy gap pattern](<records/signed-greedy-period.md>) · Public working draft awaiting independent review · 2026-12-27
 - [When signed greedy sequences have bounded gaps](<records/signed-greedy-gaps.md>) · Public working draft awaiting independent review · 2026-12-27
 - [Matching uniform attachment trees by branch size](<records/ranked-branches.md>) · Lean checks the existence of a rooted match of size at least n^0.92 with high probability. The observable algorithms, optimal exponents and tail bounds have written proofs with separate numerical checks · 2026-12-27
