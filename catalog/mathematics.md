@@ -1,6 +1,6 @@
 # Mathematics
 
-357 public records. Each title opens the statement, evidence and review history.
+358 public records. Each title opens the statement, evidence and review history.
 
 ## Accounting
 
@@ -630,6 +630,7 @@
 
 ## Proof submission
 
+- [Fourth-root fractional parts and the cube law (A184628)](<records/oeis-a184628.md>) · Under review · 2026-12-27
 - [O’Bryant’s greedy Bₕ quartics](<records/lts-a369818.md>) · Lean-checked · 2026-11-29
 - [Growing groups in systematic quasi-abelian codes](<records/crypto-0105.md>) · Under review · 2026-11-29
 - [Weak random erasure recovery for Reed–Muller codes](<records/crypto-0097.md>) · Under review · 2026-11-29
