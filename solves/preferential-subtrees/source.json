@@ -8,18 +8,18 @@
   "source": "https://arxiv.org/abs/2609.30098v1",
   "source_date": "2026-09",
   "source_credit": "Bäumler et al., Section 1.3",
-  "verification": "A proposed negative answer to the ordinary preferential attachment question of Bäumler et al., §1.3, third bullet. PA.polynomial_gap in PAMain.lean proves Theorem 1 for degree attachment against any fixed comparison tree of the same order. The planted tree and edge laws are finite recursions. PAGraph.lean specifies the unrooted matching model. See the final section for the correspondence with ordinary graphs. The remaining cases of Theorem 1 and all of Theorem 2 have written proofs only. The earlier disproof for uniform attachment and the canonical matching and Galton–Watson precedents are credited in the paper.",
+  "verification": "Blake Stone’s Theorem 1 of 24 December 2026 already gives a polynomial gap for two independent affine trees. This revision distinguishes the uniform bound against a prescribed tree and gives a variational formula for the growth exponent of the best match among k independent copies for every fixed k ≥ 2.\n\nPA.polynomial_gap and PA.independent_gap are the Lean theorems in the finite recursive model. Section 9 explains the graph interpretation. Theorem 2 proves the almost sure exponent, a strict improvement over matching by birth rank, the moment bounds and the upper tails. The explicit saving for degree attachment is too small to predict finite sample sizes. Lean checks the fixed-tree and two-draw bounds for attachment proportional to degree. The graph interpretation, other growth rules, exponent and moment estimates have written proofs.",
   "paper": {
     "title": "Common subtrees of preferential attachment trees",
     "date": "2026-12-26",
-    "sha256": "d1f2fcb8c6a938af8bda7b3eeb29d0a375356b175d93ad4f585f8e5be8e45ac8",
-    "pages": 10,
-    "version": "v1",
+    "sha256": "64de1f8025aa016a2c5551b57000715226c939be22e60a7d84ddb5c37c1542eb",
+    "pages": 12,
+    "version": "v2",
     "license": "CC-BY-4.0",
     "alphaxiv": "https://www.alphaxiv.org/abs/2612.common-subtrees-preferential-attachment"
   },
   "software_license": "Apache-2.0",
-  "archive_sha256": "35f3ee838076064e6a7aae51fd09b6478b5038e063f1e1644ca738a7eccbfb2e",
+  "archive_sha256": "c4c1dbb0043446d99aa05605cc98feb513f357e11abff810dafb99c60ae96738",
   "lean": "4.33.1",
   "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
   "targets": [
@@ -30,6 +30,7 @@
     "PAChild",
     "PACosts",
     "PAGraph",
+    "PAIndependent",
     "PALaw",
     "PALoss",
     "PAMain",
@@ -41,5 +42,16 @@
     "PAShort",
     "PATail",
     "PATop"
-  ]
+  ],
+  "prior_work": [
+    {
+      "label": "Blake Stone · Theorem 1",
+      "url": "https://github.com/blakestone-x/math/blob/b91424a12f5e721da54ffe98572b98c8e8d6f031/Probability/Baumler-et-al-Affine-PA-Common-Subtree-Polynomial-Gap-20261224/paper.tex"
+    }
+  ],
+  "previous_version": {
+    "version": "v1",
+    "sha256": "d1f2fcb8c6a938af8bda7b3eeb29d0a375356b175d93ad4f585f8e5be8e45ac8",
+    "url": "https://sarveshkapre.com/papers/preferential-subtrees/preferential-subtrees-v1.pdf"
+  }
 }

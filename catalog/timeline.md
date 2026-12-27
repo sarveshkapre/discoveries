@@ -7,8 +7,8 @@ Dates follow the public contribution records. Pull-request opening and merge dat
 - [A local law for the sum of distinct multiplicities in a random partition](<records/distinct-multiplicities.md>) · Written local limit proof with the partition reduction checked in Lean
 - [The exact anti-Ramsey number for set partitions](<records/rainbow-partitions.md>) · Written proof and exact computations with the collision bound and two exceptional cases checked in Lean
 - [A common attachment vertex and the limiting proportion of sustainable trees](<records/sustainable-trees.md>) · Written spectral and counting proofs with block, walk and recovery lemmas checked in Lean
-- [Recovering a shifted Young diagram from its rank census](<records/shifted-census.md>) · Both reconstruction theorems and the depth examples checked in Lean, with a separate written growth estimate
-- [Common subtrees of preferential attachment trees](<records/preferential-subtrees.md>) · Ordinary preferential attachment bound checked in Lean, with written proofs of the extensions and exponent formula
+- [Recovering a shifted Young diagram from its rank census](<records/shifted-census.md>) · Sibling bounds and both reconstructions checked in Lean
+- [Common subtrees of preferential attachment trees](<records/preferential-subtrees.md>) · Degree attachment checked in Lean for a fixed host and two independent draws. Written proofs for the growth exponent and moment estimates.
 - [Off-centre regular polygons carried by chords of a regular polygon](<records/regular-polygons.md>) · Written proof with six finite classifications checked in Lean
 - [Bounded and logarithmic errors in greedy sequences avoiding sums](<records/greedy-sums.md>) · Written proof with Lean checks of the sharp bounds, automaticity and explicit examples
 - [Three multiplicities for squares on the chords of a regular polygon](<records/square-lengths.md>) · Written proof with a Lean classification after geometric reduction

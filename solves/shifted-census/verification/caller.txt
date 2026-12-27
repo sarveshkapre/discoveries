@@ -1,0 +1,11 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+mathlib cache per lockfile 0df444a360eaa60ab8c11dca51a86af692955474 (imported dependencies trusted)
+Examples d77bab302f07ed5f752d105e7708040eae1f8780b89d3827e939b1f6e583079c
+'Shift.sibling_depth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shift.linear_depth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shift.shifted_census' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shift.first_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shift.three_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean exit 0 2.29s
+replaying Examples
+leanchecker exit 0 6.64s
