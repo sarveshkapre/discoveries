@@ -1,0 +1,23 @@
+Lean 4.33.1, mathlib 0df444a360eaa60ab8c11dca51a86af692955474
+Each line after a module name gives the SHA-256 digest of that source.
+
+TreeLeaf  362c69b07c45033eeb2c74066c05ee532cbee7cf17156df635d6d83d1f859a5d
+'TreeLeaf.far_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TreeLeaf.near_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TreeLeaf.near_at_max' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TreeLeaf.far_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TreeLeaf.near_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying TreeLeaf
+compile and replay exit status 0
+
+TreeDigits  df7995b1517d9f7a6126265c771d0529f4102e2b850768fa61cf9d3d7355e4c6
+'TreeDigits.two_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TreeDigits.loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TreeDigits.common' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying TreeDigits
+compile and replay exit status 0
+
+TreePath  5830b1a14113752c038c1339b4fabb0d3e90da030e94bcc48dbba4ee6d10b0e8
+'TreePath.unique_packet' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying TreePath
+compile and replay exit status 0

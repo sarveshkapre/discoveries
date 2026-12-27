@@ -1,0 +1,29 @@
+{
+  "slug": "rainbow-partitions",
+  "title": "The exact anti-Ramsey number for set partitions",
+  "records": [
+    "rainbow-partitions"
+  ],
+  "author": "Sarvesh Kapre",
+  "source": "https://arxiv.org/abs/2612.30376v1",
+  "source_date": "2026-12",
+  "source_credit": "Janjić, Kamčev and Tukara, Question 6.1",
+  "verification": "A proposed complete solution of Janjić, Kamčev and Tukara, Question 6.1, and classification for r at least eight. Orders through seven are earlier results. The two Lean modules verify the representative charge from the stated rules and the small arithmetic checks at nine and eleven. The rest is a conventional proof, with reproducible exact integer and rational checks. No claim of first priority or peer review.",
+  "paper": {
+    "title": "The exact anti-Ramsey number for set partitions",
+    "date": "2026-12-26",
+    "sha256": "ba2f384eb1fab2c566579d74dbc35bd9578fc42c5fbdb64c6b375b64fbb2738c",
+    "pages": 12,
+    "version": "v1",
+    "license": "CC-BY-4.0"
+  },
+  "site_pending": true,
+  "software_license": "Apache-2.0",
+  "archive_sha256": "45c9294c900199db19dfb7833096605339460331b9daf2727b513513ea6599c7",
+  "lean": "4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "targets": [
+    "RainbowCharge",
+    "RainbowSmall"
+  ]
+}

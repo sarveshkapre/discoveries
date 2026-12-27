@@ -1,0 +1,709 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=1.08in,top=1.02in,bottom=1.08in,headheight=15pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,fancyhdr,xcolor}
+\definecolor{ink}{HTML}{183E54}
+\usepackage[colorlinks=true,urlcolor=ink,linkcolor=ink,citecolor=ink]{hyperref}
+\hypersetup{pdfauthor={Sarvesh Kapre},pdftitle={Common subtrees of preferential attachment trees}}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\color{ink}Common subtrees}
+\fancyhead[R]{\small\color{ink}Probability and combinatorics}
+\fancyfoot[L]{\footnotesize\color{ink}PREPRINT 1 \quad 26 December 2026}
+\fancyfoot[R]{\small\thepage}
+\renewcommand{\headrulewidth}{0.3pt}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{prop}[theorem]{Proposition}
+\newtheorem{cor}[theorem]{Corollary}
+\newcommand{\fl}[1]{\left\lfloor #1\right\rfloor}
+\newcommand{\ceil}[1]{\left\lceil #1\right\rceil}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\R}{\mathbb R}
+\newcommand{\N}{\mathbb N}
+\newcommand{\doi}[1]{\href{https://doi.org/#1}{\textnormal{#1}}}
+\newcommand{\oeis}[1]{\href{https://oeis.org/A#1}{A#1}}
+\setlength{\parskip}{2pt}
+\widowpenalty=10000\clubpenalty=10000
+\setlength{\emergencystretch}{1.8em}
+\raggedbottom
+\begin{document}
+\thispagestyle{plain}
+\begin{center}
+{\small\color{ink} \MakeUppercase{Probability and combinatorics} \quad / \quad PREPRINT 1}\\[12pt]
+{\LARGE\bfseries Common subtrees of preferential\\[2pt]attachment trees}\\[11pt]
+{\large Sarvesh Kapre}\\[4pt]
+{\small 26 December 2026}
+\end{center}
+
+\newcommand{\E}{\mathbb E}
+\newcommand{\Prb}{\mathbb P}
+\newcommand{\size}[1]{\lvert #1\rvert}
+\newcommand{\bt}{\vec{t}}
+\newcommand{\one}{\underline{1}}
+\newcommand{\Rplus}{[0,\infty)}
+\begin{abstract}
+Fix any tree on $n$ vertices and grow a second tree by preferential
+attachment. Even after the two trees have been seen, how many vertices
+can be matched in a connected piece? We prove that the answer is at most
+$n^{1-\varepsilon}$ with probability $1-O(n^{-\varepsilon})$, uniformly in
+the fixed tree. This answers a question of Bäumler et al. The proof
+compares relative branch sizes along matched paths. We also identify an
+almost sure growth exponent for the largest common subtree of any fixed
+number of independent affine or uniform attachment trees. It is strictly
+between the exponent obtained by matching birth ranks and one. The
+description is variational. The uniform bound against a fixed tree for
+ordinary preferential attachment has a complete Lean proof.
+\end{abstract}
+
+\section{The question}
+
+Two stars of the same order have everything in common. In a tree grown
+by preferential attachment, several old vertices acquire large degrees.
+One can match the leaves around two such vertices without regard to
+their ages. The difficulty comes one generation later. A pairing chosen
+to preserve the descendants of one child can leave the next child with
+no suitable partner.
+
+Start from an edge. At each step attach one new leaf to an old vertex
+of degree $d$ with probability proportional to $f(d)$. We consider
+\[
+ f(d)=d+a,\quad a>-1,\qquad\text{or}\qquad f(d)=1.
+\]
+Write $T_n$ for the tree at size $n$. A subtree is connected, with
+its edges preserved. No root, order, birth time or vertex label needs
+to be preserved. Write $X$ for the maximum number of vertices in a tree
+that embeds in all its arguments. The embeddings need only be injective
+and preserve adjacency. In trees this also preserves distances.
+
+Bäumler et al.~\cite[\S1.3, third question, and (7.1)]{source} ask
+whether two independent trees grown with $f(d)=d$ have
+$X=n^{1-o(1)}$ with high probability. Our answer is negative.
+
+\begin{theorem}\label{gap}
+For either rule there are constants $\varepsilon,C>0$ depending only on
+the rule such that, for every $n\ge2$ and every deterministic $n$-vertex tree $G$,
+\[
+ \Prb\{X(T_n,G)\ge n^{1-\varepsilon}\}\le C n^{-\varepsilon}.
+\]
+In particular $G$ may be random and independent of $T_n$.
+\end{theorem}
+
+The order of the quantifiers matters. A single draw of $T_n$ certainly
+has a perfect match in some tree of order $n$. The theorem bounds the
+success probability of any choice made before that draw.
+
+\begin{theorem}\label{rate}
+Take $k\ge2$ independent copies of the growth process for one of the two
+rules. Almost surely,
+\[
+ \lim_{n\to\infty}\frac{\log X(T_n^1,\ldots,T_n^k)}{\log n}
+ =\frac{\gamma}{\alpha},\qquad
+ \frac{k s_k}{\alpha}<\frac{\gamma}{\alpha}<1 .
+\]
+Here $\alpha=2+a$ for affine attachment and $\alpha=1$ for uniform
+attachment. Formula~\eqref{variational} defines $\gamma$ through finite
+time matching problems. The exponent $ks_k/\alpha$ in
+Section~\ref{ranks} is the one obtained by matching identical birth-rank
+addresses.
+\end{theorem}
+
+The exponent saving in Theorem~\ref{gap} is tiny. For $a=0$ our explicit choice gives $\varepsilon$ about $2\cdot 10^{-164}$. This separates growth rates.
+It gives no useful finite sample prediction. Theorem~\ref{rate} does
+not determine whether the uniform exponent exceeds $0.9$.
+
+\paragraph{Earlier work.}
+Bäumler et al.~\cite{source} prove a lower bound of $n^{0.83}$ with
+high probability for two uniform trees and improve a birth-rank match
+by local changes. A public Lean proof by mattk7 and collaborators
+\cite{ua} already disproves their near-linear conjecture for uniform
+attachment. We credit its moment and path arguments. The preferential
+question is separate. Zixuan He's archived abstracts describe the
+birth-rank exponent for preferential attachment~\cite{canonical}, a
+matching recursion and block argument for Galton--Watson trees
+\cite{gw}, and structural results for uniform trees~\cite{degree}.
+We use those ideas and give the arguments needed here. We could
+verify the records for \cite{canonical,gw} only at the level of
+deposited metadata. Our main contributions are the uniform comparison
+with a prescribed host, a transfer from first moments to high moments
+for matching with time constraints, and the strict improvement over
+birth ranks for affine trees.
+
+\section{A branch chosen by a random vertex}\label{branch}
+
+Cut the initial edge. Regard each endpoint as having a parent outside
+its component, so its degree includes that edge. Call either component
+a planted tree. Given the two sizes, each component has the law of a
+planted tree grown to its own size. Indeed the total weight of a
+planted tree of size $m$ is $\alpha m-1$ in the affine model and $m$
+in the uniform model. We can choose the side by size alone and use
+independent random choices inside each side. The same argument applies
+recursively to the branches at any root. Conditional on their sizes in
+birth order, their interiors are independent planted trees.
+
+Let $s_i$ be the sizes of the root branches in a planted tree of size
+$m$. Set $\delta=1/\alpha$ for affine attachment and $\delta=0$ for
+uniform attachment. Put $\sigma=1-\delta>0$. With $j$ branches present,
+the probabilities of growing branch $i$ and starting a new one are
+\[
+ \frac{s_i-\delta}{m-1+\sigma},\qquad
+ \frac{\sigma+j\delta}{m-1+\sigma}.
+\]
+The partition of the $m-1$ arrivals into branches is exchangeable.
+Multiplying these probabilities for a given partition gives one
+factor $\sigma+\ell\delta$ for each creation, $\ell=0,\ldots,j-1$,
+and factors $r-\delta$ for $1\le r<s_i$ within each branch. The
+denominators are independent of the partition.
+
+For $m\ge2$, choose a uniform nonroot vertex. Its branch size $S$
+therefore has the law of the first branch size. After the first
+arrival the two urn weights for that branch and its complement are
+$\sigma$ and $1$. Each subsequent choice adds one unit to the chosen
+weight. Consequently
+\begin{equation}\label{urn}
+ S\ \stackrel{\rm law}{=}\ 1+\operatorname{Bin}(m-2,V),
+ \qquad V\ \text{has density }\sigma v^{\sigma-1}\quad(0<v<1).
+\end{equation}
+For example, integrating $v^u(1-v)^w$ against this density gives
+exactly the probability of a prescribed string of $u$ choices of the
+first colour and $w$ of the other.
+
+\begin{lemma}\label{disperse}
+Write $a_i=s_i/m$. There exist $0<\eta<1$ and $M\ge1$ such that
+\[
+ \E\sum_i s_i^2\le m^2/2,\qquad \E\sum_i a_i^{1-\eta}\le M .
+\]
+For every $B>1$ there are $K\ge1$ and $0<d\le1$ such that
+\begin{equation}\label{smallball}
+ \sup_y \E\sum_{i:\,|a_i-y|<d} a_i\le B^{-2}\qquad(m\ge K).
+\end{equation}
+\end{lemma}
+\begin{proof}
+At $m=1$ the sums vanish. Otherwise multiply the mean of a function of
+$S$ by $m-1$ to obtain the expected sum of that function of $s_i$
+weighted by $s_i$. We have $\E S=1+(m-2)\sigma/(1+\sigma)\le m/2$.
+For $0<\eta<\sigma$, use concavity conditionally on $V$ and
+\[
+ \E[m/S\mid V]=\frac{m(1-(1-V)^{m-1})}{(m-1)V}\le 2/V .
+\]
+The resulting bound $\E(2/V)^\eta$ is finite. Finally $S/m$ converges
+in probability to $V$ in the coupling of~\eqref{urn}, by the conditional
+variance bound. Choose $d$ so that every interval of length $4d$ has
+$V$-probability below $B^{-2}/2$, then take $K$ so that
+$\Prb(|S/m-V|\ge d)\le B^{-2}/2$.
+\end{proof}
+
+\section{Two costs for a rooted match}\label{costs}
+
+Let $T,Y$ have fixed roots and respective sizes $m,l$. Denote their
+branches by $T_i,Y_j$ and their relative sizes by $a_i,b_j$. A match of
+the roots pairs some children injectively, then matches the paired
+branches at their roots. For each such pairing,
+\[
+ \sum_{\rm paired}\sqrt{a_i b_j}\le
+ \sum_{\rm paired}(a_i+b_j)/2\le1.
+\]
+There are two ways a long path can contribute. Many unequal pairs use
+up this allowance. Many nearly equal pairs are unlikely against a fixed
+target. To measure the latter possibility we can afford to count
+\emph{all} child pairs.
+
+Fix the constants in Lemma~\ref{disperse}. Write
+$\theta=1-d^2/16$ and $c(u,v)=B$ if $|u-v|<d$, with $c(u,v)=1/B$
+otherwise. At depth $h$ use two costs, given recursively by
+\begin{align*}
+ U_0(T)&=K,& U_{h+1}(T)&=K+\sum_i U_h(T_i),\\
+ A_0(T,Y)&=m,&
+ A_{h+1}(T,Y)&=\mathbb I_{\{m\ge K\}}\sum_{i,j}c(a_i,b_j)A_h(T_i,Y_j).
+\end{align*}
+
+\begin{lemma}\label{root}
+For every rooted match of size $z$, every $h\ge0$ and every integer $r$,
+\[
+ z\le U_h(T)+B^r A_h(T,Y)+\theta^{h+r}\sqrt{ml}.
+\]
+\end{lemma}
+\begin{proof}
+At $h=0$, use $z\le m$ if $r\ge0$ and $z\le\sqrt{ml}$ otherwise.
+For the step from $h$ to $h+1$, the case $m<K$ follows from $U_{h+1}\ge K$.
+Apply the induction hypothesis to each matched pair. Use $r+1$ on
+a close pair and $r-1$ on the others. Nonnegativity lets us sum the
+$A$-terms over all pairs and the $U$-terms over all children. The
+extra $K$ pays for the root.
+
+For $0\le u,v\le1$ one has
+\[
+ (u+v)/2-\sqrt{uv}\ \ge\ (u-v)^2/8 .
+\]
+Indeed the product of the left side and $(u+v)/2+\sqrt{uv}$ is
+$(u-v)^2/4$. Thus when $|u-v|\ge d$,
+$\sqrt{uv}\le\theta^2(u+v)/2$. This factor of $\theta^2$ pays for
+changing $r+1$ to $r-1$. In both cases the contribution is at most
+$\theta^{h+1+r}\sqrt{ml}(a_i+b_j)/2$. Summing completes the induction.
+\end{proof}
+
+For random planted $T$ of size $m$ and fixed $Y$, we have
+\begin{equation}\label{means}
+ \E U_h(T)\le K(1+M)^h m^{1-\eta},\qquad
+ \E A_h(T,Y)\le (2/B)^h m l .
+\end{equation}
+The first inequality follows by induction from Lemma~\ref{disperse}.
+For the second, condition on the branch sizes and use the induction
+hypothesis inside each $T_i$. For each fixed $j$,
+$\E\sum_i a_i c(a_i,b_j)\le B B^{-2}+1/B$ when $m\ge K$.
+Now sum against $\size{Y_j}$ and use $\sum_j\size{Y_j}\le l$.
+At $m<K$ the new cost is zero.
+
+\section{Removing both roots}\label{remove}
+
+Fix a tree $G$ of order $n$. Make a list $\mathcal Y$ containing each
+rooting of $G$ and all the immediate branches of each rooting, with
+multiplicity. Its total size is at most $2n^2$. In a planted component
+$T$ let $T_x$ be the descendants of $x$ including $x$. Set
+\[
+ F(V)=(2^h\size V)^2U_h(V)+n^2\sum_{Y\in\mathcal Y}A_h(V,Y),
+ \qquad P(T)=\sum_{x\in T} F(T_x).
+\]
+If an embedded piece in $T$ has highest vertex $x$, root the target
+at the corresponding vertex. When $2^h\size{T_x}\le n$, the piece
+has size at most $n\theta^h$. Otherwise Lemma~\ref{root} at $r=0$
+bounds its size by $n\theta^h+P(T)/n^2$.
+
+If the initial edge is used, root $G$ at the image of one endpoint.
+The other component now maps into one immediate branch at that root.
+The first component can ignore the occupied branch. This is why
+$\mathcal Y$ includes the branches as well. In either case, writing
+$T',T''$ for the planted components, we obtain
+\begin{equation}\label{edge}
+ n^2 X(T_n,G)\le 2 n^3\theta^h+P(T')+P(T'').
+\end{equation}
+There is no requirement that the initial edge occur in an optimal match.
+
+\begin{proof}[Proof of Theorem~\ref{gap}]
+Choose $L>1$ with $L^\eta\ge8(1+M)$ and take $B=4L^3$.
+Now choose $K,d$ from Lemma~\ref{disperse}. Take $h$ with
+$L^h\le n<L^{h+1}$. By~\eqref{means}, at planted size $m\le n$,
+\begin{align*}
+ \E F(T)
+ &\le m^2\big\{K[4(1+M)]^h n^{1-\eta}+2(2/B)^h n^4\big\}\\
+ &\le m^2 (K+2L^3)n\theta^h .
+\end{align*}
+The second term uses $m\le m^2$. Put $c=(K+2L^3)n\theta^h$.
+Induction on $m$ gives $\E P(T)\le2cm^2$, since $P(T)$ is
+$F(T)$ plus the sum of $P$ over the branches and
+$\E\sum_i s_i^2\le m^2/2$. Apply this conditionally on the sizes of
+$T',T''$ in~\eqref{edge}. Markov's inequality gives, for $u>0$,
+\begin{equation}\label{tail}
+ \Prb\{X(T_n,G)\ge u\}\le [2+4(K+2L^3)] n\theta^h/u .
+\end{equation}
+With $\varepsilon=-\log\theta/(2\log L)$ we have
+$\theta^h\le\theta^{-1}n^{-2\varepsilon}$. Take $u=n^{1-\varepsilon}$.
+\end{proof}
+
+\section{A time budget in each tree}
+
+We turn to the exponent for $k$ independent trees. Give each vertex
+its own independent sequence of waiting times. The time from its
+$(i-1)$st to its $i$th child is exponential of rate $f(i)$, with the
+zeroth time equal to birth. Begin with planted processes. Joining two
+initial individuals by an edge gives the original model at successive
+arrival times. The exponential race selects a vertex proportionally to
+its current rate. In particular the total rates at size $n$ in the
+edge model are $\alpha n-2$ for affine attachment and $n$ for uniform
+attachment.
+
+Write $\xi_i$ for an individual's age at its $i$th birth and put
+\[
+ R(s)=\E\sum_{i\ge1}e^{-s\xi_i}
+ =\begin{cases}
+ (1+a)/(s-1)&\text{affine},\ s>1,\\
+ 1/s&\text{uniform},\ s>0.
+ \end{cases}
+\]
+For the affine formula, draw $G$ of gamma law with shape $1+a$ and
+rate one. Conditional on $G$, use a Poisson process of intensity
+$G e^u\,du$ at age $u$. Given the history through age $u$ with $j$
+births, the posterior is gamma with shape $1+a+j$ and rate $e^u$.
+The probability of no birth for the next $v$ units is therefore
+$e^{-(1+a+j)v}$. This gives the claimed waiting times, and integration
+of the mean intensity gives $R$. In both cases $R(\alpha)=1$.
+
+A planted process stopped at a finite time $t$ has finite moments of
+all orders. Its size is dominated by a pure birth process with rates
+$\alpha m$ at size $m$, whose distribution starting from one is
+geometric of parameter $e^{-\alpha t}$, as is seen from the forward
+equations. In particular all processes are nonexplosive.
+
+For $\bt=(t_1,\ldots,t_k)\in\Rplus^k$, grow the $k$ planted
+trees for their respective budgets. In a rooted common subtree count
+only the vertices at distance $h$ from the root. Let $W_h(\bt)$ be
+the maximum count, and write $\bar t=k^{-1}\sum t_i$. Thus $W_0=1$.
+For $h+1$, give each tuple of available children the weight $W_h$
+in their descendant trees with their birth times subtracted from
+the budgets. Maximize the sum over collections using no child twice.
+Set
+\begin{equation}\label{variational}
+ \gamma=\sup_{h\ge1,\,t>0} \frac{\log\E W_h(t\one)}{t}.
+\end{equation}
+Here $\one$ in a time argument denotes the vector of ones.
+
+\begin{lemma}\label{first}
+We have $0<\gamma\le\alpha$ and $\E W_h(\bt)\le e^{\gamma\bar t}$.
+\end{lemma}
+\begin{proof}
+At depth one, the minimum number of children tends to infinity almost
+surely with $t$. For equal budgets the mean population bound gives
+$\gamma\le\alpha$. A maximizing collection of endpoints can be selected
+by looking only through generation $h$, using a fixed tie rule.
+The offspring processes of these endpoints have yet to be exposed.
+Each has at least the additional allotted time if we extend all
+budgets. Hence, for vectors $\bt,\vec{u}$,
+\[
+ \E W_{h+r}(\bt+\vec{u})\ge \E W_h(\bt)\,\E W_r(\vec{u}).
+\]
+Concatenate the $k$ cyclic permutations of $\bt$. The new budgets
+are equal, and all the factors have the same mean. This gives the
+assertion, with zero budgets and $h=0$ immediate.
+\end{proof}
+
+\section{Controlling exceptional matches}
+
+We need a bound that survives a search over every possible choice of
+starting vertices. In the next lemma the constants do not depend on
+the depth or the time budgets.
+
+\begin{lemma}\label{moment}
+For all sufficiently large integers $p$ there is $C_p<\infty$ with
+\[
+ \E W_h(\bt)^p\le C_p e^{p\gamma\bar t}.
+\]
+\end{lemma}
+
+\begin{proof}
+Fix $p\ge2$. Temporarily bound $h$ by $H$ and the coordinates of $\bt$
+by $T$. Let $M$ be the supremum of the normalized left side
+$e^{-p\gamma\bar t}\E W_h(\bt)^p$ on this domain. It is finite by the
+population comparison and at least one.
+
+At positive depth write $X=W_h(\bt)$ and let $w_i$ be the weights
+in one optimal collection. If one weight is at least $(1-1/p)X$, then
+$X^p$ is at most four times the sum of the $p$th powers of the weights
+over \emph{all} child tuples. Conditional on the birth processes of
+the roots, the expectation of each power is at most
+$M\exp(p\gamma(\bar t-\bar u))$, where $u_j$ is the birth age in
+coordinate $j$. After averaging and relaxing the birth cutoffs, the
+normalized contribution of this case is at most
+\begin{equation}\label{heavy}
+ 4 R(p\gamma/k)^k M .
+\end{equation}
+
+For the remaining case, independently colour every child of every
+root red, blue or grey with equal probabilities. Let $X_R,X_B$ be
+the optimal counts allowing only all-red or all-blue first tuples,
+respectively. Colours impose no condition on further generations.
+Distinct tuples of our fixed optimum use disjoint children. Keeping
+just their monochromatic subcollections gives
+\[
+ \E_{\rm col} X_R X_B
+ \ \ge\ 3^{-2k}\Big(X^2-\sum_i w_i^2\Big)
+ \ \ge\ 3^{-2k}X^2/p .
+\]
+Thus $X^p\le(p3^{2k})^{p/2}\E_{\rm col}(X_R X_B)^{p/2}$ by Jensen.
+An empty optimum contributes zero.
+
+We claim, now taking all expectations, that
+\begin{equation}\label{thin}
+ \E(X_R X_B)^{p/2}\le C(\E X^{p/2})^2 .
+\end{equation}
+For uniform attachment the two restrictions are independent and each
+is dominated by the original process. In the affine case condition on
+the vector $\vec{G}$ of the $k$ mixing variables at the roots.
+The thinned processes with their descendant marks are conditionally
+independent. Let $\psi(\vec{g})$ be the $p/2$ moment of $X$ when
+the root intensities are prescribed by $\vec{g}$. Adding points by
+Poisson superposition shows coordinatewise monotonicity. Both thinned
+conditional moments equal $\psi(\vec{G}/3)$. For deterministic
+$\vec{g}$,
+\[
+ \psi(\vec{g}/3)\prod_{j=1}^k\Prb(G_j\ge g_j/3)\le\E X^{p/2}.
+\]
+The reciprocal product at $\vec{g}=\vec{G}$ has finite second
+moment. Indeed for $u\ge3$, integrating the gamma density from $u/3$
+to $u/3+1$ bounds its survival probability at $u/3$ below by
+$c u^a e^{-u/3}$ for some $c>0$. Squaring the reciprocal still leaves
+exponential decay against the gamma density at $u$. This proves
+\eqref{thin}. The unused grey colour provides the strict inequality
+$2/3<1$ in this estimate.
+
+By interpolation between the first and $p$th moments and
+Lemma~\ref{first},
+\[
+ e^{-p\gamma\bar t}(\E X^{p/2})^2\le M^{(p-2)/(p-1)}.
+\]
+Remove the case restriction when bounding the positive product on
+the right of Jensen's inequality. With~\eqref{heavy} this gives
+\[
+ M\le 1+4R(p\gamma/k)^k M+C_{p,k,a}' M^{(p-2)/(p-1)}.
+\]
+For large $p$ the linear coefficient is smaller than $1/2$.
+The resulting bound is independent of $H,T$.
+\end{proof}
+
+\section{From frontiers to unrooted trees}\label{transfer}
+
+In each host run the two planted populations from the ends of the
+initial edge until time $t$. Write $\tau_v$ for the birth time of a
+vertex, measured from time zero. Given a choice of a vertex $v_j$ in
+each host, use the remaining budgets $t-\tau_{v_j}$ on their descendant
+trees. For $s=p\gamma/k$ take $p$ large enough in Lemma~\ref{moment}
+that $R(s)<1$. In one host, summing by generations gives
+\[
+ \E\sum_v e^{-s\tau_v}=2\sum_{r\ge0}R(s)^r=\frac{2}{1-R(s)}.
+\]
+For each fixed tuple of genealogical addresses, the birth times are
+independent of the subsequent offspring processes of those vertices.
+Applying the moment lemma separately to each tuple and summing gives
+\[
+ \E\sum_{(v_1,\ldots,v_k):\,\max_j\tau_{v_j}\le t}
+ W_h(t\one-\vec{\tau})^p
+ \le C_p e^{p\gamma t}\left(\frac{2}{1-R(s)}\right)^k .
+\]
+Here $W_h$ refers to the respective descendant processes. Dependence
+among the different terms of the sum causes no difficulty.
+
+For any $s>\alpha$, the expected number of vertices in generation $h$
+by time $t$ in one host is at most $2 e^{st}R(s)^h$. Taking a sufficiently
+large constant $c$, the chance of height exceeding $ct$ is summable at
+integer times. By Markov's inequality and Borel--Cantelli, for any
+$\lambda>0$ eventually at all integer $t$ all the frontier counts,
+at all choices of vertices and depths through $\ceil{ct}$, are bounded
+by $e^{(\gamma+\lambda)t}$. Indeed the union bound costs only
+$O((t+1)e^{-p\lambda t})$.
+
+To apply this to a common subtree, delete from it the at most $k$
+edges that map to initial edges in some host. For each remaining
+piece, mark the highest vertex in each of the $k$ orientations it
+inherits. In the abstract piece take the union of the paths from the
+first mark to the other marks. Each path has length at most twice
+the maximum height. Cutting just the edges on these paths gives
+$O_k(t+1)$ pieces. Each contains one vertex of the connecting tree,
+and all orientations on that piece point away from this vertex.
+This follows because the path to any mark first reaches the connecting
+tree there. For coinciding marks use the single marked vertex.
+Consequently each piece is bounded by the sum of at most
+$\ceil{ct}+1$ rooted frontier counts. This proves the almost sure
+upper exponential rate $\gamma$, first at integer times and then at
+all times by monotonicity.
+
+For the lower bound fix $h,t_0$ with $m=\E W_h(t_0\one)>1$.
+Repeat the finite matching independently below each selected endpoint.
+At stage $r$ this constructs a common frontier by time $rt_0$.
+Its count $Z_r$ is a Galton--Watson process of mean $m$ and finite
+offspring variance $v$. Indeed only the first $h$ generations within
+a block were inspected. The martingale $Z_r/m^r$ has mean one and
+second moments bounded by $1+\sum_{i\ge0} v/m^{i+2}$, by conditioning
+on $Z_r$. Its almost sure and $L^2$ limit is positive with positive
+probability. Start independent attempts at corresponding children
+of the first root in each host. There are infinitely many such tuples
+over infinite time and each starts after a finite delay. Almost surely
+one succeeds. Its delay does not affect the lower rate $\log m/t_0$.
+Take a countable sequence of blocks approaching the supremum.
+
+Finally, the hitting time of size $n$ in each edge process divided
+by $\log n$ tends almost surely to $1/\alpha$. The independent holding
+times have means $1/(\alpha j-2)$ in the affine case and $1/j$ in
+the uniform case, $2\le j<n$. Their variances are summable, so their
+centred sum converges almost surely. Sandwich the discrete common
+size between the common sizes at the smallest and largest of the $k$
+hitting times. This proves the limit in Theorem~\ref{rate}. Its strict
+upper bound follows from Theorem~\ref{gap} applied to the first two
+hosts, since an almost sure limit is also a limit in probability.
+
+\section{What one exchange can gain}\label{ranks}
+
+Define
+\[
+ L_i(s)=\E e^{-s\xi_i}=\prod_{j=1}^i\frac{f(j)}{f(j)+s},
+ \qquad F_k(s)=\sum_{i\ge1} L_i(s)^k,\qquad F_k(s_k)=1.
+\]
+In the uniform case $s_k=2^{1/k}-1$. In the affine case the product
+is asymptotic to a positive constant times $i^{-s}$, by summing
+$\log(1+s/(j+a))=s/j+O_s(j^{-2})$ for fixed $a$. Hence $F_k$ decreases
+continuously from infinity to zero on $(1/k,\infty)$. The root is unique.
+
+Matching identical child ranks at every vertex gives a tree of
+addresses. For an endpoint let $\vec{u}$ record the total birth
+ages along its paths in the $k$ trees. The expected sum of
+$e^{-s\sum_j u_j}$ at depth $r$ is $F_k(s)^r$ by independence
+between generations. For $s>s_k$ this bounds the expected count in
+equal budgets $t$ over all depths by $e^{kst}/(1-F_k(s))$. One
+initial edge gives two such populations, with the seed child occupying
+the same rank at each initial root. Markov's inequality at integer times
+gives the upper rate $ks_k$ on letting $s$ decrease to $s_k$.
+
+Here is the lower-bound argument for this calculation and for a
+modified matching. A block of fixed depth $b$ selects a finite family
+of matched endpoints by examining births only through depth $b$.
+Assume their time vectors are bounded, that the mean counting measure
+$\nu$ is invariant under permutations of coordinates, and that
+\[
+ A=\int e^{-s\sum_j u_j}\,d\nu(\vec{u})>1 .
+\]
+The probability measure obtained by dividing this weighted measure
+by $A$ has common coordinate mean $\mu>0$. Repeat the block at fresh
+endpoints. The mean measure at stage $r$ is the $r$-fold convolution
+of $\nu$. Under the tilted probability measure, the law of large
+numbers puts the sum of the $r$ vectors in
+$[r(\mu-\lambda),r(\mu+\lambda)]^k$ with probability tending to one.
+Undoing the tilt, the expected number in this box is at least
+\[
+ (1-o(1))A^r e^{skr(\mu-\lambda)}.
+\]
+Even if the rule inspects later births, the paths ending inside the
+box all fit by time $r(\mu+\lambda)$. They give a feasible matching
+there. Letting $\lambda$ decrease to zero shows $\gamma\ge ks$.
+For identical ranks the same count is bounded by the corresponding
+canonical frontier. Taking $s<s_k$ sufficiently close to $s_k$, a
+finite rank and time cutoff in the one-generation canonical rule
+makes $A>1$ by monotone convergence. The repeated frontier argument
+of Section~\ref{transfer}, with only canonical paths allowed, gives
+the lower rate $ks_k$ for this rule. This recovers the affine exponent
+recorded in~\cite{canonical}.
+
+Now take $s=s_k$ and two generations. The expected canonical weighted
+sum is $F_k(s_k)^2=1$. Allow one alternative. Exchange the first two
+children in the first host, leaving the other hosts unchanged.
+Within each resulting tuple match grandchildren by rank. Retain the
+larger weighted sum. There is a strict improvement with positive
+probability, as the following event shows.
+
+Require that all roots have their first two children by age one.
+In host one require that the second child has no offspring by its
+age $R$, and in host two impose the same restriction on the first
+child. These are the two slow individuals. Conditional on these
+requirements the two original tuples together have expected weighted
+contribution at most $2e^{-s_kR}$. Each contains a slow individual,
+whose whole birth process is delayed by $R$ by memorylessness.
+The crossed tuple using the first child in host one and the second
+child everywhere else contains neither slow individual. With a
+conditional probability independent of $R$ and strictly positive,
+each of its members has a child by age one, giving weight at least
+$e^{-2ks_k}$. For large $R$, Markov's inequality leaves positive
+probability that this single weight beats both original contributions
+together. All other tuples are unchanged.
+
+The two full sums have finite expectations, since only two first-level
+tuples change and the expected second-level weight in each is one
+before the first-level discount. Truncate the two matchings to bounded
+ranks and ages, keeping the better truncated sum. Monotone convergence
+gives a finite rule with expectation greater than one. Randomly
+permute the hosts before applying it. This makes the mean measure
+symmetric without changing the expected total weight. By continuity
+the same selected endpoints have $A>1$ at some $s>s_k$. The block
+argument gives $\gamma\ge ks>ks_k$, completing Theorem~\ref{rate}.
+
+\section{The finite proof for ordinary preferential attachment}
+
+The Lean development proves Theorem~\ref{gap} for $a=0$ directly
+by finite sums. Here we give the translation between trees and its
+definitions, including the constants. The other attachment rules
+and Theorem~\ref{rate} have written proofs only.
+
+\paragraph{Trees and matches.}
+A tip has one vertex. The constructor $\operatorname{fork}(s,t)$
+prepends $s$ to the list of children at the root of $t$. Each vertex
+has one insertion slot in every gap of its ordered list of children.
+Thus a planted vertex with $j$ children receives weight $j+1$ and the
+tree has $2m-1$ slots. Equal outcomes retain their multiplicities.
+The law \emph{seed} chooses from the slots of both components of the
+initial edge, starting with two tips. At size $n$ there are $2n-2$
+equally likely choices. Forgetting the order gives precisely the
+degree rule.
+
+The relation \emph{Match} skips the first child or pairs it with
+any unused child of the second root and recurses on the two branches
+and the remaining lists. Every rooted embedding restricts this way,
+and the disjoint child images can conversely be joined. The definition
+\emph{Common} chooses any descendant tree of the first host and
+any rooting of the second. Every connected image has a unique highest
+vertex in the first orientation, so these choices cover every pair
+of graph embeddings. The function \emph{roots} visits each vertex by
+passing the rest of the tree to it as an extra branch.
+
+\paragraph{A finite substitute for the urn limit.}
+Let $E_j$ denote expectation at planted size $j+1$,
+$b_j=4^{-j}\binom{2j}j$ and $d_j=b_j-b_{j+1}=b_j/(2j+2)$.
+For every real function $g$ on planted plane trees the formal argument
+uses the identity
+\begin{equation}\label{finite}
+ b_j E_j\sum_i g(T_i)=\sum_{v<j}d_v E_v g.
+\end{equation}
+For clarity, let $K g$ sum over children and $Jg$ over insertion slots.
+Set $\Delta g(T)=Jg(T)-(2\size T-1)g(T)$. Counting slots at the
+root and in its branches gives
+\[
+ \Delta(Kg)=(K1+1)g(\mathrm{tip})+K(\Delta g).
+\]
+To verify~\eqref{finite} by induction, use the case $g=1$ at stage $j$
+to get $b_j E_j(K1+1)=1$. The second term contributes
+\[
+ b_j E_j K(\Delta g)=
+ \sum_{v<j} b_{v+1}(E_{v+1}g-E_v g)
+ =-g(\mathrm{tip})+b_j E_j Kg+b_j E_j g .
+\]
+Since $E_j\Delta u=(2j+1)(E_{j+1}u-E_j u)$, substitution gives the
+next stage. The initial identity has two empty sums.
+
+At $m=j+1$,~\eqref{finite} gives $\E\sum s_i^2=(m^2-1)/3$.
+For the fractional moment use
+\[
+ (4j+1)b_j^2\ge1,\quad (j+1)b_j^2\le1,\quad
+ d_i(i+1)^{3/4}\le 2((i+1)^{1/4}-i^{1/4}).
+\]
+The first two follow by the ratio of consecutive $b_j$. The third
+follows by factoring the difference of fourth powers. Summing gives
+$M=4$, $\eta=1/4$ in Lemma~\ref{disperse}. Finally choose
+\[
+ L=40^4,\quad B=4L^3,\quad K=16B^4,\quad d=1/K.
+\]
+For $m\ge K$ the indices with $|(i+1)/m-y|<d$ lie in a block of
+$r=\fl{2m/K}+1\le3m/K$ integers. Their $b_i$ sum is at most
+$\sum_{i<r}b_i=2rb_r\le2\sqrt r$. By~\eqref{finite} their expected
+relative mass is therefore at most $\sqrt r/(mb_j)\le B^{-2}$.
+These estimates supply all the inputs to Sections~\ref{costs}
+and~\ref{remove}.
+
+\paragraph{Verification.}
+The file \emph{PAMain.lean} proves \emph{PA.polynomial\_gap}, with
+quantifiers over all comparison trees of size at least two and the
+probability in the edge model. All 18 modules passed kernel replay.
+The package includes the pinned Mathlib revision and an independent
+test through nine vertices. It compares the slot probabilities with
+labelled attachment histories and the matching recursion with
+enumeration of connected vertex sets on all 2,910 ordered pairs of
+equal-size free trees of orders two through nine.
+
+\paragraph{AI assistance.}
+OpenAI Codex developed the arguments, wrote the Lean proofs and tests,
+and drafted the manuscript under the author's direction.
+
+\begingroup\small
+\begin{thebibliography}{9}\setlength{\itemsep}{3pt}
+\bibitem{source} J.~Bäumler, C.~Kerriou, B.~Lodewijks, J.~Martin,
+E.~Powierski, M.~Z.~Rácz and A.~Sridhar,
+\emph{On the largest common subtree of uniform attachment trees},
+\href{https://arxiv.org/abs/2609.30098v1}{arXiv:2609.30098v1} (2026).
+\bibitem{ua} mattk7, with earlier contributions credited to kenja-b
+and perturbedmuffin, \href{https://github.com/lefttosolve2/open-math-agents/pull/122274}{Lean disproof of Conjecture 1.1 for uniform attachment},
+open-math-agents, PR 122274 (2026).
+See also the \href{https://github.com/lefttosolve2/open-math-agents/issues/182965}{statement review}.
+\bibitem{canonical} Z.~He, \emph{Exact growth exponent of the canonical
+Ulam--Harris intersection in preferential attachment},
+\href{https://api.datacite.org/dois/10.5281/zenodo.25147733}{DataCite abstract, 10.5281/zenodo.25147733} (2026).
+\bibitem{gw} Z.~He, \emph{Growth rates and exponential tails of common
+random subtrees},
+\href{https://api.datacite.org/dois/10.5281/zenodo.25191927}{DataCite abstract, 10.5281/zenodo.25191927} (2026).
+\bibitem{degree} Z.~He, \emph{Diameter and degree of largest common
+uniform-attachment subtrees},
+\href{https://api.datacite.org/dois/10.5281/zenodo.25126165}{DataCite abstract, 10.5281/zenodo.25126165} (2026).
+\end{thebibliography}
+\endgroup
+\end{document}

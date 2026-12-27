@@ -1,0 +1,48 @@
+{
+  "slug": "shifted-census",
+  "title": "Recovering a shifted Young diagram from its rank census",
+  "records": [
+    "shifted-census"
+  ],
+  "author": "Sarvesh Kapre",
+  "source": "https://arxiv.org/abs/2509.25446v3",
+  "source_date": "2025-09",
+  "source_credit": "Worley, Problem 2",
+  "verification": "Candidate solution to the shape interpretation of the second assertion of Worley Problem 2. The same project answers both depth questions of Walker and Ahmed, Remark 7.1. Credit for tree rigidity belongs to the earlier papers. Two fillings of a fixed diagram cannot be distinguished. There is no claim here for ordinary Young tableaux.\n\nTheorem 1 is Shift.shifted_census (ShiftMain.lean), with the full row distribution in Shift.row_census. Theorem 2 and the uniform bounds use Shift.linear_depth, Shift.sibling_bound, Shift.long_siblings, Shift.first_difference, Shift.sharp_example and Shift.every_size. Shift.three_counts is the three-rank formula. The secondary growth-rate estimate of Proposition 8 has a written proof only. See Sections 1 and 8 for the conventions, scope and earlier work. No claim of peer review or priority.",
+  "paper": {
+    "title": "Recovering a shifted Young diagram from its rank census",
+    "date": "2026-12-26",
+    "sha256": "502474ad9e02265f9a6f246eda2e54e89034cec064ce2d2fae98aba201c992c0",
+    "pages": 8,
+    "version": "v1",
+    "license": "CC-BY-4.0"
+  },
+  "site_pending": true,
+  "software_license": "Apache-2.0",
+  "archive_sha256": "8fe5135e4fe30a926c14f3e6c3b41ac565183d97e4b8c112644a2b00519f3fb2",
+  "lean": "4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "targets": [
+    "ShiftAdvance",
+    "ShiftBin",
+    "ShiftBinary",
+    "ShiftCut",
+    "ShiftDepth",
+    "ShiftDistance",
+    "ShiftGap",
+    "ShiftLayer",
+    "ShiftLift",
+    "ShiftMain",
+    "ShiftMixed",
+    "ShiftMoment",
+    "ShiftPair",
+    "ShiftPrime",
+    "ShiftProjection",
+    "ShiftRecover",
+    "ShiftSharp",
+    "ShiftSign",
+    "ShiftThree",
+    "ShiftTree",
+    "ShiftWord"
+  ]
+}

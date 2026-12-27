@@ -1,0 +1,104 @@
+Lean 4.33.1, mathlib 0df444a360eaa60ab8c11dca51a86af692955474
+Each line after a module name gives the SHA-256 digest of that source.
+
+ShiftWord  c2b821f43c769ea50c080fb752b2bc3bad1c7a1bf7fb5abab6d89ccf72321449
+replaying ShiftWord
+compile and replay exit status 0
+
+ShiftBin  36690cc088b284aea693138f6dca5f0d94029446c56a4682662c5b40f34ca25d
+replaying ShiftBin
+compile and replay exit status 0
+
+ShiftCut  fe43098ac1eed7e357b481da3a9091cc7314ac2ea4ab15d803c8cff7fef8099a
+replaying ShiftCut
+compile and replay exit status 0
+
+ShiftPrime  ea4ede0c448e847b4f51db129d81a5a3db866d726df6a77d7ff08bc2beb2d99d
+replaying ShiftPrime
+compile and replay exit status 0
+
+ShiftSign  aac40002dd42ee1a44838e6eaa63efba0ea38f76af7a7a56cc560839ad25ff49
+replaying ShiftSign
+compile and replay exit status 0
+
+ShiftPair  de74cae8d739cee999f71b6528e64e6abf01fc31cb76c53eff07074c27a3a9ef
+replaying ShiftPair
+compile and replay exit status 0
+
+ShiftAdvance  c6ca50c0bb947584d054cf69fd6bd340f6d4142e6733245263cc5f6fa14f2f11
+replaying ShiftAdvance
+compile and replay exit status 0
+
+ShiftMixed  1500d920000b71fa400fac56d24729e5e469205ee0a1633f7ea809820393a7a2
+replaying ShiftMixed
+compile and replay exit status 0
+
+ShiftProjection  b265e8280a6909b89870082d85a5edf97248ea0c2c177c8e1441b13f11b383a2
+'Shift.projected_once' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shift.projected_twice' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying ShiftProjection
+compile and replay exit status 0
+
+ShiftLayer  6751b09c1dc168882156c78c884c5d5a34818ff96d6e50680f81ab6692b5fe70
+'Shift.census_sum' depends on axioms: [propext, Quot.sound]
+replaying ShiftLayer
+compile and replay exit status 0
+
+ShiftLift  6ac88e9f8c5848bd85a44206704f42993e0f747f0cf4422c3dddf9079277a87e
+'Shift.Same.jump' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying ShiftLift
+compile and replay exit status 0
+
+ShiftMoment  3ac4d142c99145f9efb66f7330021a5f91847ff42ba497af3822557bead90b9f
+'Shift.moments' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying ShiftMoment
+compile and replay exit status 0
+
+ShiftRecover  653f1a9ef1baceddb04dee67ab5b1b0dbf1ab9bbf59d7285e70a285511264e3a
+'Shift.row_census' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying ShiftRecover
+compile and replay exit status 0
+
+ShiftDistance  684c746c63b13226ede0d9da2ea3c6704d665122b89a5ade5f29a1c92f3e2480
+'Shift.reach_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shift.reach_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying ShiftDistance
+compile and replay exit status 0
+
+ShiftMain  40273c28af30eb462eb335df2421abdb8190680b268ccb96a26c956825df6442
+'Shift.shifted_census' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying ShiftMain
+compile and replay exit status 0
+
+ShiftBinary  3aba36cf45c9678a25852b65eb06130ae27fc0358aa0633ac68092f41c0a73d5
+'Shift.parity_layer' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying ShiftBinary
+compile and replay exit status 0
+
+ShiftTree  0dcb60ae1ee849e96b14d4dcdbff9b6024fa9f9308250058f5f2e35ea0406493
+'Shift.Twin.parity' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying ShiftTree
+compile and replay exit status 0
+
+ShiftDepth  3390d0b93beb9dfe17d09018ae3670c559e5457977fbcd4b911bfee1cb2e5270
+'Shift.linear_depth' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying ShiftDepth
+compile and replay exit status 0
+
+ShiftGap  79f1024142ef52aafb326d754213249db95684dc4e21b4e62007a170ec67ee0c
+'Shift.long_siblings' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying ShiftGap
+compile and replay exit status 0
+
+ShiftSharp  8389ff7feec599310bd93d192e4f0981449e825b785f156b6ee170343b5816ae
+'Shift.every_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shift.sibling_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shift.sharp_example' depends on axioms: [propext, Quot.sound]
+'Shift.first_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying ShiftSharp
+compile and replay exit status 0
+
+ShiftThree  66f4d79be9fba803042f742ffff080bc4c256a3a99890cd68f40a437fc80fbd0
+'Shift.three_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying ShiftThree
+compile and replay exit status 0

@@ -1,0 +1,467 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=1.08in,top=1.02in,bottom=1.08in,headheight=15pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,fancyhdr,xcolor}
+\definecolor{ink}{HTML}{183E54}
+\usepackage[colorlinks=true,urlcolor=ink,linkcolor=ink,citecolor=ink]{hyperref}
+\hypersetup{pdfauthor={Sarvesh Kapre},pdftitle={The exact anti-Ramsey number for set partitions}}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\color{ink}Rainbow partitions}
+\fancyhead[R]{\small\color{ink}Extremal combinatorics}
+\fancyfoot[L]{\footnotesize\color{ink}PREPRINT 1 \quad 26 December 2026}
+\fancyfoot[R]{\small\thepage}
+\renewcommand{\headrulewidth}{0.3pt}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{prop}[theorem]{Proposition}
+\newtheorem{cor}[theorem]{Corollary}
+\newcommand{\fl}[1]{\left\lfloor #1\right\rfloor}
+\newcommand{\ceil}[1]{\left\lceil #1\right\rceil}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\R}{\mathbb R}
+\newcommand{\N}{\mathbb N}
+\newcommand{\doi}[1]{\href{https://doi.org/#1}{\textnormal{#1}}}
+\newcommand{\oeis}[1]{\href{https://oeis.org/A#1}{A#1}}
+\setlength{\parskip}{2pt}
+\widowpenalty=10000\clubpenalty=10000
+\setlength{\emergencystretch}{1.8em}
+\raggedbottom
+\begin{document}
+\thispagestyle{plain}
+\begin{center}
+{\small\color{ink} \MakeUppercase{Extremal combinatorics} \quad / \quad PREPRINT 1}\\[12pt]
+{\LARGE\bfseries The exact anti-Ramsey number\\[3pt]for set partitions}\\[11pt]
+{\large Sarvesh Kapre}\\[4pt]
+{\small 26 December 2026}
+\end{center}
+
+\newcommand{\HH}{\mathcal H}
+\newcommand{\ar}{\operatorname{ar}}
+\newcommand{\Prb}{\mathbb P}
+\newcommand{\avg}{\mathbb E}
+\newcommand{\st}{\partial}
+\newcommand{\pair}[2]{\langle #1,#2\rangle}
+
+\begin{abstract}
+How many colours can we give the nonempty proper subsets of an $r$-set if every partition into at least two parts must repeat a colour? We prove that for $r\ge5$ the maximum is
+\[
+ \binom{r-1}{\lceil r/2\rceil}+c(\lceil r/2\rceil),
+\]
+where $c$ counts the prime factors $2$ and $3$ once and all other prime factors twice, with multiplicity. This answers Question 6.1 of Janji\'c, Kam\v cev and Tukara and gives an exact anti-Ramsey number for perfect matchings in uniform hypergraphs via their reduction. We classify the extremisers for $r\ge8$ and bound the loss of colours in terms of a deficit in the middle layer. The argument for $r\ge128$ is analytic. Smaller orders use finite calculations with exact arithmetic.
+\end{abstract}
+
+\section{The problem}
+Let $W$ have $r$ elements. A colouring $f$ of its nonempty proper subsets is \emph{admissible} if every partition of $W$ into at least two nonempty parts repeats a colour. Write $\ar^*(r)$ for the maximum number of colours used by an admissible colouring, as in \cite[\S3]{jkt}. In particular complementary sets always have the same colour.
+
+Write
+\[
+ k=\fl{r/2},\quad m=\ceil{r/2},\quad N_j=\binom rj,\qquad
+ B=\binom{r-1}{k-1}=\binom{r-1}m .
+\]
+Let $c(m)$ denote the largest number of colours in a colouring $\phi$ of the nonzero residues modulo $m$ in which no zero-sum list has pairwise distinct colours. Equivalently, opposite residues have equal colours and no zero-sum triple is rainbow. Indeed, in a shortest rainbow zero-sum list of length at least four one could merge the first two terms. Their sum is nonzero and has one of their colours by the conditions on pairs and triples. By \cite[Proposition 4.6]{jkt},
+\[
+ c(m)=\nu_2(m)+\nu_3(m)+2\sum_{\substack{p\mid m\\p\ \mathrm{prime},\ p\ge5}}\nu_p(m).
+\]
+
+Janji\'c, Kam\v cev and Tukara \cite{jkt} gave the lower bound $B+c(m)$ and the upper bound $B+2\binom{r}{\fl{r/3}}$. Their Question 6.1 asks whether the lower bound is exact for $r\ge5$. They also obtained the desired upper bound when the middle colours already follow their construction. For $r=7$, a structural proof was reported in \cite{seven} and Su \cite{su} gives an exact search. We prove the equality for every order in Question 6.1. From eight elements onwards we also determine the equality cases.
+
+For a colour $i$ its \emph{rank} is the least size of a set with colour $i$. Let $D$ be $B$ minus the number of colours of rank $k$.
+\begin{theorem}\label{theorem}
+For every $r\ge5$ we have $\ar^*(r)=B+c(m)$. For $r\ge8$ every admissible colouring uses at most
+\[
+                  B+c(m)-\frac{D}{16k}
+\]
+colours. For $r\ge8$ all colourings attaining $B+c(m)$ have the following form, up to permuting elements and colours.
+\begin{itemize}
+\item If $r$ is even, give each complementary pair of $k$-sets its own colour. On every other set $A$ use $\phi(|A|\bmod m)$.
+\item If $r$ is odd, fix $v\in W$. Give each $k$-set through $v$ and its complement a private colour. Of the other complementary pairs, colour the member $A$ avoiding $v$ by $\phi(|A|\bmod m)$, and copy this to its complement.
+\end{itemize}
+Here $\phi$ is any optimal zero-sum colouring as above with colours disjoint from the private ones.
+\end{theorem}
+The displayed constructions are those of \cite[\S4]{jkt}. To check them, it suffices to test partitions into two or three parts. Otherwise in a shortest rainbow partition one could merge two parts, as in the cyclic argument. For a triple, choose two parts avoiding $v$ in odd order, and any two in even order. Their sizes and the negative of their sum give three residues adding to zero. If any residue vanishes, the other two are nonzero and opposite, since the two chosen parts have total size less than $2m$. Otherwise use the triple condition.
+
+One consequence concerns the minimum number of colours forcing a rainbow perfect matching in a complete $d$-uniform hypergraph on $ds$ vertices. By \cite[Theorem 1.1]{jkt}, for each fixed $d\ge4$ and all sufficiently large $s$ this number is
+\[
+ \binom{ds-d-1}{d}+\binom d{\ceil{(d+1)/2}}+c(\ceil{(d+1)/2})+1.
+\]
+We use the maximum-avoiding convention for the partition problem and the minimum-forcing convention for the matching problem.
+
+Can a colouring gain $D$ extra colours in smaller sets after losing $D$ middle colours? Two shadow bounds limit the gain in the layers just below the middle. To handle small ranks we use the fact that two sets may have the same partner in a split of a middle set. This proves the theorem for $r\ge128$ in Sections~2--3. In the remaining orders we use a permutation count and the spectrum of the disjointness graph. These reduce the check to integer inequalities in the rank sizes. We give all the bounds and a short reproducible calculation.
+
+\section{Representatives and the middle layer}
+Assume $r\ge8$.
+Choose one minimum-size representative for each colour. Write $R_j$ for the number of representatives of size $j$, and $\HH$ for the $k$-element representatives. Every representative has size at most $k$ by complementation. The following properties are useful.
+\begin{enumerate}
+\item If $X$ is a representative and $A\sqcup C=X$ with both parts nonempty, then $f(A)=f(C)$. Neither can have the colour of $X$, and $A,C,W\setminus X$ cannot be rainbow.
+\item If $A,C$ are distinct representatives and $A\subset C$, then $2|A|\le |C|$ by the first property. If they are disjoint and $|A|\le |C|$, then $2|A|+|C|\le r$. Indeed, the nonempty remainder must have one of their colours. An empty remainder is ruled out by complementation.
+\end{enumerate}
+These are the representative restrictions of \cite[Lemmas 5.1--5.2]{jkt}. Put $h=\fl{m/2}$ and $b=\fl{r/3}$.
+
+\begin{lemma}\label{two}
+For $r\ge8$,
+\[
+ \sum_{b<j<k}\frac{B R_j}{\binom{r-1}{j-1}}\le D,\qquad
+ \sum_{h<j<k}\frac{B R_j}{N_j}\le D .
+\]
+In particular $D\ge0$.
+\end{lemma}
+\begin{proof}
+Above $b$ the representatives form an intersecting antichain. The first bound follows from the intersecting antichain inequality of Bollob\'as \cite{boll}, on including the term $R_k=B-D$.
+
+For the second bound the representatives above $h$ are still an antichain, and each intersects every member of $\HH$, since $2(h+1)+k>r$. Let $\mathcal U$ be the $k$-sets containing one of these representatives. A random maximal chain gives
+$|\mathcal U|/N_k\ge \sum_{h<j\le k}R_j/N_j$.
+No member of $\mathcal U$ lies in the $k$-shadow of $\{W\setminus H:H\in\HH\}$, the family of all $k$-sets contained in one of those complements.
+
+That shadow has size at least $(m/k)|\HH|$. This is immediate for $m=k$ or $\HH$ empty. For $m=k+1$ write $|\HH|=\binom{x}{m}$ with $m\le x\le r-1$, possible by the first bound. The Lov\'asz form of the Kruskal--Katona theorem \cite{kk} gives at least $\binom{x}{m-1}$ sets, a ratio $m/(x-m+1)\ge m/k$. Hence
+\[
+ \sum_{h<j<k}\frac{R_j}{N_j}
+ \le 1-\left(1+\frac mk\right)\frac{|\HH|}{N_k}=\frac{D}{B}.
+\]
+\end{proof}
+
+\subsection{Finding the right ground set}
+In even order, all $k$-sets except a proportion $\epsilon=D/B$ are representatives or their complements. Set $U=W$. In odd order we need a point $v$ such that most $k$-sets through $v$ are representatives. The elementary bound below suffices.
+\begin{lemma}\label{star}
+If $r=2k+1$, there exists $v$ such that the fraction $\epsilon$ of $k$-sets through $v$ missing from $\HH$ satisfies
+\[
+ \epsilon\le (1+k(2k+1))D/B.
+\]
+\end{lemma}
+\begin{proof}
+Take $v$ of maximum degree in $\HH$ and let $s$ count the members avoiding $v$. By averaging and $|\HH|\le B$,
+\[
+ s\le \frac{k+1}{2k+1}B=\left(1-\frac1{2k+1}\right)\binom{2k-1}{k}.
+\]
+The number missing through $v$ is $D+s$. We may suppose $s>0$. Take the complements of the $s$ sets inside $U=W\setminus\{v\}$. Every $(k-1)$-set in their shadow gives a missing member on adjoining $v$, since $\HH$ is intersecting.
+
+Write $s=\binom{x}{k}$. For $k\le x\le2k-1$ the derivative of this polynomial is at most $\binom{2k-1}{k}\sum_{i=k}^{2k-1}1/i\le\binom{2k-1}{k}$, by differentiating its product. Hence $2k-1-x\ge1/(2k+1)$. The shadow bound \cite{kk} gives
+\[
+ D+s\ge\binom{x}{k-1}=\frac{k s}{x-k+1},\qquad
+ D\ge s\,\frac{2k-1-x}{x-k+1}\ge\frac{s}{k(2k+1)} .
+\]
+\end{proof}
+
+Set $U=W\setminus\{v\}$ for odd $r$, so $|U|=2k$ in both parities. For $k\ge64$ we have
+\begin{equation}\label{epsilon}
+ \epsilon\le \tfrac{21}{10}k^2D/B .
+\end{equation}
+Call a $k$-set \emph{available} if in even order it is a representative or its complement, and in odd order it belongs to $\HH$ and contains $v$. It has colour of rank $k$. In particular its nontrivial splits have equal colours on their two sides.
+
+\subsection{A common partner}
+Suppose $\epsilon<1/7$. For $1\le a\le k-1$ let $p_a$ be a most frequent colour of an $a$-set of $U$.
+\begin{lemma}\label{palette}
+The fraction of $a$-sets of $U$ with colour different from $p_a$ is at most $2\epsilon$. In odd order, at most the same fraction of the $a$-sets containing $v$ have colour different from $p_{k-a}$. The list $p_1,\ldots,p_{k-1}$ uses at most $c(m)$ colours.
+\end{lemma}
+\begin{proof}
+Take independent uniform $a$-sets $A,A'$ of $U$. In even order choose a uniform $(k-a)$-set $C$ avoiding both, which exists since $2a+k-a\le2k$. In odd order take $C$ to consist of $v$ and a uniform $(k-1-a)$-set of $U$ avoiding both. Each of $A\cup C,A'\cup C$ is marginally uniform on the required layer by permutation symmetry. Except with probability at most $2\epsilon$, both are available and
+$f(A)=f(C)=f(A')$. Writing $w_i=\Prb(f(A)=i)$ gives
+\[
+ \max_i w_i\ge\sum_i w_i^2=\Prb(f(A)=f(A'))\ge1-2\epsilon .
+\]
+In odd order apply the same coupling to two $a$-sets through $v$, using a common ordinary $(k-a)$-set. Their modal colour agrees with $p_{k-a}$ by splitting a uniform $k$-set through $v$ into such a pair. The failure probability for availability or one of the two modes is at most $5\epsilon<1$.
+ 
+For odd $r$ put $p_k=p_1$. For $a+b'=m$ we have $p_a=p_{b'}$. For the pair involving $k$ this holds by definition. Otherwise take disjoint sets of $U$ of the two sizes uniformly at random. Their union has available complement with probability $1-\epsilon$. Both sets have their modal colours and the complement is available with positive probability. Its rank is $k$, so the two modal colours must agree.
+
+For three positive sizes adding to $m$ take three random disjoint sets of $U$ of those sizes. They have size less than $k$. The chance that all are modal and the complement is available is at least $1-7\epsilon>0$. This partition cannot be rainbow, and the complement has a different colour from each of the three. Hence the three modes repeat a colour. For three sizes adding to $2m$ replace each by its negative modulo $m$. These are exactly the pair and triple constraints for the cyclic colouring.
+\end{proof}
+
+In particular, $D=0$ suffices for the classification. We then have $\epsilon=0$. Every set of size less than $k$ receives exactly its prescribed colour, since a set through $v$ of size $a$ has its complement in $U$, of size $2k+1-a\equiv k-a\pmod m$. In odd order one layer remains. For a $k$-set $K$ avoiding $v$, partition $W$ into $K,\{x\},W\setminus(K\cup\{x\})$ as $x$ runs through $U\setminus K$. The last sets have distinct colours of rank $k$ and the singleton colour is $p_1$, so $f(K)=p_1$. Complementation gives all remaining colours. There are at most $c(m)$ outside the private colours, with equality precisely for an optimal cyclic colouring.
+
+\section{The large orders}
+Assume $r\ge128$ in this section. We record the two estimates needed to compare the small layers with the middle.
+\begin{lemma}\label{cut}
+For $k\ge64$,
+\[
+ (k+3)N_b<B,\qquad 24k^3N_h<B,\qquad
+ S:=\sum_{a=1}^h N_a < \frac B{16 k^3}.
+\]
+\end{lemma}
+\begin{proof}
+The last bound follows from $N_{a-1}/N_a\le1/3$ for $a\le h$. For the first two, fix the parity $e=r-2k$. The base ratios on the left after division by $B$, bounded above using integer arithmetic, are
+\[
+\begin{array}{c|cc|cc}
+ &\multicolumn{2}{c|}{(k+3)N_b/B}&\multicolumn{2}{c}{24k^3N_h/B}\\
+ k &e=0&e=1&e=0&e=1\\\hline
+64&.064&.097&.777&.525\\
+65&.073&.055&.362&.729\\
+66&.083&.063&-&-
+\end{array}
+\]
+In advancing $k$ by three, $r$ grows by six and $b$ by two. The growth factor of $N_b/B$ is
+\[
+ \frac{r+6}r\,
+ \frac{k(k+1)(k+2)(m+1)(m+2)(m+3)}
+ {(b+1)(b+2)\prod_{i=1}^4(r-b+i)}.
+\]
+The six numerator factors have mean at most $k+2$. The two denominator groups are bounded below by $(2k/3)^2$ and $(4k/3)^4$. Thus even with the prefactor $k+3$ in the first bound the growth factor is at most
+$(729/1024)(1+2/k)^6(1+3/k)^2<1$.
+
+Advancing $k$ by two raises $h$ by one. The corresponding factor for $N_h/B$ is
+\[
+ \frac{r+4}r\,
+ \frac{k(k+1)(m+1)(m+2)}
+ {(h+1)\prod_{i=1}^3(r-h+i)}.
+\]
+The four numerator factors have mean at most $k+2$ and the denominator is at least $(k/2)(3k/2)^3$. Including $k^3$ gives at most $(16/27)(1+2/k)^8<1$.
+\end{proof}
+
+Averaging the two inequalities of Lemma~\ref{two} with weights $k/(k+1)$ and $1/(k+1)$ gives
+\begin{equation}\label{budget}
+ \sum_{h<j<k}R_j\le (1-1/k)D.
+\end{equation}
+Indeed, for $b<j<k$ the coefficient from the first alone is at least
+$k(m+1)/((k+1)(k-1))\ge k/(k-1)$. For $h<j\le b$ the second gives at least $B/((k+1)N_b)>k/(k-1)$ by Lemma~\ref{cut}. If $Q$ is the number of colours, we have reduced the problem to
+\begin{equation}\label{early}
+ Q\le B-D/k+\sum_{a=1}^h R_a.
+\end{equation}
+
+\begin{proof}[Proof of Theorem~\ref{theorem} for $r\ge128$]
+If $D\ge (16/15)k S$, equation \eqref{early} gives $Q\le B-D/(16k)$. Otherwise \eqref{epsilon} and Lemma~\ref{cut} give $\epsilon< (21/10)/15=7/50<1/7$. By Lemma~\ref{palette} at most $2\epsilon S$ small representatives have nonmodal colours, so that
+\[
+ \sum_{a=1}^h R_a\le c(m)+2\epsilon S\le c(m)+\frac{21}{80}\frac Dk.
+\]
+Together with \eqref{early} this proves the claimed bound.
+
+The equality case was settled in Section~2.
+\end{proof}
+
+\section{Counting the forced colours}
+We now deal with $8\le r<128$. Suppose that
+\begin{equation}\label{assume}
+ Q\ge B+c(m)-D/(16k).
+\end{equation}
+We will show that $D=0$. The first step gives a useful bound even before we know that the middle layer is large.
+
+\subsection{A complementary pair can account for at most one collision}
+Call a pair of representatives a \emph{collision} if one contains the other or if the two are disjoint. For a nested pair take its difference $C$, and for a disjoint pair take the remainder $C$ outside its union. In either case $C$ has the colour of one member of the pair. Call this representative $A$, and the other one $J$. Then
+\[
+ A\cap C=\varnothing,\qquad f(C)=f(A),\qquad f(A\cup C)=f(J).
+\]
+Consequently, even the unordered pair $\{C,W\setminus C\}$ determines the collision. Indeed, its common colour gives the unique chosen $A$, after which only one of the two sides can be disjoint from $A$. This identifies $C$, and the last equality identifies $J$. Neither side is a chosen representative, since neither is $A$.
+
+Put $n=N_{k-1}$ and $w_a=N_a/n$ for $1\le a<k$, with $w_k=1$. Take a random ordering of $W$. For $1\le a\le k$, if its first $a$ elements form a representative, mark it independently with probability $w_a$. Apply the same rule at the other end. With $Z_0$ the number of marks, we have
+\[
+ B\avg Z_0=u(Q-B+D)+v(B-D),\qquad
+ u=\frac{2B}{n},\quad v=\frac{2k}{r}.
+\]
+Any two marks form a collision. Consider representatives of sizes $a\le j$. For a nested pair put $t=j-a$, and for a disjoint pair put $t=r-a-j$. The table gives their joint marking probabilities multiplied by $B$.
+\[
+\begin{array}{c|c|c}
+ &\text{necessary condition}& B\Prb(\text{both marked})\\ \hline
+ \text{nested}& 2a\le j & 2B w_a w_j/\big(N_t\binom{r-t}a\big)\\[1pt]
+ \text{disjoint}& 2a+j\le r & 2B w_a w_j/\big(N_t\binom{a+j}a\big).
+\end{array}
+\]
+For example, in the first row the order starts or ends with blocks of sizes $a,t$ on the given sets. The two orders of the ends give the factor two in both rows.
+
+For $1\le l\le k$ set $z_l$ equal to the largest displayed cost with $\min(t,r-t)=l$, or zero if there is none. Let $M_l=N_l$ except that $M_k=N_k/2$ when $r$ is even. By the uniqueness just proved,
+\begin{equation}\label{mark}
+ B\avg\binom{Z_0}{2}\ \le\ \sum_{l=1}^k z_l(M_l-R_l)
+ \ \le\ Z:=\sum_{l=1}^k z_l M_l .
+\end{equation}
+Since $Z_0\le1+\binom{Z_0}{2}$, substitution of \eqref{assume} yields
+\begin{equation}\label{initial}
+ D\le d_0=\fl{\frac{B(1-v)+Z-u c(m)}{u-v-1/(16k)}} .
+\end{equation}
+The denominator is positive since $u-v=2(m+1-k)/r$.
+
+\subsection{A bound for each rank}
+For $a<k$, let $I_a$ count the pairs consisting of a representative of size $a$ contained in a member of $\HH$, and let $J_a$ count those disjoint from a member of $\HH$. Put
+\begin{align*}
+ e_a&=\frac{I_a+\frac{m}{k}\frac{\binom ka}{\binom ma}J_a}{N_k\binom ka},
+ & L_a&=\frac{a(a-1)m(m-1)}{k(k-1)(r-a)(r-a-1)}
+ \begin{cases}
+ 1,&m=k,\\
+ (r-2)/r,&m=k+1 .
+ \end{cases}
+\end{align*}
+\begin{lemma}\label{spectral}
+For $x=R_a/N_a$ and $\delta=D/B$,
+\begin{equation}\label{spec}
+ (1-\delta)x\le e_a+
+ \sqrt{\delta(1-\delta)L_a x(1-x)} .
+\end{equation}
+In particular, when $a>h$ the first term on the right vanishes.
+\end{lemma}
+\begin{proof}
+Use the uniform probability inner product on each layer. On functions on $k$-sets let $P$ average over the $k$-sets disjoint from its argument and put $L=I+(m/k)P$. Write $T$ for the map from the $a$-layer to the $k$-layer that averages over contained $a$-sets. We need
+\begin{equation}\label{operator}
+ L\succeq0,\quad L1=(r/k)1,\quad
+ \pair{Tz}{L Tz}\le(r/k)L_a\|z\|^2\quad\text{if }\avg z=0.
+\end{equation}
+
+Here is a derivation. For an array $y$ on the $i$-sets whose sum over all extensions of each $(i-1)$-set is zero, write $Y_j(X)=\sum_{S\subseteq X,\, |S|=i}y(S)$. Include $i=0$ for the constants. These lifts for $0\le i\le j$ span mutually orthogonal spaces on the $j$-layer, $j\le k$. Indeed the unnormalised up and down sums are adjoint for counting measure. They send $Y_j$ to $(j+1-i)Y_{j+1}$ and $(r-j+1-i)Y_{j-1}$ respectively. The second identity follows by cancelling extensions using the condition on $y$. At each step the new space is the kernel of the down sum, orthogonal to the image of the up sum. The two identities preserve orthogonality of the older spaces and give
+\[
+ \sum_{|X|=j}Y_j(X)^2=\binom{r-2i}{j-i}\sum_{|S|=i} y(S)^2.
+\]
+Consequently on degree $i\le a$, $TY_a=(a)_iY_k/(k)_i$ and the ratio of squared norms for probability measure is
+\[
+ \lambda_i=\frac{(a)_i(m)_i}{(k)_i(r-a)_i},
+ \qquad (s)_i=s(s-1)\cdots(s-i+1).
+\]
+Also $Y_m(W\setminus X)=(-1)^iY_k(X)$ by inclusion-exclusion, since all sums over extensions of fewer than $i$ prescribed elements vanish. Hence $P$ acts by $(-1)^i(k)_i/(m)_i$ on degree $i$. It follows that $L$ is positive semidefinite and kills degree one. For $i\ge2$ its eigenvalue is at most $2$ in even order, and at most $(r-2)/k$ in odd order, since then $(k)_i/(m)_i=(m-i)/m$. Now $\lambda_i\le\lambda_2$ for $i\ge2$, proving \eqref{operator}.
+
+Let $H$ be the indicator of $\HH$ and $F$ the indicator of the chosen $a$-sets. We have $\pair{H}{LTF}=e_a$. For $y=\avg H=(k/r)(1-\delta)$, the intersection property gives $\pair{H-y}{L(H-y)}=y-(r/k)y^2=y\delta$. Subtract the constant term $(1-\delta)x$ from $\pair{H}{LTF}$, apply Cauchy--Schwarz for $L$, and use \eqref{operator} on $F-x$. This gives \eqref{spec}.
+\end{proof}
+
+For $a\le h$ the collision count gives
+\begin{equation}\label{small}
+ e_a\le E_a=
+ \frac{\mathrm{1}_{2a\le k}}{\binom{m+a}a}+
+ \frac{\mathrm{1}_{m>k}\,m}{k\binom{k+a}a}.
+\end{equation}
+Indeed, the residual sets counted by $I_a$ and $J_a$ have sizes $k-a$ and $m-a$. There are at most $N_{k-a}$ of the first kind if $2a\le k$, and none otherwise. There are at most $N_{m-a}$ of the second. In even order both share the same allowance $N_{k-a}$.
+
+If $D\le d<B$, let $A_a(d)$ be the largest integer $R_a$ between $0$ and $N_a$ passing \eqref{spec} with $\delta=d/B$, $e_a=E_a$. This is an upper bound since after division by $1-\delta$ the right side increases with $\delta$. For fixed $\delta$ and $e_a$ the allowed interval starts at zero, by concavity. Thus one can test integers by bisection or solve the quadratic after checking the sign before squaring.
+
+\section{The finite calculation}
+Let $\st_j(t)$ be the least size of the lower shadow of $t$ distinct $j$-sets. Let $\st^+_j(t)$ be the largest number of $(j+1)$-sets whose lower shadow has size at most $t$. Both functions are nondecreasing. By Kruskal--Katona \cite{kr,ka}, writing $t=\binom{x_j}j+\binom{x_{j-1}}{j-1}+\cdots$ greedily, one lowers each bottom index by one for $\st_j$ and raises it by one for $\st^+_j$. The latter formula counts the $(j+1)$-cliques of an initial colex segment. Empty sums give zero.
+
+\subsection{The intermediate ranks}
+Let $M=\sum_{h<j<k}R_j$. For $D\le d$ put
+\begin{align*}
+ H_0&=B-d,\qquad U=N_k-H_0-\begin{cases}H_0,&m=k,\\\st_m(H_0),&m=k+1,\end{cases}\\
+ T&=\st^+_m(U),\qquad P=\st^+_m(d),\qquad
+ \theta=\begin{cases}N_b/N_{k-1},&b>h,\\0,&b\le h.\end{cases}
+\end{align*}
+Then
+\begin{equation}\label{mid}
+ M\le M(d):=P+\fl{\theta(T-P)} .
+\end{equation}
+Indeed the $k$-sets containing an intermediate representative avoid $\HH$ and the $k$-sets disjoint from members of $\HH$. There are at most $U$ such extensions, whence at most $T$ extensions of size $k-1$ by taking complements. If we extend only the representatives of sizes $b<j<k$, their $k$-extensions together with $\HH$ are intersecting and hence number at most $B$ by the Erd\H os--Ko--Rado theorem. This gives at most $P$ extensions of size $k-1$ of these latter representatives. If there are $p$ such representatives, a random chain gives $p\le P$ and $p+(M-p)/\theta\le T$ when $\theta>0$. When $\theta=0$ there are no other intermediate ranks.
+
+Combining \eqref{assume}, \eqref{small} and \eqref{mid} permits the update
+\begin{equation}\label{step}
+ d\ \longleftarrow\ M(d)+\sum_{a=1}^{h} A_a(d)-c(m)+\fl{d/(16k)} .
+\end{equation}
+
+\subsection{When to stop}
+Set $x_0=m+\fl{((m+1)(16k-1)-1)/(16r)}$. Require first that
+\begin{equation}\label{stop1}
+ rd\le k\binom{x_0}m .
+\end{equation}
+If $D>0$, this makes $M<(1-1/(16k))D$. Indeed there are at most $rD/k$ extensions of size $k$ by the second shadow argument of Lemma~\ref{two}. If there are $t>0$ extensions of size $k-1$, write $t=\binom{x}{m+1}$. The Lov\'asz shadow bound gives $\binom{x}m\le rD/k$, so $x\le x_0$. By the chain bound,
+\[
+ M\le t=\binom{x}m\frac{x-m}{m+1} < (1-1/(16k))D .
+\]
+
+For the second test, bound the number of missing middle sets as follows. In even order use $w=d$. In odd order, if $krd\le\binom{r-3}k$, use $w=kd$. Indeed, in the proof of Lemma~\ref{star}, $s\le krD$ then gives $x\le r-3$, whence $D\ge s/(k-1)$. Otherwise, for odd $r\le17$ use
+\begin{equation}\label{scan}
+ w=d+\max\left\{s: 0\le s\le mB/r,\quad
+ \st_k(s)-s\le\min(d,B-\ceil{rs/m})\right\}.
+\end{equation}
+Here $s$ is integral. This follows from $s\le(m/r)(B-D)$ by averaging, and $\st_k(s)\le D+s$ by the same shadow argument. For odd $r>17$ keep iterating until the first rule for odd orders applies.
+
+Require $7w<B$ and, for all $1\le a\le h$, require $w$ to be strictly smaller than each applicable entry in the table.
+\[
+\begin{array}{l|l}
+ \text{layer} &\text{number of common completions}\\ \hline
+ r=2k & \binom{2k-a-1}{k-a}\\[2pt]
+ r=2k+1,\ v\in A &\binom{2k-a}{k-a}\\[2pt]
+ r=2k+1,\ v\notin A,\ a=1&\binom{2k-2}{k-2}\\[2pt]
+ r=2k+1,\ v\notin A,\ a\ge2&\binom{2k-a-1}{m-a}
+\end{array}
+\]
+To see why, compare $a$-sets differing by one element in a given layer. In the first three rows complete either one to a $k$-set, through $v$ in odd order, using the same partner disjoint from both. For the last row complete to an ordinary $m$-set whose complement belongs to $\HH$. Both parts then have size less than $k$. In each row the two completions for each partner are distinct, and no completed set occurs for two different partners. In even order $w$ bounds missing complementary pairs. For $a\ge2$ all completions contain the common intersection, so opposite sets cannot occur. For $a=1$ at most $2w$ partners can fail, and $2w<2B/7<\binom{2k-2}{k-1}$. Thus some partner works for both $a$-sets and forces their colours to agree. By exchanges every such layer is monochromatic. By Lemma~\ref{palette} all these colours together number at most $c(m)$. Now \eqref{stop1} and \eqref{assume} force $D=0$.
+
+\subsection{Two short extra checks}
+For $r=11$ apply \eqref{step} until $d\le19$. Write $(s,p,g)=(R_1,R_2,R_3)$. We have $g\le7$ by \eqref{spec}--\eqref{small}. As $|\HH|\ge191$,
+\[
+ I_1+J_1=s|\HH|,\qquad J_1\le462-|\HH|,\qquad
+ I_1+J_2\le330,\qquad I_2+J_3\le165-g .
+\]
+These follow by counting residual sets of sizes $5,4,3$ respectively. In particular $s\le3$. The next table gives lower bounds on $I_2$ if $p+s$ is at least the indicated value.
+\[
+\begin{array}{c|c|rrr}
+ & &\multicolumn{3}{c}{p+s}\\
+ s&\text{upper bound on }J_2 &6&7&8\\ \hline
+ 1&330&48&119&190\\
+ 2&219&67&137&207\\
+ 3&28&152&220&290
+\end{array}
+\]
+For each entry $i$ substitute $\delta=19/210$, $R_2=p$, $e_2=(5(i-1)+4J_2)/23100$ in \eqref{spec}, using the upper bound in column two. The inequality fails. The same test at rank three with $e_3=3J_3/23100$ gives $J_3\ge105$ if $g\ge6$ and $J_3\ge136$ if $g\ge7$. Thus $s+p\le7$. If $s+p=7$ then $g\le5$, and if $s+p=6$ then $g\le6$. This gives $s+p+g\le12$ in all cases. Only rank four remains, bounded by $P$. Hence $D\le10+P$, and $\st^+_6(19),\st^+_6(13),\st^+_6(12)$ equal $3,2,1$, so $D\le11$.
+
+For $r=9$ we have $d_0=39$. Thus $Q\ge58$ by integrality. Keep exactly 58 representatives, including all of $\HH$ and at least one singleton. Put $H=56-D$ and use $s,p,g$ for the numbers now kept at ranks one, two and three, so $g=D+2-s-p$. Let $t$ count \emph{all} triples with colour of rank three. None is contained in or disjoint from a member of $\HH$. Hence
+\[
+ t\le T=\st^+_5(126-H-\st_5(H))\le35 .
+\]
+In \eqref{mark} the four costs $z_1,z_2,z_3,z_4$ are $1/14,4/63,1/15,4/105$. The third cost requires two disjoint triples. Their residual triple also has colour of rank three. For the $84-t$ other triples the cost is at most $4/105$, a saving of $1/35$ each. Therefore
+\[
+ \tfrac43(s+p+g)+\tfrac89 H-56
+ \le\frac{9-s}{14}+\frac{4(36-p)}{63}+\frac{84-g}{15}
+    +\frac{4(126-H)}{105}-\frac{84-t}{35}.
+\]
+Equivalently $298D+3s\le7697+2p+18t$. Using $p\le36$, $t\le35$ gives $D\le28$.
+
+To reach $D\le4$, try the $24\cdot9\cdot37$ triples of integers
+\[
+ 5\le D\le28,\qquad 1\le s\le9,\qquad 0\le p\le36.
+\]
+Require $0\le g\le T$. If $g>0$, the six $4$-extensions of a single such triple together with $\HH$ are intersecting, so $D\ge6$. Apply \eqref{spec} at $a=3$ with $e_3=0$. Finally, set
+\[
+ i=36-p-\st_3(g),\qquad j=84-g-\max(0,(s+1)H-126).
+\]
+Here $I_2\le i$ because a residual pair of a nested rank-two collision with $\HH$ has colour of rank two, while pairs in chosen triples have singleton colours. Also $J_2\le j$, since $J_2+I_1\le84-g$ and $J_1\le126-H$. Reject negative $i,j$. Exactly 915 rows reach the last test. All fail \eqref{spec} for $a=2$ with $e_2=(4i+3j)/3024$.
+
+\begin{proof}[Completion for $8\le r<128$]
+For reproducibility, the following is the whole iteration. The two special replacements count as one step each.
+\begin{enumerate}
+\item Compute $d=d_0$ from \eqref{initial}. Check $0\le d<B$.
+\item If both stopping tests in Section~5.2 hold, finish this order.
+\item At $r=9$ replace $d$ by $4$. At $r=11$ with $d\le19$ replace it by $11$. In every other case apply \eqref{step}. Check that the new value is nonnegative and strictly smaller than the previous value. Return to step 2.
+\end{enumerate}
+All 120 orders reach the stopping tests. The first few bounds and the maximum numbers of updates by parity are
+\[
+\begin{array}{r|rr}
+r&d_0&d_{\rm last}\\\hline
+8&23&4\\9&39&4\\10&51&8\\11&96&11\\12&85&35\\
+13&275&24\\14&147&43\\15&881&57
+\end{array}\qquad\qquad
+\begin{array}{c|rr}
+r&\text{even}&\text{odd}\\\hline
+8\text{--}17&6&10\\
+18\text{--}39&1&23\\
+40\text{--}63&0&39\\
+64\text{--}95&0&65\\
+96\text{--}127&0&96
+\end{array}
+\]
+The accompanying program uses rational arithmetic and integer square roots. Section~5.2 now gives $D=0$ under \eqref{assume}, and the classification follows from Section~2.
+\end{proof}
+
+\section{The first three orders}
+We include an independent short check of the previously known cases \cite{jkt,seven,su}. Write $s=R_1$, $p=R_2$. The endpoints of a representative pair have equal singleton colours, so
+\[
+ p\le\binom{r+1-s}2
+\]
+by concentrating all surplus vertices in one singleton class.
+
+For $r=5$ the representative pairs are intersecting, hence form a star or a triangle. In a star, the $p$ edges force $p+1$ equal singleton colours and $s+p\le5$. For a triangle, its three vertices have the same singleton colour. A sixth colour would require two further singleton colours on the remaining two vertices. Their pair has one of these two colours, so the partition into that pair, one triangle edge and its opposite vertex is rainbow.
+
+For $r=6,7$ let $\mathcal T$ be the family of representative triples, $q=|\mathcal T|$. It is intersecting. On the singletons and pairs, identify the two parts of every split of a member of $\mathcal T$. Do the same for its complement if both parts have size at most two. All identifications join equal colours. Let $a$ count the resulting classes containing singletons and $b'$ the other classes. Then $s\le a$ and $p\le b'$. The maxima of $a+b'$ starting at $q=0$ are
+\[
+\begin{array}{c|rrrrrrrrrrrrrrrr}
+ q&0&1&2&3&4&5&6&7&8&9&10&11&12&13&14&15\\\hline
+ r=6&21&15&10&6&6&3&3&1&1&1&1\\
+ r=7&28&22&17&13&11&8&7&7&4&4&4&2&2&2&2&2
+\end{array}
+\]
+These small rows can be computed starting with the empty family, adjoining each unused triple that meets every previous triple, and keeping a copy of each resulting family up to relabelling. The program relabels by sorting the vertices by degree, then by the sum of the degrees in their incident triples, with ties broken by label. It drops only identical outputs, so retaining multiple copies of an isomorphism type is harmless. Every nonempty intersecting family can be obtained by extending a smaller one. The table suffices for $q\ge3$.
+
+For $r=6,q=2$ the same identification gives $b'\le5$, which together with the bound on $p$ yields $s+p\le9$. For $q=1$, all representative pairs cross the given triple and its complement. The only way to have $s+p\ge11$ would be $s=2,p=9$, but all nine cross pairs force a single colour on the vertices. For $q=0$, having $s+p\ge12$ would require $p\ge10$. Of the 45 disjoint pairs of edges of $K_6$, deleting at most five edges destroys at most 30. The remaining collisions require distinct residual pairs among the at most five unchosen edges, which is impossible.
+
+For $r=7,q=2$ the identification gives $b'\le10$, which yields $s+p\le15$. For $q\le1$, having $s+p+q\ge18$ requires $s\le2$ and $p\ge15$. Deleting at most six edges of $K_7$ leaves at least $105-6\cdot10=45$ disjoint edge pairs, each requiring its own residual triple among only 35 triples. This proves the last cases of Theorem~\ref{theorem}.
+
+\paragraph{Verification and disclosure.}
+The supplement contains the exact calculations in \emph{rainbow.py}. A second implementation, \emph{rainbow\_audit.py}, reproduces the small-family tables by direct enumeration with one triple fixed. It checks the ordinary updates by bisection and the large-order numerical inequalities. The Lean files \emph{RainbowCharge} and \emph{RainbowSmall} verify collision uniqueness from the stated representative rules and the special arithmetic tests at orders nine and eleven. The other arguments and the general finite iteration are outside the Lean verification. OpenAI Codex developed the proof, wrote the programs and formalised these parts, and drafted the manuscript under the author's direction.
+
+\begin{thebibliography}{9}
+\bibitem{boll} B.~Bollob\'as, Sperner systems consisting of pairs of complementary subsets, \emph{J. Combin. Theory Ser. A} 15 (1973), 363--366. \doi{10.1016/0097-3165(73)90086-1}.
+\bibitem{jkt} I.~Janji\'c, N.~Kam\v cev and T.~P.~Tukara, \emph{Anti-Ramsey problems for matchings, partitions and linear equations}, 18 December 2026. \href{https://arxiv.org/abs/2612.30376v1}{arXiv:2612.30376v1}.
+\bibitem{kr} J.~B.~Kruskal, The number of simplices in a complex, in \emph{Mathematical Optimization Techniques}, University of California Press, 1963, 251--278.
+\bibitem{ka} G.~O.~H.~Katona, A theorem of finite sets, in \emph{Theory of Graphs}, Proceedings of the Colloquium held at Tihany, 1966, Academic Press, 1968, 187--207.
+\bibitem{kk} P.~Keevash, \emph{Shadows and intersections. Stability and new proofs}, \emph{Adv. Math.} (2008). \href{https://arxiv.org/abs/0806.2023}{arXiv:0806.2023}.
+\bibitem{seven} ElonSG, \href{https://github.com/the-omega-institute/trureturing/issues/46317}{Structural seven-point rainbow partition proof}, TrureTuring issue 46317, 21 December 2026.
+\bibitem{su} M.~Su, \emph{Exact determination of the anti-Ramsey partition number $\ar^*(7)=17$ and universal minimum-size representative obstructions}, 23 December 2026. \doi{10.5281/zenodo.25565920}.
+\end{thebibliography}
+\end{document}

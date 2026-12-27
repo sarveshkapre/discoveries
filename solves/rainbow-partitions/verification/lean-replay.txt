@@ -1,0 +1,17 @@
+Lean 4.33.1, mathlib 0df444a360eaa60ab8c11dca51a86af692955474
+Each line after a module name gives the SHA-256 digest of that source.
+
+RainbowCharge  680bb88e794c4b9adc0047801ed15bb902760b66804da2e299c5212c4c88abce
+'RainbowCharge.nested' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RainbowCharge.apart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RainbowCharge.unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying RainbowCharge
+compile and replay exit status 0
+
+RainbowSmall  9a2e3bddc2397dd665e60c2e1390ac70a64ad707a1bd70b236a506c0d78777e3
+'RainbowSmall.nine' depends on axioms: [propext, Quot.sound]
+'RainbowSmall.nine_first_cut' does not depend on any axioms
+'RainbowSmall.eleven_pairs' does not depend on any axioms
+'RainbowSmall.eleven_triples' does not depend on any axioms
+replaying RainbowSmall
+compile and replay exit status 0

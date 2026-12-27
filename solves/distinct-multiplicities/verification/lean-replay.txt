@@ -1,0 +1,9 @@
+Lean 4.33.1, mathlib 0df444a360eaa60ab8c11dca51a86af692955474
+Each line after a module name gives the SHA-256 digest of that source.
+
+LossShift  6968f7cef088c13251bb773553b544622773f7f1920aa67fff082f5d563d6118
+'MultiplicityLaw.split_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiplicityLaw.strict_side' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiplicityLaw.all_twos' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying LossShift
+compile and replay exit status 0
