@@ -8,6 +8,8 @@ Number theory · 2026-11-29 · Research result
 
 **Verification.** Registered proof.
 
+**No earlier solution found.** SCOPE’s November 1 proof covers the two-color case, including part (4). The extension is the full set of assertions across color counts. Weisstein credits Kapre with the unboundedness criterion. [Literature review](<../../PRIORITY.md#ulas-zmija-6-6>) · [Open problem text · §6](<https://arxiv.org/abs/1904.03398>) · [Original question](<https://doi.org/10.1007/s11139-020-00256-z>) · [Weisstein, MathWorld](<https://mathworld.wolfram.com/ColoredBase-PowerPartition.html>) · [Prime-base results](<https://arxiv.org/abs/1809.04628>) · [SCOPE · part (4)](<https://github.com/SCOPE-Science/SCOPE2026/blob/213b68b61c092f4355816dd0f2f5120641e70332/2026/11/01/exact-dyadic-valuations-for-two-color-quaternary-partitions--0317a9a839f3/RESULT.md>)
+
 **Recorded outcome.** Proved.
 
 **Method and credit.** Kapre directed the research and edited the paper. ChatGPT and Codex contributed substantially to the discoveries, proofs, formalization, calculations and writing. Lean and Nanoda checked the two main proofs.

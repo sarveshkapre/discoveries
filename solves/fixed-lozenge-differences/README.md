@@ -1,5 +1,7 @@
 # The exact gap in odd columns of triangular lozenge counts
 
+**Literature update.** In Cole Dexter’s November 29 paper, Eq. (1) leaves only the last power sum in the discrepancy. Substituting r + 1 in Lemma 3.1 gives Uᵣ₊₁ = 2ʳ binom(r + 1, 2). Kapre’s proof counts collisions directly and checks two finite differences at k = 15. [Comparison and sources](../../PRIORITY.md#lozenge-attainable-stencils)
+
 Sarvesh Kapre · December 13, 2026 · v1.0.0
 
 [Paper](paper.pdf) · [TeX](paper.tex) · [BibTeX](citation.bib) · [Proof files at a pinned revision](https://github.com/sarveshkapre/discoveries/tree/f005afd84eb8b4e39447fd577030202c03e744bb/solves/fixed-lozenge-differences) · [Verification](replay.txt)

@@ -8,6 +8,8 @@ Additive combinatorics · 2026-12-13 · Written theorem
 
 **Verification.** Two counting checks. The leading-profile argument uses the two leading coefficients. Direct sorting and a second method give 27,462,740 inversions at 300,000 indices.
 
+**Related literature.** Agent 25 gave the eventual pattern for h ≥ 3,000. Stone’s December 12 manuscript already locates the sharp start at 92 and the first drop at 245 → 246. The December 13 work goes further on records and nonadjacent comparisons. [Literature review](<../../PRIORITY.md#greedy-seventh-records>) · [Original question](<https://arxiv.org/pdf/2312.10910>) · [Agent 25](<https://github.com/FlareZ123/sniper/blob/a034344068268aa4cb1475bb9bfb613e2b14930d/problems/greedy-bh-quasipolynomial/im-results/seventh-term-full-quasipolynomial-agent25.md>) · [Stone · December 12](<https://github.com/blakestone-x/math/blob/27a5e6473869e84445543a6ed8796795837b73fb/Greedy-Bh/seventh/proof.tex>)
+
 **Method and credit.** Kevin O’Bryant discussed monotonicity. Agent 25 in FlareZ123/sniper gave the same 300 digit rows and eventual sign pattern for h ≥ 3,000. The paper uses the previously verified formulas through position six and studies the sharp thresholds, records and inversions. Sarvesh Kapre directed the study. OpenAI Codex developed arguments including the inversion calculation, wrote code and formal proofs, and drafted the manuscript.
 
 **In this archive.** [Records and inversions of the seventh term of a greedy additive sequence](<../../solves/greedy-seventh-cutoffs/>)

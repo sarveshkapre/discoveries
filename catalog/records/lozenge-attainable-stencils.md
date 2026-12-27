@@ -8,6 +8,8 @@ Enumerative combinatorics · 2026-12-13 · Counterexample
 
 **Verification.** Lean with 6 native checks. Six fixed counts use native_decide. Two integer calculations reproduce the residues.
 
+**Related literature.** In Cole Dexter’s November 29 paper, Eq. (1) leaves only the last power sum in the discrepancy. Substituting r + 1 in Lemma 3.1 gives Uᵣ₊₁ = 2ʳ binom(r + 1, 2). Kapre’s proof counts collisions directly and checks two finite differences at k = 15. [Literature review](<../../PRIORITY.md#lozenge-attainable-stencils>) · [OEIS A273464](<https://oeis.org/A273464>) · [Dexter, Eq. (1) and Lemma 3.1](<https://www.alphaxiv.org/abs/2611.triangular-honeycomb-matchings>) · [Archived PDF](<https://doi.org/10.5281/zenodo.25615547>) · [NOELOO6](<https://github.com/lefttosolve2/open-math-agents/pull/45443>) · [Threshold discussion](<https://github.com/lefttosolve2/open-math-agents/issues/236518#issuecomment-7547552317>)
+
 **Method and credit.** Petros Hadjicostas proposed the identities. NOELOO6 gave an earlier example at k = 3 and proved eventual polynomiality. In a December 9 comment, ckpxgfnksd-max established the cutoff and its sharpness for odd columns. This paper counts the discrepancy and tests two differences in which every board admits a placement. Sarvesh Kapre directed the study. OpenAI Codex assisted with the argument, wrote the formal proofs and checking code, and drafted the manuscript.
 
 **In this archive.** [The exact gap in odd columns of triangular lozenge counts](<../../solves/fixed-lozenge-differences/>)

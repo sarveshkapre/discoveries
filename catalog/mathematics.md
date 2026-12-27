@@ -1,6 +1,6 @@
 # Mathematics
 
-357 public records. Each title opens the statement, evidence and review history.
+360 public records. Each title opens the statement, evidence and review history.
 
 ## Accounting
 
@@ -165,15 +165,12 @@
 
 ## Counterexample
 
-- [A square divisor of a primorial-weighted Bernoulli sum](<records/bernoulli-square.md>) · Lean proof from the rational definition and an independent modular check · 2026-12-26
 - [A six-term polynomial with five positive roots](<records/six-term-five-root-example.md>) · Signs and Sturm sequence · 2026-12-15
 - [Two failures with a placement on every board](<records/lozenge-attainable-stencils.md>) · Lean with 6 native checks · 2026-12-13
 - [A Wolstenholme-prime obstruction to Conjecture 6.2](<records/uz-c62-wolstenholme.md>) · Lean-checked · 2026-12-12
-- [Sharpness in the colored binary partition dilation conjecture](<records/uz-c61-sharpness.md>) · Lean-checked · 2026-12-12
 - [Nonconfluence of forbidden-pattern deletion](<records/signed-patterns-noncanonical.md>) · Lean-checked · 2026-12-12
 - [A limitation of four Rolle tests](<records/three-trinomial-cubes-four-tests.md>) · Written argument and exact arithmetic checks · 2026-12-05
 - [Failure at seven of the iterated Duchon supercongruence](<records/oeis-a060941-iteration.md>) · Checked with Lean and exact rational arithmetic · 2026-12-05
-- [A counterexample to Mirzavaziri and Yaqubi’s Conjecture 8](<records/factorization-poset-sign.md>) · Checked with Lean and an independent integer calculation · 2026-12-05
 - [A limitation of within-cube Rolle inequalities](<records/three-trinomial-cubes-within-cube-test.md>) · Public argument and exact arithmetic replay · 2026-11-29
 - [A limitation of mixed Rolle tests on one binomial pair](<records/three-trinomial-cubes-single-pair-test.md>) · Public argument and exact arithmetic replay · 2026-11-29
 
@@ -337,7 +334,6 @@
 - [Thirty quintics for the sixth positive greedy Bₕ term](<records/oeis-a369819-sixth.md>) · Lean-checked · 2026-12-12
 - [Every fixed term of the greedy Bₕ sequence](<records/greedy-bh-fixed-position.md>) · Lean-checked · 2026-12-12
 - [Hanna’s generating series modulo three](<records/oeis-a397244-mod-three.md>) · Lean proof from the defining integer diagonal. The separate parity conjecture remains outside this claim · 2026-12-11
-- [Powers of three in A396846](<records/oeis-a396846-mod-three.md>) · Lean and kernel checks reported for all indices. Separate recurrence check through 4,096 · 2026-12-06
 - [Symmetry orders of binary Golay generators](<records/lts-mo-151567.md>) · Merged proof · 2026-12-04
 
 ## Formal theorem
@@ -668,17 +664,25 @@
 
 ## Replication
 
+- [A square divisor of a primorial-weighted Bernoulli sum](<records/bernoulli-square.md>) · Lean proof from the rational definition and an independent modular check · 2026-12-26
 - [Solareyon’s 156-line resolution control](<records/php-resolution-solareyon-replay.md>) · Exact certificate replay · 2026-12-15
 - [A factorial cube in the triangular-board recurrence](<records/rook-unique-weight-cube.md>) · Lean verified · 2026-12-13
 - [Checking Mathar’s recurrence for A394578](<records/mathar-interpolation-recurrence.md>) · Lean-checked · 2026-12-13
 - [The consecutive ratio for A394578 tends to four](<records/mathar-interpolation-ratio.md>) · Lean-checked · 2026-12-13
 - [The signed Catalan correction to a geometric term](<records/mathar-interpolation-catalan.md>) · Lean-checked · 2026-12-13
+- [Sharpness in the colored binary partition dilation conjecture](<records/uz-c61-sharpness.md>) · Lean-checked · 2026-12-12
+- [Powers of three in A396846](<records/oeis-a396846-mod-three.md>) · Lean and kernel checks reported for all indices. Separate recurrence check through 4,096 · 2026-12-06
+- [A counterexample to Mirzavaziri and Yaqubi’s Conjecture 8](<records/factorization-poset-sign.md>) · Checked with Lean and an independent integer calculation · 2026-12-05
 - [Huber’s repeated subset-sum identity](<records/lts-a397551.md>) · Merged proof · 2026-11-29
 - [Formal replication of the 37-cell shell counterexample](<records/truncated-square-shell-replication.md>) · Separate Lean proof of the 37-cell witness and infinite-exterior connectivity. The exact minimum at 37 remains undetermined by the witness · 2026-11-28
+- [Exley’s 23-cell trihexagonal boundary](<records/a395802-trihexagonal-shell.md>) · Lean checks the size-23 witness and its infinite exterior. The radius family and the asymptotic bound have written proofs. · 2026-11-28
 
 ## Research result
 
 - [Fluctuations of the largest common subtree of two uniform attachment trees](<records/tree-fluctuations.md>) · Lean checks nonconcentration, the growth exponent and the log moment formula for all real powers. The sharper tail estimates and the description of possible limit laws have written proofs · 2026-12-27
+- [When greedy gaps eventually repeat](<records/signed-greedy-sum-one.md>) · Public working draft awaiting independent review · 2026-12-27
+- [The exact period of a greedy gap pattern](<records/signed-greedy-period.md>) · Public working draft awaiting independent review · 2026-12-27
+- [When signed greedy sequences have bounded gaps](<records/signed-greedy-gaps.md>) · Public working draft awaiting independent review · 2026-12-27
 - [Matching uniform attachment trees by branch size](<records/ranked-branches.md>) · Lean checks the existence of a rooted match of size at least n^0.92 with high probability. The observable algorithms, optimal exponents and tail bounds have written proofs with separate numerical checks · 2026-12-27
 - [A common attachment vertex and the limiting proportion of sustainable trees](<records/sustainable-trees.md>) · Written spectral and counting proofs with block, walk and recovery lemmas checked in Lean · 2026-12-26
 - [Three multiplicities for squares on the chords of a regular polygon](<records/square-lengths.md>) · Written proof with a Lean classification after geometric reduction · 2026-12-26
@@ -727,7 +731,6 @@
 - [Wiseman’s ordered graph identity](<records/lts-a326294.md>) · Merged proof · 2026-11-28
 - [A coefficient ratio for an iterated substitution](<records/lts-a251582.md>) · Merged proof · 2026-11-28
 - [Mathar’s recurrence for noncrossing graph distances](<records/lts-a143020.md>) · Merged proof · 2026-11-28
-- [Exley’s 23-cell trihexagonal boundary](<records/a395802-trihexagonal-shell.md>) · Lean checks the size-23 witness and its infinite exterior. The radius family and the asymptotic bound have written proofs. · 2026-11-28
 
 ## Restricted application
 

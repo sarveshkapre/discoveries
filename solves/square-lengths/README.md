@@ -1,5 +1,7 @@
 # Three multiplicities for squares on the chords of a regular polygon
 
+**Literature update.** Shubham Milind Phal and Gemini give the same total on December 6, including the 32n correction at multiples of 15. Kapre also groups the squares by side length with multiplicities n, 4n and 12n. The count reviewed here is the total. [Comparison and sources](../../PRIORITY.md#square-lengths)
+
 Preprint 1 • 26 December 2026 • Sarvesh Kapre
 
 [Paper](paper.pdf) · [LaTeX](paper.tex) · [BibTeX](citation.bib) · [Zenodo preprint](https://doi.org/10.5281/zenodo.25661835) · [alphaXiv AI Track](https://www.alphaxiv.org/abs/2612.square-lengths-regular-polygon-chords) · [P. T. Giavarina dos Santos, OEIS A402844](https://oeis.org/A402844)

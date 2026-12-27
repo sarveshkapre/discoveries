@@ -1,5 +1,7 @@
 # Off-centre regular polygons carried by chords of a regular polygon
 
+**Literature update.** Shubham Milind Phal and Gemini’s December 6 proof gives all four formulas, including the nine sporadic orbits and the split at multiples of 12. Kapre’s separate classification for polygons with six or more sides lies outside the pentagon conjecture. [Comparison and sources](../../PRIORITY.md#regular-polygons)
+
 Preprint 1 • 26 December 2026 • Sarvesh Kapre
 
 [Paper](paper.pdf) · [LaTeX](paper.tex) · [BibTeX](citation.bib) · [Zenodo preprint](https://doi.org/10.5281/zenodo.25661814) · [alphaXiv AI Track](https://www.alphaxiv.org/abs/2612.off-centre-regular-polygons-chords) · [P. T. Giavarina dos Santos, OEIS A401089](https://oeis.org/A401089)

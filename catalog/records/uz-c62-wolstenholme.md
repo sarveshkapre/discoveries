@@ -8,6 +8,8 @@ Number theory · 2026-12-12 · Counterexample
 
 **Verification.** Lean-checked. Lean verifies the counterexample. The paper gives the leading residue for every prime p ≥ 5 in the one-color parameter case.
 
+**Priority unresolved.** Zixuan He’s December 4 abstract says the leading residue vanishes at Wolstenholme primes. This implies the obstruction at 16,843. The earlier proof was unavailable. Kapre’s example has a Lean certificate. [Literature review](<../../PRIORITY.md#uz-c62-wolstenholme>) · [Open problem text · §6](<https://arxiv.org/abs/1904.03398>) · [Original question](<https://doi.org/10.1007/s11139-020-00256-z>) · [He, Dec 4 · DataCite abstract](<https://api.datacite.org/dois/10.5281/zenodo.24803025>) · [McIntosh on Wolstenholme primes](<https://doi.org/10.4064/aa-71-4-381-389>) · [Weisstein, MathWorld](<https://mathworld.wolfram.com/ColoredBase-PowerPartition.html>)
+
 **Method and credit.** Source of the question or construction — Ulas and Żmija, Conjecture 6.2. Sarvesh Kapre directed the research and reviewed the full mathematical argument. OpenAI Codex developed the arguments, wrote the Lean proofs and drafted the manuscript.
 
 **In this archive.** [A Wolstenholme-prime obstruction to a colored partition valuation conjecture](<../../solves/colored-partitions-62/>)

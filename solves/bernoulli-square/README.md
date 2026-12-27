@@ -1,5 +1,7 @@
 # A square divisor of a primorial-weighted Bernoulli sum
 
+**Literature update.** Two December 24 sources already use index 1,589 and prime 1,709. Pudipeddi’s Lean file proves nonsquarefreeness. The Nontheorems calculation also gives the exact exponent two. Kapre’s December 26 certificate verifies the same witness. [Comparison and sources](../../PRIORITY.md#bernoulli-square)
+
 Preprint 1 • 26 December 2026 • Sarvesh Kapre
 
 [Paper](paper.pdf) · [LaTeX](paper.tex) · [BibTeX](citation.bib) · [Zenodo preprint](https://doi.org/10.5281/zenodo.25661839) · [alphaXiv AI Track](https://www.alphaxiv.org/abs/2612.primorial-bernoulli-sum-square-divisor) · [Peter Luschny, OEIS A403966](https://oeis.org/A403966)

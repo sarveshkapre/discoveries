@@ -1,5 +1,7 @@
 # A positive factorial limit for Hanna’s logarithmic recurrence
 
+**Related congruences.** The [literature review](../../PRIORITY.md#oeis-a396846-mod-three) credits the earlier proofs of A396846 and A397245 modulo three. The factorial limit is a different statement.
+
 Paul D. Hanna observed that the terms of [OEIS A396846](https://oeis.org/A396846) appeared to approach a finite, nonzero constant after division by $4^n n!(n+1)!$. The [formal theorem](GeneratingSeries.lean) proves that limit exists and is strictly positive from Hanna’s defining power-series identity.
 
 After normalization, the terms increase from index two. The two end terms of the coefficient recurrence supply most of each new term. Bounds on the intervening binomial weights and an exact calculation at index 64 give an upper bound valid at every subsequent index. Monotone convergence then gives the limit.

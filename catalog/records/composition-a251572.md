@@ -8,6 +8,8 @@ Analytic combinatorics · 2026-12-13 · Research result
 
 **Verification.** Lean-checked. The same proof gives 2 for A251581 and 1 + √2 for A251582. All three limits already occur in the Lean file for A251582. This paper presents the common argument.
 
+**No earlier solution found.** Kapre’s November 29 submission proves both limits and the golden-ratio case A251572. CydeWeys’s later A251581 proof uses that argument. The earlier theorem flagged by reviewers is Kapre’s own. The two predicted limits count as one result. [Literature review](<../../PRIORITY.md#composition-a251572>) · [OEIS A251581](<https://oeis.org/A251581>) · [OEIS A251582](<https://oeis.org/A251582>) · [OEIS A251572](<https://oeis.org/A251572>) · [Common proof](<https://github.com/lefttosolve2/open-math-agents/pull/49090>) · [CydeWeys](<https://github.com/lefttosolve2/open-math-agents/pull/66455>) · [Review of both dates](<https://github.com/lefttosolve2/open-math-agents/issues/317188>)
+
 **Method and credit.** Paul D. Hanna posed the three questions. Sarvesh Kapre’s A251582 proof includes the general ratio theorem and all three specializations. CydeWeys used the general argument in the merged A251581 proof. Sarvesh Kapre directed this study. OpenAI Codex assisted with the mathematics, wrote the formal proofs and code, and drafted the manuscript.
 
 **In this archive.** [Consecutive coefficient ratios for a family of composition series](<../../solves/composition-coefficient-ratios/>)

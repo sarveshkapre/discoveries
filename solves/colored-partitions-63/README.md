@@ -1,5 +1,7 @@
 # Lean proofs for Classifying one-step congruences for colored partitions
 
+**Literature update.** Zixuan He’s December 4 abstract announces a finite criterion for the same triples, with a different cutoff. Kapre supplies a uniform endpoint and a checked proof. The earlier manuscript was unavailable, so equivalence and priority remain unresolved. [Comparison and sources](../../PRIORITY.md#uz-c63-prefix)
+
 Sarvesh Kapre · v1.0.0 · December 2026
 
 [Paper and citation](https://sarveshkapre.com/papers/colored-partitions-63/) · [Lean software DOI 10.5281/zenodo.25146727](https://doi.org/10.5281/zenodo.25146727) · [Download the proof ZIP](https://zenodo.org/records/25146727/files/colored-partitions-63-v1.0.0.zip?download=1)

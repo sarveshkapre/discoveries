@@ -8,6 +8,8 @@ Enumerative combinatorics · 2026-11-29 · Research result
 
 **Verification.** Registered proof. The Lean proof is merged. Left to Solve’s check against the original problem is pending.
 
+**No earlier solution found.** OEIS records both oddness and convergence as conjectures. Kagey and Sloane later questioned convergence. Xia’s 2018 identity controls indices next to powers of two. The proof adds a growth bound to rule out convergence and a separate parity argument. [Literature review](<../../PRIORITY.md#initial-permutable-words>) · [OEIS A297789](<https://oeis.org/A297789>) · [Xia’s identity](<https://math.stackexchange.com/a/2624346>) · [Ratio review](<https://github.com/lefttosolve2/open-math-agents/issues/183436>) · [Submission](<https://github.com/lefttosolve2/open-math-agents/pull/48308>) · [Kagey’s conjectures](<https://math.stackexchange.com/questions/2624208>)
+
 **Recorded outcome.** Proved.
 
 **Method and credit.** Kapre selected the problem and directed the audit. Codex helped develop the argument, write the manuscript and implement the independent Lean checks.

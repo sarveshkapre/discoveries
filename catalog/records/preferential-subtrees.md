@@ -10,6 +10,8 @@ Probability and combinatorics · 2026-12-26 · Research result
 
 PA.polynomial_gap and PA.independent_gap are the Lean theorems in the finite recursive model. Section 9 explains the graph interpretation. Theorem 2 proves the almost sure exponent, a strict improvement over matching by birth rank, the moment bounds and the upper tails. The explicit saving for degree attachment is too small to predict finite sample sizes. Lean checks the fixed-tree and two-draw bounds for attachment proportional to degree. The graph interpretation, other growth rules, exponent and moment estimates have written proofs.
 
+**No earlier match for this finding.** The earlier Lean disproof and Stone’s Theorem 1 bound matches between independent draws. A fixed host can be arbitrarily unlikely under that distribution. The extension controls even that choice, provided it precedes the draw. [Literature review](<../../PRIORITY.md#preferential-subtrees>) · [Original question](<https://arxiv.org/abs/2609.30098v1>) · [mattk7 and collaborators](<https://github.com/lefttosolve2/open-math-agents/pull/122274>) · [Stone · Theorem 1](<https://github.com/blakestone-x/math/blob/b91424a12f5e721da54ffe98572b98c8e8d6f031/Probability/Baumler-et-al-Affine-PA-Common-Subtree-Polynomial-Gap-20261224/paper.tex>) · [He · birth-rank abstract](<https://api.datacite.org/dois/10.5281/zenodo.25147733>)
+
 **Method and credit.** Sarvesh Kapre directed the investigation and approved the preprint. OpenAI Codex developed the arguments, wrote the Lean proofs and checks, and drafted the paper under the author’s direction.
 
 **In this archive.** [Common subtrees of preferential attachment trees](<../../solves/preferential-subtrees/>)

@@ -8,6 +8,8 @@ Extremal combinatorics · 2026-12-12 · Formal proof
 
 **Verification.** Lean-checked finite theorem. Shift.alternating_compression gives no reduction from all compressed rules to the centered family. Preprint v2 has no external review or claim of historical priority.
 
+**Related literature.** Flin and coauthors gave bounds. Kapre’s December 13 proof optimizes the nested family. Moschovakos’s December 16 Theorem 1 gives the complementary error rate for all measurable rules and attains it there. Its global upper bound belongs to that later paper. [Literature review](<../../PRIORITY.md#cycle-cut-unequal-supremum>) · [Original question](<https://arxiv.org/pdf/2604.14671v2#page=3>) · [Flin and coauthors](<https://arxiv.org/abs/2603.04235v2>) · [Earlier construction](<https://github.com/sarveshkapre/discoveries/blob/main/solves/nested-cycle-cuts/README.md>) · [Moschovakos · Theorem 1](<https://arxiv.org/abs/2612.26328>)
+
 **Method and credit.** Compress opposite sections of the two windows together. The one-coordinate offset leaves both windows with the same rule. Flin et al. used monotonicity to restrict their search. Sarvesh Kapre directed the research. OpenAI Codex developed the arguments, wrote the Lean proofs and drafted the preprint.
 
 **In this archive.** [Nested cutoffs for one-round cycle coloring](<../../solves/nested-cycle-cuts/>)

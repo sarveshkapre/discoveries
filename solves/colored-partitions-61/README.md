@@ -1,5 +1,7 @@
 # Lean proofs for Dilation congruences for colored binary partitions with extra unit colors
 
+**Literature update.** An AI-assisted MathDB draft dated November 3 and archived November 19 proves the bounds and excludes equality for the entire class m ≡ 15 modulo 16, with the unit colors counted twice. Kapre’s December 12 work includes a Lean check for m = 15. [Comparison and sources](../../PRIORITY.md#uz-c61-sharpness)
+
 Sarvesh Kapre · v1.0.0 · December 2026
 
 [Paper and citation](https://sarveshkapre.com/papers/colored-partitions-61/) · [Lean software DOI 10.5281/zenodo.25146689](https://doi.org/10.5281/zenodo.25146689) · [Download the proof ZIP](https://zenodo.org/records/25146689/files/colored-partitions-61-v1.0.0.zip?download=1)

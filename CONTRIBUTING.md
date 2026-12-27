@@ -11,6 +11,12 @@ A reader should be able to identify the exact question, find the proof and tell 
 5. For a proof package, add a directory in `solves/` containing a README, `source.json`, the redistributable evidence, its license notices and replay instructions. Pin source commits. Record the paper edition and SHA-256. Describe exactly which computations or Lean targets were run and their limitations.
 6. Regenerate the indexes with `python3 scripts/catalog.py --write`. Review every artifact change before updating `data/artifacts.sha256`. Run `python3 scripts/verify.py` before publication. Corrections to a statement or attribution should identify the superseded evidence in the record.
 
+## Reviewing priority
+
+Maintain one comparison per problem in [the review data](data/priority-review.json). Record the exact claim, dated sources, search terms and the part of the result each source covers. Check earlier special cases, equivalent statements, archived versions and direct implications. Keep unresolved comparisons out of the count. A search that finds no earlier match leaves historical priority unproven.
+
+Regenerate the catalog first, then run `python3 scripts/portfolio.py --site PATH_TO_SITE --write` with a local copy of the portfolio. This keeps the README, [literature review](PRIORITY.md), report and site data together. Check the result with `python3 scripts/verify.py` and `python3 scripts/portfolio.py --site PATH_TO_SITE`. Run the site’s tests before release.
+
 ## Interpreting the evidence
 
 | Evidence | What it establishes |

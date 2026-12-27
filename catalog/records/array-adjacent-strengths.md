@@ -8,6 +8,8 @@ Enumerative combinatorics · 2026-12-13 · Written theorem
 
 **Verification.** Bijections checked in Lean. The general classification is an input. Lean proves the recurrence for reduced parameters. The paper derives exact quasiperiods from the series.
 
+**No earlier match for this finding.** Stufken and Tang classified the arrays. The four-column identity in A130145 already had a Lean proof by julianibarz. The recurrence here compares d + 2 columns at strength d with d + 3 columns at strength d + 1 for every even d ≥ 2. [Literature review](<../../PRIORITY.md#array-adjacent-strengths>) · [OEIS A130145](<https://oeis.org/A130145>) · [Stufken and Tang](<https://doi.org/10.1214/009053606000001325>) · [Four-column proof](<https://github.com/lefttosolve2/open-math-agents/pull/51035>)
+
 **Method and credit.** The general comparison uses John Stufken and Boxin Tang’s classification. Colin Barker gave the empirical four-column series and Sean A. Irvine posed the partial-sum conjecture. @julianibarz supplied a public Lean proof of that special case. Sarvesh Kapre directed the study. OpenAI Codex developed the consecutive-strength argument and helped with the mathematical exposition, Lean proofs and independent checks.
 
 **In this archive.** [Binary orthogonal arrays at consecutive strengths](<../../solves/orthogonal-array-count/>)

@@ -10,6 +10,9 @@ import sys
 from urllib.parse import urlsplit
 
 ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "scripts"))
+import priority
+
 BRANCH_SLUG = re.compile(r"[a-z0-9]+(?:-[a-z0-9]+)*")
 
 
@@ -146,6 +149,8 @@ def render():
     submissions = read("data/submissions.json")
     archive = read("data/community-files.json")
     packages = [read(p) for p in sorted((ROOT / "solves").glob("*/source.json"))]
+    review = priority.load_review(records)
+    reviews = priority.by_record(review)
     by_id = {x["id"]: x for x in records}
     if len(by_id) != len(records):
         raise ValueError("Duplicate contribution ID")
@@ -206,6 +211,11 @@ def render():
         parts = [f"# {row['title']}", f"{row['field']} · {row['date']} · {row['kind']}",
                  f"**Question.** {row['problem']}", f"**Result.** {row['result']}",
                  f"**Verification.** {row['status']}." + (" " + row["reviewNote"] if row.get("reviewNote") else "")]
+        if comparison := reviews.get(rid):
+            verdict = priority.label_for(review, comparison, rid)
+            parts.append(f"**{verdict}.** {comparison['comparison']} " +
+                         link("Literature review", "../../PRIORITY.md#" + comparison["problem"]) +
+                         " · " + bullet_links(comparison["links"]))
         if follow:
             parts.append(f"**Community update.** {follow['text']} " + bullet_links(follow["links"]))
         if row.get("outcome"):
@@ -238,7 +248,7 @@ def render():
         outputs[f"catalog/{domain.lower()}.md"] = "\n\n".join(parts)
     index = ["# Contribution catalog", f"{len(records)} deduplicated records from the public research portfolio. One problem can have several submissions and several distinct results. A status applies to the claim described in its record. Entries with source references alone describe author-reported checks. A formal proof, an experiment and independent review are distinct forms of evidence.",
         " · ".join(link(f"{domain} ({len(domains[domain])})",domain.lower()+".md") for domain in sorted(domains)),
-        link("Lean source index","lean.md")+" · "+link("Chronological index","timeline.md")+" · "+link("Community submissions","submissions.md")+" · "+link("Software contribution history","software-history.md")+" · "+link("Core records","../data/records.json")+" · "+link("Open PR records","../data/open-submissions.json"),
+        link("Literature review","../PRIORITY.md")+" · "+link("Lean source index","lean.md")+" · "+link("Chronological index","timeline.md")+" · "+link("Community submissions","submissions.md")+" · "+link("Software contribution history","software-history.md")+" · "+link("Core records","../data/records.json")+" · "+link("Open PR records","../data/open-submissions.json"),
         "| Contribution type | Records |\n| --- | ---: |\n"+"\n".join(f"| {k} | {n} |" for k,n in Counter(x["kind"] for x in records).most_common()),
         "Source and attribution details appear on each record. A proof merged by a community project can still be awaiting comparison with the original conjecture. A registration verifies the named formal statement. Journal review and historical priority require separate evidence."]
     outputs["catalog/README.md"] = "\n\n".join(index)
