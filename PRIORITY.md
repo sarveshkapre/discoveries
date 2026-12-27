@@ -1,8 +1,8 @@
 # Literature review
 
-As of 2026-12-27. This review covers the 48 results originally highlighted in Discoveries, grouped by problem. Each comparison covers the stated claim. Separate theorems in the same paper may have different histories.
+As of 2026-12-27. The review starts with the 48 results originally highlighted in Discoveries and includes subsequent comparisons of submitted work. Each comparison covers the stated claim. Separate theorems in the same paper may have different histories.
 
-Of 48 cases, 35 had no earlier match in the sources checked. We found 8 earlier solutions and 2 direct consequences of earlier work. Priority remains unclear in 3 cases. The 35 include 8 conjectures proved and 6 disproved across 11 problems, plus 24 other findings.
+Of 49 cases, 36 had no earlier match in the sources checked. We found 8 earlier solutions and 2 direct consequences of earlier work. Priority remains unclear in 3 cases. The 36 include 9 conjectures proved and 6 disproved across 12 problems, plus 24 other findings.
 
 **No earlier match found** is a search result. Historical priority remains unproven.
 
@@ -11,7 +11,7 @@ Of 48 cases, 35 had no earlier match in the sources checked. We found 8 earlier 
 - [Earlier solutions (8)](#group-earlier)
 - [Direct consequences of earlier work (2)](#group-consequence)
 - [Unresolved priority (3)](#group-unclear)
-- [Conjecture resolutions with no earlier match found (11)](#group-answer)
+- [Conjecture resolutions with no earlier match found (12)](#group-answer)
 - [Other findings with no earlier match found (24)](#group-advance)
 
 ## How the comparisons work
@@ -212,7 +212,7 @@ Catalog · 2026-12-12 · [uz-c63-prefix](catalog/records/uz-c63-prefix.md)
 
 <a name="group-answer"></a>
 
-## Conjecture resolutions with no earlier match found (11)
+## Conjecture resolutions with no earlier match found (12)
 
 <a name="ulas-zmija-6-6"></a>
 
@@ -367,6 +367,20 @@ Disproved — Csirmaz 1
 [Work reviewed](<https://sarveshkapre.com/papers/csirmaz-duality/>) · [Original question](<https://arxiv.org/abs/1909.13663>) · [Peng, Dec 16](<https://hexagonmath.org/2612.02757v1>) · [Lasri, pp. 2 and 32](<https://hexagonmath.org/pdf/2612.06235v1#page=2>)
 
 Catalog · 2026-12-05 · [csirmaz-connected-perfect](catalog/records/csirmaz-connected-perfect.md)
+
+<a name="oeis-a318301"></a>
+
+### Nagel’s triangle and primitive Fishburn matrices (A318301)
+
+For every n ≥ 0, Nagel’s T(n,0) counts exactly the upper triangular binary matrices of order n with no zero row or column.
+
+**No earlier solution found.** Nagel proposed the identification in August 2018. Jelínek (2011 preprint, Lemma 2.8 and Theorem 2.1) treats the matrix recurrence and generating function. Flowers (December 2026) studies generalized series and continued fractions. The comparison by both identifiers and the row recurrence found no previous derivation connecting the two sums to these matrices. Independent review is pending.
+
+Proved — Nagel’s triangle and primitive Fishburn matrices
+
+[Work reviewed](<https://github.com/sarveshkapre/discoveries/pull/168>) · [OEIS source snapshot](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A318/A318301.seq>) · [Primitive matrices by dimension](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A005/A005321.seq>) · [Jelínek’s matrix enumeration](<https://arxiv.org/abs/1106.2261>) · [Flowers’s generalized series](<https://github.com/lflowers01/oeis-a289315/tree/6c2d369fc6d0c8bd4124f42305fd12858861b1d3>)
+
+Catalog · 2026-12-27 · [oeis-a318301](catalog/records/oeis-a318301.md)
 
 <a name="group-advance"></a>
 
