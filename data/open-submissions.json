@@ -1038,5 +1038,53 @@
     "prs": [
       "crypto-conjura/crypto-conjura.github.io#341"
     ]
+  },
+  {
+    "id": "oeis-a380377",
+    "title": "The cost of winning balanced districts (A380377)",
+    "problem": "Among two-party elections with n voters, nonempty districts whose sizes differ by at most one and more wins than losses, what is the limiting excess of the minimum vote total above n/4, divided by √n?",
+    "field": "Extremal combinatorics",
+    "result": "Sunidhi Ashtekar’s submission proves the limit √2/4. For n ≥ 131072, the difference 4a(n) − n lies between √(2n) and √(2n) + 11 + 16√√n.",
+    "method": "A signed district inequality includes ties. Rounding a difference with the sum fixed produces a feasible electorate with a fourth-root error. Pontus von Brömssen proposed the limit. Sunidhi Ashtekar directed the project. OpenAI Codex developed the argument, formalized it and ran the checks.",
+    "reviewNote": "Lean checked the limit from the original election minimum. The optimization for fixed district count is used only as a numerical check. Independent scope and priority review is pending.",
+    "links": [
+      {
+        "label": "OEIS question",
+        "url": "https://oeis.org/A380377"
+      },
+      {
+        "label": "OEIS source snapshot",
+        "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A380/A380377.seq"
+      },
+      {
+        "label": "Fixed number of districts",
+        "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A380/A380378.seq"
+      },
+      {
+        "label": "Equal-size variant",
+        "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A341/A341721.seq"
+      },
+      {
+        "label": "GitHub submission",
+        "url": "https://github.com/sarveshkapre/discoveries/pull/165"
+      },
+      {
+        "label": "Proof and scope",
+        "url": "https://github.com/sunidhiashtekar/sarveshkapre-discoveries/blob/a326edcf495f2910fa31fc53be50bd99ad19e25f/solves/oeis-a380377/README.md"
+      },
+      {
+        "label": "Lean proof",
+        "url": "https://github.com/sunidhiashtekar/sarveshkapre-discoveries/blob/a326edcf495f2910fa31fc53be50bd99ad19e25f/solves/oeis-a380377/A380377.lean"
+      },
+      {
+        "label": "Axiom check",
+        "url": "https://github.com/sunidhiashtekar/sarveshkapre-discoveries/blob/a326edcf495f2910fa31fc53be50bd99ad19e25f/solves/oeis-a380377/Check.lean"
+      }
+    ],
+    "date": "2026-12-27",
+    "domain": "Mathematics",
+    "kind": "Proof submission",
+    "status": "Under review",
+    "prs": []
   }
 ]

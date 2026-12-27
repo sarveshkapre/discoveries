@@ -1,7 +1,7 @@
 {
   "asOf": "2026-12-27",
   "catalogRevision": "56cb002aa1524042dfd073cb30937e3ded5a7d60",
-  "scope": "This review covers the 48 results originally highlighted in Discoveries, grouped by problem. Each comparison covers the stated claim. Separate theorems in the same paper may have different histories.",
+  "scope": "The review starts with the 48 results originally highlighted in Discoveries and includes subsequent comparisons of submitted work. Each comparison covers the stated claim. Separate theorems in the same paper may have different histories.",
   "method": [
     "For each case, the search started from the original question, relevant names and statement, with separate Crossref and DataCite searches. Follow-up searches used arXiv, public proofs and repository histories, OEIS entries, preprints and citations where relevant.",
     "The comparison uses publicly dated arguments, including AI-assisted work and formal proofs. A statement alone does not establish a solution. A matching abstract without an accessible proof leaves priority unresolved. Catalog dates identify entries and may differ from the first public proof. Commit dates and preprint dates help establish chronology, but may not identify the first public disclosure. Dates without a year refer to 2026.",
@@ -2155,6 +2155,45 @@
       "search": {
         "crossref": "Rossman two-block riffle rank lower bounds identity matrix",
         "datacite": "\"riffle rank\""
+      }
+    },
+    {
+      "problem": "oeis-a380377",
+      "ids": [
+        "oeis-a380377"
+      ],
+      "title": "The cost of winning balanced districts (A380377)",
+      "category": "answer",
+      "claim": "The limit of (a(n) − n/4)/√n for two-party elections in A380377 is √2/4, with tied districts going to neither party.",
+      "comparison": "Reble and Sloane (2021) require exactly equal sizes in A341721. Von Brömssen’s January 2025 entries estimate the limit and describe optimal choices for a fixed district count. The uniform rounding construction controls every sufficiently large electorate. Searches by identifier, estimated constant and voting rule found no earlier proof of this limit. Independent review is pending.",
+      "work": "https://github.com/sarveshkapre/discoveries/pull/165",
+      "links": [
+        {
+          "label": "OEIS source snapshot",
+          "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A380/A380377.seq"
+        },
+        {
+          "label": "Fixed number of districts",
+          "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A380/A380378.seq"
+        },
+        {
+          "label": "Equal-size variant",
+          "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A341/A341721.seq"
+        }
+      ],
+      "catalogDate": "2026-12-27",
+      "outcomes": [
+        {
+          "id": "oeis-a380377",
+          "title": "Balanced-district voting limit",
+          "type": "proofs",
+          "description": "The limit of (a(n) − n/4)/√n for two-party elections in A380377 is √2/4, with tied districts going to neither party.",
+          "source": "https://oeis.org/A380377"
+        }
+      ],
+      "search": {
+        "crossref": "Pontus von Brömssen A380377 minimum total votes needed to win balanced districts strict majority gerrymandering asymptotic square root",
+        "datacite": "\"A380377\" OR \"A380378\" OR (\"balanced districts\" AND \"minimum votes\")"
       }
     }
   ]
