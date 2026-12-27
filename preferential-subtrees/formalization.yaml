@@ -1,0 +1,60 @@
+version: v0.4
+project:
+  name: A uniform polynomial gap for preferential attachment subtrees
+  description: Grow a tree from one edge by choosing a uniformly random half-edge at each step and attaching a leaf at its incident vertex. There are constants ε and C greater than zero such that for each prescribed tree on n ≥ 2 vertices the probability of a common subtree of size at least n^(1−ε) is at most C n^(−ε).
+  authors:
+  - Sarvesh Kapre
+  responsible_maintainers:
+  - Sarvesh Kapre
+  license: Apache-2.0
+sources:
+- title: Common subtrees of preferential attachment trees
+  id: https://github.com/sarveshkapre/discoveries/blob/800880184b269522aee20c6f6b35a0f630450f92/solves/preferential-subtrees/paper.pdf
+  authors:
+  - Sarvesh Kapre
+  location: Author preprint, 26 December 2026. Ordinary preferential attachment bound checked in Lean, with written proofs of the extensions and exponent formula.
+  relationship: formalizes
+  type: paper
+- title: On the largest common subtree of uniform attachment trees
+  id: https://arxiv.org/abs/2609.30098v1
+  location: Bäumler et al., Section 1.3
+  relationship: background
+  type: paper
+  authors:
+  - J. Bäumler
+  - C. Kerriou
+  - B. Lodewijks
+  - J. Martin
+  - E. Powierski
+  - M. Z. Rácz
+  - A. Sridhar
+related_formalizations:
+- id: https://github.com/sarveshkapre/discoveries/tree/800880184b269522aee20c6f6b35a0f630450f92/solves/preferential-subtrees
+  relationship: adapts
+  note: Original Lean 4.33.1 proofs. This port separates the statements from the proofs and uses Lean 4.36.0 modules.
+classification:
+  arxiv:
+  - math.PR
+automation:
+  methods:
+  - method: agent
+    framework: OpenAI Codex
+    tool_setup: Lean 4.36.0 and Mathlib, local elaboration and kernel replay.
+  notes: OpenAI Codex developed the arguments, wrote the formalizations and checks, drafted the text and prepared this module port. Sarvesh Kapre directed the research and approved the paper and proof release.
+status:
+  scope: The planted recursion assigns one slot for the incoming edge and one for each child, with multiplicity. Splitting at the original edge gives the two planted halves. A connected match has a highest vertex on the growing side. On the prescribed side every root is tried, and child branches may be skipped or matched injectively in any order. Section 9 explains the graph interpretation. The comparison covers the recursive model for ordinary degree attachment. Affine extensions and the almost sure growth exponent have written proofs.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+  - propext
+  - Classical.choice
+  - Quot.sound
+  main_results:
+  - declaration: PA.polynomial_gap
+    file: PAMain.lean
+    sorry_count: 0
+fidelity:
+  divergences: The planted recursion assigns one slot for the incoming edge and one for each child, with multiplicity. Splitting at the original edge gives the two planted halves. A connected match has a highest vertex on the growing side. On the prescribed side every root is tried, and child branches may be skipped or matched injectively in any order. Section 9 explains the graph interpretation. The comparison covers the recursive model for ordinary degree attachment. Affine extensions and the almost sure growth exponent have written proofs.
+review:
+  status: agent-reviewed
+  notes: Codex compared the declarations with the paper and checked the proof modules. No claim of journal review or historical priority.

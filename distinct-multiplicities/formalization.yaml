@@ -1,0 +1,60 @@
+version: v0.4
+project:
+  name: A partition shift and the repeated diagonal case
+  description: Removing the ones and decreasing every larger part by one splits the constraint on the sum of distinct multiplicities into two alternatives. For a partition of n + m with statistic m, repetition of the number of ones is impossible for m > n. At equality it forces the all-twos partition.
+  authors:
+  - Sarvesh Kapre
+  responsible_maintainers:
+  - Sarvesh Kapre
+  license: Apache-2.0
+sources:
+- title: A local law for the sum of distinct multiplicities in a random partition
+  id: https://github.com/sarveshkapre/discoveries/blob/800880184b269522aee20c6f6b35a0f630450f92/solves/distinct-multiplicities/paper.pdf
+  authors:
+  - Sarvesh Kapre
+  location: Author preprint, 26 December 2026. Written local limit proof with the partition reduction checked in Lean.
+  relationship: formalizes
+  type: paper
+- title: OEIS A403226
+  id: https://oeis.org/A403226
+  location: Jovovic, OEIS A403226
+  relationship: background
+  type: other
+  authors:
+  - V. Jovovic
+related_formalizations:
+- id: https://github.com/sarveshkapre/discoveries/tree/800880184b269522aee20c6f6b35a0f630450f92/solves/distinct-multiplicities
+  relationship: adapts
+  note: Original Lean 4.33.1 proofs. This port separates the statements from the proofs and uses Lean 4.36.0 modules.
+classification:
+  arxiv:
+  - math.CO
+automation:
+  methods:
+  - method: agent
+    framework: OpenAI Codex
+    tool_setup: Lean 4.36.0 and Mathlib, local elaboration and kernel replay.
+  notes: OpenAI Codex developed the arguments, wrote the formalizations and checks, drafted the text and prepared this module port. Sarvesh Kapre directed the research and approved the paper and proof release.
+status:
+  scope: The argument removes a possible collision in the enumeration of the right tail. The count of ones is compared to all multiplicities of larger sizes, including zero for absent parts. Only the reduction is formalized. The probability estimates in the paper use further analytic arguments.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+  - propext
+  - Classical.choice
+  - Quot.sound
+  main_results:
+  - declaration: MultiplicityLaw.split_shift
+    file: LossShift.lean
+    sorry_count: 0
+  - declaration: MultiplicityLaw.strict_side
+    file: LossShift.lean
+    sorry_count: 0
+  - declaration: MultiplicityLaw.all_twos
+    file: LossShift.lean
+    sorry_count: 0
+fidelity:
+  divergences: The argument removes a possible collision in the enumeration of the right tail. The count of ones is compared to all multiplicities of larger sizes, including zero for absent parts. Only the reduction is formalized. The probability estimates in the paper use further analytic arguments.
+review:
+  status: agent-reviewed
+  notes: Codex compared the declarations with the paper and checked the proof modules. No claim of journal review or historical priority.

@@ -1,0 +1,62 @@
+version: v0.4
+project:
+  name: Unique charges for representatives of set colours
+  description: For a family of minimal representatives of distinct colours satisfying complement symmetry and the three-block rule, each nested pair gives a charge on its difference. Each disjoint pair gives a charge on the complement of its union in one orientation. Charges on equal or complementary sets coincide, including their orientation.
+  authors:
+  - Sarvesh Kapre
+  responsible_maintainers:
+  - Sarvesh Kapre
+  license: Apache-2.0
+sources:
+- title: The exact anti-Ramsey number for set partitions
+  id: https://github.com/sarveshkapre/discoveries/blob/800880184b269522aee20c6f6b35a0f630450f92/solves/rainbow-partitions/paper.pdf
+  authors:
+  - Sarvesh Kapre
+  location: Author preprint, 26 December 2026. Written proof and exact computations with the collision bound and two exceptional cases checked in Lean.
+  relationship: formalizes
+  type: paper
+- title: Anti-Ramsey problems for matchings, partitions and linear equations
+  id: https://arxiv.org/abs/2612.30376v1
+  location: Janjić, Kamčev and Tukara, Question 6.1
+  relationship: background
+  type: paper
+  authors:
+  - I. Janjić
+  - N. Kamčev
+  - T. P. Tukara
+related_formalizations:
+- id: https://github.com/sarveshkapre/discoveries/tree/800880184b269522aee20c6f6b35a0f630450f92/solves/rainbow-partitions
+  relationship: adapts
+  note: Original Lean 4.33.1 proofs. This port separates the statements from the proofs and uses Lean 4.36.0 modules.
+classification:
+  arxiv:
+  - math.CO
+automation:
+  methods:
+  - method: agent
+    framework: OpenAI Codex
+    tool_setup: Lean 4.36.0 and Mathlib, local elaboration and kernel replay.
+  notes: OpenAI Codex developed the arguments, wrote the formalizations and checks, drafted the text and prepared this module port. Sarvesh Kapre directed the research and approved the paper and proof release.
+status:
+  scope: The injection bounds the number of collisions paid for by a single complementary pair. The hypotheses are local rules for a colouring and its representatives. The comparison stops before the enumeration, the middle-layer estimates and the numerical anti-Ramsey formula.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+  - propext
+  - Classical.choice
+  - Quot.sound
+  main_results:
+  - declaration: RainbowCharge.nested
+    file: RainbowCharge.lean
+    sorry_count: 0
+  - declaration: RainbowCharge.apart
+    file: RainbowCharge.lean
+    sorry_count: 0
+  - declaration: RainbowCharge.unique
+    file: RainbowCharge.lean
+    sorry_count: 0
+fidelity:
+  divergences: The injection bounds the number of collisions paid for by a single complementary pair. The hypotheses are local rules for a colouring and its representatives. The comparison stops before the enumeration, the middle-layer estimates and the numerical anti-Ramsey formula.
+review:
+  status: agent-reviewed
+  notes: Codex compared the declarations with the paper and checked the proof modules. No claim of journal review or historical priority.

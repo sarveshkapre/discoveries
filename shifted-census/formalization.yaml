@@ -1,0 +1,65 @@
+version: v0.4
+project:
+  name: Reconstruction of a shifted Young diagram from extension counts
+  description: For a strict partition, the number of ways to add k boxes for every k determines the partition without its size. A second theorem recovers it from the unlabelled tree of extensions through depth 5m if all its parts are at most m.
+  authors:
+  - Sarvesh Kapre
+  responsible_maintainers:
+  - Sarvesh Kapre
+  license: Apache-2.0
+sources:
+- title: Recovering a shifted Young diagram from its rank census
+  id: https://github.com/sarveshkapre/discoveries/blob/800880184b269522aee20c6f6b35a0f630450f92/solves/shifted-census/paper.pdf
+  authors:
+  - Sarvesh Kapre
+  location: Author preprint, 26 December 2026. Both reconstruction theorems and the depth examples checked in Lean, with a separate written growth estimate.
+  relationship: formalizes
+  type: paper
+- title: On the combinatorics of tableaux — a notebook of open problems
+  id: https://arxiv.org/abs/2509.25446v3
+  location: Worley, Problem 2
+  relationship: background
+  type: paper
+  authors:
+  - D. R. Worley
+- title: The tree of shifted standard Young tableaux has no nontrivial automorphisms
+  authors:
+  - M. Walker
+  - A. Ahmed
+  location: Remark 7.1
+  id: https://doi.org/10.5281/zenodo.25366369
+  relationship: background
+  type: paper
+related_formalizations:
+- id: https://github.com/sarveshkapre/discoveries/tree/800880184b269522aee20c6f6b35a0f630450f92/solves/shifted-census
+  relationship: adapts
+  note: Original Lean 4.33.1 proofs. This port separates the statements from the proofs and uses Lean 4.36.0 modules.
+classification:
+  arxiv:
+  - math.CO
+automation:
+  methods:
+  - method: agent
+    framework: OpenAI Codex
+    tool_setup: Lean 4.36.0 and Mathlib, local elaboration and kernel replay.
+  notes: OpenAI Codex developed the arguments, wrote the formalizations and checks, drafted the text and prepared this module port. Sarvesh Kapre directed the research and approved the paper and proof release.
+status:
+  scope: A word stores the row lengths minus one in increasing order. A child adds a new shortest row or increments one row while keeping the lengths distinct. The list of paths retains repeated endpoints. Earlier rigidity results used the whole tree. Here the scalar counts suffice at all ranks, and the finite-depth theorem uses the tree itself. Neither theorem distinguishes two fillings of one shape.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+  - propext
+  - Classical.choice
+  - Quot.sound
+  main_results:
+  - declaration: Shift.shifted_census
+    file: ShiftMain.lean
+    sorry_count: 0
+  - declaration: Shift.linear_depth
+    file: ShiftDepth.lean
+    sorry_count: 0
+fidelity:
+  divergences: A word stores the row lengths minus one in increasing order. A child adds a new shortest row or increments one row while keeping the lengths distinct. The list of paths retains repeated endpoints. Earlier rigidity results used the whole tree. Here the scalar counts suffice at all ranks, and the finite-depth theorem uses the tree itself. Neither theorem distinguishes two fillings of one shape.
+review:
+  status: agent-reviewed
+  notes: Codex compared the declarations with the paper and checked the proof modules. No claim of journal review or historical priority.

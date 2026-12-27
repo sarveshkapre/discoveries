@@ -1,0 +1,57 @@
+name: Check five formalizations with Palomar
+'on':
+  push:
+    branches: [palomar/five-1226]
+permissions:
+  contents: read
+jobs:
+  distinct-multiplicities:
+    uses: PalomarRegistry/PalomarSubmission/.github/workflows/submission.yml@e6254aed82dfc3bace3b4a7109c2c29a1cca56e8
+    with:
+      repository: ${{ github.repository }}
+      commit: ${{ github.sha }}
+      pipeline_commit: e6254aed82dfc3bace3b4a7109c2c29a1cca56e8
+      request_id: fivemath1220
+      mode: full
+      execution_profile: palomar-standard-v1
+      options: '{"project_path":"distinct-multiplicities","comparator_config_path":"distinct-multiplicities/comparator.json","authorization_relationship":"I am a responsible author or maintainer"}'
+  rainbow-partitions:
+    uses: PalomarRegistry/PalomarSubmission/.github/workflows/submission.yml@e6254aed82dfc3bace3b4a7109c2c29a1cca56e8
+    with:
+      repository: ${{ github.repository }}
+      commit: ${{ github.sha }}
+      pipeline_commit: e6254aed82dfc3bace3b4a7109c2c29a1cca56e8
+      request_id: fivemath1221
+      mode: full
+      execution_profile: palomar-standard-v1
+      options: '{"project_path":"rainbow-partitions","comparator_config_path":"rainbow-partitions/comparator.json","authorization_relationship":"I am a responsible author or maintainer"}'
+  sustainable-trees:
+    uses: PalomarRegistry/PalomarSubmission/.github/workflows/submission.yml@e6254aed82dfc3bace3b4a7109c2c29a1cca56e8
+    with:
+      repository: ${{ github.repository }}
+      commit: ${{ github.sha }}
+      pipeline_commit: e6254aed82dfc3bace3b4a7109c2c29a1cca56e8
+      request_id: fivemath1222
+      mode: full
+      execution_profile: palomar-standard-v1
+      options: '{"project_path":"sustainable-trees","comparator_config_path":"sustainable-trees/comparator.json","authorization_relationship":"I am a responsible author or maintainer"}'
+  shifted-census:
+    uses: PalomarRegistry/PalomarSubmission/.github/workflows/submission.yml@e6254aed82dfc3bace3b4a7109c2c29a1cca56e8
+    with:
+      repository: ${{ github.repository }}
+      commit: ${{ github.sha }}
+      pipeline_commit: e6254aed82dfc3bace3b4a7109c2c29a1cca56e8
+      request_id: fivemath1223
+      mode: full
+      execution_profile: palomar-standard-v1
+      options: '{"project_path":"shifted-census","comparator_config_path":"shifted-census/comparator.json","authorization_relationship":"I am a responsible author or maintainer"}'
+  preferential-subtrees:
+    uses: PalomarRegistry/PalomarSubmission/.github/workflows/submission.yml@e6254aed82dfc3bace3b4a7109c2c29a1cca56e8
+    with:
+      repository: ${{ github.repository }}
+      commit: ${{ github.sha }}
+      pipeline_commit: e6254aed82dfc3bace3b4a7109c2c29a1cca56e8
+      request_id: fivemath1224
+      mode: full
+      execution_profile: palomar-standard-v1
+      options: '{"project_path":"preferential-subtrees","comparator_config_path":"preferential-subtrees/comparator.json","authorization_relationship":"I am a responsible author or maintainer"}'

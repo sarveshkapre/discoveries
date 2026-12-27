@@ -1,0 +1,59 @@
+version: v0.4
+project:
+  name: Recovering path counts and comparing walk responses in trees
+  description: A first-return convolution on a path recovers the first m leaf counts from the first m + 1 root coefficients when the side contributions agree. For two digit recursions at possibly different positive scales, opposite weak response comparisons force agreement of the first m integer digits under explicit remainder bounds.
+  authors:
+  - Sarvesh Kapre
+  responsible_maintainers:
+  - Sarvesh Kapre
+  license: Apache-2.0
+sources:
+- title: A common attachment vertex and the limiting proportion of sustainable trees
+  id: https://github.com/sarveshkapre/discoveries/blob/800880184b269522aee20c6f6b35a0f630450f92/solves/sustainable-trees/paper.pdf
+  authors:
+  - Sarvesh Kapre
+  location: Author preprint, 26 December 2026. Written spectral and counting proofs with block, walk and recovery lemmas checked in Lean.
+  relationship: formalizes
+  type: paper
+- title: Sustainable trees
+  id: https://arxiv.org/abs/2610.17078v1
+  location: Bencs, van Dijk and Guo, Open Problem 6.3
+  relationship: background
+  type: paper
+  authors:
+  - F. Bencs
+  - M. van Dijk
+  - K. Guo
+related_formalizations:
+- id: https://github.com/sarveshkapre/discoveries/tree/800880184b269522aee20c6f6b35a0f630450f92/solves/sustainable-trees
+  relationship: adapts
+  note: Original Lean 4.33.1 proofs. This port separates the statements from the proofs and uses Lean 4.36.0 modules.
+classification:
+  arxiv:
+  - math.CO
+automation:
+  methods:
+  - method: agent
+    framework: OpenAI Codex
+    tool_setup: Lean 4.36.0 and Mathlib, local elaboration and kernel replay.
+  notes: OpenAI Codex developed the arguments, wrote the formalizations and checks, drafted the text and prepared this module port. Sarvesh Kapre directed the research and approved the paper and proof release.
+status:
+  scope: These are deterministic steps in deciding where to attach a rooted graph by comparing short walks. The first step strips off a layer of the path. The second rules out opposite preferences at two scales unless the initial digits tie. The comparison assumes the recurrences. The probabilistic hypotheses and the limiting proportion of sustainable trees are outside its scope.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+  - propext
+  - Classical.choice
+  - Quot.sound
+  main_results:
+  - declaration: TreePath.unique_packet
+    file: TreePath.lean
+    sorry_count: 0
+  - declaration: TreeDigits.common
+    file: TreeDigits.lean
+    sorry_count: 0
+fidelity:
+  divergences: These are deterministic steps in deciding where to attach a rooted graph by comparing short walks. The first step strips off a layer of the path. The second rules out opposite preferences at two scales unless the initial digits tie. The comparison assumes the recurrences. The probabilistic hypotheses and the limiting proportion of sustainable trees are outside its scope.
+review:
+  status: agent-reviewed
+  notes: Codex compared the declarations with the paper and checked the proof modules. No claim of journal review or historical priority.
