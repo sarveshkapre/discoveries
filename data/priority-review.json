@@ -1,7 +1,7 @@
 {
   "asOf": "2026-12-27",
   "catalogRevision": "56cb002aa1524042dfd073cb30937e3ded5a7d60",
-  "scope": "This review covers the 48 results originally highlighted in Discoveries, grouped by problem. Each comparison covers the stated claim. Separate theorems in the same paper may have different histories.",
+  "scope": "The review starts with the 48 results originally highlighted in Discoveries and includes subsequent comparisons of submitted work. Each comparison covers the stated claim. Separate theorems in the same paper may have different histories.",
   "method": [
     "For each case, the search started from the original question, relevant names and statement, with separate Crossref and DataCite searches. Follow-up searches used arXiv, public proofs and repository histories, OEIS entries, preprints and citations where relevant.",
     "The comparison uses publicly dated arguments, including AI-assisted work and formal proofs. A statement alone does not establish a solution. A matching abstract without an accessible proof leaves priority unresolved. Catalog dates identify entries and may differ from the first public proof. Commit dates and preprint dates help establish chronology, but may not identify the first public disclosure. Dates without a year refer to 2026.",
@@ -2155,6 +2155,49 @@
       "search": {
         "crossref": "Rossman two-block riffle rank lower bounds identity matrix",
         "datacite": "\"riffle rank\""
+      }
+    },
+    {
+      "problem": "oeis-a246479",
+      "ids": [
+        "oeis-a246479"
+      ],
+      "title": "Complementary pairs in four-letter windows (A246479)",
+      "category": "answer",
+      "claim": "Both uniform column recurrences proposed by Israel for A246479 hold in every dimension of the stated parity, along with the shorter recurrences for k = 1, 2, 3 and 4.",
+      "comparison": "Hardin’s 2014 table and A246473–A246478 record empirical fixed-column formulas. Barker supplied several generating functions in 2018. Israel proposed the uniform coefficients on November 10, 2024. Searches by identifiers, the local pair rule and parity found no earlier proof of the two general laws. Independent review is pending.",
+      "work": "https://github.com/sarveshkapre/discoveries/pull/170",
+      "links": [
+        {
+          "label": "OEIS source snapshot",
+          "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A246/A246479.seq"
+        },
+        {
+          "label": "Ternary column",
+          "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A246/A246473.seq"
+        },
+        {
+          "label": "Short order-nine column",
+          "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A246/A246475.seq"
+        },
+        {
+          "label": "Hardin’s table",
+          "url": "https://oeis.org/A246479/b246479.txt"
+        }
+      ],
+      "catalogDate": "2026-12-27",
+      "outcomes": [
+        {
+          "id": "oeis-a246479",
+          "title": "Parity laws for complementary pairs",
+          "type": "proofs",
+          "description": "Both uniform column recurrences proposed by Israel for A246479 hold in every dimension of the stated parity, along with the shorter recurrences for k = 1, 2, 3 and 4.",
+          "source": "https://oeis.org/A246479"
+        }
+      ],
+      "search": {
+        "crossref": "Israel Hardin A246479 complementary pair forbidden sequences consecutive four recurrence alphabet k",
+        "datacite": "\"A246479\" OR \"A246475\" OR \"A246474\" OR \"A246476\" OR \"A246478\""
       }
     }
   ]
