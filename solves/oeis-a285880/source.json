@@ -1,0 +1,49 @@
+{
+  "slug": "oeis-a285880",
+  "title": "Dominating sets of triangular stacked prisms (A285880)",
+  "records": [
+    "oeis-a285880"
+  ],
+  "category": "Proof submission",
+  "source": "https://oeis.org/A285880",
+  "references": [
+    {
+      "label": "OEIS question",
+      "url": "https://oeis.org/A285880"
+    },
+    {
+      "label": "OEIS source snapshot",
+      "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A285/A285880.seq"
+    },
+    {
+      "label": "Mertens on domination polynomials",
+      "url": "https://cs.uwaterloo.ca/journals/JIS/VOL27/Mertens2/mertens12.pdf"
+    }
+  ],
+  "proposed_by": "Sunidhi Ashtekar",
+  "revision": "d5c16099df057807ff27f8eb3630bf29f7cdad1c",
+  "submission": "https://github.com/sarveshkapre/discoveries/pull/160",
+  "review": "Under review",
+  "site_pending": true,
+  "verification": "Lean kernel replay and axiom check. Independent review pending.",
+  "lean": "leanprover/lean4:v4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "targets": [
+    "TriangularPrism.initial",
+    "TriangularPrism.recurrence"
+  ],
+  "git_blobs": {
+    "A285880.lean": "a37e7359c2fcfae1021b2f128a5f64f5d76ef679",
+    "Check.lean": "473a70803862e633ca05340cd61f677b833eedd8"
+  },
+  "sha256": {
+    "A285880.lean": "ff7953b012699d82a744054f85d878829551605a4318b1c5f58b687444bfd17c",
+    "Check.lean": "91521ccab9d4d600745eacd678fd7063d657cd761be7bc06a9ae9f2aa33aec89",
+    "README.md": "217402366e5a1a99cb1b5af5c712b347a1366ad999d535cc22218154d9e752db",
+    "check_graph.py": "6196e809cf76fa2e1de16972860a888fd754de177a74afed9e8a5268b928c5af",
+    "lake-manifest.json": "fbc1a5b61ea0e1b8a1ff688367eef0bd760518771db87d19a2ebcad0dfa864ca",
+    "lakefile.toml": "754caed42b6d64e2cd22b27aafca30b798c771ad1b4279fd822573ef674a0d11",
+    "lean-toolchain": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71",
+    "reproduce.sh": "c51e6a74040d2c13ec61e8fcf0dac0cbcef459fc9cdafe4c8db22b8c6ab525b0"
+  }
+}
