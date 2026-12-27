@@ -1,0 +1,52 @@
+{
+  "slug": "oeis-a226912",
+  "title": "The sharp boundary in the square tiling triangle (A226912)",
+  "records": [
+    "oeis-a226912"
+  ],
+  "category": "Proof submission",
+  "source": "https://oeis.org/A226912",
+  "references": [
+    {
+      "label": "OEIS question",
+      "url": "https://oeis.org/A226912"
+    },
+    {
+      "label": "OEIS source snapshot",
+      "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A226/A226912.seq"
+    },
+    {
+      "label": "Size-list convention",
+      "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A034/A034295.seq"
+    }
+  ],
+  "proposed_by": "Sunidhi Ashtekar",
+  "revision": "f04c3e54913bcc1afd08247f552b23fb44b50b6f",
+  "submission": "https://github.com/sarveshkapre/discoveries/pull/167",
+  "review": "Under review",
+  "site_pending": true,
+  "verification": "Lean kernel replay and axiom check. Independent review pending.",
+  "lean": "leanprover/lean4:v4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "targets": [
+    "SquareLists.pack",
+    "SquareLists.same_lists",
+    "SquareLists.finite_lists",
+    "SquareLists.stable",
+    "SquareLists.sharp"
+  ],
+  "git_blobs": {
+    "A226912.lean": "6c15891d9c8427381844655fe8c8a0d5931c2cd8",
+    "Check.lean": "3d383ef80961b7f935cf374f440e5ee42bb0325f"
+  },
+  "sha256": {
+    "A226912.lean": "268ca180e8e42824526c2521d29bacbc960d7e3216db4074ab98fe07d279c1ee",
+    "Check.lean": "4c3fca5b2c0a044579378a83fe56bde5f402064d33c6f8e6979448bc2d899e46",
+    "README.md": "61b19c43d2611aec4c71e7c4e0e4669b15a2525a6749775899e4bca7ae4093a1",
+    "check_squares.py": "b8a9793524bd326bb387a6e41e5f72709827225190bba3e1f803e4e58169696f",
+    "lake-manifest.json": "be111e281d2050720931b8debbc4d2ed8a9c60edf6a0937214d5de67896b119a",
+    "lakefile.toml": "944f9b4093878802e3e486e2b29049d77bf0b8b573113fb3b478f95a900b4d75",
+    "lean-toolchain": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71",
+    "reproduce.sh": "8cb80061675023e9f87c3be050ee83797df5863aabe9e8eeec5ac740b1a59352"
+  }
+}
