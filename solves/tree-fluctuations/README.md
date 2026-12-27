@@ -2,7 +2,7 @@
 
 Sarvesh Kapre · Author preprint · 27 December 2026
 
-[Paper](paper.pdf) · [Source](paper.tex) · [Examples](example.py) · [Lean proof](Variation.lean) · [BibTeX](citation.bib)
+[Paper](paper.pdf) · [Source](paper.tex) · [Examples](example.py) · [Lean proof](Variation.lean) · [BibTeX](citation.bib) · [alphaXiv](https://www.alphaxiv.org/abs/2612.uniform-attachment-tree-fluctuations)
 
 Two trees grow independently. Each new vertex chooses its parent uniformly from the older vertices. How much of the two trees can we match? A matched edge must be an edge on both sides. We may forget the birth labels and reorder the branches.
 

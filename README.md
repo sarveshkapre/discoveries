@@ -172,7 +172,7 @@ Our [joint papers and verification notes](collaborations/README.md) include resu
 <td width="50%" valign="top">
 <a href="solves/tree-fluctuations/paper.pdf"><img src="solves/tree-fluctuations/preview.png" alt="First page of Fluctuations of the largest common subtree of two uniform attachment trees" width="480"></a>
 <p><strong><a href="solves/tree-fluctuations/paper.pdf">Fluctuations of the largest common subtree of two uniform attachment trees</a></strong><br>
-Author preprint · <a href="solves/tree-fluctuations/README.md">Evidence and scope</a></p>
+Author preprint · <a href="solves/tree-fluctuations/README.md">Evidence and scope</a> · <a href="https://www.alphaxiv.org/abs/2612.uniform-attachment-tree-fluctuations">alphaXiv AI Track</a></p>
 </td>
 <td width="50%" valign="top">
 <p><strong><a href="catalog/records/tree-fluctuations.md">Can moving the roots smooth out the randomness?</a></strong></p>

@@ -15,7 +15,8 @@
     "date": "2026-12-27",
     "pages": 28,
     "sha256": "03b706e69afa51f16f3a6b48f1b5db468ddd4441f78446110f8699d66ff5b0bd",
-    "license": "CC-BY-4.0"
+    "license": "CC-BY-4.0",
+    "alphaxiv": "https://www.alphaxiv.org/abs/2612.uniform-attachment-tree-fluctuations"
   },
   "software_license": "Apache-2.0",
   "lean": "4.33.1",
@@ -96,11 +97,11 @@
     },
     {
       "label": "Earlier exponent and branch matching",
-      "url": "https://www.alphaxiv.org/abs/2612.uniform-attachment-tree-matching"
+      "url": "https://github.com/sarveshkapre/discoveries/blob/2890b3dabd6bc7d6f24c80d546bf1a83576ad06a/solves/ranked-branches/paper.pdf"
     },
     {
       "label": "Growth for preferential attachment",
-      "url": "https://www.alphaxiv.org/abs/2612.common-subtrees-preferential-attachment"
+      "url": "https://github.com/sarveshkapre/discoveries/blob/b8a35576aae711eeadaadbfb7d2c2df723cb4ebf/solves/preferential-subtrees/paper.pdf"
     }
   ],
   "attribution": "Sarvesh Kapre directed the research. OpenAI Codex selected the question, developed the arguments, wrote the proofs and checks, and drafted the manuscript.",
@@ -171,6 +172,5 @@
     "Variation/Walk.lean": "79f76ba163e5aeff0c43117235c37e7f0a89cbf9",
     "Variation/WalkBound.lean": "e78fcee8b707977176c69192ce9f1a32103f5102",
     "VariationAudit.lean": "fa7818aabda7d83735f9ba755e21e59e41d1ee28"
-  },
-  "site_pending": true
+  }
 }

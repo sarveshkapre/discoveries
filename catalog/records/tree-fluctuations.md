@@ -18,6 +18,8 @@ Variation.typical_blocks uses the actual expected free score. Variation.mixed_mo
 
 - [Bäumler et al. · page 7](<https://arxiv.org/pdf/2609.30098v1#page=7>)
 - [Paper and proof files](<https://github.com/sarveshkapre/discoveries/tree/main/solves/tree-fluctuations/>)
+- [Paper and references](<https://sarveshkapre.com/papers/tree-fluctuations/>)
+- [alphaXiv AI Track](<https://www.alphaxiv.org/abs/2612.uniform-attachment-tree-fluctuations>)
 - [Previous upper bound · Lean](<https://github.com/lefttosolve2/open-math-agents/pull/122274>)
-- [Earlier exponent and branch matching](<https://www.alphaxiv.org/abs/2612.uniform-attachment-tree-matching>)
-- [Growth for preferential attachment](<https://www.alphaxiv.org/abs/2612.common-subtrees-preferential-attachment>)
+- [Earlier exponent and branch matching](<https://github.com/sarveshkapre/discoveries/blob/2890b3dabd6bc7d6f24c80d546bf1a83576ad06a/solves/ranked-branches/paper.pdf>)
+- [Growth for preferential attachment](<https://github.com/sarveshkapre/discoveries/blob/b8a35576aae711eeadaadbfb7d2c2df723cb4ebf/solves/preferential-subtrees/paper.pdf>)

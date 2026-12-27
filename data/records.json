@@ -20,20 +20,29 @@
         "url": "https://github.com/sarveshkapre/discoveries/tree/main/solves/tree-fluctuations/"
       },
       {
+        "label": "Paper and references",
+        "url": "https://sarveshkapre.com/papers/tree-fluctuations/"
+      },
+      {
+        "label": "alphaXiv AI Track",
+        "url": "https://www.alphaxiv.org/abs/2612.uniform-attachment-tree-fluctuations"
+      },
+      {
         "label": "Previous upper bound · Lean",
         "url": "https://github.com/lefttosolve2/open-math-agents/pull/122274"
       },
       {
         "label": "Earlier exponent and branch matching",
-        "url": "https://www.alphaxiv.org/abs/2612.uniform-attachment-tree-matching"
+        "url": "https://github.com/sarveshkapre/discoveries/blob/2890b3dabd6bc7d6f24c80d546bf1a83576ad06a/solves/ranked-branches/paper.pdf"
       },
       {
         "label": "Growth for preferential attachment",
-        "url": "https://www.alphaxiv.org/abs/2612.common-subtrees-preferential-attachment"
+        "url": "https://github.com/sarveshkapre/discoveries/blob/b8a35576aae711eeadaadbfb7d2c2df723cb4ebf/solves/preferential-subtrees/paper.pdf"
       }
     ],
     "prs": [],
-    "reviewNote": "Bäumler and coauthors ask about a constant or a nontrivial limiting law. Theorem 1 rules out a constant for each score. Theorem 3 gives the cost of simultaneous deviations of the two exponents along all sizes. Theorems 4 and 5 describe tails and exact ties on sets of sizes of lower logarithmic density arbitrarily close to one.\n\nVariation.typical_blocks uses the actual expected free score. Variation.mixed_moments includes negative powers. The two scores are measured on the same pair of trees. Convergence to a single limiting distribution remains open in this paper."
+    "reviewNote": "Bäumler and coauthors ask about a constant or a nontrivial limiting law. Theorem 1 rules out a constant for each score. Theorem 3 gives the cost of simultaneous deviations of the two exponents along all sizes. Theorems 4 and 5 describe tails and exact ties on sets of sizes of lower logarithmic density arbitrarily close to one.\n\nVariation.typical_blocks uses the actual expected free score. Variation.mixed_moments includes negative powers. The two scores are measured on the same pair of trees. Convergence to a single limiting distribution remains open in this paper.",
+    "paperSlug": "tree-fluctuations"
   },
   {
     "id": "ranked-branches",
