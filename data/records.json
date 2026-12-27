@@ -485,12 +485,12 @@
     "problem": "How many factors of two can divide a count of partitions into powers of two when each part comes in c colors?",
     "field": "Number theory",
     "domain": "Mathematics",
-    "result": "Exactly 137 colors give a maximum of five factors of two. The paper classifies avoidance of powers of two through 512.",
+    "result": "With 137 colors, the first count divisible by 32 occurs at index 274, and none is divisible by 64. Only 137 colors give this maximum of five factors of two.",
     "kind": "Preprint",
-    "status": "Author review and comparison with Żmija (2023) remain pending. No priority claim is made. Some finite Lean checks use native evaluation. The finite test does not give a closed classification for all powers.",
+    "status": "A full comparison with Żmija (2023) remains open. We make no priority claim. Full author review is pending. Some finite Lean checks use native evaluation. The explicit classifications stop at 512",
     "displayStatus": "Author review pending",
     "date": "2026-12-26",
-    "method": "Sarvesh Kapre directed the research. Codex developed the arguments, conducted the literature search, wrote the code and drafted the text.",
+    "method": "Sarvesh Kapre directed the research and approved release. OpenAI Codex searched the literature, developed the arguments, wrote and ran the code, and drafted the paper.",
     "links": [
       {
         "label": "Problem source",
@@ -499,6 +499,10 @@
       {
         "label": "Paper",
         "url": "https://sarveshkapre.com/papers/binary-partition-thresholds/"
+      },
+      {
+        "label": "alphaXiv AI Track",
+        "url": "https://www.alphaxiv.org/abs/2612.colored-binary-partitions-divisibility-thresholds"
       },
       {
         "label": "Lean sources",
@@ -511,6 +515,14 @@
       {
         "label": "Żmija (2023)",
         "url": "https://doi.org/10.1007/s10474-023-01382-y"
+      },
+      {
+        "label": "Verification package",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/main/solves/binary-partition-thresholds/verification.md"
+      },
+      {
+        "label": "First edition",
+        "url": "https://sarveshkapre.com/papers/binary-partition-thresholds/binary-partition-thresholds-v1.0.0.pdf"
       }
     ],
     "prs": [],

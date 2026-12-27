@@ -315,12 +315,12 @@ Author preprint · <a href="solves/online-path-cycle/README.md">Evidence and sco
 <td width="50%" valign="top">
 <a href="solves/binary-partition-thresholds/paper.pdf"><img src="solves/binary-partition-thresholds/preview.png" alt="First page of Divisibility thresholds for colored binary partitions" width="480"></a>
 <p><strong><a href="solves/binary-partition-thresholds/paper.pdf">Divisibility thresholds for colored binary partitions</a></strong><br>
-Preprint · Author review pending · <a href="solves/binary-partition-thresholds/README.md">Evidence and scope</a></p>
+Preprint · Author review pending · <a href="solves/binary-partition-thresholds/README.md">Evidence and scope</a> · <a href="https://www.alphaxiv.org/abs/2612.colored-binary-partitions-divisibility-thresholds">alphaXiv AI Track</a></p>
 </td>
 <td width="50%" valign="top">
 <p><strong><a href="catalog/records/binary-partition-thresholds.md">Why 137 colors stand out</a></strong></p>
 <p>How many factors of two can divide a count of partitions into powers of two when each part comes in c colors?</p>
-<p>Exactly 137 colors give a maximum of five factors of two. The paper classifies avoidance of powers of two through 512. Author review and comparison with Żmija (2023) remain pending. No priority claim is made. Some finite Lean checks use native evaluation. The finite test does not give a closed classification for all powers.</p>
+<p>With 137 colors, the first count divisible by 32 occurs at index 274, and none is divisible by 64. Only 137 colors give this maximum of five factors of two. A full comparison with Żmija (2023) remains open. We make no priority claim. Full author review is pending. Some finite Lean checks use native evaluation. The explicit classifications stop at 512.</p>
 </td>
 </tr>
 <tr>

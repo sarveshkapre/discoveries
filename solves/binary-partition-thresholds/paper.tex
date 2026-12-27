@@ -4,11 +4,14 @@
 \definecolor{pine}{RGB}{0,91,92}
 \definecolor{ink}{RGB}{24,37,49}
 \definecolor{ash}{RGB}{64,85,95}
-\hypersetup{colorlinks=true,urlcolor=pine,linkcolor=pine,pdftitle={Divisibility thresholds for colored binary partitions}}
+\hypersetup{pdfauthor={Sarvesh Kapre},pdfsubject={Colored partitions, 2-adic valuations and finite automata},bookmarksopen=true,colorlinks=true,urlcolor=pine,linkcolor=pine,pdftitle={Divisibility thresholds for colored binary partitions}}
 \pagestyle{fancy}\fancyhf{}
 \fancyhead[L]{\small\itshape\color{ash}Colored binary partitions}
-\fancyhead[R]{\small\color{ash}Preprint\quad 25 December 2026}
-\fancyfoot[C]{\small\thepage}
+\fancyhead[R]{\small\color{ash}Preprint\quad 27 December 2026}
+\fancyfoot[L]{\small\color{ash}Sarvesh Kapre}
+\fancyfoot[R]{\small\color{ash}\thepage}
+\newcommand{\jump}[2]{\hyperlink{sec#1.1}{#2}}
+\newcommand{\proofref}[2]{\href{https://github.com/sarveshkapre/discoveries/tree/4cf1b171c8181ebd78e8d69532d97677cd971c7c/solves/binary-partition-thresholds/#1}{#2}}
 \renewcommand{\headrulewidth}{.3pt}
 \setlength{\parindent}{0pt}
 \setlength{\parskip}{5pt plus 1pt}
@@ -29,31 +32,38 @@
 \setlength{\abovedisplayshortskip}{4pt}
 \setlength{\belowdisplayshortskip}{4pt}
 \pdfbookmark[1]{Divisibility thresholds for colored binary partitions}{sec1}
-\titleline{Divisibility thresholds for colored\\[4pt]binary partitions}
+\titleline{Divisibility thresholds for\\[3pt]colored binary partitions}
 {\large Sarvesh Kapre}\par
 \medskip
-\textbf{Abstract.} Let $b_c(n)$ count partitions of $n$ into powers of two, with $c$ colors for each part size. We prove that
+\textbf{Abstract.} Let $b_c(n)$ count partitions of $n$ into powers of two, with the same $c$ colors available for each part size. For infinitely many $c\ge1$, some count is divisible by 16 and none by 32. Moving both thresholds up one power of two leaves a single color count.
 \[
-  \max_{n\ge0}\nu_2(b_c(n))=5\quad\Longleftrightarrow\quad c=137.
+ \bigl(\exists n\ge0:\ 32\mid b_c(n)\bigr)
+ \quad\text{and}\quad
+ \bigl(\forall n\ge0:\ 64\nmid b_c(n)\bigr)
+ \quad\Longleftrightarrow\quad \textcolor{pine}{c=137}.
 \]
-Here the left side means the value five occurs and no larger value occurs. Infinitely many color counts have maximum four, including eleven, contrary to a conjectured unboundedness criterion. For any fixed power of two we construct a finite test, in the binary digits of $c$, for the occurrence of any prescribed residue. The first such index, when it exists, is $O(c)$ for fixed modulus. We classify avoidance through 512 and show when doubling $c+1$ repeats every divisibility answer.
+For every fixed power of two, a finite automaton reads the digits of $c$ and decides whether any prescribed residue occurs. If it occurs, its first index is $O(c)$ for that modulus. We give explicit classifications through 512 and a rule for how the divisibility pattern changes when $c+1$ doubles.
 
-\head{1 \quad How many factors of two?}
-There are two ways to partition 2 into powers of two. We can take a single 2 or two 1s. With eleven colors the first option gives 11 choices. The second gives 11 pairs of the same color and 55 pairs of different colors. Thus $b_{11}(2)=77$. Already at $n=12$ the count is $11\,599\,632=16\cdot724\,977$. How long must we wait for a multiple of 32?
+\head{1 \quad Can eleven colors ever give a multiple of 32?}
+To partition 2, choose a single 2 in one of eleven colors, or choose two 1s. The pair can have the same color in 11 ways or different colors in $\binom{11}{2}$ ways. Thus $b_{11}(2)=77$. At $n=12$ we find
+\[
+ b_{11}(12)=11\,599\,632=16\cdot724\,977.
+\]
+No count with eleven colors is divisible by 32. In fact, \jump{2}{the calculation on the next page} gives the exact number of factors for every $n$.
 
-\textbf{It never comes.} This matters because Gawron, Miska and Ulas [1, Theorem 4.6] proved boundedness for $c=2^a-1$ and conjectured unboundedness for every other $c\ge2$ [1, Conjecture 5.3]. Eleven lies outside their family. The same example contradicts the binary case of Ulas and \.Zmija [2, Conjecture 2].
+Gawron, Miska and Ulas [1, Theorem 4.6] proved that these valuations are bounded for $c=2^a-1$. They conjectured unboundedness for every other $c\ge2$ [1, Conjecture 5.3]. Eleven colors contradict this prediction because $11+1$ is not a power of two. They also disprove the binary case of Ulas and \.Zmija [2, Conjecture 2].
 
 \head{Theorem 1 \quad Three adjacent thresholds}
-Say that $c$ \emph{avoids} $q$ if no $b_c(n)$ is divisible by $q$. For $c\ge1$, read $c+1$ in binary.
+Say that $c$ \emph{avoids} $q$ if $q$ divides none of the counts $b_c(n)$, $n\ge0$. For $c\ge1$ the binary expansion of $c+1$ gives the following test.
 \begin{itemize}
-\setlength{\itemsep}{2pt}
+\setlength{\itemsep}{1pt}
 \item $c$ avoids \textbf{16} exactly when $c+1$ has a single set bit.
-\item $c$ avoids \textbf{32} exactly in the preceding case, at $c=11$, or when $c+1=2^s+2^{s+d}$ with $d>0$ even and either $s\ge3$ or both $s=1$ and $d\ge4$.
+\item $c$ avoids \textbf{32} exactly when it avoids 16, when $c=11$, or when $c+1=2^s+2^{s+d}$ with $d>0$ even and either $s\ge3$ or both $s=1$ and $d\ge4$.
 \item $c$ avoids \textbf{64} exactly when it avoids 32 or $c=137$.
 \end{itemize}
-Thus the proposed boundary is exact at 16. At 32 it acquires whole families, for instance $c=5\cdot 2^s-1$ for $s\ge3$. At 64 it acquires just one more integer. Pages 8--13 continue the classification and explain the effect of doubling.
+Compare $39+1=2^3+2^5$ with $71+1=2^3+2^6$. Moving the higher bit one place changes an even gap to an odd one. With 39 colors no multiple of 32 occurs. With 71 colors the first occurs at $n=16$.
 
-Compare $39+1=2^3+2^5$ with $71+1=2^3+2^6$. Moving just the higher bit changes the gap from two to three. The first color count avoids 32 forever. The second reaches it at $n=16$.
+\textbf{The idea of the proof.} We encode $c$ as a short remainder and a binary word. At each step we keep both choices for the next bit of $n$. Separating even and odd powers at each step keeps the polynomial degree bounded independently of $c$. This is how we can \jump{4}{stop the search} even when no index works. For 137 colors the first multiple of 32 occurs at \jump{7}{$n=274$}.
 
 \newpage
 \pdfbookmark[1]{2 Eleven colors by hand}{sec2}
@@ -76,7 +86,7 @@ Put $T(x)=\prod_{i\ge0}(1-x^{2^i})$ and $F=1/T$. Choosing multiplicities indepen
 \]
 Here $T=(1-x)T(x^2)$ supplies the four factors of $P$ by iteration. Let $P_d$ collect the coefficients of $P$ at $16i+d$, placed at degree $i$. Then $b_{11}(16q+d)\equiv[x^q]P_d T^5$. Put
 $A=(1-x)(1+2x^2-3x^4)$ and $B=(1+x)(1+2x^2-3x^4)$.
-Read each row in order.
+Read the multipliers in order of increasing $d$.
 \[
 \begin{array}{clc}
 d & P_d &\text{modulus}\\\hline
@@ -97,10 +107,10 @@ A&B&2(1-x)^4\\
 B&A&4(1+x^4)
 \end{array}
 \]
-The remaining factor is $T^5$ again. Divide either odd-column entry by its displayed scalar. Modulo 2 its product with $T^5$ is $(1-x)^4T^5\equiv 1/(1-x)$. Every zero bit swaps $A,B$, and the first 1 gives valuation 1 or 2. For $q=0$ both constant terms are 1. 
+The remaining factor is $T^5$ again. Divide either odd-column entry by its displayed scalar. Modulo 2 its product with $T^5$ is $(1-x)^4T^5\equiv 1/(1-x)$. Read $q$ from the low end. Each zero swaps $A$ and $B$. The first 1 gives valuation 1 from $A$ and 2 from $B$. For $q=0$ both constant terms are 1.
 Thus $[x^q]AT^5$ has valuation $w(q)\le2$. An odd multiplier leaves it unchanged, so precision 8 suffices in rows one and three. Row two adds two factors of two. Row four gives valuation 4 by the same parity calculation.
 
-\head{How often does 16 occur?}
+\head{How often is the count divisible by 16?}
 The last four residue classes always give valuation 4. Four more do so for $q>0$ with $\ord(q)$ odd. Those positive $q$ have density
 $1/4+1/16+\cdots=1/3$, since $\ord(q)=j$ specifies one class modulo $2^{j+1}$ and the remaining tail is contained in the multiples of $2^{j+1}$. The required density is therefore $1/4+(1/4)(1/3)=1/3$.
 
@@ -111,7 +121,7 @@ $1/4+1/16+\cdots=1/3$, since $\ord(q)=j$ specifies one class modulo $2^{j+1}$ an
 \titleline{3 \quad A test for every power of two}
 A search through the first thousand indices can miss the distinction between a late hit and no hit. For example, with 1,035 colors the first multiple of 32 occurs at index 1,036 and the first multiple of 64 at 2,060. With 137 colors a multiple of 32 occurs at 274 and there is no multiple of 64. What lets a finite calculation tell the difference?
 
-Sobolewski and Ulas [3, Proposition 7.3] proved that for each fixed $c$ and $e$, the residues of $b_c(n)$ modulo $2^e$ are 2-automatic. We let the color count vary as well. The main point is to keep the degree of every polynomial in the test independent of $c$.
+Sobolewski and Ulas [3, Proposition 7.3] proved that for each fixed $c$ and $e$, the residues of $b_c(n)$ modulo $2^e$ are 2-automatic. Here $c$ itself is an input, and we ask whether \emph{any} index has the desired residue. We need a bound on memory that depends only on $e$.
 
 \head{Theorem 2 \quad A uniform residue test}
 Fix $e\ge1$, $N=2^e$, $m=N/2$ and $0\le r<N$. Put $K=1+N+\cdots+N^{N+1}$. For $c\ge1$ write
@@ -125,7 +135,7 @@ For each $h$ a finite automaton on the binary digits of $u$ decides whether some
 The bound shows linear dependence on $c$ for each fixed modulus. It is far too large for computation. We will use only reachable states in the examples.
 
 \head{Proof \quad Put the large exponent on a polynomial}
-As on page 2, $F\equiv1-x\pmod2$. Squaring $e-1$ times gives $F^m\equiv(1-x)^m\pmod N$. Since $FT=1$, we have
+Choose $mu$ as the first multiple of $m$ strictly above $c$. This leaves a gap $h$ of at most $m$, even when $c$ is large. As on page 2, $F\equiv1-x\pmod2$. Squaring $e-1$ times gives $F^m\equiv(1-x)^m\pmod N$. Since $FT=1$, we have
 \[
                   F^c\equiv T^h(1-x)^{mu}\pmod N.
 \]
@@ -146,7 +156,7 @@ To see the update directly, write $U(x)=\sum_j a_j x^j$ and $V(x)=\sum_j v_jx^j$
 If $\deg R\le h+m$, the next degree is at most $\lfloor(h+m+h+mb)/2\rfloor\le h+m$. With coefficients reduced modulo $N$ there are at most $N^{h+m+1}$ polynomials, including zero. Allowing trailing zeros, lists of at most $h+m+1\le N+1$ coefficients give at most $K$ states.
 
 \head{One color digit, two possible index digits}
-For $c=137$ and $N=64$ we get $u=5$, $h=23$. The low bit of $u$ is 1, so the first polynomial before sectioning is $(1-x)^{55}$. We may choose either parity for the index.
+For $c=137$ and $N=64$ we have $137=32\cdot5-23$, so $u=5$ and $h=23$. The low bit of $u$ is 1, so the first polynomial before sectioning is $(1-x)^{55}$. We may choose either parity for the index.
 \[
 \begin{array}{rcll}
  &\overset{d=0}{\nearrow}&1+\binom{55}{2}x+\cdots& b_{137}(0)\equiv1\\[-2pt]
@@ -161,22 +171,22 @@ For example, to count partitions of 2, follow the upper branch and then take the
 \]
 A direct count gives $137+\binom{138}{2}=9590$, also 54 modulo 64.
 
-The two constant terms in the diagram already give the answers at indices 0 and 1. Higher digits of $u$ cannot change them because all the unused factors have constant term 1. Keeping both branches at each step covers every index.
+After $k$ steps, each branch fixes the low $k$ bits of $n$. Its constant term gives the answer when all remaining index bits are zero, since both unused factors have constant term 1. Keeping both branches at every step covers all indices below $2^k$.
 
 \head{A finite stopping rule}
-Read the $\ell$ digits of $u$ from low to high. Thereafter every color digit is zero. In the directed graph with arrows $R\to C_{0,0}(R),C_{0,1}(R)$, mark every state with constant term $r$. At each round also mark every predecessor of a marked state. Each new mark witnesses a finite choice of index bits ending at $r$. Conversely every path to $r$ is marked by induction on its length.
+Read the $\ell$ digits of $u$ from low to high. Thereafter every color digit is zero. In the directed graph with arrows $R\to C_{0,0}(R),C_{0,1}(R)$, mark every state with constant term $r$. Then mark every predecessor of a marked state, repeating until nothing changes. Each new mark witnesses a finite choice of index bits ending at $r$. Conversely every path to $r$ is marked by induction on its length.
 
 The process stabilizes in at most $K$ rounds. Equivalently, any shortest path to a target visits no state twice. Thus a hit needs at most $\ell+K$ index bits. As $2^\ell\le2u$, this proves the bound. Repeated states can be discarded only when the unread color digits agree.
 
 \head{Turning the proof into a classification}
-Start with the final marked set. For each digit $b$ of $u$, now read from \emph{high to low}, replace the set by all $R$ with at least one $C_{b,d}(R)$ in it. This undoes one forward step. After the last digit, membership of $R=1$ is the answer. Finitely many subsets suffice, proving Theorem~2. \hfill$\square$
+Start with the final marked set. For each digit $b$ of $u$, now read from \emph{high to low}, replace the set by all $R$ with at least one $C_{b,d}(R)$ in it. This undoes one forward step. After the last digit, the residue occurs exactly when the set contains the initial polynomial $R=1$. Finitely many subsets suffice, proving Theorem~2. \hfill$\square$
 
 To read $c$ directly, the low $e-1$ bits determine $h$ and the remaining quotient needs an increment. Both operations use finite memory reading low bits first. The subset test can equivalently run forward from $\{1\}$ and end by testing intersection with the marked set.
 
 \newpage
 \pdfbookmark[1]{5 The two binary rules}{sec5}
 \titleline{5 \quad The two binary rules}
-We now prove the first two parts of Theorem 1. For these computations we read $u$ low bit first and track the set $\seq$ of possible polynomials. We write $M$ for $m$ in the code. If a polynomial becomes zero, we have a permanent witness and use the empty set as a failure symbol.
+We now prove the first two parts of Theorem 1. For these computations we read $u$ low bit first and track the set $\seq$ of possible polynomials. In \jump{14}{Appendix A}, the variable $M$ stands for $m$. If a polynomial becomes zero, we have a permanent witness and use the empty set as a failure symbol.
 \head{When can we stop?}
 After $\ell$ steps the branches represent every choice of the low $\ell$ bits of $n$. When $u$ has ended, their constant terms give all counts for $0\le n<2^\ell$, reduced modulo $2M$. A zero constant term supplies a witness. Even if some digits of $u$ are unread, choosing zero for each remaining index bit preserves the constant term. The program waits until the word ends to test these terms.
 
@@ -224,14 +234,14 @@ h&\text{possible positive }u&c+1=16u-h+1\\ \hline
 15&1\text{ or }1+2^{2j-1}&2\text{ or }2(1+4^{j+1})
 \end{array}
 \]
-Here $a\ge0$ and $j\ge1$. This gives exactly the bit rule on page 1. In every extra case the maximum valuation is four, since the test for 16 fails while the test for 32 succeeds.
+Here $a\ge0$ and $j\ge1$. This gives exactly the bit rule on page 1. Each additional case has maximum valuation four. For example, setting $j=1$ with $h=1$ or 9 gives the infinite family $c=5\cdot2^s-1$ for $s\ge3$.
 
-\head{The last possible first hit}
+\head{If a multiple of 32 occurs, it occurs by $7c$}
 For modulus 32 the verifier in Appendix A also checks that a failed word needs at most five additional zero bits to expose a witness. If $u$ has $\ell$ bits then the first hit satisfies
 \[
  n<2^{\ell+5}\le64u=4(c+h)\le4(c+16).
 \]
-For $c\ge22$ this implies $n\le7c$. For smaller $c$, the first hits are below. A dash indicates avoidance as proved above. To reproduce the numbers, start at $a_0=1$ with all other entries zero. For each additional color and each power $k$ of two up to 40, add $a_{i-k}$ to $a_i$ in increasing order $i=k,\ldots,40$. This multiplies by the geometric series for part $k$.
+Since $4(c+16)\le7c$ for $c\ge22$, a hit then occurs by $7c$. For smaller $c$, the first hits are below. A dash indicates avoidance as proved above. To reproduce the numbers, start at $a_0=1$ with all other entries zero. For each additional color and each power $k$ of two up to 40, add $a_{i-k}$ to $a_i$ in increasing order $i=k,\ldots,40$. This multiplies by the geometric series for part $k$.
 \[
 \begin{array}{r|rrrrrrrrrrr}
 c&1&2&3&4&5&6&7&8&9&10&11\\
@@ -240,13 +250,13 @@ c&12&13&14&15&16&17&18&19&20&21\\
 n&13&10&15&-&17&4&19&40&21&38
 \end{array}
 \]
-In particular $b_2(14)=576$ and no earlier count for two colors is divisible by 32. This proves sharpness.
+In particular $b_2(14)=576$ and no earlier count for two colors is divisible by 32. The bound $7c$ is therefore best possible.
 
 
 \head{What carries over to other powers of two?}
-The update of $R$ and the termination proof work for every $e$. The small prediction table and the five extra bits are specific to these computations. At the next precision, we can dispense with guessing a new table. Instead ask what it would take for a color count to change sides.
+The update of $R$ and the termination proof work for every $e$. The small prediction table and the five extra bits are specific to these computations. At the next precision we need only identify the colors that avoid 64 but reach 32.
 
-Suppose a multiple of 32 occurs but no multiple of 64 does. At some finite depth a polynomial must have constant term 32 modulo 64. Starting there, we are free to append zero color bits. If even one continuation gives a zero constant term, that color count is ruled out. This makes the transition from 32 to 64 a search for a very particular kind of state.
+Suppose a multiple of 32 occurs but no multiple of 64 does. Read enough digits to finish both the color word and a witnessing index. One branch now has constant term 32 modulo 64. Further zero color bits leave $c$ fixed, while new index bits can move the search arbitrarily far out. A single zero constant term anywhere in this continuation rules the color out.
 
 We can see why the color digits matter by comparing two counts. Both $c=137$ and $c=2185$ give $h=23$ at modulus 64. Their quotients $u=5$ and $u=69$ start with the same six low bits. The second then supplies a 1 where the first supplies a 0. Both have a multiple of 32 at index 274. Only the second has a multiple of 64, for example at 2322.
 
@@ -271,7 +281,13 @@ The exhaustive check visits \textbf{3,882 pairs} $(\seq,t)$ across all $h$. When
 To see why this suffices, suppose $c\ne137$ reaches 32 at $n$ but avoids 64. Pad the binary words for $u$ and $n$ with leading zeros to equal length. No prefix could have been discarded. At the end $t\ne0$, and the branch for $n$ has constant term 32. Six further steps therefore give a multiple of 64 for the \emph{same} color count, a contradiction.
 
 \head{Certify the exception}
-For $h=23$, feed $1,0,1$ and then zeros. The sets repeat with no zero constant term. Here is the branch for $274=256+16+2$. Read the columns from left to right. Each constant term counts partitions at the index built so far, modulo 64.
+For $h=23$, feed $1,0,1$ and then zeros. Write $\seq_k$ for the set after $k$ digits, keeping trailing zero coefficients as in \jump{15}{Appendix B}. The final three sizes are
+\[
+ |\seq_{13}|=101,\qquad |\seq_{14}|=123,\qquad |\seq_{15}|=101.
+\]
+Crucially, the check compares the sets themselves. It finds $\seq_{15}=\seq_{13}$, and no zero constant term up to this point. The next input bit is always zero, so these two states alternate forever. Every finite index is covered.
+
+The first multiple of 32 is at $274=256+16+2$. To check minimality, run the recurrence on page 6 through index 274 with 137 colors, reducing modulo 32. Here is the branch for 274 itself, with constant terms modulo 64.
 \[
 \begin{array}{r|rrrrrrrrr}
 \text{color digit}&1&0&1&0&0&0&0&0&0\\
@@ -285,7 +301,7 @@ Thus $\nu_2(b_{137}(274))=5$ and no valuation exceeds five. This finishes Theore
 \newpage
 \pdfbookmark[1]{8 When doubling repeats the answer}{sec8}
 \titleline{8 \quad When doubling repeats the answer}
-Write $x=c+1$. From now on we use $z$ for the series variable. Fix $c$ and look along the row $b_c(0),b_c(1),\ldots$ for a multiple of 128. Here are three answers.
+Write $x=c+1$. From now on we use $z$ for the series variable. Fix $c$ and look along the row $b_c(0),b_c(1),\ldots$ for a multiple of 128. The three rows below suggest a rule and show where it can fail.
 \[
 \begin{array}{r@{\qquad}r@{\qquad}rrr}
 \toprule
@@ -307,22 +323,31 @@ Write $x=c+1$ for $c\ge1$. Fix $e\ge3$. If $2^{e-2}$ divides $x$, then for every
      \quad\Longleftrightarrow\quad
      2^e\mid b_{x-1}\bigl(\lfloor n/2^j\rfloor\bigr).\quad}
 \]
-Record a 1 for a multiple and a 0 otherwise. Each digit of the original row becomes a block of $2^j$ identical digits. The counts themselves can be very different.
+Record 1 for a multiple and 0 otherwise. Replacing $x$ by $2^jx$ repeats each digit $2^j$ times. For example, at modulus 128 the three digits at indices 103 through 105 for $c=95$ become six digits for $c=191$.
 \[
-\begin{array}{r|ccccccc}
-c=95,\ n &103&&104&&105\\
-128\mid b_{95}(n)&0&&\textcolor{pine}{1}&&\textcolor{pine}{1}\\[2pt]\hline
-128\mid b_{191}(n)&0\ \ 0&&\textcolor{pine}{1\ \ 1}&&\textcolor{pine}{1\ \ 1}\\
-c=191,\ n&206\ \ 207&&208\ \ 209&&210\ \ 211
+\renewcommand{\arraystretch}{1.18}
+\begin{array}{@{}r@{\qquad}cc@{\qquad}cc@{\qquad}cc@{}}
+\toprule
+ n & \multicolumn{2}{c}{103}&\multicolumn{2}{c}{104}&\multicolumn{2}{c}{105}\\
+ c=95 &\multicolumn{2}{c}{0}&\multicolumn{2}{c}{\textcolor{pine}{1}}&\multicolumn{2}{c}{\textcolor{pine}{1}}\\[-1pt]
+ &\swarrow&\searrow&\swarrow&\searrow&\swarrow&\searrow\\[-1pt]
+ c=191 &0&0&\textcolor{pine}{1}&\textcolor{pine}{1}&\textcolor{pine}{1}&\textcolor{pine}{1}\\
+ n&206&207&208&209&210&211\\
+\bottomrule
 \end{array}
 \]
-For 128 we need $32\mid x$. Since $32\nmid48$, the first change in the table is possible. But $32\mid96$, so the hit at 104 forces hits at \textbf{both 208 and 209} with no earlier hit. For 256 we need $64\mid x$. That condition fails at 96. The two changes show why we cannot simply drop one required zero bit in general.
+\head{Where the first multiple goes}
+If the first 1 occurs at $N$, then the first $N$ zeros become $2^j N$ zeros. The first 1 in the longer row therefore occurs at $2^j N$. If the shorter row has no 1, neither does the longer row.
 
-Page 9 gives the complete lists for 128, 256 and 512. Page 10 proves the block law by hand. Pages 11 and 12 explain how a finite calculation certifies the lists for all colors.
+At modulus 128 the hypothesis is $32\mid x$. It holds at $x=96$, so the hit at 104 forces hits at \textbf{both 208 and 209}, with no earlier hit.
+
+What if we asked for one fewer trailing zero in $x$? At $x=48$, a multiple of 16, the row for $c=47$ avoids 128 but the doubled row for $c=95$ reaches it. At modulus 256 the same failure occurs at $x=96$. Thus one cannot weaken the hypothesis by one bit in general.
+
+The \jump{9}{exact lists} follow on page 9. The \jump{10}{proof of the block law} on page 10 needs no computation. Pages \jump{11}{11} and \jump{12}{12} show how a finite calculation certifies the lists for all colors.
 
 \newpage
-\pdfbookmark[1]{9 The exact lists}{sec9}
-\titleline{9 \quad The exact lists}
+\pdfbookmark[1]{9 The exact lists through 512}{sec9}
+\titleline{9 \quad The exact lists through 512}
 For $c\ge1$ let $M(c)$ be the supremum of the number of factors of two in $b_c(n)$ over all $n\ge0$. It may be infinite. To say $M(c)=6$ is to say that some count is divisible by 64 and none is divisible by 128. All the formulas below use \key{$x=c+1$}. The parameters $a,j$ range independently over nonnegative integers.
 
 \head{Theorem 4 \quad Three successive layers}
@@ -345,7 +370,7 @@ For completeness, $M(c)\le5$ holds exactly for
  x=2^{a+1},\quad 12,\quad 2+32\cdot4^j,\quad
   8\cdot2^a(1+4^{j+1}),\quad 138 .
 \]
-Only 138 gives maximum five, by Theorem 1. The calculation here checks the combined list through five afresh.
+Only $x=138$, or $c=137$, gives maximum five. This computation checks the combined list through five independently of the proof on page 7.
 
 \head{How to use the lists}
 To avoid 128, take the combined list and the row for six. To avoid 256, include seven as well. To avoid 512, include all three rows. Outside this union, a multiple of 512 exists. Its existence alone says nothing about unboundedness.
@@ -357,7 +382,7 @@ In the row for seven, the infinite family has
 \]
 Read the 1s from right to left. The first lies at position five or higher, counting from zero. The next gap is even and at least six. The last gap is exactly two. The smallest case gives $x=10\,272$, hence $c=10\,271$. Its first multiple of 128 occurs at index 4,112.
 
-At the very next threshold even three 1s no longer suffice. Take $x=8\,738=2^1+2^5+2^9+2^{13}$. The count for 8,737 colors reaches 256 at index 17,476 and never reaches 512. More generally $2+8736\cdot4^j$ moves the upper three bits together.
+The row for eight includes shifted counts with four 1s. Take $x=8\,738=2^1+2^5+2^9+2^{13}$. The count for 8,737 colors reaches 256 at index 17,476 and never reaches 512. More generally $2+8736\cdot4^j$ moves the upper three bits together.
 
 \newpage
 \pdfbookmark[1]{10 Why the blocks repeat}{sec10}
@@ -370,10 +395,18 @@ Then $F^c$ generates the counts and $D F(z)=F(z^2)$. For $m\mid x$ we will prove
 \[
  F(z)^{2x-1}\equiv \bigl(1+(a-1)z\bigr) F(z^2)^{x-1},\qquad a=2x\bmod 4m. \tag{1}
 \]
-Since $m\mid x$, the value of $a$ is either 0 or $2m$. The multiplier has just two terms. Even indices copy the smaller row. Odd indices multiply it by an odd unit. This proves Theorem 3 for one doubling. Iteration gives the stated blocks because every doubled $x$ remains a multiple of $m$.
+Since $m\mid x$, the value of $a$ is either 0 or $2m$. The multiplier has just two terms. Extracting the coefficients at $2n$ and $2n+1$ gives
+\[
+ \begin{aligned}
+ b_{2x-1}(2n)&\equiv b_{x-1}(n),\\
+ b_{2x-1}(2n+1)&\equiv(a-1)b_{x-1}(n)
+ \end{aligned}
+ \qquad(\bmod\,4m).
+\]
+Since $a-1$ is odd, each count on the left is divisible by $4m$ exactly when $b_{x-1}(n)$ is. This proves Theorem 3 for one doubling. Iteration gives the stated blocks because every doubled $x$ remains a multiple of $m$.
 
-\head{Keep the first correction to a square}
-For every power of two $m\ge2$,
+\head{Why the odd terms get a different multiplier}
+Modulo $2m$ the two powers $D^{2m}$ and $E^m$ agree. The next bit of precision introduces a correction supported on odd powers. For every power of two $m\ge2$,
 \[
  D^{2m}\equiv E^m+2mzE^{m-1}\pmod{4m}. \tag{2}
 \]
@@ -396,7 +429,7 @@ This equation determines every positive-index coefficient from earlier ones, bec
 \newpage
 \pdfbookmark[1]{11 One short polynomial per branch}{sec11}
 \titleline{11 \quad One short polynomial per branch}
-Theorem 3 explains the effect of adding trailing zeros to a binary word. To handle all the other digits, we need to read both $x=c+1$ and the index $n$. We now work modulo $N=2^e$ with $e\ge2$, and put $d=e-1$ and $B=2^d$.
+Theorem 3 explains the effect of adding trailing zeros to a binary word. To handle all the other digits, we need to read both $x=c+1$ and the index $n$. The degree bound on page 4 can grow like the modulus $2^e$. We now reduce it to $e$. Write $N=2^e$ with $e\ge2$, $d=e-1$ and $B=2^d$. As on page 10, $D=1-z$.
 
 \head{Move most of the exponent out of the calculation}
 Let $H=F/D$. The functional equation gives
@@ -429,7 +462,7 @@ For a concrete step, take $e=3$, $c=3$ and $v=4$. Then $w=2$, $b=0$, $t=1$ and $
 \newpage
 \pdfbookmark[1]{12 How a finite check covers every color}{sec12}
 \titleline{12 \quad How a finite check covers every color}
-A calculation ending at any fixed index could miss a later multiple. Instead we keep a set of polynomials, one for every possible prefix of the index. The initial set is $\{D^{d-1}\}$. At each step keep both index parities for every polynomial. Rescaling by an odd unit preserves divisibility, and equal polynomials need only be stored once.
+To count a color as avoiding $2^e$, we have to exclude every index. We keep a set of polynomials representing all possible prefixes of the index. The initial set is $\{D^{d-1}\}$. At each step keep both index parities for every polynomial. Multiplication by an odd unit commutes with each update and preserves divisibility. We may therefore merge polynomials that differ by such a factor.
 
 \head{What information determines the next step?}
 Keep $r=c\bmod B$ fixed throughout one run. The low $d$ bits of the remaining color word $v$ form a window $p=v\bmod B$, initially $(r+1)\bmod B$. If the next bit beyond the window is $a$, the next window is
@@ -438,16 +471,26 @@ Keep $r=c\bmod B$ fixed throughout one run. The low $d$ bits of the remaining co
 \]
 Hence $b=p\bmod 2$ and $t=(r+B-p')\bmod B$ determine the update on page 11. Both $a=0$ and $a=1$ must be checked.
 
+For example, at modulus 128 we have $B=64$. The rows for $c=31$ and $c=95$ start with the same $r=31$ and $p=32$. The next bit separates them.
+\[
+\begin{array}{c|c|ccc|l}
+ c&v=c+1&a&p'&t&\text{eventual outcome}\\\hline
+ 31&32&0&16&15&\text{avoids 128 by Theorem 1}\\
+ 95&96&1&48&47&\text{first hit at 104}
+\end{array}
+\]
+Treating the starting window as the whole word would lose the second case.
+
 We simultaneously read the proposed lists on page 9. Removing a low bit $b$ from a set $L$ replaces it by $\{w:2w+b\in L\}$. For instance the term $336\cdot 2^a$ permits four initial zero bits, any number of further zeros and then the bits of 21. A factor $4^j$ permits extra zeros in pairs. The accompanying Lean proof verifies these reductions for every word length.
 
-\head{Two checks at the end of a word}
-Every remaining series $S_v$ has constant term 1. A zero constant term in any branch polynomial therefore gives a witness for every continuation, by choosing all further index bits zero. The code records such a witness by replacing the set with an absorbing empty set. At a zero window the color word can end by taking all further bits zero.
+\head{Why a zero window matters}
+Every remaining series $S_v$ has constant term 1. A zero constant term in any branch polynomial therefore gives a witness for every continuation, by choosing all further index bits zero. The code records such a witness by replacing the set with an absorbing empty set. A zero window allows the word to end. The same state must still handle words that continue with a 1 later on.
 
 \textbf{If the list predicts avoidance,} require a nonempty set with no zero constant. Further zero color bits preserve the prediction. Every finite index is covered after enough such steps, proving avoidance.
 
 \textbf{If it predicts a hit,} require the empty set within eleven zero steps. Eleven is a verified allowance for these four moduli. No claim of optimality is needed.
 
-The checker verifies the root, both successors of every stored state and both end conditions wherever applicable. Closure gives coverage by induction, even if the enumerator was given a fixed search budget. Against each cumulative list we check all $B$ choices of $r$. Separate checks show that successive additions are disjoint. This proves Theorem 4. \hfill$\square$
+The checker verifies the root, both successors of every stored state and both end conditions wherever applicable. Closure gives coverage by induction, even if the enumerator was given a fixed search budget. For each cumulative list we check all $B$ choices of $r$. Separate checks show that successive additions are disjoint. This proves Theorem 4. \hfill$\square$
 
 \newpage
 \pdfbookmark[1]{13 What survives at every precision?}{sec13}
@@ -487,7 +530,7 @@ A uniform error bound transfers exactly. For integers $s>0$ and $p,D\ge0$,
 At $k=qN$ the signed error is $q$ times the original error at $N$. Between two such endpoints it varies linearly, so its absolute value cannot exceed the larger endpoint magnitude.
 
 \head{What the computations certify}
-Theorem 3, the count and the error bound use only the standard Lean axioms. Theorem 4 also uses four compiled checks across three layers. The all-color implication is a separate theorem.
+Theorem 3 and the two counting formulas use only standard Lean axioms. Theorem 4 relies on compiled checks for 64, 128, 256 and 512. The implication from each successful check to the classification for all colors is proved separately.
 
 \newpage
 \pdfbookmark[1]{A Verification at 16 and 32}{sec14}
@@ -604,19 +647,22 @@ print(sum(audit(h) for h in range(1,33)))
 \pdfbookmark[1]{C Consequences and verification}{sec16}
 \titleline{C \quad Consequences and verification}
 \head{A consequence for sums of three squares}
-For every $c$ avoiding 512, we can decide which $b_c(n)$ fail to be sums of three squares [3, Problem 7.2]. By the three-square theorem, failure means $b_c(n)=4^a(8b+7)$ for some $a,b\ge0$. Since $2a\le8$, it suffices to test
+Sobolewski and Ulas [3, Problem 7.2 and Proposition 7.3] explain how a bound on the valuation lets one recognize the counts that are not sums of three squares. For every $c$ on the \jump{9}{avoidance list for 512} we can use the same five tests.
+
+Indeed, the three-square theorem excludes exactly $4^a(8b+7)$, $a,b\ge0$. Since $2a\le8$ here, the count fails to be a sum of three squares exactly when
 \[
- b_c(n)\equiv 7\cdot4^a\pmod {8\cdot4^a},\qquad 0\le a\le4 .
+ b_c(n)\equiv 7\cdot4^a\pmod{8\cdot4^a}
+ \qquad\text{for some }a\in\{0,1,2,3,4\}.
 \]
-Theorem 2 gives a finite test for each residue. For instance $b_{11}(6)=24\,508\equiv28\bmod32$, so three squares cannot represent it. The restriction on $c$ gives a uniform cutoff on $a$.
+The coefficient update on page 3 tests each condition for the given $n$. For instance $b_{11}(6)=24\,508\equiv28\pmod{32}$, the case $a=1$.
 
-\head{How to check the claims}
-The core Lean development uses the geometric factors that count multiplicities, then proves that the coefficient at $n$ stabilizes. The proof of Theorem 2 constructs the finite table and checks the bound for an arbitrary residue. The shorter transition on page 11 gives an alternative search.
+\head{Proofs and computations}
+The \proofref{threshold}{first Lean package} constructs the counting series and proves the finite residue test and its linear bound. The classifications at 16 and 32 and the example at 137 use only standard Lean axioms. Excluding every other color at 64 also uses compiled evaluation (\texttt{native\_decide}). The implication from the check to uniqueness has a separate proof. \jump{14}{Appendix A} and \jump{15}{Appendix B} give Python checks in a different representation.
 
-For Theorem 1 the proofs at 16 and 32 and the individual example at 137 use Lean's kernel. The exhaustive exclusion of other colors at 64 additionally relies on compiled evaluation (\texttt{native\_decide}). The implication from the finite test to uniqueness is a separate kernel proof. Appendix B checks the computation without Lean. The two programs use different representations, so their numbers of states need not agree.
+The \proofref{blocks}{second Lean package} proves the block law in \texttt{Stability.lean} and the three exact layers in \texttt{Exact.lean}. Both packages use Lean 4.33.1. See \jump{13}{page 13} for the scope of the compiled checks.
 
-\head{Scope and prior work}
-The series in this paper is $T^{-c}$. In particular the appearance of $T^5$ on page 2 does not make its coefficients alone the object of the calculation. For related results on positive powers see [5,6]. The abstract of [4] discusses prime-power families and changes to finitely many color multiplicities. Full-text comparison with [4] remains outstanding. We make no claim of priority.
+\head{Relation to earlier work}
+Our series is $T^{-c}$. Positive powers such as $T^5$ enter the proof as factors, whereas [5,6] study positive powers themselves. \.Zmija's abstract [4] covers $c=2^a$ and $2^a-1$ in the binary case and discusses changes to finitely many multiplicities. A full comparison with [4] remains open. We make no priority claim.
 
 \head{References}
 {\small
@@ -626,6 +672,6 @@ The series in this paper is $T^{-c}$. In particular the appearance of $T^5$ on p
 [4] B. \.Zmija, \href{https://doi.org/10.1007/s10474-023-01382-y}{Arithmetic properties of colored $p$-ary partitions}, Acta Math. Hungar. 171 (2023), 53--66.\par
 [5] Z. Shen and X. Wang, \href{https://arxiv.org/abs/2606.28718}{2-adic valuations of coefficients of the fifth and ninth powers of the Thue--Morse generating function}, arXiv:2606.28718.\par
 [6] Z. Shen, \href{https://arxiv.org/abs/2609.16966}{Powers of the Thue--Morse series, 2-adic valuations and automatic odd parts}, arXiv:2609.16966.\par}
-\medskip
-{\small\color{ash}\textbf{Preprint.} Sarvesh Kapre directed the research. Codex developed the arguments, conducted the literature search, wrote the code and drafted the text. Author review is pending.\par}
+\smallskip
+{\small\color{ash}\textbf{Contributions.} Sarvesh Kapre directed the research. OpenAI Codex searched the literature, developed the arguments, wrote and ran the code, and drafted the paper. The author approved this release. A full author review remains pending.\par}
 \end{document}
