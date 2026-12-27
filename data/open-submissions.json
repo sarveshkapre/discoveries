@@ -1038,5 +1038,49 @@
     "prs": [
       "crypto-conjura/crypto-conjura.github.io#341"
     ]
+  },
+  {
+    "id": "oeis-a318062",
+    "title": "Unequal neighbours on a binary strip (A318062)",
+    "problem": "How many binary n × 2 arrays have top left entry zero and one to four unequal horizontal, vertical or antidiagonal neighbours at every cell?",
+    "field": "Enumerative combinatorics",
+    "result": "Sunidhi Ashtekar’s submission proves the sequence starts 1, 5, 18, 67 and satisfies a(n) = 3a(n−1) + 3a(n−2) − a(n−3) − a(n−4) for every n ≥ 5.",
+    "method": "Consecutive bits and bits two apart encode all grid edges. Run lengths give the generating function. Lean independently counts the continuations of four last-row types. R. H. Hardin proposed the recurrence. Sunidhi Ashtekar directed the project. OpenAI Codex developed both proofs and checked the code.",
+    "reviewNote": "The Lean kernel verified the grid count and recurrence. Exhaustive comparisons with the run test covered heights 1 to 7. Independent priority and statement review are pending.",
+    "links": [
+      {
+        "label": "OEIS question",
+        "url": "https://oeis.org/A318062"
+      },
+      {
+        "label": "OEIS source snapshot",
+        "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A318/A318062.seq"
+      },
+      {
+        "label": "Companion array",
+        "url": "https://oeis.org/A318068"
+      },
+      {
+        "label": "GitHub submission",
+        "url": "https://github.com/sarveshkapre/discoveries/pull/158"
+      },
+      {
+        "label": "Proof and scope",
+        "url": "https://github.com/sunidhiashtekar/sarveshkapre-discoveries/blob/63854778fd8e5daeb208ce664aed0d0d5420ba60/solves/oeis-a318062/README.md"
+      },
+      {
+        "label": "Lean proof",
+        "url": "https://github.com/sunidhiashtekar/sarveshkapre-discoveries/blob/63854778fd8e5daeb208ce664aed0d0d5420ba60/solves/oeis-a318062/A318062.lean"
+      },
+      {
+        "label": "Axiom check",
+        "url": "https://github.com/sunidhiashtekar/sarveshkapre-discoveries/blob/63854778fd8e5daeb208ce664aed0d0d5420ba60/solves/oeis-a318062/Check.lean"
+      }
+    ],
+    "date": "2026-12-27",
+    "domain": "Mathematics",
+    "kind": "Proof submission",
+    "status": "Under review",
+    "prs": []
   }
 ]
