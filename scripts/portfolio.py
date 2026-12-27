@@ -6,9 +6,13 @@ from hashlib import sha256
 import json
 from pathlib import Path
 import re
-from urllib.parse import quote, unquote
+from urllib.parse import quote, unquote, urljoin
 
+import sys
 ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "scripts"))
+import priority
+
 BASE = 'https://github.com/sarveshkapre/discoveries'
 JOINT = Path('collaborations/manuscripts.md')
 PROJECTS = {'left-to-solve':'lefttosolve2/open-math-agents','small-circuits':'open-goat/pequalnp-proofs',
@@ -232,7 +236,8 @@ def paper_gallery(md, links, readings, preprints, citations):
     return md
 
 
-def report(records, submissions, joint, papers, date, software, alphaxiv, readings, standalone, preprints, citations, credits, paper_dois):
+def report(records, submissions, joint, papers, date, software, alphaxiv, readings, standalone, preprints, citations, credits, paper_dois, review):
+    reviews = priority.by_record(review)
     headings = ['Mathematics and counterexamples','Sequences and community Lean proofs',
                 'Circuit and computational complexity','Cryptography and information theory',
                 'Experiments and engineering']
@@ -250,6 +255,7 @@ nav{display:flex;gap:.5rem 1.3rem;flex-wrap:wrap;margin:1.3rem 0;font-size:.87re
 ul{padding-left:1.15rem;margin:0}li{padding:.6rem 0;border-bottom:1px solid var(--line);break-inside:avoid}
 li::marker,small{color:var(--muted)}li>a:first-child{font-weight:600;text-decoration:none}li>a:hover{text-decoration:underline}
 small{font-size:.82rem}button{font:inherit;color:var(--link);background:none;border:0;cursor:pointer;float:right}
+article{padding:.85rem 0;border-bottom:1px solid var(--line);break-inside:avoid}h4{margin:0 0 .3rem;font-size:1.02rem}h3{margin:1.6rem 0 .25rem}article p{margin:.28rem 0}article:target,li:target{border-inline-start:2px solid var(--link);padding-inline-start:.75rem}
 @media print{body{color:black;background:white;font-size:10pt;padding:0}a,small,p{color:black}nav,button{display:none}h2{break-after:avoid}}
 </style>
 <script>try{if(localStorage.getItem('sarvesh-color-scheme')==='dark')document.documentElement.dataset.theme='dark'}catch{}</script>
@@ -258,6 +264,7 @@ small{font-size:.82rem}button{font:inherit;color:var(--link);background:none;bor
         f'<p>{date} · {len(records)} catalog records · {sum(counts.values())} community PRs as of {read("upstream.json")["as_of"]} ({counts["merged"]} merged, {counts["open"]} open, {counts["closed"]} closed without merge).</p>',
         '<p>Each title opens the question, attribution and review status. Where only the original sources are linked, the checks are author-reported. Community updates describe the wider problem. The status beside each entry applies to Kapre’s contribution.</p>',
         f'<p>{e(credits["summary"])} <a href="{e(credits["url"])}">Proof credits ({e(credits["date"])})</a></p>',
+        f'<p><a href="#priority">Literature review</a> · {e(priority.summary(review))} Priority remains provisional.</p>',
         '<nav>'+''.join(f'<a href="#group-{i}">{h}</a>' for i,h in enumerate(headings))+
         f'<a href="#papers">Papers</a><a href="#joint">Joint manuscripts</a><a href="{BASE}/pulls">Pending repository work</a></nav>']
     for i,h in enumerate(headings):
@@ -270,6 +277,8 @@ small{font-size:.82rem}button{font:inherit;color:var(--link);background:none;bor
             # Keep the registration alongside the paper and proof, with its scope.
             links.extend(f'<a href="{e(l["url"])}">{e(l["label"])}</a>' for l in r['links']
                          if l['label'].startswith('Palomar') and l['url'].startswith('https://palomar-registry.org/entry.html?'))
+            if case := reviews.get(rid):
+                links.append(f'<a href="#review-{case["problem"]}">{e(priority.label_for(review, case, rid))}</a>')
             meta = ' · '.join([e(r['kind']),e(r['status']),*links])
             update = ''
             if follow := r.get('followUp'):
@@ -277,6 +286,7 @@ small{font-size:.82rem}button{font:inherit;color:var(--link);background:none;bor
                 update = f'<br><small><strong>Community update.</strong> {e(follow["text"])} {sources}</small>'
             output.append(f'<li id="{rid}"><a href="{BASE}/blob/main/catalog/records/{rid}.md">{e(r["title"])}</a> — {e(r["result"])} <small>{meta}</small>{update}</li>')
         output.append('</ul></section>')
+    output.append(priority.html(review))
     output.append('<h2 id="papers">Papers and research notes</h2><ul>')
     for slug,title in papers.items():
         source = ROOT / 'solves' / slug / 'source.json'
@@ -355,8 +365,14 @@ def main():
         raise ValueError('Check MathWorld citations against the public preprints')
     edition_date = max([stamp, *(r['date'] for r in records),
                         *(entry['date'] for entry in read('data/reading-editions.json').values())])
-    html=report(records,prs,joint,papers,edition_date,software,alphaxiv,readings,standalone,preprints,citations,credits,paper_dois)
-    outputs={ROOT/'research-report.html':html, ROOT/'README.md':paper_gallery(md, {s:u for s,u in alphaxiv.items() if s in papers}, readings, preprints, citations),
+    review = priority.load_review(records)
+    edition_date = max(edition_date, review['asOf'])
+    notice = '<!-- literature-review -->\n' + priority.summary(review) + ' A search cannot establish priority.\n<!-- /literature-review -->'
+    md, count = re.subn(r'<!-- literature-review -->.*?<!-- /literature-review -->', notice, md, flags=re.S)
+    if count != 1:
+        raise ValueError('Expected exactly one literature review summary in README.md')
+    html=report(records,prs,joint,papers,edition_date,software,alphaxiv,readings,standalone,preprints,citations,credits,paper_dois,review)
+    outputs={ROOT/'research-report.html':html, ROOT/'PRIORITY.md':priority.markdown(review), ROOT/'README.md':paper_gallery(md, {s:u for s,u in alphaxiv.items() if s in papers}, readings, preprints, citations),
              ROOT/'ALPHAXIV.md':edition_index(all_solo, joint, alphaxiv)}
     if args.site:
         site=args.site.resolve()
@@ -367,6 +383,7 @@ def main():
             if states(snapshot[project])!=states(prs[repo]):
                 raise ValueError('Reconcile public PR snapshot for '+repo+' before release')
         snapshot['checked']=stamp
+        outputs[site/'content/priority-review.json']=encode(review)
         outputs[site/'content/left-to-solve.json']=encode(credits)
         # DOI-only preprints use the same page template as coauthored papers.
         path = site/'content/manuscript-editions.json'
@@ -472,12 +489,15 @@ def main():
             if 'followUp' not in r:
                 row.pop('followUp',None)
             # Preserve landing pages, inline links and local display labels.
+            # Match public equivalents of root-relative links while retaining site labels.
             links={l['url']:l for l in prev.get('links',[])}
+            local={urljoin('https://sarveshkapre.com/', path) for path in links if path.startswith('/')}
             for link in r['links']:
                 # Keep old workspace addresses out of the website export.
                 if re.search(r'[.]workspace-[0-9]+[.]chatgpt[.]site/', link['url']):
                     continue
-                links.setdefault(link['url'],link)
+                if link['url'] not in local:
+                    links.setdefault(link['url'],link)
             row['links']=list(links.values())
             rows.append(row)
         ledger=read(site/'content/discoveries.json')

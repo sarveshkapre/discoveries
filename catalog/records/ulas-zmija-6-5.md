@@ -8,6 +8,8 @@ Number theory · 2026-11-29 · Research result
 
 **Verification.** Registered proof.
 
+**No earlier solution found.** The original conjecture bounds the gap to the next nonzero binary digit. The earlier formulas locate the first digit. Automatic residues for positive powers of the Thue–Morse product do not bound this gap for the partition series. [Literature review](<../../PRIORITY.md#ulas-zmija-6-5>) · [Open problem text · §6](<https://arxiv.org/abs/1904.03398>) · [Original question](<https://doi.org/10.1007/s11139-020-00256-z>) · [Weisstein, MathWorld](<https://mathworld.wolfram.com/ColoredBase-PowerPartition.html>) · [Related power series](<https://arxiv.org/abs/2609.16966>)
+
 **Recorded outcome.** Disproved.
 
 **Method and credit.** Kapre directed the research and edited the paper. ChatGPT and Codex contributed substantially to the discoveries, proofs, formalization, calculations and writing. Lean and Nanoda checked the two main proofs.

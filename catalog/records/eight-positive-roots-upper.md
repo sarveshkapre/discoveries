@@ -8,6 +8,8 @@ Real algebraic geometry · 2026-11-29 · Research result
 
 **Verification.** Registered proof.
 
+**No earlier match for this finding.** Hedanbaomi supplied an eight-root example on November 25. NathanNT’s question concerned the missing upper bound, previously nine. On November 27 NathanNT confirmed the statement matches the problem and explicitly distinguished that reading from a replay. [Literature review](<../../PRIORITY.md#eight-positive-roots-upper>) · [Original question](<https://github.com/NathanNT/pequalnp-proofs/blob/7899eeecc840bc735de49f344f83a2da5fad36dd/notes/note-sparse-root-bounds/paper/sparse-root-bounds.tex>) · [Eight-root construction](<https://github.com/open-goat/pequalnp-proofs/pull/13871>) · [NathanNT’s reply](<https://github.com/open-goat/pequalnp-proofs/discussions/27603#discussioncomment-19947062>) · [Palomar](<https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-29-000034&version=1>)
+
 **Recorded outcome.** Proved.
 
 **Method and credit.** The author credits Codex for assistance with the Lean argument and exact certificate checks. Palomar records the formal statement and its pinned source.

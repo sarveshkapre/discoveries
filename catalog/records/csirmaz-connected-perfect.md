@@ -8,6 +8,8 @@ Secret sharing · 2026-12-05 · Research result
 
 **Verification.** Lean checked. Local reconstruction and kernel replay of all 64 modules. Independent human peer review and historical priority remain unconfirmed. Author preprint. The December 5 journal submission is closed.
 
+**No earlier solution found.** Peng’s December 16 preprint credits Kapre and gives a smaller example with nine participants. Lasri independently dates Kapre’s manuscript to December 5 and credits Theorem 1. The ideality question in Conjecture 2 is separate. [Literature review](<../../PRIORITY.md#csirmaz-connected-perfect>) · [Original question](<https://arxiv.org/abs/1909.13663>) · [Peng, Dec 16](<https://hexagonmath.org/2612.02757v1>) · [Lasri, pp. 2 and 32](<https://hexagonmath.org/pdf/2612.06235v1#page=2>)
+
 **Recorded outcome.** Counterexample to Conjecture 1.
 
 **Method and credit.** Csirmaz supplied the original rank data and the almost-perfect example. The 175-participant construction uses a separate secret and exact schemes. ChatGPT and Codex contributed to the construction, argument, formalization and writing.

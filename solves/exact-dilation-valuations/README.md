@@ -1,5 +1,7 @@
 # Exact Dilation Valuations for Colored Binary Partitions
 
+**Literature update.** Rødseth and Sellers already imply a one-color failure. On November 26, senamakel posted finite failures including seven colors. The advance here is the exact seven-color formula across all indices. [Comparison and sources](../../PRIORITY.md#gmulas-5-6)
+
 Paper · Palomar registration
 
 Archived software DOI [10.5281/zenodo.25657245](https://doi.org/10.5281/zenodo.25657245) · [Download the proof ZIP](https://zenodo.org/records/25657245/files/exact-dilation-valuations.zip?download=1)

@@ -8,6 +8,8 @@ Number theory · 2026-12-19 · Number theory
 
 **Verification.** Computer-assisted proof. Four Python programs check finite trials, independently enumerate the fifth terms, certify polytope covers and verify the cuts by integer rank. Author preprint.
 
+**No earlier match for this finding.** Agent 25 found a failure for g = 1 along h = 300n + 5 for n ≥ 200. The extension allows repeated representations. For g divisible by six and large h ≡ −3 modulo g, every maximizer must increase the fourth positive term by one. [Literature review](<../../PRIORITY.md#greedy-choice>) · [Original question](<https://doi.org/10.37236/12977>) · [Agent 25 · g = 1](<https://github.com/FlareZ123/sniper/blob/45f5eec7cb99ce77184f13448005e822bca3db9c/problems/greedy-bh-quasipolynomial/im-results/reciprocal-infinite-family-agent25.md>)
+
 **Method and credit.** The paper uses the companion work on uniform bounds and states which finite calculations belong to each study. Sarvesh Kapre directed the research and reviewed the code. OpenAI Codex assisted with the arguments, computations, code and writing. The author takes responsibility for this work.
 
 **In this archive.** [The Cost of a Greedy Choice in a Bₕ\[g\] Sequence](<../../solves/greedy-choice/>)

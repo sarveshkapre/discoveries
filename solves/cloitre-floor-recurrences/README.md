@@ -1,5 +1,7 @@
 # Periodic recurrences for Cloitre’s floor equation
 
+**Literature update.** Hu Tianze’s December 7 proof gives periodic rational order two. In §3, any two distinct admissible Pell vectors are independent. Taking lags 1 and r gives the prescribed recurrence, and independence from lag 1 forces a nonzero coefficient at lag r. This last step is an inference from Hu’s proof. [Comparison and sources](../../PRIORITY.md#oeis-a081097-recurrence)
+
 Sarvesh Kapre · December 13, 2026 · v1.0.0
 
 [Paper](paper.pdf) · [TeX](paper.tex) · [BibTeX](citation.bib) · [Lean source at a pinned revision](https://github.com/sarveshkapre/discoveries/tree/6b997fafe0057f19cc8f2349dac6f2498e7f29c1/solves/cloitre-floor-recurrences) · [Verification](replay.txt)

@@ -171,7 +171,7 @@ def verify():
         path = ROOT/name
         require(not path.is_symlink() and path.resolve().is_relative_to(ROOT), "Non-local artifact: "+name)
         require(hashlib.sha256(path.read_bytes()).hexdigest()==checksum,"SHA-256 mismatch: "+name)
-    docs = [ROOT/"README.md", ROOT/"CONTRIBUTING.md", ROOT/"community/README.md", *(ROOT/"catalog").rglob("*.md"), *(ROOT/"solves").glob("*/README.md"), *(ROOT/"solves").glob("*/verification.md")]
+    docs = [ROOT/"README.md", ROOT/"PRIORITY.md", ROOT/"CONTRIBUTING.md", ROOT/"community/README.md", *(ROOT/"catalog").rglob("*.md"), *(ROOT/"solves").glob("*/README.md"), *(ROOT/"solves").glob("*/verification.md")]
     docs.extend([ROOT/"collaborations/README.md", ROOT/"collaborations/manuscripts.md"])
     for doc in docs:
         text = doc.read_text()

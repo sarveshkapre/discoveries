@@ -1,5 +1,7 @@
 # Lean proofs for A Wolstenholme-prime obstruction to a colored partition valuation conjecture
 
+**Literature update.** Zixuan He’s December 4 abstract says the leading residue vanishes at Wolstenholme primes. This implies the obstruction at 16,843. The earlier proof was unavailable. Kapre’s example has a Lean certificate. [Comparison and sources](../../PRIORITY.md#uz-c62-wolstenholme)
+
 Sarvesh Kapre · v1.0.0 · December 2026
 
 [Paper and citation](https://sarveshkapre.com/papers/colored-partitions-62/) · [Hexagon preprint 2612.02706v1](https://hexagonmath.org/2612.02706v1) · [Lean software DOI 10.5281/zenodo.25146707](https://doi.org/10.5281/zenodo.25146707) · [Download the proof ZIP](https://zenodo.org/records/25146707/files/colored-partitions-62-v1.0.0.zip?download=1)

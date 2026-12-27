@@ -1,23 +1,23 @@
 # Contribution catalog
 
-575 deduplicated records from the public research portfolio. One problem can have several submissions and several distinct results. A status applies to the claim described in its record. Entries with source references alone describe author-reported checks. A formal proof, an experiment and independent review are distinct forms of evidence.
+578 deduplicated records from the public research portfolio. One problem can have several submissions and several distinct results. A status applies to the claim described in its record. Entries with source references alone describe author-reported checks. A formal proof, an experiment and independent review are distinct forms of evidence.
 
-[Complexity (126)](<complexity.md>) · [Cryptography (77)](<cryptography.md>) · [Engineering (15)](<engineering.md>) · [Mathematics (357)](<mathematics.md>)
+[Complexity (126)](<complexity.md>) · [Cryptography (77)](<cryptography.md>) · [Engineering (15)](<engineering.md>) · [Mathematics (360)](<mathematics.md>)
 
-[Lean source index](<lean.md>) · [Chronological index](<timeline.md>) · [Community submissions](<submissions.md>) · [Software contribution history](<software-history.md>) · [Core records](<../data/records.json>) · [Open PR records](<../data/open-submissions.json>)
+[Literature review](<../PRIORITY.md>) · [Lean source index](<lean.md>) · [Chronological index](<timeline.md>) · [Community submissions](<submissions.md>) · [Software contribution history](<software-history.md>) · [Core records](<../data/records.json>) · [Open PR records](<../data/open-submissions.json>)
 
 | Contribution type | Records |
 | --- | ---: |
+| Research result | 73 |
 | Partial result | 72 |
-| Research result | 71 |
 | Formalization | 45 |
 | Proof submission | 31 |
 | Closed attempt | 26 |
 | Computational experiment | 17 |
-| Counterexample | 12 |
-| Formal proof | 12 |
+| Replication | 13 |
+| Formal proof | 11 |
+| Counterexample | 9 |
 | Problem statement | 9 |
-| Replication | 8 |
 | Literature correction | 8 |
 | Interval LCMs | 6 |
 | Partial theorem | 6 |

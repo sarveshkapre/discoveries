@@ -1,5 +1,7 @@
 # A local law for the sum of distinct multiplicities in a random partition
 
+**Literature update.** Shubham Milind Phal and Gemini’s December 7 Lean theorem gives the same leading constant and n^(−5/4) factor. Stone’s two-parameter estimate also covers the diagonal k = n. Kapre’s conditional law for the number of ones is a separate question. [Comparison and sources](../../PRIORITY.md#distinct-multiplicities)
+
 Preprint 1 • 26 December 2026 • Sarvesh Kapre
 
 [Paper](paper.pdf) · [LaTeX](paper.tex) · [BibTeX](citation.bib) · [Jovovic, OEIS A403226](https://oeis.org/A403226)

@@ -8,6 +8,8 @@ Number theory · 2026-11-29 · Research result
 
 **Verification.** Registered proof.
 
+**No earlier solution found.** The original Lemma 4.4 gives the first modulus. SCOPE’s October 26 proof covers exactly two colors (m = 1). The contribution counted here extends to every even color count at the required scales. [Literature review](<../../PRIORITY.md#gmulas-5-5>) · [Original §5](<https://arxiv.org/abs/1703.01955>) · [Original question](<https://doi.org/10.1007/s00605-017-1041-2>) · [Weisstein, MathWorld](<https://mathworld.wolfram.com/ColoredBase-PowerPartition.html>) · [Positive powers](<https://arxiv.org/abs/2609.16966>) · [SCOPE · two colors](<https://github.com/SCOPE-Science/SCOPE2026/blob/a646528f89b44a25726bc45bda923676fa8d87a1/2026/10/26/sharp-two-adic-stabilization-of-two-colored-binary-partitions--b88a01ecf699/RESULT.md>)
+
 **Recorded outcome.** Proved.
 
 **Method and credit.** Kapre directed the research and comparison with the published conjectures. Codex and GPT-6.2 Sol generated the arguments, certificates and Lean proofs and helped draft and audit the paper.

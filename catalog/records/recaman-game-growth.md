@@ -8,6 +8,8 @@ Combinatorics · 2026-12-15 · Growth bound
 
 **Verification.** Lean and compiled search. Partial bound. The finite check uses native_decide and retains the compiler assumption on replay. No claim of priority or peer review.
 
+**No earlier match for this finding.** The earlier 1/22 estimate used arbitrary walks. The sharper bound uses the rule for descents as well as rises in Chardine’s game. Ma and Zhang distinguish both results and attribute 1/38 to Kapre on page 3. [Literature review](<../../PRIORITY.md#recaman-game-growth>) · [Original question](<https://arxiv.org/abs/2612.03291>) · [Earlier estimate](<https://sarveshkapre.com/papers/witnessed-rise-bound/>) · [Ma and Zhang](<https://doi.org/10.5281/zenodo.25464750>) · [Finite verification](<https://github.com/sarveshkapre/discoveries/tree/f31b60a14f58f76b7a84217545c4e04e9d5705fa/solves/recaman-nineteen>)
+
 **Method and credit.** Clément Chardine introduced the game and window argument. The earlier 1/22 estimate used arbitrary unit walks. The new argument rules out witnessed descents at high levels and tests whether several rises can share a consistent past. OpenAI Codex developed the argument, programs and Lean proofs, and drafted the manuscript. Sarvesh Kapre reviewed the argument.
 
 **In this archive.** [A 1/38 growth bound for Recamán’s sequence](<../../solves/recaman-nineteen/>)

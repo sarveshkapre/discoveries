@@ -8,6 +8,8 @@ Number theory · 2026-11-29 · Research result
 
 **Verification.** Registered proof.
 
+**No earlier match for this finding.** Rødseth and Sellers already imply a one-color failure. On November 26, senamakel posted finite failures including seven colors. The advance here is the exact seven-color formula across all indices. [Literature review](<../../PRIORITY.md#gmulas-5-6>) · [Conjecture 5.6](<https://arxiv.org/abs/1703.01955>) · [Original question](<https://doi.org/10.1007/s00605-017-1041-2>) · [Weisstein, MathWorld](<https://mathworld.wolfram.com/ColoredBase-PowerPartition.html>) · [Rødseth–Sellers, Eq. (1)](<https://doi.org/10.1006/jcta.2001.3223>) · [Earlier finite failures](<https://github.com/senamakel/conjectures-lean/blob/b9efc7e439dea19871f191525d5961c3b0751e5a/conjectures/gmu-binary-partitions/README.md>)
+
 **Recorded outcome.** Disproved.
 
 **Method and credit.** Churchhouse conjectured the exact one-color congruence, Rødseth first proved it, and Gupta gave further proofs. At scale 3 and index 1 the difference is 36 − 4 = 32, while the printed conjecture requires divisibility by 64. Kapre directed the research and comparison with the published conjectures. Codex and GPT-6.2 Sol generated the arguments, certificates and Lean proofs and helped draft and audit the paper.

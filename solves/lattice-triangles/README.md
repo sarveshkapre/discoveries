@@ -1,5 +1,7 @@
 # Equilateral triangles on integer spheres up to cubic symmetry
 
+**Literature update.** Chandler and Ionascu give the possible radii. Oktar proves divisibility by eight. Li Jiacun and Kapre both date their papers December 26. Li’s archived p. 3 gives the same sum with P(d) = 8g(d) for odd d and r = 6h. The DOI timestamps alone do not order public proofs. Kapre also counts symmetry classes. [Comparison and sources](../../PRIORITY.md#lattice-triangles)
+
 Preprint 1 • 26 December 2026 • Sarvesh Kapre
 
 [Paper](paper.pdf) · [LaTeX](paper.tex) · [BibTeX](citation.bib) · [Zenodo preprint](https://doi.org/10.5281/zenodo.25661841) · [alphaXiv AI Track](https://www.alphaxiv.org/abs/2612.equilateral-triangles-integer-spheres) · [M. Elgamal, OEIS A401850](https://oeis.org/A401850)

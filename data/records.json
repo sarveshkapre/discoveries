@@ -1,5 +1,97 @@
 [
   {
+    "id": "signed-greedy-gaps",
+    "title": "When signed greedy sequences have bounded gaps",
+    "problem": "Can a signed linear rule with coefficient sum at least two force arbitrarily long gaps in an infinite greedy sequence?",
+    "field": "Combinatorics on words",
+    "domain": "Mathematics",
+    "result": "A packing argument bounds the gaps and gives a finite test for whether the sequence stops.",
+    "kind": "Research result",
+    "status": "Public working draft awaiting independent review",
+    "date": "2026-12-27",
+    "method": "Sarvesh Kapre directed the investigation. OpenAI Codex developed the argument, wrote the checks and drafted the note.",
+    "links": [
+      {
+        "label": "Problem source",
+        "url": "https://doi.org/10.5281/zenodo.25410610"
+      },
+      {
+        "label": "Proof and scope",
+        "url": "https://sarveshkapre.com/research/greedy-rules/#gaps"
+      },
+      {
+        "label": "Replay",
+        "url": "https://sarveshkapre.com/research/greedy-rules/#checks"
+      },
+      {
+        "label": "Lean source",
+        "url": "https://sarveshkapre.com/research/greedy-rules/signed-greedy-lean.zip"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "Lean checked the single-rule bounded-gap theorem. The extensions and automaticity have written arguments. Independent review is pending."
+  },
+  {
+    "id": "signed-greedy-sum-one",
+    "title": "When greedy gaps eventually repeat",
+    "problem": "Which sum-one rules force the gaps to repeat from some point onward?",
+    "field": "Combinatorics on words",
+    "domain": "Mathematics",
+    "result": "Every two-term rule whose coefficients add to one has eventually repeating gaps. A divisibility condition extends the proof to longer rules.",
+    "kind": "Research result",
+    "status": "Public working draft awaiting independent review",
+    "date": "2026-12-27",
+    "method": "Sarvesh Kapre directed the investigation. OpenAI Codex developed the argument, wrote the checks and drafted the note.",
+    "links": [
+      {
+        "label": "Problem source",
+        "url": "https://doi.org/10.5281/zenodo.25410610"
+      },
+      {
+        "label": "Proof and scope",
+        "url": "https://sarveshkapre.com/research/greedy-rules/#sum-one"
+      },
+      {
+        "label": "Lean source",
+        "url": "https://sarveshkapre.com/research/greedy-rules/signed-greedy-lean.zip"
+      },
+      {
+        "label": "Kernel replay",
+        "url": "https://sarveshkapre.com/research/greedy-rules/lean-replay.txt"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "Lean checked the divisibility theorem, both two-term cases and the bound for backward steps. The unrestricted conjecture remains open here."
+  },
+  {
+    "id": "signed-greedy-period",
+    "title": "The exact period of a greedy gap pattern",
+    "problem": "Why does the gap sequence for (−t, t + 1) repeat from the start when t + 2 is a power of two?",
+    "field": "Combinatorics on words",
+    "domain": "Mathematics",
+    "result": "Tracking where each gap crosses out a number explains the repeating pattern and rules out shorter periods.",
+    "kind": "Research result",
+    "status": "Public working draft awaiting independent review",
+    "date": "2026-12-27",
+    "method": "Sarvesh Kapre directed the investigation. OpenAI Codex developed the argument, wrote the checks and drafted the note.",
+    "links": [
+      {
+        "label": "Problem source",
+        "url": "https://doi.org/10.5281/zenodo.25410610"
+      },
+      {
+        "label": "Proof and scope",
+        "url": "https://sarveshkapre.com/research/greedy-rules/#period"
+      },
+      {
+        "label": "Replay",
+        "url": "https://sarveshkapre.com/research/greedy-rules/#checks"
+      }
+    ],
+    "prs": [],
+    "reviewNote": "A separate simulation agrees for three periods at each exponent from 2 through 11, including every mark carried across a boundary."
+  },
+  {
     "id": "tree-fluctuations",
     "title": "Fluctuations of the largest common subtree of two uniform attachment trees",
     "problem": "Let two trees grow independently, with each new vertex attaching to a uniformly chosen older vertex. Does the largest tree common to both settle down to a constant when we divide its size by its mean?",
@@ -453,7 +545,7 @@
     "field": "Number theory",
     "domain": "Mathematics",
     "result": "No. The term at index 1589 is divisible by 1709² and is nonzero modulo 1709³. The related sign variant A403965 remains outside this result.",
-    "kind": "Counterexample",
+    "kind": "Replication",
     "status": "Lean proof from the rational definition and an independent modular check",
     "date": "2026-12-26",
     "method": "Sarvesh Kapre directed the investigation and reviewed the preprint. OpenAI Codex found the counterexample, checked it by two methods, wrote the Lean proof and drafted the note.",
@@ -10737,7 +10829,7 @@
     "problem": "What fraction of edges can a binary rule on three consecutive independent uniform seeds cut?",
     "field": "Graph theory",
     "domain": "Mathematics",
-    "result": "For one-round Borel rules on three consecutive independent seeds, the optimal cut fraction satisfies 2λ₃ < 0.761202830149, below (5 + 4√2)/14. The exact value remains open.",
+    "result": "For one-round Borel rules on three consecutive independent seeds, the optimal cut fraction satisfies 2λ₃ < 0.761202830149, below (5 + 4√2)/14. Moschovakos later determined the optimum over measurable rules.",
     "kind": "Partial theorem",
     "status": "Lean 4.33.1 · formal proof",
     "displayStatus": "Lean checked",
@@ -10755,6 +10847,10 @@
       {
         "label": "Earlier bounds of Flin et al.",
         "url": "https://arxiv.org/abs/2603.04235v2"
+      },
+      {
+        "label": "Moschovakos · Theorem 1",
+        "url": "https://arxiv.org/abs/2612.26328"
       }
     ],
     "prs": [],
@@ -12626,7 +12722,7 @@
     "title": "Sharpness in the colored binary partition dilation conjecture",
     "problem": "Does the last lower bound in Conjecture 6.1 attain equality for each odd color count in its second class?",
     "result": "Consider partitions into powers of two with 2m colors for unit parts and m colors for larger parts. At m = 15 the difference between the counts at 4n and n is divisible by 2 raised to 7 + ν₂(n) for every positive n. This refutes the proposed sharpness in Conjecture 6.1.",
-    "kind": "Counterexample",
+    "kind": "Replication",
     "field": "Number theory",
     "domain": "Mathematics",
     "status": "Lean-checked",
@@ -12951,7 +13047,7 @@
     "problem": "How large can the expected fraction of bichromatic edges be when each vertex of an oriented cycle uses the same rule on three neighboring independent uniform seeds?",
     "domain": "Mathematics",
     "field": "Extremal combinatorics",
-    "result": "A rule using 24 bits per vertex cuts more than 0.758841614915536 of the edges in expectation, about 0.0000194917 above the construction of Flin et al. The unrestricted optimum 2λ₃ remains open.",
+    "result": "A rule using 24 bits per vertex cuts more than 0.758841614915536 of the edges in expectation, about 0.0000194917 above the construction of Flin et al. Moschovakos later determined the optimum over measurable rules.",
     "kind": "Partial result",
     "status": "Lean-checked lower bound",
     "date": "2026-12-12",
@@ -12988,6 +13084,10 @@
       {
         "label": "Palomar",
         "url": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-20-000169&version=1"
+      },
+      {
+        "label": "Moschovakos · Theorem 1",
+        "url": "https://arxiv.org/abs/2612.26328"
       }
     ],
     "prs": [],
@@ -13036,10 +13136,14 @@
       {
         "label": "Palomar (centered supremum)",
         "url": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-20-000169&version=1"
+      },
+      {
+        "label": "Moschovakos · Theorem 1",
+        "url": "https://arxiv.org/abs/2612.26328"
       }
     ],
     "prs": [],
-    "reviewNote": "NestedCut.algebraic_bound gives the centered supremum. NestedCut.Unequal.beyond_centered proves strict separation in version 2. The general problem remains open. Preprint v2 has no external review or claim of historical priority."
+    "reviewNote": "NestedCut.algebraic_bound gives the centered supremum. NestedCut.Unequal.beyond_centered proves strict separation in version 2. Moschovakos later determined the optimum over measurable rules. Preprint v2 has no external review or claim of historical priority."
   },
   {
     "id": "shift-cut-alternating-compression",
@@ -13567,8 +13671,8 @@
     "problem": "Can a connected 23-tile shell on the trihexagonal tiling enclose at most 29 tiles?",
     "field": "Discrete geometry",
     "domain": "Mathematics",
-    "result": "A connected shell of 23 tiles encloses 31. More generally a shell of size 12r + 11 encloses 9r² + 15r + 7 tiles for every integer r ≥ 1. This family also rules out the proposed asymptotic constant. The exact optimum remains open in this study.",
-    "kind": "Research result",
+    "result": "A 23-tile shell encloses 31, as Triviality had shown. Yiran Xu later proved that 31 is optimal. The family with 12r + 11 tiles around 9r² + 15r + 7 for r ≥ 1 agrees with yiliya6’s earlier construction and rules out the proposed asymptotic constant.",
+    "kind": "Replication",
     "status": "Lean checks the size-23 witness and its infinite exterior. The radius family and the asymptotic bound have written proofs.",
     "date": "2026-11-28",
     "method": "OpenAI Codex assisted with the construction, formalization, computations and manuscript.",
@@ -21820,10 +21924,10 @@
     "domain": "Mathematics",
     "field": "Combinatorics and number theory",
     "result": "At n = 2⁷ · 3⁶ = 93,312 the Möbius value is −57, contradicting the nonnegative prediction. A certificate checks all 1,752 states, the merge relation and Möbius inversion. This leaves the general growth bound open.",
-    "kind": "Counterexample",
+    "kind": "Replication",
     "status": "Checked with Lean and an independent integer calculation",
     "date": "2026-12-05",
-    "method": "Mirzavaziri and Yaqubi proposed the sign rule. Kapre directed an AI-assisted search and formal verification. Independent bottom-up enumeration reproduces −57. Sam Hopkins earlier proved the separate prime-power vanishing clause. Historical priority for the sign counterexample is unresolved.",
+    "method": "Mirzavaziri and Yaqubi proposed the sign rule. Kapre directed an AI-assisted search and formal verification. Independent bottom-up enumeration reproduces −57. Sam Hopkins earlier proved the separate prime-power vanishing clause. TruReTuring had already refuted the sign clause. An earlier Lean proof by andrheabacor uses the same witness.",
     "links": [
       {
         "label": "Conjecture 8 in the original version",
@@ -22508,7 +22612,7 @@
     "field": "Integer sequences",
     "date": "2026-12-06",
     "method": "Sarvesh Kapre directed the research. OpenAI Codex assisted with the reasoning, implementation and checks. The linked revision records dependencies and prior work.",
-    "kind": "Formal proof",
+    "kind": "Replication",
     "status": "Lean and kernel checks reported for all indices. Separate recurrence check through 4,096",
     "displayStatus": "Lean checked",
     "prs": [],

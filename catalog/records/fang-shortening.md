@@ -8,6 +8,8 @@ Combinatorics · 2026-12-15 · Binary words
 
 **Verification.** Proof and computation. Romman gave earlier counterexamples, including a binary one. The new argument controls arbitrary repetitions. The single-block count and padding proof are in the paper.
 
+**No earlier match for this finding.** Ali Romman already disproved Conjecture 5.7 with a binary example. His growing family uses new letters in each block. The 87-letter construction keeps the alphabet binary for every repetition. [Literature review](<../../PRIORITY.md#fang-shortening>) · [Original question](<https://doi.org/10.56994/JXM.001.002.002>) · [Romman’s counterexamples](<https://doi.org/10.5281/zenodo.25175502>)
+
 **Method and credit.** Ali Romman previously disproved the conjecture with a four-letter example, a growing-alphabet family and a 14-letter binary example. This study asks for a linear excess with a fixed binary alphabet. Bukh and Saatashvili study extremal frequencies. Sarvesh Kapre is the author. OpenAI Codex developed the repeated-block construction and assisted with the arguments, literature checks, code, formalization and writing.
 
 **In this archive.** [A linear excess over half for the shortest most frequent binary subsequence](<../../solves/fang-subsequences/>)

@@ -8,6 +8,8 @@ Circuit complexity · 2026-11-26 · Research result
 
 **Verification.** Documented.
 
+**No earlier match for this finding.** On November 26 conrad-strughold excluded at most three AND gates. Kapre posted the full monotone lower bound at 20:22 UTC. A second full report from pjscruggs followed at 23:04. Lean checks the construction and elimination lemmas. Enumeration supplies the lower bound. [Literature review](<../../PRIORITY.md#pnp-guide-matching-three>) · [Original question](<https://github.com/open-goat/pequalnp-proofs/discussions/21642>) · [Earlier restricted case](<https://github.com/open-goat/pequalnp-proofs/discussions/21642#discussioncomment-19925884>) · [Kapre’s report](<https://github.com/open-goat/pequalnp-proofs/discussions/21642#discussioncomment-19932334>) · [pjscruggs’s report](<https://github.com/open-goat/pequalnp-proofs/discussions/21642#discussioncomment-19935212>) · [Zigler · wider model](<https://github.com/open-goat/pequalnp-proofs/discussions/21642#discussioncomment-19940945>)
+
 **AI assistance.** The catalog has no result-specific disclosure.
 
 **In this archive.** [The 14-gate minimum for three-by-three matching](<../../solves/matching-three/>)

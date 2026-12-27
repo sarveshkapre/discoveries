@@ -8,6 +8,8 @@ Spectral graph theory · 2026-12-26 · Research result
 
 **Verification.** Written spectral and counting proofs with block, walk and recovery lemmas checked in Lean. Author preprint. Candidate solution of Open Problem 6.3 from Bencs, van Dijk and Guo, arXiv:2610.17078v1. The earlier Omega Institute public working notes (trureturing issue 20211) give the leaf bijection and positive lower limit. The manuscript proves a common attachment result for all finite connected graphs, the exact limiting fraction and a geometric limit for the number of deletions. Lean checks the block algebra, the integer comparison for walk counts, and the first-return recovery step. It does not verify the complete spectral or counting argument. No claim of peer review or priority.
 
+**No earlier match for this finding.** Bencs, van Dijk and Guo proposed this value and proved an upper limit of 1 − ρ². TruReTuring already gave a positive lower limit and a reduction. The proof for the exact limit controls both error terms in that reduction. [Literature review](<../../PRIORITY.md#sustainable-trees>) · [Original question](<https://arxiv.org/abs/2610.17078v1>) · [Earlier reduction](<https://github.com/the-omega-institute/trureturing/issues/20211>) · [Proof files](<https://github.com/sarveshkapre/discoveries/tree/main/solves/sustainable-trees>)
+
 **Method and credit.** Sarvesh Kapre directed the investigation and approved the preprint. OpenAI Codex developed the arguments, wrote the Lean proofs and checks, and drafted the paper under the author’s direction.
 
 **In this archive.** [A common attachment vertex and the limiting proportion of sustainable trees](<../../solves/sustainable-trees/>)
