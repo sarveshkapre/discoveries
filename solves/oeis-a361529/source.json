@@ -1,0 +1,50 @@
+{
+  "slug": "oeis-a361529",
+  "title": "Least periods for noncrossing partitions with distinct block sizes (A361529)",
+  "records": [
+    "oeis-a361529"
+  ],
+  "category": "Proof submission",
+  "source": "https://oeis.org/A361529",
+  "references": [
+    {
+      "label": "OEIS question",
+      "url": "https://oeis.org/A361529"
+    },
+    {
+      "label": "OEIS source snapshot",
+      "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A361/A361529.seq"
+    },
+    {
+      "label": "Kreweras 1972",
+      "url": "https://doi.org/10.1016/0012-365X(72)90041-6"
+    }
+  ],
+  "proposed_by": "Sunidhi Ashtekar",
+  "revision": "e09e8071096c873fecb0edea47796e55f52d5808",
+  "submission": "https://github.com/sarveshkapre/discoveries/pull/176",
+  "review": "Under review",
+  "site_pending": true,
+  "verification": "Lean kernel replay and axiom check. Independent review pending.",
+  "lean": "leanprover/lean4:v4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "targets": [
+    "DistinctBlocks.mem_profiles",
+    "DistinctBlocks.least_two",
+    "DistinctBlocks.least_three"
+  ],
+  "git_blobs": {
+    "A361529.lean": "ed78c3bc5c121c23bd1726cc652763e8867f23e4",
+    "Check.lean": "fcfd70d0104484675dc48a481f00d459aa7cd0e0"
+  },
+  "sha256": {
+    "A361529.lean": "3faee8b0a9256b15eafacbb20e08a8b9638f1673a9dddb629b9e200aa9d10288",
+    "Check.lean": "91ccafde6eee56704e041b7a9ba9f04440e196bb0894aa09356143e8b8b08c58",
+    "README.md": "a3bbc74f15c111b1e97758f7d6e1a5326c0edeefc3371e17f981790a4f23bf9b",
+    "check_intervals.py": "b5ad6c92d7f5cc5a2549b2a6a7fa42ae976134073682468f4b4dea72ae05faa9",
+    "lake-manifest.json": "f64d35c0a3f0b8670e509e5d08c2da6a4aeb93779a2e21817aff5cef81dda043",
+    "lakefile.toml": "f6a93c2c86f98336026576a45dc91068896da5c810e1b3726e5ebf1914c51516",
+    "lean-toolchain": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71",
+    "reproduce.sh": "149e12e7b909fb2fbd5600a23de2a7ffb0b1fa6c58a2f4003bdea4c6a6314549"
+  }
+}
