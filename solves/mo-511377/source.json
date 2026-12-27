@@ -1,0 +1,49 @@
+{
+  "slug": "mo-511377",
+  "title": "All maximizing indices of an asymmetric trinomial power (MO 511377)",
+  "records": [
+    "mo-511377"
+  ],
+  "category": "Proof submission",
+  "source": "https://mathoverflow.net/questions/511377",
+  "references": [
+    {
+      "label": "moshnzinc’s question",
+      "url": "https://mathoverflow.net/questions/511377"
+    },
+    {
+      "label": "Sandipan Dey’s recurrence",
+      "url": "https://mathoverflow.net/a/511382"
+    },
+    {
+      "label": "Unimodality observation",
+      "url": "https://mathoverflow.net/questions/511377/#comment1333665_511382"
+    }
+  ],
+  "proposed_by": "Sunidhi Ashtekar",
+  "revision": "5f101f1d9b334b7a7bc98b1d9cda15c94b782e35",
+  "submission": "https://github.com/sarveshkapre/discoveries/pull/177",
+  "review": "Under review",
+  "site_pending": true,
+  "verification": "Lean kernel replay and axiom check. Independent review pending.",
+  "lean": "leanprover/lean4:v4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "targets": [
+    "TrinomialPeak.coeff_eq",
+    "TrinomialPeak.maxima"
+  ],
+  "git_blobs": {
+    "Check.lean": "d812028d74f24cc1dab40da18bfe3821927ae06b",
+    "MO511377.lean": "2e62c5b631f023d08f7f55c7cfd1d6d0602e57df"
+  },
+  "sha256": {
+    "Check.lean": "2c93c42d83917724f280bed59a872eddcf69428ff34117fa80e71162da82980a",
+    "MO511377.lean": "197dda2af2e5994da93d98f79f7b1a5e92b1cea51c590723beb5b437dcda8398",
+    "README.md": "61ac27a82fe5afb1dad234dbe7345b9c6ae5799dad26391dacc7ce9f70826db4",
+    "check_modes.py": "8de382a4bb8bac57f1aa7a8bd6cc07010588ebaa5413ab275a0368ff2ae62506",
+    "lake-manifest.json": "809c63c2861fbc0016003c7f6dfc80a06bad6817c966fc2d397c79743c6f2dd7",
+    "lakefile.toml": "506fefbd588de53bdfe55c3be47ec4a12d9bd8fe652b514fbba66e04c3dc592b",
+    "lean-toolchain": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71",
+    "reproduce.sh": "17a3a842b9b4cb9bf54e608110fac24af72191f14001d5768bf6be2798a7b565"
+  }
+}
