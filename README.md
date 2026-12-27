@@ -6,6 +6,7 @@ Mathematical proofs, counterexamples, exact bounds and cryptographic research by
 
 ## 1. Mathematical proofs and counterexamples
 
+- **Uniform attachment.** [Matching branches by size](solves/ranked-branches/paper.pdf) answers the question of Bäumler et al. A common rooted subtree reaches n^0.92 with high probability. [Lean proof](solves/ranked-branches/Ranked.lean) · [Where three swaps help](solves/ranked-branches/README.md)
 - **Three cubed trinomials.** For one strict ordering of the 30 powers, [at most 27 positive roots](solves/three-trinomial-cubes/orderings/remaining-sector.md) occur for 3 < T ≤ 13.1. At T = 150000, [four proposed tests fail together](solves/three-trinomial-cubes/orderings/four-test-counterexample.md), but a fifth works. Attainability of 28 remains open.
 
 - **Recamán’s sequence.** Forced moves in Chardine’s game give limsup a(N)/N² ≤ 1/38. Subquadratic growth remains open. [Preprint](solves/recaman-nineteen/paper.pdf) · [Lean and compiler assumption](solves/recaman-nineteen/README.md) · [Earlier 1/22 bound](solves/witnessed-rise-bound/)
@@ -166,6 +167,18 @@ Our [joint papers and verification notes](collaborations/README.md) include resu
 ## Papers
 
 <table>
+<tr>
+<td width="50%" valign="top">
+<a href="solves/ranked-branches/paper.pdf"><img src="solves/ranked-branches/preview.png" alt="First page of Matching uniform attachment trees by branch size" width="480"></a>
+<p><strong><a href="solves/ranked-branches/paper.pdf">Matching uniform attachment trees by branch size</a></strong><br>
+Author preprint · <a href="solves/ranked-branches/README.md">Evidence and scope</a></p>
+</td>
+<td width="50%" valign="top">
+<p><strong><a href="catalog/records/ranked-branches.md">Matching the largest branches first</a></strong></p>
+<p>Two trees grow independently. Each new vertex attaches to a uniformly chosen older vertex. Can we find a tree on at least n^0.9 vertices in both, with high probability?</p>
+<p>Yes, even with the roots matched. Sorting by branch size gives n^0.92 vertices with high probability. Looking one generation further and allowing three exchanges at each step gives n^0.93.</p>
+</td>
+</tr>
 <tr>
 <td width="50%" valign="top">
 <a href="solves/distinct-multiplicities/paper.pdf"><img src="solves/distinct-multiplicities/preview.png" alt="First page of A local law for the sum of distinct multiplicities in a random partition" width="480"></a>

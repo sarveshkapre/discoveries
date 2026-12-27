@@ -1,0 +1,1741 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=1.09in,top=1.03in,bottom=1.04in,headheight=15pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,fancyhdr,xcolor,tikz}
+\definecolor{ink}{HTML}{16384B}
+\definecolor{sea}{HTML}{06655B}
+\definecolor{mist}{HTML}{EDF4F5}
+\usepackage[colorlinks=true,urlcolor=sea,linkcolor=ink,citecolor=sea]{hyperref}
+\hypersetup{pdfauthor={Sarvesh Kapre},pdftitle={Matching uniform attachment trees by branch size},
+ pdfsubject={Largest common subtrees, finite lookahead and the growth exponent},
+ pdfkeywords={random recursive trees, Poisson-Dirichlet, largest common subtree, Lean}}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\color{ink}Matching uniform attachment trees by branch size}
+\fancyhead[R]{\small\color{ink}Sarvesh Kapre}
+\fancyfoot[L]{\footnotesize\color{ink}Probability and combinatorics\quad / \quad 27 December 2026}
+\fancyfoot[R]{\small\thepage}
+\renewcommand{\headrulewidth}{.35pt}
+\setlength{\parskip}{2pt}
+\setlength{\emergencystretch}{1.6em}
+\widowpenalty=10000\clubpenalty=10000\raggedbottom
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{prop}[theorem]{Proposition}
+\newtheorem{cor}[theorem]{Corollary}
+\newcommand{\E}{\mathbb E}
+\newcommand{\Pp}{\mathbb P}
+\newcommand{\R}{\mathbb R}
+\newcommand{\N}{\mathbb N}
+\newcommand{\PD}{\mathrm{PD}(0,1)}
+\newcommand{\floor}[1]{\lfloor #1\rfloor}
+\newcommand{\ceil}[1]{\lceil #1\rceil}
+\newcommand{\norm}[2]{\lVert #1\rVert_{#2}}
+\newcommand{\pa}{\mathcal P}
+\newcommand{\ep}{\varepsilon}
+\newcommand{\pkg}{\href{https://github.com/sarveshkapre/discoveries/tree/main/solves/ranked-branches}{companion files}}
+\newcommand{\smallhead}[1]{\par\medskip\noindent{\bfseries\color{ink}#1}\enspace}
+\begin{document}
+\thispagestyle{plain}
+\begin{center}
+{\small\color{ink} PROBABILITY AND COMBINATORICS}\\[11pt]
+{\LARGE\bfseries Matching uniform attachment trees\\[2pt] by branch size}\\[10pt]
+{\large Sarvesh Kapre}\\[3pt]
+{\small 27 December 2026}
+\end{center}
+
+\begin{abstract}
+Grow two trees independently by attaching each new vertex to a
+uniformly chosen older vertex. How large a tree can we find in both?
+Bäumler and coauthors proved a lower bound of $n^{0.83}$ and asked
+whether $n^{0.9}$ is possible. Sorting branches by size already gives
+$n^{0.92}$ with high probability. Looking one generation further and
+allowing three swaps gives $n^{0.93}$. We determine the best exponent
+for each fixed number of generations inspected before committing to
+a match. Doubling this number always improves the exponent. The gap
+to the unrestricted exponent $\gamma\in(0.93,0.99)$ is $O(1/h)$
+for $h$ generations. With high probability even a rooted match reaches
+$n^\gamma/((\log n)^2(\log\log n)^5)$. We prove a sharp stretched exponential
+upper tail at scale $n^\gamma$ with the roots free. A Lean proof establishes the $n^{0.92}$ bound directly for
+uniform choices of the parents.
+\end{abstract}
+
+\section{What can a branch size tell us?}\label{intro}
+
+Suppose the two branches below each root have sizes six and five.
+Pair six with six and five with five. The sizes agree perfectly.
+Now look one step further. In the first tree the branch of size six
+is a path. In the other tree the path is the branch of size five.
+Should we change partners?
+
+\begin{center}
+\begin{tikzpicture}[x=0.86cm,y=.72cm,draw=ink,thick,line cap=round]
+\foreach \x/\dir in {0/1,6/-1}{
+ \begin{scope}[xshift=\x cm]
+ \draw (-1.5,-1)--(0,0)--(1.5,-1);
+ \foreach \pos in {(0,0),(-1.5,-1),(1.5,-1)}{\filldraw[fill=white] \pos circle (2.65pt);}
+ \node[font=\small] at (-1.97,-.98) {6};
+ \node[font=\small] at (1.97,-.98) {5};
+ \draw (-1.5*\dir,-1.08)--(-1.5*\dir,-1.87);
+ \draw (1.5*\dir,-1.08)--(.96*\dir,-1.87);
+ \draw (1.5*\dir,-1.08)--(2.04*\dir,-1.87);
+ \foreach \p in {-1.5,.96,2.04}{
+ \node[draw=ink,circle,fill=white,inner sep=0pt,minimum size=16pt] at (\p*\dir,-2.12) {};}
+ \end{scope}
+}
+\foreach \x/\u/\v/\w in {0/5/2/2,6/3/2/4}{
+ \begin{scope}[xshift=\x cm]
+ \ifnum\x=0
+ \node at (-1.5,-2.12) {\small \u};
+ \node at (.96,-2.12) {\small \v};\node at (2.04,-2.12) {\small \w};
+ \filldraw[fill=ink] (-1.5,-1) circle (2.65pt);
+ \else
+ \node at (-2.04,-2.12) {\small \u};\node at (-.96,-2.12) {\small \v};
+ \node at (1.5,-2.12) {\small \w};
+ \filldraw[fill=ink] (1.5,-1) circle (2.65pt);
+ \fi
+ \end{scope}
+}
+\end{tikzpicture}\par\smallskip
+\begin{minipage}{.90\linewidth}\small
+\textbf{Figure 1.} Each circle on the bottom row stands for a path of
+the indicated size. Following size rank gives $1+2+3+2=8$ vertices.
+Pairing the filled vertices gives $1+2+4+2+2=11$.
+\end{minipage}
+\end{center}
+
+The gain in this example is local. We will see that a bounded number
+of decisions like this at each step can change the power of $n$.
+The difficult part is to measure how much the best possible decisions
+are worth when they can use the entire trees.
+
+
+\subsection{Results}
+
+A \emph{uniform attachment tree}, also called a random recursive tree,
+starts with vertex 1. Each vertex $i=2,\ldots,n$ chooses its parent
+independently and uniformly from $\{1,\ldots,i-1\}$. Take two independent
+copies. A match is a pair of adjacency-preserving injections of one
+tree into the two copies. We count vertices. Write $X_n$ for the largest
+match and $R_n$ for the largest match that identifies the two vertices
+labelled 1. No other labels or orders need agree.
+
+Bäumler et al.~\cite[Theorem 1.1 and \S1.3]{BK} proved that
+$X_n\ge n^{0.83}$ with high probability and asked whether one can
+reach $n^{0.9}$. Here and below this probability tends to one as
+$n\to\infty$. Already a comparison of sizes answers the question.
+
+\begin{theorem}[Seeing one more generation]\label{alg}
+Start with the roots matched. At each matched pair sort the children
+on each side by the sizes of the subtrees below them, largest first.
+Include the child itself in its size and break ties by age.
+\begin{enumerate}
+\item Pairing equal ranks recursively, even just the first six,
+gives at least $n^{0.92}$ vertices with high probability.
+With all ranks the logarithm of the size divided by $\log n$
+converges in probability to $\beta_1$, where
+\[
+             0.92782888<\beta_1<0.92782889.
+\]
+\item The following rule gives at least $n^{0.93}$ vertices with
+high probability. Keep at most 16 children on each side and at most
+16 children of each of those children. For a prospective pair $i,j$ let
+\[
+     D(i,j)=\sum_{\ell}\floor{1000\,(m_{i\ell}n_{j\ell})^{93/200}},
+\]
+where $m_{i\ell},n_{j\ell}$ are the sizes at grandchild rank $\ell$.
+Missing sizes count as zero. Start with equal child ranks. Within
+each of $(1,2),(3,4),(5,6)$ present on both sides, exchange partners
+if this strictly increases the sum of the two $D$'s. Match the grandchildren
+by equal rank under the chosen pairs. Repeat at the matched grandchildren.
+\end{enumerate}
+\end{theorem}
+
+In Figure~1 the two scores sum to 6151 in rank order and 8231 after
+the exchange. An exchange can also lose vertices. For the parent lists
+$(1,1,2,4,2,5,3)$ and $(1,1,2,4,5,3,3)$ the two rules give seven and
+six vertices, respectively. The theorem concerns growth under repeated
+use, over the randomness of both trees.
+
+\smallhead{Why the score has this form.}
+A pair of subtrees with relative sizes $x,y$ carries a weight
+$(xy)^s$. When both sizes shrink by half, the weight shrinks by
+$2^{-2s}$. To support growth like $n^{2s}$, the new pairs must together
+recover the weight spent in reaching them. The relevant test is whether
+their expected total weight exceeds one. The factor 1000 lets the
+implementation compare integers. It has no effect on the exponent.
+
+\subsection{What more information buys}
+
+Fix $h\ge1$. A rule with a window of $h$ generations sees the
+descendants down to distance $h$, together with their subtree sizes.
+It chooses a rooted match in that window. It can continue only at
+matched pairs on its bottom level. It can use the choices and
+observations so far, independent randomness, and age order within
+sibling sets. The interior of a bottom subtree remains hidden until
+the match down to it is fixed. The window advances by $h$ generations
+at a time. This distinction matters for a rule that might otherwise
+keep reconsidering a pair while looking further below it.
+
+\begin{theorem}[Value of a window]\label{window}
+For each $h$ there is an exponent $\beta_h$ with the following properties.
+For every $\epsilon>0$, some rule with that window gives at least
+$n^{\beta_h-\epsilon}$ vertices with high probability. The expected
+size of every such rule is $O_{h,\epsilon}(n^{\beta_h+\epsilon})$.
+Moreover there is an effectively computable $\gamma$ such that
+\[
+        \beta_h<\beta_{2h}<\gamma,\qquad
+              0<\gamma-\beta_h\le C/h,\qquad
+              0.93<\gamma<0.99 .
+\]
+The constant $C$ is absolute. We use windows that advance by their full
+length. For $h=1$ the lower exponent is
+attained in the logarithmic sense by pairing equal ranks.
+\end{theorem}
+
+Thus even a rule allowed to see \emph{all} the child sizes cannot
+achieve what three possible exchanges do with a little more information.
+There is also a bound on what seeing the entire pair of trees can buy.
+
+\begin{theorem}[Unrestricted matches]\label{full}
+With high probability,
+\[
+           R_n\ \ge\ \frac{n^\gamma}{(\log n)^2(\log\log n)^5}.
+\]
+For some $c>0$, with $r=1/(1-\gamma)$,
+\begin{equation}\label{tail}
+        \sup_{n\ge1}\ \E\exp\{c(X_n/n^\gamma)^r\}<\infty .
+\end{equation}
+No larger power $r$ works, even with $R_n$ in place of $X_n$.
+In particular the logarithms of $R_n$ and $X_n$, divided by $\log n$,
+converge in probability to $\gamma$. The same holds deterministically
+for the logarithms of their $L^p$ sizes for any fixed $p>0$.
+\end{theorem}
+
+The lower estimate uses two factors of $\log n$ to balance the two trees.
+Whether the lower bound needs any such loss is open in this argument.
+Sharpness of \eqref{tail} concerns a uniform bound across all $n$.
+It does not give a limiting distribution or a matching estimate at
+every deviation level.
+
+\smallhead{How to check the results.}
+Sections~\ref{splits} and~\ref{short} give a short route to $0.92$
+using 20 ranks. This version is formalized in Lean, including the
+law of the finite trees. Sections~\ref{policy}--\ref{pathsec} give
+the general proof. Section~\ref{easyup} proves $\gamma<0.994$ by hand.
+The sharper decimals use the rational bounds in the appendices.
+The \pkg\ include the algorithms, exact checks and formal proof.
+
+\subsection{Relation to other work}\label{relations}
+
+Bäumler et al.~\cite[\S\S4--5]{BK} match children in order of birth
+and then make local improvements. Our rule uses the branch sizes observable
+at the end of growth. Size ordering and splitting also appear in the
+work of Aldous \cite[\S4.2]{aldous} and Khezeli \cite{kh} on
+\emph{leaf-labelled binary trees}. An earlier public note in the SauersML repository
+\cite[Part B]{sauers} uses a critical power of paired branch masses for
+random cladograms. In that model leaf labels must agree and paths can
+be contracted. Here each edge must remain an edge.
+The split-tree representation we use is due to Janson~\cite{janson}.
+Addario-Berry and Ford~\cite{abf} study the associated
+Poisson--Dirichlet branching random walk.
+
+A polynomial upper gap below one was already obtained for uniform
+attachment in the public Lean development \cite{oma}. We use its idea
+of distributing a unit charge over child pairs before taking a high
+moment. Stone gives an entropy argument for the uniform gap \cite{stoneu}
+and uses moment contraction for affine preferential attachment \cite{stone}. The author's earlier paper \cite{pa}
+gives a variational growth exponent in a continuous-time description,
+including uniform attachment. Its supplement gives log-free upper bounds
+for fixed moments. In particular the existence of an exponent and the
+strict gap below one are prior results. Uniform growth from the initial edge is the same as growth from
+one vertex after its forced first step. Uniqueness of the limit in
+probability identifies the two exponents.
+
+The abstracts by He \cite{he1,he2,he3} discuss birth-order intersections,
+common frontiers in branching trees, and the geometry of optimal
+uniform-attachment matches. We could verify the metadata and abstracts
+only. Our quantitative comparison concerns size order, the gain from
+larger windows, and the resulting approximation to the unrestricted
+optimum. The upper tail in Theorem~\ref{full} also specifies its optimal
+power. We give proofs independent of the earlier upper-gap results.
+
+\section{Reading a tree through its branch masses}\label{splits}
+
+Break a unit stick by repeatedly removing a uniform fraction of what
+remains, using fresh independent fractions $U_i$. Sort the pieces
+$U_i\prod_{j<i}(1-U_j)$ in decreasing order. The resulting sequence
+$P=(P_i)_{i\ge1}$ has the Poisson--Dirichlet law $\PD$.
+A word $u=i_1\cdots i_d$ of positive integers is an address. At every
+address, including the empty word, put an independent copy $P(u)$.
+Set $p_\varnothing=1$ and $p_{ui}=p_uP_i(u)$. Use $Q,q$ for an
+independent second array.
+
+From the root send independent paths through this environment, taking
+child $i$ with probability $P_i(u)$ at $u$. A path stops at the first
+unoccupied address and fills it. We can let it continue invisibly after
+it stops. Janson~\cite[Theorem 1.5 and Corollary 1.6]{janson} identifies
+the resulting tree with the uniform attachment tree, ignoring the
+ordering of siblings. These addresses refer to limiting masses. The
+algorithm of Theorem~\ref{alg} uses the actual sizes in the finite tree.
+
+\begin{lemma}[One marked piece]\label{delete}
+For a nonnegative measurable test $g$, write $P^{\setminus i}$ for
+the other pieces in decreasing order, divided by $1-P_i$. Then
+\begin{equation}\label{marked}
+ \E\sum_i g(P_i,P^{\setminus i})=\int_0^1\E g(x,P)\,\frac{dx}{x}.
+\end{equation}
+Consequently, for $a_j>0$ and $a=\sum_{j=1}^m a_j$,
+\begin{equation}\label{factorial}
+ \E\sum_{i_1,\ldots,i_m\ \mathrm{distinct}}\prod_j P_{i_j}^{a_j}
+       =\frac{\prod_j\Gamma(a_j)}{\Gamma(1+a)} .
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+Choosing one piece proportionally to its size leaves a uniform marked
+size and an independent fresh normalized remainder
+\cite[Corollary 5]{ghp}. Applying this to $g(x,P)/x$ gives
+\eqref{marked}. Mark one of the $m$ pieces, integrate
+$x^{a_1-1}(1-x)^{a-a_1}$ and induct to get \eqref{factorial}.
+\end{proof}
+
+Here is the argument in Lean. Before sorting, test a piece and
+the list left on removing it, in order and \emph{unscaled}. Write
+$A(g)$ for the mean of this bounded test at the first piece and $H_i(g)$
+for its mean at piece $i$ weighted by that piece's size. Put
+\[
+ (Lg)(t,w)=\int_0^1(1-u)\,g((1-u)t,(u,(1-u)w))\,du .
+\]
+Then $H_{i+1}(g)=H_i(Lg)$ and $A(g)=H_1(g)+A(Lg)$.
+For the second identity, write the first two pieces as $u$ and
+$y=(1-u)v$. The measure $(1-u)\,du\,dv$ is ordinary area on
+$u+y\le1$, $u,y\ge0$, invariant under exchanging $u,y$. The rest of the
+stick has size $1-u-y$ either way. Iteration proves $A=\sum H_i$
+because $\|L\|_\infty\le1/2$. Sorting and normalizing the remainder
+gives the stated deletion law.
+
+\smallhead{Why this samples the right parents.}
+Fix a parent list and assign distinct indices to siblings. Given the
+rows, its probability is the product of all nonroot address masses,
+since ancestors arrive first. An edge into a subtree of size $b$ occurs
+in $b$ factors. At a vertex of subtree size $m$ with child sizes
+$b_1,\ldots,b_j$, summing over indices and averaging by
+\eqref{factorial} gives
+\[
+        \frac{\prod_i (b_i-1)!}{(m-1)!}.
+\]
+All factors cancel over the vertices except $1/(n-1)!$ at the root.
+This is precisely the probability of any one parent list.
+The argument works jointly for all prefixes by the insertion rule.
+
+\smallhead{Three consequences.}
+First, given the partition of the nonroot labels by root child, the
+child trees are independent recursive trees with their induced age orders.
+Indeed the first in each part must attach to the root, and each later
+label in that part chooses uniformly among its earlier labels.
+The root partition has the cycle law of a uniform permutation of $n-1$
+objects, by the same factorial count. Alternatively, given $P$, the
+sizes are the counts in $n-1$ independent draws from $P$, then sorted
+if desired. Both descriptions can be iterated.
+
+Second, the number of the first $n$ invisible paths visiting address $u$
+is conditionally binomial with parameters $n,p_u$. At most $|u|$ such
+paths stop before $u$. In particular all positive-mass addresses appear
+eventually, and the fraction below each tends to $p_u$ almost surely.
+
+Third, for every $t>0$,
+\begin{equation}\label{sump}
+     \E\sum_{|u|=h}p_u^t=t^{-h}.
+\end{equation}
+All positive moments of $\sum_i P_i^t$ are finite by \eqref{factorial}.
+The same holds at fixed depth by conditioning one generation at a time.
+
+
+\section{A short proof that crosses nine tenths}\label{short}
+
+We first match by \emph{limiting} rank at each address. The intersection
+of the occupied address sets is closed under taking parents, so it
+exhibits a common rooted subtree. This is an existence proof. In
+Section~\ref{policy} we return to observable sizes.
+
+\begin{lemma}[A rank test]\label{ranktest}
+Fix $b<\infty$ and $s>0$. If
+\[
+       A_b(s):=\sum_{i=1}^b(\E P_i^s)^2>1,
+\]
+then $R_n\ge n^{2s}$ with high probability.
+\end{lemma}
+
+\begin{proof}
+At depth $k$, keep only words $w$ in the first $b$ ranks.
+Fresh rows give $\sum_w(\E p_w^s)^2=A_b(s)^k$. We claim that
+for some $k,d\ge1$, the mean number $m$ of words for which
+\[
+               p_w\ge e^{-d},\qquad q_w\ge e^{-d}
+\]
+exceeds $e^{2sd}$. The same threshold on both sides is essential.
+A large product alone can leave one branch empty.
+
+For an integer $H>0$, bound $x^s$ on $[0,1]$ by a staircase,
+\[
+ x^s\le e^{-sH}+\sum_{j=1}^H e^{-s(j-1)}\mathrm{1}_{\{x\ge e^{-j}\}} .
+\]
+Take expectations, square using Cauchy--Schwarz and sum over $w$.
+If the claim failed, independence of the two trees would yield
+\[
+ A_b(s)^k\le(H+1)\left[b^k e^{-2sH}+He^{2s}\right].
+\]
+Taking $H$ a sufficiently large multiple of $k$ contradicts exponential
+growth.
+
+Repeat the successful block at each retained word. Because the selection
+stops just before the next rows, the endpoint counts form a branching
+process with bounded offspring and mean $m$. If $Y_\ell$ counts
+generation $\ell$ from one start, then
+$\E Y_\ell=m^\ell$ and $\operatorname{Var}(Y_\ell)\le C m^{2\ell}$.
+Indeed the variances satisfy $V_{\ell+1}=m^2 V_\ell+
+\operatorname{Var}(Y_1)m^\ell$. From $L$ independent starts the sum is
+at least $Lm^\ell/2$ except with probability $O(1/L)$.
+
+Use $L$ distinct fixed rank words at the same preliminary depth as
+starts. Their masses in both trees are almost surely positive.
+Choose $2s/\log m<c<1/d$ and $\ell=\floor{c\log n}$. All the resulting
+endpoints have mass at least a positive random constant times
+$e^{-d\ell}$ on each side. Their depth is $O(\log n)$ and there are
+at most $Lb^{k\ell}$ candidates. Conditional binomial tails and a
+union bound show that all are occupied with probability tending to
+one. Their number exceeds $n^{2s}$ on the success event for large $n$.
+Let $n$ and then $L$ tend to infinity.
+\end{proof}
+
+\subsection{A quadratic test function}
+
+There is no need to evaluate 20 ranked moments separately. Weight
+successive ranks geometrically so that the loss at one rank pays for
+the next. Put
+\[
+ s=\frac{23}{50},\qquad z=\frac58,\qquad
+ \tau(x)=\frac{x}{1+x},\qquad
+ f(x)=x^s Q(x),\qquad Q(x)=\frac{200}{167}+\frac{x}{10}-\frac{x^2}{64}.
+\]
+We will use the inequality
+\begin{equation}\label{test}
+             xf'(x)+(1-z)f(\tau(x))\le x^s,\qquad 0<x\le1 .
+\end{equation}
+Here is why it helps. If we insert a piece of mass $x$ into a fresh row
+rescaled by $1-x$, it occupies rank $i$ exactly when
+$\tau(P_i)<x<\tau(P_{i-1})$, apart from ties. Take the upper endpoint
+as 1 at $i=1$. By \eqref{marked},
+\begin{equation}\label{telescope}
+ \E[P_i f'(P_i)] = \E[f(\tau(P_{i-1}))-f(\tau(P_i))].
+\end{equation}
+Multiply the expected inequality \eqref{test} at $P_i$ by $z^{i-1}$
+and sum. The boundary terms cancel, leaving
+\[
+ \sum_{i=1}^{20}z^{i-1}\E P_i^s
+ \ \ge\ f(1)-z^{20}\E f(\tau(P_{20}))\ \ge\ f(1)-2z^{20}.
+\]
+Cauchy--Schwarz in the other direction now gives
+\[
+        A_{20}(s)\ge(1-z^2)(f(1)-2z^{20})^2>1.0012.
+\]
+Lemma~\ref{ranktest} proves the $0.92$ assertion for limiting ranks.
+
+\smallhead{Checking \eqref{test}.}
+Put $y=\tau(x)$ and use $(1-y)^s\le T(y)$, where
+\[
+ T(y)=1-sy-\tfrac12 s(1-s)y^2-\tfrac16 s(1-s)(2-s)y^3 .
+\]
+The omitted terms are negative. Since $Q>0$, it suffices to check
+\[
+ (1+x)^5\{1-sQ(x)-xQ'(x)-(1-z)T(y)Q(y)\}\ge0.
+\]
+In the basis $x^i(1-x)^{7-i}$, $0\le i\le7$, its coefficients times
+$106880000000$ are
+\[
+ \begin{matrix}
+  0,&2467520000,&21610450000,&72532246600,\\
+  112712443398,&75006513797,&13694073800,&2118886801 .
+ \end{matrix}
+\]
+The Lean theorem \texttt{Ranked.uniform\_tree\_lower} counts the fraction of pairs
+of parent lists with too small a rooted match. It uses actual vertex
+subsets, a correspondence preserving parents, and the denominator
+$((n-1)!)^2$. It has no input conjectures or numerical hypotheses.
+
+\section{The best decision in a fixed window}\label{policy}
+
+At the bottom of two $h$-generation windows a pair of words $u,v$
+gets weight $(p_u q_v)^s$. A set of pairs is \emph{compatible} if the
+two prefix trees agree under the proposed pairing. Equivalently the
+longest common prefix has the same length on both sides for every
+two pairs, and no endpoint is used twice. Define
+\begin{equation}\label{price}
+ Z_h(s)=\sup_{M\ \mathrm{compatible}}\sum_{(u,v)\in M}(p_u q_v)^s,
+ \qquad B_h(s)=\E Z_h(s),\qquad Z_0(s)=1 .
+\end{equation}
+Finite sets suffice in the supremum. Truncating the number of children
+at every address gives increasing finite maxima, so measurability and
+arbitrarily accurate choices follow without a selection theorem.
+A useful bound for $s>0$ is the sum over \emph{all} pairs, of expectation
+$s^{-2h}$.
+
+For $h\ge1$, $B_h$ is continuous on $(0,\infty)$ by domination on
+compact subintervals. It is strictly decreasing because the maximum
+product of masses is strictly below one almost surely. It exceeds one
+for small $s$, and $B_h(1/2)\le1$ by Cauchy--Schwarz.
+Write $s_h$ for its unique level-one point and put $\beta_h=2s_h$.
+Choosing a first window and then using independent continuations gives
+\begin{equation}\label{super}
+           B_{h+k}(s)\ \ge\ B_h(s) B_k(s).
+\end{equation}
+At $h=1$, rearrangement gives $B_1(s)=\sum_i(\E P_i^s)^2$.
+The same formula truncated at $b$ holds if at most $b$ child pairs
+may be kept.
+
+\subsection{From masses to observable sizes}
+
+Suppose a pair of recursive trees has sizes $m,n$. Replace each mass
+by its observed subtree size divided by $m$ or $n$ respectively.
+The expected maximum in \eqref{price} tends to $B_h(s)$ as
+$\min(m,n)\to\infty$, for fixed $h$ and $0<s\le1$.
+
+To see this, first keep a fixed finite number of children at each
+vertex. At the root the normalized counts converge to the ranked row,
+by the law of large numbers for each cell and then a bound on the
+remaining total. Conditional independence gives the same convergence
+in distribution, jointly, through each fixed finite window. Every
+fixed rank has positive limiting mass. For a uniform truncation bound,
+call the $i$th largest child size $N_i$. After deleting the first
+$i-1$ cycles in order of least element from a uniform permutation,
+the expected remaining size is at most $m\,2^{1-i}$. Indeed at each
+step a uniform number between 1 and the current size is deleted.
+The remainder is at least $N_i$. Jensen therefore gives
+\begin{equation}\label{ranktail}
+                  \E (N_i/m)^s \le 2^{-s(i-1)} .
+\end{equation}
+Applying this at each generation bounds the expected sum over all
+pairs of words by a product of convergent geometric series, also
+controlling the omitted terms. The same argument works for any
+positive exponent up to one.
+
+\begin{lemma}[Upper bound for decisions in windows]\label{winupper}
+If $s_h<s\le1$, the expected size of every match made with windows
+of $h$ generations is at most $C(mn)^s$.
+\end{lemma}
+
+\begin{proof}
+For sufficiently large $\min(m,n)$ the expected best normalized
+bottom weight is at most $1-\eta$ for some $\eta>0$.
+The expected number of matched interior pairs is $O((mn)^{s/2})$.
+Indeed at each depth below $h$ a nonempty pair has weight at least
+$(mn)^{-s/2}$ when evaluated at $s/2$, and \eqref{ranktail} bounds
+the expected sum. Conditional on the revealed label partitions the
+bottom subtrees are independent recursive trees of their specified
+sizes. Thus induction on sizes gives the desired bound, absorbing
+the interior cost in $C\eta(mn)^s$. When the smaller side has bounded
+size use that size as an upper bound. For a policy sharing information
+across windows, one can expose the disjoint subtrees as needed.
+Observations outside any still hidden pair supply at most additional
+independent randomness for decisions within it.
+\end{proof}
+
+
+\begin{lemma}[Lower bound for a finite rule]\label{winlower}
+Consider a fixed rule using only its current window and keeping
+finitely many ranks. Use fresh randomness at each call if needed.
+Assume the limiting law is symmetric in the hosts and the chosen
+pairs and their relative sizes converge jointly to that law on every
+fixed number of successive windows as the two initial sizes diverge.
+If its expected limiting bottom weight at $s>0$ exceeds one, it
+gives at least $n^{2s}$ vertices with high probability, provided it
+admits arbitrarily many disjoint starts as described below.
+\end{lemma}
+
+\begin{proof}
+Write $B>1$ for the expected weight, and $M$ for a bound on the number
+of bottom pairs per window. In the limiting environment the expected
+weight after $k$ windows is $B^k$. For an endpoint with masses $p,q$
+write its costs as $-\log p,-\log q$. If either exceeds $Ck$ the total
+weight of such endpoints is at most $M^k e^{-sCk}$. Choose $C$ large.
+Divide each remaining coordinate into unit intervals and use whole
+cells of the form $[i,i+1)\times[j,j+1)$. For large enough $k$ some cell
+has expected count $a$ satisfying
+\[
+                  a>e^{s(i+j+2)} .
+\]
+Indeed otherwise each of $O(k^2)$ cells would have expected weight
+at most $e^{2s}$. The logarithm boundaries have probability zero,
+since each fixed address mass has a density.
+
+Keep that cell. From each of its endpoints run the same $k$ windows
+again, keeping cell $(j,i)$. Symmetry and fresh subtrees give expected
+count $a^2>e^{2sd}$ for this double block, where $d=i+j+2$ bounds
+the total cost on \emph{each} side. This proof discards endpoints
+only in the analysis. The actual rule need not compute a cell.
+
+\begin{center}
+\begin{tikzpicture}[x=.98cm,y=.53cm]
+\foreach \y/\a/\b/\name in {1/4/2/first,0/2/4/second}{
+ \node[anchor=east,font=\small] at (-.15,\y) {\name\ tree};
+ \fill[ink] (0,\y-.3) rectangle (\a,\y+.3);
+ \fill[mist] (\a,\y-.3) rectangle (6,\y+.3);
+ \draw[ink] (0,\y-.3) rectangle (6,\y+.3);
+}
+\node[white,font=\footnotesize] at (2,1) {$i+1$};
+\node[font=\footnotesize] at (5,1) {$j+1$};
+\node[white,font=\footnotesize] at (1,0) {$j+1$};
+\node[font=\footnotesize] at (4,0) {$i+1$};
+\node[anchor=west,font=\small] at (6.3,.5) {total at most $d$};
+\end{tikzpicture}\par\smallskip
+\begin{minipage}{.90\linewidth}\small
+\textbf{Figure 2.} The dark block can consume much more of the first
+tree. Reversing the two cost intervals in the light block balances the
+budgets without assuming that any one path is balanced.
+\end{minipage}
+\end{center}
+
+In a pair of finite trees use relative sizes and the same cells.
+The retained count takes bounded integer values and converges in law.
+For all sufficiently large starting sizes it therefore dominates one
+common bounded variable $\xi$ of mean $m_0>e^{2sd}$. To construct its
+tails, subtract a sufficiently small constant from each positive
+limiting tail and clip at zero. At successive retained pairs one may
+couple using independent uniforms and conditional quantiles, since
+unseen interiors have their original laws given their sizes.
+
+Take $\ell=\floor{c\log n}$ with $2s/\log m_0<c<1/d$.
+For any fixed number $L$ of disjoint starts, assume the rule reaches
+them with probability tending to one and their minimum relative size
+is bounded away from zero in probability. This last condition means
+that for any chosen small failure probability one can use a fixed
+positive lower bound. The retained sizes through $\ell$ blocks then
+stay above a constant times $ne^{-d\ell}$, so the domination applies
+throughout. The second-moment argument of Lemma~\ref{ranktest}
+finishes the proof.
+\end{proof}
+
+Both rules of Theorem~\ref{alg} meet the starting condition by taking
+a fixed number of preliminary full windows. Their finite ranks are
+present with probability tending to one. At any fixed truncation the
+top ranks in a split have a joint density, since they are a selection
+from a countable collection of pieces with joint densities on every
+finite subcollection. Conditional on earlier splits, the finite list
+of bottom masses has a joint density as well. Two different finite
+sets of endpoint pairs therefore have distinct scores almost surely:
+after raising each coordinate to $s$ the difference is a nonzero
+bilinear polynomial. The integer rounding in Theorem~\ref{alg} vanishes
+after dividing by $1000(mn)^s$. This proves the stated joint convergence
+for both rules by induction.
+
+For general $s<s_h$, truncate to a finite number of ranks so that the
+expected best bottom score still exceeds one. Use a maximizer, breaking
+ties arbitrarily. Its limiting endpoint set is unique almost surely,
+so the limiting rule is symmetric. To supply the starts one can first
+pair ranks in finitely many windows before using this rule. Alternatively,
+a maximizing match on a full finite regular window pairs all its
+endpoints, since all weights are positive. Thus Lemmas~\ref{winupper}
+and~\ref{winlower} identify the window exponent. Appendix~\ref{decimal}
+evaluates the one-level test. Appendix~\ref{swaps} checks the strict
+inequality at $s=93/200$ for the two-level rule, proving
+Theorem~\ref{alg} and $\beta_2>0.93$ by continuity.
+
+\subsection{Why doubling always helps}\label{strict}
+
+For every $0<s\le1/2$ and $h\ge1$ we have
+\begin{equation}\label{strictprod}
+                      B_{2h}(s)>B_h(s)^2 .
+\end{equation}
+To see the source of strictness, first restrict both levels of the
+optimization to a finite number of ranks. At the end of the first
+$h$ generations, give each chosen pair its best continuation through
+the next $h$. The mean is the square of the first-window mean.
+Optimization over the whole $2h$ can only help.
+
+Consider two nearly equal first branches in each tree, of masses
+$1/2+\delta,1/2-\delta$ with $\delta>0$ small. Follow each by one
+dominant child for $h-1$ levels. For the moment take the dominant
+fractions to be one and omit all dust. The first-window optimum
+strictly prefers matching the two heavier branches together. In the
+next window let the heavier branch on the first side remain a path,
+and let the lighter split equally in two followed by paths. On the
+second side reverse those roles. As $\delta$ decreases to zero the
+advantage of switching the trunks in the full optimization tends to
+\[
+                4^{-s}\big(1+2^{1-2s}-2\cdot2^{-s}\big)>0 .
+\]
+In fact $1+2a^2-2a\ge1/2$ for $a=2^{-s}$.
+
+Fix $\delta$ small enough to retain a positive advantage. The two
+strict comparisons persist with sufficiently small perturbations and
+sufficiently little total $s$-power on omitted paths at depths $h,2h$.
+Indeed the possible contribution involving an omitted path is bounded
+by its side's omitted power sum times the full opposite power sum.
+A first-window optimum must then include both indicated trunk pairs,
+since omitting either also costs a fixed amount in the ideal example.
+This event has positive probability uniformly over all rank cutoffs
+at least two. Prescribe small open ranges for finitely many stick
+fractions on the indicated paths. By making their remainders small,
+the expected total power from paths that first leave there is
+arbitrarily small by \eqref{sump}, applied to the fresh remainders
+and descendants. Markov's inequality controls both depths at once.
+The prescribed large branches are then the leading ranks. Passing
+to the limit in the finite optimizations proves \eqref{strictprod}.
+In particular $s_{2h}>s_h$.
+
+
+\section{Bounding the value of the unseen trees}\label{multiple}
+
+A longer window lets the optimizer choose partners \emph{after} seeing
+which pairs will do well further down. The inequality \eqref{super}
+goes the easy way. We need a reverse bound that costs a constant,
+independent of the two window lengths.
+
+\begin{prop}[Two-sided multiplication]\label{qmult}
+Uniformly for $0.46\le s\le1/2$ and $h,k\ge0$,
+\begin{equation}\label{qmeq}
+         B_h B_k\le B_{h+k}\le K B_h B_k,\qquad K=2\cdot10^{25}.
+\end{equation}
+Here and in the proof we suppress $s$. The deliberately loose constants
+make the error bound effective.
+\end{prop}
+
+At depth $h$ attach a nonnegative reward $W_{uv}$ to each candidate
+pair. Write $Z_h[W]$ for the best sum after multiplying the weights by
+these rewards. Assume the array is independent of the rows above that
+depth and has a common marginal $W$. We require independence of
+subarrays on rectangles with disjoint first-coordinate sets and
+disjoint second-coordinate sets, jointly for any finite family of
+such rectangles. Continuation scores have exactly this property.
+
+\begin{center}
+\begin{tikzpicture}[x=.79cm,y=.58cm,draw=ink]
+\foreach \x in {0,1,2}{\foreach \y in {0,1,2}{
+\draw[ink!45] (\x,\y) rectangle ++(1,1);}}
+\foreach \x/\y in {0/2,1/0,2/1}{
+ \fill[ink] (\x+.5,\y+.5) circle (3.2pt);}
+\filldraw[fill=white,thick] (1.5,2.5) circle (3.1pt);
+\draw (1.68,2.5)--(3.45,2.5);
+\node[anchor=west,font=\small] at (3.55,2.5) {shares a row and a column};
+\draw (2.68,1.5)--(3.45,.6);
+\node[anchor=west,font=\small] at (3.55,.6) {one of three disjoint choices};
+\end{tikzpicture}\par\smallskip
+\begin{minipage}{.90\linewidth}\small
+\textbf{Figure 3.} The three fixed filled entries use six independent
+trees. The open entry reuses two of them. Even the filled entries could
+be biased if chosen after inspection. We expand the powers first, then
+sum over \emph{all} disjoint choices.
+\end{minipage}
+\end{center}
+
+\begin{proof}[Proof of Proposition~\ref{qmult}]
+Write $T(W)=Z_1[W]$. For the power sum $S=\sum_i P_i^s$,
+Minkowski's inequality applied before sorting gives
+\[
+ \norm{S}{p}\le\sum_{i\ge1}(1+ps)^{-i/p}
+      <\frac1{1-(1+ps)^{-1/p}}\qquad(p\ge1).
+\]
+In particular $\norm{S}{4}\le5$ and $\norm{S}{8}\le6$.
+Summing over all pairs gives $\norm{T(W)}4\le25\norm W4$.
+
+\smallhead{Rare large rewards contract.}
+Suppose $\norm W4\le1$ and write $u=\E W$. Expand the fourth power
+of a chosen sum. The four positions give a partition according to which
+use the same pair. For each partition drop the choice and sum over
+all assignments of different pairs to different rows and columns.
+For a single block the expected sum is at most $(4s)^{-2}$ by
+\eqref{sump}. For $k\ge2$ blocks of sizes $b_1,\ldots,b_k$, independence
+on disjoint entries applies \emph{after} removing the selection.
+Interpolation gives
+\[
+        \prod_j \E W^{b_j}\le
+        \prod_j u^{(4-b_j)/3}=u^{4(k-1)/3}.
+\]
+The sum of the weight products is bounded in expectation by
+$(\E S^4)^2$. Hence
+\begin{equation}\label{rare}
+       \E T(W)^4\le (4s)^{-2}+14\cdot5^8 u^{4/3}.
+\end{equation}
+This proves $\norm{T(W)}4\le0.75$ if $u\le10^{-8}$. By scaling and
+the bound 25 in the other case,
+\[
+       \norm{T(W)}4\le0.75\norm W4+25\cdot10^8\E W .
+\]
+
+\smallhead{The natural scale.}
+The 20-rank bound at $s=0.46$ and the power mean inequality give
+$B_1(s)\ge20^{-2/23}>0.77$ throughout the interval. Indeed each
+$\E P_i^{1/2}$ is at least $(\E P_i^{0.46})^{25/23}$.
+Use $W=Z_{h-1}$ in the last display, and
+$B_h\ge0.77 B_{h-1}$ from \eqref{super}. Induction gives
+\begin{equation}\label{normfour}
+                    \norm{Z_h}4\le 2\cdot10^{11}B_h .
+\end{equation}
+
+\smallhead{Move a cap up one level.}
+For any $\norm W4\le1$, set $M=1000$ and $D=10^{12}$. Then
+\[
+ T(W)\le T((W-M)_+)+MZ_1 .
+\]
+The first term has fourth norm at most $0.75$ by \eqref{rare},
+since $\E(W-M)_+\le M^{-3}$. The second has excess above $D$ of
+fourth norm at most $(36M)^2/D<0.01$, using the eighth moment.
+Thus $T(W)\le D+0.76W'$ with $\norm{W'}4\le1$, by taking
+$W'=(T(W)-D)_+/0.76$.
+
+Apply this bound at every pair one step above the bottom. Disjoint
+rectangles there use disjoint sets of rows on each side and disjoint
+rectangles of the original rewards. The resulting array $W'$ therefore
+has the required independence, and is fresh relative to the shorter
+prefix. For continuation scores the marginal is the same at every
+pair. More generally one can allow differing marginals bounded by one
+in fourth norm throughout this cap argument, using the largest mean
+in \eqref{rare}. Subadditivity gives
+\[
+       \E Z_h[W]\le D B_{h-1}+0.76\E Z_{h-1}[W']
+                         \le 10^{14} B_h
+\]
+by induction, with $h=0$ immediate. Apply this to the normalized
+$k$-step continuation $Z_k/\norm{Z_k}4$ and use \eqref{normfour}.
+The first $h$ levels with these continuations optimize exactly the
+$(h+k)$-level problem by taking suprema in stages. This proves
+\eqref{qmeq}.
+\end{proof}
+
+\subsection{An effective approximation}
+
+Let $\lambda(s)=\lim_h B_h(s)^{1/h}$. Supermultiplicativity gives the
+limit as a supremum. Applying \eqref{qmeq} to multiples of $h$ yields
+\begin{equation}\label{rate}
+       K^{-1}\lambda(s)^h\le B_h(s)\le\lambda(s)^h .
+\end{equation}
+Thus $\log\lambda$ is continuous, by uniform convergence. Each
+$\log B_h$ is convex by Hölder's inequality, first for a fixed match,
+then by taking the supremum and expectation. Moreover
+\[
+ B_h(1)\le\E\max_{|u|=h}p_u
+       \le\left(\E\sum_{|u|=h}p_u^2\right)^{1/2}=2^{-h/2}.
+\]
+The first bound uses that each opposite endpoint occurs at most once.
+
+Put $s_*=\sup_h s_h$ and $\gamma=2s_*$. We know $s_*>0.46$.
+At $s_*$ all $B_h\le1$ and by continuity $\lambda=1$, since
+$\lambda>1$ immediately to its left. At any $s>s_*$ up to $1/2$,
+interpolating between $s_*$ and 1 gives $\lambda(s)<1$.
+In particular
+\begin{equation}\label{critical}
+       1/K\le B_h(s_*)\le1,\qquad
+       0<\gamma-\beta_h\le \frac{4(1-s_h)\log_2 K}{h}.
+\end{equation}
+For the last inequality interpolate instead between $s_h$ and 1
+and use $B_h(s_*)\ge1/K$. Strictness follows from \eqref{strictprod}.
+
+There is a finite procedure behind this error bound.
+Use the first $b$ pieces in \emph{stick order} at every vertex on both
+sides. The expected sum of all pair weights lost by this restriction is
+\[
+ s^{-2h}\left[1-\left(1-(1+s)^{-b}\right)^{2h}\right].
+\]
+This follows by summing the geometric series for one row.
+It bounds the error in the optimum. The remaining expectation is an
+integral over a finite cube of a maximum of finitely many continuous
+functions. On mesh $\delta$ each path mass varies by at most $hb\delta$,
+by telescoping the product of its stick factors. The optimum therefore
+varies by at most $b^h(2hb\delta)^s$ within each box.
+These bounds allow a rational enclosure of $B_h$ to any accuracy.
+Search for two close rational arguments giving certified opposite
+strict inequalities at level one. Together with \eqref{critical}
+this computes $\gamma$ to any prescribed accuracy, without suggesting
+that the procedure is fast.
+
+
+\section{A gap below one by hand}\label{easyup}
+
+Here is a quantitative version of the moment argument in \cite{oma}. Give a child pair of masses $x,y$ the charge
+$a=(x+y)/2$. The charges in a matching sum to at most one. If its
+continuation scores are $W_{ij}$ and $p>1$, Hölder gives
+\begin{equation}\label{charge}
+ \left(\sum_M(xy)^s W_{ij}\right)^p
+      \le \left(\sum_M a\right)^{p-1}
+                    \sum_M (xy)^{ps}a^{1-p} W_{ij}^p.
+\end{equation}
+Replace the first factor by one, then sum the second over all pairs.
+By \eqref{marked} the coefficient multiplying $\E Z_h^p$ in the
+bound on $\E Z_{h+1}^p$ is
+\begin{align}
+ T&=\int_0^1\!\int_0^1(xy)^{ps}a^{1-p}\,\frac{dx}{x}\frac{dy}{y}
+ \notag\\
+ &=\frac4d\int_0^1 (1-r^2)^{ps-1}(1+r)^{-d}\,dr,\qquad
+        d=1-p(1-2s)>0. \label{coefficient}
+\end{align}
+Indeed on $x\ge y$ put $r=(x-y)/(x+y)$, so $0<a\le(1+r)^{-1}$
+and $dx\,dy/(xy)=2\,da\,dr/[a(1-r^2)]$. Double by symmetry.
+
+Take $p=50$, $s=0.497$. Then $d=7/10$. By convexity and
+$2^{-7/10}<5/8$ we have $(1+r)^{-d}\le1-3r/8$. Decreasing the
+exponent $ps-1$ to 23 gives, by a single integration recurrence,
+\[
+       T\le \frac{40}{7}
+         \left(\prod_{j=1}^{23}\frac{2j}{2j+1}-\frac1{128}\right)
+         <0.995 .
+\]
+Hence $B_h(s)\le T^{h/p}$ and $\gamma<0.994$ by \eqref{rate}.
+Appendix~\ref{upperexact} retains some of the loss in the first factor
+of \eqref{charge} and gives $\gamma<0.99$. This completes the proof
+of Theorem~\ref{window}, subject to the two numerical checks.
+
+\section{How large can a critical score be?}\label{highmom}
+
+For the rest of the proof put $s=s_*$ and $r=1/(1-2s)$. Though the
+score is optimized over many possible matches, its mean is at most
+one at every depth. The disjointness in Figure~3 turns this first
+moment into the required high moments.
+
+\begin{lemma}\label{expm}
+There are absolute constants $C,c>0$ such that at every depth
+\[
+      \norm{Z_h}p\le C p^{1-2s}\quad(p\ge1),
+      \qquad \E\exp(c Z_h^r)\le2 .
+\]
+\end{lemma}
+
+\begin{proof}
+For integers $p\ge1$ put
+$m_p(h)=\Gamma(1+ps)^2\,\E Z_h^p/p!$. Then
+\begin{equation}\label{series}
+ m_p(h+1)\le [z^p]\exp\left(
+                    \sum_{j\ge1}\frac{m_j(h)}{(js)^2} z^j\right).
+\end{equation}
+Here the series is formal. To verify it, partition the $p$ positions
+in a power of the chosen sum by their matched child pair, just as in
+\eqref{rare}. For block sizes $j_1,\ldots,j_b$, dropping the choice
+but keeping distinct rows and columns gives at most
+\[
+       \frac{\prod_{\ell=1}^b
+         [\Gamma(sj_\ell)^2\,\E Z_h^{j_\ell}]}{\Gamma(1+ps)^2}
+\]
+by \eqref{factorial} in the two trees. A partition with $k_j$ blocks
+of size $j$ occurs $p!/\prod_j (j!)^{k_j}k_j!$ times. This gives
+\eqref{series}. The argument applies first to any finite choice and
+the same pointwise upper sum bounds the supremum.
+
+Take $\delta=10^{-3}$. We claim $m_p(h)\le\delta A^p$ for an
+absolute $A$ large enough. For $p\le3$ this follows at all depths
+from \eqref{normfour} and \eqref{critical}, and at depth zero for all
+$p$ from $\Gamma(1+ps)^2\le \Gamma(1+2ps)\le p!$ by log convexity.
+In \eqref{series} the linear term costs at most $\delta A^p/(ps)^2$.
+If $p\ge4$, all higher products together cost at most
+\[
+         A^p(\exp(9\delta)-1-9\delta),
+\]
+since $\sum_{j\ge1}(js)^{-2}<9$. These bounds close induction on
+$h$. Stirling's formula gives the first estimate for integers, then
+monotonicity gives it for all $p\ge1$. Expanding the exponential and
+using $k!\ge(k/e)^k$ proves the second for sufficiently small $c$.
+\end{proof}
+
+\section{From mass to vertices, a lower bound}\label{cross}
+
+The critical weight is bounded below in mean at every depth. A path
+that is cheap in one host can still be expensive in the other.
+We first match two trees of \emph{unequal}
+sizes, say $m$ and $n$. Then, at each pair we have found, we look for a
+new match in trees of sizes $n$ and $m$. This puts both hosts on the
+same scale $mn$. The argument needs a moment estimate for
+unequal sizes, so we record the elementary growth fact behind it first.
+
+\subsection{A fresh tree at every vertex}\label{freshsec}
+
+Call the first $m$ vertices old. Assign each later vertex to its
+\emph{last old ancestor}. The family of an old vertex $u$ includes $u$
+and all later vertices assigned to it. Conditional on the finite history,
+the $m$ families are independent recursive trees interleaved by an
+independent Pólya urn starting with one ball of each colour. This follows
+by first choosing a family proportionally to its current size and then a
+uniform parent in that family. The vector of limiting family frequencies
+$D$ is uniform on the simplex. Indeed the interleaving has the same
+finite word probabilities as independent draws from such a random vector,
+by the factorial integral on the simplex. In particular for $m\ge2$,
+\[
+     \Pp\{D_u\ge 1/(2m)\}=(1-1/(2m))^{m-1}\ge1/2,
+                \qquad \E D_u^s\ge c m^{-s}.
+\]
+The case $m=1$ is immediate.
+For example, if the old tree is the path $1,2,3$, a later child
+of 1 belongs to the family of 1, and a later child of 3 belongs to
+the family of 3. Even though 1 is an ancestor of 3, no vertex can
+belong to both families. A nonroot vertex of this fresh family
+has global limiting mass $D_u$ times its relative mass in the fresh tree.
+All rankings here can be recovered from the infinite history by taking
+limiting frequencies as in Section~\ref{splits}.
+
+Write $R(m,n)$ for the largest rooted match between independent
+trees of sizes $m,n$. Let $\mathcal F_{m,n}$ record their two parent
+lists. For any chosen rooted match put $D_0=\max(m,n)$. At each of
+its pairs $(u,v)$ at depth $j$ below the matched roots, match the
+two fresh families for $D_0-j$ more steps, using only children born
+after the cuts. This is at least one step. All resulting endpoints
+have depth $D_0$ relative to the matched roots. The new branches are
+disjoint and compatible, even if one old vertex lies above another.
+With absolute masses the conditional expected contribution of this pair is
+\begin{equation}\label{payment}
+      \E[D_u^s]\,\E[D_v^s]\, B_{D_0-j}\ \ge\ c' (mn)^{-s}
+\end{equation}
+by \eqref{critical}. Here $D_u,D_v$ belong to independent hosts.
+The argument conditions only on the finite parent histories, with no
+information about the eventual rank order. Supremal continuation scores
+can equally be obtained as limits of finite truncations.
+For an optimal match this gives
+\begin{equation}\label{mixedmoment}
+ \frac{c'R(m,n)}{(mn)^s}\le \E[Z_{D_0}\mid\mathcal F_{m,n}],
+       \qquad \E R(m,n)^2\le C(mn)^{2s},
+\end{equation}
+using conditional Jensen and Lemma~\ref{expm}. In particular this
+already proves the tail \eqref{tail} for $R_n$.
+
+\subsection{Just before the product crosses a threshold}
+
+Let $T$ be large, $L=\log T$, $H=\ceil{10T}$.
+Along each matched pair of paths define the cumulative cost
+$-\log(p_u q_v)$. When this cost first reaches $T$, record the
+\emph{parent} pair, whose cost is still below $T$.
+The endpoint weight has already fallen to at most $e^{-sT}$
+apart from the continuation. A large last step cannot
+force us to spend more than $T$ to reach the parent.
+
+\begin{lemma}\label{budget}
+In two independent growth histories put
+\[
+ m_i=\ceil{1000L e^{i+1}},\qquad
+ n_i=\ceil{1000L e^{T-i}},\qquad 0\le i\le\floor T.
+\]
+For some absolute $c_0,c_1>0$ and all sufficiently large $T$,
+\[
+   \Pp\left\{\sum_i R(m_i,n_i)
+          \ge c_0\,e^{sT}/L^{2-\gamma}\right\}\ge c_1 .
+\]
+The matches for different $i$ may use the same vertices.
+\end{lemma}
+
+\begin{proof}
+By \eqref{critical}, Lemma~\ref{expm} and the second-moment inequality,
+with probability bounded below a compatible depth-$H$ match has
+weight at least $1/(2K)$. Choose a finite such match using only
+the mass environment, by enumeration. We will discard some endpoints.
+The following bounds apply to every choice, including one made after
+seeing the entire environment. In particular a reward $W$ at prefix
+depth $j$ with the disjointness property of Proposition~\ref{qmult}
+costs at most $10^{14}\norm W4$ in expected optimal weighted sum,
+by the cap argument and $B_j\le1$.
+
+\smallhead{Enforce a crossing of ordinary size.}
+All depth-$H$ pairs with cost below $T$ have expected total weight
+at most $e^{(2-s)T}4^{-H}$ by \eqref{sump}. Discard paths whose crossing
+increment exceeds $A=10L$. At a prospective parent at depth $j<H$
+their contribution relative to its weight is bounded by
+\[
+        e^{-sA/2}\sum_{a,b}(P_a Q_b)^{s/2}Z_{H-j-1}^{(a,b)} ,
+\]
+where superscripts indicate continuation in a child pair.
+Conditional Minkowski, Lemma~\ref{expm} and the fourth moments of the
+power sums give fourth norm at most $C e^{-sA/2}$. Summing the
+prefix bound over $j$ gives $o(1)$.
+
+\smallhead{Avoid paths that fill too slowly.}
+Put $k=\ceil{40L}$. At a recorded parent at depth $j\ge k$, require
+that over the preceding $k$ steps each side's mass has decreased
+by a factor at least $T^2$. From any pair at depth $j-k$, the event
+that some $k$-step descendant violates this on either side has
+probability at most $2T^4 2^{-k}$ by \eqref{sump}.
+Bound the relative contribution there by $Z_{H-j+k}$ times the event
+indicator. Its fourth norm is at most $C(2T^4 2^{-k})^{1/8}$ by the
+eighth moment. The prefix bound summed over $j$ again gives $o(1)$.
+
+\smallhead{How many crossings can one parent support?}
+Only children of fraction at least $e^{-A}$ on each side remain
+eligible. Let their counts be $N_1,N_2$. Repeatedly marking pieces
+by \eqref{marked} gives
+$\E[N_1(N_1-1)\cdots(N_1-b+1)]\le A^b$:
+after each mark the lower threshold in the normalized remainder can
+only increase. Thus $\E e^{N_1}\le\exp((e-1)A)$ and
+$\norm{N_1}p\le C(A+p)$ for $p\ge1$, by integrating the exponential
+tail beyond $(e-1)A$. The same holds for $N_2$.
+
+At a parent of cost $a<T$ the absolute contribution of the remaining
+crossings is at most $e^{-sT} S$, where
+\[
+         S=N_1\max_{\substack{b\le N_1\\d\le N_2}}
+                                      Z_{H-j-1}^{(b,d)}
+\]
+with an empty maximum zero. Indeed the matching uses at most $N_1$
+child pairs. For $p=\ceil L$, summing the $p$th powers conditionally
+on the child counts gives
+\[
+    \E S^p\le \E N_1^{p+1}\,\E N_2\,\E Z_{H-j-1}^p,
+          \qquad \norm S p\le C L^{2-\gamma}.
+\]
+Choose $M=C' L^{2-\gamma}$ so that $\norm S p/M\le e^{-16}$.
+Then $\norm{(S-M)_+}4\le M e^{-4p}$ for large $T$.
+Charging the excess at weight $e^{-sa}\ge e^{-sT}$ allows the prefix
+bound once more. Its expected cost over all levels is $o(1)$.
+
+\smallhead{Transfer to finite trees.}
+Outside an event of probability $o(1)$ the total weight lost in these
+three estimates is below $1/(4K)$. On the initial success event this
+leaves at least $e^{sT}/(4KM)$ \emph{distinct} recorded parents.
+A parent is counted once even if several children cross there.
+
+Give each such pair the index $i=\floor{-\log p_u}$. Then
+$p_u\ge e^{-i-1}$ and $q_v\ge e^{-(T-i)}$. Conditional on the rows,
+the expected insertion time of $u$ is $\sum_{w\preceq u}1/p_w$,
+summing over prefixes including the root: after each preceding address
+fills, the next wait is geometric with the displayed reciprocal mean.
+The slow-path exclusion bounds this sum by
+$(k+1+H/T^2)/p_u$, also when the depth is below $k$.
+The analogous bound holds for $v$. By Markov's inequality the
+conditional probability that either fails to appear by its assigned
+size $m_i,n_i$ is below $1/8$ for large $T$. With conditional
+probability at least $3/4$, at least half the pairs appear, by Markov
+again. Within each bin the surviving pairs and their prefixes form a
+rooted match in the finite trees. This proves the lemma.
+\end{proof}
+
+\subsection{Reverse the two budgets}
+
+\begin{proof}[Lower bound of Theorem~\ref{full}]
+Write $M=L^{2-\gamma}$, absorbing the fixed multiplier into constants.
+Discard indices for which $\E R(m_i,n_i)<b e^{sT}/(MT)$. Their total
+expected size is at most $2b e^{sT}/M$. Choose $b>0$ small in terms of
+the constants of Lemma~\ref{budget}. By that lemma and Markov's
+inequality, with probability bounded below some index $i$ has
+\begin{equation}\label{double}
+ R(m_i,n_i)\ge b e^{sT}/(MT),\qquad
+ \E R(m_i,n_i)\ge b e^{sT}/(MT).
+\end{equation}
+
+Fix an index for the moment. Grow both hosts to the same size
+$N=\ceil{10^9 e^T L^2}\ge16m_i n_i$. At each vertex of the first
+chosen match, ask for at least $n_i$ vertices in its fresh family
+in the first host and $m_i$ in the second. The family sizes starting
+from $m$ old vertices are a uniform positive composition of $N$
+by the urn law. A given size is too small for a request $b'$ with
+probability at most $(b'-1)(m-1)/(N-1)$ by the uniform cut positions.
+Moreover two distinct requests of the same size have nonpositive
+covariance of their success indicators. Indeed the probabilities for
+one and two successes have numerators
+$\binom{N-1-j(b'-1)}{m-1}$ for $j=1,2$ and common denominator
+$\binom{N-1}{m-1}$. Use log concavity in the top argument. The two
+hosts are independent, so the same covariance sign holds for paired
+successes. Each pair succeeds with probability above $3/4$.
+
+Given the two initial histories and $a=R(m_i,n_i)$ old pairs, at least
+$a/2$ of them succeed except with probability $O(1/a)$ by Chebyshev.
+Conditionally on the interleaving, use the first requested vertices of
+each successful family. They give independent copies of $R(n_i,m_i)$,
+with the two budgets reversed. Their matches join along the old edges.
+Each old pair belongs to exactly one family pair, so there is no double
+count. The second moment of each copy is at most
+$C(m_i n_i)^{2s}$ by \eqref{mixedmoment}. When \eqref{double} holds,
+the probability that their sum is below
+$a\,\E R(m_i,n_i)/4$ is therefore bounded by
+\[
+          \frac{C (m_i n_i)^{2s}}{a\,[\E R(m_i,n_i)]^2}
+              \le C' e^{-sT} T^3 M^3 L^{4s}.
+\]
+These failure bounds are summable over the $O(T)$ possible indices
+with total $o(1)$. This union bound is important. We have proved each
+estimate at a fixed cutoff, without conditioning on the event that
+this index was the most successful.
+
+Thus with probability bounded below,
+\[
+      R_N\ge c e^{2sT}/(M^2 T^2)
+            \ge c'\,\frac{N^\gamma}{(\log N)^2(\log\log N)^4}.
+\]
+The exponent 4 comes from $M^2 L^{2\gamma}=L^4$. Taking real $T$
+covers every sufficiently large integer $N$.
+To raise this to high probability, fix $\ep>0$ and choose a large
+fixed number of child pairs at the roots. With probability $1-\ep$
+or more, all these branches have sizes at least $\delta n$ on both
+sides for some fixed $\delta>0$ and all large $n$, by convergence
+to the positive split masses. Conditional on the root partitions their
+initial $\floor{\delta n}$ vertices give independent trials. Choosing
+enough pairs makes the chance of no success at most $\ep$. The extra
+factor $\log\log n$ in the theorem absorbs the fixed constants.
+\end{proof}
+
+\section{A sharp upper tail without prescribed roots}\label{pathsec}
+
+\subsection{Two opposite paths}
+
+In a common tree project each host root onto the image, and pull
+these nearest vertices back to the common tree. Each projection is
+unique because the image is connected. On the path between the two
+projections write the matched pairs as $(u_i,v_i)$, $0\le i\le L$.
+Then $u_0,\ldots,u_L$ is a downward path in the first host and
+$v_L,\ldots,v_0$ is a downward path in the second. Cut the path edges.
+Each remaining tree is rooted at its path vertex in both hosts.
+
+\begin{center}
+\begin{tikzpicture}[x=1.43cm,y=.63cm,draw=ink,thick,line cap=round]
+\draw[->] (-.83,.72)--(-.1,.1);
+\draw[->] (3.83,.72)--(3.1,.1);
+\foreach \x in {0,1,2}{
+ \draw[->] (\x+.11,.09)--(\x+.89,.09);
+ \draw[<-] (\x+.11,-.09)--(\x+.89,-.09);}
+\foreach \x in {0,1,2,3}{
+ \draw[ink!65] (\x,0)--(\x,-.6)--(\x-.23,-1.14);
+ \draw[ink!65] (\x,-.6)--(\x+.23,-1.14);
+ \filldraw[fill=white] (\x,0) circle (2.65pt);
+ \node[font=\small] at (\x,.68) {$\x$};}
+\node[font=\small,anchor=east] at (-.87,.76) {first root};
+\node[font=\small,anchor=west] at (3.87,.76) {second root};
+\end{tikzpicture}\par\smallskip
+\begin{minipage}{.90\linewidth}\small
+\textbf{Figure 4.} The two hosts orient the middle path in opposite
+directions. Away from it both orientations agree. The little forks
+represent entire rooted matches.
+\end{minipage}
+\end{center}
+
+For \emph{any} such path pair in the infinite mass trees, let
+\[
+ a_i=p_{u_i}-p_{u_{i+1}}\ (i<L),\quad a_L=p_{u_L},\qquad
+ b_i=q_{v_i}-q_{v_{i-1}}\ (i>0),\quad b_0=q_{v_0}.
+\]
+These are the masses left for the hanging trees after reserving the
+continuing path child in each host. Let $W_i$ be the best $n$-step
+score after deleting that child where present and renormalizing the
+remaining row on each side. Thus
+\[
+         V=\sum_{i=0}^L(a_i b_i)^s W_i,\qquad
+         V^r\le\sum_{i=0}^L W_i^r .
+\]
+The second inequality follows from Hölder with reciprocal exponents $s,s,1/r$,
+since each sequence of masses sums to at most one. Put $V_*$ equal
+to the supremum of $V$ over all finite path pairs, including $L=0$.
+For an optimal free match, apply \eqref{payment} separately at each
+path position. At that position all new endpoints are at depth $n$
+from the path vertex and avoid the reserved child. Hence
+\begin{equation}\label{freepayment}
+             c' X_n/n^\gamma\le\E[V_*\mid\mathcal F_{n,n}].
+\end{equation}
+
+\subsection{Controlling the supremum}
+
+For paths with $|u_0|=d$, $|v_L|=e$ and length $L$, and for
+nonnegative measurable functions $f_i$, we have the identity
+\begin{equation}\label{spine}
+ \E\sum_{\mathrm{paths}}
+ (p_{u_L}q_{v_0})^{sJ}\prod_{i=0}^L f_i(W_i)
+       =(sJ)^{-d-e-2L}\prod_{i=0}^L \E f_i(Z_n).
+\end{equation}
+To check it, sum over all choices of the next child on each downward
+path, weighting its mass fraction $x$ by $x^{sJ}$. Each edge contributes
+$\int_0^1 x^{sJ}dx/x=1/(sJ)$. By \eqref{marked} the normalized
+off-path row has the original law in this weighted sum, independent of
+the marked size. Its descendants use fresh rows disjoint from the
+continuation of the path. Iteration in each host leaves independent
+off-path trees, paired in reverse order. The $d+e$ initial edges use
+\eqref{sump}. This proves \eqref{spine}, first for bounded functions
+and then by monotone convergence. For a \emph{prescribed rank} the
+remaining row need not be fresh.
+
+Call a term $(a_i b_i)^s W_i$ active if it is at least
+$2^{-(d+i)/20}$. All inactive terms together cost at most
+$C_0=\sum_{j\ge0}2^{-j/20}$. If any term is active, trim the path to
+the interval from the first to the last active position. Restoring the
+unused path child at a new endpoint can only increase its absolute
+score, since the previous choices are still available. Thus the new
+endpoints are active and $V_*$ is bounded by $C_0$ plus the supremum
+over paths with active endpoints.
+
+Set $J=10$. For $L>0$ the indicator that both endpoints are active
+is at most
+\[
+     2^{(2d+L)/2}\,(p_{u_L}q_{v_0})^{sJ}W_0^J W_L^J .
+\]
+Indeed multiply the two activity inequalities, using $a_L=p_{u_L}$,
+$b_0=q_{v_0}$ and $a_0,b_L\le1$. For $L=0$ the corresponding bound
+is $2^{d/2}(p_{u_0}q_{v_0})^{sJ}W_0^J$.
+
+Multiply these bounds by $\exp(c V^r)$ and sum over paths.
+In \eqref{spine} take $f_i(w)=\exp(cw^r)$, with an additional factor
+$w^J$ at each distinct endpoint. Lemma~\ref{expm} bounds the interior
+expectations by 2 and the endpoint expectations by a constant, after
+reducing $c$. The contribution of $L>0$ is therefore bounded by
+\[
+       C\sum_{d,e\ge0,\ L\ge1}
+       \frac{2^{d+L/2}2^{L-1}}{(sJ)^{d+e+2L}}<\infty ,
+\]
+since $sJ\ge4.6$. The singleton sum converges as well.
+The supremum of the exponentials is bounded by one plus the sum.
+Allowing for $C_0$ by decreasing $c$ gives $\sup_n\E e^{c V_*^r}<\infty$.
+Now \eqref{freepayment} and conditional Jensen prove \eqref{tail}.
+
+\smallhead{Why this power is sharp.}
+There are at most $4^n$ rooted shapes on $n$ vertices, by the count
+of plane trees. Two independent copies have the same rooted shape
+with probability at least $4^{-n}$ by Cauchy--Schwarz. On that event
+$R_n=n$. For any $r'>1/(1-\gamma)$ and $c>0$,
+$4^{-n}\exp(c n^{(1-\gamma)r'})$ is unbounded.
+This proves sharpness. The moment and probability conclusions follow
+from \eqref{tail} and the lower bound in Section~\ref{cross}, completing
+Theorem~\ref{full}.
+
+
+\section{What remains unknown}
+
+The estimates leave two quite different gaps. The first is numerical.
+The one-generation exponent is known here to eight decimal places,
+but even the second generation is certified only from below. A more
+efficient way to bound the error in \eqref{critical} could be worth
+more than optimizing larger windows directly.
+
+The second gap concerns scale. Theorem~\ref{full} controls all high
+moments at $n^\gamma$ but it does not say that $\E X_n$ is comparable
+to $n^\gamma$. The balancing step after Lemma~\ref{budget} deliberately
+forgets most of the cost intervals. Understanding the distribution of
+the difference of the two costs under an optimal match could tell us
+whether that loss reflects a real effect.
+
+\appendix
+\section{One generation to eight decimal places}\label{decimal}
+
+All comparisons in the appendices use rational enclosures. Decimal
+endpoints in the tables are rounded outwards. No random samples enter
+the certificates. Here is the computation performed by
+\texttt{checks/ranks.py}.
+
+Let $a_i=\E P_i^s$. Set $f_j(x)=x^s Q_j(x)$ with $Q_{-1}=0$.
+Choose polynomials $Q_0,\ldots,Q_{b-1}$ so that on $0<x\le1$
+\begin{equation}\label{approxop}
+ \left|xf'_j(x)+f_j(\tau(x))-f_{j-1}(\tau(x))
+                   -\mathrm{1}_{j=0}x^s\right|\le e_j x^s .
+\end{equation}
+Use \eqref{telescope} for $f_j$ at rank $i-j$ and sum for $0\le j<i$.
+The intermediate terms cancel, giving
+\[
+              |a_i-Q_{i-1}(1)|\le\sum_{j=0}^{i-1} e_j .
+\]
+If $\underline a_i\le a_i\le \overline a_i$ are these intervals
+clipped to $[0,1]$, the omitted sum of squares is at most
+$(1/s-\sum_{i\le b}\underline a_i)^2$ by \eqref{sump}.
+
+\smallhead{Certifying a residual.}
+Divide \eqref{approxop} by $x^s$. With $y=\tau(x)$ the expression is
+\[
+ sQ_j(x)+xQ'_j(x)+(1-y)^s(Q_j(y)-Q_{j-1}(y))-\mathrm{1}_{j=0}.
+\]
+Truncate the binomial series at degree $k$. The discarded part costs
+at most $2^{-k}$ times the sum of absolute coefficients of the
+difference, since $y\le1/2$ and the binomial coefficients have modulus
+at most one. Write $x=t/(1+t)$, $y=t/(1+2t)$ and let $m$ bound the
+degrees of the $Q_j$. Multiply by
+$(1+t)^m(1+2t)^{m+k}$. The maximum absolute ratio of corresponding
+coefficients of numerator and denominator bounds the absolute quotient
+for $t\ge0$, including its limit at infinity. This gives $e_j$
+by integer operations after clearing denominators.
+
+Interpolation proposes the polynomials. The proof uses only their
+integer coefficients in units of $10^{-18}$ and the residual test.
+The following intervals are deliberately wider than the script output.
+The last two rows include the bound on the omitted tail.
+\begin{center}\small
+\begin{tabular}{rcrrl}
+\toprule
+$s$ & ranks & $m$ & $k$ & enclosure of the expected score\\
+\midrule
+$0.45$ & 4 & 5 &20 & $[0.99538,\,0.99553]$\\
+$0.45$ & 5 & 5 &20 & $[1.01460,\,1.01477]$\\
+$0.46$ & 5 & 5 &20 & $[0.99332,\,0.99349]$\\
+$0.46$ & 6 & 5 &20 & $[1.00150,\,1.00169]$\\
+$0.463914440$ & $32+$ & 16 &44 & $[1.0000000030,\,1.0000000043]$\\
+$0.463914445$ & $32+$ & 16 &44 & $[0.9999999920,\,0.9999999932]$\\
+\bottomrule
+\end{tabular}
+\end{center}
+Thus five is the least width reaching $0.90$, and six the least
+reaching $0.92$, among one-generation rules. This uses the upper
+argument of Lemma~\ref{winupper} with the width restriction throughout.
+In a row with score strictly below one, decrease $s$ slightly to get
+a strict gap in the exponent. The last two rows give the claimed
+bounds for $\beta_1$.
+
+\section{What three exchanges are worth}\label{swaps}
+
+Take $s=93/200$, $b=16$ and retain the leading $b$ ranks at both
+levels. In this appendix a vector of child weights always has length
+$b$. Its distribution is that of $X=(P_1^s,\ldots,P_b^s)$.
+Before exchanges the expected score is $A_b(s)^2$. Consider the two
+parents of ranks $i,i+1$ on one side. Write
+\[
+       D=P_i^s X-P_{i+1}^s Y
+\]
+for the difference of their vectors of grandchild weights, with $X,Y$
+independent fresh copies. If $D'$ comes from the other tree, expanding
+the dot products gives the exact gain $(-D\cdot D')_+$.
+The three pairs use disjoint ranks. We can add their expected gains
+without assuming the three gains are independent.
+
+\begin{center}
+\begin{tabular}{lr}
+\toprule
+Contribution & certified lower bound\\
+\midrule
+Equal ranks at both levels & $0.99521061$\\
+Exchange of ranks 1 and 2 & $0.00393221$\\
+Exchange of ranks 3 and 4 & $0.00084690$\\
+Exchange of ranks 5 and 6 & $0.00017974$\\
+\midrule
+Sum of displayed lower bounds & $1.00016946$\\
+\bottomrule
+\end{tabular}
+\end{center}
+The sum before display rounding exceeds $1.00016947$. These are
+one-sided bounds. They do not establish that any of the exchanges
+is necessary.
+
+\subsection{Why class averages give a lower bound}
+
+For a finite measure and a product cell $C\times C'$ one has
+\[
+ \int_{C\times C'}(-D\cdot D')_+
+       \ \ge\ \left(-\int_C D\;\cdot\int_{C'} D'\right)_+ .
+\]
+Indeed the left side dominates both zero and the signed integral.
+We may discard part of either measure \emph{before} applying this
+inequality because the integrand is nonnegative. This is the only
+approximation principle used to turn the gain into a finite sum.
+
+For a child class $j$ write $p_j$ for its probability and $X_j$ for
+its \emph{unconditional} first-moment vector, including that probability.
+For a parent cell write $A,B$ for the two integrals of parent powers
+over that cell. With child classes $j,k$ the integral of the difference
+is
+\begin{equation}\label{diff}
+                      A p_k X_j - B p_j X_k.
+\end{equation}
+Thus we need two small tables, one for each type of cell. Keeping
+probabilities inside the entries avoids division by rare event
+probabilities.
+
+\subsection{Child classes}
+
+The file \texttt{checks/shapes.py} computes 13 classes. Split the
+largest piece at
+\[
+ 0,\ 1/3,\ 0.41,\ 1/2,\ 0.62,\ 0.76,\ 0.87,\ 0.95,\ 1 .
+\]
+For each of the five intervals above $1/2$, distinguish whether the
+largest normalized remaining piece exceeds $0.62$. Here are the formulas
+for all entries. Write
+\[
+ C(t)=\int_0^t\frac{u^s}{1-u}\,du
+                  =t^{1+s}\sum_{k\ge0}\frac{t^k}{1+s+k}.
+\]
+For largest piece above $x\ge1/2$, equation \eqref{marked} gives
+probability $-\log x$, first coordinate $(1-x^s)/s$, and coordinate
+$j\ge2$ equal to $C(1-x)a_{j-1}$. In a marked subclass, multiply the
+probability and first coordinate by the probability of the mark and
+replace $a_{j-1}$ by the corresponding unconditional marked moment.
+These are the same formulas at $x=0.62$ in a fresh row.
+
+For the band from $x$ to $1/2$, $1/3\le x\le1/2$, substitute
+$t=1-u/(1-u)$ for the candidate largest piece $u$. The remaining
+normalized maximum must be at most $1-t$. Use the preceding formulas
+for its complement. With $K(t)=(2-t)^{-1-s}(1-t)^{-1}$, integrate the
+following entries from zero to $1-x/(1-x)$:
+\[
+\begin{array}{ll}
+\text{probability} &(1+\log(1-t))/((2-t)(1-t)),\\[2pt]
+\text{first} &K(t)(1-t)^s(1+\log(1-t)),\\[2pt]
+\text{second} &K(t)\{a_1-(1-(1-t)^s)/s\},\\[2pt]
+\text{coordinate }j\ge3 &K(t)\{a_{j-1}-C(t)a_{j-2}\}.
+\end{array}
+\]
+Subtracting from the total gives the bottom class.
+
+Use $m=18,k=48$ in Appendix~\ref{decimal} for the $a_i$. Rational
+powers of endpoints are enclosed by raising positive bounds to power
+200. In each elementary series product remove constant factors and
+any nonintegral power of $t$, then keep degrees 0 through 64.
+The coefficients of $(1-t/2)^{-1-s}$ have sum $2^{1+s}<4$.
+Multiplying by $(1-t)^{-1}$ leaves each coefficient at most 4.
+The other factors $(1-t)^s$, $1+\log(1-t)$ and
+$C(t)/t^{1+s}$ have coefficients of modulus at most one. Thus
+$4(j+1)^2$ bounds the absolute coefficient at degree $j$ in each
+product used by the code. For $t\le1/2$ the omitted integral in
+each such series is bounded by $12\cdot66^2/2^{65}$, by a geometric
+majorant. Subsequent additions and products use outward intervals.
+
+\subsection{Adjacent parent ranks}
+
+For the two adjacent masses use the gamma process representation
+\cite[Proposition 5]{py}. In logarithmic coordinates the jumps form
+a Poisson process with density $h(x)=\exp(-e^x)$. Upon exponentiating
+and dividing by their sum we obtain a ranked $\PD$ row independent of
+that sum, which is a mean-one exponential variable. Therefore in the
+gain integral we can use unnormalized jumps on each side and divide
+by $\Gamma(1+s)^2$, by homogeneity. The cells in this calculation
+are a device for integration. The algorithm does not observe the jumps.
+
+Put $H(x)=\int_x^\infty h(t)\,dt$. The $i$th and $(i+1)$st largest
+log jumps $x>y$ have joint density
+\begin{equation}\label{jump}
+          h(x)\frac{H(x)^{i-1}}{(i-1)!}\ h(y)e^{-H(y)} .
+\end{equation}
+This requires exactly $i-1$ points above $x$ and none between $x$ and $y$.
+The file \texttt{checks/jumps.py} keeps distinct mesh intervals in
+$[-12,3]$, of length $\Delta=1/512$. On each such rectangle replace
+the density by a constant lower bound. For $h(x),H(x),h(y)$ use
+lower bounds at the right endpoints. For $e^{-H(y)}$ use an upper
+bound on $H$ at the left endpoint. Left and right sums bracket $H$
+on the mesh, with upper tail
+$H(3)\le h(3)e^{-3}<10^{-8}$.
+
+Group the rectangles according to the difference $d\ge1$ of their
+mesh indices, using group $\min(15,\floor{(d-1)/64})$. The table
+entries $A,B$ integrate $e^{sx}$ and $e^{sy}$ against this step density.
+Evaluating each exponential at its left endpoint instead of averaging
+over its interval drops the \emph{same} factor
+$(e^{s\Delta}-1)/(s\Delta)\ge1$ for both entries. Thus it scales the
+two terms of \eqref{diff} together. Similarly divide each table by
+$0.89$, a common upper bound for $\Gamma(1+s)$, which can only reduce
+the gain after the positive part. The bound follows by rectangular
+upper sums for $e^{(1+s)x}h(x)$ on the same grid, adding
+$e^{-12(1+s)}/(1+s)$ and $\int_{20}^{\infty}u e^{-u}\,du$ for the tails.
+
+All exponentials in these bounds use integer intervals in units of
+$10^{-23}$. For $e^x$, $|x|\le32$, sum through degree 22 at
+$|x|/32$, square five times and invert if needed. In computing the
+series each successive term rounded down loses less than two units
+by the recurrence after the first term. The allowance of 44 units
+and $2/23!$ for the tail encloses the sum.
+
+\subsection{Combining the tables}
+
+There are $16\cdot13^2=2704$ vector cells per host and rank pair.
+The file \texttt{checks/switches.py} uses all ordered pairs of cells.
+It expands the negative dot product from \eqref{diff} into two
+positive and two negative terms. Each term has five nonnegative
+factors, two parent entries, two child probabilities and a dot product
+of child moment vectors. The positive terms use lower endpoints and
+the negative terms upper endpoints, in units of $10^{-14}$.
+Taking positive parts and summing proves the table at the start
+of this appendix.
+
+
+\section{An upper exponent below 0.99}\label{upperexact}
+
+Use $p=50$, $s=0.495$ and $d=1/2$ in Section~\ref{easyup}.
+Replace the charge by
+\[
+         c(x,y)=\tfrac25(x+y)/2+\tfrac35\sqrt{xy}.
+\]
+The sum of charges is at most one. A better bound depends on which
+edge we are charging. Given an edge $(x,y)$ in a matching, the
+remaining geometric charges sum to at most
+$\sqrt{(1-x)(1-y)}F$ before multiplication by $3/5$, where
+$F=\sum_i\sqrt{P_iQ_i}$ for the two normalized remaining rows.
+This follows from rearrangement. Thus, for \emph{this} term of
+\eqref{charge}, we can bound the total charge by
+\[
+      G=\tfrac25+\tfrac35\{\sqrt{xy}+\sqrt{(1-x)(1-y)}F\}.
+\]
+Now sum over all candidate edges. In the integral \eqref{marked} on
+each side, $F$ has the law of the affinity of two independent fresh rows,
+independent of $x,y$ and the continuation in the marked pair.
+The contraction coefficient is bounded above by the integral of
+$(xy)^{ps}c(x,y)^{1-p}\E G^{p-1}$ against $dx\,dy/(xy)$.
+
+As in \eqref{coefficient} take $x\ge y$ and use the variable $r$ there.
+Set $t=(1-r)/(1+r)$, $x=z^2$, $y=xt$,
+$b=\sqrt{(1-x)(1-xt)}$ and $H=x\sqrt t+b$.
+The resulting upper bound is
+\begin{equation}\label{integral}
+ 8\int_0^1\int_0^1 L(r)\,
+ \E\left[\left(\frac{2+3(H-b+bF)}5\right)^{49}\right] dz\,dr,
+ \quad
+ L(r)=\frac{(1-r^2)^{95/4}}{(1+r)^{1/2}
+           ((2+3\sqrt{1-r^2})/5)^{49}} .
+\end{equation}
+
+\smallhead{Bounding moments of $F$.}
+With $A,B$ the largest pieces, Cauchy--Schwarz gives
+$F\le\sqrt{AB}+\sqrt{(1-A)(1-B)}$. This is the cosine of the
+difference of $\arcsin\sqrt A$ and $\arcsin\sqrt B$.
+For disjoint cells the closest endpoints give an upper bound $f$.
+For each power $k=1,\ldots,49$, start with 1 and subtract the
+quantity $1-f^k$ times a lower bound for the probability of each
+ordered pair of separated cells.
+
+Use one cell below $1/3$ and the mesh of width $1/480$ from $1/3$
+to 1. As in Appendix~\ref{swaps}, the density on this mesh is
+\[
+       \frac{g(a)}a,\qquad
+       g(a)=\begin{cases}
+        1+\log(a/(1-a)) & a\le1/2,\\
+        1 & a>1/2.
+       \end{cases}
+\]
+On $[l,u]$ it lies between $g(l)/u$ and $g(u)/l$. Use the upper
+sums to bound the mass of the bottom cell from below. With
+$v=1-a/(1-a)\in[0,1/2]$ truncate $\log(1-v)$ after degree 20,
+allowing $1/(21\cdot2^{20})$ for the tail.
+
+\smallhead{Bounding the integral.}
+The factor $L$ decreases in $r$. In fact with $w=\sqrt{1-r^2}$ the
+logarithmic derivative of $w^{95/2}/((2+3w)/5)^{49}$ with respect
+to $\log w$ is $95/2-147w/(2+3w)>0$.
+Also $H$ decreases in $x$ and increases in $t$, as can be seen
+from the difference $\arcsin\sqrt x-\arcsin\sqrt{xt}$. The quantity
+$b$ decreases in both $x$ and $t$.
+
+Divide $r$ into 384 equal intervals and $z$ into 160.
+Use the left $r$ endpoint for $L$ and the resulting largest $t$
+throughout a rectangle. Take an upper bound $H^+$ from the lower $x$
+endpoint and a lower bound $b^-$ from the upper $x$ endpoint.
+Then $H-b(1-F)\le H^+-b^-(1-F)$. The binomial expansion in powers
+of $F$ has nonnegative coefficients. Insert the preceding moment bounds.
+The script \texttt{checks/upper.py} uses integer square roots to
+bracket all radicals, including fourth roots by two successive
+square roots. It rounds outwards in units of $10^{-12}$ and sums
+the resulting rational bounds. The upper sum for \eqref{integral} is
+at most $0.984105859392<1$. As in Section~\ref{easyup},
+$\lambda(0.495)<1$, proving the strict upper bound.
+
+\section{Verification and scope}
+
+\smallhead{Lean.}
+The \pkg\ contain \texttt{Ranked.lean} and the underlying proof from
+independent uniform samples to the finite parent-list count.
+The theorem covers the existence of a rooted match at exponent $0.92$.
+The six-child rule, the additional decimals, the window theorem and
+the sharp tail use the mathematical arguments above. The Lean proof
+does not rely on the numerical integrations. The replay script lists
+the trusted library revision and checks the axioms of 58 declarations.
+
+\smallhead{Executable examples.}
+The file \texttt{example.py} implements both rules.
+The test \texttt{small.py} enumerates all 15,018 ordered pairs of
+parent lists of equal tree size through six vertices. It checks
+injectivity and parent relations, the root partition law, and
+comparison with direct enumeration of all parent-closed subsets.
+The tests include both examples from Section~\ref{intro}.
+A separate check of the opposite paths in Section~\ref{pathsec}
+recovers the free optimum by comparison with connected vertex sets
+on all 16,032 ordered equal-size pairs of rooted shapes through eight
+vertices. In 8,930 pairs a single downward match, even from arbitrary
+starting vertices, is too small.
+
+\smallhead{The restart.}
+The file \texttt{checks/restart.py} decomposes a growth history at a
+cutoff into its initial parent list, the word of family labels, and
+the parent list in each family. It reconstructs the history and
+counts the possibilities for every word in 46,233 history and cutoff
+pairs through size eight. It also checks the two composition inequalities
+used in Section~\ref{cross} on 71,980 triples of total size, number
+of old vertices and requested family size.
+
+\smallhead{What can be checked separately.}
+Run \texttt{checks/hand.py} for the short polynomial inequality and
+the arithmetic charge. For the $0.93$ bound, the rank calculation in Appendix~\ref{decimal} determines
+the baseline. Only the \emph{additional} reward uses the child classes
+and adjacent jumps. The upper bound in Appendix~\ref{upperexact}
+uses neither computation. All these scripts use the Python standard
+library. The proof package lists the commands and their expected output.
+
+\smallhead{AI assistance.}
+Sarvesh Kapre directed the research. OpenAI Codex selected this
+question, developed the arguments, wrote the formal proof and numerical
+checks, and drafted the manuscript.
+
+\clearpage
+\begingroup\small
+\begin{thebibliography}{99}\setlength{\itemsep}{3pt}
+\bibitem{BK}
+J.~Bäumler, C.~Kerriou, B.~Lodewijks, J.~Martin, E.~Powierski,
+M.~Z.~Rácz and A.~Sridhar,
+\emph{On the largest common subtree of uniform attachment trees},
+\href{https://arxiv.org/abs/2609.30098v1}{arXiv:2609.30098v1} (2026).
+
+\bibitem{aldous}
+D.~J.~Aldous, \emph{On the largest common subtree of random
+leaf-labeled binary trees},
+\href{https://arxiv.org/abs/2006.10545v3}{arXiv:2006.10545v3} (2022).
+
+\bibitem{kh}
+A.~Khezeli, \emph{An improved lower bound on the largest common
+subtree of random leaf-labeled binary trees},
+\href{https://arxiv.org/abs/2208.05148v2}{arXiv:2208.05148v2} (2023).
+
+\bibitem{sauers}
+SauersML, \href{https://github.com/SauersML/group-approximation/blob/8e2f9299d4cb989ef73d9c5829b2a20864b80dc0/research/largest-common-subtree-has-an-exponent.md}{\emph{The
+largest common subtree of two random cladograms with $n$ leaves}},
+public research note, 16 December 2026, Part B and
+\href{https://github.com/SauersML/group-approximation/blob/8e2f9299d4cb989ef73d9c5829b2a20864b80dc0/research/largest-common-subtree-has-an-exponent-proof.md}{proof file}.
+
+\bibitem{janson}
+S.~Janson, \emph{Random recursive trees and preferential attachment
+trees are random split trees},
+\href{https://arxiv.org/abs/1706.05487v1}{arXiv:1706.05487v1} (2017).
+
+\bibitem{abf}
+L.~Addario-Berry and K.~Ford, \emph{Poisson--Dirichlet branching
+random walks}, \href{https://arxiv.org/abs/1012.2544}{arXiv:1012.2544}.
+
+\bibitem{ghp}
+A.~Gnedin, C.~Haulk and J.~Pitman, \emph{Characterizations of
+exchangeable partitions and random discrete distributions by deletion
+properties}, \href{https://arxiv.org/abs/0909.3642v2}{arXiv:0909.3642v2}
+(2009).
+
+\bibitem{py}
+J.~Pitman and M.~Yor,
+\href{https://www.stat.berkeley.edu/users/pitman/433.pdf#page=5}{\emph{The two-parameter
+Poisson--Dirichlet distribution derived from a stable subordinator}},
+Annals of Probability 25 (1997), 855--900.
+
+\bibitem{oma}
+mattk7, with earlier contributions credited to kenja-b and
+perturbedmuffin,
+\href{https://github.com/lefttosolve2/open-math-agents/pull/122274}{Lean disproof
+of Conjecture 1.1 for uniform attachment}, open-math-agents,
+PR 122274 (2026). See the
+\href{https://github.com/lefttosolve2/open-math-agents/issues/182965}{statement review}.
+
+\bibitem{stoneu}
+B.~Stone,
+\href{https://github.com/blakestone-x/math/blob/a6e0038d22ab0cc0d5df4a317cb65550cdfbbc5d/Archive/Independent-Rediscoveries/Baumler-UA-Polynomial-Gap-Independent-Entropy-Proof-20261224/paper.tex}{\emph{An independent entropy proof of the polynomial upper-bound gap for common subtrees of uniform attachment trees}}, archived manuscript, 24 December 2026.
+
+\bibitem{stone}
+B.~Stone,
+\href{https://github.com/blakestone-x/math/blob/b91424a12f5e721da54ffe98572b98c8e8d6f031/Probability/Baumler-et-al-Affine-PA-Common-Subtree-Polynomial-Gap-20261224/paper.tex}{\emph{Polynomial
+upper gaps for largest common subtrees of affine preferential
+attachment trees by moment contraction}}, public manuscript,
+24 December 2026.
+
+\bibitem{pa}
+S.~Kapre,
+\href{https://www.alphaxiv.org/abs/2612.common-subtrees-preferential-attachment}{\emph{Common
+subtrees of preferential attachment trees}}, revision 2 (2026).
+See also the \href{https://github.com/sarveshkapre/discoveries/blob/1e94e2fb1e60f592da57f8d10e9dfc1925284c81/solves/preferential-subtrees/GROWTH.md}{growth supplement}.
+
+\bibitem{he1}
+Z.~He, \emph{Exact growth exponent of the canonical Ulam--Harris
+intersection in preferential attachment},
+\href{https://api.datacite.org/dois/10.5281/zenodo.25147733}{DataCite
+abstract, 10.5281/zenodo.25147733} (2026).
+
+\bibitem{he2}
+Z.~He, \emph{Growth rates and exponential tails of common random
+subtrees}, \href{https://api.datacite.org/dois/10.5281/zenodo.25191927}{DataCite
+abstract, 10.5281/zenodo.25191927} (2026).
+
+\bibitem{he3}
+Z.~He, \emph{Diameter and degree of largest common uniform-attachment
+subtrees}, \href{https://api.datacite.org/dois/10.5281/zenodo.25126165}{DataCite
+abstract, 10.5281/zenodo.25126165} (2026).
+\end{thebibliography}
+\endgroup
+\end{document}

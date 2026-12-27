@@ -2,6 +2,10 @@
 
 Dates follow the public contribution records. Pull-request opening and merge dates are available in the [submission index](submissions.md).
 
+## 2026-12-27
+
+- [Matching uniform attachment trees by branch size](<records/ranked-branches.md>) · Lean checks the existence of a rooted match of size at least n^0.92 with high probability. The observable algorithms, optimal exponents and tail bounds have written proofs with separate numerical checks
+
 ## 2026-12-26
 
 - [A local law for the sum of distinct multiplicities in a random partition](<records/distinct-multiplicities.md>) · Written local limit proof with the partition reduction checked in Lean

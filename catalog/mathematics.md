@@ -1,6 +1,6 @@
 # Mathematics
 
-355 public records. Each title opens the statement, evidence and review history.
+356 public records. Each title opens the statement, evidence and review history.
 
 ## Accounting
 
@@ -678,6 +678,7 @@
 
 ## Research result
 
+- [Matching uniform attachment trees by branch size](<records/ranked-branches.md>) · Lean checks the existence of a rooted match of size at least n^0.92 with high probability. The observable algorithms, optimal exponents and tail bounds have written proofs with separate numerical checks · 2026-12-27
 - [A common attachment vertex and the limiting proportion of sustainable trees](<records/sustainable-trees.md>) · Written spectral and counting proofs with block, walk and recovery lemmas checked in Lean · 2026-12-26
 - [Three multiplicities for squares on the chords of a regular polygon](<records/square-lengths.md>) · Written proof with a Lean classification after geometric reduction · 2026-12-26
 - [Recovering a shifted Young diagram from its rank census](<records/shifted-census.md>) · Sibling bounds and both reconstructions checked in Lean · 2026-12-26
