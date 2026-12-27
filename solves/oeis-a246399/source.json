@@ -1,0 +1,49 @@
+{
+  "slug": "oeis-a246399",
+  "title": "First occurrences of minimum Fibonacci seed sums (A246399)",
+  "records": [
+    "oeis-a246399"
+  ],
+  "category": "Proof submission",
+  "source": "https://oeis.org/A246399",
+  "references": [
+    {
+      "label": "OEIS question",
+      "url": "https://oeis.org/A246399"
+    },
+    {
+      "label": "OEIS source snapshot",
+      "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A246/A246399.seq"
+    },
+    {
+      "label": "Minimum seed sum",
+      "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A249/A249783.seq"
+    }
+  ],
+  "proposed_by": "Sunidhi Ashtekar",
+  "revision": "dcf58172d638aa12404b32994f908d597f48d070",
+  "submission": "https://github.com/sarveshkapre/discoveries/pull/172",
+  "review": "Under review",
+  "site_pending": true,
+  "verification": "Lean kernel replay and axiom check. Independent review pending.",
+  "lean": "leanprover/lean4:v4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "targets": [
+    "LeastSeed.formula",
+    "LeastSeed.strictly_increasing"
+  ],
+  "git_blobs": {
+    "A246399.lean": "13f5a9ca709e95dd79f41f668d777b4a433687ca",
+    "Check.lean": "c65d15c7b68281853575fd73a518855f2c898146"
+  },
+  "sha256": {
+    "A246399.lean": "5053e92f10d54836a4308f9ff13e3de3a968c8736856287dd6d13fcaef9b411e",
+    "Check.lean": "5ef686e895c6ee51461d9509758ca86641f10a49e947041617dc25c24c439701",
+    "README.md": "a16f5dd383a04f595b5823fb66f202d338a6861408aa1f1c8ff6da278ea478f7",
+    "check_walks.py": "e04be5b2d5d474762cf667429921faeae7a0c1203e20f0f460d907db544d86e6",
+    "lake-manifest.json": "3f2475e2f0bf2ef92d0194ad05346527a94c072a0f11b5b071ecca03480a1c51",
+    "lakefile.toml": "68c91b9bc5d2d8d131bfb568ffbf510a0cdf457461baf3b206bbb30555d0ea8f",
+    "lean-toolchain": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71",
+    "reproduce.sh": "549c68abeae2644861500486092d28d29038684b060c11f0add8bea5ad880856"
+  }
+}
