@@ -25,7 +25,7 @@ def Small (m : ℕ) (w : Word) : Prop := ∀ x ∈ w, x < m
 /-- Strict increase of the encoded row lengths. -/
 def Good (w : Word) : Prop := w.Pairwise (· < ·)
 
-instance (v : Word) : Decidable (Good v) := by unfold Good; infer_instance
+instance instDecidableGood (v : Word) : Decidable (Good v) := by unfold Good; infer_instance
 
 /-- Single row increments before testing strictness. -/
 def bumps : Word → List Word

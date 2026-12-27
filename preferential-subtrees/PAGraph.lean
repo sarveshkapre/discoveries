@@ -98,10 +98,6 @@ lemma option_sum (g : Tree) : S (options g) w ≤ 2 * w g ^ 2 := by
   change w g * (2 * w g) ≤ _
   exact le_of_eq (by ring)
 
-def proper : Tree → List Tree
-  | tip => []
-  | fork s t => (s :: proper s) ++ proper t
-
 def fringes (t : Tree) := t :: proper t
 def total (f : Tree → ℝ) (t : Tree) := S (fringes t) f
 

@@ -10,7 +10,7 @@ namespace Shift
 open Finset
 variable {a b d k m n p : ℕ} {f g : Obs} {w : Word}
 
-instance (v : Word) : Decidable (Good v) := by unfold Good; infer_instance
+instance instDecidableGood (v : Word) : Decidable (Good v) := by unfold Good; infer_instance
 
 def bumps : Word → List Word
   | [] => []

@@ -94,6 +94,10 @@ open PA.Tree
   | tip => []
   | fork s t => s :: kids t
 
+def proper : Tree → List Tree
+  | tip => []
+  | fork s t => (s :: proper s) ++ proper t
+
 @[simp] def sz : Tree → ℕ
   | tip => 1
   | fork s t => sz s + sz t
