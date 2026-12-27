@@ -1,6 +1,6 @@
 name = "preferential_subtrees"
 version = "0.1.0"
-defaultTargets = ["Proofs"]
+defaultTargets = ["Proofs", "Growth"]
 
 [[require]]
 name = "mathlib"
@@ -10,3 +10,6 @@ rev = "0df444a360eaa60ab8c11dca51a86af692955474"
 [[lean_lib]]
 name = "Proofs"
 roots = ["PABase", "PALaw", "PAChild", "PAMoment", "PAShort", "PAQuarter", "PACosts", "PAAlign", "PAMatch", "PALoss", "PARoot", "PAGraph", "PATop", "PAAll", "PASeed", "PABudget", "PATail", "PAMain", "PAIndependent"]
+
+[[lean_lib]]
+name = "Growth"
