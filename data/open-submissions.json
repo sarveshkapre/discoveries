@@ -1038,5 +1038,53 @@
     "prs": [
       "crypto-conjura/crypto-conjura.github.io#341"
     ]
+  },
+  {
+    "id": "oeis-a272728",
+    "title": "First occurrences in Neretin’s reversal sequence (A272728)",
+    "problem": "When does height k−1 first occur in A272728, the difference between the odd-indexed reversal counts and their one-based indices?",
+    "field": "Enumerative combinatorics",
+    "result": "Sunidhi Ashtekar’s submission proves that the first occurrence is at 2^k−k for every k ≥ 1. The next k−1 values decrease by one at every step to zero.",
+    "method": "Reflection around the centre of a prefix bounds the leftmost matching index. The resulting constant interval proves attainment and the entire descent. Ivan Neretin defined the sequences and Danny Rorabaugh proposed the index formula. Sunidhi Ashtekar directed the project. OpenAI Codex developed and formalized the proof and ran the checks.",
+    "reviewNote": "Lean checked the minimum from the reversal definition. Earlier work on A037988 concerns multiplicities in A272727. Independent review of priority and statement alignment is pending.",
+    "links": [
+      {
+        "label": "OEIS question",
+        "url": "https://oeis.org/A272728"
+      },
+      {
+        "label": "OEIS source snapshot",
+        "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A272/A272728.seq"
+      },
+      {
+        "label": "Reversal sequence definition",
+        "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A272/A272727.seq"
+      },
+      {
+        "label": "Related proof on repetition counts",
+        "url": "https://github.com/lefttosolve2/open-math-agents/pull/28958"
+      },
+      {
+        "label": "GitHub submission",
+        "url": "https://github.com/sarveshkapre/discoveries/pull/159"
+      },
+      {
+        "label": "Proof and scope",
+        "url": "https://github.com/sunidhiashtekar/sarveshkapre-discoveries/blob/2129e912a75acd582c0e09041baa2f28d92a9607/solves/oeis-a272728/README.md"
+      },
+      {
+        "label": "Lean proof",
+        "url": "https://github.com/sunidhiashtekar/sarveshkapre-discoveries/blob/2129e912a75acd582c0e09041baa2f28d92a9607/solves/oeis-a272728/A272728.lean"
+      },
+      {
+        "label": "Axiom check",
+        "url": "https://github.com/sunidhiashtekar/sarveshkapre-discoveries/blob/2129e912a75acd582c0e09041baa2f28d92a9607/solves/oeis-a272728/Check.lean"
+      }
+    ],
+    "date": "2026-12-27",
+    "domain": "Mathematics",
+    "kind": "Proof submission",
+    "status": "Under review",
+    "prs": []
   }
 ]

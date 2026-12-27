@@ -1,0 +1,49 @@
+{
+  "slug": "oeis-a272728",
+  "title": "First occurrences in Neretin’s reversal sequence (A272728)",
+  "records": [
+    "oeis-a272728"
+  ],
+  "category": "Proof submission",
+  "source": "https://oeis.org/A272728",
+  "references": [
+    {
+      "label": "OEIS question",
+      "url": "https://oeis.org/A272728"
+    },
+    {
+      "label": "OEIS source snapshot",
+      "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A272/A272728.seq"
+    },
+    {
+      "label": "Reversal sequence definition",
+      "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A272/A272727.seq"
+    }
+  ],
+  "proposed_by": "Sunidhi Ashtekar",
+  "revision": "2129e912a75acd582c0e09041baa2f28d92a9607",
+  "submission": "https://github.com/sarveshkapre/discoveries/pull/159",
+  "review": "Under review",
+  "site_pending": true,
+  "verification": "Lean kernel replay and axiom check. Independent review pending.",
+  "lean": "leanprover/lean4:v4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "targets": [
+    "ReversalHeights.first_occurrence",
+    "ReversalHeights.descent"
+  ],
+  "git_blobs": {
+    "A272728.lean": "bdeac56f764c044cfbc280aeb79040b2dd1785cb",
+    "Check.lean": "0bf6e9e1f6034d2c893a7aaa060cf562f3118700"
+  },
+  "sha256": {
+    "A272728.lean": "36c3dfab13011999f6b93722c25b8dfbe6e586e453742853be1c3bd3d618be75",
+    "Check.lean": "f72869ab12c32f0982d623f9a23cd9da099d93770c96102a1818ad4eeffa01ce",
+    "README.md": "c00938949902546b9e788e5094310243f6c373873d5edf0c044ee3983ba25579",
+    "check_prefix.py": "db39ccc81b3a56bc54d79704bef7b520de4918b11773e1a1fddcfdf5a00dfc78",
+    "lake-manifest.json": "3749556570f09f8da9bacf9abef2413b15dd3065bd7cfd3a348acb39956b20b4",
+    "lakefile.toml": "9324fe850fd0524b6571af6cf6ac4693d964cca54e7b77182981a91bf506cfa0",
+    "lean-toolchain": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71",
+    "reproduce.sh": "61b06c7055aebf7a2af841cf1cb70879343f2dc43998ebe6deafa94286f8b537"
+  }
+}
