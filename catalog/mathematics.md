@@ -680,10 +680,10 @@
 
 - [A common attachment vertex and the limiting proportion of sustainable trees](<records/sustainable-trees.md>) · Written spectral and counting proofs with block, walk and recovery lemmas checked in Lean · 2026-12-26
 - [Three multiplicities for squares on the chords of a regular polygon](<records/square-lengths.md>) · Written proof with a Lean classification after geometric reduction · 2026-12-26
-- [Recovering a shifted Young diagram from its rank census](<records/shifted-census.md>) · Both reconstruction theorems and the depth examples checked in Lean, with a separate written growth estimate · 2026-12-26
+- [Recovering a shifted Young diagram from its rank census](<records/shifted-census.md>) · Sibling bounds and both reconstructions checked in Lean · 2026-12-26
 - [Off-centre regular polygons carried by chords of a regular polygon](<records/regular-polygons.md>) · Written proof with six finite classifications checked in Lean · 2026-12-26
 - [The exact anti-Ramsey number for set partitions](<records/rainbow-partitions.md>) · Written proof and exact computations with the collision bound and two exceptional cases checked in Lean · 2026-12-26
-- [Common subtrees of preferential attachment trees](<records/preferential-subtrees.md>) · Ordinary preferential attachment bound checked in Lean, with written proofs of the extensions and exponent formula · 2026-12-26
+- [Common subtrees of preferential attachment trees](<records/preferential-subtrees.md>) · Degree attachment checked in Lean for a fixed host and two independent draws. Written proofs for the growth exponent and moment estimates. · 2026-12-26
 - [Equilateral triangles on integer spheres up to cubic symmetry](<records/lattice-triangles.md>) · Written proof with independent enumeration through n = 5,000 · 2026-12-26
 - [Bounded and logarithmic errors in greedy sequences avoiding sums](<records/greedy-sums.md>) · Written proof with Lean checks of the sharp bounds, automaticity and explicit examples · 2026-12-26
 - [A local law for the sum of distinct multiplicities in a random partition](<records/distinct-multiplicities.md>) · Written local limit proof with the partition reduction checked in Lean · 2026-12-26

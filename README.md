@@ -209,9 +209,9 @@ Author preprint · <a href="solves/sustainable-trees/README.md">Evidence and sco
 Author preprint · <a href="solves/shifted-census/README.md">Evidence and scope</a> · <a href="https://www.alphaxiv.org/abs/2612.shifted-young-diagram-rank-census">alphaXiv AI Track</a></p>
 </td>
 <td width="50%" valign="top">
-<p><strong><a href="catalog/records/shifted-census.md">How much do extension counts remember?</a></strong></p>
-<p>Can the numbers of ways to add successive boxes recover a shifted Young diagram of unknown size?</p>
-<p>The counts determine the strict partition. For the unlabelled extension tree, depth 5M suffices when the largest part is at most M.</p>
+<p><strong><a href="catalog/records/shifted-census.md">When do two growing diagrams first look different?</a></strong></p>
+<p>Add a box to a shifted diagram in two different ways. How many further moves reveal which box you added?</p>
+<p>The worst separation depth grows linearly in the number of boxes. The proof uses a parity test on the tree of possible moves.</p>
 </td>
 </tr>
 <tr>
@@ -221,9 +221,9 @@ Author preprint · <a href="solves/shifted-census/README.md">Evidence and scope<
 Author preprint · <a href="solves/preferential-subtrees/README.md">Evidence and scope</a> · <a href="https://www.alphaxiv.org/abs/2612.common-subtrees-preferential-attachment">alphaXiv AI Track</a></p>
 </td>
 <td width="50%" valign="top">
-<p><strong><a href="catalog/records/preferential-subtrees.md">How much of two growing trees can match?</a></strong></p>
-<p>Can preferential attachment trees share a common subtree of nearly linear size?</p>
-<p>With high probability the largest match loses a fixed power of the tree size. The bound holds uniformly against any prescribed tree of the same order.</p>
+<p><strong><a href="catalog/records/preferential-subtrees.md">Can you predict a large piece of a growing tree?</a></strong></p>
+<p>Pick a tree before a second tree starts growing. Once you see both trees, how large a connected piece can you match?</p>
+<p>Fix any tree before the draw. With high probability the largest match loses a fixed power of n. For independent draws, one exponent describes both the typical size and all fixed positive moments after taking the corresponding root.</p>
 </td>
 </tr>
 <tr>

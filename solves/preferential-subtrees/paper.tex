@@ -1,13 +1,13 @@
 \documentclass[11pt,letterpaper]{article}
 \usepackage[margin=1.08in,top=1.02in,bottom=1.08in,headheight=15pt]{geometry}
-\usepackage{amsmath,amssymb,amsthm,booktabs,fancyhdr,xcolor}
+\usepackage{amsmath,amssymb,amsthm,booktabs,fancyhdr,xcolor,tikz}
 \definecolor{ink}{HTML}{183E54}
 \usepackage[colorlinks=true,urlcolor=ink,linkcolor=ink,citecolor=ink]{hyperref}
 \hypersetup{pdfauthor={Sarvesh Kapre},pdftitle={Common subtrees of preferential attachment trees}}
 \pagestyle{fancy}\fancyhf{}
 \fancyhead[L]{\small\color{ink}Common subtrees}
 \fancyhead[R]{\small\color{ink}Probability and combinatorics}
-\fancyfoot[L]{\footnotesize\color{ink}PREPRINT 1 \quad 26 December 2026}
+\fancyfoot[L]{\footnotesize\color{ink}REVISION 2 \quad 26 December 2026}
 \fancyfoot[R]{\small\thepage}
 \renewcommand{\headrulewidth}{0.3pt}
 \newtheorem{theorem}{Theorem}
@@ -28,7 +28,7 @@
 \begin{document}
 \thispagestyle{plain}
 \begin{center}
-{\small\color{ink} \MakeUppercase{Probability and combinatorics} \quad / \quad PREPRINT 1}\\[12pt]
+{\small\color{ink} \MakeUppercase{Probability and combinatorics} \quad / \quad REVISION 2}\\[12pt]
 {\LARGE\bfseries Common subtrees of preferential\\[2pt]attachment trees}\\[11pt]
 {\large Sarvesh Kapre}\\[4pt]
 {\small 26 December 2026}
@@ -41,27 +41,44 @@
 \newcommand{\one}{\underline{1}}
 \newcommand{\Rplus}{[0,\infty)}
 \begin{abstract}
-Fix any tree on $n$ vertices and grow a second tree by preferential
-attachment. Even after the two trees have been seen, how many vertices
-can be matched in a connected piece? We prove that the answer is at most
-$n^{1-\varepsilon}$ with probability $1-O(n^{-\varepsilon})$, uniformly in
-the fixed tree. This answers a question of Bäumler et al. The proof
-compares relative branch sizes along matched paths. We also identify an
-almost sure growth exponent for the largest common subtree of any fixed
-number of independent affine or uniform attachment trees. It is strictly
-between the exponent obtained by matching birth ranks and one. The
-description is variational. The uniform bound against a fixed tree for
-ordinary preferential attachment has a complete Lean proof.
+How much of a growing tree can be predicted before it grows?
+For every fixed tree $G$ on $n$ vertices, the largest connected piece
+it shares with a random affine or uniform attachment tree has fewer than
+$n^{1-\varepsilon}$ vertices with probability $1-O(n^{-\varepsilon})$.
+The constants are uniform in $G$, and the match may be chosen after
+both trees are seen. Earlier bounds treat two independent random trees.
+For any fixed number of independent copies we identify the almost sure
+growth exponent by a variational formula. The same exponent governs
+every fixed positive moment after taking the corresponding root.
+It lies strictly above the exponent for matching by birth rank
+and strictly below one. Lean verifies the fixed-tree and two-draw
+bounds for attachment proportional to degree.
 \end{abstract}
 
 \section{The question}
 
-Two stars of the same order have everything in common. In a tree grown
-by preferential attachment, several old vertices acquire large degrees.
-One can match the leaves around two such vertices without regard to
-their ages. The difficulty comes one generation later. A pairing chosen
-to preserve the descendants of one child can leave the next child with
-no suitable partner.
+Suppose two roots each have two children. In the first tree only
+the older child branches. In the second only the younger child does.
+If we pair children by birth rank, the match stops after one step.
+Exchanging the partners lets us match the entire trees.
+
+\begin{center}
+\begin{tikzpicture}[x=.8cm,y=.69cm,thick,draw=ink]
+\foreach \x/\side in {0/-1,7/1}{
+\begin{scope}[xshift=\x*.8cm]
+\draw (-1,-1)--(0,0)--(1,-1);
+\draw (\side-.52,-2)--(\side,-1)--(\side+.52,-2);
+\foreach \pos in {(0,0),(-1,-1),(1,-1),(\side-.52,-2),(\side+.52,-2)}{
+ \filldraw[fill=white] \pos circle (2.4pt);}
+\filldraw[fill=ink] (\side,-1) circle (2.4pt);
+\node[anchor=east,font=\footnotesize] at (-1.1,-1) {older};
+\node[anchor=west,font=\footnotesize] at (1.1,-1) {younger};
+\end{scope}}
+\end{tikzpicture}
+
+\small Pairing the filled vertices gives five matches instead of three.
+Can this change the exponent?
+\end{center}
 
 Start from an edge. At each step attach one new leaf to an old vertex
 of degree $d$ with probability proportional to $f(d)$. We consider
@@ -76,7 +93,9 @@ and preserve adjacency. In trees this also preserves distances.
 
 Bäumler et al.~\cite[\S1.3, third question, and (7.1)]{source} ask
 whether two independent trees grown with $f(d)=d$ have
-$X=n^{1-o(1)}$ with high probability. Our answer is negative.
+$X=n^{1-o(1)}$ with high probability. Stone \cite{stone} gives a
+negative answer for the entire affine family. We ask what happens
+if an arbitrary comparison tree is chosen in advance.
 
 \begin{theorem}\label{gap}
 For either rule there are constants $\varepsilon,C>0$ depending only on
@@ -87,15 +106,25 @@ the rule such that, for every $n\ge2$ and every deterministic $n$-vertex tree $G
 In particular $G$ may be random and independent of $T_n$.
 \end{theorem}
 
-The order of the quantifiers matters. A single draw of $T_n$ certainly
-has a perfect match in some tree of order $n$. The theorem bounds the
-success probability of any choice made before that draw.
+Conditioning on an independent $G$ gives the last assertion because
+the same constants work for every realization. Dependence matters.
+If we choose $G=T_n$ after seeing $T_n$, all $n$ vertices match.
+
+There is even room to choose from a list after seeing the draw.
+Any list of $q$ trees fixed beforehand succeeds with probability
+at most $q C n^{-\varepsilon}$ by the union bound. Thus
+$o(n^\varepsilon)$ proposed trees cannot cover a positive fraction of
+draws at this threshold.
+
+For the second question, let $X_n=X(T_n^1,\ldots,T_n^k)$ for $k$
+independent copies with the same rule. Each copy grows along one
+infinite history. The example on the first page suggests comparing
+the optimal match with one that always pairs children of equal rank.
 
 \begin{theorem}\label{rate}
-Take $k\ge2$ independent copies of the growth process for one of the two
-rules. Almost surely,
+For fixed $k\ge2$, almost surely,
 \[
- \lim_{n\to\infty}\frac{\log X(T_n^1,\ldots,T_n^k)}{\log n}
+ \lim_{n\to\infty}\frac{\log X_n}{\log n}
  =\frac{\gamma}{\alpha},\qquad
  \frac{k s_k}{\alpha}<\frac{\gamma}{\alpha}<1 .
 \]
@@ -103,29 +132,49 @@ Here $\alpha=2+a$ for affine attachment and $\alpha=1$ for uniform
 attachment. Formula~\eqref{variational} defines $\gamma$ through finite
 time matching problems. The exponent $ks_k/\alpha$ in
 Section~\ref{ranks} is the one obtained by matching identical birth-rank
-addresses.
+addresses. For every fixed $q>0$ there is a finite constant $C_q$ with
+\[
+ (\E X_n^q)^{1/q}\le C_q (1+\log n)^2 n^{\gamma/\alpha},
+ \qquad
+ \lim_{n\to\infty}\frac{\log \E X_n^q}{q\log n}=\frac{\gamma}{\alpha}.
+\]
+Consequently for every $\rho,D>0$,
+$\Prb\{X_n\ge n^{\gamma/\alpha+\rho}\}=O_{\rho,D}(n^{-D})$.
 \end{theorem}
 
-The exponent saving in Theorem~\ref{gap} is tiny. For $a=0$ our explicit choice gives $\varepsilon$ about $2\cdot 10^{-164}$. This separates growth rates.
-It gives no useful finite sample prediction. Theorem~\ref{rate} does
-not determine whether the uniform exponent exceeds $0.9$.
+For $a=0$ our explicit $\varepsilon$ in Theorem~\ref{gap} is about
+$2\cdot10^{-164}$. The bound separates growth rates and gives little
+information at practical sample sizes. The variational formula
+also leaves open whether the uniform exponent exceeds $0.9$.
 
 \paragraph{Earlier work.}
 Bäumler et al.~\cite{source} prove a lower bound of $n^{0.83}$ with
 high probability for two uniform trees and improve a birth-rank match
-by local changes. A public Lean proof by mattk7 and collaborators
-\cite{ua} already disproves their near-linear conjecture for uniform
-attachment. We credit its moment and path arguments. The preferential
-question is separate. Zixuan He's archived abstracts describe the
-birth-rank exponent for preferential attachment~\cite{canonical}, a
-matching recursion and block argument for Galton--Watson trees
-\cite{gw}, and structural results for uniform trees~\cite{degree}.
-We use those ideas and give the arguments needed here. We could
-verify the records for \cite{canonical,gw} only at the level of
-deposited metadata. Our main contributions are the uniform comparison
-with a prescribed host, a transfer from first moments to high moments
-for matching with time constraints, and the strict improvement over
-birth ranks for affine trees.
+by local changes. The Lean proof by mattk7 and collaborators \cite{ua}
+disproves their uniform attachment conjecture. We credit its rooted
+moment and path arguments. In preparing this revision we found
+Stone's manuscript of 24 December \cite{stone}. His Theorem~1 treats
+two independent copies for each affine rule and for uniform attachment.
+It includes a polynomial upper tail and an eventual almost sure gap.
+Our first theorem allows any predetermined host, including a tree
+with negligible probability under the growth law.
+
+The archived abstracts of Zixuan He describe the birth-rank exponent
+for preferential attachment~\cite{canonical}, a matching recursion
+and block argument for Galton--Watson trees~\cite{gw}, and structural
+results for uniform trees~\cite{degree}. We could verify these three
+records only through their metadata. We use the ideas indicated there
+and supply the arguments here. The exponent in Theorem~\ref{rate}
+optimizes over all matchings, even those that change partners
+using information from later generations.
+
+\paragraph{Two obstacles.}
+For a prescribed host we have randomness on only one side. We charge
+a match either for pairing branches of very different sizes or for
+finding many close pairs in a fixed list. To find the exponent
+we face a different difficulty. Maximizing over starting points might
+amplify rare matches. We split a match by colouring its children
+and use the resulting moment bounds to control that search.
 
 \section{A branch chosen by a random vertex}\label{branch}
 
@@ -249,7 +298,7 @@ The first inequality follows by induction from Lemma~\ref{disperse}.
 For the second, condition on the branch sizes and use the induction
 hypothesis inside each $T_i$. For each fixed $j$,
 $\E\sum_i a_i c(a_i,b_j)\le B B^{-2}+1/B$ when $m\ge K$.
-Now sum against $\size{Y_j}$ and use $\sum_j\size{Y_j}\le l$.
+This is where the comparison tree must be fixed. Now sum against $\size{Y_j}$ and use $\sum_j\size{Y_j}\le l$.
 At $m<K$ the new cost is zero.
 
 \section{Removing both roots}\label{remove}
@@ -286,7 +335,9 @@ $L^h\le n<L^{h+1}$. By~\eqref{means}, at planted size $m\le n$,
  &\le m^2\big\{K[4(1+M)]^h n^{1-\eta}+2(2/B)^h n^4\big\}\\
  &\le m^2 (K+2L^3)n\theta^h .
 \end{align*}
-The second term uses $m\le m^2$. Put $c=(K+2L^3)n\theta^h$.
+Here $(2/B)^h n^3\le 2^{-h} L^3$ by $n<L^{h+1}$, while
+$[4(1+M)]^h\le2^{-h}n^\eta$. We used $m\le m^2$ in the
+second term and $1/2\le\theta$ in both. Put $c=(K+2L^3)n\theta^h$.
 Induction on $m$ gives $\E P(T)\le2cm^2$, since $P(T)$ is
 $F(T)$ plus the sum of $P$ over the branches and
 $\E\sum_i s_i^2\le m^2/2$. Apply this conditionally on the sizes of
@@ -430,8 +481,9 @@ moment. Indeed for $u\ge3$, integrating the gamma density from $u/3$
 to $u/3+1$ bounds its survival probability at $u/3$ below by
 $c u^a e^{-u/3}$ for some $c>0$. Squaring the reciprocal still leaves
 exponential decay against the gamma density at $u$. This proves
-\eqref{thin}. The unused grey colour provides the strict inequality
-$2/3<1$ in this estimate.
+\eqref{thin}. With only two colours the two reciprocal factors could cancel all
+the exponential decay. The unused grey colour leaves a factor
+$e^{-u/3}$, enough for every $a>-1$.
 
 By interpolation between the first and $p$th moments and
 Lemma~\ref{first},
@@ -493,6 +545,7 @@ $\ceil{ct}+1$ rooted frontier counts. This proves the almost sure
 upper exponential rate $\gamma$, first at integer times and then at
 all times by monotonicity.
 
+\paragraph{The lower rate.}
 For the lower bound fix $h,t_0$ with $m=\E W_h(t_0\one)>1$.
 Repeat the finite matching independently below each selected endpoint.
 At stage $r$ this constructs a common frontier by time $rt_0$.
@@ -513,9 +566,58 @@ times have means $1/(\alpha j-2)$ in the affine case and $1/j$ in
 the uniform case, $2\le j<n$. Their variances are summable, so their
 centred sum converges almost surely. Sandwich the discrete common
 size between the common sizes at the smallest and largest of the $k$
-hitting times. This proves the limit in Theorem~\ref{rate}. Its strict
+hitting times. This proves the almost sure limit in Theorem~\ref{rate}. Its strict
 upper bound follows from Theorem~\ref{gap} applied to the first two
 hosts, since an almost sure limit is also a limit in probability.
+
+\clearpage
+\subsection*{Why rare matches cannot change the mean}
+
+The almost sure limit alone would allow rare events to dominate
+$\E X_n$. We give a bound that keeps the same exponent for every
+fixed moment. Let $X(t)$ be the unrooted optimum at time $t$ and
+let $V_h(t)$ be the largest rooted frontier over all tuples of
+starting vertices present at $t$. Write $\|Z\|_p=(\E|Z|^p)^{1/p}$.
+For all sufficiently large integers $p$, the sum over addresses above
+gives
+\[
+                 \|V_h(t)\|_p\le A_p e^{\gamma t}
+                 \quad\text{uniformly in }h .
+\]
+Let $H(t)$ be the maximum generation reached across all $2k$
+planted populations. For any $D>0$ we may choose $c$ so that
+$\Prb\{H(t)>\lceil ct\rceil\}\le C_D e^{-Dt}$, by the generation
+estimate with $s>\alpha$. On the complementary event, the path
+decomposition above gives, with $b=\lceil ct\rceil$,
+\[
+                 X(t)\le C_k(1+b)\sum_{h=0}^b V_h(t).
+\]
+Minkowski's inequality bounds the $L^p$ norm on this event by
+$C'_p(1+t)^2 e^{\gamma t}$. On the exceptional event use
+$X(t)\le N_1(t)$, the population of the first host. Two geometric
+dominators give $\|N_1(t)\|_{2p}\le C_p e^{\alpha t}$.
+By Cauchy--Schwarz the exceptional contribution to the $L^p$ norm
+is at most $C_{p,D}e^{(\alpha-D/(2p))t}$. Choose $D>2p\alpha$.
+
+To transfer this estimate to fixed size, take
+$t_n=\alpha^{-1}\log n+c_0$. Choose a fixed $c_0$ so that with
+probability at least $1/2$ every host has reached size $n$ by $t_n$.
+Such a choice follows from the bounded variances of the hitting times,
+their means $\alpha^{-1}\log n+O(1)$ and a union bound over $k$ hosts.
+Call this event $A_n$. At each birth the exponential minimum is
+independent of the winning vertex, and the total rate depends only
+on the current size. We can therefore sample all the holding times
+independently of the discrete histories. In particular $A_n$ is
+independent of $X_n$, and
+\[
+ \tfrac12\E X_n^p\le \E[\mathbb I_{A_n}X_n^p]\le\E X(t_n)^p.
+\]
+Taking a larger integer $p$ than the desired $q$ proves the stated
+upper bound by monotonicity of moment means. For any $\rho>0$,
+the almost sure limit gives $X_n\ge n^{\gamma/\alpha-\rho}$ with
+probability tending to one. This gives the matching lower exponent
+for every $q>0$. Finally apply Markov's inequality with $p\rho>D$
+to absorb the logarithmic factor and obtain the asserted tail.
 
 \section{What one exchange can gain}\label{ranks}
 
@@ -563,9 +665,12 @@ there. Letting $\lambda$ decrease to zero shows $\gamma\ge ks$.
 For identical ranks the same count is bounded by the corresponding
 canonical frontier. Taking $s<s_k$ sufficiently close to $s_k$, a
 finite rank and time cutoff in the one-generation canonical rule
-makes $A>1$ by monotone convergence. The repeated frontier argument
-of Section~\ref{transfer}, with only canonical paths allowed, gives
-the lower rate $ks_k$ for this rule. This recovers the affine exponent
+makes $A>1$ by monotone convergence. For this last step choose a large finite depth and budget as just
+constructed, then retain \emph{all} canonical endpoints within that
+budget. Their count depends only on births through that depth.
+This removes any look-ahead used in the estimate of the mean.
+The repeated frontier argument of Section~\ref{transfer}, starting
+at equal-rank children, gives the lower rate $ks_k$ for this rule. This recovers the affine exponent
 recorded in~\cite{canonical}.
 
 Now take $s=s_k$ and two generations. The expected canonical weighted
@@ -623,10 +728,15 @@ any unused child of the second root and recurses on the two branches
 and the remaining lists. Every rooted embedding restricts this way,
 and the disjoint child images can conversely be joined. The definition
 \emph{Common} chooses any descendant tree of the first host and
-any rooting of the second. Every connected image has a unique highest
+any rooting of the second. In the edge model, $\operatorname{fork}(a,b)$
+joins the two endpoints and orients the tree from the root of $b$.
+Every connected image has a unique highest
 vertex in the first orientation, so these choices cover every pair
 of graph embeddings. The function \emph{roots} visits each vertex by
 passing the rest of the tree to it as an extra branch.
+These identifications with ordinary graph embeddings are mathematical
+interpretations of the recursive definitions. Lean starts from those
+definitions.
 
 \paragraph{A finite substitute for the urn limit.}
 Let $E_j$ denote expectation at planted size $j+1$,
@@ -674,12 +784,25 @@ and~\ref{remove}.
 \paragraph{Verification.}
 The file \emph{PAMain.lean} proves \emph{PA.polynomial\_gap}, with
 quantifiers over all comparison trees of size at least two and the
-probability in the edge model. All 18 modules passed kernel replay.
+probability in the edge model. The theorem
+\emph{PA.independent\_gap} averages over a second, independently
+grown tree of the same order. All 19 proof modules and an example
+file passed kernel replay.
 The package includes the pinned Mathlib revision and an independent
 test through nine vertices. It compares the slot probabilities with
 labelled attachment histories and the matching recursion with
 enumeration of connected vertex sets on all 2,910 ordered pairs of
 equal-size free trees of orders two through nine.
+A second test checks~\eqref{urn} by enumerating labelled planted
+growth histories through size eight for the uniform rule and for
+$a=-3/4,0,2$. It uses exact rational probabilities.
+
+\paragraph{Revision note.}
+After the \href{https://www.alphaxiv.org/abs/2612.common-subtrees-preferential-attachment}{first version}
+we learned of Stone's earlier affine bound \cite{stone}.
+This revision distinguishes the fixed-host question, adds the
+fixed-size moment estimates in Theorem~\ref{rate} and formalizes
+the passage to two independent degree-attachment trees.
 
 \paragraph{AI assistance.}
 OpenAI Codex developed the arguments, wrote the Lean proofs and tests,
@@ -691,6 +814,8 @@ and drafted the manuscript under the author's direction.
 E.~Powierski, M.~Z.~Rácz and A.~Sridhar,
 \emph{On the largest common subtree of uniform attachment trees},
 \href{https://arxiv.org/abs/2609.30098v1}{arXiv:2609.30098v1} (2026).
+\bibitem{stone} B.~Stone, \href{https://github.com/blakestone-x/math/blob/b91424a12f5e721da54ffe98572b98c8e8d6f031/Probability/Baumler-et-al-Affine-PA-Common-Subtree-Polynomial-Gap-20261224/paper.tex}{\emph{Polynomial upper gaps for largest common subtrees of affine preferential attachment trees by moment contraction}},
+public manuscript, 24 December 2026, Theorem~1.
 \bibitem{ua} mattk7, with earlier contributions credited to kenja-b
 and perturbedmuffin, \href{https://github.com/lefttosolve2/open-math-agents/pull/122274}{Lean disproof of Conjecture 1.1 for uniform attachment},
 open-math-agents, PR 122274 (2026).

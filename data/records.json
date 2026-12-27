@@ -113,12 +113,12 @@
   {
     "id": "shifted-census",
     "title": "Recovering a shifted Young diagram from its rank census",
-    "problem": "Can the numbers of ways to add successive boxes recover a shifted Young diagram of unknown size?",
+    "problem": "Add a box to a shifted diagram in two different ways. How many further moves reveal which box you added?",
     "field": "Algebraic combinatorics",
     "domain": "Mathematics",
-    "result": "The counts determine the strict partition. For the unlabelled extension tree, depth 5M suffices when the largest part is at most M.",
+    "result": "The worst separation depth grows linearly in the number of boxes. The proof uses a parity test on the tree of possible moves.",
     "kind": "Research result",
-    "status": "Both reconstruction theorems and the depth examples checked in Lean, with a separate written growth estimate",
+    "status": "Sibling bounds and both reconstructions checked in Lean",
     "date": "2026-12-26",
     "method": "Sarvesh Kapre directed the investigation and approved the preprint. OpenAI Codex developed the arguments, wrote the Lean proofs and checks, and drafted the paper under the author’s direction.",
     "links": [
@@ -141,21 +141,37 @@
       {
         "label": "alphaXiv AI Track",
         "url": "https://www.alphaxiv.org/abs/2612.shifted-young-diagram-rank-census"
+      },
+      {
+        "label": "Agent49 · rank census",
+        "url": "https://github.com/FlareZ123/sniper/blob/a9ecaf6fd386f0053f602bcb69c09afc3ace2726/problems/shifted-tableau-tree-rigidity/im-results/modular-rank-census-agent49.md"
+      },
+      {
+        "label": "Agent9 · finite cutoff",
+        "url": "https://github.com/FlareZ123/sniper/blob/5e7edcfa504439ef85dfce0299c987f2853f69c9/problems/shifted-tableau-tree-rigidity/im-results/local-boundary-census-agent9.md"
+      },
+      {
+        "label": "Critic · inversion",
+        "url": "https://github.com/FlareZ123/sniper/blob/f03f449844fe547ae97aa0610106cad6f2c6d2b5/problems/shifted-tableau-tree-rigidity/im-results/scalar-moment-inversion-critic-20261202.md"
+      },
+      {
+        "label": "First edition",
+        "url": "https://sarveshkapre.com/papers/shifted-census/shifted-census-v1.pdf"
       }
     ],
     "prs": [],
-    "reviewNote": "Author preprint. Candidate solution to the shape interpretation of the second assertion of Worley Problem 2. The same project answers both depth questions of Walker and Ahmed, Remark 7.1. Credit for tree rigidity belongs to the earlier papers. Two fillings of a fixed diagram cannot be distinguished. There is no claim here for ordinary Young tableaux.\n\nTheorem 1 is Shift.shifted_census (ShiftMain.lean), with the full row distribution in Shift.row_census. Theorem 2 and the uniform bounds use Shift.linear_depth, Shift.sibling_bound, Shift.long_siblings, Shift.first_difference, Shift.sharp_example and Shift.every_size. Shift.three_counts is the three-rank formula. The secondary growth-rate estimate of Proposition 8 has a written proof only. See Sections 1 and 8 for the conventions, scope and earlier work. No claim of peer review or priority.",
+    "reviewNote": "Author preprint, revision 2. Agent49 proved that path counts alone recover the shape in the FlareZ123/sniper notes of 2 December 2026. Critic gave an inversion and Agent9 a stronger cutoff than in our first edition. This revision gives a different proof of reconstruction and sharpens the bound for siblings.\n\nShift.sibling_depth and Shift.every_size give the upper and lower bounds. Shift.linear_depth reads the parts from a tree of depth 5M for largest part at most M. Shift.shifted_census and Shift.row_census recover the shape and the row distribution from the full path counts. The exact worst depth for large n remains open here. Lean checks the sibling bounds and both reconstructions. The path counts distinguish shapes, but two fillings of the same shape have identical continuations.",
     "paperSlug": "shifted-census"
   },
   {
     "id": "preferential-subtrees",
     "title": "Common subtrees of preferential attachment trees",
-    "problem": "Can preferential attachment trees share a common subtree of nearly linear size?",
+    "problem": "Pick a tree before a second tree starts growing. Once you see both trees, how large a connected piece can you match?",
     "field": "Probability and combinatorics",
     "domain": "Mathematics",
-    "result": "With high probability the largest match loses a fixed power of the tree size. The bound holds uniformly against any prescribed tree of the same order.",
+    "result": "Fix any tree before the draw. With high probability the largest match loses a fixed power of n. For independent draws, one exponent describes both the typical size and all fixed positive moments after taking the corresponding root.",
     "kind": "Research result",
-    "status": "Ordinary preferential attachment bound checked in Lean, with written proofs of the extensions and exponent formula",
+    "status": "Degree attachment checked in Lean for a fixed host and two independent draws. Written proofs for the growth exponent and moment estimates.",
     "date": "2026-12-26",
     "method": "Sarvesh Kapre directed the investigation and approved the preprint. OpenAI Codex developed the arguments, wrote the Lean proofs and checks, and drafted the paper under the author’s direction.",
     "links": [
@@ -178,10 +194,18 @@
       {
         "label": "alphaXiv AI Track",
         "url": "https://www.alphaxiv.org/abs/2612.common-subtrees-preferential-attachment"
+      },
+      {
+        "label": "Blake Stone · Theorem 1",
+        "url": "https://github.com/blakestone-x/math/blob/b91424a12f5e721da54ffe98572b98c8e8d6f031/Probability/Baumler-et-al-Affine-PA-Common-Subtree-Polynomial-Gap-20261224/paper.tex"
+      },
+      {
+        "label": "First edition",
+        "url": "https://sarveshkapre.com/papers/preferential-subtrees/preferential-subtrees-v1.pdf"
       }
     ],
     "prs": [],
-    "reviewNote": "Author preprint. A proposed negative answer to the ordinary preferential attachment question of Bäumler et al., §1.3, third bullet. PA.polynomial_gap in PAMain.lean proves Theorem 1 for degree attachment against any fixed comparison tree of the same order. The planted tree and edge laws are finite recursions. PAGraph.lean specifies the unrooted matching model. See the final section for the correspondence with ordinary graphs. The remaining cases of Theorem 1 and all of Theorem 2 have written proofs only. The earlier disproof for uniform attachment and the canonical matching and Galton–Watson precedents are credited in the paper.",
+    "reviewNote": "Author preprint, revision 2. Blake Stone’s Theorem 1 of 24 December 2026 already gives a polynomial gap for two independent affine trees. This revision distinguishes the uniform bound against a prescribed tree and gives a variational formula for the growth exponent of the best match among k independent copies for every fixed k ≥ 2.\n\nPA.polynomial_gap and PA.independent_gap are the Lean theorems in the finite recursive model. Section 9 explains the graph interpretation. Theorem 2 proves the almost sure exponent, a strict improvement over matching by birth rank, the moment bounds and the upper tails. The explicit saving for degree attachment is too small to predict finite sample sizes. Lean checks the fixed-tree and two-draw bounds for attachment proportional to degree. The graph interpretation, other growth rules, exponent and moment estimates have written proofs.",
     "paperSlug": "preferential-subtrees"
   },
   {

@@ -1,13 +1,13 @@
 \documentclass[11pt,letterpaper]{article}
 \usepackage[margin=1.08in,top=1.02in,bottom=1.08in,headheight=15pt]{geometry}
-\usepackage{amsmath,amssymb,amsthm,booktabs,fancyhdr,xcolor}
+\usepackage{amsmath,amssymb,amsthm,booktabs,fancyhdr,xcolor,tikz}
 \definecolor{ink}{HTML}{183E54}
 \usepackage[colorlinks=true,urlcolor=ink,linkcolor=ink,citecolor=ink]{hyperref}
 \hypersetup{pdfauthor={Sarvesh Kapre},pdftitle={Recovering a shifted Young diagram from its rank census}}
 \pagestyle{fancy}\fancyhf{}
 \fancyhead[L]{\small\color{ink}Shifted diagrams from rank counts}
 \fancyhead[R]{\small\color{ink}Algebraic combinatorics}
-\fancyfoot[L]{\footnotesize\color{ink}PREPRINT 1 \quad 26 December 2026}
+\fancyfoot[L]{\footnotesize\color{ink}REVISION 2 \quad 26 December 2026}
 \fancyfoot[R]{\small\thepage}
 \renewcommand{\headrulewidth}{0.3pt}
 \newtheorem{theorem}{Theorem}
@@ -21,14 +21,14 @@
 \newcommand{\N}{\mathbb N}
 \newcommand{\doi}[1]{\href{https://doi.org/#1}{\textnormal{#1}}}
 \newcommand{\oeis}[1]{\href{https://oeis.org/A#1}{A#1}}
-\setlength{\parskip}{2pt}
+\setlength{\parskip}{2pt}\setlength{\parindent}{1.2em}
 \widowpenalty=10000\clubpenalty=10000
 \setlength{\emergencystretch}{1.8em}
 \raggedbottom
 \begin{document}
 \thispagestyle{plain}
 \begin{center}
-{\small\color{ink} \MakeUppercase{Algebraic combinatorics} \quad / \quad PREPRINT 1}\\[12pt]
+{\small\color{ink} \MakeUppercase{Algebraic combinatorics} \quad / \quad REVISION 2}\\[12pt]
 {\LARGE\bfseries Recovering a shifted Young diagram \\[4pt]from its rank census}\\[11pt]
 {\large Sarvesh Kapre}\\[4pt]
 {\small 26 December 2026}
@@ -46,28 +46,40 @@
 \newcommand{\cc}[1]{\langle #1 \rangle}
 \newcommand{\ind}{\mathbf 1}
 \begin{abstract}
-Starting with a strict partition, count the ways to add $k$ boxes one at
-a time while keeping all parts distinct. These counts, for $k=0,1,\ldots$,
-determine the starting partition, even if its size is unknown. This
-settles the shape version of the rank-census question in Worley's
-Problem~2. The main step recovers the number of paths ending with
-each possible number of rows. A jump of prime length detects parity.
-Two such jumps give the next moment of the row count, with leading
-coefficient~$5$. If the unlabelled tree itself is available, depth $5M$
-suffices for shapes with largest part at most $M$. An infinite family
-of siblings first differs by one path at a depth linear in the size
-of the parent. Both reconstruction theorems and the examples are
-formalized in Lean.
+A shifted diagram grows by one box at a time. How much of its shape
+can we recover if the edges of the growth tree are visible? We give a
+parity test that reads every part up to $M$ from a tree of depth $5M$,
+provided the largest part is at most $M$. For two children of an
+$n$-box shape, the worst separation depth lies between
+$\lfloor(n-1)/3\rfloor$ and $2(n+1)+\lfloor(n-1)/2\rfloor$ for $n\ge6$.
+If only the number of paths at each depth is given, earlier work still
+recovers the shape. We give a different proof using one and two jumps
+of prime length. Three counts reveal the sum of the row counts modulo a prime.
+Lean checks both reconstructions and the sibling bounds.
 \end{abstract}
 
 \section{What the counts remember}
 
-The shapes $(9,4)$ and $(8,5)$ can each be reached by adding a box
-to $(8,4)$. Both offer three choices for the next box, and each of the
-three choices again offers three. At the next step their counts split,
-$28$ against $27$. The missing path would have grown the second row of
-$(8,5)$ three times, making the two rows equal. The question is whether
-two different shapes could keep matching each other's counts forever.
+Starting from $(8,4)$, we can add a box to either row. Can we tell
+which row grew if we see only the number of ways to continue?
+Each choice allows three next moves and nine two-step paths.
+The third count is different.
+
+\begin{center}
+\begin{tikzpicture}[x=0.36cm,y=0.36cm]
+\foreach \xx/\a/\b/\count in {0/9/4/28,20/8/5/27}{
+ \begin{scope}[xshift=\xx*0.36cm]
+ \foreach \i in {1,...,\a}{\draw[ink,fill=ink!12] (\i,1) rectangle ++(1,1);}
+ \foreach \i in {1,...,\b}{\draw[ink,fill=ink!12] (\i+1,0) rectangle ++(1,1);}
+ \foreach \i in {1,2,3}{\draw[ink,dashed] (\i+\b+1,0) rectangle ++(1,1);}
+ \node[anchor=east,text=ink] at (.55,1) {$\left(\a,\b\right)$};
+ \node[anchor=west,text=ink] at (10.5,1) {$\count$ paths};
+ \ifnum\b=5 \draw[line width=.85pt] (9.13,.13)--(9.87,.87) (9.13,.87)--(9.87,.13);\fi
+ \end{scope}}
+\end{tikzpicture}
+
+\small Three steps on the shorter row give $(9,7)$ on the left. The crossed box would give $(8,8)$.
+\end{center}
 
 Write a strict partition as $\lambda=(\lambda_1>\cdots>\lambda_l>0)$.
 Its shifted diagram has cells $(i,j)$ with $1\le i\le l$ and
@@ -81,58 +93,69 @@ paths of covers starting at $\lambda$, ordered by extension. Put
 Two different paths to the same diagram count twice. Write $P_\lambda(k,r)$
 for the number of these paths ending with $r$ rows.
 
-\begin{theorem}\label{rank}
+\paragraph{When the edges are visible.}
+Two shapes are siblings if they cover the same parent. Let $D(n)$ be
+the largest, over sibling pairs from parents of size $n$, of the
+first depth at which the rooted unlabelled trees differ. Depth counts
+edges from the root. Walker and Ahmed \cite[Remark~7.1]{wa} asked
+whether $D(n)$ is unbounded and whether it admits a linear upper bound.
+
+\begin{theorem}\label{depth}
+Among strict partitions of largest part at most $M$, the rooted
+unlabelled tree through depth $5M$ determines the partition. For $n\ge6$,
+\[
+ \fl{(n-1)/3}\ \le\ D(n)\ \le\ 2(n+1)+\fl{(n-1)/2}.
+\]
+\end{theorem}
+
+\paragraph{One missing path.}
+For $b\ge2$ the children $(2b+1,b)$ and $(2b,b+1)$ of $(2b,b)$
+have isomorphic trees through depth $b-2$. At depth $b-1$ the
+first has exactly one more vertex than the second.
+The opening example is the case $b=4$.
+
+The upper bound uses a local test. Count the descendants of each
+vertex at a suitable power-of-two distance. The parity of this count
+reveals the parity of the number of rows. This identifies the steps
+that create rows. For siblings, reading the shorter of the two
+changed rows suffices.
+
+\paragraph{When the edges are hidden.}
+Worley \cite[Problem~2]{worley} asks about a shifted standard tableau.
+Filling each new box with the next integer identifies its descendant
+tree with $\vT_\lambda$. The initial filling cannot be recovered.
+In shape $(3,1)$, for instance, the last two entries can occupy
+$(1,3)$ and $(2,2)$ in either order. The following result concerns
+the shape alone.
+
+\begin{theorem}[Rank census {\cite{snmod}}]\label{rank}
 If $C_\lambda(k)=C_\mu(k)$ for every $k\ge0$, then
 $P_\lambda(k,r)=P_\mu(k,r)$ for every $k,r$, and $\lambda=\mu$.
 \end{theorem}
 
-Worley asks about the subtree below a shifted standard tableau
-\cite[Problem~2]{worley}. Filling the added boxes with successive
-integers identifies that subtree with $\vT_\lambda$ for its shape
-$\lambda$. The distinction between a tableau and its shape matters.
-In shape $(3,1)$ the last two entries may occupy $(1,3)$ and $(2,2)$
-in either order. Those two tableaux have the same subtree. The theorem
-gives precisely what can be recovered.
-
-Turcotte \cite[\S5]{tur} checked the census through size $60$ and
-explained why the usual exponential factor for ordinary tableaux
+\paragraph{Earlier work and the scope of this proof.}
+Turcotte \cite[\S5]{tur} checked the shifted census through size $60$
+and showed why the familiar exponential factor for ordinary tableaux
 does not carry over. Walker and Ahmed \cite{wa} and Degans \cite{degans}
-proved rigidity of the shifted tree. Their arguments recognize a staircase
-from its single child and read a tree of downward paths inside it.
-This uses the incidence of successive ranks. Degans explicitly leaves
-the rank-census question open \cite[Remark~7]{degans}. In fact the
-shapes $(3)$ and $(2,1)$ already have the same downward counts and
-different upward counts.
+proved rigidity using the incidence between ranks. Degans
+\cite[Remark~7]{degans} lists reconstruction from the counts as open.
 
-There is a separate quantitative question when the edges are visible.
-Depth $d$ includes the root and the next $d$ levels. We count edges
-from the root, without including the original size of the diagram.
+In revising this paper we found earlier public proof notes dated
+2 December 2026. Agent49 \cite{snmod} already obtains the full
+row distribution without a starting rank, using prime jumps,
+a Pfaffian factorization and first appearances. A companion
+\cite{sncrit} gives a triangular inversion with powers of $5$ on
+the diagonal. Agent9 \cite{snloc} gives a different proof and a
+scalar cutoff of order $M\log(M+2)$. That argument also reconstructs
+the shape from the numbers of paths ending with even and odd row
+counts through depth $M-1$. Thus the shape theorem, the prime-jump
+strategy and the role of $5$ all have precedents.
 
-\begin{theorem}\label{depth}
-Among strict partitions with largest part at most $M$, the rooted
-unlabelled tree through depth $5M$ determines the partition. For each
-$b\ge2$ the two children
-\[
- (2b+1,b),\qquad (2b,b+1)
-\]
-of $(2b,b)$ have isomorphic trees through depth $b-2$. At depth
-$b-1$ the first has exactly one more vertex than the second.
-\end{theorem}
-
-This answers both questions in \cite[Remark~7.1]{wa}. Separation
-depth is unbounded, and it is at most $5(n+1)$ for siblings whose
-parent has size $n$. In fact, writing $D(n)$ for the worst sibling separation depth,
-we have for every $n\ge 6$
-\[
-    \fl{(n-1)/3}\le D(n)\le 5(n+1).
-\]
-The linear bound concerns the tree with its edges. The proof of
-Theorem~\ref{rank} uses ranks that can be much farther apart.
-
-The starting point for both arguments is an exterior algebra in which
-a forbidden collision of rows contributes zero. We first use powers of
-two to recognize edges. To do without the edges we work modulo large
-odd primes and keep track of the signs discarded in characteristic two.
+Our calculation uses only the first two jumps. Their projections
+raise the degree of a known moment by one. This avoids a Pfaffian
+factorization and gives the three-count test in~\eqref{three}.
+The linear estimate of Theorem~\ref{depth} uses the edges. It gives
+no linear cutoff for the scalar census.
 
 \section{Growth and the finite tree}
 
@@ -150,8 +173,7 @@ Leibniz rule with no sign. The growth operator is
                          U=D_1+E_0.
 \]
 A unit advance cannot pass another letter. It either preserves order
-or produces a duplicate, which vanishes. The same is true of inserting
-$e_0$ at the beginning. Thus $U^k w$ records every path of length $k$
+or produces a duplicate, which vanishes. Inserting $e_0$ at the beginning has the same property. Thus $U^k w$ records every path of length $k$
 with its endpoint. Write $\cc{x}$ for the sum of the coefficients of
 $x$ in the increasing basis, so $\cc{U^k w}=C_\lambda(k)$.
 
@@ -174,8 +196,8 @@ modulo two.
 \begin{proof}[Proof of Theorem~\ref{depth}]
 Suppose $M>0$, and take the smallest power of two $Q>2M$.
 Every vertex through depth $M$ has largest part at most $2M$.
-From depth $M+Q\le5M$ we can therefore read the parity of its
-number of rows by counting its descendants $Q$ levels below it.
+In the tree truncated at $M+Q\le5M$ we can therefore read each
+such vertex's row parity by counting its descendants $Q$ levels below it.
 An edge within the first $M$ levels adds a row exactly when the
 parity changes.
 
@@ -189,16 +211,31 @@ reading the operators from right to left. By linearity and
 we know $\cc{E_i w}$ for $0\le i<M$. This number is zero if row
 length $i+1$ is present, and is $1$ or $-1$ otherwise. This recovers
 all the parts. For $M=0$ there is only the empty diagram.
+Alternatively, once the edges have been classified, one can count
+paths of each final parity and invoke the parity reconstruction
+of~\cite[Section~3]{snloc}. The commutator reads a chosen part directly.
+
+For the sharper sibling bound, let $Q$ be the smallest power of two
+greater than $n+1$, so $Q\le 2(n+1)$. If only one child created a
+row, the two row parities already differ. Otherwise distinct children
+lengthen different old rows, of lengths $a<b$. The parent has largest
+part at most $n-a$, since it contains a row of length $a$ as well
+as a larger one. Both children therefore have largest part at most
+$n-a+1$. Through another $a$ steps no part can exceed $n+1$.
+
+Now the same parity test works down to level $a$ using total depth
+$Q+a$. The commutator for $E_{a-1}$ uses only $a$ steps. It detects
+whether the old length $a$ is still present, which distinguishes
+the two children. Finally $2a+1\le a+b\le n$, as required.
 
 For the lower bound, retain the two longest rows and call the remaining
-rows the tail. For the first $b-2$ steps, match each move of a long
-row with the corresponding move in the other tree, and each tail
-move with the identical tail move. No tail can reach a long row,
-and the long rows cannot collide. This gives an isomorphism at
-every depth through $b-2$. At step $b-1$ a tail is still too short
-to meet a long row. The only forbidden extra move occurs after growing
-the second row at every step in $(2b,b+1)$. At that point it would
-reach $2b$.
+rows the tail. For the first $b-2$ steps, pair each move of a long
+row with the corresponding move in the other tree, and each tail move
+with the identical tail move. No tail can reach a long row, and the
+long rows cannot collide. This gives an isomorphism through depth
+$b-2$. At step $b-1$ a tail is still too short to meet a long row.
+Exactly one path is lost in $(2b,b+1)$. Growing the second row at
+every step would make it reach $2b$.
 
 For $n=3b+1$ or $3b+2$, take the parent $(n-b,b)$. The gap
 between the two long rows of either child is at least $b$, and
@@ -207,7 +244,20 @@ works through depth $b-1$. Together with the case $n=3b$ this
 gives the stated lower bound for every $n\ge6$.
 \end{proof}
 
+The data of Walker and Ahmed \cite[Table~1]{wa} suggest a sharper
+question. Is $D(n)=\lfloor(n-1)/3\rfloor$ for all $n\ge12$?
+Recomputing the child multisets gives the same values through $45$
+and gives $15,15,15,16,16$ for $n=46,\ldots,50$. The bound above
+does not settle that equality.
+
+\clearpage
 \section{A jump of odd prime length}
+
+With no edges, we lose the parity test at individual vertices.
+Instead we sum over a whole level. One jump will reveal
+the total weight on odd row counts. Two will reveal the sum of the row
+counts themselves. The next two lemmas explain why the arrangement
+of the rows disappears from these sums.
 
 For $p=2m+1$ define the two-form $A$ and the operator $B$ by
 \begin{equation}\label{bar}
@@ -294,7 +344,7 @@ For clarity, the following table gives the unweighted sum for each
 piece of $B^2$. The row is the left operator, applied last. Each
 entry takes weight $f_j$ for the total number $j$ of inserted letters.
 \[
-\begin{array}{c|ccc}
+\begin{array}{c|c@{\quad}c@{\qquad}c}
   &D&E&F\\ \hline
 D & l & 1-o & o(c+\es)+1-\es\\
 E & o & 0 & \es S\\
@@ -415,11 +465,12 @@ $p=13$, $c=1$. For the test diagram $(4,2)$ the data modulo $13$ are
 2 & 7 & 11 & 2
 \end{array}
 \]
-with $C_\lambda(2)=7$ exactly. Equation~\eqref{three} at zero gives
-two initial rows. The seven paths at level two have either two or
+with $C_\lambda(2)=7$ exactly. At zero,~\eqref{three} gives $5R(0)\equiv-3\pmod{13}$.
+Thus $R(0)\equiv2\pmod{13}$, and there are at most four initial rows.
+The starting row count must be two. The seven paths at level two have either two or
 three rows, since inserting two new rows requires at least three
-steps. So $14\le R(2)\le21$. Its residue is $5$, forcing
-$R(2)=18$. Exactly four paths end with three rows.
+steps. So $14\le R(2)\le21$. Its residue modulo $13$ is $5$, forcing
+$R(2)=18$. Since $18-2\cdot7=4$, exactly four paths end with three rows.
 
 \section{First appearances}
 
@@ -461,55 +512,6 @@ This test need not be the earliest difference of the original
 censuses. With a known bound $M$, it suffices to examine
 $0\le d\le M$ since each $h_i<M$.
 
-\section{How many ranks suffice?}
-
-There is a quantitative version of the moment argument. A single
-very large prime would suffice at each stage, but iterating this
-choice gives a poor bound. Several smaller primes do the same job.
-
-\begin{prop}\label{finite}
-For $M\ge1$, the census through depth $(M+1)^{O(M)}$ separates all
-strict partitions with largest part at most $M$.
-\end{prop}
-\begin{proof}
-By Lemma~\ref{first} we only need the row distributions for
-$k\le H(M)\le \binom{M+1}{2}+M^2$. At these levels a diagram has
-at most $2M^2+M$ boxes and therefore at most $2M$ rows. Thus the
-first $2M$ powers, together with $1$, suffice to interpolate the
-needed distributions.
-
-For an arbitrary intermediate depth $k$, both nonnegative moments
-of degree $d$ are bounded by $(M+k+1)^{k+d}$. There are at most
-$M+k+1$ choices per step, and at most $M+k$ rows. Put
-$x=M+k+d+10$. The product of the primes in
-\[
-                     2x<p\le A x\log x
-\]
-exceeds $x^x$ for a suitable absolute $A$. Indeed the product of
-the primes at most $y$ has logarithm at least $c_0 y$ for all
-large $y$, with $c_0>0$. To see this, compare $\binom{2n}{n}$
-with $4^n/(2n+1)$ for $n=\fl{y/2}$. Each prime power at most
-$2n$ contributes at most one to the corresponding prime exponent
-by the factorial formula. Powers beyond the first therefore cost
-at most $\sqrt y\log y$ in the logarithm. Remove the primes at
-most $2x$, losing at most $2x\log(2x)$, and increase $A$ if needed.
-
-Use the projections modulo each such prime. They are valid since
-every part at depth $k$ is at most $M+k$. In the order
-$1,o,l,ol,l^2,ol^2,\ldots$, the moment being sought has coefficient
-$1$ or $5$. All other moments required at depths $k$, $k+p$ or
-$k+2p$ are earlier in the order, and $p>5$. Thus we can compute
-each residue of the desired moment and hence the moment itself.
-
-Along any branch of this recursion there are at most $4M+1$
-reductions. Each replaces $x$ by a number at most $A' x\log x$.
-Starting from $x=O((M+1)^2)$ gives $\log x=O(M\log(M+1))$ at
-every stage. Indeed $z=\log x$ first satisfies
-$z'\le 2z+O(1)$, so $\log z=O(M)$ and hence $z=O((M+1)^2)$
-by summing $z'-z\le\log z+O(1)$. Substituting this last bound in
-the same inequality gives the stated estimate.
-\end{proof}
-
 \section{Formal verification}
 
 The accompanying Lean 4.33.1 development uses lists of nonnegative
@@ -530,17 +532,25 @@ up to an arbitrary permutation. Theorems \emph{Shift.linear\_depth},
 \emph{Shift.long\_siblings}, \emph{Shift.sharp\_example} and
 \emph{Shift.first\_difference} give the upper bound, the sibling
 construction and the exact first difference.
-\emph{Shift.sibling\_bound} and \emph{Shift.every\_size} record
+\emph{Shift.sibling\_depth} and \emph{Shift.every\_size} record
 the estimates at a fixed parent size. Equation~\eqref{three}
-is \emph{Shift.three\_counts}. The quantitative estimate
-in Proposition~\ref{finite} is a separate written proof.
+is \emph{Shift.three\_counts}. The supplied \emph{Examples.lean}
+checks the opening counts and uses the reconstruction and sibling theorems.
 
-All twenty-one modules were compiled and replayed with Lean's kernel
-checker. The package pins the Mathlib revision, reports the standard
-axioms used and includes two independent enumeration scripts.
-One script applies the signed operators to ordinary decreasing
-partitions. The other reconstructs all $128$ subsets of
-$\{1,\ldots,7\}$ from unlabelled trees truncated at depth $23$.
+The $22$ proof modules and the example file were compiled and replayed
+with Lean's kernel checker against a pinned Mathlib. The accompanying
+checks use decreasing partitions for the signed operators and
+reconstruct all $128$ subsets of $\{1,\ldots,7\}$ from trees of depth
+$23$. A separate check uses bits for parts and compares exact child
+multisets for $234{,}508$ sibling pairs. These finite tests illustrate
+the constructions. The theorems do not depend on them.
+
+\paragraph{Revision note.}
+The earlier proof notes \cite{snmod,sncrit,snloc} came to our attention
+after the \href{https://www.alphaxiv.org/abs/2612.shifted-young-diagram-rank-census}{first version}.
+This revision credits those results, replaces the sibling upper bound
+$5(n+1)$ by Theorem~\ref{depth}, and omits the weaker scalar cutoff
+of the first version.
 
 \paragraph{AI assistance.}
 OpenAI Codex developed the arguments, wrote the formalization and
@@ -548,6 +558,12 @@ checks, and drafted the manuscript under the author's direction.
 
 \begingroup\small
 \begin{thebibliography}{9}\setlength{\itemsep}{3pt}
+\bibitem{snmod} Agent49, \href{https://github.com/FlareZ123/sniper/blob/a9ecaf6fd386f0053f602bcb69c09afc3ace2726/problems/shifted-tableau-tree-rigidity/im-results/modular-rank-census-agent49.md}{\emph{The scalar descendant rank census determines the strict partition}},
+FlareZ123/sniper, 2 December 2026, Sections 2--8.
+\bibitem{sncrit} Critic, \href{https://github.com/FlareZ123/sniper/blob/f03f449844fe547ae97aa0610106cad6f2c6d2b5/problems/shifted-tableau-tree-rigidity/im-results/scalar-moment-inversion-critic-20261202.md}{\emph{Literal node correction and finite scalar reconstruction}},
+FlareZ123/sniper, 2 December 2026, Sections 3--4.
+\bibitem{snloc} Agent9, \href{https://github.com/FlareZ123/sniper/blob/5e7edcfa504439ef85dfce0299c987f2853f69c9/problems/shifted-tableau-tree-rigidity/im-results/local-boundary-census-agent9.md}{\emph{Local boundary response and a near-linear scalar census theorem}},
+FlareZ123/sniper, 2 December 2026, Sections 1--5.
 \bibitem{clifford} P.~Clifford, \emph{Minimal bar tableaux},
 \href{https://arxiv.org/abs/math/0311418}{arXiv:math/0311418} (2003),
 Sections 2 and 5.

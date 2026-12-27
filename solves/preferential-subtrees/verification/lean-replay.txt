@@ -1,76 +1,98 @@
-Lean 4.33.1, mathlib 0df444a360eaa60ab8c11dca51a86af692955474
-Each line after a module name gives the SHA-256 digest of that source.
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+mathlib cache per lockfile 0df444a360eaa60ab8c11dca51a86af692955474 (imported dependencies trusted)
+PABase dafcfd4af48c1fd364c749f6c4cce29104052894f3f87fe0c8b8de1892fb3667
 
-PABase  dafcfd4af48c1fd364c749f6c4cce29104052894f3f87fe0c8b8de1892fb3667
+lean exit 0 8.81s
 replaying PABase
-compile and replay exit status 0
+leanchecker exit 0 8.83s
+PALaw 136b9f44142a37bd7ed1cda92ece45e09149f981e3d56dadbfa6ebc1c1bee386
 
-PALaw  136b9f44142a37bd7ed1cda92ece45e09149f981e3d56dadbfa6ebc1c1bee386
+lean exit 0 1.86s
 replaying PALaw
-compile and replay exit status 0
+leanchecker exit 0 5.27s
+PAChild b2c68b2e01cc77a14ebbc8504bf878630db493c4693e3cbaf89e31b2a85a6624
 
-PAChild  b2c68b2e01cc77a14ebbc8504bf878630db493c4693e3cbaf89e31b2a85a6624
+lean exit 0 2.28s
 replaying PAChild
-compile and replay exit status 0
+leanchecker exit 0 5.29s
+PAMoment 55e7c92cc83bd4fefbca46843f275322f87609c5c004d8a342af31b293491ca8
 
-PAMoment  55e7c92cc83bd4fefbca46843f275322f87609c5c004d8a342af31b293491ca8
+lean exit 0 2.62s
 replaying PAMoment
-compile and replay exit status 0
+leanchecker exit 0 5.56s
+PAShort ac5d901deaf20ddc24e575654e48b2233a4ce22397ef66d74e755c67f52b4557
 
-PAShort  ac5d901deaf20ddc24e575654e48b2233a4ce22397ef66d74e755c67f52b4557
+lean exit 0 2.78s
 replaying PAShort
-compile and replay exit status 0
+leanchecker exit 0 5.18s
+PAQuarter 27217f1c4a8aef3922aea889af767d7283fa33ce968af30d01d9c5145eb4b8a1
 
-PAQuarter  27217f1c4a8aef3922aea889af767d7283fa33ce968af30d01d9c5145eb4b8a1
+lean exit 0 2.42s
 replaying PAQuarter
-compile and replay exit status 0
+leanchecker exit 0 5.41s
+PACosts 172e5418f9408e76aa67585bd09093857ef265c18187e8e6415bf34a823f161a
 
-PACosts  172e5418f9408e76aa67585bd09093857ef265c18187e8e6415bf34a823f161a
+lean exit 0 2.64s
 replaying PACosts
-compile and replay exit status 0
+leanchecker exit 0 5.67s
+PAAlign 93f2eb1a3b0f75768bad22f493eae9a6ab48d01a10ee262509e8bcb89fa84519
 
-PAAlign  93f2eb1a3b0f75768bad22f493eae9a6ab48d01a10ee262509e8bcb89fa84519
+lean exit 0 2.75s
 replaying PAAlign
-compile and replay exit status 0
+leanchecker exit 0 5.83s
+PAMatch 26f152add09db510ee6c0cc1a3cfd904eadc3184fc18e167a93de0c1fba402ce
 
-PAMatch  26f152add09db510ee6c0cc1a3cfd904eadc3184fc18e167a93de0c1fba402ce
+lean exit 0 2.72s
 replaying PAMatch
-compile and replay exit status 0
+leanchecker exit 0 6.51s
+PALoss 9721d0aca88a918b8a97c5cccc7ed2d1e787b2f8eb24d049081b6ec2f0fad4bb
 
-PALoss  9721d0aca88a918b8a97c5cccc7ed2d1e787b2f8eb24d049081b6ec2f0fad4bb
+lean exit 0 3.44s
 replaying PALoss
-compile and replay exit status 0
+leanchecker exit 0 6.55s
+PARoot 5b3ff63549ad3bf4b0f2ea6f37f802281ae81d99b3fdb669706c69fadfd4176a
 
-PARoot  5b3ff63549ad3bf4b0f2ea6f37f802281ae81d99b3fdb669706c69fadfd4176a
+lean exit 0 2.85s
 replaying PARoot
-compile and replay exit status 0
+leanchecker exit 0 6.49s
+PAGraph 6855ef43e863e40f514f541f22a2cc5a25415b4da4b475f770cf5e58fe6e34ee
 
-PAGraph  6855ef43e863e40f514f541f22a2cc5a25415b4da4b475f770cf5e58fe6e34ee
+lean exit 0 2.53s
 replaying PAGraph
-compile and replay exit status 0
+leanchecker exit 0 6.64s
+PATop 6800d7d164060d92ba6865a02d6d17482cd6d85824357d092b55881a57cf6a43
 
-PATop  6800d7d164060d92ba6865a02d6d17482cd6d85824357d092b55881a57cf6a43
+lean exit 0 2.66s
 replaying PATop
-compile and replay exit status 0
+leanchecker exit 0 6.23s
+PAAll 586e6a8d05efc8ebe5fcc1021025eadd895b6eb50eb46f2e58fd121ddcfcd2a9
 
-PAAll  586e6a8d05efc8ebe5fcc1021025eadd895b6eb50eb46f2e58fd121ddcfcd2a9
+lean exit 0 2.50s
 replaying PAAll
-compile and replay exit status 0
+leanchecker exit 0 6.11s
+PASeed c686b3e3c3978fedb0a4bc91cbb09d4422ff7ae1574cb7fbba09c6267205f864
 
-PASeed  c686b3e3c3978fedb0a4bc91cbb09d4422ff7ae1574cb7fbba09c6267205f864
+lean exit 0 2.80s
 replaying PASeed
-compile and replay exit status 0
+leanchecker exit 0 6.39s
+PABudget 06fec4052694e4f12eb152cb5e9b2f93612f9c1b22243110760a17759ed340a8
 
-PABudget  06fec4052694e4f12eb152cb5e9b2f93612f9c1b22243110760a17759ed340a8
+lean exit 0 3.49s
 replaying PABudget
-compile and replay exit status 0
-
-PATail  e6878ccdbde5fd998ab54a029047cc46a73bb1cbef51817b8346c023e2c36f22
+leanchecker exit 0 6.10s
+PATail e6878ccdbde5fd998ab54a029047cc46a73bb1cbef51817b8346c023e2c36f22
 'PA.Config.tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean exit 0 2.66s
 replaying PATail
-compile and replay exit status 0
-
-PAMain  fec4c1ff1c03d3625b76f2a800e08e43151986f9e4b520e165449034ef6725a5
+leanchecker exit 0 6.22s
+PAMain fec4c1ff1c03d3625b76f2a800e08e43151986f9e4b520e165449034ef6725a5
 'PA.polynomial_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean exit 0 4.04s
 replaying PAMain
-compile and replay exit status 0
+leanchecker exit 0 6.29s
+
+PAIndependent 9d64c9467c026db6567ff7d68c84fc05b237fec323113db53b53eacde29585d0
+
+lean exit 0 3.25s
+replaying PAIndependent
+leanchecker exit 0 7.37s
