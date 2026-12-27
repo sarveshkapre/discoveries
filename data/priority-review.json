@@ -1,7 +1,7 @@
 {
   "asOf": "2026-12-27",
   "catalogRevision": "56cb002aa1524042dfd073cb30937e3ded5a7d60",
-  "scope": "This review covers the 48 results originally highlighted in Discoveries, grouped by problem. Each comparison covers the stated claim. Separate theorems in the same paper may have different histories.",
+  "scope": "The review starts with the 48 results originally highlighted in Discoveries and includes subsequent comparisons of submitted work. Each comparison covers the stated claim. Separate theorems in the same paper may have different histories.",
   "method": [
     "For each case, the search started from the original question, relevant names and statement, with separate Crossref and DataCite searches. Follow-up searches used arXiv, public proofs and repository histories, OEIS entries, preprints and citations where relevant.",
     "The comparison uses publicly dated arguments, including AI-assisted work and formal proofs. A statement alone does not establish a solution. A matching abstract without an accessible proof leaves priority unresolved. Catalog dates identify entries and may differ from the first public proof. Commit dates and preprint dates help establish chronology, but may not identify the first public disclosure. Dates without a year refer to 2026.",
@@ -2155,6 +2155,45 @@
       "search": {
         "crossref": "Rossman two-block riffle rank lower bounds identity matrix",
         "datacite": "\"riffle rank\""
+      }
+    },
+    {
+      "problem": "oeis-a248359",
+      "ids": [
+        "oeis-a248359"
+      ],
+      "title": "The four-or-five law for cosine cutoffs (A248359)",
+      "category": "answer",
+      "claim": "The successive differences of the least positive integer k with cos(π/k) + 1/(kn) > 1 are all four or five, starting at n = 1.",
+      "comparison": "Kimberling recorded the jump observation on October 7, 2014. Kotešovec recorded the asymptotic two days later. The mean slope does not determine the possible individual steps. Searches by identifier, trigonometric threshold and gap question found no prior proof of the uniform law. Independent review is pending.",
+      "work": "https://github.com/sarveshkapre/discoveries/pull/171",
+      "links": [
+        {
+          "label": "OEIS source snapshot",
+          "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A248/A248359.seq"
+        },
+        {
+          "label": "Kimberling and Kotešovec’s table",
+          "url": "https://oeis.org/A248359/b248359.txt"
+        },
+        {
+          "label": "Related cosine sequence",
+          "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A248/A248360.seq"
+        }
+      ],
+      "catalogDate": "2026-12-27",
+      "outcomes": [
+        {
+          "id": "oeis-a248359",
+          "title": "Consecutive cosine cutoffs",
+          "type": "proofs",
+          "description": "The successive differences of the least positive integer k with cos(π/k) + 1/(kn) > 1 are all four or five, starting at n = 1.",
+          "source": "https://oeis.org/A248359"
+        }
+      ],
+      "search": {
+        "crossref": "Kimberling Kotesovec A248359 least integer cosine threshold consecutive differences pi squared",
+        "datacite": "\"A248359\" OR (\"Kimberling\" AND \"cosine\" AND \"threshold\")"
       }
     }
   ]

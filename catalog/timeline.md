@@ -9,6 +9,7 @@ Dates follow the public contribution records. Pull-request opening and merge dat
 - [The exact period of a greedy gap pattern](<records/signed-greedy-period.md>) · Public working draft awaiting independent review
 - [Fluctuations of the largest common subtree of two uniform attachment trees](<records/tree-fluctuations.md>) · Lean checks nonconcentration, the growth exponent and the log moment formula for all real powers. The sharper tail estimates and the description of possible limit laws have written proofs
 - [Matching uniform attachment trees by branch size](<records/ranked-branches.md>) · Lean checks the existence of a rooted match of size at least n^0.92 with high probability. The observable algorithms, optimal exponents and tail bounds have written proofs with separate numerical checks
+- [The four-or-five law for cosine cutoffs (A248359)](<records/oeis-a248359.md>) · Under review
 
 ## 2026-12-26
 
