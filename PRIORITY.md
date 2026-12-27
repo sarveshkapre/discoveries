@@ -1,8 +1,8 @@
 # Literature review
 
-As of 2026-12-27. This review covers the 48 results originally highlighted in Discoveries, grouped by problem. Each comparison covers the stated claim. Separate theorems in the same paper may have different histories.
+As of 2026-12-27. The review starts with the 48 results originally highlighted in Discoveries and includes subsequent comparisons of submitted work. Each comparison covers the stated claim. Separate theorems in the same paper may have different histories.
 
-Of 48 cases, 35 had no earlier match in the sources checked. We found 8 earlier solutions and 2 direct consequences of earlier work. Priority remains unclear in 3 cases. The 35 include 8 conjectures proved and 6 disproved across 11 problems, plus 24 other findings.
+Of 49 cases, 36 had no earlier match in the sources checked. We found 8 earlier solutions and 2 direct consequences of earlier work. Priority remains unclear in 3 cases. The 36 include 9 conjectures proved and 6 disproved across 12 problems, plus 24 other findings.
 
 **No earlier match found** is a search result. Historical priority remains unproven.
 
@@ -11,7 +11,7 @@ Of 48 cases, 35 had no earlier match in the sources checked. We found 8 earlier 
 - [Earlier solutions (8)](#group-earlier)
 - [Direct consequences of earlier work (2)](#group-consequence)
 - [Unresolved priority (3)](#group-unclear)
-- [Conjecture resolutions with no earlier match found (11)](#group-answer)
+- [Conjecture resolutions with no earlier match found (12)](#group-answer)
 - [Other findings with no earlier match found (24)](#group-advance)
 
 ## How the comparisons work
@@ -212,7 +212,7 @@ Catalog · 2026-12-12 · [uz-c63-prefix](catalog/records/uz-c63-prefix.md)
 
 <a name="group-answer"></a>
 
-## Conjecture resolutions with no earlier match found (11)
+## Conjecture resolutions with no earlier match found (12)
 
 <a name="ulas-zmija-6-6"></a>
 
@@ -367,6 +367,20 @@ Disproved — Csirmaz 1
 [Work reviewed](<https://sarveshkapre.com/papers/csirmaz-duality/>) · [Original question](<https://arxiv.org/abs/1909.13663>) · [Peng, Dec 16](<https://hexagonmath.org/2612.02757v1>) · [Lasri, pp. 2 and 32](<https://hexagonmath.org/pdf/2612.06235v1#page=2>)
 
 Catalog · 2026-12-05 · [csirmaz-connected-perfect](catalog/records/csirmaz-connected-perfect.md)
+
+<a name="oeis-a249227"></a>
+
+### Two extensions for every valid ternary word (A249227)
+
+There are 243 · 2ⁿ ternary words of length n+5 avoiding a pair with twice its sum equal to the sum of the other four entries of any six consecutive positions, for all n ≥ 1.
+
+**No earlier solution found.** Hardin’s two October 2014 entries give the same empirical law. Cassaigne, Currie, Schaeffer and Shallit (2011) treat three consecutive blocks of equal length and sum. The pair in Hardin’s problem may occupy arbitrary positions. The December 27 search by identifiers, the pair condition and window sums turned up no earlier proof for column 2. Independent review is pending.
+
+Proved — Hardin’s ternary window recurrence
+
+[Work reviewed](<https://github.com/sarveshkapre/discoveries/pull/163>) · [OEIS source snapshot](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A249/A249227.seq>) · [Hardin’s table, column 2](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A249/A249233.seq>) · [Cassaigne et al., adjacent blocks](<https://arxiv.org/abs/1106.5204>)
+
+Catalog · 2026-12-27 · [oeis-a249227](catalog/records/oeis-a249227.md)
 
 <a name="group-advance"></a>
 

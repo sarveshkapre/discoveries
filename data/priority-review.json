@@ -1,7 +1,7 @@
 {
   "asOf": "2026-12-27",
   "catalogRevision": "56cb002aa1524042dfd073cb30937e3ded5a7d60",
-  "scope": "This review covers the 48 results originally highlighted in Discoveries, grouped by problem. Each comparison covers the stated claim. Separate theorems in the same paper may have different histories.",
+  "scope": "The review starts with the 48 results originally highlighted in Discoveries and includes subsequent comparisons of submitted work. Each comparison covers the stated claim. Separate theorems in the same paper may have different histories.",
   "method": [
     "For each case, the search started from the original question, relevant names and statement, with separate Crossref and DataCite searches. Follow-up searches used arXiv, public proofs and repository histories, OEIS entries, preprints and citations where relevant.",
     "The comparison uses publicly dated arguments, including AI-assisted work and formal proofs. A statement alone does not establish a solution. A matching abstract without an accessible proof leaves priority unresolved. Catalog dates identify entries and may differ from the first public proof. Commit dates and preprint dates help establish chronology, but may not identify the first public disclosure. Dates without a year refer to 2026.",
@@ -2155,6 +2155,45 @@
       "search": {
         "crossref": "Rossman two-block riffle rank lower bounds identity matrix",
         "datacite": "\"riffle rank\""
+      }
+    },
+    {
+      "problem": "oeis-a249227",
+      "ids": [
+        "oeis-a249227"
+      ],
+      "title": "Two extensions for every valid ternary word (A249227)",
+      "category": "answer",
+      "claim": "There are 243 · 2ⁿ ternary words of length n+5 avoiding a pair with twice its sum equal to the sum of the other four entries of any six consecutive positions, for all n ≥ 1.",
+      "comparison": "Hardin’s two October 2014 entries give the same empirical law. Cassaigne, Currie, Schaeffer and Shallit (2011) treat three consecutive blocks of equal length and sum. The pair in Hardin’s problem may occupy arbitrary positions. The December 27 search by identifiers, the pair condition and window sums turned up no earlier proof for column 2. Independent review is pending.",
+      "work": "https://github.com/sarveshkapre/discoveries/pull/163",
+      "links": [
+        {
+          "label": "OEIS source snapshot",
+          "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A249/A249227.seq"
+        },
+        {
+          "label": "Hardin’s table, column 2",
+          "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A249/A249233.seq"
+        },
+        {
+          "label": "Cassaigne et al., adjacent blocks",
+          "url": "https://arxiv.org/abs/1106.5204"
+        }
+      ],
+      "catalogDate": "2026-12-27",
+      "outcomes": [
+        {
+          "id": "oeis-a249227",
+          "title": "Hardin’s ternary window recurrence",
+          "type": "proofs",
+          "description": "There are 243 · 2ⁿ ternary words of length n+5 avoiding a pair with twice its sum equal to the sum of the other four entries of any six consecutive positions, for all n ≥ 1.",
+          "source": "https://oeis.org/A249227"
+        }
+      ],
+      "search": {
+        "crossref": "Hardin ternary words six consecutive terms pair sum balanced blocks avoiding equal averages A249227",
+        "datacite": "\"A249227\" OR \"A249233\" OR (\"ternary words\" AND \"pair sum\")"
       }
     }
   ]
