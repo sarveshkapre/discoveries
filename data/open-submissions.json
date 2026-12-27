@@ -1038,5 +1038,53 @@
     "prs": [
       "crypto-conjura/crypto-conjura.github.io#341"
     ]
+  },
+  {
+    "id": "oeis-a277803",
+    "title": "Density one in the cubefree multiplier comparison (A277803)",
+    "problem": "Among the cubefree numbers, how often does the least positive multiplier completing a cube exceed the original number?",
+    "field": "Analytic number theory",
+    "result": "Sunidhi Ashtekar’s submission proves that the proportion tends to one. For every positive integer L, there are at most L² + ⌊2m/L⌋ exceptions in the first m indices.",
+    "method": "A failed comparison forces a representation d²b with b ≤ d. Splitting at L and telescoping a square-divisor bound leaves O(m^(2/3)) exceptions. David A. Corneth posed the question in Peter Kagey’s entry. Sunidhi Ashtekar directed the project. OpenAI Codex derived and checked the proof.",
+    "reviewNote": "Lean verifies the finite bound and limit on the strict index range. Checking perfect cubes directly matched 30,000 table entries. Independent priority and scope review is pending.",
+    "links": [
+      {
+        "label": "OEIS question",
+        "url": "https://oeis.org/A277803"
+      },
+      {
+        "label": "OEIS source snapshot",
+        "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A277/A277803.seq"
+      },
+      {
+        "label": "Cubefree numbers",
+        "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A004/A004709.seq"
+      },
+      {
+        "label": "Cube multiplier",
+        "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A277/A277802.seq"
+      },
+      {
+        "label": "GitHub submission",
+        "url": "https://github.com/sarveshkapre/discoveries/pull/173"
+      },
+      {
+        "label": "Proof and scope",
+        "url": "https://github.com/sunidhiashtekar/sarveshkapre-discoveries/blob/68fccc758fd9c72fd496db5692bf2238aaa00301/solves/oeis-a277803/README.md"
+      },
+      {
+        "label": "Lean proof",
+        "url": "https://github.com/sunidhiashtekar/sarveshkapre-discoveries/blob/68fccc758fd9c72fd496db5692bf2238aaa00301/solves/oeis-a277803/A277803.lean"
+      },
+      {
+        "label": "Axiom check",
+        "url": "https://github.com/sunidhiashtekar/sarveshkapre-discoveries/blob/68fccc758fd9c72fd496db5692bf2238aaa00301/solves/oeis-a277803/Check.lean"
+      }
+    ],
+    "date": "2026-12-27",
+    "domain": "Mathematics",
+    "kind": "Proof submission",
+    "status": "Under review",
+    "prs": []
   }
 ]
