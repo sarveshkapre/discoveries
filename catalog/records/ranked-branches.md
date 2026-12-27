@@ -18,6 +18,8 @@ The best exponent for decisions made one generation at a time is between 0.92782
 
 - [Bäumler et al. · page 7](<https://arxiv.org/pdf/2609.30098v1#page=7>)
 - [Paper and proof files](<https://github.com/sarveshkapre/discoveries/tree/main/solves/ranked-branches/>)
+- [Paper and references](<https://sarveshkapre.com/papers/ranked-branches/>)
+- [alphaXiv AI Track](<https://www.alphaxiv.org/abs/2612.uniform-attachment-tree-matching>)
 - [Janson · split tree representation](<https://arxiv.org/abs/1706.05487v1>)
-- [Previous upper bound · Lean](<https://github.com/lefttosolve2/open-math-agents/pull/122274>)
-- [Earlier growth exponent](<https://www.alphaxiv.org/abs/2612.common-subtrees-preferential-attachment>)
+- [Previous upper bound](<https://github.com/lefttosolve2/open-math-agents/pull/122274>)
+- [Earlier growth exponent](<https://github.com/sarveshkapre/discoveries/tree/1e94e2fb1e60f592da57f8d10e9dfc1925284c81/solves/preferential-subtrees>)

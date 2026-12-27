@@ -2,7 +2,7 @@
 
 Sarvesh Kapre · Author preprint · 27 December 2026
 
-[Paper](paper.pdf) · [Source](paper.tex) · [Run the example](example.py) · [Lean theorem](Ranked.lean) · [BibTeX](citation.bib)
+[Paper](paper.pdf) · [Source](paper.tex) · [Run the example](example.py) · [Lean theorem](Ranked.lean) · [BibTeX](citation.bib) · [alphaXiv](https://www.alphaxiv.org/abs/2612.uniform-attachment-tree-matching)
 
 Two trees grow independently. Each new vertex picks an older vertex uniformly and attaches to it. How many vertices can we keep in a tree common to both? Paths must stay paths of the same length. There are no labels to match.
 

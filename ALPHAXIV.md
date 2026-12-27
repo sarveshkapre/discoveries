@@ -4,6 +4,7 @@ Each link opens the AI Track preprint. The original paper pages retain the proof
 
 ## Sarvesh Kapre
 
+- [Matching uniform attachment trees by branch size](https://www.alphaxiv.org/abs/2612.uniform-attachment-tree-matching) · [Paper and proofs](https://sarveshkapre.com/papers/ranked-branches/)
 - [A local law for the sum of distinct multiplicities in a random partition](https://www.alphaxiv.org/abs/2612.distinct-multiplicities-random-partitions) · [Paper and proofs](https://sarveshkapre.com/papers/distinct-multiplicities/)
 - [The exact anti-Ramsey number for set partitions](https://www.alphaxiv.org/abs/2612.exact-anti-ramsey-set-partitions) · [Paper and proofs](https://sarveshkapre.com/papers/rainbow-partitions/)
 - [A common attachment vertex and the limiting proportion of sustainable trees](https://www.alphaxiv.org/abs/2612.attachment-vertex-sustainable-trees) · [Paper and proofs](https://sarveshkapre.com/papers/sustainable-trees/)

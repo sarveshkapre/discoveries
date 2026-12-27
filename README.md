@@ -171,7 +171,7 @@ Our [joint papers and verification notes](collaborations/README.md) include resu
 <td width="50%" valign="top">
 <a href="solves/ranked-branches/paper.pdf"><img src="solves/ranked-branches/preview.png" alt="First page of Matching uniform attachment trees by branch size" width="480"></a>
 <p><strong><a href="solves/ranked-branches/paper.pdf">Matching uniform attachment trees by branch size</a></strong><br>
-Author preprint · <a href="solves/ranked-branches/README.md">Evidence and scope</a></p>
+Author preprint · <a href="solves/ranked-branches/README.md">Evidence and scope</a> · <a href="https://www.alphaxiv.org/abs/2612.uniform-attachment-tree-matching">alphaXiv AI Track</a></p>
 </td>
 <td width="50%" valign="top">
 <p><strong><a href="catalog/records/ranked-branches.md">Matching the largest branches first</a></strong></p>

@@ -20,20 +20,29 @@
         "url": "https://github.com/sarveshkapre/discoveries/tree/main/solves/ranked-branches/"
       },
       {
+        "label": "Paper and references",
+        "url": "https://sarveshkapre.com/papers/ranked-branches/"
+      },
+      {
+        "label": "alphaXiv AI Track",
+        "url": "https://www.alphaxiv.org/abs/2612.uniform-attachment-tree-matching"
+      },
+      {
         "label": "Janson · split tree representation",
         "url": "https://arxiv.org/abs/1706.05487v1"
       },
       {
-        "label": "Previous upper bound · Lean",
+        "label": "Previous upper bound",
         "url": "https://github.com/lefttosolve2/open-math-agents/pull/122274"
       },
       {
         "label": "Earlier growth exponent",
-        "url": "https://www.alphaxiv.org/abs/2612.common-subtrees-preferential-attachment"
+        "url": "https://github.com/sarveshkapre/discoveries/tree/1e94e2fb1e60f592da57f8d10e9dfc1925284c81/solves/preferential-subtrees"
       }
     ],
     "prs": [],
-    "reviewNote": "The question is due to Bäumler and coauthors. Ranked.uniform_tree_lower counts ordered pairs of parent arrays whose largest common rooted subtree is too small. The Lean proof uses limiting ranks. The finite algorithm sorts by observed size. The paper separates the two arguments.\n\nThe best exponent for decisions made one generation at a time is between 0.92782888 and 0.92782889. Doubling the number of generations strictly improves the exponent. The unrestricted exponent lies strictly between 0.93 and 0.99. The lower estimate still loses logarithmic factors. Existence of an exponent and an upper gap below one are prior results. See Section 1.3 for sources and scope."
+    "reviewNote": "The question is due to Bäumler and coauthors. Ranked.uniform_tree_lower counts ordered pairs of parent arrays whose largest common rooted subtree is too small. The Lean proof uses limiting ranks. The finite algorithm sorts by observed size. The paper separates the two arguments.\n\nThe best exponent for decisions made one generation at a time is between 0.92782888 and 0.92782889. Doubling the number of generations strictly improves the exponent. The unrestricted exponent lies strictly between 0.93 and 0.99. The lower estimate still loses logarithmic factors. Existence of an exponent and an upper gap below one are prior results. See Section 1.3 for sources and scope.",
+    "paperSlug": "ranked-branches"
   },
   {
     "id": "distinct-multiplicities",

@@ -15,7 +15,8 @@
     "date": "2026-12-27",
     "pages": 24,
     "sha256": "897d3752e2adfb1e2bc3caf1fe41004b6813ff962d34deca91fa7d4f25a9eaa4",
-    "license": "CC-BY-4.0"
+    "license": "CC-BY-4.0",
+    "alphaxiv": "https://www.alphaxiv.org/abs/2612.uniform-attachment-tree-matching"
   },
   "software_license": "Apache-2.0",
   "lean": "4.33.1",
@@ -78,12 +79,12 @@
       "url": "https://arxiv.org/abs/1706.05487v1"
     },
     {
-      "label": "Previous upper bound · Lean",
+      "label": "Previous upper bound",
       "url": "https://github.com/lefttosolve2/open-math-agents/pull/122274"
     },
     {
       "label": "Earlier growth exponent",
-      "url": "https://www.alphaxiv.org/abs/2612.common-subtrees-preferential-attachment"
+      "url": "https://github.com/sarveshkapre/discoveries/tree/1e94e2fb1e60f592da57f8d10e9dfc1925284c81/solves/preferential-subtrees"
     }
   ],
   "attribution": "Sarvesh Kapre directed the research. OpenAI Codex selected the question, developed the arguments, wrote the proofs and checks, and drafted the manuscript.",
@@ -137,6 +138,5 @@
     "Ranked/Vertices.lean": "8b37962509cc6682260a4780aae55a5a8a328689",
     "Ranked/Visits.lean": "40343585e38c081a5efb3fdb63e7f3f27577c54b",
     "RankedAudit.lean": "041827d49e220fea121d9cb9a9fc5ff53a7cf0a4"
-  },
-  "site_pending": true
+  }
 }
