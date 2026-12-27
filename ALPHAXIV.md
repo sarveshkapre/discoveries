@@ -4,6 +4,11 @@ Each link opens the AI Track preprint. The original paper pages retain the proof
 
 ## Sarvesh Kapre
 
+- [A local law for the sum of distinct multiplicities in a random partition](https://www.alphaxiv.org/abs/2612.distinct-multiplicities-random-partitions) · [Paper and proofs](https://sarveshkapre.com/papers/distinct-multiplicities/)
+- [The exact anti-Ramsey number for set partitions](https://www.alphaxiv.org/abs/2612.exact-anti-ramsey-set-partitions) · [Paper and proofs](https://sarveshkapre.com/papers/rainbow-partitions/)
+- [A common attachment vertex and the limiting proportion of sustainable trees](https://www.alphaxiv.org/abs/2612.attachment-vertex-sustainable-trees) · [Paper and proofs](https://sarveshkapre.com/papers/sustainable-trees/)
+- [Recovering a shifted Young diagram from its rank census](https://www.alphaxiv.org/abs/2612.shifted-young-diagram-rank-census) · [Paper and proofs](https://sarveshkapre.com/papers/shifted-census/)
+- [Common subtrees of preferential attachment trees](https://www.alphaxiv.org/abs/2612.common-subtrees-preferential-attachment) · [Paper and proofs](https://sarveshkapre.com/papers/preferential-subtrees/)
 - [Off-centre regular polygons carried by chords of a regular polygon](https://www.alphaxiv.org/abs/2612.off-centre-regular-polygons-chords) · [Paper and proofs](https://sarveshkapre.com/papers/regular-polygons/)
 - [Bounded and logarithmic errors in greedy sequences avoiding sums](https://www.alphaxiv.org/abs/2612.greedy-sequences-avoiding-sums) · [Paper and proofs](https://sarveshkapre.com/papers/greedy-sums/)
 - [Three multiplicities for squares on the chords of a regular polygon](https://www.alphaxiv.org/abs/2612.square-lengths-regular-polygon-chords) · [Paper and proofs](https://sarveshkapre.com/papers/square-lengths/)
