@@ -1,0 +1,52 @@
+{
+  "slug": "oeis-a380383",
+  "title": "The last even-district optimum (A380383)",
+  "records": [
+    "oeis-a380383"
+  ],
+  "category": "Proof submission",
+  "source": "https://oeis.org/A380383",
+  "references": [
+    {
+      "label": "OEIS question",
+      "url": "https://oeis.org/A380383"
+    },
+    {
+      "label": "OEIS source snapshot",
+      "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A380/A380383.seq"
+    },
+    {
+      "label": "Election model",
+      "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A380/A380377.seq"
+    }
+  ],
+  "proposed_by": "Sunidhi Ashtekar",
+  "revision": "8a0bdc300c446ea3ce6d3e733f0f71a9aa9aa824",
+  "submission": "https://github.com/sarveshkapre/discoveries/pull/166",
+  "review": "Under review",
+  "site_pending": true,
+  "verification": "Lean kernel replay and axiom check. Independent review pending.",
+  "lean": "leanprover/lean4:v4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "targets": [
+    "LastEven.even_lower",
+    "LastEven.value_342",
+    "LastEven.at_342",
+    "LastEven.last",
+    "LastEven.maximum"
+  ],
+  "git_blobs": {
+    "A380383.lean": "83436b3a5f0a0e045e55f188515c6e0baeb8fb1e",
+    "Check.lean": "fe0c5c87b1e14638a5085eb3d082959998a77bdd"
+  },
+  "sha256": {
+    "A380383.lean": "a438cfdecee28ae1b308be6a0fd2e4c2044bc678d082230d37554211b08935d3",
+    "Check.lean": "c33bb84dbccbafc2a77ba7aeaf40668426e9dfd6bd51bda638d540a53ba9d8d1",
+    "README.md": "0a3f0c1c322ca39d508e6ad78f20659f25b3fd61e944ba22564be035b762f97c",
+    "check_cutoff.py": "1e0aabcb81f66f3675a5c119ecb4078fee33cc3e9955f8fad14bbbdcc0680c33",
+    "lake-manifest.json": "d149ad5b34d6d867353cf1487a8b80487af142cf3096ff92066b8d75b54f2d58",
+    "lakefile.toml": "3f7c3da6609e5bae60b4f9ab675eabaf619be531471c9438c0f509a9e8a8debd",
+    "lean-toolchain": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71",
+    "reproduce.sh": "186ebf3adfed559e2e28a81ed2ff49bb71b3002ab2975532f6be0f19200a4e0f"
+  }
+}
