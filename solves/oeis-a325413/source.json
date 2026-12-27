@@ -1,0 +1,49 @@
+{
+  "slug": "oeis-a325413",
+  "title": "Maximum omega-sequence sums of integer partitions (A325413)",
+  "records": [
+    "oeis-a325413"
+  ],
+  "category": "Proof submission",
+  "source": "https://oeis.org/A325413",
+  "references": [
+    {
+      "label": "OEIS question",
+      "url": "https://oeis.org/A325413"
+    },
+    {
+      "label": "OEIS source snapshot",
+      "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A325/A325413.seq"
+    },
+    {
+      "label": "Distribution of scores",
+      "url": "https://oeis.org/A325414"
+    }
+  ],
+  "proposed_by": "Sunidhi Ashtekar",
+  "revision": "191287a7cf9798099d6297f58ebdf66065e476b7",
+  "submission": "https://github.com/sarveshkapre/discoveries/pull/175",
+  "review": "Under review",
+  "site_pending": true,
+  "verification": "Lean kernel replay and axiom check. Independent review pending.",
+  "lean": "leanprover/lean4:v4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "targets": [
+    "MultiplicitySum.maximum",
+    "MultiplicitySum.range_iff"
+  ],
+  "git_blobs": {
+    "A325413.lean": "afa69dceacf005ed1cef592d7e12c6596e359e0a",
+    "Check.lean": "5107ba10025b8b150584e40943cf59b969e62086"
+  },
+  "sha256": {
+    "A325413.lean": "7f19fc5ab1fc1e4a81b87c7fd45e419e5d26490ec7b13057a9354c215990ca7e",
+    "Check.lean": "c9b4ffa0a0e62cd3ce6dff2c593c46a6a5a8339fbc1511fc9f07428fc5a5cf60",
+    "README.md": "1c7ad40fd3aad30096de6c7a7fd034f48927b9f72543918b181bc7734e38a85f",
+    "check_partitions.py": "e69ba5a1e58256399e4adb8525336d4b2dcaf5a27f5043d4366a7b5d742d173a",
+    "lake-manifest.json": "a10d496b3bbdb0b360b5f4bfc1de428eca64335d3f2acb51d36856176ce8a784",
+    "lakefile.toml": "475681ffd6241cdba08e0777517711fbbc26f00405fd9d2a55eb19055f9d55f1",
+    "lean-toolchain": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71",
+    "reproduce.sh": "5fa85f37ea54de02b6bcb1f48bdddc86606f28c0bd74f95be4d617553665c2ee"
+  }
+}
