@@ -1,7 +1,7 @@
 {
   "asOf": "2026-12-27",
   "catalogRevision": "56cb002aa1524042dfd073cb30937e3ded5a7d60",
-  "scope": "This review covers the 48 results originally highlighted in Discoveries, grouped by problem. Each comparison covers the stated claim. Separate theorems in the same paper may have different histories.",
+  "scope": "The review starts with the 48 results originally highlighted in Discoveries and includes subsequent comparisons of submitted work. Each comparison covers the stated claim. Separate theorems in the same paper may have different histories.",
   "method": [
     "For each case, the search started from the original question, relevant names and statement, with separate Crossref and DataCite searches. Follow-up searches used arXiv, public proofs and repository histories, OEIS entries, preprints and citations where relevant.",
     "The comparison uses publicly dated arguments, including AI-assisted work and formal proofs. A statement alone does not establish a solution. A matching abstract without an accessible proof leaves priority unresolved. Catalog dates identify entries and may differ from the first public proof. Commit dates and preprint dates help establish chronology, but may not identify the first public disclosure. Dates without a year refer to 2026.",
@@ -2155,6 +2155,45 @@
       "search": {
         "crossref": "Rossman two-block riffle rank lower bounds identity matrix",
         "datacite": "\"riffle rank\""
+      }
+    },
+    {
+      "problem": "oeis-a277059",
+      "ids": [
+        "oeis-a277059"
+      ],
+      "title": "Least multipliers for nonzero digits in long repunits (A277059)",
+      "category": "answer",
+      "claim": "All three minimum formulas of A277059 hold for every base n ≥ 2, with a common threshold for all nonzero digits in a fixed base.",
+      "comparison": "Zabolotskii and Alkan proposed the formulas on September 26, 2016. A277057 records the decimal pattern and A277058 lists finite minima. The November 2026 proof by xor2k for A277056 requires zero and covers even n > 4, with a different minimum. Searches for the identifiers and repunit condition located no matching proof for A277059. Independent review is pending.",
+      "work": "https://github.com/sarveshkapre/discoveries/pull/174",
+      "links": [
+        {
+          "label": "OEIS source snapshot",
+          "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A277/A277059.seq"
+        },
+        {
+          "label": "Decimal case",
+          "url": "https://oeis.org/A277057"
+        },
+        {
+          "label": "Related all-digit proof",
+          "url": "https://github.com/lefttosolve2/open-math-agents/pull/53895"
+        }
+      ],
+      "catalogDate": "2026-12-27",
+      "outcomes": [
+        {
+          "id": "oeis-a277059",
+          "title": "The least multiplier for long repunits",
+          "type": "proofs",
+          "description": "All three minimum formulas of A277059 hold for every base n ≥ 2, with a common threshold for all nonzero digits in a fixed base.",
+          "source": "https://oeis.org/A277059"
+        }
+      ],
+      "search": {
+        "crossref": "A277059 A277058 multiplication repunit all nonzero digits minimum multiplier",
+        "datacite": "\"A277059\" OR \"A277058\" OR (\"repunit\" AND \"all nonzero digits\")"
       }
     }
   ]

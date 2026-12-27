@@ -1,0 +1,50 @@
+{
+  "slug": "oeis-a277059",
+  "title": "Least multipliers for nonzero digits in long repunits (A277059)",
+  "records": [
+    "oeis-a277059"
+  ],
+  "category": "Proof submission",
+  "source": "https://oeis.org/A277059",
+  "references": [
+    {
+      "label": "OEIS question",
+      "url": "https://oeis.org/A277059"
+    },
+    {
+      "label": "OEIS source snapshot",
+      "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A277/A277059.seq"
+    },
+    {
+      "label": "Decimal case",
+      "url": "https://oeis.org/A277057"
+    }
+  ],
+  "proposed_by": "Sunidhi Ashtekar",
+  "revision": "28915f937ac5e3e4ff04611d11d6fc3761941ab7",
+  "submission": "https://github.com/sarveshkapre/discoveries/pull/174",
+  "review": "Under review",
+  "site_pending": true,
+  "verification": "Lean kernel replay and axiom check. Independent review pending.",
+  "lean": "leanprover/lean4:v4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "targets": [
+    "RepunitCover.even",
+    "RepunitCover.oddPlus",
+    "RepunitCover.oddMinus"
+  ],
+  "git_blobs": {
+    "A277059.lean": "c38558959f1aba96ae0823d0a7350dd874c5e2ba",
+    "Check.lean": "e5dedaa5bd9a63e946c49e21634445cd1aab8cb7"
+  },
+  "sha256": {
+    "A277059.lean": "f56775eaa7b842e6082cea62b24168c83abf167578f6f621b945c9a6a8a6ea1b",
+    "Check.lean": "92ec58f42a58398631418c6da0adf29db955d3a745e45cb13435c302890473a7",
+    "README.md": "f038f3cf5af5b546d25e0ffd6584dd22213cbe1fe19ec9ef2678ad3d7be240d1",
+    "check_digits.py": "17f4ad5a03844c2c27d0ce96eb6ab3d20cf67b602916ddbf3393c523a94a7be3",
+    "lake-manifest.json": "9e883567451638c6d0780a1f009c7b144a8b94d652a42991db81ddfe0548baa4",
+    "lakefile.toml": "5f743f9c88d641a31d8d311ef24845884e914603c3ac0eb0ef406ada3b3377d5",
+    "lean-toolchain": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71",
+    "reproduce.sh": "8aa4de03daad25ab7ef834cc38722ea616b90f3e3731b9bba1d132e6c04b3412"
+  }
+}
