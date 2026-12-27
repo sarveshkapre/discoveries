@@ -1,0 +1,50 @@
+{
+  "slug": "oeis-a403329",
+  "title": "The minimum permanent of a Hessenberg–Toeplitz matrix (A403329)",
+  "records": [
+    "oeis-a403329"
+  ],
+  "category": "Proof submission",
+  "source": "https://oeis.org/A403329",
+  "references": [
+    {
+      "label": "OEIS question",
+      "url": "https://oeis.org/A403329"
+    },
+    {
+      "label": "OEIS source snapshot",
+      "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A403/A403329.seq"
+    },
+    {
+      "label": "Sik’s search notes",
+      "url": "https://github.com/FatihSik/oeis/blob/44f33375de33f2bd1beb49803e713a3ee4617f4a/A403325-hessenberg-toeplitz/README.md"
+    }
+  ],
+  "proposed_by": "Sunidhi Ashtekar",
+  "revision": "d71a08a7ef4b050c40e2ee9e68f542d8f2b1a530",
+  "submission": "https://github.com/sarveshkapre/discoveries/pull/153",
+  "review": "Under review",
+  "site_pending": true,
+  "verification": "Lean kernel replay and axiom check. Independent review pending.",
+  "lean": "leanprover/lean4:v4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "targets": [
+    "HessenbergMinimum.rising_minimizes",
+    "HessenbergMinimum.minimum_initial",
+    "HessenbergMinimum.minimum_recurrence"
+  ],
+  "git_blobs": {
+    "A403329.lean": "4d61f5b23a19ffa5ac0aaf51b0f28bf4b68b9e74",
+    "Check.lean": "12b0b014631505099fe363089509a6539c94e722"
+  },
+  "sha256": {
+    "A403329.lean": "f251712ada6c969e1e628037e5abb7c0f2c4c0094257d69ea48597501f3e01b3",
+    "Check.lean": "6a08cbcb7b911af88c8fe5396aa9917a84b7a159d6c3ea74fff9fbf79c7a7e33",
+    "README.md": "7bd38189eadcd69146ae94202ef5ad607a20fe7b0b10ff7d16b737231f8057b2",
+    "lake-manifest.json": "80c6fc2479f358063b64dc1d7e06ba73d4ad944411e428378edbad30c08ac07c",
+    "lakefile.toml": "1848b317c802866f74fd63304d8984fd2d9fa14ebadcb11239194fb83e41cd9e",
+    "lean-toolchain": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71",
+    "reproduce.sh": "2050e491331893e6335d903c5b68850e5602632e8b5847224bf1eed05d76ab21",
+    "small_orders.py": "e4355604442158d7b71c6626ea31fe0cc2c06dae1f27c88bd33e59c6d519974d"
+  }
+}
