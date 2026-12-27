@@ -3426,6 +3426,30 @@
       "blob": "b561709ff6715da6c40ada89d2e89e61f9d25ae5",
       "status": "linked",
       "reason": "The submitter’s exact revision is linked for review. Redistribution of this revision has not been assessed."
+    },
+    {
+      "claims": [
+        "mo-519895"
+      ],
+      "source_url": "https://github.com/sunidhiashtekar/sarveshkapre-discoveries/blob/d4d374ebd76c36d6fb1d6933b00b3d08e5640498/solves/mo-519895/Check.lean",
+      "repository": "sunidhiashtekar/sarveshkapre-discoveries",
+      "commit": "d4d374ebd76c36d6fb1d6933b00b3d08e5640498",
+      "upstream_path": "solves/mo-519895/Check.lean",
+      "blob": "2105d80d4b4f191c596cae8d3ea2f412d8f9da9b",
+      "status": "archived",
+      "local_path": "solves/mo-519895/Check.lean"
+    },
+    {
+      "claims": [
+        "mo-519895"
+      ],
+      "source_url": "https://github.com/sunidhiashtekar/sarveshkapre-discoveries/blob/d4d374ebd76c36d6fb1d6933b00b3d08e5640498/solves/mo-519895/MO519895.lean",
+      "repository": "sunidhiashtekar/sarveshkapre-discoveries",
+      "commit": "d4d374ebd76c36d6fb1d6933b00b3d08e5640498",
+      "upstream_path": "solves/mo-519895/MO519895.lean",
+      "blob": "b5f0c85e0f98970eb0bbd74ac69cedbb08de2aa6",
+      "status": "archived",
+      "local_path": "solves/mo-519895/MO519895.lean"
     }
   ]
 }
