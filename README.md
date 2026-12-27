@@ -10,6 +10,7 @@ Of 48 cases, 35 had no earlier match in the sources checked. We found 8 earlier 
 
 ## 1. Mathematical proofs and counterexamples
 
+- **Signed greedy sequences.** One rule with coefficient sum one produces gaps of 50, 250, 1,250 and every subsequent fivefold multiple. This disproves Thanh’s Conjecture 1.20. The [proofs and computations](solves/signed-greedy/README.md) also give the exact least period for the pairs in Conjecture 6.11.
 - **Uniform attachment.** [Fluctuations of the largest common subtree](solves/tree-fluctuations/paper.pdf) rules out convergence to a constant for the best match divided by its mean. [Lean proof](solves/tree-fluctuations/Variation.lean) · [A three-vertex example](solves/tree-fluctuations/README.md)
 - **Uniform attachment.** [Matching branches by size](solves/ranked-branches/paper.pdf) answers the question of Bäumler et al. A common rooted subtree reaches n^0.92 with high probability. [Lean proof](solves/ranked-branches/Ranked.lean) · [Where three swaps help](solves/ranked-branches/README.md)
 - **Three cubed trinomials.** For one strict ordering of the 30 powers, [at most 27 positive roots](solves/three-trinomial-cubes/orderings/remaining-sector.md) occur for 3 < T ≤ 13.1. At T = 150000, [four proposed tests fail together](solves/three-trinomial-cubes/orderings/four-test-counterexample.md), but a fifth works. Attainability of 28 remains open.

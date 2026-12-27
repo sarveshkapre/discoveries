@@ -4,15 +4,19 @@ Combinatorics on words · 2026-12-27 · Research result
 
 **Question.** Can a signed linear rule with coefficient sum at least two force arbitrarily long gaps in an infinite greedy sequence?
 
-**Result.** A packing argument bounds the gaps and gives a finite test for whether the sequence stops.
+**Result.** A packing argument bounds the gaps for every surviving rule with sum at least two. This proves Conjecture 1.17 and gives 1.18 by Thanh’s Theorem 1.9.
 
-**Verification.** Public working draft awaiting independent review. Lean checked the single-rule bounded-gap theorem. The extensions and automaticity have written arguments. Independent review is pending.
+**Verification.** Public working draft awaiting independent review. Lean verifies the single-rule bound. The stopping test and the deduction of automaticity are written arguments.
 
-**Method and credit.** Sarvesh Kapre directed the investigation. OpenAI Codex developed the argument, wrote the checks and drafted the note.
+**Method and credit.** Sarvesh Kapre directed the investigation. OpenAI Codex developed the arguments, formalized them and wrote the checks and exposition.
+
+**In this archive.** [Unbounded gaps in greedy sequences avoiding linear expressions](<../../solves/signed-greedy/>)
 
 ## Sources
 
 - [Problem source](<https://doi.org/10.5281/zenodo.25410610>)
-- [Proof and scope](<https://sarveshkapre.com/research/greedy-rules/#gaps>)
-- [Replay](<https://sarveshkapre.com/research/greedy-rules/#checks>)
-- [Lean source](<https://sarveshkapre.com/research/greedy-rules/signed-greedy-lean.zip>)
+- [Proofs and replay instructions](<https://github.com/sarveshkapre/discoveries/tree/main/solves/signed-greedy/>)
+- [Lean sources and kernel checks](<https://github.com/sarveshkapre/discoveries/tree/main/solves/signed-greedy/lean/>)
+- [Earlier proof and scope](<https://sarveshkapre.com/research/greedy-rules/#gaps>)
+- [Earlier replay](<https://sarveshkapre.com/research/greedy-rules/#checks>)
+- [Earlier lean source](<https://sarveshkapre.com/research/greedy-rules/signed-greedy-lean.zip>)

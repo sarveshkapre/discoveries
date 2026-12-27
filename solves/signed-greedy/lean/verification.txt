@@ -1,0 +1,268 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Compiling Rule
+Compiling Locality
+Compiling Packing
+Compiling Count
+Compiling Growth
+Compiling Bounded
+Compiling Pair
+Compiling Periodic
+Compiling Unit
+Compiling Residue
+Compiling Survival
+Compiling Applications
+Compiling Audit
+structure SignedGreedy.Rule : Type
+number of parameters: 0
+fields:
+  SignedGreedy.Rule.h : ℕ
+  SignedGreedy.Rule.c : ℕ → ℤ
+  SignedGreedy.Rule.u : ℤ
+  SignedGreedy.Rule.width : 0 < self.h
+  SignedGreedy.Rule.last : self.u ≠ 0
+constructor:
+  SignedGreedy.Rule.mk (h : ℕ) (c : ℕ → ℤ) (u : ℤ) (width : 0 < h) (last : u ≠ 0) : Rule
+def SignedGreedy.Rule.mark : Rule → (ℕ → ℤ) → ℕ → ℤ → ℤ :=
+fun r a i x => ∑ j ∈ Finset.range r.h, r.c j * a (i + j) + r.u * x
+def SignedGreedy.Rule.old : Rule → (ℕ → ℤ) → ℕ → ℤ :=
+fun r a i => r.mark a i (a (i + r.h))
+def SignedGreedy.Rule.total : Rule → ℤ :=
+fun r => ∑ j ∈ Finset.range r.h, r.c j + r.u
+def SignedGreedy.Rule.Allowed : Rule → (ℕ → ℤ) → ℕ → ℤ → Prop :=
+fun r a n x =>
+  (∀ (i : ℕ), i + r.h ≤ n → r.old a i ≠ x) ∧
+    (r.h ≤ n + 1 → r.mark a (n + 1 - r.h) x ≠ x ∧ ∀ j ≤ n, r.mark a (n + 1 - r.h) x ≠ a j)
+structure SignedGreedy.Greedy (r : Rule) (a : ℕ → ℤ) : Prop
+number of parameters: 2
+fields:
+  SignedGreedy.Greedy.start : a 0 = 1
+  SignedGreedy.Greedy.mono : StrictMono a
+  SignedGreedy.Greedy.ok : ∀ (n : ℕ), r.Allowed a n (a (n + 1))
+  SignedGreedy.Greedy.least : ∀ (n : ℕ) (x : ℤ), a n < x → r.Allowed a n x → a (n + 1) ≤ x
+constructor:
+  SignedGreedy.Greedy.mk {r : Rule} {a : ℕ → ℤ} (start : a 0 = 1) (mono : StrictMono a)
+    (ok : ∀ (n : ℕ), r.Allowed a n (a (n + 1))) (least : ∀ (n : ℕ) (x : ℤ), a n < x → r.Allowed a n x → a (n + 1) ≤ x) :
+    Greedy r a
+def SignedGreedy.gap : (ℕ → ℤ) → ℕ → ℤ :=
+fun a n => a (n + 1) - a n
+def SignedGreedy.PeriodicGaps : (ℕ → ℤ) → Prop :=
+fun a => ∃ N p, 0 < p ∧ ∀ (n : ℕ), N ≤ n → gap a (n + p) = gap a n
+def SignedGreedy.pair : (u : ℤ) → u ≠ 0 → Rule :=
+fun u hu => { h := 1, c := fun x => 1 - u, u := u, width := pair._proof_1, last := hu }
+def SignedGreedy.Pivot : Rule → ℕ → Prop :=
+fun r p => p < r.h ∧ ∀ j < r.h, j ≠ p → r.u ∣ r.c j
+def SignedGreedy.oddFamily : ℤ → Rule :=
+fun k =>
+  { h := 2, c := fun j => if j = 0 then -k else k + 2, u := -1, width := oddFamily._proof_1,
+    last := oddFamily._proof_2 }
+@bounded_of_total_ge_two : ∀ {r : Rule} {a : ℕ → ℤ}, Greedy r a → 2 ≤ r.total → ∃ G, ∀ (n : ℕ), gap a n ≤ G
+'SignedGreedy.bounded_of_total_ge_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+@periodic_of_bounded : ∀ {r : Rule} {a : ℕ → ℤ} {G : ℤ},
+  Greedy r a → r.total = 1 → (∀ (i : ℕ), gap a i ≤ G) → PeriodicGaps a
+'SignedGreedy.periodic_of_bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+@periodic_of_pivot : ∀ {r : Rule} {a : ℕ → ℤ}, Greedy r a → r.total = 1 → ∀ {p : ℕ}, Pivot r p → PeriodicGaps a
+'SignedGreedy.periodic_of_pivot' depends on axioms: [propext, Classical.choice, Quot.sound]
+@exists_greedy : ∀ {r : Rule}, r.u ≠ 1 → ∃ a, Greedy r a
+'SignedGreedy.exists_greedy' depends on axioms: [propext, Classical.choice, Quot.sound]
+@pair_periodic : ∀ {a : ℕ → ℤ} {u : ℤ} {hu : u ≠ 0}, Greedy (pair u hu) a → 1 - u ≠ 0 → PeriodicGaps a
+'SignedGreedy.pair_periodic' depends on axioms: [propext, Classical.choice, Quot.sound]
+@back_bound : ∀ {a : ℕ → ℤ} {t : ℤ} {ht : -t ≠ 0}, Greedy (pair (-t) ht) a → 0 < t → ∀ (n : ℕ), gap a n ≤ t + 1
+'SignedGreedy.back_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+every_pair : ∀ (u : ℤ) (hu : u ≠ 0), u ≠ 1 → ∃ a, Greedy (pair u hu) a ∧ PeriodicGaps a
+'SignedGreedy.every_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+@unit_last : ∀ {r : Rule} {a : ℕ → ℤ}, Greedy r a → r.total = 1 → r.u = 1 ∨ r.u = -1 → PeriodicGaps a
+'SignedGreedy.unit_last' depends on axioms: [propext, Classical.choice, Quot.sound]
+family_periodic : ∀ (k : ℤ), ∃ a, Greedy (oddFamily k) a ∧ PeriodicGaps a
+'SignedGreedy.family_periodic' depends on axioms: [propext, Classical.choice, Quot.sound]
+inner_pivot_example : ∃ a, Greedy innerPivot a ∧ PeriodicGaps a
+'SignedGreedy.inner_pivot_example' depends on axioms: [propext, Classical.choice, Quot.sound]
+outside_check : outside.total = 1 ∧ ¬∃ p, Pivot outside p
+'SignedGreedy.outside_check' depends on axioms: [propext, Classical.choice, Quot.sound]
+stops : ¬∃ a, Greedy trap a
+'SignedGreedy.stops' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling WordDefs
+Compiling WordBridge
+Compiling WordMin
+Compiling Rows
+Compiling Emits
+Compiling RowLaw
+Compiling RowTrace
+Compiling Stages
+Compiling DyadicSize
+Compiling Dyadic
+Compiling Audit611
+def SignedGreedy.Rule.Allowed : Rule → (ℕ → ℤ) → ℕ → ℤ → Prop :=
+fun r a n x =>
+  (∀ (i : ℕ), i + r.h ≤ n → r.old a i ≠ x) ∧
+    (r.h ≤ n + 1 → r.mark a (n + 1 - r.h) x ≠ x ∧ ∀ j ≤ n, r.mark a (n + 1 - r.h) x ≠ a j)
+structure SignedGreedy.Greedy (r : Rule) (a : ℕ → ℤ) : Prop
+number of parameters: 2
+fields:
+  SignedGreedy.Greedy.start : a 0 = 1
+  SignedGreedy.Greedy.mono : StrictMono a
+  SignedGreedy.Greedy.ok : ∀ (n : ℕ), r.Allowed a n (a (n + 1))
+  SignedGreedy.Greedy.least : ∀ (n : ℕ) (x : ℤ), a n < x → r.Allowed a n x → a (n + 1) ≤ x
+constructor:
+  SignedGreedy.Greedy.mk {r : Rule} {a : ℕ → ℤ} (start : a 0 = 1) (mono : StrictMono a)
+    (ok : ∀ (n : ℕ), r.Allowed a n (a (n + 1))) (least : ∀ (n : ℕ) (x : ℤ), a n < x → r.Allowed a n x → a (n + 1) ≤ x) :
+    Greedy r a
+def SignedGreedy.gap : (ℕ → ℤ) → ℕ → ℤ :=
+fun a n => a (n + 1) - a n
+def SignedGreedy.pair : (u : ℤ) → u ≠ 0 → Rule :=
+fun u hu => { h := 1, c := fun x => 1 - u, u := u, width := pair._proof_1, last := hu }
+def SignedGreedy.Dyadic.dyadicRule : ℕ → Rule :=
+fun k => pair ↑(2 ^ (k + 2) - 1) ⋯
+def SignedGreedy.Dyadic.copies : List ℕ → ℕ → List ℕ :=
+fun w x => Nat.brecOn x (copies._f w)
+def SignedGreedy.Dyadic.row : ℕ → ℕ → List ℕ :=
+fun L s => copies (copies [1] (L - 2) ++ [2]) (s - 1) ++ copies [1] (L - 2) ++ (copies [L - 1, 1] (s - 1) ++ [L - 1])
+def SignedGreedy.Dyadic.rest : ℕ → ℕ → List ℕ :=
+fun x x_1 => Nat.brecOn (motive := fun x => ℕ → List ℕ) x rest._f x_1
+SignedGreedy.Dyadic.coefficients (k : ℕ) :
+  (dyadicRule k).h = 1 ∧ (dyadicRule k).c 0 = -↑(2 ^ (k + 2) - 2) ∧ (dyadicRule k).u = ↑(2 ^ (k + 2) - 2) + 1
+SignedGreedy.Dyadic.rowForm (L s : ℕ) :
+  row L s = copies (copies [1] (L - 2) ++ [2]) (s - 1) ++ copies [1] (L - 2) ++ ([L - 1] ++ copies [1, L - 1] (s - 1))
+SignedGreedy.Dyadic.survives (k : ℕ) : ∃ a, Greedy (dyadicRule k) a
+SignedGreedy.Dyadic.conjecture611 (k : ℕ) {a : ℕ → ℤ} (g : Greedy (dyadicRule k) a) :
+  (∀ (n : ℕ), gap a n = ↑(rest (k + 1) 1)[n % (rest (k + 1) 1).length]) ∧
+    (rest (k + 1) 1).length = (2 ^ (k + 2) - 2) * (2 ^ (k + 2) - 1) + k * 2 ^ (k + 1) + 1 ∧
+      (rest (k + 1) 1).sum = 2 * (2 ^ (k + 2) - 2) * (2 ^ (k + 2) - 1) ∧
+        IsLeast {p | 0 < p ∧ ∀ (n : ℕ), gap a (n + p) = gap a n} (rest (k + 1) 1).length
+'SignedGreedy.Dyadic.coefficients' depends on axioms: [propext, Quot.sound]
+'SignedGreedy.Dyadic.rowForm' depends on axioms: [propext]
+'SignedGreedy.Dyadic.rowLaws' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedGreedy.Dyadic.balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedGreedy.Dyadic.exactMarks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedGreedy.Dyadic.wrap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedGreedy.word_greedy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedGreedy.word_min' depends on axioms: [propext, Quot.sound]
+'SignedGreedy.Dyadic.survives' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedGreedy.Dyadic.conjecture611' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling Six
+Compiling SeedBridge
+Compiling Frame
+Compiling Enter
+Compiling Middle
+Compiling ExitSix
+Compiling Jump
+Compiling Counterexample
+Compiling Audit120
+def SignedGreedy.Six.rule : Rule :=
+{ h := 5,
+  c := fun i =>
+    match i with
+    | 0 => -15
+    | 1 => 13
+    | 2 => 2
+    | 3 => 16
+    | x => -12,
+  u := -3, width := rule._proof_1, last := rule._proof_2 }
+def SignedGreedy.Rule.total : Rule → ℤ :=
+fun r => ∑ j ∈ Finset.range r.h, r.c j + r.u
+def SignedGreedy.Rule.mark : Rule → (ℕ → ℤ) → ℕ → ℤ → ℤ :=
+fun r a i x => ∑ j ∈ Finset.range r.h, r.c j * a (i + j) + r.u * x
+def SignedGreedy.Rule.Allowed : Rule → (ℕ → ℤ) → ℕ → ℤ → Prop :=
+fun r a n x =>
+  (∀ (i : ℕ), i + r.h ≤ n → r.old a i ≠ x) ∧
+    (r.h ≤ n + 1 → r.mark a (n + 1 - r.h) x ≠ x ∧ ∀ j ≤ n, r.mark a (n + 1 - r.h) x ≠ a j)
+structure SignedGreedy.Greedy (r : Rule) (a : ℕ → ℤ) : Prop
+number of parameters: 2
+fields:
+  SignedGreedy.Greedy.start : a 0 = 1
+  SignedGreedy.Greedy.mono : StrictMono a
+  SignedGreedy.Greedy.ok : ∀ (n : ℕ), r.Allowed a n (a (n + 1))
+  SignedGreedy.Greedy.least : ∀ (n : ℕ) (x : ℤ), a n < x → r.Allowed a n x → a (n + 1) ≤ x
+constructor:
+  SignedGreedy.Greedy.mk {r : Rule} {a : ℕ → ℤ} (start : a 0 = 1) (mono : StrictMono a)
+    (ok : ∀ (n : ℕ), r.Allowed a n (a (n + 1))) (least : ∀ (n : ℕ) (x : ℤ), a n < x → r.Allowed a n x → a (n + 1) ≤ x) :
+    Greedy r a
+def SignedGreedy.PeriodicGaps : (ℕ → ℤ) → Prop :=
+fun a => ∃ N p, 0 < p ∧ ∀ (n : ℕ), N ≤ n → gap a (n + p) = gap a n
+SignedGreedy.Six.seed {a : ℕ → ℤ} (g : Greedy rule a) :
+  a 208 = 446 ∧ a 209 = 447 ∧ a 210 = 448 ∧ a 211 = 450 ∧ a 212 = 500 ∧ ∀ (i : ℕ), i + 5 ≤ 212 → rule.old a i ≤ 500
+SignedGreedy.Six.cycle_step {a : ℕ → ℤ} {n : ℕ} {X G : ℤ} (g : Greedy rule a) (h : Good X G) (w : Start a n X G) :
+  Start a (n + 9 + 3 * ((15 * G - 30) / 6).toNat + 10) (X + 20 * G - 2) (5 * G) ∧ Good (X + 20 * G - 2) (5 * G)
+SignedGreedy.Six.exact_jumps {a : ℕ → ℤ} (g : Greedy rule a) (j : ℕ) :
+  ∃ N,
+    2 ≤ N ∧
+      4 * ↑N = 4 * 213 + 375 * (5 ^ j - 1) + 16 * ↑j ∧
+        a (N - 1) = 250 * 5 ^ j + 250 - 2 * ↑j ∧ gap a (N - 2) = 50 * 5 ^ j
+SignedGreedy.Six.counterexample :
+  rule.c 0 ≠ 0 ∧ rule.total = 1 ∧ ∃ a, Greedy rule a ∧ (∀ (B : ℤ), ∃ i, B < gap a i) ∧ ¬PeriodicGaps a
+SignedGreedy.Six.conjecture120_false :
+  ¬∀ (r : Rule), r.c 0 ≠ 0 → r.total = 1 → ∀ (a : ℕ → ℤ), Greedy r a → PeriodicGaps a
+'SignedGreedy.Six.seed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedGreedy.Six.Frame.go' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedGreedy.Six.traverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedGreedy.Six.leave' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedGreedy.Six.cycle_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedGreedy.Six.exact_jumps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedGreedy.Six.counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedGreedy.Six.conjecture120_false' depends on axioms: [propext, Classical.choice, Quot.sound]
+Replaying Rule
+replaying Rule
+Replaying Locality
+replaying Locality
+Replaying Packing
+replaying Packing
+Replaying Count
+replaying Count
+Replaying Growth
+replaying Growth
+Replaying Bounded
+replaying Bounded
+Replaying Pair
+replaying Pair
+Replaying Periodic
+replaying Periodic
+Replaying Unit
+replaying Unit
+Replaying Residue
+replaying Residue
+Replaying Survival
+replaying Survival
+Replaying Applications
+replaying Applications
+Replaying Audit
+replaying Audit
+Replaying WordDefs
+replaying WordDefs
+Replaying WordBridge
+replaying WordBridge
+Replaying WordMin
+replaying WordMin
+Replaying Rows
+replaying Rows
+Replaying Emits
+replaying Emits
+Replaying RowLaw
+replaying RowLaw
+Replaying RowTrace
+replaying RowTrace
+Replaying Stages
+replaying Stages
+Replaying DyadicSize
+replaying DyadicSize
+Replaying Dyadic
+replaying Dyadic
+Replaying Audit611
+replaying Audit611
+Replaying Six
+replaying Six
+Replaying SeedBridge
+replaying SeedBridge
+Replaying Frame
+replaying Frame
+Replaying Enter
+replaying Enter
+Replaying Middle
+replaying Middle
+Replaying ExitSix
+replaying ExitSix
+Replaying Jump
+replaying Jump
+Replaying Counterexample
+replaying Counterexample
+Replaying Audit120
+replaying Audit120
+All modules compiled and replayed.
