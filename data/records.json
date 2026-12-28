@@ -1,5 +1,53 @@
 [
   {
+    "id": "oeis-a285880",
+    "title": "Dominating sets of triangular stacked prisms (A285880)",
+    "problem": "Does Howroyd’s order-seven recurrence count the dominating sets of C₃ □ Pₙ for every n ≥ 8?",
+    "field": "Graph theory",
+    "result": "The argument proves the recurrence, including the extra index n = 7 with a(0) = 1. The resulting generating function (1−z²)/(1−7z−3z²−5z³+z⁴+3z⁵+z⁶+z⁷) has no cancellation, so the recurrence has minimal order.",
+    "method": "A triangle is nonempty with three possible sizes or empty with four possible numbers of vertices still needing coverage. Andrew Howroyd conjectured the formulas and Stephan Mertens studied cylinder counts. Sarvesh Kapre directed this project. OpenAI Codex developed the argument, formalized the recurrence and ran the checks.",
+    "reviewNote": "Lean checked the subset count and recurrence. Minimality is a written consequence. Independent priority and statement review are pending.",
+    "links": [
+      {
+        "label": "OEIS question",
+        "url": "https://oeis.org/A285880"
+      },
+      {
+        "label": "OEIS source snapshot",
+        "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A285/A285880.seq"
+      },
+      {
+        "label": "Mertens on domination polynomials",
+        "url": "https://cs.uwaterloo.ca/journals/JIS/VOL27/Mertens2/mertens12.pdf"
+      },
+      {
+        "label": "GitHub submission",
+        "url": "https://github.com/sarveshkapre/discoveries/pull/160"
+      },
+      {
+        "label": "Proof and scope",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/main/solves/oeis-a285880/README.md"
+      },
+      {
+        "label": "Lean proof",
+        "url": "https://github.com/sunidhiashtekar/sarveshkapre-discoveries/blob/d5c16099df057807ff27f8eb3630bf29f7cdad1c/solves/oeis-a285880/A285880.lean"
+      },
+      {
+        "label": "Axiom check",
+        "url": "https://github.com/sunidhiashtekar/sarveshkapre-discoveries/blob/d5c16099df057807ff27f8eb3630bf29f7cdad1c/solves/oeis-a285880/Check.lean"
+      },
+      {
+        "label": "Verified package and attribution",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/main/solves/oeis-a285880"
+      }
+    ],
+    "date": "2026-12-27",
+    "domain": "Mathematics",
+    "kind": "Proof package",
+    "status": "Lean-checked targets. Independent review pending",
+    "prs": []
+  },
+  {
     "id": "oeis-a272728",
     "title": "First occurrences in Neretin’s reversal sequence (A272728)",
     "problem": "When does height k−1 first occur in A272728, the difference between the odd-indexed reversal counts and their one-based indices?",
