@@ -3906,6 +3906,61 @@
         "crossref": "Kimberling Kotesovec A248359 least integer cosine threshold consecutive differences pi squared",
         "datacite": "\"A248359\" OR (\"Kimberling\" AND \"cosine\" AND \"threshold\")"
       }
+    },
+    {
+      "problem": "oeis-a250387",
+      "ids": [
+        "oeis-a250387"
+      ],
+      "title": "Four-letter windows with a strict middle gap",
+      "category": "answer",
+      "claim": "Every A250387 column k ≥ 1 satisfies a monic integer recurrence of order 7k−4 with nonzero constant from the start, and the nth row has polynomial degree exactly n+3.",
+      "comparison": "Hardin posed both formulas in 2014. Barker recorded the ternary recurrence. Perez Fontelles and Quantavane treat fixed alphabet sizes. On 28 December 2026 searches for A250387, adjacent columns, the pairwise maximum and minimum rule and the 7k−4 prediction found no earlier construction for every k. Independent review pending.",
+      "work": "https://github.com/sarveshkapre/discoveries/pull/243",
+      "links": [
+        {
+          "label": "OEIS source snapshot",
+          "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A250/A250387.seq"
+        },
+        {
+          "label": "Hardin’s table",
+          "url": "https://oeis.org/A250387/b250387.txt"
+        },
+        {
+          "label": "Barker’s fixed column",
+          "url": "https://oeis.org/A250381"
+        },
+        {
+          "label": "Perez Fontelles at k = 2",
+          "url": "https://raw.githubusercontent.com/astrafala/Conjectures/claude/code-setup-guidance-xit8fk/papers/10001-10500/10463-PROOF.pdf"
+        },
+        {
+          "label": "Perez Fontelles at k = 7",
+          "url": "https://raw.githubusercontent.com/astrafala/Conjectures/claude/code-setup-guidance-xit8fk/papers/07001-07500/07083-PROOF.pdf"
+        },
+        {
+          "label": "Quantavane’s fixed entries",
+          "url": "https://github.com/arhancanli/quantavane-oeis-lean/blob/HEAD/RESULTS.tsv"
+        },
+        {
+          "label": "Earlier support decomposition",
+          "url": "https://github.com/sarveshkapre/discoveries/pull/242"
+        }
+      ],
+      "catalogDate": "2026-12-28",
+      "outcomes": [
+        {
+          "id": "oeis-a250387",
+          "title": "An order 7k−4 recurrence for the strict middle gap",
+          "type": "proofs",
+          "description": "Every A250387 column k ≥ 1 satisfies a monic integer recurrence of order 7k−4 with nonzero constant from the start, and the nth row has polynomial degree exactly n+3.",
+          "source": "https://oeis.org/A250387"
+        }
+      ],
+      "search": {
+        "crossref": "Hardin A250387 maximum two terms minimum remaining arrays recurrence",
+        "datacite": "A250387"
+      }
     }
   ]
 }

@@ -1038,5 +1038,69 @@
     "prs": [
       "crypto-conjura/crypto-conjura.github.io#341"
     ]
+  },
+  {
+    "id": "oeis-a250387",
+    "title": "Four-letter windows with a strict middle gap",
+    "problem": "Does Hardin’s count of words whose sorted four-letter windows have distinct middle terms admit a recurrence of order 7k−4 on the alphabet 0 through k?",
+    "field": "Enumerative combinatorics",
+    "result": "Yes. For every k ≥ 1 a monic integer recurrence of order 7k−4 holds from n = 1 with nonzero last coefficient. The row polynomial has degree n+3.",
+    "method": "Read the continuations of each triple from seven lists indexed by letters. Their update is linear and an averaging identity rules out a nonzero kernel. Submitted via the sunidhiashtekar account. OpenAI Codex developed the proof, formalization and checks.",
+    "reviewNote": "Lean proves the literal word count, the all-alphabet recurrence, the constant binary case and the row expansion with positive last term. The fixed columns and 9,999 terms agree. No general minimality claim. Independent review pending.",
+    "links": [
+      {
+        "label": "OEIS question",
+        "url": "https://oeis.org/A250387"
+      },
+      {
+        "label": "OEIS source snapshot",
+        "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A250/A250387.seq"
+      },
+      {
+        "label": "Hardin’s table",
+        "url": "https://oeis.org/A250387/b250387.txt"
+      },
+      {
+        "label": "Barker’s fixed column",
+        "url": "https://oeis.org/A250381"
+      },
+      {
+        "label": "Perez Fontelles at k = 2",
+        "url": "https://raw.githubusercontent.com/astrafala/Conjectures/claude/code-setup-guidance-xit8fk/papers/10001-10500/10463-PROOF.pdf"
+      },
+      {
+        "label": "Perez Fontelles at k = 7",
+        "url": "https://raw.githubusercontent.com/astrafala/Conjectures/claude/code-setup-guidance-xit8fk/papers/07001-07500/07083-PROOF.pdf"
+      },
+      {
+        "label": "Quantavane’s fixed entries",
+        "url": "https://github.com/arhancanli/quantavane-oeis-lean/blob/HEAD/RESULTS.tsv"
+      },
+      {
+        "label": "Earlier support decomposition",
+        "url": "https://github.com/sarveshkapre/discoveries/pull/242"
+      },
+      {
+        "label": "GitHub submission",
+        "url": "https://github.com/sarveshkapre/discoveries/pull/243"
+      },
+      {
+        "label": "Proof and scope",
+        "url": "https://github.com/sunidhiashtekar/sarveshkapre-discoveries/blob/0a8e592ea30f017598c7525b72386109b21654f4/solves/oeis-a250387/README.md"
+      },
+      {
+        "label": "Lean proof",
+        "url": "https://github.com/sunidhiashtekar/sarveshkapre-discoveries/blob/0a8e592ea30f017598c7525b72386109b21654f4/solves/oeis-a250387/A250387.lean"
+      },
+      {
+        "label": "Axiom check",
+        "url": "https://github.com/sunidhiashtekar/sarveshkapre-discoveries/blob/0a8e592ea30f017598c7525b72386109b21654f4/solves/oeis-a250387/Check.lean"
+      }
+    ],
+    "date": "2026-12-28",
+    "domain": "Mathematics",
+    "kind": "Proof submission",
+    "status": "Under review",
+    "prs": []
   }
 ]
