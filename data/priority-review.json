@@ -2714,6 +2714,53 @@
         "crossref": "A183047 Colin Barker Clark Kimberling sum of knight distances origin square lattice generating function number moves",
         "datacite": "\"A183047\" OR (\"knight\" AND \"sum of distances\" AND \"lattice\")"
       }
+    },
+    {
+      "problem": "oeis-a183050",
+      "ids": [
+        "oeis-a183050"
+      ],
+      "title": "Diagonal knight-distance sums and their diamond forms (A183050)",
+      "category": "answer",
+      "claim": "Barker’s diagonal series in A183050 holds at every degree. Rotation and summation give A183052 and A183053.",
+      "comparison": "Kimberling introduced the diagonal in December 2010. Barker’s May 4, 2014 formulas are empirical. David K gives individual distances. PR #185 shares the metric proof, but a square-side sum does not determine a diagonal sum. Web, code, commit, repository, Crossref and same-day DataCite OEIS index searches found no earlier proof. Direct DataCite queries timed out. Independent review is pending.",
+      "work": "https://github.com/sarveshkapre/discoveries/pull/186",
+      "links": [
+        {
+          "label": "OEIS source snapshot",
+          "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A183/A183050.seq"
+        },
+        {
+          "label": "Four sides of the diamond",
+          "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A183/A183052.seq"
+        },
+        {
+          "label": "Sum inside the diamond",
+          "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A183/A183053.seq"
+        },
+        {
+          "label": "Pointwise metric formula",
+          "url": "https://math.stackexchange.com/questions/3270282/chess-board-knight-distance"
+        },
+        {
+          "label": "Shared walk proof in the square package",
+          "url": "https://github.com/sarveshkapre/discoveries/pull/185"
+        }
+      ],
+      "catalogDate": "2026-12-28",
+      "outcomes": [
+        {
+          "id": "oeis-a183050",
+          "title": "Knight distances along a diagonal",
+          "type": "proofs",
+          "description": "Barker’s diagonal series in A183050 holds at every degree. Rotation and summation give A183052 and A183053.",
+          "source": "https://oeis.org/A183050"
+        }
+      ],
+      "search": {
+        "crossref": "A183050 A183052 A183053 diagonal knight distance sums Barker Kimberling",
+        "datacite": "titles.title:OEIS (snapshot 2026-12-28, scanned titles and descriptions for A183050, A183052, A183053, plus knight in titles after direct query timeout)"
+      }
     }
   ]
 }

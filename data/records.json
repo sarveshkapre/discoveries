@@ -1,5 +1,65 @@
 [
   {
+    "id": "oeis-a183050",
+    "title": "Diagonal knight-distance sums and their diamond forms (A183050)",
+    "problem": "Do Barker’s series give the sums of knight distances along x+y=n with x>0 and y≥0, over four rotations and inside the resulting diamond?",
+    "field": "Combinatorics",
+    "result": "The argument proves the proposed diagonal series with denominator (1−z³)²(1+z²)(1−z) and its equivalents A183052 and A183053.",
+    "method": "Two distinct translations of the old diagonal leave one central gap. The corrected second difference and its two-place translate sum to 14. Sarvesh Kapre directed the research. OpenAI Codex derived and formalized the argument.",
+    "reviewNote": "Lean verifies legal walks, the diagonal sum, four disjoint sides for positive radii and the formal series. Unrestricted breadth-first search checked 45,301 points. Independent review is pending.",
+    "links": [
+      {
+        "label": "OEIS question",
+        "url": "https://oeis.org/A183050"
+      },
+      {
+        "label": "OEIS source snapshot",
+        "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A183/A183050.seq"
+      },
+      {
+        "label": "Four sides of the diamond",
+        "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A183/A183052.seq"
+      },
+      {
+        "label": "Sum inside the diamond",
+        "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A183/A183053.seq"
+      },
+      {
+        "label": "Pointwise metric formula",
+        "url": "https://math.stackexchange.com/questions/3270282/chess-board-knight-distance"
+      },
+      {
+        "label": "Shared walk proof in the square package",
+        "url": "https://github.com/sarveshkapre/discoveries/pull/185"
+      },
+      {
+        "label": "GitHub submission",
+        "url": "https://github.com/sarveshkapre/discoveries/pull/186"
+      },
+      {
+        "label": "Proof and scope",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/main/solves/oeis-a183050/README.md"
+      },
+      {
+        "label": "Lean proof",
+        "url": "https://github.com/sunidhiashtekar/sarveshkapre-discoveries/blob/369bc30b66d328b16ad37bc5035edda0175bf82c/solves/oeis-a183050/A183050.lean"
+      },
+      {
+        "label": "Axiom check",
+        "url": "https://github.com/sunidhiashtekar/sarveshkapre-discoveries/blob/369bc30b66d328b16ad37bc5035edda0175bf82c/solves/oeis-a183050/Check.lean"
+      },
+      {
+        "label": "Verified package and attribution",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/main/solves/oeis-a183050"
+      }
+    ],
+    "date": "2026-12-28",
+    "domain": "Mathematics",
+    "kind": "Proof package",
+    "status": "Lean-checked targets. Independent review pending",
+    "prs": []
+  },
+  {
     "id": "oeis-a183047",
     "title": "Knight distances on concentric squares (A183047 and A183048)",
     "problem": "Do Barker’s generating functions count the sums of minimum knight moves from the origin to a square and its boundary, using walks on the infinite board?",

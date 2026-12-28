@@ -2,7 +2,7 @@
 
 As of 2026-12-28. The review starts with the 48 results originally highlighted in Discoveries and includes subsequent comparisons supplied with individual proof packages. These comparisons record the searches reported by contributors. Independent review of the additional claims remains pending.
 
-Of 62 cases, 49 had no earlier match in the sources checked. We found 8 earlier solutions and 2 direct consequences of earlier work. Priority remains unclear in 3 cases. The 49 include 22 conjectures proved and 6 disproved across 25 problems, plus 24 other findings.
+Of 63 cases, 50 had no earlier match in the sources checked. We found 8 earlier solutions and 2 direct consequences of earlier work. Priority remains unclear in 3 cases. The 50 include 23 conjectures proved and 6 disproved across 26 problems, plus 24 other findings.
 
 **No earlier match found** is a search result. Historical priority remains unproven.
 
@@ -11,7 +11,7 @@ Of 62 cases, 49 had no earlier match in the sources checked. We found 8 earlier 
 - [Earlier solutions (8)](#group-earlier)
 - [Direct consequences of earlier work (2)](#group-consequence)
 - [Unresolved priority (3)](#group-unclear)
-- [Conjecture resolutions with no earlier match found (25)](#group-answer)
+- [Conjecture resolutions with no earlier match found (26)](#group-answer)
 - [Other findings with no earlier match found (24)](#group-advance)
 
 ## How the comparisons work
@@ -212,7 +212,7 @@ Catalog · 2026-12-12 · [uz-c63-prefix](catalog/records/uz-c63-prefix.md)
 
 <a name="group-answer"></a>
 
-## Conjecture resolutions with no earlier match found (25)
+## Conjecture resolutions with no earlier match found (26)
 
 <a name="ulas-zmija-6-6"></a>
 
@@ -563,6 +563,20 @@ Proved — Knight-distance sums on squares
 [Work reviewed](<https://github.com/sarveshkapre/discoveries/pull/185>) · [OEIS source snapshot](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A183/A183047.seq>) · [Barker’s boundary formula](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A183/A183048.seq>) · [Pointwise distance formula](<https://math.stackexchange.com/questions/3270282/chess-board-knight-distance>) · [Kimberling’s distance recurrence](<https://oeis.org/A065775>)
 
 Catalog · 2026-12-28 · [oeis-a183047](catalog/records/oeis-a183047.md)
+
+<a name="oeis-a183050"></a>
+
+### Diagonal knight-distance sums and their diamond forms (A183050)
+
+Barker’s diagonal series in A183050 holds at every degree. Rotation and summation give A183052 and A183053.
+
+**No earlier solution found.** Kimberling introduced the diagonal in December 2010. Barker’s May 4, 2014 formulas are empirical. David K gives individual distances. PR #185 shares the metric proof, but a square-side sum does not determine a diagonal sum. Web, code, commit, repository, Crossref and same-day DataCite OEIS index searches found no earlier proof. Direct DataCite queries timed out. Independent review is pending.
+
+Proved — Knight distances along a diagonal
+
+[Work reviewed](<https://github.com/sarveshkapre/discoveries/pull/186>) · [OEIS source snapshot](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A183/A183050.seq>) · [Four sides of the diamond](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A183/A183052.seq>) · [Sum inside the diamond](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A183/A183053.seq>) · [Pointwise metric formula](<https://math.stackexchange.com/questions/3270282/chess-board-knight-distance>) · [Shared walk proof in the square package](<https://github.com/sarveshkapre/discoveries/pull/185>)
+
+Catalog · 2026-12-28 · [oeis-a183050](catalog/records/oeis-a183050.md)
 
 <a name="group-advance"></a>
 
