@@ -1,8 +1,8 @@
 # Literature review
 
-As of 2026-12-27. This review covers the 48 results originally highlighted in Discoveries, grouped by problem. Each comparison covers the stated claim. Separate theorems in the same paper may have different histories.
+As of 2026-12-28. The review starts with the 48 results originally highlighted in Discoveries and includes subsequent comparisons of submitted work. Each comparison covers the stated claim. Separate theorems in the same paper may have different histories.
 
-Of 48 cases, 35 had no earlier match in the sources checked. We found 8 earlier solutions and 2 direct consequences of earlier work. Priority remains unclear in 3 cases. The 35 include 8 conjectures proved and 6 disproved across 11 problems, plus 24 other findings.
+Of 49 cases, 36 had no earlier match in the sources checked. We found 8 earlier solutions and 2 direct consequences of earlier work. Priority remains unclear in 3 cases. The 36 include 9 conjectures proved and 6 disproved across 12 problems, plus 24 other findings.
 
 **No earlier match found** is a search result. Historical priority remains unproven.
 
@@ -11,7 +11,7 @@ Of 48 cases, 35 had no earlier match in the sources checked. We found 8 earlier 
 - [Earlier solutions (8)](#group-earlier)
 - [Direct consequences of earlier work (2)](#group-consequence)
 - [Unresolved priority (3)](#group-unclear)
-- [Conjecture resolutions with no earlier match found (11)](#group-answer)
+- [Conjecture resolutions with no earlier match found (12)](#group-answer)
 - [Other findings with no earlier match found (24)](#group-advance)
 
 ## How the comparisons work
@@ -212,7 +212,7 @@ Catalog · 2026-12-12 · [uz-c63-prefix](catalog/records/uz-c63-prefix.md)
 
 <a name="group-answer"></a>
 
-## Conjecture resolutions with no earlier match found (11)
+## Conjecture resolutions with no earlier match found (12)
 
 <a name="ulas-zmija-6-6"></a>
 
@@ -367,6 +367,20 @@ Disproved — Csirmaz 1
 [Work reviewed](<https://sarveshkapre.com/papers/csirmaz-duality/>) · [Original question](<https://arxiv.org/abs/1909.13663>) · [Peng, Dec 16](<https://hexagonmath.org/2612.02757v1>) · [Lasri, pp. 2 and 32](<https://hexagonmath.org/pdf/2612.06235v1#page=2>)
 
 Catalog · 2026-12-05 · [csirmaz-connected-perfect](catalog/records/csirmaz-connected-perfect.md)
+
+<a name="oeis-a333302"></a>
+
+### The exact six-cycle of sorted doubling (A333302)
+
+The first eight digits of A333302 repeat with positive period p from index t exactly when t ≥ 15 and 6 divides p. Term 15+k ends in exactly k+2 zeros.
+
+**No earlier solution found.** Hulinsky’s March 14, 2020 entry conjectures the pattern. Resta and Marcus provide programs. A057615 changes both the order and direction of sorting, A095197 uses reversal, and A004000 adds a reversal. Searches by author, sequence, rule and block values in web results, code, repositories, commits and publication metadata found no earlier proof for this iteration. Independent review is pending.
+
+Proved — The six leading blocks of sorted doubling
+
+[Work reviewed](<https://github.com/sarveshkapre/discoveries/pull/183>) · [OEIS source snapshot](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A333/A333302.seq>) · [Double then sort in ascending order](<https://oeis.org/A057615>) · [Reverse then double](<https://oeis.org/A095197>)
+
+Catalog · 2026-12-28 · [oeis-a333302](catalog/records/oeis-a333302.md)
 
 <a name="group-advance"></a>
 
