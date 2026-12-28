@@ -1,7 +1,7 @@
 {
-  "asOf": "2026-12-27",
+  "asOf": "2026-12-28",
   "catalogRevision": "56cb002aa1524042dfd073cb30937e3ded5a7d60",
-  "scope": "This review covers the 48 results originally highlighted in Discoveries, grouped by problem. Each comparison covers the stated claim. Separate theorems in the same paper may have different histories.",
+  "scope": "The review starts with the 48 results originally highlighted in Discoveries and includes subsequent comparisons of submitted work. Each comparison covers the stated claim. Separate theorems in the same paper may have different histories.",
   "method": [
     "For each case, the search started from the original question, relevant names and statement, with separate Crossref and DataCite searches. Follow-up searches used arXiv, public proofs and repository histories, OEIS entries, preprints and citations where relevant.",
     "The comparison uses publicly dated arguments, including AI-assisted work and formal proofs. A statement alone does not establish a solution. A matching abstract without an accessible proof leaves priority unresolved. Catalog dates identify entries and may differ from the first public proof. Commit dates and preprint dates help establish chronology, but may not identify the first public disclosure. Dates without a year refer to 2026.",
@@ -2155,6 +2155,49 @@
       "search": {
         "crossref": "Rossman two-block riffle rank lower bounds identity matrix",
         "datacite": "\"riffle rank\""
+      }
+    },
+    {
+      "problem": "oeis-a248033",
+      "ids": [
+        "oeis-a248033"
+      ],
+      "title": "A linear bound for Orr’s Fibonacci squares (A248033)",
+      "category": "answer",
+      "claim": "Every positive n has unbounded positive witnesses, and the minimum is at most 4n. Universal odd totals are characterized by m ∣ F(m).",
+      "comparison": "Orr (2014) gives the conjecture and sample values. Catalan’s identity is classical and A023172 records the closure under multiplication by five (Alekseyev, 2009). Work on A248032 and A247937 concerns unsquared sums. Searches for A248033 and the squared divisibility condition on GitHub, the web and in DOI metadata located no earlier proof of this application. Independent review is pending.",
+      "work": "https://github.com/sarveshkapre/discoveries/pull/199",
+      "links": [
+        {
+          "label": "OEIS source snapshot",
+          "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A248/A248033.seq"
+        },
+        {
+          "label": "Self-Fibonacci numbers",
+          "url": "https://oeis.org/A023172"
+        },
+        {
+          "label": "Related unsquared sum",
+          "url": "https://oeis.org/A248032"
+        },
+        {
+          "label": "Lucas sums draft",
+          "url": "https://github.com/677762/sun-lucas-proof"
+        }
+      ],
+      "catalogDate": "2026-12-28",
+      "outcomes": [
+        {
+          "id": "oeis-a248033",
+          "title": "The squared Fibonacci divisibility question",
+          "type": "proofs",
+          "description": "Every positive n has unbounded positive witnesses, and the minimum is at most 4n. Universal odd totals are characterized by m ∣ F(m).",
+          "source": "https://oeis.org/A248033"
+        }
+      ],
+      "search": {
+        "crossref": "Derek Orr 2014 n+k divides F(n)^2 + F(k)^2 Fibonacci self divisors A248033",
+        "datacite": "\"A248033\" OR (\"Fibonacci\" AND \"sum of squares\" AND \"divisibility\")"
       }
     }
   ]
