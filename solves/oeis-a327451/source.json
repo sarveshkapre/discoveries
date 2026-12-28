@@ -1,0 +1,53 @@
+{
+  "slug": "oeis-a327451",
+  "title": "The sixteen additions in each decimal decade (A327451)",
+  "records": [
+    "oeis-a327451"
+  ],
+  "category": "Proof package",
+  "source": "https://oeis.org/A327451",
+  "references": [
+    {
+      "label": "OEIS question",
+      "url": "https://oeis.org/A327451"
+    },
+    {
+      "label": "OEIS source snapshot",
+      "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A327/A327451.seq"
+    },
+    {
+      "label": "Blomberg’s table",
+      "url": "https://oeis.org/A327451/b327451.txt"
+    }
+  ],
+  "proposed_by": "Sarvesh Kapre",
+  "revision": "4caaee0a691e36c9598bf7afbb2565b1169936e9",
+  "submission": "https://github.com/sarveshkapre/discoveries/pull/181",
+  "review": "Archived. Independent review pending.",
+  "site_pending": true,
+  "verification": "Lean 4.33.1 compiled the proof and leanchecker replayed the module. The listed targets use only standard axioms. The companion program passed its default checks. See the README for the scope of the formalization.",
+  "lean": "leanprover/lean4:v4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "targets": [
+    "DecimalRuns.follows",
+    "DecimalRuns.first_sixteen",
+    "DecimalRuns.decade",
+    "DecimalRuns.pattern",
+    "DecimalRuns.sixteen"
+  ],
+  "git_blobs": {
+    "A327451.lean": "caa0370c5e6db67a30134e957b7fd8cd8f6e230d",
+    "Check.lean": "5ae44873882b7d3cd3a65c3b683978bd6c5877ca"
+  },
+  "sha256": {
+    "A327451.lean": "6f41b2e22a01e811708dae91f80dc939f07def9e0c112c0f775c08f41be7d84f",
+    "Check.lean": "1d8ac659019cc5ca276940635c1eda868f3b526e2827dfa6d974f74f18b30056",
+    "README.md": "750e517d325696087cd341e591db850ba8596ce2de078b6d73dd5a00592afe3d",
+    "check_events.py": "adc5c807c8333b62d04ca62263ec2acb911ccb9e403b09bc371c4e898c4b926e",
+    "lake-manifest.json": "d1dc277f9382767b533d3e7935cbbbb19b32d5a94f3349c361ba3e3185ce4a45",
+    "lakefile.toml": "c81d61c692dc84f3e40821a70ca78ab3cdfa921714c4dadfa484af2f4d60b8d6",
+    "lean-toolchain": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71",
+    "reproduce.sh": "fb8733cce6fb9ef2673286d0ac8f60d5799b7f4a84ee38f0353158c9b83fad03"
+  },
+  "submitted_via": "sunidhiashtekar"
+}
