@@ -1038,5 +1038,49 @@
     "prs": [
       "crypto-conjura/crypto-conjura.github.io#341"
     ]
+  },
+  {
+    "id": "oeis-a152422",
+    "title": "Three fractional-part sums for a quadratic irrational (A152422)",
+    "field": "Number theory",
+    "problem": "For z=(√3−1)/2, are Hanna’s three series of fractional parts of reciprocal powers equal to the proposed values?",
+    "result": "Sunidhi Ashtekar’s submission proves C.1–C.3 with sums z, √3/6 and (3+√3)/3, including convergence and the alternative expressions.",
+    "method": "Use the integer trace of a quadratic pair to separate odd and even powers. Sunidhi Ashtekar directed the work. OpenAI Codex derived and formalized the generating functions.",
+    "reviewNote": "Lean checks both general series and all three evaluations. Independent floors by integer square root and partial sums through exponent 600 matched within 10⁻⁸⁰. Independent review is pending.",
+    "links": [
+      {
+        "label": "OEIS question",
+        "url": "https://oeis.org/A152422"
+      },
+      {
+        "label": "OEIS source snapshot",
+        "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A152/A152422.seq"
+      },
+      {
+        "label": "Earlier odd-power calculation for 1+√2",
+        "url": "https://math.stackexchange.com/questions/3879303/sum-of-fractional-parts"
+      },
+      {
+        "label": "GitHub submission",
+        "url": "https://github.com/sarveshkapre/discoveries/pull/195"
+      },
+      {
+        "label": "Proof and scope",
+        "url": "https://github.com/sunidhiashtekar/sarveshkapre-discoveries/blob/8f5b5ca870bf4238263c85a83a1326a10bc58ede/solves/oeis-a152422/README.md"
+      },
+      {
+        "label": "Lean proof",
+        "url": "https://github.com/sunidhiashtekar/sarveshkapre-discoveries/blob/8f5b5ca870bf4238263c85a83a1326a10bc58ede/solves/oeis-a152422/A152422.lean"
+      },
+      {
+        "label": "Axiom check",
+        "url": "https://github.com/sunidhiashtekar/sarveshkapre-discoveries/blob/8f5b5ca870bf4238263c85a83a1326a10bc58ede/solves/oeis-a152422/Check.lean"
+      }
+    ],
+    "date": "2026-12-28",
+    "domain": "Mathematics",
+    "kind": "Proof submission",
+    "status": "Under review",
+    "prs": []
   }
 ]

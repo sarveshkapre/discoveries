@@ -1,7 +1,7 @@
 {
-  "asOf": "2026-12-27",
+  "asOf": "2026-12-28",
   "catalogRevision": "56cb002aa1524042dfd073cb30937e3ded5a7d60",
-  "scope": "This review covers the 48 results originally highlighted in Discoveries, grouped by problem. Each comparison covers the stated claim. Separate theorems in the same paper may have different histories.",
+  "scope": "The review starts with the 48 results originally highlighted in Discoveries and includes subsequent comparisons of submitted work. Each comparison covers the stated claim. Separate theorems in the same paper may have different histories.",
   "method": [
     "For each case, the search started from the original question, relevant names and statement, with separate Crossref and DataCite searches. Follow-up searches used arXiv, public proofs and repository histories, OEIS entries, preprints and citations where relevant.",
     "The comparison uses publicly dated arguments, including AI-assisted work and formal proofs. A statement alone does not establish a solution. A matching abstract without an accessible proof leaves priority unresolved. Catalog dates identify entries and may differ from the first public proof. Commit dates and preprint dates help establish chronology, but may not identify the first public disclosure. Dates without a year refer to 2026.",
@@ -2155,6 +2155,41 @@
       "search": {
         "crossref": "Rossman two-block riffle rank lower bounds identity matrix",
         "datacite": "\"riffle rank\""
+      }
+    },
+    {
+      "problem": "oeis-a152422",
+      "ids": [
+        "oeis-a152422"
+      ],
+      "title": "Three fractional-part sums for a quadratic irrational (A152422)",
+      "category": "answer",
+      "claim": "All three series proposed by Hanna converge to their stated values, as consequences of two generating functions.",
+      "comparison": "Hanna posed C.1–C.3 on December 6, 2026. Lee and PM 2Ring used the classical conjugate argument in 2020 for the unweighted odd powers of 1+√2. The evaluation here treats 1+√3 and the full and odd weighted series. Searches for A152422, Hanna and fractional parts of quadratic powers on GitHub, the web and in publication metadata found no exact earlier proof. Independent review is pending.",
+      "work": "https://github.com/sarveshkapre/discoveries/pull/195",
+      "links": [
+        {
+          "label": "OEIS source snapshot",
+          "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A152/A152422.seq"
+        },
+        {
+          "label": "Earlier odd-power calculation for 1+√2",
+          "url": "https://math.stackexchange.com/questions/3879303/sum-of-fractional-parts"
+        }
+      ],
+      "catalogDate": "2026-12-28",
+      "outcomes": [
+        {
+          "id": "oeis-a152422",
+          "title": "Fractional powers in A152422",
+          "type": "proofs",
+          "description": "All three series proposed by Hanna converge to their stated values, as consequences of two generating functions.",
+          "source": "https://oeis.org/A152422"
+        }
+      ],
+      "search": {
+        "crossref": "Paul Hanna OEIS A152422 fractional parts powers of one plus square root three",
+        "datacite": "\"A152422\" OR (\"Paul Hanna\" AND \"fractional parts\")"
       }
     }
   ]

@@ -1,0 +1,54 @@
+{
+  "slug": "oeis-a152422",
+  "title": "Three fractional-part sums for a quadratic irrational (A152422)",
+  "records": [
+    "oeis-a152422"
+  ],
+  "category": "Proof submission",
+  "source": "https://oeis.org/A152422",
+  "references": [
+    {
+      "label": "OEIS question",
+      "url": "https://oeis.org/A152422"
+    },
+    {
+      "label": "OEIS source snapshot",
+      "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A152/A152422.seq"
+    },
+    {
+      "label": "Earlier odd-power calculation for 1+√2",
+      "url": "https://math.stackexchange.com/questions/3879303/sum-of-fractional-parts"
+    }
+  ],
+  "proposed_by": "Sunidhi Ashtekar",
+  "revision": "8f5b5ca870bf4238263c85a83a1326a10bc58ede",
+  "submission": "https://github.com/sarveshkapre/discoveries/pull/195",
+  "review": "Under review",
+  "site_pending": true,
+  "verification": "Lean kernel replay and axiom check. Independent review pending.",
+  "lean": "leanprover/lean4:v4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "targets": [
+    "FractionalPowers.odd_part",
+    "FractionalPowers.even_part",
+    "FractionalPowers.odd_series",
+    "FractionalPowers.series",
+    "FractionalPowers.all_powers",
+    "FractionalPowers.odd_weighted",
+    "FractionalPowers.odd_unweighted"
+  ],
+  "git_blobs": {
+    "A152422.lean": "c9a2e083dcbfdf2ed5093531889988ae86d9e2fc",
+    "Check.lean": "131d82ed88a09f7ea879620f03e9ceca78e5e93b"
+  },
+  "sha256": {
+    "A152422.lean": "66c588668aa5faa5fac3f1473a9dfbed6e5d5c606ac8505eab56cddc53e4e45a",
+    "Check.lean": "4a42317eeef9a7d4a58daff51eb6d053db1e8ccb3087b2c91c8d66d6c20d918a",
+    "README.md": "e17c51b26e58cb4dd78636308dbd58339e3723a30dee0fa769d193ce839c6ad5",
+    "check_sums.py": "69d1c98eaff4fb70dc0d234797a857a4ba3eaa29ff3d1e4c91bf4212a8d6a8c4",
+    "lake-manifest.json": "13a32a2ae2d032235ef980546de8106de5de0e41be12ecbe4199958cb61b2696",
+    "lakefile.toml": "a46c5ff8566cdc58848b6126c98e93b1110c82390f6cc974c5315acce4f8a50f",
+    "lean-toolchain": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71",
+    "reproduce.sh": "0e0912260871e923aefc936d5a1996611188f7e147bd083b524b7d38ab6c449a"
+  }
+}
