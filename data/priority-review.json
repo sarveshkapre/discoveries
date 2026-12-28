@@ -3906,6 +3906,53 @@
         "crossref": "Kimberling Kotesovec A248359 least integer cosine threshold consecutive differences pi squared",
         "datacite": "\"A248359\" OR (\"Kimberling\" AND \"cosine\" AND \"threshold\")"
       }
+    },
+    {
+      "problem": "oeis-a105535",
+      "ids": [
+        "oeis-a105535"
+      ],
+      "title": "Divergent row ratios in Hanna’s matrix of powers",
+      "category": "answer",
+      "claim": "The successive ratios of row sums of A105535, tabulated as A105536, tend to positive infinity.",
+      "comparison": "Paul D. Hanna, 12 April 2005. A105535 and A105536 state the same empirical prediction. A105537–39 tabulate finite powers, while A105540 uses columns. Entry, author, flattened-power and numerical searches on 28 December 2026 found no earlier resolution. Independent review pending.",
+      "work": "https://github.com/sarveshkapre/discoveries/pull/262",
+      "links": [
+        {
+          "label": "OEIS source snapshot",
+          "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A105/A105535.seq"
+        },
+        {
+          "label": "Row sums",
+          "url": "https://oeis.org/A105536"
+        },
+        {
+          "label": "Row sums snapshot",
+          "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A105/A105536.seq"
+        },
+        {
+          "label": "Matrix square",
+          "url": "https://oeis.org/A105537"
+        },
+        {
+          "label": "Matrix cube",
+          "url": "https://oeis.org/A105539"
+        }
+      ],
+      "catalogDate": "2026-12-28",
+      "outcomes": [
+        {
+          "id": "oeis-a105535",
+          "title": "Divergence of the A105536 row ratios",
+          "type": "refutations",
+          "description": "The successive ratios of row sums of A105535, tabulated as A105536, tend to positive infinity.",
+          "source": "https://oeis.org/A105535"
+        }
+      ],
+      "search": {
+        "crossref": "Paul Hanna self-referential triangular matrix flattened row sum ratio powers matrix A105535",
+        "datacite": "\"A105535\" OR \"A105536\" OR \"A105540\" OR \"A105541\""
+      }
     }
   ]
 }
