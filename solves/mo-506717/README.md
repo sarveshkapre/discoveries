@@ -75,7 +75,7 @@ Amdeberhan's [earlier question](https://mathoverflow.net/questions/504290) of 25
 
 As of 28 December 2026 the later question had no posted answer or comment. Searches by both question numbers, titles, A053091 and alternating divisor sums found no prior proof of this step. The [Cui–Kumar–Singh double Lambert result](https://arxiv.org/abs/2605.21163) concerns a different coefficient identity for the ordinary divisor sum. Priority and independent review remain open.
 
-Submitted via the sunidhiashtekar account. OpenAI Codex developed the proof, formalization and checks.
+Sunidhi Ashtekar and Sarvesh Kapre jointly directed the research. Submitted via the sunidhiashtekar account. OpenAI Codex developed the proof, formalization and checks.
 
 ## Reproduction
 

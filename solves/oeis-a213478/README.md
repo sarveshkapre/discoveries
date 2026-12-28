@@ -39,4 +39,4 @@ Run in this directory with the pinned Lean 4.33.1 dependencies. Kernel replay pa
 
 Gribble supplied the tables and proposed Fibonacci laws. Searches on December 28, 2026 by identifiers, author, ladder paths and endpoint description across OEIS, GitHub, Left to Solve, publication indexes and web results found no earlier proof of this distribution. The related [A213106](https://oeis.org/A213106) proposes a recurrence for aggregate counts. [PR #226](https://github.com/sarveshkapre/discoveries/pull/226) treats width three via a different column transfer. Independent review pending.
 
-Submitted via the sunidhiashtekar account. OpenAI Codex developed the proof, formalization and checks.
+Sunidhi Ashtekar and Sarvesh Kapre jointly directed the research. Submitted via the sunidhiashtekar account. OpenAI Codex developed the proof, formalization and checks.

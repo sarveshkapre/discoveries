@@ -18,9 +18,17 @@
     {
       "label": "Sik’s search notes",
       "url": "https://github.com/FatihSik/oeis/blob/44f33375de33f2bd1beb49803e713a3ee4617f4a/A403325-hessenberg-toeplitz/README.md"
+    },
+    {
+      "label": "Shih on equality",
+      "url": "https://doi.org/10.5281/zenodo.25430374"
+    },
+    {
+      "label": "Celeste on the minimum",
+      "url": "https://github.com/FrancoCelesteAI/a403329/blob/7e0cb99728bbc74902749f178ed0dacb44a74cd7/written/proof.md"
     }
   ],
-  "proposed_by": "Sarvesh Kapre",
+  "proposed_by": "Sunidhi Ashtekar and Sarvesh Kapre",
   "revision": "d71a08a7ef4b050c40e2ee9e68f542d8f2b1a530",
   "submission": "https://github.com/sarveshkapre/discoveries/pull/153",
   "review": "Archived. Independent review pending.",
@@ -40,12 +48,16 @@
   "sha256": {
     "A403329.lean": "f251712ada6c969e1e628037e5abb7c0f2c4c0094257d69ea48597501f3e01b3",
     "Check.lean": "6a08cbcb7b911af88c8fe5396aa9917a84b7a159d6c3ea74fff9fbf79c7a7e33",
-    "README.md": "378f8c5b695e20d62fe809ef25b5a42edbd0000bba7f74d07d4685c45e8f94a1",
+    "README.md": "3b29cefcd989278830ca04c84be0a444696c0ea6e909e12eb8495da461a07232",
     "lake-manifest.json": "80c6fc2479f358063b64dc1d7e06ba73d4ad944411e428378edbad30c08ac07c",
     "lakefile.toml": "1848b317c802866f74fd63304d8984fd2d9fa14ebadcb11239194fb83e41cd9e",
     "lean-toolchain": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71",
     "reproduce.sh": "2050e491331893e6335d903c5b68850e5602632e8b5847224bf1eed05d76ab21",
     "small_orders.py": "e4355604442158d7b71c6626ea31fe0cc2c06dae1f27c88bd33e59c6d519974d"
   },
-  "submitted_via": "sunidhiashtekar"
+  "submitted_via": "sunidhiashtekar",
+  "research_direction": [
+    "Sunidhi Ashtekar",
+    "Sarvesh Kapre"
+  ]
 }

@@ -43,7 +43,7 @@ The case $i=0$ is equality. If the inequality holds at $i$, then $T(D_{i+1})+D_{
 
 Paul D. Hanna recorded the lower-right table entry in A071653 on 4 January 2007 using [A072638](https://oeis.org/A072638). The maximum position for size $n$ is also stated in [A071673](https://oeis.org/A071673). These observations are credited here. The question addressed is Karttunen's remaining boundary identity and its reflected counterpart. Searches on 28 December 2026 by both permutation numbers, their inverses, the Catalan sums, A006894 and arithmetic global ranking found no earlier proof of the full boundary identity. This is a short consequence of the packing rules. Independent review is pending.
 
-Submitted via the sunidhiashtekar account. OpenAI Codex developed the proof, formalization and checks.
+Sunidhi Ashtekar and Sarvesh Kapre jointly directed the research. Submitted via the sunidhiashtekar account. OpenAI Codex developed the proof, formalization and checks.
 
 ## Reproduction
 

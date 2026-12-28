@@ -119,5 +119,5 @@ on 28 December 2026 by the two identifiers, author, flattened powers,
 row-ratio wording and numerical tail found no previous resolution.
 Independent review is pending.
 
-Submitted via the sunidhiashtekar account. OpenAI Codex developed the
+Sunidhi Ashtekar and Sarvesh Kapre jointly directed the research. Submitted via the sunidhiashtekar account. OpenAI Codex developed the
 proof, formalization and checks.

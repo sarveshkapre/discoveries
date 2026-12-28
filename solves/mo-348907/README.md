@@ -80,4 +80,4 @@ python3 bijection.py
 
 On 28 December 2026, searches for the question number, Sulanke’s Proposition 9, generalized Narayana recurrences, bijections and rectangular tableaux found related ascent symmetries and the published algebraic proof. [Left to Solve’s formal target](https://lefttosolve.com/p/mo-348907) checks numbers only at $d=2,\ 2\le n\le5$ and $d=3,\ n=2$. No earlier bijection for this recurrence was found. This is a search finding, not proof of priority.
 
-Submitted via the sunidhiashtekar account. OpenAI Codex developed the construction, formalization and checks using the cited published algorithm. Independent review pending.
+Sunidhi Ashtekar and Sarvesh Kapre jointly directed the research. Submitted via the sunidhiashtekar account. OpenAI Codex developed the construction, formalization and checks using the cited published algorithm. Independent review pending.

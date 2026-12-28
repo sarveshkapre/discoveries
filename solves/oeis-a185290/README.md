@@ -137,5 +137,5 @@ Searches on 28 December 2026 by identifier, author, additive triangles
 and first-column asymptotics located no earlier resolution of Tek’s
 question. Independent review remains open.
 
-Submitted via the sunidhiashtekar account. OpenAI Codex developed the
+Sunidhi Ashtekar and Sarvesh Kapre jointly directed the research. Submitted via the sunidhiashtekar account. OpenAI Codex developed the
 proof, formalization and independent check.

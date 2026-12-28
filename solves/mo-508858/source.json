@@ -4,7 +4,7 @@
   "records": [
     "mo-508858"
   ],
-  "category": "Proof submission",
+  "category": "Proof package",
   "source": "https://mathoverflow.net/questions/508858",
   "references": [
     {
@@ -20,10 +20,10 @@
       "url": "https://optimization-online.org/wp-content/uploads/2025/09/Visiting-exactly-once-all-the-vertices.pdf"
     }
   ],
-  "proposed_by": "Sunidhi Ashtekar",
+  "proposed_by": "Sunidhi Ashtekar and Sarvesh Kapre",
   "revision": "bad46fed1760b438332531bed381c78bc0f116eb",
   "submission": "https://github.com/sarveshkapre/discoveries/pull/219",
-  "review": "Under review",
+  "review": "Archived. Independent review pending.",
   "site_pending": true,
   "verification": "Lean kernel replay and axiom check. Independent review pending.",
   "lean": "leanprover/lean4:v4.33.1",
@@ -43,7 +43,7 @@
   "sha256": {
     "Check.lean": "20a65f6486625641cc4ec190bba80435b4381408d2f55f87d1c6c88f35db5bcf",
     "MO508858.lean": "01020bbdced012e94d6219ba5f4d59799924c525a72ad172bd17d3c750c11750",
-    "README.md": "d1b9f94219e1e988b080912f11f86e2c29aa3e5506257559ddc37f1587c64cd4",
+    "README.md": "b7f34f8980f33fb5f8e899c75119a1395bfb80f9d04cc2a9c9715774df197731",
     "compare_visits.py": "fab1af50b3b13af484fefb4f7b6280a4548a1bac46e1a5d7287e236210e6b35c",
     "grid_visits.py": "44437cfa1d26252e196919f3769ff22d5127c35a123d55acf644ab9d1f6264d6",
     "independent.cpp": "132b394092150e25179c576d8721c72b5fbb5af4937cdc3ada6f545afcf44b9c",
@@ -51,5 +51,10 @@
     "lakefile.toml": "3bec4cfd02f97c77e8a2959254a2f9b0ec5ab6fc0775ba3c3c7a8042ec016aa5",
     "lean-toolchain": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71",
     "reproduce.sh": "b16ee4104524181f348555a774c6e195698f36507d8313e7704e93bf2fc955e1"
-  }
+  },
+  "submitted_via": "sunidhiashtekar",
+  "research_direction": [
+    "Sunidhi Ashtekar",
+    "Sarvesh Kapre"
+  ]
 }

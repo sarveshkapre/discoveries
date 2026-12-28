@@ -46,6 +46,6 @@ The replay prints standard axiom dependencies and runs `leanchecker`. The Python
 
 [A250983](https://oeis.org/A250983) describes the runs of the increments. The 2017 discussion records numerical fits and a heuristic. Searches through December 28, 2026 using both identifiers, the rule, authors and asymptotic terms across web results, GitHub and DOI metadata found no earlier proof of this estimate. Historical priority remains open to correction.
 
-Sarvesh Kapre directed the research. OpenAI Codex developed the discrete estimates, Lean proof, checks and exposition. Independent mathematical review is pending.
+Sunidhi Ashtekar and Sarvesh Kapre jointly directed the research. OpenAI Codex developed the discrete estimates, Lean proof, checks and exposition. Independent mathematical review is pending.
 
-The original [pull request #187](https://github.com/sarveshkapre/discoveries/pull/187) came from the GitHub account @sunidhiashtekar. Sarvesh Kapre confirmed that he directed the work. This corrects the attribution in the original submission.
+The original [pull request #187](https://github.com/sarveshkapre/discoveries/pull/187) came from the GitHub account @sunidhiashtekar. The joint credit supersedes the single-person attribution in the earlier records.

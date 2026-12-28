@@ -59,7 +59,7 @@ example at $n=9$ gives 14. The comparison found no earlier proof of
 the full range or the eventual exact maximum. This search does not
 establish historical priority.
 
-Sarvesh Kapre directed the research. OpenAI Codex derived the proof,
+Sunidhi Ashtekar and Sarvesh Kapre jointly directed the research. OpenAI Codex derived the proof,
 wrote the Lean formalization, exposition and independent enumeration,
 and ran the checks. Independent review is pending.
 
@@ -79,4 +79,4 @@ theorems replayed with `propext`, `Classical.choice` and `Quot.sound`.
 The separate Python enumerator checked all 81,156 partitions for
 $0\le n\le35$. It is a check on the interpretation and small cases.
 
-The original [pull request #175](https://github.com/sarveshkapre/discoveries/pull/175) came from the GitHub account @sunidhiashtekar. Sarvesh Kapre confirmed that he directed the work. This corrects the attribution in the original submission.
+The original [pull request #175](https://github.com/sarveshkapre/discoveries/pull/175) came from the GitHub account @sunidhiashtekar. The joint credit supersedes the single-person attribution in the earlier records.

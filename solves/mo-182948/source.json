@@ -4,7 +4,7 @@
   "records": [
     "mo-182948"
   ],
-  "category": "Proof submission",
+  "category": "Proof package",
   "source": "https://mathoverflow.net/questions/182948",
   "references": [
     {
@@ -20,10 +20,10 @@
       "url": "https://github.com/lefttosolve2/open-math-agents/issues/381045"
     }
   ],
-  "proposed_by": "Sunidhi Ashtekar",
+  "proposed_by": "Sunidhi Ashtekar and Sarvesh Kapre",
   "revision": "f6d6f5cd38705b197a8a3573ad07943fe608844c",
   "submission": "https://github.com/sarveshkapre/discoveries/pull/235",
-  "review": "Under review",
+  "review": "Archived. Independent review pending.",
   "site_pending": true,
   "verification": "Lean kernel replay and axiom check. Independent review pending.",
   "lean": "leanprover/lean4:v4.33.1",
@@ -41,11 +41,16 @@
   "sha256": {
     "Check.lean": "abe76f7ae0350551b55318f692be5600788ca0ed02944284533e44c722a2e079",
     "MO182948.lean": "e14dc93138623426febe17350d6cccd5ecdff11db28a35e3fcca9eef35330be2",
-    "README.md": "e75bcc4d141dea4d737e0b8f7e43056c47a4bd033a352d967cc55f6c5f3fb1ab",
+    "README.md": "6db2cc0c77ddc68c62d110a8a70126c33d1e8318e1c62bdc52e5c90d8a2ef1f7",
     "lake-manifest.json": "364e2e45dcf4154a451e496f58f867e26e1ad226e77c384064a6d97d3e8922e2",
     "lakefile.toml": "2371587da751273fa73bf5bd9cd0166f7556f57360465c8cb1f267723d6b6233",
     "lean-toolchain": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71",
     "reproduce.sh": "0bc4fe474a2cc9d82a900deacc4a7bf2e6afc9f1ff9a5072974b3cfd6cfdfaa0",
     "windows.py": "924d654729ececd95f47184eb8d1abb48258e605a3465782332336f9678f3074"
-  }
+  },
+  "submitted_via": "sunidhiashtekar",
+  "research_direction": [
+    "Sunidhi Ashtekar",
+    "Sarvesh Kapre"
+  ]
 }

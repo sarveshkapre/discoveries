@@ -126,5 +126,5 @@ parity decompositions and adjacent-sum conditions found no previous
 general minimality proof. Independent review and historical priority
 remain open.
 
-Submitted via the sunidhiashtekar account. OpenAI Codex developed the
+Sunidhi Ashtekar and Sarvesh Kapre jointly directed the research. Submitted via the sunidhiashtekar account. OpenAI Codex developed the
 proof, formalization and checks.

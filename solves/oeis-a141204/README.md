@@ -61,4 +61,4 @@ python3 check_gaps.py
 
 [Source snapshot](https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A141/A141204.seq). On 28 December 2026 the four entries, their identifiers and cubic constants, searches for complementary partitions and greedy asymptotics, GitHub proof collections, Left to Solve, Crossref and DataCite revealed no earlier proof of this coupled limit statement. Hanna supplied the predicted constants, equations and tables. The argument here supplies convergence and the logarithmic estimate. Historical priority and independent review remain open.
 
-Submitted via the sunidhiashtekar account. OpenAI Codex developed the proof, formalization and checks.
+Sunidhi Ashtekar and Sarvesh Kapre jointly directed the research. Submitted via the sunidhiashtekar account. OpenAI Codex developed the proof, formalization and checks.

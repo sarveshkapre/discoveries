@@ -20,7 +20,7 @@
       "url": "https://math.stackexchange.com/questions/3879303/sum-of-fractional-parts"
     }
   ],
-  "proposed_by": "Sarvesh Kapre",
+  "proposed_by": "Sunidhi Ashtekar and Sarvesh Kapre",
   "revision": "8f5b5ca870bf4238263c85a83a1326a10bc58ede",
   "submission": "https://github.com/sarveshkapre/discoveries/pull/195",
   "review": "Archived. Independent review pending.",
@@ -44,12 +44,16 @@
   "sha256": {
     "A152422.lean": "66c588668aa5faa5fac3f1473a9dfbed6e5d5c606ac8505eab56cddc53e4e45a",
     "Check.lean": "4a42317eeef9a7d4a58daff51eb6d053db1e8ccb3087b2c91c8d66d6c20d918a",
-    "README.md": "bd656805418b34eb33fe4a6a443af67077ae99d5056ddcc2c9bc484ff92379f9",
+    "README.md": "440abd12449386815da9185f5954f40287f4d9b73422564bf194814b3d471bf5",
     "check_sums.py": "69d1c98eaff4fb70dc0d234797a857a4ba3eaa29ff3d1e4c91bf4212a8d6a8c4",
     "lake-manifest.json": "13a32a2ae2d032235ef980546de8106de5de0e41be12ecbe4199958cb61b2696",
     "lakefile.toml": "a46c5ff8566cdc58848b6126c98e93b1110c82390f6cc974c5315acce4f8a50f",
     "lean-toolchain": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71",
     "reproduce.sh": "0e0912260871e923aefc936d5a1996611188f7e147bd083b524b7d38ab6c449a"
   },
-  "submitted_via": "sunidhiashtekar"
+  "submitted_via": "sunidhiashtekar",
+  "research_direction": [
+    "Sunidhi Ashtekar",
+    "Sarvesh Kapre"
+  ]
 }

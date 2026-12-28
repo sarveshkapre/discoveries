@@ -58,4 +58,4 @@ The result covers finite periods. It does not assert that all trajectories retur
 
 Klaus Nagel introduced the [strip bijection](https://oeis.org/A307110) and the mirror construction. Rainer Rosenthal and Hugo Pfoertner described the [local distance minimization](https://oeis.org/A367150). Pfoertner supplied the original programs, conjecture and numerical data. Searches on December 28, 2026 for the two symmetrizations and cycle sequences, the named authors, strip maps and period divisibility in English and German, public proof repositories and bibliographic records found no prior proof for A368124. Independent review remains pending.
 
-Submitted via the sunidhiashtekar account. OpenAI Codex developed the proof, formalization and verification programs.
+Sunidhi Ashtekar and Sarvesh Kapre jointly directed the research. Submitted via the sunidhiashtekar account. OpenAI Codex developed the proof, formalization and verification programs.

@@ -57,4 +57,4 @@ The replay prints the six target axiom sets and runs `leanchecker`. The Python s
 
 McIlroy (2023) gives the weaving recurrences. [JamesSlash’s Lean proof of A328078](https://github.com/lefttosolve2/open-math-agents/blob/dbbfe278e059ef4820647c7842102bc862661587/proofs/oeis-a328078.lean) already computes the two indicators with an 81-state binary automaton to count regions and prove the transposition property. This submission derives its own table and claims no priority for the automaton. It uses **joint** neighbor configurations for the midpoint lemma and longest-run bound. Searches on 28 December 2026 by sequence, author, antidiagonal runs and related Conant proofs found no prior proof of that bound. Independent review and historical priority remain open.
 
-Submitted via the sunidhiashtekar account. OpenAI Codex developed the proof, formalization, generator and checks.
+Sunidhi Ashtekar and Sarvesh Kapre jointly directed the research. Submitted via the sunidhiashtekar account. OpenAI Codex developed the proof, formalization, generator and checks.

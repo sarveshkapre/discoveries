@@ -57,8 +57,12 @@ The script compiles with Lean 4.33.1 and the [pinned Mathlib](lakefile.toml), ch
 
 ## Attribution and scope
 
-Lang defined the two arrays in 2001. Bala stated the recurrence and corrected the finite sum. Václav Kotešovec supplied related higher-arity recurrences in [A062752](https://oeis.org/A062752) and [A062987](https://oeis.org/A062987). The contribution here is the proof of Bala’s ternary case, including the sign argument and a formal verification of the recurrence. A December 27, 2026 search for the entry, the two arrays and the specific recurrence found no earlier proof. Priority and statement alignment remain subject to independent review.
+Lang defined the two arrays in 2001. Bala stated the recurrence and corrected the finite sum. Václav Kotešovec supplied related higher-arity recurrences in [A062752](https://oeis.org/A062752) and [A062987](https://oeis.org/A062987). The contribution here is the proof of Bala’s ternary case, including the sign argument and a formal verification of the recurrence. A later comparison on December 28, 2026 supersedes the original search conclusion. The Prizmic collection already proves Bala’s recurrence from the explicit finite sum.
 
-Sarvesh Kapre directed the research. OpenAI Codex selected the question, developed the proof, wrote the Lean and Python files and ran the checks. The package contains original code. OEIS records and Mathlib are linked dependencies with their respective licenses retained upstream.
+[Earlier finite-sum proof](https://github.com/markprizmic1-source/oeis-conjecture-proofs/commit/f94ee99a44561beacd762e6470401d49fc02e975)
 
-The original [pull request #154](https://github.com/sarveshkapre/discoveries/pull/154) came from the GitHub account @sunidhiashtekar. Sarvesh Kapre confirmed that he directed the work. This corrects the attribution in the original submission.
+Priority and statement alignment remain subject to independent review.
+
+Sunidhi Ashtekar and Sarvesh Kapre jointly directed the research. OpenAI Codex selected the question, developed the proof, wrote the Lean and Python files and ran the checks. The package contains original code. OEIS records and Mathlib are linked dependencies with their respective licenses retained upstream.
+
+The original [pull request #154](https://github.com/sarveshkapre/discoveries/pull/154) came from the GitHub account @sunidhiashtekar. The joint credit supersedes the single-person attribution in the earlier records.

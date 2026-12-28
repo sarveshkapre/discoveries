@@ -32,6 +32,6 @@ The replay prints axiom dependencies and runs `leanchecker`. The separate checke
 
 The [source snapshot](https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A373/A373712.seq) supplies a first-occurrence algorithm and states the empirical correspondence. The decimal analogue [A373696](https://oeis.org/A373696) identifies canonical digit patterns. Israel’s 2015 formula in [A134025](https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A134/A134025.seq) enumerates balanced widths. The connection proved here uses the order-two stabilizer of the leading 1 in base three. Web, GitHub and DOI searches through December 28, 2026 found no earlier proof of the equivalence. Historical priority remains open to correction.
 
-Sarvesh Kapre directed the research. OpenAI Codex developed the proof, formalization, checks and exposition. Independent review is pending.
+Sunidhi Ashtekar and Sarvesh Kapre jointly directed the research. OpenAI Codex developed the proof, formalization, checks and exposition. Independent review is pending.
 
-The original [pull request #188](https://github.com/sarveshkapre/discoveries/pull/188) came from the GitHub account @sunidhiashtekar. Sarvesh Kapre confirmed that he directed the work. This corrects the attribution in the original submission.
+The original [pull request #188](https://github.com/sarveshkapre/discoveries/pull/188) came from the GitHub account @sunidhiashtekar. The joint credit supersedes the single-person attribution in the earlier records.

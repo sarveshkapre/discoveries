@@ -159,5 +159,5 @@ python3 check_rows.py
   resolution of Lang’s comparison or statement of this missing-prime
   family. Independent review remains open.
 
-Submitted via the sunidhiashtekar account. OpenAI Codex developed the
+Sunidhi Ashtekar and Sarvesh Kapre jointly directed the research. Submitted via the sunidhiashtekar account. OpenAI Codex developed the
 proof, formalization and independent check.

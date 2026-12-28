@@ -55,7 +55,7 @@ is shared with [the diagonal-distance package](https://github.com/sarveshkapre/d
 Searches on December 28, 2026 for both sequence IDs, “cubes of adjacent
 differences”, Hardin, signed arrays and Fermat across OEIS, GitHub, the
 web, Crossref and DataCite found no earlier proof of this count. Historical
-priority and independent review remain open. Sarvesh Kapre directed the research. OpenAI Codex developed and formalized the argument, wrote
+priority and independent review remain open. Sunidhi Ashtekar and Sarvesh Kapre jointly directed the research. OpenAI Codex developed and formalized the argument, wrote
 the check and prepared the exposition.
 
 ## Replay
@@ -77,4 +77,4 @@ rows, download [Hardin’s table](https://oeis.org/A250230/b250230.txt)
 and run `python3 check_cubes.py b250230.txt`. Both checks passed. These
 finite comparisons test the interpretation and indexing.
 
-The original [pull request #190](https://github.com/sarveshkapre/discoveries/pull/190) came from the GitHub account @sunidhiashtekar. Sarvesh Kapre confirmed that he directed the work. This corrects the attribution in the original submission.
+The original [pull request #190](https://github.com/sarveshkapre/discoveries/pull/190) came from the GitHub account @sunidhiashtekar. The joint credit supersedes the single-person attribution in the earlier records.

@@ -97,6 +97,6 @@ implementation here indexes traces by level. It matches that table by digest
 and separately checks validity, cycles and reflection through 131,071.
 The proof does not assume that a finite search always extends.
 
-Submitted via the sunidhiashtekar account. OpenAI Codex developed the proof,
+Sunidhi Ashtekar and Sarvesh Kapre jointly directed the research. Submitted via the sunidhiashtekar account. OpenAI Codex developed the proof,
 formalization and checks. Searches on 28 December 2026 found no prior proof
 of the classification or reflection law. Independent review is pending.

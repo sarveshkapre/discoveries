@@ -81,4 +81,4 @@ python3 check_rows.py
 
 The [first](https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A176/A176488.seq) and [second](https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A176/A176489.seq) pinned entries give the same recurrence. We treat them as one problem. The Eulerian and binomial row totals are classical. [Aijy0264561’s accepted proof](https://github.com/lefttosolve2/open-math-agents/pull/42493) concerns A176490, a different type-B triangle containing $2^n n!$ and a different fifth-order recurrence. Searches for these two entries and formulas on 28 December 2026 found no earlier proof of this shared law. Independent review pending.
 
-Submitted via the sunidhiashtekar account. OpenAI Codex developed the proof, formalization and checks.
+Sunidhi Ashtekar and Sarvesh Kapre jointly directed the research. Submitted via the sunidhiashtekar account. OpenAI Codex developed the proof, formalization and checks.

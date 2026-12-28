@@ -30,7 +30,7 @@ $$B=2(n+1)+A+\big(A-(2n-1)\big)=2A+3.$$
 * [Legendre](https://cs.uwaterloo.ca/journals/JIS/VOL12/Legendre/legendre2.html) and [Blomberg, Shannon and Sloane](https://arxiv.org/abs/2009.07918) study regular or interior crossings. [A306302](https://oeis.org/A306302) describes another projective map for the interior partition.
 * A related dual count is [A018808](https://oeis.org/A018808). A double point corresponds to a grid line in the $(i,j)$ plane with equation $(1-t)i+tj=x$. Grid lines of slope one cannot be written in this form. That connection gives context for the exception at infinity. The proof above uses no grid enumeration formula.
 
-A December 28, 2026 search of the sequence pair, related grid and exterior counts, the question and its answers, public proof repositories and bibliographic indexes found no prior solution of this specific equality. Priority remains subject to review. Submitted via the sunidhiashtekar account. OpenAI Codex developed the proof, formalization and checks.
+A December 28, 2026 search of the sequence pair, related grid and exterior counts, the question and its answers, public proof repositories and bibliographic indexes found no prior solution of this specific equality. Priority remains subject to review. Sunidhi Ashtekar and Sarvesh Kapre jointly directed the research. Submitted via the sunidhiashtekar account. OpenAI Codex developed the proof, formalization and checks.
 
 ## Verification
 

@@ -18,9 +18,13 @@
     {
       "label": "Second starting height",
       "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A247/A247352.seq"
+    },
+    {
+      "label": "Earlier bounded-walk proof",
+      "url": "https://github.com/markprizmic1-source/oeis-conjecture-proofs/commit/6e218429cb6df70dbd8c949a2c383fea6668846c"
     }
   ],
-  "proposed_by": "Sarvesh Kapre",
+  "proposed_by": "Sunidhi Ashtekar and Sarvesh Kapre",
   "revision": "2f3cfa3307bccd991e17309593889607b9b487fc",
   "submission": "https://github.com/sarveshkapre/discoveries/pull/162",
   "review": "Archived. Independent review pending.",
@@ -41,12 +45,16 @@
   "sha256": {
     "A247321.lean": "5382dcf144bb3ed945a122b45914c8cf6578d2423f60563dfe19f0697a89b146",
     "Check.lean": "7407dcf64fd239d1cf4ce338e1be97403c5ba2114493d947c3d71682eb2bf753",
-    "README.md": "bda4f579ed3dd605d60781b515732c0a1cc626957ecc346b675c9521f46aec6c",
+    "README.md": "e173d8e4d290be8e0d407ee6f5c3c931b613c0cfb4c73927e0f1c3d91a7c27d8",
     "check_walks.py": "adbb3d918dd6ea9afbb2783edd3c33e4999e19256c42b63f39fbbbbff9b59721",
     "lake-manifest.json": "0677457a14fafc2b8d3217fdf6ced671d1dbbf8768e165fd4590ff3a7de6d996",
     "lakefile.toml": "42e7feade46c8cae0a49004f99fb0d0c52bfd589df7d094187e57af49346d012",
     "lean-toolchain": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71",
     "reproduce.sh": "63e54881e0de2b0a1e2e1cd6a86a857759d67b9aa541c7306289a193f0d72dba"
   },
-  "submitted_via": "sunidhiashtekar"
+  "submitted_via": "sunidhiashtekar",
+  "research_direction": [
+    "Sunidhi Ashtekar",
+    "Sarvesh Kapre"
+  ]
 }

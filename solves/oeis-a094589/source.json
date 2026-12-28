@@ -20,7 +20,7 @@
       "url": "https://math.stackexchange.com/questions/2394482/asymptotics-for-the-sequence-a094589"
     }
   ],
-  "proposed_by": "Sarvesh Kapre",
+  "proposed_by": "Sunidhi Ashtekar and Sarvesh Kapre",
   "revision": "ba647a1412d870446bffb2eadd0fd0bd111948c6",
   "submission": "https://github.com/sarveshkapre/discoveries/pull/187",
   "review": "Archived. Independent review pending.",
@@ -45,12 +45,16 @@
   "sha256": {
     "A094589.lean": "43a1f73be1dafc324cc3faa4bdab339e636b12e95c9375fd4c1fc364e1d7eeb1",
     "Check.lean": "8691f2abd0561a744e7a97e507a7f5088c706996f28c76ac6d4c835b376d6f71",
-    "README.md": "fee0a975edddb2d18d2f04557e563450ffbe92b2e2b037573d2e1b9c652d2b44",
+    "README.md": "fa40b80f25f7a6b8345cfd2289986a04be1a8bf7566b5efdb65997eadde50614",
     "check_growth.py": "4aec5fb678ae8376b1e22fb328d7b2880a374b0961135b5b207ef2275f632630",
     "lake-manifest.json": "2a2b035c5d4830a392aa32ce9e24ee08e51c0034f4a4bb1133871f9e97656bb0",
     "lakefile.toml": "a5c12ccd78237faf39e7238cc5f6a016500be2e45863ae6b0dba6758fd2efcc7",
     "lean-toolchain": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71",
     "reproduce.sh": "92a3befafbf946dd60be4f32492cd50724a8e9e3a93579db10d8912829307c2d"
   },
-  "submitted_via": "sunidhiashtekar"
+  "submitted_via": "sunidhiashtekar",
+  "research_direction": [
+    "Sunidhi Ashtekar",
+    "Sarvesh Kapre"
+  ]
 }

@@ -32,6 +32,6 @@ The replay prints dependencies on `propext`, `Classical.choice` and `Quot.sound`
 
 Equal-length lucky tickets impose a fixed midpoint. [A387866](https://oeis.org/A387866) asks about products, and [A387911](https://oeis.org/A387911) uses digital roots. The source gives a conjecture, examples and tests. Searches through December 28, 2026 by identifier, author and equivalent cut descriptions in web results, code, repositories, commits and DOI metadata located no prior proof of this count. Historical priority remains open to correction.
 
-Sarvesh Kapre directed the research. OpenAI Codex devised the bijection, formalized it in Lean, ran the checks and wrote this exposition. Independent mathematical review is pending.
+Sunidhi Ashtekar and Sarvesh Kapre jointly directed the research. OpenAI Codex devised the bijection, formalized it in Lean, ran the checks and wrote this exposition. Independent mathematical review is pending.
 
-The original [pull request #182](https://github.com/sarveshkapre/discoveries/pull/182) came from the GitHub account @sunidhiashtekar. Sarvesh Kapre confirmed that he directed the work. This corrects the attribution in the original submission.
+The original [pull request #182](https://github.com/sarveshkapre/discoveries/pull/182) came from the GitHub account @sunidhiashtekar. The joint credit supersedes the single-person attribution in the earlier records.

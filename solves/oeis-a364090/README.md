@@ -90,5 +90,5 @@ plus the unfinished gain through 250,000 positions. It also compares the digest
 of the [57 tabulated values](https://oeis.org/A364090/b364090.txt).
 These finite checks test indexing and inequalities. The limit is proved in Lean.
 
-Submitted via the sunidhiashtekar account. OpenAI Codex developed the proof,
+Sunidhi Ashtekar and Sarvesh Kapre jointly directed the research. Submitted via the sunidhiashtekar account. OpenAI Codex developed the proof,
 formalization and checks. Independent review pending.

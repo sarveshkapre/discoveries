@@ -4,7 +4,7 @@
   "records": [
     "mo-475272"
   ],
-  "category": "Proof submission",
+  "category": "Proof package",
   "source": "https://mathoverflow.net/questions/475272",
   "references": [
     {
@@ -20,10 +20,10 @@
       "url": "https://mathoverflow.net/posts/475272/revisions"
     }
   ],
-  "proposed_by": "Sunidhi Ashtekar",
+  "proposed_by": "Sunidhi Ashtekar and Sarvesh Kapre",
   "revision": "e875cae23c2f14da8b47d52f2bb7352f0692c545",
   "submission": "https://github.com/sarveshkapre/discoveries/pull/265",
-  "review": "Under review",
+  "review": "Archived. Independent review pending.",
   "site_pending": true,
   "verification": "Lean kernel replay and axiom check. Independent review pending.",
   "lean": "leanprover/lean4:v4.33.1",
@@ -42,11 +42,16 @@
   "sha256": {
     "Check.lean": "83ebda5bc862fcee7b155a6a4c8225cfe11b1ac98c495c83da4de80b1a996f1e",
     "MO475272.lean": "f4e856c43ac4e1a52f58fe41bab18c1068e6ae7659c400174b6c950498ed1c51",
-    "README.md": "63669e4772eda88c1b29e315d11d6ac42d98b7d74ecfd38864630f42517d339f",
+    "README.md": "f762fb3bb505214735e746f4a7c5ad05f87558ed4df16574fc844f48de363254",
     "check_sums.py": "7a023701cd2e9eca460af08715a642f8f485d7ecf9156295cdaff17e0351d5dd",
     "lake-manifest.json": "7c79acee5cdc35611895cde4faf8f411200b3b7f614128d4ab01d555b31d47a6",
     "lakefile.toml": "387b8e08ad0aba708e463d4591c875b61d8b7083e6db7a5bf13bd5ac4d023179",
     "lean-toolchain": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71",
     "reproduce.sh": "f24ea1d9fc1cdec864eb434dc663353781881c205ee96de7cf99bf50cb9fbb6a"
-  }
+  },
+  "submitted_via": "sunidhiashtekar",
+  "research_direction": [
+    "Sunidhi Ashtekar",
+    "Sarvesh Kapre"
+  ]
 }

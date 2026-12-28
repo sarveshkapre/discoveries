@@ -44,4 +44,4 @@ Replay checks both named theorems with only `propext`, `Classical.choice` and `Q
 
 [Gregory Morse's jOEIS implementation](https://github.com/archmageirvine/joeis/blob/043a414e8282a0ba56d4747fa8917c5b503396ea/src/irvine/math/lattice/GoldbergSectorLattice.java) also enumerates the sectors. Searches on December 28, 2026 by both sequence numbers, tile, author and graph name in OEIS, GitHub, Left to Solve, publication indexes and web results located computational evidence and no earlier general proof. Independent review remains open.
 
-Submitted via the sunidhiashtekar account. OpenAI Codex developed the proof, formalization and checks.
+Sunidhi Ashtekar and Sarvesh Kapre jointly directed the research. Submitted via the sunidhiashtekar account. OpenAI Codex developed the proof, formalization and checks.

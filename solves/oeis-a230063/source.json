@@ -18,9 +18,17 @@
     {
       "label": "Orlovsky’s companion sequence",
       "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A190/A190981.seq"
+    },
+    {
+      "label": "Quantavane certificate",
+      "url": "https://github.com/arhancanli/quantavane-oeis-lean/blob/5573cabb213be256f91bccd977ad554f3db77e60/entries/stage7/F2Nlf/QVOEIS/A230063.lean"
+    },
+    {
+      "label": "Perez Fontelles on A230063",
+      "url": "https://github.com/astrafala/Conjectures/blob/main/papers/12001-12500/12343-PROOF.pdf"
     }
   ],
-  "proposed_by": "Sarvesh Kapre",
+  "proposed_by": "Sunidhi Ashtekar and Sarvesh Kapre",
   "revision": "fdb68d314426b22903f5874f35b57cc34eb1c6a3",
   "submission": "https://github.com/sarveshkapre/discoveries/pull/156",
   "review": "Archived. Independent review pending.",
@@ -40,12 +48,16 @@
   "sha256": {
     "A230063.lean": "e9573d74369a0bd834bd8b63e3f7b22a219c74228c7fff9558fe77da1cef9e42",
     "Check.lean": "8df19cce6159592384e15647113e591f8c1647bdc32c9c18749ca1e2a12818f3",
-    "README.md": "6eaf0df7e85f16410458ec2fb8a365d2d32e9b016cdff3f699121b64b16f46b2",
+    "README.md": "9aa7e7df97154ed5e321c310b773aaafc21055de30f8efc4966b9f1e9d04c23d",
     "enumerate.py": "e11acc8c97414f001ee9e8e0fbe3b697c9fa3d84c288c480a7a2115a3cf5a5be",
     "lake-manifest.json": "1bac6557c6e682a29a06faaeaa8e4e39347468060c5f28911f280e6835f36003",
     "lakefile.toml": "871cc9fcd4adadfc05cf500fea9207d924f08bdd49af218fefd31de5a174c6cb",
     "lean-toolchain": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71",
     "reproduce.sh": "a06fd24695c361e4f55d16c5d45143558af9d4ecc7b5ef2450617672b35faebc"
   },
-  "submitted_via": "sunidhiashtekar"
+  "submitted_via": "sunidhiashtekar",
+  "research_direction": [
+    "Sunidhi Ashtekar",
+    "Sarvesh Kapre"
+  ]
 }

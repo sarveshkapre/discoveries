@@ -84,5 +84,5 @@ studies related substitutions and observes that trailing zeros preserve
 examples. Its tables give selected smallest pairs for substitutions.
 No prior complete classification of A185867 was located on 28 December 2026.
 
-Submitted via the sunidhiashtekar account. OpenAI Codex developed the proof,
+Sunidhi Ashtekar and Sarvesh Kapre jointly directed the research. Submitted via the sunidhiashtekar account. OpenAI Codex developed the proof,
 formalization and checks. Independent review pending.

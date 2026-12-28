@@ -18,9 +18,13 @@
     {
       "label": "Signed staircase definition",
       "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A062/A062746.seq"
+    },
+    {
+      "label": "Earlier finite-sum proof",
+      "url": "https://github.com/markprizmic1-source/oeis-conjecture-proofs/commit/f94ee99a44561beacd762e6470401d49fc02e975"
     }
   ],
-  "proposed_by": "Sarvesh Kapre",
+  "proposed_by": "Sunidhi Ashtekar and Sarvesh Kapre",
   "revision": "1d13f79e1ea4102057b90e24b63271c2558be014",
   "submission": "https://github.com/sarveshkapre/discoveries/pull/154",
   "review": "Archived. Independent review pending.",
@@ -41,12 +45,16 @@
   "sha256": {
     "A062747.lean": "7cd93fac1e209a68757295de009c400a163beb3300ed00934a6758acac8f7ef1",
     "Check.lean": "62056625840616873e259d268322edbcd38ddcf5f4880e99c22df3e2c64f976d",
-    "README.md": "d7642bd7365fad8a448d5f374e8a91494002b04a2a51bb982e5d5358d0c2d8e7",
+    "README.md": "da0428f44b6d253fee205c55a966655034f02061b86212bb6eba52720e9557b8",
     "check_rows.py": "54653e7825b12246dd7a6d40374ed8c512e3022cc51966f5a097322e145fdda4",
     "lake-manifest.json": "fa6c111b963699fbe078579ac0b438839cb334103578eb818e874292ab5b45f8",
     "lakefile.toml": "c46ced1970f01970fb3b91ba194304d07a2033d2cafd3565d10bf5987137a427",
     "lean-toolchain": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71",
     "reproduce.sh": "2d223ab5e619ef370d26651acb3463e710867f3921a12cfd7b1d4adb483d1761"
   },
-  "submitted_via": "sunidhiashtekar"
+  "submitted_via": "sunidhiashtekar",
+  "research_direction": [
+    "Sunidhi Ashtekar",
+    "Sarvesh Kapre"
+  ]
 }

@@ -83,7 +83,7 @@ The files and their SHA-256 digests were
 * [A277803, Peter Kagey](https://oeis.org/A277803/b277803.txt)
   `1ca1a2c06ff41c7fef7aeb9b570f67bba092a4978e214ac1743f737afa15aef1`
 
-Sarvesh Kapre directed the research. OpenAI Codex developed the proof,
+Sunidhi Ashtekar and Sarvesh Kapre jointly directed the research. OpenAI Codex developed the proof,
 formalized it, wrote the exposition and ran the checks.
 
-The original [pull request #173](https://github.com/sarveshkapre/discoveries/pull/173) came from the GitHub account @sunidhiashtekar. Sarvesh Kapre confirmed that he directed the work. This corrects the attribution in the original submission.
+The original [pull request #173](https://github.com/sarveshkapre/discoveries/pull/173) came from the GitHub account @sunidhiashtekar. The joint credit supersedes the single-person attribution in the earlier records.

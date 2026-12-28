@@ -70,7 +70,7 @@ second case in the definition of $n$. Searches on 28 December 2026 by
 identifier, ternary gaps and generalized fibbinary differences found no
 earlier proof of Sigrist's ternary assertion. Independent review is pending.
 
-Sarvesh Kapre directed the research. OpenAI Codex developed the general
+Sunidhi Ashtekar and Sarvesh Kapre jointly directed the research. OpenAI Codex developed the general
 proof, formalization, check and exposition.
 
-The original [pull request #204](https://github.com/sarveshkapre/discoveries/pull/204) came from the GitHub account @sunidhiashtekar. Sarvesh Kapre confirmed that he directed the work. This corrects the attribution in the original submission.
+The original [pull request #204](https://github.com/sarveshkapre/discoveries/pull/204) came from the GitHub account @sunidhiashtekar. The joint credit supersedes the single-person attribution in the earlier records.

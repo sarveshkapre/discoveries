@@ -105,7 +105,7 @@ walk against digests of Sigrist's [digit 3](https://oeis.org/A328754/b328754.txt
 and [digit 2](https://oeis.org/A328753/b328753.txt) tables. It also tests the
 block construction and discrepancy estimate for 100,000 blocks per digit.
 
-Submitted via the sunidhiashtekar account. OpenAI Codex developed the proof,
+Sunidhi Ashtekar and Sarvesh Kapre jointly directed the research. Submitted via the sunidhiashtekar account. OpenAI Codex developed the proof,
 formalization and checks. Sigrist supplied the definitions, data and predicted
 fractions. No earlier proof was located in the searches of 28 December 2026.
 Independent review is pending.

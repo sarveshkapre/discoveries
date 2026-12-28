@@ -99,4 +99,4 @@ The Python check appends literal prefixes and exhausts both full starting interv
 
 [Source snapshot](https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A094/A094186.seq). [A267379](https://oeis.org/A267379) records the ones’ positions. Hiroaki Yamanouchi’s 2016 observation in [A267381](https://oeis.org/A267381) gives unbounded runs of zeros, which alone would allow a positive limiting density. Searches on 28 December 2026 for the identifiers, prefix construction, initial word, frequency and convergence question included GitHub, Left to Solve, OEIS, Crossref, DataCite and the web. No earlier resolution of this average was found. Historical priority and independent review remain open.
 
-Submitted via the sunidhiashtekar account. OpenAI Codex developed the proof, formalization and checks.
+Sunidhi Ashtekar and Sarvesh Kapre jointly directed the research. Submitted via the sunidhiashtekar account. OpenAI Codex developed the proof, formalization and checks.

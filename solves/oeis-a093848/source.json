@@ -4,7 +4,7 @@
   "records": [
     "oeis-a093848"
   ],
-  "category": "Proof submission",
+  "category": "Proof package",
   "source": "https://oeis.org/A093848",
   "references": [
     {
@@ -20,10 +20,10 @@
       "url": "https://oeis.org/A093848/b093848.txt"
     }
   ],
-  "proposed_by": "Sunidhi Ashtekar",
+  "proposed_by": "Sunidhi Ashtekar and Sarvesh Kapre",
   "revision": "37f04062a9a619c1b2a2194c2a97faa2e5f2e4a7",
   "submission": "https://github.com/sarveshkapre/discoveries/pull/214",
-  "review": "Under review",
+  "review": "Archived. Independent review pending.",
   "site_pending": true,
   "verification": "Lean kernel replay and axiom check. Independent review pending.",
   "lean": "leanprover/lean4:v4.33.1",
@@ -44,11 +44,16 @@
   "sha256": {
     "A093848.lean": "a57ed09167d1b686d33b215c428e5b85a3872c39b3d507f2563caa1df9c316ce",
     "Check.lean": "bf74e4b9e8afe167ccafa3bf2c98879122bce7840b86045d04bac1d961323594",
-    "README.md": "1d5002b3de9af506cc9ac2e6fb4b04d674a42e381c6f6dc98a7fff7fd2e5f2e9",
+    "README.md": "41d8463016e5f187258aa6e20d7307bf14c06091c013b95d607f2e91e393c9e9",
     "check_parity.py": "98b670fe242ad8e73e46b809469559d1d7908d632b42f072e0fc85aad89f80c5",
     "lake-manifest.json": "9eeb0b8a61c69e6c743a1bdeeca6fab29cff71b2813837436f1ec2fa244bd605",
     "lakefile.toml": "ea87d6949b98c8159d7939b57c03de538e333e97d467abcc7bddb9c27c779f6a",
     "lean-toolchain": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71",
     "reproduce.sh": "351209d4a1ef2c62e24f4ca86cda1c545980e7f6440efee000d45f6d9f8ed441"
-  }
+  },
+  "submitted_via": "sunidhiashtekar",
+  "research_direction": [
+    "Sunidhi Ashtekar",
+    "Sarvesh Kapre"
+  ]
 }

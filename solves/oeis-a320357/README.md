@@ -53,6 +53,6 @@ The independent divisor sieve matched all 9,001 terms in [Vaclav Kotesovec’s t
 
 Zizka gave the recurrence and the empirical rate. Kotesovec supplied the data and elementary ratio bounds. The sparsity argument is a standard idea from Turán’s proof of the Hardy–Ramanujan theorem. The application here controls the recurrence by charging one unit of exponent per short delay. Searches through December 28, 2026 by identifier, constants and recurrence in web results, GitHub and DOI metadata found no earlier proof of this growth result. Historical priority remains open to correction.
 
-Sarvesh Kapre directed the research. OpenAI Codex developed the recurrence argument, Lean formalization, checks and exposition. Independent mathematical review is pending.
+Sunidhi Ashtekar and Sarvesh Kapre jointly directed the research. OpenAI Codex developed the recurrence argument, Lean formalization, checks and exposition. Independent mathematical review is pending.
 
-The original [pull request #189](https://github.com/sarveshkapre/discoveries/pull/189) came from the GitHub account @sunidhiashtekar. Sarvesh Kapre confirmed that he directed the work. This corrects the attribution in the original submission.
+The original [pull request #189](https://github.com/sarveshkapre/discoveries/pull/189) came from the GitHub account @sunidhiashtekar. The joint credit supersedes the single-person attribution in the earlier records.

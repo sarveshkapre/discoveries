@@ -57,4 +57,4 @@ Lean 4.33.1 kernel replay passed with only the standard axioms. The independent 
 
 Pierre Audibert, *Mathematics for Informatics and Computer Science*, `36.5.1, Table 36.2, gives a search through $n=7$ for $P(2n,5)$. [Kholilurrohman and Minato](https://www-alg.ist.hokudai.ac.jp/~thomas/TCSTR/tcstr_14_77/tcstr_14_77.pdf) give an algorithm for Eulerian path enumeration. [Sequencelib](https://github.com/provables/sequencelib/blob/dfb06c18bba196b5aa5bcb3725fe9d201fb9a61a/Sequencelib/Synthetic/A252/A252863.lean) records a synthesized formula using the factor of four and the companion recurrence. We credit the formula and numerical data to prior work. The contribution here is the proof from the graph. Searches on December 28, 2026 by both sequence IDs, initial terms, graph name and authors found no previous derivation for this strip. Independent review pending.
 
-Submitted via the sunidhiashtekar account. OpenAI Codex developed the proof, formalization and checks.
+Sunidhi Ashtekar and Sarvesh Kapre jointly directed the research. Submitted via the sunidhiashtekar account. OpenAI Codex developed the proof, formalization and checks.

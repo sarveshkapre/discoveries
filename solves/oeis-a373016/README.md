@@ -51,7 +51,7 @@ The forward map increases the first coordinate at every step. It turns weak orde
 
 Robert Israel identified the lower hits in the December 2026 entry with the positive terms of [A122770](https://oeis.org/A122770), already known to be infinite. The upper indices are twice the familiar [A098301](https://oeis.org/A098301) numbers, as the first coordinates satisfy $n_{j+2}=14n_{j+1}-n_j+4$ starting from 0 and 2. These Pell sequences predate this submission. [Ivan Grigin’s formalization](https://github.com/IvanGrigin/oeis-lean-proofs/commit/2fae30056612efe988f96ccc120c0bdf10c0b22f) addresses the separate fixed-point question.
 
-The claim here concerns equality in the strict gap bound, including the upper endpoint and alternation. Searches on 28 December 2026 by identifiers, authors, the bound, Pell equations and the upper index sequence found no earlier proof of that sharpness classification. Independent review and historical priority remain open. Sunidhi Ashtekar directed the project. OpenAI Codex developed the proof, formalization and checks.
+The claim here concerns equality in the strict gap bound, including the upper endpoint and alternation. Searches on 28 December 2026 by identifiers, authors, the bound, Pell equations and the upper index sequence found no earlier proof of that sharpness classification. Independent review and historical priority remain open. Sunidhi Ashtekar and Sarvesh Kapre jointly directed the research. OpenAI Codex developed the proof, formalization and checks.
 
 ## Reproduction
 
@@ -66,3 +66,5 @@ python3 check_endpoints.py
 [Lean](A373016.lean) proves the least-positive definition (`NextSquare.least`), both inequalities (`bounds`), upper equality (`upper_iff`), the exact lists (`upper_indices` and `lower_indices`), strict alternation (`interlace`) and hits beyond any cutoff (`sharp`). The shell script reports the axioms and replays the full module with `leanchecker`.
 
 [The Python cross-check](check_endpoints.py) uses only integer square roots and scans every $n$ from 1 to one million. For the optional comparison, save [Israel’s table](https://oeis.org/A373016/b373016.txt) locally and run `python3 check_endpoints.py b373016.txt`. All 10,000 listed terms matched.
+
+Submitted via the sunidhiashtekar account in [PR #210](https://github.com/sarveshkapre/discoveries/pull/210).

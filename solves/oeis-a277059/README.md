@@ -108,10 +108,14 @@ comparison at the first possible difference. Finally `asc_read` and
 for [A277056](https://oeis.org/A277056) requires **all** digits, including
 zero, and concerns even bases greater than four. Its minimum differs
 even in base ten. The result here treats the nonzero-digit question in
-every base. The comparison found no earlier matching proof. Historical
+every base. A later comparison on December 28, 2026 supersedes the original search conclusion. Blake Stone’s archive already covers all three classes of bases for the least multiplier.
+
+[Stone’s earlier solution](https://github.com/blakestone-x/math/commit/4783d59212b69c9446c4926e1708620710116657)
+
+Historical
 priority and independent review remain open.
 
-Sarvesh Kapre directed the research. OpenAI
+Sunidhi Ashtekar and Sarvesh Kapre jointly directed the research. OpenAI
 Codex developed the argument, wrote the Lean proof, exposition and checks,
 and ran the verification. The formulas are due to the original proposers.
 
@@ -133,4 +137,4 @@ lengths for each base from 2 to 150, and tests every smaller positive
 multiplier at one length for bases through 12. Those finite tests do
 not establish eventual coverage or minimality. Lean proves both.
 
-The original [pull request #174](https://github.com/sarveshkapre/discoveries/pull/174) came from the GitHub account @sunidhiashtekar. Sarvesh Kapre confirmed that he directed the work. This corrects the attribution in the original submission.
+The original [pull request #174](https://github.com/sarveshkapre/discoveries/pull/174) came from the GitHub account @sunidhiashtekar. The joint credit supersedes the single-person attribution in the earlier records.

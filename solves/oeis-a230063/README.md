@@ -63,8 +63,12 @@ The three public targets are `DiagonalPairs.initial`, `DiagonalPairs.recurrence`
 
 ## Attribution and scope
 
-Hardin defined the sequence in 2013. The recurrence, table and Mathar’s formulas are prior observations in the [source](https://oeis.org/A230063). This submission supplies the proof for width three. A December 27, 2026 search for the sequence, the companion array and the recurrence found no prior proof. Independent priority and statement review are pending.
+Hardin defined the sequence in 2013. The recurrence, table and Mathar’s formulas are prior observations in the [source](https://oeis.org/A230063). This submission supplies the proof for width three. A later comparison on December 28, 2026 supersedes the original search conclusion. Quantavane had already verified the formulas using a transfer model checked separately in Python. Perez Fontelles also treated this array. The present Lean proof starts with the array count.
 
-Sarvesh Kapre directed the research. OpenAI Codex selected the problem, developed the proof, wrote the Lean and Python code and ran the checks. The package contains original code. The linked OEIS and Mathlib resources retain their upstream licenses.
+[Quantavane certificate](https://github.com/arhancanli/quantavane-oeis-lean/blob/5573cabb213be256f91bccd977ad554f3db77e60/entries/stage7/F2Nlf/QVOEIS/A230063.lean) · [Perez Fontelles on A230063](https://github.com/astrafala/Conjectures/blob/main/papers/12001-12500/12343-PROOF.pdf)
 
-The original [pull request #156](https://github.com/sarveshkapre/discoveries/pull/156) came from the GitHub account @sunidhiashtekar. Sarvesh Kapre confirmed that he directed the work. This corrects the attribution in the original submission.
+Independent priority and statement review are pending.
+
+Sunidhi Ashtekar and Sarvesh Kapre jointly directed the research. OpenAI Codex selected the problem, developed the proof, wrote the Lean and Python code and ran the checks. The package contains original code. The linked OEIS and Mathlib resources retain their upstream licenses.
+
+The original [pull request #156](https://github.com/sarveshkapre/discoveries/pull/156) came from the GitHub account @sunidhiashtekar. The joint credit supersedes the single-person attribution in the earlier records.

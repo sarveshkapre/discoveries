@@ -5,7 +5,7 @@ Mathematical proofs, counterexamples, exact bounds and cryptographic research by
 [Literature review](PRIORITY.md) · [Preprints on alphaXiv](ALPHAXIV.md) · [Research papers](https://sarveshkapre.com/papers/)
 
 <!-- literature-review -->
-Of 158 cases, 145 had no earlier match in the sources checked. We found 8 earlier solutions and 2 direct consequences of earlier work. Priority remains unclear in 3 cases. The 145 include 102 conjectures proved and 22 disproved across 121 problems, plus 24 other findings. A search cannot establish priority.
+Of 167 cases, 140 had no earlier match in the sources checked. We found 20 earlier solutions and 2 direct consequences of earlier work. Priority remains unclear in 5 cases. The 140 include 92 conjectures proved and 22 disproved across 111 problems, plus 29 other findings. A search cannot establish priority.
 <!-- /literature-review -->
 
 ## 1. Mathematical proofs and counterexamples
@@ -155,6 +155,18 @@ These submissions await independent review. Their Lean files cover the specific 
 [Model Atlas](catalog/engineering.md) covers language-model measurements, including the gap between ranking and free generation. [Lightfold](catalog/records/lightfold-phone-prefix.md) separates camera measurements from simulation. The [research report](https://sarveshkapre.com/research-report.html) lists the individual experiments alongside the mathematical records.
 
 ## Collaboration with Sunidhi Ashtekar
+
+### December 27–28 proof collection
+
+Sunidhi Ashtekar and Sarvesh Kapre jointly directed this work, submitted through [@sunidhiashtekar](https://github.com/sunidhiashtekar). This joint credit supersedes earlier entries that named one director. Each package describes OpenAI Codex’s role in the argument, formalization and checks.
+
+The archive contains 119 packages from this campaign. The [literature review](PRIORITY.md) found no earlier match for 100 proposed conjecture resolutions. Twelve packages overlap earlier results, two have unresolved priority and five address related questions. Independent review of the statements and historical priority is pending.
+
+- [Mallows’s doubling conjecture](solves/oeis-a075100/README.md) asks how cheaply one can build all binary words of a given length. At every even length, cutting the outputs into equal halves is optimal.
+- [Sigrist’s sequence](solves/oeis-a281579/README.md) contains arbitrarily long maximal blocks of twos arbitrarily far out.
+- [Two indefinite quadratic forms](solves/mo-519895/README.md) give a counterexample to the revised simultaneous congruence question.
+
+### Joint manuscripts and research notes
 
 **[Exact thresholds for common intersections in union-closed families](collaborations/panurge-union-thresholds/paper.pdf)** · Joint preprint, 20 December 2026. How many members of a union-closed family of sets must have size at least k before six share k points? The exact answer is (k² + 5k)/2 + 6. For k = 2, twelve sets can avoid six sharing a pair, but thirteen cannot. [Lean proof and citation](collaborations/panurge-union-thresholds/README.md)
 

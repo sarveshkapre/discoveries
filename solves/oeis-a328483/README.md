@@ -49,7 +49,7 @@ Searches on December 28, 2026 for A328483, A129912, greedy sums,
 products of distinct primorials and consecutive ratios covered OEIS,
 GitHub, the web, Crossref and DataCite. No previous proof of the maximum
 digit bound was located. Independent review and priority remain open.
-Sarvesh Kapre directed the research. OpenAI Codex developed the
+Sunidhi Ashtekar and Sarvesh Kapre jointly directed the research. OpenAI Codex developed the
 argument, formalized it and prepared the checks and exposition.
 
 ## Replay
@@ -73,4 +73,4 @@ one by one for every input through 30,030. Download [Karttunen’s table](https:
 and run `python3 check_greedy.py b328483.txt` to reproduce the comparison.
 All 30,031 entries agreed, including the zero convention.
 
-The original [pull request #196](https://github.com/sarveshkapre/discoveries/pull/196) came from the GitHub account @sunidhiashtekar. Sarvesh Kapre confirmed that he directed the work. This corrects the attribution in the original submission.
+The original [pull request #196](https://github.com/sarveshkapre/discoveries/pull/196) came from the GitHub account @sunidhiashtekar. The joint credit supersedes the single-person attribution in the earlier records.

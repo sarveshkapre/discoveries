@@ -106,5 +106,5 @@ identifier, author, permutation equation, multiplier 3 and witness size
 found no earlier counterexample or least-size proof. Independent review
 remains open.
 
-Submitted via the sunidhiashtekar account. OpenAI Codex developed the
+Sunidhi Ashtekar and Sarvesh Kapre jointly directed the research. Submitted via the sunidhiashtekar account. OpenAI Codex developed the
 example, certificate, formalization and checks.

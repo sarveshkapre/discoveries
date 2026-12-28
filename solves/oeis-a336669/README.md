@@ -83,6 +83,6 @@ Sigrist supplied the circular rule, observations, table and a
 [PARI program](https://oeis.org/A336669/a336669.gp.txt) exploring
 disjoint sets of forced positions. The argument above explains the
 length reduction and gives the converse. No earlier proof was located in
-searches on 28 December 2026. Submitted via the sunidhiashtekar account.
+searches on 28 December 2026. Sunidhi Ashtekar and Sarvesh Kapre jointly directed the research. Submitted via the sunidhiashtekar account.
 OpenAI Codex developed the proof, formalization and checks. Independent
 review pending.

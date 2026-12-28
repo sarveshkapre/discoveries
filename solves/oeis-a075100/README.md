@@ -147,5 +147,5 @@ verifies explicit programs through length 16 and independently checks
 the counting inequality over all potentially cheaper integer triples
 for $3\le n\le9$.
 
-Submitted via the sunidhiashtekar account. OpenAI Codex developed the
+Sunidhi Ashtekar and Sarvesh Kapre jointly directed the research. Submitted via the sunidhiashtekar account. OpenAI Codex developed the
 proof, formalization and checks. Independent review pending.

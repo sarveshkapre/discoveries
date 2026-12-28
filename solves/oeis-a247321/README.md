@@ -71,11 +71,14 @@ are written here. The Python check independently enumerates signed step
 strings through length 11 for all four starts.
 
 Kimberling supplied the sequences and empirical laws. The transfer method
-is standard. A search by identifier and step description on December 27,
-2026 found no earlier proof resolving this family. The scope is the joint
-recurrence and source reconciliation. Sarvesh Kapre directed the research.
+is standard. A later comparison on December 28, 2026 supersedes the original search conclusion. The Prizmic collection gives the two bounded-walk recurrences. The proof here also treats general endpoint predicates.
+
+[Earlier bounded-walk proof](https://github.com/markprizmic1-source/oeis-conjecture-proofs/commit/6e218429cb6df70dbd8c949a2c383fea6668846c)
+
+The scope is the joint
+recurrence and source reconciliation. Sunidhi Ashtekar and Sarvesh Kapre jointly directed the research.
 OpenAI Codex developed the proof, adapted the tuple splitting argument from
 [PR #156](https://github.com/sarveshkapre/discoveries/pull/156), wrote the
 code and exposition, and ran the checks. Independent review is pending.
 
-The original [pull request #162](https://github.com/sarveshkapre/discoveries/pull/162) came from the GitHub account @sunidhiashtekar. Sarvesh Kapre confirmed that he directed the work. This corrects the attribution in the original submission.
+The original [pull request #162](https://github.com/sarveshkapre/discoveries/pull/162) came from the GitHub account @sunidhiashtekar. The joint credit supersedes the single-person attribution in the earlier records.

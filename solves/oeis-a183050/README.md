@@ -50,6 +50,6 @@ The walk model, metric proof, series difference helper and search routine reuse 
 
 Kimberling defined the sequences and Barker recorded the empirical functions. Searches through December 28, 2026 by all three identifiers, author and diagonal sum across the web, GitHub, Crossref and a same-day DataCite index of OEIS titles found no earlier proof. The live DataCite query timed out. Historical priority remains open to correction.
 
-Sarvesh Kapre directed the research. OpenAI Codex developed and formalized the summation proof, ran the checks and wrote the exposition. Independent mathematical review is pending.
+Sunidhi Ashtekar and Sarvesh Kapre jointly directed the research. OpenAI Codex developed and formalized the summation proof, ran the checks and wrote the exposition. Independent mathematical review is pending.
 
-The original [pull request #186](https://github.com/sarveshkapre/discoveries/pull/186) came from the GitHub account @sunidhiashtekar. Sarvesh Kapre confirmed that he directed the work. This corrects the attribution in the original submission.
+The original [pull request #186](https://github.com/sarveshkapre/discoveries/pull/186) came from the GitHub account @sunidhiashtekar. The joint credit supersedes the single-person attribution in the earlier records.

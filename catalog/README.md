@@ -8,11 +8,11 @@
 
 | Contribution type | Records |
 | --- | ---: |
-| Proof submission | 99 |
+| Proof package | 119 |
 | Research result | 74 |
 | Partial result | 72 |
-| Proof package | 51 |
 | Formalization | 45 |
+| Proof submission | 31 |
 | Closed attempt | 26 |
 | Computational experiment | 17 |
 | Replication | 13 |

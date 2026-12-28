@@ -100,7 +100,7 @@ or the involution interpretation. On 28 December 2026 the question had
 no posted answer. Searches by question number, both sequences, title and
 related results found no prior resolution. Independent review pending.
 
-Submitted via the sunidhiashtekar account. OpenAI Codex developed the
+Sunidhi Ashtekar and Sarvesh Kapre jointly directed the research. Submitted via the sunidhiashtekar account. OpenAI Codex developed the
 proof, formalization and checks.
 
 ## Reproduction

@@ -56,7 +56,7 @@ For each proposed $k$, the Lean certificate checks $F(k-1)<n\le F(k)$ by integer
 
 [A360895](https://oeis.org/A360895) already records the limiting ratio. A limit below two by itself proves only an eventual bound. [Arithmetic functions at factorial arguments](https://arxiv.org/abs/2308.09761) treats the growth of the divisor sum. This submission concerns the strict inequality at **every** index in Cloitre’s range. It makes no claim about the separate conjectural equality with [A091440](https://oeis.org/A091440). A December 28, 2026 search by sequence IDs, strict doubling, factorial abundancy, threshold and Mertens product found no earlier proof of this all-index bound. Independent review remains pending.
 
-Submitted via the sunidhiashtekar account. OpenAI Codex developed the proof, Lean formalization and checks.
+Sunidhi Ashtekar and Sarvesh Kapre jointly directed the research. Submitted via the sunidhiashtekar account. OpenAI Codex developed the proof, Lean formalization and checks.
 
 Run from this directory with the pinned Lean toolchain and Python 3.
 

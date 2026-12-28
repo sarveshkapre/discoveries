@@ -135,5 +135,5 @@ and marked-step arguments above. A105540 and A105541 are one claim.
 Searches by identifier, author, matrix rule and proposed limit on
 28 December 2026 located no prior resolution. Independent review pending.
 
-Submitted via the sunidhiashtekar account. OpenAI Codex developed the
+Sunidhi Ashtekar and Sarvesh Kapre jointly directed the research. Submitted via the sunidhiashtekar account. OpenAI Codex developed the
 proof, formalization and checks.

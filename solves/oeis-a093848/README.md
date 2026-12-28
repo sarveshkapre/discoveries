@@ -60,4 +60,4 @@ python3 check_parity.py
 
 Cloitre posed the question in May 2004. R. J. Mathar corrected terms starting at 52 in 2010. In the [ordinary Golomb sequence](https://oeis.org/A001462), a run repeats a value instead of stepping through a parity class. Searches on 28 December 2026 by identifier, parity runs, endpoint prefixes and self-describing sequences found no earlier solution of this exponent question. Independent review and historical priority remain open.
 
-Submitted via the sunidhiashtekar account. OpenAI Codex developed the proof, formalization and checks. The endpoint-list implementation adapts the construction in [our spaced Golomb submission](https://github.com/sarveshkapre/discoveries/pull/213).
+Sunidhi Ashtekar and Sarvesh Kapre jointly directed the research. Submitted via the sunidhiashtekar account. OpenAI Codex developed the proof, formalization and checks. The endpoint-list implementation adapts the construction in [our spaced Golomb submission](https://github.com/sarveshkapre/discoveries/pull/213).

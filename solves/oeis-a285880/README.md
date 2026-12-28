@@ -36,14 +36,28 @@ Linearity propagates this equality to every later starting index. The first seve
 
 ## Generating function and minimality
 
-Multiplying the series by the recurrence denominator leaves just two terms.
+With the empty graph included, put $A(z)=\sum_{n\ge0}a_nz^n$ and
+
+$$D(z)=1-7z-3z^2-5z^3+z^4+3z^5+z^6+z^7.$$
+
+The recurrence cancels every coefficient of $D(z)A(z)$ from degree seven onward. Multiplication using $1,7,51,383,2865,21449,160579$ gives
+
+$$N(z)=D(z)A(z)=1-z^2-3z^4-z^6.$$
+
+Thus the series starting at the first positive index is
+
+$$A(z)-1=\frac{z(7+2z+5z^2-4z^3-3z^4-2z^5-z^6)}{D(z)},$$
+
+as in Andrew Howroyd’s entry. Over the field of five elements direct multiplication gives
 
 $$
-\sum_{n\ge0}a_nz^n=\frac{1-z^2}{D(z)},\qquad
-D(z)=1-7z-3z^2-5z^3+z^4+3z^5+z^6+z^7.
+\begin{aligned}
+(2-z+z^2+z^3-2z^4+2z^5)D(z)\\
++(-1+2z^2-2z^3-z^4+2z^6)N(z)&=1.
+\end{aligned}
 $$
 
-Subtracting 1 gives the generating function in the [entry](https://oeis.org/A285880). Since $D(1)=-8$ and $D(-1)=8$, the fraction is reduced. Every eventual recurrence of the stated kind multiplies the series by a polynomial to leave a polynomial. Its multiplier must therefore be divisible by $D$, proving minimality.
+Any common factor of positive degree over the rationals would have a monic integral representative because $D$ is monic. Such a factor retains its degree modulo five, contradicting the identity. An eventual constant-coefficient rational recurrence of order $r$ gives a nonzero polynomial $Q$ of degree at most $r$ for which $QA$ is a polynomial. Therefore $D$ divides $Q$, and $r\ge7$. The displayed recurrence attains the bound.
 
 ## Verification
 
@@ -61,8 +75,12 @@ The script compiles with Lean 4.33.1 and [pinned Mathlib](lakefile.toml), prints
 
 ## Prior work and credit
 
-Howroyd posted the sequence, recurrence and generating function in 2017. [Stephan Mertens’s 2024 paper](https://cs.uwaterloo.ca/journals/JIS/VOL27/Mertens2/mertens12.pdf) gives a general transfer method for cylinders and extends the tables for [A286514](https://oeis.org/A286514). The contribution here is the reduced triangular case, its explicit order-seven identity and the minimality argument. A December 27, 2026 search found no prior proof of this exact recurrence. Priority and statement comparison await independent review.
+Howroyd posted the sequence, recurrence and generating function in 2017. [Stephan Mertens’s 2024 paper](https://cs.uwaterloo.ca/journals/JIS/VOL27/Mertens2/mertens12.pdf) gives a general transfer method for cylinders and extends the tables for [A286514](https://oeis.org/A286514). The contribution here is the reduced triangular case, its explicit order-seven identity and the minimality argument. A later comparison on December 28, 2026 supersedes the original search conclusion. Saito’s result for paths of cliques already yields the generating function and minimal order. The written argument here corrects two terms omitted from the original numerator. The Lean recurrence is unchanged.
 
-Sarvesh Kapre directed the research. OpenAI Codex developed the argument, adapted the [earlier row-counting code](https://github.com/sarveshkapre/discoveries/pull/156), wrote the remaining code and ran the checks. This proof builds independently. OEIS, the cited paper and Mathlib retain their respective licenses.
+[Saito on paths of cliques](https://github.com/retortpasta/oeis-a285880/blob/e3a0a3258139f0ebdc92e677744ee29f28db9992/README.md) · [Numerator review](https://github.com/sarveshkapre/discoveries/pull/160#discussion_r5068667661)
 
-The original [pull request #160](https://github.com/sarveshkapre/discoveries/pull/160) came from the GitHub account @sunidhiashtekar. Sarvesh Kapre confirmed that he directed the work. This corrects the attribution in the original submission.
+Priority and statement comparison await independent review.
+
+Sunidhi Ashtekar and Sarvesh Kapre jointly directed the research. OpenAI Codex developed the argument, adapted the [earlier row-counting code](https://github.com/sarveshkapre/discoveries/pull/156), wrote the remaining code and ran the checks. This proof builds independently. OEIS, the cited paper and Mathlib retain their respective licenses.
+
+The original [pull request #160](https://github.com/sarveshkapre/discoveries/pull/160) came from the GitHub account @sunidhiashtekar. The joint credit supersedes the single-person attribution in the earlier records.

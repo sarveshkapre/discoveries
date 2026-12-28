@@ -118,5 +118,5 @@ The [SPL examples](https://github.com/rd--/spl/blob/308eb3dbf1e77002441fb4b31579
 illustrate the transform. No prior proof of the five links to A327616 was
 located on 28 December 2026.
 
-Submitted via the sunidhiashtekar account. OpenAI Codex developed the proof,
+Sunidhi Ashtekar and Sarvesh Kapre jointly directed the research. Submitted via the sunidhiashtekar account. OpenAI Codex developed the proof,
 formalization and checks. Independent review pending.

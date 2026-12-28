@@ -100,4 +100,4 @@ The upper bound is computer-assisted. The finite searches are separate from Lean
 
 Ripà posed the optimization and supplied the 30-visit construction. His [2025 exactly-once paper](https://optimization-online.org/wp-content/uploads/2025/09/Visiting-exactly-once-all-the-vertices.pdf) studies a different constraint. On 28 December 2026, checking the live question, comments and answers, the cited works, the 27-dot problem, searches for maximum visits and repeated nodes, GitHub, Left to Solve, Crossref and DataCite revealed no earlier proof of this upper bound. Independent review and historical priority remain open.
 
-Submitted via the sunidhiashtekar account. OpenAI Codex developed the upper bound, generated the displayed witness and wrote the Lean and exhaustive checks.
+Sunidhi Ashtekar and Sarvesh Kapre jointly directed the research. Submitted via the sunidhiashtekar account. OpenAI Codex developed the upper bound, generated the displayed witness and wrote the Lean and exhaustive checks.

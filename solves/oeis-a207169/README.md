@@ -98,6 +98,7 @@ column-pair transfer using the four literal forbidden strings at 360
 sizes. Pass a local copy of [Hardin’s table](https://oeis.org/A207169/b207169.txt)
 to check all 1,512 published terms as well.
 
+* [Adrian Perez Fontelles and Gaspard Moulinier](https://github.com/twentyseventhllc-lgtm/OEIS-Settled/blob/003d9c72abaf04c046fc7a4fb22c37a2aae22cb9/paper-sources/A207/A207169.tex) proved the formulas for widths 1 through 5 in September 2026. The recurrence here treats arbitrary positive heights.
 * [Blake Stone’s width-six proof](https://github.com/blakestone-x/math/blob/545acdfe17dffc76d685d710a7164acc29761efc/MonotoneGrids/README.md) includes A207167.
   The [width-seven transfer study](https://github.com/isitsolved/journal/blob/1afb51aa73977495b14c83436f3f46fd3a56c3e3/papers/iis-2611-00300-width-7-arrays-round-11-68-recurrences-2-closed-forms-and-21/README.md) covers A207168,
   also discussed in [Left to Solve #293570](https://github.com/lefttosolve2/open-math-agents/issues/293570).
@@ -110,5 +111,5 @@ to check all 1,512 published terms as well.
   records and recurrence found no earlier all-height proof of this row
   identity. Historical priority and independent review remain open.
 
-Submitted via the sunidhiashtekar account. OpenAI Codex developed the
+Sunidhi Ashtekar and Sarvesh Kapre jointly directed the research. Submitted via the sunidhiashtekar account. OpenAI Codex developed the
 proof, formalization and checks.

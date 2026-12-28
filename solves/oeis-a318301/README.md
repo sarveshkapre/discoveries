@@ -84,7 +84,7 @@ as the optional argument `python3 check_edge.py b005321.txt` it matched
 all 81 values from 0 to 80. The file's SHA-256 was
 `98acbd597fd786a9a2d25bfe992152138b64c5bdbe7fcf11901f6b5d10cef492`.
 
-Sarvesh Kapre directed the research. OpenAI Codex developed the proof,
+Sunidhi Ashtekar and Sarvesh Kapre jointly directed the research. OpenAI Codex developed the proof,
 formalized it, wrote the exposition and ran the checks.
 
-The original [pull request #168](https://github.com/sarveshkapre/discoveries/pull/168) came from the GitHub account @sunidhiashtekar. Sarvesh Kapre confirmed that he directed the work. This corrects the attribution in the original submission.
+The original [pull request #168](https://github.com/sarveshkapre/discoveries/pull/168) came from the GitHub account @sunidhiashtekar. The joint credit supersedes the single-person attribution in the earlier records.

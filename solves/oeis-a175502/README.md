@@ -81,7 +81,7 @@ records the colors of A175502. Searches on 28 December 2026 by identifiers,
 author and unordered divisor-pair rule found no earlier proof of this
 permutation claim. Independent review is pending.
 
-Sarvesh Kapre directed the research. OpenAI Codex developed the argument,
+Sunidhi Ashtekar and Sarvesh Kapre jointly directed the research. OpenAI Codex developed the argument,
 formalization, independent check and exposition.
 
-The original [pull request #205](https://github.com/sarveshkapre/discoveries/pull/205) came from the GitHub account @sunidhiashtekar. Sarvesh Kapre confirmed that he directed the work. This corrects the attribution in the original submission.
+The original [pull request #205](https://github.com/sarveshkapre/discoveries/pull/205) came from the GitHub account @sunidhiashtekar. The joint credit supersedes the single-person attribution in the earlier records.

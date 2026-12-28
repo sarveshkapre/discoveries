@@ -67,4 +67,4 @@ python3 check_chains.py
 
 [The original entry](https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A294/A294370.seq) credits Sigrist with the sequence, the coprime matching and the fixed-point observation. [A294371](https://oeis.org/A294371) is its inverse. We prove the fixed-point assertion and extend the comparison to every pair of bases. Searches by identifiers, functional equation and fixed points on 28 December 2026 found no prior resolution. Independent review pending.
 
-Submitted via the sunidhiashtekar account. OpenAI Codex developed the proof, formalization and checks.
+Sunidhi Ashtekar and Sarvesh Kapre jointly directed the research. Submitted via the sunidhiashtekar account. OpenAI Codex developed the proof, formalization and checks.

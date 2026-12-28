@@ -113,10 +113,13 @@ Hardin tabulated the family. The records [A246473](https://oeis.org/A246473)
 through [A246478](https://oeis.org/A246478) include empirical formulas
 for single columns, with generating functions contributed by Colin
 Barker for several. Israel proposed the two general coefficient vectors.
-Searches by identifier, pair rule and parity on December 27, 2026 found
-no earlier proof of these two uniform laws. Independent review is pending.
+A later comparison on December 28, 2026 supersedes the original search conclusion. Shah and Ren recorded proofs of the two general parity recurrences before this submission.
 
-Sarvesh Kapre directed the research. OpenAI Codex derived the transfer,
+[Shah on A246479](https://github.com/het4rk/OEIS-A246479-proof) · [Ren on A246479](https://github.com/Asakitan/oeis-a246479/blob/proof-v1.0.1/PROOF.md)
+
+Independent review is pending.
+
+Sunidhi Ashtekar and Sarvesh Kapre jointly directed the research. OpenAI Codex derived the transfer,
 formalized the argument, wrote the exposition and ran the checks.
 
-The original [pull request #170](https://github.com/sarveshkapre/discoveries/pull/170) came from the GitHub account @sunidhiashtekar. Sarvesh Kapre confirmed that he directed the work. This corrects the attribution in the original submission.
+The original [pull request #170](https://github.com/sarveshkapre/discoveries/pull/170) came from the GitHub account @sunidhiashtekar. The joint credit supersedes the single-person attribution in the earlier records.

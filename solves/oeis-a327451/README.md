@@ -37,7 +37,7 @@ The resulting state has the same description with $10B$ in place of $B$. The nex
 
 Éric Angelini proposed the sequence on SeqFans on September 13, 2019. N. J. A. Sloane entered it on September 22. Havermann gave the observed table that day. [Pinned OEIS entry](https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A327/A327451.seq) · [Lars Blomberg’s terms](https://oeis.org/A327451/b327451.txt).
 
-Public searches by identifier, rule and table values, including GitHub files, commits, research catalogs and DOI metadata, found no earlier proof of the full pattern. Historical priority is unconfirmed. Sarvesh Kapre directed the research. OpenAI Codex developed the argument, formalized it, checked the data and prepared this submission. Independent review is pending.
+Public searches by identifier, rule and table values, including GitHub files, commits, research catalogs and DOI metadata, found no earlier proof of the full pattern. Historical priority is unconfirmed. Sunidhi Ashtekar and Sarvesh Kapre jointly directed the research. OpenAI Codex developed the argument, formalized it, checked the data and prepared this submission. Independent review is pending.
 
 From this directory run
 
@@ -51,4 +51,4 @@ In namespace `DecimalRuns`, `follows` constructs an instance of the original rec
 
 The Python check uses ordinary decimal strings and a set of all previously seen terms. It compares a SHA-256 digest of the 10,000 indexed rows, formatted as `index value` followed by a newline, and checks every event from 108 through 999,999. It does not use the compressed transitions.
 
-The original [pull request #181](https://github.com/sarveshkapre/discoveries/pull/181) came from the GitHub account @sunidhiashtekar. Sarvesh Kapre confirmed that he directed the work. This corrects the attribution in the original submission.
+The original [pull request #181](https://github.com/sarveshkapre/discoveries/pull/181) came from the GitHub account @sunidhiashtekar. The joint credit supersedes the single-person attribution in the earlier records.

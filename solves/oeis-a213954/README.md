@@ -77,4 +77,4 @@ The written argument identifies paths with the local mask rules. Lean proves `Gr
 
 Gribble supplied the question, enumeration and numerical data. Searches on December 28, 2026 across both identifiers, related entries, author, path description, initial counts, GitHub, Left to Solve, publication indexes and web results found no previous proof of these endpoint laws. Results about maximum path length address a different statistic. Independent review pending.
 
-Submitted via the sunidhiashtekar account. OpenAI Codex developed the proof, formalization and checks.
+Sunidhi Ashtekar and Sarvesh Kapre jointly directed the research. Submitted via the sunidhiashtekar account. OpenAI Codex developed the proof, formalization and checks.

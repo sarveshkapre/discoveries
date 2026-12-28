@@ -45,6 +45,6 @@ python3 check_board.py
 
 Kimberling introduced the sequences in December 2010. Barker supplied the two empirical formulas. Searches through December 28, 2026 for both identifiers, initial values and equivalent distance sums in web results, GitHub and DOI metadata found prior work on individual distances but no earlier proof of these two equivalent series. Historical priority remains open to correction.
 
-Sarvesh Kapre directed the research. OpenAI Codex developed the summation argument, formalized the metric and generating functions, ran the checks and prepared the exposition. Independent mathematical review is pending.
+Sunidhi Ashtekar and Sarvesh Kapre jointly directed the research. OpenAI Codex developed the summation argument, formalized the metric and generating functions, ran the checks and prepared the exposition. Independent mathematical review is pending.
 
-The original [pull request #185](https://github.com/sarveshkapre/discoveries/pull/185) came from the GitHub account @sunidhiashtekar. Sarvesh Kapre confirmed that he directed the work. This corrects the attribution in the original submission.
+The original [pull request #185](https://github.com/sarveshkapre/discoveries/pull/185) came from the GitHub account @sunidhiashtekar. The joint credit supersedes the single-person attribution in the earlier records.

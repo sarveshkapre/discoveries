@@ -73,4 +73,4 @@ python3 check_hanoi.py
 
 The [source snapshot](https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A391/A391394.seq) gives the conjecture. Clark Kimberling supplied A184732. The peg interpretations and classical transfer are prior work. Searches by identifiers, rank formula and numerical witness on 28 December 2026 found no earlier resolution. Independent review pending.
 
-Submitted via the sunidhiashtekar account. OpenAI Codex developed the proof, formalization and checks.
+Sunidhi Ashtekar and Sarvesh Kapre jointly directed the research. Submitted via the sunidhiashtekar account. OpenAI Codex developed the proof, formalization and checks.

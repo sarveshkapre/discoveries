@@ -129,5 +129,5 @@ A 28 December 2026 search by identifier, initial terms, allowed steps,
 ratio and log-convexity found no previous proof of that claim.
 Historical priority and independent review remain open.
 
-Submitted via the sunidhiashtekar account. OpenAI Codex developed the
+Sunidhi Ashtekar and Sarvesh Kapre jointly directed the research. Submitted via the sunidhiashtekar account. OpenAI Codex developed the
 proof, formalization and checks.

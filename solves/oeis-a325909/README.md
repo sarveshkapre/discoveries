@@ -32,4 +32,4 @@ python3 check_greedy.py
 
 [Lean](A325909.lean) ignores index zero. In namespace `AlternatingGreedy`, `alternating_sum` computes the literal signed sum, `earliest` proves admissibility and minimality, `unique` proves agreement at all positive indices and `image` computes the exact range. Kernel replay reports only standard axioms. The separate Python check tries candidates from 1 up at each of 3000 steps and matches the digest of all 66 comma-joined source terms.
 
-Submitted via the sunidhiashtekar account. OpenAI Codex developed the proof, formalization and checks.
+Sunidhi Ashtekar and Sarvesh Kapre jointly directed the research. Submitted via the sunidhiashtekar account. OpenAI Codex developed the proof, formalization and checks.

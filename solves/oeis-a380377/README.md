@@ -96,7 +96,7 @@ Searches on December 27, 2026 for these identifiers, the estimated limit,
 balanced district sizes and the minimum-vote question located no earlier
 proof of the limit. Priority remains subject to independent review.
 
-Sarvesh Kapre directed the research. OpenAI Codex developed the argument,
+Sunidhi Ashtekar and Sarvesh Kapre jointly directed the research. OpenAI Codex developed the argument,
 formalized it, wrote the exposition and verification program, and ran the checks.
 
-The original [pull request #165](https://github.com/sarveshkapre/discoveries/pull/165) came from the GitHub account @sunidhiashtekar. Sarvesh Kapre confirmed that he directed the work. This corrects the attribution in the original submission.
+The original [pull request #165](https://github.com/sarveshkapre/discoveries/pull/165) came from the GitHub account @sunidhiashtekar. The joint credit supersedes the single-person attribution in the earlier records.

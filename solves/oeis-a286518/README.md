@@ -96,4 +96,4 @@ The script also regenerates all 10,000 values in [Jovovic’s table](https://oei
 
 Gus Wiseman introduced A286518 in 2017. Antti Karttunen and David A. Corneth introduced A318670 in 2018. Karttunen proposed the comparison on February 17, 2024. Jovovic recorded the component recurrence on November 15, 2026. See the [source snapshot](https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A286/A286518.seq), [starter sets](https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A318/A318670.seq) and [A069626](https://oeis.org/A069626) for the unrestricted count. Searches by these entries, contributors, connected divisor sets and the comparison on December 28, 2026 found no earlier proof of the conjecture or sharp constant. Independent review remains open.
 
-Submitted via the sunidhiashtekar account. OpenAI Codex developed the proof, formalization and computations.
+Sunidhi Ashtekar and Sarvesh Kapre jointly directed the research. Submitted via the sunidhiashtekar account. OpenAI Codex developed the proof, formalization and computations.

@@ -92,8 +92,11 @@ all 37 values in the snapshot. It does not use the factorial weights.
 
 Kildeager supplied the conjectures and terms. The fixed-size enumeration
 is classical and also appears in [A306438](https://oeis.org/A306438).
-The comparison found no earlier resolution of the two period questions.
-Historical priority and independent review remain open. Sarvesh Kapre directed the research. OpenAI Codex developed and checked the period
+A later comparison on December 28, 2026 supersedes the original search conclusion. The Prizmic collection established the two minimal periods using the Kreweras enumeration.
+
+[Earlier period proof](https://github.com/markprizmic1-source/oeis-conjecture-proofs/commit/63c4f4632be3ff3273ae143bce9baff20bb72628)
+
+Historical priority and independent review remain open. Sunidhi Ashtekar and Sarvesh Kapre jointly directed the research. OpenAI Codex developed and checked the period
 argument and wrote the formalization, exposition and enumeration.
 
-The original [pull request #176](https://github.com/sarveshkapre/discoveries/pull/176) came from the GitHub account @sunidhiashtekar. Sarvesh Kapre confirmed that he directed the work. This corrects the attribution in the original submission.
+The original [pull request #176](https://github.com/sarveshkapre/discoveries/pull/176) came from the GitHub account @sunidhiashtekar. The joint credit supersedes the single-person attribution in the earlier records.

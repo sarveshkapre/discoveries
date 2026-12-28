@@ -62,8 +62,12 @@ Lean 4.33.1 with [pinned Mathlib](lakefile.toml) checks `UnequalStrip.initial` a
 
 ## Credit and scope
 
-Hardin supplied the [question](https://oeis.org/A318062), table and empirical recurrence. This submission concerns width two. A search on December 27, 2026 for the sequence, companion array and initial terms found no earlier proof. Priority and statement alignment await independent review.
+Hardin supplied the [question](https://oeis.org/A318062), table and empirical recurrence. This submission concerns width two. A later comparison on December 28, 2026 supersedes the original search conclusion. Quantavane gave the recurrence with a separate transfer calculation. Perez Fontelles also treated this array. The present Lean proof works from the grid definition.
 
-Sarvesh Kapre directed the research. OpenAI Codex developed the arguments, wrote the Lean and Python files and ran the checks. The row-splitting argument adapts the one in [the earlier ternary submission](https://github.com/sarveshkapre/discoveries/pull/156). The proofs build independently. The package contains original code. OEIS and Mathlib retain their upstream licenses.
+[Quantavane certificate](https://github.com/arhancanli/quantavane-oeis-lean/blob/5573cabb213be256f91bccd977ad554f3db77e60/entries/stage7/F2/QVOEIS/A318062.lean) · [Perez Fontelles on A318062](https://github.com/astrafala/Conjectures/blob/main/papers/12001-12500/12218-PROOF.pdf)
 
-The original [pull request #158](https://github.com/sarveshkapre/discoveries/pull/158) came from the GitHub account @sunidhiashtekar. Sarvesh Kapre confirmed that he directed the work. This corrects the attribution in the original submission.
+Priority and statement alignment await independent review.
+
+Sunidhi Ashtekar and Sarvesh Kapre jointly directed the research. OpenAI Codex developed the arguments, wrote the Lean and Python files and ran the checks. The row-splitting argument adapts the one in [the earlier ternary submission](https://github.com/sarveshkapre/discoveries/pull/156). The proofs build independently. The package contains original code. OEIS and Mathlib retain their upstream licenses.
+
+The original [pull request #158](https://github.com/sarveshkapre/discoveries/pull/158) came from the GitHub account @sunidhiashtekar. The joint credit supersedes the single-person attribution in the earlier records.

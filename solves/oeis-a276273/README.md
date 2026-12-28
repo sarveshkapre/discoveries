@@ -77,7 +77,7 @@ also uses the formula. Searches for A276273, mixed pairs, the parity
 pattern and the double Gray permutation on 28 December 2026 found no
 earlier proof of the greedy equivalence. Independent review is pending.
 
-Sarvesh Kapre directed the research. OpenAI Codex developed the proof,
+Sunidhi Ashtekar and Sarvesh Kapre jointly directed the research. OpenAI Codex developed the proof,
 Lean formalization, test and exposition.
 
-The original [pull request #201](https://github.com/sarveshkapre/discoveries/pull/201) came from the GitHub account @sunidhiashtekar. Sarvesh Kapre confirmed that he directed the work. This corrects the attribution in the original submission.
+The original [pull request #201](https://github.com/sarveshkapre/discoveries/pull/201) came from the GitHub account @sunidhiashtekar. The joint credit supersedes the single-person attribution in the earlier records.

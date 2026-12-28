@@ -4,7 +4,7 @@
   "records": [
     "mo-348907"
   ],
-  "category": "Proof submission",
+  "category": "Proof package",
   "source": "https://mathoverflow.net/questions/348907",
   "references": [
     {
@@ -20,10 +20,10 @@
       "url": "https://arxiv.org/abs/math/9807068"
     }
   ],
-  "proposed_by": "Sunidhi Ashtekar",
+  "proposed_by": "Sunidhi Ashtekar and Sarvesh Kapre",
   "revision": "74c0164254ce30aa54c4576c812eebe4ed182374",
   "submission": "https://github.com/sarveshkapre/discoveries/pull/236",
-  "review": "Under review",
+  "review": "Archived. Independent review pending.",
   "site_pending": true,
   "verification": "Lean kernel replay and axiom check. Independent review pending.",
   "lean": "leanprover/lean4:v4.33.1",
@@ -42,11 +42,16 @@
   "sha256": {
     "Check.lean": "349e409f6c52dfa7e5da7ba38863f88758a87a61fb64205a4c680e21b86380c8",
     "MO348907.lean": "468dd5d981dae47d635b337ebf0a54e3b6cc291b2f8e57f9aa666f14dfb8efb4",
-    "README.md": "2cb2e8957666c4206ee5da74582e1d60103fda11541e8a26ecda8c7d0df0f191",
+    "README.md": "7ef0e0ce1f91f0d1e1f925e150ff33d28b11499c4c7a93d6aeb81746f88ceba6",
     "bijection.py": "25fc5ad570be9c149a99ec07ff906b909f548a1daeff24e81a7c896037d279bd",
     "lake-manifest.json": "85e823c0e2260df946afe3989b097ea400965b44854bb5480c080d6fd84c45e7",
     "lakefile.toml": "fe8fcc6404fdb7e5db595927e2a99c3c57da7457ee99fd7a56b1ed95ec26a648",
     "lean-toolchain": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71",
     "reproduce.sh": "5a9365ef30e2c75b9863fa16147683dbad8b1968efe8eb921986db6a294e8871"
-  }
+  },
+  "submitted_via": "sunidhiashtekar",
+  "research_direction": [
+    "Sunidhi Ashtekar",
+    "Sarvesh Kapre"
+  ]
 }

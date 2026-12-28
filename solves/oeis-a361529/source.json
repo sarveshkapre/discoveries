@@ -18,9 +18,13 @@
     {
       "label": "Kreweras 1972",
       "url": "https://doi.org/10.1016/0012-365X(72)90041-6"
+    },
+    {
+      "label": "Earlier period proof",
+      "url": "https://github.com/markprizmic1-source/oeis-conjecture-proofs/commit/63c4f4632be3ff3273ae143bce9baff20bb72628"
     }
   ],
-  "proposed_by": "Sarvesh Kapre",
+  "proposed_by": "Sunidhi Ashtekar and Sarvesh Kapre",
   "revision": "e09e8071096c873fecb0edea47796e55f52d5808",
   "submission": "https://github.com/sarveshkapre/discoveries/pull/176",
   "review": "Archived. Independent review pending.",
@@ -40,12 +44,16 @@
   "sha256": {
     "A361529.lean": "3faee8b0a9256b15eafacbb20e08a8b9638f1673a9dddb629b9e200aa9d10288",
     "Check.lean": "91ccafde6eee56704e041b7a9ba9f04440e196bb0894aa09356143e8b8b08c58",
-    "README.md": "2223884025b047ee833da4384ab67c4c17f1ce6137b0e7a81af7a3d4963ab97d",
+    "README.md": "b2cb137248b62b5e3c5786e6446404e8c51baac64735f04cbb3a0ef8c194d305",
     "check_intervals.py": "b5ad6c92d7f5cc5a2549b2a6a7fa42ae976134073682468f4b4dea72ae05faa9",
     "lake-manifest.json": "f64d35c0a3f0b8670e509e5d08c2da6a4aeb93779a2e21817aff5cef81dda043",
     "lakefile.toml": "f6a93c2c86f98336026576a45dc91068896da5c810e1b3726e5ebf1914c51516",
     "lean-toolchain": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71",
     "reproduce.sh": "149e12e7b909fb2fbd5600a23de2a7ffb0b1fa6c58a2f4003bdea4c6a6314549"
   },
-  "submitted_via": "sunidhiashtekar"
+  "submitted_via": "sunidhiashtekar",
+  "research_direction": [
+    "Sunidhi Ashtekar",
+    "Sarvesh Kapre"
+  ]
 }

@@ -67,4 +67,4 @@ python3 check_ranks.py
 
 The [pinned question](https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A329/A329101.seq) gives the conjecture. [A329180](https://oeis.org/A329180) is the inverse. Searches by identifiers, fixed-point description and witness on 28 December 2026 found no earlier disproof. Independent review pending.
 
-Submitted via the sunidhiashtekar account. OpenAI Codex developed the proof, formalization and checks.
+Sunidhi Ashtekar and Sarvesh Kapre jointly directed the research. Submitted via the sunidhiashtekar account. OpenAI Codex developed the proof, formalization and checks.

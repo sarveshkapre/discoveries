@@ -77,7 +77,7 @@ GitHub, the web, Crossref and DataCite on December 28, 2026 located no
 earlier determination of this slope for A080704. Independent review and
 historical priority remain open.
 
-Sarvesh Kapre directed the research. OpenAI Codex developed the
+Sunidhi Ashtekar and Sarvesh Kapre jointly directed the research. OpenAI Codex developed the
 argument, formalized the proof and prepared the checks and exposition.
 
 From this directory with elan and Python 3, run
@@ -101,4 +101,4 @@ All 10,000 published terms agreed. To repeat that comparison download
 [Eldar’s table](https://oeis.org/A080704/b080704.txt) and run
 `python3 check_slope.py b080704.txt`.
 
-The original [pull request #197](https://github.com/sarveshkapre/discoveries/pull/197) came from the GitHub account @sunidhiashtekar. Sarvesh Kapre confirmed that he directed the work. This corrects the attribution in the original submission.
+The original [pull request #197](https://github.com/sarveshkapre/discoveries/pull/197) came from the GitHub account @sunidhiashtekar. The joint credit supersedes the single-person attribution in the earlier records.

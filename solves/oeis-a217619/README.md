@@ -57,7 +57,7 @@ Here the shift and the required divisor are tied to the same $n$.
 The comparison found no earlier determination of this minimum.
 Historical priority and independent review remain open.
 
-Sarvesh Kapre directed the research. OpenAI Codex developed the
+Sunidhi Ashtekar and Sarvesh Kapre jointly directed the research. OpenAI Codex developed the
 argument, formalized it in Lean, prepared the exposition and ran the
 checks. The two normalizations express one result.
 
@@ -85,4 +85,4 @@ upwards for $1\le n\le10000$. It also accepts the downloaded
 matched all 1,000 and 87 available values respectively. These finite
 checks are independent of the proof.
 
-The original [pull request #178](https://github.com/sarveshkapre/discoveries/pull/178) came from the GitHub account @sunidhiashtekar. Sarvesh Kapre confirmed that he directed the work. This corrects the attribution in the original submission.
+The original [pull request #178](https://github.com/sarveshkapre/discoveries/pull/178) came from the GitHub account @sunidhiashtekar. The joint credit supersedes the single-person attribution in the earlier records.

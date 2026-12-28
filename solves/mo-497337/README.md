@@ -103,5 +103,5 @@ condition imposes no such representation. On 28 December 2026 the question
 had no answer. Searches by title, number, cube inequality, set systems and
 generators located no earlier resolution. Historical priority is unconfirmed.
 
-Submitted via the sunidhiashtekar account. OpenAI Codex developed the proof,
+Sunidhi Ashtekar and Sarvesh Kapre jointly directed the research. Submitted via the sunidhiashtekar account. OpenAI Codex developed the proof,
 formalization and checks. Independent review pending.

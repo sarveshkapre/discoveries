@@ -39,6 +39,6 @@ The replay prints the standard axiom dependencies and runs `leanchecker`. The in
 
 Wilson gave the original interval. Israel supplied the residue classes and code. Eric M. Schmidt’s [A033819 comment](https://oeis.org/A033819) (April 8, 2013) identifies the constituent sequences. The additional step here is the reflected-pair bound on short representatives. Searches through December 28, 2026 by both identifiers, names and the equivalent decimal count across the web, GitHub and DOI metadata located no earlier proof of the lower bound of ten. Historical priority remains open to correction.
 
-Sarvesh Kapre directed the research. OpenAI Codex developed the reflection proof, formalized the complete argument, ran the checks and wrote the exposition. Independent mathematical review is pending.
+Sunidhi Ashtekar and Sarvesh Kapre jointly directed the research. OpenAI Codex developed the reflection proof, formalized the complete argument, ran the checks and wrote the exposition. Independent mathematical review is pending.
 
-The original [pull request #184](https://github.com/sarveshkapre/discoveries/pull/184) came from the GitHub account @sunidhiashtekar. Sarvesh Kapre confirmed that he directed the work. This corrects the attribution in the original submission.
+The original [pull request #184](https://github.com/sarveshkapre/discoveries/pull/184) came from the GitHub account @sunidhiashtekar. The joint credit supersedes the single-person attribution in the earlier records.

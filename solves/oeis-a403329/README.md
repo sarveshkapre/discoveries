@@ -62,8 +62,12 @@ The recorded dependencies are `propext`, `Classical.choice` and `Quot.sound`. Th
 
 Stefano Spezia introduced the [minimum problem](https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A403/A403329.seq). Fatih Sik conjectured the recurrence on December 10, 2026. His [search notes](https://github.com/FatihSik/oeis/blob/44f33375de33f2bd1beb49803e713a3ee4617f4a/A403325-hessenberg-toeplitz/README.md) give the band convention, expansion, candidate and computations through order 16. The [related maximum problem](https://aixiv.online/problems/siks-conjecture-a403328-a403267) has a different objective.
 
-Sarvesh Kapre directed the research project. OpenAI Codex selected this question, developed the comparison argument, wrote the Lean and Python files and ran the checks. The contribution is the all-order minimum comparison and its formal consequence. Source and literature searches on December 27, 2026 found no earlier proof of this minimum recurrence. Independent priority and mathematical review remain open.
+Sunidhi Ashtekar and Sarvesh Kapre jointly directed the research. OpenAI Codex selected this question, developed the comparison argument, wrote the Lean and Python files and ran the checks. The contribution is the all-order minimum comparison and its formal consequence. A later comparison on December 28, 2026 supersedes the original search conclusion. Franco Celeste proved the minimum and recurrence before this submission. Shih also determined the equality cases.
+
+[Shih on equality](https://doi.org/10.5281/zenodo.25430374) · [Celeste on the minimum](https://github.com/FrancoCelesteAI/a403329/blob/7e0cb99728bbc74902749f178ed0dacb44a74cd7/written/proof.md)
+
+Independent priority and mathematical review remain open.
 
 The package uses original proof code. OEIS data, Sik’s program and Mathlib are linked or referenced dependencies, with their respective licenses retained upstream.
 
-The original [pull request #153](https://github.com/sarveshkapre/discoveries/pull/153) came from the GitHub account @sunidhiashtekar. Sarvesh Kapre confirmed that he directed the work. This corrects the attribution in the original submission.
+The original [pull request #153](https://github.com/sarveshkapre/discoveries/pull/153) came from the GitHub account @sunidhiashtekar. The joint credit supersedes the single-person attribution in the earlier records.

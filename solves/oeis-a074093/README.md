@@ -56,4 +56,6 @@ The tighter decimal bounds use the product formula, with every division rounded 
 
 [A060681](https://oeis.org/A060681) already describes the forward operation via the least prime factor. The OEIS record for A074093 includes Cloitre’s prediction, Jayanta Basu’s direct count and Karttunen’s table. Searches on 28 December 2026 by both identifiers, Cloitre’s name, largest-divisor and preimage terminology, and the decimal prefix of the constant found no earlier proof of this specific asymptotic. The periodic counting and residue tools are classical. Historical priority and independent review remain open.
 
-Sunidhi Ashtekar directed the research. OpenAI Codex developed this proof, Lean formalization and independent checks.
+Sunidhi Ashtekar and Sarvesh Kapre jointly directed the research. OpenAI Codex developed this proof, Lean formalization and independent checks.
+
+Submitted via the sunidhiashtekar account in [PR #209](https://github.com/sarveshkapre/discoveries/pull/209).

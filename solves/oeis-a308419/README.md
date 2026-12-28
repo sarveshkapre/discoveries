@@ -68,7 +68,7 @@ has a fixed start and allows repeats.
 On December 28, 2026, searches for A308419, A334219, A334148, Recamán
 stopping times, first repeats and triangular starts across OEIS, GitHub,
 the web, Crossref and DataCite located no earlier proof of these families.
-Historical priority and independent review remain open. Sarvesh Kapre directed the research. OpenAI Codex developed the proof, Lean formalization,
+Historical priority and independent review remain open. Sunidhi Ashtekar and Sarvesh Kapre jointly directed the research. OpenAI Codex developed the proof, Lean formalization,
 simulation and exposition.
 
 From this directory with elan and Python 3, run
@@ -86,4 +86,4 @@ The independent simulation checks the prefix and 3,979 instances through
 $m=1000$. To reproduce the shifted comparison, download the table above
 and run `python3 check_walk.py b334219.txt`. Both checks passed.
 
-The original [pull request #194](https://github.com/sarveshkapre/discoveries/pull/194) came from the GitHub account @sunidhiashtekar. Sarvesh Kapre confirmed that he directed the work. This corrects the attribution in the original submission.
+The original [pull request #194](https://github.com/sarveshkapre/discoveries/pull/194) came from the GitHub account @sunidhiashtekar. The joint credit supersedes the single-person attribution in the earlier records.

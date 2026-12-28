@@ -66,7 +66,7 @@ The increasing permutation witnesses $P(n,n+2)>0$. The last term has positive le
 
 Adrian Perez Fontelles used a fixed transfer matrix and finite checks for individual columns, including [A250134](https://raw.githubusercontent.com/astrafala/Conjectures/claude/code-setup-guidance-xit8fk/papers/09501-10000/09914-PROOF.pdf) and [A250139](https://raw.githubusercontent.com/astrafala/Conjectures/claude/code-setup-guidance-xit8fk/papers/06501-07000/06947-PROOF.pdf), both dated 8 September 2026. The latter uses 512 vertices for $k=7$. The individual cases belong to that prior work. This submission gives the factors symbolically for arbitrary $k$. Searches on 28 December 2026 for A250140, the adjacent columns, nondecreasing sliding medians and Hardin's order found no earlier general proof. Priority and independent review remain open.
 
-Submitted via the sunidhiashtekar account. OpenAI Codex developed the proof, formalization and checks.
+Sunidhi Ashtekar and Sarvesh Kapre jointly directed the research. Submitted via the sunidhiashtekar account. OpenAI Codex developed the proof, formalization and checks.
 
 ## Reproduction
 

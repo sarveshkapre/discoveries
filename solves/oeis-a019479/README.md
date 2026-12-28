@@ -64,7 +64,7 @@ terms on December 28, 2026 covered OEIS, GitHub, web results, Crossref
 and DataCite. No earlier exact proof was located. Historical priority and
 independent review remain open.
 
-Sarvesh Kapre directed the research. OpenAI Codex developed the certificate,
+Sunidhi Ashtekar and Sarvesh Kapre jointly directed the research. OpenAI Codex developed the certificate,
 formalized the proof and prepared the checks and exposition.
 
 ## Replay
@@ -84,4 +84,4 @@ test covers $n=0,\ldots,5000$. With [Barker’s table](https://oeis.org/A019479/
 downloaded, `python3 check_ratios.py b019479.txt` also compares all 1,001
 published terms. Both tests passed. The all-index guarantee comes from Lean.
 
-The original [pull request #193](https://github.com/sarveshkapre/discoveries/pull/193) came from the GitHub account @sunidhiashtekar. Sarvesh Kapre confirmed that he directed the work. This corrects the attribution in the original submission.
+The original [pull request #193](https://github.com/sarveshkapre/discoveries/pull/193) came from the GitHub account @sunidhiashtekar. The joint credit supersedes the single-person attribution in the earlier records.

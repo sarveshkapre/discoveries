@@ -95,5 +95,5 @@ It also checks the first 1,000 coefficients of the question's square example.
 The question, conjecture and square test are due to user231922. Pietro
 Majer's comment elicited the indexing clarification. Searches on
 28 December 2026 found no posted answer or earlier proof of the algorithmic
-identity. Submitted via the sunidhiashtekar account. OpenAI Codex developed
+identity. Sunidhi Ashtekar and Sarvesh Kapre jointly directed the research. Submitted via the sunidhiashtekar account. OpenAI Codex developed
 the proof, formalization and checks. Independent review pending.

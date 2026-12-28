@@ -2245,9 +2245,9 @@
         "oeis-a277059"
       ],
       "title": "Least multipliers for nonzero digits in long repunits (A277059)",
-      "category": "answer",
+      "category": "earlier",
       "claim": "All three minimum formulas of A277059 hold for every base n ≥ 2, with a common threshold for all nonzero digits in a fixed base.",
-      "comparison": "Zabolotskii and Alkan proposed the formulas on September 26, 2016. A277057 records the decimal pattern and A277058 lists finite minima. The November 2026 proof by xor2k for A277056 requires zero and covers even n > 4, with a different minimum. Searches for the identifiers and repunit condition located no matching proof for A277059. Independent review is pending.",
+      "comparison": "A later comparison on December 28, 2026 supersedes the original search conclusion. Blake Stone’s archive already covers all three classes of bases for the least multiplier. Independent review remains pending.",
       "work": "https://github.com/sarveshkapre/discoveries/pull/174",
       "links": [
         {
@@ -2261,6 +2261,10 @@
         {
           "label": "Related all-digit proof",
           "url": "https://github.com/lefttosolve2/open-math-agents/pull/53895"
+        },
+        {
+          "label": "Stone’s earlier solution",
+          "url": "https://github.com/blakestone-x/math/commit/4783d59212b69c9446c4926e1708620710116657"
         }
       ],
       "catalogDate": "2026-12-27",
@@ -2323,9 +2327,9 @@
         "oeis-a361529"
       ],
       "title": "Least periods for noncrossing partitions with distinct block sizes (A361529)",
-      "category": "answer",
+      "category": "earlier",
       "claim": "The noncrossing partition count with pairwise distinct block sizes has least periods 4 mod 2 and 18 mod 3 for all indices starting at zero.",
-      "comparison": "Kildeager proposed both congruences in A361529 in 2023 and corrected terms in January 2024. Kreweras (1972, Theorem 4) and A306438 count a given profile. Searches by identifier and distinct block sizes located no earlier resolution of these period claims. Independent review is pending.",
+      "comparison": "A later comparison on December 28, 2026 supersedes the original search conclusion. The Prizmic collection established the two minimal periods using the Kreweras enumeration. Independent review remains pending.",
       "work": "https://github.com/sarveshkapre/discoveries/pull/176",
       "links": [
         {
@@ -2339,6 +2343,10 @@
         {
           "label": "Fixed block sizes",
           "url": "https://oeis.org/A306438"
+        },
+        {
+          "label": "Earlier period proof",
+          "url": "https://github.com/markprizmic1-source/oeis-conjecture-proofs/commit/63c4f4632be3ff3273ae143bce9baff20bb72628"
         }
       ],
       "catalogDate": "2026-12-27",
@@ -2983,9 +2991,9 @@
         "oeis-a308419"
       ],
       "title": "Two limits for the Recamán stopping time (A308419)",
-      "category": "answer",
+      "category": "advance",
       "claim": "The stopping time divided by √(2n) does not converge, even with arbitrary values at nonterminating starts. The weaker order interpretation is left open.",
-      "comparison": "Gomez’s 2019 growth observation is interpreted as asymptotic equivalence. Shannon’s 2020 table reports related repeats and Zubia’s 2025 lower bound is compatible with both limiting values. Searches by A308419, A334219, Recamán stopping time and triangular starts on GitHub, the web and in publication metadata yielded no earlier proof of these formulas. Independent review is pending.",
+      "comparison": "The limits rule out asymptotic equivalence. The weaker interpretation of “grows like” remains open. Gomez’s 2019 growth observation is interpreted as asymptotic equivalence. Shannon’s 2020 table reports related repeats and Zubia’s 2025 lower bound is compatible with both limiting values. Searches by A308419, A334219, Recamán stopping time and triangular starts on GitHub, the web and in publication metadata yielded no earlier proof of these formulas. Independent review is pending.",
       "work": "https://github.com/sarveshkapre/discoveries/pull/194",
       "links": [
         {
@@ -3006,7 +3014,7 @@
         {
           "id": "oeis-a308419",
           "title": "First collision from triangular starts",
-          "type": "refutations",
+          "type": "extensions",
           "description": "The stopping time divided by √(2n) does not converge, even with arbitrary values at nonterminating starts. The weaker order interpretation is left open.",
           "source": "https://oeis.org/A308419"
         }
@@ -3581,9 +3589,9 @@
         "oeis-a249227"
       ],
       "title": "Two extensions for every valid ternary word (A249227)",
-      "category": "answer",
+      "category": "earlier",
       "claim": "There are 243 · 2ⁿ ternary words of length n+5 avoiding a pair with twice its sum equal to the sum of the other four entries of any six consecutive positions, for all n ≥ 1.",
-      "comparison": "Hardin’s two October 2014 entries give the same empirical law. Cassaigne, Currie, Schaeffer and Shallit (2011) treat three consecutive blocks of equal length and sum. The pair in Hardin’s problem may occupy arbitrary positions. The December 27 search by identifiers, the pair condition and window sums turned up no earlier proof for column 2. Independent review is pending.",
+      "comparison": "A later comparison on December 28, 2026 supersedes the original search conclusion. Quantavane had verified this formula with a separate Python transfer check. Perez Fontelles also treated this sequence. Independent review remains pending.",
       "work": "https://github.com/sarveshkapre/discoveries/pull/163",
       "links": [
         {
@@ -3597,6 +3605,14 @@
         {
           "label": "Cassaigne et al., adjacent blocks",
           "url": "https://arxiv.org/abs/1106.5204"
+        },
+        {
+          "label": "Quantavane certificate",
+          "url": "https://github.com/arhancanli/quantavane-oeis-lean/blob/5573cabb213be256f91bccd977ad554f3db77e60/entries/stage7/F9b/QVOEIS/A249227.lean"
+        },
+        {
+          "label": "Perez Fontelles on A249227",
+          "url": "https://github.com/astrafala/Conjectures/blob/main/papers/12501-13000/12738-PROOF.pdf"
         }
       ],
       "catalogDate": "2026-12-27",
@@ -3622,7 +3638,7 @@
       "title": "Clockwise rises on binary rectangles (A205193)",
       "category": "answer",
       "claim": "For fixed k, A205193 satisfies the conjectured recurrence for odd k at n ≥ max(3, 2k) and the even law at n ≥ 2k−1. The bound for k = 1 excludes an index outside the table.",
-      "comparison": "Hardin’s January 2012 entry already identifies the Fibonacci column. The November 28, 2026 proof by artnoage uses checkerboard diagonals on squares and proves Barker’s A205186 formulas. A signed boundary identity here gives a recurrence as the height varies independently of the width. Searches of the table, column and square identifiers and the clockwise edge condition turned up no earlier solution of the general case. Independent review is pending.",
+      "comparison": "Hardin’s January 2012 entry already identifies the Fibonacci column. The November 28, 2026 proof by artnoage uses checkerboard diagonals on squares and proves Barker’s A205186 formulas. A signed boundary identity here gives a recurrence as the height varies independently of the width. Searches of the table, column and square identifiers and the clockwise edge condition turned up no earlier solution of the general case. Independent review is pending. Adrian Perez Fontelles treated columns 3 through 6 in September 2026. The contribution here is the general law for arbitrary width.",
       "work": "https://github.com/sarveshkapre/discoveries/pull/164",
       "links": [
         {
@@ -3640,6 +3656,10 @@
         {
           "label": "Refactored square proof",
           "url": "https://github.com/lefttosolve2/open-math-agents/pull/162592"
+        },
+        {
+          "label": "Earlier columns 3–6",
+          "url": "https://github.com/astrafala/Conjectures/blob/main/papers/04501-05000/04780-PROOF.pdf"
         }
       ],
       "catalogDate": "2026-12-27",
@@ -3831,9 +3851,9 @@
         "oeis-a246479"
       ],
       "title": "Complementary pairs in four-letter windows (A246479)",
-      "category": "answer",
+      "category": "earlier",
       "claim": "Both uniform column recurrences proposed by Israel for A246479 hold in every dimension of the stated parity, along with the shorter recurrences for k = 1, 2, 3 and 4.",
-      "comparison": "Hardin’s 2014 table and A246473–A246478 record empirical fixed-column formulas. Barker supplied several generating functions in 2018. Israel proposed the uniform coefficients on November 10, 2024. Searches by identifiers, the local pair rule and parity found no earlier proof of the two general laws. Independent review is pending.",
+      "comparison": "A later comparison on December 28, 2026 supersedes the original search conclusion. Shah and Ren recorded proofs of the two general parity recurrences before this submission. Independent review remains pending.",
       "work": "https://github.com/sarveshkapre/discoveries/pull/170",
       "links": [
         {
@@ -3851,6 +3871,14 @@
         {
           "label": "Hardin’s table",
           "url": "https://oeis.org/A246479/b246479.txt"
+        },
+        {
+          "label": "Shah on A246479",
+          "url": "https://github.com/het4rk/OEIS-A246479-proof"
+        },
+        {
+          "label": "Ren on A246479",
+          "url": "https://github.com/Asakitan/oeis-a246479/blob/proof-v1.0.1/PROOF.md"
         }
       ],
       "catalogDate": "2026-12-27",
@@ -3874,9 +3902,9 @@
         "oeis-a248359"
       ],
       "title": "The four-or-five law for cosine cutoffs (A248359)",
-      "category": "answer",
+      "category": "earlier",
       "claim": "The successive differences of the least positive integer k with cos(π/k) + 1/(kn) > 1 are all four or five, starting at n = 1.",
-      "comparison": "Kimberling recorded the jump observation on October 7, 2014. Kotešovec recorded the asymptotic two days later. The mean slope does not determine the possible individual steps. Searches by identifier, trigonometric threshold and gap question found no prior proof of the uniform law. Independent review is pending.",
+      "comparison": "A later comparison on December 28, 2026 supersedes the original search conclusion. Sharma’s December 22 result already proves that every successive difference is four or five. Independent review remains pending.",
       "work": "https://github.com/sarveshkapre/discoveries/pull/171",
       "links": [
         {
@@ -3890,6 +3918,10 @@
         {
           "label": "Related cosine sequence",
           "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A248/A248360.seq"
+        },
+        {
+          "label": "Sharma’s earlier proof",
+          "url": "https://github.com/AAdityaisme/open-math-problem/blob/9800e76b1113de4d74e84b69130f48e880121273/conjectures/cos-least-k/RESULT.md"
         }
       ],
       "catalogDate": "2026-12-27",
@@ -3913,9 +3945,9 @@
         "oeis-a086918"
       ],
       "title": "Ranking decimal words with palindromic differences (A086918)",
-      "category": "answer",
+      "category": "advance",
       "claim": "A two-ended digit recurrence counts qualifying integers up to any bound, using a table of quadratic size in the decimal width.",
-      "comparison": "Murthy asked for an index formula in 2003. Dale’s 2019 correction and Irvine’s Java implementation test membership by filtering. A086919 minimizes for a prescribed palindrome. Searches by identifier, author, adjacent differences and index found no earlier general rank formula. Independent review pending.",
+      "comparison": "This answers a request for an index formula. Murthy asked for an index formula in 2003. Dale’s 2019 correction and Irvine’s Java implementation test membership by filtering. A086919 minimizes for a prescribed palindrome. Searches by identifier, author, adjacent differences and index found no earlier general rank formula. Independent review pending.",
       "work": "https://github.com/sarveshkapre/discoveries/pull/211",
       "links": [
         {
@@ -3940,7 +3972,7 @@
         {
           "id": "oeis-a086918",
           "title": "A direct rank formula for A086918",
-          "type": "proofs",
+          "type": "extensions",
           "description": "A two-ended digit recurrence counts qualifying integers up to any bound, using a table of quadratic size in the decimal width.",
           "source": "https://oeis.org/A086918"
         }
@@ -4406,9 +4438,9 @@
         "mo-508858"
       ],
       "title": "Thirty visits are optimal on the 27-dot grid (MO 508858)",
-      "category": "answer",
+      "category": "advance",
       "claim": "A covering polygonal chain of thirteen segments makes at most 30 visits to the 27 dots, and 30 is attainable.",
-      "comparison": "Ripà’s construction supplies 30 visits. His 2025 paper considers covering each point exactly once. His 7 March 2026 question asks for the maximum at least in dimension three. Searches for MO 508858, repeated visits, the 27-dot problem and polygonal grid covers found no prior matching upper bound. Independent review pending.",
+      "comparison": "The optimum is proved in dimension three only. Ripà’s construction supplies 30 visits. His 2025 paper considers covering each point exactly once. His 7 March 2026 question asks for the maximum at least in dimension three. Searches for MO 508858, repeated visits, the 27-dot problem and polygonal grid covers found no prior matching upper bound. Independent review pending.",
       "work": "https://github.com/sarveshkapre/discoveries/pull/219",
       "links": [
         {
@@ -4425,7 +4457,7 @@
         {
           "id": "mo-508858",
           "title": "Optimal visits in dimension three",
-          "type": "proofs",
+          "type": "extensions",
           "description": "A covering polygonal chain of thirteen segments makes at most 30 visits to the 27 dots, and 30 is attainable.",
           "source": "https://mathoverflow.net/questions/508858"
         }
@@ -5090,9 +5122,9 @@
         "mo-182948"
       ],
       "title": "Full windows in balanced random words",
-      "category": "answer",
+      "category": "advance",
       "claim": "Exact union probabilities for windows of length a and 2a in a uniform word with b copies per letter, for every positive a,b.",
-      "comparison": "Schaefer asked both questions in 2014. Alexandersson discussed the expectation that day. The 2026 Left to Solve target proves an adjacent change for Boolean sequences. Goldwurm et al. study general multivariate rational models. Searches for MO 182948, all symbols, balanced words, multiset permutations, contiguous subsequences and rainbow windows found no prior matching calculation. Independent review pending.",
+      "comparison": "This answers a request for two probabilities. Schaefer asked both questions in 2014. Alexandersson discussed the expectation that day. The 2026 Left to Solve target proves an adjacent change for Boolean sequences. Goldwurm et al. study general multivariate rational models. Searches for MO 182948, all symbols, balanced words, multiset permutations, contiguous subsequences and rainbow windows found no prior matching calculation. Independent review pending.",
       "work": "https://github.com/sarveshkapre/discoveries/pull/235",
       "links": [
         {
@@ -5113,7 +5145,7 @@
         {
           "id": "mo-182948",
           "title": "Full windows in a balanced shuffle",
-          "type": "proofs",
+          "type": "extensions",
           "description": "Exact union probabilities for windows of length a and 2a in a uniform word with b copies per letter, for every positive a,b.",
           "source": "https://mathoverflow.net/questions/182948"
         }
@@ -5129,9 +5161,9 @@
         "mo-348907"
       ],
       "title": "A bijection for Sulanke’s generalized Narayana recurrence",
-      "category": "answer",
+      "category": "advance",
       "claim": "Explicit finite construction of a bijection between the two decorated path families in Proposition 9, valid for every d,n≥2.",
-      "comparison": "Krattenthaler’s 1998 HC preprint provides the tableau algorithm. Sulanke proved the identity algebraically in 2004. Tri asked for a bijective proof in 2019. The Left to Solve target tests only numerical instances. Searches by MO 348907, Proposition 9, generalized Narayana, Sulanke, bijective proof, ascent and rectangular tableaux found no matching earlier construction. Independent review pending.",
+      "comparison": "Sulanke proved the identity. The contribution is a bijective argument. Krattenthaler’s 1998 HC preprint provides the tableau algorithm. Sulanke proved the identity algebraically in 2004. Tri asked for a bijective proof in 2019. The Left to Solve target tests only numerical instances. Searches by MO 348907, Proposition 9, generalized Narayana, Sulanke, bijective proof, ascent and rectangular tableaux found no matching earlier construction. Independent review pending.",
       "work": "https://github.com/sarveshkapre/discoveries/pull/236",
       "links": [
         {
@@ -5152,7 +5184,7 @@
         {
           "id": "mo-348907",
           "title": "A bijection for Sulanke’s recurrence",
-          "type": "proofs",
+          "type": "extensions",
           "description": "Explicit finite construction of a bijection between the two decorated path families in Proposition 9, valid for every d,n≥2.",
           "source": "https://mathoverflow.net/questions/348907"
         }
@@ -5303,7 +5335,7 @@
       "title": "A pair of word counts for Hardin’s A207169 rectangles",
       "category": "answer",
       "claim": "For every height h ≥ 1 and width k ≥ 12, A207169 satisfies the order-nine width recurrence. The two shorter row recurrences and all seven empirical column formulas also hold.",
-      "comparison": "Hardin proposed the recurrence in 2012. Stone treats A207167 at width six and iis 2611.00300 covers A207168 at width seven. Our A207453 argument shares the vertical rule only. Searches for A207169, the forbidden pairs and recurrence on 28 December 2026 found no all-height proof. Independent review pending.",
+      "comparison": "Hardin proposed the recurrence in 2012. Adrian Perez Fontelles and Gaspard Moulinier proved the formulas for widths 1 through 5 in September 2026. The result here is the recurrence in width for every positive height. Stone treats A207167 at width six and iis 2611.00300 covers A207168 at width seven. Our A207453 argument shares the vertical rule only. Searches for A207169, the forbidden pairs and recurrence on 28 December 2026 found no all-height proof. Independent review pending.",
       "work": "https://github.com/sarveshkapre/discoveries/pull/240",
       "links": [
         {
@@ -5325,6 +5357,10 @@
         {
           "label": "Earlier column encoding",
           "url": "https://github.com/sarveshkapre/discoveries/pull/207"
+        },
+        {
+          "label": "Perez Fontelles and Moulinier on widths 1–5",
+          "url": "https://github.com/twentyseventhllc-lgtm/OEIS-Settled/blob/003d9c72abaf04c046fc7a4fb22c37a2aae22cb9/paper-sources/A207/A207169.tex"
         }
       ],
       "catalogDate": "2026-12-28",
@@ -5677,9 +5713,9 @@
         "oeis-a217022"
       ],
       "title": "Pressure-two movements on a ladder",
-      "category": "answer",
+      "category": "unclear",
       "claim": "For every n ≥ 1 the number of A217022 movements is A052545(n) squared, with the stated sixth-order recurrence and Barker’s exact generating function.",
-      "comparison": "INRIA recorded the root sequence in 2000. Hardin gave the movement problem in 2012. Barker proposed the squares and series in 2018. Fischer’s program labels the series conjectural. On 28 December 2026 searches for A217022, A217028, the pressure-two movements, squares and the root sequence found no earlier proof of the connection. Independent review pending.",
+      "comparison": "A231997 identifies its third column with a shift of A217022. Adrian Perez Fontelles reported a recurrence for this column in September 2026. With the recorded identification and initial terms, the recurrence implies the square formula. The direct movement bijection is verified here. Priority of the formula remains uncertain. Independent review remains pending.",
       "work": "https://github.com/sarveshkapre/discoveries/pull/248",
       "links": [
         {
@@ -5709,6 +5745,14 @@
         {
           "label": "Coefficient extraction",
           "url": "https://github.com/sarveshkapre/discoveries/pull/193"
+        },
+        {
+          "label": "OEIS cross-reference in A231997",
+          "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A231/A231997.seq"
+        },
+        {
+          "label": "Perez Fontelles on column three, section 3",
+          "url": "https://github.com/astrafala/Conjectures/blob/claude/code-setup-guidance-xit8fk/papers/04501-05000/04802-PROOF.pdf"
         }
       ],
       "catalogDate": "2026-12-28",
@@ -6917,6 +6961,405 @@
       "search": {
         "crossref": "Hardin six-letter additive square free words abelian squares sum avoidance length six large alphabet enumeration A215193",
         "datacite": "\"A215193\" OR \"A215190\""
+      }
+    },
+    {
+      "problem": "oeis-a403329",
+      "ids": [
+        "oeis-a403329"
+      ],
+      "title": "The minimum permanent of a Hessenberg–Toeplitz matrix (A403329)",
+      "category": "earlier",
+      "claim": "The argument proves that the increasing assignment from subdiagonal to top-right corner attains the minimum for n ≥ 2. The values begin a(2) = 7 and a(3) = 24, then satisfy a(n) = 4a(n−1) − 2a(n−2) for every n ≥ 4.",
+      "comparison": "A later comparison on December 28, 2026 supersedes the original search conclusion. Franco Celeste proved the minimum and recurrence before this submission. Shih also determined the equality cases. Independent review remains pending.",
+      "work": "https://github.com/sarveshkapre/discoveries/pull/153",
+      "links": [
+        {
+          "label": "OEIS question",
+          "url": "https://oeis.org/A403329"
+        },
+        {
+          "label": "OEIS source snapshot",
+          "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A403/A403329.seq"
+        },
+        {
+          "label": "Sik’s search notes",
+          "url": "https://github.com/FatihSik/oeis/blob/44f33375de33f2bd1beb49803e713a3ee4617f4a/A403325-hessenberg-toeplitz/README.md"
+        },
+        {
+          "label": "Shih on equality",
+          "url": "https://doi.org/10.5281/zenodo.25430374"
+        },
+        {
+          "label": "Celeste on the minimum",
+          "url": "https://github.com/FrancoCelesteAI/a403329/blob/7e0cb99728bbc74902749f178ed0dacb44a74cd7/written/proof.md"
+        }
+      ],
+      "catalogDate": "2026-12-27",
+      "outcomes": [
+        {
+          "id": "oeis-a403329",
+          "title": "The minimum permanent of a Hessenberg–Toeplitz matrix (A403329)",
+          "type": "proofs",
+          "description": "The argument proves that the increasing assignment from subdiagonal to top-right corner attains the minimum for n ≥ 2. The values begin a(2) = 7 and a(3) = 24, then satisfy a(n) = 4a(n−1) − 2a(n−2) for every n ≥ 4.",
+          "source": "https://oeis.org/A403329"
+        }
+      ],
+      "search": {
+        "crossref": "A403329 Sik minimum permanent Hessenberg Toeplitz permutation recurrence",
+        "datacite": "\"A403329\" OR (\"minimum permanent\" AND \"Hessenberg\")"
+      }
+    },
+    {
+      "problem": "oeis-a062747",
+      "ids": [
+        "oeis-a062747"
+      ],
+      "title": "The unsigned ternary staircase recurrence (A062747)",
+      "category": "earlier",
+      "claim": "The argument proves n(2n+1)a(n) = (4n−3)(13n−4)a(n−1) + 6(3n−1)(3n−2)a(n−2) with a(0) = 1 and a(1) = 7.",
+      "comparison": "A later comparison on December 28, 2026 supersedes the original search conclusion. The Prizmic collection already proves Bala’s recurrence from the explicit finite sum. Independent review remains pending.",
+      "work": "https://github.com/sarveshkapre/discoveries/pull/154",
+      "links": [
+        {
+          "label": "OEIS question",
+          "url": "https://oeis.org/A062747"
+        },
+        {
+          "label": "OEIS source snapshot",
+          "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A062/A062747.seq"
+        },
+        {
+          "label": "Signed staircase definition",
+          "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A062/A062746.seq"
+        },
+        {
+          "label": "Earlier finite-sum proof",
+          "url": "https://github.com/markprizmic1-source/oeis-conjecture-proofs/commit/f94ee99a44561beacd762e6470401d49fc02e975"
+        }
+      ],
+      "catalogDate": "2026-12-27",
+      "outcomes": [
+        {
+          "id": "oeis-a062747",
+          "title": "The unsigned ternary staircase recurrence (A062747)",
+          "type": "proofs",
+          "description": "The argument proves n(2n+1)a(n) = (4n−3)(13n−4)a(n−1) + 6(3n−1)(3n−2)a(n−2) with a(0) = 1 and a(1) = 7.",
+          "source": "https://oeis.org/A062747"
+        }
+      ],
+      "search": {
+        "crossref": "A062747 Bala Lang staircase unsigned row sums recurrence A062746",
+        "datacite": "\"A062747\" OR \"A062746\""
+      }
+    },
+    {
+      "problem": "oeis-a184628",
+      "ids": [
+        "oeis-a184628"
+      ],
+      "title": "Fourth-root fractional parts and the cube law (A184628)",
+      "category": "earlier",
+      "claim": "The argument proves a(1) = 2, a(n) = n³ for n ≥ 2 and the full recurrence at n ≥ 6. It does not address the separate comparison with A066023.",
+      "comparison": "A later comparison on December 28, 2026 supersedes the original search conclusion. Aaditya Sharma’s collection gives the cubic law, the exceptional index and the recurrence. Independent review remains pending.",
+      "work": "https://github.com/sarveshkapre/discoveries/pull/155",
+      "links": [
+        {
+          "label": "OEIS question",
+          "url": "https://oeis.org/A184628"
+        },
+        {
+          "label": "OEIS source snapshot",
+          "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A184/A184628.seq"
+        },
+        {
+          "label": "Robert Israel’s related estimate",
+          "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A184/A184634.seq"
+        },
+        {
+          "label": "Earlier cubic law",
+          "url": "https://github.com/AAdityaisme/open-math-problem/blob/9800e76b1113de4d74e84b69130f48e880121273/conjectures/fracroot-floor/RESULT.md"
+        }
+      ],
+      "catalogDate": "2026-12-27",
+      "outcomes": [
+        {
+          "id": "oeis-a184628",
+          "title": "Fourth-root fractional parts and the cube law (A184628)",
+          "type": "proofs",
+          "description": "The argument proves a(1) = 2, a(n) = n³ for n ≥ 2 and the full recurrence at n ≥ 6. It does not address the separate comparison with A066023.",
+          "source": "https://oeis.org/A184628"
+        }
+      ],
+      "search": {
+        "crossref": "A184628 fractional parts reciprocal fourth root n^4+4 Israel A184634",
+        "datacite": "\"A184628\" OR \"A184634\""
+      }
+    },
+    {
+      "problem": "oeis-a230063",
+      "ids": [
+        "oeis-a230063"
+      ],
+      "title": "Complementary diagonal neighbours in ternary strips (A230063)",
+      "category": "earlier",
+      "claim": "The argument proves a(1) = 0, a(2) = 9, a(3) = 45 and a(n) = 7a(n−1) + 14a(n−2) − 8a(n−3) for n ≥ 4. Mathar’s A190981 identity follows for n ≥ 1.",
+      "comparison": "A later comparison on December 28, 2026 supersedes the original search conclusion. Quantavane had already verified the formulas using a transfer model checked separately in Python. Perez Fontelles also treated this array. The present Lean proof starts with the array count. Independent review remains pending.",
+      "work": "https://github.com/sarveshkapre/discoveries/pull/156",
+      "links": [
+        {
+          "label": "OEIS question",
+          "url": "https://oeis.org/A230063"
+        },
+        {
+          "label": "OEIS source snapshot",
+          "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A230/A230063.seq"
+        },
+        {
+          "label": "Orlovsky’s companion sequence",
+          "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A190/A190981.seq"
+        },
+        {
+          "label": "Quantavane certificate",
+          "url": "https://github.com/arhancanli/quantavane-oeis-lean/blob/5573cabb213be256f91bccd977ad554f3db77e60/entries/stage7/F2Nlf/QVOEIS/A230063.lean"
+        },
+        {
+          "label": "Perez Fontelles on A230063",
+          "url": "https://github.com/astrafala/Conjectures/blob/main/papers/12001-12500/12343-PROOF.pdf"
+        }
+      ],
+      "catalogDate": "2026-12-27",
+      "outcomes": [
+        {
+          "id": "oeis-a230063",
+          "title": "Complementary diagonal neighbours in ternary strips (A230063)",
+          "type": "proofs",
+          "description": "The argument proves a(1) = 0, a(2) = 9, a(3) = 45 and a(n) = 7a(n−1) + 14a(n−2) − 8a(n−3) for n ≥ 4. Mathar’s A190981 identity follows for n ≥ 1.",
+          "source": "https://oeis.org/A230063"
+        }
+      ],
+      "search": {
+        "crossref": "A230063 ternary arrays diagonal neighbours Hardin A190981",
+        "datacite": "\"A230063\" OR \"A190981\""
+      }
+    },
+    {
+      "problem": "oeis-a318062",
+      "ids": [
+        "oeis-a318062"
+      ],
+      "title": "Unequal neighbours on a binary strip (A318062)",
+      "category": "earlier",
+      "claim": "The argument proves the sequence starts 1, 5, 18, 67 and satisfies a(n) = 3a(n−1) + 3a(n−2) − a(n−3) − a(n−4) for every n ≥ 5.",
+      "comparison": "A later comparison on December 28, 2026 supersedes the original search conclusion. Quantavane gave the recurrence with a separate transfer calculation. Perez Fontelles also treated this array. The present Lean proof works from the grid definition. Independent review remains pending.",
+      "work": "https://github.com/sarveshkapre/discoveries/pull/158",
+      "links": [
+        {
+          "label": "OEIS question",
+          "url": "https://oeis.org/A318062"
+        },
+        {
+          "label": "OEIS source snapshot",
+          "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A318/A318062.seq"
+        },
+        {
+          "label": "Companion array",
+          "url": "https://oeis.org/A318068"
+        },
+        {
+          "label": "Quantavane certificate",
+          "url": "https://github.com/arhancanli/quantavane-oeis-lean/blob/5573cabb213be256f91bccd977ad554f3db77e60/entries/stage7/F2/QVOEIS/A318062.lean"
+        },
+        {
+          "label": "Perez Fontelles on A318062",
+          "url": "https://github.com/astrafala/Conjectures/blob/main/papers/12001-12500/12218-PROOF.pdf"
+        }
+      ],
+      "catalogDate": "2026-12-27",
+      "outcomes": [
+        {
+          "id": "oeis-a318062",
+          "title": "Unequal neighbours on a binary strip (A318062)",
+          "type": "proofs",
+          "description": "The argument proves the sequence starts 1, 5, 18, 67 and satisfies a(n) = 3a(n−1) + 3a(n−2) − a(n−3) − a(n−4) for every n ≥ 5.",
+          "source": "https://oeis.org/A318062"
+        }
+      ],
+      "search": {
+        "crossref": "A318062 binary arrays unequal antidiagonal neighbours n x 2 A318068",
+        "datacite": "\"A318062\" OR \"A318068\""
+      }
+    },
+    {
+      "problem": "oeis-a272728",
+      "ids": [
+        "oeis-a272728"
+      ],
+      "title": "First occurrences in Neretin’s reversal sequence (A272728)",
+      "category": "unclear",
+      "claim": "The argument proves that the first occurrence is at 2^k−k for every k ≥ 1. The next k−1 values decrease by one at every step to zero.",
+      "comparison": "A later comparison on December 28, 2026 supersedes the original search conclusion. The first-appearance assertion for the multiplicities in A272729, together with the unit steps and zero valleys in A272728, gives the same first-height law. The independent argument from prefix reversal remains useful. Historical priority of the index formula is uncertain. Independent review remains pending.",
+      "work": "https://github.com/sarveshkapre/discoveries/pull/159",
+      "links": [
+        {
+          "label": "OEIS question",
+          "url": "https://oeis.org/A272728"
+        },
+        {
+          "label": "OEIS source snapshot",
+          "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A272/A272728.seq"
+        },
+        {
+          "label": "Reversal sequence definition",
+          "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A272/A272727.seq"
+        },
+        {
+          "label": "Multiplicity entry",
+          "url": "https://oeis.org/A272729"
+        }
+      ],
+      "catalogDate": "2026-12-27",
+      "outcomes": [
+        {
+          "id": "oeis-a272728",
+          "title": "First occurrences in Neretin’s reversal sequence (A272728)",
+          "type": "proofs",
+          "description": "The argument proves that the first occurrence is at 2^k−k for every k ≥ 1. The next k−1 values decrease by one at every step to zero.",
+          "source": "https://oeis.org/A272728"
+        }
+      ],
+      "search": {
+        "crossref": "A272728 Reversal sequence odd indexed first occurrence A272727",
+        "datacite": "\"A272728\" OR \"A272727\""
+      }
+    },
+    {
+      "problem": "oeis-a285880",
+      "ids": [
+        "oeis-a285880"
+      ],
+      "title": "Dominating sets of triangular stacked prisms (A285880)",
+      "category": "earlier",
+      "claim": "The argument proves the recurrence, including the extra index n = 7 with a(0) = 1. The resulting generating function (1−z²−3z⁴−z⁶)/(1−7z−3z²−5z³+z⁴+3z⁵+z⁶+z⁷) has no cancellation, so the recurrence has minimal order.",
+      "comparison": "A later comparison on December 28, 2026 supersedes the original search conclusion. Saito’s result for paths of cliques already yields the generating function and minimal order. The written argument here corrects two terms omitted from the original numerator. The Lean recurrence is unchanged. Independent review remains pending.",
+      "work": "https://github.com/sarveshkapre/discoveries/pull/160",
+      "links": [
+        {
+          "label": "OEIS question",
+          "url": "https://oeis.org/A285880"
+        },
+        {
+          "label": "OEIS source snapshot",
+          "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A285/A285880.seq"
+        },
+        {
+          "label": "Mertens on domination polynomials",
+          "url": "https://cs.uwaterloo.ca/journals/JIS/VOL27/Mertens2/mertens12.pdf"
+        },
+        {
+          "label": "Saito on paths of cliques",
+          "url": "https://github.com/retortpasta/oeis-a285880/blob/e3a0a3258139f0ebdc92e677744ee29f28db9992/README.md"
+        },
+        {
+          "label": "Numerator review",
+          "url": "https://github.com/sarveshkapre/discoveries/pull/160#discussion_r5068667661"
+        }
+      ],
+      "catalogDate": "2026-12-27",
+      "outcomes": [
+        {
+          "id": "oeis-a285880",
+          "title": "Dominating sets of triangular stacked prisms (A285880)",
+          "type": "proofs",
+          "description": "The argument proves the recurrence, including the extra index n = 7 with a(0) = 1. The resulting generating function (1−z²−3z⁴−z⁶)/(1−7z−3z²−5z³+z⁴+3z⁵+z⁶+z⁷) has no cancellation, so the recurrence has minimal order.",
+          "source": "https://oeis.org/A285880"
+        }
+      ],
+      "search": {
+        "crossref": "A285880 Dominating sets triangular prism graph C3 path recurrence domination polynomial",
+        "datacite": "\"A285880\" OR (\"dominating sets\" AND \"triangular prism\")"
+      }
+    },
+    {
+      "problem": "oeis-a247321",
+      "ids": [
+        "oeis-a247321"
+      ],
+      "title": "Four-level walks and their endpoint generating functions (A247321, A247352)",
+      "category": "earlier",
+      "claim": "The argument proves the recurrence v(n+4) = 3v(n+2) + 2v(n+1) − v(n) for any start and endpoint set. The ten generating functions resolve conflicting terms in the related entries.",
+      "comparison": "A later comparison on December 28, 2026 supersedes the original search conclusion. The Prizmic collection gives the two bounded-walk recurrences. The proof here also treats general endpoint predicates. Independent review remains pending.",
+      "work": "https://github.com/sarveshkapre/discoveries/pull/162",
+      "links": [
+        {
+          "label": "OEIS question",
+          "url": "https://oeis.org/A247321"
+        },
+        {
+          "label": "OEIS source snapshot",
+          "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A247/A247321.seq"
+        },
+        {
+          "label": "Second starting height",
+          "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A247/A247352.seq"
+        },
+        {
+          "label": "Earlier bounded-walk proof",
+          "url": "https://github.com/markprizmic1-source/oeis-conjecture-proofs/commit/6e218429cb6df70dbd8c949a2c383fea6668846c"
+        }
+      ],
+      "catalogDate": "2026-12-27",
+      "outcomes": [
+        {
+          "id": "oeis-a247321",
+          "title": "Four-level walks and their endpoint generating functions (A247321, A247352)",
+          "type": "proofs",
+          "description": "The argument proves the recurrence v(n+4) = 3v(n+2) + 2v(n+1) − v(n) for any start and endpoint set. The ten generating functions resolve conflicting terms in the related entries.",
+          "source": "https://oeis.org/A247321"
+        }
+      ],
+      "search": {
+        "crossref": "A247321 Kimberling level restricted paths height recurrence A247352",
+        "datacite": "\"A247321\" OR \"A247352\""
+      }
+    },
+    {
+      "problem": "mo-519895",
+      "ids": [
+        "mo-519895"
+      ],
+      "title": "An isospectral obstruction to simultaneous congruence (MO 519895)",
+      "category": "answer",
+      "claim": "The argument gives two real symmetric 3 × 3 matrices with eigenvalues −6, 1, 3 for which no invertible congruence gives both a repeated nonzero eigenvalue.",
+      "comparison": "Leach added a sign condition to his original question in December 2026. Poloni answered the earlier version. The matrices here are indefinite and satisfy the added hypothesis. Searches of the discussion, literature and proof indexes on December 27 found no earlier answer to this revision. Independent review remains pending.",
+      "work": "https://github.com/sarveshkapre/discoveries/pull/157",
+      "links": [
+        {
+          "label": "Tim Leach’s revised question",
+          "url": "https://mathoverflow.net/questions/519895"
+        },
+        {
+          "label": "Three-dimensional indefinite case",
+          "url": "https://mathoverflow.net/questions/519895/#comment1357510_519895"
+        },
+        {
+          "label": "Poloni’s answer to the original version",
+          "url": "https://mathoverflow.net/a/519896"
+        }
+      ],
+      "catalogDate": "2026-12-27",
+      "outcomes": [
+        {
+          "id": "mo-519895",
+          "title": "No simultaneous congruence for two indefinite forms",
+          "type": "refutations",
+          "description": "The argument gives two real symmetric 3 × 3 matrices with eigenvalues −6, 1, 3 for which no invertible congruence gives both a repeated nonzero eigenvalue.",
+          "source": "https://mathoverflow.net/questions/519895"
+        }
+      ],
+      "search": {
+        "crossref": "MO519895 MathOverflow simultaneous congruence invertible symmetric matrices repeated eigenvalues",
+        "datacite": "\"519895\" AND \"congruence\" OR (\"symmetric matrices\" AND \"repeated eigenvalue\" AND \"congruence\")"
       }
     }
   ]

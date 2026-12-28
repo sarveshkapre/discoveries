@@ -20,7 +20,7 @@
       "url": "https://oeis.org/A207453/b207453.txt"
     }
   ],
-  "proposed_by": "Sarvesh Kapre",
+  "proposed_by": "Sunidhi Ashtekar and Sarvesh Kapre",
   "revision": "e9d4b982109e3b1c049cfab2fbcca59ead6ebd8a",
   "submission": "https://github.com/sarveshkapre/discoveries/pull/207",
   "review": "Archived. Independent review pending.",
@@ -43,12 +43,16 @@
   "sha256": {
     "A207453.lean": "802ae65e15da5b0f51b19ff92411f970bd8690a250fc911b350fcd40dcb2b104",
     "Check.lean": "cde22391aed461869a164cef2a6315cdbc48d0bb1095dd79efb055f8a705ba8d",
-    "README.md": "4f7fbe6aade3e6bfc4eb32b031efef1b27be46d577aacc9a5b07eb64a064e387",
+    "README.md": "b6689d89530e9723fdd7b79a961c6790b478efca71e769223a8db095a7b3ce5d",
     "check_grid.py": "575f60a2e666115a311df51b54548e8b9ddc194046b04f80c5cf7439eae56022",
     "lake-manifest.json": "dc06c50a2161d9a8dc30ee7592984464d829db13848141d52bc050ddb0fc7a9a",
     "lakefile.toml": "b449bc9df679cf7c9970c1496b2bc70bf76864889103beb190102760107cc921",
     "lean-toolchain": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71",
     "reproduce.sh": "952185a95e062a6c3dbb4157c0a47a37b36b9cccd102abe3dc2f93a95f3070c8"
   },
-  "submitted_via": "sunidhiashtekar"
+  "submitted_via": "sunidhiashtekar",
+  "research_direction": [
+    "Sunidhi Ashtekar",
+    "Sarvesh Kapre"
+  ]
 }

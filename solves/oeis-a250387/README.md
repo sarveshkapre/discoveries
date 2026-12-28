@@ -89,7 +89,7 @@ The increasing permutation contributes to $L(n,n+3)$. The leading coefficient is
 
 The formulas for individual alphabets were studied separately. Colin Barker recorded the recurrence and generating function in [A250381](https://oeis.org/A250381) in 2017. Adrian Perez Fontelles proved fixed instances by transfer matrices, including [A250381](https://raw.githubusercontent.com/astrafala/Conjectures/claude/code-setup-guidance-xit8fk/papers/10001-10500/10463-PROOF.pdf) and [A250386](https://raw.githubusercontent.com/astrafala/Conjectures/claude/code-setup-guidance-xit8fk/papers/07001-07500/07083-PROOF.pdf) dated 8 September 2026. [Quantavane's results](https://github.com/arhancanli/quantavane-oeis-lean/blob/HEAD/RESULTS.tsv) include Lean entries for A250382 through A250386. The claim here concerns a single construction for unbounded $k$. Searches on 28 December 2026 for A250387, the adjacent columns, Hardin's pair condition and the recurrence order found no prior general proof. Independent review is pending.
 
-The support-count argument adapts [the A250140 submission](https://github.com/sarveshkapre/discoveries/pull/242). The four-letter predicate and the transition above are specific to A250387. Submitted via the sunidhiashtekar account. OpenAI Codex developed the proof, formalization and checks.
+The support-count argument adapts [the A250140 submission](https://github.com/sarveshkapre/discoveries/pull/242). The four-letter predicate and the transition above are specific to A250387. Sunidhi Ashtekar and Sarvesh Kapre jointly directed the research. Submitted via the sunidhiashtekar account. OpenAI Codex developed the proof, formalization and checks.
 
 ## Reproduction
 

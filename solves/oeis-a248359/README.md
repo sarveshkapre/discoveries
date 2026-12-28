@@ -77,11 +77,13 @@ and found 651 fours and 9348 fives. The table's SHA-256 was
 `6fe39ac0e3267b829dc9b2dd2591d78fae395ad39ef336b6112102b10cef492`.
 
 The recorded asymptotic alone imposes no uniform bound on individual
-increments. Searches for the identifier, cutoff and gap question on
-December 27, 2026 found no earlier proof of the jump assertion.
+increments. A later comparison on December 28, 2026 supersedes the original search conclusion. Sharma’s December 22 result already proves that every successive difference is four or five.
+
+[Sharma’s earlier proof](https://github.com/AAdityaisme/open-math-problem/blob/9800e76b1113de4d74e84b69130f48e880121273/conjectures/cos-least-k/RESULT.md)
+
 Independent priority and statement review is pending.
 
-Sarvesh Kapre directed the research. OpenAI Codex developed the
+Sunidhi Ashtekar and Sarvesh Kapre jointly directed the research. OpenAI Codex developed the
 argument, formalized the result, wrote the exposition and ran the checks.
 
-The original [pull request #171](https://github.com/sarveshkapre/discoveries/pull/171) came from the GitHub account @sunidhiashtekar. Sarvesh Kapre confirmed that he directed the work. This corrects the attribution in the original submission.
+The original [pull request #171](https://github.com/sarveshkapre/discoveries/pull/171) came from the GitHub account @sunidhiashtekar. The joint credit supersedes the single-person attribution in the earlier records.

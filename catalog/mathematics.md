@@ -626,34 +626,102 @@
 
 ## Proof package
 
+- [The frequency of 1 in Untch’s isolation sequence oscillates](<records/oeis-a399927.md>) · Lean-checked targets. Independent review pending · 2026-12-28
+- [A corrected rank formula for the infinite Tower of Hanoi](<records/oeis-a391394.md>) · Lean-checked targets. Independent review pending · 2026-12-28
+- [The least universal multiplier for decimal halving is 68 (A389141)](<records/oeis-a389141.md>) · Lean-checked targets. Independent review pending · 2026-12-28
+- [A counterexample to the primorial digit sum inequality](<records/oeis-a374034.md>) · Lean-checked targets. Independent review pending · 2026-12-28
 - [Ternary fixed points and balanced width (A373712)](<records/oeis-a373712.md>) · Lean-checked targets. Independent review pending · 2026-12-28
+- [The equality indices for Greathouse’s next-square bounds (A373016)](<records/oeis-a373016.md>) · Lean-checked targets. Independent review pending · 2026-12-28
+- [Periods of the first symmetrized strip matching (A368124)](<records/oeis-a368124.md>) · Lean-checked targets. Independent review pending · 2026-12-28
+- [The exponent of Martins’s additive blocks](<records/oeis-a364090.md>) · Lean-checked targets. Independent review pending · 2026-12-28
+- [The three extra intersections in a row of rectangles (A347750)](<records/oeis-a347750.md>) · Lean-checked targets. Independent review pending · 2026-12-28
+- [The missing powers of two in Goldberg coordination layers (A342285)](<records/oeis-a342285.md>) · Lean-checked targets. Independent review pending · 2026-12-28
+- [Fixed words of the run-end permutation](<records/oeis-a341943.md>) · Lean-checked targets. Independent review pending · 2026-12-28
+- [The fixed points of Sigrist’s binary run permutation](<records/oeis-a341910.md>) · Lean-checked targets. Independent review pending · 2026-12-28
+- [Strictly increasing ratios for the five-step diagonal walk](<records/oeis-a339390.md>) · Lean-checked targets. Independent review pending · 2026-12-28
+- [A sharp doubling law for blank runs in the even Conant lattice (A337621)](<records/oeis-a337621.md>) · Lean-checked targets. Independent review pending · 2026-12-28
+- [The least period of circular digit counts](<records/oeis-a336669.md>) · Lean-checked targets. Independent review pending · 2026-12-28
 - [The exact six-cycle of sorted doubling (A333302)](<records/oeis-a333302.md>) · Lean-checked targets. Independent review pending · 2026-12-28
+- [Exceptional fixed points of Sigrist’s base-four permutation](<records/oeis-a329101.md>) · Lean-checked targets. Independent review pending · 2026-12-28
+- [Exact subsequential limits in two greedy decimal walks](<records/oeis-a328754.md>) · Lean-checked targets. Independent review pending · 2026-12-28
 - [Consecutive gaps for nonadjacent nonzero digits (A328727)](<records/oeis-a328727.md>) · Lean-checked targets. Independent review pending · 2026-12-28
 - [Greedy multiplicities of primorial products (A328483)](<records/oeis-a328483.md>) · Lean-checked targets. Independent review pending · 2026-12-28
+- [Fibonacci records in the iterated ordinal transform](<records/oeis-a327616.md>) · Lean-checked targets. Independent review pending · 2026-12-28
 - [The sixteen additions in each decimal decade (A327451)](<records/oeis-a327451.md>) · Lean-checked targets. Independent review pending · 2026-12-28
+- [The least sequence with divisible alternating sums](<records/oeis-a325909.md>) · Lean-checked targets. Independent review pending · 2026-12-28
 - [Subexponential growth of a divisor-delay sequence (A320357)](<records/oeis-a320357.md>) · Lean-checked targets. Independent review pending · 2026-12-28
+- [The final descent of the English E-position sequence](<records/oeis-a319537.md>) · Lean-checked targets. Independent review pending · 2026-12-28
 - [Two limits for the Recamán stopping time (A308419)](<records/oeis-a308419.md>) · Lean-checked targets. Independent review pending · 2026-12-28
+- [Prime and even masks give the same sequence](<records/oeis-a303849.md>) · Lean-checked targets. Independent review pending · 2026-12-28
 - [Odd multipliers preserving binary weight (A295827)](<records/oeis-a295827.md>) · Lean-checked targets. Independent review pending · 2026-12-28
+- [Three basins for the earliest parity walk](<records/oeis-a294523.md>) · Lean-checked targets. Independent review pending · 2026-12-28
+- [Fixed points of the least multiplicative matching](<records/oeis-a294370.md>) · Lean-checked targets. Independent review pending · 2026-12-28
+- [Nonnegative sums for the greedy integer mean](<records/oeis-a293836.md>) · Lean-checked targets. Independent review pending · 2026-12-28
+- [Missing primes in the Cauchy polynomial denominator comparison](<records/oeis-a290318.md>) · Lean-checked targets. Independent review pending · 2026-12-28
+- [Connected divisor sets dominate starter sets](<records/oeis-a286518.md>) · Lean-checked targets. Independent review pending · 2026-12-28
 - [Least maximum seed and Fibonacci regression (A286326)](<records/oeis-a286326.md>) · Lean-checked targets. Independent review pending · 2026-12-28
+- [Every feasible shift and weight for A283797](<records/oeis-a283797.md>) · Lean-checked targets. Independent review pending · 2026-12-28
+- [Arbitrarily long runs of twos in Sigrist’s sequence (A281579)](<records/oeis-a281579.md>) · Lean-checked targets. Independent review pending · 2026-12-28
 - [Munn’s double Gray formula for mixed pairs (A276273)](<records/oeis-a276273.md>) · Lean-checked targets. Independent review pending · 2026-12-28
 - [When the last digits of products of nines stabilize (A275106 and A275107)](<records/oeis-a275106.md>) · Lean-checked targets. Independent review pending · 2026-12-28
+- [A minimal cubic for Hardin’s repeated-letter words](<records/oeis-a269776.md>) · Lean-checked targets. Independent review pending · 2026-12-28
+- [The two-column displacement recurrence has minimal order 13](<records/oeis-a263385.md>) · Lean-checked targets. Independent review pending · 2026-12-28
 - [The first decimal prefix missed by triangular numbers (A254313)](<records/oeis-a254313.md>) · Lean-checked targets. Independent review pending · 2026-12-28
+- [Eulerian paths through a width-five strip (A252863)](<records/oeis-a252863.md>) · Lean-checked targets. Independent review pending · 2026-12-28
+- [Minimal recurrence for arrays with nondecreasing adjacent sums](<records/oeis-a250443.md>) · Lean-checked targets. Independent review pending · 2026-12-28
+- [Four-letter windows with a strict middle gap](<records/oeis-a250387.md>) · Lean-checked targets. Independent review pending · 2026-12-28
 - [Four-letter words with signed cubic steps (A250230)](<records/oeis-a250230.md>) · Lean-checked targets. Independent review pending · 2026-12-28
+- [Words with nondecreasing sliding medians](<records/oeis-a250140.md>) · Lean-checked targets. Independent review pending · 2026-12-28
 - [A linear bound for Orr’s Fibonacci squares (A248033)](<records/oeis-a248033.md>) · Lean-checked targets. Independent review pending · 2026-12-28
 - [The first multiple with equal totients six steps apart (A217619)](<records/oeis-a217619.md>) · Lean-checked targets. Independent review pending · 2026-12-28
+- [Pressure-two movements on a ladder](<records/oeis-a217022.md>) · Lean-checked targets. Independent review pending · 2026-12-28
+- [Hardin’s recurrence for six-letter words avoiding additive squares](<records/oeis-a215193.md>) · Lean-checked targets. Independent review pending · 2026-12-28
+- [Complete induced paths by endpoint on a three-wide strip](<records/oeis-a213954.md>) · Lean-checked targets. Independent review pending · 2026-12-28
+- [The Fibonacci endpoint distribution of complete ladder paths](<records/oeis-a213478.md>) · Lean-checked targets. Independent review pending · 2026-12-28
 - [A product formula and a sign correction for Hardin’s grids (A207453)](<records/oeis-a207453.md>) · Lean-checked targets. Independent review pending · 2026-12-28
+- [A pair of word counts for Hardin’s A207169 rectangles](<records/oeis-a207169.md>) · Lean-checked targets. Independent review pending · 2026-12-28
+- [All 37 trailing-zero families in A185867](<records/oeis-a185867.md>) · Lean-checked targets. Independent review pending · 2026-12-28
+- [Uniform growth of Tek’s greedy additive triangle](<records/oeis-a185290.md>) · Lean-checked targets. Independent review pending · 2026-12-28
 - [Diagonal knight-distance sums and their diamond forms (A183050)](<records/oeis-a183050.md>) · Lean-checked targets. Independent review pending · 2026-12-28
 - [Knight distances on concentric squares (A183047 and A183048)](<records/oeis-a183047.md>) · Lean-checked targets. Independent review pending · 2026-12-28
+- [Minimal recurrences for two Eulerian row sums](<records/oeis-a176488.md>) · Lean-checked targets. Independent review pending · 2026-12-28
 - [Quet’s greedy divisor pairs form a permutation (A175502)](<records/oeis-a175502.md>) · Lean-checked targets. Independent review pending · 2026-12-28
 - [Angelini’s digit recurrence always settles (A171943)](<records/oeis-a171943.md>) · Lean-checked targets. Independent review pending · 2026-12-28
 - [Three fractional-part sums for a quadratic irrational (A152422)](<records/oeis-a152422.md>) · Lean-checked targets. Independent review pending · 2026-12-28
+- [Which entries of Barry’s Hankel triangle are odd?](<records/oeis-a144092.md>) · Lean-checked targets. Independent review pending · 2026-12-28
+- [Cubic slopes for two coupled complementary pairs (A141204–A141207)](<records/oeis-a141204.md>) · Lean-checked targets. Independent review pending · 2026-12-28
 - [Barry’s count for words increasing at distances two and three (A141043)](<records/oeis-a141043.md>) · Lean-checked targets. Independent review pending · 2026-12-28
+- [Equal numbers of distinct digits and divisors (A132077)](<records/oeis-a132077.md>) · Lean-checked targets. Independent review pending · 2026-12-28
 - [A shift between continued-fraction maxima (A110497)](<records/oeis-a110497.md>) · Lean-checked targets. Independent review pending · 2026-12-28
+- [The unit ratio limit for Hanna’s column matrix](<records/oeis-a105540.md>) · Lean-checked targets. Independent review pending · 2026-12-28
+- [Divergent row ratios in Hanna’s matrix of powers](<records/oeis-a105535.md>) · Lean-checked targets. Independent review pending · 2026-12-28
 - [The first correction to Quet’s quadratic growth (A094589)](<records/oeis-a094589.md>) · Lean-checked targets. Independent review pending · 2026-12-28
+- [No limiting density in Cloitre’s prefix word (A094186)](<records/oeis-a094186.md>) · Lean-checked targets. Independent review pending · 2026-12-28
+- [The square-root deficit in Cloitre’s parity runs (A093848)](<records/oeis-a093848.md>) · Lean-checked targets. Independent review pending · 2026-12-28
+- [Ranking decimal words with palindromic differences (A086918)](<records/oeis-a086918.md>) · Lean-checked targets. Independent review pending · 2026-12-28
 - [Counting integers with an equal-sum digit split (A083967)](<records/oeis-a083967.md>) · Lean-checked targets. Independent review pending · 2026-12-28
+- [A quintic limit for cyclic filling](<records/oeis-a082846.md>) · Lean-checked targets. Independent review pending · 2026-12-28
+- [Divisible prefix deficits in Cloitre’s word](<records/oeis-a082396.md>) · Lean-checked targets. Independent review pending · 2026-12-28
+- [The forced Fibonacci coefficient and Cloitre’s limit (A081420)](<records/oeis-a081420.md>) · Lean-checked targets. Independent review pending · 2026-12-28
 - [The cubic limit of Cloitre’s even-hit sequence (A080704)](<records/oeis-a080704.md>) · Lean-checked targets. Independent review pending · 2026-12-28
+- [Exact failures of the spaced Golomb rounding laws (A080606 and A080607)](<records/oeis-a080606.md>) · Lean-checked targets. Independent review pending · 2026-12-28
+- [Balanced cuts are optimal for generating all binary words of even length](<records/oeis-a075100.md>) · Lean-checked targets. Independent review pending · 2026-12-28
 - [Sharp bounds on decimal trimorphic numbers (A074755)](<records/oeis-a074755.md>) · Lean-checked targets. Independent review pending · 2026-12-28
+- [Cloitre’s mean for the largest-divisor subtraction map (A074093)](<records/oeis-a074093.md>) · Lean-checked targets. Independent review pending · 2026-12-28
+- [The first exceptional multiplier in A073110](<records/oeis-a073110.md>) · Lean-checked targets. Independent review pending · 2026-12-28
+- [The leading constant for cumulative decimal digit sums](<records/oeis-a072921.md>) · Lean-checked targets. Independent review pending · 2026-12-28
+- [Consecutive arithmetic ranks at Catalan boundaries](<records/oeis-a071651.md>) · Lean-checked targets. Independent review pending · 2026-12-28
+- [Strict doubling for factorial abundancy thresholds (A061556)](<records/oeis-a061556.md>) · Lean-checked targets. Independent review pending · 2026-12-28
+- [How sparse are integer digit means?](<records/oeis-a061383.md>) · Lean-checked targets. Independent review pending · 2026-12-28
 - [A recurrence for the strict-ratio sequence S(4,8) (A019479)](<records/oeis-a019479.md>) · Lean-checked targets. Independent review pending · 2026-12-28
+- [Thirty visits are optimal on the 27-dot grid (MO 508858)](<records/mo-508858.md>) · Lean-checked targets. Independent review pending · 2026-12-28
+- [Counting with divisors by two finite cancellations](<records/mo-506717.md>) · Lean-checked targets. Independent review pending · 2026-12-28
+- [The sharp limiting constant for a multilinear majorant](<records/mo-497337.md>) · Lean-checked targets. Independent review pending · 2026-12-28
+- [A sharp gap condition for in-place vector updates](<records/mo-488836.md>) · Lean-checked targets. Independent review pending · 2026-12-28
+- [A matching transform for binary Stirling rows](<records/mo-486535.md>) · Lean-checked targets. Independent review pending · 2026-12-28
+- [An order comparison for four binomial sums](<records/mo-475272.md>) · Lean-checked targets. Independent review pending · 2026-12-28
+- [A bijection for Sulanke’s generalized Narayana recurrence](<records/mo-348907.md>) · Lean-checked targets. Independent review pending · 2026-12-28
+- [Full windows in balanced random words](<records/mo-182948.md>) · Lean-checked targets. Independent review pending · 2026-12-28
 - [The minimum permanent of a Hessenberg–Toeplitz matrix (A403329)](<records/oeis-a403329.md>) · Lean-checked targets. Independent review pending · 2026-12-27
 - [The last even-district optimum (A380383)](<records/oeis-a380383.md>) · Lean-checked targets. Independent review pending · 2026-12-27
 - [The cost of winning balanced districts (A380377)](<records/oeis-a380377.md>) · Lean-checked targets. Independent review pending · 2026-12-27
@@ -680,74 +748,6 @@
 
 ## Proof submission
 
-- [The frequency of 1 in Untch’s isolation sequence oscillates](<records/oeis-a399927.md>) · Under review · 2026-12-28
-- [A corrected rank formula for the infinite Tower of Hanoi](<records/oeis-a391394.md>) · Under review · 2026-12-28
-- [The least universal multiplier for decimal halving is 68 (A389141)](<records/oeis-a389141.md>) · Under review · 2026-12-28
-- [A counterexample to the primorial digit sum inequality](<records/oeis-a374034.md>) · Under review · 2026-12-28
-- [The equality indices for Greathouse’s next-square bounds (A373016)](<records/oeis-a373016.md>) · Under review · 2026-12-28
-- [Periods of the first symmetrized strip matching (A368124)](<records/oeis-a368124.md>) · Under review · 2026-12-28
-- [The exponent of Martins’s additive blocks](<records/oeis-a364090.md>) · Under review · 2026-12-28
-- [The three extra intersections in a row of rectangles (A347750)](<records/oeis-a347750.md>) · Under review · 2026-12-28
-- [The missing powers of two in Goldberg coordination layers (A342285)](<records/oeis-a342285.md>) · Under review · 2026-12-28
-- [Fixed words of the run-end permutation](<records/oeis-a341943.md>) · Under review · 2026-12-28
-- [The fixed points of Sigrist’s binary run permutation](<records/oeis-a341910.md>) · Under review · 2026-12-28
-- [Strictly increasing ratios for the five-step diagonal walk](<records/oeis-a339390.md>) · Under review · 2026-12-28
-- [A sharp doubling law for blank runs in the even Conant lattice (A337621)](<records/oeis-a337621.md>) · Under review · 2026-12-28
-- [The least period of circular digit counts](<records/oeis-a336669.md>) · Under review · 2026-12-28
-- [Exceptional fixed points of Sigrist’s base-four permutation](<records/oeis-a329101.md>) · Under review · 2026-12-28
-- [Exact subsequential limits in two greedy decimal walks](<records/oeis-a328754.md>) · Under review · 2026-12-28
-- [Fibonacci records in the iterated ordinal transform](<records/oeis-a327616.md>) · Under review · 2026-12-28
-- [The least sequence with divisible alternating sums](<records/oeis-a325909.md>) · Under review · 2026-12-28
-- [The final descent of the English E-position sequence](<records/oeis-a319537.md>) · Under review · 2026-12-28
-- [Prime and even masks give the same sequence](<records/oeis-a303849.md>) · Under review · 2026-12-28
-- [Three basins for the earliest parity walk](<records/oeis-a294523.md>) · Under review · 2026-12-28
-- [Fixed points of the least multiplicative matching](<records/oeis-a294370.md>) · Under review · 2026-12-28
-- [Nonnegative sums for the greedy integer mean](<records/oeis-a293836.md>) · Under review · 2026-12-28
-- [Missing primes in the Cauchy polynomial denominator comparison](<records/oeis-a290318.md>) · Under review · 2026-12-28
-- [Connected divisor sets dominate starter sets](<records/oeis-a286518.md>) · Under review · 2026-12-28
-- [Every feasible shift and weight for A283797](<records/oeis-a283797.md>) · Under review · 2026-12-28
-- [Arbitrarily long runs of twos in Sigrist’s sequence (A281579)](<records/oeis-a281579.md>) · Under review · 2026-12-28
-- [A minimal cubic for Hardin’s repeated-letter words](<records/oeis-a269776.md>) · Under review · 2026-12-28
-- [The two-column displacement recurrence has minimal order 13](<records/oeis-a263385.md>) · Under review · 2026-12-28
-- [Eulerian paths through a width-five strip (A252863)](<records/oeis-a252863.md>) · Under review · 2026-12-28
-- [Minimal recurrence for arrays with nondecreasing adjacent sums](<records/oeis-a250443.md>) · Under review · 2026-12-28
-- [Four-letter windows with a strict middle gap](<records/oeis-a250387.md>) · Under review · 2026-12-28
-- [Words with nondecreasing sliding medians](<records/oeis-a250140.md>) · Under review · 2026-12-28
-- [Pressure-two movements on a ladder](<records/oeis-a217022.md>) · Under review · 2026-12-28
-- [Hardin’s recurrence for six-letter words avoiding additive squares](<records/oeis-a215193.md>) · Under review · 2026-12-28
-- [Complete induced paths by endpoint on a three-wide strip](<records/oeis-a213954.md>) · Under review · 2026-12-28
-- [The Fibonacci endpoint distribution of complete ladder paths](<records/oeis-a213478.md>) · Under review · 2026-12-28
-- [A pair of word counts for Hardin’s A207169 rectangles](<records/oeis-a207169.md>) · Under review · 2026-12-28
-- [All 37 trailing-zero families in A185867](<records/oeis-a185867.md>) · Under review · 2026-12-28
-- [Uniform growth of Tek’s greedy additive triangle](<records/oeis-a185290.md>) · Under review · 2026-12-28
-- [Minimal recurrences for two Eulerian row sums](<records/oeis-a176488.md>) · Under review · 2026-12-28
-- [Which entries of Barry’s Hankel triangle are odd?](<records/oeis-a144092.md>) · Under review · 2026-12-28
-- [Cubic slopes for two coupled complementary pairs (A141204–A141207)](<records/oeis-a141204.md>) · Under review · 2026-12-28
-- [Equal numbers of distinct digits and divisors (A132077)](<records/oeis-a132077.md>) · Under review · 2026-12-28
-- [The unit ratio limit for Hanna’s column matrix](<records/oeis-a105540.md>) · Under review · 2026-12-28
-- [Divergent row ratios in Hanna’s matrix of powers](<records/oeis-a105535.md>) · Under review · 2026-12-28
-- [No limiting density in Cloitre’s prefix word (A094186)](<records/oeis-a094186.md>) · Under review · 2026-12-28
-- [The square-root deficit in Cloitre’s parity runs (A093848)](<records/oeis-a093848.md>) · Under review · 2026-12-28
-- [Ranking decimal words with palindromic differences (A086918)](<records/oeis-a086918.md>) · Under review · 2026-12-28
-- [A quintic limit for cyclic filling](<records/oeis-a082846.md>) · Under review · 2026-12-28
-- [Divisible prefix deficits in Cloitre’s word](<records/oeis-a082396.md>) · Under review · 2026-12-28
-- [The forced Fibonacci coefficient and Cloitre’s limit (A081420)](<records/oeis-a081420.md>) · Under review · 2026-12-28
-- [Exact failures of the spaced Golomb rounding laws (A080606 and A080607)](<records/oeis-a080606.md>) · Under review · 2026-12-28
-- [Balanced cuts are optimal for generating all binary words of even length](<records/oeis-a075100.md>) · Under review · 2026-12-28
-- [Cloitre’s mean for the largest-divisor subtraction map (A074093)](<records/oeis-a074093.md>) · Under review · 2026-12-28
-- [The first exceptional multiplier in A073110](<records/oeis-a073110.md>) · Under review · 2026-12-28
-- [The leading constant for cumulative decimal digit sums](<records/oeis-a072921.md>) · Under review · 2026-12-28
-- [Consecutive arithmetic ranks at Catalan boundaries](<records/oeis-a071651.md>) · Under review · 2026-12-28
-- [Strict doubling for factorial abundancy thresholds (A061556)](<records/oeis-a061556.md>) · Under review · 2026-12-28
-- [How sparse are integer digit means?](<records/oeis-a061383.md>) · Under review · 2026-12-28
-- [Thirty visits are optimal on the 27-dot grid (MO 508858)](<records/mo-508858.md>) · Under review · 2026-12-28
-- [Counting with divisors by two finite cancellations](<records/mo-506717.md>) · Under review · 2026-12-28
-- [The sharp limiting constant for a multilinear majorant](<records/mo-497337.md>) · Under review · 2026-12-28
-- [A sharp gap condition for in-place vector updates](<records/mo-488836.md>) · Under review · 2026-12-28
-- [A matching transform for binary Stirling rows](<records/mo-486535.md>) · Under review · 2026-12-28
-- [An order comparison for four binomial sums](<records/mo-475272.md>) · Under review · 2026-12-28
-- [A bijection for Sulanke’s generalized Narayana recurrence](<records/mo-348907.md>) · Under review · 2026-12-28
-- [Full windows in balanced random words](<records/mo-182948.md>) · Under review · 2026-12-28
 - [O’Bryant’s greedy Bₕ quartics](<records/lts-a369818.md>) · Lean-checked · 2026-11-29
 - [Growing groups in systematic quasi-abelian codes](<records/crypto-0105.md>) · Under review · 2026-11-29
 - [Weak random erasure recovery for Reed–Muller codes](<records/crypto-0097.md>) · Under review · 2026-11-29

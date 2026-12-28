@@ -37,6 +37,6 @@ Lean replay checks all five declarations with the standard axioms. Python 3.9+ c
 
 The product and the observation are prior work. The argument uses elementary congruences. Searches for both identifiers and the limiting digits of A027878 found no earlier proof of the observation. Historical priority and independent review remain open.
 
-Sarvesh Kapre directed the research. OpenAI Codex developed the argument, formalized it, ran the checks and prepared this package.
+Sunidhi Ashtekar and Sarvesh Kapre jointly directed the research. OpenAI Codex developed the argument, formalized it, ran the checks and prepared this package.
 
-The original [pull request #180](https://github.com/sarveshkapre/discoveries/pull/180) came from the GitHub account @sunidhiashtekar. Sarvesh Kapre confirmed that he directed the work. This corrects the attribution in the original submission.
+The original [pull request #180](https://github.com/sarveshkapre/discoveries/pull/180) came from the GitHub account @sunidhiashtekar. The joint credit supersedes the single-person attribution in the earlier records.

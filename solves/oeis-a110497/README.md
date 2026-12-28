@@ -76,7 +76,7 @@ Searches for the identifiers, authors and permutation problem on
 28 December 2026 located no earlier proof of that shift. Independent review
 is pending.
 
-Sarvesh Kapre directed the research. OpenAI Codex developed the argument,
+Sunidhi Ashtekar and Sarvesh Kapre jointly directed the research. OpenAI Codex developed the argument,
 Lean proof, independent check and exposition.
 
-The original [pull request #202](https://github.com/sarveshkapre/discoveries/pull/202) came from the GitHub account @sunidhiashtekar. Sarvesh Kapre confirmed that he directed the work. This corrects the attribution in the original submission.
+The original [pull request #202](https://github.com/sarveshkapre/discoveries/pull/202) came from the GitHub account @sunidhiashtekar. The joint credit supersedes the single-person attribution in the earlier records.

@@ -103,7 +103,7 @@ The contribution here concerns the arbitrary seeds in Seidov's conjecture.
 Searches for the identifier, recurrence, stopping index and constant on
 28 December 2026 found no earlier universal proof. Independent review is pending.
 
-Sarvesh Kapre directed the research. OpenAI Codex developed the proof,
+Sunidhi Ashtekar and Sarvesh Kapre jointly directed the research. OpenAI Codex developed the proof,
 Lean formalization, certificate generator and exposition.
 
-The original [pull request #203](https://github.com/sarveshkapre/discoveries/pull/203) came from the GitHub account @sunidhiashtekar. Sarvesh Kapre confirmed that he directed the work. This corrects the attribution in the original submission.
+The original [pull request #203](https://github.com/sarveshkapre/discoveries/pull/203) came from the GitHub account @sunidhiashtekar. The joint credit supersedes the single-person attribution in the earlier records.

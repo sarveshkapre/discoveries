@@ -56,4 +56,4 @@ Eric Angelini and Jean-Marc Falcoz introduced [A303849](https://oeis.org/A303849
 
 On December 28, 2026, searches by both IDs, the authors and the right-aligned mask condition found the numerical observations and no earlier proof of the proposed identity. Independent priority and statement review remain open.
 
-Submitted via the sunidhiashtekar account. OpenAI Codex developed the proof, formalization and computational checks.
+Sunidhi Ashtekar and Sarvesh Kapre jointly directed the research. Submitted via the sunidhiashtekar account. OpenAI Codex developed the proof, formalization and computational checks.

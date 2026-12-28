@@ -83,7 +83,7 @@ The excluded case $d=k+1$ allows every word and has order one.
   question. This comparison is open for review. The fixed cases receive
   no separate claim.
 
-Submitted via the sunidhiashtekar account. OpenAI Codex developed the
+Sunidhi Ashtekar and Sarvesh Kapre jointly directed the research. Submitted via the sunidhiashtekar account. OpenAI Codex developed the
 proof, formalization and checks.
 
 ## Reproduce

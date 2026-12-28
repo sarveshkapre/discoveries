@@ -119,8 +119,8 @@ Searches by identifier, the proposed row shift and integer square packing
 on December 27, 2026 found no prior proof of this boundary.
 
 Gribble recorded the row conjecture. Alois P. Heinz supplied the
-numerical table. Sarvesh Kapre directed the research. OpenAI Codex
+numerical table. Sunidhi Ashtekar and Sarvesh Kapre jointly directed the research. OpenAI Codex
 developed the weighted estimate, formalized the proof, wrote the exposition
 and ran the checks. Independent priority and statement review is pending.
 
-The original [pull request #167](https://github.com/sarveshkapre/discoveries/pull/167) came from the GitHub account @sunidhiashtekar. Sarvesh Kapre confirmed that he directed the work. This corrects the attribution in the original submission.
+The original [pull request #167](https://github.com/sarveshkapre/discoveries/pull/167) came from the GitHub account @sunidhiashtekar. The joint credit supersedes the single-person attribution in the earlier records.

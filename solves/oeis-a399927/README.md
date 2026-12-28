@@ -103,4 +103,4 @@ python3 check_gaps.py
 
 Sources checked 28 December 2026 include [the OEIS snapshot](https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A399/A399927.seq) and [Sean Irvine’s implementation after Untch](https://github.com/archmageirvine/joeis/blob/043a414e8282a0ba56d4747fa8917c5b503396ea/src/irvine/oeis/a399/A399927.java). The general idea of propagating signed errors by triangular scaling also appears in [our earlier work on A094186](https://github.com/sarveshkapre/discoveries/pull/218). The gap recursion, error certificates and distance argument here are specific to Untch’s question. Searches for A399927, Untch, topographic isolation, nearest higher neighbor and limiting frequency found no prior resolution. Historical priority remains unproven.
 
-Submitted via the sunidhiashtekar account. OpenAI Codex developed the proof, formalization and checks. Independent review pending.
+Sunidhi Ashtekar and Sarvesh Kapre jointly directed the research. Submitted via the sunidhiashtekar account. OpenAI Codex developed the proof, formalization and checks. Independent review pending.

@@ -4,7 +4,7 @@
   "records": [
     "oeis-a339390"
   ],
-  "category": "Proof submission",
+  "category": "Proof package",
   "source": "https://oeis.org/A339390",
   "references": [
     {
@@ -20,10 +20,10 @@
       "url": "https://github.com/williamjwang/3D-Lattice-Paths"
     }
   ],
-  "proposed_by": "Sunidhi Ashtekar",
+  "proposed_by": "Sunidhi Ashtekar and Sarvesh Kapre",
   "revision": "757dedfcbe71c3be68106325e53c7a1726878fb6",
   "submission": "https://github.com/sarveshkapre/discoveries/pull/238",
-  "review": "Under review",
+  "review": "Archived. Independent review pending.",
   "site_pending": true,
   "verification": "Lean kernel replay and axiom check. Independent review pending.",
   "lean": "leanprover/lean4:v4.33.1",
@@ -41,11 +41,16 @@
   "sha256": {
     "A339390.lean": "52b733e48608d0091be1a7f514efc753d7333ce249d4ef293c6cf929b16e9391",
     "Check.lean": "446486a7efafa210c74f52e21e511b77ba05d31c3b560f4741d599d9bdbd2e94",
-    "README.md": "eb5ae6088514048ba4dfeb7735a7ed430c35c48d78606a7f8d4a480b836c4745",
+    "README.md": "ad737c6caf8863643bfde0ac57f80e164183ed312b7cda8ec4dfae2dac83e333",
     "check_paths.py": "8fbc8769bb723678bd86b9b19e5ce6047f4751a10ace2cd68c8d697a5b9fee68",
     "lake-manifest.json": "56b01f374adf3f6e14d013a059fa07310bc9fb21054252f4a56253518d759161",
     "lakefile.toml": "4959c678234fa36f74eb5369a6404c914c8e592cc4d36266578f4989cb207297",
     "lean-toolchain": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71",
     "reproduce.sh": "30bba7736b34fa897c46f39db36373b66e8cb7ebd829f6649f145f1e29d00d59"
-  }
+  },
+  "submitted_via": "sunidhiashtekar",
+  "research_direction": [
+    "Sunidhi Ashtekar",
+    "Sarvesh Kapre"
+  ]
 }

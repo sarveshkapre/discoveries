@@ -127,4 +127,4 @@ python3 check_digits.py
 
 On December 28, 2026, a search by A072921, the initial values, cumulative digit sums, convex sequences and the asymptotic prediction found generators and general digit estimates but no earlier solution of this recurrence’s growth problem. Independent review of the result and prior work remains open.
 
-Submitted via the sunidhiashtekar account. OpenAI Codex developed the argument, formalization and computational checks.
+Sunidhi Ashtekar and Sarvesh Kapre jointly directed the research. Submitted via the sunidhiashtekar account. OpenAI Codex developed the argument, formalization and computational checks.

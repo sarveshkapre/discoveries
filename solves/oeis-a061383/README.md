@@ -64,4 +64,4 @@ python3 check_digits.py
 
 Python matches the comma-joined second-column digest of [Zumkeller’s 10,001 entries](https://oeis.org/A061383/b061383.txt), brackets the rate with exact fractions and counts by leading digit through 160 digits. The printed asymptotic ratios are diagnostics.
 
-Searches by A061383, Murthy, Greathouse, integer digit averages, growth and decimal digit-sum tails found membership tests and general coefficient estimates, with no earlier solution found for this sequence. Historical priority and independent review remain open. Submitted via the sunidhiashtekar account. OpenAI Codex developed the proof, formalization and checks.
+Searches by A061383, Murthy, Greathouse, integer digit averages, growth and decimal digit-sum tails found membership tests and general coefficient estimates, with no earlier solution found for this sequence. Historical priority and independent review remain open. Sunidhi Ashtekar and Sarvesh Kapre jointly directed the research. Submitted via the sunidhiashtekar account. OpenAI Codex developed the proof, formalization and checks.

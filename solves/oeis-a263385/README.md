@@ -70,4 +70,4 @@ Hardin introduced [A263385 on October 16, 2015](https://github.com/oeis/oeisdata
 
 Searches on December 28, 2026 by these identifiers and by city-block displacement, grid permutations, permanents and squares found no earlier proof of this recurrence or its minimality. Historical priority and independent review remain open.
 
-Submitted via the sunidhiashtekar account. OpenAI Codex developed the proof, formalization and checks.
+Sunidhi Ashtekar and Sarvesh Kapre jointly directed the research. Submitted via the sunidhiashtekar account. OpenAI Codex developed the proof, formalization and checks.

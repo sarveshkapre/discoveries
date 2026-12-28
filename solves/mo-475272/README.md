@@ -81,4 +81,4 @@ python3 check_sums.py
 
 The source was unanswered when checked on 28 December 2026. The determinant identity is the two-column Cauchy–Binet formula. The contribution here is the three comparisons for Wang’s particular sums and the equality classification. Searches by question, formula and order-polynomial context found no prior resolution. Independent review pending.
 
-Submitted via the sunidhiashtekar account. OpenAI Codex developed the proof, formalization and checks.
+Sunidhi Ashtekar and Sarvesh Kapre jointly directed the research. Submitted via the sunidhiashtekar account. OpenAI Codex developed the proof, formalization and checks.

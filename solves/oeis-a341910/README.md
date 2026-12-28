@@ -84,4 +84,4 @@ Rémy Sigrist posed the conjecture on February 23, 2021 in [A341910](https://git
 
 Searches on December 28, 2026 for these identifiers, Sigrist, binary runs, weight, Gray order, rank matching and fixed points located the conjecture and generators. No earlier proof of this classification turned up. Historical priority and independent review remain open.
 
-Submitted via the sunidhiashtekar account. OpenAI Codex developed the mathematical argument, Lean code and independent checks.
+Sunidhi Ashtekar and Sarvesh Kapre jointly directed the research. Submitted via the sunidhiashtekar account. OpenAI Codex developed the mathematical argument, Lean code and independent checks.

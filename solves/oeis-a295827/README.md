@@ -73,7 +73,7 @@ both uniform claims. Searches on 28 December 2026 for the sequence IDs,
 odd multiples and equal binary Hamming weights found no earlier proof of
 the two claims. Independent review is pending.
 
-Sarvesh Kapre directed the research. OpenAI Codex developed the proof,
+Sunidhi Ashtekar and Sarvesh Kapre jointly directed the research. OpenAI Codex developed the proof,
 formalization, test and exposition.
 
-The original [pull request #198](https://github.com/sarveshkapre/discoveries/pull/198) came from the GitHub account @sunidhiashtekar. Sarvesh Kapre confirmed that he directed the work. This corrects the attribution in the original submission.
+The original [pull request #198](https://github.com/sarveshkapre/discoveries/pull/198) came from the GitHub account @sunidhiashtekar. The joint credit supersedes the single-person attribution in the earlier records.

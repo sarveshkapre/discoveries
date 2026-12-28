@@ -81,4 +81,6 @@ The shell script checks the listed declarations and replays the module through `
 
 The [halving entry](https://oeis.org/A389140) credits Branicky and David A. Corneth with the concatenation observation, von Brömssen with the lower bounds, and Branicky with earlier substring enumeration. [John Aziz’s Project C proof](https://github.com/johnaziz23/project-c/commit/ce3c187b059cca2c60ef90fb570b00cc472c2b97) with GPT-6.3 Astra already establishes the existence of a suitable multiplier for inputs coprime to five. We claim no priority for that assertion. The present proof classifies the exceptional even inputs, covers the remaining multiples, determines the sharp universal constant and proves the conjectured least-multiplier behavior.
 
-Searches on 28 December 2026 by both identifiers, the halving rule, the cutoffs and the authors found no earlier resolution of those stronger claims. Historical priority and external review remain open. Sunidhi Ashtekar directed the research. OpenAI Codex developed the proof, formalization and checks.
+Searches on 28 December 2026 by both identifiers, the halving rule, the cutoffs and the authors found no earlier resolution of those stronger claims. Historical priority and external review remain open. Sunidhi Ashtekar and Sarvesh Kapre jointly directed the research. OpenAI Codex developed the proof, formalization and checks.
+
+Submitted via the sunidhiashtekar account in [PR #208](https://github.com/sarveshkapre/discoveries/pull/208).

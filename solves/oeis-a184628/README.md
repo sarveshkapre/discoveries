@@ -51,8 +51,12 @@ The script compiles with Lean 4.33.1, uses [pinned Mathlib](lakefile.toml), prin
 
 ## Prior work and credit
 
-Bruno Berselli gave arguments for the increments 1 and 2 in [A184536](https://oeis.org/A184536) and [A184537](https://oeis.org/A184537). Robert Israel gave the same size of error bound for increment 10 in [A184634](https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A184/A184634.seq) in 2019. Ray Chandler supplied a table and a recurrence implementation for A184628. Credit for the conjectured formula belongs to the source. This submission gives a uniform algebraic proof and applies it to the increment 4. A search on December 27, 2026 found no earlier proof of this exact entry. Priority and statement alignment await independent review.
+Bruno Berselli gave arguments for the increments 1 and 2 in [A184536](https://oeis.org/A184536) and [A184537](https://oeis.org/A184537). Robert Israel gave the same size of error bound for increment 10 in [A184634](https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A184/A184634.seq) in 2019. Ray Chandler supplied a table and a recurrence implementation for A184628. Credit for the conjectured formula belongs to the source. This submission gives a uniform algebraic proof and applies it to the increment 4. A later comparison on December 28, 2026 supersedes the original search conclusion. Aaditya Sharma’s collection gives the cubic law, the exceptional index and the recurrence.
 
-Sarvesh Kapre directed the research. OpenAI Codex selected the problem, developed the proof, wrote the Lean and Python files and ran the checks. This package contains original code. OEIS and Mathlib are linked or referenced dependencies with their respective licenses retained upstream.
+[Earlier cubic law](https://github.com/AAdityaisme/open-math-problem/blob/9800e76b1113de4d74e84b69130f48e880121273/conjectures/fracroot-floor/RESULT.md)
 
-The original [pull request #155](https://github.com/sarveshkapre/discoveries/pull/155) came from the GitHub account @sunidhiashtekar. Sarvesh Kapre confirmed that he directed the work. This corrects the attribution in the original submission.
+Priority and statement alignment await independent review.
+
+Sunidhi Ashtekar and Sarvesh Kapre jointly directed the research. OpenAI Codex selected the problem, developed the proof, wrote the Lean and Python files and ran the checks. This package contains original code. OEIS and Mathlib are linked or referenced dependencies with their respective licenses retained upstream.
+
+The original [pull request #155](https://github.com/sarveshkapre/discoveries/pull/155) came from the GitHub account @sunidhiashtekar. The joint credit supersedes the single-person attribution in the earlier records.

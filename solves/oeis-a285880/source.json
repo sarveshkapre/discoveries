@@ -18,9 +18,17 @@
     {
       "label": "Mertens on domination polynomials",
       "url": "https://cs.uwaterloo.ca/journals/JIS/VOL27/Mertens2/mertens12.pdf"
+    },
+    {
+      "label": "Saito on paths of cliques",
+      "url": "https://github.com/retortpasta/oeis-a285880/blob/e3a0a3258139f0ebdc92e677744ee29f28db9992/README.md"
+    },
+    {
+      "label": "Numerator review",
+      "url": "https://github.com/sarveshkapre/discoveries/pull/160#discussion_r5068667661"
     }
   ],
-  "proposed_by": "Sarvesh Kapre",
+  "proposed_by": "Sunidhi Ashtekar and Sarvesh Kapre",
   "revision": "d5c16099df057807ff27f8eb3630bf29f7cdad1c",
   "submission": "https://github.com/sarveshkapre/discoveries/pull/160",
   "review": "Archived. Independent review pending.",
@@ -39,12 +47,16 @@
   "sha256": {
     "A285880.lean": "ff7953b012699d82a744054f85d878829551605a4318b1c5f58b687444bfd17c",
     "Check.lean": "91521ccab9d4d600745eacd678fd7063d657cd761be7bc06a9ae9f2aa33aec89",
-    "README.md": "07dde6c63c43cecb9cf96aa1ac673e5e5d96509c00ca6bbd7001cf097174f912",
+    "README.md": "41c4429cbf3ef016bebc5464705768059a8377d33d0cd004064b6de397b5e994",
     "check_graph.py": "6196e809cf76fa2e1de16972860a888fd754de177a74afed9e8a5268b928c5af",
     "lake-manifest.json": "fbc1a5b61ea0e1b8a1ff688367eef0bd760518771db87d19a2ebcad0dfa864ca",
     "lakefile.toml": "754caed42b6d64e2cd22b27aafca30b798c771ad1b4279fd822573ef674a0d11",
     "lean-toolchain": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71",
     "reproduce.sh": "c51e6a74040d2c13ec61e8fcf0dac0cbcef459fc9cdafe4c8db22b8c6ab525b0"
   },
-  "submitted_via": "sunidhiashtekar"
+  "submitted_via": "sunidhiashtekar",
+  "research_direction": [
+    "Sunidhi Ashtekar",
+    "Sarvesh Kapre"
+  ]
 }

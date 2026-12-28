@@ -53,8 +53,16 @@ python3 check_prefix.py
 
 ## Related work and credit
 
-Neretin introduced the sequences. Rorabaugh proposed the first-occurrence formula. [A272729](https://oeis.org/A272729) concerns multiplicities in the original reversal sequence. The [previous proof by frido22, ported by rodolfoquint](https://github.com/lefttosolve2/open-math-agents/pull/28958) describes those fibres and their connection to [A037988](https://oeis.org/A037988). That proof and its underlying statement informed the source comparison. Here the target is the first occurrence in the **difference** sequence. The argument derives it directly from the first matching index and uses no phutball theorem. A December 27, 2026 search found no earlier proof of this specific record law. Independent priority and statement review are pending.
+Neretin introduced the sequences. Rorabaugh proposed the first-occurrence formula. [A272729](https://oeis.org/A272729) concerns multiplicities in the original reversal sequence. The [previous proof by frido22, ported by rodolfoquint](https://github.com/lefttosolve2/open-math-agents/pull/28958) describes those fibres and their connection to [A037988](https://oeis.org/A037988). That proof and its underlying statement informed the source comparison. Here the target is the first occurrence in the **difference** sequence. The argument derives it directly from the first matching index and uses no phutball theorem. A later comparison on December 28, 2026 supersedes the original search conclusion. The first-appearance assertion for the multiplicities in A272729, together with the unit steps and zero valleys in A272728, gives the same first-height law. The independent argument from prefix reversal remains useful. Historical priority of the index formula is uncertain.
 
-Sarvesh Kapre directed the research. OpenAI Codex selected the question, developed the reflection argument, wrote the Lean and Python code and ran the checks. This package contains original proof code. The linked OEIS, Left to Solve and Mathlib resources retain their respective licenses.
+Write $b_i=A272727(2i-1)$ and $h_i=b_i-i$ for $i\ge1$. The recorded unit steps of $h$ mean $b$ increases by zero or two. Its first term is 1 and it is unbounded. A run of $r\ge2$ copies of $2t-1$ is a descent of $r-1$ steps of $h$. At its end the next step ascends, so that end is a local minimum. The recorded zero-valley property makes its last index $2t-1$. Thus the run starts at $2t-r$ with height $r-1$.
 
-The original [pull request #159](https://github.com/sarveshkapre/discoveries/pull/159) came from the GitHub account @sunidhiashtekar. Sarvesh Kapre confirmed that he directed the work. This corrects the attribution in the original submission.
+The multiplicity $r$ at rank $t$ is A272729. That entry states that $k$ first occurs at $2^{k-1}$. No larger multiplicity occurs earlier, since the same assertion applies to each larger value. Every earlier peak ends in a shorter descent. Consequently the first occurrence of height $k-1$ is at $2^k-k$ and the next $k-1$ terms descend to zero. The case $k=1$ is the initial value.
+
+[Multiplicity entry](https://oeis.org/A272729)
+
+Independent priority and statement review are pending.
+
+Sunidhi Ashtekar and Sarvesh Kapre jointly directed the research. OpenAI Codex selected the question, developed the reflection argument, wrote the Lean and Python code and ran the checks. This package contains original proof code. The linked OEIS, Left to Solve and Mathlib resources retain their respective licenses.
+
+The original [pull request #159](https://github.com/sarveshkapre/discoveries/pull/159) came from the GitHub account @sunidhiashtekar. The joint credit supersedes the single-person attribution in the earlier records.

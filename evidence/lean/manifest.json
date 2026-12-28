@@ -6390,6 +6390,42 @@
       "blob": "c14f18192aa5c27ac98a7f0dfff240fd269cc978",
       "status": "archived",
       "local_path": "solves/oeis-a215193/WordBox.lean"
+    },
+    {
+      "claims": [
+        "oeis-a230063"
+      ],
+      "source_url": "https://github.com/arhancanli/quantavane-oeis-lean/blob/5573cabb213be256f91bccd977ad554f3db77e60/entries/stage7/F2Nlf/QVOEIS/A230063.lean",
+      "repository": "arhancanli/quantavane-oeis-lean",
+      "commit": "5573cabb213be256f91bccd977ad554f3db77e60",
+      "upstream_path": "entries/stage7/F2Nlf/QVOEIS/A230063.lean",
+      "blob": "fc204cac0227db6001c26c96ab2048e4b3a1bd81",
+      "status": "linked",
+      "reason": "Earlier Quantavane work, cited for the priority comparison. Its code and notices remain upstream."
+    },
+    {
+      "claims": [
+        "oeis-a318062"
+      ],
+      "source_url": "https://github.com/arhancanli/quantavane-oeis-lean/blob/5573cabb213be256f91bccd977ad554f3db77e60/entries/stage7/F2/QVOEIS/A318062.lean",
+      "repository": "arhancanli/quantavane-oeis-lean",
+      "commit": "5573cabb213be256f91bccd977ad554f3db77e60",
+      "upstream_path": "entries/stage7/F2/QVOEIS/A318062.lean",
+      "blob": "a46b5874a546e2f867c026d411f29933a02529d6",
+      "status": "linked",
+      "reason": "Earlier Quantavane work, cited for the priority comparison. Its code and notices remain upstream."
+    },
+    {
+      "claims": [
+        "oeis-a249227"
+      ],
+      "source_url": "https://github.com/arhancanli/quantavane-oeis-lean/blob/5573cabb213be256f91bccd977ad554f3db77e60/entries/stage7/F9b/QVOEIS/A249227.lean",
+      "repository": "arhancanli/quantavane-oeis-lean",
+      "commit": "5573cabb213be256f91bccd977ad554f3db77e60",
+      "upstream_path": "entries/stage7/F9b/QVOEIS/A249227.lean",
+      "blob": "692fa49e60eaf5a639706817071bf2baa224b3bf",
+      "status": "linked",
+      "reason": "Earlier Quantavane work, cited for the priority comparison. Its code and notices remain upstream."
     }
   ]
 }

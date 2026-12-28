@@ -18,9 +18,17 @@
     {
       "label": "Companion array",
       "url": "https://oeis.org/A318068"
+    },
+    {
+      "label": "Quantavane certificate",
+      "url": "https://github.com/arhancanli/quantavane-oeis-lean/blob/5573cabb213be256f91bccd977ad554f3db77e60/entries/stage7/F2/QVOEIS/A318062.lean"
+    },
+    {
+      "label": "Perez Fontelles on A318062",
+      "url": "https://github.com/astrafala/Conjectures/blob/main/papers/12001-12500/12218-PROOF.pdf"
     }
   ],
-  "proposed_by": "Sarvesh Kapre",
+  "proposed_by": "Sunidhi Ashtekar and Sarvesh Kapre",
   "revision": "63854778fd8e5daeb208ce664aed0d0d5420ba60",
   "submission": "https://github.com/sarveshkapre/discoveries/pull/158",
   "review": "Archived. Independent review pending.",
@@ -39,12 +47,16 @@
   "sha256": {
     "A318062.lean": "415936cf90a22f13e4c40332bfffdb2fe5a0f00a5f7bb53b6355ca98ed0d1dae",
     "Check.lean": "03fb8e4b950c548e53f8b2fc408115000224cd714c175604a6913bafaed85db1",
-    "README.md": "ab94ba0030cae7f5fb6e832f5309f8cbbc65e1e1a79a4476e0d68196857ac22e",
+    "README.md": "5a1ef26fa7da52483e78200439bd1523df88f5cb4334885fc3567415290fc81e",
     "check_runs.py": "d2135e09758a0deecff30b818d5477fa85b4e91b88a7ac92c3eac8e41934c281",
     "lake-manifest.json": "5f526afe345da2cae3de12243bbfa2119e91410c0df9ca4108bbb11054a0ba23",
     "lakefile.toml": "9ef36dc21c3c9ecf94aeef5f24676081b008a5a866e4d91ba557ec9607ce688e",
     "lean-toolchain": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71",
     "reproduce.sh": "cfe1f888a8e2c972f48b7bd4baace6af56848173cb259a9a613fe3423cda590f"
   },
-  "submitted_via": "sunidhiashtekar"
+  "submitted_via": "sunidhiashtekar",
+  "research_direction": [
+    "Sunidhi Ashtekar",
+    "Sarvesh Kapre"
+  ]
 }

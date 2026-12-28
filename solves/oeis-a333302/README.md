@@ -39,6 +39,6 @@ The replay prints the axiom dependencies and invokes `leanchecker`. The separate
 
 [A057615](https://oeis.org/A057615) doubles before sorting in increasing order. Its eventual six-cycle has different terms. [A095197](https://oeis.org/A095197) reverses before doubling and already differs at index 8. The [RATS iteration](https://oeis.org/A004000) adds a reversal. These results do not imply the formula above. Searches through December 28, 2026 by identifier, block values, author and rule across the web, GitHub and DOI metadata located no earlier proof. This search leaves historical priority open to correction.
 
-Sarvesh Kapre directed the research. OpenAI Codex developed the argument, Lean formalization, checks and exposition. Independent review is pending.
+Sunidhi Ashtekar and Sarvesh Kapre jointly directed the research. OpenAI Codex developed the argument, Lean formalization, checks and exposition. Independent review is pending.
 
-The original [pull request #183](https://github.com/sarveshkapre/discoveries/pull/183) came from the GitHub account @sunidhiashtekar. Sarvesh Kapre confirmed that he directed the work. This corrects the attribution in the original submission.
+The original [pull request #183](https://github.com/sarveshkapre/discoveries/pull/183) came from the GitHub account @sunidhiashtekar. The joint credit supersedes the single-person attribution in the earlier records.

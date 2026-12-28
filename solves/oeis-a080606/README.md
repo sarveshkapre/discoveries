@@ -54,4 +54,4 @@ python3 check_rounding.py
 
 Cloitre’s entries date to 25 February 2003. The sequence values were public. [Kevin Ryde’s development script](https://github.com/gitpan/Math-NumSeq/blob/0a00932745ad521facac675f792e587fd248dedf/devel/golomb-sequence.pl) already experiments with Golomb prediction errors and includes both estimators. Work on the [ordinary Golomb sequence](https://oeis.org/A001462) treats different run lengths. Searches on 28 December 2026 by both identifiers, counterexample indices, and generalized Golomb errors found no earlier statement of these exact failures or the all-spacing result. Independent review and historical priority remain open.
 
-Submitted via the sunidhiashtekar account. OpenAI Codex developed the proof, formalization and checks.
+Sunidhi Ashtekar and Sarvesh Kapre jointly directed the research. Submitted via the sunidhiashtekar account. OpenAI Codex developed the proof, formalization and checks.

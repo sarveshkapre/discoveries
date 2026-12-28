@@ -54,12 +54,14 @@ Hardin recorded the conjecture in both OEIS entries. The other alphabet
 sizes in the table are outside this claim. [Cassaigne, Currie, Schaeffer
 and Shallit (2011)](https://arxiv.org/abs/1106.5204) study equal sums of
 three adjacent blocks of equal length. Here a pair can occupy arbitrary
-positions and the complementary set has four members. A search on
-December 27, 2026 by both identifiers, the exact window rule and equivalent
-sum conditions found no earlier proof. Priority remains open to review.
+positions and the complementary set has four members. A later comparison on December 28, 2026 supersedes the original search conclusion. Quantavane had verified this formula with a separate Python transfer check. Perez Fontelles also treated this sequence.
 
-Sarvesh Kapre directed the research. OpenAI Codex developed the proof,
+[Quantavane certificate](https://github.com/arhancanli/quantavane-oeis-lean/blob/5573cabb213be256f91bccd977ad554f3db77e60/entries/stage7/F9b/QVOEIS/A249227.lean) · [Perez Fontelles on A249227](https://github.com/astrafala/Conjectures/blob/main/papers/12501-13000/12738-PROOF.pdf)
+
+Priority remains open to review.
+
+Sunidhi Ashtekar and Sarvesh Kapre jointly directed the research. OpenAI Codex developed the proof,
 adapted the tuple split used in [PR #156](https://github.com/sarveshkapre/discoveries/pull/156),
 wrote the code and exposition, and ran the checks.
 
-The original [pull request #163](https://github.com/sarveshkapre/discoveries/pull/163) came from the GitHub account @sunidhiashtekar. Sarvesh Kapre confirmed that he directed the work. This corrects the attribution in the original submission.
+The original [pull request #163](https://github.com/sarveshkapre/discoveries/pull/163) came from the GitHub account @sunidhiashtekar. The joint credit supersedes the single-person attribution in the earlier records.

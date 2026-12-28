@@ -90,5 +90,5 @@ evaluate terms. Searches on 28 December 2026 by sequence numbers, the
 primorial derivative comparison and the witness values found no prior
 resolution. Independent review remains open.
 
-Submitted via the sunidhiashtekar account. OpenAI Codex developed the
+Sunidhi Ashtekar and Sarvesh Kapre jointly directed the research. Submitted via the sunidhiashtekar account. OpenAI Codex developed the
 counterexample, proof, formalization and checks.

@@ -117,7 +117,7 @@ by grouping log-concave rows. Unimodality alone leaves the exact index
 and possible ties to determine. [OEIS A084600](https://oeis.org/A084600)
 tabulates the reversed rows.
 
-Sarvesh Kapre directed the research. OpenAI Codex developed the
+Sunidhi Ashtekar and Sarvesh Kapre jointly directed the research. OpenAI Codex developed the
 interval induction and wrote and checked the formalization, exposition
 and code. No earlier complete determination was found in the comparison.
 Independent review and historical priority remain open.
@@ -139,4 +139,4 @@ The Python script checks all maximizing indices through row 2000, the
 strict shape and intervals from row eight, and a separate multinomial
 expansion through row 40.
 
-The original [pull request #177](https://github.com/sarveshkapre/discoveries/pull/177) came from the GitHub account @sunidhiashtekar. Sarvesh Kapre confirmed that he directed the work. This corrects the attribution in the original submission.
+The original [pull request #177](https://github.com/sarveshkapre/discoveries/pull/177) came from the GitHub account @sunidhiashtekar. The joint credit supersedes the single-person attribution in the earlier records.

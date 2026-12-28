@@ -105,7 +105,7 @@ through 1,500 voters as a separate numerical cross-check.
 Von Brömssen supplied the cutoff prediction and endpoint witness.
 The distinct limit question in #165 concerns the cost as the electorate grows. Searches by OEIS identifiers, the value 342 and the
 even-district condition on December 27, 2026 found no earlier proof.
-Independent statement and priority review is pending. Sarvesh Kapre directed the research. OpenAI Codex developed the lower bound and certificate,
+Independent statement and priority review is pending. Sunidhi Ashtekar and Sarvesh Kapre jointly directed the research. OpenAI Codex developed the lower bound and certificate,
 wrote the proof and checks, and ran them.
 
-The original [pull request #166](https://github.com/sarveshkapre/discoveries/pull/166) came from the GitHub account @sunidhiashtekar. Sarvesh Kapre confirmed that he directed the work. This corrects the attribution in the original submission.
+The original [pull request #166](https://github.com/sarveshkapre/discoveries/pull/166) came from the GitHub account @sunidhiashtekar. The joint credit supersedes the single-person attribution in the earlier records.

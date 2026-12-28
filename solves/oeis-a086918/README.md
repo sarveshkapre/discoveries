@@ -49,4 +49,4 @@ python3 check_rank.py
 
 Murthy posed the question on 18 September 2003. Harvey P. Dale corrected and extended the [entry](https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A086/A086918.seq) on 14 November 2019. Dale’s Mathematica code and [Sean A. Irvine’s Java implementation](https://github.com/archmageirvine/joeis/blob/41edae5afe0094b93994c340da6327014e4854dc/src/irvine/oeis/a086/A086918.java) filter individual integers. [A086919](https://oeis.org/A086919) asks for a minimum with a prescribed palindrome. The calculation here ranks the whole union directly, using standard digit counting and the two-end palindrome test. Searches on 28 December 2026 by ID, author, rank and palindromic adjacent differences found no earlier general rank formula. Independent review and historical priority are open.
 
-Submitted via the sunidhiashtekar account. OpenAI Codex developed the recurrence, proof, Lean formalization and computational checks.
+Sunidhi Ashtekar and Sarvesh Kapre jointly directed the research. Submitted via the sunidhiashtekar account. OpenAI Codex developed the recurrence, proof, Lean formalization and computational checks.

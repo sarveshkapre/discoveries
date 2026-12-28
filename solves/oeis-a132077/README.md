@@ -72,4 +72,4 @@ python3 check_digits.py
 
 The independent divisor sieve checks all 10,000 rows of [Zumkeller’s table](https://oeis.org/A132077/b132077.txt) by digest and the prime-pair decomposition through 250,000. It also finds 75 products $31^4q$ with $q\le250000$ prime, $q\ne31$, containing every digit. For instance $19\,858\,472\,063$ qualifies. The proof uses no finite sample.
 
-Submitted via the sunidhiashtekar account. OpenAI Codex developed the proof, formalization and checks.
+Sunidhi Ashtekar and Sarvesh Kapre jointly directed the research. Submitted via the sunidhiashtekar account. OpenAI Codex developed the proof, formalization and checks.

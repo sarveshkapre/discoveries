@@ -34,7 +34,7 @@ The base counts are $1$ and $m$. Summing a binomial term once for a singleton an
 
 The [source snapshot](https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A141/A141043.seq) cites the 2001 Romanian Informatics Olympiad and already supplies a C recurrence consistent with this last-block count. The recurrence and the proposed diagonal expression both predate this submission. The [Olympiad archive](https://infoarena.ro/downloads?revision=149) did not identify a proof of Barry’s later formula. The [FXT example](https://github.com/yjmwxwx/stm32asm/blob/ec463003f58a93d5e8c46290244fe0dd468d9bfd/linux/库/fxt/demo/comb/mixedradix-restrpref-demo.cc) tests the two distances directly. [Frostbyrne’s feasibility analysis](https://github.com/Frostbyrne/oeis-extend/blob/493d4fe81797516f18acb1b078f59890df27e1ed/data/wave1.json) reports checking the 17 terms and outlines a last-three-letter algorithm. These finite checks do not establish the sum for arbitrary length.
 
-Searches on 28 December 2026 by A-number, initial values, the authors, Romanian competition terms and the binomial expression found no earlier proof of the stated identity. This is a search result, with historical priority and independent review still open. Sarvesh Kapre directed the research. OpenAI Codex developed the proof, Lean formalization and reproducibility checks.
+Searches on 28 December 2026 by A-number, initial values, the authors, Romanian competition terms and the binomial expression found no earlier proof of the stated identity. This is a search result, with historical priority and independent review still open. Sunidhi Ashtekar and Sarvesh Kapre jointly directed the research. OpenAI Codex developed the proof, Lean formalization and reproducibility checks.
 
 ## Reproduce
 
@@ -48,4 +48,4 @@ python3 check_words.py
 
 The script compiles the proof, reports the axioms of the four named targets and replays the module through `leanchecker`. [The Python check](check_words.py) remembers only the last three letters and tests each new letter directly, as in the earlier computational approach. It matches all 17 listed terms and checks 666 pairs $0\le n\le36$, $0\le m\le17$, including empty alphabets and impossible lengths.
 
-The original [pull request #206](https://github.com/sarveshkapre/discoveries/pull/206) came from the GitHub account @sunidhiashtekar. Sarvesh Kapre confirmed that he directed the work. This corrects the attribution in the original submission.
+The original [pull request #206](https://github.com/sarveshkapre/discoveries/pull/206) came from the GitHub account @sunidhiashtekar. The joint credit supersedes the single-person attribution in the earlier records.

@@ -20,7 +20,7 @@
       "url": "https://mathoverflow.net/a/519896"
     }
   ],
-  "proposed_by": "Sarvesh Kapre",
+  "proposed_by": "Sunidhi Ashtekar and Sarvesh Kapre",
   "revision": "d4d374ebd76c36d6fb1d6933b00b3d08e5640498",
   "submission": "https://github.com/sarveshkapre/discoveries/pull/157",
   "review": "Archived. Independent review pending.",
@@ -41,12 +41,16 @@
   "sha256": {
     "Check.lean": "9c4ab0fd9c1b65ef0ecdcfe4415fc9a8fd0d0594ad9ad2882bb46bc92642c121",
     "MO519895.lean": "c387d752edd7f13c0412159778fdab51323d53ae4f636d69b648a87c3b0be82c",
-    "README.md": "0d35de68eb37662aa943a857ed8e432c7045a526a2c2d1c47496a027990c9211",
+    "README.md": "ac8654f18742b58d45e448cfa7337debfbaa63fd91168a268e2d885d6e4b4c56",
     "check_pencil.py": "cbc8b70a52d1e20b2654d1b19bd7611b361f17b8df26765a35b7c8cde9e9f447",
     "lake-manifest.json": "8d3cd77c4a8c9cd46b2e964ffbab56032a9c544aca3a518913e71102cdff0d2d",
     "lakefile.toml": "4c265c8eed95afb9944f3f9549b0191ad60f0cefe633e59d4bc849241e6285fe",
     "lean-toolchain": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71",
     "reproduce.sh": "62d0e965a5c47ebe4764fc601233214d9f98ccd1b89c2e9551afa814957220a3"
   },
-  "submitted_via": "sunidhiashtekar"
+  "submitted_via": "sunidhiashtekar",
+  "research_direction": [
+    "Sunidhi Ashtekar",
+    "Sarvesh Kapre"
+  ]
 }

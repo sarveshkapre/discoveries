@@ -70,9 +70,9 @@ $$
 The INRIA entry A052545 records the cubic series in 2000. Its interpretation
 by movements is the step proved here. [Fischer’s implementation](https://github.com/archmageirvine/joeis/blob/043a414e8282a0ba56d4747fa8917c5b503396ea/src/irvine/oeis/a217/A217022.java)
 marks the proposed generating function as conjectural. [A217028](https://oeis.org/A217028)
-gives the broader table. Searches on 28 December 2026 by both identifiers,
-pressure-two moves, the square observation and the root sequence found no
-earlier proof for this strip. Historical priority is unconfirmed.
+gives the broader table.
+
+[A231997](https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A231/A231997.seq) identifies its third column with a shift of A217022. [Adrian Perez Fontelles](https://github.com/astrafala/Conjectures/blob/claude/code-setup-guidance-xit8fk/papers/04501-05000/04802-PROOF.pdf) reported a recurrence for this column in September 2026. With the recorded identification and initial terms, the recurrence implies the square formula. The direct movement bijection is verified here. Priority of the formula remains uncertain.
 
 [A217022.lean](A217022.lean) starts with functions on actual cells.
 `Ladder.square` proves the bijection in cardinal form. `Ladder.initial`,
@@ -94,5 +94,5 @@ boards of lengths 0 through 7, checks the numerator and compares a digest
 of [Hardin’s 210 values](https://oeis.org/A217022/b217022.txt).
 Only the two-row case is claimed.
 
-Submitted via the sunidhiashtekar account. OpenAI Codex developed the proof,
+Sunidhi Ashtekar and Sarvesh Kapre jointly directed the research. Submitted via the sunidhiashtekar account. OpenAI Codex developed the proof,
 formalization and checks. Independent review pending.

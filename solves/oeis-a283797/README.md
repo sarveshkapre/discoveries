@@ -100,5 +100,5 @@ parity found no earlier resolution of Mathar’s observation for A283797.
 The elementary periodicity argument uses standard facts on cyclic groups.
 Historical priority is unconfirmed.
 
-Submitted via the sunidhiashtekar account. OpenAI Codex developed the proof,
+Sunidhi Ashtekar and Sarvesh Kapre jointly directed the research. Submitted via the sunidhiashtekar account. OpenAI Codex developed the proof,
 formalization and checks. Independent review pending.

@@ -209,6 +209,8 @@ python3 check_rectangles.py
 
 ## Prior work and credit
 
+Adrian Perez Fontelles treated columns 3 through 6 in September 2026. The contribution here is the general law for arbitrary width. [Earlier columns 3–6](https://github.com/astrafala/Conjectures/blob/main/papers/04501-05000/04780-PROOF.pdf)
+
 Hardin recorded the rectangle conjectures in 2012. The width-two
 parameter already has a Fibonacci description in A205193. For the
 square diagonal, [artnoage's November 28 proof](https://github.com/lefttosolve2/open-math-agents/pull/43373)
@@ -222,8 +224,8 @@ related column entries and the two cases count as one result.
 Identifier searches for A205186–A205193 and searches for clockwise edge
 increases, adjacent subblocks and rectangular arrays found no prior proof
 of the general law on December 27, 2026. Historical priority and statement
-alignment remain open to independent review. Sarvesh Kapre directed the research. OpenAI Codex developed the rectangular proof, adapted the finite
+alignment remain open to independent review. Sunidhi Ashtekar and Sarvesh Kapre jointly directed the research. OpenAI Codex developed the rectangular proof, adapted the finite
 tuple split from [PR #156](https://github.com/sarveshkapre/discoveries/pull/156),
 wrote the exposition and code, and ran the checks.
 
-The original [pull request #164](https://github.com/sarveshkapre/discoveries/pull/164) came from the GitHub account @sunidhiashtekar. Sarvesh Kapre confirmed that he directed the work. This corrects the attribution in the original submission.
+The original [pull request #164](https://github.com/sarveshkapre/discoveries/pull/164) came from the GitHub account @sunidhiashtekar. The joint credit supersedes the single-person attribution in the earlier records.

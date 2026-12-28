@@ -58,6 +58,6 @@ python3 check_prefixes.py
 
 [OEIS A018855](https://oeis.org/A018855) minimizes the triangular number for a fixed prefix without fixing length. Searches by A254313 and the leading-digit question in public literature and proof repositories located no prior proof of these two formulas. Priority and independent review remain open.
 
-Sarvesh Kapre directed the research. OpenAI Codex developed the proof, formalized it, ran the checks and wrote this package. Schoenfield supplied both conjectures and the initial data.
+Sunidhi Ashtekar and Sarvesh Kapre jointly directed the research. OpenAI Codex developed the proof, formalized it, ran the checks and wrote this package. Schoenfield supplied both conjectures and the initial data.
 
-The original [pull request #179](https://github.com/sarveshkapre/discoveries/pull/179) came from the GitHub account @sunidhiashtekar. Sarvesh Kapre confirmed that he directed the work. This corrects the attribution in the original submission.
+The original [pull request #179](https://github.com/sarveshkapre/discoveries/pull/179) came from the GitHub account @sunidhiashtekar. The joint credit supersedes the single-person attribution in the earlier records.

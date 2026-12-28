@@ -145,5 +145,5 @@ the English word counts. Searches on 28 December 2026 by identifier,
 authors, letter positions and the monotonicity claim located no earlier
 proof. Independent review remains open.
 
-Submitted via the sunidhiashtekar account. OpenAI Codex developed the
+Sunidhi Ashtekar and Sarvesh Kapre jointly directed the research. Submitted via the sunidhiashtekar account. OpenAI Codex developed the
 proof, formalization and independent check.

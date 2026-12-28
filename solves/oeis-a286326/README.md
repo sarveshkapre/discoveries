@@ -84,7 +84,7 @@ Searches for the three identifiers, Fibonacci regression and minimax
 seed costs on 28 December 2026 found no earlier proof of Fischer's
 equality. Independent review is pending.
 
-Sarvesh Kapre directed the research. OpenAI Codex developed the
+Sunidhi Ashtekar and Sarvesh Kapre jointly directed the research. OpenAI Codex developed the
 argument, Lean proof, test and exposition.
 
-The original [pull request #200](https://github.com/sarveshkapre/discoveries/pull/200) came from the GitHub account @sunidhiashtekar. Sarvesh Kapre confirmed that he directed the work. This corrects the attribution in the original submission.
+The original [pull request #200](https://github.com/sarveshkapre/discoveries/pull/200) came from the GitHub account @sunidhiashtekar. The joint credit supersedes the single-person attribution in the earlier records.

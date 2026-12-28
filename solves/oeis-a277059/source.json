@@ -18,9 +18,13 @@
     {
       "label": "Decimal case",
       "url": "https://oeis.org/A277057"
+    },
+    {
+      "label": "Stone’s earlier solution",
+      "url": "https://github.com/blakestone-x/math/commit/4783d59212b69c9446c4926e1708620710116657"
     }
   ],
-  "proposed_by": "Sarvesh Kapre",
+  "proposed_by": "Sunidhi Ashtekar and Sarvesh Kapre",
   "revision": "28915f937ac5e3e4ff04611d11d6fc3761941ab7",
   "submission": "https://github.com/sarveshkapre/discoveries/pull/174",
   "review": "Archived. Independent review pending.",
@@ -40,12 +44,16 @@
   "sha256": {
     "A277059.lean": "f56775eaa7b842e6082cea62b24168c83abf167578f6f621b945c9a6a8a6ea1b",
     "Check.lean": "92ec58f42a58398631418c6da0adf29db955d3a745e45cb13435c302890473a7",
-    "README.md": "705a6004b2ecac11ccb3e16c311f62f51a2062c10847691000eed3c632c960b2",
+    "README.md": "b8d9c534c6d6c80b181c994f8aa7e016440fe1fe440ef0e2d98148ffab4710c7",
     "check_digits.py": "17f4ad5a03844c2c27d0ce96eb6ab3d20cf67b602916ddbf3393c523a94a7be3",
     "lake-manifest.json": "9e883567451638c6d0780a1f009c7b144a8b94d652a42991db81ddfe0548baa4",
     "lakefile.toml": "5f743f9c88d641a31d8d311ef24845884e914603c3ac0eb0ef406ada3b3377d5",
     "lean-toolchain": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71",
     "reproduce.sh": "8aa4de03daad25ab7ef834cc38722ea616b90f3e3731b9bba1d132e6c04b3412"
   },
-  "submitted_via": "sunidhiashtekar"
+  "submitted_via": "sunidhiashtekar",
+  "research_direction": [
+    "Sunidhi Ashtekar",
+    "Sarvesh Kapre"
+  ]
 }

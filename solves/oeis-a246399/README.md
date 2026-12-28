@@ -87,7 +87,7 @@ as input, `python3 check_walks.py b246399.txt` matched all 1000 entries.
 The table's SHA-256 was
 `2be715eb9e4451a5c51aebfc5a5def9d2a525cc25b3daa5f4926a8361327cc7c`.
 
-Sarvesh Kapre directed the research. OpenAI Codex derived the formula,
+Sunidhi Ashtekar and Sarvesh Kapre jointly directed the research. OpenAI Codex derived the formula,
 formalized the proof, wrote the exposition and ran the checks.
 
-The original [pull request #172](https://github.com/sarveshkapre/discoveries/pull/172) came from the GitHub account @sunidhiashtekar. Sarvesh Kapre confirmed that he directed the work. This corrects the attribution in the original submission.
+The original [pull request #172](https://github.com/sarveshkapre/discoveries/pull/172) came from the GitHub account @sunidhiashtekar. The joint credit supersedes the single-person attribution in the earlier records.

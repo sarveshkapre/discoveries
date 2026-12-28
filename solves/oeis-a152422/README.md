@@ -46,7 +46,7 @@ Pisot powers covered OEIS, GitHub, web results, Crossref and DataCite.
 No earlier proof of this set of sums was found. Independent review and
 historical priority remain open. This is one problem with three evaluations.
 
-Sarvesh Kapre directed the research. OpenAI Codex developed the argument,
+Sunidhi Ashtekar and Sarvesh Kapre jointly directed the research. OpenAI Codex developed the argument,
 formalized the proof and prepared the checks and exposition.
 
 ## Replay
@@ -71,4 +71,4 @@ by integer square root. With 550 decimal digits of working precision
 and exponents through 600, all three partial sums differed from the
 claimed values by less than $10^{-80}$. This checks indexing and scale.
 
-The original [pull request #195](https://github.com/sarveshkapre/discoveries/pull/195) came from the GitHub account @sunidhiashtekar. Sarvesh Kapre confirmed that he directed the work. This corrects the attribution in the original submission.
+The original [pull request #195](https://github.com/sarveshkapre/discoveries/pull/195) came from the GitHub account @sunidhiashtekar. The joint credit supersedes the single-person attribution in the earlier records.
