@@ -1,5 +1,12 @@
 # Looking for a shorter sum-one counterexample
 
+**28 December 2026.** The [larger tables](height14/README.md) now cover
+442,668 rules. They include the original boxes below. The [18-term
+argument](../Observations.md) also proves that the particular sequence
+in the counterexample cannot come from any shorter sum-one rule.
+
+## Original boxes
+
 **27 December 2026.** The search found no counterexample with the prescribed
 initial terms and fewer than six coefficients. Six is an upper bound on the
 smallest possible length. Minimality remains open beyond the ranges below.

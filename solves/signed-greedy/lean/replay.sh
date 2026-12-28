@@ -30,7 +30,7 @@ else
   done
 fi
 lean --version | grep -F 'version 4.33.1,'
-modules="Rule Locality Packing Count Growth Bounded Pair Periodic Unit Residue Survival Applications Audit WordDefs WordBridge WordMin Rows Emits RowLaw RowTrace Stages DyadicSize Dyadic Audit611 Six SeedBridge Frame Enter Middle ExitSix Jump Counterexample Audit120 Density AuditDensity"
+modules="Rule Locality Packing Count Growth Bounded Pair Periodic Unit Residue Survival Applications Audit WordDefs WordBridge WordMin Rows Emits RowLaw RowTrace Stages DyadicSize Dyadic Audit611 Six SeedBridge Frame Enter Middle ExitSix Jump Counterexample Audit120 Density AuditDensity Backward Quiet Trials Forward Grid TwoLocal FourHoles LastTwo Balanced Peak AuditMinimum AffineTests ObservedTests Disjunction FirstEighteen MinimumPrefix Recognition Identification AuditInference Cutoffs StageBand DensityInterval AuditInterval Ternary DigitCount DigitGrowth AuditDigits FiveFrame FiveBand FivePrepare FivePhases FiveJump FiveTail FiveReturn FiveFirst FiveSecond FiveInitial FiveClassification FiveGrowth AuditFive"
 for module in $modules; do
   echo "Compiling $module"
   lean -j3 -DwarningAsError=true -o "$module.olean" "$module.lean" </dev/null

@@ -77,7 +77,7 @@
       }
     ],
     "prs": [],
-    "reviewNote": "The new counterexample resolves the question left open in the earlier note. Lean verifies the prescribed start, survival, jumps, failure of periodicity and nonconvergence of the counting ratio. The exact density endpoints have a written proof. The least possible length remains open."
+    "reviewNote": "Lean verifies the prescribed start, survival, geometric jumps and the full interval of limiting densities. The first 18 terms force six coefficients for this sequence and the first 37 determine the rule. Five coefficients can produce an arbitrarily long wait for a periodic tail. The minimum length for any counterexample remains open."
   },
   {
     "id": "signed-greedy-period",
