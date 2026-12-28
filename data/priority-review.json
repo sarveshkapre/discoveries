@@ -1,7 +1,7 @@
 {
-  "asOf": "2026-12-27",
+  "asOf": "2026-12-28",
   "catalogRevision": "56cb002aa1524042dfd073cb30937e3ded5a7d60",
-  "scope": "This review covers the 48 results originally highlighted in Discoveries, grouped by problem. Each comparison covers the stated claim. Separate theorems in the same paper may have different histories.",
+  "scope": "The review starts with the 48 results originally highlighted in Discoveries and includes subsequent comparisons of submitted work. Each comparison covers the stated claim. Separate theorems in the same paper may have different histories.",
   "method": [
     "For each case, the search started from the original question, relevant names and statement, with separate Crossref and DataCite searches. Follow-up searches used arXiv, public proofs and repository histories, OEIS entries, preprints and citations where relevant.",
     "The comparison uses publicly dated arguments, including AI-assisted work and formal proofs. A statement alone does not establish a solution. A matching abstract without an accessible proof leaves priority unresolved. Catalog dates identify entries and may differ from the first public proof. Commit dates and preprint dates help establish chronology, but may not identify the first public disclosure. Dates without a year refer to 2026.",
@@ -2155,6 +2155,49 @@
       "search": {
         "crossref": "Rossman two-block riffle rank lower bounds identity matrix",
         "datacite": "\"riffle rank\""
+      }
+    },
+    {
+      "problem": "oeis-a094589",
+      "ids": [
+        "oeis-a094589"
+      ],
+      "title": "The first correction to Quet’s quadratic growth (A094589)",
+      "category": "answer",
+      "claim": "The deficit n²/2−a(n) of A094589 is (√2/3)n^(3/2) with absolute error at most 75n^(5/4) for every positive n.",
+      "comparison": "Quet introduced the sequence on June 7, 2004. Achille hui’s August 17, 2017 answer predicts the coefficient heuristically. A250983 describes the runs. McEachen’s October 6, 2026 observation gives the order of the deficit. Searches by both identifiers, names, rule and growth law on the web, GitHub, Crossref and DataCite located no proof of the estimate. The finer terms in the discussion are outside this claim. Independent review is pending.",
+      "work": "https://github.com/sarveshkapre/discoveries/pull/187",
+      "links": [
+        {
+          "label": "OEIS source snapshot",
+          "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A094/A094589.seq"
+        },
+        {
+          "label": "2017 heuristic and numerical comparisons",
+          "url": "https://math.stackexchange.com/questions/2394482/asymptotics-for-the-sequence-a094589"
+        },
+        {
+          "label": "Increment sequence",
+          "url": "https://oeis.org/A250983"
+        },
+        {
+          "label": "De Vlieger’s term table",
+          "url": "https://oeis.org/A094589/b094589.txt"
+        }
+      ],
+      "catalogDate": "2026-12-28",
+      "outcomes": [
+        {
+          "id": "oeis-a094589",
+          "title": "A quantitative bound for Quet’s sequence",
+          "type": "proofs",
+          "description": "The deficit n²/2−a(n) of A094589 is (√2/3)n^(3/2) with absolute error at most 75n^(5/4) for every positive n.",
+          "source": "https://oeis.org/A094589"
+        }
+      ],
+      "search": {
+        "crossref": "A094589 Bill McEachen Leroy Quet sequence largest term at most n quadratic asymptotic n^(3/2) self generating",
+        "datacite": "\"A094589\" OR (\"McEachen\" AND \"Quet\")"
       }
     }
   ]
