@@ -1,0 +1,67 @@
+{
+  "slug": "oeis-a341910",
+  "title": "The fixed points of Sigrist’s binary run permutation",
+  "records": [
+    "oeis-a341910"
+  ],
+  "category": "Proof submission",
+  "source": "https://oeis.org/A341910",
+  "references": [
+    {
+      "label": "OEIS question",
+      "url": "https://oeis.org/A341910"
+    },
+    {
+      "label": "OEIS source snapshot",
+      "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A341/A341910.seq"
+    },
+    {
+      "label": "Kimberling’s base-four prefixes",
+      "url": "https://oeis.org/A037481"
+    }
+  ],
+  "proposed_by": "Sunidhi Ashtekar",
+  "revision": "b442b619c9b250554c768599264a77b59079d337",
+  "submission": "https://github.com/sarveshkapre/discoveries/pull/274",
+  "review": "Under review",
+  "site_pending": true,
+  "verification": "Lean kernel replay and axiom check. Independent review pending.",
+  "lean": "leanprover/lean4:v4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "targets": [
+    "BinaryRanks.flip",
+    "BinaryRanks.G_cube",
+    "BinaryRanks.H_cube",
+    "BinaryRanks.B_double",
+    "BinaryRanks.separation",
+    "BinaryRanks.shape",
+    "BinaryRanks.diagonal",
+    "BinaryRanks.permutation",
+    "BinaryRanks.first",
+    "BinaryRanks.unique",
+    "BinaryRanks.sigrist",
+    "BinaryRanks.fixed"
+  ],
+  "git_blobs": {
+    "A341910.lean": "478b3870f7ebbfaf934afbe0ae6596d3bdbd1555",
+    "Check.lean": "289665e7ba47a1378d6648115f201d24c0836ac8",
+    "RankBallot.lean": "00f9608b84831b523f8670570161cfbb4f0a0303",
+    "RankCuts.lean": "9eda135b1096231efe0c92a37dd6d5e682342987",
+    "RankSeparation.lean": "ed5d534c60b95db957ff1320bfc79e834a1456fa",
+    "RankTies.lean": "f2e3299bd11b61e9d54b798d29ddf08398730895"
+  },
+  "sha256": {
+    "A341910.lean": "500b60cf12abe7a686a0d9edc66f78b448c70ba271a9188095b2af2867f1350c",
+    "Check.lean": "37c5725b563693933a010ff65dec30ad311b0bc10907b93030ca3d74d640e537",
+    "README.md": "0b687d4a5e93e7c1a9f7e833ac13d1b5f6d7f387a2ac54176509c8d87f35a3cc",
+    "RankBallot.lean": "e90fa045e585cc34a6d7a55962bc1420ccc9041bf63ea9d811ce0cc6323350b2",
+    "RankCuts.lean": "cb261eee43d8137f12172e1fe9d5ba1345f1623b195b04366506a91f47902bc2",
+    "RankSeparation.lean": "1b34cf09f562e79b2979707ce2d555f8abb9a347650087a7bb2a4f72139c849e",
+    "RankTies.lean": "ae203f051de91bd95e20da02d85843ce6a2d7f7e2a24b3f67774e9e9c3e975f2",
+    "check_matching.py": "ca8f30d2e88d404fc21df31068b4a2e934f6333091f2acdf2e475cf2ec1278db",
+    "lake-manifest.json": "f71ca80b8f291e248cd5d705289e6fbf4dd1376a6e5c5d374ccfb4867ba457e4",
+    "lakefile.toml": "2339251d29d481fe660f8150d1659879cca440cf2740a5295d7c14721fea4be1",
+    "lean-toolchain": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71",
+    "reproduce.sh": "7d0547ba0c9ea3837f3b61248dbf2a24d9ecf630b4d3808b11e14285b6481e85"
+  }
+}

@@ -3906,6 +3906,53 @@
         "crossref": "Kimberling Kotesovec A248359 least integer cosine threshold consecutive differences pi squared",
         "datacite": "\"A248359\" OR (\"Kimberling\" AND \"cosine\" AND \"threshold\")"
       }
+    },
+    {
+      "problem": "oeis-a341910",
+      "ids": [
+        "oeis-a341910"
+      ],
+      "title": "The fixed points of Sigrist’s binary run permutation",
+      "category": "answer",
+      "claim": "The fixed points of Sigrist’s A341910 are exactly the base-four prefixes of 121212… including the empty prefix, as listed in A037481.",
+      "comparison": "Rémy Sigrist proposed the fixed set on February 23, 2021 and supplied A341911 as the inverse. Clark Kimberling’s A037481 describes the proposed set. A298847 uses a different matching. Searches on December 28, 2026 for these identifiers, Sigrist, binary runs, weight, Gray order, rank matching and fixed points located generators and the conjecture. No earlier proof of the classification turned up. Independent review pending.",
+      "work": "https://github.com/sarveshkapre/discoveries/pull/274",
+      "links": [
+        {
+          "label": "OEIS source snapshot",
+          "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A341/A341910.seq"
+        },
+        {
+          "label": "Kimberling’s base-four prefixes",
+          "url": "https://oeis.org/A037481"
+        },
+        {
+          "label": "Base-four source snapshot",
+          "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A037/A037481.seq"
+        },
+        {
+          "label": "Inverse permutation",
+          "url": "https://oeis.org/A341911"
+        },
+        {
+          "label": "Inverse source snapshot",
+          "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A341/A341911.seq"
+        }
+      ],
+      "catalogDate": "2026-12-28",
+      "outcomes": [
+        {
+          "id": "oeis-a341910",
+          "title": "Binary run matching",
+          "type": "proofs",
+          "description": "The fixed points of Sigrist’s A341910 are exactly the base-four prefixes of 121212… including the empty prefix, as listed in A037481.",
+          "source": "https://oeis.org/A341910"
+        }
+      ],
+      "search": {
+        "crossref": "A341910 A341911 Sigrist binary runs weight permutation fixed points Gray code",
+        "datacite": "\"A341910\" OR \"A341911\" OR (\"A037481\" AND \"Sigrist\")"
+      }
     }
   ]
 }
