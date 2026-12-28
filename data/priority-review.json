@@ -3906,6 +3906,49 @@
         "crossref": "Kimberling Kotesovec A248359 least integer cosine threshold consecutive differences pi squared",
         "datacite": "\"A248359\" OR (\"Kimberling\" AND \"cosine\" AND \"threshold\")"
       }
+    },
+    {
+      "problem": "oeis-a337621",
+      "ids": [
+        "oeis-a337621"
+      ],
+      "title": "A sharp doubling law for blank runs in the even Conant lattice (A337621)",
+      "category": "answer",
+      "claim": "On every antidiagonal the longest run of blank points changes by at most one from double its length when the index doubles.",
+      "comparison": "Sigrist recorded the observation in 2020. McIlroy’s 2023 report supplies the weaving equations. JamesSlash already uses an 81-state automaton in the region count for A328078. Searches for Conant runs, A337621 and the midpoint property found no earlier proof of this bound. Independent review pending.",
+      "work": "https://github.com/sarveshkapre/discoveries/pull/212",
+      "links": [
+        {
+          "label": "OEIS source snapshot",
+          "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A337/A337621.seq"
+        },
+        {
+          "label": "Sigrist’s table",
+          "url": "https://oeis.org/A337621/b337621.txt"
+        },
+        {
+          "label": "McIlroy’s weaving equations",
+          "url": "https://digitalcommons.dartmouth.edu/cs_tr/385/"
+        },
+        {
+          "label": "The earlier region-count proof",
+          "url": "https://github.com/lefttosolve2/open-math-agents/pull/263887"
+        }
+      ],
+      "catalogDate": "2026-12-28",
+      "outcomes": [
+        {
+          "id": "oeis-a337621",
+          "title": "Doubling blank runs in A337621",
+          "type": "proofs",
+          "description": "On every antidiagonal the longest run of blank points changes by at most one from double its length when the index doubles.",
+          "source": "https://oeis.org/A337621"
+        }
+      ],
+      "search": {
+        "crossref": "A337621 Sigrist Even Conant lattice doubling antidiagonal runs conjecture Conant gasket",
+        "datacite": "\"A337621\" OR \"Conant lattice\" OR \"Conant gasket\""
+      }
     }
   ]
 }
