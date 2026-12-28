@@ -1,7 +1,7 @@
 {
-  "asOf": "2026-12-27",
+  "asOf": "2026-12-28",
   "catalogRevision": "56cb002aa1524042dfd073cb30937e3ded5a7d60",
-  "scope": "This review covers the 48 results originally highlighted in Discoveries, grouped by problem. Each comparison covers the stated claim. Separate theorems in the same paper may have different histories.",
+  "scope": "The review starts with the 48 results originally highlighted in Discoveries and includes subsequent comparisons of submitted work. Each comparison covers the stated claim. Separate theorems in the same paper may have different histories.",
   "method": [
     "For each case, the search started from the original question, relevant names and statement, with separate Crossref and DataCite searches. Follow-up searches used arXiv, public proofs and repository histories, OEIS entries, preprints and citations where relevant.",
     "The comparison uses publicly dated arguments, including AI-assisted work and formal proofs. A statement alone does not establish a solution. A matching abstract without an accessible proof leaves priority unresolved. Catalog dates identify entries and may differ from the first public proof. Commit dates and preprint dates help establish chronology, but may not identify the first public disclosure. Dates without a year refer to 2026.",
@@ -2155,6 +2155,49 @@
       "search": {
         "crossref": "Rossman two-block riffle rank lower bounds identity matrix",
         "datacite": "\"riffle rank\""
+      }
+    },
+    {
+      "problem": "oeis-a141043",
+      "ids": [
+        "oeis-a141043"
+      ],
+      "title": "Barry’s count for words increasing at distances two and three (A141043)",
+      "category": "answer",
+      "claim": "The length-n word count on an alphabet of size m equals the sum of C(n−r,r) C(m+r,n) over 0≤r≤n.",
+      "comparison": "Rao’s entry cites a 2001 contest and provides a dynamic program. Barry proposed the diagonal sum in 2008. The FXT code and Frostbyrne’s analysis check finite words. Searches for A141043, the numerical prefix, the formula and Olympiad material found no earlier proof of the identity. Independent review is pending.",
+      "work": "https://github.com/sarveshkapre/discoveries/pull/206",
+      "links": [
+        {
+          "label": "OEIS source snapshot",
+          "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A141/A141043.seq"
+        },
+        {
+          "label": "FXT prefix test",
+          "url": "https://github.com/yjmwxwx/stm32asm/blob/ec463003f58a93d5e8c46290244fe0dd468d9bfd/linux/库/fxt/demo/comb/mixedradix-restrpref-demo.cc"
+        },
+        {
+          "label": "Earlier computational check",
+          "url": "https://github.com/Frostbyrne/oeis-extend/blob/493d4fe81797516f18acb1b078f59890df27e1ed/data/wave1.json"
+        },
+        {
+          "label": "Olympiad archive",
+          "url": "https://infoarena.ro/downloads?revision=149"
+        }
+      ],
+      "catalogDate": "2026-12-28",
+      "outcomes": [
+        {
+          "id": "oeis-a141043",
+          "title": "Barry’s count of restricted words",
+          "type": "proofs",
+          "description": "The length-n word count on an alphabet of size m equals the sum of C(n−r,r) C(m+r,n) over 0≤r≤n.",
+          "source": "https://oeis.org/A141043"
+        }
+      ],
+      "search": {
+        "crossref": "Shravas Rao Paul Barry A141043 sequences positive integers earlier terms enumeration",
+        "datacite": "\"A141043\" OR \"Shravas Rao\" AND \"sequences\""
       }
     }
   ]
