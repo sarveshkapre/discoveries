@@ -1,6 +1,6 @@
 # Mathematics
 
-385 public records. Each title opens the statement, evidence and review history.
+386 public records. Each title opens the statement, evidence and review history.
 
 ## Accounting
 
@@ -641,6 +641,7 @@
 - [Three fractional-part sums for a quadratic irrational (A152422)](<records/oeis-a152422.md>) · Lean-checked targets. Independent review pending · 2026-12-28
 - [The first correction to Quet’s quadratic growth (A094589)](<records/oeis-a094589.md>) · Lean-checked targets. Independent review pending · 2026-12-28
 - [Counting integers with an equal-sum digit split (A083967)](<records/oeis-a083967.md>) · Lean-checked targets. Independent review pending · 2026-12-28
+- [The cubic limit of Cloitre’s even-hit sequence (A080704)](<records/oeis-a080704.md>) · Lean-checked targets. Independent review pending · 2026-12-28
 - [Sharp bounds on decimal trimorphic numbers (A074755)](<records/oeis-a074755.md>) · Lean-checked targets. Independent review pending · 2026-12-28
 - [A recurrence for the strict-ratio sequence S(4,8) (A019479)](<records/oeis-a019479.md>) · Lean-checked targets. Independent review pending · 2026-12-28
 - [The minimum permanent of a Hessenberg–Toeplitz matrix (A403329)](<records/oeis-a403329.md>) · Lean-checked targets. Independent review pending · 2026-12-27

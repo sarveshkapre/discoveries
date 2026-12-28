@@ -1,5 +1,61 @@
 [
   {
+    "id": "oeis-a080704",
+    "title": "The cubic limit of Cloitre’s even-hit sequence (A080704)",
+    "field": "Number theory",
+    "problem": "Does the ratio a(n)/n in the self-referential least-even sequence approach 62/25?",
+    "result": "The argument disproves the proposed value. The limit is the root c≈2.481194304 of c³−2c²−2c+2 in [2.481,2.482], with |a(n)−cn|≤160√n.",
+    "method": "Count gaps of length two and eliminate the count to obtain an equation for the third iterate. Sarvesh Kapre directed the work. OpenAI Codex developed and formalized the proof.",
+    "reviewNote": "Lean verifies full membership, least-even selection, the iterate, convergence and the error bound. An independent test compared 249,999 gaps and reproduced 10,000 terms. Independent review is pending.",
+    "links": [
+      {
+        "label": "OEIS question",
+        "url": "https://oeis.org/A080704"
+      },
+      {
+        "label": "OEIS source snapshot",
+        "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A080/A080704.seq"
+      },
+      {
+        "label": "Vandermast’s gap substitution",
+        "url": "https://oeis.org/A080717"
+      },
+      {
+        "label": "The same root in a different context",
+        "url": "https://oeis.org/A365814"
+      },
+      {
+        "label": "Eldar’s table",
+        "url": "https://oeis.org/A080704/b080704.txt"
+      },
+      {
+        "label": "GitHub submission",
+        "url": "https://github.com/sarveshkapre/discoveries/pull/197"
+      },
+      {
+        "label": "Proof and scope",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/main/solves/oeis-a080704/README.md"
+      },
+      {
+        "label": "Lean proof",
+        "url": "https://github.com/sunidhiashtekar/sarveshkapre-discoveries/blob/85096ca7d38ebd5aa90bedb7d6a4e5e935a5851e/solves/oeis-a080704/A080704.lean"
+      },
+      {
+        "label": "Axiom check",
+        "url": "https://github.com/sunidhiashtekar/sarveshkapre-discoveries/blob/85096ca7d38ebd5aa90bedb7d6a4e5e935a5851e/solves/oeis-a080704/Check.lean"
+      },
+      {
+        "label": "Verified package and attribution",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/main/solves/oeis-a080704"
+      }
+    ],
+    "date": "2026-12-28",
+    "domain": "Mathematics",
+    "kind": "Proof package",
+    "status": "Lean-checked targets. Independent review pending",
+    "prs": []
+  },
+  {
     "id": "oeis-a328483",
     "title": "Greedy multiplicities of primorial products (A328483)",
     "problem": "Can the greedy sum of products of distinct primorials ever use a summand more than twice?",

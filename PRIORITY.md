@@ -2,7 +2,7 @@
 
 As of 2026-12-28. The review starts with the 48 results originally highlighted in Discoveries and includes subsequent comparisons supplied with individual proof packages. These comparisons record the searches reported by contributors. Independent review of the additional claims remains pending.
 
-Of 71 cases, 58 had no earlier match in the sources checked. We found 8 earlier solutions and 2 direct consequences of earlier work. Priority remains unclear in 3 cases. The 58 include 29 conjectures proved and 8 disproved across 34 problems, plus 24 other findings.
+Of 72 cases, 59 had no earlier match in the sources checked. We found 8 earlier solutions and 2 direct consequences of earlier work. Priority remains unclear in 3 cases. The 59 include 29 conjectures proved and 9 disproved across 35 problems, plus 24 other findings.
 
 **No earlier match found** is a search result. Historical priority remains unproven.
 
@@ -11,7 +11,7 @@ Of 71 cases, 58 had no earlier match in the sources checked. We found 8 earlier 
 - [Earlier solutions (8)](#group-earlier)
 - [Direct consequences of earlier work (2)](#group-consequence)
 - [Unresolved priority (3)](#group-unclear)
-- [Conjecture resolutions with no earlier match found (34)](#group-answer)
+- [Conjecture resolutions with no earlier match found (35)](#group-answer)
 - [Other findings with no earlier match found (24)](#group-advance)
 
 ## How the comparisons work
@@ -212,7 +212,7 @@ Catalog · 2026-12-12 · [uz-c63-prefix](catalog/records/uz-c63-prefix.md)
 
 <a name="group-answer"></a>
 
-## Conjecture resolutions with no earlier match found (34)
+## Conjecture resolutions with no earlier match found (35)
 
 <a name="ulas-zmija-6-6"></a>
 
@@ -689,6 +689,20 @@ Proved — Greedy products of primorials
 [Work reviewed](<https://github.com/sarveshkapre/discoveries/pull/196>) · [OEIS source snapshot](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A328/A328483.seq>) · [McEachen’s underlying products](<https://oeis.org/A129912>) · [Karttunen’s term table](<https://oeis.org/A328483/b328483.txt>) · [Separate prime distance question](<https://lefttosolve.com/p/oeis-a129912>)
 
 Catalog · 2026-12-28 · [oeis-a328483](catalog/records/oeis-a328483.md)
+
+<a name="oeis-a080704"></a>
+
+### The cubic limit of Cloitre’s even-hit sequence (A080704)
+
+The limit is the cubic root in [2.481,2.482], disproving 62/25, with a uniform square-root error estimate.
+
+**No earlier solution found.** Cloitre’s question and Vandermast’s substitution appeared in March 2003. The gap substitution suggests an approach via its incidence matrix. A365814 tabulates the same root for a graph. Searches by sequence IDs, constants and substitutions on the web, GitHub and in publication metadata found no exact earlier determination for A080704. Independent review is pending.
+
+Disproved — The limiting slope of A080704
+
+[Work reviewed](<https://github.com/sarveshkapre/discoveries/pull/197>) · [OEIS source snapshot](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A080/A080704.seq>) · [Vandermast’s gap substitution](<https://oeis.org/A080717>) · [The same root in a different context](<https://oeis.org/A365814>) · [Eldar’s table](<https://oeis.org/A080704/b080704.txt>)
+
+Catalog · 2026-12-28 · [oeis-a080704](catalog/records/oeis-a080704.md)
 
 <a name="group-advance"></a>
 

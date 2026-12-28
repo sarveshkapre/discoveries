@@ -4,6 +4,7 @@ Dates follow the public contribution records. Pull-request opening and merge dat
 
 ## 2026-12-28
 
+- [The cubic limit of Cloitre’s even-hit sequence (A080704)](<records/oeis-a080704.md>) · Lean-checked targets. Independent review pending
 - [Greedy multiplicities of primorial products (A328483)](<records/oeis-a328483.md>) · Lean-checked targets. Independent review pending
 - [Three fractional-part sums for a quadratic irrational (A152422)](<records/oeis-a152422.md>) · Lean-checked targets. Independent review pending
 - [Two limits for the Recamán stopping time (A308419)](<records/oeis-a308419.md>) · Lean-checked targets. Independent review pending
