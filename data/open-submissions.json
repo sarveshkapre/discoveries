@@ -1038,5 +1038,65 @@
     "prs": [
       "crypto-conjura/crypto-conjura.github.io#341"
     ]
+  },
+  {
+    "id": "oeis-a391394",
+    "title": "A corrected rank formula for the infinite Tower of Hanoi",
+    "problem": "In the increasing list of peg-3 codes, is the one-based position of twice the nth peg-2 code equal to the shifted floor A184732(n)?",
+    "field": "Combinatorics",
+    "result": "At n = 36 the proposed position is 57, where the code is 513 instead of 516. The true position is the ceiling of 2 + (n − 2)φ. Infinitely many inputs fail.",
+    "method": "The finite endpoint sets are ordered blocks with Fibonacci sizes. Bound the doubling error and its translate by a power of the golden conjugate at the same time. Submitted via the sunidhiashtekar account. OpenAI Codex developed the proof, formalization and checks.",
+    "reviewNote": "Lean proves the peg and Hilbert interpretations, corrected formula and infinite failures. Python checks all 610 peg-2 table entries, then 10,946 ranks by legal moves. Independent review pending.",
+    "links": [
+      {
+        "label": "OEIS question",
+        "url": "https://oeis.org/A391394"
+      },
+      {
+        "label": "OEIS source snapshot",
+        "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A391/A391394.seq"
+      },
+      {
+        "label": "Peg 2 and Hilbert codes",
+        "url": "https://oeis.org/A165404"
+      },
+      {
+        "label": "Proposed index",
+        "url": "https://oeis.org/A184732"
+      },
+      {
+        "label": "Karttunen’s table",
+        "url": "https://oeis.org/A165404/b165404.txt"
+      },
+      {
+        "label": "Allouche and Shallit",
+        "url": "https://cs.uwaterloo.ca/~shallit/Papers/hh.pdf"
+      },
+      {
+        "label": "Hilbert indexing",
+        "url": "https://oeis.org/A163357"
+      },
+      {
+        "label": "GitHub submission",
+        "url": "https://github.com/sarveshkapre/discoveries/pull/267"
+      },
+      {
+        "label": "Proof and scope",
+        "url": "https://github.com/sunidhiashtekar/sarveshkapre-discoveries/blob/56204931179f9e98260bd9499fb8c617e0e06ed8/solves/oeis-a391394/README.md"
+      },
+      {
+        "label": "Lean proof",
+        "url": "https://github.com/sunidhiashtekar/sarveshkapre-discoveries/blob/56204931179f9e98260bd9499fb8c617e0e06ed8/solves/oeis-a391394/A391394.lean"
+      },
+      {
+        "label": "Axiom check",
+        "url": "https://github.com/sunidhiashtekar/sarveshkapre-discoveries/blob/56204931179f9e98260bd9499fb8c617e0e06ed8/solves/oeis-a391394/Check.lean"
+      }
+    ],
+    "date": "2026-12-28",
+    "domain": "Mathematics",
+    "kind": "Proof submission",
+    "status": "Under review",
+    "prs": []
   }
 ]
