@@ -2,7 +2,7 @@
 
 As of 2026-12-28. The review starts with the 48 results originally highlighted in Discoveries and includes subsequent comparisons supplied with individual proof packages. These comparisons record the searches reported by contributors. Independent review of the additional claims remains pending.
 
-Of 63 cases, 50 had no earlier match in the sources checked. We found 8 earlier solutions and 2 direct consequences of earlier work. Priority remains unclear in 3 cases. The 50 include 23 conjectures proved and 6 disproved across 26 problems, plus 24 other findings.
+Of 64 cases, 51 had no earlier match in the sources checked. We found 8 earlier solutions and 2 direct consequences of earlier work. Priority remains unclear in 3 cases. The 51 include 24 conjectures proved and 6 disproved across 27 problems, plus 24 other findings.
 
 **No earlier match found** is a search result. Historical priority remains unproven.
 
@@ -11,7 +11,7 @@ Of 63 cases, 50 had no earlier match in the sources checked. We found 8 earlier 
 - [Earlier solutions (8)](#group-earlier)
 - [Direct consequences of earlier work (2)](#group-consequence)
 - [Unresolved priority (3)](#group-unclear)
-- [Conjecture resolutions with no earlier match found (26)](#group-answer)
+- [Conjecture resolutions with no earlier match found (27)](#group-answer)
 - [Other findings with no earlier match found (24)](#group-advance)
 
 ## How the comparisons work
@@ -212,7 +212,7 @@ Catalog · 2026-12-12 · [uz-c63-prefix](catalog/records/uz-c63-prefix.md)
 
 <a name="group-answer"></a>
 
-## Conjecture resolutions with no earlier match found (26)
+## Conjecture resolutions with no earlier match found (27)
 
 <a name="ulas-zmija-6-6"></a>
 
@@ -577,6 +577,20 @@ Proved — Knight distances along a diagonal
 [Work reviewed](<https://github.com/sarveshkapre/discoveries/pull/186>) · [OEIS source snapshot](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A183/A183050.seq>) · [Four sides of the diamond](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A183/A183052.seq>) · [Sum inside the diamond](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A183/A183053.seq>) · [Pointwise metric formula](<https://math.stackexchange.com/questions/3270282/chess-board-knight-distance>) · [Shared walk proof in the square package](<https://github.com/sarveshkapre/discoveries/pull/185>)
 
 Catalog · 2026-12-28 · [oeis-a183050](catalog/records/oeis-a183050.md)
+
+<a name="oeis-a094589"></a>
+
+### The first correction to Quet’s quadratic growth (A094589)
+
+The deficit n²/2−a(n) of A094589 is (√2/3)n^(3/2) with absolute error at most 75n^(5/4) for every positive n.
+
+**No earlier solution found.** Quet introduced the sequence on June 7, 2004. Achille hui’s August 17, 2017 answer predicts the coefficient heuristically. A250983 describes the runs. McEachen’s October 6, 2026 observation gives the order of the deficit. Searches by both identifiers, names, rule and growth law on the web, GitHub, Crossref and DataCite located no proof of the estimate. The finer terms in the discussion are outside this claim. Independent review is pending.
+
+Proved — A quantitative bound for Quet’s sequence
+
+[Work reviewed](<https://github.com/sarveshkapre/discoveries/pull/187>) · [OEIS source snapshot](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A094/A094589.seq>) · [2017 heuristic and numerical comparisons](<https://math.stackexchange.com/questions/2394482/asymptotics-for-the-sequence-a094589>) · [Increment sequence](<https://oeis.org/A250983>) · [De Vlieger’s term table](<https://oeis.org/A094589/b094589.txt>)
+
+Catalog · 2026-12-28 · [oeis-a094589](catalog/records/oeis-a094589.md)
 
 <a name="group-advance"></a>
 
