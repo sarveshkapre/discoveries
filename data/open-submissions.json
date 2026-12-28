@@ -1038,5 +1038,57 @@
     "prs": [
       "crypto-conjura/crypto-conjura.github.io#341"
     ]
+  },
+  {
+    "id": "oeis-a341943",
+    "title": "Fixed words of the run-end permutation",
+    "problem": "Which positive binary words are fixed by A341915, and how does the leading zero in the A341943 table affect the two recurrences?",
+    "field": "Combinatorics on words",
+    "result": "The positive fixed words are 1(011)^k and (110)^(k+1) for k≥0. The recurrence indices count only the positive terms. The offset-one table also includes zero.",
+    "method": "Reflect the bit equations twice to force period three. Use the leading pair to determine the length class and then order both families by length. Submitted via the sunidhiashtekar account. OpenAI Codex developed the proof and formalization.",
+    "reviewNote": "Lean checks the classification and the exact Nat.nth enumeration. Independent grouping matches 8192 transform values and all fixed points below 2^18. Independent review pending.",
+    "links": [
+      {
+        "label": "OEIS question",
+        "url": "https://oeis.org/A341943"
+      },
+      {
+        "label": "OEIS source snapshot",
+        "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A341/A341943.seq"
+      },
+      {
+        "label": "Run-end permutation",
+        "url": "https://oeis.org/A341915"
+      },
+      {
+        "label": "Definition snapshot",
+        "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A341/A341915.seq"
+      },
+      {
+        "label": "Fischer’s fixed-point filter",
+        "url": "https://github.com/archmageirvine/joeis/blob/063b80999f1625ee30ba3e14c64d322bd8c4c951/src/irvine/oeis/a341/A341943.java"
+      },
+      {
+        "label": "GitHub submission",
+        "url": "https://github.com/sarveshkapre/discoveries/pull/229"
+      },
+      {
+        "label": "Proof and scope",
+        "url": "https://github.com/sunidhiashtekar/sarveshkapre-discoveries/blob/d4bf6a48e408b2230ac7b076c2ff829bc8d4d6eb/solves/oeis-a341943/README.md"
+      },
+      {
+        "label": "Lean proof",
+        "url": "https://github.com/sunidhiashtekar/sarveshkapre-discoveries/blob/d4bf6a48e408b2230ac7b076c2ff829bc8d4d6eb/solves/oeis-a341943/A341943.lean"
+      },
+      {
+        "label": "Axiom check",
+        "url": "https://github.com/sunidhiashtekar/sarveshkapre-discoveries/blob/d4bf6a48e408b2230ac7b076c2ff829bc8d4d6eb/solves/oeis-a341943/Check.lean"
+      }
+    ],
+    "date": "2026-12-28",
+    "domain": "Mathematics",
+    "kind": "Proof submission",
+    "status": "Under review",
+    "prs": []
   }
 ]

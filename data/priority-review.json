@@ -3906,6 +3906,49 @@
         "crossref": "Kimberling Kotesovec A248359 least integer cosine threshold consecutive differences pi squared",
         "datacite": "\"A248359\" OR (\"Kimberling\" AND \"cosine\" AND \"threshold\")"
       }
+    },
+    {
+      "problem": "oeis-a341943",
+      "ids": [
+        "oeis-a341943"
+      ],
+      "title": "Fixed words of the run-end permutation",
+      "category": "answer",
+      "claim": "A341943 satisfies both proposed recurrences when indexed on the positive fixed points, with zero separate.",
+      "comparison": "Sigrist proposed the recurrences in February 2021. The Gray-code relation in A341915 describes the transform. Fischer’s jOEIS code filters it. Searches for A341943, A341915, the initial terms, Sigrist and reversed Gray-code fixed points found no earlier proof of the classification. Independent review pending.",
+      "work": "https://github.com/sarveshkapre/discoveries/pull/229",
+      "links": [
+        {
+          "label": "OEIS source snapshot",
+          "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A341/A341943.seq"
+        },
+        {
+          "label": "Run-end permutation",
+          "url": "https://oeis.org/A341915"
+        },
+        {
+          "label": "Definition snapshot",
+          "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A341/A341915.seq"
+        },
+        {
+          "label": "Fischer’s fixed-point filter",
+          "url": "https://github.com/archmageirvine/joeis/blob/063b80999f1625ee30ba3e14c64d322bd8c4c951/src/irvine/oeis/a341/A341943.java"
+        }
+      ],
+      "catalogDate": "2026-12-28",
+      "outcomes": [
+        {
+          "id": "oeis-a341943",
+          "title": "Fixed-point recurrences for reflected run ends",
+          "type": "proofs",
+          "description": "A341943 satisfies both proposed recurrences when indexed on the positive fixed points, with zero separate.",
+          "source": "https://oeis.org/A341943"
+        }
+      ],
+      "search": {
+        "crossref": "Sigrist fixed points binary reflected Gray code reversal run lengths A341915",
+        "datacite": "\"A341943\" OR \"A341915\" OR (\"Gray code\" AND \"fixed points\")"
+      }
     }
   ]
 }
