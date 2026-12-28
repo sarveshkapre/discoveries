@@ -2355,6 +2355,45 @@
         "crossref": "Peter Kildeager A361529 congruences noncrossing partitions with distinct block sizes Kreweras",
         "datacite": "\"A361529\" OR ((\"noncrossing partitions\" OR \"non-crossing partitions\") AND \"distinct block sizes\")"
       }
+    },
+    {
+      "problem": "mo-511377",
+      "ids": [
+        "mo-511377"
+      ],
+      "title": "All maximizing indices of an asymmetric trinomial power (MO 511377)",
+      "category": "answer",
+      "claim": "For (2 + x + x²)ⁿ the proposed mode ⌊(3n+1)/4⌋ is unique at n = 3 and n ≥ 5. The exceptional rows 1, 2, 4 have maximizing sets {0}, {2}, {2,3}.",
+      "comparison": "moshnzinc reported the conjecture through n = 1000 on May 17, 2026. Dey gave a recurrence on the same date but his final rounding misses n = 6. The questioner also described a route to unimodality. A084600 lists reversed coefficients. Searches by question number and trinomial modes found no earlier full proof. Independent review is pending.",
+      "work": "https://github.com/sarveshkapre/discoveries/pull/177",
+      "links": [
+        {
+          "label": "Sandipan Dey’s recurrence",
+          "url": "https://mathoverflow.net/a/511382"
+        },
+        {
+          "label": "Unimodality observation",
+          "url": "https://mathoverflow.net/questions/511377/#comment1333665_511382"
+        },
+        {
+          "label": "Reversed rows",
+          "url": "https://oeis.org/A084600"
+        }
+      ],
+      "catalogDate": "2026-12-27",
+      "outcomes": [
+        {
+          "id": "mo-511377",
+          "title": "All modes of the asymmetric trinomial power",
+          "type": "proofs",
+          "description": "For (2 + x + x²)ⁿ the proposed mode ⌊(3n+1)/4⌋ is unique at n = 3 and n ≥ 5. The exceptional rows 1, 2, 4 have maximizing sets {0}, {2}, {2,3}.",
+          "source": "https://mathoverflow.net/questions/511377"
+        }
+      ],
+      "search": {
+        "crossref": "mode trinomial distribution 2+x+x^2 maximum coefficient moshnzinc 511377",
+        "datacite": "\"511377\" AND (\"MathOverflow\" OR \"trinomial\") OR \"trinomial distribution\" AND \"mode\""
+      }
     }
   ]
 }

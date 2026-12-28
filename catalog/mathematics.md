@@ -1,6 +1,6 @@
 # Mathematics
 
-367 public records. Each title opens the statement, evidence and review history.
+368 public records. Each title opens the statement, evidence and review history.
 
 ## Accounting
 
@@ -633,6 +633,7 @@
 - [Least multipliers for nonzero digits in long repunits (A277059)](<records/oeis-a277059.md>) · Lean-checked targets. Independent review pending · 2026-12-27
 - [First occurrences of minimum Fibonacci seed sums (A246399)](<records/oeis-a246399.md>) · Lean-checked targets. Independent review pending · 2026-12-27
 - [An isospectral obstruction to simultaneous congruence (MO 519895)](<records/mo-519895.md>) · Lean-checked targets. Independent review pending · 2026-12-27
+- [All maximizing indices of an asymmetric trinomial power (MO 511377)](<records/mo-511377.md>) · Lean-checked targets. Independent review pending · 2026-12-27
 
 ## Proof submission
 

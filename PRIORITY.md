@@ -2,7 +2,7 @@
 
 As of 2026-12-27. The review starts with the 48 results originally highlighted in Discoveries and includes subsequent comparisons supplied with individual proof packages. These comparisons record the searches reported by contributors. Independent review of the additional claims remains pending.
 
-Of 53 cases, 40 had no earlier match in the sources checked. We found 8 earlier solutions and 2 direct consequences of earlier work. Priority remains unclear in 3 cases. The 40 include 13 conjectures proved and 6 disproved across 16 problems, plus 24 other findings.
+Of 54 cases, 41 had no earlier match in the sources checked. We found 8 earlier solutions and 2 direct consequences of earlier work. Priority remains unclear in 3 cases. The 41 include 14 conjectures proved and 6 disproved across 17 problems, plus 24 other findings.
 
 **No earlier match found** is a search result. Historical priority remains unproven.
 
@@ -11,7 +11,7 @@ Of 53 cases, 40 had no earlier match in the sources checked. We found 8 earlier 
 - [Earlier solutions (8)](#group-earlier)
 - [Direct consequences of earlier work (2)](#group-consequence)
 - [Unresolved priority (3)](#group-unclear)
-- [Conjecture resolutions with no earlier match found (16)](#group-answer)
+- [Conjecture resolutions with no earlier match found (17)](#group-answer)
 - [Other findings with no earlier match found (24)](#group-advance)
 
 ## How the comparisons work
@@ -212,7 +212,7 @@ Catalog · 2026-12-12 · [uz-c63-prefix](catalog/records/uz-c63-prefix.md)
 
 <a name="group-answer"></a>
 
-## Conjecture resolutions with no earlier match found (16)
+## Conjecture resolutions with no earlier match found (17)
 
 <a name="ulas-zmija-6-6"></a>
 
@@ -437,6 +437,20 @@ Proved — The two periods for noncrossing partitions
 [Work reviewed](<https://github.com/sarveshkapre/discoveries/pull/176>) · [OEIS source snapshot](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A361/A361529.seq>) · [Kreweras 1972](<https://doi.org/10.1016/0012-365X(72)90041-6>) · [Fixed block sizes](<https://oeis.org/A306438>)
 
 Catalog · 2026-12-27 · [oeis-a361529](catalog/records/oeis-a361529.md)
+
+<a name="mo-511377"></a>
+
+### All maximizing indices of an asymmetric trinomial power (MO 511377)
+
+For (2 + x + x²)ⁿ the proposed mode ⌊(3n+1)/4⌋ is unique at n = 3 and n ≥ 5. The exceptional rows 1, 2, 4 have maximizing sets {0}, {2}, {2,3}.
+
+**No earlier solution found.** moshnzinc reported the conjecture through n = 1000 on May 17, 2026. Dey gave a recurrence on the same date but his final rounding misses n = 6. The questioner also described a route to unimodality. A084600 lists reversed coefficients. Searches by question number and trinomial modes found no earlier full proof. Independent review is pending.
+
+Proved — All modes of the asymmetric trinomial power
+
+[Work reviewed](<https://github.com/sarveshkapre/discoveries/pull/177>) · [Sandipan Dey’s recurrence](<https://mathoverflow.net/a/511382>) · [Unimodality observation](<https://mathoverflow.net/questions/511377/#comment1333665_511382>) · [Reversed rows](<https://oeis.org/A084600>)
+
+Catalog · 2026-12-27 · [mo-511377](catalog/records/mo-511377.md)
 
 <a name="group-advance"></a>
 
