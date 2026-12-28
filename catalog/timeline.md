@@ -35,6 +35,7 @@ Dates follow the public contribution records. Pull-request opening and merge dat
 
 ## 2026-12-27
 
+- [Complementary diagonal neighbours in ternary strips (A230063)](<records/oeis-a230063.md>) · Lean-checked targets. Independent review pending
 - [Fourth-root fractional parts and the cube law (A184628)](<records/oeis-a184628.md>) · Lean-checked targets. Independent review pending
 - [The unsigned ternary staircase recurrence (A062747)](<records/oeis-a062747.md>) · Lean-checked targets. Independent review pending
 - [All maximizing indices of an asymmetric trinomial power (MO 511377)](<records/mo-511377.md>) · Lean-checked targets. Independent review pending
