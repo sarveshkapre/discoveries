@@ -3906,6 +3906,41 @@
         "crossref": "Kimberling Kotesovec A248359 least integer cosine threshold consecutive differences pi squared",
         "datacite": "\"A248359\" OR (\"Kimberling\" AND \"cosine\" AND \"threshold\")"
       }
+    },
+    {
+      "problem": "mo-488836",
+      "ids": [
+        "mo-488836"
+      ],
+      "title": "A sharp gap condition for in-place vector updates",
+      "category": "answer",
+      "claim": "The proposed coefficients equal every final vector difference if and only if the visible bits contain no consecutive ones.",
+      "comparison": "The 4 March 2025 question by user231922 included a PARI test for squares. A comment clarifies how b(k) enumerates ones. The geometric-series and weak-composition facts are classical. On 28 December 2026 no posted answer or prior proof of the nested-loop identity or converse was found in direct, bibliographic and code searches. Independent review pending.",
+      "work": "https://github.com/sarveshkapre/discoveries/pull/253",
+      "links": [
+        {
+          "label": "Author’s indexing clarification",
+          "url": "https://mathoverflow.net/questions/488836#comment1274772_488836"
+        },
+        {
+          "label": "Pietro Majer’s indexing question",
+          "url": "https://mathoverflow.net/questions/488836#comment1274697_488836"
+        }
+      ],
+      "catalogDate": "2026-12-28",
+      "outcomes": [
+        {
+          "id": "mo-488836",
+          "title": "Sharp finite criterion for MO 488836",
+          "type": "proofs",
+          "description": "The proposed coefficients equal every final vector difference if and only if the visible bits contain no consecutive ones.",
+          "source": "https://mathoverflow.net/questions/488836"
+        }
+      ],
+      "search": {
+        "crossref": "MathOverflow 488836 Algorithm for sequence with simple generating function vector tranform binary sequence",
+        "datacite": "\"488836\" AND \"generating function\""
+      }
     }
   ]
 }

@@ -1038,5 +1038,49 @@
     "prs": [
       "crypto-conjura/crypto-conjura.github.io#341"
     ]
+  },
+  {
+    "id": "mo-488836",
+    "title": "A sharp gap condition for in-place vector updates",
+    "problem": "Does the difference between successive entries of the swept vector have the formal coefficient predicted in MO 488836 for every separated binary sequence?",
+    "result": "Yes. At length m all the coefficients through degree m−1 match exactly when the first m−1 bits contain no adjacent ones. The condition is also necessary for the identity at every length.",
+    "field": "Enumerative combinatorics",
+    "method": "The sweep counts advances and pauses. Taking a difference leaves precisely the walks with a final pause. An adjacent pair creates an excess that reaches a final slot. Submitted via the sunidhiashtekar account. OpenAI Codex developed the proof, formalization and checks.",
+    "reviewNote": "Lean verifies the ascending recursion, power series and the finite equivalence. Python compares all 65,535 masks of length at most 15 and the first 1,000 square-indicator coefficients. Independent review pending.",
+    "links": [
+      {
+        "label": "MathOverflow question",
+        "url": "https://mathoverflow.net/questions/488836"
+      },
+      {
+        "label": "Author’s indexing clarification",
+        "url": "https://mathoverflow.net/questions/488836#comment1274772_488836"
+      },
+      {
+        "label": "Pietro Majer’s indexing question",
+        "url": "https://mathoverflow.net/questions/488836#comment1274697_488836"
+      },
+      {
+        "label": "GitHub submission",
+        "url": "https://github.com/sarveshkapre/discoveries/pull/253"
+      },
+      {
+        "label": "Proof and scope",
+        "url": "https://github.com/sunidhiashtekar/sarveshkapre-discoveries/blob/a5018e53f5b89d30eb2427b15a5e005df58d5b44/solves/mo-488836/README.md"
+      },
+      {
+        "label": "Axiom check",
+        "url": "https://github.com/sunidhiashtekar/sarveshkapre-discoveries/blob/a5018e53f5b89d30eb2427b15a5e005df58d5b44/solves/mo-488836/Check.lean"
+      },
+      {
+        "label": "Lean proof",
+        "url": "https://github.com/sunidhiashtekar/sarveshkapre-discoveries/blob/a5018e53f5b89d30eb2427b15a5e005df58d5b44/solves/mo-488836/MO488836.lean"
+      }
+    ],
+    "date": "2026-12-28",
+    "domain": "Mathematics",
+    "kind": "Proof submission",
+    "status": "Under review",
+    "prs": []
   }
 ]
