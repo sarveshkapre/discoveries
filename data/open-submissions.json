@@ -1038,5 +1038,81 @@
     "prs": [
       "crypto-conjura/crypto-conjura.github.io#341"
     ]
+  },
+  {
+    "id": "oeis-a215193",
+    "title": "Hardin’s recurrence for six-letter words avoiding additive squares",
+    "problem": "For words of length six over 0 through n, does the count avoiding adjacent blocks of equal length and sum satisfy the empirical order-16 recurrence of A215193?",
+    "field": "Combinatorics",
+    "result": "Yes, at every index from 17 onward. A separate reduced generating function calculation proves that order 16 is minimal over the rationals.",
+    "method": "Project the complement of each integral shift to disjoint boundary faces. The same seven differences annihilate all 512 intersections of forbidden equalities. Submitted via the sunidhiashtekar account. OpenAI Codex developed the proof, formalization and checks.",
+    "reviewNote": "Lean proves the recurrence from the actual six-letter count. The minimality argument uses a separate exact endpoint count through 16. All 135 entries and all 12 available parent-row entries agree. Independent review pending.",
+    "links": [
+      {
+        "label": "OEIS question",
+        "url": "https://oeis.org/A215193"
+      },
+      {
+        "label": "OEIS source snapshot",
+        "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A215/A215193.seq"
+      },
+      {
+        "label": "Hardin’s parent array",
+        "url": "https://oeis.org/A215190"
+      },
+      {
+        "label": "Parent source snapshot",
+        "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A215/A215190.seq"
+      },
+      {
+        "label": "Hardin’s length-five row",
+        "url": "https://oeis.org/A215192"
+      },
+      {
+        "label": "Infinite words on five integers",
+        "url": "https://arxiv.org/abs/2611.24441"
+      },
+      {
+        "label": "Additive square detection",
+        "url": "https://doi.org/10.4230/LIPIcs.ESA.2021.77"
+      },
+      {
+        "label": "GitHub submission",
+        "url": "https://github.com/sarveshkapre/discoveries/pull/275"
+      },
+      {
+        "label": "Proof and scope",
+        "url": "https://github.com/sunidhiashtekar/sarveshkapre-discoveries/blob/fbdcb26593df137f345f685e4f4a877e6407e42d/solves/oeis-a215193/README.md"
+      },
+      {
+        "label": "Lean proof",
+        "url": "https://github.com/sunidhiashtekar/sarveshkapre-discoveries/blob/fbdcb26593df137f345f685e4f4a877e6407e42d/solves/oeis-a215193/A215193.lean"
+      },
+      {
+        "label": "Axiom check",
+        "url": "https://github.com/sunidhiashtekar/sarveshkapre-discoveries/blob/fbdcb26593df137f345f685e4f4a877e6407e42d/solves/oeis-a215193/Check.lean"
+      },
+      {
+        "label": "Lean dependency FaceCertificate",
+        "url": "https://github.com/sunidhiashtekar/sarveshkapre-discoveries/blob/fbdcb26593df137f345f685e4f4a877e6407e42d/solves/oeis-a215193/FaceCertificate.lean"
+      },
+      {
+        "label": "Lean dependency FaceSweep",
+        "url": "https://github.com/sunidhiashtekar/sarveshkapre-discoveries/blob/fbdcb26593df137f345f685e4f4a877e6407e42d/solves/oeis-a215193/FaceSweep.lean"
+      },
+      {
+        "label": "Lean dependency FaceTables",
+        "url": "https://github.com/sunidhiashtekar/sarveshkapre-discoveries/blob/fbdcb26593df137f345f685e4f4a877e6407e42d/solves/oeis-a215193/FaceTables.lean"
+      },
+      {
+        "label": "Lean dependency WordBox",
+        "url": "https://github.com/sunidhiashtekar/sarveshkapre-discoveries/blob/fbdcb26593df137f345f685e4f4a877e6407e42d/solves/oeis-a215193/WordBox.lean"
+      }
+    ],
+    "date": "2026-12-28",
+    "domain": "Mathematics",
+    "kind": "Proof submission",
+    "status": "Under review",
+    "prs": []
   }
 ]

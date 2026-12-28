@@ -3906,6 +3906,57 @@
         "crossref": "Kimberling Kotesovec A248359 least integer cosine threshold consecutive differences pi squared",
         "datacite": "\"A248359\" OR (\"Kimberling\" AND \"cosine\" AND \"threshold\")"
       }
+    },
+    {
+      "problem": "oeis-a215193",
+      "ids": [
+        "oeis-a215193"
+      ],
+      "title": "Hardin’s recurrence for six-letter words avoiding additive squares",
+      "category": "answer",
+      "claim": "Hardin’s sixteen-lag recurrence holds at every index at least 17 for row six of A215190. Its order is minimal even for eventual homogeneous rational recurrences with constant coefficients.",
+      "comparison": "R. H. Hardin recorded the counts and empirical formula on August 5, 2012. A215192 concerns length five. Gabrić and Shallit construct an infinite word on a fixed alphabet. ESA 2021 studies detection. Searches on December 28, 2026 for A215193, A215190, Hardin, the initial terms, additive square avoidance, varying alphabets and lattice point enumeration found no prior solution to this recurrence. Independent review pending.",
+      "work": "https://github.com/sarveshkapre/discoveries/pull/275",
+      "links": [
+        {
+          "label": "OEIS source snapshot",
+          "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A215/A215193.seq"
+        },
+        {
+          "label": "Hardin’s parent array",
+          "url": "https://oeis.org/A215190"
+        },
+        {
+          "label": "Parent source snapshot",
+          "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A215/A215190.seq"
+        },
+        {
+          "label": "Hardin’s length-five row",
+          "url": "https://oeis.org/A215192"
+        },
+        {
+          "label": "Infinite words on five integers",
+          "url": "https://arxiv.org/abs/2611.24441"
+        },
+        {
+          "label": "Additive square detection",
+          "url": "https://doi.org/10.4230/LIPIcs.ESA.2021.77"
+        }
+      ],
+      "catalogDate": "2026-12-28",
+      "outcomes": [
+        {
+          "id": "oeis-a215193",
+          "title": "Six-letter additive squares",
+          "type": "proofs",
+          "description": "Hardin’s sixteen-lag recurrence holds at every index at least 17 for row six of A215190. Its order is minimal even for eventual homogeneous rational recurrences with constant coefficients.",
+          "source": "https://oeis.org/A215193"
+        }
+      ],
+      "search": {
+        "crossref": "Hardin six-letter additive square free words abelian squares sum avoidance length six large alphabet enumeration A215193",
+        "datacite": "\"A215193\" OR \"A215190\""
+      }
     }
   ]
 }
