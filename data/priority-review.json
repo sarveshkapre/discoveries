@@ -2632,6 +2632,45 @@
         "crossref": "A333302 Hulinsky doubling sorting descending digits period 6 Kaprekar digit sorting sequence",
         "datacite": "\"A333302\" OR (\"Hulinsky\" AND \"digits\") OR \"175284200\""
       }
+    },
+    {
+      "problem": "oeis-a074755",
+      "ids": [
+        "oeis-a074755"
+      ],
+      "title": "Sharp bounds on decimal trimorphic numbers (A074755)",
+      "category": "answer",
+      "claim": "For n ≥ 3, the number of integers x with 10^(n−1) ≤ x < 10^n and x³ ≡ x modulo 10^n lies between 10 and 13. Both bounds are attained.",
+      "comparison": "Wilson’s September 28, 2002 entry reports 8 through 13 and proposes 10 through 13. Schmidt identified the constituent sequences in A033819 in 2013. Israel listed the 15 residues in 2014. Their counts include leading zeros until short representatives are removed. Searches for the identifiers, authors, possible endings and width bounds in web results, DOI metadata, code, repositories and commits found no previous uniform bound of five short representatives. Independent review is pending.",
+      "work": "https://github.com/sarveshkapre/discoveries/pull/184",
+      "links": [
+        {
+          "label": "OEIS source snapshot",
+          "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A074/A074755.seq"
+        },
+        {
+          "label": "Schmidt’s classification of the terms",
+          "url": "https://oeis.org/A033819"
+        },
+        {
+          "label": "Schmidt’s count table",
+          "url": "https://oeis.org/A074755/b074755.txt"
+        }
+      ],
+      "catalogDate": "2026-12-28",
+      "outcomes": [
+        {
+          "id": "oeis-a074755",
+          "title": "Sharp count of trimorphic numbers by width",
+          "type": "proofs",
+          "description": "For n ≥ 3, the number of integers x with 10^(n−1) ≤ x < 10^n and x³ ≡ x modulo 10^n lies between 10 and 13. Both bounds are attained.",
+          "source": "https://oeis.org/A074755"
+        }
+      ],
+      "search": {
+        "crossref": "A074755 Wilson count n-digit trimorphic numbers 10 to 13 automorphic Israel",
+        "datacite": "\"A074755\" OR (\"trimorphic\" AND \"Wilson\")"
+      }
     }
   ]
 }

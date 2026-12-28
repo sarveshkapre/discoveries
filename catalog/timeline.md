@@ -4,6 +4,7 @@ Dates follow the public contribution records. Pull-request opening and merge dat
 
 ## 2026-12-28
 
+- [Sharp bounds on decimal trimorphic numbers (A074755)](<records/oeis-a074755.md>) · Lean-checked targets. Independent review pending
 - [The exact six-cycle of sorted doubling (A333302)](<records/oeis-a333302.md>) · Lean-checked targets. Independent review pending
 - [Counting integers with an equal-sum digit split (A083967)](<records/oeis-a083967.md>) · Lean-checked targets. Independent review pending
 - [The sixteen additions in each decimal decade (A327451)](<records/oeis-a327451.md>) · Lean-checked targets. Independent review pending

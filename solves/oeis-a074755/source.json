@@ -1,0 +1,51 @@
+{
+  "slug": "oeis-a074755",
+  "title": "Sharp bounds on decimal trimorphic numbers (A074755)",
+  "records": [
+    "oeis-a074755"
+  ],
+  "category": "Proof package",
+  "source": "https://oeis.org/A074755",
+  "references": [
+    {
+      "label": "OEIS question",
+      "url": "https://oeis.org/A074755"
+    },
+    {
+      "label": "OEIS source snapshot",
+      "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A074/A074755.seq"
+    },
+    {
+      "label": "Schmidt’s classification of the terms",
+      "url": "https://oeis.org/A033819"
+    }
+  ],
+  "proposed_by": "Sarvesh Kapre",
+  "revision": "e2fbc3dfcb065deb9310a8458198465c0386588a",
+  "submission": "https://github.com/sarveshkapre/discoveries/pull/184",
+  "review": "Archived. Independent review pending.",
+  "site_pending": true,
+  "verification": "Lean 4.33.1 compiled the proof and leanchecker replayed the module. The listed targets use only standard axioms. The companion program passed its default checks. See the README for the scope of the formalization.",
+  "lean": "leanprover/lean4:v4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "targets": [
+    "Trimorphic.fifteen",
+    "Trimorphic.bounds",
+    "Trimorphic.sharp"
+  ],
+  "git_blobs": {
+    "A074755.lean": "1486c5637f99d3d048cb1589b137ba1fed3f86a1",
+    "Check.lean": "db5c7faf98c3478b6380c252fe67cd8bb53ca233"
+  },
+  "sha256": {
+    "A074755.lean": "0f40a0dfd0e55122c81086dec981826a4cbd38f94dce22bdcf8029a4a474450b",
+    "Check.lean": "836ced7a3e0f31a9a16ea04138db2067f06aafc5f6e2f248283088a90e6f2073",
+    "README.md": "17543940c9ac6e845ff3d7f4a3e433301e88b474260eb553d0b70eadf6ec965c",
+    "check_widths.py": "6fc0d2efc2ca9556fc36a755f53e8422cb126535c94a9bb1431413adbecdfeb4",
+    "lake-manifest.json": "b3cf57fe89f665392a903713326a1b6acfd862f9101d6305425c7faaae66e35b",
+    "lakefile.toml": "f647acf5aacfcf2e284648cc10811924791168ae7087d633f7b113939cf22c3a",
+    "lean-toolchain": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71",
+    "reproduce.sh": "45df65664683f40278f8add15c6a0415c1922fd2f3b42520b7f64c09ef30e24a"
+  },
+  "submitted_via": "sunidhiashtekar"
+}

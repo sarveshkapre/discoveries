@@ -1,5 +1,57 @@
 [
   {
+    "id": "oeis-a074755",
+    "title": "Sharp bounds on decimal trimorphic numbers (A074755)",
+    "problem": "For each n ≥ 3, how many n-digit integers have cubes ending in their own digits? Can Wilson’s lower bound of eight be raised to ten?",
+    "field": "Number theory",
+    "result": "The argument proves Wilson’s conjectured interval of 10 through 13. There are 10 qualifying integers at width 13 and 13 at width 3.",
+    "method": "Israel’s fifteen residue choices project to nine positions modulo half the decimal modulus. Pairing each positive short representative with its reflection bounds all short representatives by five. OpenAI Codex developed and formalized the argument under Sarvesh Kapre’s direction.",
+    "reviewNote": "Lean derives the residue count, proves both bounds and verifies sharpness. Independent decimal lifting reproduced Schmidt’s 1,000 counts. Independent review is pending.",
+    "links": [
+      {
+        "label": "OEIS question",
+        "url": "https://oeis.org/A074755"
+      },
+      {
+        "label": "OEIS source snapshot",
+        "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A074/A074755.seq"
+      },
+      {
+        "label": "Schmidt’s classification of the terms",
+        "url": "https://oeis.org/A033819"
+      },
+      {
+        "label": "Schmidt’s count table",
+        "url": "https://oeis.org/A074755/b074755.txt"
+      },
+      {
+        "label": "GitHub submission",
+        "url": "https://github.com/sarveshkapre/discoveries/pull/184"
+      },
+      {
+        "label": "Proof and scope",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/main/solves/oeis-a074755/README.md"
+      },
+      {
+        "label": "Lean proof",
+        "url": "https://github.com/sunidhiashtekar/sarveshkapre-discoveries/blob/e2fbc3dfcb065deb9310a8458198465c0386588a/solves/oeis-a074755/A074755.lean"
+      },
+      {
+        "label": "Axiom check",
+        "url": "https://github.com/sunidhiashtekar/sarveshkapre-discoveries/blob/e2fbc3dfcb065deb9310a8458198465c0386588a/solves/oeis-a074755/Check.lean"
+      },
+      {
+        "label": "Verified package and attribution",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/main/solves/oeis-a074755"
+      }
+    ],
+    "date": "2026-12-28",
+    "domain": "Mathematics",
+    "kind": "Proof package",
+    "status": "Lean-checked targets. Independent review pending",
+    "prs": []
+  },
+  {
     "id": "oeis-a333302",
     "title": "The exact six-cycle of sorted doubling (A333302)",
     "problem": "Starting at 1, sort the decimal digits in decreasing order and double. When do the leading eight digits become periodic and how do the zeros change?",

@@ -2,7 +2,7 @@
 
 As of 2026-12-28. The review starts with the 48 results originally highlighted in Discoveries and includes subsequent comparisons supplied with individual proof packages. These comparisons record the searches reported by contributors. Independent review of the additional claims remains pending.
 
-Of 60 cases, 47 had no earlier match in the sources checked. We found 8 earlier solutions and 2 direct consequences of earlier work. Priority remains unclear in 3 cases. The 47 include 20 conjectures proved and 6 disproved across 23 problems, plus 24 other findings.
+Of 61 cases, 48 had no earlier match in the sources checked. We found 8 earlier solutions and 2 direct consequences of earlier work. Priority remains unclear in 3 cases. The 48 include 21 conjectures proved and 6 disproved across 24 problems, plus 24 other findings.
 
 **No earlier match found** is a search result. Historical priority remains unproven.
 
@@ -11,7 +11,7 @@ Of 60 cases, 47 had no earlier match in the sources checked. We found 8 earlier 
 - [Earlier solutions (8)](#group-earlier)
 - [Direct consequences of earlier work (2)](#group-consequence)
 - [Unresolved priority (3)](#group-unclear)
-- [Conjecture resolutions with no earlier match found (23)](#group-answer)
+- [Conjecture resolutions with no earlier match found (24)](#group-answer)
 - [Other findings with no earlier match found (24)](#group-advance)
 
 ## How the comparisons work
@@ -212,7 +212,7 @@ Catalog · 2026-12-12 · [uz-c63-prefix](catalog/records/uz-c63-prefix.md)
 
 <a name="group-answer"></a>
 
-## Conjecture resolutions with no earlier match found (23)
+## Conjecture resolutions with no earlier match found (24)
 
 <a name="ulas-zmija-6-6"></a>
 
@@ -535,6 +535,20 @@ Proved — The six leading blocks of sorted doubling
 [Work reviewed](<https://github.com/sarveshkapre/discoveries/pull/183>) · [OEIS source snapshot](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A333/A333302.seq>) · [Double then sort in ascending order](<https://oeis.org/A057615>) · [Reverse then double](<https://oeis.org/A095197>)
 
 Catalog · 2026-12-28 · [oeis-a333302](catalog/records/oeis-a333302.md)
+
+<a name="oeis-a074755"></a>
+
+### Sharp bounds on decimal trimorphic numbers (A074755)
+
+For n ≥ 3, the number of integers x with 10^(n−1) ≤ x < 10^n and x³ ≡ x modulo 10^n lies between 10 and 13. Both bounds are attained.
+
+**No earlier solution found.** Wilson’s September 28, 2002 entry reports 8 through 13 and proposes 10 through 13. Schmidt identified the constituent sequences in A033819 in 2013. Israel listed the 15 residues in 2014. Their counts include leading zeros until short representatives are removed. Searches for the identifiers, authors, possible endings and width bounds in web results, DOI metadata, code, repositories and commits found no previous uniform bound of five short representatives. Independent review is pending.
+
+Proved — Sharp count of trimorphic numbers by width
+
+[Work reviewed](<https://github.com/sarveshkapre/discoveries/pull/184>) · [OEIS source snapshot](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A074/A074755.seq>) · [Schmidt’s classification of the terms](<https://oeis.org/A033819>) · [Schmidt’s count table](<https://oeis.org/A074755/b074755.txt>)
+
+Catalog · 2026-12-28 · [oeis-a074755](catalog/records/oeis-a074755.md)
 
 <a name="group-advance"></a>
 
