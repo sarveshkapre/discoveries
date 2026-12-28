@@ -1,0 +1,52 @@
+{
+  "slug": "oeis-a328727",
+  "title": "Consecutive gaps for nonadjacent nonzero digits (A328727)",
+  "records": [
+    "oeis-a328727"
+  ],
+  "category": "Proof package",
+  "source": "https://oeis.org/A328727",
+  "references": [
+    {
+      "label": "OEIS question",
+      "url": "https://oeis.org/A328727"
+    },
+    {
+      "label": "OEIS source snapshot",
+      "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A328/A328727.seq"
+    },
+    {
+      "label": "Barry’s expression",
+      "url": "https://oeis.org/A122983"
+    }
+  ],
+  "proposed_by": "Sarvesh Kapre",
+  "revision": "983fa9d8888944d9685e931a64f8f95743ac8f86",
+  "submission": "https://github.com/sarveshkapre/discoveries/pull/204",
+  "review": "Archived. Independent review pending.",
+  "site_pending": true,
+  "verification": "Lean 4.33.1 compiled the proof and leanchecker replayed the module. The listed targets use only standard axioms. The companion program passed its default checks. See the README for the scope of the formalization.",
+  "lean": "leanprover/lean4:v4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "targets": [
+    "DigitGaps.classify",
+    "DigitGaps.occurs",
+    "DigitGaps.spectrum",
+    "DigitGaps.ternary"
+  ],
+  "git_blobs": {
+    "A328727.lean": "e70d891f245920cbe6a58a5032b41cc493bd5c00",
+    "Check.lean": "dbcf907e47eb819a9e3b332d6b4390d384a5c29e"
+  },
+  "sha256": {
+    "A328727.lean": "d7150b9e829a88844d8eb50a63921920f81d3d6b437275a295e0c2884ae2111c",
+    "Check.lean": "d78e90feb76b2e63e8b0743c365cdc7c3c90fdb764dde037d8ad500e07bc58e3",
+    "README.md": "9b1864366f89041db954d9e84ff0cc0a18184fc3c62e10dfa0153f7c153df436",
+    "check_gaps.py": "6349a5826602f3e97976bb2bcfbab30cc13931af87b3067faf5cc33278ee1de5",
+    "lake-manifest.json": "62622a3b4d26e85558241ad5b51997d5acf84d5879ccc76d0d605904e9ef431e",
+    "lakefile.toml": "1eb2a791a34ced2b41dc1a4cd0dcd5faef291b03622a193a80eda23f7433a498",
+    "lean-toolchain": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71",
+    "reproduce.sh": "5be9e0d635c7aeeff7be248024be8d0a99c823fb2ec4485eaa6182cf66e18a64"
+  },
+  "submitted_via": "sunidhiashtekar"
+}

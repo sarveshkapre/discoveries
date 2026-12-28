@@ -2,7 +2,7 @@
 
 As of 2026-12-28. The review starts with the 48 results originally highlighted in Discoveries and includes subsequent comparisons supplied with individual proof packages. These comparisons record the searches reported by contributors. Independent review of the additional claims remains pending.
 
-Of 78 cases, 65 had no earlier match in the sources checked. We found 8 earlier solutions and 2 direct consequences of earlier work. Priority remains unclear in 3 cases. The 65 include 35 conjectures proved and 9 disproved across 41 problems, plus 24 other findings.
+Of 79 cases, 66 had no earlier match in the sources checked. We found 8 earlier solutions and 2 direct consequences of earlier work. Priority remains unclear in 3 cases. The 66 include 36 conjectures proved and 9 disproved across 42 problems, plus 24 other findings.
 
 **No earlier match found** is a search result. Historical priority remains unproven.
 
@@ -11,7 +11,7 @@ Of 78 cases, 65 had no earlier match in the sources checked. We found 8 earlier 
 - [Earlier solutions (8)](#group-earlier)
 - [Direct consequences of earlier work (2)](#group-consequence)
 - [Unresolved priority (3)](#group-unclear)
-- [Conjecture resolutions with no earlier match found (41)](#group-answer)
+- [Conjecture resolutions with no earlier match found (42)](#group-answer)
 - [Other findings with no earlier match found (24)](#group-advance)
 
 ## How the comparisons work
@@ -212,7 +212,7 @@ Catalog · 2026-12-12 · [uz-c63-prefix](catalog/records/uz-c63-prefix.md)
 
 <a name="group-answer"></a>
 
-## Conjecture resolutions with no earlier match found (41)
+## Conjecture resolutions with no earlier match found (42)
 
 <a name="ulas-zmija-6-6"></a>
 
@@ -787,6 +787,20 @@ Proved — Seidov’s universal stabilization conjecture
 [Work reviewed](<https://github.com/sarveshkapre/discoveries/pull/203>) · [OEIS source snapshot](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A171/A171943.seq>) · [Angelini’s original note](<https://oeis.org/A171943/a171943.pdf>) · [McCarty’s first 10,000 terms](<https://oeis.org/A171943/b171943.txt>)
 
 Catalog · 2026-12-28 · [oeis-a171943](catalog/records/oeis-a171943.md)
+
+<a name="oeis-a328727"></a>
+
+### Consecutive gaps for nonadjacent nonzero digits (A328727)
+
+The set of first differences is exactly the value set of A122983, with a formula for each adjacent pair in every base.
+
+**No earlier solution found.** Shallit and Sloane (2018) gave the binary case. Sigrist proposed the ternary identification in 2019 and supplied the table. Barry’s A122983 gives the formula. Searches by identifiers, ternary gaps and generalized fibbinary differences on the web, GitHub and DOI indexes found no earlier proof of the ternary statement. Independent review is pending.
+
+Proved — Consecutive gaps in A328727
+
+[Work reviewed](<https://github.com/sarveshkapre/discoveries/pull/204>) · [OEIS source snapshot](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A328/A328727.seq>) · [Barry’s expression](<https://oeis.org/A122983>) · [Shallit and Sloane’s binary formula](<https://oeis.org/A129761>) · [Sigrist’s table](<https://oeis.org/A328727/b328727.txt>)
+
+Catalog · 2026-12-28 · [oeis-a328727](catalog/records/oeis-a328727.md)
 
 <a name="group-advance"></a>
 

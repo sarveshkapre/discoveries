@@ -4,6 +4,7 @@ Dates follow the public contribution records. Pull-request opening and merge dat
 
 ## 2026-12-28
 
+- [Consecutive gaps for nonadjacent nonzero digits (A328727)](<records/oeis-a328727.md>) · Lean-checked targets. Independent review pending
 - [Angelini’s digit recurrence always settles (A171943)](<records/oeis-a171943.md>) · Lean-checked targets. Independent review pending
 - [A shift between continued-fraction maxima (A110497)](<records/oeis-a110497.md>) · Lean-checked targets. Independent review pending
 - [Munn’s double Gray formula for mixed pairs (A276273)](<records/oeis-a276273.md>) · Lean-checked targets. Independent review pending
