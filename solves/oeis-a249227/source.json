@@ -1,0 +1,51 @@
+{
+  "slug": "oeis-a249227",
+  "title": "Two extensions for every valid ternary word (A249227)",
+  "records": [
+    "oeis-a249227"
+  ],
+  "category": "Proof package",
+  "source": "https://oeis.org/A249227",
+  "references": [
+    {
+      "label": "OEIS question",
+      "url": "https://oeis.org/A249227"
+    },
+    {
+      "label": "OEIS source snapshot",
+      "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A249/A249227.seq"
+    },
+    {
+      "label": "Hardin’s table, column 2",
+      "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A249/A249233.seq"
+    }
+  ],
+  "proposed_by": "Sarvesh Kapre",
+  "revision": "4e9c0498669f6d54c692cb9a2956a3b689e30969",
+  "submission": "https://github.com/sarveshkapre/discoveries/pull/163",
+  "review": "Archived. Independent review pending.",
+  "site_pending": true,
+  "verification": "Lean 4.33.1 compiled the proof and leanchecker replayed the module. The listed targets use only standard axioms. The companion program passed its default checks. See the README for the scope of the formalization.",
+  "lean": "leanprover/lean4:v4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "targets": [
+    "TernaryWindows.good_iff",
+    "TernaryWindows.recurrence",
+    "TernaryWindows.closed_form"
+  ],
+  "git_blobs": {
+    "A249227.lean": "7d8213faa098085887aa0690caeceac5aa4010eb",
+    "Check.lean": "1ff71bbb4e3d59369e1311b9090fbbb0d635fbf4"
+  },
+  "sha256": {
+    "A249227.lean": "7f4f4a4b70d3d50843e524372170dce8eb445a9ca5323ed175b84312aff522bd",
+    "Check.lean": "88c7f1607645cd7da661ae16ba49a9f7e019649bccf1a712ca3c8248445c7e8a",
+    "README.md": "b6702a873b3149a24116e9876c35a6f9b3f52d85b3a2c56c28cc01e1e419e535",
+    "check_pairs.py": "0a7916cb04f2ff184ceba73442e1a8c9b699e6c9b4a615ff71f942b29c47cbc6",
+    "lake-manifest.json": "e1eb8128f3072206e41b4b6d69e7ffbe875d5d2ad34f0849999cb62f30465b0a",
+    "lakefile.toml": "80f5dafc5eff68a14a30acd56be7ddad39148acaf25866dfb31ef36d9f85cb6f",
+    "lean-toolchain": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71",
+    "reproduce.sh": "2b8cfb96ac6cb9fb8dfb20443b2a9f8e542f1fb7841ad2964d694bce9cd5c10c"
+  },
+  "submitted_via": "sunidhiashtekar"
+}

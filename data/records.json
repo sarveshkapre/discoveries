@@ -1,5 +1,57 @@
 [
   {
+    "id": "oeis-a249227",
+    "title": "Two extensions for every valid ternary word (A249227)",
+    "problem": "How many ternary words of length n+5 avoid any pair whose doubled sum equals the sum of the other four letters in a six-letter window?",
+    "field": "Enumerative combinatorics",
+    "result": "The argument proves a(n) = 243 · 2ⁿ for n ≥ 1, giving all indices of the empirical recurrence in A249227 and column 2 of A249233.",
+    "method": "A forbidden pair exists exactly when the six-letter sum is divisible by three. Each five-letter suffix therefore allows two preceding letters. R. H. Hardin proposed the recurrence. Sarvesh Kapre directed the project. OpenAI Codex developed the proof, formalized it and ran the checks.",
+    "reviewNote": "Lean checked the original count and the formula. Independent statement and priority review is pending.",
+    "links": [
+      {
+        "label": "OEIS question",
+        "url": "https://oeis.org/A249227"
+      },
+      {
+        "label": "OEIS source snapshot",
+        "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A249/A249227.seq"
+      },
+      {
+        "label": "Hardin’s table, column 2",
+        "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A249/A249233.seq"
+      },
+      {
+        "label": "Cassaigne et al., adjacent blocks",
+        "url": "https://arxiv.org/abs/1106.5204"
+      },
+      {
+        "label": "GitHub submission",
+        "url": "https://github.com/sarveshkapre/discoveries/pull/163"
+      },
+      {
+        "label": "Proof and scope",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/main/solves/oeis-a249227/README.md"
+      },
+      {
+        "label": "Lean proof",
+        "url": "https://github.com/sunidhiashtekar/sarveshkapre-discoveries/blob/4e9c0498669f6d54c692cb9a2956a3b689e30969/solves/oeis-a249227/A249227.lean"
+      },
+      {
+        "label": "Axiom check",
+        "url": "https://github.com/sunidhiashtekar/sarveshkapre-discoveries/blob/4e9c0498669f6d54c692cb9a2956a3b689e30969/solves/oeis-a249227/Check.lean"
+      },
+      {
+        "label": "Verified package and attribution",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/main/solves/oeis-a249227"
+      }
+    ],
+    "date": "2026-12-27",
+    "domain": "Mathematics",
+    "kind": "Proof package",
+    "status": "Lean-checked targets. Independent review pending",
+    "prs": []
+  },
+  {
     "id": "oeis-a247321",
     "title": "Four-level walks and their endpoint generating functions (A247321, A247352)",
     "problem": "Do paths with height increments −1, 1 and 2 confined to levels 0 through 3 satisfy Kimberling’s empirical recurrence for every endpoint and both totals?",

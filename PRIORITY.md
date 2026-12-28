@@ -2,7 +2,7 @@
 
 As of 2026-12-28. The review starts with the 48 results originally highlighted in Discoveries and includes subsequent comparisons supplied with individual proof packages. These comparisons record the searches reported by contributors. Independent review of the additional claims remains pending.
 
-Of 82 cases, 69 had no earlier match in the sources checked. We found 8 earlier solutions and 2 direct consequences of earlier work. Priority remains unclear in 3 cases. The 69 include 38 conjectures proved and 10 disproved across 45 problems, plus 24 other findings.
+Of 83 cases, 70 had no earlier match in the sources checked. We found 8 earlier solutions and 2 direct consequences of earlier work. Priority remains unclear in 3 cases. The 70 include 39 conjectures proved and 10 disproved across 46 problems, plus 24 other findings.
 
 **No earlier match found** is a search result. Historical priority remains unproven.
 
@@ -11,7 +11,7 @@ Of 82 cases, 69 had no earlier match in the sources checked. We found 8 earlier 
 - [Earlier solutions (8)](#group-earlier)
 - [Direct consequences of earlier work (2)](#group-consequence)
 - [Unresolved priority (3)](#group-unclear)
-- [Conjecture resolutions with no earlier match found (45)](#group-answer)
+- [Conjecture resolutions with no earlier match found (46)](#group-answer)
 - [Other findings with no earlier match found (24)](#group-advance)
 
 ## How the comparisons work
@@ -212,7 +212,7 @@ Catalog · 2026-12-12 · [uz-c63-prefix](catalog/records/uz-c63-prefix.md)
 
 <a name="group-answer"></a>
 
-## Conjecture resolutions with no earlier match found (45)
+## Conjecture resolutions with no earlier match found (46)
 
 <a name="ulas-zmija-6-6"></a>
 
@@ -843,6 +843,20 @@ Disproved — A uniform binary-grid recurrence
 [Work reviewed](<https://github.com/sarveshkapre/discoveries/pull/207>) · [OEIS source snapshot](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A207/A207453.seq>) · [Hardin’s table](<https://oeis.org/A207453/b207453.txt>) · [Blake Stone on monotone grids](<https://github.com/blakestone-x/math/blob/545acdfe17dffc76d685d710a7164acc29761efc/MonotoneGrids/README.md>) · [Width seven on Left to Solve](<https://github.com/lefttosolve2/open-math-agents/pull/27964>) · [Width seven in Quantavane](<https://github.com/arhancanli/quantavane-oeis-lean/blob/5573cabb213be256f91bccd977ad554f3db77e60/entries/stage7/F1/QVOEIS/A207452.lean>) · [Width-seven transfer matrices](<https://github.com/isitsolved/journal/blob/1afb51aa73977495b14c83436f3f46fd3a56c3e3/papers/iis-2611-00300-width-7-arrays-round-11-68-recurrences-2-closed-forms-and-21/README.md>)
 
 Catalog · 2026-12-28 · [oeis-a207453](catalog/records/oeis-a207453.md)
+
+<a name="oeis-a249227"></a>
+
+### Two extensions for every valid ternary word (A249227)
+
+There are 243 · 2ⁿ ternary words of length n+5 avoiding a pair with twice its sum equal to the sum of the other four entries of any six consecutive positions, for all n ≥ 1.
+
+**No earlier solution found.** Hardin’s two October 2014 entries give the same empirical law. Cassaigne, Currie, Schaeffer and Shallit (2011) treat three consecutive blocks of equal length and sum. The pair in Hardin’s problem may occupy arbitrary positions. The December 27 search by identifiers, the pair condition and window sums turned up no earlier proof for column 2. Independent review is pending.
+
+Proved — Hardin’s ternary window recurrence
+
+[Work reviewed](<https://github.com/sarveshkapre/discoveries/pull/163>) · [OEIS source snapshot](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A249/A249227.seq>) · [Hardin’s table, column 2](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A249/A249233.seq>) · [Cassaigne et al., adjacent blocks](<https://arxiv.org/abs/1106.5204>)
+
+Catalog · 2026-12-27 · [oeis-a249227](catalog/records/oeis-a249227.md)
 
 <a name="group-advance"></a>
 
