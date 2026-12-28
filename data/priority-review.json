@@ -3906,6 +3906,49 @@
         "crossref": "Kimberling Kotesovec A248359 least integer cosine threshold consecutive differences pi squared",
         "datacite": "\"A248359\" OR (\"Kimberling\" AND \"cosine\" AND \"threshold\")"
       }
+    },
+    {
+      "problem": "oeis-a283797",
+      "ids": [
+        "oeis-a283797"
+      ],
+      "title": "Every feasible shift and weight for A283797",
+      "category": "answer",
+      "claim": "For n > 0 and 0 ≤ k ≤ n the A283797 entry is positive exactly when gcd(n,2) divides k, with a simultaneous construction for every feasible shift.",
+      "comparison": "Mathar proposed the parity observation in March 2017. A283795 omits the trace condition. The prior counterexample for the symmetric odd-order formula in A283798 is separate. On 28 December 2026 searches for these IDs, q-circulant weights, trace and parity found no earlier resolution of the non-symmetric question. The proof uses standard cyclic periodicity. Independent review pending.",
+      "work": "https://github.com/sarveshkapre/discoveries/pull/249",
+      "links": [
+        {
+          "label": "OEIS source snapshot",
+          "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A283/A283797.seq"
+        },
+        {
+          "label": "Shift convention",
+          "url": "https://oeis.org/A283795"
+        },
+        {
+          "label": "Separate symmetric question",
+          "url": "https://oeis.org/A283798"
+        },
+        {
+          "label": "Prior symmetric counterexample review",
+          "url": "https://github.com/lefttosolve2/open-math-agents/issues/175845"
+        }
+      ],
+      "catalogDate": "2026-12-28",
+      "outcomes": [
+        {
+          "id": "oeis-a283797",
+          "title": "Exact support for A283797",
+          "type": "proofs",
+          "description": "For n > 0 and 0 ≤ k ≤ n the A283797 entry is positive exactly when gcd(n,2) divides k, with a simultaneous construction for every feasible shift.",
+          "source": "https://oeis.org/A283797"
+        }
+      ],
+      "search": {
+        "crossref": "OEIS A283797 and A283798 R.J. Mathar enumerating symmetric q circulant matrices equal row column trace",
+        "datacite": "\"A283797\" OR \"A283798\" OR \"A283795\""
+      }
     }
   ]
 }
