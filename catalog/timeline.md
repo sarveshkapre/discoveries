@@ -35,6 +35,7 @@ Dates follow the public contribution records. Pull-request opening and merge dat
 
 ## 2026-12-27
 
+- [Four-level walks and their endpoint generating functions (A247321, A247352)](<records/oeis-a247321.md>) · Lean-checked targets. Independent review pending
 - [Dominating sets of triangular stacked prisms (A285880)](<records/oeis-a285880.md>) · Lean-checked targets. Independent review pending
 - [First occurrences in Neretin’s reversal sequence (A272728)](<records/oeis-a272728.md>) · Lean-checked targets. Independent review pending
 - [Unequal neighbours on a binary strip (A318062)](<records/oeis-a318062.md>) · Lean-checked targets. Independent review pending
