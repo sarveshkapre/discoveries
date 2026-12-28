@@ -2,7 +2,7 @@
 
 As of 2026-12-27. The review starts with the 48 results originally highlighted in Discoveries and includes subsequent comparisons supplied with individual proof packages. These comparisons record the searches reported by contributors. Independent review of the additional claims remains pending.
 
-Of 50 cases, 37 had no earlier match in the sources checked. We found 8 earlier solutions and 2 direct consequences of earlier work. Priority remains unclear in 3 cases. The 37 include 10 conjectures proved and 6 disproved across 13 problems, plus 24 other findings.
+Of 51 cases, 38 had no earlier match in the sources checked. We found 8 earlier solutions and 2 direct consequences of earlier work. Priority remains unclear in 3 cases. The 38 include 11 conjectures proved and 6 disproved across 14 problems, plus 24 other findings.
 
 **No earlier match found** is a search result. Historical priority remains unproven.
 
@@ -11,7 +11,7 @@ Of 50 cases, 37 had no earlier match in the sources checked. We found 8 earlier 
 - [Earlier solutions (8)](#group-earlier)
 - [Direct consequences of earlier work (2)](#group-consequence)
 - [Unresolved priority (3)](#group-unclear)
-- [Conjecture resolutions with no earlier match found (13)](#group-answer)
+- [Conjecture resolutions with no earlier match found (14)](#group-answer)
 - [Other findings with no earlier match found (24)](#group-advance)
 
 ## How the comparisons work
@@ -212,7 +212,7 @@ Catalog · 2026-12-12 · [uz-c63-prefix](catalog/records/uz-c63-prefix.md)
 
 <a name="group-answer"></a>
 
-## Conjecture resolutions with no earlier match found (13)
+## Conjecture resolutions with no earlier match found (14)
 
 <a name="ulas-zmija-6-6"></a>
 
@@ -395,6 +395,20 @@ Proved — A density-one comparison for cubefree numbers
 [Work reviewed](<https://github.com/sarveshkapre/discoveries/pull/173>) · [OEIS source snapshot](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A277/A277803.seq>) · [Cubefree numbers](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A004/A004709.seq>) · [Cube multiplier](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A277/A277802.seq>)
 
 Catalog · 2026-12-27 · [oeis-a277803](catalog/records/oeis-a277803.md)
+
+<a name="oeis-a277059"></a>
+
+### Least multipliers for nonzero digits in long repunits (A277059)
+
+All three minimum formulas of A277059 hold for every base n ≥ 2, with a common threshold for all nonzero digits in a fixed base.
+
+**No earlier solution found.** Zabolotskii and Alkan proposed the formulas on September 26, 2016. A277057 records the decimal pattern and A277058 lists finite minima. The November 2026 proof by xor2k for A277056 requires zero and covers even n > 4, with a different minimum. Searches for the identifiers and repunit condition located no matching proof for A277059. Independent review is pending.
+
+Proved — The least multiplier for long repunits
+
+[Work reviewed](<https://github.com/sarveshkapre/discoveries/pull/174>) · [OEIS source snapshot](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A277/A277059.seq>) · [Decimal case](<https://oeis.org/A277057>) · [Related all-digit proof](<https://github.com/lefttosolve2/open-math-agents/pull/53895>)
+
+Catalog · 2026-12-27 · [oeis-a277059](catalog/records/oeis-a277059.md)
 
 <a name="group-advance"></a>
 

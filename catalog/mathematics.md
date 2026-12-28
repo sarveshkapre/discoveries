@@ -1,6 +1,6 @@
 # Mathematics
 
-364 public records. Each title opens the statement, evidence and review history.
+365 public records. Each title opens the statement, evidence and review history.
 
 ## Accounting
 
@@ -628,6 +628,7 @@
 
 - [The minimum permanent of a Hessenberg–Toeplitz matrix (A403329)](<records/oeis-a403329.md>) · Lean-checked targets. Independent review pending · 2026-12-27
 - [Density one in the cubefree multiplier comparison (A277803)](<records/oeis-a277803.md>) · Lean-checked targets. Independent review pending · 2026-12-27
+- [Least multipliers for nonzero digits in long repunits (A277059)](<records/oeis-a277059.md>) · Lean-checked targets. Independent review pending · 2026-12-27
 - [First occurrences of minimum Fibonacci seed sums (A246399)](<records/oeis-a246399.md>) · Lean-checked targets. Independent review pending · 2026-12-27
 - [An isospectral obstruction to simultaneous congruence (MO 519895)](<records/mo-519895.md>) · Lean-checked targets. Independent review pending · 2026-12-27
 
