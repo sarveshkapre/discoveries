@@ -6426,6 +6426,30 @@
       "blob": "692fa49e60eaf5a639706817071bf2baa224b3bf",
       "status": "linked",
       "reason": "Earlier Quantavane work, cited for the priority comparison. Its code and notices remain upstream."
+    },
+    {
+      "claims": [
+        "oeis-a075100"
+      ],
+      "source_url": "https://github.com/sarveshkapre/discoveries/blob/86af35db09e1f797780c0eb89b63f05afddf703a/solves/oeis-a075100-rigidity/Rigidity.lean",
+      "repository": "sarveshkapre/discoveries",
+      "commit": "86af35db09e1f797780c0eb89b63f05afddf703a",
+      "upstream_path": "solves/oeis-a075100-rigidity/Rigidity.lean",
+      "blob": "9c74adff48d4463772f8b130510530b266e76002",
+      "status": "archived",
+      "local_path": "solves/oeis-a075100-rigidity/Rigidity.lean"
+    },
+    {
+      "claims": [
+        "oeis-a075100"
+      ],
+      "source_url": "https://github.com/sarveshkapre/discoveries/blob/86af35db09e1f797780c0eb89b63f05afddf703a/solves/oeis-a075100-rigidity/CheckRigidity.lean",
+      "repository": "sarveshkapre/discoveries",
+      "commit": "86af35db09e1f797780c0eb89b63f05afddf703a",
+      "upstream_path": "solves/oeis-a075100-rigidity/CheckRigidity.lean",
+      "blob": "e2e1fc31055575938a3224c08b621cee0eda60d6",
+      "status": "archived",
+      "local_path": "solves/oeis-a075100-rigidity/CheckRigidity.lean"
     }
   ]
 }

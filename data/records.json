@@ -27625,9 +27625,9 @@
     "title": "Balanced cuts are optimal for generating all binary words of even length",
     "problem": "Can sharing intermediate words across unequal cuts beat computing every half-length word and taking all pairwise products?",
     "field": "Combinatorics on words",
-    "result": "No. The minimum number of intermediate words satisfies C(2n) = C(n) + 2ⁿ for n ≥ 2. Counting the outputs gives T(2n) = T(n) + 2²ⁿ for n ≥ 1.",
-    "method": "Count all possible cuts by the longer factor. Its partner has fixed length, and a nontrivial construction needs another length in the pool. A concave quadratic rules out every cheaper program. Sunidhi Ashtekar and Sarvesh Kapre jointly directed the research. Submitted via the sunidhiashtekar account. OpenAI Codex developed the proof, formalization and checks.",
-    "reviewNote": "Lean proves the minimum over finite binary concatenation programs, including the exceptional first index. Python enumerates all pools through length four and tests the construction through length sixteen. Independent review pending.",
+    "result": "The minimum intermediate count satisfies C(2n) = C(n) + 2ⁿ for n ≥ 2. Including outputs gives T(2n) = T(n) + 2^(2n) for n ≥ 1. For n ≥ 2 the intermediate pool of every optimum consists of all words of length n together with an optimal pool for length n. Every final cut is balanced.",
+    "method": "Count final cuts by the longer factor. Five partners of one length require at least two shorter nonletters. This excludes a tie whenever any half-length word is missing. Sunidhi Ashtekar and Sarvesh Kapre jointly directed this research. The original submission came from @sunidhiashtekar. OpenAI Codex developed the arguments and wrote and checked the formal proofs.",
+    "reviewNote": "Lean proves the minimum over finite binary concatenation programs, including the exceptional first index. Python enumerates all pools through length four and tests the construction through length sixteen. Independent review pending. The rigidity supplement rules out ties. Both new declarations passed kernel replay.",
     "links": [
       {
         "label": "OEIS question",
@@ -27672,6 +27672,14 @@
       {
         "label": "Verified package and attribution",
         "url": "https://github.com/sarveshkapre/discoveries/tree/main/solves/oeis-a075100"
+      },
+      {
+        "label": "Optimal pools and forced cuts",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/86af35db09e1f797780c0eb89b63f05afddf703a/solves/oeis-a075100-rigidity/Rigidity.lean"
+      },
+      {
+        "label": "Axiom checks for the stronger theorem",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/86af35db09e1f797780c0eb89b63f05afddf703a/solves/oeis-a075100-rigidity/CheckRigidity.lean"
       }
     ],
     "date": "2026-12-28",

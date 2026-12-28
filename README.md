@@ -162,7 +162,7 @@ Sunidhi Ashtekar and Sarvesh Kapre jointly directed this work, submitted through
 
 The archive contains 119 packages from this campaign. The [literature review](PRIORITY.md) found no earlier match for 100 proposed conjecture resolutions. Twelve packages overlap earlier results, two have unresolved priority and five address related questions. Independent review of the statements and historical priority is pending.
 
-- [Mallows’s doubling conjecture](solves/oeis-a075100/README.md) asks how cheaply one can build all binary words of a given length. At every even length, cutting the outputs into equal halves is optimal.
+- [Mallows’s doubling conjecture](solves/oeis-a075100/README.md) asks how cheaply one can build all binary words of a given length. Every optimal construction at even length [must split the outputs in half](solves/oeis-a075100-rigidity/README.md).
 - [Sigrist’s sequence](solves/oeis-a281579/README.md) contains arbitrarily long maximal blocks of twos arbitrarily far out.
 - [Two indefinite quadratic forms](solves/mo-519895/README.md) give a counterexample to the revised simultaneous congruence question.
 

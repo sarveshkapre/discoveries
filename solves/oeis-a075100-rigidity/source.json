@@ -1,0 +1,54 @@
+{
+  "slug": "oeis-a075100-rigidity",
+  "title": "Every optimal construction splits its outputs in half",
+  "records": [
+    "oeis-a075100"
+  ],
+  "category": "Proof supplement",
+  "source": "https://oeis.org/A075100",
+  "references": [
+    {
+      "label": "OEIS question",
+      "url": "https://oeis.org/A075100"
+    },
+    {
+      "label": "OEIS source snapshot",
+      "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A075/A075100.seq"
+    },
+    {
+      "label": "Mallows’s total cost formulation",
+      "url": "https://oeis.org/A075099"
+    },
+    {
+      "label": "Original Lean package",
+      "url": "https://github.com/sarveshkapre/discoveries/tree/8c24126dd3d59c69370509a4c7ed53de7746d334/solves/oeis-a075100"
+    }
+  ],
+  "proposed_by": "Sunidhi Ashtekar and Sarvesh Kapre",
+  "research_direction": [
+    "Sunidhi Ashtekar",
+    "Sarvesh Kapre"
+  ],
+  "submitted_via": "sunidhiashtekar",
+  "revision": "86af35db09e1f797780c0eb89b63f05afddf703a",
+  "review": "Archived. Independent review pending.",
+  "site_pending": true,
+  "verification": "Lean verified the structure of every optimal pool and all possible last cuts. Independent numerical checks cover the capacity inequality for half-lengths 3 through 10.",
+  "lean": "leanprover/lean4:v4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "targets": [
+    "BinaryProgram.Rigidity.optimal_structure",
+    "BinaryProgram.Rigidity.balanced_outputs"
+  ],
+  "git_blobs": {
+    "Rigidity.lean": "9c74adff48d4463772f8b130510530b266e76002",
+    "CheckRigidity.lean": "e2e1fc31055575938a3224c08b621cee0eda60d6"
+  },
+  "sha256": {
+    "CheckRigidity.lean": "907a2a7834902b87bf0c0a24006f192bc935727e9fd0dce9acacf2afa501e492",
+    "README.md": "79933510b8f4306c1c075e0b2dfb8bd505d765c5e03a1f274ec067aef1ce2f61",
+    "Rigidity.lean": "fbfb1f38e6dd59202cda2100ff95e10c499c6e013e4df95705d076694bd86858",
+    "check_rigidity.py": "d0d83e4a7aa35022b7bdd9724f0c243df920a0e9473cacc8912dfeab3cca40de",
+    "reproduce.sh": "700a8f9e238848cabef5b87932e09ebcced1d67a957e1f24306ad0e5b8963514"
+  }
+}

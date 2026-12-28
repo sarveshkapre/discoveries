@@ -1450,13 +1450,13 @@ Catalog · 2026-12-28 · [oeis-a339390](catalog/records/oeis-a339390.md)
 
 ### Balanced cuts are optimal for generating all binary words of even length
 
-The optimal cost of generating all length-2n words on two generators is the optimal length-n cost plus 2^(2n) final multiplications, for every positive n.
+The minimum intermediate count satisfies C(2n) = C(n) + 2ⁿ for n ≥ 2. Including outputs gives T(2n) = T(n) + 2^(2n) for n ≥ 1. For n ≥ 2 the intermediate pool of every optimum consists of all words of length n together with an optimal pool for length n. Every final cut is balanced.
 
-**No earlier solution found.** Mallows proposed both versions in 2002. The Siddhartha-Mahajan audit gives the general construction and verifies the equality at n = 4, 5 and 6. It also resolves the separate length-seven guess, which receives no credit here. The partial-word representation problem uses holes and a different objective. Searches by both identifiers, author, free monoid multiplication count and binary concatenation programs on 28 December 2026 found no earlier all-length lower bound. Independent review pending.
+**No earlier solution found.** Mallows proposed the two doubling formulas in 2002. The audit by Siddhartha Mahajan reports finite optima, including half-lengths 4, 5 and 6, and the general construction. The extension here proves that every optimal program must make balanced final cuts. Searches on December 28, 2026 by both OEIS identifiers, author, free monoid multiplication counts and binary concatenation programs found no earlier all-length proof or classification of minimizers. The cost formula and rigidity are counted together. Independent review remains pending.
 
 Proved — Mallows’s binary word doubling conjecture
 
-[Work reviewed](<https://github.com/sarveshkapre/discoveries/pull/239>) · [OEIS source snapshot](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A075/A075100.seq>) · [Mallows’s total cost formulation](<https://oeis.org/A075099>) · [Total cost snapshot](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A075/A075099.seq>) · [Earlier finite optima](<https://github.com/Siddhartha-Mahajan/oeis-sequences-audit/blob/0da016565a2069af594324c2b3a91fe436605c6d/entries/exact_terms/A075099/MANUSCRIPT.md>) · [Different cost model for partial words](<https://doi.org/10.1016/j.tcs.2015.06.038>)
+[Work reviewed](<https://github.com/sarveshkapre/discoveries/pull/239>) · [OEIS source snapshot](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A075/A075100.seq>) · [Mallows’s total cost formulation](<https://oeis.org/A075099>) · [Total cost snapshot](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A075/A075099.seq>) · [Earlier finite optima](<https://github.com/Siddhartha-Mahajan/oeis-sequences-audit/blob/0da016565a2069af594324c2b3a91fe436605c6d/entries/exact_terms/A075099/MANUSCRIPT.md>) · [Different cost model for partial words](<https://doi.org/10.1016/j.tcs.2015.06.038>) · [Rigidity supplement](<https://github.com/sarveshkapre/discoveries/tree/86af35db09e1f797780c0eb89b63f05afddf703a/solves/oeis-a075100-rigidity>)
 
 Catalog · 2026-12-28 · [oeis-a075100](catalog/records/oeis-a075100.md)
 
