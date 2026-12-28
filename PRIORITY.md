@@ -2,7 +2,7 @@
 
 As of 2026-12-28. The review starts with the 48 results originally highlighted in Discoveries and includes subsequent comparisons supplied with individual proof packages. These comparisons record the searches reported by contributors. Independent review of the additional claims remains pending.
 
-Of 64 cases, 51 had no earlier match in the sources checked. We found 8 earlier solutions and 2 direct consequences of earlier work. Priority remains unclear in 3 cases. The 51 include 24 conjectures proved and 6 disproved across 27 problems, plus 24 other findings.
+Of 65 cases, 52 had no earlier match in the sources checked. We found 8 earlier solutions and 2 direct consequences of earlier work. Priority remains unclear in 3 cases. The 52 include 25 conjectures proved and 6 disproved across 28 problems, plus 24 other findings.
 
 **No earlier match found** is a search result. Historical priority remains unproven.
 
@@ -11,7 +11,7 @@ Of 64 cases, 51 had no earlier match in the sources checked. We found 8 earlier 
 - [Earlier solutions (8)](#group-earlier)
 - [Direct consequences of earlier work (2)](#group-consequence)
 - [Unresolved priority (3)](#group-unclear)
-- [Conjecture resolutions with no earlier match found (27)](#group-answer)
+- [Conjecture resolutions with no earlier match found (28)](#group-answer)
 - [Other findings with no earlier match found (24)](#group-advance)
 
 ## How the comparisons work
@@ -212,7 +212,7 @@ Catalog · 2026-12-12 · [uz-c63-prefix](catalog/records/uz-c63-prefix.md)
 
 <a name="group-answer"></a>
 
-## Conjecture resolutions with no earlier match found (27)
+## Conjecture resolutions with no earlier match found (28)
 
 <a name="ulas-zmija-6-6"></a>
 
@@ -591,6 +591,20 @@ Proved — A quantitative bound for Quet’s sequence
 [Work reviewed](<https://github.com/sarveshkapre/discoveries/pull/187>) · [OEIS source snapshot](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A094/A094589.seq>) · [2017 heuristic and numerical comparisons](<https://math.stackexchange.com/questions/2394482/asymptotics-for-the-sequence-a094589>) · [Increment sequence](<https://oeis.org/A250983>) · [De Vlieger’s term table](<https://oeis.org/A094589/b094589.txt>)
 
 Catalog · 2026-12-28 · [oeis-a094589](catalog/records/oeis-a094589.md)
+
+<a name="oeis-a373712"></a>
+
+### Ternary fixed points and balanced width (A373712)
+
+A373712(n) = n if and only if n belongs to A134025, for every n ≥ 0.
+
+**No earlier solution found.** Sigrist’s August 4, 2024 entry gives an algorithm and observes the correspondence empirically. Zumkeller’s 2007 sequence and Israel’s 2015 formula give the balanced side. A373696 classifies the decimal analogue by digital type. Web, GitHub and publication metadata searches by both identifiers and fixed-point descriptions found no earlier proof connecting ternary minimization to balanced width. Independent review is pending.
+
+Proved — When a ternary digit relabeling is minimal
+
+[Work reviewed](<https://github.com/sarveshkapre/discoveries/pull/188>) · [OEIS source snapshot](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A373/A373712.seq>) · [Zumkeller’s equal-width set](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A134/A134025.seq>) · [Decimal analogue](<https://oeis.org/A373696>) · [Sigrist’s table](<https://oeis.org/A373712/b373712.txt>) · [Israel’s table](<https://oeis.org/A134025/b134025.txt>)
+
+Catalog · 2026-12-28 · [oeis-a373712](catalog/records/oeis-a373712.md)
 
 <a name="group-advance"></a>
 

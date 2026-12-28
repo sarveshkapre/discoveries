@@ -2804,6 +2804,53 @@
         "crossref": "A094589 Bill McEachen Leroy Quet sequence largest term at most n quadratic asymptotic n^(3/2) self generating",
         "datacite": "\"A094589\" OR (\"McEachen\" AND \"Quet\")"
       }
+    },
+    {
+      "problem": "oeis-a373712",
+      "ids": [
+        "oeis-a373712"
+      ],
+      "title": "Ternary fixed points and balanced width (A373712)",
+      "category": "answer",
+      "claim": "A373712(n) = n if and only if n belongs to A134025, for every n ≥ 0.",
+      "comparison": "Sigrist’s August 4, 2024 entry gives an algorithm and observes the correspondence empirically. Zumkeller’s 2007 sequence and Israel’s 2015 formula give the balanced side. A373696 classifies the decimal analogue by digital type. Web, GitHub and publication metadata searches by both identifiers and fixed-point descriptions found no earlier proof connecting ternary minimization to balanced width. Independent review is pending.",
+      "work": "https://github.com/sarveshkapre/discoveries/pull/188",
+      "links": [
+        {
+          "label": "OEIS source snapshot",
+          "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A373/A373712.seq"
+        },
+        {
+          "label": "Zumkeller’s equal-width set",
+          "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A134/A134025.seq"
+        },
+        {
+          "label": "Decimal analogue",
+          "url": "https://oeis.org/A373696"
+        },
+        {
+          "label": "Sigrist’s table",
+          "url": "https://oeis.org/A373712/b373712.txt"
+        },
+        {
+          "label": "Israel’s table",
+          "url": "https://oeis.org/A134025/b134025.txt"
+        }
+      ],
+      "catalogDate": "2026-12-28",
+      "outcomes": [
+        {
+          "id": "oeis-a373712",
+          "title": "When a ternary digit relabeling is minimal",
+          "type": "proofs",
+          "description": "A373712(n) = n if and only if n belongs to A134025, for every n ≥ 0.",
+          "source": "https://oeis.org/A373712"
+        }
+      ],
+      "search": {
+        "crossref": "A373712 A134025 Sigrist balanced ternary digit permutation least fixed points problem",
+        "datacite": "\"A373712\" OR \"A134025\" OR (\"balanced ternary\" AND \"fixed points\")"
+      }
     }
   ]
 }
