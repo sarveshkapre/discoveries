@@ -1,5 +1,61 @@
 [
   {
+    "id": "oeis-a246399",
+    "title": "First occurrences of minimum Fibonacci seed sums (A246399)",
+    "problem": "Does every positive seed sum occur as the smallest possible sum of two nonnegative Fibonacci seeds reaching a value, with the first such values strictly increasing?",
+    "field": "Combinatorial number theory",
+    "result": "The argument gives the least value for cost m as uF(t) + (m−u)F(t+1), with t the least index at least two for which 2F(t+1) ≥ m+3 and u = min(m,F(t+1)−1). These values increase strictly.",
+    "method": "Normalize a pair of minimum sum to 0 ≤ v < u < F(t+1). Coprimality excludes a better pair at that scale and shifting excludes later scales. Allan Wechsler defined the minimum, and Charles Greathouse asked about first occurrences. Sarvesh Kapre directed the project. OpenAI Codex derived and verified the formula.",
+    "reviewNote": "Lean checks the formula from recursive walks with zero seeds permitted. Direct enumeration matched Greathouse’s 1,000 values. Independent priority and statement review is pending.",
+    "links": [
+      {
+        "label": "OEIS question",
+        "url": "https://oeis.org/A246399"
+      },
+      {
+        "label": "OEIS source snapshot",
+        "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A246/A246399.seq"
+      },
+      {
+        "label": "Minimum seed sum",
+        "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A249/A249783.seq"
+      },
+      {
+        "label": "Slow Fibonacci Walks",
+        "url": "https://arxiv.org/abs/1903.08274"
+      },
+      {
+        "label": "Greathouse’s table",
+        "url": "https://oeis.org/A246399/b246399.txt"
+      },
+      {
+        "label": "GitHub submission",
+        "url": "https://github.com/sarveshkapre/discoveries/pull/172"
+      },
+      {
+        "label": "Proof and scope",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/main/solves/oeis-a246399/README.md"
+      },
+      {
+        "label": "Lean proof",
+        "url": "https://github.com/sunidhiashtekar/sarveshkapre-discoveries/blob/dcf58172d638aa12404b32994f908d597f48d070/solves/oeis-a246399/A246399.lean"
+      },
+      {
+        "label": "Axiom check",
+        "url": "https://github.com/sunidhiashtekar/sarveshkapre-discoveries/blob/dcf58172d638aa12404b32994f908d597f48d070/solves/oeis-a246399/Check.lean"
+      },
+      {
+        "label": "Verified package and attribution",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/main/solves/oeis-a246399"
+      }
+    ],
+    "date": "2026-12-27",
+    "domain": "Mathematics",
+    "kind": "Proof package",
+    "status": "Lean-checked targets. Independent review pending",
+    "prs": []
+  },
+  {
     "id": "mo-519895",
     "title": "An isospectral obstruction to simultaneous congruence (MO 519895)",
     "problem": "Can one real congruence make two symmetric invertible matrices each have a repeated nonzero eigenvalue if each starts with two eigenvalues of the same sign?",

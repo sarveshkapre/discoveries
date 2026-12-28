@@ -1,8 +1,8 @@
 # Contribution catalog
 
-581 deduplicated records from the public research portfolio. One problem can have several submissions and several distinct results. A status applies to the claim described in its record. Entries with source references alone describe author-reported checks. A formal proof, an experiment and independent review are distinct forms of evidence.
+582 deduplicated records from the public research portfolio. One problem can have several submissions and several distinct results. A status applies to the claim described in its record. Entries with source references alone describe author-reported checks. A formal proof, an experiment and independent review are distinct forms of evidence.
 
-[Complexity (126)](<complexity.md>) · [Cryptography (78)](<cryptography.md>) · [Engineering (15)](<engineering.md>) · [Mathematics (362)](<mathematics.md>)
+[Complexity (126)](<complexity.md>) · [Cryptography (78)](<cryptography.md>) · [Engineering (15)](<engineering.md>) · [Mathematics (363)](<mathematics.md>)
 
 [Literature review](<../PRIORITY.md>) · [Lean source index](<lean.md>) · [Chronological index](<timeline.md>) · [Community submissions](<submissions.md>) · [Software contribution history](<software-history.md>) · [Core records](<../data/records.json>) · [Open PR records](<../data/open-submissions.json>)
 
@@ -30,13 +30,13 @@
 | Distinct partial sums | 4 |
 | Formal verification | 4 |
 | Restricted computation | 4 |
+| Proof package | 3 |
 | Number theory | 3 |
 | Lattice packing | 3 |
 | Support obstruction | 3 |
 | Finite classification | 3 |
 | Restricted lower bound | 3 |
 | Exact circuit size | 3 |
-| Proof package | 2 |
 | Combinatorics | 2 |
 | Information theory | 2 |
 | Table selection | 2 |
