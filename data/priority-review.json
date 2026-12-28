@@ -3906,6 +3906,45 @@
         "crossref": "Kimberling Kotesovec A248359 least integer cosine threshold consecutive differences pi squared",
         "datacite": "\"A248359\" OR (\"Kimberling\" AND \"cosine\" AND \"threshold\")"
       }
+    },
+    {
+      "problem": "mo-497337",
+      "ids": [
+        "mo-497337"
+      ],
+      "title": "The sharp limiting constant for a multilinear majorant",
+      "category": "answer",
+      "claim": "For every c > 0 and all sufficiently large m there is a zero-one polynomial satisfying the original inequality on the entire cube with fewer than (√2+c)(√2)^m monomials.",
+      "comparison": "Connor asked in July 2025. The comment by te4 reduces to vertex counts. Ellis and Sudakov require actual disjoint-union representations. The sampling method uses standard randomized rounding and alteration. Searches on 28 December 2026 by question number, title, vertex constraint, cube inequality and generator variants found no earlier resolution of the uniform-gap question. Independent review pending.",
+      "work": "https://github.com/sarveshkapre/discoveries/pull/247",
+      "links": [
+        {
+          "label": "te4’s vertex reduction",
+          "url": "https://mathoverflow.net/questions/497337#comment1295245_497337"
+        },
+        {
+          "label": "Randomized rounding and alteration",
+          "url": "https://www.csa.iisc.ac.in/~arindamkhan/courses/ApproxAlgo22/handwritten/hand_w4.pdf"
+        },
+        {
+          "label": "Ellis and Sudakov on disjoint unions",
+          "url": "https://arxiv.org/abs/1010.4877"
+        }
+      ],
+      "catalogDate": "2026-12-28",
+      "outcomes": [
+        {
+          "id": "mo-497337",
+          "title": "No uniform excess over √2 for MO 497337",
+          "type": "refutations",
+          "description": "For every c > 0 and all sufficiently large m there is a zero-one polynomial satisfying the original inequality on the entire cube with fewer than (√2+c)(√2)^m monomials.",
+          "source": "https://mathoverflow.net/questions/497337"
+        }
+      ],
+      "search": {
+        "crossref": "MathOverflow 497337 polynomial integer coefficients sets irrational lower bound cube subset",
+        "datacite": "\"MO497337\" OR \"polynomial with integer coefficients with respect to sets\""
+      }
     }
   ]
 }

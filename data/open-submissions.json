@@ -1038,5 +1038,53 @@
     "prs": [
       "crypto-conjura/crypto-conjura.github.io#341"
     ]
+  },
+  {
+    "id": "mo-497337",
+    "title": "The sharp limiting constant for a multilinear majorant",
+    "problem": "If a zero-one subset polynomial dominates Connor’s product difference on the unit cube, must its coefficient sum exceed (√2)^m by a factor uniformly larger than √2 for m ≥ 100?",
+    "field": "Extremal set theory",
+    "result": "No. For every c > 0 and all sufficiently large m a family exists with ratio below √2+c. Evaluating at all ones gives the matching limiting lower bound √2.",
+    "method": "Use te4’s vertex reduction. Select monomials independently by degree, then repair every deficient vertex. An exponential moment bounds the expected repair cost by C(c)(5/4)^m. Submitted via the sunidhiashtekar account. OpenAI Codex developed the proof, formalization and checks.",
+    "reviewNote": "Lean proves the whole-cube inequality for the repaired family and refutes the uniform bound. Python checks all families through dimension four and three sufficient dimensions. No exact finite minimum claimed in general. Independent review pending.",
+    "links": [
+      {
+        "label": "Connor’s question",
+        "url": "https://mathoverflow.net/questions/497337"
+      },
+      {
+        "label": "te4’s vertex reduction",
+        "url": "https://mathoverflow.net/questions/497337#comment1295245_497337"
+      },
+      {
+        "label": "Randomized rounding and alteration",
+        "url": "https://www.csa.iisc.ac.in/~arindamkhan/courses/ApproxAlgo22/handwritten/hand_w4.pdf"
+      },
+      {
+        "label": "Ellis and Sudakov on disjoint unions",
+        "url": "https://arxiv.org/abs/1010.4877"
+      },
+      {
+        "label": "GitHub submission",
+        "url": "https://github.com/sarveshkapre/discoveries/pull/247"
+      },
+      {
+        "label": "Proof and scope",
+        "url": "https://github.com/sunidhiashtekar/sarveshkapre-discoveries/blob/98bdc377d3aa4b7dd03efeb6564ed4010e1b2b9d/solves/mo-497337/README.md"
+      },
+      {
+        "label": "Axiom check",
+        "url": "https://github.com/sunidhiashtekar/sarveshkapre-discoveries/blob/98bdc377d3aa4b7dd03efeb6564ed4010e1b2b9d/solves/mo-497337/Check.lean"
+      },
+      {
+        "label": "Lean proof",
+        "url": "https://github.com/sunidhiashtekar/sarveshkapre-discoveries/blob/98bdc377d3aa4b7dd03efeb6564ed4010e1b2b9d/solves/mo-497337/MO497337.lean"
+      }
+    ],
+    "date": "2026-12-28",
+    "domain": "Mathematics",
+    "kind": "Proof submission",
+    "status": "Under review",
+    "prs": []
   }
 ]
