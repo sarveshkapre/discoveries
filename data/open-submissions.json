@@ -1038,5 +1038,57 @@
     "prs": [
       "crypto-conjura/crypto-conjura.github.io#341"
     ]
+  },
+  {
+    "id": "mo-486535",
+    "title": "A matching transform for binary Stirling rows",
+    "problem": "Does the sum of the first 2ⁿ rows of A358612 equal the Stirling transform of the shifted sequence A001475 at n+1?",
+    "field": "Enumerative combinatorics",
+    "result": "Yes for every n ≥ 0. More generally a transform over matchings converts the two binary branches into one ordinary Stirling step for arbitrary weights.",
+    "method": "Remove the final unrestricted step, then count which singleton can accept a new point. The specified weight gives half an involution count. Submitted via the sunidhiashtekar account. OpenAI Codex developed the proof, formalization and checks.",
+    "reviewNote": "Lean proves existence, uniqueness on the source domain, exact division and the sum. Python verifies 65,536 rows and compares every dyadic cutoff through n = 16 with matching counts. Independent review pending.",
+    "links": [
+      {
+        "label": "MathOverflow question",
+        "url": "https://mathoverflow.net/questions/486535"
+      },
+      {
+        "label": "Kurkov’s array",
+        "url": "https://oeis.org/A358612"
+      },
+      {
+        "label": "Shifted sequence",
+        "url": "https://oeis.org/A001475"
+      },
+      {
+        "label": "Ma and Zhang",
+        "url": "https://doi.org/10.5281/zenodo.24446051"
+      },
+      {
+        "label": "Prior coverage table",
+        "url": "https://github.com/mathesis-papers/10.5281-zenodo.24446051-kurkov-s-binary-stirling-row-edge-and-extensions-of-ehrenborg-steingrimsson/blob/064eb155948f044468f4ead75748219164018160/manuscript/note.tex"
+      },
+      {
+        "label": "GitHub submission",
+        "url": "https://github.com/sarveshkapre/discoveries/pull/264"
+      },
+      {
+        "label": "Proof and scope",
+        "url": "https://github.com/sunidhiashtekar/sarveshkapre-discoveries/blob/180d4c7e8cb3f0950a5a8e77b788ce110d922eb3/solves/mo-486535/README.md"
+      },
+      {
+        "label": "Axiom check",
+        "url": "https://github.com/sunidhiashtekar/sarveshkapre-discoveries/blob/180d4c7e8cb3f0950a5a8e77b788ce110d922eb3/solves/mo-486535/Check.lean"
+      },
+      {
+        "label": "Lean proof",
+        "url": "https://github.com/sunidhiashtekar/sarveshkapre-discoveries/blob/180d4c7e8cb3f0950a5a8e77b788ce110d922eb3/solves/mo-486535/MO486535.lean"
+      }
+    ],
+    "date": "2026-12-28",
+    "domain": "Mathematics",
+    "kind": "Proof submission",
+    "status": "Under review",
+    "prs": []
   }
 ]

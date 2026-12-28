@@ -3906,6 +3906,49 @@
         "crossref": "Kimberling Kotesovec A248359 least integer cosine threshold consecutive differences pi squared",
         "datacite": "\"A248359\" OR (\"Kimberling\" AND \"cosine\" AND \"threshold\")"
       }
+    },
+    {
+      "problem": "mo-486535",
+      "ids": [
+        "mo-486535"
+      ],
+      "title": "A matching transform for binary Stirling rows",
+      "category": "answer",
+      "claim": "Through the first 2ⁿ rows the A358612 total is the order n+1 Stirling transform of A001475 shifted forward by one, for every n ≥ 0.",
+      "comparison": "Question by user231922, 24 January 2025. Ma and Zhang prove the dyadic block and companion formulas for Kurkov’s array. Their comparison table specifically excludes MO 486535. The A001475 involution identity is known. On 28 December 2026 the question had no answer and issue, code, title, DOI and array searches found no prior resolution of the aggregate sum. Independent review pending.",
+      "work": "https://github.com/sarveshkapre/discoveries/pull/264",
+      "links": [
+        {
+          "label": "Kurkov’s array",
+          "url": "https://oeis.org/A358612"
+        },
+        {
+          "label": "Shifted sequence",
+          "url": "https://oeis.org/A001475"
+        },
+        {
+          "label": "Ma and Zhang",
+          "url": "https://doi.org/10.5281/zenodo.24446051"
+        },
+        {
+          "label": "Prior coverage table",
+          "url": "https://github.com/mathesis-papers/10.5281-zenodo.24446051-kurkov-s-binary-stirling-row-edge-and-extensions-of-ehrenborg-steingrimsson/blob/064eb155948f044468f4ead75748219164018160/manuscript/note.tex"
+        }
+      ],
+      "catalogDate": "2026-12-28",
+      "outcomes": [
+        {
+          "id": "mo-486535",
+          "title": "Binary Stirling sums in MO 486535",
+          "type": "proofs",
+          "description": "Through the first 2ⁿ rows the A358612 total is the order n+1 Stirling transform of A001475 shifted forward by one, for every n ≥ 0.",
+          "source": "https://mathoverflow.net/questions/486535"
+        }
+      ],
+      "search": {
+        "crossref": "Integer coefficients Stirling transform shifted A001475 A358612 binary rows sum",
+        "datacite": "\"A358612\" OR \"A001475\" OR \"mathoverflow.net/questions/486535\""
+      }
     }
   ]
 }
