@@ -1,0 +1,123 @@
+{
+  "lean": "4.36.0",
+  "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "modules": [
+    {
+      "name": "Sharp",
+      "sha256": "627cc8522da37516642f21215371ca99ab5b316a41dab5c667b019476c3450f2",
+      "declarations": []
+    },
+    {
+      "name": "Moments",
+      "sha256": "030bbed81d55eab4c6f2c19f554098c3a5560b8aabdc96744e81e9dee607e3b5",
+      "declarations": []
+    },
+    {
+      "name": "Model",
+      "sha256": "4fcd44759c53666b9939fe2a7c39bd92cd44591b00d93c63d63dab35c0b0cfce",
+      "declarations": []
+    },
+    {
+      "name": "Mix",
+      "sha256": "8866438fe99ae1963892742d77689265f8fe4315ca792c6d65bbc0c66ebc7aea",
+      "declarations": []
+    },
+    {
+      "name": "Limit",
+      "sha256": "ef0208c680c6d6281fecdcf36207ac967ded1c31268699c6b82339ac37f9621e",
+      "declarations": []
+    },
+    {
+      "name": "Rank",
+      "sha256": "b86424d1f5334fbd1f8b57adfdcc11e9b2bf598d327f2033fa37b7e56a0803aa",
+      "declarations": []
+    },
+    {
+      "name": "Sufficient",
+      "sha256": "19fdffebe60cba1bf971312a8ba892effb57af954582fd37203060c53000982a",
+      "declarations": []
+    },
+    {
+      "name": "Plane",
+      "sha256": "084050c63229e4bbc4a566593fc035dde79e5dd012ed02ccf897c5e189a2daea",
+      "declarations": []
+    },
+    {
+      "name": "Optimum",
+      "sha256": "78618704e05d6d95bba84f45fd751972632a3986b16a3d2cec8783d619f925e9",
+      "declarations": []
+    },
+    {
+      "name": "Dealer",
+      "sha256": "898d0a17362f7f3751e67f9ebdbc7be4a15b97f927f7f61e02d15432e0795e95",
+      "declarations": []
+    },
+    {
+      "name": "Exact",
+      "sha256": "2751090ca23fd1c9a3fd280cb67fed9f4594c48885c214264c07eec93b2977d8",
+      "declarations": []
+    },
+    {
+      "name": "Multiplier",
+      "sha256": "378cd9e54b049494fea736b741b05bd0c1662a44bf8162a87f5970d2c41149cb",
+      "declarations": []
+    },
+    {
+      "name": "Equality",
+      "sha256": "0e790fd37b99659ca8a3ff3e4dc26fda7922945dbf8508884ce03f301ba5ab79",
+      "declarations": []
+    },
+    {
+      "name": "Classification",
+      "sha256": "1c53e76c9af7da751ca5ddf27a1f1d8ad0417278b82cf25da7d7a60c5b4c6c10",
+      "declarations": []
+    },
+    {
+      "name": "Corollaries",
+      "sha256": "c87db1ae260361056a1cddc5ce3be60d605249ac3f020c603125e77ca5202543",
+      "declarations": []
+    },
+    {
+      "name": "Readout",
+      "sha256": "b9771a21a7d98b9dd409c1f2b0ee96973d85ca1f1892db111cb114b822fa4a19",
+      "declarations": [
+        "WeakPrivacy.Square.variance_le_product",
+        "WeakPrivacy.Square.sharp_reciprocal",
+        "WeakPrivacy.Square.construction_bounds",
+        "WeakPrivacy.Square.planar_square_sum",
+        "WeakPrivacy.Square.excess_moments",
+        "WeakPrivacy.Square.optimal_profile",
+        "WeakPrivacy.Square.prob_eq",
+        "WeakPrivacy.Square.private_iff",
+        "WeakPrivacy.Square.table_energy",
+        "WeakPrivacy.Square.table_limit",
+        "WeakPrivacy.Square.eventually_visible",
+        "WeakPrivacy.Square.limit_cap",
+        "WeakPrivacy.Square.rigidity",
+        "WeakPrivacy.Square.converse",
+        "WeakPrivacy.Square.rank_formula",
+        "WeakPrivacy.Square.strict_bounds",
+        "WeakPrivacy.Square.sufficient",
+        "WeakPrivacy.Square.plane_planar",
+        "WeakPrivacy.Square.plane_quad",
+        "WeakPrivacy.Square.plane_exists",
+        "WeakPrivacy.Square.upper",
+        "WeakPrivacy.Square.prime_power",
+        "WeakPrivacy.Square.mass_perm",
+        "WeakPrivacy.Square.normalized",
+        "WeakPrivacy.Square.reconstruct",
+        "WeakPrivacy.Square.event_prob",
+        "WeakPrivacy.Square.secure_iff",
+        "WeakPrivacy.Square.exact_optimum",
+        "WeakPrivacy.Square.fixed_dealer",
+        "WeakPrivacy.Square.Eigen.scale",
+        "WeakPrivacy.Square.forced_eigen",
+        "WeakPrivacy.Square.all_scalars",
+        "WeakPrivacy.Square.orientation",
+        "WeakPrivacy.Square.classify",
+        "WeakPrivacy.Square.forced_split",
+        "WeakPrivacy.Square.finite_improvement"
+      ]
+    }
+  ]
+}

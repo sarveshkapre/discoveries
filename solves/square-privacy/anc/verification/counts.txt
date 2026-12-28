@@ -1,0 +1,15 @@
+q=9, all 255 nonconstant rules up to label swap, n=2..6 and limit
+Balanced maximum 5/14 unrestricted maximum 2/5
+Limit optimizers 6 uniform optimizers [(1, 2, 4, 5, 7, 8), (3, 4, 5, 6, 7, 8)]
+Previous balanced q=9, n=4, exact p=5/14
+q=9, n=2..6, p*=2/5, n=4 good/bad 29/65 104/275
+q=25, n=2..5, p*=8/13, n=4 good/bad 253/403 2976/4901
+Previous balanced q=49, n=4, exact p=125/174
+q=49, n=2..4, p*=18/25, n=4 good/bad 1033/1425 24624/34375
+q=81, n=2..4, p*=32/41, n=4 good/bad 2921/3731 116480/149609
+Previous balanced q=121, n=4, exact p=549/670
+q=121, n=2..4, p*=50/61, n=4 good/bad 6661/8113 399000/487451
+Second map on q=81 with a Frobenius twist, all 80 differences bijective
+q=81, n=2..4, p*=32/41, n=4 good/bad 2921/3731 116480/149609
+Ordered row visits including the repeated q=9 suite 3522346
+PASS

@@ -1,0 +1,727 @@
+% Self-contained LaTeX manuscript. All illustrations are drawn in TikZ.
+\documentclass[a4paper,11pt]{article}
+\usepackage[left=28mm,right=28mm,top=26mm,bottom=25mm,headheight=16pt,headsep=15pt,footskip=29pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,array,graphicx,xcolor,tikz}
+% Keep underscores in Lean declarations searchable in pdfLaTeX.
+\ifdefined\pdftexversion
+  \usepackage[T1]{fontenc}
+\fi
+\usepackage{lmodern,microtype,fancyhdr}
+\definecolor{ink}{HTML}{103944}
+\definecolor{sea}{HTML}{046465}
+\definecolor{clay}{HTML}{98431C}
+\definecolor{pale}{HTML}{E9F2F1}
+\definecolor{rulegray}{HTML}{A9BDBD}
+\definecolor{muted}{HTML}{435B61}
+\usepackage[colorlinks=true,allcolors=sea,bookmarksnumbered=true,
+ pdftitle={Optimal Weak Privacy for Quadratic Zero-Sum Sharing over Square Alphabets},
+ pdfauthor={Sarvesh Kapre},
+ pdfsubject={Exact likelihood ratios for anonymous threshold sharing with two missing shares}]{hyperref}
+\makeatletter
+\renewcommand\section{\@startsection{section}{1}{0pt}{-2.0ex plus -.3ex minus -.2ex}{1.1ex}{\color{ink}\rmfamily\Large\bfseries}}
+\makeatother
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\color{muted}\small\itshape Weak privacy for quadratic zero-sum sharing}
+\fancyhead[R]{\color{muted}\small Sarvesh Kapre}
+\fancyfoot[C]{\small\thepage}
+\renewcommand{\headrule}{{\color{rulegray}\hrule width\headwidth height 0.4pt}}
+\linespread{1.055}
+\setlength{\parindent}{1.22em}
+\setlength{\parskip}{1.6pt}
+\setlength{\emergencystretch}{1.25em}
+\raggedbottom
+\widowpenalty=10000
+\clubpenalty=10000
+\newcommand{\para}[1]{\par\medskip\noindent{\color{ink}\bfseries #1}\enspace\ignorespaces}
+\newcommand{\tinyhead}[1]{{\rmfamily\bfseries\small\color{sea}#1}}
+\newcommand{\F}{\mathbb F}
+\newcommand{\E}{\mathbb E}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\starred}{p_{\ast}}
+\newcommand{\bc}{Bogdanov and Chen}
+\newcommand{\defeq}{\mathrel{:=}}
+\newcommand{\code}[1]{{\small\rmfamily #1}}
+\newtheoremstyle{paper}{7pt}{7pt}{\itshape}{}{\color{ink}\bfseries}{.}{.55em}{}
+\theoremstyle{paper}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newcommand{\figcap}[2]{\par\noindent\begin{minipage}{\linewidth}\small
+  \textbf{\color{ink}Figure #1.}\enspace #2\end{minipage}\par}
+\newcommand{\halfline}{\par\noindent{\color{rulegray}\rule{\linewidth}{.4pt}}\par}
+\newcommand{\cellmark}[3]{%
+  \ifnum#3=1
+    \fill[sea,rounded corners=1.3pt] (#1-.455,#2-.455) rectangle (#1+.455,#2+.455);
+    \node[white,font=\bfseries] at (#1,#2) {$+$};
+  \else
+    \filldraw[fill=white,draw=muted,rounded corners=1.3pt,line width=.55pt]
+       (#1-.455,#2-.455) rectangle (#1+.455,#2+.455);
+    \node[ink] at (#1,#2) {$-$};
+  \fi}
+\begin{document}
+\thispagestyle{plain}
+\begin{center}
+{\color{ink}\fontsize{21}{24}\selectfont\bfseries
+Optimal Weak Privacy for Quadratic\\
+Zero-Sum Sharing over Square Alphabets\par}
+\vspace{8pt}
+{\large Sarvesh Kapre\par}
+\vspace{2pt}
+{\small\itshape\color{muted}27 December 2026\par}
+\end{center}
+\medskip
+\noindent\textbf{Abstract.}
+Bogdanov and Chen showed that five symbols per share suffice for
+anonymous sharing of one bit with positive weak privacy when any
+\(n-1\) shares recover the bit and \(n-2\) are observed. We ask how
+strong the guarantee can be for a fixed square alphabet. Apply the
+same planar quadratic map to each share and label the sum of the
+outputs with a bit. To share a bit, choose uniformly among zero-sum
+rows with that label. For \(q=r^2\) symbols, with
+\(r\) an odd prime power, the best likelihood ratio guaranteed in both
+directions for every \(n\ge2\) is \((r-1)^2/(r^2+1)\), even if the map
+and labels vary with \(n\). A second-moment identity and parity force every
+optimal fixed rule to split the alphabet into classes of sizes
+\((q+r)/2\) and \((q-r)/2\). Zero must lie in the smaller class.
+We formalize the uniform optimum and the criterion for optimal fixed
+rules in Lean~4.
+
+\section{What changes when we move one row?}
+Give four people one symbol each from a nine-symbol alphabet. Write a
+symbol as \(a+ib\), where \(a,b\) are residues modulo three and \(i^2=-1\).
+Call the ordered list of four shares a \emph{deal}. The shares add to
+zero, so any three people can fill in the missing share.
+To recover the bit, they add the four squares and read the sign of
+the sum from a grid.
+
+\begin{center}
+\begin{tikzpicture}[x=.60cm,y=.60cm]
+\foreach \dx/\labeltext/\omitrow/\ct in {0/A/0/468,11.9/B/1/495}{
+ \begin{scope}[shift={(\dx,0)}]
+  \foreach \x in {0,1,2}{
+    \node[font=\small] at (\x,-.95) {\x};
+    \node[font=\small] at (-.93,\x) {\x};
+    \foreach \y in {0,1,2}{
+      \ifnum\y=\omitrow\cellmark{\x}{\y}{0}\else\cellmark{\x}{\y}{1}\fi}}
+  \node[muted] at (3,-.95) {$a$};
+  \node[muted] at (-.93,2.97) {$b$};
+  \draw[white,line width=2.7pt] (0,0) circle (.368);
+  \draw[clay,line width=1.15pt] (0,0) circle (.368);
+  \node[anchor=west,ink,font=\rmfamily\bfseries] at (3.25,2.03) {Rule \labeltext};
+  \ifnum\omitrow=0
+    \node[anchor=west,font=\small] at (3.25,1.03) {Zero is negative.};
+  \else
+    \node[anchor=west,font=\small] at (3.25,1.03) {Zero is positive.};
+  \fi
+  \node[anchor=west,font=\small] at (3.25,.03) {\ct\ positive deals};
+ \end{scope}}
+\end{tikzpicture}
+\end{center}
+\figcap{1}{Each grid labels the \emph{sum of squares}. Both accept six symbols.
+Moving the negative row off zero (circled) changes how many of the \(9^3=729\)
+ordered zero-sum deals encode the positive bit.}
+
+\medskip
+\noindent To share a bit, the dealer draws uniformly from the deals with the requested sign.
+Suppose two people see \((0,0)\) under rule A. The missing shares are
+\(t,-t\). For \(t=a+ib\), the second coordinate of \(2t^2\) is \(4ab=ab\).
+It is nonzero for exactly four of the nine choices of \(t\).
+
+Under rule B, the view \((1,i)\) also gives four positive and five
+negative completions (Figure~2). We chose different views to keep these
+counts the same. To compare the two signs, divide the smaller probability
+of the view by the larger. A ratio closer to one means more privacy.
+Each count has its own denominator. There are \(261\) negative deals for
+A and \(234\) for B.
+\[
+ \text{Rule A}\quad \frac{4/468}{5/261}=\frac{29}{65}>\frac25 ,
+ \qquad
+ \text{Rule B}\quad \frac{4/495}{5/234}=\frac{104}{275}<\frac25 .
+\]
+Rule A keeps a ratio of at least \(2/5\) for every view at every size.
+Rule B falls short at four, yet both have the same limiting guarantee.
+Section~\ref{sec:nine} explains why.
+
+\newpage
+\section{The family and its optimum}\label{sec:theorem}
+Let \(q=r^2\), where \(r=\ell^d\) for an odd prime \(\ell\) and \(d\ge1\).
+Write \(V\) for a vector space of size \(q\) over \(\F_\ell\).
+A homogeneous quadratic map \(F:V\to V\) has coordinate functions
+that are homogeneous quadratics over \(\F_\ell\). Its polar form is
+\(B(x,y)=F(x+y)-F(x)-F(y)\). We call \(F\) \emph{planar} if
+\(B(a,\cdot)\) is bijective whenever \(a\ne0\). Equivalently, every nonzero
+difference \(x\mapsto F(x+a)-F(x)\) is a permutation. For example,
+squaring in \(\F_q\) has \(B(a,x)=2ax\).
+
+\para{The dealer.}
+Choose such a map and a rule \(f:V\to\{-1,+1\}\). For sign \(\sigma\),
+sample uniformly from the ordered rows satisfying
+\begin{equation}\label{eq:dealer}
+ \sum_{j=1}^n x_j=0,\qquad f\left(\sum_{j=1}^n F(x_j)\right)=\sigma .
+\end{equation}
+Both classes must be nonempty. The distribution is invariant under
+permutations, and any \(n-1\) shares determine the last one by subtraction.
+
+\para{Weak privacy.}
+For each observation \(z\) of at most \(n-2\) shares let \(P_\sigma(z)\)
+be its probability given \(\sigma\). Following~\cite[Definition 2.2]{BIKL}, we seek the greatest
+\(0<p\le1\) such that
+\begin{equation}\label{eq:privacy}
+ pP_+(z)\le P_-(z) \qquad\text{and}\qquad pP_-(z)\le P_+(z)
+\end{equation}
+for every \(z\). Write \(p_n(F,f)\) for this value, setting it to zero
+if no positive \(p\) works.
+For example, \(p=2/5\) allows a given observation to be up to \(5/2\)
+times as likely under one bit as under the other. No prior on the bit is needed.
+
+\begin{theorem}[Uniform optimum]\label{thm:main}
+For the dealers in~\eqref{eq:dealer}, the greatest guarantee valid for every
+\(n\ge2\) is
+\[
+   \starred=\frac{(r-1)^2}{r^2+1}.
+\]
+This remains true if \(F\) and \(f\) may depend on \(n\). A single pair
+works for every \(n\). Write \(\F_{r^2}=\F_r[i]\) with \(i^2\) a nonsquare
+in \(\F_r\). Take \(F(x)=x^2\) and set \(f(a+ib)=+1\) precisely when \(b\)
+belongs to a fixed set of \((r+1)/2\) nonzero elements of \(\F_r\).
+For this pair \(p_n(F,f)>\starred\) at each finite size and
+\(p_n(F,f)\to\starred\).
+\end{theorem}
+
+\noindent The distinction between a constant valid at every size and the
+best constant at one size is essential. We do not optimize over arbitrary
+anonymous dealers, nonuniform row weights or other thresholds.
+
+\para{Relation to earlier work.}
+On a zero-sum row the second elementary symmetric polynomial is
+\(-\sum_j x_j^2/2\). Thus the square case of~\eqref{eq:dealer} is precisely
+the binary coloring construction of \bc{}~\cite[Section 2]{BC} up to
+relabeling. They establish that five symbols suffice for positive weak
+privacy and are necessary for anonymous sharing when \(n\ge5\)
+\cite[Corollary 6 and Proposition 7]{BC}. We fix a square alphabet instead
+and ask how large the guarantee can be. Theorem~\ref{thm:classification}
+will also determine which fixed tests attain it.
+
+\para{Proof strategy.}
+First count the possible completions of a view and the total number of
+deals of each sign. This proves the guarantee. To see why no rule can
+do better, we compute how much the completion counts must vary, then
+use the fact that these counts are integers.
+
+\newpage
+\section{Two missing shares, two counts}\label{sec:counts}
+Every smaller observation is a union of complete observations of \(n-2\)
+shares. Summing~\eqref{eq:privacy} over the extra coordinates preserves
+both inequalities. By symmetry we may therefore reveal the first \(n-2\)
+entries. Write \(s\) for their sum and \(w\) for the sum of their images under \(F\).
+
+The two hidden entries must add to \(-s\). Since the characteristic is odd,
+the ordered pairs are
+\[
+       -s/2+t,\quad -s/2-t \qquad(t\in V).
+\]
+Each pair occurs once. The mixed terms in the quadratic expansion cancel,
+so the argument of the test is
+\begin{equation}\label{eq:offset}
+       u+2F(t),\qquad u=w+F(s)/2.
+\end{equation}
+The offset \(u\) is all the information we need from the visible entries.
+
+\begin{center}
+\begin{tikzpicture}[x=.65cm,y=.65cm]
+\foreach \dx/\off/\omitrow/\ruleletter/\view/\ct in
+      {0/0/0/A/{0,0}/4,8.45/1/1/B/{1,i}/4,16.9/1/0/A/{1,i}/7}{
+  \begin{scope}[shift={(\dx,0)}]
+    \node[font=\small\bfseries,ink] at (1,3.53) {Rule \ruleletter\quad $(\view)$};
+    \foreach \x in {0,1,2}{
+      \node[muted,font=\small] at (\x,-.89) {\x};
+      \node[muted,font=\small] at (-.88,\x) {\x};
+      \foreach \y in {0,1,2}{
+        \pgfmathtruncatemacro{\val}{mod(\off+\x*\y,3)}
+        \ifnum\val=\omitrow
+          \filldraw[fill=white,draw=muted,rounded corners=1.4pt]
+            (\x-.452,\y-.452) rectangle (\x+.452,\y+.452);
+          \node[ink] at (\x,\y) {\val};
+        \else
+          \fill[sea,rounded corners=1.4pt] (\x-.452,\y-.452) rectangle (\x+.452,\y+.452);
+          \node[white] at (\x,\y) {\val};
+        \fi}}
+    \node[muted] at (2.92,-.89) {$a$};
+    \node[muted] at (-.88,2.8) {$b$};
+    \node[font=\small] at (1,-1.95) {\ct\ of 9 positive};
+  \end{scope}}
+\end{tikzpicture}
+\end{center}
+\figcap{2}{The cells now index the missing pair via \(t=a+ib\). Each number is the
+second coordinate of \(u+2t^2\). Filled cells are positive. For the visible
+pair \((1,i)\) we have \(w=0\) and \(u=(1+i)^2/2=i\), so the entries change
+from \(ab\) to \(1+ab\). Only the rule changes between the last two grids.}
+
+\para{From counts to probabilities.}
+Let \(y_u=q^{-1}\sum_t f(u+2F(t))\) be the mean sign among completions.
+Let \(\mu_n\) be the mean sign among \emph{all} zero-sum rows before we
+condition on the bit. There are \(q^{n-1}\) such rows because the last entry
+is determined. A mean sign of \(y\) means a positive fraction \((1+y)/2\).
+Dividing the two counts gives
+\begin{equation}\label{eq:normalize}
+ P_\pm(z)=\frac{q(1\pm y_u)/2}{q^{n-1}(1\pm\mu_n)/2}
+         =q^{2-n}\frac{1\pm y_u}{1\pm\mu_n}.
+\end{equation}
+For calculations it helps to use the symmetric error
+\begin{equation}\label{eq:error}
+ e(y_u,\mu_n)=\frac{|P_+(z)-P_-(z)|}{P_+(z)+P_-(z)}
+             =\frac{|y_u-\mu_n|}{1-\mu_n y_u}.
+\end{equation}
+For example, the first grid in Figure~2 gives \(y_u=-1/9\), while the
+last gives \(y_u=5/9\). Both use rule A, so both are compared against
+the same \(\mu_4=(468-261)/729=23/81\). Equation~\eqref{eq:error} gives
+errors \(18/47\) and \(99/307\), respectively.
+
+The smaller probability divided by the larger is \((1-e)/(1+e)\).
+Thus we need to keep
+\(e\) at most \(1/W\), where
+\[
+        W=\frac{1+\starred}{1-\starred}=r-1+\frac1r .
+\]
+For nine symbols this means \(e\le3/7\). To check that inequality
+at every size, we need to know how the global mean moves as people
+join the scheme.
+
+\newpage
+\section{One rule for every population}\label{sec:construct}
+Use the rule in Theorem~\ref{thm:main}. It accepts \((r+1)/2\) of the
+\(r\) second coordinates. Their mean sign is
+\(m=2\cdot(r+1)/(2r)-1=1/r\). An input with second coordinate zero always
+gets a minus sign.
+
+\para{The two local levels.}
+For \(t=a+ib\), the second coordinate of \(2t^2\) is \(4ab\). When
+\(a\ne0\) this is uniform as \(b\) varies. When \(a=0\) it is zero.
+So with probability \(1/r\) the sign is \(f(u)\), and otherwise its mean
+is \(m\). Thus
+\begin{equation}\label{eq:levels}
+ y_u=(1-1/r)m+f(u)/r \ \in\
+ \left\{L=-\frac1{r^2},\quad H=\frac{2r-1}{r^2}\right\}.
+\end{equation}
+These are the only possibilities in Figure~2.
+
+\para{The global mean.}
+Write \(x_j=a_j+ib_j\) and eliminate \(x_n\). Put the first \(n-1\) values
+of each coordinate into columns \(a,b\). The second coordinate of the
+sum of squares is
+\[
+       2\sum_{j<n}a_jb_j+2\left(\sum_{j<n}a_j\right)\left(\sum_{j<n}b_j\right)
+          =2a^{\top}(I+J)b ,
+\]
+where \(J\) is all ones. The kernel consists of constant vectors whose
+common value is killed by \(n\). Thus the rank is
+\(R=n-1-\mathrm{1}_{\ell\mid n}\). For a uniform zero-sum row, \(a,b\)
+are independent and uniform. The left vector annihilates the matrix with
+probability \(r^{-R}\). Otherwise the expression is a nonzero linear form
+in \(b\), hence uniform. This gives
+\begin{equation}\label{eq:rank}
+      \mu_n=m-(1+m)r^{-R}.
+\end{equation}
+Since \(R\ge1\), this mean is strictly between \(-1\) and \(1\). Both
+signs occur. At \(r=3,n=4\), the rank is three and
+\(\mu_4=23/81\). This explains the counts on the first page. Rule A
+has \(729(1+\mu_4)/2=468\) positive deals. Rule B gives a plus when
+\(a\) lies in the kernel, changing the mean to \(m+(1-m)/27=29/81\)
+and the count to \(495\).
+
+\para{Why no finite size is worst.}
+Rank one occurs for two participants, or for three in characteristic
+three. The view is empty in the first case. In the second its single
+entry \(x\) gives \(u=3F(x)/2=0\). Both cases have perfect privacy.
+For \(R\ge2\), equation~\eqref{eq:rank} puts the global mean between the local levels, with
+\[
+    L<t_0=\frac{r^2-r-1}{r^3}\le\mu_n<m<H.
+\]
+For fixed \(y\), the signed fraction \((y-t)/(1-ty)\) decreases with
+\(t\), since its derivative is \((y^2-1)/(1-ty)^2\).
+Thus \(e(L,\mu_n)<e(L,m)=1/W\). At the high level the worst allowed
+value is \(t_0\), and direct multiplication gives
+\[
+  1-Ht_0-W(H-t_0)=\frac{r^2(r-2)^2-1}{r^5}>0 .
+\]
+This proves strict privacy above \(\starred\) at every finite size.
+Revealing only zeros always realizes \(L\). Since \(\mu_n\to m\),
+this view alone makes \(p_n\to\starred\).
+
+\newpage
+\section{What every rule has in common}\label{sec:rigid}
+We now give the designer complete freedom to choose the planar quadratic
+map and the signs of its \(q\) possible outputs. A natural aim is to make
+the positive count in every view as close as possible to its share of
+the full table. Planarity fixes how far these counts spread.
+
+For a fixed pair \((F,f)\), choose the labels so that
+\(m=q^{-1}\sum_z f(z)\ge0\). Both signs occur, hence \(m<1\).
+Define the \emph{excess}
+\[
+   X_u=q(y_u-m)=\sum_t f(u+2F(t))-\sum_z f(z).
+\]
+It is twice the difference between the number of positive completions
+at \(u\) and the number of positive symbols in the test. In particular,
+\(X_u\) is even. For rule A there are six positive symbols.
+The first grid of Figure~2 has four positive completions, so its excess
+is \(2(4-6)=-4\).
+
+The comparison is with the alphabet mean \(m\), while the probabilities
+in~\eqref{eq:normalize} use the deal mean \(\mu_n\). The next lemma
+connects them. It also ensures that a poor offset cannot hide among
+observations that never occur.
+
+\begin{lemma}\label{lem:limit}
+Every offset occurs when \(n\ge4\), and \(\mu_n\to m\) as \(n\to\infty\).
+\end{lemma}
+\begin{proof}
+First, \(B(x-y,x+y)=2(F(x)-F(y))\). By planarity \(F(x)=F(y)\)
+precisely when \(x=\pm y\). The image has \((q+1)/2\) points. Any two
+sets of this size sum to \(V\), since the first must meet any translate
+of the negative of the second.
+
+Reveal \(x,y\) and zeros. The offset in~\eqref{eq:offset} is
+\(F(x+y)+F(x-y)/2\). The arguments \(x+y,x-y\) vary independently.
+The two image sets therefore give every offset.
+
+For convergence, start with independent uniform shares and collect them
+in blocks of four. Record each block's sum and sum of images. The rows
+\((x,-x,y,-y)\) realize every second component at sum zero by the same
+image argument. Adding \(a\) to all four entries sets the first component
+to \(4a\) and adds \(4F(a)\) to the second. Thus the law on \(V^2\)
+has full support.
+
+Let \(\delta>0\) be \(q^2\) times its smallest point mass. Subtracting
+that mass from every point exhibits the law as a mixture with weight
+\(\delta\) on the uniform distribution. If even one block uses its
+uniform component, the total is uniform, including after any remaining
+shares are added. The probability of no such block is
+\((1-\delta)^{\lfloor n/4\rfloor}\to0\). Conditioning on sum zero preserves
+convergence to a uniform second component, since this event always has
+probability \(1/q\).
+\end{proof}
+
+\begin{lemma}[Fixed second moment]\label{lem:moment}
+For a uniform offset \(u\),
+\[
+     \E X_u=0,\qquad \E X_u^2=q(1-m^2)\defeq T .
+\]
+\end{lemma}
+\begin{proof}
+Translating \(u\) preserves its uniform law, giving the mean.
+To evaluate \(\E y_u^2\), use two summation indices \(t,t+a\). If
+\(a=0\) the signs multiply to one. For each \(a\ne0\), their argument
+difference \(2(F(t+a)-F(t))\) is uniform in \(t\) by planarity. The first
+argument is uniform conditional on \(t\), hence independent of the difference.
+The two arguments are independent and uniform, so the product has mean
+\(m^2\). Averaging over \(a\) now gives
+\[
+   \E y_u^2=\frac1q+\left(1-\frac1q\right)m^2,\qquad
+   \E X_u^2=q^2(\E y_u^2-m^2)=q(1-m^2).\qedhere
+\]
+\end{proof}
+
+\newpage
+\section{Why the best split is uneven}\label{sec:parity}
+Write \(A=\max_u X_u\) and \(D=-\min_u X_u\). Both are positive even
+integers by Lemma~\ref{lem:moment}. Since
+\((A-X_u)(D+X_u)\ge0\), taking the mean gives
+\begin{equation}\label{eq:product}
+         AD\ge T .
+\end{equation}
+Equality forces every excess to be an endpoint. Even a single interior
+value would contribute a strictly positive term to the mean.
+
+Suppose a fixed rule meets the target in the limit. By
+Lemma~\ref{lem:limit} its limiting worst error is
+\(\max_u e(y_u,m)\), which is positive by Lemma~\ref{lem:moment}.
+Let \(w\ge W=r-1+1/r\) be the reciprocal of that error. Substituting
+\(y_u=m+A/q\) and \(m-D/q\) in~\eqref{eq:error} gives
+\begin{equation}\label{eq:caps}
+   (w+m)A\le T,\qquad (w-m)D\le T .
+\end{equation}
+Now use~\eqref{eq:product} to put \(AD\) on the right of both
+inequalities. Dividing the first by \(A\) and the second by \(D\)
+yields \(D\ge w+m\) and \(A\ge w-m\).
+
+\para{The parity step.}
+We have \(A\le q/W<r+1\) because \((r+1)W=q+1/r\).
+Since \(r\) is odd, the largest even integer below \(r+1\) is \(r-1\).
+Thus \(m\ge w-A\ge1/r\). In the opposite direction
+\(D\ge w+m>r-1\), so \(D\ge r+1\).
+
+\begin{center}
+\begin{tikzpicture}[x=1.7cm,y=1cm]
+  \draw[muted,line width=.6pt] (-3.65,0) -- (3.65,0);
+  \foreach \x/\l in {-3/-6,-2/-4,-1/-2,0/0,1/2,2/4,3/6}{
+    \draw[ink] (\x,.09)--(\x,-.09);
+    \node[font=\small] at (\x,-.36) {$\l$};}
+  \draw[sea,line width=1.35pt] (-2,0)--(1,0);
+  \foreach \y in {.25,.54,.83} {
+    \fill[sea] (-2,\y) circle (3.3pt);
+    \fill[sea] (.89,\y) circle (3.3pt);
+    \fill[sea] (1.11,\y) circle (3.3pt);}
+  \node[ink,font=\small] at (-2,1.25) {3 offsets};
+  \node[ink,font=\small] at (1,1.25) {6 offsets};
+  \draw[clay,line width=.85pt] (1.90,.21)--(2.10,.55) (2.10,.21)--(1.90,.55);
+  \node[clay,anchor=west,font=\small] at (2.16,.38) {$A<4$};
+  \node[ink,font=\small] at (-2,-.78) {$-D$};
+  \node[ink,font=\small] at (1,-.78) {$A$};
+\end{tikzpicture}
+\end{center}
+\figcap{3}{For nine symbols, \(A<4\) leaves only \(A=2\).
+The dots show the resulting equality case for rule A. Relative to six
+positive symbols, four positive completions give \(X=-4\), and seven
+give \(X=2\). The mean is zero and the second moment is eight.}
+
+\para{No slack remains.}
+Since \(w-m>0\) and \(D\ge r+1\), the second inequality
+in~\eqref{eq:caps} implies
+\begin{align*}
+  0 &\ge (w-m)(r+1)-T\\
+    &= (rm-1)(rm-1/r)+(w-W)(r+1)\ \ge0 .
+\end{align*}
+Both terms are nonnegative and \(rm-1/r>0\). Hence \(m=1/r\)
+and \(w=W\). Now \(A\ge w-m=r-1\), while \(D\le T/(w-m)=r+1\).
+The parity bounds force \(A=r-1,\ D=r+1\), so \(AD=T\).
+Exactly \(q(1+m)/2=(q+r)/2\) symbols are positive.
+
+Even if the map and rule vary with \(n\), some pair recurs along an
+unbounded subsequence, since \(V\) is fixed and finite. A strictly better
+uniform guarantee would give that pair a strictly better limiting
+guarantee, contradicting the calculation. Together with
+Section~\ref{sec:construct}, this proves Theorem~\ref{thm:main}.\hfill\(\square\)
+
+\newpage
+\section{Why the sign at zero matters}\label{sec:class}
+The split tells us how many symbols to accept. Which ones can we choose?
+We can answer this question by inspecting just \(q\) completion counts,
+even though the requirement covers infinitely many population sizes.
+
+\begin{theorem}[Optimal fixed rules]\label{thm:classification}
+Let \(F\) be as in Section~\ref{sec:theorem}. Label the larger class positive.
+A fixed pair \((F,f)\) guarantees
+\(\starred\) for all \(n\ge2\) if and only if
+\begin{equation}\label{eq:criterion}
+    m=\frac1r,\qquad f(0)=-1,\qquad
+    y_u=m+\frac{f(u)-m}{r}\quad\text{for every }u\in V .
+\end{equation}
+\end{theorem}
+
+\para{Which offsets are high?}
+Section~\ref{sec:parity} forces \(m=1/r\) and \(qy_u\in\{2r-1,-1\}\).
+In the sum for \(qy_u\), pair each \(t\ne0\) with \(-t\). Each pair
+contributes \(2\) or \(-2\), and there are \((q-1)/2\) pairs, an even
+number. The unpaired term therefore gives \(qy_u\equiv f(u)\pmod4\).
+Since \(2r-1\equiv1\pmod4\), the high offsets are exactly the positive
+symbols. This is the last equation in~\eqref{eq:criterion}.
+
+\para{From the local equation to the full table.}
+Assume the mean and local equation in~\eqref{eq:criterion}, leaving
+\(f(0)\) open. Set \(g=rf-1\), an integer-valued function. For
+\(c\in\F_\ell^\times\), put
+\[
+    (S_c g)(u)=\sum_{t\in V}g(u+cF(t)).
+\]
+Our equation says \(S_2g=rg\). We claim \(S_cg=rg\) for every such \(c\).
+
+Indeed, if \(S_cg=rg\), then for a prime \(P\ne\ell\) we have
+\[
+     S_{Pc}g\equiv S_c^P g=r^P g\equiv r g\pmod P .
+\]
+For the first congruence, expand the power of the sum of translations.
+They commute, so modulo \(P\) only their individual \(P\)th powers remain.
+The last step is Fermat's theorem. If \(P>(q+r)\max |g|\), the
+congruence is equality since every difference is smaller than \(P\)
+in absolute value.
+
+To reach any \(c\) from \(2\), choose a positive integer congruent to
+\(c/2\) modulo \(\ell\) and to \(1\) modulo every other prime up to
+that bound. The Chinese remainder theorem permits this. All its prime
+factors exceed the bound, so applying the preceding step one factor at
+a time proves the claim.
+
+Eliminate the last share. The sum of images is now
+\[
+  2\sum_{j<n} F(x_j)+\sum_{j<k<n} B(x_j,x_k).
+\]
+For each quadratic coordinate the matrix on the share indices is \(I+J\),
+with diagonal entries \(2\) and off-diagonal entries \(1\). Since
+\(\ell\) is odd, a single change of basis diagonalizes this matrix by
+congruence over \(\F_\ell\). The transformed inputs are still independent
+and uniform. The sum becomes \(\sum_{j=1}^{R}c_j F(t_j)\) with \(c_j\ne0\). Averaging over each
+\(t_j\) multiplies \(g\) by \(r/q=1/r\). Starting at zero we obtain
+\begin{equation}\label{eq:bias}
+          \mu_n=m+(f(0)-m)r^{-R}.
+\end{equation}
+
+\noindent If \(f(0)=+1\), then \(\mu_4>m\). A low offset occurs by
+Lemma~\ref{lem:limit}, giving \(e(L,\mu_4)>e(L,m)=1/W\), just as for
+rule B. If \(f(0)=-1\), both levels and the global mean agree with
+Section~\ref{sec:construct}. Its proof applies at every size. This proves
+both directions.\hfill\(\square\)
+
+\newpage
+\section{Back to the nine symbols}\label{sec:nine}
+For ordinary squaring on nine symbols we can now describe \emph{every}
+optimal grid. Up to exchanging the signs, there are just two. The three
+negative cells form either the row through zero or the column through zero.
+
+\begin{center}
+\begin{tikzpicture}[x=.428cm,y=.428cm]
+\foreach \dx/\rowdir/\linepos in {0/1/0,5.15/0/0,11.8/1/1,16.95/1/2,22.1/0/1,27.25/0/2}{
+  \begin{scope}[shift={(\dx,0)}]
+  \foreach \x in {0,1,2}{
+    \foreach \y in {0,1,2}{
+      \ifnum\rowdir=1\def\val{\y}\else\def\val{\x}\fi
+      \ifnum\val=\linepos\cellmark{\x}{\y}{0}\else\cellmark{\x}{\y}{1}\fi}}
+  \draw[white,line width=2.5pt] (0,0) circle (.39);
+  \draw[clay,line width=1.08pt] (0,0) circle (.39);
+  \end{scope}}
+\draw[rulegray] (9.48,-.65)--(9.48,3.82);
+\node[ink,font=\small\bfseries] at (3.575,3.53) {Every size};
+\node[ink,font=\small\bfseries] at (20.525,3.53) {Only in the limit};
+\end{tikzpicture}
+\end{center}
+\figcap{4}{All six limiting optima for ordinary squaring, with the larger
+class positive. The circled cell is zero. The first grid is rule A.
+The third is rule B. Each of the last four misses \(2/5\) at \(n=4\).}
+
+\medskip
+\noindent Suppose the limiting guarantee is \(2/5\). Section~\ref{sec:parity}
+forces three negative cells and \(9y_u\in\{-1,5\}\).
+The pairing argument at the start of Section~\ref{sec:class} gives
+\(9y_u\equiv f(u)\pmod4\). Hence at a negative cell \(u\) we have
+\(9y_u=-1\), or five negative completions. This conclusion holds
+regardless of the sign at zero.
+
+As \(t\) varies, \(2t^2\) visits zero once and each of \(1,-1,i,-i\)
+twice. Thus the nine completions visit \(u\) once and each of its four
+neighbors in the same row or column twice. To reach five negative
+completions, both other negative cells must be neighbors of \(u\).
+This holds at all three cells. A horizontal neighbor and a vertical
+one would not be neighbors of each other, so the three fill a line.
+
+Conversely, any row or column gives five negative completions on it
+and two off it. By Lemma~\ref{lem:limit}, \(\mu_n\to1/3\) and both
+levels occur for \(n\ge4\). The errors in~\eqref{eq:error} tend to
+\(3/7\) on the line and \(3/11\) off it. The larger error gives the
+limiting ratio \((1-3/7)/(1+3/7)=2/5\) for all six lines.
+Theorem~\ref{thm:classification} now selects the two through zero for
+the guarantee at every size.
+
+\para{The geometric connection.}
+For general \(F\), the product \(x\circ y=B(x,y)\) is symmetric and
+bilinear, and multiplication by a nonzero element is bijective. Its
+squares are \(2F(x)\). Thus the distinct nonzero squares define a
+graph of Paley type~\cite[Section 2]{WQWX}. If \(\mathcal A\) sums
+over neighbors, pairing gives \(S_2=I+2\mathcal A\), so the local
+condition is \(\mathcal A g=(r-1)g/2\). For ordinary squaring, the
+cosets of \(\F_r\) are cliques since every element of \(\F_r^\times\)
+is a square in \(\F_{r^2}\). Their centered indicators satisfy this
+equation~\cite[Lemma 6]{GL}. Translation preserves the equation but
+can change \(f(0)\) in~\eqref{eq:bias}.
+
+\para{How many symbols suffice for a given error?}
+For a bit and two missing shares, \bc{}~\cite[Theorem 2]{BC} give
+\(O(\eps^{-2}\log(2/\eps))\) symbols for sufficiently large \(n\), with
+the error convention of~\eqref{eq:error}. Theorem~\ref{thm:main}
+gives an explicit choice for every \(n\). The uniform error is
+\[
+    \eps_\ast=\frac{r}{r^2-r+1}.
+\]
+For \(0<\eps<1\), choose the smallest power of three \(r\ge2/\eps\).
+Then \(\eps_\ast<2/r\le\eps\), and \(q=r^2<36/\eps^2\).
+For \(\eps=1/8\), this rounding rule picks \(r=27\), or \(729\)
+symbols. The exact formula gives \(9/73<1/8\), so \(r=9\) already
+suffices with \(81\) symbols.
+
+\para{A question beyond this family.}
+Could a different anonymous dealer with nine symbols guarantee more
+than \(2/5\) at every size? Our upper bound uses both the quadratic
+completion rule and uniform sampling within each sign.
+
+\newpage
+\section{What Lean verifies}\label{sec:lean}
+Lean~4 checks the conditional row probabilities, including the denominators
+on page one. It verifies normalization, anonymity, reconstruction and
+privacy for events on any \(k=n-2\) observed seats.
+
+\para{Finding the statements.}
+In \code{Exact.lean}, \code{exact\_optimum} gives the greatest ratio
+attainable when each \(k\) may have its own map and test. In
+\code{fixed\_dealer}, one choice works for every \(k\).
+The namespace is \code{WeakPrivacy.Square}.
+
+\begin{center}
+\small
+\renewcommand{\arraystretch}{1.12}
+\begin{tabular*}{\linewidth}{@{}l@{\extracolsep{\fill}}ll@{}}
+\toprule
+Claim & Lean file & Declaration\\
+\midrule
+Privacy of the dealer & Dealer & secure\_iff\\
+Limiting argument & Mix, Limit & table\_limit, eventually\_visible\\
+Theorem~\ref{thm:main} and its witness & Exact & exact\_optimum, fixed\_dealer\\
+Theorem~\ref{thm:classification} & Classification & classify\\
+Split and finite improvement & Corollaries & forced\_split, finite\_improvement\\
+\bottomrule
+\end{tabular*}
+\end{center}
+\para{Matching the hypotheses.}
+In \code{exact\_optimum}, the arguments called \(p,n\) are the prime
+\(\ell\) and exponent \(d\) of Section~\ref{sec:theorem}. The alphabet
+is the plane over \(\F_r\). The converse only needs the parallelogram
+identity, \(F(0)=0\), invertible doubling and bijective differences.
+Every map in Section~\ref{sec:theorem} satisfies these hypotheses. The
+classification also assumes the quadratic expansion over the prime
+field. Its integer eigenfunction is the \(g=rf-1\) of Section~\ref{sec:class}.
+
+\para{Scope of the verification.}
+Lean proves the uniform optimum, the fixed-rule criterion and strict
+improvement at every finite size. Its energy estimate proves convergence
+of the \emph{table mean}. In Section~\ref{sec:construct} the all-zero view yields a
+written proof that the \emph{best privacy ratio} for the construction
+converges to \(\starred\). Lean needs only eventual reachability and eliminates one variable
+at a time. The four-share argument, diagonalization and grid classification
+are separate written proofs.
+
+\para{Reproduction.}
+Start with \code{anc/README.md}. The archive includes the 16 source
+modules, dependency revisions, a replay script and its output.
+Lean~4.36.0 reports 36 named declarations using only \code{propext},
+\code{Classical.choice} and \code{Quot.sound}. Nanoda checked 28,008
+declarations. Separate exact counts check all four figures and all
+255 nonconstant nine-symbol rules up to sign exchange for ordinary
+squaring.
+
+\medskip
+\noindent{\small\textit{AI assistance.} Sarvesh Kapre directed this project.
+OpenAI Codex developed the analysis, formal proofs, checks and manuscript.\par}
+
+\begingroup
+\small
+\begin{thebibliography}{4}
+\setlength{\itemsep}{2pt}
+\bibitem{BIKL}
+A.~Beimel, Y.~Ishai, E.~Kushilevitz and H.~Li.
+\href{https://doi.org/10.1007/978-3-032-12290-2_14}{Cryptography with weak privacy}.
+TCC 2025, pp.~415--447.
+\href{https://eprint.iacr.org/2025/1978}{ePrint 2025/1978}.
+\bibitem{BC}
+A.~Bogdanov and Y.~Chen.
+\href{https://doi.org/10.1007/978-3-032-43588-0_2}{New imperfect high threshold and slice secret sharing schemes}.
+TCC 2026, pp.~38--59.
+Numbering follows \href{https://eprint.iacr.org/2026/2008}{ePrint 2026/2008}.
+\bibitem{WQWX}
+G.~Weng, W.~Qiu, Z.~Wang and Q.~Xiang.
+\href{https://doi.org/10.1007/s10623-007-9057-6}{Pseudo-Paley graphs and skew Hadamard difference sets from presemifields}.
+\textit{Designs, Codes and Cryptography} 44 (2007), pp.~49--62.
+\bibitem{GL}
+S.~Goryainov and H.~Lin.
+\href{https://arxiv.org/abs/2104.08839v2}{On balanced characteristic functions of canonical cliques in Paley graphs of square order}.
+arXiv:2104.08839v2 (2021).
+\end{thebibliography}
+\endgroup
+\end{document}

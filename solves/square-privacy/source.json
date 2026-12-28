@@ -1,0 +1,18 @@
+{
+  "slug": "square-privacy",
+  "title": "Optimal Weak Privacy for Quadratic Zero-Sum Sharing over Square Alphabets",
+  "records": [
+    "square-privacy"
+  ],
+  "author": "Sarvesh Kapre",
+  "source": "https://doi.org/10.1007/978-3-032-43588-0_2",
+  "verification": "Lean checks the uniform optimum and the fixed-rule criterion. The six-grid argument is a written proof with an independent enumeration. The optimum is restricted to the stated dealer family.",
+  "paper": {
+    "title": "Optimal Weak Privacy for Quadratic Zero-Sum Sharing over Square Alphabets",
+    "version": "v1.0.0",
+    "date": "2026-12-27",
+    "pages": 9,
+    "sha256": "95527d146b876a60f01f9bf31831c4b24063fcf5073cabd2a104c47b38e97db3",
+    "alphaxiv": "https://www.alphaxiv.org/abs/2612.quadratic-zero-sum-weak-privacy"
+  }
+}
