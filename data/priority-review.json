@@ -1,7 +1,7 @@
 {
-  "asOf": "2026-12-27",
+  "asOf": "2026-12-28",
   "catalogRevision": "56cb002aa1524042dfd073cb30937e3ded5a7d60",
-  "scope": "This review covers the 48 results originally highlighted in Discoveries, grouped by problem. Each comparison covers the stated claim. Separate theorems in the same paper may have different histories.",
+  "scope": "The review starts with the 48 results originally highlighted in Discoveries and includes subsequent comparisons of submitted work. Each comparison covers the stated claim. Separate theorems in the same paper may have different histories.",
   "method": [
     "For each case, the search started from the original question, relevant names and statement, with separate Crossref and DataCite searches. Follow-up searches used arXiv, public proofs and repository histories, OEIS entries, preprints and citations where relevant.",
     "The comparison uses publicly dated arguments, including AI-assisted work and formal proofs. A statement alone does not establish a solution. A matching abstract without an accessible proof leaves priority unresolved. Catalog dates identify entries and may differ from the first public proof. Commit dates and preprint dates help establish chronology, but may not identify the first public disclosure. Dates without a year refer to 2026.",
@@ -2155,6 +2155,53 @@
       "search": {
         "crossref": "Rossman two-block riffle rank lower bounds identity matrix",
         "datacite": "\"riffle rank\""
+      }
+    },
+    {
+      "problem": "oeis-a373016",
+      "ids": [
+        "oeis-a373016"
+      ],
+      "title": "The equality indices for Greathouse’s next-square bounds (A373016)",
+      "category": "answer",
+      "claim": "Both bounds are attained infinitely often and their equality indices interlace, with upper equality precisely at square starting values.",
+      "comparison": "Greathouse proposed sharpness in 2024. Israel identified the lower hits. A098301 supplies the older Pell sequence underlying the upper hits. Grigin treats fixed points. Searches by identifier, authors, sharp bounds and the Pell indices found no earlier proof of the upper equality classification. Independent review pending.",
+      "work": "https://github.com/sarveshkapre/discoveries/pull/210",
+      "links": [
+        {
+          "label": "OEIS source snapshot",
+          "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A373/A373016.seq"
+        },
+        {
+          "label": "Israel’s table",
+          "url": "https://oeis.org/A373016/b373016.txt"
+        },
+        {
+          "label": "Known lower equality indices",
+          "url": "https://oeis.org/A122770"
+        },
+        {
+          "label": "Half the upper indices",
+          "url": "https://oeis.org/A098301"
+        },
+        {
+          "label": "Grigin’s separate fixed-point proof",
+          "url": "https://github.com/IvanGrigin/oeis-lean-proofs/commit/2fae30056612efe988f96ccc120c0bdf10c0b22f"
+        }
+      ],
+      "catalogDate": "2026-12-28",
+      "outcomes": [
+        {
+          "id": "oeis-a373016",
+          "title": "All sharp indices for A373016",
+          "type": "proofs",
+          "description": "Both bounds are attained infinitely often and their equality indices interlace, with upper equality precisely at square starting values.",
+          "source": "https://oeis.org/A373016"
+        }
+      ],
+      "search": {
+        "crossref": "A373016 Greathouse Dequatre 3n^2+2n next square tight infinitely often Pell gap",
+        "datacite": "\"A373016\" OR \"A373026\" OR \"A373028\""
       }
     }
   ]
