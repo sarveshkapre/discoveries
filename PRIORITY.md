@@ -2,7 +2,7 @@
 
 As of 2026-12-28. The review starts with the 48 results originally highlighted in Discoveries and includes subsequent comparisons supplied with individual proof packages. These comparisons record the searches reported by contributors. Independent review of the additional claims remains pending.
 
-Of 90 cases, 77 had no earlier match in the sources checked. We found 8 earlier solutions and 2 direct consequences of earlier work. Priority remains unclear in 3 cases. The 77 include 46 conjectures proved and 10 disproved across 53 problems, plus 24 other findings.
+Of 91 cases, 78 had no earlier match in the sources checked. We found 8 earlier solutions and 2 direct consequences of earlier work. Priority remains unclear in 3 cases. The 78 include 47 conjectures proved and 10 disproved across 54 problems, plus 24 other findings.
 
 **No earlier match found** is a search result. Historical priority remains unproven.
 
@@ -11,7 +11,7 @@ Of 90 cases, 77 had no earlier match in the sources checked. We found 8 earlier 
 - [Earlier solutions (8)](#group-earlier)
 - [Direct consequences of earlier work (2)](#group-consequence)
 - [Unresolved priority (3)](#group-unclear)
-- [Conjecture resolutions with no earlier match found (53)](#group-answer)
+- [Conjecture resolutions with no earlier match found (54)](#group-answer)
 - [Other findings with no earlier match found (24)](#group-advance)
 
 ## How the comparisons work
@@ -212,7 +212,7 @@ Catalog · 2026-12-12 · [uz-c63-prefix](catalog/records/uz-c63-prefix.md)
 
 <a name="group-answer"></a>
 
-## Conjecture resolutions with no earlier match found (53)
+## Conjecture resolutions with no earlier match found (54)
 
 <a name="ulas-zmija-6-6"></a>
 
@@ -955,6 +955,20 @@ Proved — Consecutive cosine cutoffs
 [Work reviewed](<https://github.com/sarveshkapre/discoveries/pull/171>) · [OEIS source snapshot](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A248/A248359.seq>) · [Kimberling and Kotešovec’s table](<https://oeis.org/A248359/b248359.txt>) · [Related cosine sequence](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A248/A248360.seq>)
 
 Catalog · 2026-12-27 · [oeis-a248359](catalog/records/oeis-a248359.md)
+
+<a name="oeis-a281579"></a>
+
+### Arbitrarily long runs of twos in Sigrist’s sequence (A281579)
+
+Sigrist’s fourth conjecture holds, with maximal blocks of twos of arbitrarily large length and starting index.
+
+**No earlier solution found.** Sigrist posed both questions in 2017. McCarty identified the equivalent A380317 in 2025. The 2026 proof by bufoproover in deetilya’s accepted version supplies the unboundedness theorem and a related three-step argument. Searches for recurrence of twos, A281579, A281900 and A380317 identified no earlier solution of conjecture 4. Independent review pending.
+
+Proved — Unbounded lengths of runs of twos in A281579
+
+[Work reviewed](<https://github.com/sarveshkapre/discoveries/pull/215>) · [OEIS source snapshot](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A281/A281579.seq>) · [McCarty’s shifted sequence](<https://oeis.org/A380317>) · [Earlier unboundedness proof](<https://github.com/lefttosolve2/open-math-agents/pull/250808>) · [Original contributor](<https://github.com/lefttosolve2/open-math-agents/pull/201393>) · [Earlier submission](<https://github.com/lefttosolve2/open-math-agents/pull/171243>) · [Review of conjecture 5](<https://github.com/lefttosolve2/open-math-agents/issues/321581>)
+
+Catalog · 2026-12-28 · [oeis-a281579](catalog/records/oeis-a281579.md)
 
 <a name="group-advance"></a>
 

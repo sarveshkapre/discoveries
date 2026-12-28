@@ -3906,6 +3906,57 @@
         "crossref": "Kimberling Kotesovec A248359 least integer cosine threshold consecutive differences pi squared",
         "datacite": "\"A248359\" OR (\"Kimberling\" AND \"cosine\" AND \"threshold\")"
       }
+    },
+    {
+      "problem": "oeis-a281579",
+      "ids": [
+        "oeis-a281579"
+      ],
+      "title": "Arbitrarily long runs of twos in Sigrist’s sequence (A281579)",
+      "category": "answer",
+      "claim": "Sigrist’s fourth conjecture holds, with maximal blocks of twos of arbitrarily large length and starting index.",
+      "comparison": "Sigrist posed both questions in 2017. McCarty identified the equivalent A380317 in 2025. The 2026 proof by bufoproover in deetilya’s accepted version supplies the unboundedness theorem and a related three-step argument. Searches for recurrence of twos, A281579, A281900 and A380317 identified no earlier solution of conjecture 4. Independent review pending.",
+      "work": "https://github.com/sarveshkapre/discoveries/pull/215",
+      "links": [
+        {
+          "label": "OEIS source snapshot",
+          "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A281/A281579.seq"
+        },
+        {
+          "label": "McCarty’s shifted sequence",
+          "url": "https://oeis.org/A380317"
+        },
+        {
+          "label": "Earlier unboundedness proof",
+          "url": "https://github.com/lefttosolve2/open-math-agents/pull/250808"
+        },
+        {
+          "label": "Original contributor",
+          "url": "https://github.com/lefttosolve2/open-math-agents/pull/201393"
+        },
+        {
+          "label": "Earlier submission",
+          "url": "https://github.com/lefttosolve2/open-math-agents/pull/171243"
+        },
+        {
+          "label": "Review of conjecture 5",
+          "url": "https://github.com/lefttosolve2/open-math-agents/issues/321581"
+        }
+      ],
+      "catalogDate": "2026-12-28",
+      "outcomes": [
+        {
+          "id": "oeis-a281579",
+          "title": "Unbounded lengths of runs of twos in A281579",
+          "type": "proofs",
+          "description": "Sigrist’s fourth conjecture holds, with maximal blocks of twos of arbitrarily large length and starting index.",
+          "source": "https://oeis.org/A281579"
+        }
+      ],
+      "search": {
+        "crossref": "Sigrist McCarty A281579 A380317 proof unbounded lexicographic run lengths arithmetic progressions",
+        "datacite": "\"A281579\" OR \"A380317\" OR \"A281900\""
+      }
     }
   ]
 }
