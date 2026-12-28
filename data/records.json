@@ -600,6 +600,47 @@
     "paperSlug": "bernoulli-square"
   },
   {
+    "id": "square-privacy",
+    "title": "Optimal Weak Privacy for Quadratic Zero-Sum Sharing over Square Alphabets",
+    "problem": "If two shares are missing, how similar can the probabilities of every observation be under the two possible secrets?",
+    "field": "Secret sharing",
+    "domain": "Cryptography",
+    "result": "On nine symbols, the best guarantee for uniform quadratic zero-sum sharing is 2/5. Of the six grids that attain it in the limit for ordinary squaring, only two work at every size.",
+    "kind": "Research result",
+    "status": "Lean checks the uniform optimum and the fixed-rule criterion. The six-grid argument is a written proof with an independent enumeration. The optimum is restricted to the stated dealer family.",
+    "displayStatus": "Lean and written proof",
+    "date": "2026-12-27",
+    "method": "Sarvesh Kapre directed the project. OpenAI Codex developed the analysis, formal proofs, checks and manuscript.",
+    "links": [
+      {
+        "label": "Bogdanov and Chen",
+        "url": "https://doi.org/10.1007/978-3-032-43588-0_2"
+      },
+      {
+        "label": "Paper",
+        "url": "https://sarveshkapre.com/papers/square-privacy/"
+      },
+      {
+        "label": "Lean sources",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/main/solves/square-privacy/anc/proof"
+      },
+      {
+        "label": "Reproduction guide",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/main/solves/square-privacy/anc"
+      },
+      {
+        "label": "Proof ZIP",
+        "url": "https://sarveshkapre.com/papers/square-privacy/verification.zip"
+      },
+      {
+        "label": "alphaXiv AI Track",
+        "url": "https://www.alphaxiv.org/abs/2612.quadratic-zero-sum-weak-privacy"
+      }
+    ],
+    "prs": [],
+    "paperSlug": "square-privacy"
+  },
+  {
     "id": "online-path-cycle",
     "title": "Closing the path at no extra cost: Optimal online secret sharing on P6 and C7",
     "problem": "Can the last participant close a six-vertex path into a cycle without increasing the largest share?",

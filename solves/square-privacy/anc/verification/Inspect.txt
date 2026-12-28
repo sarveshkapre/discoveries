@@ -1,0 +1,108 @@
+structure WeakPrivacy.Square.Planar.{u_3} {G : Type u_3} [AddCommGroup G] (F : G → G) : Prop
+number of parameters: 3
+fields:
+  WeakPrivacy.Square.Planar.zero : F 0 = 0
+  WeakPrivacy.Square.Planar.double : Function.Bijective fun x => x + x
+  WeakPrivacy.Square.Planar.pair : ∀ (x y : G), F (x + y) + F (x - y) = F x + F x + (F y + F y)
+  WeakPrivacy.Square.Planar.diff : ∀ (a : G), a ≠ 0 → Function.Bijective fun x => F (x + a) - F x
+constructor:
+  WeakPrivacy.Square.Planar.mk.{u_3} {G : Type u_3} [AddCommGroup G] {F : G → G} (zero : F 0 = 0)
+    (double : Function.Bijective fun x => x + x) (pair : ∀ (x y : G), F (x + y) + F (x - y) = F x + F x + (F y + F y))
+    (diff : ∀ (a : G), a ≠ 0 → Function.Bijective fun x => F (x + a) - F x) : Planar F
+def WeakPrivacy.Square.PrivateAt.{u_3} : {G : Type u_3} →
+  [Fintype G] → [AddCommGroup G] → (G → G) → (G → ℝ) → ℕ → ℝ → Prop :=
+fun {G} [Fintype G] [AddCommGroup G] F f k p =>
+  |table F f (k + 1) 0 0| < 1 ∧
+    ∀ (z : Fin k → G), p * prob F f z 1 ≤ prob F f z (-1) ∧ p * prob F f z (-1) ≤ prob F f z 1
+def WeakPrivacy.Square.QuadraticOver.{u_1, u_3} : {G : Type u_1} →
+  [inst : AddCommGroup G] → (K : Type u_3) → [inst_1 : Field K] → [Module K G] → (G → G) → Prop :=
+fun {G} [AddCommGroup G] K [Field K] [Module K G] F =>
+  ∀ (c : K) (x s : G), F (x - c • s) = F x - c • (F x + F s - F (s - x)) + c ^ 2 • F s
+def WeakPrivacy.Square.mass.{u_1} : {G : Type u_1} →
+  [Fintype G] → [AddCommGroup G] → {k : ℕ} → (G → G) → (G → Bool) → Bool → (Fin (k + 2) → G) → ℝ :=
+fun {G} [Fintype G] [AddCommGroup G] {k} F b s x =>
+  if ∑ i, x i = 0 ∧ b (∑ i, F (x i)) = s then 2 / normalizer F b k s else 0
+def WeakPrivacy.Square.event.{u_1} : {G : Type u_1} →
+  [Fintype G] →
+    [AddCommGroup G] → {k : ℕ} → (G → G) → (G → Bool) → Equiv.Perm (Fin (k + 2)) → Finset (Fin k → G) → Bool → ℝ :=
+fun {G} [Fintype G] [AddCommGroup G] {k} F b π A s => ∑ z ∈ A, ∑ x, ∑ y, mass F b s (Fin.cons y (Fin.cons x z) ∘ ⇑π)
+structure WeakPrivacy.Square.Secure.{u_1} {G : Type u_1} [Fintype G] [AddCommGroup G] (F : G → G) (b : G → Bool) (k : ℕ)
+  (p : ℝ) : Prop
+number of parameters: 7
+fields:
+  WeakPrivacy.Square.Secure.positive : ∀ (s : Bool), 0 < normalizer F b k s
+  WeakPrivacy.Square.Secure.nonneg : ∀ (s : Bool) (x : Fin (k + 2) → G), 0 ≤ mass F b s x
+  WeakPrivacy.Square.Secure.total : ∀ (s : Bool), ∑ x, mass F b s x = 1
+  WeakPrivacy.Square.Secure.anon : ∀ (s : Bool) (x : Fin (k + 2) → G) (π : Equiv.Perm (Fin (k + 2))),
+      mass F b s (x ∘ ⇑π) = mass F b s x
+  WeakPrivacy.Square.Secure.recover : ∀ (s t : Bool) (x y : Fin (k + 2) → G),
+      0 < mass F b s x → 0 < mass F b t y → ∀ (i : Fin (k + 2)), (∀ (j : Fin (k + 2)), j ≠ i → x j = y j) → s = t
+  WeakPrivacy.Square.Secure.privateEvent : ∀ (π : Equiv.Perm (Fin (k + 2))) (A : Finset (Fin k → G)),
+      p * event F b π A true ≤ event F b π A false ∧ p * event F b π A false ≤ event F b π A true
+constructor:
+  WeakPrivacy.Square.Secure.mk.{u_1} {G : Type u_1} [Fintype G] [AddCommGroup G] {F : G → G} {b : G → Bool} {k : ℕ}
+    {p : ℝ} (positive : ∀ (s : Bool), 0 < normalizer F b k s)
+    (nonneg : ∀ (s : Bool) (x : Fin (k + 2) → G), 0 ≤ mass F b s x) (total : ∀ (s : Bool), ∑ x, mass F b s x = 1)
+    (anon : ∀ (s : Bool) (x : Fin (k + 2) → G) (π : Equiv.Perm (Fin (k + 2))), mass F b s (x ∘ ⇑π) = mass F b s x)
+    (recover :
+      ∀ (s t : Bool) (x y : Fin (k + 2) → G),
+        0 < mass F b s x → 0 < mass F b t y → ∀ (i : Fin (k + 2)), (∀ (j : Fin (k + 2)), j ≠ i → x j = y j) → s = t)
+    (privateEvent :
+      ∀ (π : Equiv.Perm (Fin (k + 2))) (A : Finset (Fin k → G)),
+        p * event F b π A true ≤ event F b π A false ∧ p * event F b π A false ≤ event F b π A true) :
+    Secure F b k p
+def WeakPrivacy.Square.attainable : (K : Type) → [Field K] → [Fintype K] → Set ℝ :=
+fun K [Field K] [Fintype K] => {p | ∀ (k : ℕ), ∃ F b, Planar F ∧ Secure F b k p}
+exact_optimum : ∀ (p n : ℕ) [inst : Fact (Nat.Prime p)],
+  p ≠ 2 →
+    n ≠ 0 →
+      let K := GaloisField p n;
+      have x := Fintype.ofFinite K;
+      IsGreatest (attainable K) ((↑p ^ n - 1) ^ 2 / ((↑p ^ n) ^ 2 + 1))
+fixed_dealer : ∀ (p n : ℕ) [inst : Fact (Nat.Prime p)],
+  p ≠ 2 →
+    n ≠ 0 →
+      let K := GaloisField p n;
+      have x := Fintype.ofFinite K;
+      ∃ d B,
+        ¬IsSquare d ∧
+          0 ∉ B ∧
+            2 * B.card = p ^ n + 1 ∧
+              Planar (plane d) ∧
+                QuadraticOver K (plane d) ∧
+                  ∀ (k : ℕ), Secure (plane d) (fun x => decide (x.2 ∈ B)) k ((↑p ^ n - 1) ^ 2 / ((↑p ^ n) ^ 2 + 1))
+@classify : ∀ {G : Type u_1} [inst : AddCommGroup G] [inst_1 : Fintype G] {F : G → G} {r : ℤ} {p : ℕ}
+  [inst_2 : Fact (Nat.Prime p)] [inst_3 : Module (ZMod p) G],
+  Planar F →
+    QuadraticOver (ZMod p) F →
+      2 ≠ 0 →
+        3 ≤ r →
+          Odd r →
+            ↑(Fintype.card G) = r ^ 2 →
+              ∀ (b : G → Bool),
+                0 ≤ av (sign ∘ b) →
+                  ((∀ (k : ℕ), Secure F b k (optimum ↑r)) ↔
+                    av (sign ∘ b) = 1 / ↑r ∧ b 0 = false ∧ Eigen (fun x => F x + F x) (fun i => r * label (b i) - 1) r)
+@forced_split : ∀ {G : Type u_1} [inst : AddCommGroup G] [inst_1 : Fintype G] {F : G → G} {p : ℕ}
+  [inst_2 : Fact (Nat.Prime p)] [inst_3 : Module (ZMod p) G] {r : ℤ},
+  Planar F →
+    QuadraticOver (ZMod p) F →
+      2 ≠ 0 →
+        3 ≤ r →
+          Odd r →
+            ↑(Fintype.card G) = r ^ 2 →
+              ∀ (b : G → Bool),
+                0 ≤ av (sign ∘ b) →
+                  (∀ (k : ℕ), Secure F b k (optimum ↑r)) → 2 * ↑{x | b x = true}.card = r ^ 2 + r ∧ b 0 = false
+@finite_improvement : ∀ {G : Type u_1} [inst : AddCommGroup G] [inst_1 : Fintype G] {F : G → G} {K : Type u_2}
+  [inst_2 : Field K] [inst_3 : Module K G],
+  Planar F →
+    QuadraticOver K F →
+      2 ≠ 0 →
+        ∀ {r : ℝ},
+          3 ≤ r →
+            ↑(Fintype.card G) = r ^ 2 →
+              ∀ {b : G → Bool},
+                av (sign ∘ b) = 1 / r →
+                  Scaled K F (fun i => sign (b i) - 1 / r) r →
+                    b 0 = false → ∀ (k : ℕ), ∃ a, optimum r < a ∧ Secure F b k a

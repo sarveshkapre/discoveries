@@ -1,0 +1,85 @@
+Verified 3182 local archives for the pinned Mathlib build.
+Source integrity passed for 16 modules and 36 named declarations.
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Expected Mathlib revision supplied by the caller fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+Local macOS sandbox with network disabled
+Compiling Sharp
+Compiling Moments
+Compiling Model
+Compiling Mix
+Compiling Limit
+Compiling Rank
+Compiling Sufficient
+Compiling Plane
+Compiling Optimum
+Compiling Dealer
+Compiling Exact
+Compiling Multiplier
+Compiling Equality
+Compiling Classification
+Compiling Corollaries
+Compiling Readout
+'WeakPrivacy.Square.variance_le_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeakPrivacy.Square.sharp_reciprocal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeakPrivacy.Square.construction_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeakPrivacy.Square.planar_square_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeakPrivacy.Square.excess_moments' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeakPrivacy.Square.optimal_profile' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeakPrivacy.Square.prob_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeakPrivacy.Square.private_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeakPrivacy.Square.table_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeakPrivacy.Square.table_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeakPrivacy.Square.eventually_visible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeakPrivacy.Square.limit_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeakPrivacy.Square.rigidity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeakPrivacy.Square.converse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeakPrivacy.Square.rank_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeakPrivacy.Square.strict_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeakPrivacy.Square.sufficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeakPrivacy.Square.plane_planar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeakPrivacy.Square.plane_quad' depends on axioms: [propext, Quot.sound]
+'WeakPrivacy.Square.plane_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeakPrivacy.Square.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeakPrivacy.Square.prime_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeakPrivacy.Square.mass_perm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeakPrivacy.Square.normalized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeakPrivacy.Square.reconstruct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeakPrivacy.Square.event_prob' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeakPrivacy.Square.secure_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeakPrivacy.Square.exact_optimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeakPrivacy.Square.fixed_dealer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeakPrivacy.Square.Eigen.scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeakPrivacy.Square.forced_eigen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeakPrivacy.Square.all_scalars' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeakPrivacy.Square.orientation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeakPrivacy.Square.classify' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeakPrivacy.Square.forced_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeakPrivacy.Square.finite_improvement' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Sharp
+replaying Moments
+replaying Model
+replaying Mix
+replaying Limit
+replaying Rank
+replaying Sufficient
+replaying Plane
+replaying Optimum
+replaying Dealer
+replaying Exact
+replaying Multiplier
+replaying Equality
+replaying Classification
+replaying Corollaries
+replaying Readout
+Printed signatures and the nine-symbol example checked.
+Exporting the dependencies of 36 named roots to Nanoda.
+leanexport f636fac376b5e32381aa32aa90e4a51e4092176b2a9ad28bc7d7c74d61237897
+nanoda_bin 85daddc584afe0d8fa28e18d4c566219bc3c8ddd8b0d43b90285a8f5b35faf2c
+axiom propext {a b : Prop} : Iff a b → Eq a b
+
+axiom Quot.sound.{u} {α : Sort u} {r : α → α → Prop} {a b : α} : r a b → Eq (Quot.mk r a) (Quot.mk r b)
+
+axiom Classical.choice.{u} {α : Sort u} : Nonempty α → α
+
+Checked 28008 declarations with no errors
+PASS. All modules compiled and replayed.
