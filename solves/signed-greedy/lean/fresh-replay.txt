@@ -209,6 +209,173 @@ SignedGreedy.Six.no_density {a : ℕ → ℤ} (g : Greedy rule a) (L : ℝ) :
   ¬Filter.Tendsto (fun x => ↑(countTo a x) / ↑x) Filter.atTop (nhds L)
 'SignedGreedy.Six.separate' depends on axioms: [propext, Classical.choice, Quot.sound]
 'SignedGreedy.Six.no_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling Backward
+Compiling Quiet
+Compiling Trials
+Compiling Forward
+Compiling Grid
+Compiling TwoLocal
+Compiling FourHoles
+Compiling LastTwo
+Compiling Balanced
+Compiling Peak
+Compiling AuditMinimum
+def SignedGreedy.Rule.partialSum : Rule → ℕ → ℤ :=
+fun r k => ∑ j ∈ Finset.range (k + 1), r.c j
+def SignedGreedy.Rule.fwdCost : Rule → ℤ :=
+fun r => ∑ k ∈ Finset.range (r.h - 1), max (-r.partialSum k) 0
+def SignedGreedy.Rule.backCost : Rule → ℤ :=
+fun r => ∑ k ∈ Finset.range (r.h - 1), max (r.partialSum k - 1) 0
+@periodic_of_peak : ∀ {r : Rule} {a : ℕ → ℤ},
+  Greedy r a → r.total = 1 → r.u < 0 → (∀ k < r.h - 1, 0 ≤ -r.partialSum k ∧ -r.partialSum k < |r.u|) → PeriodicGaps a
+@periodic_of_backward_le : ∀ {r : Rule} {a : ℕ → ℤ},
+  Greedy r a → r.total = 1 → 0 < r.u → r.backCost ≤ r.u → PeriodicGaps a
+'SignedGreedy.periodic_of_peak' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedGreedy.periodic_of_backward_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+@periodic_of_two : ∀ {r : Rule} {a : ℕ → ℤ}, Greedy r a → r.total = 1 → |r.u| = 2 → r.h ≤ 4 → PeriodicGaps a
+@periodic_of_backward : ∀ {r : Rule} {a : ℕ → ℤ}, Greedy r a → r.total = 1 → r.backCost < r.u → PeriodicGaps a
+@periodic_of_forward : ∀ {r : Rule} {a : ℕ → ℤ}, Greedy r a → r.total = 1 → r.fwdCost < |r.u| → PeriodicGaps a
+'SignedGreedy.periodic_of_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedGreedy.periodic_of_backward' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedGreedy.periodic_of_forward' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling AffineTests
+Compiling ObservedTests
+Compiling Disjunction
+Compiling FirstEighteen
+Compiling MinimumPrefix
+Compiling Recognition
+Compiling Identification
+Compiling AuditInference
+@recover_length : ∀ {a b : ℕ → ℤ} {r : Rule},
+  Greedy Six.rule a → Greedy r b → r.total = 1 → (∀ i < 18, a i = b i) → r.h + 1 = 6
+'SignedGreedy.Recovery.recover_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+@six_needed : ∀ {a b : ℕ → ℤ} {r : Rule},
+  Greedy Six.rule a → Greedy r b → r.total = 1 → (∀ i < 18, a i = b i) → 6 ≤ r.h + 1
+sharp : ∃ a b,
+  Greedy Six.rule a ∧ Greedy mimic b ∧ mimic.total = 1 ∧ mimic.h + 1 = 5 ∧ (∀ i < 17, a i = b i) ∧ a 17 = 28 ∧ b 17 = 29
+@recover_five : ∀ {r : Rule} {a : ℕ → ℤ},
+  Greedy r a → r.total = 1 → r.h = 4 → (∀ i < 16, a i = sample i) → vector r = [1, -8, 18, -17, 7]
+@recover_six : ∀ {r : Rule} {a : ℕ → ℤ},
+  Greedy r a → r.total = 1 → r.h = 5 → (∀ i < 37, a i = data i) → vector r = [-15, 13, 2, 16, -12, -3]
+@recover_unconditionally : ∀ {a b : ℕ → ℤ} {r : Rule},
+  Greedy Six.rule a → Greedy r b → r.total = 1 → (∀ i < 37, a i = b i) → vector r = [-15, 13, 2, 16, -12, -3]
+five_sharp : ∃ a b,
+  Greedy mimic a ∧
+    Greedy alternateFive b ∧
+      mimic.total = 1 ∧
+        alternateFive.total = 1 ∧
+          vector mimic = [1, -8, 18, -17, 7] ∧
+            vector alternateFive = [-5, 10, 10, -25, 11] ∧ (∀ i < 15, a i = b i) ∧ a 15 = 25 ∧ b 15 = 24
+six_sharp : ∃ a b,
+  Greedy Six.rule a ∧
+    Greedy alternateSix b ∧
+      Six.rule.total = 1 ∧
+        alternateSix.total = 1 ∧
+          vector Six.rule = [-15, 13, 2, 16, -12, -3] ∧
+            vector alternateSix = [58, -60, 2, -57, 61, -3] ∧ (∀ i < 36, a i = b i) ∧ a 36 = 65 ∧ b 36 = 68
+'SignedGreedy.Recovery.six_needed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedGreedy.Recovery.sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedGreedy.Recovery.recover_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedGreedy.Recovery.recover_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedGreedy.Recovery.recover_unconditionally' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedGreedy.Recovery.five_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedGreedy.Recovery.six_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling Cutoffs
+Compiling StageBand
+Compiling DensityInterval
+Compiling AuditInterval
+def SignedGreedy.Six.density : (ℕ → ℤ) → ℕ → ℝ :=
+fun a x => ↑(countTo a x) / ↑x
+SignedGreedy.Six.density_interval {a : ℕ → ℤ} (g : Greedy rule a) (u : ℝ) :
+  MapClusterPt u atTop (density a) ↔ u ∈ Set.Icc (3 / 8) (15 / 32)
+SignedGreedy.Six.density_subsequence {a : ℕ → ℤ} (g : Greedy rule a) {u : ℝ} (lo : 3 / 8 ≤ u) (hi : u ≤ 15 / 32) :
+  ∃ f, StrictMono f ∧ Tendsto (density a ∘ f) atTop (nhds u)
+'SignedGreedy.Six.density_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedGreedy.Six.density_subsequence' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling Ternary
+Compiling DigitCount
+Compiling DigitGrowth
+Compiling AuditDigits
+def SignedGreedy.Ternary.value : ℤ → ℕ → ℤ :=
+fun q x => Nat.brecOn x (value._f q)
+SignedGreedy.Ternary.word_class (p : ℕ → ℤ) (hp : ∀ (i : ℕ), 0 ≤ p i ∧ p i < 3) (n : ℕ) :
+  ∃ a, ∀ (q : ℤ), (∀ i < n, digit q i = p i) ↔ ∃ z, q = a + 3 ^ n * z
+SignedGreedy.Ternary.survivors (n : ℕ) : #({q ∈ range (3 ^ n) | ∀ i < n, digit (↑q) i ≠ 2}) = 2 ^ n
+SignedGreedy.Ternary.first_stop (n : ℕ) :
+  #({q ∈ range (3 ^ (n + 1)) | (∀ i < n, digit (↑q) i ≠ 2) ∧ digit (↑q) n = 2}) = 2 ^ n
+SignedGreedy.Ternary.no_period (q : ℤ) (hq : 4 ≤ q) (i j : ℕ) (hij : i < j) : ∃ k, digit q (i + k) ≠ digit q (j + k)
+'SignedGreedy.Ternary.word_class' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedGreedy.Ternary.survivors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedGreedy.Ternary.first_stop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedGreedy.Ternary.expand' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedGreedy.Ternary.block_separation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedGreedy.Ternary.no_period' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling FiveFrame
+Compiling FiveBand
+Compiling FivePrepare
+Compiling FivePhases
+Compiling FiveJump
+Compiling FiveTail
+Compiling FiveReturn
+Compiling FiveFirst
+Compiling FiveSecond
+Compiling FiveInitial
+Compiling FiveClassification
+Compiling FiveGrowth
+Compiling AuditFive
+def SignedGreedy.Five.rule : ℤ → Rule :=
+fun m =>
+  { h := 4,
+    c := fun i =>
+      match i with
+      | 0 => m - 4
+      | 1 => 4 - m
+      | 2 => -m
+      | x => m + 4,
+    u := -3, width := rule._proof_1, last := rule._proof_2 }
+def SignedGreedy.Five.count : ℤ → ℕ → ℤ :=
+fun q x => Nat.brecOn x (count._f q)
+def SignedGreedy.Five.Stops : ℤ → ℕ → Prop :=
+fun q n => Survives q n ∧ Ternary.digit q n = 2
+def SignedGreedy.Five.Never : ℤ → Prop :=
+fun q => ∀ (i : ℕ), Ternary.digit q i ≠ 2
+SignedGreedy.Five.initial {q : ℤ} {a : ℕ → ℤ} (g : Greedy (rule (9 * q + 4)) a) (hq : 4 ≤ q) :
+  ∃ n,
+    ↑n + 3 = 18 * (q * q) + 66 * q + 37 ∧ Start (9 * q + 4) a n (36 * (q * q) + 125 * q + 90) (9 * q * q + 20 * q + 16)
+SignedGreedy.Five.Start.next {m X G : ℤ} {a : ℕ → ℤ} {n : ℕ} (h : Start m a n X G) (g : Greedy (rule m) a) (p G' : ℤ)
+  (ph : G % 3 = p) (hp : p = 0 ∨ p = 1) (e : 3 * G' = m * (G - 2 - p) + 17 + 3 * p) (inc : m * G < 4 * G') :
+  ∃ j Y,
+    Start m a j Y G' ∧ 3 * (↑j - ↑n) = 6 * G' + 2 * m - 20 + (2 * m - 8) * p ∧ Y = X + 4 * G' + m * (1 + p) - 11 - 4 * p
+SignedGreedy.Five.stage {q : ℤ} {a : ℕ → ℤ} (g : Greedy (rule (9 * q + 4)) a) (hq : 4 ≤ q) (i : ℕ) (hs : Survives q i) :
+  ∃ j X, ↑j + 3 = count q i ∧ Start (9 * q + 4) a j X (Ternary.value q i)
+SignedGreedy.Five.exact_gap {q : ℤ} {a : ℕ → ℤ} (g : Greedy (rule (9 * q + 4)) a) (hq : 4 ≤ q) (i : ℕ)
+  (hs : Survives q i) : gap a ((count q i).toNat - 1) = Ternary.value q i
+SignedGreedy.Five.exact_preperiod {q : ℤ} {a : ℕ → ℤ} (g : Greedy (rule (9 * q + 4)) a) (hq : 4 ≤ q) (i : ℕ)
+  (hs : Stops q i) :
+  Alternating a (count q i).toNat ∧
+    ∀ (k d : ℕ), 0 < d → (∀ (j : ℕ), k ≤ j → gap a (j + d) = gap a j) → (count q i).toNat ≤ k
+SignedGreedy.Five.periodic_iff {q : ℤ} {a : ℕ → ℤ} (g : Greedy (rule (9 * q + 4)) a) (hq : 4 ≤ q) :
+  PeriodicGaps a ↔ ∃ i, Stops q i
+SignedGreedy.Five.unbounded_iff {q : ℤ} {a : ℕ → ℤ} (g : Greedy (rule (9 * q + 4)) a) (hq : 4 ≤ q) :
+  Unbounded a ↔ Never q
+SignedGreedy.Five.superpolynomial (d : ℕ) (N : ℤ) :
+  ∃ r H a,
+    r.h = 4 ∧
+      r.c 0 ≠ 0 ∧
+        r.total = 1 ∧
+          HasHeight r H ∧
+            N ≤ H ∧
+              Greedy r a ∧
+                PeriodicGaps a ∧
+                  (∃ j, H ^ d < gap a j) ∧
+                    ∀ (k p : ℕ), 0 < p → (∀ (j : ℕ), k ≤ j → gap a (j + p) = gap a j) → H ^ d < ↑k
+'SignedGreedy.Five.stage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedGreedy.Five.exact_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedGreedy.Five.exact_preperiod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedGreedy.Five.periodic_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedGreedy.Five.unbounded_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedGreedy.Five.superpolynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'example_71' depends on axioms: [propext, Classical.choice, Quot.sound]
 Replaying Rule
 replaying Rule
 Replaying Locality
@@ -279,4 +446,84 @@ Replaying Density
 replaying Density
 Replaying AuditDensity
 replaying AuditDensity
+Replaying Backward
+replaying Backward
+Replaying Quiet
+replaying Quiet
+Replaying Trials
+replaying Trials
+Replaying Forward
+replaying Forward
+Replaying Grid
+replaying Grid
+Replaying TwoLocal
+replaying TwoLocal
+Replaying FourHoles
+replaying FourHoles
+Replaying LastTwo
+replaying LastTwo
+Replaying Balanced
+replaying Balanced
+Replaying Peak
+replaying Peak
+Replaying AuditMinimum
+replaying AuditMinimum
+Replaying AffineTests
+replaying AffineTests
+Replaying ObservedTests
+replaying ObservedTests
+Replaying Disjunction
+replaying Disjunction
+Replaying FirstEighteen
+replaying FirstEighteen
+Replaying MinimumPrefix
+replaying MinimumPrefix
+Replaying Recognition
+replaying Recognition
+Replaying Identification
+replaying Identification
+Replaying AuditInference
+replaying AuditInference
+Replaying Cutoffs
+replaying Cutoffs
+Replaying StageBand
+replaying StageBand
+Replaying DensityInterval
+replaying DensityInterval
+Replaying AuditInterval
+replaying AuditInterval
+Replaying Ternary
+replaying Ternary
+Replaying DigitCount
+replaying DigitCount
+Replaying DigitGrowth
+replaying DigitGrowth
+Replaying AuditDigits
+replaying AuditDigits
+Replaying FiveFrame
+replaying FiveFrame
+Replaying FiveBand
+replaying FiveBand
+Replaying FivePrepare
+replaying FivePrepare
+Replaying FivePhases
+replaying FivePhases
+Replaying FiveJump
+replaying FiveJump
+Replaying FiveTail
+replaying FiveTail
+Replaying FiveReturn
+replaying FiveReturn
+Replaying FiveFirst
+replaying FiveFirst
+Replaying FiveSecond
+replaying FiveSecond
+Replaying FiveInitial
+replaying FiveInitial
+Replaying FiveClassification
+replaying FiveClassification
+Replaying FiveGrowth
+replaying FiveGrowth
+Replaying AuditFive
+replaying AuditFive
 All modules compiled and replayed.

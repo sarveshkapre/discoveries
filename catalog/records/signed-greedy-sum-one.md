@@ -6,7 +6,7 @@ Combinatorics on words · 2026-12-27 · Research result
 
 **Result.** No. For (−15, 13, 2, 16, −12, −3) the gaps include 50 × 5^j for every j ≥ 0. This disproves Conjecture 1.20. A divisibility condition still guarantees periodicity, including for every two-term rule.
 
-**Verification.** Public working draft awaiting independent review. The new counterexample resolves the question left open in the earlier note. Lean verifies the prescribed start, survival, jumps, failure of periodicity and nonconvergence of the counting ratio. The exact density endpoints have a written proof. The least possible length remains open.
+**Verification.** Public working draft awaiting independent review. Lean verifies the prescribed start, survival, geometric jumps and the full interval of limiting densities. The first 18 terms force six coefficients for this sequence and the first 37 determine the rule. Five coefficients can produce an arbitrarily long wait for a periodic tail. The minimum length for any counterexample remains open.
 
 **Method and credit.** Sarvesh Kapre directed the investigation. OpenAI Codex developed the arguments, formalized them and wrote the checks and exposition.
 

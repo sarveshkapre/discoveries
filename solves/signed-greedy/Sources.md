@@ -10,7 +10,7 @@ The local copies of the two PDFs matched the MD5 values in the Zenodo records, a
 
 ## Project and catalogue check
 
-The [earlier project note](https://sarveshkapre.com/research/greedy-rules/) described the pair family and positive results. It is our own prior disclosure. The Zenodo query for both “linear expressions” and “greedy” returned six records, the four parts and two volumes by Thanh. In volume 1, see pp. 15–16 and 74 and especially Section 6.2 for the previous finite computations. Some of the 19,252 vectors in the [period tables](shorter/README.md) were covered there.
+The [earlier project note](https://sarveshkapre.com/research/greedy-rules/) described the pair family and positive results. It is our own prior disclosure. The Zenodo query for both “linear expressions” and “greedy” returned six records, the four parts and two volumes by Thanh. In volume 1, see pp. 15–16 and 74 and especially Section 6.2 for the previous finite computations. Some vectors in the [expanded calculation](shorter/height14/README.md) were covered there. The new total of 442,668 includes the 19,252 in our [first calculation](shorter/README.md).
 
 The public Left to Solve queries for greedy, greedy sequence, linear expressions and Thanh returned 154, 65, 35 and 3 records respectively. No exact statement match was identified. A394676 asks about the sum of four consecutive terms and has a different conclusion. The issue and pull request searches for the book or its DOI produced no matching proof. Name searches may miss equivalent formulations.
 
