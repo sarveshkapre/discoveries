@@ -1,0 +1,54 @@
+{
+  "slug": "oeis-a207453",
+  "title": "A product formula and a sign correction for Hardin’s grids (A207453)",
+  "records": [
+    "oeis-a207453"
+  ],
+  "category": "Proof package",
+  "source": "https://oeis.org/A207453",
+  "references": [
+    {
+      "label": "OEIS question",
+      "url": "https://oeis.org/A207453"
+    },
+    {
+      "label": "OEIS source snapshot",
+      "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A207/A207453.seq"
+    },
+    {
+      "label": "Hardin’s table",
+      "url": "https://oeis.org/A207453/b207453.txt"
+    }
+  ],
+  "proposed_by": "Sarvesh Kapre",
+  "revision": "e9d4b982109e3b1c049cfab2fbcca59ead6ebd8a",
+  "submission": "https://github.com/sarveshkapre/discoveries/pull/207",
+  "review": "Archived. Independent review pending.",
+  "site_pending": true,
+  "verification": "Lean 4.33.1 compiled the proof and leanchecker replayed the module. The listed targets use only standard axioms. The companion program passed its default checks. See the README for the scope of the formalization.",
+  "lean": "leanprover/lean4:v4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "targets": [
+    "BinaryGrid.word_count",
+    "BinaryGrid.product_formula",
+    "BinaryGrid.row",
+    "BinaryGrid.plus_overshoots",
+    "BinaryGrid.first_row",
+    "BinaryGrid.second_row"
+  ],
+  "git_blobs": {
+    "A207453.lean": "424c45e5b63cc818149e7f133057fab45d9759db",
+    "Check.lean": "af6ef31e4c16977a1b78ae1b2070cc8cb07b3dcf"
+  },
+  "sha256": {
+    "A207453.lean": "802ae65e15da5b0f51b19ff92411f970bd8690a250fc911b350fcd40dcb2b104",
+    "Check.lean": "cde22391aed461869a164cef2a6315cdbc48d0bb1095dd79efb055f8a705ba8d",
+    "README.md": "4f7fbe6aade3e6bfc4eb32b031efef1b27be46d577aacc9a5b07eb64a064e387",
+    "check_grid.py": "575f60a2e666115a311df51b54548e8b9ddc194046b04f80c5cf7439eae56022",
+    "lake-manifest.json": "dc06c50a2161d9a8dc30ee7592984464d829db13848141d52bc050ddb0fc7a9a",
+    "lakefile.toml": "b449bc9df679cf7c9970c1496b2bc70bf76864889103beb190102760107cc921",
+    "lean-toolchain": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71",
+    "reproduce.sh": "952185a95e062a6c3dbb4157c0a47a37b36b9cccd102abe3dc2f93a95f3070c8"
+  },
+  "submitted_via": "sunidhiashtekar"
+}

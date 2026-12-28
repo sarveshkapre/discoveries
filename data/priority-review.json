@@ -3523,6 +3523,57 @@
         "crossref": "Shravas Rao Paul Barry A141043 sequences positive integers earlier terms enumeration",
         "datacite": "\"A141043\" OR \"Shravas Rao\" AND \"sequences\""
       }
+    },
+    {
+      "problem": "oeis-a207453",
+      "ids": [
+        "oeis-a207453"
+      ],
+      "title": "A product formula and a sign correction for Hardin’s grids (A207453)",
+      "category": "answer",
+      "claim": "The printed positive final coefficient in A207453 fails. A product of weighted path counts gives the corrected recurrence with coefficient −(h−1)².",
+      "comparison": "Hardin listed negative signs for individual rows in contrast to the positive sign in the general line. Stone and other authors have fixed-width certificates including A207449–A207452. Searches by A-number, pattern pairs and initial values found no general proof. Independent review pending.",
+      "work": "https://github.com/sarveshkapre/discoveries/pull/207",
+      "links": [
+        {
+          "label": "OEIS source snapshot",
+          "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A207/A207453.seq"
+        },
+        {
+          "label": "Hardin’s table",
+          "url": "https://oeis.org/A207453/b207453.txt"
+        },
+        {
+          "label": "Blake Stone on monotone grids",
+          "url": "https://github.com/blakestone-x/math/blob/545acdfe17dffc76d685d710a7164acc29761efc/MonotoneGrids/README.md"
+        },
+        {
+          "label": "Width seven on Left to Solve",
+          "url": "https://github.com/lefttosolve2/open-math-agents/pull/27964"
+        },
+        {
+          "label": "Width seven in Quantavane",
+          "url": "https://github.com/arhancanli/quantavane-oeis-lean/blob/5573cabb213be256f91bccd977ad554f3db77e60/entries/stage7/F1/QVOEIS/A207452.lean"
+        },
+        {
+          "label": "Width-seven transfer matrices",
+          "url": "https://github.com/isitsolved/journal/blob/1afb51aa73977495b14c83436f3f46fd3a56c3e3/papers/iis-2611-00300-width-7-arrays-round-11-68-recurrences-2-closed-forms-and-21/README.md"
+        }
+      ],
+      "catalogDate": "2026-12-28",
+      "outcomes": [
+        {
+          "id": "oeis-a207453",
+          "title": "A uniform binary-grid recurrence",
+          "type": "refutations",
+          "description": "The printed positive final coefficient in A207453 fails. A product of weighted path counts gives the corrected recurrence with coefficient −(h−1)².",
+          "source": "https://oeis.org/A207453"
+        }
+      ],
+      "search": {
+        "crossref": "A207453 R H Hardin binary arrays 000 001 101 horizontally vertically enumeration Fibonacci",
+        "datacite": "\"A207453\" OR (\"Hardin\" AND \"binary arrays\" AND \"Fibonacci\")"
+      }
     }
   ]
 }

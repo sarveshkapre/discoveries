@@ -1,5 +1,65 @@
 [
   {
+    "id": "oeis-a207453",
+    "title": "A product formula and a sign correction for Hardin’s grids (A207453)",
+    "field": "Combinatorics",
+    "problem": "How many binary grids avoid 000 and 001 along rows and 001 and 101 down columns? Which sign gives the uniform recurrence?",
+    "result": "The argument counts every positive shape by a product of weighted Fibonacci numbers. The final coefficient is −(h−1)² at height h. A plus sign overshoots at every step for h greater than one.",
+    "method": "A lower zero persists to the bottom. Encode the first lower zero and the top bit independently, then count two sets of nonadjacent marks. Sarvesh Kapre directed the research. OpenAI Codex developed and formalized the proof.",
+    "reviewNote": "Lean checks the grid bijection and recurrences. Independent computations matched 1,573 entries, 22 shapes by brute force and all 15 column polynomials. Independent review is pending.",
+    "links": [
+      {
+        "label": "OEIS question",
+        "url": "https://oeis.org/A207453"
+      },
+      {
+        "label": "OEIS source snapshot",
+        "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A207/A207453.seq"
+      },
+      {
+        "label": "Hardin’s table",
+        "url": "https://oeis.org/A207453/b207453.txt"
+      },
+      {
+        "label": "Blake Stone on monotone grids",
+        "url": "https://github.com/blakestone-x/math/blob/545acdfe17dffc76d685d710a7164acc29761efc/MonotoneGrids/README.md"
+      },
+      {
+        "label": "Width seven on Left to Solve",
+        "url": "https://github.com/lefttosolve2/open-math-agents/pull/27964"
+      },
+      {
+        "label": "Width-seven transfer matrices",
+        "url": "https://github.com/isitsolved/journal/blob/1afb51aa73977495b14c83436f3f46fd3a56c3e3/papers/iis-2611-00300-width-7-arrays-round-11-68-recurrences-2-closed-forms-and-21/README.md"
+      },
+      {
+        "label": "GitHub submission",
+        "url": "https://github.com/sarveshkapre/discoveries/pull/207"
+      },
+      {
+        "label": "Proof and scope",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/main/solves/oeis-a207453/README.md"
+      },
+      {
+        "label": "Lean proof",
+        "url": "https://github.com/sunidhiashtekar/sarveshkapre-discoveries/blob/e9d4b982109e3b1c049cfab2fbcca59ead6ebd8a/solves/oeis-a207453/A207453.lean"
+      },
+      {
+        "label": "Axiom check",
+        "url": "https://github.com/sunidhiashtekar/sarveshkapre-discoveries/blob/e9d4b982109e3b1c049cfab2fbcca59ead6ebd8a/solves/oeis-a207453/Check.lean"
+      },
+      {
+        "label": "Verified package and attribution",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/main/solves/oeis-a207453"
+      }
+    ],
+    "date": "2026-12-28",
+    "domain": "Mathematics",
+    "kind": "Proof package",
+    "status": "Lean-checked targets. Independent review pending",
+    "prs": []
+  },
+  {
     "id": "oeis-a141043",
     "title": "Barry’s count for words increasing at distances two and three (A141043)",
     "field": "Combinatorics",

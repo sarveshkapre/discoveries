@@ -1,6 +1,6 @@
 # Mathematics
 
-395 public records. Each title opens the statement, evidence and review history.
+396 public records. Each title opens the statement, evidence and review history.
 
 ## Accounting
 
@@ -641,6 +641,7 @@
 - [Four-letter words with signed cubic steps (A250230)](<records/oeis-a250230.md>) · Lean-checked targets. Independent review pending · 2026-12-28
 - [A linear bound for Orr’s Fibonacci squares (A248033)](<records/oeis-a248033.md>) · Lean-checked targets. Independent review pending · 2026-12-28
 - [The first multiple with equal totients six steps apart (A217619)](<records/oeis-a217619.md>) · Lean-checked targets. Independent review pending · 2026-12-28
+- [A product formula and a sign correction for Hardin’s grids (A207453)](<records/oeis-a207453.md>) · Lean-checked targets. Independent review pending · 2026-12-28
 - [Diagonal knight-distance sums and their diamond forms (A183050)](<records/oeis-a183050.md>) · Lean-checked targets. Independent review pending · 2026-12-28
 - [Knight distances on concentric squares (A183047 and A183048)](<records/oeis-a183047.md>) · Lean-checked targets. Independent review pending · 2026-12-28
 - [Quet’s greedy divisor pairs form a permutation (A175502)](<records/oeis-a175502.md>) · Lean-checked targets. Independent review pending · 2026-12-28
