@@ -2,7 +2,7 @@
 
 As of 2026-12-28. The review starts with the 48 results originally highlighted in Discoveries and includes subsequent comparisons supplied with individual proof packages. These comparisons record the searches reported by contributors. Independent review of the additional claims remains pending.
 
-Of 90 cases, 77 had no earlier match in the sources checked. We found 8 earlier solutions and 2 direct consequences of earlier work. Priority remains unclear in 3 cases. The 77 include 46 conjectures proved and 10 disproved across 53 problems, plus 24 other findings.
+Of 91 cases, 78 had no earlier match in the sources checked. We found 8 earlier solutions and 2 direct consequences of earlier work. Priority remains unclear in 3 cases. The 78 include 47 conjectures proved and 10 disproved across 54 problems, plus 24 other findings.
 
 **No earlier match found** is a search result. Historical priority remains unproven.
 
@@ -11,7 +11,7 @@ Of 90 cases, 77 had no earlier match in the sources checked. We found 8 earlier 
 - [Earlier solutions (8)](#group-earlier)
 - [Direct consequences of earlier work (2)](#group-consequence)
 - [Unresolved priority (3)](#group-unclear)
-- [Conjecture resolutions with no earlier match found (53)](#group-answer)
+- [Conjecture resolutions with no earlier match found (54)](#group-answer)
 - [Other findings with no earlier match found (24)](#group-advance)
 
 ## How the comparisons work
@@ -212,7 +212,7 @@ Catalog · 2026-12-12 · [uz-c63-prefix](catalog/records/uz-c63-prefix.md)
 
 <a name="group-answer"></a>
 
-## Conjecture resolutions with no earlier match found (53)
+## Conjecture resolutions with no earlier match found (54)
 
 <a name="ulas-zmija-6-6"></a>
 
@@ -955,6 +955,20 @@ Proved — Consecutive cosine cutoffs
 [Work reviewed](<https://github.com/sarveshkapre/discoveries/pull/171>) · [OEIS source snapshot](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A248/A248359.seq>) · [Kimberling and Kotešovec’s table](<https://oeis.org/A248359/b248359.txt>) · [Related cosine sequence](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A248/A248360.seq>)
 
 Catalog · 2026-12-27 · [oeis-a248359](catalog/records/oeis-a248359.md)
+
+<a name="oeis-a269776"></a>
+
+### A minimal cubic for Hardin’s repeated-letter words
+
+For each k ≥ 1 the column of A269776 satisfies Hardin’s proposed cubic from the fourth term and has no eventual recurrence of order two.
+
+**No earlier solution found.** Hardin, 4 March 2016. Pérez Fontelles treated fixed alphabet sizes and Left to Solve proofs count fixed lengths using continuations. The 16 December 2026 dossier by oneski suggests a uniform argument. Searches on 28 December by sequence, author and repeat condition found no earlier uniform proof. Independent review pending.
+
+Proved — Minimal recurrence in every A269776 column
+
+[Work reviewed](<https://github.com/sarveshkapre/discoveries/pull/261>) · [OEIS source snapshot](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A269/A269776.seq>) · [Hardin’s table](<https://oeis.org/A269776/b269776.txt>) · [Pérez Fontelles on k = 7](<https://github.com/astrafala/Conjectures/blob/claude/code-setup-guidance-xit8fk/papers/12001-12500/12413-PROOF.pdf>) · [Fixed length seven](<https://github.com/lefttosolve2/open-math-agents/pull/27582>) · [oneski’s dossier](<https://github.com/oneski/left-to-solve-dossiers/blob/83bc45471a1833359b40be703cb11a4663eb86ef/dossiers/oeis-a269778.md>)
+
+Catalog · 2026-12-28 · [oeis-a269776](catalog/records/oeis-a269776.md)
 
 <a name="group-advance"></a>
 

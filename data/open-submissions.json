@@ -1038,5 +1038,61 @@
     "prs": [
       "crypto-conjura/crypto-conjura.github.io#341"
     ]
+  },
+  {
+    "id": "oeis-a269776",
+    "title": "A minimal cubic for Hardin’s repeated-letter words",
+    "problem": "Does the empirical recurrence in A269776 hold simultaneously for all column indices k ≥ 1 and all lengths at least four?",
+    "field": "Enumerative combinatorics",
+    "result": "Yes. The cubic is minimal even on tails. Replacing the forbidden cyclic step by any reflexive allowed relation of constant outdegree d gives characteristic polynomial (x−k)(x²−kx−d), minimal for 1 ≤ d ≤ k.",
+    "method": "Count suffixes before a repeat and according to whether the current symbol may repeat. Consecutive Hankel determinants then scale by −kd. Submitted via the sunidhiashtekar account. OpenAI Codex developed the proof, formalization and checks.",
+    "reviewNote": "Lean verifies the word counts, recurrence and minimality. Python tests all 176 reflexive regular relations on two to four symbols and matches 9,999 published terms. Independent review pending.",
+    "links": [
+      {
+        "label": "OEIS question",
+        "url": "https://oeis.org/A269776"
+      },
+      {
+        "label": "OEIS source snapshot",
+        "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A269/A269776.seq"
+      },
+      {
+        "label": "Hardin’s table",
+        "url": "https://oeis.org/A269776/b269776.txt"
+      },
+      {
+        "label": "Pérez Fontelles on k = 7",
+        "url": "https://github.com/astrafala/Conjectures/blob/claude/code-setup-guidance-xit8fk/papers/12001-12500/12413-PROOF.pdf"
+      },
+      {
+        "label": "Fixed length seven",
+        "url": "https://github.com/lefttosolve2/open-math-agents/pull/27582"
+      },
+      {
+        "label": "oneski’s dossier",
+        "url": "https://github.com/oneski/left-to-solve-dossiers/blob/83bc45471a1833359b40be703cb11a4663eb86ef/dossiers/oeis-a269778.md"
+      },
+      {
+        "label": "GitHub submission",
+        "url": "https://github.com/sarveshkapre/discoveries/pull/261"
+      },
+      {
+        "label": "Proof and scope",
+        "url": "https://github.com/sunidhiashtekar/sarveshkapre-discoveries/blob/9fb9f0cb5193619ddd87c3473806c9a50a1c5ce8/solves/oeis-a269776/README.md"
+      },
+      {
+        "label": "Lean proof",
+        "url": "https://github.com/sunidhiashtekar/sarveshkapre-discoveries/blob/9fb9f0cb5193619ddd87c3473806c9a50a1c5ce8/solves/oeis-a269776/A269776.lean"
+      },
+      {
+        "label": "Axiom check",
+        "url": "https://github.com/sunidhiashtekar/sarveshkapre-discoveries/blob/9fb9f0cb5193619ddd87c3473806c9a50a1c5ce8/solves/oeis-a269776/Check.lean"
+      }
+    ],
+    "date": "2026-12-28",
+    "domain": "Mathematics",
+    "kind": "Proof submission",
+    "status": "Under review",
+    "prs": []
   }
 ]
