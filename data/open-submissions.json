@@ -1038,5 +1038,69 @@
     "prs": [
       "crypto-conjura/crypto-conjura.github.io#341"
     ]
+  },
+  {
+    "id": "oeis-a217022",
+    "title": "Pressure-two movements on a ladder",
+    "problem": "Are the A217022 counts of movements on the two-row board always squares, with the proposed sixth-order recurrence and generating function?",
+    "field": "Enumerative combinatorics",
+    "result": "Yes. The count is the square of A052545(n). The roots start at 1, 1, 4 and obey b(n+3) = 3b(n+2) − b(n), including the empty board.",
+    "method": "Encode each checkerboard color by a ternary word. Three arrivals are equivalent to a right, vertical, left triple. Count suffixes with the two boundary conditions. Submitted via the sunidhiashtekar account. OpenAI Codex developed the proof, formalization and checks.",
+    "reviewNote": "Lean verifies the bijection, both recurrences and the exact formal series. Direct enumeration matches through seven columns and all 210 tabulated values agree. Independent review pending.",
+    "links": [
+      {
+        "label": "OEIS question",
+        "url": "https://oeis.org/A217022"
+      },
+      {
+        "label": "OEIS source snapshot",
+        "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A217/A217022.seq"
+      },
+      {
+        "label": "Hardin’s table",
+        "url": "https://oeis.org/A217022/b217022.txt"
+      },
+      {
+        "label": "INRIA’s cubic recurrence",
+        "url": "https://oeis.org/A052545"
+      },
+      {
+        "label": "All board sizes",
+        "url": "https://oeis.org/A217028"
+      },
+      {
+        "label": "Fischer’s conjectural program",
+        "url": "https://github.com/archmageirvine/joeis/blob/043a414e8282a0ba56d4747fa8917c5b503396ea/src/irvine/oeis/a217/A217022.java"
+      },
+      {
+        "label": "Head and tail summation",
+        "url": "https://github.com/sarveshkapre/discoveries/pull/243"
+      },
+      {
+        "label": "Coefficient extraction",
+        "url": "https://github.com/sarveshkapre/discoveries/pull/193"
+      },
+      {
+        "label": "GitHub submission",
+        "url": "https://github.com/sarveshkapre/discoveries/pull/248"
+      },
+      {
+        "label": "Proof and scope",
+        "url": "https://github.com/sunidhiashtekar/sarveshkapre-discoveries/blob/01e5f77b0df989c5fdd45bd4454cc2bc5f405e50/solves/oeis-a217022/README.md"
+      },
+      {
+        "label": "Lean proof",
+        "url": "https://github.com/sunidhiashtekar/sarveshkapre-discoveries/blob/01e5f77b0df989c5fdd45bd4454cc2bc5f405e50/solves/oeis-a217022/A217022.lean"
+      },
+      {
+        "label": "Axiom check",
+        "url": "https://github.com/sunidhiashtekar/sarveshkapre-discoveries/blob/01e5f77b0df989c5fdd45bd4454cc2bc5f405e50/solves/oeis-a217022/Check.lean"
+      }
+    ],
+    "date": "2026-12-28",
+    "domain": "Mathematics",
+    "kind": "Proof submission",
+    "status": "Under review",
+    "prs": []
   }
 ]
