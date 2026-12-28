@@ -1038,5 +1038,53 @@
     "prs": [
       "crypto-conjura/crypto-conjura.github.io#341"
     ]
+  },
+  {
+    "id": "oeis-a072921",
+    "title": "The leading constant for cumulative decimal digit sums",
+    "problem": "Does A072921 grow like c n² log n, and what is c?",
+    "field": "Number theory",
+    "result": "The leading constant is 9/(2 log 10), approximately 1.9543251685 with natural logarithms. The error is O(n² log log n).",
+    "method": "Approximate the slope on short windows, count hits of each digit twice by integer spans and use distinct slopes to bound the exceptional windows. Submitted via the sunidhiashtekar account. OpenAI Codex developed the proof, formalization and checks.",
+    "reviewNote": "Lean proves the limit from the cumulative digit rule, including all approximation estimates. A separate Python check reconstructs Heinz’s table and computes a million terms. Independent review pending.",
+    "links": [
+      {
+        "label": "OEIS question",
+        "url": "https://oeis.org/A072921"
+      },
+      {
+        "label": "OEIS source snapshot",
+        "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A072/A072921.seq"
+      },
+      {
+        "label": "Heinz’s table",
+        "url": "https://oeis.org/A072921/b072921.txt"
+      },
+      {
+        "label": "Riede on ordinary digit sums",
+        "url": "https://www.fq.math.ca/Scanned/36-1/riede.pdf"
+      },
+      {
+        "label": "GitHub submission",
+        "url": "https://github.com/sarveshkapre/discoveries/pull/271"
+      },
+      {
+        "label": "Proof and scope",
+        "url": "https://github.com/sunidhiashtekar/sarveshkapre-discoveries/blob/0d2d69aff674a7c75539d2d0a59bfbe7497d4ae2/solves/oeis-a072921/README.md"
+      },
+      {
+        "label": "Lean proof",
+        "url": "https://github.com/sunidhiashtekar/sarveshkapre-discoveries/blob/0d2d69aff674a7c75539d2d0a59bfbe7497d4ae2/solves/oeis-a072921/A072921.lean"
+      },
+      {
+        "label": "Axiom check",
+        "url": "https://github.com/sunidhiashtekar/sarveshkapre-discoveries/blob/0d2d69aff674a7c75539d2d0a59bfbe7497d4ae2/solves/oeis-a072921/Check.lean"
+      }
+    ],
+    "date": "2026-12-28",
+    "domain": "Mathematics",
+    "kind": "Proof submission",
+    "status": "Under review",
+    "prs": []
   }
 ]
