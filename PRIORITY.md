@@ -2,7 +2,7 @@
 
 As of 2026-12-27. The review starts with the 48 results originally highlighted in Discoveries and includes subsequent comparisons supplied with individual proof packages. These comparisons record the searches reported by contributors. Independent review of the additional claims remains pending.
 
-Of 49 cases, 36 had no earlier match in the sources checked. We found 8 earlier solutions and 2 direct consequences of earlier work. Priority remains unclear in 3 cases. The 36 include 9 conjectures proved and 6 disproved across 12 problems, plus 24 other findings.
+Of 50 cases, 37 had no earlier match in the sources checked. We found 8 earlier solutions and 2 direct consequences of earlier work. Priority remains unclear in 3 cases. The 37 include 10 conjectures proved and 6 disproved across 13 problems, plus 24 other findings.
 
 **No earlier match found** is a search result. Historical priority remains unproven.
 
@@ -11,7 +11,7 @@ Of 49 cases, 36 had no earlier match in the sources checked. We found 8 earlier 
 - [Earlier solutions (8)](#group-earlier)
 - [Direct consequences of earlier work (2)](#group-consequence)
 - [Unresolved priority (3)](#group-unclear)
-- [Conjecture resolutions with no earlier match found (12)](#group-answer)
+- [Conjecture resolutions with no earlier match found (13)](#group-answer)
 - [Other findings with no earlier match found (24)](#group-advance)
 
 ## How the comparisons work
@@ -212,7 +212,7 @@ Catalog · 2026-12-12 · [uz-c63-prefix](catalog/records/uz-c63-prefix.md)
 
 <a name="group-answer"></a>
 
-## Conjecture resolutions with no earlier match found (12)
+## Conjecture resolutions with no earlier match found (13)
 
 <a name="ulas-zmija-6-6"></a>
 
@@ -381,6 +381,20 @@ Proved — First occurrences of optimal seed sums
 [Work reviewed](<https://github.com/sarveshkapre/discoveries/pull/172>) · [OEIS source snapshot](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A246/A246399.seq>) · [Minimum seed sum](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A249/A249783.seq>) · [Slow Fibonacci Walks](<https://arxiv.org/abs/1903.08274>) · [Greathouse’s table](<https://oeis.org/A246399/b246399.txt>)
 
 Catalog · 2026-12-27 · [oeis-a246399](catalog/records/oeis-a246399.md)
+
+<a name="oeis-a277803"></a>
+
+### Density one in the cubefree multiplier comparison (A277803)
+
+The number of indices 1 ≤ i < m with A004709(i) < A277802(i) is asymptotic to m, with O(m^(2/3)) exceptions.
+
+**No earlier solution found.** Corneth proposed the asymptotic on November 1, 2016. A004709 records cubefree density, and A277802 includes Israel’s November 2016 characterization for equality with the square of the original number. The threshold here is the number itself. No matching proof was located by the identifiers and comparison rule. Independent review is pending.
+
+Proved — A density-one comparison for cubefree numbers
+
+[Work reviewed](<https://github.com/sarveshkapre/discoveries/pull/173>) · [OEIS source snapshot](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A277/A277803.seq>) · [Cubefree numbers](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A004/A004709.seq>) · [Cube multiplier](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A277/A277802.seq>)
+
+Catalog · 2026-12-27 · [oeis-a277803](catalog/records/oeis-a277803.md)
 
 <a name="group-advance"></a>
 

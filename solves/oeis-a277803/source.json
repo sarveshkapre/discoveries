@@ -1,0 +1,50 @@
+{
+  "slug": "oeis-a277803",
+  "title": "Density one in the cubefree multiplier comparison (A277803)",
+  "records": [
+    "oeis-a277803"
+  ],
+  "category": "Proof package",
+  "source": "https://oeis.org/A277803",
+  "references": [
+    {
+      "label": "OEIS question",
+      "url": "https://oeis.org/A277803"
+    },
+    {
+      "label": "OEIS source snapshot",
+      "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A277/A277803.seq"
+    },
+    {
+      "label": "Cubefree numbers",
+      "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A004/A004709.seq"
+    }
+  ],
+  "proposed_by": "Sarvesh Kapre",
+  "revision": "68fccc758fd9c72fd496db5692bf2238aaa00301",
+  "submission": "https://github.com/sarveshkapre/discoveries/pull/173",
+  "review": "Archived. Independent review pending.",
+  "site_pending": true,
+  "verification": "Lean 4.33.1 compiled the proof and leanchecker replayed the module. The listed targets use only standard axioms. The companion program passed its default checks. See the README for the scope of the formalization.",
+  "lean": "leanprover/lean4:v4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "targets": [
+    "CubeDensity.finite_bound",
+    "CubeDensity.density_one"
+  ],
+  "git_blobs": {
+    "A277803.lean": "3466bc087152088017c2922d8dfc1a1e5296913d",
+    "Check.lean": "700344eccc11a270d04cfadf6fa4d604a5c45862"
+  },
+  "sha256": {
+    "A277803.lean": "275cd0e0b8a089783529640af1119e48473f80cb339630101b4276b6732fced0",
+    "Check.lean": "7d5520dcfb9cd60070740d4b041c2fbe53dc8ba32e26b0bb4ac5e872fd223b6a",
+    "README.md": "9f15220dea59a3851cd6d07fa34063d38176e93becdec6ebdae51a9f182d06a7",
+    "check_comparisons.py": "b4ad0d4bd1440b3f068a9bbb4bc2db5809f111bfda0a2188b5ea54bb3ed3845f",
+    "lake-manifest.json": "73b259a3c93d6b2205138c5597ca6e3a64273e6c4e049db315e724c5904e2a23",
+    "lakefile.toml": "b0b2d7af8623fdac746a9ac3bf6c0877bea4df7bd8fe7c5726e21e9374ffcc35",
+    "lean-toolchain": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71",
+    "reproduce.sh": "f186ce79e1799f7ce6874f8ff7e9dea23872ea64e75f33e0cf0065632aac62ce"
+  },
+  "submitted_via": "sunidhiashtekar"
+}
