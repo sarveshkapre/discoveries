@@ -3906,6 +3906,41 @@
         "crossref": "Kimberling Kotesovec A248359 least integer cosine threshold consecutive differences pi squared",
         "datacite": "\"A248359\" OR (\"Kimberling\" AND \"cosine\" AND \"threshold\")"
       }
+    },
+    {
+      "problem": "mo-508858",
+      "ids": [
+        "mo-508858"
+      ],
+      "title": "Thirty visits are optimal on the 27-dot grid (MO 508858)",
+      "category": "answer",
+      "claim": "A covering polygonal chain of thirteen segments makes at most 30 visits to the 27 dots, and 30 is attainable.",
+      "comparison": "Ripà’s construction supplies 30 visits. His 2025 paper considers covering each point exactly once. His 7 March 2026 question asks for the maximum at least in dimension three. Searches for MO 508858, repeated visits, the 27-dot problem and polygonal grid covers found no prior matching upper bound. Independent review pending.",
+      "work": "https://github.com/sarveshkapre/discoveries/pull/219",
+      "links": [
+        {
+          "label": "Ripà’s earlier construction",
+          "url": "https://arxiv.org/abs/2401.10163"
+        },
+        {
+          "label": "Exactly-once variant",
+          "url": "https://optimization-online.org/wp-content/uploads/2025/09/Visiting-exactly-once-all-the-vertices.pdf"
+        }
+      ],
+      "catalogDate": "2026-12-28",
+      "outcomes": [
+        {
+          "id": "mo-508858",
+          "title": "Optimal visits in dimension three",
+          "type": "proofs",
+          "description": "A covering polygonal chain of thirteen segments makes at most 30 visits to the 27 dots, and 30 is attainable.",
+          "source": "https://mathoverflow.net/questions/508858"
+        }
+      ],
+      "search": {
+        "crossref": "Marco Ripa 3 x 3 x 3 grid visits thirteen line segments optimal chain 27 dots MathOverflow 508858",
+        "datacite": "\"508858\" AND \"visits\" OR \"grid\" AND \"Ripà\""
+      }
     }
   ]
 }

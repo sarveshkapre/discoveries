@@ -1038,5 +1038,49 @@
     "prs": [
       "crypto-conjura/crypto-conjura.github.io#341"
     ]
+  },
+  {
+    "id": "mo-508858",
+    "title": "Thirty visits are optimal on the 27-dot grid (MO 508858)",
+    "field": "Discrete geometry",
+    "problem": "How many times can a 13-segment polygonal chain visit the points of the 3 × 3 × 3 grid while covering them all? A bend on the grid counts once.",
+    "result": "The maximum is 30 for the explicitly requested k = 3 case, with arbitrary real turns, self-intersection and retracing allowed. Higher dimensions are outside this claim.",
+    "method": "Ripà gave the lower bound. Tight coverage forces disjoint runs. Two exact searches rule out four repeats, even after relaxing the connections between runs. Submitted via the sunidhiashtekar account. OpenAI Codex developed the upper bound, witness and checks.",
+    "reviewNote": "Lean checks the real-parameter witness and counting lemmas. The finite part of the upper proof is checked separately in Python and C++17. Both programs agreed on all 15,534 records for the split cases. Independent review pending.",
+    "links": [
+      {
+        "label": "Marco Ripà’s question",
+        "url": "https://mathoverflow.net/questions/508858"
+      },
+      {
+        "label": "Ripà’s earlier construction",
+        "url": "https://arxiv.org/abs/2401.10163"
+      },
+      {
+        "label": "Exactly-once variant",
+        "url": "https://optimization-online.org/wp-content/uploads/2025/09/Visiting-exactly-once-all-the-vertices.pdf"
+      },
+      {
+        "label": "GitHub submission",
+        "url": "https://github.com/sarveshkapre/discoveries/pull/219"
+      },
+      {
+        "label": "Proof and scope",
+        "url": "https://github.com/sunidhiashtekar/sarveshkapre-discoveries/blob/bad46fed1760b438332531bed381c78bc0f116eb/solves/mo-508858/README.md"
+      },
+      {
+        "label": "Axiom check",
+        "url": "https://github.com/sunidhiashtekar/sarveshkapre-discoveries/blob/bad46fed1760b438332531bed381c78bc0f116eb/solves/mo-508858/Check.lean"
+      },
+      {
+        "label": "Lean proof",
+        "url": "https://github.com/sunidhiashtekar/sarveshkapre-discoveries/blob/bad46fed1760b438332531bed381c78bc0f116eb/solves/mo-508858/MO508858.lean"
+      }
+    ],
+    "date": "2026-12-28",
+    "domain": "Mathematics",
+    "kind": "Proof submission",
+    "status": "Under review",
+    "prs": []
   }
 ]
