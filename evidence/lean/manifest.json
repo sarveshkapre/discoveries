@@ -4650,6 +4650,30 @@
       "blob": "02a0fc3957fde371e79791133197b62ed16c35c4",
       "status": "archived",
       "local_path": "solves/oeis-a248359/Check.lean"
+    },
+    {
+      "claims": [
+        "oeis-a105540"
+      ],
+      "source_url": "https://github.com/sunidhiashtekar/sarveshkapre-discoveries/blob/41af01da1c5433ed8ef5120e054a87c6d03e0590/solves/oeis-a105540/A105540.lean",
+      "repository": "sunidhiashtekar/sarveshkapre-discoveries",
+      "commit": "41af01da1c5433ed8ef5120e054a87c6d03e0590",
+      "upstream_path": "solves/oeis-a105540/A105540.lean",
+      "blob": "45b081b0f9d6c0bf2d7d2d04e666cac4cf39cf97",
+      "status": "archived",
+      "local_path": "solves/oeis-a105540/A105540.lean"
+    },
+    {
+      "claims": [
+        "oeis-a105540"
+      ],
+      "source_url": "https://github.com/sunidhiashtekar/sarveshkapre-discoveries/blob/41af01da1c5433ed8ef5120e054a87c6d03e0590/solves/oeis-a105540/Check.lean",
+      "repository": "sunidhiashtekar/sarveshkapre-discoveries",
+      "commit": "41af01da1c5433ed8ef5120e054a87c6d03e0590",
+      "upstream_path": "solves/oeis-a105540/Check.lean",
+      "blob": "ba24954183634198a6fd05af81d01d01b00db73b",
+      "status": "archived",
+      "local_path": "solves/oeis-a105540/Check.lean"
     }
   ]
 }

@@ -3906,6 +3906,57 @@
         "crossref": "Kimberling Kotesovec A248359 least integer cosine threshold consecutive differences pi squared",
         "datacite": "\"A248359\" OR (\"Kimberling\" AND \"cosine\" AND \"threshold\")"
       }
+    },
+    {
+      "problem": "oeis-a105540",
+      "ids": [
+        "oeis-a105540"
+      ],
+      "title": "The unit ratio limit for Hanna’s column matrix",
+      "category": "answer",
+      "claim": "With A(0,0)=A(1,0)=1 the matrix A105540 determines the row sums A105541, whose consecutive ratios tend to one.",
+      "comparison": "Hanna’s 13 April 2005 A105540 and A105541 share one prediction. Submission #262 concerns unbounded diagonal entries under a different defining equation. This proof uses the unit diagonal, strict descents and a factorial comparison. Searches on 28 December 2026 by ID, author, column rule and limit found no previous resolution. Independent review pending.",
+      "work": "https://github.com/sarveshkapre/discoveries/pull/263",
+      "links": [
+        {
+          "label": "OEIS source snapshot",
+          "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A105/A105540.seq"
+        },
+        {
+          "label": "Row-sum sequence",
+          "url": "https://oeis.org/A105541"
+        },
+        {
+          "label": "Row-sum snapshot",
+          "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A105/A105541.seq"
+        },
+        {
+          "label": "Matrix square",
+          "url": "https://oeis.org/A105542"
+        },
+        {
+          "label": "Matrix cube",
+          "url": "https://oeis.org/A105545"
+        },
+        {
+          "label": "Diagonal construction",
+          "url": "https://github.com/sarveshkapre/discoveries/pull/262"
+        }
+      ],
+      "catalogDate": "2026-12-28",
+      "outcomes": [
+        {
+          "id": "oeis-a105540",
+          "title": "Limit one for the ratios in A105541",
+          "type": "refutations",
+          "description": "With A(0,0)=A(1,0)=1 the matrix A105540 determines the row sums A105541, whose consecutive ratios tend to one.",
+          "source": "https://oeis.org/A105540"
+        }
+      ],
+      "search": {
+        "crossref": "Paul Hanna matrix columns powers of itself flattened triangular matrix limit square root row sums A105541",
+        "datacite": "\"A105541\" OR \"A105540\" OR \"A105542\""
+      }
     }
   ]
 }

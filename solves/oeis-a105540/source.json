@@ -1,0 +1,52 @@
+{
+  "slug": "oeis-a105540",
+  "title": "The unit ratio limit for Hanna’s column matrix",
+  "records": [
+    "oeis-a105540"
+  ],
+  "category": "Proof submission",
+  "source": "https://oeis.org/A105540",
+  "references": [
+    {
+      "label": "OEIS question",
+      "url": "https://oeis.org/A105540"
+    },
+    {
+      "label": "OEIS source snapshot",
+      "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A105/A105540.seq"
+    },
+    {
+      "label": "Row-sum sequence",
+      "url": "https://oeis.org/A105541"
+    }
+  ],
+  "proposed_by": "Sunidhi Ashtekar",
+  "revision": "41af01da1c5433ed8ef5120e054a87c6d03e0590",
+  "submission": "https://github.com/sarveshkapre/discoveries/pull/263",
+  "review": "Under review",
+  "site_pending": true,
+  "verification": "Lean kernel replay and axiom check. Independent review pending.",
+  "lean": "leanprover/lean4:v4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "targets": [
+    "ColumnPowers.isHanna",
+    "ColumnPowers.Hanna.unique",
+    "ColumnPowers.Hanna.mark",
+    "ColumnPowers.Hanna.relative",
+    "ColumnPowers.ratio"
+  ],
+  "git_blobs": {
+    "A105540.lean": "45b081b0f9d6c0bf2d7d2d04e666cac4cf39cf97",
+    "Check.lean": "ba24954183634198a6fd05af81d01d01b00db73b"
+  },
+  "sha256": {
+    "A105540.lean": "6eac9c4bc1e47a1b6f6df179d34d61534e443ebd53628d0706252c7942392490",
+    "Check.lean": "631bcddb2afef93ff102d1dd272f09fea1f5994045e3c042d7ae8f034ff8b6d0",
+    "README.md": "e36b44c273232e8c3e186a96dddde01430462eb2cd1b3947b49526a655f4b7a2",
+    "check_rows.py": "6b588b3aeb6de78d6566e84f372f21fb348aa2c444a3956fb124222f7e703502",
+    "lake-manifest.json": "fab6e2515100fcbb3d7f9423d89de6d4ce6da9e7a45511b2c9eb7ec48fb85003",
+    "lakefile.toml": "e0a4bae12bf8d4bda190840412c5973e47486129b29a73783e17280ba41beece",
+    "lean-toolchain": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71",
+    "reproduce.sh": "feb95e31764a16775a7b5e32d7a4e4187767ecaa1e582836aa7bb7e209c06621"
+  }
+}
