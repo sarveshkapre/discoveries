@@ -3906,6 +3906,49 @@
         "crossref": "Kimberling Kotesovec A248359 least integer cosine threshold consecutive differences pi squared",
         "datacite": "\"A248359\" OR (\"Kimberling\" AND \"cosine\" AND \"threshold\")"
       }
+    },
+    {
+      "problem": "oeis-a339390",
+      "ids": [
+        "oeis-a339390"
+      ],
+      "title": "Strictly increasing ratios for the five-step diagonal walk",
+      "category": "answer",
+      "claim": "A339390 is strictly log-convex, with consecutive ratios increasing to the indicated root of (x²−x−1)³ = 27x⁵.",
+      "comparison": "Wang recorded the trend in 2020. Heinz gave a recurrence and Irvine implements it. Known diagonal asymptotics suggest the limit but do not settle the signs of all consecutive differences. Searches by A339390, five-step model, terms, asymptotic ratio and log-convexity on 28 December 2026 found no earlier proof of the uniform statement. Independent review pending.",
+      "work": "https://github.com/sarveshkapre/discoveries/pull/238",
+      "links": [
+        {
+          "label": "OEIS source snapshot",
+          "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A339/A339390.seq"
+        },
+        {
+          "label": "Wang and Yang’s project",
+          "url": "https://github.com/williamjwang/3D-Lattice-Paths"
+        },
+        {
+          "label": "Heinz’s table",
+          "url": "https://oeis.org/A339390/b339390.txt"
+        },
+        {
+          "label": "Irvine’s implementation",
+          "url": "https://github.com/archmageirvine/joeis/blob/043a414e8282a0ba56d4747fa8917c5b503396ea/src/irvine/oeis/a339/A339390.java"
+        }
+      ],
+      "catalogDate": "2026-12-28",
+      "outcomes": [
+        {
+          "id": "oeis-a339390",
+          "title": "Monotone ratios of the five-step walks",
+          "type": "proofs",
+          "description": "A339390 is strictly log-convex, with consecutive ratios increasing to the indicated root of (x²−x−1)³ = 27x⁵.",
+          "source": "https://oeis.org/A339390"
+        }
+      ],
+      "search": {
+        "crossref": "William Wang A339390 lattice paths steps 111 222 diagonal 1-x-y-z-xyz-(xyz)^2 ratio asymptotic",
+        "datacite": "\"A339390\" OR (\"lattice paths\" AND \"1-x-y-z-xyz\")"
+      }
     }
   ]
 }
