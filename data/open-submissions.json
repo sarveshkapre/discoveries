@@ -1038,5 +1038,65 @@
     "prs": [
       "crypto-conjura/crypto-conjura.github.io#341"
     ]
+  },
+  {
+    "id": "oeis-a176488",
+    "title": "Minimal recurrences for two Eulerian row sums",
+    "problem": "Does Mathar’s common fourth-order recurrence hold for the rows of Bagula’s triangles A176488 and A176489?",
+    "field": "Enumerative combinatorics",
+    "result": "Both satisfy it for n ≥ 4. Order three is minimal for each, and the coefficient of the newest term in every third-order polynomial law vanishes at the initial step.",
+    "method": "Partition permutations by descent count. The row totals are mixtures of a factorial, a geometric sequence and a linear polynomial. Elimination and coprimality classify their common shorter laws. Submitted via the sunidhiashtekar account. OpenAI Codex developed the proof, formalization and checks.",
+    "reviewNote": "Lean verifies the rows, both source recurrences, independence over rational functions and exact order. Python compares permutation counts through eight letters and checks both recurrences through row 256. Independent review pending.",
+    "links": [
+      {
+        "label": "OEIS question",
+        "url": "https://oeis.org/A176488"
+      },
+      {
+        "label": "OEIS source snapshot",
+        "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A176/A176488.seq"
+      },
+      {
+        "label": "Companion triangle",
+        "url": "https://oeis.org/A176489"
+      },
+      {
+        "label": "Companion source",
+        "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A176/A176489.seq"
+      },
+      {
+        "label": "Auxiliary triangle",
+        "url": "https://oeis.org/A176487"
+      },
+      {
+        "label": "Eulerian numbers",
+        "url": "https://oeis.org/A008292"
+      },
+      {
+        "label": "Separate type-B result",
+        "url": "https://github.com/lefttosolve2/open-math-agents/pull/42493"
+      },
+      {
+        "label": "GitHub submission",
+        "url": "https://github.com/sarveshkapre/discoveries/pull/266"
+      },
+      {
+        "label": "Proof and scope",
+        "url": "https://github.com/sunidhiashtekar/sarveshkapre-discoveries/blob/6494856cf46622dfc14843e642d9cc14b9c866ba/solves/oeis-a176488/README.md"
+      },
+      {
+        "label": "Lean proof",
+        "url": "https://github.com/sunidhiashtekar/sarveshkapre-discoveries/blob/6494856cf46622dfc14843e642d9cc14b9c866ba/solves/oeis-a176488/A176488.lean"
+      },
+      {
+        "label": "Axiom check",
+        "url": "https://github.com/sunidhiashtekar/sarveshkapre-discoveries/blob/6494856cf46622dfc14843e642d9cc14b9c866ba/solves/oeis-a176488/Check.lean"
+      }
+    ],
+    "date": "2026-12-28",
+    "domain": "Mathematics",
+    "kind": "Proof submission",
+    "status": "Under review",
+    "prs": []
   }
 ]

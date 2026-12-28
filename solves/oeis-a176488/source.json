@@ -1,0 +1,54 @@
+{
+  "slug": "oeis-a176488",
+  "title": "Minimal recurrences for two Eulerian row sums",
+  "records": [
+    "oeis-a176488"
+  ],
+  "category": "Proof submission",
+  "source": "https://oeis.org/A176488",
+  "references": [
+    {
+      "label": "OEIS question",
+      "url": "https://oeis.org/A176488"
+    },
+    {
+      "label": "OEIS source snapshot",
+      "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A176/A176488.seq"
+    },
+    {
+      "label": "Companion triangle",
+      "url": "https://oeis.org/A176489"
+    }
+  ],
+  "proposed_by": "Sunidhi Ashtekar",
+  "revision": "6494856cf46622dfc14843e642d9cc14b9c866ba",
+  "submission": "https://github.com/sarveshkapre/discoveries/pull/266",
+  "review": "Under review",
+  "site_pending": true,
+  "verification": "Lean kernel replay and axiom check. Independent review pending.",
+  "lean": "leanprover/lean4:v4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "targets": [
+    "BagulaRows.eulerian_sum",
+    "BagulaRows.row488",
+    "BagulaRows.row489",
+    "BagulaRows.solution",
+    "BagulaRows.independent",
+    "BagulaRows.classify",
+    "BagulaRows.exact_order"
+  ],
+  "git_blobs": {
+    "A176488.lean": "f501e0b4c6eed179e3eb2d3072b827d10881552f",
+    "Check.lean": "2d17cbddfb60f966e7330987213654696d5f7f06"
+  },
+  "sha256": {
+    "A176488.lean": "b01d086d053855e1d265fa6db70b5230b54bcd158896fba52cdb9c7bde55b3b4",
+    "Check.lean": "aa90a6902642729e088cf52ee9f58a104af8a1215b2b120f679813e21dd76d8d",
+    "README.md": "a61a896c90b0d7573fd75e907a628b88faafb85cd7f9fe919b6d60089751fbe7",
+    "check_rows.py": "50cf8638b7d146e3f0ebc5b3c2b7e43e1430a3be0449a99b418df52ec971845b",
+    "lake-manifest.json": "3c6f15cd05cd9c75e0594a974aa42e99cb220409b5a02049afd6e52cff9ec26c",
+    "lakefile.toml": "36e73d7f133ee74ef2b3a3909028b23155ceee1bf0493e2fee13d9c147b0815a",
+    "lean-toolchain": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71",
+    "reproduce.sh": "df5ca06dbfba8d4fb14947d425c13603657f2510513f502dffba6d5994b0ea1c"
+  }
+}
