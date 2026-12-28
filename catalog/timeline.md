@@ -2,6 +2,10 @@
 
 Dates follow the public contribution records. Pull-request opening and merge dates are available in the [submission index](submissions.md).
 
+## 2026-12-28
+
+- [Odd multipliers preserving binary weight (A295827)](<records/oeis-a295827.md>) · Under review
+
 ## 2026-12-27
 
 - [When signed greedy sequences have bounded gaps](<records/signed-greedy-gaps.md>) · Public working draft awaiting independent review
