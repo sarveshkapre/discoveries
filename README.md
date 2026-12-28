@@ -5,7 +5,7 @@ Mathematical proofs, counterexamples, exact bounds and cryptographic research by
 [Literature review](PRIORITY.md) · [Preprints on alphaXiv](ALPHAXIV.md) · [Research papers](https://sarveshkapre.com/papers/)
 
 <!-- literature-review -->
-Of 70 cases, 57 had no earlier match in the sources checked. We found 8 earlier solutions and 2 direct consequences of earlier work. Priority remains unclear in 3 cases. The 57 include 28 conjectures proved and 8 disproved across 33 problems, plus 24 other findings. A search cannot establish priority.
+Of 71 cases, 58 had no earlier match in the sources checked. We found 8 earlier solutions and 2 direct consequences of earlier work. Priority remains unclear in 3 cases. The 58 include 29 conjectures proved and 8 disproved across 34 problems, plus 24 other findings. A search cannot establish priority.
 <!-- /literature-review -->
 
 ## 1. Mathematical proofs and counterexamples

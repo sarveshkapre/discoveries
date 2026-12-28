@@ -1,6 +1,6 @@
 # Mathematics
 
-384 public records. Each title opens the statement, evidence and review history.
+385 public records. Each title opens the statement, evidence and review history.
 
 ## Accounting
 
@@ -628,6 +628,7 @@
 
 - [Ternary fixed points and balanced width (A373712)](<records/oeis-a373712.md>) · Lean-checked targets. Independent review pending · 2026-12-28
 - [The exact six-cycle of sorted doubling (A333302)](<records/oeis-a333302.md>) · Lean-checked targets. Independent review pending · 2026-12-28
+- [Greedy multiplicities of primorial products (A328483)](<records/oeis-a328483.md>) · Lean-checked targets. Independent review pending · 2026-12-28
 - [The sixteen additions in each decimal decade (A327451)](<records/oeis-a327451.md>) · Lean-checked targets. Independent review pending · 2026-12-28
 - [Subexponential growth of a divisor-delay sequence (A320357)](<records/oeis-a320357.md>) · Lean-checked targets. Independent review pending · 2026-12-28
 - [Two limits for the Recamán stopping time (A308419)](<records/oeis-a308419.md>) · Lean-checked targets. Independent review pending · 2026-12-28

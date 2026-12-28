@@ -2,7 +2,7 @@
 
 As of 2026-12-28. The review starts with the 48 results originally highlighted in Discoveries and includes subsequent comparisons supplied with individual proof packages. These comparisons record the searches reported by contributors. Independent review of the additional claims remains pending.
 
-Of 70 cases, 57 had no earlier match in the sources checked. We found 8 earlier solutions and 2 direct consequences of earlier work. Priority remains unclear in 3 cases. The 57 include 28 conjectures proved and 8 disproved across 33 problems, plus 24 other findings.
+Of 71 cases, 58 had no earlier match in the sources checked. We found 8 earlier solutions and 2 direct consequences of earlier work. Priority remains unclear in 3 cases. The 58 include 29 conjectures proved and 8 disproved across 34 problems, plus 24 other findings.
 
 **No earlier match found** is a search result. Historical priority remains unproven.
 
@@ -11,7 +11,7 @@ Of 70 cases, 57 had no earlier match in the sources checked. We found 8 earlier 
 - [Earlier solutions (8)](#group-earlier)
 - [Direct consequences of earlier work (2)](#group-consequence)
 - [Unresolved priority (3)](#group-unclear)
-- [Conjecture resolutions with no earlier match found (33)](#group-answer)
+- [Conjecture resolutions with no earlier match found (34)](#group-answer)
 - [Other findings with no earlier match found (24)](#group-advance)
 
 ## How the comparisons work
@@ -212,7 +212,7 @@ Catalog · 2026-12-12 · [uz-c63-prefix](catalog/records/uz-c63-prefix.md)
 
 <a name="group-answer"></a>
 
-## Conjecture resolutions with no earlier match found (33)
+## Conjecture resolutions with no earlier match found (34)
 
 <a name="ulas-zmija-6-6"></a>
 
@@ -675,6 +675,20 @@ Proved — Fractional powers in A152422
 [Work reviewed](<https://github.com/sarveshkapre/discoveries/pull/195>) · [OEIS source snapshot](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A152/A152422.seq>) · [Earlier odd-power calculation for 1+√2](<https://math.stackexchange.com/questions/3879303/sum-of-fractional-parts>)
 
 Catalog · 2026-12-28 · [oeis-a152422](catalog/records/oeis-a152422.md)
+
+<a name="oeis-a328483"></a>
+
+### Greedy multiplicities of primorial products (A328483)
+
+In the A129912 greedy expansion, every summand occurs at most twice and the bound is attained at four.
+
+**No earlier solution found.** McEachen defined the products in 2007 and Karttunen recorded the empirical maximum in October 2019. The prime distance question about A129912 has a different conclusion. Searches for A328483, greedy primorial sums and product ratios on GitHub, the web and in publication metadata found no earlier proof of this digit bound. Independent review is pending.
+
+Proved — Greedy products of primorials
+
+[Work reviewed](<https://github.com/sarveshkapre/discoveries/pull/196>) · [OEIS source snapshot](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A328/A328483.seq>) · [McEachen’s underlying products](<https://oeis.org/A129912>) · [Karttunen’s term table](<https://oeis.org/A328483/b328483.txt>) · [Separate prime distance question](<https://lefttosolve.com/p/oeis-a129912>)
+
+Catalog · 2026-12-28 · [oeis-a328483](catalog/records/oeis-a328483.md)
 
 <a name="group-advance"></a>
 
