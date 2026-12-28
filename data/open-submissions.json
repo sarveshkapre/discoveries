@@ -1038,5 +1038,61 @@
     "prs": [
       "crypto-conjura/crypto-conjura.github.io#341"
     ]
+  },
+  {
+    "id": "oeis-a368124",
+    "title": "Periods of the first symmetrized strip matching (A368124)",
+    "problem": "Must every cycle of length greater than one in Hugo Pfoertner’s first distance-minimized symmetrization A368121 have length divisible by four?",
+    "field": "Discrete geometry",
+    "result": "Every period of every nonzero point is divisible by four. The origin is fixed. Existence of a period for every point and the second convention A368129 remain outside the claim.",
+    "method": "Undo a quarter-turn after two steps. A forbidden period would force an axis crossing and a contradictory diagonal reflection. Submitted via the sunidhiashtekar account. OpenAI Codex developed the proof and formalization.",
+    "reviewNote": "Lean checks the four-rule period theorem. The written matching argument and exhaustive exact phase check establish its hypotheses outside Lean. Direct enumeration matched 10,001 images and 12 sample periods. Independent review pending.",
+    "links": [
+      {
+        "label": "OEIS question",
+        "url": "https://oeis.org/A368124"
+      },
+      {
+        "label": "OEIS source snapshot",
+        "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A368/A368124.seq"
+      },
+      {
+        "label": "First symmetrization",
+        "url": "https://oeis.org/A368121"
+      },
+      {
+        "label": "Strip bijection",
+        "url": "https://oeis.org/A307110"
+      },
+      {
+        "label": "Stable cell minimization",
+        "url": "https://oeis.org/A367150"
+      },
+      {
+        "label": "Pfoertner’s sample points",
+        "url": "https://www.randomwalk.de/sequences/a368125_start.txt"
+      },
+      {
+        "label": "GitHub submission",
+        "url": "https://github.com/sarveshkapre/discoveries/pull/222"
+      },
+      {
+        "label": "Proof and scope",
+        "url": "https://github.com/sunidhiashtekar/sarveshkapre-discoveries/blob/5deaebfe9d658317afaf7b9e4aa2727f5e39e58b/solves/oeis-a368124/README.md"
+      },
+      {
+        "label": "Lean proof",
+        "url": "https://github.com/sunidhiashtekar/sarveshkapre-discoveries/blob/5deaebfe9d658317afaf7b9e4aa2727f5e39e58b/solves/oeis-a368124/A368124.lean"
+      },
+      {
+        "label": "Axiom check",
+        "url": "https://github.com/sunidhiashtekar/sarveshkapre-discoveries/blob/5deaebfe9d658317afaf7b9e4aa2727f5e39e58b/solves/oeis-a368124/Check.lean"
+      }
+    ],
+    "date": "2026-12-28",
+    "domain": "Mathematics",
+    "kind": "Proof submission",
+    "status": "Under review",
+    "prs": []
   }
 ]
