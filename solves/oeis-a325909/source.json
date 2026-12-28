@@ -1,0 +1,52 @@
+{
+  "slug": "oeis-a325909",
+  "title": "The least sequence with divisible alternating sums",
+  "records": [
+    "oeis-a325909"
+  ],
+  "category": "Proof submission",
+  "source": "https://oeis.org/A325909",
+  "references": [
+    {
+      "label": "OEIS question",
+      "url": "https://oeis.org/A325909"
+    },
+    {
+      "label": "OEIS source snapshot",
+      "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A325/A325909.seq"
+    },
+    {
+      "label": "Benchmark programs",
+      "url": "https://github.com/ai4reason/oeis-atp-benchmark/blob/4a80a91728dffea1407ee2f0b8f55622761935cc/pb/A325909.smt2"
+    }
+  ],
+  "proposed_by": "Sunidhi Ashtekar",
+  "revision": "3bd3067608dc1098fa0f4f400327469fa5b2048d",
+  "submission": "https://github.com/sarveshkapre/discoveries/pull/232",
+  "review": "Under review",
+  "site_pending": true,
+  "verification": "Lean kernel replay and axiom check. Independent review pending.",
+  "lean": "leanprover/lean4:v4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "targets": [
+    "AlternatingGreedy.formula",
+    "AlternatingGreedy.alternating_sum",
+    "AlternatingGreedy.earliest",
+    "AlternatingGreedy.unique",
+    "AlternatingGreedy.image"
+  ],
+  "git_blobs": {
+    "A325909.lean": "0cc18076fca56879f39df0ed8bb24c70e9ff77a5",
+    "Check.lean": "61c7a42a86da7a967cee8c21bf44a777df79734c"
+  },
+  "sha256": {
+    "A325909.lean": "44a953c5ed582160a3a599dc4a384f5f7916a1565631cd08bb4bb81ccae8f1a7",
+    "Check.lean": "9f53e9d805f4a7d9b3f2c7c90b114289c680646b4e2f6fe6b3014b5e25f1e911",
+    "README.md": "39814cd90bd8f2bd2581e3816dd04e32d89c8910b32bb6cb8dadf2e063e1c1e4",
+    "check_greedy.py": "c8555d8e413d902d8ea7aaef7fc0d3f2fe7d70f6b0e0f2950cfad8680b1fc180",
+    "lake-manifest.json": "504d4192904c8e9e6f8e3ae4c8b905e6e7be1d80fb69de7a64d5b8c5a45aa851",
+    "lakefile.toml": "0d16823d4db7c0f67677de82d6923f1fa875b150b2c8108f0476518e851d9859",
+    "lean-toolchain": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71",
+    "reproduce.sh": "b5f77c16d91668c291680f9bb7b7c2b843acbe48c8ecd35ab65c9f3740f458db"
+  }
+}

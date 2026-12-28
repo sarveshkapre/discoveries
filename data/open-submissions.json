@@ -1038,5 +1038,57 @@
     "prs": [
       "crypto-conjura/crypto-conjura.github.io#341"
     ]
+  },
+  {
+    "id": "oeis-a325909",
+    "title": "The least sequence with divisible alternating sums",
+    "problem": "Which lexicographically earliest sequence of distinct positive integers makes every alternating sum divisible by its length?",
+    "field": "Integer sequences",
+    "result": "A325909 consists of the triples (3j+1, 6j+3, 3j+2) for j≥0. Its complement in the positive integers is the set of multiples of six.",
+    "method": "Telescope a signed height function, then bound the first disagreement with any admissible sequence by a residue condition and the unused-value rule. Submitted via the sunidhiashtekar account. OpenAI Codex developed the proof and formalization.",
+    "reviewNote": "Lean checks the exact alternating sum, global minimality, uniqueness and range. Exhaustive greedy choice through 3000 terms matched the formula and 66 displayed entries. Independent review pending.",
+    "links": [
+      {
+        "label": "OEIS question",
+        "url": "https://oeis.org/A325909"
+      },
+      {
+        "label": "OEIS source snapshot",
+        "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A325/A325909.seq"
+      },
+      {
+        "label": "Benchmark programs",
+        "url": "https://github.com/ai4reason/oeis-atp-benchmark/blob/4a80a91728dffea1407ee2f0b8f55622761935cc/pb/A325909.smt2"
+      },
+      {
+        "label": "LODA generator",
+        "url": "https://github.com/loda-lang/loda-programs/blob/25f6ffdc8b90488f0ead10feeeff2d1788e219ef/oeis/325/A325909.asm"
+      },
+      {
+        "label": "Related unsigned problem",
+        "url": "https://oeis.org/A019444"
+      },
+      {
+        "label": "GitHub submission",
+        "url": "https://github.com/sarveshkapre/discoveries/pull/232"
+      },
+      {
+        "label": "Proof and scope",
+        "url": "https://github.com/sunidhiashtekar/sarveshkapre-discoveries/blob/3bd3067608dc1098fa0f4f400327469fa5b2048d/solves/oeis-a325909/README.md"
+      },
+      {
+        "label": "Lean proof",
+        "url": "https://github.com/sunidhiashtekar/sarveshkapre-discoveries/blob/3bd3067608dc1098fa0f4f400327469fa5b2048d/solves/oeis-a325909/A325909.lean"
+      },
+      {
+        "label": "Axiom check",
+        "url": "https://github.com/sunidhiashtekar/sarveshkapre-discoveries/blob/3bd3067608dc1098fa0f4f400327469fa5b2048d/solves/oeis-a325909/Check.lean"
+      }
+    ],
+    "date": "2026-12-28",
+    "domain": "Mathematics",
+    "kind": "Proof submission",
+    "status": "Under review",
+    "prs": []
   }
 ]

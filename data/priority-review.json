@@ -3906,6 +3906,49 @@
         "crossref": "Kimberling Kotesovec A248359 least integer cosine threshold consecutive differences pi squared",
         "datacite": "\"A248359\" OR (\"Kimberling\" AND \"cosine\" AND \"threshold\")"
       }
+    },
+    {
+      "problem": "oeis-a325909",
+      "ids": [
+        "oeis-a325909"
+      ],
+      "title": "The least sequence with divisible alternating sums",
+      "category": "answer",
+      "claim": "The three formulas of A325909 give the unique earliest sequence under the literal signed divisibility constraints.",
+      "comparison": "Sigrist proposed the triple formulas and a search in September 2019. LODA, Sequencelib and the ATP benchmark contain generators or program comparisons. Identifier, initial-term and alternating-divisibility searches found no earlier proof of lexicographic minimality against all admissible sequences. Independent review pending.",
+      "work": "https://github.com/sarveshkapre/discoveries/pull/232",
+      "links": [
+        {
+          "label": "OEIS source snapshot",
+          "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A325/A325909.seq"
+        },
+        {
+          "label": "Benchmark programs",
+          "url": "https://github.com/ai4reason/oeis-atp-benchmark/blob/4a80a91728dffea1407ee2f0b8f55622761935cc/pb/A325909.smt2"
+        },
+        {
+          "label": "LODA generator",
+          "url": "https://github.com/loda-lang/loda-programs/blob/25f6ffdc8b90488f0ead10feeeff2d1788e219ef/oeis/325/A325909.asm"
+        },
+        {
+          "label": "Related unsigned problem",
+          "url": "https://oeis.org/A019444"
+        }
+      ],
+      "catalogDate": "2026-12-28",
+      "outcomes": [
+        {
+          "id": "oeis-a325909",
+          "title": "Lexicographic minimality of the proposed triples",
+          "type": "proofs",
+          "description": "The three formulas of A325909 give the unique earliest sequence under the literal signed divisibility constraints.",
+          "source": "https://oeis.org/A325909"
+        }
+      ],
+      "search": {
+        "crossref": "A325909 alternating partial sums greedy divisibility Sigrist permutation of positive integers",
+        "datacite": "\"A325909\" OR (\"alternating partial sums\" AND \"Sigrist\")"
+      }
     }
   ]
 }
