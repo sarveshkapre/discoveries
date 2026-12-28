@@ -1,0 +1,54 @@
+{
+  "slug": "oeis-a327616",
+  "title": "Fibonacci records in the iterated ordinal transform",
+  "records": [
+    "oeis-a327616"
+  ],
+  "category": "Proof submission",
+  "source": "https://oeis.org/A327616",
+  "references": [
+    {
+      "label": "OEIS question",
+      "url": "https://oeis.org/A327616"
+    },
+    {
+      "label": "OEIS source snapshot",
+      "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A327/A327616.seq"
+    },
+    {
+      "label": "Shallit’s coefficient sequence",
+      "url": "https://oeis.org/A048297"
+    }
+  ],
+  "proposed_by": "Sunidhi Ashtekar",
+  "revision": "a0bcf51b43f1d10f820a73c1bef6f708314df72b",
+  "submission": "https://github.com/sarveshkapre/discoveries/pull/252",
+  "review": "Under review",
+  "site_pending": true,
+  "verification": "Lean kernel replay and axiom check. Independent review pending.",
+  "lean": "leanprover/lean4:v4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "targets": [
+    "OrdinalRows.row_support",
+    "OrdinalRows.ones_positions",
+    "OrdinalRows.first_occurrence",
+    "OrdinalRows.exists_index",
+    "OrdinalRows.fourth_power",
+    "OrdinalRows.twice_fourth",
+    "OrdinalRows.index_correction"
+  ],
+  "git_blobs": {
+    "A327616.lean": "a2a59318e0e756329920a32b84bacec3ea53f47d",
+    "Check.lean": "34442577fae77bf148c127b6466b8af9ffa302b6"
+  },
+  "sha256": {
+    "A327616.lean": "05a7327f3222a3c8a190233df303c04c47f6395601216c563eb0a52762f79867",
+    "Check.lean": "61c453dc01043760be2546bfbcf4a2910a5e9dcc38f7900a7edb033dde745119",
+    "README.md": "e8fc5427f47f34de6dff41e5b44a7c9c4d7f608bc4d2597df238b4bf2edc16ec",
+    "check_rows.py": "10da92aea39120dbe8b6ead594d970057f59977b4b8cfcdba9f0d5816ca76bfc",
+    "lake-manifest.json": "4efa6f4b5aa9b7f735d100b0f50781d6fee60ddb33f5f32f42a328501f84f6ea",
+    "lakefile.toml": "6b197bf1088f0300b6520947f7401c9715ef5269c08ad727bc1fa7cccb170429",
+    "lean-toolchain": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71",
+    "reproduce.sh": "a600e0232dda9fb923d1e0ce7890c04b164ba6336ef24807f9f1ead79b90a6f5"
+  }
+}

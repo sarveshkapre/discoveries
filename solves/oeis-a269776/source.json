@@ -1,0 +1,53 @@
+{
+  "slug": "oeis-a269776",
+  "title": "A minimal cubic for Hardin’s repeated-letter words",
+  "records": [
+    "oeis-a269776"
+  ],
+  "category": "Proof submission",
+  "source": "https://oeis.org/A269776",
+  "references": [
+    {
+      "label": "OEIS question",
+      "url": "https://oeis.org/A269776"
+    },
+    {
+      "label": "OEIS source snapshot",
+      "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A269/A269776.seq"
+    },
+    {
+      "label": "Hardin’s table",
+      "url": "https://oeis.org/A269776/b269776.txt"
+    }
+  ],
+  "proposed_by": "Sunidhi Ashtekar",
+  "revision": "9fb9f0cb5193619ddd87c3473806c9a50a1c5ce8",
+  "submission": "https://github.com/sarveshkapre/discoveries/pull/261",
+  "review": "Under review",
+  "site_pending": true,
+  "verification": "Lean kernel replay and axiom check. Independent review pending.",
+  "lean": "leanprover/lean4:v4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "targets": [
+    "RepeatChain.column",
+    "RepeatChain.column_minimal",
+    "RepeatChain.recurrence",
+    "RepeatChain.hankel_formula",
+    "RepeatChain.minimal",
+    "RepeatChain.shift_regular"
+  ],
+  "git_blobs": {
+    "A269776.lean": "bdcb546173997d223748d777cb79e1812c59ed11",
+    "Check.lean": "ce7cf987a72ad6b7ce14fd4028733b0e9bb35eae"
+  },
+  "sha256": {
+    "A269776.lean": "00b364840c54021e7e7268c683cccd5e1f3434a6b3cf770b75b8560c157e76af",
+    "Check.lean": "3d38775ccd9c4e12313f239c96a7546f7705caac61c8522eabffd6b34e01de25",
+    "README.md": "532561ab35d6443f9f205ff17e2d34c55103ccf19b10153026792b363dc3f2dd",
+    "check_words.py": "847ff087097375bb411fa6cb2e9fa8f17349a40e9f0bb8101e8e54a111f8324a",
+    "lake-manifest.json": "8b6797c28d6eccf484cd89c9493148e0ff6f379f6ab45098e285a27bee3fab64",
+    "lakefile.toml": "e6e4392653acdecf6c1a4cce610101733ee532421af8f7d47d8ec1805f8b9fc4",
+    "lean-toolchain": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71",
+    "reproduce.sh": "b10793cc5685c6d20dcf2c1af81b20e6c23d2cf664617e7988e3908f3398b889"
+  }
+}

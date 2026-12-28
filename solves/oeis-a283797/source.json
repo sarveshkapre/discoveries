@@ -1,0 +1,52 @@
+{
+  "slug": "oeis-a283797",
+  "title": "Every feasible shift and weight for A283797",
+  "records": [
+    "oeis-a283797"
+  ],
+  "category": "Proof submission",
+  "source": "https://oeis.org/A283797",
+  "references": [
+    {
+      "label": "OEIS question",
+      "url": "https://oeis.org/A283797"
+    },
+    {
+      "label": "OEIS source snapshot",
+      "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A283/A283797.seq"
+    },
+    {
+      "label": "Shift convention",
+      "url": "https://oeis.org/A283795"
+    }
+  ],
+  "proposed_by": "Sunidhi Ashtekar",
+  "revision": "e397a85fca759b839a1c197e746babeb5cf01437",
+  "submission": "https://github.com/sarveshkapre/discoveries/pull/249",
+  "review": "Under review",
+  "site_pending": true,
+  "verification": "Lean kernel replay and axiom check. Independent review pending.",
+  "lean": "leanprover/lean4:v4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "targets": [
+    "CyclicLines.line_divisor",
+    "CyclicLines.segment_line",
+    "CyclicLines.fixed_shift",
+    "CyclicLines.support",
+    "CyclicLines.parity"
+  ],
+  "git_blobs": {
+    "A283797.lean": "0e240cef4ad67172ea15039f5be192e7a7780e5d",
+    "Check.lean": "971eb320a62dd9200ba89daa19adaf25c50fa0d4"
+  },
+  "sha256": {
+    "A283797.lean": "28c8dcaa9ac854a88ebb5a38a130e001197679b5d6f06d1175df3c7b2a612ac8",
+    "Check.lean": "4a3020d0ad938529dd1e816a652be740108dc39266867f074db0e1ec94d8ec12",
+    "README.md": "c09941df11e9a5552d2b64081b9bc04f34b4ad11d0f8eaebae0f429765ea8274",
+    "check_shifts.py": "4962e649662955263c30d188292e22fb181a1decc0050777821f82b2cd6e5b28",
+    "lake-manifest.json": "34b2ae288b1c48f73a960e16a6063ae7d837f0625de257f482d6bc0623722a46",
+    "lakefile.toml": "5b9a56a69aa63f1bf738efdbac57724ce5b4ec60ba5326602754c2fd5ac15e52",
+    "lean-toolchain": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71",
+    "reproduce.sh": "30d4ae63171e77447e2d21440c083d1297e975fb309128bef9e51d0ef922de8b"
+  }
+}

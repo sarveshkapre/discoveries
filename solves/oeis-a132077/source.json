@@ -1,0 +1,53 @@
+{
+  "slug": "oeis-a132077",
+  "title": "Equal numbers of distinct digits and divisors (A132077)",
+  "records": [
+    "oeis-a132077"
+  ],
+  "category": "Proof submission",
+  "source": "https://oeis.org/A132077",
+  "references": [
+    {
+      "label": "OEIS question",
+      "url": "https://oeis.org/A132077"
+    },
+    {
+      "label": "OEIS source snapshot",
+      "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A132/A132077.seq"
+    },
+    {
+      "label": "Prime products alone",
+      "url": "https://oeis.org/A178739"
+    }
+  ],
+  "proposed_by": "Sunidhi Ashtekar",
+  "revision": "e554e025412bc97c610487265ae5e9c880cd28e5",
+  "submission": "https://github.com/sarveshkapre/discoveries/pull/217",
+  "review": "Under review",
+  "site_pending": true,
+  "verification": "Lean kernel replay and axiom check. Independent review pending.",
+  "lean": "leanprover/lean4:v4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "targets": [
+    "DecimalDivisors.transfer",
+    "DecimalDivisors.P4_pos",
+    "DecimalDivisors.pair_limit",
+    "DecimalDivisors.count_limit",
+    "DecimalDivisors.index",
+    "DecimalDivisors.asymptotic"
+  ],
+  "git_blobs": {
+    "A132077.lean": "e5b9c9584f9a47601ba27593118b81c64d13cf40",
+    "Check.lean": "18f17d180ae39efcbaaf56607887d1dbd58e6828"
+  },
+  "sha256": {
+    "A132077.lean": "e20fc1edf15fd96bc777e406130f6dfc6838e3a59a057ca9c64ad367b6b9b84c",
+    "Check.lean": "136e21ac67ea5e03d7fea4de5ed6c6a36961f7ea87308c343a0cfe305d82101b",
+    "README.md": "8c38c2c4409bb3e27bce903c6952a2bd87efdb43bc3e0f8e1476efa7b80bfc5e",
+    "check_digits.py": "919b7f13b042035463516ad59a529e8dd80c5422d07f0901b54a8e7aa2066fb3",
+    "lake-manifest.json": "9f9b3fb3539b30208a33fb64589a990f495a1430a3ec470e6c9d23bbf74e7c6b",
+    "lakefile.toml": "69b7c76655383b7ab2f6c68f763bed15520d5102d0281fd84e127a681f269263",
+    "lean-toolchain": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71",
+    "reproduce.sh": "8a4b13251dbf0f63cae73f43b5c7eb2db152a8ac5709de0b8a7d54450bc64e88"
+  }
+}

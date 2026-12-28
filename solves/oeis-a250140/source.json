@@ -1,0 +1,53 @@
+{
+  "slug": "oeis-a250140",
+  "title": "Words with nondecreasing sliding medians",
+  "records": [
+    "oeis-a250140"
+  ],
+  "category": "Proof submission",
+  "source": "https://oeis.org/A250140",
+  "references": [
+    {
+      "label": "OEIS question",
+      "url": "https://oeis.org/A250140"
+    },
+    {
+      "label": "OEIS source snapshot",
+      "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A250/A250140.seq"
+    },
+    {
+      "label": "Hardin’s table",
+      "url": "https://oeis.org/A250140/b250140.txt"
+    }
+  ],
+  "proposed_by": "Sunidhi Ashtekar",
+  "revision": "1788c41543af1cfe85a074ba246552fe7efa28b2",
+  "submission": "https://github.com/sarveshkapre/discoveries/pull/242",
+  "review": "Under review",
+  "site_pending": true,
+  "verification": "Lean kernel replay and axiom check. Independent review pending.",
+  "lean": "leanprover/lean4:v4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "targets": [
+    "MedianWalk.total_eq",
+    "MedianWalk.recurrence",
+    "MedianWalk.order",
+    "MedianWalk.hardin",
+    "MedianWalk.row",
+    "MedianWalk.top_pos"
+  ],
+  "git_blobs": {
+    "A250140.lean": "3d1e8b4fbaa481504200cdd4b0786b6ee8fc98b4",
+    "Check.lean": "451c88f222b3b62588bc9c4e15e02b0021d0bfa4"
+  },
+  "sha256": {
+    "A250140.lean": "73285dbe2654c7e5071aa63f20effa44d3bdcb457d773b93058c48191103fb5b",
+    "Check.lean": "49ed6ae95b7a762241caf92b40bb9d788c40da11832beaad73b9babbabe7bc8c",
+    "README.md": "e14715d0c84af59a2679fa3c2535313155163e0195f122593f45746e5bd5587f",
+    "check_words.py": "524b24faef0d57fbd6b4ec80f70e99ca0fa4110c8e20b8c5063ebbe92491f9b0",
+    "lake-manifest.json": "849c66f6dff9e8b53de0fcac8a466501bb227fffa138dd45228762d326c13acb",
+    "lakefile.toml": "c7908d0b4ee27f2f15eb22b4ea12fa17e2c1eb6da593cf45b1637ca61305d21c",
+    "lean-toolchain": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71",
+    "reproduce.sh": "be474538d7c4395e9e0f05ade6ad548371c65b9410f679c94ce191e312424620"
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "slug": "oeis-a185290",
+  "title": "Uniform growth of Tek’s greedy additive triangle",
+  "records": [
+    "oeis-a185290"
+  ],
+  "category": "Proof submission",
+  "source": "https://oeis.org/A185290",
+  "references": [
+    {
+      "label": "OEIS question",
+      "url": "https://oeis.org/A185290"
+    },
+    {
+      "label": "OEIS source snapshot",
+      "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A185/A185290.seq"
+    },
+    {
+      "label": "Tek’s term table",
+      "url": "https://oeis.org/A185290/b185290.txt"
+    }
+  ],
+  "proposed_by": "Sunidhi Ashtekar",
+  "revision": "094a1a2b78df4322b425ef71111a445a81f886c8",
+  "submission": "https://github.com/sarveshkapre/discoveries/pull/260",
+  "review": "Under review",
+  "site_pending": true,
+  "verification": "Lean kernel replay and axiom check. Independent review pending.",
+  "lean": "leanprover/lean4:v4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "targets": [
+    "GreedyTriangle.greedy",
+    "GreedyTriangle.lexicographic",
+    "GreedyTriangle.Greedy.covers",
+    "GreedyTriangle.Greedy.leading",
+    "GreedyTriangle.Greedy.overshoot",
+    "GreedyTriangle.estimate",
+    "GreedyTriangle.moving",
+    "GreedyTriangle.fixed_column",
+    "GreedyTriangle.diagonal_limit"
+  ],
+  "git_blobs": {
+    "A185290.lean": "e31beae9e48a69c082c804e07394044fd48234fb",
+    "Check.lean": "5d121d983dbd997d7295aecd1598e3f82ee15f26"
+  },
+  "sha256": {
+    "A185290.lean": "4f4159fbcfe2a5e5286647303f4daaff3c01d60faef4df4fbd4013bae2e5e0f6",
+    "Check.lean": "a7bf7382c436a584d313be1b71ab6b33c3d827e49dc436314a44ce7c1c3da46f",
+    "README.md": "c05069a5ae0a973e98b388f06c98731360d8124a766d45cb01be402280c1b5b4",
+    "check_triangle.py": "c2026319d4d2252d95ab43c31f83b9ba006d77017a86e4172add9f5904bf7c33",
+    "lake-manifest.json": "592e2c9993c3684af6906c10abda9f98598f2e65daa0c5ef2fea09dab4cc9700",
+    "lakefile.toml": "b02ae5ad87de47aeaccfa4ba47daeadb027dc67c26cf43714b3c75b864fa5d54",
+    "lean-toolchain": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71",
+    "reproduce.sh": "1911851e19452dc472df2daaa09009e102242d7dc88ab0f4dd5bdf40037f2f85"
+  }
+}

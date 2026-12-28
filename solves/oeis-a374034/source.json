@@ -1,0 +1,50 @@
+{
+  "slug": "oeis-a374034",
+  "title": "A counterexample to the primorial digit sum inequality",
+  "records": [
+    "oeis-a374034"
+  ],
+  "category": "Proof submission",
+  "source": "https://oeis.org/A374034",
+  "references": [
+    {
+      "label": "OEIS question",
+      "url": "https://oeis.org/A374034"
+    },
+    {
+      "label": "OEIS source snapshot",
+      "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A374/A374034.seq"
+    },
+    {
+      "label": "Derivative digit sum A328771",
+      "url": "https://oeis.org/A328771"
+    }
+  ],
+  "proposed_by": "Sunidhi Ashtekar",
+  "revision": "60c8fd072b58f0be520eeff10931e235915cd8d6",
+  "submission": "https://github.com/sarveshkapre/discoveries/pull/256",
+  "review": "Under review",
+  "site_pending": true,
+  "verification": "Lean kernel replay and axiom check. Independent review pending.",
+  "lean": "leanprover/lean4:v4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "targets": [
+    "PrimorialComparison.values",
+    "PrimorialComparison.digit_sums",
+    "PrimorialComparison.counterexample"
+  ],
+  "git_blobs": {
+    "A374034.lean": "07a67f33525c57de31d981887fb4a3e586da1b14",
+    "Check.lean": "3f2b0c1ff400d9707a1c5f5183799f92f48f68c1"
+  },
+  "sha256": {
+    "A374034.lean": "5ae174861f4995d84d37dac95ee48cc0bc94f6d16b08972325cba8b8c6c2bc9a",
+    "Check.lean": "c6ae78a0bf87b3e6ed27b9b0a24c6047de0cee7936b175e625edb1b2e2d378d8",
+    "README.md": "e28ba7ee7424df136f7fd69ce02c605f1e11eef26d65adcd72ae1053bc560ad1",
+    "check_primorial.py": "dc999e3b97121802e9446d4c4da66415a5d94237aa854a2e5ebdfa02a68033f5",
+    "lake-manifest.json": "7b49d26e93aaab32c10ef882dec1c4dc3b064eece26fbb895ac37e9065d2be1d",
+    "lakefile.toml": "84473a171c797a7d675564d220c4c5ddfb094110c3b055cdf5d057958fecb8b9",
+    "lean-toolchain": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71",
+    "reproduce.sh": "971394c056d928656687fdf1b1b0be8524f8b31799dd450302dc108b83aa29d6"
+  }
+}

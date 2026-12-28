@@ -1,0 +1,68 @@
+{
+  "slug": "oeis-a215193",
+  "title": "Hardin’s recurrence for six-letter words avoiding additive squares",
+  "records": [
+    "oeis-a215193"
+  ],
+  "category": "Proof submission",
+  "source": "https://oeis.org/A215193",
+  "references": [
+    {
+      "label": "OEIS question",
+      "url": "https://oeis.org/A215193"
+    },
+    {
+      "label": "OEIS source snapshot",
+      "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A215/A215193.seq"
+    },
+    {
+      "label": "Hardin’s parent array",
+      "url": "https://oeis.org/A215190"
+    }
+  ],
+  "proposed_by": "Sunidhi Ashtekar",
+  "revision": "fbdcb26593df137f345f685e4f4a877e6407e42d",
+  "submission": "https://github.com/sarveshkapre/discoveries/pull/275",
+  "review": "Under review",
+  "site_pending": true,
+  "verification": "Lean kernel replay and axiom check. Independent review pending.",
+  "lean": "leanprover/lean4:v4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "targets": [
+    "AdditiveSquares.Plan.vanishes",
+    "AdditiveSquares.constraints_closed",
+    "AdditiveSquares.count_of_plans",
+    "AdditiveSquares.Certificate.combine",
+    "AdditiveSquares.Certificate.wall_empty",
+    "AdditiveSquares.Certificate.proveTree_sound",
+    "AdditiveSquares.checked",
+    "AdditiveSquares.allTrees",
+    "AdditiveSquares.intersections",
+    "AdditiveSquares.annihilator",
+    "AdditiveSquares.expansion",
+    "AdditiveSquares.recurrence"
+  ],
+  "git_blobs": {
+    "A215193.lean": "29839bcc9abbf2b6ba80b44c6e853c99618b203f",
+    "Check.lean": "efd93adc0e54c656e815ffb36c8bf7a604c2da68",
+    "FaceCertificate.lean": "8b4eba31c9e6c3455ac2cc4344d4937147d67880",
+    "FaceSweep.lean": "ddc199d58a898fcbdae83ae60050f814796d0d95",
+    "FaceTables.lean": "75173038070e07420b5fc94edc03c846b1e7a30c",
+    "WordBox.lean": "c14f18192aa5c27ac98a7f0dfff240fd269cc978"
+  },
+  "sha256": {
+    "A215193.lean": "dd021d4eb1d87729af3a1d447c1e33c25a14ae110afc4199b27de5a9d3165762",
+    "Check.lean": "3f21928da78570c84ba87efb7553b52fda38d69019d83ba1a5db48e716a862f2",
+    "FaceCertificate.lean": "0566dbc37f7cb898cd7d6aec2b642dc25b4132b9631c2b4d8724a0249fd591e0",
+    "FaceSweep.lean": "f71ae2cd33cfec3046ff0b0632fdf5453d7809068588eedf31f07ef45b604798",
+    "FaceTables.lean": "7592088a3ddafbf72437578b87b546c5a1fbfbca2b62f83342004c659885a545",
+    "README.md": "d29ab77775297a6167b0d566aed43b4868082e869b5809213e5bc5ae94c3b0d2",
+    "WordBox.lean": "b3e0e2d73d439f6525c3057bc3cf5e4a8f962c996a79421fbac04b0dacbb65c3",
+    "check_counts.py": "f60e209bd8fe981a806ee3f9fefe05ce538485c5db308992ba3e4d1f9339ada8",
+    "lake-manifest.json": "a105b9101c92d55a49bafae228699396888b1313bba005ba6fcfecf03c6b8394",
+    "lakefile.toml": "6150c63724b646ebc891c4cb04e998301b4378576157c5de85f714645966c80d",
+    "lean-toolchain": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71",
+    "make_book.py": "723261e77147610197e6cd465dcdb41548edae8919e0a6d3dfa77c487ac19b8e",
+    "reproduce.sh": "2df79353bcc2701c4f9d7a54f4f62f1481fec5034e00d641c3990fc5eb539dfc"
+  }
+}

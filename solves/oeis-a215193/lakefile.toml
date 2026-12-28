@@ -1,0 +1,27 @@
+name = "oeis_a215193"
+version = "0.1.0"
+defaultTargets = ["A215193"]
+
+[leanOptions]
+autoImplicit = false
+relaxedAutoImplicit = false
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "0df444a360eaa60ab8c11dca51a86af692955474"
+
+[[lean_lib]]
+name = "A215193"
+
+[[lean_lib]]
+name = "FaceSweep"
+
+[[lean_lib]]
+name = "WordBox"
+
+[[lean_lib]]
+name = "FaceCertificate"
+
+[[lean_lib]]
+name = "FaceTables"

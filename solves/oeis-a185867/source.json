@@ -1,0 +1,54 @@
+{
+  "slug": "oeis-a185867",
+  "title": "All 37 trailing-zero families in A185867",
+  "records": [
+    "oeis-a185867"
+  ],
+  "category": "Proof submission",
+  "source": "https://oeis.org/A185867",
+  "references": [
+    {
+      "label": "OEIS question",
+      "url": "https://oeis.org/A185867"
+    },
+    {
+      "label": "OEIS source snapshot",
+      "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A185/A185867.seq"
+    },
+    {
+      "label": "Membership program",
+      "url": "https://github.com/gfis/OEIS-prog/blob/fb375daf77829667fb7d46a43f3856dbfc5e8702/prog/gp/a185/A185867.gp"
+    }
+  ],
+  "proposed_by": "Sunidhi Ashtekar",
+  "revision": "44b39aa43500af56212b1054d1a43b5ccece67aa",
+  "submission": "https://github.com/sarveshkapre/discoveries/pull/255",
+  "review": "Under review",
+  "site_pending": true,
+  "verification": "Lean kernel replay and axiom check. Independent review pending.",
+  "lean": "leanprover/lean4:v4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "targets": [
+    "DecimalInsertion.split_digits",
+    "DecimalInsertion.trailing_zero",
+    "DecimalInsertion.seed_iff",
+    "DecimalInsertion.classify",
+    "DecimalInsertion.last",
+    "DecimalInsertion.exceptional_count",
+    "DecimalInsertion.position"
+  ],
+  "git_blobs": {
+    "A185867.lean": "3a04280f139b8c681e001e39d68ecb93fded6e1f",
+    "Check.lean": "dd53e101479c8c41431f094931d1a1c8486a486d"
+  },
+  "sha256": {
+    "A185867.lean": "fec4e4ba446afcc0bb3b8d492bd0fd0e477f62a5df0d7ae759bcfff032e86e70",
+    "Check.lean": "82cb6bc998bf7e4ad5b732be6c8bbe9efd4e7d184765b9c40dd3507f05e82f23",
+    "README.md": "05ca8259c3cb65a6f295706568351b7777470135b45b0825f02df6ca1439c988",
+    "check_digits.py": "1164385d0657336d4aa61d25b2d118cff55161e2720615a1d8c5f4924ada448a",
+    "lake-manifest.json": "eeabdec129871965b780c52b8ee322843135a96d4a303804a3079e922c8a72cd",
+    "lakefile.toml": "dc79fcf88bd247229b5f0f7395b2333f168446a10b4af241a7d3b89d91b0ae8e",
+    "lean-toolchain": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71",
+    "reproduce.sh": "b171c26f46f7aaf8a752d335f99c6257df19e44e03f8b486d45c643dd2ebadc9"
+  }
+}

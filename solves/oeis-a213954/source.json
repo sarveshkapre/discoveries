@@ -1,0 +1,52 @@
+{
+  "slug": "oeis-a213954",
+  "title": "Complete induced paths by endpoint on a three-wide strip",
+  "records": [
+    "oeis-a213954"
+  ],
+  "category": "Proof submission",
+  "source": "https://oeis.org/A213954",
+  "references": [
+    {
+      "label": "OEIS question",
+      "url": "https://oeis.org/A213954"
+    },
+    {
+      "label": "OEIS source snapshot",
+      "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A213/A213954.seq"
+    },
+    {
+      "label": "Endpoint array",
+      "url": "https://oeis.org/A214121"
+    }
+  ],
+  "proposed_by": "Sunidhi Ashtekar",
+  "revision": "750fddf74f808a9392b6e97e8e9a7c9f8d016b7d",
+  "submission": "https://github.com/sarveshkapre/discoveries/pull/226",
+  "review": "Under review",
+  "site_pending": true,
+  "verification": "Lean kernel replay and axiom check. Independent review pending.",
+  "lean": "leanprover/lean4:v4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "targets": [
+    "Gribble.printed_errors",
+    "Gribble.recurrence",
+    "Gribble.middle",
+    "Gribble.boundary"
+  ],
+  "git_blobs": {
+    "A213954.lean": "a540a1a2bfde28d43d34156ef17d44f1f951c3ed",
+    "Check.lean": "9e980bf6e035b2eb9d4724f0109c5a0eb3d4ce94"
+  },
+  "sha256": {
+    "A213954.lean": "7bd60615de235f2dd3301c5089cc6809870f1a110e5eaac820295048da915446",
+    "Check.lean": "7a251d418708a5b1dba2846ea02f99b0cc64a7fc4bdc58c3803e09dc866d5264",
+    "README.md": "837c9d5aa640046ebe04afd901145d695d54eafdae9e1edc330381dda6950ffa",
+    "check_paths.py": "3948c9e253411f5184190feae7fb20f24e9467e91d76d104f65972a6a0b6c52b",
+    "check_tables.py": "5b1de7c968d4f151ac485120653093d170e436138a3d59e543297d5bf84b284b",
+    "lake-manifest.json": "5b09a5b251d3d6fca0ee345f497888be36d947e1a4d55bc718d76c70a77e215f",
+    "lakefile.toml": "d326020e846bd8c1ab07b7321572f242cf9921c488f53844e1357b7a8d309862",
+    "lean-toolchain": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71",
+    "reproduce.sh": "2514bab13b2bd9e6ca5410f15e426193c0fdb15e69083f53ea763007eb5fbde3"
+  }
+}

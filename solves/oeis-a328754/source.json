@@ -1,0 +1,53 @@
+{
+  "slug": "oeis-a328754",
+  "title": "Exact subsequential limits in two greedy decimal walks",
+  "records": [
+    "oeis-a328754"
+  ],
+  "category": "Proof submission",
+  "source": "https://oeis.org/A328754",
+  "references": [
+    {
+      "label": "OEIS question",
+      "url": "https://oeis.org/A328754"
+    },
+    {
+      "label": "OEIS source snapshot",
+      "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A328/A328754.seq"
+    },
+    {
+      "label": "Paired question by Sigrist",
+      "url": "https://oeis.org/A328753"
+    }
+  ],
+  "proposed_by": "Sunidhi Ashtekar",
+  "revision": "044e440b9e89f62f0dea7dedd2ab4eca819b42d8",
+  "submission": "https://github.com/sarveshkapre/discoveries/pull/250",
+  "review": "Under review",
+  "site_pending": true,
+  "verification": "Lean kernel replay and axiom check. Independent review pending.",
+  "lean": "leanprover/lean4:v4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "targets": [
+    "LeadingDigit.greedy",
+    "LeadingDigit.start2",
+    "LeadingDigit.start3",
+    "LeadingDigit.block",
+    "LeadingDigit.digit_two",
+    "LeadingDigit.digit_three"
+  ],
+  "git_blobs": {
+    "A328754.lean": "85d5dd596a68148745c607aa152401fb10ae1020",
+    "Check.lean": "55c2ae2c3937888de2e11f468e1d382c4778cd0b"
+  },
+  "sha256": {
+    "A328754.lean": "be7e116f916e92034d66680c05854854f5faf1fd5e04aed36417251b3c3d6bd1",
+    "Check.lean": "ce603296126bb668ba711ce86156ac3a90e16714988a10817cf9abd2ad228685",
+    "README.md": "1860f513c46e318086adf02e79ddcedca4e5e63e0d7ed8314217157dc9e31c04",
+    "check_walks.py": "54860c4d6d7c54ee90095a9dbc0f1a53fa7748da19a849c0a87cfee328bb651b",
+    "lake-manifest.json": "873d578f59f97d7da7e94d9b4361655dd59b835e1615576b3ec0ded73b3dc185",
+    "lakefile.toml": "06d6b810346195457a8ceb1d1d7d9ce1d9fa9359b4745b98fcafa56c8fcc923f",
+    "lean-toolchain": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71",
+    "reproduce.sh": "02d66e1185dc566f8644384157778e085aefd998987417a718668ed8970fc153"
+  }
+}

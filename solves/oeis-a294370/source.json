@@ -1,0 +1,54 @@
+{
+  "slug": "oeis-a294370",
+  "title": "Fixed points of the least multiplicative matching",
+  "records": [
+    "oeis-a294370"
+  ],
+  "category": "Proof submission",
+  "source": "https://oeis.org/A294370",
+  "references": [
+    {
+      "label": "OEIS question",
+      "url": "https://oeis.org/A294370"
+    },
+    {
+      "label": "OEIS source snapshot",
+      "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A294/A294370.seq"
+    },
+    {
+      "label": "Sigrist’s inverse",
+      "url": "https://oeis.org/A294371"
+    }
+  ],
+  "proposed_by": "Sunidhi Ashtekar",
+  "revision": "a86f4208bc700ac5d4223dbee2744a85d3c2ccb2",
+  "submission": "https://github.com/sarveshkapre/discoveries/pull/269",
+  "review": "Under review",
+  "site_pending": true,
+  "verification": "Lean kernel replay and axiom check. Independent review pending.",
+  "lean": "leanprover/lean4:v4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "targets": [
+    "PowerMatching.inverse",
+    "PowerMatching.admissible",
+    "PowerMatching.earliest",
+    "PowerMatching.adjacent",
+    "PowerMatching.classify",
+    "PowerMatching.fixed",
+    "PowerMatching.sigrist"
+  ],
+  "git_blobs": {
+    "A294370.lean": "c93c1c5de47fb418ec1073241a16da68615653be",
+    "Check.lean": "ccd161201ad00d04a6663988ec422b52d588a1b2"
+  },
+  "sha256": {
+    "A294370.lean": "2557e2d72616a3256b09e76cab2c51cd7b86efb8845e9405b6d90e9bcfe047d8",
+    "Check.lean": "1afadb52494ead24b703650f3a34c5fc63bc4242aa974d3a5d8f59ab1cbf5aaf",
+    "README.md": "5b4469a788dc0141e78d43fa7011816bc42046b25e28233d5bc99f0fec0ddc40",
+    "check_chains.py": "20cb41652a1c716a0562fe13e754f072219cd83b0e78a92498bc0deedf8e1be0",
+    "lake-manifest.json": "8cd6d058d8c5e259bb34cdba5d40dff3f156db628732589a3de2f281f3a8fde3",
+    "lakefile.toml": "66e47a9045b753adcb09b16c20cea97623ac8d5f7db53c0a9bbc0062b6653251",
+    "lean-toolchain": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71",
+    "reproduce.sh": "f6659d3796e5a15a8a6100372f12bd277856479be19f3ca775202f77f2017d77"
+  }
+}
