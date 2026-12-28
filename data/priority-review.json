@@ -3906,6 +3906,49 @@
         "crossref": "Kimberling Kotesovec A248359 least integer cosine threshold consecutive differences pi squared",
         "datacite": "\"A248359\" OR (\"Kimberling\" AND \"cosine\" AND \"threshold\")"
       }
+    },
+    {
+      "problem": "oeis-a082846",
+      "ids": [
+        "oeis-a082846"
+      ],
+      "title": "A quintic limit for cyclic filling",
+      "category": "answer",
+      "claim": "The A082846 mean equals the specified quintic root near 2.0943093717, using the seed and anchor convention of the worked example.",
+      "comparison": "Cloitre’s April 2003 entries predict a limit above two and suggest 2.07…. A082844 uses two letters, and Shallit’s January 2025 preprint treats A157196. Searches by A082846, A082847, the initial letters, both decimals, self-generating word means and Cloitre found no earlier proof of this limit. Independent review pending.",
+      "work": "https://github.com/sarveshkapre/discoveries/pull/231",
+      "links": [
+        {
+          "label": "OEIS source snapshot",
+          "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A082/A082846.seq"
+        },
+        {
+          "label": "Partial sums",
+          "url": "https://oeis.org/A082847"
+        },
+        {
+          "label": "Related two-letter sequence",
+          "url": "https://oeis.org/A082844"
+        },
+        {
+          "label": "Shallit on A157196",
+          "url": "https://arxiv.org/abs/2501.00784"
+        }
+      ],
+      "catalogDate": "2026-12-28",
+      "outcomes": [
+        {
+          "id": "oeis-a082846",
+          "title": "Limiting mean for Cloitre’s three-letter rule",
+          "type": "proofs",
+          "description": "The A082846 mean equals the specified quintic root near 2.0943093717, using the seed and anchor convention of the worked example.",
+          "source": "https://oeis.org/A082846"
+        }
+      ],
+      "search": {
+        "crossref": "A082846 A082847 Cloitre self generating sequences asymptotic mean substitutive sequence",
+        "datacite": "\"A082846\" OR \"A082847\" OR (Cloitre AND \"self generating\")"
+      }
     }
   ]
 }
