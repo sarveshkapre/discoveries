@@ -1,6 +1,6 @@
 # Mathematics
 
-407 public records. Each title opens the statement, evidence and review history.
+408 public records. Each title opens the statement, evidence and review history.
 
 ## Accounting
 
@@ -668,6 +668,7 @@
 - [Four-level walks and their endpoint generating functions (A247321, A247352)](<records/oeis-a247321.md>) · Lean-checked targets. Independent review pending · 2026-12-27
 - [First occurrences of minimum Fibonacci seed sums (A246399)](<records/oeis-a246399.md>) · Lean-checked targets. Independent review pending · 2026-12-27
 - [Complementary diagonal neighbours in ternary strips (A230063)](<records/oeis-a230063.md>) · Lean-checked targets. Independent review pending · 2026-12-27
+- [The sharp boundary in the square tiling triangle (A226912)](<records/oeis-a226912.md>) · Lean-checked targets. Independent review pending · 2026-12-27
 - [Clockwise rises on binary rectangles (A205193)](<records/oeis-a205193.md>) · Lean-checked targets. Independent review pending · 2026-12-27
 - [Fourth-root fractional parts and the cube law (A184628)](<records/oeis-a184628.md>) · Lean-checked targets. Independent review pending · 2026-12-27
 - [The unsigned ternary staircase recurrence (A062747)](<records/oeis-a062747.md>) · Lean-checked targets. Independent review pending · 2026-12-27
