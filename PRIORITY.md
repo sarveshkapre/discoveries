@@ -1,8 +1,8 @@
 # Literature review
 
-As of 2026-12-27. This review covers the 48 results originally highlighted in Discoveries, grouped by problem. Each comparison covers the stated claim. Separate theorems in the same paper may have different histories.
+As of 2026-12-28. The review starts with the 48 results originally highlighted in Discoveries and includes subsequent comparisons of submitted work. Each comparison covers the stated claim. Separate theorems in the same paper may have different histories.
 
-Of 48 cases, 35 had no earlier match in the sources checked. We found 8 earlier solutions and 2 direct consequences of earlier work. Priority remains unclear in 3 cases. The 35 include 8 conjectures proved and 6 disproved across 11 problems, plus 24 other findings.
+Of 49 cases, 36 had no earlier match in the sources checked. We found 8 earlier solutions and 2 direct consequences of earlier work. Priority remains unclear in 3 cases. The 36 include 8 conjectures proved and 7 disproved across 12 problems, plus 24 other findings.
 
 **No earlier match found** is a search result. Historical priority remains unproven.
 
@@ -11,7 +11,7 @@ Of 48 cases, 35 had no earlier match in the sources checked. We found 8 earlier 
 - [Earlier solutions (8)](#group-earlier)
 - [Direct consequences of earlier work (2)](#group-consequence)
 - [Unresolved priority (3)](#group-unclear)
-- [Conjecture resolutions with no earlier match found (11)](#group-answer)
+- [Conjecture resolutions with no earlier match found (12)](#group-answer)
 - [Other findings with no earlier match found (24)](#group-advance)
 
 ## How the comparisons work
@@ -212,7 +212,7 @@ Catalog · 2026-12-12 · [uz-c63-prefix](catalog/records/uz-c63-prefix.md)
 
 <a name="group-answer"></a>
 
-## Conjecture resolutions with no earlier match found (11)
+## Conjecture resolutions with no earlier match found (12)
 
 <a name="ulas-zmija-6-6"></a>
 
@@ -367,6 +367,20 @@ Disproved — Csirmaz 1
 [Work reviewed](<https://sarveshkapre.com/papers/csirmaz-duality/>) · [Original question](<https://arxiv.org/abs/1909.13663>) · [Peng, Dec 16](<https://hexagonmath.org/2612.02757v1>) · [Lasri, pp. 2 and 32](<https://hexagonmath.org/pdf/2612.06235v1#page=2>)
 
 Catalog · 2026-12-05 · [csirmaz-connected-perfect](catalog/records/csirmaz-connected-perfect.md)
+
+<a name="oeis-a320357"></a>
+
+### Subexponential growth of a divisor-delay sequence (A320357)
+
+For every s>0, A320357(n)/exp(sn) tends to zero. Its ratio to the proposed asymptotic therefore cannot tend to one.
+
+**No earlier solution found.** Zizka’s October 15, 2018 prediction follows Kotesovec’s pointwise ratio bounds. Turán’s classical second-moment method controls the number of distinct prime factors. The additional comparison charges only indices with short delay. Searches by sequence, formula and constants across the web, GitHub and publication metadata found no previous proof for this recurrence. Independent review is pending.
+
+Disproved — Divisor-delay exponential fit
+
+[Work reviewed](<https://github.com/sarveshkapre/discoveries/pull/189>) · [OEIS source snapshot](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A320/A320357.seq>) · [Kotesovec’s table](<https://oeis.org/A320357/b320357.txt>) · [Second moments for prime divisors](<https://cs.nyu.edu/~spencer/rg06/prime.pdf>)
+
+Catalog · 2026-12-28 · [oeis-a320357](catalog/records/oeis-a320357.md)
 
 <a name="group-advance"></a>
 

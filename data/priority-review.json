@@ -1,7 +1,7 @@
 {
-  "asOf": "2026-12-27",
+  "asOf": "2026-12-28",
   "catalogRevision": "56cb002aa1524042dfd073cb30937e3ded5a7d60",
-  "scope": "This review covers the 48 results originally highlighted in Discoveries, grouped by problem. Each comparison covers the stated claim. Separate theorems in the same paper may have different histories.",
+  "scope": "The review starts with the 48 results originally highlighted in Discoveries and includes subsequent comparisons of submitted work. Each comparison covers the stated claim. Separate theorems in the same paper may have different histories.",
   "method": [
     "For each case, the search started from the original question, relevant names and statement, with separate Crossref and DataCite searches. Follow-up searches used arXiv, public proofs and repository histories, OEIS entries, preprints and citations where relevant.",
     "The comparison uses publicly dated arguments, including AI-assisted work and formal proofs. A statement alone does not establish a solution. A matching abstract without an accessible proof leaves priority unresolved. Catalog dates identify entries and may differ from the first public proof. Commit dates and preprint dates help establish chronology, but may not identify the first public disclosure. Dates without a year refer to 2026.",
@@ -2155,6 +2155,45 @@
       "search": {
         "crossref": "Rossman two-block riffle rank lower bounds identity matrix",
         "datacite": "\"riffle rank\""
+      }
+    },
+    {
+      "problem": "oeis-a320357",
+      "ids": [
+        "oeis-a320357"
+      ],
+      "title": "Subexponential growth of a divisor-delay sequence (A320357)",
+      "category": "answer",
+      "claim": "For every s>0, A320357(n)/exp(sn) tends to zero. Its ratio to the proposed asymptotic therefore cannot tend to one.",
+      "comparison": "Zizka’s October 15, 2018 prediction follows Kotesovec’s pointwise ratio bounds. Turán’s classical second-moment method controls the number of distinct prime factors. The additional comparison charges only indices with short delay. Searches by sequence, formula and constants across the web, GitHub and publication metadata found no previous proof for this recurrence. Independent review is pending.",
+      "work": "https://github.com/sarveshkapre/discoveries/pull/189",
+      "links": [
+        {
+          "label": "OEIS source snapshot",
+          "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A320/A320357.seq"
+        },
+        {
+          "label": "Kotesovec’s table",
+          "url": "https://oeis.org/A320357/b320357.txt"
+        },
+        {
+          "label": "Second moments for prime divisors",
+          "url": "https://cs.nyu.edu/~spencer/rg06/prime.pdf"
+        }
+      ],
+      "catalogDate": "2026-12-28",
+      "outcomes": [
+        {
+          "id": "oeis-a320357",
+          "title": "Divisor-delay exponential fit",
+          "type": "refutations",
+          "description": "For every s>0, A320357(n)/exp(sn) tends to zero. Its ratio to the proposed asymptotic therefore cannot tend to one.",
+          "source": "https://oeis.org/A320357"
+        }
+      ],
+      "search": {
+        "crossref": "A320357 Zizka empirical 3.179662855437 subexponential growth recurrence number divisors delay sequence",
+        "datacite": "\"A320357\" OR \"3.179662855437\""
       }
     }
   ]

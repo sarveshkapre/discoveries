@@ -1,0 +1,53 @@
+{
+  "slug": "oeis-a320357",
+  "title": "Subexponential growth of a divisor-delay sequence (A320357)",
+  "records": [
+    "oeis-a320357"
+  ],
+  "category": "Proof submission",
+  "source": "https://oeis.org/A320357",
+  "references": [
+    {
+      "label": "OEIS question",
+      "url": "https://oeis.org/A320357"
+    },
+    {
+      "label": "OEIS source snapshot",
+      "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A320/A320357.seq"
+    },
+    {
+      "label": "Kotesovec’s table",
+      "url": "https://oeis.org/A320357/b320357.txt"
+    }
+  ],
+  "proposed_by": "Sunidhi Ashtekar",
+  "revision": "408327d87994f1fa49ccac1c0a5c0dd2a0fae44a",
+  "submission": "https://github.com/sarveshkapre/discoveries/pull/189",
+  "review": "Under review",
+  "site_pending": true,
+  "verification": "Lean kernel replay and axiom check. Independent review pending.",
+  "lean": "leanprover/lean4:v4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "targets": [
+    "DivisorDelay.initial",
+    "DivisorDelay.step",
+    "DivisorDelay.rare",
+    "DivisorDelay.subexponential",
+    "DivisorDelay.proposed_ratio",
+    "DivisorDelay.refutation"
+  ],
+  "git_blobs": {
+    "A320357.lean": "51ce9d2f6238d1b88588984b15d5ecf89281400e",
+    "Check.lean": "27b7f57d0f8e00aff737af501ca9415ec0ccd914"
+  },
+  "sha256": {
+    "A320357.lean": "b2a0d36e06e19f4e33aa03ea86ec287867bf33dd8a5e52100ae1935913b0efc5",
+    "Check.lean": "77306277a9cbe7354c4e93c3b7d4a787e86fdac72c90b3b721becf7c2f22434d",
+    "README.md": "add66bd1d698bd063249672ce5efe4a2d727eee5709b210d0eff6b3d86ebf63f",
+    "check_delay.py": "89434178456595451cbef9b316b8c2c3b2616b10660d8ea087853cef89123f25",
+    "lake-manifest.json": "e0fdb32ea35c8330cf5cd49b1953a0687ae6c18189be2597f4f24ac113ba900e",
+    "lakefile.toml": "1fe811177d68339af384b4c411c714616b8f168105d2f83bd3f0fe99b985516c",
+    "lean-toolchain": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71",
+    "reproduce.sh": "1b688286239b251ed29dda0c4f0ff63ce528a28c01262705574ef65920ffbf59"
+  }
+}
