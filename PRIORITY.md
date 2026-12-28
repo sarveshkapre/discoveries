@@ -1,8 +1,8 @@
 # Literature review
 
-As of 2026-12-27. This review covers the 48 results originally highlighted in Discoveries, grouped by problem. Each comparison covers the stated claim. Separate theorems in the same paper may have different histories.
+As of 2026-12-28. The review starts with the 48 results originally highlighted in Discoveries and includes subsequent comparisons of submitted work. Each comparison covers the stated claim. Separate theorems in the same paper may have different histories.
 
-Of 48 cases, 35 had no earlier match in the sources checked. We found 8 earlier solutions and 2 direct consequences of earlier work. Priority remains unclear in 3 cases. The 35 include 8 conjectures proved and 6 disproved across 11 problems, plus 24 other findings.
+Of 49 cases, 36 had no earlier match in the sources checked. We found 8 earlier solutions and 2 direct consequences of earlier work. Priority remains unclear in 3 cases. The 36 include 9 conjectures proved and 6 disproved across 12 problems, plus 24 other findings.
 
 **No earlier match found** is a search result. Historical priority remains unproven.
 
@@ -11,7 +11,7 @@ Of 48 cases, 35 had no earlier match in the sources checked. We found 8 earlier 
 - [Earlier solutions (8)](#group-earlier)
 - [Direct consequences of earlier work (2)](#group-consequence)
 - [Unresolved priority (3)](#group-unclear)
-- [Conjecture resolutions with no earlier match found (11)](#group-answer)
+- [Conjecture resolutions with no earlier match found (12)](#group-answer)
 - [Other findings with no earlier match found (24)](#group-advance)
 
 ## How the comparisons work
@@ -212,7 +212,7 @@ Catalog · 2026-12-12 · [uz-c63-prefix](catalog/records/uz-c63-prefix.md)
 
 <a name="group-answer"></a>
 
-## Conjecture resolutions with no earlier match found (11)
+## Conjecture resolutions with no earlier match found (12)
 
 <a name="ulas-zmija-6-6"></a>
 
@@ -367,6 +367,20 @@ Disproved — Csirmaz 1
 [Work reviewed](<https://sarveshkapre.com/papers/csirmaz-duality/>) · [Original question](<https://arxiv.org/abs/1909.13663>) · [Peng, Dec 16](<https://hexagonmath.org/2612.02757v1>) · [Lasri, pp. 2 and 32](<https://hexagonmath.org/pdf/2612.06235v1#page=2>)
 
 Catalog · 2026-12-05 · [csirmaz-connected-perfect](catalog/records/csirmaz-connected-perfect.md)
+
+<a name="oeis-a183047"></a>
+
+### Knight distances on concentric squares (A183047 and A183048)
+
+The square and boundary series in A183047 and A183048 equal Barker’s proposed functions for all coefficients, including the exceptional small radii.
+
+**No earlier solution found.** Kimberling’s December 2010 entries define the sums and Barker’s May 4, 2014 formulas are marked empirical. A065775 and David K’s 2019 answer give pointwise distances. A sum over every side still requires a recurrence and endpoint correction. Searches by both identifiers, sums and initial values across web results, code, commits, repositories and DOI metadata found no earlier proof. Independent review is pending.
+
+Proved — Knight-distance sums on squares
+
+[Work reviewed](<https://github.com/sarveshkapre/discoveries/pull/185>) · [OEIS source snapshot](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A183/A183047.seq>) · [Barker’s boundary formula](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A183/A183048.seq>) · [Pointwise distance formula](<https://math.stackexchange.com/questions/3270282/chess-board-knight-distance>) · [Kimberling’s distance recurrence](<https://oeis.org/A065775>)
+
+Catalog · 2026-12-28 · [oeis-a183047](catalog/records/oeis-a183047.md)
 
 <a name="group-advance"></a>
 
