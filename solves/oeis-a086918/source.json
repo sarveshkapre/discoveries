@@ -1,0 +1,54 @@
+{
+  "slug": "oeis-a086918",
+  "title": "Ranking decimal words with palindromic differences (A086918)",
+  "records": [
+    "oeis-a086918"
+  ],
+  "category": "Proof submission",
+  "source": "https://oeis.org/A086918",
+  "references": [
+    {
+      "label": "OEIS question",
+      "url": "https://oeis.org/A086918"
+    },
+    {
+      "label": "OEIS source snapshot",
+      "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A086/A086918.seq"
+    },
+    {
+      "label": "Dale’s first 1,000 terms",
+      "url": "https://oeis.org/A086918/b086918.txt"
+    }
+  ],
+  "proposed_by": "Sunidhi Ashtekar",
+  "revision": "543450b4bc40095b7f0d3ff2efd89702b4811bb5",
+  "submission": "https://github.com/sarveshkapre/discoveries/pull/211",
+  "review": "Under review",
+  "site_pending": true,
+  "verification": "Lean kernel replay and axiom check. Independent review pending.",
+  "lean": "leanprover/lean4:v4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "targets": [
+    "DifferenceRank.bridge_zero",
+    "DifferenceRank.bridge_one",
+    "DifferenceRank.bridge_step",
+    "DifferenceRank.tail_zero",
+    "DifferenceRank.tail_step",
+    "DifferenceRank.layer_count",
+    "DifferenceRank.rank_correct"
+  ],
+  "git_blobs": {
+    "A086918.lean": "a631a9f64daedc2bb8370653a6a2bad3460e7837",
+    "Check.lean": "b18d06a7b1c3bf0bceef598290aa45148a95bc41"
+  },
+  "sha256": {
+    "A086918.lean": "b7f34aa2d4c578adb1391779ce4bfa38bd3dfa6bfb6ae030232eb3a46fbd9507",
+    "Check.lean": "3ad82c28001ae48df89d7b424b520a9ee824e31482895e3258328cad88a5c63b",
+    "README.md": "cf7a6590b17c45ce5b82fa714befa8ec693df2a6e6e1d20a416790afa0f14797",
+    "check_rank.py": "58e77c6827f8f744dedd92c4df2da518ae0b66c2d80ec3fd0fc6284d7d2d9692",
+    "lake-manifest.json": "d7c3b272f255dc5864b85bcd5191d913c9f389007005c1d0f9a7fd509784c6fc",
+    "lakefile.toml": "813c3450b20368819d4e820b20d5d1535ce5f694f74cdad28eeda70302a35fb4",
+    "lean-toolchain": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71",
+    "reproduce.sh": "9b1e450864efdfb159d9b8b32bababfa52637bd312bc7b56308321b96da98ed4"
+  }
+}
