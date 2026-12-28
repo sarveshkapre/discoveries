@@ -319,6 +319,18 @@ Author preprint · <a href="solves/bernoulli-square/README.md">Evidence and scop
 </tr>
 <tr>
 <td width="50%" valign="top">
+<a href="solves/square-privacy/paper.pdf"><img src="solves/square-privacy/preview.png" alt="First page of Optimal Weak Privacy for Quadratic Zero-Sum Sharing over Square Alphabets" width="480"></a>
+<p><strong><a href="solves/square-privacy/paper.pdf">Optimal Weak Privacy for Quadratic Zero-Sum Sharing over Square Alphabets</a></strong><br>
+Author preprint · <a href="solves/square-privacy/README.md">Evidence and scope</a> · <a href="https://www.alphaxiv.org/abs/2612.quadratic-zero-sum-weak-privacy">alphaXiv AI Track</a></p>
+</td>
+<td width="50%" valign="top">
+<p><strong><a href="catalog/records/square-privacy.md">Why does moving a row change privacy?</a></strong></p>
+<p>If two shares are missing, how similar can the probabilities of every observation be under the two possible secrets?</p>
+<p>On nine symbols, the best guarantee for uniform quadratic zero-sum sharing is 2/5. Of the six grids that attain it in the limit for ordinary squaring, only two work at every size.</p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 <a href="solves/online-path-cycle/paper.pdf"><img src="solves/online-path-cycle/preview.png" alt="First page of Closing the path at no extra cost: Optimal online secret sharing on P6 and C7" width="480"></a>
 <p><strong><a href="solves/online-path-cycle/paper.pdf">Closing the path at no extra cost: Optimal online secret sharing on P6 and C7</a></strong><br>
 Author preprint · <a href="solves/online-path-cycle/README.md">Evidence and scope</a> · <a href="https://doi.org/10.5281/zenodo.25665218">Zenodo preprint</a> · <a href="https://www.alphaxiv.org/abs/2612.online-secret-sharing-path-cycle">alphaXiv AI Track</a></p>
