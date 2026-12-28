@@ -1,6 +1,6 @@
 # Mathematics
 
-405 public records. Each title opens the statement, evidence and review history.
+406 public records. Each title opens the statement, evidence and review history.
 
 ## Accounting
 
@@ -655,6 +655,7 @@
 - [Sharp bounds on decimal trimorphic numbers (A074755)](<records/oeis-a074755.md>) · Lean-checked targets. Independent review pending · 2026-12-28
 - [A recurrence for the strict-ratio sequence S(4,8) (A019479)](<records/oeis-a019479.md>) · Lean-checked targets. Independent review pending · 2026-12-28
 - [The minimum permanent of a Hessenberg–Toeplitz matrix (A403329)](<records/oeis-a403329.md>) · Lean-checked targets. Independent review pending · 2026-12-27
+- [The cost of winning balanced districts (A380377)](<records/oeis-a380377.md>) · Lean-checked targets. Independent review pending · 2026-12-27
 - [Least periods for noncrossing partitions with distinct block sizes (A361529)](<records/oeis-a361529.md>) · Lean-checked targets. Independent review pending · 2026-12-27
 - [Maximum omega-sequence sums of integer partitions (A325413)](<records/oeis-a325413.md>) · Lean-checked targets. Independent review pending · 2026-12-27
 - [Unequal neighbours on a binary strip (A318062)](<records/oeis-a318062.md>) · Lean-checked targets. Independent review pending · 2026-12-27

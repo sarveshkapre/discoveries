@@ -2,7 +2,7 @@
 
 As of 2026-12-28. The review starts with the 48 results originally highlighted in Discoveries and includes subsequent comparisons supplied with individual proof packages. These comparisons record the searches reported by contributors. Independent review of the additional claims remains pending.
 
-Of 84 cases, 71 had no earlier match in the sources checked. We found 8 earlier solutions and 2 direct consequences of earlier work. Priority remains unclear in 3 cases. The 71 include 40 conjectures proved and 10 disproved across 47 problems, plus 24 other findings.
+Of 85 cases, 72 had no earlier match in the sources checked. We found 8 earlier solutions and 2 direct consequences of earlier work. Priority remains unclear in 3 cases. The 72 include 41 conjectures proved and 10 disproved across 48 problems, plus 24 other findings.
 
 **No earlier match found** is a search result. Historical priority remains unproven.
 
@@ -11,7 +11,7 @@ Of 84 cases, 71 had no earlier match in the sources checked. We found 8 earlier 
 - [Earlier solutions (8)](#group-earlier)
 - [Direct consequences of earlier work (2)](#group-consequence)
 - [Unresolved priority (3)](#group-unclear)
-- [Conjecture resolutions with no earlier match found (47)](#group-answer)
+- [Conjecture resolutions with no earlier match found (48)](#group-answer)
 - [Other findings with no earlier match found (24)](#group-advance)
 
 ## How the comparisons work
@@ -212,7 +212,7 @@ Catalog · 2026-12-12 · [uz-c63-prefix](catalog/records/uz-c63-prefix.md)
 
 <a name="group-answer"></a>
 
-## Conjecture resolutions with no earlier match found (47)
+## Conjecture resolutions with no earlier match found (48)
 
 <a name="ulas-zmija-6-6"></a>
 
@@ -871,6 +871,20 @@ Proved — Two parity laws for clockwise rises
 [Work reviewed](<https://github.com/sarveshkapre/discoveries/pull/164>) · [OEIS source snapshot](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A205/A205193.seq>) · [A205187, two columns](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A205/A205187.seq>) · [Earlier square solution by artnoage](<https://github.com/lefttosolve2/open-math-agents/pull/43373>) · [Refactored square proof](<https://github.com/lefttosolve2/open-math-agents/pull/162592>)
 
 Catalog · 2026-12-27 · [oeis-a205193](catalog/records/oeis-a205193.md)
+
+<a name="oeis-a380377"></a>
+
+### The cost of winning balanced districts (A380377)
+
+The limit of (a(n) − n/4)/√n for two-party elections in A380377 is √2/4, with tied districts going to neither party.
+
+**No earlier solution found.** Reble and Sloane (2021) require exactly equal sizes in A341721. Von Brömssen’s January 2025 entries estimate the limit and describe optimal choices for a fixed district count. The uniform rounding construction controls every sufficiently large electorate. Searches by identifier, estimated constant and voting rule found no earlier proof of this limit. Independent review is pending.
+
+Proved — Balanced-district voting limit
+
+[Work reviewed](<https://github.com/sarveshkapre/discoveries/pull/165>) · [OEIS source snapshot](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A380/A380377.seq>) · [Fixed number of districts](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A380/A380378.seq>) · [Equal-size variant](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A341/A341721.seq>)
+
+Catalog · 2026-12-27 · [oeis-a380377](catalog/records/oeis-a380377.md)
 
 <a name="group-advance"></a>
 
