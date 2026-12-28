@@ -3906,6 +3906,53 @@
         "crossref": "Kimberling Kotesovec A248359 least integer cosine threshold consecutive differences pi squared",
         "datacite": "\"A248359\" OR (\"Kimberling\" AND \"cosine\" AND \"threshold\")"
       }
+    },
+    {
+      "problem": "oeis-a132077",
+      "ids": [
+        "oeis-a132077"
+      ],
+      "title": "Equal numbers of distinct digits and divisors (A132077)",
+      "category": "answer",
+      "claim": "A132077 has nth term asymptotic to n log n / P(4). The uniform comparison covers every integer cutoff.",
+      "comparison": "Zumkeller defined A132077 in 2007. Greathouse proposed this asymptotic on 23 February 2017 and gave the related formula for A178739 on that day. A030628 supplies the ten-divisor shapes. Searches for both identifiers, distinct decimal digits and divisor counts, P(4) and the prime signature found no earlier proof of the digit condition. The proof uses the classical PNT. Independent review pending.",
+      "work": "https://github.com/sarveshkapre/discoveries/pull/217",
+      "links": [
+        {
+          "label": "OEIS source snapshot",
+          "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A132/A132077.seq"
+        },
+        {
+          "label": "Prime products alone",
+          "url": "https://oeis.org/A178739"
+        },
+        {
+          "label": "Divisor classification",
+          "url": "https://oeis.org/A030628"
+        },
+        {
+          "label": "Prime zeta constant",
+          "url": "https://oeis.org/A085964"
+        },
+        {
+          "label": "Prime number theorem",
+          "url": "https://dlmf.nist.gov/27.12"
+        }
+      ],
+      "catalogDate": "2026-12-28",
+      "outcomes": [
+        {
+          "id": "oeis-a132077",
+          "title": "The decimal digit and divisor test",
+          "type": "proofs",
+          "description": "A132077 has nth term asymptotic to n log n / P(4). The uniform comparison covers every integer cutoff.",
+          "source": "https://oeis.org/A132077"
+        }
+      ],
+      "search": {
+        "crossref": "Greathouse A132077 numbers distinct digits same number of divisors p^4 q counting function asymptotic",
+        "datacite": "\"A132077\""
+      }
     }
   ]
 }
