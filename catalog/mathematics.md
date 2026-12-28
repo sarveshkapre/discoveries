@@ -1,6 +1,6 @@
 # Mathematics
 
-390 public records. Each title opens the statement, evidence and review history.
+391 public records. Each title opens the statement, evidence and review history.
 
 ## Accounting
 
@@ -643,6 +643,7 @@
 - [Diagonal knight-distance sums and their diamond forms (A183050)](<records/oeis-a183050.md>) · Lean-checked targets. Independent review pending · 2026-12-28
 - [Knight distances on concentric squares (A183047 and A183048)](<records/oeis-a183047.md>) · Lean-checked targets. Independent review pending · 2026-12-28
 - [Three fractional-part sums for a quadratic irrational (A152422)](<records/oeis-a152422.md>) · Lean-checked targets. Independent review pending · 2026-12-28
+- [A shift between continued-fraction maxima (A110497)](<records/oeis-a110497.md>) · Lean-checked targets. Independent review pending · 2026-12-28
 - [The first correction to Quet’s quadratic growth (A094589)](<records/oeis-a094589.md>) · Lean-checked targets. Independent review pending · 2026-12-28
 - [Counting integers with an equal-sum digit split (A083967)](<records/oeis-a083967.md>) · Lean-checked targets. Independent review pending · 2026-12-28
 - [The cubic limit of Cloitre’s even-hit sequence (A080704)](<records/oeis-a080704.md>) · Lean-checked targets. Independent review pending · 2026-12-28

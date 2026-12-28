@@ -2,7 +2,7 @@
 
 As of 2026-12-28. The review starts with the 48 results originally highlighted in Discoveries and includes subsequent comparisons supplied with individual proof packages. These comparisons record the searches reported by contributors. Independent review of the additional claims remains pending.
 
-Of 76 cases, 63 had no earlier match in the sources checked. We found 8 earlier solutions and 2 direct consequences of earlier work. Priority remains unclear in 3 cases. The 63 include 33 conjectures proved and 9 disproved across 39 problems, plus 24 other findings.
+Of 77 cases, 64 had no earlier match in the sources checked. We found 8 earlier solutions and 2 direct consequences of earlier work. Priority remains unclear in 3 cases. The 64 include 34 conjectures proved and 9 disproved across 40 problems, plus 24 other findings.
 
 **No earlier match found** is a search result. Historical priority remains unproven.
 
@@ -11,7 +11,7 @@ Of 76 cases, 63 had no earlier match in the sources checked. We found 8 earlier 
 - [Earlier solutions (8)](#group-earlier)
 - [Direct consequences of earlier work (2)](#group-consequence)
 - [Unresolved priority (3)](#group-unclear)
-- [Conjecture resolutions with no earlier match found (39)](#group-answer)
+- [Conjecture resolutions with no earlier match found (40)](#group-answer)
 - [Other findings with no earlier match found (24)](#group-advance)
 
 ## How the comparisons work
@@ -212,7 +212,7 @@ Catalog · 2026-12-12 · [uz-c63-prefix](catalog/records/uz-c63-prefix.md)
 
 <a name="group-answer"></a>
 
-## Conjecture resolutions with no earlier match found (39)
+## Conjecture resolutions with no earlier match found (40)
 
 <a name="ulas-zmija-6-6"></a>
 
@@ -759,6 +759,20 @@ Proved — Munn’s double Gray formula
 [Work reviewed](<https://github.com/sarveshkapre/discoveries/pull/201>) · [OEIS source snapshot](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A276/A276273.seq>) · [Hanna’s double Gray identity](<https://oeis.org/A064706>) · [Falcoz’s table](<https://oeis.org/A276273/b276273.txt>) · [Formula implementation](<https://github.com/gfis/joeis-lite/blob/4f07eda6164f1e625b5b657ca8dbc2d294974f78/internal/fischer/aman/2024-07-24.ack.man>)
 
 Catalog · 2026-12-28 · [oeis-a276273](catalog/records/oeis-a276273.md)
+
+<a name="oeis-a110497"></a>
+
+### A shift between continued-fraction maxima (A110497)
+
+For every n≥2, A110497(n) equals A105787(n−1), with a complete criterion for maximizing the denominator.
+
+**No earlier solution found.** Quet and Wilson v introduced the two sequences in 2005. Fischer proposed their exact shift in November 2018. Ramharter’s extremal arrangements concern fixed continuants. Searches by OEIS identifiers, names, continued fractions and maximum denominators on GitHub, the web and in publication metadata found no earlier proof of the sequence shift. Independent review is pending.
+
+Proved — The continued-fraction maximum shift
+
+[Work reviewed](<https://github.com/sarveshkapre/discoveries/pull/202>) · [OEIS source snapshot](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A110/A110497.seq>) · [Maximum numerator](<https://oeis.org/A105787>) · [Numerator source snapshot](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A105/A105787.seq>) · [Related work on extremal continuants](<https://arxiv.org/abs/2105.00496>)
+
+Catalog · 2026-12-28 · [oeis-a110497](catalog/records/oeis-a110497.md)
 
 <a name="group-advance"></a>
 

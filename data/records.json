@@ -1,5 +1,61 @@
 [
   {
+    "id": "oeis-a110497",
+    "title": "A shift between continued-fraction maxima (A110497)",
+    "field": "Number theory",
+    "problem": "Does the maximum denominator over permutations of the previous terms equal the separately generated maximum numerator one step earlier?",
+    "result": "The argument proves A110497(n)=A105787(n−1) for all n≥2. Every maximizing denominator order starts with a minimum entry followed by a numerator-maximizing tail.",
+    "method": "Strict monotonicity of the tail continuant forces the initial minimum. Remove the extra 1 from the history and induct. Sarvesh Kapre directed the research. OpenAI Codex developed and formalized the proof.",
+    "reviewNote": "Lean verifies the reduced rational scores, the full optimization criterion with ties and both histories. A separate dynamic program reproduced all terms listed for both sequences. Independent review is pending.",
+    "links": [
+      {
+        "label": "OEIS question",
+        "url": "https://oeis.org/A110497"
+      },
+      {
+        "label": "OEIS source snapshot",
+        "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A110/A110497.seq"
+      },
+      {
+        "label": "Maximum numerator",
+        "url": "https://oeis.org/A105787"
+      },
+      {
+        "label": "Numerator source snapshot",
+        "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A105/A105787.seq"
+      },
+      {
+        "label": "Related work on extremal continuants",
+        "url": "https://arxiv.org/abs/2105.00496"
+      },
+      {
+        "label": "GitHub submission",
+        "url": "https://github.com/sarveshkapre/discoveries/pull/202"
+      },
+      {
+        "label": "Proof and scope",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/main/solves/oeis-a110497/README.md"
+      },
+      {
+        "label": "Lean proof",
+        "url": "https://github.com/sunidhiashtekar/sarveshkapre-discoveries/blob/dcd43f620b0fd4df4e96573c3f3a7fb59ee47c66/solves/oeis-a110497/A110497.lean"
+      },
+      {
+        "label": "Axiom check",
+        "url": "https://github.com/sunidhiashtekar/sarveshkapre-discoveries/blob/dcd43f620b0fd4df4e96573c3f3a7fb59ee47c66/solves/oeis-a110497/Check.lean"
+      },
+      {
+        "label": "Verified package and attribution",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/main/solves/oeis-a110497"
+      }
+    ],
+    "date": "2026-12-28",
+    "domain": "Mathematics",
+    "kind": "Proof package",
+    "status": "Lean-checked targets. Independent review pending",
+    "prs": []
+  },
+  {
     "id": "oeis-a276273",
     "title": "Munn’s double Gray formula for mixed pairs (A276273)",
     "field": "Combinatorics",
