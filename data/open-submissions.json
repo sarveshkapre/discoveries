@@ -1038,5 +1038,57 @@
     "prs": [
       "crypto-conjura/crypto-conjura.github.io#341"
     ]
+  },
+  {
+    "id": "oeis-a175502",
+    "title": "Quet’s greedy divisor pairs form a permutation (A175502)",
+    "field": "Number theory",
+    "problem": "Does the least unused positive integer rule forbidding repeated unordered pairs of neighboring divisor counts reach every positive integer?",
+    "result": "Sunidhi Ashtekar’s submission proves that the rule determines a unique infinite permutation. Every m≥1 occurs by one-based position 4(m−1)²+3.",
+    "method": "Colors next to entries smaller than m cover all but the last vertex in a prefix missing m. Counting distinct edges bounds its length. Powers of two guarantee continuation. Sunidhi Ashtekar directed the research. OpenAI Codex developed and formalized the proof.",
+    "reviewNote": "Lean checks existence, both orientations, the general appearance bound and uniqueness. A sieve reproduced all 1,000 terms and checked 999 edges. Independent review is pending.",
+    "links": [
+      {
+        "label": "OEIS question",
+        "url": "https://oeis.org/A175502"
+      },
+      {
+        "label": "OEIS source snapshot",
+        "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A175/A175502.seq"
+      },
+      {
+        "label": "Ordered variant",
+        "url": "https://oeis.org/A175500"
+      },
+      {
+        "label": "Color sequence",
+        "url": "https://oeis.org/A175503"
+      },
+      {
+        "label": "Neretin’s table",
+        "url": "https://oeis.org/A175502/b175502.txt"
+      },
+      {
+        "label": "GitHub submission",
+        "url": "https://github.com/sarveshkapre/discoveries/pull/205"
+      },
+      {
+        "label": "Proof and scope",
+        "url": "https://github.com/sunidhiashtekar/sarveshkapre-discoveries/blob/a4397b846c301a2ece3633824e4faf90a7b179e4/solves/oeis-a175502/README.md"
+      },
+      {
+        "label": "Lean proof",
+        "url": "https://github.com/sunidhiashtekar/sarveshkapre-discoveries/blob/a4397b846c301a2ece3633824e4faf90a7b179e4/solves/oeis-a175502/A175502.lean"
+      },
+      {
+        "label": "Axiom check",
+        "url": "https://github.com/sunidhiashtekar/sarveshkapre-discoveries/blob/a4397b846c301a2ece3633824e4faf90a7b179e4/solves/oeis-a175502/Check.lean"
+      }
+    ],
+    "date": "2026-12-28",
+    "domain": "Mathematics",
+    "kind": "Proof submission",
+    "status": "Under review",
+    "prs": []
   }
 ]
