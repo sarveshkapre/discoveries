@@ -4,6 +4,7 @@ Dates follow the public contribution records. Pull-request opening and merge dat
 
 ## 2026-12-28
 
+- [A recurrence for the strict-ratio sequence S(4,8) (A019479)](<records/oeis-a019479.md>) · Lean-checked targets. Independent review pending
 - [Four-letter words with signed cubic steps (A250230)](<records/oeis-a250230.md>) · Lean-checked targets. Independent review pending
 - [Subexponential growth of a divisor-delay sequence (A320357)](<records/oeis-a320357.md>) · Lean-checked targets. Independent review pending
 - [Ternary fixed points and balanced width (A373712)](<records/oeis-a373712.md>) · Lean-checked targets. Independent review pending

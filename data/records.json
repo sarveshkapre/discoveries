@@ -1,5 +1,61 @@
 [
   {
+    "id": "oeis-a019479",
+    "title": "A recurrence for the strict-ratio sequence S(4,8) (A019479)",
+    "field": "Number theory",
+    "problem": "Starting from 4 and 8, take the least integer that strictly increases the successive ratio. Does Guy’s sequence follow the empirical fourth-order recurrence?",
+    "result": "The argument proves a(n+3)=2a(n+2)+a(n)−1 for every n≥0, hence the proposed recurrence and Barker’s generating function.",
+    "method": "A third-order residual controls both margins in the integer rounding test. Sarvesh Kapre directed the work. OpenAI Codex developed and formalized the certificate.",
+    "reviewNote": "Lean checks the minimum over integers, uniqueness, recurrence and formal series. Exact division matched through index 5,000 and reproduced 1,001 published terms. Independent review is pending.",
+    "links": [
+      {
+        "label": "OEIS question",
+        "url": "https://oeis.org/A019479"
+      },
+      {
+        "label": "OEIS source snapshot",
+        "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A019/A019479.seq"
+      },
+      {
+        "label": "Shallit’s original problems",
+        "url": "https://www.fq.math.ca/Scanned/29-1/elementary29-1.pdf#page=2"
+      },
+      {
+        "label": "Boyd’s annotated survey",
+        "url": "https://www.researchgate.net/publication/262181133_Linear_recurrence_relations_for_some_generalized_Pisot_sequences_-_annotated_with_corrections_and_additions"
+      },
+      {
+        "label": "Barker’s table",
+        "url": "https://oeis.org/A019479/b019479.txt"
+      },
+      {
+        "label": "GitHub submission",
+        "url": "https://github.com/sarveshkapre/discoveries/pull/193"
+      },
+      {
+        "label": "Proof and scope",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/main/solves/oeis-a019479/README.md"
+      },
+      {
+        "label": "Lean proof",
+        "url": "https://github.com/sunidhiashtekar/sarveshkapre-discoveries/blob/58022ca3f0b0cfa49e8c0ddff20852295a6c2009/solves/oeis-a019479/A019479.lean"
+      },
+      {
+        "label": "Axiom check",
+        "url": "https://github.com/sunidhiashtekar/sarveshkapre-discoveries/blob/58022ca3f0b0cfa49e8c0ddff20852295a6c2009/solves/oeis-a019479/Check.lean"
+      },
+      {
+        "label": "Verified package and attribution",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/main/solves/oeis-a019479"
+      }
+    ],
+    "date": "2026-12-28",
+    "domain": "Mathematics",
+    "kind": "Proof package",
+    "status": "Lean-checked targets. Independent review pending",
+    "prs": []
+  },
+  {
     "id": "oeis-a250230",
     "title": "Four-letter words with signed cubic steps (A250230)",
     "problem": "Which four entries in 0,…,n admit signs making the cubes of their adjacent differences sum to zero, and how many such words are there?",
