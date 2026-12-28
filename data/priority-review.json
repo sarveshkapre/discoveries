@@ -3906,6 +3906,49 @@
         "crossref": "Kimberling Kotesovec A248359 least integer cosine threshold consecutive differences pi squared",
         "datacite": "\"A248359\" OR (\"Kimberling\" AND \"cosine\" AND \"threshold\")"
       }
+    },
+    {
+      "problem": "oeis-a364090",
+      "ids": [
+        "oeis-a364090"
+      ],
+      "title": "The exponent of Martins’s additive blocks",
+      "category": "answer",
+      "claim": "For the two-seed A364090, the logarithm of the nth term divided by log n tends to the golden ratio.",
+      "comparison": "Martins gave the rule and an estimate in July 2023. The Radcliffe mirror reproduces the generator. The classical Golomb sequence repeats successive integers, whereas here the terms themselves determine the increments. Searches on 28 December 2026 for A364090, its prefix, additive block rule and exponent found no earlier resolution. Independent review pending.",
+      "work": "https://github.com/sarveshkapre/discoveries/pull/246",
+      "links": [
+        {
+          "label": "OEIS source snapshot",
+          "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A364/A364090.seq"
+        },
+        {
+          "label": "Martins’s terms",
+          "url": "https://oeis.org/A364090/b364090.txt"
+        },
+        {
+          "label": "OEIS generator mirror",
+          "url": "https://github.com/Radcliffe/OEIS-Python/blob/23e194a12e9a7e8416341661e81d441c09dc0b55/src/oeispy/A364/A364090.py"
+        },
+        {
+          "label": "Golomb’s distinct rule",
+          "url": "https://oeis.org/A001462"
+        }
+      ],
+      "catalogDate": "2026-12-28",
+      "outcomes": [
+        {
+          "id": "oeis-a364090",
+          "title": "Logarithmic order of the additive blocks",
+          "type": "proofs",
+          "description": "For the two-seed A364090, the logarithm of the nth term divided by log n tends to the golden ratio.",
+          "source": "https://oeis.org/A364090"
+        }
+      ],
+      "search": {
+        "crossref": "OEIS A364090 sequence Wagner Martins growth exponent addition sequence golden ratio",
+        "datacite": "\"A364090\" OR (\"Martins\" AND \"sequence\" AND \"1.625\")"
+      }
     }
   ]
 }
