@@ -3906,6 +3906,45 @@
         "crossref": "Kimberling Kotesovec A248359 least integer cosine threshold consecutive differences pi squared",
         "datacite": "\"A248359\" OR (\"Kimberling\" AND \"cosine\" AND \"threshold\")"
       }
+    },
+    {
+      "problem": "oeis-a061383",
+      "ids": [
+        "oeis-a061383"
+      ],
+      "title": "How sparse are integer digit means?",
+      "category": "answer",
+      "claim": "The n log n upper bound in A061383 fails. For every fixed p≥0 integral, n(log n)^p/a(n) tends to zero.",
+      "comparison": "Murthy introduced the sequence in 2001 and Greathouse asked the question in 2013. Flajolet and Sedgewick give a general large-powers estimate. Searches by A061383, digit averages, Greathouse, counting, tail estimates and logarithmic growth found generators and general methods but no prior solution for this sequence. Independent review pending.",
+      "work": "https://github.com/sarveshkapre/discoveries/pull/233",
+      "links": [
+        {
+          "label": "OEIS source snapshot",
+          "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A061/A061383.seq"
+        },
+        {
+          "label": "Zumkeller’s table",
+          "url": "https://oeis.org/A061383/b061383.txt"
+        },
+        {
+          "label": "General coefficient method",
+          "url": "https://algo.inria.fr/flajolet/Publications/book.pdf#page=603"
+        }
+      ],
+      "catalogDate": "2026-12-28",
+      "outcomes": [
+        {
+          "id": "oeis-a061383",
+          "title": "A061383 exceeds the n log n scale",
+          "type": "refutations",
+          "description": "The n log n upper bound in A061383 fails. For every fixed p≥0 integral, n(log n)^p/a(n) tends to zero.",
+          "source": "https://oeis.org/A061383"
+        }
+      ],
+      "search": {
+        "crossref": "A061383 arithmetic mean digits integer asymptotic numbers integer average decimal digits Greathouse",
+        "datacite": "\"A061383\" OR (\"arithmetic mean\" AND \"digits\" AND \"integers\")"
+      }
     }
   ]
 }
