@@ -1,5 +1,61 @@
 [
   {
+    "id": "oeis-a380383",
+    "title": "The last even-district optimum (A380383)",
+    "problem": "Is 342 the largest electorate in which an even number of balanced districts can attain the minimum winning vote total?",
+    "field": "Extremal combinatorics",
+    "result": "The argument proves that 342 is the maximum. At 342 voters, 95 votes in 36 districts are optimal. For every larger electorate every optimal district count is odd.",
+    "method": "An even district count implies 4V − n − 1 ≥ 2√n. A finite interval certificate and an unbounded rounding argument beat that bound for n > 342. Pontus von Brömssen supplied the conjecture and witness. Sarvesh Kapre directed the project. OpenAI Codex developed and verified the proof, reusing the rounding lemma in #165.",
+    "reviewNote": "Lean checked the maximum directly, including the interval list by kernel reduction. The fixed-district strategy is a separate Python cross-check. Independent review of scope and priority is pending.",
+    "links": [
+      {
+        "label": "OEIS question",
+        "url": "https://oeis.org/A380383"
+      },
+      {
+        "label": "OEIS source snapshot",
+        "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A380/A380383.seq"
+      },
+      {
+        "label": "Election model",
+        "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A380/A380377.seq"
+      },
+      {
+        "label": "Fixed-district rule",
+        "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A380/A380378.seq"
+      },
+      {
+        "label": "Earlier rounding estimate",
+        "url": "https://github.com/sunidhiashtekar/sarveshkapre-discoveries/blob/a326edcf495f2910fa31fc53be50bd99ad19e25f/solves/oeis-a380377/README.md"
+      },
+      {
+        "label": "GitHub submission",
+        "url": "https://github.com/sarveshkapre/discoveries/pull/166"
+      },
+      {
+        "label": "Proof and scope",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/main/solves/oeis-a380383/README.md"
+      },
+      {
+        "label": "Lean proof",
+        "url": "https://github.com/sunidhiashtekar/sarveshkapre-discoveries/blob/8a0bdc300c446ea3ce6d3e733f0f71a9aa9aa824/solves/oeis-a380383/A380383.lean"
+      },
+      {
+        "label": "Axiom check",
+        "url": "https://github.com/sunidhiashtekar/sarveshkapre-discoveries/blob/8a0bdc300c446ea3ce6d3e733f0f71a9aa9aa824/solves/oeis-a380383/Check.lean"
+      },
+      {
+        "label": "Verified package and attribution",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/main/solves/oeis-a380383"
+      }
+    ],
+    "date": "2026-12-27",
+    "domain": "Mathematics",
+    "kind": "Proof package",
+    "status": "Lean-checked targets. Independent review pending",
+    "prs": []
+  },
+  {
     "id": "oeis-a380377",
     "title": "The cost of winning balanced districts (A380377)",
     "problem": "Among two-party elections with n voters, nonempty districts whose sizes differ by at most one and more wins than losses, what is the limiting excess of the minimum vote total above n/4, divided by √n?",

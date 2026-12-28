@@ -2,7 +2,7 @@
 
 As of 2026-12-28. The review starts with the 48 results originally highlighted in Discoveries and includes subsequent comparisons supplied with individual proof packages. These comparisons record the searches reported by contributors. Independent review of the additional claims remains pending.
 
-Of 85 cases, 72 had no earlier match in the sources checked. We found 8 earlier solutions and 2 direct consequences of earlier work. Priority remains unclear in 3 cases. The 72 include 41 conjectures proved and 10 disproved across 48 problems, plus 24 other findings.
+Of 86 cases, 73 had no earlier match in the sources checked. We found 8 earlier solutions and 2 direct consequences of earlier work. Priority remains unclear in 3 cases. The 73 include 42 conjectures proved and 10 disproved across 49 problems, plus 24 other findings.
 
 **No earlier match found** is a search result. Historical priority remains unproven.
 
@@ -11,7 +11,7 @@ Of 85 cases, 72 had no earlier match in the sources checked. We found 8 earlier 
 - [Earlier solutions (8)](#group-earlier)
 - [Direct consequences of earlier work (2)](#group-consequence)
 - [Unresolved priority (3)](#group-unclear)
-- [Conjecture resolutions with no earlier match found (48)](#group-answer)
+- [Conjecture resolutions with no earlier match found (49)](#group-answer)
 - [Other findings with no earlier match found (24)](#group-advance)
 
 ## How the comparisons work
@@ -212,7 +212,7 @@ Catalog · 2026-12-12 · [uz-c63-prefix](catalog/records/uz-c63-prefix.md)
 
 <a name="group-answer"></a>
 
-## Conjecture resolutions with no earlier match found (48)
+## Conjecture resolutions with no earlier match found (49)
 
 <a name="ulas-zmija-6-6"></a>
 
@@ -885,6 +885,20 @@ Proved — Balanced-district voting limit
 [Work reviewed](<https://github.com/sarveshkapre/discoveries/pull/165>) · [OEIS source snapshot](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A380/A380377.seq>) · [Fixed number of districts](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A380/A380378.seq>) · [Equal-size variant](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A341/A341721.seq>)
 
 Catalog · 2026-12-27 · [oeis-a380377](catalog/records/oeis-a380377.md)
+
+<a name="oeis-a380383"></a>
+
+### The last even-district optimum (A380383)
+
+The largest electorate for which an even district count attains the minimum winning vote total is 342.
+
+**No earlier solution found.** Von Brömssen’s January 2025 record predicts the last term and gives the example at 342. The December 27 limit proof in #165 supplies a rounding estimate. The even-count lower bound, endpoint optimality and finite cover establish the sharp cutoff. The search by identifier and election rule found no earlier proof. Independent review is pending.
+
+Proved — Last even optimum in balanced elections
+
+[Work reviewed](<https://github.com/sarveshkapre/discoveries/pull/166>) · [OEIS source snapshot](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A380/A380383.seq>) · [Election model](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A380/A380377.seq>) · [Fixed-district rule](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A380/A380378.seq>) · [Earlier rounding estimate](<https://github.com/sunidhiashtekar/sarveshkapre-discoveries/blob/a326edcf495f2910fa31fc53be50bd99ad19e25f/solves/oeis-a380377/README.md>)
+
+Catalog · 2026-12-27 · [oeis-a380383](catalog/records/oeis-a380383.md)
 
 <a name="group-advance"></a>
 

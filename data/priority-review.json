@@ -3695,6 +3695,49 @@
         "crossref": "Pontus von Brömssen A380377 minimum total votes needed to win balanced districts strict majority gerrymandering asymptotic square root",
         "datacite": "\"A380377\" OR \"A380378\" OR (\"balanced districts\" AND \"minimum votes\")"
       }
+    },
+    {
+      "problem": "oeis-a380383",
+      "ids": [
+        "oeis-a380383"
+      ],
+      "title": "The last even-district optimum (A380383)",
+      "category": "answer",
+      "claim": "The largest electorate for which an even district count attains the minimum winning vote total is 342.",
+      "comparison": "Von Brömssen’s January 2025 record predicts the last term and gives the example at 342. The December 27 limit proof in #165 supplies a rounding estimate. The even-count lower bound, endpoint optimality and finite cover establish the sharp cutoff. The search by identifier and election rule found no earlier proof. Independent review is pending.",
+      "work": "https://github.com/sarveshkapre/discoveries/pull/166",
+      "links": [
+        {
+          "label": "OEIS source snapshot",
+          "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A380/A380383.seq"
+        },
+        {
+          "label": "Election model",
+          "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A380/A380377.seq"
+        },
+        {
+          "label": "Fixed-district rule",
+          "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A380/A380378.seq"
+        },
+        {
+          "label": "Earlier rounding estimate",
+          "url": "https://github.com/sunidhiashtekar/sarveshkapre-discoveries/blob/a326edcf495f2910fa31fc53be50bd99ad19e25f/solves/oeis-a380377/README.md"
+        }
+      ],
+      "catalogDate": "2026-12-27",
+      "outcomes": [
+        {
+          "id": "oeis-a380383",
+          "title": "Last even optimum in balanced elections",
+          "type": "proofs",
+          "description": "The largest electorate for which an even district count attains the minimum winning vote total is 342.",
+          "source": "https://oeis.org/A380383"
+        }
+      ],
+      "search": {
+        "crossref": "Pontus von Brömssen balanced districts even minimum votes last term 342 A380383 majority two parties",
+        "datacite": "\"A380383\" OR (\"even number of districts\" AND \"votes\" AND \"342\")"
+      }
     }
   ]
 }

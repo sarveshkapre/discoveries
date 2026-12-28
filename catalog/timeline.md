@@ -35,6 +35,7 @@ Dates follow the public contribution records. Pull-request opening and merge dat
 
 ## 2026-12-27
 
+- [The last even-district optimum (A380383)](<records/oeis-a380383.md>) · Lean-checked targets. Independent review pending
 - [The cost of winning balanced districts (A380377)](<records/oeis-a380377.md>) · Lean-checked targets. Independent review pending
 - [Clockwise rises on binary rectangles (A205193)](<records/oeis-a205193.md>) · Lean-checked targets. Independent review pending
 - [Two extensions for every valid ternary word (A249227)](<records/oeis-a249227.md>) · Lean-checked targets. Independent review pending
