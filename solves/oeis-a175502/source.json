@@ -1,0 +1,52 @@
+{
+  "slug": "oeis-a175502",
+  "title": "Quet’s greedy divisor pairs form a permutation (A175502)",
+  "records": [
+    "oeis-a175502"
+  ],
+  "category": "Proof package",
+  "source": "https://oeis.org/A175502",
+  "references": [
+    {
+      "label": "OEIS question",
+      "url": "https://oeis.org/A175502"
+    },
+    {
+      "label": "OEIS source snapshot",
+      "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A175/A175502.seq"
+    },
+    {
+      "label": "Ordered variant",
+      "url": "https://oeis.org/A175500"
+    }
+  ],
+  "proposed_by": "Sarvesh Kapre",
+  "revision": "a4397b846c301a2ece3633824e4faf90a7b179e4",
+  "submission": "https://github.com/sarveshkapre/discoveries/pull/205",
+  "review": "Archived. Independent review pending.",
+  "site_pending": true,
+  "verification": "Lean 4.33.1 compiled the proof and leanchecker replayed the module. The listed targets use only standard axioms. The companion program passed its default checks. See the README for the scope of the formalization.",
+  "lean": "leanprover/lean4:v4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "targets": [
+    "GreedyPairs.construction",
+    "GreedyPairs.unique",
+    "GreedyPairs.deadline",
+    "GreedyPairs.permutation"
+  ],
+  "git_blobs": {
+    "A175502.lean": "5876da858db168cef9f86c226be5aa2d50606a18",
+    "Check.lean": "48f2f7facde238ff6a5f2f2a39aa8d4214984a4b"
+  },
+  "sha256": {
+    "A175502.lean": "f2f74fdca321ce99104880e7ad4b0823d9e97dbb2ab1118c402f8a9f955f88e1",
+    "Check.lean": "26402eac625bb076d47f0b6f486830c05453e5a858084286639dfa911425764d",
+    "README.md": "ce12d35b28e1e655653370dcc54ca9c7a686c995dc40d49c40b1eb9533f73b6e",
+    "check_pairs.py": "698d53d99d908dcfab23252de4fda633371814f6f3ad3fed34f2905c6364d580",
+    "lake-manifest.json": "9c8e4d177af86d1c811be701dfbf63140c79ca3b63b095c28cab6a6b58b12cba",
+    "lakefile.toml": "b846b7225e79797f4e3fbe1983e2b162eddc0fca187e5f7f17579609c3d0d77b",
+    "lean-toolchain": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71",
+    "reproduce.sh": "de088a0bc35ea8d03c4d1a4ef9afabfd86c8a49d1a1204143680ce1cd44809f4"
+  },
+  "submitted_via": "sunidhiashtekar"
+}

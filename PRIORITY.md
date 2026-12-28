@@ -2,7 +2,7 @@
 
 As of 2026-12-28. The review starts with the 48 results originally highlighted in Discoveries and includes subsequent comparisons supplied with individual proof packages. These comparisons record the searches reported by contributors. Independent review of the additional claims remains pending.
 
-Of 79 cases, 66 had no earlier match in the sources checked. We found 8 earlier solutions and 2 direct consequences of earlier work. Priority remains unclear in 3 cases. The 66 include 36 conjectures proved and 9 disproved across 42 problems, plus 24 other findings.
+Of 80 cases, 67 had no earlier match in the sources checked. We found 8 earlier solutions and 2 direct consequences of earlier work. Priority remains unclear in 3 cases. The 67 include 37 conjectures proved and 9 disproved across 43 problems, plus 24 other findings.
 
 **No earlier match found** is a search result. Historical priority remains unproven.
 
@@ -11,7 +11,7 @@ Of 79 cases, 66 had no earlier match in the sources checked. We found 8 earlier 
 - [Earlier solutions (8)](#group-earlier)
 - [Direct consequences of earlier work (2)](#group-consequence)
 - [Unresolved priority (3)](#group-unclear)
-- [Conjecture resolutions with no earlier match found (42)](#group-answer)
+- [Conjecture resolutions with no earlier match found (43)](#group-answer)
 - [Other findings with no earlier match found (24)](#group-advance)
 
 ## How the comparisons work
@@ -212,7 +212,7 @@ Catalog · 2026-12-12 · [uz-c63-prefix](catalog/records/uz-c63-prefix.md)
 
 <a name="group-answer"></a>
 
-## Conjecture resolutions with no earlier match found (42)
+## Conjecture resolutions with no earlier match found (43)
 
 <a name="ulas-zmija-6-6"></a>
 
@@ -801,6 +801,20 @@ Proved — Consecutive gaps in A328727
 [Work reviewed](<https://github.com/sarveshkapre/discoveries/pull/204>) · [OEIS source snapshot](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A328/A328727.seq>) · [Barry’s expression](<https://oeis.org/A122983>) · [Shallit and Sloane’s binary formula](<https://oeis.org/A129761>) · [Sigrist’s table](<https://oeis.org/A328727/b328727.txt>)
 
 Catalog · 2026-12-28 · [oeis-a328727](catalog/records/oeis-a328727.md)
+
+<a name="oeis-a175502"></a>
+
+### Quet’s greedy divisor pairs form a permutation (A175502)
+
+A175502 is a permutation and m occurs by position 4(m−1)²+3.
+
+**No earlier solution found.** Quet posed this in May 2010. The ordered A175500 permits a reverse edge, and A175503 gives divisor counts. Searches by identifiers, author and unordered pair condition in GitHub, web and DOI metadata found no earlier proof for A175502. Independent review is pending.
+
+Proved — Quet’s unordered divisor pairs
+
+[Work reviewed](<https://github.com/sarveshkapre/discoveries/pull/205>) · [OEIS source snapshot](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A175/A175502.seq>) · [Ordered variant](<https://oeis.org/A175500>) · [Color sequence](<https://oeis.org/A175503>) · [Neretin’s table](<https://oeis.org/A175502/b175502.txt>)
+
+Catalog · 2026-12-28 · [oeis-a175502](catalog/records/oeis-a175502.md)
 
 <a name="group-advance"></a>
 

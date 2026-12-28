@@ -1,6 +1,6 @@
 # Mathematics
 
-393 public records. Each title opens the statement, evidence and review history.
+394 public records. Each title opens the statement, evidence and review history.
 
 ## Accounting
 
@@ -643,6 +643,7 @@
 - [The first multiple with equal totients six steps apart (A217619)](<records/oeis-a217619.md>) · Lean-checked targets. Independent review pending · 2026-12-28
 - [Diagonal knight-distance sums and their diamond forms (A183050)](<records/oeis-a183050.md>) · Lean-checked targets. Independent review pending · 2026-12-28
 - [Knight distances on concentric squares (A183047 and A183048)](<records/oeis-a183047.md>) · Lean-checked targets. Independent review pending · 2026-12-28
+- [Quet’s greedy divisor pairs form a permutation (A175502)](<records/oeis-a175502.md>) · Lean-checked targets. Independent review pending · 2026-12-28
 - [Angelini’s digit recurrence always settles (A171943)](<records/oeis-a171943.md>) · Lean-checked targets. Independent review pending · 2026-12-28
 - [Three fractional-part sums for a quadratic irrational (A152422)](<records/oeis-a152422.md>) · Lean-checked targets. Independent review pending · 2026-12-28
 - [A shift between continued-fraction maxima (A110497)](<records/oeis-a110497.md>) · Lean-checked targets. Independent review pending · 2026-12-28

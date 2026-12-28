@@ -4,6 +4,7 @@ Dates follow the public contribution records. Pull-request opening and merge dat
 
 ## 2026-12-28
 
+- [Quet’s greedy divisor pairs form a permutation (A175502)](<records/oeis-a175502.md>) · Lean-checked targets. Independent review pending
 - [Consecutive gaps for nonadjacent nonzero digits (A328727)](<records/oeis-a328727.md>) · Lean-checked targets. Independent review pending
 - [Angelini’s digit recurrence always settles (A171943)](<records/oeis-a171943.md>) · Lean-checked targets. Independent review pending
 - [A shift between continued-fraction maxima (A110497)](<records/oeis-a110497.md>) · Lean-checked targets. Independent review pending
