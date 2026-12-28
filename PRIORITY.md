@@ -2,7 +2,7 @@
 
 As of 2026-12-28. The review starts with the 48 results originally highlighted in Discoveries and includes subsequent comparisons supplied with individual proof packages. These comparisons record the searches reported by contributors. Independent review of the additional claims remains pending.
 
-Of 68 cases, 55 had no earlier match in the sources checked. We found 8 earlier solutions and 2 direct consequences of earlier work. Priority remains unclear in 3 cases. The 55 include 27 conjectures proved and 7 disproved across 31 problems, plus 24 other findings.
+Of 69 cases, 56 had no earlier match in the sources checked. We found 8 earlier solutions and 2 direct consequences of earlier work. Priority remains unclear in 3 cases. The 56 include 27 conjectures proved and 8 disproved across 32 problems, plus 24 other findings.
 
 **No earlier match found** is a search result. Historical priority remains unproven.
 
@@ -11,7 +11,7 @@ Of 68 cases, 55 had no earlier match in the sources checked. We found 8 earlier 
 - [Earlier solutions (8)](#group-earlier)
 - [Direct consequences of earlier work (2)](#group-consequence)
 - [Unresolved priority (3)](#group-unclear)
-- [Conjecture resolutions with no earlier match found (31)](#group-answer)
+- [Conjecture resolutions with no earlier match found (32)](#group-answer)
 - [Other findings with no earlier match found (24)](#group-advance)
 
 ## How the comparisons work
@@ -212,7 +212,7 @@ Catalog · 2026-12-12 · [uz-c63-prefix](catalog/records/uz-c63-prefix.md)
 
 <a name="group-answer"></a>
 
-## Conjecture resolutions with no earlier match found (31)
+## Conjecture resolutions with no earlier match found (32)
 
 <a name="ulas-zmija-6-6"></a>
 
@@ -647,6 +647,20 @@ Proved — The strict-ratio sequence S(4,8)
 [Work reviewed](<https://github.com/sarveshkapre/discoveries/pull/193>) · [OEIS source snapshot](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A019/A019479.seq>) · [Shallit’s original problems](<https://www.fq.math.ca/Scanned/29-1/elementary29-1.pdf#page=2>) · [Boyd’s annotated survey](<https://www.researchgate.net/publication/262181133_Linear_recurrence_relations_for_some_generalized_Pisot_sequences_-_annotated_with_corrections_and_additions>) · [Barker’s table](<https://oeis.org/A019479/b019479.txt>)
 
 Catalog · 2026-12-28 · [oeis-a019479](catalog/records/oeis-a019479.md)
+
+<a name="oeis-a308419"></a>
+
+### Two limits for the Recamán stopping time (A308419)
+
+The stopping time divided by √(2n) does not converge, even with arbitrary values at nonterminating starts. The weaker order interpretation is left open.
+
+**No earlier solution found.** Gomez’s 2019 growth observation is interpreted as asymptotic equivalence. Shannon’s 2020 table reports related repeats and Zubia’s 2025 lower bound is compatible with both limiting values. Searches by A308419, A334219, Recamán stopping time and triangular starts on GitHub, the web and in publication metadata yielded no earlier proof of these formulas. Independent review is pending.
+
+Disproved — First collision from triangular starts
+
+[Work reviewed](<https://github.com/sarveshkapre/discoveries/pull/194>) · [OEIS source snapshot](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A308/A308419.seq>) · [Shannon’s first repeats](<https://oeis.org/A334219>) · [Published comparison table](<https://oeis.org/A334219/b334219.txt>)
+
+Catalog · 2026-12-28 · [oeis-a308419](catalog/records/oeis-a308419.md)
 
 <a name="group-advance"></a>
 
