@@ -2,7 +2,7 @@
 
 As of 2026-12-28. The review starts with the 48 results originally highlighted in Discoveries and includes subsequent comparisons supplied with individual proof packages. These comparisons record the searches reported by contributors. Independent review of the additional claims remains pending.
 
-Of 89 cases, 76 had no earlier match in the sources checked. We found 8 earlier solutions and 2 direct consequences of earlier work. Priority remains unclear in 3 cases. The 76 include 45 conjectures proved and 10 disproved across 52 problems, plus 24 other findings.
+Of 90 cases, 77 had no earlier match in the sources checked. We found 8 earlier solutions and 2 direct consequences of earlier work. Priority remains unclear in 3 cases. The 77 include 46 conjectures proved and 10 disproved across 53 problems, plus 24 other findings.
 
 **No earlier match found** is a search result. Historical priority remains unproven.
 
@@ -11,7 +11,7 @@ Of 89 cases, 76 had no earlier match in the sources checked. We found 8 earlier 
 - [Earlier solutions (8)](#group-earlier)
 - [Direct consequences of earlier work (2)](#group-consequence)
 - [Unresolved priority (3)](#group-unclear)
-- [Conjecture resolutions with no earlier match found (52)](#group-answer)
+- [Conjecture resolutions with no earlier match found (53)](#group-answer)
 - [Other findings with no earlier match found (24)](#group-advance)
 
 ## How the comparisons work
@@ -212,7 +212,7 @@ Catalog · 2026-12-12 · [uz-c63-prefix](catalog/records/uz-c63-prefix.md)
 
 <a name="group-answer"></a>
 
-## Conjecture resolutions with no earlier match found (52)
+## Conjecture resolutions with no earlier match found (53)
 
 <a name="ulas-zmija-6-6"></a>
 
@@ -941,6 +941,20 @@ Proved — Parity laws for complementary pairs
 [Work reviewed](<https://github.com/sarveshkapre/discoveries/pull/170>) · [OEIS source snapshot](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A246/A246479.seq>) · [Ternary column](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A246/A246473.seq>) · [Short order-nine column](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A246/A246475.seq>) · [Hardin’s table](<https://oeis.org/A246479/b246479.txt>)
 
 Catalog · 2026-12-27 · [oeis-a246479](catalog/records/oeis-a246479.md)
+
+<a name="oeis-a248359"></a>
+
+### The four-or-five law for cosine cutoffs (A248359)
+
+The successive differences of the least positive integer k with cos(π/k) + 1/(kn) > 1 are all four or five, starting at n = 1.
+
+**No earlier solution found.** Kimberling recorded the jump observation on October 7, 2014. Kotešovec recorded the asymptotic two days later. The mean slope does not determine the possible individual steps. Searches by identifier, trigonometric threshold and gap question found no prior proof of the uniform law. Independent review is pending.
+
+Proved — Consecutive cosine cutoffs
+
+[Work reviewed](<https://github.com/sarveshkapre/discoveries/pull/171>) · [OEIS source snapshot](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A248/A248359.seq>) · [Kimberling and Kotešovec’s table](<https://oeis.org/A248359/b248359.txt>) · [Related cosine sequence](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A248/A248360.seq>)
+
+Catalog · 2026-12-27 · [oeis-a248359](catalog/records/oeis-a248359.md)
 
 <a name="group-advance"></a>
 

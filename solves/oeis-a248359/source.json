@@ -1,0 +1,51 @@
+{
+  "slug": "oeis-a248359",
+  "title": "The four-or-five law for cosine cutoffs (A248359)",
+  "records": [
+    "oeis-a248359"
+  ],
+  "category": "Proof package",
+  "source": "https://oeis.org/A248359",
+  "references": [
+    {
+      "label": "OEIS question",
+      "url": "https://oeis.org/A248359"
+    },
+    {
+      "label": "OEIS source snapshot",
+      "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A248/A248359.seq"
+    },
+    {
+      "label": "Kimberling and Kotešovec’s table",
+      "url": "https://oeis.org/A248359/b248359.txt"
+    }
+  ],
+  "proposed_by": "Sarvesh Kapre",
+  "revision": "4a97863bb99942c1774096ae659246da81573ba4",
+  "submission": "https://github.com/sarveshkapre/discoveries/pull/171",
+  "review": "Archived. Independent review pending.",
+  "site_pending": true,
+  "verification": "Lean 4.33.1 compiled the proof and leanchecker replayed the module. The listed targets use only standard axioms. The companion program passed its default checks. See the README for the scope of the formalization.",
+  "lean": "leanprover/lean4:v4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "targets": [
+    "CosineCutoff.exists_cut",
+    "CosineCutoff.interval",
+    "CosineCutoff.jumps"
+  ],
+  "git_blobs": {
+    "A248359.lean": "6b00864def58e4bf4803775acb5241d6c78111ec",
+    "Check.lean": "02a0fc3957fde371e79791133197b62ed16c35c4"
+  },
+  "sha256": {
+    "A248359.lean": "ba97de587f5b5fed0b843006e3897780f74b9a9f2c2e4576b107de5991ea84a8",
+    "Check.lean": "e42a2130c0ff6c9319f151f70b463686b4c3d2fbf7cec3f4b81933b1b4cc7df7",
+    "README.md": "ae8a3621f9f42616fcd12cb1c6bf1137134c8687eaa70b3e715af37706fc7e24",
+    "check_cutoffs.py": "019ce117f600bf1c10539799c5947246b828e4d957032cea6d9673509a227679",
+    "lake-manifest.json": "6d8872dcf04ad2a14ebe75e32083210e28c3441683f642bc39ffd890e1b55b62",
+    "lakefile.toml": "dc77e50a19e8ea290f9fede07009ba3293ba7938d73f75b51a49f466c9952473",
+    "lean-toolchain": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71",
+    "reproduce.sh": "af25f92ccfd00a8d7c930f3188692858f05a56d2c7a652e31c95167eb627c24f"
+  },
+  "submitted_via": "sunidhiashtekar"
+}
