@@ -1038,5 +1038,57 @@
     "prs": [
       "crypto-conjura/crypto-conjura.github.io#341"
     ]
+  },
+  {
+    "id": "oeis-a293836",
+    "title": "Nonnegative sums for the greedy integer mean",
+    "problem": "Starting with 1, keep the arithmetic mean integral using the least unused magnitude, positive in a tie. Can any partial sum be negative?",
+    "field": "Integer sequences",
+    "result": "All sums are nonnegative. The positive-index zeros are 6, 7 and the sequence starting at 16 with next term 3t+1.",
+    "method": "Track the mean together with the used magnitudes. A zero sum with every magnitude below t used forces a rising block, one middle step and a falling block. Submitted via the sunidhiashtekar account. OpenAI Codex developed the proof and formalization.",
+    "reviewNote": "Lean verifies the signed greedy order, prefix certificate, full block and exact zero set. Independent enumeration matches all 64 published terms and the block formula through 108256. Independent review pending.",
+    "links": [
+      {
+        "label": "OEIS question",
+        "url": "https://oeis.org/A293836"
+      },
+      {
+        "label": "OEIS source snapshot",
+        "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A293/A293836.seq"
+      },
+      {
+        "label": "Greedy rule",
+        "url": "https://oeis.org/A293835"
+      },
+      {
+        "label": "Integer means",
+        "url": "https://oeis.org/A293837"
+      },
+      {
+        "label": "Related recurrence",
+        "url": "https://oeis.org/A052909"
+      },
+      {
+        "label": "GitHub submission",
+        "url": "https://github.com/sarveshkapre/discoveries/pull/230"
+      },
+      {
+        "label": "Proof and scope",
+        "url": "https://github.com/sunidhiashtekar/sarveshkapre-discoveries/blob/266a6161c0f13e530612de63ea37332b79e68a35/solves/oeis-a293836/README.md"
+      },
+      {
+        "label": "Lean proof",
+        "url": "https://github.com/sunidhiashtekar/sarveshkapre-discoveries/blob/266a6161c0f13e530612de63ea37332b79e68a35/solves/oeis-a293836/A293836.lean"
+      },
+      {
+        "label": "Axiom check",
+        "url": "https://github.com/sunidhiashtekar/sarveshkapre-discoveries/blob/266a6161c0f13e530612de63ea37332b79e68a35/solves/oeis-a293836/Check.lean"
+      }
+    ],
+    "date": "2026-12-28",
+    "domain": "Mathematics",
+    "kind": "Proof submission",
+    "status": "Under review",
+    "prs": []
   }
 ]

@@ -3906,6 +3906,49 @@
         "crossref": "Kimberling Kotesovec A248359 least integer cosine threshold consecutive differences pi squared",
         "datacite": "\"A248359\" OR (\"Kimberling\" AND \"cosine\" AND \"threshold\")"
       }
+    },
+    {
+      "problem": "oeis-a293836",
+      "ids": [
+        "oeis-a293836"
+      ],
+      "title": "Nonnegative sums for the greedy integer mean",
+      "category": "answer",
+      "claim": "A293836 is nonnegative at every index. Its positive-index zeros are 6, 7 and the forward orbit of 16 under t ↦ 3t+1.",
+      "comparison": "Navarrete proposed nonnegativity in October 2017. Corneth identified the candidate order that November. The unrelated generating function A052909 supplies the same tail of return indices. Searches by A293835–7, initial signs, least magnitude, integer mean and return indices found no earlier proof of the block law. Independent review pending.",
+      "work": "https://github.com/sarveshkapre/discoveries/pull/230",
+      "links": [
+        {
+          "label": "OEIS source snapshot",
+          "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A293/A293836.seq"
+        },
+        {
+          "label": "Greedy rule",
+          "url": "https://oeis.org/A293835"
+        },
+        {
+          "label": "Integer means",
+          "url": "https://oeis.org/A293837"
+        },
+        {
+          "label": "Related recurrence",
+          "url": "https://oeis.org/A052909"
+        }
+      ],
+      "catalogDate": "2026-12-28",
+      "outcomes": [
+        {
+          "id": "oeis-a293836",
+          "title": "Nonnegativity of greedy integer-mean sums",
+          "type": "proofs",
+          "description": "A293836 is nonnegative at every index. Its positive-index zeros are 6, 7 and the forward orbit of 16 under t ↦ 3t+1.",
+          "source": "https://oeis.org/A293836"
+        }
+      ],
+      "search": {
+        "crossref": "Enrique Navarrete integer arithmetic mean greedy sum A293835 A293836",
+        "datacite": "\"A293835\" OR \"A293836\" OR (\"Navarrete\" AND \"arithmetic mean\")"
+      }
     }
   ]
 }
