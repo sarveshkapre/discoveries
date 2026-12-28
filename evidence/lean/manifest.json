@@ -3426,6 +3426,30 @@
       "blob": "b561709ff6715da6c40ada89d2e89e61f9d25ae5",
       "status": "linked",
       "reason": "The submitter’s exact revision is linked for review. Redistribution of this revision has not been assessed."
+    },
+    {
+      "claims": [
+        "oeis-a286326"
+      ],
+      "source_url": "https://github.com/sunidhiashtekar/sarveshkapre-discoveries/blob/6be5dc73427544f29a091bfb4b6abe6b4e3bee93/solves/oeis-a286326/A286326.lean",
+      "repository": "sunidhiashtekar/sarveshkapre-discoveries",
+      "commit": "6be5dc73427544f29a091bfb4b6abe6b4e3bee93",
+      "upstream_path": "solves/oeis-a286326/A286326.lean",
+      "blob": "e0a708a9034ee6fe806bea8fa68f09e85633a2b9",
+      "status": "archived",
+      "local_path": "solves/oeis-a286326/A286326.lean"
+    },
+    {
+      "claims": [
+        "oeis-a286326"
+      ],
+      "source_url": "https://github.com/sunidhiashtekar/sarveshkapre-discoveries/blob/6be5dc73427544f29a091bfb4b6abe6b4e3bee93/solves/oeis-a286326/Check.lean",
+      "repository": "sunidhiashtekar/sarveshkapre-discoveries",
+      "commit": "6be5dc73427544f29a091bfb4b6abe6b4e3bee93",
+      "upstream_path": "solves/oeis-a286326/Check.lean",
+      "blob": "44302fa363b72aac885907ff82b4d4df1c9e1775",
+      "status": "archived",
+      "local_path": "solves/oeis-a286326/Check.lean"
     }
   ]
 }

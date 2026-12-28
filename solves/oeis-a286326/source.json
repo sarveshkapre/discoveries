@@ -1,0 +1,51 @@
+{
+  "slug": "oeis-a286326",
+  "title": "Least maximum seed and Fibonacci regression (A286326)",
+  "records": [
+    "oeis-a286326"
+  ],
+  "category": "Proof submission",
+  "source": "https://oeis.org/A286326",
+  "references": [
+    {
+      "label": "OEIS question",
+      "url": "https://oeis.org/A286326"
+    },
+    {
+      "label": "OEIS source snapshot",
+      "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A286/A286326.seq"
+    },
+    {
+      "label": "Kimberling’s regression array",
+      "url": "https://oeis.org/A097367"
+    }
+  ],
+  "proposed_by": "Sunidhi Ashtekar",
+  "revision": "6be5dc73427544f29a091bfb4b6abe6b4e3bee93",
+  "submission": "https://github.com/sarveshkapre/discoveries/pull/200",
+  "review": "Under review",
+  "site_pending": true,
+  "verification": "Lean kernel replay and axiom check. Independent review pending.",
+  "lean": "leanprover/lean4:v4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "targets": [
+    "Regression.stop_spec",
+    "Regression.row_subset",
+    "Regression.dominate",
+    "Regression.same_minimum"
+  ],
+  "git_blobs": {
+    "A286326.lean": "e0a708a9034ee6fe806bea8fa68f09e85633a2b9",
+    "Check.lean": "44302fa363b72aac885907ff82b4d4df1c9e1775"
+  },
+  "sha256": {
+    "A286326.lean": "22608fa6e69304861d5a725f7c61b65e13f0355623c9a0a04ffc669eae1ff299",
+    "Check.lean": "22722709ded97ec251378df11e55f26e0e3259fca730f2fc9d2ea60dcc079f47",
+    "README.md": "8b83362a0afe941c1a800a32cc6c0a0379e94bf8e55cd423e8885b21f22df7ae",
+    "check_rows.py": "c794590876dd3eb3714046b5a03399b08356f188f73e80c29f796d260bd5b985",
+    "lake-manifest.json": "ba4fb4952234030dfec95681831b7fb4e2baeadb420f4cadd133dbaaabaf8aa0",
+    "lakefile.toml": "6f2677fcd18cb73ac0b2c7eecf243456202c2fb48a988fe9448a1b358221f17d",
+    "lean-toolchain": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71",
+    "reproduce.sh": "af3fa3e1130fcfe2eccac34ba711f05e52642ca20040772c6f2e4aa6553dfbf5"
+  }
+}
