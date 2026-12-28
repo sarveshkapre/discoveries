@@ -1,5 +1,53 @@
 [
   {
+    "id": "oeis-a184628",
+    "title": "Fourth-root fractional parts and the cube law (A184628)",
+    "problem": "For n ≥ 2, is the floor of the reciprocal fractional part of (n⁴+4)^(1/4) always n³? Does the fourth-order recurrence hold for n ≥ 6?",
+    "field": "Elementary number theory",
+    "result": "The argument proves a(1) = 2, a(n) = n³ for n ≥ 2 and the full recurrence at n ≥ 6. It does not address the separate comparison with A066023.",
+    "method": "Factoring the difference of fourth powers bounds the reciprocal error by 3/(2x) for all positive real increments. Clark Kimberling defined the sequence. Bruno Berselli and Robert Israel treated related increments. Sarvesh Kapre directed the project. OpenAI Codex developed the proof, formalized it and ran the checks.",
+    "reviewNote": "Lean checked the general estimate, the floor criterion and every stated index. Independent priority and statement review are pending.",
+    "links": [
+      {
+        "label": "OEIS question",
+        "url": "https://oeis.org/A184628"
+      },
+      {
+        "label": "OEIS source snapshot",
+        "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A184/A184628.seq"
+      },
+      {
+        "label": "Robert Israel’s related estimate",
+        "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A184/A184634.seq"
+      },
+      {
+        "label": "GitHub submission",
+        "url": "https://github.com/sarveshkapre/discoveries/pull/155"
+      },
+      {
+        "label": "Proof and scope",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/main/solves/oeis-a184628/README.md"
+      },
+      {
+        "label": "Lean proof",
+        "url": "https://github.com/sunidhiashtekar/sarveshkapre-discoveries/blob/e6343bd722e2d214a881c427176a65526a43cae8/solves/oeis-a184628/A184628.lean"
+      },
+      {
+        "label": "Axiom check",
+        "url": "https://github.com/sunidhiashtekar/sarveshkapre-discoveries/blob/e6343bd722e2d214a881c427176a65526a43cae8/solves/oeis-a184628/Check.lean"
+      },
+      {
+        "label": "Verified package and attribution",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/main/solves/oeis-a184628"
+      }
+    ],
+    "date": "2026-12-27",
+    "domain": "Mathematics",
+    "kind": "Proof package",
+    "status": "Lean-checked targets. Independent review pending",
+    "prs": []
+  },
+  {
     "id": "oeis-a062747",
     "title": "The unsigned ternary staircase recurrence (A062747)",
     "problem": "Do Lang’s unsigned row sums satisfy Bala’s three-term recurrence at every index n ≥ 2?",

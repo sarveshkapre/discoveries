@@ -1,0 +1,53 @@
+{
+  "slug": "oeis-a184628",
+  "title": "Fourth-root fractional parts and the cube law (A184628)",
+  "records": [
+    "oeis-a184628"
+  ],
+  "category": "Proof package",
+  "source": "https://oeis.org/A184628",
+  "references": [
+    {
+      "label": "OEIS question",
+      "url": "https://oeis.org/A184628"
+    },
+    {
+      "label": "OEIS source snapshot",
+      "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A184/A184628.seq"
+    },
+    {
+      "label": "Robert Israel’s related estimate",
+      "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A184/A184634.seq"
+    }
+  ],
+  "proposed_by": "Sarvesh Kapre",
+  "revision": "e6343bd722e2d214a881c427176a65526a43cae8",
+  "submission": "https://github.com/sarveshkapre/discoveries/pull/155",
+  "review": "Archived. Independent review pending.",
+  "site_pending": true,
+  "verification": "Lean 4.33.1 compiled the proof and leanchecker replayed the module. The listed targets use only standard axioms. The companion program passed its default checks. See the README for the scope of the formalization.",
+  "lean": "leanprover/lean4:v4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "targets": [
+    "QuarticGap.reciprocal_estimate",
+    "QuarticGap.integral_main_term",
+    "QuarticGap.first",
+    "QuarticGap.cube",
+    "QuarticGap.recurrence"
+  ],
+  "git_blobs": {
+    "A184628.lean": "c240e5cc6f203cc537d04d462be17c68044930ff",
+    "Check.lean": "684cf8c1c1ce85c6e48345d8400aee1008d9e093"
+  },
+  "sha256": {
+    "A184628.lean": "971278d014d89a094bc88a84e2eb1de797a406ae9c08d5fc71e4cdf503f74186",
+    "Check.lean": "8343dab6644daa9d3fcf2244024941150c30519abe82a129a4d0cb0d7d8982bb",
+    "README.md": "45adb76e596627dd38be04f7051210b3829f7c6c1f597c2225e2779df0bc6de8",
+    "check_bounds.py": "fa1a1584f4d071ecc84b530a11c3ec266bd83bd03fb6a9c898afc35cde9fe439",
+    "lake-manifest.json": "83a033d586ce341b8ff749e22c3fa8c78f703b252ae2a0132a6e320921bfde46",
+    "lakefile.toml": "495b463d26842219d4b68feae7e2ec516155ff24df7da955fd8b0bf617d63c02",
+    "lean-toolchain": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71",
+    "reproduce.sh": "0da84e9c759631b548e22645951bb8aadc74d95f30365a2d8a6a27c7cc3d69d4"
+  },
+  "submitted_via": "sunidhiashtekar"
+}
