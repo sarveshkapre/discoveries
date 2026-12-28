@@ -3906,6 +3906,49 @@
         "crossref": "Kimberling Kotesovec A248359 least integer cosine threshold consecutive differences pi squared",
         "datacite": "\"A248359\" OR (\"Kimberling\" AND \"cosine\" AND \"threshold\")"
       }
+    },
+    {
+      "problem": "oeis-a185290",
+      "ids": [
+        "oeis-a185290"
+      ],
+      "title": "Uniform growth of Tek’s greedy additive triangle",
+      "category": "answer",
+      "claim": "The predicted fixed-column asymptotic holds. The error in T(n,k)/2ᵏ relative to n−(k+1)/2 is at most floor(log₂ n)+8 for all 1 ≤ k ≤ n.",
+      "comparison": "Paul Tek introduced A185290 in April 2013. A035312 chooses the start of each row to permit equality throughout, while Tek accepts the least unused start and skips used values later. Searches on 28 December 2026 by entry, author, related additive triangle and first-column asymptotics found no earlier resolution. Independent review pending.",
+      "work": "https://github.com/sarveshkapre/discoveries/pull/260",
+      "links": [
+        {
+          "label": "OEIS source snapshot",
+          "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A185/A185290.seq"
+        },
+        {
+          "label": "Tek’s term table",
+          "url": "https://oeis.org/A185290/b185290.txt"
+        },
+        {
+          "label": "Zorach’s exact-sum rule",
+          "url": "https://oeis.org/A035312"
+        },
+        {
+          "label": "A035312 statement",
+          "url": "https://github.com/lefttosolve2/open-math-agents/pull/40889"
+        }
+      ],
+      "catalogDate": "2026-12-28",
+      "outcomes": [
+        {
+          "id": "oeis-a185290",
+          "title": "Growth throughout the A185290 triangle",
+          "type": "proofs",
+          "description": "The predicted fixed-column asymptotic holds. The error in T(n,k)/2ᵏ relative to n−(k+1)/2 is at most floor(log₂ n)+8 for all 1 ≤ k ≤ n.",
+          "source": "https://oeis.org/A185290"
+        }
+      ],
+      "search": {
+        "crossref": "A185290 Zorach additive triangle Paul Tek greedy asymptotic permutation row first column",
+        "datacite": "\"A185290\" OR \"A035312\" OR \"Zorach additive\""
+      }
     }
   ]
 }
