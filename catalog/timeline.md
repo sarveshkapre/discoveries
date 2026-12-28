@@ -4,6 +4,7 @@ Dates follow the public contribution records. Pull-request opening and merge dat
 
 ## 2026-12-28
 
+- [The first decimal prefix missed by triangular numbers (A254313)](<records/oeis-a254313.md>) · Lean-checked targets. Independent review pending
 - [The first multiple with equal totients six steps apart (A217619)](<records/oeis-a217619.md>) · Lean-checked targets. Independent review pending
 
 ## 2026-12-27

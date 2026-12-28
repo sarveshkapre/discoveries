@@ -2,7 +2,7 @@
 
 As of 2026-12-28. The review starts with the 48 results originally highlighted in Discoveries and includes subsequent comparisons supplied with individual proof packages. These comparisons record the searches reported by contributors. Independent review of the additional claims remains pending.
 
-Of 55 cases, 42 had no earlier match in the sources checked. We found 8 earlier solutions and 2 direct consequences of earlier work. Priority remains unclear in 3 cases. The 42 include 15 conjectures proved and 6 disproved across 18 problems, plus 24 other findings.
+Of 56 cases, 43 had no earlier match in the sources checked. We found 8 earlier solutions and 2 direct consequences of earlier work. Priority remains unclear in 3 cases. The 43 include 16 conjectures proved and 6 disproved across 19 problems, plus 24 other findings.
 
 **No earlier match found** is a search result. Historical priority remains unproven.
 
@@ -11,7 +11,7 @@ Of 55 cases, 42 had no earlier match in the sources checked. We found 8 earlier 
 - [Earlier solutions (8)](#group-earlier)
 - [Direct consequences of earlier work (2)](#group-consequence)
 - [Unresolved priority (3)](#group-unclear)
-- [Conjecture resolutions with no earlier match found (18)](#group-answer)
+- [Conjecture resolutions with no earlier match found (19)](#group-answer)
 - [Other findings with no earlier match found (24)](#group-advance)
 
 ## How the comparisons work
@@ -212,7 +212,7 @@ Catalog · 2026-12-12 · [uz-c63-prefix](catalog/records/uz-c63-prefix.md)
 
 <a name="group-answer"></a>
 
-## Conjecture resolutions with no earlier match found (18)
+## Conjecture resolutions with no earlier match found (19)
 
 <a name="ulas-zmija-6-6"></a>
 
@@ -465,6 +465,20 @@ Proved — The first totient coincidence with shift 6n
 [Work reviewed](<https://github.com/sarveshkapre/discoveries/pull/178>) · [OEIS source snapshot](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A217/A217619.seq>) · [Least multiple](<https://oeis.org/A217140>) · [Original entry snapshot](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A217/A217140.seq>) · [Related equal-totient work](<https://arxiv.org/abs/2002.12155>)
 
 Catalog · 2026-12-28 · [oeis-a217619](catalog/records/oeis-a217619.md)
+
+<a name="oeis-a254313"></a>
+
+### The first decimal prefix missed by triangular numbers (A254313)
+
+Both the even rounding law and the odd fractional-part formula in A254313 give the first missing positive prefix at every positive length.
+
+**No earlier solution found.** Schoenfield gave both predictions and examples in A254313 on May 3, 2015. A018855 fixes a prefix and minimizes the triangular number across lengths. Searches by identifier, leading digits and first missing prefix found no earlier proof of the fixed-length formulas. Independent review is pending.
+
+Proved — The first prefix missing from triangular numbers of fixed length
+
+[Work reviewed](<https://github.com/sarveshkapre/discoveries/pull/179>) · [OEIS source snapshot](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A254/A254313.seq>) · [Fixed-prefix comparison](<https://oeis.org/A018855>)
+
+Catalog · 2026-12-28 · [oeis-a254313](catalog/records/oeis-a254313.md)
 
 <a name="group-advance"></a>
 

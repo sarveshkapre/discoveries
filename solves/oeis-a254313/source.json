@@ -1,0 +1,50 @@
+{
+  "slug": "oeis-a254313",
+  "title": "The first decimal prefix missed by triangular numbers (A254313)",
+  "records": [
+    "oeis-a254313"
+  ],
+  "category": "Proof package",
+  "source": "https://oeis.org/A254313",
+  "references": [
+    {
+      "label": "OEIS question",
+      "url": "https://oeis.org/A254313"
+    },
+    {
+      "label": "OEIS source snapshot",
+      "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A254/A254313.seq"
+    },
+    {
+      "label": "Fixed-prefix comparison",
+      "url": "https://oeis.org/A018855"
+    }
+  ],
+  "proposed_by": "Sarvesh Kapre",
+  "revision": "660ec82a446f3c3885319b76c2041b1cc7287a4f",
+  "submission": "https://github.com/sarveshkapre/discoveries/pull/179",
+  "review": "Archived. Independent review pending.",
+  "site_pending": true,
+  "verification": "Lean 4.33.1 compiled the proof and leanchecker replayed the module. The listed targets use only standard axioms. The companion program passed its default checks. See the README for the scope of the formalization.",
+  "lean": "leanprover/lean4:v4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "targets": [
+    "TriangularPrefix.even",
+    "TriangularPrefix.odd"
+  ],
+  "git_blobs": {
+    "A254313.lean": "8e256757978873d17e956aa0ff8e12594481777d",
+    "Check.lean": "9ded6426e5616aa43b46b028e4127e0aacb840f8"
+  },
+  "sha256": {
+    "A254313.lean": "d97e5cf8f706a4f266cfb032fff74f9e2b3d6d2d4c02783dd2f4d9815ff16839",
+    "Check.lean": "67732e3cdabab1fd2a0fe220cc4ad6f4c91723cfddcdccfee455303db8bdc408",
+    "README.md": "c1d7325c4e64466112356b2f87e818cc397a5cab6628eac1a6078473aa0203e4",
+    "check_prefixes.py": "2bbf0d00b79dda93ef2cb32302a2e164595fc075ccec25e3733808aa68f15fe8",
+    "lake-manifest.json": "0a59e7b1dca07da2a142e1452b7ba8432f4710d64701baa6fdd1e5d2b021fbf2",
+    "lakefile.toml": "fa09dc1bc21a0af8ac1dbd23fa0cdc686e76de7be5e00bd03855de7eb2363d07",
+    "lean-toolchain": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71",
+    "reproduce.sh": "9e26714e28f7f9fdec940968f93a1f09adc3377fd28ade26c5831b97faae297b"
+  },
+  "submitted_via": "sunidhiashtekar"
+}

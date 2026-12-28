@@ -1,6 +1,6 @@
 # Mathematics
 
-369 public records. Each title opens the statement, evidence and review history.
+370 public records. Each title opens the statement, evidence and review history.
 
 ## Accounting
 
@@ -626,6 +626,7 @@
 
 ## Proof package
 
+- [The first decimal prefix missed by triangular numbers (A254313)](<records/oeis-a254313.md>) · Lean-checked targets. Independent review pending · 2026-12-28
 - [The first multiple with equal totients six steps apart (A217619)](<records/oeis-a217619.md>) · Lean-checked targets. Independent review pending · 2026-12-28
 - [The minimum permanent of a Hessenberg–Toeplitz matrix (A403329)](<records/oeis-a403329.md>) · Lean-checked targets. Independent review pending · 2026-12-27
 - [Least periods for noncrossing partitions with distinct block sizes (A361529)](<records/oeis-a361529.md>) · Lean-checked targets. Independent review pending · 2026-12-27
