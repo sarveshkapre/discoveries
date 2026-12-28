@@ -1,0 +1,52 @@
+{
+  "slug": "mo-519895",
+  "title": "An isospectral obstruction to simultaneous congruence (MO 519895)",
+  "records": [
+    "mo-519895"
+  ],
+  "category": "Proof package",
+  "source": "https://mathoverflow.net/questions/519895",
+  "references": [
+    {
+      "label": "Tim Leach’s revised question",
+      "url": "https://mathoverflow.net/questions/519895"
+    },
+    {
+      "label": "Three-dimensional indefinite case",
+      "url": "https://mathoverflow.net/questions/519895/#comment1357510_519895"
+    },
+    {
+      "label": "Poloni’s answer to the original version",
+      "url": "https://mathoverflow.net/a/519896"
+    }
+  ],
+  "proposed_by": "Sarvesh Kapre",
+  "revision": "d4d374ebd76c36d6fb1d6933b00b3d08e5640498",
+  "submission": "https://github.com/sarveshkapre/discoveries/pull/157",
+  "review": "Archived. Independent review pending.",
+  "site_pending": true,
+  "verification": "Lean 4.33.1 compiled the proof and leanchecker replayed the module. The listed targets use only standard axioms. The companion program passed its default checks. See the README for the scope of the formalization.",
+  "lean": "leanprover/lean4:v4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "targets": [
+    "SimultaneousCongruence.symmetric",
+    "SimultaneousCongruence.invertible",
+    "SimultaneousCongruence.characteristic",
+    "SimultaneousCongruence.obstruction"
+  ],
+  "git_blobs": {
+    "Check.lean": "2105d80d4b4f191c596cae8d3ea2f412d8f9da9b",
+    "MO519895.lean": "b5f0c85e0f98970eb0bbd74ac69cedbb08de2aa6"
+  },
+  "sha256": {
+    "Check.lean": "9c4ab0fd9c1b65ef0ecdcfe4415fc9a8fd0d0594ad9ad2882bb46bc92642c121",
+    "MO519895.lean": "c387d752edd7f13c0412159778fdab51323d53ae4f636d69b648a87c3b0be82c",
+    "README.md": "0d35de68eb37662aa943a857ed8e432c7045a526a2c2d1c47496a027990c9211",
+    "check_pencil.py": "cbc8b70a52d1e20b2654d1b19bd7611b361f17b8df26765a35b7c8cde9e9f447",
+    "lake-manifest.json": "8d3cd77c4a8c9cd46b2e964ffbab56032a9c544aca3a518913e71102cdff0d2d",
+    "lakefile.toml": "4c265c8eed95afb9944f3f9549b0191ad60f0cefe633e59d4bc849241e6285fe",
+    "lean-toolchain": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71",
+    "reproduce.sh": "62d0e965a5c47ebe4764fc601233214d9f98ccd1b89c2e9551afa814957220a3"
+  },
+  "submitted_via": "sunidhiashtekar"
+}

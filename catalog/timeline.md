@@ -4,6 +4,7 @@ Dates follow the public contribution records. Pull-request opening and merge dat
 
 ## 2026-12-27
 
+- [An isospectral obstruction to simultaneous congruence (MO 519895)](<records/mo-519895.md>) · Lean-checked targets. Independent review pending
 - [The minimum permanent of a Hessenberg–Toeplitz matrix (A403329)](<records/oeis-a403329.md>) · Lean-checked targets. Independent review pending
 - [When signed greedy sequences have bounded gaps](<records/signed-greedy-gaps.md>) · Public working draft awaiting independent review
 - [A sum-one greedy sequence whose gaps grow without bound](<records/signed-greedy-sum-one.md>) · Public working draft awaiting independent review
