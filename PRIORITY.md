@@ -2,7 +2,7 @@
 
 As of 2026-12-28. The review starts with the 48 results originally highlighted in Discoveries and includes subsequent comparisons supplied with individual proof packages. These comparisons record the searches reported by contributors. Independent review of the additional claims remains pending.
 
-Of 90 cases, 77 had no earlier match in the sources checked. We found 8 earlier solutions and 2 direct consequences of earlier work. Priority remains unclear in 3 cases. The 77 include 46 conjectures proved and 10 disproved across 53 problems, plus 24 other findings.
+Of 91 cases, 78 had no earlier match in the sources checked. We found 8 earlier solutions and 2 direct consequences of earlier work. Priority remains unclear in 3 cases. The 78 include 47 conjectures proved and 10 disproved across 54 problems, plus 24 other findings.
 
 **No earlier match found** is a search result. Historical priority remains unproven.
 
@@ -11,7 +11,7 @@ Of 90 cases, 77 had no earlier match in the sources checked. We found 8 earlier 
 - [Earlier solutions (8)](#group-earlier)
 - [Direct consequences of earlier work (2)](#group-consequence)
 - [Unresolved priority (3)](#group-unclear)
-- [Conjecture resolutions with no earlier match found (53)](#group-answer)
+- [Conjecture resolutions with no earlier match found (54)](#group-answer)
 - [Other findings with no earlier match found (24)](#group-advance)
 
 ## How the comparisons work
@@ -212,7 +212,7 @@ Catalog · 2026-12-12 · [uz-c63-prefix](catalog/records/uz-c63-prefix.md)
 
 <a name="group-answer"></a>
 
-## Conjecture resolutions with no earlier match found (53)
+## Conjecture resolutions with no earlier match found (54)
 
 <a name="ulas-zmija-6-6"></a>
 
@@ -955,6 +955,20 @@ Proved — Consecutive cosine cutoffs
 [Work reviewed](<https://github.com/sarveshkapre/discoveries/pull/171>) · [OEIS source snapshot](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A248/A248359.seq>) · [Kimberling and Kotešovec’s table](<https://oeis.org/A248359/b248359.txt>) · [Related cosine sequence](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A248/A248360.seq>)
 
 Catalog · 2026-12-27 · [oeis-a248359](catalog/records/oeis-a248359.md)
+
+<a name="mo-348907"></a>
+
+### A bijection for Sulanke’s generalized Narayana recurrence
+
+Explicit finite construction of a bijection between the two decorated path families in Proposition 9, valid for every d,n≥2.
+
+**No earlier solution found.** Krattenthaler’s 1998 HC preprint provides the tableau algorithm. Sulanke proved the identity algebraically in 2004. Tri asked for a bijective proof in 2019. The Left to Solve target tests only numerical instances. Searches by MO 348907, Proposition 9, generalized Narayana, Sulanke, bijective proof, ascent and rectangular tableaux found no matching earlier construction. Independent review pending.
+
+Proved — A bijection for Sulanke’s recurrence
+
+[Work reviewed](<https://github.com/sarveshkapre/discoveries/pull/236>) · [Sulanke’s 2004 paper](<https://doi.org/10.37236/1807>) · [Krattenthaler’s Algorithm HC](<https://arxiv.org/abs/math/9807068>) · [Numerical cases](<https://lefttosolve.com/p/mo-348907>)
+
+Catalog · 2026-12-28 · [mo-348907](catalog/records/mo-348907.md)
 
 <a name="group-advance"></a>
 

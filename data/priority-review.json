@@ -3906,6 +3906,45 @@
         "crossref": "Kimberling Kotesovec A248359 least integer cosine threshold consecutive differences pi squared",
         "datacite": "\"A248359\" OR (\"Kimberling\" AND \"cosine\" AND \"threshold\")"
       }
+    },
+    {
+      "problem": "mo-348907",
+      "ids": [
+        "mo-348907"
+      ],
+      "title": "A bijection for Sulanke’s generalized Narayana recurrence",
+      "category": "answer",
+      "claim": "Explicit finite construction of a bijection between the two decorated path families in Proposition 9, valid for every d,n≥2.",
+      "comparison": "Krattenthaler’s 1998 HC preprint provides the tableau algorithm. Sulanke proved the identity algebraically in 2004. Tri asked for a bijective proof in 2019. The Left to Solve target tests only numerical instances. Searches by MO 348907, Proposition 9, generalized Narayana, Sulanke, bijective proof, ascent and rectangular tableaux found no matching earlier construction. Independent review pending.",
+      "work": "https://github.com/sarveshkapre/discoveries/pull/236",
+      "links": [
+        {
+          "label": "Sulanke’s 2004 paper",
+          "url": "https://doi.org/10.37236/1807"
+        },
+        {
+          "label": "Krattenthaler’s Algorithm HC",
+          "url": "https://arxiv.org/abs/math/9807068"
+        },
+        {
+          "label": "Numerical cases",
+          "url": "https://lefttosolve.com/p/mo-348907"
+        }
+      ],
+      "catalogDate": "2026-12-28",
+      "outcomes": [
+        {
+          "id": "mo-348907",
+          "title": "A bijection for Sulanke’s recurrence",
+          "type": "proofs",
+          "description": "Explicit finite construction of a bijection between the two decorated path families in Proposition 9, valid for every d,n≥2.",
+          "source": "https://mathoverflow.net/questions/348907"
+        }
+      ],
+      "search": {
+        "crossref": "bijective proof Sulanke recurrence generalized Narayana numbers dimensions rectangular lattice paths",
+        "datacite": "\"348907\" AND \"Narayana\" OR (\"Narayana\" AND \"Sulanke\" AND \"bijective\")"
+      }
     }
   ]
 }
