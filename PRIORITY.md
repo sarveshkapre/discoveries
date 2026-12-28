@@ -2,7 +2,7 @@
 
 As of 2026-12-28. The review starts with the 48 results originally highlighted in Discoveries and includes subsequent comparisons supplied with individual proof packages. These comparisons record the searches reported by contributors. Independent review of the additional claims remains pending.
 
-Of 90 cases, 77 had no earlier match in the sources checked. We found 8 earlier solutions and 2 direct consequences of earlier work. Priority remains unclear in 3 cases. The 77 include 46 conjectures proved and 10 disproved across 53 problems, plus 24 other findings.
+Of 91 cases, 78 had no earlier match in the sources checked. We found 8 earlier solutions and 2 direct consequences of earlier work. Priority remains unclear in 3 cases. The 78 include 47 conjectures proved and 10 disproved across 54 problems, plus 24 other findings.
 
 **No earlier match found** is a search result. Historical priority remains unproven.
 
@@ -11,7 +11,7 @@ Of 90 cases, 77 had no earlier match in the sources checked. We found 8 earlier 
 - [Earlier solutions (8)](#group-earlier)
 - [Direct consequences of earlier work (2)](#group-consequence)
 - [Unresolved priority (3)](#group-unclear)
-- [Conjecture resolutions with no earlier match found (53)](#group-answer)
+- [Conjecture resolutions with no earlier match found (54)](#group-answer)
 - [Other findings with no earlier match found (24)](#group-advance)
 
 ## How the comparisons work
@@ -212,7 +212,7 @@ Catalog · 2026-12-12 · [uz-c63-prefix](catalog/records/uz-c63-prefix.md)
 
 <a name="group-answer"></a>
 
-## Conjecture resolutions with no earlier match found (53)
+## Conjecture resolutions with no earlier match found (54)
 
 <a name="ulas-zmija-6-6"></a>
 
@@ -955,6 +955,20 @@ Proved — Consecutive cosine cutoffs
 [Work reviewed](<https://github.com/sarveshkapre/discoveries/pull/171>) · [OEIS source snapshot](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A248/A248359.seq>) · [Kimberling and Kotešovec’s table](<https://oeis.org/A248359/b248359.txt>) · [Related cosine sequence](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A248/A248360.seq>)
 
 Catalog · 2026-12-27 · [oeis-a248359](catalog/records/oeis-a248359.md)
+
+<a name="oeis-a252863"></a>
+
+### Eulerian paths through a width-five strip (A252863)
+
+For n ≥ 1 the Eulerian path count on the A252863 lattice graph satisfies a(n+2)=20a(n+1)−16a(n), beginning 1 and 16.
+
+**No earlier solution found.** Audibert’s Table 36.2 gives seven values, Kholilurrohman gives 300, Israel supplied the conjectured recurrence in 2014 and Sequencelib records a synthesized rule. Searches by A252863, A004253, P(2n,5), Congo graphs, authors and initial terms located no earlier graph proof. Independent review pending.
+
+Proved — Eulerian path recurrence for the width-five strip
+
+[Work reviewed](<https://github.com/sarveshkapre/discoveries/pull/225>) · [OEIS source snapshot](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A252/A252863.seq>) · [Kholilurrohman’s counts](<https://oeis.org/A252863/b252863.txt>) · [Prior enumeration method](<https://www-alg.ist.hokudai.ac.jp/~thomas/TCSTR/tcstr_14_77/tcstr_14_77.pdf>) · [Companion sequence](<https://oeis.org/A004253>)
+
+Catalog · 2026-12-28 · [oeis-a252863](catalog/records/oeis-a252863.md)
 
 <a name="group-advance"></a>
 

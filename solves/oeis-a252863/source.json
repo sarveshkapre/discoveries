@@ -1,0 +1,52 @@
+{
+  "slug": "oeis-a252863",
+  "title": "Eulerian paths through a width-five strip (A252863)",
+  "records": [
+    "oeis-a252863"
+  ],
+  "category": "Proof submission",
+  "source": "https://oeis.org/A252863",
+  "references": [
+    {
+      "label": "OEIS question",
+      "url": "https://oeis.org/A252863"
+    },
+    {
+      "label": "OEIS source snapshot",
+      "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A252/A252863.seq"
+    },
+    {
+      "label": "Kholilurrohman’s counts",
+      "url": "https://oeis.org/A252863/b252863.txt"
+    }
+  ],
+  "proposed_by": "Sunidhi Ashtekar",
+  "revision": "8c33597c0a58f9323e83d45fa6746f9007f77908",
+  "submission": "https://github.com/sarveshkapre/discoveries/pull/225",
+  "review": "Under review",
+  "site_pending": true,
+  "verification": "Lean kernel replay and axiom check. Independent review pending.",
+  "lean": "leanprover/lean4:v4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "targets": [
+    "Congo.slices",
+    "Congo.edges",
+    "Congo.initial",
+    "Congo.recurrence",
+    "Congo.factor"
+  ],
+  "git_blobs": {
+    "A252863.lean": "9e20a563a89410751ca633ae47e8ed683fb81952",
+    "Check.lean": "2ec2d46361704d64c22dd348ae3b614cc86537e4"
+  },
+  "sha256": {
+    "A252863.lean": "98c0add939a7ca3b2b024b2b8debdc1a445afade7da60a00c15cdfd0bf71fcec",
+    "Check.lean": "646ef56ef3acff1114857f7091510584938b2c8b32af9a86263996d97ccaeb87",
+    "README.md": "a9de1732a0259de04b5ed32f5263cc07b99076c009e282b4dcfc5edd1a14d12d",
+    "check_paths.py": "cc617488b0eba1daabed0faf24afd0b7d84e4fceab9bfe348388d10436a4e5d5",
+    "lake-manifest.json": "618ec6d87d9c848f408382419223e5f6c82023c12df2b4595a13c0be9216049e",
+    "lakefile.toml": "8c617d2426b69e1dd3f002459630443775f0e3db255af48ce94639a272fc4b83",
+    "lean-toolchain": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71",
+    "reproduce.sh": "be405689cd0662e7eeaa9147f04da749f885df868c20ce8e42433ba2dde2358d"
+  }
+}

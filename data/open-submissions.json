@@ -1038,5 +1038,57 @@
     "prs": [
       "crypto-conjura/crypto-conjura.github.io#341"
     ]
+  },
+  {
+    "id": "oeis-a252863",
+    "title": "Eulerian paths through a width-five strip (A252863)",
+    "problem": "Prove Robert Israel’s empirical recurrence for Eulerian paths between the leaves of the lattice strip 1 ≤ x+y ≤ 2n, |x−y| ≤ 2.",
+    "field": "Graph enumeration",
+    "result": "The counts start at 1 and 16 and satisfy a(n+2) = 20a(n+1)−16a(n) for n ≥ 1. Dividing by 4^(n−1) gives A004253(n).",
+    "method": "Track the three pairings at a four-edge cut and use edge colorings to detect closed components. Two live states give equal completion counts. Submitted via the sunidhiashtekar account. OpenAI Codex developed the proof and formalization.",
+    "reviewNote": "Lean checked the coordinate facts and the complete transition-system count. The trail correspondence is explained in writing. Direct lattice search through n=6 and all 300 published values agree. Independent review pending.",
+    "links": [
+      {
+        "label": "OEIS question",
+        "url": "https://oeis.org/A252863"
+      },
+      {
+        "label": "OEIS source snapshot",
+        "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A252/A252863.seq"
+      },
+      {
+        "label": "Kholilurrohman’s counts",
+        "url": "https://oeis.org/A252863/b252863.txt"
+      },
+      {
+        "label": "Prior enumeration method",
+        "url": "https://www-alg.ist.hokudai.ac.jp/~thomas/TCSTR/tcstr_14_77/tcstr_14_77.pdf"
+      },
+      {
+        "label": "Companion sequence",
+        "url": "https://oeis.org/A004253"
+      },
+      {
+        "label": "GitHub submission",
+        "url": "https://github.com/sarveshkapre/discoveries/pull/225"
+      },
+      {
+        "label": "Proof and scope",
+        "url": "https://github.com/sunidhiashtekar/sarveshkapre-discoveries/blob/8c33597c0a58f9323e83d45fa6746f9007f77908/solves/oeis-a252863/README.md"
+      },
+      {
+        "label": "Lean proof",
+        "url": "https://github.com/sunidhiashtekar/sarveshkapre-discoveries/blob/8c33597c0a58f9323e83d45fa6746f9007f77908/solves/oeis-a252863/A252863.lean"
+      },
+      {
+        "label": "Axiom check",
+        "url": "https://github.com/sunidhiashtekar/sarveshkapre-discoveries/blob/8c33597c0a58f9323e83d45fa6746f9007f77908/solves/oeis-a252863/Check.lean"
+      }
+    ],
+    "date": "2026-12-28",
+    "domain": "Mathematics",
+    "kind": "Proof submission",
+    "status": "Under review",
+    "prs": []
   }
 ]
