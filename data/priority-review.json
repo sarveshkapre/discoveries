@@ -1,7 +1,7 @@
 {
-  "asOf": "2026-12-27",
+  "asOf": "2026-12-28",
   "catalogRevision": "56cb002aa1524042dfd073cb30937e3ded5a7d60",
-  "scope": "This review covers the 48 results originally highlighted in Discoveries, grouped by problem. Each comparison covers the stated claim. Separate theorems in the same paper may have different histories.",
+  "scope": "The review starts with the 48 results originally highlighted in Discoveries and includes subsequent comparisons of submitted work. Each comparison covers the stated claim. Separate theorems in the same paper may have different histories.",
   "method": [
     "For each case, the search started from the original question, relevant names and statement, with separate Crossref and DataCite searches. Follow-up searches used arXiv, public proofs and repository histories, OEIS entries, preprints and citations where relevant.",
     "The comparison uses publicly dated arguments, including AI-assisted work and formal proofs. A statement alone does not establish a solution. A matching abstract without an accessible proof leaves priority unresolved. Catalog dates identify entries and may differ from the first public proof. Commit dates and preprint dates help establish chronology, but may not identify the first public disclosure. Dates without a year refer to 2026.",
@@ -2155,6 +2155,57 @@
       "search": {
         "crossref": "Rossman two-block riffle rank lower bounds identity matrix",
         "datacite": "\"riffle rank\""
+      }
+    },
+    {
+      "problem": "oeis-a389141",
+      "ids": [
+        "oeis-a389141"
+      ],
+      "title": "The least universal multiplier for decimal halving is 68 (A389141)",
+      "category": "answer",
+      "claim": "The global minimum is 1, 5 or 15. The least universal multiplier is 68, and all the proposed individual thresholds and the exception at 4000 hold.",
+      "comparison": "Sada posed the problems in 2025. Von Brömssen gave the lower bounds. John Aziz’s Project C proved coprime existence in December 2026. Searches by A389140, A389141, halving, multipliers and cutoffs found no earlier proof of the sharper complete claims. Independent review is pending.",
+      "work": "https://github.com/sarveshkapre/discoveries/pull/208",
+      "links": [
+        {
+          "label": "OEIS source snapshot",
+          "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A389/A389141.seq"
+        },
+        {
+          "label": "Companion halving problem",
+          "url": "https://oeis.org/A389140"
+        },
+        {
+          "label": "Halving problem snapshot",
+          "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A389/A389140.seq"
+        },
+        {
+          "label": "Aziz’s coprime existence proof",
+          "url": "https://github.com/johnaziz23/project-c/commit/ce3c187b059cca2c60ef90fb570b00cc472c2b97"
+        },
+        {
+          "label": "Branicky’s table",
+          "url": "https://oeis.org/A389140/b389140.txt"
+        },
+        {
+          "label": "Von Brömssen’s table",
+          "url": "https://oeis.org/A389141/b389141.txt"
+        }
+      ],
+      "catalogDate": "2026-12-28",
+      "outcomes": [
+        {
+          "id": "oeis-a389141",
+          "title": "The sharp decimal-halving multiplier",
+          "type": "proofs",
+          "description": "The global minimum is 1, 5 or 15. The least universal multiplier is 68, and all the proposed individual thresholds and the exception at 4000 hold.",
+          "source": "https://oeis.org/A389141"
+        }
+      ],
+      "search": {
+        "crossref": "Ali Sada A389140 A389141 Brömssen terminating halving decimal substrings 8060",
+        "datacite": "\"A389141\" OR \"A389140\" OR (\"substring\" AND \"halving\" AND \"Sada\")"
       }
     }
   ]
