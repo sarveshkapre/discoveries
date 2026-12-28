@@ -1,0 +1,53 @@
+{
+  "slug": "oeis-a250443",
+  "title": "Minimal recurrence for arrays with nondecreasing adjacent sums",
+  "records": [
+    "oeis-a250443"
+  ],
+  "category": "Proof submission",
+  "source": "https://oeis.org/A250443",
+  "references": [
+    {
+      "label": "OEIS question",
+      "url": "https://oeis.org/A250443"
+    },
+    {
+      "label": "OEIS source snapshot",
+      "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A250/A250443.seq"
+    },
+    {
+      "label": "Binary version",
+      "url": "https://oeis.org/A250432"
+    }
+  ],
+  "proposed_by": "Sunidhi Ashtekar",
+  "revision": "60489bcca8e2a9c8f887f5db35d7fd3de8da944a",
+  "submission": "https://github.com/sarveshkapre/discoveries/pull/241",
+  "review": "Under review",
+  "site_pending": true,
+  "verification": "Lean kernel replay and axiom check. Independent review pending.",
+  "lean": "leanprover/lean4:v4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "targets": [
+    "ParityRows.chains_highest",
+    "ParityRows.separate",
+    "ParityRows.exact_recurrence",
+    "ParityRows.exact_order",
+    "ParityRows.quasipolynomial",
+    "ParityRows.hardin"
+  ],
+  "git_blobs": {
+    "A250443.lean": "233ab7274b4e7a5c12b3d7c8bd0e8d43a473f5ee",
+    "Check.lean": "147cf770f3eb36b2fcc4ff40a2b51ed06c3c1244"
+  },
+  "sha256": {
+    "A250443.lean": "42e6d36bc3a0d6b016dac529e2d20cf698ea74908fd3bdef8e569b03858be5a1",
+    "Check.lean": "49c00c7c8b52617bb79f08a879d75860bf1ebb42391b5c403a9998bba5fa2d00",
+    "README.md": "73cffed4c736255557f7911e84454d6ef38bd23880e71fe764de876c9318b1a2",
+    "check_orders.py": "c9e212273a7f299eebc9ff92d776115d8cc239f6506af4a47413da4de72a7e3c",
+    "lake-manifest.json": "d4142dbe0adaf2d9590091132a1892ddd96448f34ed48b998ed1dad38f6cdf80",
+    "lakefile.toml": "1e10de4311656574c88330c8892e525f32a42f3aea789d193bf4531ca05bebc5",
+    "lean-toolchain": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71",
+    "reproduce.sh": "16ea7328cd97126607e5b5976ccd1c114e177f118ccdb2951ba4751a62693047"
+  }
+}

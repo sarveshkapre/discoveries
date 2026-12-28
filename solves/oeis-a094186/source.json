@@ -1,0 +1,52 @@
+{
+  "slug": "oeis-a094186",
+  "title": "No limiting density in Cloitre’s prefix word (A094186)",
+  "records": [
+    "oeis-a094186"
+  ],
+  "category": "Proof submission",
+  "source": "https://oeis.org/A094186",
+  "references": [
+    {
+      "label": "OEIS question",
+      "url": "https://oeis.org/A094186"
+    },
+    {
+      "label": "OEIS source snapshot",
+      "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A094/A094186.seq"
+    },
+    {
+      "label": "Positions of ones",
+      "url": "https://oeis.org/A267379"
+    }
+  ],
+  "proposed_by": "Sunidhi Ashtekar",
+  "revision": "065645263bbe6255eca3f8597e1b1a2282420726",
+  "submission": "https://github.com/sarveshkapre/discoveries/pull/218",
+  "review": "Under review",
+  "site_pending": true,
+  "verification": "Lean kernel replay and axiom check. Independent review pending.",
+  "lean": "leanprover/lean4:v4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "targets": [
+    "PrefixWord.start",
+    "PrefixWord.copy",
+    "PrefixWord.low",
+    "PrefixWord.high",
+    "PrefixWord.no_density"
+  ],
+  "git_blobs": {
+    "A094186.lean": "785f45c63b47f2efb32e9f8b42ef4c41fb3ef4a4",
+    "Check.lean": "5be24207db7c017500dd0acbdd720e5dd3c9fb48"
+  },
+  "sha256": {
+    "A094186.lean": "b106065bc33661593ab162b8d8884d7e8f3c64adae5df25e80a25e399e40bf84",
+    "Check.lean": "1fdb59b25bafadf2000d89f53bd71e8dd515bd95233bee25f8b05d97a0d1d6e8",
+    "README.md": "8f6eaadf52251255f2ce88b7e6f88617a79f4686a5255e7824948cacc6c08074",
+    "check_prefixes.py": "ec63ad98ee9d6444fdf81fba6164116d498862741900622402cb795ce6e2fcab",
+    "lake-manifest.json": "75cb479f288379fdbc5a982a9d198d76c7208767c7b62556738385269ed52344",
+    "lakefile.toml": "8b51fcb7eb93ac505e8b372f230e2267dc61a20c23c21c71d1ed136e74abf2fa",
+    "lean-toolchain": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71",
+    "reproduce.sh": "79cf81b35e2085ee6e7a0f693835bc6b3092aee8f7d9e095902a04cdc2759ed2"
+  }
+}

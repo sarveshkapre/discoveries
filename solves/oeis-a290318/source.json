@@ -1,0 +1,51 @@
+{
+  "slug": "oeis-a290318",
+  "title": "Missing primes in the Cauchy polynomial denominator comparison",
+  "records": [
+    "oeis-a290318"
+  ],
+  "category": "Proof submission",
+  "source": "https://oeis.org/A290318",
+  "references": [
+    {
+      "label": "OEIS question",
+      "url": "https://oeis.org/A290318"
+    },
+    {
+      "label": "OEIS source snapshot",
+      "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A290/A290318.seq"
+    },
+    {
+      "label": "Generating function A290317",
+      "url": "https://oeis.org/A290317"
+    }
+  ],
+  "proposed_by": "Sunidhi Ashtekar",
+  "revision": "6775b622793d23a2813630967d830587c56100ee",
+  "submission": "https://github.com/sarveshkapre/discoveries/pull/258",
+  "review": "Under review",
+  "site_pending": true,
+  "verification": "Lean kernel replay and axiom check. Independent review pending.",
+  "lean": "leanprover/lean4:v4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "targets": [
+    "CauchyRows.first_column",
+    "CauchyRows.separation",
+    "CauchyRows.prime_witness",
+    "CauchyRows.unbounded"
+  ],
+  "git_blobs": {
+    "A290318.lean": "aab977a7a4cad757d2d62342fdb1de2f0c3f6a3c",
+    "Check.lean": "0017a801f5df4f8eafc96dc0a6e33046c2b57ea2"
+  },
+  "sha256": {
+    "A290318.lean": "e6ed6d9f176e1de688644ed32d7398becf3eed381f8222c14fd7574fdca75b92",
+    "Check.lean": "a59e27c80d8b5f7825b79ced498be710760740a378a538d0ec7c8d8ae159c0ac",
+    "README.md": "cd6e61b35c126376918740cf03649a70ba191db18b15a8e3bbe97251afad492d",
+    "check_rows.py": "90d798d33fc512029fd7154e781db42a8770b09519a95722272193733c2c9660",
+    "lake-manifest.json": "4ee53d74f405b82e38a1fabc4e0723c826e3b2b44805f82a6717ab73174eba00",
+    "lakefile.toml": "79651ea39af059e5ec2a6ac10006ccb4dd0cfe10b3be3695cb4fde3efe4d1915",
+    "lean-toolchain": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71",
+    "reproduce.sh": "e54715905c56c5203a44f6e9d20caf57698e2495e28f5ec6eadf4bc33e7a2c46"
+  }
+}

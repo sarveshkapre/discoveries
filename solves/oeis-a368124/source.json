@@ -1,0 +1,50 @@
+{
+  "slug": "oeis-a368124",
+  "title": "Periods of the first symmetrized strip matching (A368124)",
+  "records": [
+    "oeis-a368124"
+  ],
+  "category": "Proof submission",
+  "source": "https://oeis.org/A368124",
+  "references": [
+    {
+      "label": "OEIS question",
+      "url": "https://oeis.org/A368124"
+    },
+    {
+      "label": "OEIS source snapshot",
+      "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A368/A368124.seq"
+    },
+    {
+      "label": "First symmetrization",
+      "url": "https://oeis.org/A368121"
+    }
+  ],
+  "proposed_by": "Sunidhi Ashtekar",
+  "revision": "5deaebfe9d658317afaf7b9e4aa2727f5e39e58b",
+  "submission": "https://github.com/sarveshkapre/discoveries/pull/222",
+  "review": "Under review",
+  "site_pending": true,
+  "verification": "Lean kernel replay and axiom check. Independent review pending.",
+  "lean": "leanprover/lean4:v4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "targets": [
+    "StripCycles.four_dvd_period"
+  ],
+  "git_blobs": {
+    "A368124.lean": "add4fa6be5e9316a089d7d563303471d7453958f",
+    "Check.lean": "91149c9632772b6cf01255e475e5fd17611eb853"
+  },
+  "sha256": {
+    "A368124.lean": "7b1a5da4a2dbf6f3c7769f26b25e80108d3217981fe71d2cec14df92420fb62f",
+    "Check.lean": "16842306c897d3e2827ca1a947947c793eb3b48dd2fd2852f7ae226d3a2753f9",
+    "Matching.md": "9cc37c59e7431fbe7bab878409193727141e8b34e3b56a4fcbce087671aa5185",
+    "README.md": "fd38c3583f0fa9621e593cdee440ef23ece246562ded52b437b77491160528a2",
+    "check_local.py": "ac962f68d76f4370947d7a3c61404cee33c710b52bf24ca1b5233381ea217d9e",
+    "check_orbits.py": "b89d5fa23d73885673540b5e7675e0d2f3f4b8eca8bf2ccc402595b246c85d57",
+    "lake-manifest.json": "7f1ed3124526a411cea51e40e806f6307551148f97b85fcaed6d501f87141d69",
+    "lakefile.toml": "761c51939e33419f31dfd4031f25bf0a61a746127a817ad1b9f5fcf40d011f22",
+    "lean-toolchain": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71",
+    "reproduce.sh": "66834027c20ffedb99ccbafcc36c706cf010497783677740654faae2e3108c77"
+  }
+}

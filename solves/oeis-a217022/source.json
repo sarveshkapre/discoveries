@@ -1,0 +1,52 @@
+{
+  "slug": "oeis-a217022",
+  "title": "Pressure-two movements on a ladder",
+  "records": [
+    "oeis-a217022"
+  ],
+  "category": "Proof submission",
+  "source": "https://oeis.org/A217022",
+  "references": [
+    {
+      "label": "OEIS question",
+      "url": "https://oeis.org/A217022"
+    },
+    {
+      "label": "OEIS source snapshot",
+      "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A217/A217022.seq"
+    },
+    {
+      "label": "Hardin’s table",
+      "url": "https://oeis.org/A217022/b217022.txt"
+    }
+  ],
+  "proposed_by": "Sunidhi Ashtekar",
+  "revision": "01e5f77b0df989c5fdd45bd4454cc2bc5f405e50",
+  "submission": "https://github.com/sarveshkapre/discoveries/pull/248",
+  "review": "Under review",
+  "site_pending": true,
+  "verification": "Lean kernel replay and axiom check. Independent review pending.",
+  "lean": "leanprover/lean4:v4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "targets": [
+    "Ladder.square",
+    "Ladder.initial",
+    "Ladder.side_step",
+    "Ladder.recurrence",
+    "Ladder.series"
+  ],
+  "git_blobs": {
+    "A217022.lean": "78f3d082985940bac6ffe52aef2fa859c4a5c5b5",
+    "Check.lean": "8b40c0bd6b69ee018f45889870519af875e07397"
+  },
+  "sha256": {
+    "A217022.lean": "4f6d158e9730e7c0f2256cc40b4003a188e73b7cac3899bd75fc6d1c41e6f311",
+    "Check.lean": "e06849f8e1a33143a4966f8cecc66390254313251f06870df709977c69297aba",
+    "README.md": "c89282abb0bede901e52eb239d11adee6567822455fff2fdd67ec41c65562793",
+    "check_ladder.py": "3747ddef616828ab97fc4dd5d805266b3251870ef0740bc1a44a6dfc731c3d4f",
+    "lake-manifest.json": "f11fe137ef8b691d055cf97e318b71129dc66031a0c9ff1a8d8f2fe283b538f5",
+    "lakefile.toml": "b012333dc8d960ebcc7dcf301482715e038ce641f16157272535a77c0e763ac2",
+    "lean-toolchain": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71",
+    "reproduce.sh": "90266690f5d113108abe2563c2c5066588245f229b08e269604f1967245c2cb5"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "slug": "mo-497337",
+  "title": "The sharp limiting constant for a multilinear majorant",
+  "records": [
+    "mo-497337"
+  ],
+  "category": "Proof submission",
+  "source": "https://mathoverflow.net/questions/497337",
+  "references": [
+    {
+      "label": "Connor’s question",
+      "url": "https://mathoverflow.net/questions/497337"
+    },
+    {
+      "label": "te4’s vertex reduction",
+      "url": "https://mathoverflow.net/questions/497337#comment1295245_497337"
+    },
+    {
+      "label": "Randomized rounding and alteration",
+      "url": "https://www.csa.iisc.ac.in/~arindamkhan/courses/ApproxAlgo22/handwritten/hand_w4.pdf"
+    }
+  ],
+  "proposed_by": "Sunidhi Ashtekar",
+  "revision": "98bdc377d3aa4b7dd03efeb6564ed4010e1b2b9d",
+  "submission": "https://github.com/sarveshkapre/discoveries/pull/247",
+  "review": "Under review",
+  "site_pending": true,
+  "verification": "Lean kernel replay and axiom check. Independent review pending.",
+  "lean": "leanprover/lean4:v4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "targets": [
+    "CubeMajorant.interpolate",
+    "CubeMajorant.mean_repaired",
+    "CubeMajorant.counterexamples",
+    "CubeMajorant.no_uniform_gap"
+  ],
+  "git_blobs": {
+    "Check.lean": "bfd2b252d63cb8cc265620afa54878f270fcdc20",
+    "MO497337.lean": "4021d395d16f5748cc3d7c10caf716cf6173567f"
+  },
+  "sha256": {
+    "Check.lean": "c0d453ecc37ae222d6f4d6f0fd84eb108c49d874b71bbe21aba4a6935df4d584",
+    "MO497337.lean": "c5ee1c5c6dd71aeee816b2225bba61750bcf6d5d13a5e0ee478b1f7352246f0e",
+    "README.md": "fa9c27c46973e6a42e82d584b58c67e2df9035392210b338a7b02f9c8f2044d5",
+    "check_cube.py": "1df73de284538b9772f5db7bcd61590712d498b862e66cb72611000fafac5859",
+    "lake-manifest.json": "d85db2ebd649961734438dec88648b50b0dd74dcc177e3d615d0337741173f42",
+    "lakefile.toml": "58e25c922b9f71688cb091b744a138099d22d928abf8fbdbbd3a6ba99c95f602",
+    "lean-toolchain": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71",
+    "reproduce.sh": "df089631e21fe8a8581c1a6f4516596bf96374f70a6147551ef8d37893a17c39"
+  }
+}

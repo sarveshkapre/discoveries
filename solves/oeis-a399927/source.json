@@ -1,0 +1,52 @@
+{
+  "slug": "oeis-a399927",
+  "title": "The frequency of 1 in Untch’s isolation sequence oscillates",
+  "records": [
+    "oeis-a399927"
+  ],
+  "category": "Proof submission",
+  "source": "https://oeis.org/A399927",
+  "references": [
+    {
+      "label": "OEIS question",
+      "url": "https://oeis.org/A399927"
+    },
+    {
+      "label": "OEIS source snapshot",
+      "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A399/A399927.seq"
+    },
+    {
+      "label": "Untch’s table",
+      "url": "https://oeis.org/A399927/b399927.txt"
+    }
+  ],
+  "proposed_by": "Sunidhi Ashtekar",
+  "revision": "be0b4ecf2331c24484ad37d43dd5ad15f3cc3174",
+  "submission": "https://github.com/sarveshkapre/discoveries/pull/237",
+  "review": "Under review",
+  "site_pending": true,
+  "verification": "Lean kernel replay and axiom check. Independent review pending.",
+  "lean": "leanprover/lean4:v4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "targets": [
+    "Isolation.gap_law",
+    "Isolation.large",
+    "Isolation.small_ratio",
+    "Isolation.through_count",
+    "Isolation.no_limit"
+  ],
+  "git_blobs": {
+    "A399927.lean": "ee475f123d0231b457e2d45ca58577cb9d50ee5f",
+    "Check.lean": "eb4ff9a224e0d54c08e160c7022b03e16708356c"
+  },
+  "sha256": {
+    "A399927.lean": "9b0ebb9188dd6b5bd279039f8f8de539c542a69244df801fd5286ab18ee0e318",
+    "Check.lean": "38d0f1abace2094679b4609036b953595747985aea2967241bd992c27befb5a6",
+    "README.md": "ffbb4eecd74a08490dee91f44b1933884c3847ee38078d1bfe9d75e1c5ab4192",
+    "check_gaps.py": "79f1e4c46db334b3e40b849a6682f2a726330e8bea5588a12b19c3a1f10c4162",
+    "lake-manifest.json": "85170b7a9889594789d91cced7cd41b215abeffdc56f5062f5ca42d59c4599c4",
+    "lakefile.toml": "71d45e9d0737b5f6e2d5c3c7538ad0c9281129021988eab9fe269912f7d425c4",
+    "lean-toolchain": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71",
+    "reproduce.sh": "575d88bc9fac834ec446880a1b31ac50005572a64a59b7eea2424cbb135c9880"
+  }
+}

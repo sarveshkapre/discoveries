@@ -1,0 +1,52 @@
+{
+  "slug": "oeis-a081420",
+  "title": "The forced Fibonacci coefficient and Cloitre’s limit (A081420)",
+  "records": [
+    "oeis-a081420"
+  ],
+  "category": "Proof submission",
+  "source": "https://oeis.org/A081420",
+  "references": [
+    {
+      "label": "OEIS question",
+      "url": "https://oeis.org/A081420"
+    },
+    {
+      "label": "OEIS source snapshot",
+      "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A081/A081420.seq"
+    },
+    {
+      "label": "Related leading coefficient",
+      "url": "https://oeis.org/A001350"
+    }
+  ],
+  "proposed_by": "Sunidhi Ashtekar",
+  "revision": "d4705c64acd6e2bc3b78c2258c043accc0571495",
+  "submission": "https://github.com/sarveshkapre/discoveries/pull/223",
+  "review": "Under review",
+  "site_pending": true,
+  "verification": "Lean kernel replay and axiom check. Independent review pending.",
+  "lean": "leanprover/lean4:v4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "targets": [
+    "ForcedFibonacci.expansion",
+    "ForcedFibonacci.periodic",
+    "ForcedFibonacci.characterization",
+    "ForcedFibonacci.cloitre",
+    "ForcedFibonacci.larger_root"
+  ],
+  "git_blobs": {
+    "A081420.lean": "c9def6bd47655a63e0198e2a4aa160a700a100f7",
+    "Check.lean": "f416ccd708d1980abb7846450800873377f83fcf"
+  },
+  "sha256": {
+    "A081420.lean": "c58b789e7b73eb5502ea015fa1832fd6c4ea580f31c5bb2b8d9b6454f3aceea8",
+    "Check.lean": "cc0df24479c7b8543def9b888cf3c60294fefd6e019e4c3632d28a1f3bdcb1a2",
+    "README.md": "0fce33ccbf3405e3e53d01ff7d01991f6669c15dfbdd545185cbeaa71258b866",
+    "check_coefficients.py": "4a64c7465dfe774314e808ba0dbedd3723bf15bbfc8a8d2d24309468788fbb8b",
+    "lake-manifest.json": "c1ab9bf2ff8bd12d5aefa84b22fb7d03e1fdfd3bd295116d739f95ba244d6485",
+    "lakefile.toml": "1e454fb888f303ca07c474a7dd8f768464278feb2d6eeefc21f2c4bf67acc94e",
+    "lean-toolchain": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71",
+    "reproduce.sh": "8e1fbaf42892f83dbc35b921aa18b365d3cb1802e2484106067114ea3e05a351"
+  }
+}

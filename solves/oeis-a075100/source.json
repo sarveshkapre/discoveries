@@ -1,0 +1,52 @@
+{
+  "slug": "oeis-a075100",
+  "title": "Balanced cuts are optimal for generating all binary words of even length",
+  "records": [
+    "oeis-a075100"
+  ],
+  "category": "Proof submission",
+  "source": "https://oeis.org/A075100",
+  "references": [
+    {
+      "label": "OEIS question",
+      "url": "https://oeis.org/A075100"
+    },
+    {
+      "label": "OEIS source snapshot",
+      "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A075/A075100.seq"
+    },
+    {
+      "label": "Mallows’s total cost formulation",
+      "url": "https://oeis.org/A075099"
+    }
+  ],
+  "proposed_by": "Sunidhi Ashtekar",
+  "revision": "3af7341f2cfba9bc492377fcccd330805655d9c9",
+  "submission": "https://github.com/sarveshkapre/discoveries/pull/239",
+  "review": "Under review",
+  "site_pending": true,
+  "verification": "Lean kernel replay and axiom check. Independent review pending.",
+  "lean": "leanprover/lean4:v4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "targets": [
+    "BinaryProgram.odd_upper",
+    "BinaryProgram.count",
+    "BinaryProgram.doubling",
+    "BinaryProgram.first",
+    "BinaryProgram.total_doubling"
+  ],
+  "git_blobs": {
+    "A075100.lean": "35e23feaef696bda4a5c815d1e75790abbb89db2",
+    "Check.lean": "471feed035039c41abeaab4d51b4224e529cd348"
+  },
+  "sha256": {
+    "A075100.lean": "2d9b953c33d16ee5ba669eb483fe5a4161bf81b436b28c220b292b8c78877fe9",
+    "Check.lean": "568107343b8b686f2f711f7df344d9cd81d43eb773b4e2591f4052c656499994",
+    "README.md": "147c93be012c0dc01d1b7269834b96775f53379db7f7ff8280ca0cec5b664864",
+    "check_words.py": "0347d9129587ef167968be8e62d0f171afb899cff2ad3f437f0ef0f21786661c",
+    "lake-manifest.json": "b6435a465247de4b0e2af9c18fe25ac3c668d4554c0bcc6e9f17c791b88a2d84",
+    "lakefile.toml": "ed5ef45d531ddf46a185f0dc13006ea925c2c364982d2a36ac8f7c94ab2c8081",
+    "lean-toolchain": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71",
+    "reproduce.sh": "d71c171e9d2987c65ebcfca1362df056a35071cf1bb8760fe244dd310d070878"
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "slug": "oeis-a319537",
+  "title": "The final descent of the English E-position sequence",
+  "records": [
+    "oeis-a319537"
+  ],
+  "category": "Proof submission",
+  "source": "https://oeis.org/A319537",
+  "references": [
+    {
+      "label": "OEIS question",
+      "url": "https://oeis.org/A319537"
+    },
+    {
+      "label": "OEIS source snapshot",
+      "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A319/A319537.seq"
+    },
+    {
+      "label": "Sigrist’s spelling program",
+      "url": "https://oeis.org/A319537/a319537_1.pl.txt"
+    }
+  ],
+  "proposed_by": "Sunidhi Ashtekar",
+  "revision": "5be526100e6ba7568d00afcfcdf0ee8c88ca1a3a",
+  "submission": "https://github.com/sarveshkapre/discoveries/pull/257",
+  "review": "Under review",
+  "site_pending": true,
+  "verification": "Lean kernel replay and axiom check. Independent review pending.",
+  "lean": "leanprover/lean4:v4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "targets": [
+    "LetterQueue.prefix_minimal",
+    "LetterQueue.initial_state",
+    "LetterQueue.rare",
+    "LetterQueue.spelling",
+    "LetterQueue.never_empty",
+    "LetterQueue.angelini_sigrist"
+  ],
+  "git_blobs": {
+    "A319537.lean": "4084fc62e9f514bfd748353c9511eaf7672527c2",
+    "Check.lean": "f821736a1090daad4043ad5e0c67a1120c20dbdf"
+  },
+  "sha256": {
+    "A319537.lean": "9f43ef7c8c96494648718778b5e2a34b140cbb1abe7e9fb6a569b0c865b6c07f",
+    "Check.lean": "cb4c38ccd9171d96a0bdd4b64062b4df84ebb262b2df46506dc6481475130423",
+    "README.md": "d17f7dccaffc16c2c55144ef6657f4870758b236be96b334e5c3bc23d2b303d2",
+    "check_letters.py": "b21c0ae2e853e234218215b3600012f8256ff1499f126aad72e02328cd39f250",
+    "lake-manifest.json": "950809fe315cc2063a06d9e4ba079882dfffebd41208378138c1553d8755a237",
+    "lakefile.toml": "92e7e4b15ef4a9e7cc6ff951d5a9e1975990ea9555369c886f0b51da12be84f9",
+    "lean-toolchain": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71",
+    "reproduce.sh": "b039e418b33d6505721a908f062cce1090ce4f7605b27b31f6bc2411d977d39b"
+  }
+}

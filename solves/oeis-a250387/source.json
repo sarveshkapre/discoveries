@@ -1,0 +1,54 @@
+{
+  "slug": "oeis-a250387",
+  "title": "Four-letter windows with a strict middle gap",
+  "records": [
+    "oeis-a250387"
+  ],
+  "category": "Proof submission",
+  "source": "https://oeis.org/A250387",
+  "references": [
+    {
+      "label": "OEIS question",
+      "url": "https://oeis.org/A250387"
+    },
+    {
+      "label": "OEIS source snapshot",
+      "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A250/A250387.seq"
+    },
+    {
+      "label": "Hardin’s table",
+      "url": "https://oeis.org/A250387/b250387.txt"
+    }
+  ],
+  "proposed_by": "Sunidhi Ashtekar",
+  "revision": "0a8e592ea30f017598c7525b72386109b21654f4",
+  "submission": "https://github.com/sarveshkapre/discoveries/pull/243",
+  "review": "Under review",
+  "site_pending": true,
+  "verification": "Lean kernel replay and axiom check. Independent review pending.",
+  "lean": "leanprover/lean4:v4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "targets": [
+    "MiddleGap.update",
+    "MiddleGap.count_eq",
+    "MiddleGap.order",
+    "MiddleGap.hardin",
+    "MiddleGap.binary",
+    "MiddleGap.row",
+    "MiddleGap.top_pos"
+  ],
+  "git_blobs": {
+    "A250387.lean": "277bb9e2ef5e482d50d01fc9b9808e5c5044e0ea",
+    "Check.lean": "5afb0b24156d4e3377a3223be7e4179aee85fcbd"
+  },
+  "sha256": {
+    "A250387.lean": "93dfe04a9071eb07b8e27ae35456b5bb5645877acc8d877a2707be3ab36b3efb",
+    "Check.lean": "ef6a5269001a485dcf57c9f24690d9117479551c3b379bfbc946c27c78bf563c",
+    "README.md": "892770756add99840bc1279744366c204a39e4b5cf36a91c538284ac13c37bb1",
+    "check_gap.py": "a64ac8df9b8e3e4e6370b907c5886aeaf097acf393539425dbaa97ff108e76cd",
+    "lake-manifest.json": "5c8ba7c0a64e4152655fdd39f0196478f0b771ecb97f3fced9c63eecf7024da5",
+    "lakefile.toml": "35f27105db8496ced0873a8dd917a81c95fb0c7bb68ef0469219b3482ad0c486",
+    "lean-toolchain": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71",
+    "reproduce.sh": "00c8baff328494febe99d43ac839b1a96be51e3e0172024d2fe97f7f25acd4a1"
+  }
+}

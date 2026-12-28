@@ -1,0 +1,51 @@
+{
+  "slug": "oeis-a339390",
+  "title": "Strictly increasing ratios for the five-step diagonal walk",
+  "records": [
+    "oeis-a339390"
+  ],
+  "category": "Proof submission",
+  "source": "https://oeis.org/A339390",
+  "references": [
+    {
+      "label": "OEIS question",
+      "url": "https://oeis.org/A339390"
+    },
+    {
+      "label": "OEIS source snapshot",
+      "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A339/A339390.seq"
+    },
+    {
+      "label": "Wang and Yang’s project",
+      "url": "https://github.com/williamjwang/3D-Lattice-Paths"
+    }
+  ],
+  "proposed_by": "Sunidhi Ashtekar",
+  "revision": "757dedfcbe71c3be68106325e53c7a1726878fb6",
+  "submission": "https://github.com/sarveshkapre/discoveries/pull/238",
+  "review": "Under review",
+  "site_pending": true,
+  "verification": "Lean kernel replay and axiom check. Independent review pending.",
+  "lean": "leanprover/lean4:v4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "targets": [
+    "PathRatio.root_exists",
+    "PathRatio.normalize",
+    "PathRatio.estimate",
+    "PathRatio.path_ratios"
+  ],
+  "git_blobs": {
+    "A339390.lean": "1bac503fd075810a5fdb617c14228d1e662da34e",
+    "Check.lean": "44b8c4ab99038f2529bc27ab4b141e1b3597397d"
+  },
+  "sha256": {
+    "A339390.lean": "52b733e48608d0091be1a7f514efc753d7333ce249d4ef293c6cf929b16e9391",
+    "Check.lean": "446486a7efafa210c74f52e21e511b77ba05d31c3b560f4741d599d9bdbd2e94",
+    "README.md": "eb5ae6088514048ba4dfeb7735a7ed430c35c48d78606a7f8d4a480b836c4745",
+    "check_paths.py": "8fbc8769bb723678bd86b9b19e5ce6047f4751a10ace2cd68c8d697a5b9fee68",
+    "lake-manifest.json": "56b01f374adf3f6e14d013a059fa07310bc9fb21054252f4a56253518d759161",
+    "lakefile.toml": "4959c678234fa36f74eb5369a6404c914c8e592cc4d36266578f4989cb207297",
+    "lean-toolchain": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71",
+    "reproduce.sh": "30bba7736b34fa897c46f39db36373b66e8cb7ebd829f6649f145f1e29d00d59"
+  }
+}

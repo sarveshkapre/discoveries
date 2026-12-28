@@ -2,7 +2,7 @@
 
 As of 2026-12-28. The review starts with the 48 results originally highlighted in Discoveries and includes subsequent comparisons supplied with individual proof packages. These comparisons record the searches reported by contributors. Independent review of the additional claims remains pending.
 
-Of 91 cases, 78 had no earlier match in the sources checked. We found 8 earlier solutions and 2 direct consequences of earlier work. Priority remains unclear in 3 cases. The 78 include 47 conjectures proved and 10 disproved across 54 problems, plus 24 other findings.
+Of 158 cases, 145 had no earlier match in the sources checked. We found 8 earlier solutions and 2 direct consequences of earlier work. Priority remains unclear in 3 cases. The 145 include 102 conjectures proved and 22 disproved across 121 problems, plus 24 other findings.
 
 **No earlier match found** is a search result. Historical priority remains unproven.
 
@@ -11,7 +11,7 @@ Of 91 cases, 78 had no earlier match in the sources checked. We found 8 earlier 
 - [Earlier solutions (8)](#group-earlier)
 - [Direct consequences of earlier work (2)](#group-consequence)
 - [Unresolved priority (3)](#group-unclear)
-- [Conjecture resolutions with no earlier match found (54)](#group-answer)
+- [Conjecture resolutions with no earlier match found (121)](#group-answer)
 - [Other findings with no earlier match found (24)](#group-advance)
 
 ## How the comparisons work
@@ -212,7 +212,7 @@ Catalog · 2026-12-12 · [uz-c63-prefix](catalog/records/uz-c63-prefix.md)
 
 <a name="group-answer"></a>
 
-## Conjecture resolutions with no earlier match found (54)
+## Conjecture resolutions with no earlier match found (121)
 
 <a name="ulas-zmija-6-6"></a>
 
@@ -969,6 +969,944 @@ Proved — A direct rank formula for A086918
 [Work reviewed](<https://github.com/sarveshkapre/discoveries/pull/211>) · [OEIS source snapshot](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A086/A086918.seq>) · [Dale’s first 1,000 terms](<https://oeis.org/A086918/b086918.txt>) · [Irvine’s membership filter](<https://github.com/archmageirvine/joeis/blob/41edae5afe0094b93994c340da6327014e4854dc/src/irvine/oeis/a086/A086918.java>) · [Prescribed palindromes](<https://oeis.org/A086919>)
 
 Catalog · 2026-12-28 · [oeis-a086918](catalog/records/oeis-a086918.md)
+
+<a name="oeis-a389141"></a>
+
+### The least universal multiplier for decimal halving is 68 (A389141)
+
+The global minimum is 1, 5 or 15. The least universal multiplier is 68, and all the proposed individual thresholds and the exception at 4000 hold.
+
+**No earlier solution found.** Sada posed the problems in 2025. Von Brömssen gave the lower bounds. John Aziz’s Project C proved coprime existence in December 2026. Searches by A389140, A389141, halving, multipliers and cutoffs found no earlier proof of the sharper complete claims. Independent review is pending.
+
+Proved — The sharp decimal-halving multiplier
+
+[Work reviewed](<https://github.com/sarveshkapre/discoveries/pull/208>) · [OEIS source snapshot](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A389/A389141.seq>) · [Companion halving problem](<https://oeis.org/A389140>) · [Halving problem snapshot](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A389/A389140.seq>) · [Aziz’s coprime existence proof](<https://github.com/johnaziz23/project-c/commit/ce3c187b059cca2c60ef90fb570b00cc472c2b97>) · [Branicky’s table](<https://oeis.org/A389140/b389140.txt>) · [Von Brömssen’s table](<https://oeis.org/A389141/b389141.txt>)
+
+Catalog · 2026-12-28 · [oeis-a389141](catalog/records/oeis-a389141.md)
+
+<a name="oeis-a074093"></a>
+
+### Cloitre’s mean for the largest-divisor subtraction map (A074093)
+
+The summatory count is asymptotic to CN for a constant strictly between 1.6 and 1.7.
+
+**No earlier solution found.** Cloitre predicted this in August 2002. A060681 already supplies the forward map and the A074093 table enumerates finite data. Searches by both identifiers, proper-divisor preimage terminology, Cloitre and the numerical constant found no earlier proof of the limit. Independent review pending.
+
+Proved — Largest-divisor subtraction has mean 1.61251779…
+
+[Work reviewed](<https://github.com/sarveshkapre/discoveries/pull/209>) · [OEIS source snapshot](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A074/A074093.seq>) · [Karttunen’s table](<https://oeis.org/A074093/b074093.txt>) · [Forward map](<https://oeis.org/A060681>) · [Least prime factor](<https://oeis.org/A020639>)
+
+Catalog · 2026-12-28 · [oeis-a074093](catalog/records/oeis-a074093.md)
+
+<a name="oeis-a373016"></a>
+
+### The equality indices for Greathouse’s next-square bounds (A373016)
+
+Both bounds are attained infinitely often and their equality indices interlace, with upper equality precisely at square starting values.
+
+**No earlier solution found.** Greathouse proposed sharpness in 2024. Israel identified the lower hits. A098301 supplies the older Pell sequence underlying the upper hits. Grigin treats fixed points. Searches by identifier, authors, sharp bounds and the Pell indices found no earlier proof of the upper equality classification. Independent review pending.
+
+Proved — All sharp indices for A373016
+
+[Work reviewed](<https://github.com/sarveshkapre/discoveries/pull/210>) · [OEIS source snapshot](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A373/A373016.seq>) · [Israel’s table](<https://oeis.org/A373016/b373016.txt>) · [Known lower equality indices](<https://oeis.org/A122770>) · [Half the upper indices](<https://oeis.org/A098301>) · [Grigin’s separate fixed-point proof](<https://github.com/IvanGrigin/oeis-lean-proofs/commit/2fae30056612efe988f96ccc120c0bdf10c0b22f>)
+
+Catalog · 2026-12-28 · [oeis-a373016](catalog/records/oeis-a373016.md)
+
+<a name="oeis-a337621"></a>
+
+### A sharp doubling law for blank runs in the even Conant lattice (A337621)
+
+On every antidiagonal the longest run of blank points changes by at most one from double its length when the index doubles.
+
+**No earlier solution found.** Sigrist recorded the observation in 2020. McIlroy’s 2023 report supplies the weaving equations. JamesSlash already uses an 81-state automaton in the region count for A328078. Searches for Conant runs, A337621 and the midpoint property found no earlier proof of this bound. Independent review pending.
+
+Proved — Doubling blank runs in A337621
+
+[Work reviewed](<https://github.com/sarveshkapre/discoveries/pull/212>) · [OEIS source snapshot](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A337/A337621.seq>) · [Sigrist’s table](<https://oeis.org/A337621/b337621.txt>) · [McIlroy’s weaving equations](<https://digitalcommons.dartmouth.edu/cs_tr/385/>) · [The earlier region-count proof](<https://github.com/lefttosolve2/open-math-agents/pull/263887>)
+
+Catalog · 2026-12-28 · [oeis-a337621](catalog/records/oeis-a337621.md)
+
+<a name="oeis-a080606"></a>
+
+### Exact failures of the spaced Golomb rounding laws (A080606 and A080607)
+
+Cloitre’s rounding rules fail first at 665 for A080606 and 10 for the printed A080607 rule, or 155 for its symmetric extension. The analogous bound fails at every spacing d ≥ 2.
+
+**No earlier solution found.** The 2003 entries and Neretin’s tables supply the sequences. Kevin Ryde explored prediction errors. Searches by both identifiers, indices, rounding, and generalized Golomb sequence found no earlier determination of these first failures. Independent review pending.
+
+Disproved — Exact rounding failures in spaced Golomb sequences
+
+[Work reviewed](<https://github.com/sarveshkapre/discoveries/pull/213>) · [OEIS source snapshot](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A080/A080606.seq>) · [Multiples of three](<https://oeis.org/A080607>) · [Second source snapshot](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A080/A080607.seq>) · [Earlier error experiments](<https://github.com/gitpan/Math-NumSeq/blob/0a00932745ad521facac675f792e587fd248dedf/devel/golomb-sequence.pl>)
+
+Catalog · 2026-12-28 · [oeis-a080606](catalog/records/oeis-a080606.md)
+
+<a name="oeis-a093848"></a>
+
+### The square-root deficit in Cloitre’s parity runs (A093848)
+
+For Cloitre’s earliest increasing parity-run sequence, the deficit from twice the index is asymptotic to its square root with coefficient one.
+
+**No earlier solution found.** Cloitre asked for the exponent in 2004. Mathar corrected the values in 2010. The ordinary Golomb law uses equal values within a run. Searches by identifier, run and endpoint prefixes, parity and self-description found no earlier answer to this exponent question. Independent review pending.
+
+Proved — The exponent in A093848
+
+[Work reviewed](<https://github.com/sarveshkapre/discoveries/pull/214>) · [OEIS source snapshot](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A093/A093848.seq>) · [Noe’s table](<https://oeis.org/A093848/b093848.txt>) · [Ordinary Golomb sequence](<https://oeis.org/A001462>)
+
+Catalog · 2026-12-28 · [oeis-a093848](catalog/records/oeis-a093848.md)
+
+<a name="oeis-a281579"></a>
+
+### Arbitrarily long runs of twos in Sigrist’s sequence (A281579)
+
+Sigrist’s fourth conjecture holds, with maximal blocks of twos of arbitrarily large length and starting index.
+
+**No earlier solution found.** Sigrist posed both questions in 2017. McCarty identified the equivalent A380317 in 2025. The 2026 proof by bufoproover in deetilya’s accepted version supplies the unboundedness theorem and a related three-step argument. Searches for recurrence of twos, A281579, A281900 and A380317 identified no earlier solution of conjecture 4. Independent review pending.
+
+Proved — Unbounded lengths of runs of twos in A281579
+
+[Work reviewed](<https://github.com/sarveshkapre/discoveries/pull/215>) · [OEIS source snapshot](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A281/A281579.seq>) · [McCarty’s shifted sequence](<https://oeis.org/A380317>) · [Earlier unboundedness proof](<https://github.com/lefttosolve2/open-math-agents/pull/250808>) · [Original contributor](<https://github.com/lefttosolve2/open-math-agents/pull/201393>) · [Earlier submission](<https://github.com/lefttosolve2/open-math-agents/pull/171243>) · [Review of conjecture 5](<https://github.com/lefttosolve2/open-math-agents/issues/321581>)
+
+Catalog · 2026-12-28 · [oeis-a281579](catalog/records/oeis-a281579.md)
+
+<a name="oeis-a141204"></a>
+
+### Cubic slopes for two coupled complementary pairs (A141204–A141207)
+
+The six limits in A141204–A141207 hold with logarithmic errors in the four linear approximations.
+
+**No earlier solution found.** Paul D. Hanna gave the constants, equations and tables in 2008. The four names and tables agree on the partition for Y despite the self-reference in one comment. Searches for A141204 through A141207, the cubic roots and asymptotic growth of greedy complementary systems identified no prior proof of the coupled assertion. Independent review pending.
+
+Proved — Hanna’s coupled partitions
+
+[Work reviewed](<https://github.com/sarveshkapre/discoveries/pull/216>) · [OEIS source snapshot](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A141/A141204.seq>) · [First complement](<https://oeis.org/A141205>) · [Second sequence](<https://oeis.org/A141206>) · [Second complement](<https://oeis.org/A141207>)
+
+Catalog · 2026-12-28 · [oeis-a141204](catalog/records/oeis-a141204.md)
+
+<a name="oeis-a132077"></a>
+
+### Equal numbers of distinct digits and divisors (A132077)
+
+A132077 has nth term asymptotic to n log n / P(4). The uniform comparison covers every integer cutoff.
+
+**No earlier solution found.** Zumkeller defined A132077 in 2007. Greathouse proposed this asymptotic on 23 February 2017 and gave the related formula for A178739 on that day. A030628 supplies the ten-divisor shapes. Searches for both identifiers, distinct decimal digits and divisor counts, P(4) and the prime signature found no earlier proof of the digit condition. The proof uses the classical PNT. Independent review pending.
+
+Proved — The decimal digit and divisor test
+
+[Work reviewed](<https://github.com/sarveshkapre/discoveries/pull/217>) · [OEIS source snapshot](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A132/A132077.seq>) · [Prime products alone](<https://oeis.org/A178739>) · [Divisor classification](<https://oeis.org/A030628>) · [Prime zeta constant](<https://oeis.org/A085964>) · [Prime number theorem](<https://dlmf.nist.gov/27.12>)
+
+Catalog · 2026-12-28 · [oeis-a132077](catalog/records/oeis-a132077.md)
+
+<a name="oeis-a094186"></a>
+
+### No limiting density in Cloitre’s prefix word (A094186)
+
+The average of A094186 does not exist, with liminf at most 0.353 and limsup at least 0.359.
+
+**No earlier solution found.** Cloitre’s 2004 sequence suggests convergence. Ratushnyak recorded eleven counts in 2012. Yamanouchi’s 2016 result on A267381 concerns long gaps, which alone allow convergence. Searches for A094186, A267379–81, the initial word, copying rule and letter densities identified no earlier disproof. Independent review pending.
+
+Disproved — No density in the growing prefix word
+
+[Work reviewed](<https://github.com/sarveshkapre/discoveries/pull/218>) · [OEIS source snapshot](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A094/A094186.seq>) · [Positions of ones](<https://oeis.org/A267379>) · [Zero runs](<https://oeis.org/A267381>) · [Letter table](<https://oeis.org/A094186/b094186.txt>)
+
+Catalog · 2026-12-28 · [oeis-a094186](catalog/records/oeis-a094186.md)
+
+<a name="mo-508858"></a>
+
+### Thirty visits are optimal on the 27-dot grid (MO 508858)
+
+A covering polygonal chain of thirteen segments makes at most 30 visits to the 27 dots, and 30 is attainable.
+
+**No earlier solution found.** Ripà’s construction supplies 30 visits. His 2025 paper considers covering each point exactly once. His 7 March 2026 question asks for the maximum at least in dimension three. Searches for MO 508858, repeated visits, the 27-dot problem and polygonal grid covers found no prior matching upper bound. Independent review pending.
+
+Proved — Optimal visits in dimension three
+
+[Work reviewed](<https://github.com/sarveshkapre/discoveries/pull/219>) · [Ripà’s earlier construction](<https://arxiv.org/abs/2401.10163>) · [Exactly-once variant](<https://optimization-online.org/wp-content/uploads/2025/09/Visiting-exactly-once-all-the-vertices.pdf>)
+
+Catalog · 2026-12-28 · [mo-508858](catalog/records/mo-508858.md)
+
+<a name="oeis-a347750"></a>
+
+### The three extra intersections in a row of rectangles (A347750)
+
+A347750(n) equals 2 A159065(n+1) + 3 for every positive n.
+
+**No earlier solution found.** Zabolotskii’s July 2025 observation and the July 24 question suggest the identity and projective geometry. Legendre (2009) and Blomberg, Shannon and Sloane (2020) treat interior crossings. A018808 counts grid lines including the direction excluded by the affine dual. Searches for A347750, A159065, A344993, A347751, dual grid lines and exterior intersections found no prior proof of the equality. Independent review pending.
+
+Proved — The interior and exterior crossing identity
+
+[Work reviewed](<https://github.com/sarveshkapre/discoveries/pull/220>) · [OEIS source snapshot](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A347/A347750.seq>) · [Regular crossings](<https://oeis.org/A159065>) · [Projective suggestion](<https://math.stackexchange.com/questions/5085248>) · [Grid lines](<https://oeis.org/A018808>) · [Earlier interior counts](<https://arxiv.org/abs/2009.07918>)
+
+Catalog · 2026-12-28 · [oeis-a347750](catalog/records/oeis-a347750.md)
+
+<a name="oeis-a061556"></a>
+
+### Strict doubling for factorial abundancy thresholds (A061556)
+
+Cloitre’s a(n+1) < 2a(n) holds for all n ≥ 2 in A061556.
+
+**No earlier solution found.** Cloitre asked this in 2002. A360895 records a limiting ratio in 2023. The limit alone leaves all small cases unbounded. The 1962 Rosser–Schoenfeld estimates concern a prime product and the 2023 factorial paper gives asymptotics. Searches for A061556, A091440, A360895, strict doubling, factorial abundancy and explicit Mertens bounds found no prior proof over the full range. Independent review pending.
+
+Proved — Strict doubling at every factorial threshold
+
+[Work reviewed](<https://github.com/sarveshkapre/discoveries/pull/221>) · [OEIS source snapshot](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A061/A061556.seq>) · [Rosser and Schoenfeld, Theorem 8](<https://doi.org/10.1215/ijm/1255631807>) · [Earlier limit statement](<https://oeis.org/A360895>) · [Factorial asymptotics](<https://arxiv.org/abs/2308.09761>)
+
+Catalog · 2026-12-28 · [oeis-a061556](catalog/records/oeis-a061556.md)
+
+<a name="oeis-a368124"></a>
+
+### Periods of the first symmetrized strip matching (A368124)
+
+Every finite period of a nonzero point of A368121 is a multiple of four, proving the A368124 observation.
+
+**No earlier solution found.** Nagel’s strip, Rosenthal and Pfoertner’s November 2023 reassignment and Pfoertner’s January 2024 first symmetrization define the map. A368125 supplies observed orbits. Searches for A368121, A368124, A368126, A368129, lattice cycle lengths and the named authors in English and German found no earlier proof. The second convention fails one local rule. Independent review pending.
+
+Proved — Four divides every nontrivial strip period
+
+[Work reviewed](<https://github.com/sarveshkapre/discoveries/pull/222>) · [OEIS source snapshot](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A368/A368124.seq>) · [First symmetrization](<https://oeis.org/A368121>) · [Strip bijection](<https://oeis.org/A307110>) · [Stable cell minimization](<https://oeis.org/A367150>) · [Pfoertner’s sample points](<https://www.randomwalk.de/sequences/a368125_start.txt>)
+
+Catalog · 2026-12-28 · [oeis-a368124](catalog/records/oeis-a368124.md)
+
+<a name="oeis-a081420"></a>
+
+### The forced Fibonacci coefficient and Cloitre’s limit (A081420)
+
+The unique eventual floor coefficient of A081420 tends to (9+√5)/2 and equals φ+4−nφ³/(φⁿ−1) for n ≥ 3.
+
+**No earlier solution found.** Cloitre’s 2003 entry supplies the limit conjecture and n=3 example. The example uses the smaller root. Printed constant signs need correction at 2, 15 and 16. Searches by A081420, A001350, Cloitre, the numerical triples and the modular forcing recurrence found no earlier proof. Independent review pending.
+
+Proved — Forced Fibonacci limit and floor remainder
+
+[Work reviewed](<https://github.com/sarveshkapre/discoveries/pull/223>) · [OEIS source snapshot](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A081/A081420.seq>) · [Related leading coefficient](<https://oeis.org/A001350>) · [Ordinary Fibonacci sequence](<https://oeis.org/A000045>)
+
+Catalog · 2026-12-28 · [oeis-a081420](catalog/records/oeis-a081420.md)
+
+<a name="oeis-a342285"></a>
+
+### The missing powers of two in Goldberg coordination layers (A342285)
+
+For radius n > 1 in the A342285 sector graph, the layer size is six times A138591(n−1).
+
+**No earlier solution found.** Sigrist gave the table, graph and conjecture on Sloane’s entry in 2021. Morse’s jOEIS class also enumerates this graph. Searches by A342285, A138591, GoldbergSectorLattice, tile and coordination sequence located no previous proof of the formula. Independent review pending.
+
+Proved — Central layers of the Goldberg graph
+
+[Work reviewed](<https://github.com/sarveshkapre/discoveries/pull/224>) · [OEIS source snapshot](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A342/A342285.seq>) · [Sigrist’s graph](<https://oeis.org/A342285/a342285.gp.txt>) · [Staircase numbers](<https://oeis.org/A138591>) · [Morse’s sector implementation](<https://github.com/archmageirvine/joeis/blob/043a414e8282a0ba56d4747fa8917c5b503396ea/src/irvine/math/lattice/GoldbergSectorLattice.java>)
+
+Catalog · 2026-12-28 · [oeis-a342285](catalog/records/oeis-a342285.md)
+
+<a name="oeis-a252863"></a>
+
+### Eulerian paths through a width-five strip (A252863)
+
+For n ≥ 1 the Eulerian path count on the A252863 lattice graph satisfies a(n+2)=20a(n+1)−16a(n), beginning 1 and 16.
+
+**No earlier solution found.** Audibert’s Table 36.2 gives seven values, Kholilurrohman gives 300, Israel supplied the conjectured recurrence in 2014 and Sequencelib records a synthesized rule. Searches by A252863, A004253, P(2n,5), Congo graphs, authors and initial terms located no earlier graph proof. Independent review pending.
+
+Proved — Eulerian path recurrence for the width-five strip
+
+[Work reviewed](<https://github.com/sarveshkapre/discoveries/pull/225>) · [OEIS source snapshot](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A252/A252863.seq>) · [Kholilurrohman’s counts](<https://oeis.org/A252863/b252863.txt>) · [Prior enumeration method](<https://www-alg.ist.hokudai.ac.jp/~thomas/TCSTR/tcstr_14_77/tcstr_14_77.pdf>) · [Companion sequence](<https://oeis.org/A004253>)
+
+Catalog · 2026-12-28 · [oeis-a252863](catalog/records/oeis-a252863.md)
+
+<a name="oeis-a213954"></a>
+
+### Complete induced paths by endpoint on a three-wide strip
+
+Three first-column lags in A213954 fail. Replacing them by same-column lags gives valid recurrences. All displayed A214121 endpoint laws hold.
+
+**No earlier solution found.** Gribble published both questions in 2012. The literal failures can be seen in the original tables. The all-length corrections and end formulas require a proof. Searches for both IDs, Gribble, CNSAP, the endpoint sequences and induced paths located enumeration code and maximum-length results but no earlier proof of these laws. Independent review pending.
+
+Proved — Gribble’s path recurrences in width three
+
+[Work reviewed](<https://github.com/sarveshkapre/discoveries/pull/226>) · [OEIS source snapshot](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A213/A213954.seq>) · [Endpoint array](<https://oeis.org/A214121>) · [Endpoint source snapshot](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A214/A214121.seq>) · [Gribble’s original program](<https://oeis.org/wiki/Complete_non-self-adjacent_paths%3AProgram>)
+
+Catalog · 2026-12-28 · [oeis-a213954](catalog/records/oeis-a213954.md)
+
+<a name="oeis-a213478"></a>
+
+### The Fibonacci endpoint distribution of complete ladder paths
+
+A213478 holds with first case k=1, A214119 holds in full, and the joint choice of starting column and terminal boundary has a Fibonacci count.
+
+**No earlier solution found.** Gribble proposed both laws in 2012. A213106 treats total counts and the separate width-three transfer in #226 does not settle this ladder distribution. Searches by both identifiers, Gribble, terminal condition, induced ladder paths and Fibonacci numbers found no earlier proof of the endpoint laws. Independent review pending.
+
+Proved — Fibonacci distribution for complete ladder paths
+
+[Work reviewed](<https://github.com/sarveshkapre/discoveries/pull/227>) · [OEIS source snapshot](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A213/A213478.seq>) · [Endpoint counts](<https://oeis.org/A214119>) · [Endpoint source snapshot](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A214/A214119.seq>) · [Gribble’s enumeration](<https://oeis.org/wiki/Complete_non-self-adjacent_paths%3AProgram>)
+
+Catalog · 2026-12-28 · [oeis-a213478](catalog/records/oeis-a213478.md)
+
+<a name="oeis-a082396"></a>
+
+### Divisible prefix deficits in Cloitre’s word
+
+The positive integral-quotient indices satisfy a(k)/k²→0, with at least 2^(7b) below 2^(13b) for b≥4000.
+
+**No earlier solution found.** Cloitre’s 2003 question proposed 1/2, Xausa suggested zero in January 2025 and Adams-Watters gave the individual-letter rule in 2006. Searches by A082396, A082851, A082850, Cloitre, Xausa, divisibility of prefix deficits and quadratic growth found no earlier proof of this prediction. Independent review pending.
+
+Proved — Asymptotic growth of A082396
+
+[Work reviewed](<https://github.com/sarveshkapre/discoveries/pull/228>) · [OEIS source snapshot](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A082/A082396.seq>) · [Partial sums and discrepancy](<https://oeis.org/A082851>) · [Recursive word](<https://oeis.org/A082850>) · [Xausa’s table](<https://oeis.org/A082396/b082396.txt>)
+
+Catalog · 2026-12-28 · [oeis-a082396](catalog/records/oeis-a082396.md)
+
+<a name="oeis-a341943"></a>
+
+### Fixed words of the run-end permutation
+
+A341943 satisfies both proposed recurrences when indexed on the positive fixed points, with zero separate.
+
+**No earlier solution found.** Sigrist proposed the recurrences in February 2021. The Gray-code relation in A341915 describes the transform. Fischer’s jOEIS code filters it. Searches for A341943, A341915, the initial terms, Sigrist and reversed Gray-code fixed points found no earlier proof of the classification. Independent review pending.
+
+Proved — Fixed-point recurrences for reflected run ends
+
+[Work reviewed](<https://github.com/sarveshkapre/discoveries/pull/229>) · [OEIS source snapshot](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A341/A341943.seq>) · [Run-end permutation](<https://oeis.org/A341915>) · [Definition snapshot](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A341/A341915.seq>) · [Fischer’s fixed-point filter](<https://github.com/archmageirvine/joeis/blob/063b80999f1625ee30ba3e14c64d322bd8c4c951/src/irvine/oeis/a341/A341943.java>)
+
+Catalog · 2026-12-28 · [oeis-a341943](catalog/records/oeis-a341943.md)
+
+<a name="oeis-a293836"></a>
+
+### Nonnegative sums for the greedy integer mean
+
+A293836 is nonnegative at every index. Its positive-index zeros are 6, 7 and the forward orbit of 16 under t ↦ 3t+1.
+
+**No earlier solution found.** Navarrete proposed nonnegativity in October 2017. Corneth identified the candidate order that November. The unrelated generating function A052909 supplies the same tail of return indices. Searches by A293835–7, initial signs, least magnitude, integer mean and return indices found no earlier proof of the block law. Independent review pending.
+
+Proved — Nonnegativity of greedy integer-mean sums
+
+[Work reviewed](<https://github.com/sarveshkapre/discoveries/pull/230>) · [OEIS source snapshot](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A293/A293836.seq>) · [Greedy rule](<https://oeis.org/A293835>) · [Integer means](<https://oeis.org/A293837>) · [Related recurrence](<https://oeis.org/A052909>)
+
+Catalog · 2026-12-28 · [oeis-a293836](catalog/records/oeis-a293836.md)
+
+<a name="oeis-a082846"></a>
+
+### A quintic limit for cyclic filling
+
+The A082846 mean equals the specified quintic root near 2.0943093717, using the seed and anchor convention of the worked example.
+
+**No earlier solution found.** Cloitre’s April 2003 entries predict a limit above two and suggest 2.07…. A082844 uses two letters, and Shallit’s January 2025 preprint treats A157196. Searches by A082846, A082847, the initial letters, both decimals, self-generating word means and Cloitre found no earlier proof of this limit. Independent review pending.
+
+Proved — Limiting mean for Cloitre’s three-letter rule
+
+[Work reviewed](<https://github.com/sarveshkapre/discoveries/pull/231>) · [OEIS source snapshot](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A082/A082846.seq>) · [Partial sums](<https://oeis.org/A082847>) · [Related two-letter sequence](<https://oeis.org/A082844>) · [Shallit on A157196](<https://arxiv.org/abs/2501.00784>)
+
+Catalog · 2026-12-28 · [oeis-a082846](catalog/records/oeis-a082846.md)
+
+<a name="oeis-a325909"></a>
+
+### The least sequence with divisible alternating sums
+
+The three formulas of A325909 give the unique earliest sequence under the literal signed divisibility constraints.
+
+**No earlier solution found.** Sigrist proposed the triple formulas and a search in September 2019. LODA, Sequencelib and the ATP benchmark contain generators or program comparisons. Identifier, initial-term and alternating-divisibility searches found no earlier proof of lexicographic minimality against all admissible sequences. Independent review pending.
+
+Proved — Lexicographic minimality of the proposed triples
+
+[Work reviewed](<https://github.com/sarveshkapre/discoveries/pull/232>) · [OEIS source snapshot](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A325/A325909.seq>) · [Benchmark programs](<https://github.com/ai4reason/oeis-atp-benchmark/blob/4a80a91728dffea1407ee2f0b8f55622761935cc/pb/A325909.smt2>) · [LODA generator](<https://github.com/loda-lang/loda-programs/blob/25f6ffdc8b90488f0ead10feeeff2d1788e219ef/oeis/325/A325909.asm>) · [Related unsigned problem](<https://oeis.org/A019444>)
+
+Catalog · 2026-12-28 · [oeis-a325909](catalog/records/oeis-a325909.md)
+
+<a name="oeis-a061383"></a>
+
+### How sparse are integer digit means?
+
+The n log n upper bound in A061383 fails. For every fixed p≥0 integral, n(log n)^p/a(n) tends to zero.
+
+**No earlier solution found.** Murthy introduced the sequence in 2001 and Greathouse asked the question in 2013. Flajolet and Sedgewick give a general large-powers estimate. Searches by A061383, digit averages, Greathouse, counting, tail estimates and logarithmic growth found generators and general methods but no prior solution for this sequence. Independent review pending.
+
+Disproved — A061383 exceeds the n log n scale
+
+[Work reviewed](<https://github.com/sarveshkapre/discoveries/pull/233>) · [OEIS source snapshot](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A061/A061383.seq>) · [Zumkeller’s table](<https://oeis.org/A061383/b061383.txt>) · [General coefficient method](<https://algo.inria.fr/flajolet/Publications/book.pdf#page=603>)
+
+Catalog · 2026-12-28 · [oeis-a061383](catalog/records/oeis-a061383.md)
+
+<a name="oeis-a144092"></a>
+
+### Which entries of Barry’s Hankel triangle are odd?
+
+For every row n the sum of the residues mod 2 in A144092 is A061338(n+1). A144093 asks the identical question.
+
+**No earlier solution found.** Barry posed both versions in 2008. The comparison recurrence is in A061338 with a 2026 correction. Cigler treated power-of-two Hankel sequences in 2018 and backward Catalan shifts in 2023. Searches for A144092, A144093, A061338, shifted Hankel parity and Rueppel determinants located related shifts but no earlier row-sum solution. Independent review pending.
+
+Proved — Barry’s parity triangle and the list merging recurrence
+
+[Work reviewed](<https://github.com/sarveshkapre/discoveries/pull/234>) · [OEIS source snapshot](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A144/A144092.seq>) · [Parity triangle](<https://oeis.org/A144093>) · [A061338 recurrence](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A061/A061338.seq>) · [Cigler on related determinants](<https://arxiv.org/abs/1803.05164>) · [Backward shifts](<https://arxiv.org/abs/2306.07733>)
+
+Catalog · 2026-12-28 · [oeis-a144092](catalog/records/oeis-a144092.md)
+
+<a name="mo-182948"></a>
+
+### Full windows in balanced random words
+
+Exact union probabilities for windows of length a and 2a in a uniform word with b copies per letter, for every positive a,b.
+
+**No earlier solution found.** Schaefer asked both questions in 2014. Alexandersson discussed the expectation that day. The 2026 Left to Solve target proves an adjacent change for Boolean sequences. Goldwurm et al. study general multivariate rational models. Searches for MO 182948, all symbols, balanced words, multiset permutations, contiguous subsequences and rainbow windows found no prior matching calculation. Independent review pending.
+
+Proved — Full windows in a balanced shuffle
+
+[Work reviewed](<https://github.com/sarveshkapre/discoveries/pull/235>) · [Alexandersson’s answer](<https://mathoverflow.net/a/182959>) · [Special-case review](<https://github.com/lefttosolve2/open-math-agents/issues/381045>) · [General symbol statistics](<https://arxiv.org/abs/2602.02391>)
+
+Catalog · 2026-12-28 · [mo-182948](catalog/records/mo-182948.md)
+
+<a name="mo-348907"></a>
+
+### A bijection for Sulanke’s generalized Narayana recurrence
+
+Explicit finite construction of a bijection between the two decorated path families in Proposition 9, valid for every d,n≥2.
+
+**No earlier solution found.** Krattenthaler’s 1998 HC preprint provides the tableau algorithm. Sulanke proved the identity algebraically in 2004. Tri asked for a bijective proof in 2019. The Left to Solve target tests only numerical instances. Searches by MO 348907, Proposition 9, generalized Narayana, Sulanke, bijective proof, ascent and rectangular tableaux found no matching earlier construction. Independent review pending.
+
+Proved — A bijection for Sulanke’s recurrence
+
+[Work reviewed](<https://github.com/sarveshkapre/discoveries/pull/236>) · [Sulanke’s 2004 paper](<https://doi.org/10.37236/1807>) · [Krattenthaler’s Algorithm HC](<https://arxiv.org/abs/math/9807068>) · [Numerical cases](<https://lefttosolve.com/p/mo-348907>)
+
+Catalog · 2026-12-28 · [mo-348907](catalog/records/mo-348907.md)
+
+<a name="oeis-a399927"></a>
+
+### The frequency of 1 in Untch’s isolation sequence oscillates
+
+The frequency of 1 in A399927 has liminf at most 0.6013 and limsup at least 0.6018.
+
+**No earlier solution found.** Untch gave the sequence and recursion in 2026. Irvine supplies a generator. Our A094186 argument also used triangular propagation but for a different word and different recursion. Searches by A399927, nearest larger term, topographic isolation, Untch and density found no earlier resolution of this frequency question. Independent review pending.
+
+Disproved — No limiting frequency in A399927
+
+[Work reviewed](<https://github.com/sarveshkapre/discoveries/pull/237>) · [OEIS source snapshot](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A399/A399927.seq>) · [Untch’s table](<https://oeis.org/A399927/b399927.txt>) · [Irvine’s implementation](<https://github.com/archmageirvine/joeis/blob/043a414e8282a0ba56d4747fa8917c5b503396ea/src/irvine/oeis/a399/A399927.java>) · [Earlier signed error method](<https://github.com/sarveshkapre/discoveries/pull/218>)
+
+Catalog · 2026-12-28 · [oeis-a399927](catalog/records/oeis-a399927.md)
+
+<a name="oeis-a339390"></a>
+
+### Strictly increasing ratios for the five-step diagonal walk
+
+A339390 is strictly log-convex, with consecutive ratios increasing to the indicated root of (x²−x−1)³ = 27x⁵.
+
+**No earlier solution found.** Wang recorded the trend in 2020. Heinz gave a recurrence and Irvine implements it. Known diagonal asymptotics suggest the limit but do not settle the signs of all consecutive differences. Searches by A339390, five-step model, terms, asymptotic ratio and log-convexity on 28 December 2026 found no earlier proof of the uniform statement. Independent review pending.
+
+Proved — Monotone ratios of the five-step walks
+
+[Work reviewed](<https://github.com/sarveshkapre/discoveries/pull/238>) · [OEIS source snapshot](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A339/A339390.seq>) · [Wang and Yang’s project](<https://github.com/williamjwang/3D-Lattice-Paths>) · [Heinz’s table](<https://oeis.org/A339390/b339390.txt>) · [Irvine’s implementation](<https://github.com/archmageirvine/joeis/blob/043a414e8282a0ba56d4747fa8917c5b503396ea/src/irvine/oeis/a339/A339390.java>)
+
+Catalog · 2026-12-28 · [oeis-a339390](catalog/records/oeis-a339390.md)
+
+<a name="oeis-a075100"></a>
+
+### Balanced cuts are optimal for generating all binary words of even length
+
+The optimal cost of generating all length-2n words on two generators is the optimal length-n cost plus 2^(2n) final multiplications, for every positive n.
+
+**No earlier solution found.** Mallows proposed both versions in 2002. The Siddhartha-Mahajan audit gives the general construction and verifies the equality at n = 4, 5 and 6. It also resolves the separate length-seven guess, which receives no credit here. The partial-word representation problem uses holes and a different objective. Searches by both identifiers, author, free monoid multiplication count and binary concatenation programs on 28 December 2026 found no earlier all-length lower bound. Independent review pending.
+
+Proved — Mallows’s binary word doubling conjecture
+
+[Work reviewed](<https://github.com/sarveshkapre/discoveries/pull/239>) · [OEIS source snapshot](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A075/A075100.seq>) · [Mallows’s total cost formulation](<https://oeis.org/A075099>) · [Total cost snapshot](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A075/A075099.seq>) · [Earlier finite optima](<https://github.com/Siddhartha-Mahajan/oeis-sequences-audit/blob/0da016565a2069af594324c2b3a91fe436605c6d/entries/exact_terms/A075099/MANUSCRIPT.md>) · [Different cost model for partial words](<https://doi.org/10.1016/j.tcs.2015.06.038>)
+
+Catalog · 2026-12-28 · [oeis-a075100](catalog/records/oeis-a075100.md)
+
+<a name="oeis-a207169"></a>
+
+### A pair of word counts for Hardin’s A207169 rectangles
+
+For every height h ≥ 1 and width k ≥ 12, A207169 satisfies the order-nine width recurrence. The two shorter row recurrences and all seven empirical column formulas also hold.
+
+**No earlier solution found.** Hardin proposed the recurrence in 2012. Stone treats A207167 at width six and iis 2611.00300 covers A207168 at width seven. Our A207453 argument shares the vertical rule only. Searches for A207169, the forbidden pairs and recurrence on 28 December 2026 found no all-height proof. Independent review pending.
+
+Proved — All-height recurrence for the center-zero grids
+
+[Work reviewed](<https://github.com/sarveshkapre/discoveries/pull/240>) · [OEIS source snapshot](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A207/A207169.seq>) · [Hardin’s table](<https://oeis.org/A207169/b207169.txt>) · [Stone’s width-six case](<https://github.com/blakestone-x/math/blob/545acdfe17dffc76d685d710a7164acc29761efc/MonotoneGrids/README.md>) · [Width-seven transfer study](<https://github.com/isitsolved/journal/blob/1afb51aa73977495b14c83436f3f46fd3a56c3e3/papers/iis-2611-00300-width-7-arrays-round-11-68-recurrences-2-closed-forms-and-21/README.md>) · [Earlier column encoding](<https://github.com/sarveshkapre/discoveries/pull/207>)
+
+Catalog · 2026-12-28 · [oeis-a207169](catalog/records/oeis-a207169.md)
+
+<a name="oeis-a250443"></a>
+
+### Minimal recurrence for arrays with nondecreasing adjacent sums
+
+For adjacent-sum arrays on 0 through q at width w with d = qw ≥ 2 the shortest recurrence on every tail has order 4d, with exact polynomial and alternating degrees 2d and 2d−2.
+
+**No earlier solution found.** Hardin proposed the orders in 2014. Krause and He give the equivalent binary decomposition, and MacMahon supplies a classical enumeration. Perez Fontelles checks fixed widths by transfer matrices. Searches on 28 December 2026 by A250443, A250432, A251974, the neighboring columns and adjacent-sum parity grids found no all-width, all-alphabet minimality result. Independent review pending.
+
+Proved — Exact parity degrees and minimal order for A250443
+
+[Work reviewed](<https://github.com/sarveshkapre/discoveries/pull/241>) · [OEIS source snapshot](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A250/A250443.seq>) · [Binary version](<https://oeis.org/A250432>) · [Four-symbol version](<https://oeis.org/A251974>) · [Krause’s binary proof](<https://oeis.org/A202093/a202093.txt>) · [Perez Fontelles at width eight](<https://raw.githubusercontent.com/astrafala/Conjectures/claude/code-setup-guidance-xit8fk/papers/06001-06500/06457-PROOF.pdf>) · [Boxed plane partitions](<https://mathworld.wolfram.com/PlanePartition.html>)
+
+Catalog · 2026-12-28 · [oeis-a250443](catalog/records/oeis-a250443.md)
+
+<a name="oeis-a250140"></a>
+
+### Words with nondecreasing sliding medians
+
+A250140 has an integer recurrence of order 7k−1 from the start for every k ≥ 1, with nonzero final coefficient, and row polynomials of exact degree n+2.
+
+**No earlier solution found.** Hardin proposed these formulas in 2014. Perez Fontelles checked individual columns including k = 2 and k = 7 in September 2026. Searches on 28 December 2026 by A250140, the fixed alphabets and nondecreasing sliding medians found no prior all-alphabet formula. Independent review pending.
+
+Proved — A uniform recurrence for sliding medians
+
+[Work reviewed](<https://github.com/sarveshkapre/discoveries/pull/242>) · [OEIS source snapshot](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A250/A250140.seq>) · [Hardin’s table](<https://oeis.org/A250140/b250140.txt>) · [Perez Fontelles at k = 2](<https://raw.githubusercontent.com/astrafala/Conjectures/claude/code-setup-guidance-xit8fk/papers/09501-10000/09914-PROOF.pdf>) · [Perez Fontelles at k = 7](<https://raw.githubusercontent.com/astrafala/Conjectures/claude/code-setup-guidance-xit8fk/papers/06501-07000/06947-PROOF.pdf>)
+
+Catalog · 2026-12-28 · [oeis-a250140](catalog/records/oeis-a250140.md)
+
+<a name="oeis-a250387"></a>
+
+### Four-letter windows with a strict middle gap
+
+Every A250387 column k ≥ 1 satisfies a monic integer recurrence of order 7k−4 with nonzero constant from the start, and the nth row has polynomial degree exactly n+3.
+
+**No earlier solution found.** Hardin posed both formulas in 2014. Barker recorded the ternary recurrence. Perez Fontelles and Quantavane treat fixed alphabet sizes. On 28 December 2026 searches for A250387, adjacent columns, the pairwise maximum and minimum rule and the 7k−4 prediction found no earlier construction for every k. Independent review pending.
+
+Proved — An order 7k−4 recurrence for the strict middle gap
+
+[Work reviewed](<https://github.com/sarveshkapre/discoveries/pull/243>) · [OEIS source snapshot](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A250/A250387.seq>) · [Hardin’s table](<https://oeis.org/A250387/b250387.txt>) · [Barker’s fixed column](<https://oeis.org/A250381>) · [Perez Fontelles at k = 2](<https://raw.githubusercontent.com/astrafala/Conjectures/claude/code-setup-guidance-xit8fk/papers/10001-10500/10463-PROOF.pdf>) · [Perez Fontelles at k = 7](<https://raw.githubusercontent.com/astrafala/Conjectures/claude/code-setup-guidance-xit8fk/papers/07001-07500/07083-PROOF.pdf>) · [Quantavane’s fixed entries](<https://github.com/arhancanli/quantavane-oeis-lean/blob/HEAD/RESULTS.tsv>) · [Earlier support decomposition](<https://github.com/sarveshkapre/discoveries/pull/242>)
+
+Catalog · 2026-12-28 · [oeis-a250387](catalog/records/oeis-a250387.md)
+
+<a name="oeis-a071651"></a>
+
+### Consecutive arithmetic ranks at Catalan boundaries
+
+For S = A014137(n), A071651(S) = A071651(S−1)+1 = A006894(n+1) for n ≥ 0, and A071653(S−1) = A006894(n) for n ≥ 1.
+
+**No earlier solution found.** Hanna recorded A071653(S) in January 2007. A071673 states the size maximum. Karttunen asked for the additional endpoints in July 2012. Searches on 28 December 2026 for both permutations, inverses, A014137, A006894 and arithmetic global ranking found no earlier proof of the full assertion. Independent review pending.
+
+Proved — The two Catalan boundary ranks
+
+[Work reviewed](<https://github.com/sarveshkapre/discoveries/pull/244>) · [OEIS source snapshot](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A071/A071651.seq>) · [Companion observation](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A071/A071653.seq>) · [Arithmetic encoding rules](<https://oeis.org/w/index.php?title=User:Antti_Karttunen/Catalania/Alternative_Catalan_Orderings&oldid=1613262>) · [Earlier size maximum](<https://oeis.org/A071673>) · [Hanna’s sequence](<https://oeis.org/A072638>) · [Tower recurrence](<https://oeis.org/A006894>) · [Balanced word order](<https://oeis.org/A014486>)
+
+Catalog · 2026-12-28 · [oeis-a071651](catalog/records/oeis-a071651.md)
+
+<a name="mo-506717"></a>
+
+### Counting with divisors by two finite cancellations
+
+For every positive r the difference of the two cardinalities in MO 506717 equals the sum of (d+1)/2 over divisors of 4r−1 congruent to 3 modulo four minus the corresponding sum over those congruent to 1.
+
+**No earlier solution found.** Amdeberhan posed an equivalent series question in November 2025. Beenakker and Taylor evaluated the single series and identified the divisor expression. The disputed step in the earlier comments concerns the other side. On 28 December 2026 MO 506717 had no answer or comments. Searches by 506717, 504290, A053091, both titles and alternating divisor sums found no prior complete double-series proof. Cui, Kumar and Singh address a different divisor sum. Independent review pending.
+
+Proved — The signed counts in MathOverflow 506717
+
+[Work reviewed](<https://github.com/sarveshkapre/discoveries/pull/245>) · [Earlier coefficient question](<https://mathoverflow.net/questions/504290>) · [Beenakker on the single series](<https://mathoverflow.net/a/504344>) · [Taylor’s divisor formula](<https://oeis.org/A053091>) · [Related double Lambert identity](<https://arxiv.org/abs/2605.21163>)
+
+Catalog · 2026-12-28 · [mo-506717](catalog/records/mo-506717.md)
+
+<a name="oeis-a364090"></a>
+
+### The exponent of Martins’s additive blocks
+
+For the two-seed A364090, the logarithm of the nth term divided by log n tends to the golden ratio.
+
+**No earlier solution found.** Martins gave the rule and an estimate in July 2023. The Radcliffe mirror reproduces the generator. The classical Golomb sequence repeats successive integers, whereas here the terms themselves determine the increments. Searches on 28 December 2026 for A364090, its prefix, additive block rule and exponent found no earlier resolution. Independent review pending.
+
+Proved — Logarithmic order of the additive blocks
+
+[Work reviewed](<https://github.com/sarveshkapre/discoveries/pull/246>) · [OEIS source snapshot](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A364/A364090.seq>) · [Martins’s terms](<https://oeis.org/A364090/b364090.txt>) · [OEIS generator mirror](<https://github.com/Radcliffe/OEIS-Python/blob/23e194a12e9a7e8416341661e81d441c09dc0b55/src/oeispy/A364/A364090.py>) · [Golomb’s distinct rule](<https://oeis.org/A001462>)
+
+Catalog · 2026-12-28 · [oeis-a364090](catalog/records/oeis-a364090.md)
+
+<a name="mo-497337"></a>
+
+### The sharp limiting constant for a multilinear majorant
+
+For every c > 0 and all sufficiently large m there is a zero-one polynomial satisfying the original inequality on the entire cube with fewer than (√2+c)(√2)^m monomials.
+
+**No earlier solution found.** Connor asked in July 2025. The comment by te4 reduces to vertex counts. Ellis and Sudakov require actual disjoint-union representations. The sampling method uses standard randomized rounding and alteration. Searches on 28 December 2026 by question number, title, vertex constraint, cube inequality and generator variants found no earlier resolution of the uniform-gap question. Independent review pending.
+
+Disproved — No uniform excess over √2 for MO 497337
+
+[Work reviewed](<https://github.com/sarveshkapre/discoveries/pull/247>) · [te4’s vertex reduction](<https://mathoverflow.net/questions/497337#comment1295245_497337>) · [Randomized rounding and alteration](<https://www.csa.iisc.ac.in/~arindamkhan/courses/ApproxAlgo22/handwritten/hand_w4.pdf>) · [Ellis and Sudakov on disjoint unions](<https://arxiv.org/abs/1010.4877>)
+
+Catalog · 2026-12-28 · [mo-497337](catalog/records/mo-497337.md)
+
+<a name="oeis-a217022"></a>
+
+### Pressure-two movements on a ladder
+
+For every n ≥ 1 the number of A217022 movements is A052545(n) squared, with the stated sixth-order recurrence and Barker’s exact generating function.
+
+**No earlier solution found.** INRIA recorded the root sequence in 2000. Hardin gave the movement problem in 2012. Barker proposed the squares and series in 2018. Fischer’s program labels the series conjectural. On 28 December 2026 searches for A217022, A217028, the pressure-two movements, squares and the root sequence found no earlier proof of the connection. Independent review pending.
+
+Proved — Checkerboard squares in A217022
+
+[Work reviewed](<https://github.com/sarveshkapre/discoveries/pull/248>) · [OEIS source snapshot](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A217/A217022.seq>) · [Hardin’s table](<https://oeis.org/A217022/b217022.txt>) · [INRIA’s cubic recurrence](<https://oeis.org/A052545>) · [All board sizes](<https://oeis.org/A217028>) · [Fischer’s conjectural program](<https://github.com/archmageirvine/joeis/blob/043a414e8282a0ba56d4747fa8917c5b503396ea/src/irvine/oeis/a217/A217022.java>) · [Head and tail summation](<https://github.com/sarveshkapre/discoveries/pull/243>) · [Coefficient extraction](<https://github.com/sarveshkapre/discoveries/pull/193>)
+
+Catalog · 2026-12-28 · [oeis-a217022](catalog/records/oeis-a217022.md)
+
+<a name="oeis-a283797"></a>
+
+### Every feasible shift and weight for A283797
+
+For n > 0 and 0 ≤ k ≤ n the A283797 entry is positive exactly when gcd(n,2) divides k, with a simultaneous construction for every feasible shift.
+
+**No earlier solution found.** Mathar proposed the parity observation in March 2017. A283795 omits the trace condition. The prior counterexample for the symmetric odd-order formula in A283798 is separate. On 28 December 2026 searches for these IDs, q-circulant weights, trace and parity found no earlier resolution of the non-symmetric question. The proof uses standard cyclic periodicity. Independent review pending.
+
+Proved — Exact support for A283797
+
+[Work reviewed](<https://github.com/sarveshkapre/discoveries/pull/249>) · [OEIS source snapshot](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A283/A283797.seq>) · [Shift convention](<https://oeis.org/A283795>) · [Separate symmetric question](<https://oeis.org/A283798>) · [Prior symmetric counterexample review](<https://github.com/lefttosolve2/open-math-agents/issues/175845>)
+
+Catalog · 2026-12-28 · [oeis-a283797](catalog/records/oeis-a283797.md)
+
+<a name="oeis-a328754"></a>
+
+### Exact subsequential limits in two greedy decimal walks
+
+For the exact greedy walks A328754 and A328753, the sets of subsequential limits of a(n)/n are respectively {2/3,2} and {7/12,7/6,7/3}.
+
+**No earlier solution found.** Rémy Sigrist gave both sets and both tables in October 2019 as observations. Searches on 28 December 2026 for both identifiers and greedy leading-digit ratio permutations found no earlier proof of either classification. The other digits have different behavior and are outside this claim. Independent review pending.
+
+Proved — Limit sets of Sigrist’s greedy walks
+
+[Work reviewed](<https://github.com/sarveshkapre/discoveries/pull/250>) · [OEIS source snapshot](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A328/A328754.seq>) · [Paired question by Sigrist](<https://oeis.org/A328753>) · [Digit two source snapshot](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A328/A328753.seq>) · [Digit three table](<https://oeis.org/A328754/b328754.txt>) · [Digit two table](<https://oeis.org/A328753/b328753.txt>)
+
+Catalog · 2026-12-28 · [oeis-a328754](catalog/records/oeis-a328754.md)
+
+<a name="oeis-a294523"></a>
+
+### Three basins for the earliest parity walk
+
+All iterates of the first valid walk eventually reach one of three cycles, with the predicted exact basins and reflection identity on mixed inputs.
+
+**No earlier solution found.** Rémy Sigrist stated the three loops and symmetry as apparent on 1 November 2017, with a finite PARI program, graphs, and listed preimages. Searches on 28 December 2026 for A294523 and binary parity iteration found no earlier proof of the classification or symmetry. A054429 supplies the reflection alone. Independent review pending.
+
+Proved — Parity iteration in A294523
+
+[Work reviewed](<https://github.com/sarveshkapre/discoveries/pull/251>) · [OEIS source snapshot](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A294/A294523.seq>) · [Reflection A054429](<https://oeis.org/A054429>) · [Sigrist’s PARI program](<https://oeis.org/A294523/a294523.gp.txt>) · [Sigrist’s original table](<https://oeis.org/A294523/b294523.txt>)
+
+Catalog · 2026-12-28 · [oeis-a294523](catalog/records/oeis-a294523.md)
+
+<a name="oeis-a327616"></a>
+
+### Fibonacci records in the iterated ordinal transform
+
+The four Fibonacci and one-position observations of A327616 hold, and the first occurrence of m is A048297(m−1) for m positive.
+
+**No earlier solution found.** Sigrist listed the five observations in July 2020. The SPL example illustrates the recursion. Bottomley, Noe and Kimberling characterize the older comparison sets. Searches on 28 December 2026 for A327616, its ordinal transform and the two comparison sequences found no earlier proof linking them. The printed index has a counterexample at m = 1. Independent review pending.
+
+Proved — Records of the iterated ordinal transform
+
+[Work reviewed](<https://github.com/sarveshkapre/discoveries/pull/252>) · [OEIS source snapshot](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A327/A327616.seq>) · [Shallit’s coefficient sequence](<https://oeis.org/A048297>) · [Kimberling’s set](<https://oeis.org/A060138>) · [SPL ordinal transform example](<https://github.com/rd--/spl/blob/308eb3dbf1e77002441fb4b3157967c02ba2b32e/Help/Reference/ordinalTransform.help.sl>)
+
+Catalog · 2026-12-28 · [oeis-a327616](catalog/records/oeis-a327616.md)
+
+<a name="mo-488836"></a>
+
+### A sharp gap condition for in-place vector updates
+
+The proposed coefficients equal every final vector difference if and only if the visible bits contain no consecutive ones.
+
+**No earlier solution found.** The 4 March 2025 question by user231922 included a PARI test for squares. A comment clarifies how b(k) enumerates ones. The geometric-series and weak-composition facts are classical. On 28 December 2026 no posted answer or prior proof of the nested-loop identity or converse was found in direct, bibliographic and code searches. Independent review pending.
+
+Proved — Sharp finite criterion for MO 488836
+
+[Work reviewed](<https://github.com/sarveshkapre/discoveries/pull/253>) · [Author’s indexing clarification](<https://mathoverflow.net/questions/488836#comment1274772_488836>) · [Pietro Majer’s indexing question](<https://mathoverflow.net/questions/488836#comment1274697_488836>)
+
+Catalog · 2026-12-28 · [mo-488836](catalog/records/mo-488836.md)
+
+<a name="oeis-a336669"></a>
+
+### The least period of circular digit counts
+
+For n > 0, the count is unchanged on replacing n by gcd(n,2520). The least period, even on a tail, is 2520.
+
+**No earlier solution found.** Rémy Sigrist proposed the length reduction in July 2020 and supplied a PARI enumeration by disjoint digit classes. The cyclic rule itself appears in A336668. Searches for both entries and the circular-digit criterion on 28 December 2026 found no earlier proof. The exact necessity uses a witness word for each digit. Independent review pending.
+
+Proved — Exact periods of A336669
+
+[Work reviewed](<https://github.com/sarveshkapre/discoveries/pull/254>) · [OEIS source snapshot](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A336/A336669.seq>) · [Circular digit condition](<https://oeis.org/A336668>) · [Sigrist’s PARI enumeration](<https://oeis.org/A336669/a336669.gp.txt>) · [Table through 10000](<https://oeis.org/A336669/b336669.txt>)
+
+Catalog · 2026-12-28 · [oeis-a336669](catalog/records/oeis-a336669.md)
+
+<a name="oeis-a185867"></a>
+
+### All 37 trailing-zero families in A185867
+
+Exactly 37 terms have nonzero last digit, ending at a(72) = 7875. Appending zeros gives the full sequence.
+
+**No earlier solution found.** Paul Richards introduced A185867 in February 2011. Charles Greathouse supplied the membership program and predicted the final exception. Friedman’s 2019 problem 2 gives related smallest examples and notes that zeros may be appended. Searches by identifier, digit insertion, 7875 and 70875 on 28 December 2026 found no earlier proof of completeness. Independent review pending.
+
+Proved — Complete classification of A185867
+
+[Work reviewed](<https://github.com/sarveshkapre/discoveries/pull/255>) · [OEIS source snapshot](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A185/A185867.seq>) · [Membership program](<https://github.com/gfis/OEIS-prog/blob/fb375daf77829667fb7d46a43f3856dbfc5e8702/prog/gp/a185/A185867.gp>) · [Friedman’s related substitutions](<https://erich-friedman.github.io/mathmagic/0719.html>)
+
+Catalog · 2026-12-28 · [oeis-a185867](catalog/records/oeis-a185867.md)
+
+<a name="oeis-a374034"></a>
+
+### A counterexample to the primorial digit sum inequality
+
+A374034(14288400) = 8 > 4 = A328771(14288400).
+
+**No earlier solution found.** Antti Karttunen’s 27 June 2024 entry records the inequality for all positive n. The public PARI and jOEIS implementations evaluate terms. Searches on 28 December 2026 for A374034, A374031, the primorial derivative and both witness values found no earlier refutation. Independent review pending.
+
+Disproved — Reversal of the A374034 comparison
+
+[Work reviewed](<https://github.com/sarveshkapre/discoveries/pull/256>) · [OEIS source snapshot](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A374/A374034.seq>) · [Derivative digit sum A328771](<https://oeis.org/A328771>) · [Minimum primorial count A276150](<https://oeis.org/A276150>) · [jOEIS program](<https://github.com/archmageirvine/joeis/blob/043a414e8282a0ba56d4747fa8917c5b503396ea/src/irvine/oeis/a374/A374034.java>)
+
+Catalog · 2026-12-28 · [oeis-a374034](catalog/records/oeis-a374034.md)
+
+<a name="oeis-a319537"></a>
+
+### The final descent of the English E-position sequence
+
+The lexicographically earliest sequence has its final descent at 28 and increases from term 29 under the specified scale convention.
+
+**No earlier solution found.** Angelini and Sigrist recorded the apparent cutoff on 22 September 2018. Sigrist’s finite table and program provide the data and spelling rule. A210415 uses decimal digits. Searches on 28 December 2026 for the entry, authors, letter positions and cutoff found no earlier proof of indefinite continuation and strict growth. Independent review pending.
+
+Proved — Strict growth from term 29 of A319537
+
+[Work reviewed](<https://github.com/sarveshkapre/discoveries/pull/257>) · [OEIS source snapshot](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A319/A319537.seq>) · [Sigrist’s spelling program](<https://oeis.org/A319537/a319537_1.pl.txt>) · [Original table](<https://oeis.org/A319537/b319537.txt>) · [Related decimal problem](<https://oeis.org/A210415>)
+
+Catalog · 2026-12-28 · [oeis-a319537](catalog/records/oeis-a319537.md)
+
+<a name="oeis-a290318"></a>
+
+### Missing primes in the Cauchy polynomial denominator comparison
+
+For every prime p ≥ 5 there exists a row p ≤ n < p²−1 where p divides the row LCM and does not divide A002790(n).
+
+**No earlier solution found.** Lang’s 2017 entry proposes equality. The endpoint tables already give 48 versus 16 at row 15. Howard and Young studied the individual endpoint congruences. The December 2026 note on A002790 treats p dividing n+1. Searches by entry, Nörlund and Cauchy denominators and row LCM on 28 December found no earlier resolution of the row comparison or this family. Independent review pending.
+
+Disproved — Unbounded denominator gaps for A290318
+
+[Work reviewed](<https://github.com/sarveshkapre/discoveries/pull/258>) · [OEIS source snapshot](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A290/A290318.seq>) · [Generating function A290317](<https://oeis.org/A290317>) · [Cauchy denominator A002790](<https://oeis.org/A002790>) · [First column A006233](<https://oeis.org/A006233>) · [Young's endpoint congruences](<https://youngp.people.charleston.edu/Norlund.pdf>) · [December A002790 comparison](<https://github.com/globalskymail-ctrl/oeis-proofs/blob/3732689a12c192aab7731b5bcf7ecc1937386ecf/proofs/A000000-A009999/A002790.pdf>)
+
+Catalog · 2026-12-28 · [oeis-a290318](catalog/records/oeis-a290318.md)
+
+<a name="oeis-a073110"></a>
+
+### The first exceptional multiplier in A073110
+
+For n > 3 the first permutation with integral multiplier other than 2 occurs at 96 with multiplier 3.
+
+**No earlier solution found.** Benoit Cloitre proposed uniqueness in August 2002. Ryan Propper and Robert Gerbicz contributed counts at multiplier 2, also the target in Sean A. Irvine’s program. Searches on 28 December 2026 by entry number, permutation divisor sum, multiplier and size found no earlier counterexample or proof of minimality. Independent review pending.
+
+Disproved — Least exception to the A073110 multiplier claim
+
+[Work reviewed](<https://github.com/sarveshkapre/discoveries/pull/259>) · [OEIS source snapshot](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A073/A073110.seq>) · [Irvine’s fixed-target program](<https://github.com/archmageirvine/joeis/blob/043a414e8282a0ba56d4747fa8917c5b503396ea/src/irvine/oeis/a073/A073110.java>)
+
+Catalog · 2026-12-28 · [oeis-a073110](catalog/records/oeis-a073110.md)
+
+<a name="oeis-a185290"></a>
+
+### Uniform growth of Tek’s greedy additive triangle
+
+The predicted fixed-column asymptotic holds. The error in T(n,k)/2ᵏ relative to n−(k+1)/2 is at most floor(log₂ n)+8 for all 1 ≤ k ≤ n.
+
+**No earlier solution found.** Paul Tek introduced A185290 in April 2013. A035312 chooses the start of each row to permit equality throughout, while Tek accepts the least unused start and skips used values later. Searches on 28 December 2026 by entry, author, related additive triangle and first-column asymptotics found no earlier resolution. Independent review pending.
+
+Proved — Growth throughout the A185290 triangle
+
+[Work reviewed](<https://github.com/sarveshkapre/discoveries/pull/260>) · [OEIS source snapshot](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A185/A185290.seq>) · [Tek’s term table](<https://oeis.org/A185290/b185290.txt>) · [Zorach’s exact-sum rule](<https://oeis.org/A035312>) · [A035312 statement](<https://github.com/lefttosolve2/open-math-agents/pull/40889>)
+
+Catalog · 2026-12-28 · [oeis-a185290](catalog/records/oeis-a185290.md)
+
+<a name="oeis-a269776"></a>
+
+### A minimal cubic for Hardin’s repeated-letter words
+
+For each k ≥ 1 the column of A269776 satisfies Hardin’s proposed cubic from the fourth term and has no eventual recurrence of order two.
+
+**No earlier solution found.** Hardin, 4 March 2016. Pérez Fontelles treated fixed alphabet sizes and Left to Solve proofs count fixed lengths using continuations. The 16 December 2026 dossier by oneski suggests a uniform argument. Searches on 28 December by sequence, author and repeat condition found no earlier uniform proof. Independent review pending.
+
+Proved — Minimal recurrence in every A269776 column
+
+[Work reviewed](<https://github.com/sarveshkapre/discoveries/pull/261>) · [OEIS source snapshot](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A269/A269776.seq>) · [Hardin’s table](<https://oeis.org/A269776/b269776.txt>) · [Pérez Fontelles on k = 7](<https://github.com/astrafala/Conjectures/blob/claude/code-setup-guidance-xit8fk/papers/12001-12500/12413-PROOF.pdf>) · [Fixed length seven](<https://github.com/lefttosolve2/open-math-agents/pull/27582>) · [oneski’s dossier](<https://github.com/oneski/left-to-solve-dossiers/blob/83bc45471a1833359b40be703cb11a4663eb86ef/dossiers/oeis-a269778.md>)
+
+Catalog · 2026-12-28 · [oeis-a269776](catalog/records/oeis-a269776.md)
+
+<a name="oeis-a105535"></a>
+
+### Divergent row ratios in Hanna’s matrix of powers
+
+The successive ratios of row sums of A105535, tabulated as A105536, tend to positive infinity.
+
+**No earlier solution found.** Paul D. Hanna, 12 April 2005. A105535 and A105536 state the same empirical prediction. A105537–39 tabulate finite powers, while A105540 uses columns. Entry, author, flattened-power and numerical searches on 28 December 2026 found no earlier resolution. Independent review pending.
+
+Disproved — Divergence of the A105536 row ratios
+
+[Work reviewed](<https://github.com/sarveshkapre/discoveries/pull/262>) · [OEIS source snapshot](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A105/A105535.seq>) · [Row sums](<https://oeis.org/A105536>) · [Row sums snapshot](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A105/A105536.seq>) · [Matrix square](<https://oeis.org/A105537>) · [Matrix cube](<https://oeis.org/A105539>)
+
+Catalog · 2026-12-28 · [oeis-a105535](catalog/records/oeis-a105535.md)
+
+<a name="oeis-a105540"></a>
+
+### The unit ratio limit for Hanna’s column matrix
+
+With A(0,0)=A(1,0)=1 the matrix A105540 determines the row sums A105541, whose consecutive ratios tend to one.
+
+**No earlier solution found.** Hanna’s 13 April 2005 A105540 and A105541 share one prediction. Submission #262 concerns unbounded diagonal entries under a different defining equation. This proof uses the unit diagonal, strict descents and a factorial comparison. Searches on 28 December 2026 by ID, author, column rule and limit found no previous resolution. Independent review pending.
+
+Disproved — Limit one for the ratios in A105541
+
+[Work reviewed](<https://github.com/sarveshkapre/discoveries/pull/263>) · [OEIS source snapshot](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A105/A105540.seq>) · [Row-sum sequence](<https://oeis.org/A105541>) · [Row-sum snapshot](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A105/A105541.seq>) · [Matrix square](<https://oeis.org/A105542>) · [Matrix cube](<https://oeis.org/A105545>) · [Diagonal construction](<https://github.com/sarveshkapre/discoveries/pull/262>)
+
+Catalog · 2026-12-28 · [oeis-a105540](catalog/records/oeis-a105540.md)
+
+<a name="mo-486535"></a>
+
+### A matching transform for binary Stirling rows
+
+Through the first 2ⁿ rows the A358612 total is the order n+1 Stirling transform of A001475 shifted forward by one, for every n ≥ 0.
+
+**No earlier solution found.** Question by user231922, 24 January 2025. Ma and Zhang prove the dyadic block and companion formulas for Kurkov’s array. Their comparison table specifically excludes MO 486535. The A001475 involution identity is known. On 28 December 2026 the question had no answer and issue, code, title, DOI and array searches found no prior resolution of the aggregate sum. Independent review pending.
+
+Proved — Binary Stirling sums in MO 486535
+
+[Work reviewed](<https://github.com/sarveshkapre/discoveries/pull/264>) · [Kurkov’s array](<https://oeis.org/A358612>) · [Shifted sequence](<https://oeis.org/A001475>) · [Ma and Zhang](<https://doi.org/10.5281/zenodo.24446051>) · [Prior coverage table](<https://github.com/mathesis-papers/10.5281-zenodo.24446051-kurkov-s-binary-stirling-row-edge-and-extensions-of-ehrenborg-steingrimsson/blob/064eb155948f044468f4ead75748219164018160/manuscript/note.tex>)
+
+Catalog · 2026-12-28 · [mo-486535](catalog/records/mo-486535.md)
+
+<a name="mo-475272"></a>
+
+### An order comparison for four binomial sums
+
+For the four sums in MO 475272, (1)(2) − (3)(4) is positive for t,j ≥ 2 and zero otherwise under the stated negative-index convention.
+
+**No earlier solution found.** Haimu Wang posed the question on 18 July 2024 and clarified its quantifiers on 19 July. It had no answers on 28 December 2026. Two-column Cauchy–Binet and prefix monotonicity are standard. Searches by problem, terms in the sums, order-polynomial context, code and DOI found no prior resolution of this inequality. Independent review pending.
+
+Proved — Wang’s four binomial sums
+
+[Work reviewed](<https://github.com/sarveshkapre/discoveries/pull/265>) · [Author’s clarification](<https://mathoverflow.net/questions/475272#comment1235465_475272>) · [Revision history](<https://mathoverflow.net/posts/475272/revisions>)
+
+Catalog · 2026-12-28 · [mo-475272](catalog/records/mo-475272.md)
+
+<a name="oeis-a176488"></a>
+
+### Minimal recurrences for two Eulerian row sums
+
+Both A176488 and A176489 obey Mathar’s proposed law at every n ≥ 4. All rational polynomial recurrences on four consecutive terms are multiples of a single third-order law.
+
+**No earlier solution found.** Bagula defined the triangles in 2010, Mathar proposed the common recurrence on 16 June 2015. Aijy0264561 proves a separate type-B fifth-order relation for A176490. The Eulerian row sum and binomial total are classical. Searches by identifiers, coefficients, sequences, code and DOI on 28 December 2026 found no prior proof for the A176488 and A176489 pair. Independent review pending.
+
+Proved — Bagula’s two Eulerian triangles
+
+[Work reviewed](<https://github.com/sarveshkapre/discoveries/pull/266>) · [OEIS source snapshot](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A176/A176488.seq>) · [Companion triangle](<https://oeis.org/A176489>) · [Companion source](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A176/A176489.seq>) · [Auxiliary triangle](<https://oeis.org/A176487>) · [Eulerian numbers](<https://oeis.org/A008292>) · [Separate type-B result](<https://github.com/lefttosolve2/open-math-agents/pull/42493>)
+
+Catalog · 2026-12-28 · [oeis-a176488](catalog/records/oeis-a176488.md)
+
+<a name="oeis-a391394"></a>
+
+### A corrected rank formula for the infinite Tower of Hanoi
+
+Ianakiev’s identity in A391394 fails at n = 36 and all n = F(2m+9) + 2. The position of twice the nth peg-2 code is the ceiling of 2 + (n − 2)φ.
+
+**No earlier solution found.** Ianakiev proposed the identity on 13 February 2026 in Shallit’s A391394. Karttunen’s A165404 table already records 258 at index 35, and the peg interpretation and optimal transfer are known. Searches for the three entries, numerical witness, code, rank rule and papers on 28 December 2026 found no prior disproof or replacement formula. Independent review pending.
+
+Disproved — Doubling Hanoi codes
+
+[Work reviewed](<https://github.com/sarveshkapre/discoveries/pull/267>) · [OEIS source snapshot](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A391/A391394.seq>) · [Peg 2 and Hilbert codes](<https://oeis.org/A165404>) · [Proposed index](<https://oeis.org/A184732>) · [Karttunen’s table](<https://oeis.org/A165404/b165404.txt>) · [Allouche and Shallit](<https://cs.uwaterloo.ca/~shallit/Papers/hh.pdf>) · [Hilbert indexing](<https://oeis.org/A163357>)
+
+Catalog · 2026-12-28 · [oeis-a391394](catalog/records/oeis-a391394.md)
+
+<a name="oeis-a329101"></a>
+
+### Exceptional fixed points of Sigrist’s base-four permutation
+
+The binary double-bitters are a proper subset of the fixed points of A329101. The explicit 61-digit quaternary witness extends to infinitely many exceptions.
+
+**No earlier solution found.** Rémy Sigrist proposed A001196 as the fixed set on 7 November 2019. All 4,096 terms in his table precede the exception. Searches by both permutation identifiers, fixed-set description, numerical witness, publication and GitHub records on 28 December 2026 found no prior resolution. Independent review pending.
+
+Disproved — Fixed points of A329101
+
+[Work reviewed](<https://github.com/sarveshkapre/discoveries/pull/268>) · [OEIS source snapshot](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A329/A329101.seq>) · [Proposed fixed set](<https://oeis.org/A001196>) · [Inverse](<https://oeis.org/A329180>) · [Source table](<https://oeis.org/A329101/b329101.txt>)
+
+Catalog · 2026-12-28 · [oeis-a329101](catalog/records/oeis-a329101.md)
+
+<a name="oeis-a294370"></a>
+
+### Fixed points of the least multiplicative matching
+
+The positive fixed set of A294370 is exactly {1, 6}. More generally the least multiplicative matching has an interval description and one additional point for consecutive bases.
+
+**No earlier solution found.** Rémy Sigrist described the matching of nonmultiples and proposed the fixed set on 29 October 2017. A294371 is the inverse. Searches for both identifiers, fixed points, related functional equations, public proofs and publications on 28 December 2026 found no earlier resolution. Independent review pending.
+
+Proved — Fixed points of A294370
+
+[Work reviewed](<https://github.com/sarveshkapre/discoveries/pull/269>) · [OEIS source snapshot](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A294/A294370.seq>) · [Sigrist’s inverse](<https://oeis.org/A294371>) · [Inverse snapshot](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A294/A294371.seq>) · [Odd inputs](<https://oeis.org/A005408>) · [Nonmultiples of three](<https://oeis.org/A001651>)
+
+Catalog · 2026-12-28 · [oeis-a294370](catalog/records/oeis-a294370.md)
+
+<a name="oeis-a303849"></a>
+
+### Prime and even masks give the same sequence
+
+A303849 and A303847 agree at every index, expose only 2 and each contain every positive integer exactly once.
+
+**No earlier solution found.** Mathar proposed equality on June 23, 2018 from a finite comparison. Hasler’s 2023 question concerns a minimum of 1 in A303848. Searches for A303849, A303847, the authors and prime and even right-aligned masks on December 28, 2026 located no earlier proof of this equality. Independent review pending.
+
+Proved — Identical right-aligned masks
+
+[Work reviewed](<https://github.com/sarveshkapre/discoveries/pull/270>) · [OEIS source snapshot](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A303/A303849.seq>) · [Prime mask](<https://oeis.org/A303847>) · [Prime mask snapshot](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A303/A303847.seq>) · [Hasler’s square rule observation](<https://oeis.org/A303848>)
+
+Catalog · 2026-12-28 · [oeis-a303849](catalog/records/oeis-a303849.md)
+
+<a name="oeis-a072921"></a>
+
+### The leading constant for cumulative decimal digit sums
+
+The ratio a(n)/(n² log n) for A072921 converges to 9/(2 log 10) with an explicit O(log log n / log n) error.
+
+**No earlier solution found.** Cloitre proposed the scale with numerical estimate 1.99 on October 7, 2009. Riede’s 1998 theorem treats consecutive integers. The 2009 equivalent recurrence and computational tables alone do not give the limit. Searches on December 28, 2026 by entry, contributors, initial terms, convex sequences and cumulative digit sums found no earlier proof of the growth claim. Independent review pending.
+
+Proved — Cumulative decimal digit sums
+
+[Work reviewed](<https://github.com/sarveshkapre/discoveries/pull/271>) · [OEIS source snapshot](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A072/A072921.seq>) · [Heinz’s table](<https://oeis.org/A072921/b072921.txt>) · [Riede on ordinary digit sums](<https://www.fq.math.ca/Scanned/36-1/riede.pdf>)
+
+Catalog · 2026-12-28 · [oeis-a072921](catalog/records/oeis-a072921.md)
+
+<a name="oeis-a286518"></a>
+
+### Connected divisor sets dominate starter sets
+
+A286518(n) ≥ A318670(n) for all n > 1 with equality exactly for primes. The sharp composite ratio is 1073578368/536789597.
+
+**No earlier solution found.** Karttunen proposed the inequality on February 17, 2024. Jovovic’s component recurrence from November 15, 2026 and A069626 give the counts used to check small signatures. Searches for A286518, A318670, A069626 and connected divisor sets on December 28, 2026 found no prior resolution of the comparison or the sharp ratio. Independent review pending.
+
+Proved — Connected divisor sets
+
+[Work reviewed](<https://github.com/sarveshkapre/discoveries/pull/272>) · [OEIS source snapshot](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A286/A286518.seq>) · [Starter sets](<https://oeis.org/A318670>) · [Starter set snapshot](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A318/A318670.seq>) · [Unrestricted sets](<https://oeis.org/A069626>)
+
+Catalog · 2026-12-28 · [oeis-a286518](catalog/records/oeis-a286518.md)
+
+<a name="oeis-a263385"></a>
+
+### The two-column displacement recurrence has minimal order 13
+
+A263385(n) = A033305(n + 1)^2, and the proposed order-13 recurrence holds with no shorter eventual homogeneous rational constant-coefficient relation.
+
+**No earlier solution found.** Hardin introduced A263385 on October 16, 2015. Morse corrected the name on December 9, 2026. The single-color recurrence in A033305 is known, and Fischer marks the A263385 implementation conjectural. Searches on December 28, 2026 for A263385, A263389, A033305, grid permutation displacement, permanents and squares found no earlier proof of the recurrence or its minimality. Independent review pending.
+
+Proved — Grid moves of distance two
+
+[Work reviewed](<https://github.com/sarveshkapre/discoveries/pull/273>) · [OEIS source snapshot](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A263/A263385.seq>) · [Single-color permutations](<https://oeis.org/A033305>) · [Displacement source snapshot](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A033/A033305.seq>) · [Rectangular array](<https://oeis.org/A263389>) · [Conjectural implementation](<https://github.com/archmageirvine/joeis/blob/043a414e8282a0ba56d4747fa8917c5b503396ea/src/irvine/oeis/a263/A263385.java>)
+
+Catalog · 2026-12-28 · [oeis-a263385](catalog/records/oeis-a263385.md)
+
+<a name="oeis-a341910"></a>
+
+### The fixed points of Sigrist’s binary run permutation
+
+The fixed points of Sigrist’s A341910 are exactly the base-four prefixes of 121212… including the empty prefix, as listed in A037481.
+
+**No earlier solution found.** Rémy Sigrist proposed the fixed set on February 23, 2021 and supplied A341911 as the inverse. Clark Kimberling’s A037481 describes the proposed set. A298847 uses a different matching. Searches on December 28, 2026 for these identifiers, Sigrist, binary runs, weight, Gray order, rank matching and fixed points located generators and the conjecture. No earlier proof of the classification turned up. Independent review pending.
+
+Proved — Binary run matching
+
+[Work reviewed](<https://github.com/sarveshkapre/discoveries/pull/274>) · [OEIS source snapshot](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A341/A341910.seq>) · [Kimberling’s base-four prefixes](<https://oeis.org/A037481>) · [Base-four source snapshot](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A037/A037481.seq>) · [Inverse permutation](<https://oeis.org/A341911>) · [Inverse source snapshot](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A341/A341911.seq>)
+
+Catalog · 2026-12-28 · [oeis-a341910](catalog/records/oeis-a341910.md)
+
+<a name="oeis-a215193"></a>
+
+### Hardin’s recurrence for six-letter words avoiding additive squares
+
+Hardin’s sixteen-lag recurrence holds at every index at least 17 for row six of A215190. Its order is minimal even for eventual homogeneous rational recurrences with constant coefficients.
+
+**No earlier solution found.** R. H. Hardin recorded the counts and empirical formula on August 5, 2012. A215192 concerns length five. Gabrić and Shallit construct an infinite word on a fixed alphabet. ESA 2021 studies detection. Searches on December 28, 2026 for A215193, A215190, Hardin, the initial terms, additive square avoidance, varying alphabets and lattice point enumeration found no prior solution to this recurrence. Independent review pending.
+
+Proved — Six-letter additive squares
+
+[Work reviewed](<https://github.com/sarveshkapre/discoveries/pull/275>) · [OEIS source snapshot](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A215/A215193.seq>) · [Hardin’s parent array](<https://oeis.org/A215190>) · [Parent source snapshot](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A215/A215190.seq>) · [Hardin’s length-five row](<https://oeis.org/A215192>) · [Infinite words on five integers](<https://arxiv.org/abs/2611.24441>) · [Additive square detection](<https://doi.org/10.4230/LIPIcs.ESA.2021.77>)
+
+Catalog · 2026-12-28 · [oeis-a215193](catalog/records/oeis-a215193.md)
 
 <a name="group-advance"></a>
 

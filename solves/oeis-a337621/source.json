@@ -1,0 +1,53 @@
+{
+  "slug": "oeis-a337621",
+  "title": "A sharp doubling law for blank runs in the even Conant lattice (A337621)",
+  "records": [
+    "oeis-a337621"
+  ],
+  "category": "Proof submission",
+  "source": "https://oeis.org/A337621",
+  "references": [
+    {
+      "label": "OEIS question",
+      "url": "https://oeis.org/A337621"
+    },
+    {
+      "label": "OEIS source snapshot",
+      "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A337/A337621.seq"
+    },
+    {
+      "label": "Sigrist’s table",
+      "url": "https://oeis.org/A337621/b337621.txt"
+    }
+  ],
+  "proposed_by": "Sunidhi Ashtekar",
+  "revision": "dd99e33a6bd502616f561da1b33756b02f2aed9b",
+  "submission": "https://github.com/sarveshkapre/discoveries/pull/212",
+  "review": "Under review",
+  "site_pending": true,
+  "verification": "Lean kernel replay and axiom check. Independent review pending.",
+  "lean": "leanprover/lean4:v4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "targets": [
+    "Conant.agree",
+    "Conant.automatic",
+    "Conant.midpoint",
+    "Conant.Run.lift",
+    "Conant.Run.project",
+    "Conant.doubling"
+  ],
+  "git_blobs": {
+    "A337621.lean": "4f4e4389d7dfe4efab2100bf6c1a7059ec6b0470",
+    "Check.lean": "13e702c8ebe76cc47169242cebd952082c70e4a0"
+  },
+  "sha256": {
+    "A337621.lean": "49efdb11285863d7a20d23d99cb797d5904391d1e081830a5044d80c46d1e92d",
+    "Check.lean": "ebc28fddcfb99fd7604de3fed23f580790c8821101fe0e7d0eced3dd2a5e0219",
+    "README.md": "2fd3c4430239b1ac93dbb979e089631b5b4376fef57dc86eab0de6829eec9713",
+    "check_conant.py": "34a426b0e5d1a85c702ece15e654b4498ab150af1fb61125cce826c3df1352c8",
+    "lake-manifest.json": "a3e18e1d6ace24c3c968c0678aa6b24ec256447c391d12d0a293fd495f97c75f",
+    "lakefile.toml": "0b8c504b0bfa90663ce953540069738eeee6aa65473e4f409bbc61fe44166e1f",
+    "lean-toolchain": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71",
+    "reproduce.sh": "25156f9efa8e3e7a42fbe811a08015d72c93674d15caa31d7c4020ea251a8923"
+  }
+}

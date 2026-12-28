@@ -1,0 +1,55 @@
+{
+  "slug": "mo-508858",
+  "title": "Thirty visits are optimal on the 27-dot grid (MO 508858)",
+  "records": [
+    "mo-508858"
+  ],
+  "category": "Proof submission",
+  "source": "https://mathoverflow.net/questions/508858",
+  "references": [
+    {
+      "label": "Marco Ripà’s question",
+      "url": "https://mathoverflow.net/questions/508858"
+    },
+    {
+      "label": "Ripà’s earlier construction",
+      "url": "https://arxiv.org/abs/2401.10163"
+    },
+    {
+      "label": "Exactly-once variant",
+      "url": "https://optimization-online.org/wp-content/uploads/2025/09/Visiting-exactly-once-all-the-vertices.pdf"
+    }
+  ],
+  "proposed_by": "Sunidhi Ashtekar",
+  "revision": "bad46fed1760b438332531bed381c78bc0f116eb",
+  "submission": "https://github.com/sarveshkapre/discoveries/pull/219",
+  "review": "Under review",
+  "site_pending": true,
+  "verification": "Lean kernel replay and axiom check. Independent review pending.",
+  "lean": "leanprover/lean4:v4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "targets": [
+    "GridVisits.configuration",
+    "GridVisits.witness",
+    "GridVisits.run_bound",
+    "GridVisits.tight_cover",
+    "GridVisits.price_step",
+    "GridVisits.budget"
+  ],
+  "git_blobs": {
+    "Check.lean": "df51de0453a5326497b1c7261f63333f89ff5080",
+    "MO508858.lean": "405c893c79eb8da0541c102a11cff50fd8b74676"
+  },
+  "sha256": {
+    "Check.lean": "20a65f6486625641cc4ec190bba80435b4381408d2f55f87d1c6c88f35db5bcf",
+    "MO508858.lean": "01020bbdced012e94d6219ba5f4d59799924c525a72ad172bd17d3c750c11750",
+    "README.md": "d1b9f94219e1e988b080912f11f86e2c29aa3e5506257559ddc37f1587c64cd4",
+    "compare_visits.py": "fab1af50b3b13af484fefb4f7b6280a4548a1bac46e1a5d7287e236210e6b35c",
+    "grid_visits.py": "44437cfa1d26252e196919f3769ff22d5127c35a123d55acf644ab9d1f6264d6",
+    "independent.cpp": "132b394092150e25179c576d8721c72b5fbb5af4937cdc3ada6f545afcf44b9c",
+    "lake-manifest.json": "92077c0092382389894e9a4f5dfbbe6fccdb913f5edf96c3f6000f85a2a4efb7",
+    "lakefile.toml": "3bec4cfd02f97c77e8a2959254a2f9b0ec5ab6fc0775ba3c3c7a8042ec016aa5",
+    "lean-toolchain": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71",
+    "reproduce.sh": "b16ee4104524181f348555a774c6e195698f36507d8313e7704e93bf2fc955e1"
+  }
+}

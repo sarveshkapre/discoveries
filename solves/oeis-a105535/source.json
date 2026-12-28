@@ -1,0 +1,52 @@
+{
+  "slug": "oeis-a105535",
+  "title": "Divergent row ratios in Hanna’s matrix of powers",
+  "records": [
+    "oeis-a105535"
+  ],
+  "category": "Proof submission",
+  "source": "https://oeis.org/A105535",
+  "references": [
+    {
+      "label": "OEIS question",
+      "url": "https://oeis.org/A105535"
+    },
+    {
+      "label": "OEIS source snapshot",
+      "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A105/A105535.seq"
+    },
+    {
+      "label": "Row sums",
+      "url": "https://oeis.org/A105536"
+    }
+  ],
+  "proposed_by": "Sunidhi Ashtekar",
+  "revision": "8261b7e8206f8d89177b2225ae5e6f20a47b1aca",
+  "submission": "https://github.com/sarveshkapre/discoveries/pull/262",
+  "review": "Under review",
+  "site_pending": true,
+  "verification": "Lean kernel replay and axiom check. Independent review pending.",
+  "lean": "leanprover/lean4:v4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "targets": [
+    "PowerTriangle.isHanna",
+    "PowerTriangle.Hanna.unique",
+    "PowerTriangle.Hanna.row_defect",
+    "PowerTriangle.Hanna.dominates",
+    "PowerTriangle.ratio"
+  ],
+  "git_blobs": {
+    "A105535.lean": "bd9b23630b8995ac9457e56bc200217c8b4c239c",
+    "Check.lean": "22e37b7c0fb5c795edfccd2817df3f67dc99c83e"
+  },
+  "sha256": {
+    "A105535.lean": "55e755852b5c452f0916e7010941cfd4050b6ca2b9af0dd77707847a5e3d41e3",
+    "Check.lean": "d0f88ab6f203f307c7798cc1cd74fbf324bc5ac2d17faba005b458f0e639e5d3",
+    "README.md": "faa33088ca52fe78442d78fbb7ccd5e48d90ca2f18b613c517a15e7811c517e2",
+    "check_rows.py": "61f98a51952bd30c7524eb088ef8746bcca5c881cafcfc2e7893feb28c15c891",
+    "lake-manifest.json": "ac9558b00843abfeab32428882d2532b70ca636e62d05f59b40a862c78e78fdf",
+    "lakefile.toml": "099b62f344963aab2305cf219ed6b3dba56591d0c79a699979438044861ee44b",
+    "lean-toolchain": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71",
+    "reproduce.sh": "f96d6ee7969b85489ec88d3829fdc73ca8087916ad3c76f88c7e2df14fe16cce"
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "slug": "oeis-a293836",
+  "title": "Nonnegative sums for the greedy integer mean",
+  "records": [
+    "oeis-a293836"
+  ],
+  "category": "Proof submission",
+  "source": "https://oeis.org/A293836",
+  "references": [
+    {
+      "label": "OEIS question",
+      "url": "https://oeis.org/A293836"
+    },
+    {
+      "label": "OEIS source snapshot",
+      "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A293/A293836.seq"
+    },
+    {
+      "label": "Greedy rule",
+      "url": "https://oeis.org/A293835"
+    }
+  ],
+  "proposed_by": "Sunidhi Ashtekar",
+  "revision": "266a6161c0f13e530612de63ea37332b79e68a35",
+  "submission": "https://github.com/sarveshkapre/discoveries/pull/230",
+  "review": "Under review",
+  "site_pending": true,
+  "verification": "Lean kernel replay and axiom check. Independent review pending.",
+  "lean": "leanprover/lean4:v4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "targets": [
+    "GreedyMeans.precedes",
+    "GreedyMeans.greedy",
+    "GreedyMeans.reset16",
+    "GreedyMeans.block",
+    "GreedyMeans.restart",
+    "GreedyMeans.partial_sums",
+    "GreedyMeans.zeros"
+  ],
+  "git_blobs": {
+    "A293836.lean": "8413e09c7e0acd2066b0f0323c7dff12e76fe64a",
+    "Check.lean": "7cc5e229f248bd8ead12aa48710b4ecfd4456a28"
+  },
+  "sha256": {
+    "A293836.lean": "498dd8242ec3241a403c2532f6323fa077a4da8bf8ffc05d41a03ef4d68b2b4e",
+    "Check.lean": "b84e5244b7859e4d5b68d7297e632374918739ec4364b40d7da85d218860b3d4",
+    "README.md": "2b79ba6e9898ea64d8a29c6821c063c564260d0affa273fabddc2d74e50eca87",
+    "check_means.py": "b8d3d1fb5f9ff0ac2ecfdeccaaa8e3939973eeb635d33700bcc3402ddc3e37c7",
+    "lake-manifest.json": "6841ae0891e8aa2453a75384d1f29f786fea279c800d45f438cf2401d84451b3",
+    "lakefile.toml": "c8fce595e5ef773076bd6eae43efb13d217638a65da3a77515495911ac5f9bbc",
+    "lean-toolchain": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71",
+    "reproduce.sh": "4c6427490a0e4847d288f3a4ae7dd81b7bf95441130e0a3cb183269c297dfd09"
+  }
+}

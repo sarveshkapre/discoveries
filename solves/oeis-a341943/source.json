@@ -1,0 +1,52 @@
+{
+  "slug": "oeis-a341943",
+  "title": "Fixed words of the run-end permutation",
+  "records": [
+    "oeis-a341943"
+  ],
+  "category": "Proof submission",
+  "source": "https://oeis.org/A341943",
+  "references": [
+    {
+      "label": "OEIS question",
+      "url": "https://oeis.org/A341943"
+    },
+    {
+      "label": "OEIS source snapshot",
+      "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A341/A341943.seq"
+    },
+    {
+      "label": "Run-end permutation",
+      "url": "https://oeis.org/A341915"
+    }
+  ],
+  "proposed_by": "Sunidhi Ashtekar",
+  "revision": "d4bf6a48e408b2230ac7b076c2ff829bc8d4d6eb",
+  "submission": "https://github.com/sarveshkapre/discoveries/pull/229",
+  "review": "Under review",
+  "site_pending": true,
+  "verification": "Lean kernel replay and axiom check. Independent review pending.",
+  "lean": "leanprover/lean4:v4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "targets": [
+    "RunEnds.fixed_iff_mirrors",
+    "RunEnds.classification",
+    "RunEnds.increasing",
+    "RunEnds.enumerates",
+    "RunEnds.laws"
+  ],
+  "git_blobs": {
+    "A341943.lean": "d6152066376537593e442118d91a8ba94c1224b0",
+    "Check.lean": "4d484fe0f4cc19c74a326df9cf2e122369d0ea68"
+  },
+  "sha256": {
+    "A341943.lean": "60edadd59fd30c7c5927f6ed8a0fedc08548144b7977ef3373549a39ee86c213",
+    "Check.lean": "0403587417d6ec80a231ec6fe6682d9e83f3ccf66cbcb497ae8695c268c3c5df",
+    "README.md": "ea5969b1b8d371fe6adaf0c6806f5f344d120dc6fec3e4b37aa40eb28a64d4fc",
+    "check_runs.py": "62254419349e222c376c7eade3591c626f4afa2b41082c2428692ce292327abf",
+    "lake-manifest.json": "e28750e445bb2b660ff4604f9c3497d6d5ccf23941e535d0ba317cf3221d4011",
+    "lakefile.toml": "a6c02c3136b8aa75111dd7ea7bfaaf60177a5d0d1f838c56af268766951d687a",
+    "lean-toolchain": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71",
+    "reproduce.sh": "2dfc6132a0f673e7b25cf00370108d70b5636bfc86aed8be6def5f6c6174e397"
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "slug": "oeis-a071651",
+  "title": "Consecutive arithmetic ranks at Catalan boundaries",
+  "records": [
+    "oeis-a071651"
+  ],
+  "category": "Proof submission",
+  "source": "https://oeis.org/A071651",
+  "references": [
+    {
+      "label": "OEIS question",
+      "url": "https://oeis.org/A071651"
+    },
+    {
+      "label": "OEIS source snapshot",
+      "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A071/A071651.seq"
+    },
+    {
+      "label": "Companion observation",
+      "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A071/A071653.seq"
+    }
+  ],
+  "proposed_by": "Sunidhi Ashtekar",
+  "revision": "767afea41478a920b5ee171d9f1c1b61fc83a8ad",
+  "submission": "https://github.com/sarveshkapre/discoveries/pull/244",
+  "review": "Under review",
+  "site_pending": true,
+  "verification": "Lean kernel replay and axiom check. Independent review pending.",
+  "lean": "leanprover/lean4:v4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "targets": [
+    "CatalanEdges.at_first",
+    "CatalanEdges.at_last",
+    "CatalanEdges.karttunen",
+    "CatalanEdges.sharp_bounds",
+    "CatalanEdges.separation"
+  ],
+  "git_blobs": {
+    "A071651.lean": "7ee77652fbb88d4b999ff9469a5cf747f7bc6077",
+    "Check.lean": "37c04a5740d909ea591e36f5b754a0a5c6bc076f"
+  },
+  "sha256": {
+    "A071651.lean": "65ba6ce862c94a2cea46ae0b486f192d03c909770c4f7518e140035467bd0aba",
+    "Check.lean": "305241a3b8fa4dff55fc8f32d76f5764eafc39b34ec3196180d6ae15059b4be9",
+    "README.md": "7bb9b567fdb04503c2778397256b77d79c85559e0dfe8c7071cc95b8a24eb2d8",
+    "check_endpoints.py": "bbcb652c6237178319a2e8cbf087ab93eacfbc9ad30399220e30944bb3d4c8f1",
+    "lake-manifest.json": "ddee07c487a2acc65a9185fc8ea3e2da7543e9bfaf6e9feea3f6a41f48440c33",
+    "lakefile.toml": "023938e75b78878c674e369c08d310434e5cc2414ebbf0bfa268a62cac523973",
+    "lean-toolchain": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71",
+    "reproduce.sh": "2430e06fecbd356f1f70b627109cd027c608a7f0bb7fda19f063c1f90ad36281"
+  }
+}

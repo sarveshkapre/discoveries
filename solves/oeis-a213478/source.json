@@ -1,0 +1,54 @@
+{
+  "slug": "oeis-a213478",
+  "title": "The Fibonacci endpoint distribution of complete ladder paths",
+  "records": [
+    "oeis-a213478"
+  ],
+  "category": "Proof submission",
+  "source": "https://oeis.org/A213478",
+  "references": [
+    {
+      "label": "OEIS question",
+      "url": "https://oeis.org/A213478"
+    },
+    {
+      "label": "OEIS source snapshot",
+      "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A213/A213478.seq"
+    },
+    {
+      "label": "Endpoint counts",
+      "url": "https://oeis.org/A214119"
+    }
+  ],
+  "proposed_by": "Sunidhi Ashtekar",
+  "revision": "35102563b019e252388bd1ecd9b4e4c933a1f899",
+  "submission": "https://github.com/sarveshkapre/discoveries/pull/227",
+  "review": "Under review",
+  "site_pending": true,
+  "verification": "Lean kernel replay and axiom check. Independent review pending.",
+  "lean": "leanprover/lean4:v4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "targets": [
+    "Ladder.distribution",
+    "Ladder.starts",
+    "Ladder.first",
+    "Ladder.inside",
+    "Ladder.index_check",
+    "Ladder.ends",
+    "Ladder.no_interior_end"
+  ],
+  "git_blobs": {
+    "A213478.lean": "b355b0007bfb7fc0c46f18e03c0292cc6b6c0a03",
+    "Check.lean": "5db1c278b1f1ac77fd9eaf4865c397023cfd3be1"
+  },
+  "sha256": {
+    "A213478.lean": "1ec4f5c592a3046a4a5a721ff1fb631d6e3359c4cc6105baf741078bafa50e78",
+    "Check.lean": "4853a43353b143b61dc9d1044c43d89acd2557de24fe751de978967e53378b59",
+    "README.md": "1838c44a94dd95bc2e032dd00c600185f4a48c35b6f6fb8a2764c4394aa083ba",
+    "check_ladder.py": "cbb7d2dcce819221022f735fe0ec0550fa3150a02fee3b79c2267575750b4f69",
+    "lake-manifest.json": "5924aecfbe4d2e801a654648329cd8cb0ccf419801d3fd278c0e45d2f1c25c88",
+    "lakefile.toml": "b4cb2bfed9aed78deb049e4f1373cb0711cf32af789318cb91f45b6333e18eb6",
+    "lean-toolchain": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71",
+    "reproduce.sh": "44b3046152fc295cbca32a70cdb2ac22d2931d4ff98a8b6a4fde108de29d7581"
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "slug": "mo-486535",
+  "title": "A matching transform for binary Stirling rows",
+  "records": [
+    "mo-486535"
+  ],
+  "category": "Proof submission",
+  "source": "https://mathoverflow.net/questions/486535",
+  "references": [
+    {
+      "label": "MathOverflow question",
+      "url": "https://mathoverflow.net/questions/486535"
+    },
+    {
+      "label": "Kurkov’s array",
+      "url": "https://oeis.org/A358612"
+    },
+    {
+      "label": "Shifted sequence",
+      "url": "https://oeis.org/A001475"
+    }
+  ],
+  "proposed_by": "Sunidhi Ashtekar",
+  "revision": "180d4c7e8cb3f0950a5a8e77b788ce110d922eb3",
+  "submission": "https://github.com/sarveshkapre/discoveries/pull/264",
+  "review": "Under review",
+  "site_pending": true,
+  "verification": "Lean kernel replay and axiom check. Independent review pending.",
+  "lean": "leanprover/lean4:v4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "targets": [
+    "DyadicStirling.rules",
+    "DyadicStirling.Rules.unique",
+    "DyadicStirling.Rules.even_div",
+    "DyadicStirling.dyadic",
+    "DyadicStirling.conjecture",
+    "DyadicStirling.solution"
+  ],
+  "git_blobs": {
+    "Check.lean": "442eb74ebff9c403856546e9951951ffc4441017",
+    "MO486535.lean": "643abf7ff1fb2ae6ba15f78441cc344e217e6a5e"
+  },
+  "sha256": {
+    "Check.lean": "e8d97069f820ae4e71e8f6c378aa754b0ab37edd46ac51ae20f55965503de094",
+    "MO486535.lean": "d6a3ea0e8ca29447cd5ea1990d40f3a8ee4c21f649365f6e41fde34e1fb4f526",
+    "README.md": "99745cb16280620378addaf4c64e80431ac9b0d802bcab1b3a51952adbd76f5c",
+    "check_blocks.py": "19bf2897e59d8433fe76ab7aefabc174e2416f19dc9fcc7ecb2f6e187f757128",
+    "lake-manifest.json": "fcbbc514bb511f624ccc3d44af07111d569785df1a6e4326d7b61aab3a6e0b04",
+    "lakefile.toml": "7cadac91b7f68583ac4a8d47688cf7d90b59c7f843e840507712956cb47ed317",
+    "lean-toolchain": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71",
+    "reproduce.sh": "021f803e697e3d14aa5400d6ab15c913433df0be4dae99562efa6aa4d8e0fd82"
+  }
+}

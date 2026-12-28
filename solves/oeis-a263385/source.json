@@ -1,0 +1,54 @@
+{
+  "slug": "oeis-a263385",
+  "title": "The two-column displacement recurrence has minimal order 13",
+  "records": [
+    "oeis-a263385"
+  ],
+  "category": "Proof submission",
+  "source": "https://oeis.org/A263385",
+  "references": [
+    {
+      "label": "OEIS question",
+      "url": "https://oeis.org/A263385"
+    },
+    {
+      "label": "OEIS source snapshot",
+      "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A263/A263385.seq"
+    },
+    {
+      "label": "Single-color permutations",
+      "url": "https://oeis.org/A033305"
+    }
+  ],
+  "proposed_by": "Sunidhi Ashtekar",
+  "revision": "8f37d5b1e6eba63c00234b01eae2d4da767a6d98",
+  "submission": "https://github.com/sarveshkapre/discoveries/pull/273",
+  "review": "Under review",
+  "site_pending": true,
+  "verification": "Lean kernel replay and axiom check. Independent review pending.",
+  "lean": "leanprover/lean4:v4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "targets": [
+    "CheckerboardMoves.expand",
+    "CheckerboardMoves.initial",
+    "CheckerboardMoves.single",
+    "CheckerboardMoves.moves",
+    "CheckerboardMoves.square",
+    "CheckerboardMoves.hardin",
+    "CheckerboardMoves.minimal"
+  ],
+  "git_blobs": {
+    "A263385.lean": "fc7aab47a34afcb3fe77c443fd895287c8ce6b01",
+    "Check.lean": "99ea3b1c57575b5a513082024b4bb1622238c839"
+  },
+  "sha256": {
+    "A263385.lean": "12b5768d603ac6f3cc31783b45369f03368331c9de15b9bdb2d08c24394303b6",
+    "Check.lean": "aaa0b7cfe02b2fe4f4211d93c5824b3813a32aca7facaf0b31843dc18a3dab2b",
+    "README.md": "a86f07f263c6e182595d9327c9124239dc72383690b79e81782a1965d80e6136",
+    "check_strip.py": "751c449eb6e7ddb171cf576da90f7244061f8e07af8042984308187a713dc622",
+    "lake-manifest.json": "a7b62ba40e113dd19c846689cf935106ed4b55afdb9d406780ce994951930c48",
+    "lakefile.toml": "e13608e2d08c63f54c8c1036490dad571b665016e4109243a1e1a4c95b516ab9",
+    "lean-toolchain": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71",
+    "reproduce.sh": "a5f2a93d5b013ecc8529c9c0d29bea2bebd07e8d44cc8f0e3c6cec3190dafeaa"
+  }
+}

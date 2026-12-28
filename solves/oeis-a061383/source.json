@@ -1,0 +1,55 @@
+{
+  "slug": "oeis-a061383",
+  "title": "How sparse are integer digit means?",
+  "records": [
+    "oeis-a061383"
+  ],
+  "category": "Proof submission",
+  "source": "https://oeis.org/A061383",
+  "references": [
+    {
+      "label": "OEIS question",
+      "url": "https://oeis.org/A061383"
+    },
+    {
+      "label": "OEIS source snapshot",
+      "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A061/A061383.seq"
+    },
+    {
+      "label": "Zumkeller’s table",
+      "url": "https://oeis.org/A061383/b061383.txt"
+    }
+  ],
+  "proposed_by": "Sunidhi Ashtekar",
+  "revision": "357af1c696da51bf9a6ff524211210a7b4922ac7",
+  "submission": "https://github.com/sarveshkapre/discoveries/pull/233",
+  "review": "Under review",
+  "site_pending": true,
+  "verification": "Lean kernel replay and axiom check. Independent review pending.",
+  "lean": "leanprover/lean4:v4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "targets": [
+    "IntegralMean.infinite",
+    "IntegralMean.valid",
+    "IntegralMean.moment",
+    "IntegralMean.layer_bound",
+    "IntegralMean.count_bound",
+    "IntegralMean.question",
+    "IntegralMean.faster",
+    "IntegralMean.eventually_exceeds"
+  ],
+  "git_blobs": {
+    "A061383.lean": "b86d5d77643477292fdf531acb343b327b72a525",
+    "Check.lean": "56bd3b1192345860e780763f7ce4e14a68e9069f"
+  },
+  "sha256": {
+    "A061383.lean": "b5af009c662191f13e2db4f50dbd3c7ee4b88cc3a16bbecd3e5403003b6efdaa",
+    "Check.lean": "c8c94110c6441183ea6fa749a8b341855002155ede26a869fc7b060441cecc11",
+    "README.md": "967be35786f45256524dc6729d68c046b53b3d761b1351fb61847d41d6ae840f",
+    "check_digits.py": "d027297c6b0d94ee3d778f7d0e6c54e5b7b202dc05bae35ae01acc01bb3bd103",
+    "lake-manifest.json": "2e228a427270029b8b351cfbebc47cabd74d3dcaf9dc4bc19485ddf394d3c9dc",
+    "lakefile.toml": "eae5f9f635db0de05d3be578c82b09c5a741dbd469703e82b4625a51dc34e50d",
+    "lean-toolchain": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71",
+    "reproduce.sh": "b792ec09503163821ea0d4d9547cc66ea0e28d4bd3cc71e12dcef8d5c8114a49"
+  }
+}

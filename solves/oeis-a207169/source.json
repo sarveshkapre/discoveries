@@ -1,0 +1,53 @@
+{
+  "slug": "oeis-a207169",
+  "title": "A pair of word counts for Hardin’s A207169 rectangles",
+  "records": [
+    "oeis-a207169"
+  ],
+  "category": "Proof submission",
+  "source": "https://oeis.org/A207169",
+  "references": [
+    {
+      "label": "OEIS question",
+      "url": "https://oeis.org/A207169"
+    },
+    {
+      "label": "OEIS source snapshot",
+      "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A207/A207169.seq"
+    },
+    {
+      "label": "Hardin’s table",
+      "url": "https://oeis.org/A207169/b207169.txt"
+    }
+  ],
+  "proposed_by": "Sunidhi Ashtekar",
+  "revision": "f4be355f2f3ffff90dd692c1fae1041a4ff3ff9d",
+  "submission": "https://github.com/sarveshkapre/discoveries/pull/240",
+  "review": "Under review",
+  "site_pending": true,
+  "verification": "Lean kernel replay and axiom check. Independent review pending.",
+  "lean": "leanprover/lean4:v4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "targets": [
+    "CenteredGrid.product_formula",
+    "CenteredGrid.ways_step",
+    "CenteredGrid.row",
+    "CenteredGrid.first_row",
+    "CenteredGrid.second_row",
+    "CenteredGrid.columns"
+  ],
+  "git_blobs": {
+    "A207169.lean": "021ee8cb543aeeda6f716e1f8dac669e79bdaf49",
+    "Check.lean": "90343f62f823e4ef958aecce4ad9a1ee02709915"
+  },
+  "sha256": {
+    "A207169.lean": "d3675132783c91803fd2efe7175c324ca2d89b0fb5860682986baedc163dfab3",
+    "Check.lean": "ed812f9de862da00ad43b04773db10226de34d22dcc0920690d7a04d37532ac6",
+    "README.md": "f929a88a0a77a21dfb04365dd8e19ea564d9e01f72f47ff4b35b2e798ece01dd",
+    "check_grid.py": "3132b76a3bdf672ab323705e381164a9e8fdc4bf7919993624547779db2b3a08",
+    "lake-manifest.json": "56d7bb8a13c1af63002d45043478c3f8b87ebbdb40599193ee1b3330f60125b4",
+    "lakefile.toml": "a65e36bc1482eb93a2808bd00307585fec8404fa2f7907f451b69d59f9896009",
+    "lean-toolchain": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71",
+    "reproduce.sh": "d4d3c321462c34738d03bf067dbe075ccf8f1a9397dbe3d991d20fd5c55d1077"
+  }
+}

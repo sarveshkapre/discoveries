@@ -1,0 +1,53 @@
+{
+  "slug": "oeis-a082846",
+  "title": "A quintic limit for cyclic filling",
+  "records": [
+    "oeis-a082846"
+  ],
+  "category": "Proof submission",
+  "source": "https://oeis.org/A082846",
+  "references": [
+    {
+      "label": "OEIS question",
+      "url": "https://oeis.org/A082846"
+    },
+    {
+      "label": "OEIS source snapshot",
+      "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A082/A082846.seq"
+    },
+    {
+      "label": "Partial sums",
+      "url": "https://oeis.org/A082847"
+    }
+  ],
+  "proposed_by": "Sunidhi Ashtekar",
+  "revision": "0f2e4281b37e238eeec60fba86c3970521409310",
+  "submission": "https://github.com/sarveshkapre/discoveries/pull/231",
+  "review": "Under review",
+  "site_pending": true,
+  "verification": "Lean kernel replay and axiom check. Independent review pending.",
+  "lean": "leanprover/lean4:v4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "targets": [
+    "CyclicFill.local_rule",
+    "CyclicFill.anchors",
+    "CyclicFill.length_first",
+    "CyclicFill.total_at",
+    "CyclicFill.answer",
+    "CyclicFill.unique"
+  ],
+  "git_blobs": {
+    "A082846.lean": "26c0f905a73c42805079286650cee8d309d76efb",
+    "Check.lean": "92e0c0136880c9b8bae7e4ddcba4182fcb5530ef"
+  },
+  "sha256": {
+    "A082846.lean": "a36274d130353a20dcc441a0500d297ca025c34d1875faa74cd3f506cfb7b62f",
+    "Check.lean": "89c17100f08088068d0696763c46813d7669dbbd0479e2e9eae01253051db39b",
+    "README.md": "106252138a1e0a471f19ede65701cc4f846bd6b58d0b8706a459b0e28de07541",
+    "check_fill.py": "8f26b85cc74abb48b79b11ba3c245c9e185603bf690bd48221308ef7f355a2b6",
+    "lake-manifest.json": "955ced63c51524c3675c6bea47a16c5a5699262095c753a71ea741c299c148b8",
+    "lakefile.toml": "95cce329300f2d33d027e84236cfea3b17f402c65cc28fbe692104f5c0973203",
+    "lean-toolchain": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71",
+    "reproduce.sh": "b1d489cf8e848249db82e785192ea7c6d900550b7a7bc7f7499e1f38026bf37e"
+  }
+}

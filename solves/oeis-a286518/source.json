@@ -1,0 +1,56 @@
+{
+  "slug": "oeis-a286518",
+  "title": "Connected divisor sets dominate starter sets",
+  "records": [
+    "oeis-a286518"
+  ],
+  "category": "Proof submission",
+  "source": "https://oeis.org/A286518",
+  "references": [
+    {
+      "label": "OEIS question",
+      "url": "https://oeis.org/A286518"
+    },
+    {
+      "label": "OEIS source snapshot",
+      "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A286/A286518.seq"
+    },
+    {
+      "label": "Starter sets",
+      "url": "https://oeis.org/A318670"
+    }
+  ],
+  "proposed_by": "Sunidhi Ashtekar",
+  "revision": "eff0ed45ef6188f3937fb980a3b6d0ce68535d64",
+  "submission": "https://github.com/sarveshkapre/discoveries/pull/272",
+  "review": "Under review",
+  "site_pending": true,
+  "verification": "Lean kernel replay and axiom check. Independent review pending.",
+  "lean": "leanprover/lean4:v4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "targets": [
+    "ConnectedDivisors.hub",
+    "ConnectedDivisors.budget",
+    "ConnectedDivisors.lower",
+    "ConnectedDivisors.karttunen",
+    "ConnectedDivisors.strict",
+    "ConnectedDivisors.equality",
+    "ConnectedDivisors.balance",
+    "ConnectedDivisors.large",
+    "ConnectedDivisors.extremal_ratio"
+  ],
+  "git_blobs": {
+    "A286518.lean": "75ffbec06ad421f5d2f3e8c49e07b27e2e8992ec",
+    "Check.lean": "c65876cd22ab80042621f264e1cd3cf8f2ce0d93"
+  },
+  "sha256": {
+    "A286518.lean": "5cf21c785fb0def5224ad0e934d9163bb5990ad34c394e0e39ad1b15925d84bf",
+    "Check.lean": "61c31cbcd0bd12e5fb06e1a28b181dc4d49637b03446517754bdd4c7971cbb7c",
+    "README.md": "09cf13dfa2e97f694124fa3d33865e4c05a72ad4db9a7fce05c0bae2be88d1a3",
+    "check_signatures.py": "5608f346f21b86f34e891b959bca16b5a39504dde2a6eccbaeae58d59a07d67d",
+    "lake-manifest.json": "e922c5003af5ec7eb986d54bf85a2902162acce43d4cd25214fdb61e610ed1b8",
+    "lakefile.toml": "5249b8c422b76d894e628098441ee2a1a21af7f65ec78233f4537884782bb21f",
+    "lean-toolchain": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71",
+    "reproduce.sh": "5c4e4ba62ffb3cdf3a52b0cd748dcffd3868e9509eab4d90fe6025948479f401"
+  }
+}

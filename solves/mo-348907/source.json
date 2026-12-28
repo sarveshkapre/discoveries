@@ -1,0 +1,52 @@
+{
+  "slug": "mo-348907",
+  "title": "A bijection for Sulanke’s generalized Narayana recurrence",
+  "records": [
+    "mo-348907"
+  ],
+  "category": "Proof submission",
+  "source": "https://mathoverflow.net/questions/348907",
+  "references": [
+    {
+      "label": "Tri’s question",
+      "url": "https://mathoverflow.net/questions/348907"
+    },
+    {
+      "label": "Sulanke’s 2004 paper",
+      "url": "https://doi.org/10.37236/1807"
+    },
+    {
+      "label": "Krattenthaler’s Algorithm HC",
+      "url": "https://arxiv.org/abs/math/9807068"
+    }
+  ],
+  "proposed_by": "Sunidhi Ashtekar",
+  "revision": "74c0164254ce30aa54c4576c812eebe4ed182374",
+  "submission": "https://github.com/sarveshkapre/discoveries/pull/236",
+  "review": "Under review",
+  "site_pending": true,
+  "verification": "Lean kernel replay and axiom check. Independent review pending.",
+  "lean": "leanprover/lean4:v4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "targets": [
+    "Narayana.matched",
+    "Narayana.extract",
+    "Narayana.shift",
+    "Narayana.distribute",
+    "Narayana.pathBijection"
+  ],
+  "git_blobs": {
+    "Check.lean": "c0dd80ca808329f1535cb8619b82e7ff5aa0431e",
+    "MO348907.lean": "c1a6b8050f97ac664ae1afe31136db6ca0a39835"
+  },
+  "sha256": {
+    "Check.lean": "349e409f6c52dfa7e5da7ba38863f88758a87a61fb64205a4c680e21b86380c8",
+    "MO348907.lean": "468dd5d981dae47d635b337ebf0a54e3b6cc291b2f8e57f9aa666f14dfb8efb4",
+    "README.md": "2cb2e8957666c4206ee5da74582e1d60103fda11541e8a26ecda8c7d0df0f191",
+    "bijection.py": "25fc5ad570be9c149a99ec07ff906b909f548a1daeff24e81a7c896037d279bd",
+    "lake-manifest.json": "85e823c0e2260df946afe3989b097ea400965b44854bb5480c080d6fd84c45e7",
+    "lakefile.toml": "fe8fcc6404fdb7e5db595927e2a99c3c57da7457ee99fd7a56b1ed95ec26a648",
+    "lean-toolchain": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71",
+    "reproduce.sh": "5a9365ef30e2c75b9863fa16147683dbad8b1968efe8eb921986db6a294e8871"
+  }
+}
