@@ -1,5 +1,57 @@
 [
   {
+    "id": "oeis-a325413",
+    "title": "Maximum omega-sequence sums of integer partitions (A325413)",
+    "problem": "Which nonnegative integers occur as the largest sum of successive multiplicity-multiset lengths among partitions of n?",
+    "field": "Integer partitions",
+    "result": "The argument proves Wiseman’s five omissions 2, 4, 6, 7 and 11. The maximum is n + 5 for every n ≥ 7, attained by one 3, one 2 and n − 5 ones.",
+    "method": "Two multiplicity steps reduce the mass to the original number of distinct sizes. A triangular lower bound on their cost gives the matching upper bound by induction. Sarvesh Kapre directed the project. OpenAI Codex derived and checked the proof.",
+    "reviewNote": "Lean verifies the exact maximum and its full range, including the empty partition. Exhaustive enumeration checked 81,156 partitions through 35. Independent review is pending.",
+    "links": [
+      {
+        "label": "OEIS question",
+        "url": "https://oeis.org/A325413"
+      },
+      {
+        "label": "OEIS source snapshot",
+        "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A325/A325413.seq"
+      },
+      {
+        "label": "Distribution of scores",
+        "url": "https://oeis.org/A325414"
+      },
+      {
+        "label": "Distinct scores",
+        "url": "https://oeis.org/A325415"
+      },
+      {
+        "label": "GitHub submission",
+        "url": "https://github.com/sarveshkapre/discoveries/pull/175"
+      },
+      {
+        "label": "Proof and scope",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/main/solves/oeis-a325413/README.md"
+      },
+      {
+        "label": "Lean proof",
+        "url": "https://github.com/sunidhiashtekar/sarveshkapre-discoveries/blob/191287a7cf9798099d6297f58ebdf66065e476b7/solves/oeis-a325413/A325413.lean"
+      },
+      {
+        "label": "Axiom check",
+        "url": "https://github.com/sunidhiashtekar/sarveshkapre-discoveries/blob/191287a7cf9798099d6297f58ebdf66065e476b7/solves/oeis-a325413/Check.lean"
+      },
+      {
+        "label": "Verified package and attribution",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/main/solves/oeis-a325413"
+      }
+    ],
+    "date": "2026-12-27",
+    "domain": "Mathematics",
+    "kind": "Proof package",
+    "status": "Lean-checked targets. Independent review pending",
+    "prs": []
+  },
+  {
     "id": "oeis-a277059",
     "title": "Least multipliers for nonzero digits in long repunits (A277059)",
     "problem": "In each base, what is the least multiplier making every sufficiently long repunit contain all nonzero digits?",

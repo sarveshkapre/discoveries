@@ -1,8 +1,8 @@
 # Contribution catalog
 
-584 deduplicated records from the public research portfolio. One problem can have several submissions and several distinct results. A status applies to the claim described in its record. Entries with source references alone describe author-reported checks. A formal proof, an experiment and independent review are distinct forms of evidence.
+585 deduplicated records from the public research portfolio. One problem can have several submissions and several distinct results. A status applies to the claim described in its record. Entries with source references alone describe author-reported checks. A formal proof, an experiment and independent review are distinct forms of evidence.
 
-[Complexity (126)](<complexity.md>) · [Cryptography (78)](<cryptography.md>) · [Engineering (15)](<engineering.md>) · [Mathematics (365)](<mathematics.md>)
+[Complexity (126)](<complexity.md>) · [Cryptography (78)](<cryptography.md>) · [Engineering (15)](<engineering.md>) · [Mathematics (366)](<mathematics.md>)
 
 [Literature review](<../PRIORITY.md>) · [Lean source index](<lean.md>) · [Chronological index](<timeline.md>) · [Community submissions](<submissions.md>) · [Software contribution history](<software-history.md>) · [Core records](<../data/records.json>) · [Open PR records](<../data/open-submissions.json>)
 
@@ -19,12 +19,12 @@
 | Counterexample | 9 |
 | Problem statement | 9 |
 | Literature correction | 8 |
+| Proof package | 6 |
 | Interval LCMs | 6 |
 | Partial theorem | 6 |
 | Proposed bound | 6 |
 | Alternate proof | 6 |
 | Computational result | 6 |
-| Proof package | 5 |
 | Written theorem | 5 |
 | Hypergraph coloring | 4 |
 | Graph transversals | 4 |
