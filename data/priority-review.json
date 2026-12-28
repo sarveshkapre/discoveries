@@ -3015,6 +3015,41 @@
         "crossref": "Gomez A308419 stopping time Recaman sequence triangular numbers asymptotic",
         "datacite": "\"A308419\" OR (\"Recaman\" AND \"stopping time\")"
       }
+    },
+    {
+      "problem": "oeis-a152422",
+      "ids": [
+        "oeis-a152422"
+      ],
+      "title": "Three fractional-part sums for a quadratic irrational (A152422)",
+      "category": "answer",
+      "claim": "All three series proposed by Hanna converge to their stated values, as consequences of two generating functions.",
+      "comparison": "Hanna posed C.1–C.3 on December 6, 2026. Lee and PM 2Ring used the classical conjugate argument in 2020 for the unweighted odd powers of 1+√2. The evaluation here treats 1+√3 and the full and odd weighted series. Searches for A152422, Hanna and fractional parts of quadratic powers on GitHub, the web and in publication metadata found no exact earlier proof. Independent review is pending.",
+      "work": "https://github.com/sarveshkapre/discoveries/pull/195",
+      "links": [
+        {
+          "label": "OEIS source snapshot",
+          "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A152/A152422.seq"
+        },
+        {
+          "label": "Earlier odd-power calculation for 1+√2",
+          "url": "https://math.stackexchange.com/questions/3879303/sum-of-fractional-parts"
+        }
+      ],
+      "catalogDate": "2026-12-28",
+      "outcomes": [
+        {
+          "id": "oeis-a152422",
+          "title": "Fractional powers in A152422",
+          "type": "proofs",
+          "description": "All three series proposed by Hanna converge to their stated values, as consequences of two generating functions.",
+          "source": "https://oeis.org/A152422"
+        }
+      ],
+      "search": {
+        "crossref": "Paul Hanna OEIS A152422 fractional parts powers of one plus square root three",
+        "datacite": "\"A152422\" OR (\"Paul Hanna\" AND \"fractional parts\")"
+      }
     }
   ]
 }

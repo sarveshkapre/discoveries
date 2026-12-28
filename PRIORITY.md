@@ -2,7 +2,7 @@
 
 As of 2026-12-28. The review starts with the 48 results originally highlighted in Discoveries and includes subsequent comparisons supplied with individual proof packages. These comparisons record the searches reported by contributors. Independent review of the additional claims remains pending.
 
-Of 69 cases, 56 had no earlier match in the sources checked. We found 8 earlier solutions and 2 direct consequences of earlier work. Priority remains unclear in 3 cases. The 56 include 27 conjectures proved and 8 disproved across 32 problems, plus 24 other findings.
+Of 70 cases, 57 had no earlier match in the sources checked. We found 8 earlier solutions and 2 direct consequences of earlier work. Priority remains unclear in 3 cases. The 57 include 28 conjectures proved and 8 disproved across 33 problems, plus 24 other findings.
 
 **No earlier match found** is a search result. Historical priority remains unproven.
 
@@ -11,7 +11,7 @@ Of 69 cases, 56 had no earlier match in the sources checked. We found 8 earlier 
 - [Earlier solutions (8)](#group-earlier)
 - [Direct consequences of earlier work (2)](#group-consequence)
 - [Unresolved priority (3)](#group-unclear)
-- [Conjecture resolutions with no earlier match found (32)](#group-answer)
+- [Conjecture resolutions with no earlier match found (33)](#group-answer)
 - [Other findings with no earlier match found (24)](#group-advance)
 
 ## How the comparisons work
@@ -212,7 +212,7 @@ Catalog · 2026-12-12 · [uz-c63-prefix](catalog/records/uz-c63-prefix.md)
 
 <a name="group-answer"></a>
 
-## Conjecture resolutions with no earlier match found (32)
+## Conjecture resolutions with no earlier match found (33)
 
 <a name="ulas-zmija-6-6"></a>
 
@@ -661,6 +661,20 @@ Disproved — First collision from triangular starts
 [Work reviewed](<https://github.com/sarveshkapre/discoveries/pull/194>) · [OEIS source snapshot](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A308/A308419.seq>) · [Shannon’s first repeats](<https://oeis.org/A334219>) · [Published comparison table](<https://oeis.org/A334219/b334219.txt>)
 
 Catalog · 2026-12-28 · [oeis-a308419](catalog/records/oeis-a308419.md)
+
+<a name="oeis-a152422"></a>
+
+### Three fractional-part sums for a quadratic irrational (A152422)
+
+All three series proposed by Hanna converge to their stated values, as consequences of two generating functions.
+
+**No earlier solution found.** Hanna posed C.1–C.3 on December 6, 2026. Lee and PM 2Ring used the classical conjugate argument in 2020 for the unweighted odd powers of 1+√2. The evaluation here treats 1+√3 and the full and odd weighted series. Searches for A152422, Hanna and fractional parts of quadratic powers on GitHub, the web and in publication metadata found no exact earlier proof. Independent review is pending.
+
+Proved — Fractional powers in A152422
+
+[Work reviewed](<https://github.com/sarveshkapre/discoveries/pull/195>) · [OEIS source snapshot](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A152/A152422.seq>) · [Earlier odd-power calculation for 1+√2](<https://math.stackexchange.com/questions/3879303/sum-of-fractional-parts>)
+
+Catalog · 2026-12-28 · [oeis-a152422](catalog/records/oeis-a152422.md)
 
 <a name="group-advance"></a>
 
