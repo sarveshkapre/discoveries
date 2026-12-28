@@ -3906,6 +3906,49 @@
         "crossref": "Kimberling Kotesovec A248359 least integer cosine threshold consecutive differences pi squared",
         "datacite": "\"A248359\" OR (\"Kimberling\" AND \"cosine\" AND \"threshold\")"
       }
+    },
+    {
+      "problem": "oeis-a399927",
+      "ids": [
+        "oeis-a399927"
+      ],
+      "title": "The frequency of 1 in Untch’s isolation sequence oscillates",
+      "category": "answer",
+      "claim": "The frequency of 1 in A399927 has liminf at most 0.6013 and limsup at least 0.6018.",
+      "comparison": "Untch gave the sequence and recursion in 2026. Irvine supplies a generator. Our A094186 argument also used triangular propagation but for a different word and different recursion. Searches by A399927, nearest larger term, topographic isolation, Untch and density found no earlier resolution of this frequency question. Independent review pending.",
+      "work": "https://github.com/sarveshkapre/discoveries/pull/237",
+      "links": [
+        {
+          "label": "OEIS source snapshot",
+          "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A399/A399927.seq"
+        },
+        {
+          "label": "Untch’s table",
+          "url": "https://oeis.org/A399927/b399927.txt"
+        },
+        {
+          "label": "Irvine’s implementation",
+          "url": "https://github.com/archmageirvine/joeis/blob/043a414e8282a0ba56d4747fa8917c5b503396ea/src/irvine/oeis/a399/A399927.java"
+        },
+        {
+          "label": "Earlier signed error method",
+          "url": "https://github.com/sarveshkapre/discoveries/pull/218"
+        }
+      ],
+      "catalogDate": "2026-12-28",
+      "outcomes": [
+        {
+          "id": "oeis-a399927",
+          "title": "No limiting frequency in A399927",
+          "type": "refutations",
+          "description": "The frequency of 1 in A399927 has liminf at most 0.6013 and limsup at least 0.6018.",
+          "source": "https://oeis.org/A399927"
+        }
+      ],
+      "search": {
+        "crossref": "Hendrik Untch sequence nearest larger term distance topographic isolation fixed point A399927",
+        "datacite": "\"A399927\" OR (\"Hendrik Untch\" AND \"topographic isolation\")"
+      }
     }
   ]
 }
