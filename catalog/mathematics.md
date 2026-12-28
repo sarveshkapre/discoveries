@@ -1,6 +1,6 @@
 # Mathematics
 
-360 public records. Each title opens the statement, evidence and review history.
+361 public records. Each title opens the statement, evidence and review history.
 
 ## Accounting
 
@@ -623,6 +623,10 @@
 ## Proof check
 
 - [A missing plateau midpoint at row 352](<records/eulerian-square-tie-obstruction.md>) · Formal proof · 2026-12-15
+
+## Proof package
+
+- [The minimum permanent of a Hessenberg–Toeplitz matrix (A403329)](<records/oeis-a403329.md>) · Lean-checked targets. Independent review pending · 2026-12-27
 
 ## Proof submission
 
