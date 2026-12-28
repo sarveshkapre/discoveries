@@ -2,7 +2,7 @@
 
 As of 2026-12-28. The review starts with the 48 results originally highlighted in Discoveries and includes subsequent comparisons supplied with individual proof packages. These comparisons record the searches reported by contributors. Independent review of the additional claims remains pending.
 
-Of 74 cases, 61 had no earlier match in the sources checked. We found 8 earlier solutions and 2 direct consequences of earlier work. Priority remains unclear in 3 cases. The 61 include 31 conjectures proved and 9 disproved across 37 problems, plus 24 other findings.
+Of 75 cases, 62 had no earlier match in the sources checked. We found 8 earlier solutions and 2 direct consequences of earlier work. Priority remains unclear in 3 cases. The 62 include 32 conjectures proved and 9 disproved across 38 problems, plus 24 other findings.
 
 **No earlier match found** is a search result. Historical priority remains unproven.
 
@@ -11,7 +11,7 @@ Of 74 cases, 61 had no earlier match in the sources checked. We found 8 earlier 
 - [Earlier solutions (8)](#group-earlier)
 - [Direct consequences of earlier work (2)](#group-consequence)
 - [Unresolved priority (3)](#group-unclear)
-- [Conjecture resolutions with no earlier match found (37)](#group-answer)
+- [Conjecture resolutions with no earlier match found (38)](#group-answer)
 - [Other findings with no earlier match found (24)](#group-advance)
 
 ## How the comparisons work
@@ -212,7 +212,7 @@ Catalog · 2026-12-12 · [uz-c63-prefix](catalog/records/uz-c63-prefix.md)
 
 <a name="group-answer"></a>
 
-## Conjecture resolutions with no earlier match found (37)
+## Conjecture resolutions with no earlier match found (38)
 
 <a name="ulas-zmija-6-6"></a>
 
@@ -731,6 +731,20 @@ Proved — The squared Fibonacci divisibility question
 [Work reviewed](<https://github.com/sarveshkapre/discoveries/pull/199>) · [OEIS source snapshot](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A248/A248033.seq>) · [Self-Fibonacci numbers](<https://oeis.org/A023172>) · [Related unsquared sum](<https://oeis.org/A248032>) · [Lucas sums draft](<https://github.com/677762/sun-lucas-proof>)
 
 Catalog · 2026-12-28 · [oeis-a248033](catalog/records/oeis-a248033.md)
+
+<a name="oeis-a286326"></a>
+
+### Least maximum seed and Fibonacci regression (A286326)
+
+A286326(n) equals A097368(n) for every n>1 with no ordering restriction on the seeds.
+
+**No earlier solution found.** Fischer (2018) observed agreement between Sigrist’s minimum (2017) and Kimberling’s rows (2004). Israel computed the latter. Chung, Graham and Spiro study hitting times, and #172 studies first occurrences of minimum sums. Searches by the three OEIS identifiers and descriptions of Fibonacci regression on GitHub, the web and DOI registries found no previous proof of the equality. Independent review is pending.
+
+Proved — Regression and the maximum Fibonacci seed
+
+[Work reviewed](<https://github.com/sarveshkapre/discoveries/pull/200>) · [OEIS source snapshot](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A286/A286326.seq>) · [Kimberling’s regression array](<https://oeis.org/A097367>) · [Row minimum](<https://oeis.org/A097368>) · [Slow Fibonacci walks](<https://arxiv.org/abs/1903.08274>) · [Earlier work on first occurrences for seed sums](<https://github.com/sarveshkapre/discoveries/pull/172>)
+
+Catalog · 2026-12-28 · [oeis-a286326](catalog/records/oeis-a286326.md)
 
 <a name="group-advance"></a>
 
