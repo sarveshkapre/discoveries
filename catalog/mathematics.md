@@ -1,6 +1,6 @@
 # Mathematics
 
-360 public records. Each title opens the statement, evidence and review history.
+361 public records. Each title opens the statement, evidence and review history.
 
 ## Accounting
 
@@ -626,6 +626,7 @@
 
 ## Proof submission
 
+- [Munn’s double Gray formula for mixed pairs (A276273)](<records/oeis-a276273.md>) · Under review · 2026-12-28
 - [O’Bryant’s greedy Bₕ quartics](<records/lts-a369818.md>) · Lean-checked · 2026-11-29
 - [Growing groups in systematic quasi-abelian codes](<records/crypto-0105.md>) · Under review · 2026-11-29
 - [Weak random erasure recovery for Reed–Muller codes](<records/crypto-0097.md>) · Under review · 2026-11-29
