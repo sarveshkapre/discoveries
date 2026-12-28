@@ -3906,6 +3906,49 @@
         "crossref": "Kimberling Kotesovec A248359 least integer cosine threshold consecutive differences pi squared",
         "datacite": "\"A248359\" OR (\"Kimberling\" AND \"cosine\" AND \"threshold\")"
       }
+    },
+    {
+      "problem": "oeis-a294523",
+      "ids": [
+        "oeis-a294523"
+      ],
+      "title": "Three basins for the earliest parity walk",
+      "category": "answer",
+      "claim": "All iterates of the first valid walk eventually reach one of three cycles, with the predicted exact basins and reflection identity on mixed inputs.",
+      "comparison": "Rémy Sigrist stated the three loops and symmetry as apparent on 1 November 2017, with a finite PARI program, graphs, and listed preimages. Searches on 28 December 2026 for A294523 and binary parity iteration found no earlier proof of the classification or symmetry. A054429 supplies the reflection alone. Independent review pending.",
+      "work": "https://github.com/sarveshkapre/discoveries/pull/251",
+      "links": [
+        {
+          "label": "OEIS source snapshot",
+          "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A294/A294523.seq"
+        },
+        {
+          "label": "Reflection A054429",
+          "url": "https://oeis.org/A054429"
+        },
+        {
+          "label": "Sigrist’s PARI program",
+          "url": "https://oeis.org/A294523/a294523.gp.txt"
+        },
+        {
+          "label": "Sigrist’s original table",
+          "url": "https://oeis.org/A294523/b294523.txt"
+        }
+      ],
+      "catalogDate": "2026-12-28",
+      "outcomes": [
+        {
+          "id": "oeis-a294523",
+          "title": "Parity iteration in A294523",
+          "type": "proofs",
+          "description": "All iterates of the first valid walk eventually reach one of three cycles, with the predicted exact basins and reflection identity on mixed inputs.",
+          "source": "https://oeis.org/A294523"
+        }
+      ],
+      "search": {
+        "crossref": "OEIS A294523 Rémy Sigrist binary expansion parity iterate cycle",
+        "datacite": "A294523"
+      }
     }
   ]
 }
