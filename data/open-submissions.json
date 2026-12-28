@@ -1038,5 +1038,57 @@
     "prs": [
       "crypto-conjura/crypto-conjura.github.io#341"
     ]
+  },
+  {
+    "id": "oeis-a329101",
+    "title": "Exceptional fixed points of Sigrist’s base-four permutation",
+    "problem": "Are the numbers with only even binary runs the exact fixed set of A329101?",
+    "field": "Combinatorics",
+    "result": "The proposed numbers are fixed. The first additional fixed point has 61 quaternary digits, and prefixing it with 3 after arbitrary zero padding gives infinitely many others.",
+    "method": "Match the ordinal positions of inputs and outputs in digit-count classes. A large radix stores all class counts without carries. Submitted via the sunidhiashtekar account. OpenAI Codex developed the proof, formalization and checks.",
+    "reviewNote": "Lean proves the greedy characterization, inclusion, explicit counterexample and infinite family. A separate exact Python interval search establishes firstness and checks the 4,096 source terms. Independent review pending.",
+    "links": [
+      {
+        "label": "OEIS question",
+        "url": "https://oeis.org/A329101"
+      },
+      {
+        "label": "OEIS source snapshot",
+        "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A329/A329101.seq"
+      },
+      {
+        "label": "Proposed fixed set",
+        "url": "https://oeis.org/A001196"
+      },
+      {
+        "label": "Inverse",
+        "url": "https://oeis.org/A329180"
+      },
+      {
+        "label": "Source table",
+        "url": "https://oeis.org/A329101/b329101.txt"
+      },
+      {
+        "label": "GitHub submission",
+        "url": "https://github.com/sarveshkapre/discoveries/pull/268"
+      },
+      {
+        "label": "Proof and scope",
+        "url": "https://github.com/sunidhiashtekar/sarveshkapre-discoveries/blob/79879e371db6cc649e96f8bdbc57b8f8dcd19565/solves/oeis-a329101/README.md"
+      },
+      {
+        "label": "Lean proof",
+        "url": "https://github.com/sunidhiashtekar/sarveshkapre-discoveries/blob/79879e371db6cc649e96f8bdbc57b8f8dcd19565/solves/oeis-a329101/A329101.lean"
+      },
+      {
+        "label": "Axiom check",
+        "url": "https://github.com/sunidhiashtekar/sarveshkapre-discoveries/blob/79879e371db6cc649e96f8bdbc57b8f8dcd19565/solves/oeis-a329101/Check.lean"
+      }
+    ],
+    "date": "2026-12-28",
+    "domain": "Mathematics",
+    "kind": "Proof submission",
+    "status": "Under review",
+    "prs": []
   }
 ]

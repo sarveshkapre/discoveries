@@ -1,0 +1,55 @@
+{
+  "slug": "oeis-a329101",
+  "title": "Exceptional fixed points of Sigrist’s base-four permutation",
+  "records": [
+    "oeis-a329101"
+  ],
+  "category": "Proof submission",
+  "source": "https://oeis.org/A329101",
+  "references": [
+    {
+      "label": "OEIS question",
+      "url": "https://oeis.org/A329101"
+    },
+    {
+      "label": "OEIS source snapshot",
+      "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A329/A329101.seq"
+    },
+    {
+      "label": "Proposed fixed set",
+      "url": "https://oeis.org/A001196"
+    }
+  ],
+  "proposed_by": "Sunidhi Ashtekar",
+  "revision": "79879e371db6cc649e96f8bdbc57b8f8dcd19565",
+  "submission": "https://github.com/sarveshkapre/discoveries/pull/268",
+  "review": "Under review",
+  "site_pending": true,
+  "verification": "Lean kernel replay and axiom check. Independent review pending.",
+  "lean": "leanprover/lean4:v4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "targets": [
+    "Quaternary.admissible",
+    "Quaternary.earliest",
+    "Quaternary.fixed_iff",
+    "Quaternary.extract",
+    "Quaternary.ranks",
+    "Quaternary.counterexample",
+    "Quaternary.included",
+    "Quaternary.infinitely_many"
+  ],
+  "git_blobs": {
+    "A329101.lean": "801aa8aba4dfec697a64c96a77bddd20edf8f9ce",
+    "Check.lean": "f2588e86347c366d1a75fa96ab007f696384722e"
+  },
+  "sha256": {
+    "A329101.lean": "baf52b232bd1e8d46449077badc9d36adc8c442f9862d0637c5cedee05b05865",
+    "Check.lean": "e8898e7890a6e9b05ea7dccc48a2609ef051dcac9584df57d6b2dcd15e94e7c9",
+    "README.md": "59ce50fe82e1ec8033b1d9f76396bccbd03db32c8821af5374bce1198780a017",
+    "check_ranks.py": "4b10cb244c80e8e2d18284781cffcdd349f4f808dee1da452199656def63f527",
+    "lake-manifest.json": "bfe4f35a9555101db0ac5ddf3c50aa4957a9356c9c8330a8d71f06dfbb8d9c29",
+    "lakefile.toml": "2352f827ae8eb2f0dc9244294eb9458f955c1df542a8863cd0436fbe080347b0",
+    "lean-toolchain": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71",
+    "reproduce.sh": "dcd663ff54624b6a4aaa93ea68368fde1016c4b9b2bf67c6186afbebc7afdf08"
+  }
+}
