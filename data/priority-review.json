@@ -1,7 +1,7 @@
 {
-  "asOf": "2026-12-27",
+  "asOf": "2026-12-28",
   "catalogRevision": "56cb002aa1524042dfd073cb30937e3ded5a7d60",
-  "scope": "This review covers the 48 results originally highlighted in Discoveries, grouped by problem. Each comparison covers the stated claim. Separate theorems in the same paper may have different histories.",
+  "scope": "The review starts with the 48 results originally highlighted in Discoveries and includes subsequent comparisons of submitted work. Each comparison covers the stated claim. Separate theorems in the same paper may have different histories.",
   "method": [
     "For each case, the search started from the original question, relevant names and statement, with separate Crossref and DataCite searches. Follow-up searches used arXiv, public proofs and repository histories, OEIS entries, preprints and citations where relevant.",
     "The comparison uses publicly dated arguments, including AI-assisted work and formal proofs. A statement alone does not establish a solution. A matching abstract without an accessible proof leaves priority unresolved. Catalog dates identify entries and may differ from the first public proof. Commit dates and preprint dates help establish chronology, but may not identify the first public disclosure. Dates without a year refer to 2026.",
@@ -2155,6 +2155,49 @@
       "search": {
         "crossref": "Rossman two-block riffle rank lower bounds identity matrix",
         "datacite": "\"riffle rank\""
+      }
+    },
+    {
+      "problem": "oeis-a074093",
+      "ids": [
+        "oeis-a074093"
+      ],
+      "title": "Cloitre’s mean for the largest-divisor subtraction map (A074093)",
+      "category": "answer",
+      "claim": "The summatory count is asymptotic to CN for a constant strictly between 1.6 and 1.7.",
+      "comparison": "Cloitre predicted this in August 2002. A060681 already supplies the forward map and the A074093 table enumerates finite data. Searches by both identifiers, proper-divisor preimage terminology, Cloitre and the numerical constant found no earlier proof of the limit. Independent review pending.",
+      "work": "https://github.com/sarveshkapre/discoveries/pull/209",
+      "links": [
+        {
+          "label": "OEIS source snapshot",
+          "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A074/A074093.seq"
+        },
+        {
+          "label": "Karttunen’s table",
+          "url": "https://oeis.org/A074093/b074093.txt"
+        },
+        {
+          "label": "Forward map",
+          "url": "https://oeis.org/A060681"
+        },
+        {
+          "label": "Least prime factor",
+          "url": "https://oeis.org/A020639"
+        }
+      ],
+      "catalogDate": "2026-12-28",
+      "outcomes": [
+        {
+          "id": "oeis-a074093",
+          "title": "Largest-divisor subtraction has mean 1.61251779…",
+          "type": "proofs",
+          "description": "The summatory count is asymptotic to CN for a constant strictly between 1.6 and 1.7.",
+          "source": "https://oeis.org/A074093"
+        }
+      ],
+      "search": {
+        "crossref": "Benoit Cloitre largest proper divisor preimages average order A074093 smallest prime factor 1.6",
+        "datacite": "\"A074093\" OR (\"largest proper divisor\" AND \"average order\")"
       }
     }
   ]
