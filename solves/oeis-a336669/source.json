@@ -1,0 +1,53 @@
+{
+  "slug": "oeis-a336669",
+  "title": "The least period of circular digit counts",
+  "records": [
+    "oeis-a336669"
+  ],
+  "category": "Proof submission",
+  "source": "https://oeis.org/A336669",
+  "references": [
+    {
+      "label": "OEIS question",
+      "url": "https://oeis.org/A336669"
+    },
+    {
+      "label": "OEIS source snapshot",
+      "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A336/A336669.seq"
+    },
+    {
+      "label": "Circular digit condition",
+      "url": "https://oeis.org/A336668"
+    }
+  ],
+  "proposed_by": "Sunidhi Ashtekar",
+  "revision": "4e4ff1baad8a0fef70dcccb74a174ab61a60c037",
+  "submission": "https://github.com/sarveshkapre/discoveries/pull/254",
+  "review": "Under review",
+  "site_pending": true,
+  "verification": "Lean kernel replay and axiom check. Independent review pending.",
+  "lean": "leanprover/lean4:v4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "targets": [
+    "CircularDigits.count_words",
+    "CircularDigits.word_reduction",
+    "CircularDigits.periods",
+    "CircularDigits.decimal_count",
+    "CircularDigits.decimal_period",
+    "CircularDigits.decimal_maximum"
+  ],
+  "git_blobs": {
+    "A336669.lean": "d839a2a81e690b91fcfe91ed6c2b0252bd6a2ee0",
+    "Check.lean": "872c9a59fa2d5b2cf5bce639e0284d24a630aa90"
+  },
+  "sha256": {
+    "A336669.lean": "927ad6dcf7a038b29a1d2272c24cd52c934e6ed3eca541538201debdd85f1a27",
+    "Check.lean": "773dae4d4e518dfdca79a32bd9e5a5512e11d3e7c74b81b939ba8174103f8b79",
+    "README.md": "d488d8d8eac90f72ed93e45767be6653e725709b6894b8efc2b7e25d4366b91f",
+    "check_counts.py": "6df458f1252d9872ea11d9f5db51114035da2981c55e28e090e28118bc19b42c",
+    "lake-manifest.json": "c2dfcee59ef9c5eb66603a6c68232d7f149359f5af176b58846af3187d893f67",
+    "lakefile.toml": "0bde74b566b315e49b69e910076b43d37c7416e669294ca058a70b330c6d88f6",
+    "lean-toolchain": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71",
+    "reproduce.sh": "d709abeb3ebb237c5bb920720625c64eca36c4a14aa4b72d47d1666e161890ff"
+  }
+}
