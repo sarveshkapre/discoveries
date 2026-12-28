@@ -2,7 +2,7 @@
 
 As of 2026-12-28. The review starts with the 48 results originally highlighted in Discoveries and includes subsequent comparisons supplied with individual proof packages. These comparisons record the searches reported by contributors. Independent review of the additional claims remains pending.
 
-Of 90 cases, 77 had no earlier match in the sources checked. We found 8 earlier solutions and 2 direct consequences of earlier work. Priority remains unclear in 3 cases. The 77 include 46 conjectures proved and 10 disproved across 53 problems, plus 24 other findings.
+Of 91 cases, 78 had no earlier match in the sources checked. We found 8 earlier solutions and 2 direct consequences of earlier work. Priority remains unclear in 3 cases. The 78 include 47 conjectures proved and 10 disproved across 54 problems, plus 24 other findings.
 
 **No earlier match found** is a search result. Historical priority remains unproven.
 
@@ -11,7 +11,7 @@ Of 90 cases, 77 had no earlier match in the sources checked. We found 8 earlier 
 - [Earlier solutions (8)](#group-earlier)
 - [Direct consequences of earlier work (2)](#group-consequence)
 - [Unresolved priority (3)](#group-unclear)
-- [Conjecture resolutions with no earlier match found (53)](#group-answer)
+- [Conjecture resolutions with no earlier match found (54)](#group-answer)
 - [Other findings with no earlier match found (24)](#group-advance)
 
 ## How the comparisons work
@@ -212,7 +212,7 @@ Catalog · 2026-12-12 · [uz-c63-prefix](catalog/records/uz-c63-prefix.md)
 
 <a name="group-answer"></a>
 
-## Conjecture resolutions with no earlier match found (53)
+## Conjecture resolutions with no earlier match found (54)
 
 <a name="ulas-zmija-6-6"></a>
 
@@ -955,6 +955,20 @@ Proved — Consecutive cosine cutoffs
 [Work reviewed](<https://github.com/sarveshkapre/discoveries/pull/171>) · [OEIS source snapshot](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A248/A248359.seq>) · [Kimberling and Kotešovec’s table](<https://oeis.org/A248359/b248359.txt>) · [Related cosine sequence](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A248/A248360.seq>)
 
 Catalog · 2026-12-27 · [oeis-a248359](catalog/records/oeis-a248359.md)
+
+<a name="oeis-a342285"></a>
+
+### The missing powers of two in Goldberg coordination layers (A342285)
+
+For radius n > 1 in the A342285 sector graph, the layer size is six times A138591(n−1).
+
+**No earlier solution found.** Sigrist gave the table, graph and conjecture on Sloane’s entry in 2021. Morse’s jOEIS class also enumerates this graph. Searches by A342285, A138591, GoldbergSectorLattice, tile and coordination sequence located no previous proof of the formula. Independent review pending.
+
+Proved — Central layers of the Goldberg graph
+
+[Work reviewed](<https://github.com/sarveshkapre/discoveries/pull/224>) · [OEIS source snapshot](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A342/A342285.seq>) · [Sigrist’s graph](<https://oeis.org/A342285/a342285.gp.txt>) · [Staircase numbers](<https://oeis.org/A138591>) · [Morse’s sector implementation](<https://github.com/archmageirvine/joeis/blob/043a414e8282a0ba56d4747fa8917c5b503396ea/src/irvine/math/lattice/GoldbergSectorLattice.java>)
+
+Catalog · 2026-12-28 · [oeis-a342285](catalog/records/oeis-a342285.md)
 
 <a name="group-advance"></a>
 

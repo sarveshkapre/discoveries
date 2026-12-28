@@ -32,6 +32,7 @@ Dates follow the public contribution records. Pull-request opening and merge dat
 - [When the last digits of products of nines stabilize (A275106 and A275107)](<records/oeis-a275106.md>) · Lean-checked targets. Independent review pending
 - [The first decimal prefix missed by triangular numbers (A254313)](<records/oeis-a254313.md>) · Lean-checked targets. Independent review pending
 - [The first multiple with equal totients six steps apart (A217619)](<records/oeis-a217619.md>) · Lean-checked targets. Independent review pending
+- [The missing powers of two in Goldberg coordination layers (A342285)](<records/oeis-a342285.md>) · Under review
 
 ## 2026-12-27
 
