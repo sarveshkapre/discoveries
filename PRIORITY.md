@@ -2,7 +2,7 @@
 
 As of 2026-12-28. The review starts with the 48 results originally highlighted in Discoveries and includes subsequent comparisons supplied with individual proof packages. These comparisons record the searches reported by contributors. Independent review of the additional claims remains pending.
 
-Of 87 cases, 74 had no earlier match in the sources checked. We found 8 earlier solutions and 2 direct consequences of earlier work. Priority remains unclear in 3 cases. The 74 include 43 conjectures proved and 10 disproved across 50 problems, plus 24 other findings.
+Of 88 cases, 75 had no earlier match in the sources checked. We found 8 earlier solutions and 2 direct consequences of earlier work. Priority remains unclear in 3 cases. The 75 include 44 conjectures proved and 10 disproved across 51 problems, plus 24 other findings.
 
 **No earlier match found** is a search result. Historical priority remains unproven.
 
@@ -11,7 +11,7 @@ Of 87 cases, 74 had no earlier match in the sources checked. We found 8 earlier 
 - [Earlier solutions (8)](#group-earlier)
 - [Direct consequences of earlier work (2)](#group-consequence)
 - [Unresolved priority (3)](#group-unclear)
-- [Conjecture resolutions with no earlier match found (50)](#group-answer)
+- [Conjecture resolutions with no earlier match found (51)](#group-answer)
 - [Other findings with no earlier match found (24)](#group-advance)
 
 ## How the comparisons work
@@ -212,7 +212,7 @@ Catalog · 2026-12-12 · [uz-c63-prefix](catalog/records/uz-c63-prefix.md)
 
 <a name="group-answer"></a>
 
-## Conjecture resolutions with no earlier match found (50)
+## Conjecture resolutions with no earlier match found (51)
 
 <a name="ulas-zmija-6-6"></a>
 
@@ -913,6 +913,20 @@ Proved — Sharp square tiling boundary
 [Work reviewed](<https://github.com/sarveshkapre/discoveries/pull/167>) · [OEIS source snapshot](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A226/A226912.seq>) · [Size-list convention](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A034/A034295.seq>) · [Meir and Moser (1968)](<https://doi.org/10.1016/S0021-9800%2868%2980047-X>) · [Heinz’s table](<https://oeis.org/A226912/b226912.txt>)
 
 Catalog · 2026-12-27 · [oeis-a226912](catalog/records/oeis-a226912.md)
+
+<a name="oeis-a318301"></a>
+
+### Nagel’s triangle and primitive Fishburn matrices (A318301)
+
+For every n ≥ 0, Nagel’s T(n,0) counts exactly the upper triangular binary matrices of order n with no zero row or column.
+
+**No earlier solution found.** Nagel proposed the identification in August 2018. Jelínek (2011 preprint, Lemma 2.8 and Theorem 2.1) treats the matrix recurrence and generating function. Flowers (December 2026) studies generalized series and continued fractions. The comparison by both identifiers and the row recurrence found no previous derivation connecting the two sums to these matrices. Independent review is pending.
+
+Proved — Nagel’s triangle and primitive Fishburn matrices
+
+[Work reviewed](<https://github.com/sarveshkapre/discoveries/pull/168>) · [OEIS source snapshot](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A318/A318301.seq>) · [Primitive matrices by dimension](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A005/A005321.seq>) · [Jelínek’s matrix enumeration](<https://arxiv.org/abs/1106.2261>) · [Flowers’s generalized series](<https://github.com/lflowers01/oeis-a289315/tree/6c2d369fc6d0c8bd4124f42305fd12858861b1d3>)
+
+Catalog · 2026-12-27 · [oeis-a318301](catalog/records/oeis-a318301.md)
 
 <a name="group-advance"></a>
 

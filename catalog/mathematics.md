@@ -1,6 +1,6 @@
 # Mathematics
 
-408 public records. Each title opens the statement, evidence and review history.
+409 public records. Each title opens the statement, evidence and review history.
 
 ## Accounting
 
@@ -659,6 +659,7 @@
 - [The cost of winning balanced districts (A380377)](<records/oeis-a380377.md>) · Lean-checked targets. Independent review pending · 2026-12-27
 - [Least periods for noncrossing partitions with distinct block sizes (A361529)](<records/oeis-a361529.md>) · Lean-checked targets. Independent review pending · 2026-12-27
 - [Maximum omega-sequence sums of integer partitions (A325413)](<records/oeis-a325413.md>) · Lean-checked targets. Independent review pending · 2026-12-27
+- [Nagel’s triangle and primitive Fishburn matrices (A318301)](<records/oeis-a318301.md>) · Lean-checked targets. Independent review pending · 2026-12-27
 - [Unequal neighbours on a binary strip (A318062)](<records/oeis-a318062.md>) · Lean-checked targets. Independent review pending · 2026-12-27
 - [Dominating sets of triangular stacked prisms (A285880)](<records/oeis-a285880.md>) · Lean-checked targets. Independent review pending · 2026-12-27
 - [Density one in the cubefree multiplier comparison (A277803)](<records/oeis-a277803.md>) · Lean-checked targets. Independent review pending · 2026-12-27

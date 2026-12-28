@@ -3781,6 +3781,49 @@
         "crossref": "Christopher Hunt Gribble packing integer squares deficit area partitions A226912 square lattice initial coefficients stabilized Meir Moser",
         "datacite": "\"A226912\" OR (\"integer squares\" AND \"packing\" AND \"lattice\")"
       }
+    },
+    {
+      "problem": "oeis-a318301",
+      "ids": [
+        "oeis-a318301"
+      ],
+      "title": "Nagel’s triangle and primitive Fishburn matrices (A318301)",
+      "category": "answer",
+      "claim": "For every n ≥ 0, Nagel’s T(n,0) counts exactly the upper triangular binary matrices of order n with no zero row or column.",
+      "comparison": "Nagel proposed the identification in August 2018. Jelínek (2011 preprint, Lemma 2.8 and Theorem 2.1) treats the matrix recurrence and generating function. Flowers (December 2026) studies generalized series and continued fractions. The comparison by both identifiers and the row recurrence found no previous derivation connecting the two sums to these matrices. Independent review is pending.",
+      "work": "https://github.com/sarveshkapre/discoveries/pull/168",
+      "links": [
+        {
+          "label": "OEIS source snapshot",
+          "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A318/A318301.seq"
+        },
+        {
+          "label": "Primitive matrices by dimension",
+          "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A005/A005321.seq"
+        },
+        {
+          "label": "Jelínek’s matrix enumeration",
+          "url": "https://arxiv.org/abs/1106.2261"
+        },
+        {
+          "label": "Flowers’s generalized series",
+          "url": "https://github.com/lflowers01/oeis-a289315/tree/6c2d369fc6d0c8bd4124f42305fd12858861b1d3"
+        }
+      ],
+      "catalogDate": "2026-12-27",
+      "outcomes": [
+        {
+          "id": "oeis-a318301",
+          "title": "Nagel’s triangle and primitive Fishburn matrices",
+          "type": "proofs",
+          "description": "For every n ≥ 0, Nagel’s T(n,0) counts exactly the upper triangular binary matrices of order n with no zero row or column.",
+          "source": "https://oeis.org/A318301"
+        }
+      ],
+      "search": {
+        "crossref": "Nagel A318301 triangle primitive Fishburn matrices A005321 recurrence left edge",
+        "datacite": "\"A318301\" OR (\"A005321\" AND \"triangle\") OR \"Fishburn matrices\""
+      }
     }
   ]
 }

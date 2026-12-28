@@ -1,0 +1,51 @@
+{
+  "slug": "oeis-a318301",
+  "title": "Nagel’s triangle and primitive Fishburn matrices (A318301)",
+  "records": [
+    "oeis-a318301"
+  ],
+  "category": "Proof package",
+  "source": "https://oeis.org/A318301",
+  "references": [
+    {
+      "label": "OEIS question",
+      "url": "https://oeis.org/A318301"
+    },
+    {
+      "label": "OEIS source snapshot",
+      "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A318/A318301.seq"
+    },
+    {
+      "label": "Primitive matrices by dimension",
+      "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A005/A005321.seq"
+    }
+  ],
+  "proposed_by": "Sarvesh Kapre",
+  "revision": "4d2366e4ba6533d76eb45e3f00560f064e7e6956",
+  "submission": "https://github.com/sarveshkapre/discoveries/pull/168",
+  "review": "Archived. Independent review pending.",
+  "site_pending": true,
+  "verification": "Lean 4.33.1 compiled the proof and leanchecker replayed the module. The listed targets use only standard axioms. The companion program passed its default checks. See the README for the scope of the formalization.",
+  "lean": "leanprover/lean4:v4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "targets": [
+    "FishburnEdge.count_zero",
+    "FishburnEdge.row_sum",
+    "FishburnEdge.left_edge"
+  ],
+  "git_blobs": {
+    "A318301.lean": "38c25caa3ffe6aa30430460059bc2c9f23f81881",
+    "Check.lean": "f3baa7365e35541e2d82c10328ab672ff1cb4ad4"
+  },
+  "sha256": {
+    "A318301.lean": "b60f9ec76c7fcaa5a876ac7ad9995c7178a1043a7cc03e1a5d4427be50e00ebb",
+    "Check.lean": "5785d6ad5954af376ab97616af483fcada4d7c8d23507db2797983a64ae0a494",
+    "README.md": "52cd87c6bb2ca445c2a2e165938b39f5cc57914523eecc97d37d5a2703572968",
+    "check_edge.py": "91e0b22a9a25b3bb92e763700480e2fdb5fbfb6526fc0abda49334146e6d617c",
+    "lake-manifest.json": "4bea468fa2f3416eb2e8dd45519eda43daba1cf4dd119f5db503a8c27fa1c5ee",
+    "lakefile.toml": "b06ebb28c2074e1d3268bd359a319c8f99c3e2bc57d7b0da2b58632a85576c1a",
+    "lean-toolchain": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71",
+    "reproduce.sh": "29efeddb91bfc4c2efdb8cbb3ffc9f595510d316441fc224ac3d88bbf2ba134d"
+  },
+  "submitted_via": "sunidhiashtekar"
+}
