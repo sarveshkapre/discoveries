@@ -2,7 +2,7 @@
 
 As of 2026-12-28. The review starts with the 48 results originally highlighted in Discoveries and includes subsequent comparisons supplied with individual proof packages. These comparisons record the searches reported by contributors. Independent review of the additional claims remains pending.
 
-Of 90 cases, 77 had no earlier match in the sources checked. We found 8 earlier solutions and 2 direct consequences of earlier work. Priority remains unclear in 3 cases. The 77 include 46 conjectures proved and 10 disproved across 53 problems, plus 24 other findings.
+Of 91 cases, 78 had no earlier match in the sources checked. We found 8 earlier solutions and 2 direct consequences of earlier work. Priority remains unclear in 3 cases. The 78 include 47 conjectures proved and 10 disproved across 54 problems, plus 24 other findings.
 
 **No earlier match found** is a search result. Historical priority remains unproven.
 
@@ -11,7 +11,7 @@ Of 90 cases, 77 had no earlier match in the sources checked. We found 8 earlier 
 - [Earlier solutions (8)](#group-earlier)
 - [Direct consequences of earlier work (2)](#group-consequence)
 - [Unresolved priority (3)](#group-unclear)
-- [Conjecture resolutions with no earlier match found (53)](#group-answer)
+- [Conjecture resolutions with no earlier match found (54)](#group-answer)
 - [Other findings with no earlier match found (24)](#group-advance)
 
 ## How the comparisons work
@@ -212,7 +212,7 @@ Catalog · 2026-12-12 · [uz-c63-prefix](catalog/records/uz-c63-prefix.md)
 
 <a name="group-answer"></a>
 
-## Conjecture resolutions with no earlier match found (53)
+## Conjecture resolutions with no earlier match found (54)
 
 <a name="ulas-zmija-6-6"></a>
 
@@ -955,6 +955,20 @@ Proved — Consecutive cosine cutoffs
 [Work reviewed](<https://github.com/sarveshkapre/discoveries/pull/171>) · [OEIS source snapshot](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A248/A248359.seq>) · [Kimberling and Kotešovec’s table](<https://oeis.org/A248359/b248359.txt>) · [Related cosine sequence](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A248/A248360.seq>)
 
 Catalog · 2026-12-27 · [oeis-a248359](catalog/records/oeis-a248359.md)
+
+<a name="oeis-a327616"></a>
+
+### Fibonacci records in the iterated ordinal transform
+
+The four Fibonacci and one-position observations of A327616 hold, and the first occurrence of m is A048297(m−1) for m positive.
+
+**No earlier solution found.** Sigrist listed the five observations in July 2020. The SPL example illustrates the recursion. Bottomley, Noe and Kimberling characterize the older comparison sets. Searches on 28 December 2026 for A327616, its ordinal transform and the two comparison sequences found no earlier proof linking them. The printed index has a counterexample at m = 1. Independent review pending.
+
+Proved — Records of the iterated ordinal transform
+
+[Work reviewed](<https://github.com/sarveshkapre/discoveries/pull/252>) · [OEIS source snapshot](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A327/A327616.seq>) · [Shallit’s coefficient sequence](<https://oeis.org/A048297>) · [Kimberling’s set](<https://oeis.org/A060138>) · [SPL ordinal transform example](<https://github.com/rd--/spl/blob/308eb3dbf1e77002441fb4b3157967c02ba2b32e/Help/Reference/ordinalTransform.help.sl>)
+
+Catalog · 2026-12-28 · [oeis-a327616](catalog/records/oeis-a327616.md)
 
 <a name="group-advance"></a>
 

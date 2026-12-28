@@ -1038,5 +1038,57 @@
     "prs": [
       "crypto-conjura/crypto-conjura.github.io#341"
     ]
+  },
+  {
+    "id": "oeis-a327616",
+    "title": "Fibonacci records in the iterated ordinal transform",
+    "field": "Combinatorics of sequences",
+    "problem": "Which values occur in each row of A327616, where are the ones and first occurrences, and do the two predicted endpoint formulas hold?",
+    "result": "Row r has all values 1 through F_r. The first occurrence of m is A048297(m−1), correcting the printed offset. The ones occur at 1 and positive A060138 positions. Both Fibonacci endpoint identities hold.",
+    "method": "The ordinal transform turns the number of distinct letters into the count of ones. Dominance of the ones controls the maximum. First occurrences have binary addresses made of blocks 0 and 11. Submitted via the sunidhiashtekar account. OpenAI Codex developed the proof, formalization and checks.",
+    "reviewNote": "Lean uses row two equal to [1] as tabulated and Bottomley’s generated-set convention. The continued fraction is identified separately in writing. All 1,597 first positions through 65,536 match its coefficients. Independent review pending.",
+    "links": [
+      {
+        "label": "OEIS question",
+        "url": "https://oeis.org/A327616"
+      },
+      {
+        "label": "OEIS source snapshot",
+        "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A327/A327616.seq"
+      },
+      {
+        "label": "Shallit’s coefficient sequence",
+        "url": "https://oeis.org/A048297"
+      },
+      {
+        "label": "Kimberling’s set",
+        "url": "https://oeis.org/A060138"
+      },
+      {
+        "label": "SPL ordinal transform example",
+        "url": "https://github.com/rd--/spl/blob/308eb3dbf1e77002441fb4b3157967c02ba2b32e/Help/Reference/ordinalTransform.help.sl"
+      },
+      {
+        "label": "GitHub submission",
+        "url": "https://github.com/sarveshkapre/discoveries/pull/252"
+      },
+      {
+        "label": "Proof and scope",
+        "url": "https://github.com/sunidhiashtekar/sarveshkapre-discoveries/blob/a0bcf51b43f1d10f820a73c1bef6f708314df72b/solves/oeis-a327616/README.md"
+      },
+      {
+        "label": "Lean proof",
+        "url": "https://github.com/sunidhiashtekar/sarveshkapre-discoveries/blob/a0bcf51b43f1d10f820a73c1bef6f708314df72b/solves/oeis-a327616/A327616.lean"
+      },
+      {
+        "label": "Axiom check",
+        "url": "https://github.com/sunidhiashtekar/sarveshkapre-discoveries/blob/a0bcf51b43f1d10f820a73c1bef6f708314df72b/solves/oeis-a327616/Check.lean"
+      }
+    ],
+    "date": "2026-12-28",
+    "domain": "Mathematics",
+    "kind": "Proof submission",
+    "status": "Under review",
+    "prs": []
   }
 ]
