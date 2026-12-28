@@ -1,6 +1,6 @@
 # Mathematics
 
-368 public records. Each title opens the statement, evidence and review history.
+369 public records. Each title opens the statement, evidence and review history.
 
 ## Accounting
 
@@ -626,6 +626,7 @@
 
 ## Proof package
 
+- [The first multiple with equal totients six steps apart (A217619)](<records/oeis-a217619.md>) · Lean-checked targets. Independent review pending · 2026-12-28
 - [The minimum permanent of a Hessenberg–Toeplitz matrix (A403329)](<records/oeis-a403329.md>) · Lean-checked targets. Independent review pending · 2026-12-27
 - [Least periods for noncrossing partitions with distinct block sizes (A361529)](<records/oeis-a361529.md>) · Lean-checked targets. Independent review pending · 2026-12-27
 - [Maximum omega-sequence sums of integer partitions (A325413)](<records/oeis-a325413.md>) · Lean-checked targets. Independent review pending · 2026-12-27

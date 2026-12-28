@@ -2,6 +2,10 @@
 
 Dates follow the public contribution records. Pull-request opening and merge dates are available in the [submission index](submissions.md).
 
+## 2026-12-28
+
+- [The first multiple with equal totients six steps apart (A217619)](<records/oeis-a217619.md>) · Lean-checked targets. Independent review pending
+
 ## 2026-12-27
 
 - [All maximizing indices of an asymmetric trinomial power (MO 511377)](<records/mo-511377.md>) · Lean-checked targets. Independent review pending

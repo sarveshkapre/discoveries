@@ -1,0 +1,50 @@
+{
+  "slug": "oeis-a217619",
+  "title": "The first multiple with equal totients six steps apart (A217619)",
+  "records": [
+    "oeis-a217619"
+  ],
+  "category": "Proof package",
+  "source": "https://oeis.org/A217619",
+  "references": [
+    {
+      "label": "OEIS question",
+      "url": "https://oeis.org/A217619"
+    },
+    {
+      "label": "OEIS source snapshot",
+      "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A217/A217619.seq"
+    },
+    {
+      "label": "Least multiple",
+      "url": "https://oeis.org/A217140"
+    }
+  ],
+  "proposed_by": "Sarvesh Kapre",
+  "revision": "41686801cd2c52941e8284e66d9f81ffaa3992ef",
+  "submission": "https://github.com/sarveshkapre/discoveries/pull/178",
+  "review": "Archived. Independent review pending.",
+  "site_pending": true,
+  "verification": "Lean 4.33.1 compiled the proof and leanchecker replayed the module. The listed targets use only standard axioms. The companion program passed its default checks. See the README for the scope of the formalization.",
+  "lean": "leanprover/lean4:v4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "targets": [
+    "EqualTotients.minimum",
+    "EqualTotients.quotients"
+  ],
+  "git_blobs": {
+    "A217619.lean": "9055b353a1d90f31dbcf4428ac87f2551b1ff512",
+    "Check.lean": "d0225656c8f6679284b6dadc4f01561eba98600e"
+  },
+  "sha256": {
+    "A217619.lean": "2471e492a203c8fe468529188d0505485c3eff372e77fd5bb7d3ef7a283b5610",
+    "Check.lean": "ab516553752ba5243ba5f0a7ee32eeb8952a7a92badf48d3268d67c68f2417f5",
+    "README.md": "dec132e5c5e9f07a92334421d3c4414f5d8e3eb534a21dc42390654bc1aafb3f",
+    "check_minima.py": "312dd40f44fae58f14392ea90277e09497e33039fbd1bcb9343ce641cad78a85",
+    "lake-manifest.json": "8f9d1a48422357af49a05e946ee017ade401a5d3d27f7040df9cfcc31a11f85d",
+    "lakefile.toml": "ddd56cde01280a7ea089ef835dc882aecf44fb9d90f41daf167ad3e53fc03c5e",
+    "lean-toolchain": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71",
+    "reproduce.sh": "addc4be5df060945de825643fcaef66b0da579985516c1e288588ff8fc79dd80"
+  },
+  "submitted_via": "sunidhiashtekar"
+}
