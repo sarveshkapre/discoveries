@@ -2593,6 +2593,45 @@
         "crossref": "A083967 Spezia digit sum contiguous split equal partitions count balanced n-digit numbers Jon Perry A387866",
         "datacite": "\"A083967\" OR \"A387866\" OR \"A238237\" OR (\"equal digit sums\" AND \"split\")"
       }
+    },
+    {
+      "problem": "oeis-a333302",
+      "ids": [
+        "oeis-a333302"
+      ],
+      "title": "The exact six-cycle of sorted doubling (A333302)",
+      "category": "answer",
+      "claim": "The first eight digits of A333302 repeat with positive period p from index t exactly when t ≥ 15 and 6 divides p. Term 15+k ends in exactly k+2 zeros.",
+      "comparison": "Hulinsky’s March 14, 2020 entry conjectures the pattern. Resta and Marcus provide programs. A057615 changes both the order and direction of sorting, A095197 uses reversal, and A004000 adds a reversal. Searches by author, sequence, rule and block values in web results, code, repositories, commits and publication metadata found no earlier proof for this iteration. Independent review is pending.",
+      "work": "https://github.com/sarveshkapre/discoveries/pull/183",
+      "links": [
+        {
+          "label": "OEIS source snapshot",
+          "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A333/A333302.seq"
+        },
+        {
+          "label": "Double then sort in ascending order",
+          "url": "https://oeis.org/A057615"
+        },
+        {
+          "label": "Reverse then double",
+          "url": "https://oeis.org/A095197"
+        }
+      ],
+      "catalogDate": "2026-12-28",
+      "outcomes": [
+        {
+          "id": "oeis-a333302",
+          "title": "The six leading blocks of sorted doubling",
+          "type": "proofs",
+          "description": "The first eight digits of A333302 repeat with positive period p from index t exactly when t ≥ 15 and 6 divides p. Term 15+k ends in exactly k+2 zeros.",
+          "source": "https://oeis.org/A333302"
+        }
+      ],
+      "search": {
+        "crossref": "A333302 Hulinsky doubling sorting descending digits period 6 Kaprekar digit sorting sequence",
+        "datacite": "\"A333302\" OR (\"Hulinsky\" AND \"digits\") OR \"175284200\""
+      }
     }
   ]
 }
