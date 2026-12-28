@@ -2472,6 +2472,49 @@
         "crossref": "A254313 least missing leading digits triangular numbers OEIS minimum prefix",
         "datacite": "\"A254313\" OR (\"triangular numbers\" AND \"leading digits\")"
       }
+    },
+    {
+      "problem": "oeis-a275106",
+      "ids": [
+        "oeis-a275106"
+      ],
+      "title": "When the last digits of products of nines stabilize (A275106 and A275107)",
+      "category": "answer",
+      "claim": "For all indices n > 1, A275106(n) + A275107(n) = 9. More generally in every radix b ≥ 2 the two-step product comparison preserves exactly the last n + 1 digits for an initial product of length n.",
+      "comparison": "Mitchell gave both observations on July 16, 2016. Sloane’s A027878 defines the product. Searches for the two limiting tails and the product identifier located no prior proof of digit complementarity. The proof uses elementary congruences. Independent review is pending.",
+      "work": "https://github.com/sarveshkapre/discoveries/pull/180",
+      "links": [
+        {
+          "label": "OEIS source snapshot",
+          "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A275/A275106.seq"
+        },
+        {
+          "label": "Odd tail",
+          "url": "https://oeis.org/A275107"
+        },
+        {
+          "label": "Odd tail snapshot",
+          "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A275/A275107.seq"
+        },
+        {
+          "label": "Products",
+          "url": "https://oeis.org/A027878"
+        }
+      ],
+      "catalogDate": "2026-12-28",
+      "outcomes": [
+        {
+          "id": "oeis-a275106",
+          "title": "The limiting digits of products of nines",
+          "type": "proofs",
+          "description": "For all indices n > 1, A275106(n) + A275107(n) = 9. More generally in every radix b ≥ 2 the two-step product comparison preserves exactly the last n + 1 digits for an initial product of length n.",
+          "source": "https://oeis.org/A275106"
+        }
+      ],
+      "search": {
+        "crossref": "Kerry Mitchell A275106 A275107 A027878 digit stabilization decimal product complementary q Pochhammer",
+        "datacite": "\"A275106\" OR \"A275107\" OR (\"A027878\" AND \"digits\")"
+      }
     }
   ]
 }

@@ -2,7 +2,7 @@
 
 As of 2026-12-28. The review starts with the 48 results originally highlighted in Discoveries and includes subsequent comparisons supplied with individual proof packages. These comparisons record the searches reported by contributors. Independent review of the additional claims remains pending.
 
-Of 56 cases, 43 had no earlier match in the sources checked. We found 8 earlier solutions and 2 direct consequences of earlier work. Priority remains unclear in 3 cases. The 43 include 16 conjectures proved and 6 disproved across 19 problems, plus 24 other findings.
+Of 57 cases, 44 had no earlier match in the sources checked. We found 8 earlier solutions and 2 direct consequences of earlier work. Priority remains unclear in 3 cases. The 44 include 17 conjectures proved and 6 disproved across 20 problems, plus 24 other findings.
 
 **No earlier match found** is a search result. Historical priority remains unproven.
 
@@ -11,7 +11,7 @@ Of 56 cases, 43 had no earlier match in the sources checked. We found 8 earlier 
 - [Earlier solutions (8)](#group-earlier)
 - [Direct consequences of earlier work (2)](#group-consequence)
 - [Unresolved priority (3)](#group-unclear)
-- [Conjecture resolutions with no earlier match found (19)](#group-answer)
+- [Conjecture resolutions with no earlier match found (20)](#group-answer)
 - [Other findings with no earlier match found (24)](#group-advance)
 
 ## How the comparisons work
@@ -212,7 +212,7 @@ Catalog · 2026-12-12 · [uz-c63-prefix](catalog/records/uz-c63-prefix.md)
 
 <a name="group-answer"></a>
 
-## Conjecture resolutions with no earlier match found (19)
+## Conjecture resolutions with no earlier match found (20)
 
 <a name="ulas-zmija-6-6"></a>
 
@@ -479,6 +479,20 @@ Proved — The first prefix missing from triangular numbers of fixed length
 [Work reviewed](<https://github.com/sarveshkapre/discoveries/pull/179>) · [OEIS source snapshot](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A254/A254313.seq>) · [Fixed-prefix comparison](<https://oeis.org/A018855>)
 
 Catalog · 2026-12-28 · [oeis-a254313](catalog/records/oeis-a254313.md)
+
+<a name="oeis-a275106"></a>
+
+### When the last digits of products of nines stabilize (A275106 and A275107)
+
+For all indices n > 1, A275106(n) + A275107(n) = 9. More generally in every radix b ≥ 2 the two-step product comparison preserves exactly the last n + 1 digits for an initial product of length n.
+
+**No earlier solution found.** Mitchell gave both observations on July 16, 2016. Sloane’s A027878 defines the product. Searches for the two limiting tails and the product identifier located no prior proof of digit complementarity. The proof uses elementary congruences. Independent review is pending.
+
+Proved — The limiting digits of products of nines
+
+[Work reviewed](<https://github.com/sarveshkapre/discoveries/pull/180>) · [OEIS source snapshot](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A275/A275106.seq>) · [Odd tail](<https://oeis.org/A275107>) · [Odd tail snapshot](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A275/A275107.seq>) · [Products](<https://oeis.org/A027878>)
+
+Catalog · 2026-12-28 · [oeis-a275106](catalog/records/oeis-a275106.md)
 
 <a name="group-advance"></a>
 

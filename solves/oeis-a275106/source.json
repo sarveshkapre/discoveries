@@ -1,0 +1,53 @@
+{
+  "slug": "oeis-a275106",
+  "title": "When the last digits of products of nines stabilize (A275106 and A275107)",
+  "records": [
+    "oeis-a275106"
+  ],
+  "category": "Proof package",
+  "source": "https://oeis.org/A275106",
+  "references": [
+    {
+      "label": "OEIS question",
+      "url": "https://oeis.org/A275106"
+    },
+    {
+      "label": "OEIS source snapshot",
+      "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A275/A275106.seq"
+    },
+    {
+      "label": "Odd tail",
+      "url": "https://oeis.org/A275107"
+    }
+  ],
+  "proposed_by": "Sarvesh Kapre",
+  "revision": "24a121b6c27ac7b18c351a2b29321403337f00c5",
+  "submission": "https://github.com/sarveshkapre/discoveries/pull/180",
+  "review": "Archived. Independent review pending.",
+  "site_pending": true,
+  "verification": "Lean 4.33.1 compiled the proof and leanchecker replayed the module. The listed targets use only standard axioms. The companion program passed its default checks. See the README for the scope of the formalization.",
+  "lean": "leanprover/lean4:v4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "targets": [
+    "ComplementaryTails.stable",
+    "ComplementaryTails.sharp",
+    "ComplementaryTails.units",
+    "ComplementaryTails.complement",
+    "ComplementaryTails.decimal"
+  ],
+  "git_blobs": {
+    "A275106.lean": "207f64b8f9e014e4215273b2dfe0ce48c44601fc",
+    "Check.lean": "0d59d078dd81914df38d354ca9c3ff117fce33b4"
+  },
+  "sha256": {
+    "A275106.lean": "bf30ac5d520c9a2f53ee44783a6619b9761fc229f6f59d16ef9410980c26bfd3",
+    "Check.lean": "267184c16b01096ade3417ef091da1223a2f58beb883c517b3aaca0828ab3a9f",
+    "README.md": "161ff25ca2b0f024b012a5e76f9bbe5c022aa4fc853584bf01b41de06e4499a8",
+    "check_digits.py": "5abf9cbb4fdd6c84326b5d5768d802255729922ed1dc249a81a148e52d5b05b8",
+    "lake-manifest.json": "db666c00ddd60031051f6449e0a2c5b541d7b30bf005c685c7707d3fd3db58f7",
+    "lakefile.toml": "dae97c136cb3fae3f7fcdc5047515c7f04946eec8650d0920fa4cfde821a48b1",
+    "lean-toolchain": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71",
+    "reproduce.sh": "18426551b07b667cc20c880a47cab632c1d8e9328dbbf80182e3b4eb86a7e69c"
+  },
+  "submitted_via": "sunidhiashtekar"
+}
