@@ -1,6 +1,6 @@
 # Mathematics
 
-372 public records. Each title opens the statement, evidence and review history.
+373 public records. Each title opens the statement, evidence and review history.
 
 ## Accounting
 
@@ -630,6 +630,7 @@
 - [When the last digits of products of nines stabilize (A275106 and A275107)](<records/oeis-a275106.md>) · Lean-checked targets. Independent review pending · 2026-12-28
 - [The first decimal prefix missed by triangular numbers (A254313)](<records/oeis-a254313.md>) · Lean-checked targets. Independent review pending · 2026-12-28
 - [The first multiple with equal totients six steps apart (A217619)](<records/oeis-a217619.md>) · Lean-checked targets. Independent review pending · 2026-12-28
+- [Counting integers with an equal-sum digit split (A083967)](<records/oeis-a083967.md>) · Lean-checked targets. Independent review pending · 2026-12-28
 - [The minimum permanent of a Hessenberg–Toeplitz matrix (A403329)](<records/oeis-a403329.md>) · Lean-checked targets. Independent review pending · 2026-12-27
 - [Least periods for noncrossing partitions with distinct block sizes (A361529)](<records/oeis-a361529.md>) · Lean-checked targets. Independent review pending · 2026-12-27
 - [Maximum omega-sequence sums of integer partitions (A325413)](<records/oeis-a325413.md>) · Lean-checked targets. Independent review pending · 2026-12-27

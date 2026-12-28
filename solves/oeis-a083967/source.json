@@ -1,0 +1,50 @@
+{
+  "slug": "oeis-a083967",
+  "title": "Counting integers with an equal-sum digit split (A083967)",
+  "records": [
+    "oeis-a083967"
+  ],
+  "category": "Proof package",
+  "source": "https://oeis.org/A083967",
+  "references": [
+    {
+      "label": "OEIS question",
+      "url": "https://oeis.org/A083967"
+    },
+    {
+      "label": "OEIS source snapshot",
+      "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A083/A083967.seq"
+    },
+    {
+      "label": "Spezia’s proposed counts",
+      "url": "https://oeis.org/A052268"
+    }
+  ],
+  "proposed_by": "Sarvesh Kapre",
+  "revision": "c839f737d90b3f5db0374078bdb6baba3fc3f0f1",
+  "submission": "https://github.com/sarveshkapre/discoveries/pull/182",
+  "review": "Archived. Independent review pending.",
+  "site_pending": true,
+  "verification": "Lean 4.33.1 compiled the proof and leanchecker replayed the module. The listed targets use only standard axioms. The companion program passed its default checks. See the README for the scope of the formalization.",
+  "lean": "leanprover/lean4:v4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "targets": [
+    "BalancedDigits.general",
+    "BalancedDigits.decimal"
+  ],
+  "git_blobs": {
+    "A083967.lean": "b188e7a05a4e1c824c5fbc5e3748cc6072b100fa",
+    "Check.lean": "dba50a941a030e61b56ee75c1411e3aa109dc946"
+  },
+  "sha256": {
+    "A083967.lean": "6ba84850e487620b7b912f6b48944f6531f167f5dbb126cdaa9c9e864f5f307a",
+    "Check.lean": "840f9e6dbf4f9c4bc50bfe3a3dcf99480909126ba0c4cda0568ef67f30224ab8",
+    "README.md": "cf08721e1474f20c92304afb4ba0eb9222125a922295519b9cab0c029a4a7b8b",
+    "check_cuts.py": "6da19f4b6040f27690d1d067dd6c6840e291205852235a204c02f648801f6668",
+    "lake-manifest.json": "af0de1f283a9c348c73636df718be80b9ed0f053cf996ff379800483cb3fdac5",
+    "lakefile.toml": "5e595982d01ccbc0a5c042bc7c75ea3a317760a7b96302779204bfafccbdf846",
+    "lean-toolchain": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71",
+    "reproduce.sh": "f9400dd557a2c168356a55e14838209679e6ef9b7216ec4a1d9641523e8b1b08"
+  },
+  "submitted_via": "sunidhiashtekar"
+}

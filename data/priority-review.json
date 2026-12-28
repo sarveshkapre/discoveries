@@ -2550,6 +2550,49 @@
         "crossref": "A327451 Havermann Sloane Fibonacci addition no shared digit adjacent pattern in greedy sequence",
         "datacite": "\"A327451\" OR (\"Havermann\" AND \"digit\" AND \"adjacent\")"
       }
+    },
+    {
+      "problem": "oeis-a083967",
+      "ids": [
+        "oeis-a083967"
+      ],
+      "title": "Counting integers with an equal-sum digit split (A083967)",
+      "category": "answer",
+      "claim": "The number of n-digit base-b words admitting a proper equal-sum cut is (b−1)b^(n−2) for b,n ≥ 2.",
+      "comparison": "Perry’s June 19, 2003 entry contains Spezia’s September 10, 2025 prediction and finite membership tests. Garcia gives 1,001 terms. Fixed-midpoint lucky tickets restrict the possible cuts and A387911 compares digital roots. Web, GitHub code, commit, repository and DOI searches for the identifier and equal-sum split problem found no earlier proof of this formula. Independent review is pending.",
+      "work": "https://github.com/sarveshkapre/discoveries/pull/182",
+      "links": [
+        {
+          "label": "OEIS source snapshot",
+          "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A083/A083967.seq"
+        },
+        {
+          "label": "Spezia’s proposed counts",
+          "url": "https://oeis.org/A052268"
+        },
+        {
+          "label": "Garcia’s table",
+          "url": "https://oeis.org/A083967/b083967.txt"
+        },
+        {
+          "label": "Comparison with digital roots",
+          "url": "https://oeis.org/A387911"
+        }
+      ],
+      "catalogDate": "2026-12-28",
+      "outcomes": [
+        {
+          "id": "oeis-a083967",
+          "title": "Counting balanced cuts without multiplicity",
+          "type": "proofs",
+          "description": "The number of n-digit base-b words admitting a proper equal-sum cut is (b−1)b^(n−2) for b,n ≥ 2.",
+          "source": "https://oeis.org/A083967"
+        }
+      ],
+      "search": {
+        "crossref": "A083967 Spezia digit sum contiguous split equal partitions count balanced n-digit numbers Jon Perry A387866",
+        "datacite": "\"A083967\" OR \"A387866\" OR \"A238237\" OR (\"equal digit sums\" AND \"split\")"
+      }
     }
   ]
 }
