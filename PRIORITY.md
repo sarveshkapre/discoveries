@@ -2,7 +2,7 @@
 
 As of 2026-12-28. The review starts with the 48 results originally highlighted in Discoveries and includes subsequent comparisons supplied with individual proof packages. These comparisons record the searches reported by contributors. Independent review of the additional claims remains pending.
 
-Of 90 cases, 77 had no earlier match in the sources checked. We found 8 earlier solutions and 2 direct consequences of earlier work. Priority remains unclear in 3 cases. The 77 include 46 conjectures proved and 10 disproved across 53 problems, plus 24 other findings.
+Of 91 cases, 78 had no earlier match in the sources checked. We found 8 earlier solutions and 2 direct consequences of earlier work. Priority remains unclear in 3 cases. The 78 include 47 conjectures proved and 10 disproved across 54 problems, plus 24 other findings.
 
 **No earlier match found** is a search result. Historical priority remains unproven.
 
@@ -11,7 +11,7 @@ Of 90 cases, 77 had no earlier match in the sources checked. We found 8 earlier 
 - [Earlier solutions (8)](#group-earlier)
 - [Direct consequences of earlier work (2)](#group-consequence)
 - [Unresolved priority (3)](#group-unclear)
-- [Conjecture resolutions with no earlier match found (53)](#group-answer)
+- [Conjecture resolutions with no earlier match found (54)](#group-answer)
 - [Other findings with no earlier match found (24)](#group-advance)
 
 ## How the comparisons work
@@ -212,7 +212,7 @@ Catalog · 2026-12-12 · [uz-c63-prefix](catalog/records/uz-c63-prefix.md)
 
 <a name="group-answer"></a>
 
-## Conjecture resolutions with no earlier match found (53)
+## Conjecture resolutions with no earlier match found (54)
 
 <a name="ulas-zmija-6-6"></a>
 
@@ -955,6 +955,20 @@ Proved — Consecutive cosine cutoffs
 [Work reviewed](<https://github.com/sarveshkapre/discoveries/pull/171>) · [OEIS source snapshot](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A248/A248359.seq>) · [Kimberling and Kotešovec’s table](<https://oeis.org/A248359/b248359.txt>) · [Related cosine sequence](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A248/A248360.seq>)
 
 Catalog · 2026-12-27 · [oeis-a248359](catalog/records/oeis-a248359.md)
+
+<a name="oeis-a075100"></a>
+
+### Balanced cuts are optimal for generating all binary words of even length
+
+The optimal cost of generating all length-2n words on two generators is the optimal length-n cost plus 2^(2n) final multiplications, for every positive n.
+
+**No earlier solution found.** Mallows proposed both versions in 2002. The Siddhartha-Mahajan audit gives the general construction and verifies the equality at n = 4, 5 and 6. It also resolves the separate length-seven guess, which receives no credit here. The partial-word representation problem uses holes and a different objective. Searches by both identifiers, author, free monoid multiplication count and binary concatenation programs on 28 December 2026 found no earlier all-length lower bound. Independent review pending.
+
+Proved — Mallows’s binary word doubling conjecture
+
+[Work reviewed](<https://github.com/sarveshkapre/discoveries/pull/239>) · [OEIS source snapshot](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A075/A075100.seq>) · [Mallows’s total cost formulation](<https://oeis.org/A075099>) · [Total cost snapshot](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A075/A075099.seq>) · [Earlier finite optima](<https://github.com/Siddhartha-Mahajan/oeis-sequences-audit/blob/0da016565a2069af594324c2b3a91fe436605c6d/entries/exact_terms/A075099/MANUSCRIPT.md>) · [Different cost model for partial words](<https://doi.org/10.1016/j.tcs.2015.06.038>)
+
+Catalog · 2026-12-28 · [oeis-a075100](catalog/records/oeis-a075100.md)
 
 <a name="group-advance"></a>
 
