@@ -3906,6 +3906,53 @@
         "crossref": "Kimberling Kotesovec A248359 least integer cosine threshold consecutive differences pi squared",
         "datacite": "\"A248359\" OR (\"Kimberling\" AND \"cosine\" AND \"threshold\")"
       }
+    },
+    {
+      "problem": "oeis-a294370",
+      "ids": [
+        "oeis-a294370"
+      ],
+      "title": "Fixed points of the least multiplicative matching",
+      "category": "answer",
+      "claim": "The positive fixed set of A294370 is exactly {1, 6}. More generally the least multiplicative matching has an interval description and one additional point for consecutive bases.",
+      "comparison": "Rémy Sigrist described the matching of nonmultiples and proposed the fixed set on 29 October 2017. A294371 is the inverse. Searches for both identifiers, fixed points, related functional equations, public proofs and publications on 28 December 2026 found no earlier resolution. Independent review pending.",
+      "work": "https://github.com/sarveshkapre/discoveries/pull/269",
+      "links": [
+        {
+          "label": "OEIS source snapshot",
+          "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A294/A294370.seq"
+        },
+        {
+          "label": "Sigrist’s inverse",
+          "url": "https://oeis.org/A294371"
+        },
+        {
+          "label": "Inverse snapshot",
+          "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A294/A294371.seq"
+        },
+        {
+          "label": "Odd inputs",
+          "url": "https://oeis.org/A005408"
+        },
+        {
+          "label": "Nonmultiples of three",
+          "url": "https://oeis.org/A001651"
+        }
+      ],
+      "catalogDate": "2026-12-28",
+      "outcomes": [
+        {
+          "id": "oeis-a294370",
+          "title": "Fixed points of A294370",
+          "type": "proofs",
+          "description": "The positive fixed set of A294370 is exactly {1, 6}. More generally the least multiplicative matching has an interval description and one additional point for consecutive bases.",
+          "source": "https://oeis.org/A294370"
+        }
+      ],
+      "search": {
+        "crossref": "A294370 A294371 Sigrist lexicographically earliest permutation multiplicative bases fixed points",
+        "datacite": "\"A294370\" OR \"A294371\" OR (\"Sigrist\" AND \"multiplicative permutation\")"
+      }
     }
   ]
 }
