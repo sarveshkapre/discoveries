@@ -1,6 +1,6 @@
 # Mathematics
 
-400 public records. Each title opens the statement, evidence and review history.
+401 public records. Each title opens the statement, evidence and review history.
 
 ## Accounting
 
@@ -660,6 +660,7 @@
 - [Unequal neighbours on a binary strip (A318062)](<records/oeis-a318062.md>) · Lean-checked targets. Independent review pending · 2026-12-27
 - [Density one in the cubefree multiplier comparison (A277803)](<records/oeis-a277803.md>) · Lean-checked targets. Independent review pending · 2026-12-27
 - [Least multipliers for nonzero digits in long repunits (A277059)](<records/oeis-a277059.md>) · Lean-checked targets. Independent review pending · 2026-12-27
+- [First occurrences in Neretin’s reversal sequence (A272728)](<records/oeis-a272728.md>) · Lean-checked targets. Independent review pending · 2026-12-27
 - [First occurrences of minimum Fibonacci seed sums (A246399)](<records/oeis-a246399.md>) · Lean-checked targets. Independent review pending · 2026-12-27
 - [Complementary diagonal neighbours in ternary strips (A230063)](<records/oeis-a230063.md>) · Lean-checked targets. Independent review pending · 2026-12-27
 - [Fourth-root fractional parts and the cube law (A184628)](<records/oeis-a184628.md>) · Lean-checked targets. Independent review pending · 2026-12-27

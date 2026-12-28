@@ -35,6 +35,7 @@ Dates follow the public contribution records. Pull-request opening and merge dat
 
 ## 2026-12-27
 
+- [First occurrences in Neretin’s reversal sequence (A272728)](<records/oeis-a272728.md>) · Lean-checked targets. Independent review pending
 - [Unequal neighbours on a binary strip (A318062)](<records/oeis-a318062.md>) · Lean-checked targets. Independent review pending
 - [Complementary diagonal neighbours in ternary strips (A230063)](<records/oeis-a230063.md>) · Lean-checked targets. Independent review pending
 - [Fourth-root fractional parts and the cube law (A184628)](<records/oeis-a184628.md>) · Lean-checked targets. Independent review pending
