@@ -3906,6 +3906,49 @@
         "crossref": "Kimberling Kotesovec A248359 least integer cosine threshold consecutive differences pi squared",
         "datacite": "\"A248359\" OR (\"Kimberling\" AND \"cosine\" AND \"threshold\")"
       }
+    },
+    {
+      "problem": "oeis-a303849",
+      "ids": [
+        "oeis-a303849"
+      ],
+      "title": "Prime and even masks give the same sequence",
+      "category": "answer",
+      "claim": "A303849 and A303847 agree at every index, expose only 2 and each contain every positive integer exactly once.",
+      "comparison": "Mathar proposed equality on June 23, 2018 from a finite comparison. Hasler’s 2023 question concerns a minimum of 1 in A303848. Searches for A303849, A303847, the authors and prime and even right-aligned masks on December 28, 2026 located no earlier proof of this equality. Independent review pending.",
+      "work": "https://github.com/sarveshkapre/discoveries/pull/270",
+      "links": [
+        {
+          "label": "OEIS source snapshot",
+          "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A303/A303849.seq"
+        },
+        {
+          "label": "Prime mask",
+          "url": "https://oeis.org/A303847"
+        },
+        {
+          "label": "Prime mask snapshot",
+          "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A303/A303847.seq"
+        },
+        {
+          "label": "Hasler’s square rule observation",
+          "url": "https://oeis.org/A303848"
+        }
+      ],
+      "catalogDate": "2026-12-28",
+      "outcomes": [
+        {
+          "id": "oeis-a303849",
+          "title": "Identical right-aligned masks",
+          "type": "proofs",
+          "description": "A303849 and A303847 agree at every index, expose only 2 and each contain every positive integer exactly once.",
+          "source": "https://oeis.org/A303849"
+        }
+      ],
+      "search": {
+        "crossref": "Mathar Angelini Falcoz A303849 A303847 greedy decimal masks lexicographic",
+        "datacite": "\"A303849\" OR \"A303847\" OR (\"mask\" AND \"Falcoz\" AND \"Angelini\")"
+      }
     }
   ]
 }
