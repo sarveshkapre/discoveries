@@ -3906,6 +3906,49 @@
         "crossref": "Kimberling Kotesovec A248359 least integer cosine threshold consecutive differences pi squared",
         "datacite": "\"A248359\" OR (\"Kimberling\" AND \"cosine\" AND \"threshold\")"
       }
+    },
+    {
+      "problem": "oeis-a061556",
+      "ids": [
+        "oeis-a061556"
+      ],
+      "title": "Strict doubling for factorial abundancy thresholds (A061556)",
+      "category": "answer",
+      "claim": "Cloitre’s a(n+1) < 2a(n) holds for all n ≥ 2 in A061556.",
+      "comparison": "Cloitre asked this in 2002. A360895 records a limiting ratio in 2023. The limit alone leaves all small cases unbounded. The 1962 Rosser–Schoenfeld estimates concern a prime product and the 2023 factorial paper gives asymptotics. Searches for A061556, A091440, A360895, strict doubling, factorial abundancy and explicit Mertens bounds found no prior proof over the full range. Independent review pending.",
+      "work": "https://github.com/sarveshkapre/discoveries/pull/221",
+      "links": [
+        {
+          "label": "OEIS source snapshot",
+          "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A061/A061556.seq"
+        },
+        {
+          "label": "Rosser and Schoenfeld, Theorem 8",
+          "url": "https://doi.org/10.1215/ijm/1255631807"
+        },
+        {
+          "label": "Earlier limit statement",
+          "url": "https://oeis.org/A360895"
+        },
+        {
+          "label": "Factorial asymptotics",
+          "url": "https://arxiv.org/abs/2308.09761"
+        }
+      ],
+      "catalogDate": "2026-12-28",
+      "outcomes": [
+        {
+          "id": "oeis-a061556",
+          "title": "Strict doubling at every factorial threshold",
+          "type": "proofs",
+          "description": "Cloitre’s a(n+1) < 2a(n) holds for all n ≥ 2 in A061556.",
+          "source": "https://oeis.org/A061556"
+        }
+      ],
+      "search": {
+        "crossref": "Cloitre A061556 strict doubling threshold factorial abundancy product Mertens",
+        "datacite": "A061556"
+      }
     }
   ]
 }

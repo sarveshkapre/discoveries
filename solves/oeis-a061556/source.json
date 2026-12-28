@@ -1,0 +1,51 @@
+{
+  "slug": "oeis-a061556",
+  "title": "Strict doubling for factorial abundancy thresholds (A061556)",
+  "records": [
+    "oeis-a061556"
+  ],
+  "category": "Proof submission",
+  "source": "https://oeis.org/A061556",
+  "references": [
+    {
+      "label": "OEIS question",
+      "url": "https://oeis.org/A061556"
+    },
+    {
+      "label": "OEIS source snapshot",
+      "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A061/A061556.seq"
+    },
+    {
+      "label": "Rosser and Schoenfeld, Theorem 8",
+      "url": "https://doi.org/10.1215/ijm/1255631807"
+    }
+  ],
+  "proposed_by": "Sunidhi Ashtekar",
+  "revision": "d2e57d5f23fc653316bdadf5829cbbd94c5a0148",
+  "submission": "https://github.com/sarveshkapre/discoveries/pull/221",
+  "review": "Under review",
+  "site_pending": true,
+  "verification": "Lean kernel replay and axiom check. Independent review pending.",
+  "lean": "leanprover/lean4:v4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "targets": [
+    "FactorialThreshold.comparison",
+    "FactorialThreshold.doubling_gain",
+    "FactorialThreshold.threshold_exists",
+    "FactorialThreshold.strict_doubling"
+  ],
+  "git_blobs": {
+    "A061556.lean": "26b96faa6089556e9bbbd2a0d1541ea4b8fd1f1c",
+    "Check.lean": "0d3c708f1e7eb273cac1f5ee6e469c7ffdb37d8e"
+  },
+  "sha256": {
+    "A061556.lean": "13f39797e83279a91d45a0149ca5b1db5c9b58b90225837e5566d7500bdb5b3a",
+    "Check.lean": "4b09eaeb8483946e7e98166026b3b6db2addf8499568b95250125d8a3f7b2890",
+    "README.md": "661ee5c7c26700ff9e73dfc2d77de162454c4dfd18f1723b576c309a38c586b4",
+    "check_thresholds.py": "f93485fd4e32a7dee4539941bbd06e16372c167a02641e8398f4b7d38da900ec",
+    "lake-manifest.json": "7a6fc9e255dfac09e398aecad247f60bc81d3c5200aaed411c64bad5f5d40392",
+    "lakefile.toml": "6ea0ab02f7ac6b5d1019d3e2fc3d58ac7e46342cf4b0ab716cc87cbd351315a7",
+    "lean-toolchain": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71",
+    "reproduce.sh": "229bace2db729c69e4bf06ce267ec3ab9accfca5b178dd36fe102981d19bab9d"
+  }
+}
