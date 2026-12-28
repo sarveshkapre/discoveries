@@ -1,0 +1,57 @@
+{
+  "slug": "oeis-a205193",
+  "title": "Clockwise rises on binary rectangles (A205193)",
+  "records": [
+    "oeis-a205193"
+  ],
+  "category": "Proof package",
+  "source": "https://oeis.org/A205193",
+  "references": [
+    {
+      "label": "OEIS question",
+      "url": "https://oeis.org/A205193"
+    },
+    {
+      "label": "OEIS source snapshot",
+      "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A205/A205193.seq"
+    },
+    {
+      "label": "A205187, two columns",
+      "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A205/A205187.seq"
+    }
+  ],
+  "proposed_by": "Sarvesh Kapre",
+  "revision": "a3d1cb53b852b821ca26d8c597c77180dac11e19",
+  "submission": "https://github.com/sarveshkapre/discoveries/pull/164",
+  "review": "Archived. Independent review pending.",
+  "site_pending": true,
+  "verification": "Lean 4.33.1 compiled the proof and leanchecker replayed the module. The listed targets use only standard axioms. The companion program passed its default checks. See the README for the scope of the formalization.",
+  "lean": "leanprover/lean4:v4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "targets": [
+    "RiseRectangles.diamond",
+    "RiseRectangles.seam",
+    "RiseRectangles.compress",
+    "RiseRectangles.odd_width",
+    "RiseRectangles.even_width",
+    "RiseRectangles.TwoColumns.diagonals",
+    "RiseRectangles.TwoColumns.neighbours",
+    "RiseRectangles.TwoColumns.initial",
+    "RiseRectangles.TwoColumns.recurrence"
+  ],
+  "git_blobs": {
+    "A205193.lean": "77acb66097e168987e1a8dc7925fd0989d85483c",
+    "Check.lean": "d486a27ae462817ef9433ab59129203af7456965"
+  },
+  "sha256": {
+    "A205193.lean": "f2a00095303c260d780f3ca2d66052d137bd8c1cc91ab0a44a984ef4ecf55a46",
+    "Check.lean": "d99fe9e4e49de5e105e962c2ab92476e8abd7330ac23a780d4d7348ab9b6d96d",
+    "README.md": "f92b6c096ffc13ee70748fdf3ee54b312c1fecbcecdc03dc047311f5928243e5",
+    "check_rectangles.py": "6bef652e9eab25a319eaa3c90e51fbf140fd03e2bd772d0d82629cd3c92ddc95",
+    "lake-manifest.json": "3a2fc01d4458c4b1c0d15fa0dc4298bd65cce765f207661e339145883e0171ce",
+    "lakefile.toml": "e7d4a4fcf42f17fdc8f79aef1a9e7543ef61692dc66d896e0b81aa39d1707a88",
+    "lean-toolchain": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71",
+    "reproduce.sh": "bea2db20d53f13aa30b5667f419e0701337ff487e330cada5dc703729c5e57c2"
+  },
+  "submitted_via": "sunidhiashtekar"
+}

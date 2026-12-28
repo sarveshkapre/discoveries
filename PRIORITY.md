@@ -2,7 +2,7 @@
 
 As of 2026-12-28. The review starts with the 48 results originally highlighted in Discoveries and includes subsequent comparisons supplied with individual proof packages. These comparisons record the searches reported by contributors. Independent review of the additional claims remains pending.
 
-Of 83 cases, 70 had no earlier match in the sources checked. We found 8 earlier solutions and 2 direct consequences of earlier work. Priority remains unclear in 3 cases. The 70 include 39 conjectures proved and 10 disproved across 46 problems, plus 24 other findings.
+Of 84 cases, 71 had no earlier match in the sources checked. We found 8 earlier solutions and 2 direct consequences of earlier work. Priority remains unclear in 3 cases. The 71 include 40 conjectures proved and 10 disproved across 47 problems, plus 24 other findings.
 
 **No earlier match found** is a search result. Historical priority remains unproven.
 
@@ -11,7 +11,7 @@ Of 83 cases, 70 had no earlier match in the sources checked. We found 8 earlier 
 - [Earlier solutions (8)](#group-earlier)
 - [Direct consequences of earlier work (2)](#group-consequence)
 - [Unresolved priority (3)](#group-unclear)
-- [Conjecture resolutions with no earlier match found (46)](#group-answer)
+- [Conjecture resolutions with no earlier match found (47)](#group-answer)
 - [Other findings with no earlier match found (24)](#group-advance)
 
 ## How the comparisons work
@@ -212,7 +212,7 @@ Catalog · 2026-12-12 · [uz-c63-prefix](catalog/records/uz-c63-prefix.md)
 
 <a name="group-answer"></a>
 
-## Conjecture resolutions with no earlier match found (46)
+## Conjecture resolutions with no earlier match found (47)
 
 <a name="ulas-zmija-6-6"></a>
 
@@ -857,6 +857,20 @@ Proved — Hardin’s ternary window recurrence
 [Work reviewed](<https://github.com/sarveshkapre/discoveries/pull/163>) · [OEIS source snapshot](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A249/A249227.seq>) · [Hardin’s table, column 2](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A249/A249233.seq>) · [Cassaigne et al., adjacent blocks](<https://arxiv.org/abs/1106.5204>)
 
 Catalog · 2026-12-27 · [oeis-a249227](catalog/records/oeis-a249227.md)
+
+<a name="oeis-a205193"></a>
+
+### Clockwise rises on binary rectangles (A205193)
+
+For fixed k, A205193 satisfies the conjectured recurrence for odd k at n ≥ max(3, 2k) and the even law at n ≥ 2k−1. The bound for k = 1 excludes an index outside the table.
+
+**No earlier solution found.** Hardin’s January 2012 entry already identifies the Fibonacci column. The November 28, 2026 proof by artnoage uses checkerboard diagonals on squares and proves Barker’s A205186 formulas. A signed boundary identity here gives a recurrence as the height varies independently of the width. Searches of the table, column and square identifiers and the clockwise edge condition turned up no earlier solution of the general case. Independent review is pending.
+
+Proved — Two parity laws for clockwise rises
+
+[Work reviewed](<https://github.com/sarveshkapre/discoveries/pull/164>) · [OEIS source snapshot](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A205/A205193.seq>) · [A205187, two columns](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A205/A205187.seq>) · [Earlier square solution by artnoage](<https://github.com/lefttosolve2/open-math-agents/pull/43373>) · [Refactored square proof](<https://github.com/lefttosolve2/open-math-agents/pull/162592>)
+
+Catalog · 2026-12-27 · [oeis-a205193](catalog/records/oeis-a205193.md)
 
 <a name="group-advance"></a>
 

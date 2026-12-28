@@ -35,6 +35,7 @@ Dates follow the public contribution records. Pull-request opening and merge dat
 
 ## 2026-12-27
 
+- [Clockwise rises on binary rectangles (A205193)](<records/oeis-a205193.md>) · Lean-checked targets. Independent review pending
 - [Two extensions for every valid ternary word (A249227)](<records/oeis-a249227.md>) · Lean-checked targets. Independent review pending
 - [Four-level walks and their endpoint generating functions (A247321, A247352)](<records/oeis-a247321.md>) · Lean-checked targets. Independent review pending
 - [Dominating sets of triangular stacked prisms (A285880)](<records/oeis-a285880.md>) · Lean-checked targets. Independent review pending
