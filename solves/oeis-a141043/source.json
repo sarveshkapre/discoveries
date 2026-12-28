@@ -1,0 +1,52 @@
+{
+  "slug": "oeis-a141043",
+  "title": "Barry’s count for words increasing at distances two and three (A141043)",
+  "records": [
+    "oeis-a141043"
+  ],
+  "category": "Proof package",
+  "source": "https://oeis.org/A141043",
+  "references": [
+    {
+      "label": "OEIS question",
+      "url": "https://oeis.org/A141043"
+    },
+    {
+      "label": "OEIS source snapshot",
+      "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A141/A141043.seq"
+    },
+    {
+      "label": "FXT prefix test",
+      "url": "https://github.com/yjmwxwx/stm32asm/blob/ec463003f58a93d5e8c46290244fe0dd468d9bfd/linux/库/fxt/demo/comb/mixedradix-restrpref-demo.cc"
+    }
+  ],
+  "proposed_by": "Sarvesh Kapre",
+  "revision": "f9fa6a04595019e3f7627b120b8fafbb5aa8b6c0",
+  "submission": "https://github.com/sarveshkapre/discoveries/pull/206",
+  "review": "Archived. Independent review pending.",
+  "site_pending": true,
+  "verification": "Lean 4.33.1 compiled the proof and leanchecker replayed the module. The listed targets use only standard axioms. The companion program passed its default checks. See the README for the scope of the formalization.",
+  "lean": "leanprover/lean4:v4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "targets": [
+    "SpacedWords.mem_words",
+    "SpacedWords.recurrence",
+    "SpacedWords.count",
+    "SpacedWords.full"
+  ],
+  "git_blobs": {
+    "A141043.lean": "db5c543acabfc8dbac65ac21811e9fa0fe1d69f1",
+    "Check.lean": "75a8396b49633b62ff34cd261ff455dc530503aa"
+  },
+  "sha256": {
+    "A141043.lean": "7442b65b9e920a6873a424f48be4dea32cbefda0dcc478548d149556f78b5b54",
+    "Check.lean": "8978166c5bae1c42a9dc234b39638b70990212ffdc859643ea2a2c1bbe47d152",
+    "README.md": "1e1fb6464fccc44f44957343dc2cd75dc3daf96d7ddef98696cdd6feacc9444c",
+    "check_words.py": "562d816e38c0160fde3a8f0adce7fab31fc383fbb6552315c8047f679944f66e",
+    "lake-manifest.json": "992de7b72583c2f4ef912e5e03d5333d8eb165007ba05919d510d043f32d7045",
+    "lakefile.toml": "ed1d87b9c7857b5032d5e87a5f3e553ae8a768444ffbfb4dbf1256a9bbe20c17",
+    "lean-toolchain": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71",
+    "reproduce.sh": "c64e20e891fa9a799e990b87dab5989916c4835c61f367405328f0513c4c18b6"
+  },
+  "submitted_via": "sunidhiashtekar"
+}

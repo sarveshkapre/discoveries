@@ -2,7 +2,7 @@
 
 As of 2026-12-28. The review starts with the 48 results originally highlighted in Discoveries and includes subsequent comparisons supplied with individual proof packages. These comparisons record the searches reported by contributors. Independent review of the additional claims remains pending.
 
-Of 80 cases, 67 had no earlier match in the sources checked. We found 8 earlier solutions and 2 direct consequences of earlier work. Priority remains unclear in 3 cases. The 67 include 37 conjectures proved and 9 disproved across 43 problems, plus 24 other findings.
+Of 81 cases, 68 had no earlier match in the sources checked. We found 8 earlier solutions and 2 direct consequences of earlier work. Priority remains unclear in 3 cases. The 68 include 38 conjectures proved and 9 disproved across 44 problems, plus 24 other findings.
 
 **No earlier match found** is a search result. Historical priority remains unproven.
 
@@ -11,7 +11,7 @@ Of 80 cases, 67 had no earlier match in the sources checked. We found 8 earlier 
 - [Earlier solutions (8)](#group-earlier)
 - [Direct consequences of earlier work (2)](#group-consequence)
 - [Unresolved priority (3)](#group-unclear)
-- [Conjecture resolutions with no earlier match found (43)](#group-answer)
+- [Conjecture resolutions with no earlier match found (44)](#group-answer)
 - [Other findings with no earlier match found (24)](#group-advance)
 
 ## How the comparisons work
@@ -212,7 +212,7 @@ Catalog · 2026-12-12 · [uz-c63-prefix](catalog/records/uz-c63-prefix.md)
 
 <a name="group-answer"></a>
 
-## Conjecture resolutions with no earlier match found (43)
+## Conjecture resolutions with no earlier match found (44)
 
 <a name="ulas-zmija-6-6"></a>
 
@@ -815,6 +815,20 @@ Proved — Quet’s unordered divisor pairs
 [Work reviewed](<https://github.com/sarveshkapre/discoveries/pull/205>) · [OEIS source snapshot](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A175/A175502.seq>) · [Ordered variant](<https://oeis.org/A175500>) · [Color sequence](<https://oeis.org/A175503>) · [Neretin’s table](<https://oeis.org/A175502/b175502.txt>)
 
 Catalog · 2026-12-28 · [oeis-a175502](catalog/records/oeis-a175502.md)
+
+<a name="oeis-a141043"></a>
+
+### Barry’s count for words increasing at distances two and three (A141043)
+
+The length-n word count on an alphabet of size m equals the sum of C(n−r,r) C(m+r,n) over 0≤r≤n.
+
+**No earlier solution found.** Rao’s entry cites a 2001 contest and provides a dynamic program. Barry proposed the diagonal sum in 2008. The FXT code and Frostbyrne’s analysis check finite words. Searches for A141043, the numerical prefix, the formula and Olympiad material found no earlier proof of the identity. Independent review is pending.
+
+Proved — Barry’s count of restricted words
+
+[Work reviewed](<https://github.com/sarveshkapre/discoveries/pull/206>) · [OEIS source snapshot](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A141/A141043.seq>) · [FXT prefix test](<https://github.com/yjmwxwx/stm32asm/blob/ec463003f58a93d5e8c46290244fe0dd468d9bfd/linux/库/fxt/demo/comb/mixedradix-restrpref-demo.cc>) · [Earlier computational check](<https://github.com/Frostbyrne/oeis-extend/blob/493d4fe81797516f18acb1b078f59890df27e1ed/data/wave1.json>) · [Olympiad archive](<https://infoarena.ro/downloads?revision=149>)
+
+Catalog · 2026-12-28 · [oeis-a141043](catalog/records/oeis-a141043.md)
 
 <a name="group-advance"></a>
 

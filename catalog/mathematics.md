@@ -1,6 +1,6 @@
 # Mathematics
 
-394 public records. Each title opens the statement, evidence and review history.
+395 public records. Each title opens the statement, evidence and review history.
 
 ## Accounting
 
@@ -646,6 +646,7 @@
 - [Quet’s greedy divisor pairs form a permutation (A175502)](<records/oeis-a175502.md>) · Lean-checked targets. Independent review pending · 2026-12-28
 - [Angelini’s digit recurrence always settles (A171943)](<records/oeis-a171943.md>) · Lean-checked targets. Independent review pending · 2026-12-28
 - [Three fractional-part sums for a quadratic irrational (A152422)](<records/oeis-a152422.md>) · Lean-checked targets. Independent review pending · 2026-12-28
+- [Barry’s count for words increasing at distances two and three (A141043)](<records/oeis-a141043.md>) · Lean-checked targets. Independent review pending · 2026-12-28
 - [A shift between continued-fraction maxima (A110497)](<records/oeis-a110497.md>) · Lean-checked targets. Independent review pending · 2026-12-28
 - [The first correction to Quet’s quadratic growth (A094589)](<records/oeis-a094589.md>) · Lean-checked targets. Independent review pending · 2026-12-28
 - [Counting integers with an equal-sum digit split (A083967)](<records/oeis-a083967.md>) · Lean-checked targets. Independent review pending · 2026-12-28
