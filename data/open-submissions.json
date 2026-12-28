@@ -1038,5 +1038,57 @@
     "prs": [
       "crypto-conjura/crypto-conjura.github.io#341"
     ]
+  },
+  {
+    "id": "oeis-a080606",
+    "title": "Exact failures of the spaced Golomb rounding laws (A080606 and A080607)",
+    "field": "Number theory",
+    "problem": "Are the proposed integer corrections sufficient when rounding the golden-ratio estimate for Golomb sequences on multiples of two and three?",
+    "result": "The even rule first fails at 665. The printed triples rule first fails at 10 and its symmetric extension at 155. For every spacing d ≥ 2, a correction of size at most d−1 sometimes fails.",
+    "method": "Bound each constant run at its endpoints and clear rational powers using a pair of bounds for the golden ratio. Submitted via the sunidhiashtekar account. OpenAI Codex developed and formalized the proof.",
+    "reviewNote": "Lean certifies the first failures and uniform extension. All 20,062 tabulated terms matched. This addresses rounding only. Independent review pending.",
+    "links": [
+      {
+        "label": "OEIS question",
+        "url": "https://oeis.org/A080606"
+      },
+      {
+        "label": "OEIS source snapshot",
+        "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A080/A080606.seq"
+      },
+      {
+        "label": "Multiples of three",
+        "url": "https://oeis.org/A080607"
+      },
+      {
+        "label": "Second source snapshot",
+        "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A080/A080607.seq"
+      },
+      {
+        "label": "Earlier error experiments",
+        "url": "https://github.com/gitpan/Math-NumSeq/blob/0a00932745ad521facac675f792e587fd248dedf/devel/golomb-sequence.pl"
+      },
+      {
+        "label": "GitHub submission",
+        "url": "https://github.com/sarveshkapre/discoveries/pull/213"
+      },
+      {
+        "label": "Proof and scope",
+        "url": "https://github.com/sunidhiashtekar/sarveshkapre-discoveries/blob/e6b8f4689cf7fc5f29db4d03735ba812da66ccfa/solves/oeis-a080606/README.md"
+      },
+      {
+        "label": "Lean proof",
+        "url": "https://github.com/sunidhiashtekar/sarveshkapre-discoveries/blob/e6b8f4689cf7fc5f29db4d03735ba812da66ccfa/solves/oeis-a080606/A080606.lean"
+      },
+      {
+        "label": "Axiom check",
+        "url": "https://github.com/sunidhiashtekar/sarveshkapre-discoveries/blob/e6b8f4689cf7fc5f29db4d03735ba812da66ccfa/solves/oeis-a080606/Check.lean"
+      }
+    ],
+    "date": "2026-12-28",
+    "domain": "Mathematics",
+    "kind": "Proof submission",
+    "status": "Under review",
+    "prs": []
   }
 ]
