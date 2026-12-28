@@ -2,7 +2,7 @@
 
 As of 2026-12-28. The review starts with the 48 results originally highlighted in Discoveries and includes subsequent comparisons supplied with individual proof packages. These comparisons record the searches reported by contributors. Independent review of the additional claims remains pending.
 
-Of 88 cases, 75 had no earlier match in the sources checked. We found 8 earlier solutions and 2 direct consequences of earlier work. Priority remains unclear in 3 cases. The 75 include 44 conjectures proved and 10 disproved across 51 problems, plus 24 other findings.
+Of 89 cases, 76 had no earlier match in the sources checked. We found 8 earlier solutions and 2 direct consequences of earlier work. Priority remains unclear in 3 cases. The 76 include 45 conjectures proved and 10 disproved across 52 problems, plus 24 other findings.
 
 **No earlier match found** is a search result. Historical priority remains unproven.
 
@@ -11,7 +11,7 @@ Of 88 cases, 75 had no earlier match in the sources checked. We found 8 earlier 
 - [Earlier solutions (8)](#group-earlier)
 - [Direct consequences of earlier work (2)](#group-consequence)
 - [Unresolved priority (3)](#group-unclear)
-- [Conjecture resolutions with no earlier match found (51)](#group-answer)
+- [Conjecture resolutions with no earlier match found (52)](#group-answer)
 - [Other findings with no earlier match found (24)](#group-advance)
 
 ## How the comparisons work
@@ -212,7 +212,7 @@ Catalog · 2026-12-12 · [uz-c63-prefix](catalog/records/uz-c63-prefix.md)
 
 <a name="group-answer"></a>
 
-## Conjecture resolutions with no earlier match found (51)
+## Conjecture resolutions with no earlier match found (52)
 
 <a name="ulas-zmija-6-6"></a>
 
@@ -927,6 +927,20 @@ Proved — Nagel’s triangle and primitive Fishburn matrices
 [Work reviewed](<https://github.com/sarveshkapre/discoveries/pull/168>) · [OEIS source snapshot](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A318/A318301.seq>) · [Primitive matrices by dimension](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A005/A005321.seq>) · [Jelínek’s matrix enumeration](<https://arxiv.org/abs/1106.2261>) · [Flowers’s generalized series](<https://github.com/lflowers01/oeis-a289315/tree/6c2d369fc6d0c8bd4124f42305fd12858861b1d3>)
 
 Catalog · 2026-12-27 · [oeis-a318301](catalog/records/oeis-a318301.md)
+
+<a name="oeis-a246479"></a>
+
+### Complementary pairs in four-letter windows (A246479)
+
+Both uniform column recurrences proposed by Israel for A246479 hold in every dimension of the stated parity, along with the shorter recurrences for k = 1, 2, 3 and 4.
+
+**No earlier solution found.** Hardin’s 2014 table and A246473–A246478 record empirical fixed-column formulas. Barker supplied several generating functions in 2018. Israel proposed the uniform coefficients on November 10, 2024. Searches by identifiers, the local pair rule and parity found no earlier proof of the two general laws. Independent review is pending.
+
+Proved — Parity laws for complementary pairs
+
+[Work reviewed](<https://github.com/sarveshkapre/discoveries/pull/170>) · [OEIS source snapshot](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A246/A246479.seq>) · [Ternary column](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A246/A246473.seq>) · [Short order-nine column](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A246/A246475.seq>) · [Hardin’s table](<https://oeis.org/A246479/b246479.txt>)
+
+Catalog · 2026-12-27 · [oeis-a246479](catalog/records/oeis-a246479.md)
 
 <a name="group-advance"></a>
 

@@ -1,0 +1,54 @@
+{
+  "slug": "oeis-a246479",
+  "title": "Complementary pairs in four-letter windows (A246479)",
+  "records": [
+    "oeis-a246479"
+  ],
+  "category": "Proof package",
+  "source": "https://oeis.org/A246479",
+  "references": [
+    {
+      "label": "OEIS question",
+      "url": "https://oeis.org/A246479"
+    },
+    {
+      "label": "OEIS source snapshot",
+      "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A246/A246479.seq"
+    },
+    {
+      "label": "Ternary column",
+      "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A246/A246473.seq"
+    }
+  ],
+  "proposed_by": "Sarvesh Kapre",
+  "revision": "3e7776801247e523f46af778d6cfd43639d327e7",
+  "submission": "https://github.com/sarveshkapre/discoveries/pull/170",
+  "review": "Archived. Independent review pending.",
+  "site_pending": true,
+  "verification": "Lean 4.33.1 compiled the proof and leanchecker replayed the module. The listed targets use only standard axioms. The companion program passed its default checks. See the README for the scope of the formalization.",
+  "lean": "leanprover/lean4:v4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "targets": [
+    "NoComplement.odd_column",
+    "NoComplement.even_column",
+    "NoComplement.first_column",
+    "NoComplement.second_column",
+    "NoComplement.third_column",
+    "NoComplement.fourth_column"
+  ],
+  "git_blobs": {
+    "A246479.lean": "17b64f26f8e0f9ea6b70d39ef8546c88d0bfdd9f",
+    "Check.lean": "3e968a4c05bd491b892b006fa3e8cfe2027e21ab"
+  },
+  "sha256": {
+    "A246479.lean": "8b840f6f7de20b594ae31b372e4fb6cb11e0c47f7e6882c1f0e3f5ed586029c4",
+    "Check.lean": "eb9b491e7fb90459b8a56970b5de2f68e5efd425ba4dd9f97e0b1e2f963ea64d",
+    "README.md": "8bd030d3b05c7f4e6d468307da80ac5a27867010a3d3124077d3fb9412fa082d",
+    "check_columns.py": "f7d0790069cbf493feea3bc9997014f1accd70a5ba54f48f71a30fe562a6384c",
+    "lake-manifest.json": "19c27b259eecade0edc8342d8a93b1c4043725e02d952552b7b1631eb938ddbf",
+    "lakefile.toml": "40a19db5cf2f10416c77b607a0779ed561a1c97d955bbbfba6cd59f10dcd8f81",
+    "lean-toolchain": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71",
+    "reproduce.sh": "f84805905d92e48ec6f28e8fa5bcfacb87917d655ae877d68895d362652e7514"
+  },
+  "submitted_via": "sunidhiashtekar"
+}

@@ -35,6 +35,7 @@ Dates follow the public contribution records. Pull-request opening and merge dat
 
 ## 2026-12-27
 
+- [Complementary pairs in four-letter windows (A246479)](<records/oeis-a246479.md>) · Lean-checked targets. Independent review pending
 - [Nagel’s triangle and primitive Fishburn matrices (A318301)](<records/oeis-a318301.md>) · Lean-checked targets. Independent review pending
 - [The sharp boundary in the square tiling triangle (A226912)](<records/oeis-a226912.md>) · Lean-checked targets. Independent review pending
 - [The last even-district optimum (A380383)](<records/oeis-a380383.md>) · Lean-checked targets. Independent review pending
