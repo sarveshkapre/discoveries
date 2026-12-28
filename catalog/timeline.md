@@ -4,6 +4,7 @@ Dates follow the public contribution records. Pull-request opening and merge dat
 
 ## 2026-12-28
 
+- [A linear bound for Orr’s Fibonacci squares (A248033)](<records/oeis-a248033.md>) · Lean-checked targets. Independent review pending
 - [Odd multipliers preserving binary weight (A295827)](<records/oeis-a295827.md>) · Lean-checked targets. Independent review pending
 - [The cubic limit of Cloitre’s even-hit sequence (A080704)](<records/oeis-a080704.md>) · Lean-checked targets. Independent review pending
 - [Greedy multiplicities of primorial products (A328483)](<records/oeis-a328483.md>) · Lean-checked targets. Independent review pending

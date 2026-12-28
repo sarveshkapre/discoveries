@@ -1,0 +1,53 @@
+{
+  "slug": "oeis-a248033",
+  "title": "A linear bound for Orr’s Fibonacci squares (A248033)",
+  "records": [
+    "oeis-a248033"
+  ],
+  "category": "Proof package",
+  "source": "https://oeis.org/A248033",
+  "references": [
+    {
+      "label": "OEIS question",
+      "url": "https://oeis.org/A248033"
+    },
+    {
+      "label": "OEIS source snapshot",
+      "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A248/A248033.seq"
+    },
+    {
+      "label": "Self-Fibonacci numbers",
+      "url": "https://oeis.org/A023172"
+    }
+  ],
+  "proposed_by": "Sarvesh Kapre",
+  "revision": "936714881addfd1c19882548f5f2c15abc7ddb83",
+  "submission": "https://github.com/sarveshkapre/discoveries/pull/199",
+  "review": "Archived. Independent review pending.",
+  "site_pending": true,
+  "verification": "Lean 4.33.1 compiled the proof and leanchecker replayed the module. The listed targets use only standard axioms. The companion program passed its default checks. See the README for the scope of the formalization.",
+  "lean": "leanprover/lean4:v4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "targets": [
+    "SquaredFibonacci.split_index",
+    "SquaredFibonacci.at_power",
+    "SquaredFibonacci.unbounded",
+    "SquaredFibonacci.least",
+    "SquaredFibonacci.all_splits"
+  ],
+  "git_blobs": {
+    "A248033.lean": "cf1db9c9199e76fb67626e2612e6f28cb1d10af6",
+    "Check.lean": "62a51cec6f68e650a64a134725440c801cc79406"
+  },
+  "sha256": {
+    "A248033.lean": "afbdb60112a42c28847fad7c67fa1f2f49bdb588dcf2ce55b6fa0b0dab88f0dd",
+    "Check.lean": "7a416df2e07bec321162d9e4d8f0fda7b146f95899d7c33660a86904e0b226e8",
+    "README.md": "1c030eb1d2b15a46af2103b49a4501ae795a551407f4e08cb011ba809670d430",
+    "check_fibonacci.py": "5c5334e4081b1a16f8098ebd79b0937ccb448fa2369d609f2f49dcc9631fb14f",
+    "lake-manifest.json": "b23e47a2531907184e2fa196e7f38712a6c7ed7cfa0c07ab1b6f262701fd21aa",
+    "lakefile.toml": "d09047de230511fc501032039b23966ab29f31ed6d0418063c7a9223dab8c68e",
+    "lean-toolchain": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71",
+    "reproduce.sh": "5cdced1022a7bbf60cbb346d080b99649068d1382547a5777f128f2493f0ec55"
+  },
+  "submitted_via": "sunidhiashtekar"
+}

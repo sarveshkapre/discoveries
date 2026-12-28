@@ -1,6 +1,6 @@
 # Mathematics
 
-387 public records. Each title opens the statement, evidence and review history.
+388 public records. Each title opens the statement, evidence and review history.
 
 ## Accounting
 
@@ -636,6 +636,7 @@
 - [When the last digits of products of nines stabilize (A275106 and A275107)](<records/oeis-a275106.md>) · Lean-checked targets. Independent review pending · 2026-12-28
 - [The first decimal prefix missed by triangular numbers (A254313)](<records/oeis-a254313.md>) · Lean-checked targets. Independent review pending · 2026-12-28
 - [Four-letter words with signed cubic steps (A250230)](<records/oeis-a250230.md>) · Lean-checked targets. Independent review pending · 2026-12-28
+- [A linear bound for Orr’s Fibonacci squares (A248033)](<records/oeis-a248033.md>) · Lean-checked targets. Independent review pending · 2026-12-28
 - [The first multiple with equal totients six steps apart (A217619)](<records/oeis-a217619.md>) · Lean-checked targets. Independent review pending · 2026-12-28
 - [Diagonal knight-distance sums and their diamond forms (A183050)](<records/oeis-a183050.md>) · Lean-checked targets. Independent review pending · 2026-12-28
 - [Knight distances on concentric squares (A183047 and A183048)](<records/oeis-a183047.md>) · Lean-checked targets. Independent review pending · 2026-12-28
