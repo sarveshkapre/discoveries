@@ -1,7 +1,7 @@
 {
-  "asOf": "2026-12-27",
+  "asOf": "2026-12-28",
   "catalogRevision": "56cb002aa1524042dfd073cb30937e3ded5a7d60",
-  "scope": "This review covers the 48 results originally highlighted in Discoveries, grouped by problem. Each comparison covers the stated claim. Separate theorems in the same paper may have different histories.",
+  "scope": "The review starts with the 48 results originally highlighted in Discoveries and includes subsequent comparisons of submitted work. Each comparison covers the stated claim. Separate theorems in the same paper may have different histories.",
   "method": [
     "For each case, the search started from the original question, relevant names and statement, with separate Crossref and DataCite searches. Follow-up searches used arXiv, public proofs and repository histories, OEIS entries, preprints and citations where relevant.",
     "The comparison uses publicly dated arguments, including AI-assisted work and formal proofs. A statement alone does not establish a solution. A matching abstract without an accessible proof leaves priority unresolved. Catalog dates identify entries and may differ from the first public proof. Commit dates and preprint dates help establish chronology, but may not identify the first public disclosure. Dates without a year refer to 2026.",
@@ -2155,6 +2155,49 @@
       "search": {
         "crossref": "Rossman two-block riffle rank lower bounds identity matrix",
         "datacite": "\"riffle rank\""
+      }
+    },
+    {
+      "problem": "oeis-a019479",
+      "ids": [
+        "oeis-a019479"
+      ],
+      "title": "A recurrence for the strict-ratio sequence S(4,8) (A019479)",
+      "category": "answer",
+      "claim": "Every sequence satisfying Guy’s strict minimum rule with initial values 4 and 8 has the stated fourth-order law and ordinary generating function.",
+      "comparison": "Shallit (1991) posed different initial conditions. Boyd’s 1993 survey included (4,8) in a search for candidate relations. The OEIS recurrence and Barker’s February 2012 formula are prior. Searches by A019479, Shallit, S(4,8) and generalized Pisot sequences on GitHub, the web and in publication metadata located no earlier all-index proof for this pair. Independent review is pending.",
+      "work": "https://github.com/sarveshkapre/discoveries/pull/193",
+      "links": [
+        {
+          "label": "OEIS source snapshot",
+          "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A019/A019479.seq"
+        },
+        {
+          "label": "Shallit’s original problems",
+          "url": "https://www.fq.math.ca/Scanned/29-1/elementary29-1.pdf#page=2"
+        },
+        {
+          "label": "Boyd’s annotated survey",
+          "url": "https://www.researchgate.net/publication/262181133_Linear_recurrence_relations_for_some_generalized_Pisot_sequences_-_annotated_with_corrections_and_additions"
+        },
+        {
+          "label": "Barker’s table",
+          "url": "https://oeis.org/A019479/b019479.txt"
+        }
+      ],
+      "catalogDate": "2026-12-28",
+      "outcomes": [
+        {
+          "id": "oeis-a019479",
+          "title": "The strict-ratio sequence S(4,8)",
+          "type": "proofs",
+          "description": "Every sequence satisfying Guy’s strict minimum rule with initial values 4 and 8 has the stated fourth-order law and ordinary generating function.",
+          "source": "https://oeis.org/A019479"
+        }
+      ],
+      "search": {
+        "crossref": "Pisot sequence S(4,8) Boyd linear recurrence rational generating functions",
+        "datacite": "\"A019479\" OR (\"Pisot\" AND \"Boyd\")"
       }
     }
   ]

@@ -1,0 +1,52 @@
+{
+  "slug": "oeis-a019479",
+  "title": "A recurrence for the strict-ratio sequence S(4,8) (A019479)",
+  "records": [
+    "oeis-a019479"
+  ],
+  "category": "Proof submission",
+  "source": "https://oeis.org/A019479",
+  "references": [
+    {
+      "label": "OEIS question",
+      "url": "https://oeis.org/A019479"
+    },
+    {
+      "label": "OEIS source snapshot",
+      "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A019/A019479.seq"
+    },
+    {
+      "label": "Shallit’s original problems",
+      "url": "https://www.fq.math.ca/Scanned/29-1/elementary29-1.pdf#page=2"
+    }
+  ],
+  "proposed_by": "Sunidhi Ashtekar",
+  "revision": "58022ca3f0b0cfa49e8c0ddff20852295a6c2009",
+  "submission": "https://github.com/sarveshkapre/discoveries/pull/193",
+  "review": "Under review",
+  "site_pending": true,
+  "verification": "Lean kernel replay and axiom check. Independent review pending.",
+  "lean": "leanprover/lean4:v4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "targets": [
+    "StrictPisot.slack",
+    "StrictPisot.follows",
+    "StrictPisot.unique",
+    "StrictPisot.recurrence",
+    "StrictPisot.series"
+  ],
+  "git_blobs": {
+    "A019479.lean": "0ca63aceb1a049480c5bec1f6a285eb606731767",
+    "Check.lean": "bf163852a5f538bdab6cf01bbfdc7c0adf9ecc49"
+  },
+  "sha256": {
+    "A019479.lean": "1e15bafe1d0eb75066f2c295d7625cc53fe6e3c7c43e17e4518b9f398b169fa0",
+    "Check.lean": "10868ec51dda081c7fb61708eadbbe2b7f2380e04126fa7707cefca2518aaa2f",
+    "README.md": "44e71c23b5de15c7f1b9ec1cd84578ac5e4060e8a20861e14cfafe582100795c",
+    "check_ratios.py": "ff886f1a4619b8d56bdf3e5eb287f3742c98cb116bfef243d173d5c10c3bb31d",
+    "lake-manifest.json": "abc4700de4c060373faefdcd21805da1fe2f4e45e61ec1fef909d28cb0081af4",
+    "lakefile.toml": "0483741f992320b206399784bc71f30c14440c8ff430f5fde4e9ccef055c042b",
+    "lean-toolchain": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71",
+    "reproduce.sh": "9dc6b3fa66da2d0d2522123dfdee3afdd388b6e05156c43891edefa8dd98e856"
+  }
+}
