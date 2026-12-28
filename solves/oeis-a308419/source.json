@@ -1,0 +1,54 @@
+{
+  "slug": "oeis-a308419",
+  "title": "Two limits for the Recamán stopping time (A308419)",
+  "records": [
+    "oeis-a308419"
+  ],
+  "category": "Proof submission",
+  "source": "https://oeis.org/A308419",
+  "references": [
+    {
+      "label": "OEIS question",
+      "url": "https://oeis.org/A308419"
+    },
+    {
+      "label": "OEIS source snapshot",
+      "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A308/A308419.seq"
+    },
+    {
+      "label": "Shannon’s first repeats",
+      "url": "https://oeis.org/A334219"
+    }
+  ],
+  "proposed_by": "Sunidhi Ashtekar",
+  "revision": "bf0630f72db0dc0c2694775be2cf8d37a1fc1296",
+  "submission": "https://github.com/sarveshkapre/discoveries/pull/194",
+  "review": "Under review",
+  "site_pending": true,
+  "verification": "Lean kernel replay and axiom check. Independent review pending.",
+  "lean": "leanprover/lean4:v4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "targets": [
+    "FirstCollision.long",
+    "FirstCollision.short",
+    "FirstCollision.limit_one",
+    "FirstCollision.limit_three",
+    "FirstCollision.no_limit",
+    "FirstCollision.reports_time",
+    "FirstCollision.refutation"
+  ],
+  "git_blobs": {
+    "A308419.lean": "2d7d8c1628590895d2fb99706ad07166ede2690b",
+    "Check.lean": "12d99071e33ed4d924c101c00f4cd581bbc475e5"
+  },
+  "sha256": {
+    "A308419.lean": "85d67fd88fc2aef76d2f30ea092503909b6cfe8ff74a8570076cd18a0ece94d9",
+    "Check.lean": "81ab0ec401783d868f983b40a0b7ca3d0de87b7710a9386e92e05f1164e5bcaa",
+    "README.md": "ad2c884b92825a4b8fa67c3bbb3180094fa7a84c435913cbea72fc3124e968f0",
+    "check_walk.py": "2b452c316ca2b3f9f211e8babdcd0ffc88593b3cfe057e033daf340ca655d8b4",
+    "lake-manifest.json": "4e95b2bc26abdf25fa963e3c8c3545a6d76393ca51c78949fd827ee4d390da3d",
+    "lakefile.toml": "d8560b432fa3684d44f5b1375e7b8153adae4ef6f9c6f08006b147050a5e6742",
+    "lean-toolchain": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71",
+    "reproduce.sh": "bd10633dd72969773c8c2b7e7d207a4cf4064093ceb501905175b3698fc69b48"
+  }
+}
