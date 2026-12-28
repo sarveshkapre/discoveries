@@ -1038,5 +1038,49 @@
     "prs": [
       "crypto-conjura/crypto-conjura.github.io#341"
     ]
+  },
+  {
+    "id": "mo-475272",
+    "title": "An order comparison for four binomial sums",
+    "problem": "For all admissible lengths and indices in Wang’s question, is the product of sums (1) and (2) at least the product of (3) and (4)?",
+    "field": "Enumerative combinatorics",
+    "result": "Yes. The difference is strictly positive exactly for t and j both at least two, with a negative lower binomial index interpreted as zero.",
+    "method": "The first tail weight moves the two source ratios apart. At the common baseline a prefix sum gives a strict two-column determinant comparison. Submitted via the sunidhiashtekar account. OpenAI Codex developed the proof, formalization and checks.",
+    "reviewNote": "Lean verifies the literal source sums, the reindexing and the strict and equality cases. Python evaluates the one-based sums in 97,344 cases. Independent review pending.",
+    "links": [
+      {
+        "label": "Wang’s question",
+        "url": "https://mathoverflow.net/questions/475272"
+      },
+      {
+        "label": "Author’s clarification",
+        "url": "https://mathoverflow.net/questions/475272#comment1235465_475272"
+      },
+      {
+        "label": "Revision history",
+        "url": "https://mathoverflow.net/posts/475272/revisions"
+      },
+      {
+        "label": "GitHub submission",
+        "url": "https://github.com/sarveshkapre/discoveries/pull/265"
+      },
+      {
+        "label": "Proof and scope",
+        "url": "https://github.com/sunidhiashtekar/sarveshkapre-discoveries/blob/e875cae23c2f14da8b47d52f2bb7352f0692c545/solves/mo-475272/README.md"
+      },
+      {
+        "label": "Axiom check",
+        "url": "https://github.com/sunidhiashtekar/sarveshkapre-discoveries/blob/e875cae23c2f14da8b47d52f2bb7352f0692c545/solves/mo-475272/Check.lean"
+      },
+      {
+        "label": "Lean proof",
+        "url": "https://github.com/sunidhiashtekar/sarveshkapre-discoveries/blob/e875cae23c2f14da8b47d52f2bb7352f0692c545/solves/mo-475272/MO475272.lean"
+      }
+    ],
+    "date": "2026-12-28",
+    "domain": "Mathematics",
+    "kind": "Proof submission",
+    "status": "Under review",
+    "prs": []
   }
 ]

@@ -3906,6 +3906,41 @@
         "crossref": "Kimberling Kotesovec A248359 least integer cosine threshold consecutive differences pi squared",
         "datacite": "\"A248359\" OR (\"Kimberling\" AND \"cosine\" AND \"threshold\")"
       }
+    },
+    {
+      "problem": "mo-475272",
+      "ids": [
+        "mo-475272"
+      ],
+      "title": "An order comparison for four binomial sums",
+      "category": "answer",
+      "claim": "For the four sums in MO 475272, (1)(2) − (3)(4) is positive for t,j ≥ 2 and zero otherwise under the stated negative-index convention.",
+      "comparison": "Haimu Wang posed the question on 18 July 2024 and clarified its quantifiers on 19 July. It had no answers on 28 December 2026. Two-column Cauchy–Binet and prefix monotonicity are standard. Searches by problem, terms in the sums, order-polynomial context, code and DOI found no prior resolution of this inequality. Independent review pending.",
+      "work": "https://github.com/sarveshkapre/discoveries/pull/265",
+      "links": [
+        {
+          "label": "Author’s clarification",
+          "url": "https://mathoverflow.net/questions/475272#comment1235465_475272"
+        },
+        {
+          "label": "Revision history",
+          "url": "https://mathoverflow.net/posts/475272/revisions"
+        }
+      ],
+      "catalogDate": "2026-12-28",
+      "outcomes": [
+        {
+          "id": "mo-475272",
+          "title": "Wang’s four binomial sums",
+          "type": "proofs",
+          "description": "For the four sums in MO 475272, (1)(2) − (3)(4) is positive for t,j ≥ 2 and zero otherwise under the stated negative-index convention.",
+          "source": "https://mathoverflow.net/questions/475272"
+        }
+      ],
+      "search": {
+        "crossref": "Evaluating difference weighted binomial coefficients order polynomial inequality posets cross product ratio log concavity",
+        "datacite": "\"mathoverflow.net/questions/475272\" OR \"difference of weighted binomial coefficients\""
+      }
     }
   ]
 }
