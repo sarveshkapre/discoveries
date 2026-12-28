@@ -1038,5 +1038,57 @@
     "prs": [
       "crypto-conjura/crypto-conjura.github.io#341"
     ]
+  },
+  {
+    "id": "oeis-a082396",
+    "title": "Divisible prefix deficits in Cloitre’s word",
+    "problem": "If a(k) is the kth positive n with n/(2n−A082851(n)) integral, is a(k)/k² asymptotic to 1/2 or does it tend to zero?",
+    "field": "Combinatorics on words",
+    "result": "The ratio tends to zero. At least 2^(7b) hit positions lie below 2^(13b) for every b≥4000. The normalized discrepancy asked about in A082851 tends to zero too.",
+    "method": "Compute the deficit as a sum of bit positions with a correction for their number. Choose high bits in blocks and reserve exactly 400 lower bits to force a power-of-two divisor. Submitted via the sunidhiashtekar account. OpenAI Codex developed the proof and formalization.",
+    "reviewNote": "Lean checks both limits from the word definition. An independent arithmetic check matches 26,383 table entries and nine large constructed hits. Independent review pending.",
+    "links": [
+      {
+        "label": "OEIS question",
+        "url": "https://oeis.org/A082396"
+      },
+      {
+        "label": "OEIS source snapshot",
+        "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A082/A082396.seq"
+      },
+      {
+        "label": "Partial sums and discrepancy",
+        "url": "https://oeis.org/A082851"
+      },
+      {
+        "label": "Recursive word",
+        "url": "https://oeis.org/A082850"
+      },
+      {
+        "label": "Xausa’s table",
+        "url": "https://oeis.org/A082396/b082396.txt"
+      },
+      {
+        "label": "GitHub submission",
+        "url": "https://github.com/sarveshkapre/discoveries/pull/228"
+      },
+      {
+        "label": "Proof and scope",
+        "url": "https://github.com/sunidhiashtekar/sarveshkapre-discoveries/blob/dd51f3d0e002b376227bb2520eb720c8be13c0d0/solves/oeis-a082396/README.md"
+      },
+      {
+        "label": "Lean proof",
+        "url": "https://github.com/sunidhiashtekar/sarveshkapre-discoveries/blob/dd51f3d0e002b376227bb2520eb720c8be13c0d0/solves/oeis-a082396/A082396.lean"
+      },
+      {
+        "label": "Axiom check",
+        "url": "https://github.com/sunidhiashtekar/sarveshkapre-discoveries/blob/dd51f3d0e002b376227bb2520eb720c8be13c0d0/solves/oeis-a082396/Check.lean"
+      }
+    ],
+    "date": "2026-12-28",
+    "domain": "Mathematics",
+    "kind": "Proof submission",
+    "status": "Under review",
+    "prs": []
   }
 ]
