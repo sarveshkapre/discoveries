@@ -2,7 +2,7 @@
 
 As of 2026-12-28. The review starts with the 48 results originally highlighted in Discoveries and includes subsequent comparisons supplied with individual proof packages. These comparisons record the searches reported by contributors. Independent review of the additional claims remains pending.
 
-Of 90 cases, 77 had no earlier match in the sources checked. We found 8 earlier solutions and 2 direct consequences of earlier work. Priority remains unclear in 3 cases. The 77 include 46 conjectures proved and 10 disproved across 53 problems, plus 24 other findings.
+Of 91 cases, 78 had no earlier match in the sources checked. We found 8 earlier solutions and 2 direct consequences of earlier work. Priority remains unclear in 3 cases. The 78 include 47 conjectures proved and 10 disproved across 54 problems, plus 24 other findings.
 
 **No earlier match found** is a search result. Historical priority remains unproven.
 
@@ -11,7 +11,7 @@ Of 90 cases, 77 had no earlier match in the sources checked. We found 8 earlier 
 - [Earlier solutions (8)](#group-earlier)
 - [Direct consequences of earlier work (2)](#group-consequence)
 - [Unresolved priority (3)](#group-unclear)
-- [Conjecture resolutions with no earlier match found (53)](#group-answer)
+- [Conjecture resolutions with no earlier match found (54)](#group-answer)
 - [Other findings with no earlier match found (24)](#group-advance)
 
 ## How the comparisons work
@@ -212,7 +212,7 @@ Catalog · 2026-12-12 · [uz-c63-prefix](catalog/records/uz-c63-prefix.md)
 
 <a name="group-answer"></a>
 
-## Conjecture resolutions with no earlier match found (53)
+## Conjecture resolutions with no earlier match found (54)
 
 <a name="ulas-zmija-6-6"></a>
 
@@ -955,6 +955,20 @@ Proved — Consecutive cosine cutoffs
 [Work reviewed](<https://github.com/sarveshkapre/discoveries/pull/171>) · [OEIS source snapshot](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A248/A248359.seq>) · [Kimberling and Kotešovec’s table](<https://oeis.org/A248359/b248359.txt>) · [Related cosine sequence](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A248/A248360.seq>)
 
 Catalog · 2026-12-27 · [oeis-a248359](catalog/records/oeis-a248359.md)
+
+<a name="oeis-a250443"></a>
+
+### Minimal recurrence for arrays with nondecreasing adjacent sums
+
+For adjacent-sum arrays on 0 through q at width w with d = qw ≥ 2 the shortest recurrence on every tail has order 4d, with exact polynomial and alternating degrees 2d and 2d−2.
+
+**No earlier solution found.** Hardin proposed the orders in 2014. Krause and He give the equivalent binary decomposition, and MacMahon supplies a classical enumeration. Perez Fontelles checks fixed widths by transfer matrices. Searches on 28 December 2026 by A250443, A250432, A251974, the neighboring columns and adjacent-sum parity grids found no all-width, all-alphabet minimality result. Independent review pending.
+
+Proved — Exact parity degrees and minimal order for A250443
+
+[Work reviewed](<https://github.com/sarveshkapre/discoveries/pull/241>) · [OEIS source snapshot](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A250/A250443.seq>) · [Binary version](<https://oeis.org/A250432>) · [Four-symbol version](<https://oeis.org/A251974>) · [Krause’s binary proof](<https://oeis.org/A202093/a202093.txt>) · [Perez Fontelles at width eight](<https://raw.githubusercontent.com/astrafala/Conjectures/claude/code-setup-guidance-xit8fk/papers/06001-06500/06457-PROOF.pdf>) · [Boxed plane partitions](<https://mathworld.wolfram.com/PlanePartition.html>)
+
+Catalog · 2026-12-28 · [oeis-a250443](catalog/records/oeis-a250443.md)
 
 <a name="group-advance"></a>
 

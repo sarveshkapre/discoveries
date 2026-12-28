@@ -1038,5 +1038,65 @@
     "prs": [
       "crypto-conjura/crypto-conjura.github.io#341"
     ]
+  },
+  {
+    "id": "oeis-a250443",
+    "title": "Minimal recurrence for arrays with nondecreasing adjacent sums",
+    "problem": "Do the three-symbol array counts in A250443 have order 8k+8 and ordinary and alternating degrees 4k+4 and 4k+2?",
+    "field": "Enumerative combinatorics",
+    "result": "Yes. With entries 0 to q, width w and d = qw ≥ 2, the shortest recurrence has order 4d on every tail. Its characteristic roots 1 and −1 have multiplicities 2d+1 and 2d−1.",
+    "method": "Split the rows into two chains ordered by their entries. Second differences followed by differences within each parity leave distinct positive constants, forcing both multiplicities. Submitted via the sunidhiashtekar account. OpenAI Codex developed the proof, formalization and checks.",
+    "reviewNote": "Lean proves minimality for arbitrary rational recurrence polynomials and both exact degrees in the binomial basis. An independent MacMahon product matched 96 direct transfers and 1,526 table entries. Independent review pending.",
+    "links": [
+      {
+        "label": "OEIS question",
+        "url": "https://oeis.org/A250443"
+      },
+      {
+        "label": "OEIS source snapshot",
+        "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A250/A250443.seq"
+      },
+      {
+        "label": "Binary version",
+        "url": "https://oeis.org/A250432"
+      },
+      {
+        "label": "Four-symbol version",
+        "url": "https://oeis.org/A251974"
+      },
+      {
+        "label": "Krause’s binary proof",
+        "url": "https://oeis.org/A202093/a202093.txt"
+      },
+      {
+        "label": "Perez Fontelles at width eight",
+        "url": "https://raw.githubusercontent.com/astrafala/Conjectures/claude/code-setup-guidance-xit8fk/papers/06001-06500/06457-PROOF.pdf"
+      },
+      {
+        "label": "Boxed plane partitions",
+        "url": "https://mathworld.wolfram.com/PlanePartition.html"
+      },
+      {
+        "label": "GitHub submission",
+        "url": "https://github.com/sarveshkapre/discoveries/pull/241"
+      },
+      {
+        "label": "Proof and scope",
+        "url": "https://github.com/sunidhiashtekar/sarveshkapre-discoveries/blob/60489bcca8e2a9c8f887f5db35d7fd3de8da944a/solves/oeis-a250443/README.md"
+      },
+      {
+        "label": "Lean proof",
+        "url": "https://github.com/sunidhiashtekar/sarveshkapre-discoveries/blob/60489bcca8e2a9c8f887f5db35d7fd3de8da944a/solves/oeis-a250443/A250443.lean"
+      },
+      {
+        "label": "Axiom check",
+        "url": "https://github.com/sunidhiashtekar/sarveshkapre-discoveries/blob/60489bcca8e2a9c8f887f5db35d7fd3de8da944a/solves/oeis-a250443/Check.lean"
+      }
+    ],
+    "date": "2026-12-28",
+    "domain": "Mathematics",
+    "kind": "Proof submission",
+    "status": "Under review",
+    "prs": []
   }
 ]
