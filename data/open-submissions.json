@@ -1038,5 +1038,57 @@
     "prs": [
       "crypto-conjura/crypto-conjura.github.io#341"
     ]
+  },
+  {
+    "id": "oeis-a141204",
+    "title": "Cubic slopes for two coupled complementary pairs (A141204–A141207)",
+    "problem": "For complementary pairs (X, 2X+Y) and (Y, X+Y), do all four sequences have the conjectured irrational slopes and do both ratios converge?",
+    "field": "Combinatorics",
+    "result": "All six limits hold for the least positive roots q and r in Hanna’s formulas. The two base sequences have errors at most their slopes times 32 + log base 5/4 of the index.",
+    "method": "An inverse gap uses only smaller indices. Scaling errors by the slopes keeps the same allowance under both linear combinations. Submitted via the sunidhiashtekar account. OpenAI Codex developed the argument and formal proof.",
+    "reviewNote": "Lean kernel replay includes existence, root selection, irrationality, simultaneous estimates and limits. All four 420-row tables matched. Independent review pending.",
+    "links": [
+      {
+        "label": "OEIS question",
+        "url": "https://oeis.org/A141204"
+      },
+      {
+        "label": "OEIS source snapshot",
+        "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A141/A141204.seq"
+      },
+      {
+        "label": "First complement",
+        "url": "https://oeis.org/A141205"
+      },
+      {
+        "label": "Second sequence",
+        "url": "https://oeis.org/A141206"
+      },
+      {
+        "label": "Second complement",
+        "url": "https://oeis.org/A141207"
+      },
+      {
+        "label": "GitHub submission",
+        "url": "https://github.com/sarveshkapre/discoveries/pull/216"
+      },
+      {
+        "label": "Proof and scope",
+        "url": "https://github.com/sunidhiashtekar/sarveshkapre-discoveries/blob/f08d543c0e5e8c46e22b2cf1a59910ac432f4469/solves/oeis-a141204/README.md"
+      },
+      {
+        "label": "Lean proof",
+        "url": "https://github.com/sunidhiashtekar/sarveshkapre-discoveries/blob/f08d543c0e5e8c46e22b2cf1a59910ac432f4469/solves/oeis-a141204/A141204.lean"
+      },
+      {
+        "label": "Axiom check",
+        "url": "https://github.com/sunidhiashtekar/sarveshkapre-discoveries/blob/f08d543c0e5e8c46e22b2cf1a59910ac432f4469/solves/oeis-a141204/Check.lean"
+      }
+    ],
+    "date": "2026-12-28",
+    "domain": "Mathematics",
+    "kind": "Proof submission",
+    "status": "Under review",
+    "prs": []
   }
 ]

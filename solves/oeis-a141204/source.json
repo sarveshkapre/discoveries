@@ -1,0 +1,51 @@
+{
+  "slug": "oeis-a141204",
+  "title": "Cubic slopes for two coupled complementary pairs (A141204–A141207)",
+  "records": [
+    "oeis-a141204"
+  ],
+  "category": "Proof submission",
+  "source": "https://oeis.org/A141204",
+  "references": [
+    {
+      "label": "OEIS question",
+      "url": "https://oeis.org/A141204"
+    },
+    {
+      "label": "OEIS source snapshot",
+      "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A141/A141204.seq"
+    },
+    {
+      "label": "First complement",
+      "url": "https://oeis.org/A141205"
+    }
+  ],
+  "proposed_by": "Sunidhi Ashtekar",
+  "revision": "f08d543c0e5e8c46e22b2cf1a59910ac432f4469",
+  "submission": "https://github.com/sarveshkapre/discoveries/pull/216",
+  "review": "Under review",
+  "site_pending": true,
+  "verification": "Lean kernel replay and axiom check. Independent review pending.",
+  "lean": "leanprover/lean4:v4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "targets": [
+    "Hanna.greedy_pairs",
+    "Hanna.slopes_exist",
+    "Hanna.discrepancy",
+    "Hanna.full"
+  ],
+  "git_blobs": {
+    "A141204.lean": "d61735e2429c911891dc0260c094273dbbea3c79",
+    "Check.lean": "5b572c6e53251ac999da9dd8659c0e4ae0d4d09e"
+  },
+  "sha256": {
+    "A141204.lean": "ee7e1c0cb9a89234ef8bbc7ab890943f852cfa915cfc9d4a75f888a976ceb7be",
+    "Check.lean": "d3891a971886ff5e8e9ee7a1a825c743d7f64d99033590b4200e18b96b391ab5",
+    "README.md": "6be1891c49c7123f1da56b4c56443aa470a3f3705d1376261be0eda67ae5e36f",
+    "check_gaps.py": "4a37379eee6f9cc9e9f3ed9c8faa2c36d4c11c4b2774cae9fbb2080293c9fe82",
+    "lake-manifest.json": "b944da6929c967cf63ae0dd24491da0dfab69f8f07881d286a936ffe195a1501",
+    "lakefile.toml": "ec5001bd93d3f21b5416050493b13b3a767380ec285c0b26dfcad437f23211a4",
+    "lean-toolchain": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71",
+    "reproduce.sh": "c3badf53673cdac34a82ccdc101f2af603bc6c675a58e2848a654f53a6daccbc"
+  }
+}
