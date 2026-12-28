@@ -2,7 +2,7 @@
 
 As of 2026-12-28. The review starts with the 48 results originally highlighted in Discoveries and includes subsequent comparisons supplied with individual proof packages. These comparisons record the searches reported by contributors. Independent review of the additional claims remains pending.
 
-Of 77 cases, 64 had no earlier match in the sources checked. We found 8 earlier solutions and 2 direct consequences of earlier work. Priority remains unclear in 3 cases. The 64 include 34 conjectures proved and 9 disproved across 40 problems, plus 24 other findings.
+Of 78 cases, 65 had no earlier match in the sources checked. We found 8 earlier solutions and 2 direct consequences of earlier work. Priority remains unclear in 3 cases. The 65 include 35 conjectures proved and 9 disproved across 41 problems, plus 24 other findings.
 
 **No earlier match found** is a search result. Historical priority remains unproven.
 
@@ -11,7 +11,7 @@ Of 77 cases, 64 had no earlier match in the sources checked. We found 8 earlier 
 - [Earlier solutions (8)](#group-earlier)
 - [Direct consequences of earlier work (2)](#group-consequence)
 - [Unresolved priority (3)](#group-unclear)
-- [Conjecture resolutions with no earlier match found (40)](#group-answer)
+- [Conjecture resolutions with no earlier match found (41)](#group-answer)
 - [Other findings with no earlier match found (24)](#group-advance)
 
 ## How the comparisons work
@@ -212,7 +212,7 @@ Catalog · 2026-12-12 · [uz-c63-prefix](catalog/records/uz-c63-prefix.md)
 
 <a name="group-answer"></a>
 
-## Conjecture resolutions with no earlier match found (40)
+## Conjecture resolutions with no earlier match found (41)
 
 <a name="ulas-zmija-6-6"></a>
 
@@ -773,6 +773,20 @@ Proved — The continued-fraction maximum shift
 [Work reviewed](<https://github.com/sarveshkapre/discoveries/pull/202>) · [OEIS source snapshot](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A110/A110497.seq>) · [Maximum numerator](<https://oeis.org/A105787>) · [Numerator source snapshot](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A105/A105787.seq>) · [Related work on extremal continuants](<https://arxiv.org/abs/2105.00496>)
 
 Catalog · 2026-12-28 · [oeis-a110497](catalog/records/oeis-a110497.md)
+
+<a name="oeis-a171943"></a>
+
+### Angelini’s digit recurrence always settles (A171943)
+
+The recurrence defined by Angelini is eventually constant for every pair of nonnegative starting integers.
+
+**No earlier solution found.** Angelini posed the sequence in September 2010. Seidov reported the constant 500040 from index 57701 the next month and asked about arbitrary seeds. McCarty’s table and OEIS-Python address finite prefixes. Searches for A171943, the digit recurrence, index and terminal value in GitHub, web and publication records found no prior universal proof. Independent review is pending.
+
+Proved — Seidov’s universal stabilization conjecture
+
+[Work reviewed](<https://github.com/sarveshkapre/discoveries/pull/203>) · [OEIS source snapshot](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A171/A171943.seq>) · [Angelini’s original note](<https://oeis.org/A171943/a171943.pdf>) · [McCarty’s first 10,000 terms](<https://oeis.org/A171943/b171943.txt>)
+
+Catalog · 2026-12-28 · [oeis-a171943](catalog/records/oeis-a171943.md)
 
 <a name="group-advance"></a>
 

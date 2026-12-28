@@ -1,0 +1,52 @@
+{
+  "slug": "oeis-a171943",
+  "title": "Angelini’s digit recurrence always settles (A171943)",
+  "records": [
+    "oeis-a171943"
+  ],
+  "category": "Proof package",
+  "source": "https://oeis.org/A171943",
+  "references": [
+    {
+      "label": "OEIS question",
+      "url": "https://oeis.org/A171943"
+    },
+    {
+      "label": "OEIS source snapshot",
+      "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A171/A171943.seq"
+    },
+    {
+      "label": "Angelini’s original note",
+      "url": "https://oeis.org/A171943/a171943.pdf"
+    }
+  ],
+  "proposed_by": "Sarvesh Kapre",
+  "revision": "d3ce3b952e942d7aafb17e0ce2b5edc1e59d636a",
+  "submission": "https://github.com/sarveshkapre/discoveries/pull/203",
+  "review": "Archived. Independent review pending.",
+  "site_pending": true,
+  "verification": "Lean 4.33.1 compiled the proof and leanchecker replayed the module. The listed targets use only standard axioms. The companion program passed its default checks. See the README for the scope of the formalization.",
+  "lean": "leanprover/lean4:v4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "targets": [
+    "DigitProduct.entry",
+    "DigitProduct.Block.cross",
+    "DigitProduct.certificate_sound",
+    "DigitProduct.eventual_constancy"
+  ],
+  "git_blobs": {
+    "A171943.lean": "0bd01b0c662becea9fd31e1a876945c45811f8f4",
+    "Check.lean": "d019aeeb79d38c61d9066de351109701da4e4062"
+  },
+  "sha256": {
+    "A171943.lean": "6ceb05f44613ddfc103260eec38ea3600c7b6ee4e98a592136d50227264a810a",
+    "Check.lean": "50f557147ad1681aa2bad0b06962999d4600c7e7ce25ce52b5e3663e05fb0e97",
+    "README.md": "2a890984acc76ba3afd2535576af5a1a0f85238c5fc8ed42a13523b945b30aa1",
+    "check_certificate.py": "49bfe4743e1c08de6f4d7167bf0e46ac1301b4aeec383536f211f168e4858282",
+    "lake-manifest.json": "a3b845ce8f4caca6c9792a3af892176c3e1c08db81377c763347bb845189c95b",
+    "lakefile.toml": "c10a54d3d3a5613050e28d76fd6bf738c0a31970966986b6ffebe199eed4fe2a",
+    "lean-toolchain": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71",
+    "reproduce.sh": "ccbc942998d01ae6b609d2e043fbf4ca197755f2e1743af6d99fcbdb33dea3ae"
+  },
+  "submitted_via": "sunidhiashtekar"
+}
