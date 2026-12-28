@@ -1,0 +1,50 @@
+{
+  "slug": "oeis-a347750",
+  "title": "The three extra intersections in a row of rectangles (A347750)",
+  "records": [
+    "oeis-a347750"
+  ],
+  "category": "Proof submission",
+  "source": "https://oeis.org/A347750",
+  "references": [
+    {
+      "label": "OEIS question",
+      "url": "https://oeis.org/A347750"
+    },
+    {
+      "label": "OEIS source snapshot",
+      "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A347/A347750.seq"
+    },
+    {
+      "label": "Regular crossings",
+      "url": "https://oeis.org/A159065"
+    }
+  ],
+  "proposed_by": "Sunidhi Ashtekar",
+  "revision": "9df39d66624893e44011fe65eff4eb2d2f3a6038",
+  "submission": "https://github.com/sarveshkapre/discoveries/pull/220",
+  "review": "Under review",
+  "site_pending": true,
+  "verification": "Lean kernel replay and axiom check. Independent review pending.",
+  "lean": "leanprover/lean4:v4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "targets": [
+    "RowCrossings.pairing",
+    "RowCrossings.middle_count",
+    "RowCrossings.formula"
+  ],
+  "git_blobs": {
+    "A347750.lean": "fd243e0daea01ce52bd78d78af073e0c118f67cb",
+    "Check.lean": "8991d6da651866b5635c7a3ca5172218b86b8b25"
+  },
+  "sha256": {
+    "A347750.lean": "a5d03150de32189e0fd21792af28b60315a84c174142ba382c09bf37e41fd52c",
+    "Check.lean": "4c44914d7c8dfc1658737ebd5a741761ac1a0e3e1c7f992063439bb66e390533",
+    "README.md": "62dd5a072b7d4180c12f4a3ce08645bd9c302b22b51205adbdc4969645148e45",
+    "check_intersections.py": "5887e86d8c9edd4324e7caa412c1e1b7fc03d1aa906d7eace97c997bcc91bf1d",
+    "lake-manifest.json": "36c8956fc100f91a4f617733e20d859fc7756e724ee59f976305ea4b26342f19",
+    "lakefile.toml": "10ce96c0b18fc276af2ec6f277008ebfa87a953626338819a546934b2805c8d7",
+    "lean-toolchain": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71",
+    "reproduce.sh": "0d4766d3805698aeb7cc0a2f937d1160ce69f4011ed422ae8a242a827ebf44db"
+  }
+}

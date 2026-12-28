@@ -1038,5 +1038,61 @@
     "prs": [
       "crypto-conjura/crypto-conjura.github.io#341"
     ]
+  },
+  {
+    "id": "oeis-a347750",
+    "title": "The three extra intersections in a row of rectangles (A347750)",
+    "problem": "Draw the infinite lines through pairs of vertices of n adjacent congruent rectangles. Does the distinct finite intersection count equal twice the regular K(n+1,n+1) crossing count plus three?",
+    "field": "Combinatorial geometry",
+    "result": "The formula holds for every positive n, counting concurrent lines once at each common point. The case n=0 is excluded.",
+    "method": "Reverse the upper row by a projective involution. It pairs the exterior with all but the 2n−1 midline crossings. There are 2n+2 row vertices. Submitted via the sunidhiashtekar account. OpenAI Codex developed the proof and formalization.",
+    "reviewNote": "Lean kernel replay checked the bijection, exceptions and count in normalized coordinates. Direct homogeneous enumeration matched both sequences for n=0 through 42. Independent review pending.",
+    "links": [
+      {
+        "label": "OEIS question",
+        "url": "https://oeis.org/A347750"
+      },
+      {
+        "label": "OEIS source snapshot",
+        "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A347/A347750.seq"
+      },
+      {
+        "label": "Regular crossings",
+        "url": "https://oeis.org/A159065"
+      },
+      {
+        "label": "Projective suggestion",
+        "url": "https://math.stackexchange.com/questions/5085248"
+      },
+      {
+        "label": "Grid lines",
+        "url": "https://oeis.org/A018808"
+      },
+      {
+        "label": "Earlier interior counts",
+        "url": "https://arxiv.org/abs/2009.07918"
+      },
+      {
+        "label": "GitHub submission",
+        "url": "https://github.com/sarveshkapre/discoveries/pull/220"
+      },
+      {
+        "label": "Proof and scope",
+        "url": "https://github.com/sunidhiashtekar/sarveshkapre-discoveries/blob/9df39d66624893e44011fe65eff4eb2d2f3a6038/solves/oeis-a347750/README.md"
+      },
+      {
+        "label": "Lean proof",
+        "url": "https://github.com/sunidhiashtekar/sarveshkapre-discoveries/blob/9df39d66624893e44011fe65eff4eb2d2f3a6038/solves/oeis-a347750/A347750.lean"
+      },
+      {
+        "label": "Axiom check",
+        "url": "https://github.com/sunidhiashtekar/sarveshkapre-discoveries/blob/9df39d66624893e44011fe65eff4eb2d2f3a6038/solves/oeis-a347750/Check.lean"
+      }
+    ],
+    "date": "2026-12-28",
+    "domain": "Mathematics",
+    "kind": "Proof submission",
+    "status": "Under review",
+    "prs": []
   }
 ]
