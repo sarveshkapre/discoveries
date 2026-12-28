@@ -1,6 +1,6 @@
 # Mathematics
 
-411 public records. Each title opens the statement, evidence and review history.
+412 public records. Each title opens the statement, evidence and review history.
 
 ## Accounting
 
@@ -680,6 +680,7 @@
 
 ## Proof submission
 
+- [The forced Fibonacci coefficient and Cloitre’s limit (A081420)](<records/oeis-a081420.md>) · Under review · 2026-12-28
 - [O’Bryant’s greedy Bₕ quartics](<records/lts-a369818.md>) · Lean-checked · 2026-11-29
 - [Growing groups in systematic quasi-abelian codes](<records/crypto-0105.md>) · Under review · 2026-11-29
 - [Weak random erasure recovery for Reed–Muller codes](<records/crypto-0097.md>) · Under review · 2026-11-29

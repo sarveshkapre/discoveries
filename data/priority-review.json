@@ -3906,6 +3906,45 @@
         "crossref": "Kimberling Kotesovec A248359 least integer cosine threshold consecutive differences pi squared",
         "datacite": "\"A248359\" OR (\"Kimberling\" AND \"cosine\" AND \"threshold\")"
       }
+    },
+    {
+      "problem": "oeis-a081420",
+      "ids": [
+        "oeis-a081420"
+      ],
+      "title": "The forced Fibonacci coefficient and Cloitre’s limit (A081420)",
+      "category": "answer",
+      "claim": "The unique eventual floor coefficient of A081420 tends to (9+√5)/2 and equals φ+4−nφ³/(φⁿ−1) for n ≥ 3.",
+      "comparison": "Cloitre’s 2003 entry supplies the limit conjecture and n=3 example. The example uses the smaller root. Printed constant signs need correction at 2, 15 and 16. Searches by A081420, A001350, Cloitre, the numerical triples and the modular forcing recurrence found no earlier proof. Independent review pending.",
+      "work": "https://github.com/sarveshkapre/discoveries/pull/223",
+      "links": [
+        {
+          "label": "OEIS source snapshot",
+          "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A081/A081420.seq"
+        },
+        {
+          "label": "Related leading coefficient",
+          "url": "https://oeis.org/A001350"
+        },
+        {
+          "label": "Ordinary Fibonacci sequence",
+          "url": "https://oeis.org/A000045"
+        }
+      ],
+      "catalogDate": "2026-12-28",
+      "outcomes": [
+        {
+          "id": "oeis-a081420",
+          "title": "Forced Fibonacci limit and floor remainder",
+          "type": "proofs",
+          "description": "The unique eventual floor coefficient of A081420 tends to (9+√5)/2 and equals φ+4−nφ³/(φⁿ−1) for n ≥ 3.",
+          "source": "https://oeis.org/A081420"
+        }
+      ],
+      "search": {
+        "crossref": "A081420 Fibonacci periodic inhomogeneous recurrence f(k) k mod n Cloitre root limit",
+        "datacite": "\"A081420\" OR (\"Cloitre\" AND \"Fibonacci\" AND \"periodic\")"
+      }
     }
   ]
 }

@@ -1038,5 +1038,53 @@
     "prs": [
       "crypto-conjura/crypto-conjura.github.io#341"
     ]
+  },
+  {
+    "id": "oeis-a081420",
+    "title": "The forced Fibonacci coefficient and Cloitre’s limit (A081420)",
+    "problem": "Add k modulo n to the Fibonacci recurrence at each k ≥ 3. Which coefficient of the ordinary Fibonacci sequence gives an eventually periodic floor remainder, and what is its limit?",
+    "field": "Recurrence sequences",
+    "result": "For n ≥ 3 the unique coefficient is φ+4−nφ³/(φⁿ−1). Its limit is (9+√5)/2 and the remainder eventually repeats after 2n steps. Some unsigned polynomial triples require sign corrections.",
+    "method": "Cancel forcing across two blocks. The remainder is periodic plus a decaying mode of fixed sign on each residue modulo 2n. Submitted via the sunidhiashtekar account. OpenAI Codex developed the proof and formalization.",
+    "reviewNote": "Lean kernel replay checked existence, uniqueness, the limit and eventual root choice. Exact arithmetic checked the printed coefficients for n=2 to 16 and late blocks through 128. Independent review pending.",
+    "links": [
+      {
+        "label": "OEIS question",
+        "url": "https://oeis.org/A081420"
+      },
+      {
+        "label": "OEIS source snapshot",
+        "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A081/A081420.seq"
+      },
+      {
+        "label": "Related leading coefficient",
+        "url": "https://oeis.org/A001350"
+      },
+      {
+        "label": "Ordinary Fibonacci sequence",
+        "url": "https://oeis.org/A000045"
+      },
+      {
+        "label": "GitHub submission",
+        "url": "https://github.com/sarveshkapre/discoveries/pull/223"
+      },
+      {
+        "label": "Proof and scope",
+        "url": "https://github.com/sunidhiashtekar/sarveshkapre-discoveries/blob/d4705c64acd6e2bc3b78c2258c043accc0571495/solves/oeis-a081420/README.md"
+      },
+      {
+        "label": "Lean proof",
+        "url": "https://github.com/sunidhiashtekar/sarveshkapre-discoveries/blob/d4705c64acd6e2bc3b78c2258c043accc0571495/solves/oeis-a081420/A081420.lean"
+      },
+      {
+        "label": "Axiom check",
+        "url": "https://github.com/sunidhiashtekar/sarveshkapre-discoveries/blob/d4705c64acd6e2bc3b78c2258c043accc0571495/solves/oeis-a081420/Check.lean"
+      }
+    ],
+    "date": "2026-12-28",
+    "domain": "Mathematics",
+    "kind": "Proof submission",
+    "status": "Under review",
+    "prs": []
   }
 ]
