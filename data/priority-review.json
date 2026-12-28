@@ -2671,6 +2671,49 @@
         "crossref": "A074755 Wilson count n-digit trimorphic numbers 10 to 13 automorphic Israel",
         "datacite": "\"A074755\" OR (\"trimorphic\" AND \"Wilson\")"
       }
+    },
+    {
+      "problem": "oeis-a183047",
+      "ids": [
+        "oeis-a183047"
+      ],
+      "title": "Knight distances on concentric squares (A183047 and A183048)",
+      "category": "answer",
+      "claim": "The square and boundary series in A183047 and A183048 equal Barker’s proposed functions for all coefficients, including the exceptional small radii.",
+      "comparison": "Kimberling’s December 2010 entries define the sums and Barker’s May 4, 2014 formulas are marked empirical. A065775 and David K’s 2019 answer give pointwise distances. A sum over every side still requires a recurrence and endpoint correction. Searches by both identifiers, sums and initial values across web results, code, commits, repositories and DOI metadata found no earlier proof. Independent review is pending.",
+      "work": "https://github.com/sarveshkapre/discoveries/pull/185",
+      "links": [
+        {
+          "label": "OEIS source snapshot",
+          "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A183/A183047.seq"
+        },
+        {
+          "label": "Barker’s boundary formula",
+          "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A183/A183048.seq"
+        },
+        {
+          "label": "Pointwise distance formula",
+          "url": "https://math.stackexchange.com/questions/3270282/chess-board-knight-distance"
+        },
+        {
+          "label": "Kimberling’s distance recurrence",
+          "url": "https://oeis.org/A065775"
+        }
+      ],
+      "catalogDate": "2026-12-28",
+      "outcomes": [
+        {
+          "id": "oeis-a183047",
+          "title": "Knight-distance sums on squares",
+          "type": "proofs",
+          "description": "The square and boundary series in A183047 and A183048 equal Barker’s proposed functions for all coefficients, including the exceptional small radii.",
+          "source": "https://oeis.org/A183047"
+        }
+      ],
+      "search": {
+        "crossref": "A183047 Colin Barker Clark Kimberling sum of knight distances origin square lattice generating function number moves",
+        "datacite": "\"A183047\" OR (\"knight\" AND \"sum of distances\" AND \"lattice\")"
+      }
     }
   ]
 }

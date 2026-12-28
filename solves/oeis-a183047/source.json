@@ -1,0 +1,52 @@
+{
+  "slug": "oeis-a183047",
+  "title": "Knight distances on concentric squares (A183047 and A183048)",
+  "records": [
+    "oeis-a183047"
+  ],
+  "category": "Proof package",
+  "source": "https://oeis.org/A183047",
+  "references": [
+    {
+      "label": "OEIS question",
+      "url": "https://oeis.org/A183047"
+    },
+    {
+      "label": "OEIS source snapshot",
+      "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A183/A183047.seq"
+    },
+    {
+      "label": "Barker’s boundary formula",
+      "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A183/A183048.seq"
+    }
+  ],
+  "proposed_by": "Sarvesh Kapre",
+  "revision": "97cc44ab47fca8338907ae8dbd671d26086943c1",
+  "submission": "https://github.com/sarveshkapre/discoveries/pull/185",
+  "review": "Archived. Independent review pending.",
+  "site_pending": true,
+  "verification": "Lean 4.33.1 compiled the proof and leanchecker replayed the module. The listed targets use only standard axioms. The companion program passed its default checks. See the README for the scope of the formalization.",
+  "lean": "leanprover/lean4:v4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "targets": [
+    "KnightSquare.shortest",
+    "KnightSquare.recurrence",
+    "KnightSquare.boundary_gf",
+    "KnightSquare.square_gf"
+  ],
+  "git_blobs": {
+    "A183047.lean": "1146a35da96ffd4759a1107d28abf635cc05cfab",
+    "Check.lean": "8c14bf37ba2389766cd6faacd1c5bf4b1c31c684"
+  },
+  "sha256": {
+    "A183047.lean": "2eb203e50feed7343dc82bb51066555a1d62035781fd8c9639b47c8b90fc2989",
+    "Check.lean": "ded02214e1bea6c8d22c6fe11f3aed13e23dd452a8b09a46c4a020900f10e9b8",
+    "README.md": "c7a8acac9ab33a8427dd916817025844af29df1ae20f1cea4eb776c655ebb083",
+    "check_board.py": "db48e3c9ef5eb80850c0f071c0862da6ba281f6f6fc185513178482cdaf50f60",
+    "lake-manifest.json": "0c5af8b0de7e13f9d0a7dcb3c1e6ccd4c248593224a59605776854639c42bb56",
+    "lakefile.toml": "786517dd072e76e5cecce9805e6baddf081c5a3427c5662f17c79262bcee73a7",
+    "lean-toolchain": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71",
+    "reproduce.sh": "be50b4e84fc20cff70a5a37fe404fec93756158425e1623fcc8a8ce841e35b30"
+  },
+  "submitted_via": "sunidhiashtekar"
+}

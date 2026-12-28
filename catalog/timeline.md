@@ -4,6 +4,7 @@ Dates follow the public contribution records. Pull-request opening and merge dat
 
 ## 2026-12-28
 
+- [Knight distances on concentric squares (A183047 and A183048)](<records/oeis-a183047.md>) · Lean-checked targets. Independent review pending
 - [Sharp bounds on decimal trimorphic numbers (A074755)](<records/oeis-a074755.md>) · Lean-checked targets. Independent review pending
 - [The exact six-cycle of sorted doubling (A333302)](<records/oeis-a333302.md>) · Lean-checked targets. Independent review pending
 - [Counting integers with an equal-sum digit split (A083967)](<records/oeis-a083967.md>) · Lean-checked targets. Independent review pending
