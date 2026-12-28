@@ -1038,5 +1038,61 @@
     "prs": [
       "crypto-conjura/crypto-conjura.github.io#341"
     ]
+  },
+  {
+    "id": "oeis-a328754",
+    "title": "Exact subsequential limits in two greedy decimal walks",
+    "problem": "For the lexicographically first distinct positive integers with successive ratios having first nonzero digit 3 or 2, which limits occur in a(n)/n?",
+    "field": "Combinatorics of sequences",
+    "result": "For digit 3 the limits are exactly 2/3 and 2. For digit 2 they are 7/12, 7/6 and 7/3. The tail splits into blocks of two or three terms beginning at the least unused integer.",
+    "method": "At each block boundary the larger used terms have used predecessors under division by the digit. Comparing two cutoffs cancels the internal block terms and gives the density of starts. Submitted via the sunidhiashtekar account. OpenAI Codex developed the proof, formalization and checks.",
+    "reviewNote": "Lean verifies the full greedy construction and both directions of each limit classification. Python matches 1,000 terms for each walk and checks 100,000 blocks per digit. No claim for other digits. Independent review pending.",
+    "links": [
+      {
+        "label": "OEIS question",
+        "url": "https://oeis.org/A328754"
+      },
+      {
+        "label": "OEIS source snapshot",
+        "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A328/A328754.seq"
+      },
+      {
+        "label": "Paired question by Sigrist",
+        "url": "https://oeis.org/A328753"
+      },
+      {
+        "label": "Digit two source snapshot",
+        "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A328/A328753.seq"
+      },
+      {
+        "label": "Digit three table",
+        "url": "https://oeis.org/A328754/b328754.txt"
+      },
+      {
+        "label": "Digit two table",
+        "url": "https://oeis.org/A328753/b328753.txt"
+      },
+      {
+        "label": "GitHub submission",
+        "url": "https://github.com/sarveshkapre/discoveries/pull/250"
+      },
+      {
+        "label": "Proof and scope",
+        "url": "https://github.com/sunidhiashtekar/sarveshkapre-discoveries/blob/044e440b9e89f62f0dea7dedd2ab4eca819b42d8/solves/oeis-a328754/README.md"
+      },
+      {
+        "label": "Lean proof",
+        "url": "https://github.com/sunidhiashtekar/sarveshkapre-discoveries/blob/044e440b9e89f62f0dea7dedd2ab4eca819b42d8/solves/oeis-a328754/A328754.lean"
+      },
+      {
+        "label": "Axiom check",
+        "url": "https://github.com/sunidhiashtekar/sarveshkapre-discoveries/blob/044e440b9e89f62f0dea7dedd2ab4eca819b42d8/solves/oeis-a328754/Check.lean"
+      }
+    ],
+    "date": "2026-12-28",
+    "domain": "Mathematics",
+    "kind": "Proof submission",
+    "status": "Under review",
+    "prs": []
   }
 ]
