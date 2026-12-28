@@ -1038,5 +1038,57 @@
     "prs": [
       "crypto-conjura/crypto-conjura.github.io#341"
     ]
+  },
+  {
+    "id": "mo-506717",
+    "title": "Counting with divisors by two finite cancellations",
+    "problem": "For N = 4r−1, does the difference of Amdeberhan’s two counts of quadruples with odd u and v equal the proposed signed sum of (d+1)/2 over divisors d of N?",
+    "field": "Combinatorial number theory",
+    "result": "Yes for every positive r. The weighted quadruples reduce to a diagonal where the equation factors, proving the double-series identity from the earlier question as well.",
+    "method": "Give the solutions of xy+zw = N weight determined by y modulo four. Use an involution and two complementary changes of variables to leave only y = w. Submitted via the sunidhiashtekar account. OpenAI Codex developed the proof, formalization and checks.",
+    "reviewNote": "Lean proves finiteness and the full cardinality identity. Python checks 1,000 original counts, 150 double-series coefficients and all 10,000 entries of A053091. No claim of a polyomino bijection. Independent review pending.",
+    "links": [
+      {
+        "label": "Amdeberhan’s question",
+        "url": "https://mathoverflow.net/questions/506717"
+      },
+      {
+        "label": "Earlier coefficient question",
+        "url": "https://mathoverflow.net/questions/504290"
+      },
+      {
+        "label": "Beenakker on the single series",
+        "url": "https://mathoverflow.net/a/504344"
+      },
+      {
+        "label": "Taylor’s divisor formula",
+        "url": "https://oeis.org/A053091"
+      },
+      {
+        "label": "Related double Lambert identity",
+        "url": "https://arxiv.org/abs/2605.21163"
+      },
+      {
+        "label": "GitHub submission",
+        "url": "https://github.com/sarveshkapre/discoveries/pull/245"
+      },
+      {
+        "label": "Proof and scope",
+        "url": "https://github.com/sunidhiashtekar/sarveshkapre-discoveries/blob/0c72fdc72627747822ed7ad75b2d72d29e4ecaf5/solves/mo-506717/README.md"
+      },
+      {
+        "label": "Axiom check",
+        "url": "https://github.com/sunidhiashtekar/sarveshkapre-discoveries/blob/0c72fdc72627747822ed7ad75b2d72d29e4ecaf5/solves/mo-506717/Check.lean"
+      },
+      {
+        "label": "Lean proof",
+        "url": "https://github.com/sunidhiashtekar/sarveshkapre-discoveries/blob/0c72fdc72627747822ed7ad75b2d72d29e4ecaf5/solves/mo-506717/MO506717.lean"
+      }
+    ],
+    "date": "2026-12-28",
+    "domain": "Mathematics",
+    "kind": "Proof submission",
+    "status": "Under review",
+    "prs": []
   }
 ]

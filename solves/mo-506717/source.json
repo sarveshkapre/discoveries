@@ -1,0 +1,53 @@
+{
+  "slug": "mo-506717",
+  "title": "Counting with divisors by two finite cancellations",
+  "records": [
+    "mo-506717"
+  ],
+  "category": "Proof submission",
+  "source": "https://mathoverflow.net/questions/506717",
+  "references": [
+    {
+      "label": "Amdeberhan’s question",
+      "url": "https://mathoverflow.net/questions/506717"
+    },
+    {
+      "label": "Earlier coefficient question",
+      "url": "https://mathoverflow.net/questions/504290"
+    },
+    {
+      "label": "Beenakker on the single series",
+      "url": "https://mathoverflow.net/a/504344"
+    }
+  ],
+  "proposed_by": "Sunidhi Ashtekar",
+  "revision": "0c72fdc72627747822ed7ad75b2d72d29e4ecaf5",
+  "submission": "https://github.com/sarveshkapre/discoveries/pull/245",
+  "review": "Under review",
+  "site_pending": true,
+  "verification": "Lean kernel replay and axiom check. Independent review pending.",
+  "lean": "leanprover/lean4:v4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "targets": [
+    "OddDivisors.finite_L",
+    "OddDivisors.signed_count",
+    "OddDivisors.cancel_above",
+    "OddDivisors.diagonal",
+    "OddDivisors.count",
+    "OddDivisors.amdeberhan"
+  ],
+  "git_blobs": {
+    "Check.lean": "8f3dcc90658a20b5b675f0b51c283bb511abd15e",
+    "MO506717.lean": "8d10ae4d06260565ea975b1465375369dc9021bb"
+  },
+  "sha256": {
+    "Check.lean": "9899def8013c8d1cb0b80f61e8e4a8c01a8b55c76e700c6bec2ff7b0d5f466af",
+    "MO506717.lean": "ed54f29d52c5bd37bb13c102e933651639d8cc4c6202684ac767ba22f86eb12b",
+    "README.md": "2c6421dc548bda8af364d47d9525b860d670e4d31fada89fa096a70831c2d58a",
+    "check_divisors.py": "c493110677c350232f8af98858c772ad9332fdd9fffc8f3b841392334be79628",
+    "lake-manifest.json": "58e65c63f649ad68976befccbc75c893e50a88b2e6da467103e82f762c76252a",
+    "lakefile.toml": "ba5962a34826301c4ae87bc013d458d8431465f5acf886999ff73fd87e9bbd4e",
+    "lean-toolchain": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71",
+    "reproduce.sh": "31fe5b764bb3b208f5d91c706bcb341823bb250d011ec2b562c1923537077acd"
+  }
+}

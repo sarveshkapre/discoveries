@@ -2,7 +2,7 @@
 
 As of 2026-12-28. The review starts with the 48 results originally highlighted in Discoveries and includes subsequent comparisons supplied with individual proof packages. These comparisons record the searches reported by contributors. Independent review of the additional claims remains pending.
 
-Of 90 cases, 77 had no earlier match in the sources checked. We found 8 earlier solutions and 2 direct consequences of earlier work. Priority remains unclear in 3 cases. The 77 include 46 conjectures proved and 10 disproved across 53 problems, plus 24 other findings.
+Of 91 cases, 78 had no earlier match in the sources checked. We found 8 earlier solutions and 2 direct consequences of earlier work. Priority remains unclear in 3 cases. The 78 include 47 conjectures proved and 10 disproved across 54 problems, plus 24 other findings.
 
 **No earlier match found** is a search result. Historical priority remains unproven.
 
@@ -11,7 +11,7 @@ Of 90 cases, 77 had no earlier match in the sources checked. We found 8 earlier 
 - [Earlier solutions (8)](#group-earlier)
 - [Direct consequences of earlier work (2)](#group-consequence)
 - [Unresolved priority (3)](#group-unclear)
-- [Conjecture resolutions with no earlier match found (53)](#group-answer)
+- [Conjecture resolutions with no earlier match found (54)](#group-answer)
 - [Other findings with no earlier match found (24)](#group-advance)
 
 ## How the comparisons work
@@ -212,7 +212,7 @@ Catalog · 2026-12-12 · [uz-c63-prefix](catalog/records/uz-c63-prefix.md)
 
 <a name="group-answer"></a>
 
-## Conjecture resolutions with no earlier match found (53)
+## Conjecture resolutions with no earlier match found (54)
 
 <a name="ulas-zmija-6-6"></a>
 
@@ -955,6 +955,20 @@ Proved — Consecutive cosine cutoffs
 [Work reviewed](<https://github.com/sarveshkapre/discoveries/pull/171>) · [OEIS source snapshot](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A248/A248359.seq>) · [Kimberling and Kotešovec’s table](<https://oeis.org/A248359/b248359.txt>) · [Related cosine sequence](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A248/A248360.seq>)
 
 Catalog · 2026-12-27 · [oeis-a248359](catalog/records/oeis-a248359.md)
+
+<a name="mo-506717"></a>
+
+### Counting with divisors by two finite cancellations
+
+For every positive r the difference of the two cardinalities in MO 506717 equals the sum of (d+1)/2 over divisors of 4r−1 congruent to 3 modulo four minus the corresponding sum over those congruent to 1.
+
+**No earlier solution found.** Amdeberhan posed an equivalent series question in November 2025. Beenakker and Taylor evaluated the single series and identified the divisor expression. The disputed step in the earlier comments concerns the other side. On 28 December 2026 MO 506717 had no answer or comments. Searches by 506717, 504290, A053091, both titles and alternating divisor sums found no prior complete double-series proof. Cui, Kumar and Singh address a different divisor sum. Independent review pending.
+
+Proved — The signed counts in MathOverflow 506717
+
+[Work reviewed](<https://github.com/sarveshkapre/discoveries/pull/245>) · [Earlier coefficient question](<https://mathoverflow.net/questions/504290>) · [Beenakker on the single series](<https://mathoverflow.net/a/504344>) · [Taylor’s divisor formula](<https://oeis.org/A053091>) · [Related double Lambert identity](<https://arxiv.org/abs/2605.21163>)
+
+Catalog · 2026-12-28 · [mo-506717](catalog/records/mo-506717.md)
 
 <a name="group-advance"></a>
 

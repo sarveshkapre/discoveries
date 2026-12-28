@@ -3906,6 +3906,49 @@
         "crossref": "Kimberling Kotesovec A248359 least integer cosine threshold consecutive differences pi squared",
         "datacite": "\"A248359\" OR (\"Kimberling\" AND \"cosine\" AND \"threshold\")"
       }
+    },
+    {
+      "problem": "mo-506717",
+      "ids": [
+        "mo-506717"
+      ],
+      "title": "Counting with divisors by two finite cancellations",
+      "category": "answer",
+      "claim": "For every positive r the difference of the two cardinalities in MO 506717 equals the sum of (d+1)/2 over divisors of 4r−1 congruent to 3 modulo four minus the corresponding sum over those congruent to 1.",
+      "comparison": "Amdeberhan posed an equivalent series question in November 2025. Beenakker and Taylor evaluated the single series and identified the divisor expression. The disputed step in the earlier comments concerns the other side. On 28 December 2026 MO 506717 had no answer or comments. Searches by 506717, 504290, A053091, both titles and alternating divisor sums found no prior complete double-series proof. Cui, Kumar and Singh address a different divisor sum. Independent review pending.",
+      "work": "https://github.com/sarveshkapre/discoveries/pull/245",
+      "links": [
+        {
+          "label": "Earlier coefficient question",
+          "url": "https://mathoverflow.net/questions/504290"
+        },
+        {
+          "label": "Beenakker on the single series",
+          "url": "https://mathoverflow.net/a/504344"
+        },
+        {
+          "label": "Taylor’s divisor formula",
+          "url": "https://oeis.org/A053091"
+        },
+        {
+          "label": "Related double Lambert identity",
+          "url": "https://arxiv.org/abs/2605.21163"
+        }
+      ],
+      "catalogDate": "2026-12-28",
+      "outcomes": [
+        {
+          "id": "mo-506717",
+          "title": "The signed counts in MathOverflow 506717",
+          "type": "proofs",
+          "description": "For every positive r the difference of the two cardinalities in MO 506717 equals the sum of (d+1)/2 over divisors of 4r−1 congruent to 3 modulo four minus the corresponding sum over those congruent to 1.",
+          "source": "https://mathoverflow.net/questions/506717"
+        }
+      ],
+      "search": {
+        "crossref": "Tewodros Amdeberhan 506717 Counting with divisors odd numbers divisor sums identity",
+        "datacite": "506717"
+      }
     }
   ]
 }
