@@ -35,6 +35,7 @@ Dates follow the public contribution records. Pull-request opening and merge dat
 
 ## 2026-12-27
 
+- [The unsigned ternary staircase recurrence (A062747)](<records/oeis-a062747.md>) · Lean-checked targets. Independent review pending
 - [All maximizing indices of an asymmetric trinomial power (MO 511377)](<records/mo-511377.md>) · Lean-checked targets. Independent review pending
 - [Least periods for noncrossing partitions with distinct block sizes (A361529)](<records/oeis-a361529.md>) · Lean-checked targets. Independent review pending
 - [Maximum omega-sequence sums of integer partitions (A325413)](<records/oeis-a325413.md>) · Lean-checked targets. Independent review pending

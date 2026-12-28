@@ -1,5 +1,53 @@
 [
   {
+    "id": "oeis-a062747",
+    "title": "The unsigned ternary staircase recurrence (A062747)",
+    "problem": "Do Lang’s unsigned row sums satisfy Bala’s three-term recurrence at every index n ≥ 2?",
+    "field": "Enumerative combinatorics",
+    "result": "The argument proves n(2n+1)a(n) = (4n−3)(13n−4)a(n−1) + 6(3n−1)(3n−2)a(n−2) with a(0) = 1 and a(1) = 7.",
+    "method": "Adjacent sums reduce to one weighted ternary Fuss–Catalan number. A positive expansion explains the absolute values. Wolfdieter Lang defined the array and Peter Bala conjectured the recurrence. Sarvesh Kapre directed the project. OpenAI Codex developed the proof, formalized the recurrence and ran the checks.",
+    "reviewNote": "Lean checked the recurrence from the corrected finite sum. The sign argument is in the written proof. Independent review of the statement and priority is pending.",
+    "links": [
+      {
+        "label": "OEIS question",
+        "url": "https://oeis.org/A062747"
+      },
+      {
+        "label": "OEIS source snapshot",
+        "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A062/A062747.seq"
+      },
+      {
+        "label": "Signed staircase definition",
+        "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A062/A062746.seq"
+      },
+      {
+        "label": "GitHub submission",
+        "url": "https://github.com/sarveshkapre/discoveries/pull/154"
+      },
+      {
+        "label": "Proof and scope",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/main/solves/oeis-a062747/README.md"
+      },
+      {
+        "label": "Lean proof",
+        "url": "https://github.com/sunidhiashtekar/sarveshkapre-discoveries/blob/1d13f79e1ea4102057b90e24b63271c2558be014/solves/oeis-a062747/A062747.lean"
+      },
+      {
+        "label": "Axiom check",
+        "url": "https://github.com/sunidhiashtekar/sarveshkapre-discoveries/blob/1d13f79e1ea4102057b90e24b63271c2558be014/solves/oeis-a062747/Check.lean"
+      },
+      {
+        "label": "Verified package and attribution",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/main/solves/oeis-a062747"
+      }
+    ],
+    "date": "2026-12-27",
+    "domain": "Mathematics",
+    "kind": "Proof package",
+    "status": "Lean-checked targets. Independent review pending",
+    "prs": []
+  },
+  {
     "id": "oeis-a207453",
     "title": "A product formula and a sign correction for Hardin’s grids (A207453)",
     "field": "Combinatorics",
