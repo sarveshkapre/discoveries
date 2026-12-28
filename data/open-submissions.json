@@ -1038,5 +1038,53 @@
     "prs": [
       "crypto-conjura/crypto-conjura.github.io#341"
     ]
+  },
+  {
+    "id": "mo-182948",
+    "title": "Full windows in balanced random words",
+    "problem": "With b copies of each of a letters, what is the probability that some consecutive a letters are distinct, or that a window of length 2a sees every letter?",
+    "field": "Enumerative probability",
+    "result": "An exact recurrence gives each probability for all positive a and b. At fixed a≥3, the failure probability is asymptotic to an explicit constant times (ρ/a)^(ab), where ρ is a finite avoidance graph’s Perron root.",
+    "method": "Capped distances and letter counts suffice. Relabeling allows a multiset of pairs with weights for ties. A separate Fourier calculation gives the large-b limit. Submitted via the sunidhiashtekar account. OpenAI Codex developed the proof, formalization and checks.",
+    "reviewNote": "Lean proves the two requested probabilities, positive denominator and relabeling invariance. Python compares with literal slices on 23 parameter pairs. The additional asymptotic is a written argument. Independent review pending.",
+    "links": [
+      {
+        "label": "Schaefer’s question",
+        "url": "https://mathoverflow.net/questions/182948"
+      },
+      {
+        "label": "Alexandersson’s answer",
+        "url": "https://mathoverflow.net/a/182959"
+      },
+      {
+        "label": "Special-case review",
+        "url": "https://github.com/lefttosolve2/open-math-agents/issues/381045"
+      },
+      {
+        "label": "General symbol statistics",
+        "url": "https://arxiv.org/abs/2602.02391"
+      },
+      {
+        "label": "GitHub submission",
+        "url": "https://github.com/sarveshkapre/discoveries/pull/235"
+      },
+      {
+        "label": "Proof and scope",
+        "url": "https://github.com/sunidhiashtekar/sarveshkapre-discoveries/blob/f6d6f5cd38705b197a8a3573ad07943fe608844c/solves/mo-182948/README.md"
+      },
+      {
+        "label": "Axiom check",
+        "url": "https://github.com/sunidhiashtekar/sarveshkapre-discoveries/blob/f6d6f5cd38705b197a8a3573ad07943fe608844c/solves/mo-182948/Check.lean"
+      },
+      {
+        "label": "Lean proof",
+        "url": "https://github.com/sunidhiashtekar/sarveshkapre-discoveries/blob/f6d6f5cd38705b197a8a3573ad07943fe608844c/solves/mo-182948/MO182948.lean"
+      }
+    ],
+    "date": "2026-12-28",
+    "domain": "Mathematics",
+    "kind": "Proof submission",
+    "status": "Under review",
+    "prs": []
   }
 ]

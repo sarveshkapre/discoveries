@@ -3906,6 +3906,45 @@
         "crossref": "Kimberling Kotesovec A248359 least integer cosine threshold consecutive differences pi squared",
         "datacite": "\"A248359\" OR (\"Kimberling\" AND \"cosine\" AND \"threshold\")"
       }
+    },
+    {
+      "problem": "mo-182948",
+      "ids": [
+        "mo-182948"
+      ],
+      "title": "Full windows in balanced random words",
+      "category": "answer",
+      "claim": "Exact union probabilities for windows of length a and 2a in a uniform word with b copies per letter, for every positive a,b.",
+      "comparison": "Schaefer asked both questions in 2014. Alexandersson discussed the expectation that day. The 2026 Left to Solve target proves an adjacent change for Boolean sequences. Goldwurm et al. study general multivariate rational models. Searches for MO 182948, all symbols, balanced words, multiset permutations, contiguous subsequences and rainbow windows found no prior matching calculation. Independent review pending.",
+      "work": "https://github.com/sarveshkapre/discoveries/pull/235",
+      "links": [
+        {
+          "label": "Alexandersson’s answer",
+          "url": "https://mathoverflow.net/a/182959"
+        },
+        {
+          "label": "Special-case review",
+          "url": "https://github.com/lefttosolve2/open-math-agents/issues/381045"
+        },
+        {
+          "label": "General symbol statistics",
+          "url": "https://arxiv.org/abs/2602.02391"
+        }
+      ],
+      "catalogDate": "2026-12-28",
+      "outcomes": [
+        {
+          "id": "mo-182948",
+          "title": "Full windows in a balanced shuffle",
+          "type": "proofs",
+          "description": "Exact union probabilities for windows of length a and 2a in a uniform word with b copies per letter, for every positive a,b.",
+          "source": "https://mathoverflow.net/questions/182948"
+        }
+      ],
+      "search": {
+        "crossref": "Will Schaefer probability contiguous subsequence different elements multiset permutation rainbow window consecutive complete set",
+        "datacite": "\"mo-182948\" OR (\"probability\" AND \"rainbow windows\" AND \"multiset\")"
+      }
     }
   ]
 }
