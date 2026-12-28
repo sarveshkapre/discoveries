@@ -1038,5 +1038,57 @@
     "prs": [
       "crypto-conjura/crypto-conjura.github.io#341"
     ]
+  },
+  {
+    "id": "oeis-a319537",
+    "title": "The final descent of the English E-position sequence",
+    "problem": "Does the lexicographically first sequence listing the E positions of its own English names increase strictly after index 28?",
+    "field": "Combinatorics on words",
+    "result": "Yes. The last descent is 301 to 146 at indices 28 and 29. The conclusion holds under the source spelling convention for every extension of its scale vocabulary within the stated length bound.",
+    "method": "Order the unused E positions in a queue. Count three-digit groups with few E’s to show the queue can never empty and gains enough positions for each longer range. Submitted via the sunidhiashtekar account. OpenAI Codex developed the proof, formalization and check.",
+    "reviewNote": "Lean checks the initial exclusions, the finite transition, the spelling bounds and the infinite queue theorem. The README proves lexicographic identification. Python reproduces Sigrist’s 10,000 terms. Independent review pending.",
+    "links": [
+      {
+        "label": "OEIS question",
+        "url": "https://oeis.org/A319537"
+      },
+      {
+        "label": "OEIS source snapshot",
+        "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A319/A319537.seq"
+      },
+      {
+        "label": "Sigrist’s spelling program",
+        "url": "https://oeis.org/A319537/a319537_1.pl.txt"
+      },
+      {
+        "label": "Original table",
+        "url": "https://oeis.org/A319537/b319537.txt"
+      },
+      {
+        "label": "Related decimal problem",
+        "url": "https://oeis.org/A210415"
+      },
+      {
+        "label": "GitHub submission",
+        "url": "https://github.com/sarveshkapre/discoveries/pull/257"
+      },
+      {
+        "label": "Proof and scope",
+        "url": "https://github.com/sunidhiashtekar/sarveshkapre-discoveries/blob/5be526100e6ba7568d00afcfcdf0ee8c88ca1a3a/solves/oeis-a319537/README.md"
+      },
+      {
+        "label": "Lean proof",
+        "url": "https://github.com/sunidhiashtekar/sarveshkapre-discoveries/blob/5be526100e6ba7568d00afcfcdf0ee8c88ca1a3a/solves/oeis-a319537/A319537.lean"
+      },
+      {
+        "label": "Axiom check",
+        "url": "https://github.com/sunidhiashtekar/sarveshkapre-discoveries/blob/5be526100e6ba7568d00afcfcdf0ee8c88ca1a3a/solves/oeis-a319537/Check.lean"
+      }
+    ],
+    "date": "2026-12-28",
+    "domain": "Mathematics",
+    "kind": "Proof submission",
+    "status": "Under review",
+    "prs": []
   }
 ]

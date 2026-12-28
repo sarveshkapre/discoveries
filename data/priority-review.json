@@ -3906,6 +3906,49 @@
         "crossref": "Kimberling Kotesovec A248359 least integer cosine threshold consecutive differences pi squared",
         "datacite": "\"A248359\" OR (\"Kimberling\" AND \"cosine\" AND \"threshold\")"
       }
+    },
+    {
+      "problem": "oeis-a319537",
+      "ids": [
+        "oeis-a319537"
+      ],
+      "title": "The final descent of the English E-position sequence",
+      "category": "answer",
+      "claim": "The lexicographically earliest sequence has its final descent at 28 and increases from term 29 under the specified scale convention.",
+      "comparison": "Angelini and Sigrist recorded the apparent cutoff on 22 September 2018. Sigrist’s finite table and program provide the data and spelling rule. A210415 uses decimal digits. Searches on 28 December 2026 for the entry, authors, letter positions and cutoff found no earlier proof of indefinite continuation and strict growth. Independent review pending.",
+      "work": "https://github.com/sarveshkapre/discoveries/pull/257",
+      "links": [
+        {
+          "label": "OEIS source snapshot",
+          "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A319/A319537.seq"
+        },
+        {
+          "label": "Sigrist’s spelling program",
+          "url": "https://oeis.org/A319537/a319537_1.pl.txt"
+        },
+        {
+          "label": "Original table",
+          "url": "https://oeis.org/A319537/b319537.txt"
+        },
+        {
+          "label": "Related decimal problem",
+          "url": "https://oeis.org/A210415"
+        }
+      ],
+      "catalogDate": "2026-12-28",
+      "outcomes": [
+        {
+          "id": "oeis-a319537",
+          "title": "Strict growth from term 29 of A319537",
+          "type": "proofs",
+          "description": "The lexicographically earliest sequence has its final descent at 28 and increases from term 29 under the specified scale convention.",
+          "source": "https://oeis.org/A319537"
+        }
+      ],
+      "search": {
+        "crossref": "lexicographically earliest sequence positions English names letters E Angelini Sigrist A319537",
+        "datacite": "\"A319537\" OR (\"Angelini\" AND \"Sigrist\" AND \"english\")"
+      }
     }
   ]
 }
