@@ -3906,6 +3906,53 @@
         "crossref": "Kimberling Kotesovec A248359 least integer cosine threshold consecutive differences pi squared",
         "datacite": "\"A248359\" OR (\"Kimberling\" AND \"cosine\" AND \"threshold\")"
       }
+    },
+    {
+      "problem": "oeis-a207169",
+      "ids": [
+        "oeis-a207169"
+      ],
+      "title": "A pair of word counts for Hardin’s A207169 rectangles",
+      "category": "answer",
+      "claim": "For every height h ≥ 1 and width k ≥ 12, A207169 satisfies the order-nine width recurrence. The two shorter row recurrences and all seven empirical column formulas also hold.",
+      "comparison": "Hardin proposed the recurrence in 2012. Stone treats A207167 at width six and iis 2611.00300 covers A207168 at width seven. Our A207453 argument shares the vertical rule only. Searches for A207169, the forbidden pairs and recurrence on 28 December 2026 found no all-height proof. Independent review pending.",
+      "work": "https://github.com/sarveshkapre/discoveries/pull/240",
+      "links": [
+        {
+          "label": "OEIS source snapshot",
+          "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A207/A207169.seq"
+        },
+        {
+          "label": "Hardin’s table",
+          "url": "https://oeis.org/A207169/b207169.txt"
+        },
+        {
+          "label": "Stone’s width-six case",
+          "url": "https://github.com/blakestone-x/math/blob/545acdfe17dffc76d685d710a7164acc29761efc/MonotoneGrids/README.md"
+        },
+        {
+          "label": "Width-seven transfer study",
+          "url": "https://github.com/isitsolved/journal/blob/1afb51aa73977495b14c83436f3f46fd3a56c3e3/papers/iis-2611-00300-width-7-arrays-round-11-68-recurrences-2-closed-forms-and-21/README.md"
+        },
+        {
+          "label": "Earlier column encoding",
+          "url": "https://github.com/sarveshkapre/discoveries/pull/207"
+        }
+      ],
+      "catalogDate": "2026-12-28",
+      "outcomes": [
+        {
+          "id": "oeis-a207169",
+          "title": "All-height recurrence for the center-zero grids",
+          "type": "proofs",
+          "description": "For every height h ≥ 1 and width k ≥ 12, A207169 satisfies the order-nine width recurrence. The two shorter row recurrences and all seven empirical column formulas also hold.",
+          "source": "https://oeis.org/A207169"
+        }
+      ],
+      "search": {
+        "crossref": "Roger Hardin A207169 binary arrays avoid 000 101 horizontally 001 vertically recurrence height words triples",
+        "datacite": "\"A207169\" OR \"A207453\""
+      }
     }
   ]
 }
