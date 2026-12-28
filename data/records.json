@@ -1,5 +1,61 @@
 [
   {
+    "id": "oeis-a250230",
+    "title": "Four-letter words with signed cubic steps (A250230)",
+    "problem": "Which four entries in 0,…,n admit signs making the cubes of their adjacent differences sum to zero, and how many such words are there?",
+    "field": "Combinatorics",
+    "result": "The argument proves 2a(n)=9n²+8n+2−3(n mod 2), the four-step recurrence and Barker’s generating function for n≥1.",
+    "method": "Fermat’s theorem for cubes forces a zero difference. Compress the repeated letter and count returns and progressions by endpoint parity. Sarvesh Kapre directed the work. OpenAI Codex developed and formalized the argument.",
+    "reviewNote": "Lean checks the bounded words, both parity cases, recurrence and power series. Testing all 194,481 words through n=20 and comparing 145 published terms gave agreement. Independent review is pending.",
+    "links": [
+      {
+        "label": "OEIS question",
+        "url": "https://oeis.org/A250230"
+      },
+      {
+        "label": "OEIS source snapshot",
+        "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A250/A250230.seq"
+      },
+      {
+        "label": "Parent array",
+        "url": "https://oeis.org/A250229"
+      },
+      {
+        "label": "Hardin’s table",
+        "url": "https://oeis.org/A250230/b250230.txt"
+      },
+      {
+        "label": "Synthesized generator",
+        "url": "https://github.com/provables/sequencelib/tree/dfb06c18bba196b5aa5bcb3725fe9d201fb9a61a/Sequencelib/Synthetic/A250"
+      },
+      {
+        "label": "GitHub submission",
+        "url": "https://github.com/sarveshkapre/discoveries/pull/190"
+      },
+      {
+        "label": "Proof and scope",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/main/solves/oeis-a250230/README.md"
+      },
+      {
+        "label": "Lean proof",
+        "url": "https://github.com/sunidhiashtekar/sarveshkapre-discoveries/blob/ef80fb0c2b7259c18562bae50c9100e6fe303485/solves/oeis-a250230/A250230.lean"
+      },
+      {
+        "label": "Axiom check",
+        "url": "https://github.com/sunidhiashtekar/sarveshkapre-discoveries/blob/ef80fb0c2b7259c18562bae50c9100e6fe303485/solves/oeis-a250230/Check.lean"
+      },
+      {
+        "label": "Verified package and attribution",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/main/solves/oeis-a250230"
+      }
+    ],
+    "date": "2026-12-28",
+    "domain": "Mathematics",
+    "kind": "Proof package",
+    "status": "Lean-checked targets. Independent review pending",
+    "prs": []
+  },
+  {
     "id": "oeis-a320357",
     "title": "Subexponential growth of a divisor-delay sequence (A320357)",
     "problem": "Is Zizka’s recurrence a(n)=a(n−1)+a(n−τ(n)), with both initial terms one, asymptotic to 3.179662855437 exp(0.3175n)?",

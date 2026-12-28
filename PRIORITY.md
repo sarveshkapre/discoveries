@@ -2,7 +2,7 @@
 
 As of 2026-12-28. The review starts with the 48 results originally highlighted in Discoveries and includes subsequent comparisons supplied with individual proof packages. These comparisons record the searches reported by contributors. Independent review of the additional claims remains pending.
 
-Of 66 cases, 53 had no earlier match in the sources checked. We found 8 earlier solutions and 2 direct consequences of earlier work. Priority remains unclear in 3 cases. The 53 include 25 conjectures proved and 7 disproved across 29 problems, plus 24 other findings.
+Of 67 cases, 54 had no earlier match in the sources checked. We found 8 earlier solutions and 2 direct consequences of earlier work. Priority remains unclear in 3 cases. The 54 include 26 conjectures proved and 7 disproved across 30 problems, plus 24 other findings.
 
 **No earlier match found** is a search result. Historical priority remains unproven.
 
@@ -11,7 +11,7 @@ Of 66 cases, 53 had no earlier match in the sources checked. We found 8 earlier 
 - [Earlier solutions (8)](#group-earlier)
 - [Direct consequences of earlier work (2)](#group-consequence)
 - [Unresolved priority (3)](#group-unclear)
-- [Conjecture resolutions with no earlier match found (29)](#group-answer)
+- [Conjecture resolutions with no earlier match found (30)](#group-answer)
 - [Other findings with no earlier match found (24)](#group-advance)
 
 ## How the comparisons work
@@ -212,7 +212,7 @@ Catalog · 2026-12-12 · [uz-c63-prefix](catalog/records/uz-c63-prefix.md)
 
 <a name="group-answer"></a>
 
-## Conjecture resolutions with no earlier match found (29)
+## Conjecture resolutions with no earlier match found (30)
 
 <a name="ulas-zmija-6-6"></a>
 
@@ -619,6 +619,20 @@ Disproved — Divisor-delay exponential fit
 [Work reviewed](<https://github.com/sarveshkapre/discoveries/pull/189>) · [OEIS source snapshot](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A320/A320357.seq>) · [Kotesovec’s table](<https://oeis.org/A320357/b320357.txt>) · [Second moments for prime divisors](<https://cs.nyu.edu/~spencer/rg06/prime.pdf>)
 
 Catalog · 2026-12-28 · [oeis-a320357](catalog/records/oeis-a320357.md)
+
+<a name="oeis-a250230"></a>
+
+### Four-letter words with signed cubic steps (A250230)
+
+The bounded length-four signed cubic word count has the two predicted quadratic formulas, recurrence and generating function.
+
+**No earlier solution found.** Hardin recorded the count in November 2014 and Barker added the empirical generating function in November 2018. Sequencelib’s synthesized term generator supplies no counting proof. Fermat’s theorem for cubes supplies the nonvanishing obstruction. Searches for A250229, A250230, Hardin and cubes of adjacent differences on the web, GitHub and in publication metadata found no earlier proof of this enumeration. Independent review is pending.
+
+Proved — Signed cubic steps
+
+[Work reviewed](<https://github.com/sarveshkapre/discoveries/pull/190>) · [OEIS source snapshot](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A250/A250230.seq>) · [Parent array](<https://oeis.org/A250229>) · [Hardin’s table](<https://oeis.org/A250230/b250230.txt>) · [Synthesized generator](<https://github.com/provables/sequencelib/tree/dfb06c18bba196b5aa5bcb3725fe9d201fb9a61a/Sequencelib/Synthetic/A250>)
+
+Catalog · 2026-12-28 · [oeis-a250230](catalog/records/oeis-a250230.md)
 
 <a name="group-advance"></a>
 

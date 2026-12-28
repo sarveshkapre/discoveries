@@ -1,0 +1,52 @@
+{
+  "slug": "oeis-a250230",
+  "title": "Four-letter words with signed cubic steps (A250230)",
+  "records": [
+    "oeis-a250230"
+  ],
+  "category": "Proof package",
+  "source": "https://oeis.org/A250230",
+  "references": [
+    {
+      "label": "OEIS question",
+      "url": "https://oeis.org/A250230"
+    },
+    {
+      "label": "OEIS source snapshot",
+      "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A250/A250230.seq"
+    },
+    {
+      "label": "Parent array",
+      "url": "https://oeis.org/A250229"
+    }
+  ],
+  "proposed_by": "Sarvesh Kapre",
+  "revision": "ef80fb0c2b7259c18562bae50c9100e6fe303485",
+  "submission": "https://github.com/sarveshkapre/discoveries/pull/190",
+  "review": "Archived. Independent review pending.",
+  "site_pending": true,
+  "verification": "Lean 4.33.1 compiled the proof and leanchecker replayed the module. The listed targets use only standard axioms. The companion program passed its default checks. See the README for the scope of the formalization.",
+  "lean": "leanprover/lean4:v4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "targets": [
+    "CubicSteps.signed_iff",
+    "CubicSteps.count",
+    "CubicSteps.recurrence",
+    "CubicSteps.series"
+  ],
+  "git_blobs": {
+    "A250230.lean": "bb42fcb3d02b9ba0054eedc8bbb9746709dcbdcb",
+    "Check.lean": "0e6c4c9d8fc0f8fd2107324e3fdbfe031f0d9acd"
+  },
+  "sha256": {
+    "A250230.lean": "a28a60601de7c8056232b8e41570067c3970983a258baa6624c4e16b3b46d0c5",
+    "Check.lean": "1548e62e2710a5f20ff8deb7f496ebd9216c9cef1c444e03c38df0e1c4489de0",
+    "README.md": "867c1ba10e872f67d6205b632ac60060e0c850460ec9027df824cde5645720b7",
+    "check_cubes.py": "0de8d7131c4a1a483fa61f7f22b6357860cee58ac1d3bf49e6c260235938a004",
+    "lake-manifest.json": "25de5dc5256e427f0e76ec65f85bb723110be180001421c11d7a90c9af2e19c6",
+    "lakefile.toml": "445a6003cee732f0fdc1f817bb0d3e30d6805a0699f997d47e76d05f63fd2bbb",
+    "lean-toolchain": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71",
+    "reproduce.sh": "ce347acb7486179a04b3bb13d433213ee721363994cdf7f8875a399de8f98813"
+  },
+  "submitted_via": "sunidhiashtekar"
+}

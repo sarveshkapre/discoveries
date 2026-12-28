@@ -2890,6 +2890,49 @@
         "crossref": "A320357 Zizka empirical 3.179662855437 subexponential growth recurrence number divisors delay sequence",
         "datacite": "\"A320357\" OR \"3.179662855437\""
       }
+    },
+    {
+      "problem": "oeis-a250230",
+      "ids": [
+        "oeis-a250230"
+      ],
+      "title": "Four-letter words with signed cubic steps (A250230)",
+      "category": "answer",
+      "claim": "The bounded length-four signed cubic word count has the two predicted quadratic formulas, recurrence and generating function.",
+      "comparison": "Hardin recorded the count in November 2014 and Barker added the empirical generating function in November 2018. Sequencelib’s synthesized term generator supplies no counting proof. Fermat’s theorem for cubes supplies the nonvanishing obstruction. Searches for A250229, A250230, Hardin and cubes of adjacent differences on the web, GitHub and in publication metadata found no earlier proof of this enumeration. Independent review is pending.",
+      "work": "https://github.com/sarveshkapre/discoveries/pull/190",
+      "links": [
+        {
+          "label": "OEIS source snapshot",
+          "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A250/A250230.seq"
+        },
+        {
+          "label": "Parent array",
+          "url": "https://oeis.org/A250229"
+        },
+        {
+          "label": "Hardin’s table",
+          "url": "https://oeis.org/A250230/b250230.txt"
+        },
+        {
+          "label": "Synthesized generator",
+          "url": "https://github.com/provables/sequencelib/tree/dfb06c18bba196b5aa5bcb3725fe9d201fb9a61a/Sequencelib/Synthetic/A250"
+        }
+      ],
+      "catalogDate": "2026-12-28",
+      "outcomes": [
+        {
+          "id": "oeis-a250230",
+          "title": "Signed cubic steps",
+          "type": "proofs",
+          "description": "The bounded length-four signed cubic word count has the two predicted quadratic formulas, recurrence and generating function.",
+          "source": "https://oeis.org/A250230"
+        }
+      ],
+      "search": {
+        "crossref": "Hardin A250230 arrays signed cubes adjacent differences counting",
+        "datacite": "\"A250230\" OR (\"cubes of adjacent differences\" AND \"arrays\")"
+      }
     }
   ]
 }
