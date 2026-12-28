@@ -3906,6 +3906,53 @@
         "crossref": "Kimberling Kotesovec A248359 least integer cosine threshold consecutive differences pi squared",
         "datacite": "\"A248359\" OR (\"Kimberling\" AND \"cosine\" AND \"threshold\")"
       }
+    },
+    {
+      "problem": "oeis-a144092",
+      "ids": [
+        "oeis-a144092"
+      ],
+      "title": "Which entries of Barry’s Hankel triangle are odd?",
+      "category": "answer",
+      "claim": "For every row n the sum of the residues mod 2 in A144092 is A061338(n+1). A144093 asks the identical question.",
+      "comparison": "Barry posed both versions in 2008. The comparison recurrence is in A061338 with a 2026 correction. Cigler treated power-of-two Hankel sequences in 2018 and backward Catalan shifts in 2023. Searches for A144092, A144093, A061338, shifted Hankel parity and Rueppel determinants located related shifts but no earlier row-sum solution. Independent review pending.",
+      "work": "https://github.com/sarveshkapre/discoveries/pull/234",
+      "links": [
+        {
+          "label": "OEIS source snapshot",
+          "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A144/A144092.seq"
+        },
+        {
+          "label": "Parity triangle",
+          "url": "https://oeis.org/A144093"
+        },
+        {
+          "label": "A061338 recurrence",
+          "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A061/A061338.seq"
+        },
+        {
+          "label": "Cigler on related determinants",
+          "url": "https://arxiv.org/abs/1803.05164"
+        },
+        {
+          "label": "Backward shifts",
+          "url": "https://arxiv.org/abs/2306.07733"
+        }
+      ],
+      "catalogDate": "2026-12-28",
+      "outcomes": [
+        {
+          "id": "oeis-a144092",
+          "title": "Barry’s parity triangle and the list merging recurrence",
+          "type": "proofs",
+          "description": "For every row n the sum of the residues mod 2 in A144092 is A061338(n+1). A144093 asks the identical question.",
+          "source": "https://oeis.org/A144092"
+        }
+      ],
+      "search": {
+        "crossref": "Hankel determinants shifted central binomial coefficients parity negative indices Cigler Barry",
+        "datacite": "\"A144092\" OR \"A144093\" OR (\"Hankel\" AND \"binomial\" AND \"shifts\")"
+      }
     }
   ]
 }
