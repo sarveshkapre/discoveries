@@ -2,7 +2,7 @@
 
 As of 2026-12-28. The review starts with the 48 results originally highlighted in Discoveries and includes subsequent comparisons supplied with individual proof packages. These comparisons record the searches reported by contributors. Independent review of the additional claims remains pending.
 
-Of 75 cases, 62 had no earlier match in the sources checked. We found 8 earlier solutions and 2 direct consequences of earlier work. Priority remains unclear in 3 cases. The 62 include 32 conjectures proved and 9 disproved across 38 problems, plus 24 other findings.
+Of 76 cases, 63 had no earlier match in the sources checked. We found 8 earlier solutions and 2 direct consequences of earlier work. Priority remains unclear in 3 cases. The 63 include 33 conjectures proved and 9 disproved across 39 problems, plus 24 other findings.
 
 **No earlier match found** is a search result. Historical priority remains unproven.
 
@@ -11,7 +11,7 @@ Of 75 cases, 62 had no earlier match in the sources checked. We found 8 earlier 
 - [Earlier solutions (8)](#group-earlier)
 - [Direct consequences of earlier work (2)](#group-consequence)
 - [Unresolved priority (3)](#group-unclear)
-- [Conjecture resolutions with no earlier match found (38)](#group-answer)
+- [Conjecture resolutions with no earlier match found (39)](#group-answer)
 - [Other findings with no earlier match found (24)](#group-advance)
 
 ## How the comparisons work
@@ -212,7 +212,7 @@ Catalog · 2026-12-12 · [uz-c63-prefix](catalog/records/uz-c63-prefix.md)
 
 <a name="group-answer"></a>
 
-## Conjecture resolutions with no earlier match found (38)
+## Conjecture resolutions with no earlier match found (39)
 
 <a name="ulas-zmija-6-6"></a>
 
@@ -745,6 +745,20 @@ Proved — Regression and the maximum Fibonacci seed
 [Work reviewed](<https://github.com/sarveshkapre/discoveries/pull/200>) · [OEIS source snapshot](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A286/A286326.seq>) · [Kimberling’s regression array](<https://oeis.org/A097367>) · [Row minimum](<https://oeis.org/A097368>) · [Slow Fibonacci walks](<https://arxiv.org/abs/1903.08274>) · [Earlier work on first occurrences for seed sums](<https://github.com/sarveshkapre/discoveries/pull/172>)
 
 Catalog · 2026-12-28 · [oeis-a286326](catalog/records/oeis-a286326.md)
+
+<a name="oeis-a276273"></a>
+
+### Munn’s double Gray formula for mixed pairs (A276273)
+
+The greedy sequence is exactly 1 + popcount(Gray(Gray(n−1))) and is pointwise minimal.
+
+**No earlier solution found.** Angelini and Falcoz defined A276273 in 2016. Munn proposed the expression in 2023. A064706 credits Hanna’s 2004 XOR formula. The 2024 joeis-lite entry implements Munn’s expression. Searches by identifier, mixed pairs, parity and Gray formula across the web, GitHub and publication metadata found no prior proof of the greedy equivalence. Independent review is pending.
+
+Proved — Munn’s double Gray formula
+
+[Work reviewed](<https://github.com/sarveshkapre/discoveries/pull/201>) · [OEIS source snapshot](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A276/A276273.seq>) · [Hanna’s double Gray identity](<https://oeis.org/A064706>) · [Falcoz’s table](<https://oeis.org/A276273/b276273.txt>) · [Formula implementation](<https://github.com/gfis/joeis-lite/blob/4f07eda6164f1e625b5b657ca8dbc2d294974f78/internal/fischer/aman/2024-07-24.ack.man>)
+
+Catalog · 2026-12-28 · [oeis-a276273](catalog/records/oeis-a276273.md)
 
 <a name="group-advance"></a>
 

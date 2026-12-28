@@ -3269,6 +3269,49 @@
         "crossref": "A286326 Fibonacci regression array smallest maximum initial terms Fibonacci walks row minimum Kimberling",
         "datacite": "\"A286326\" OR \"A097368\" OR \"A097367\" OR \"Fibonacci regression array\""
       }
+    },
+    {
+      "problem": "oeis-a276273",
+      "ids": [
+        "oeis-a276273"
+      ],
+      "title": "Munn’s double Gray formula for mixed pairs (A276273)",
+      "category": "answer",
+      "claim": "The greedy sequence is exactly 1 + popcount(Gray(Gray(n−1))) and is pointwise minimal.",
+      "comparison": "Angelini and Falcoz defined A276273 in 2016. Munn proposed the expression in 2023. A064706 credits Hanna’s 2004 XOR formula. The 2024 joeis-lite entry implements Munn’s expression. Searches by identifier, mixed pairs, parity and Gray formula across the web, GitHub and publication metadata found no prior proof of the greedy equivalence. Independent review is pending.",
+      "work": "https://github.com/sarveshkapre/discoveries/pull/201",
+      "links": [
+        {
+          "label": "OEIS source snapshot",
+          "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A276/A276273.seq"
+        },
+        {
+          "label": "Hanna’s double Gray identity",
+          "url": "https://oeis.org/A064706"
+        },
+        {
+          "label": "Falcoz’s table",
+          "url": "https://oeis.org/A276273/b276273.txt"
+        },
+        {
+          "label": "Formula implementation",
+          "url": "https://github.com/gfis/joeis-lite/blob/4f07eda6164f1e625b5b657ca8dbc2d294974f78/internal/fischer/aman/2024-07-24.ack.man"
+        }
+      ],
+      "catalogDate": "2026-12-28",
+      "outcomes": [
+        {
+          "id": "oeis-a276273",
+          "title": "Munn’s double Gray formula",
+          "type": "proofs",
+          "description": "The greedy sequence is exactly 1 + popcount(Gray(Gray(n−1))) and is pointwise minimal.",
+          "source": "https://oeis.org/A276273"
+        }
+      ],
+      "search": {
+        "crossref": "A276273 mixed pair integers Gray code Angelini Falcoz Peter Munn binary weight",
+        "datacite": "\"A276273\" OR \"A064706\" OR (\"Angelini\" AND \"mixed pair\")"
+      }
     }
   ]
 }

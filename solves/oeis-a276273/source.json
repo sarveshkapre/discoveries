@@ -1,0 +1,54 @@
+{
+  "slug": "oeis-a276273",
+  "title": "Munn’s double Gray formula for mixed pairs (A276273)",
+  "records": [
+    "oeis-a276273"
+  ],
+  "category": "Proof package",
+  "source": "https://oeis.org/A276273",
+  "references": [
+    {
+      "label": "OEIS question",
+      "url": "https://oeis.org/A276273"
+    },
+    {
+      "label": "OEIS source snapshot",
+      "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A276/A276273.seq"
+    },
+    {
+      "label": "Hanna’s double Gray identity",
+      "url": "https://oeis.org/A064706"
+    }
+  ],
+  "proposed_by": "Sarvesh Kapre",
+  "revision": "783f026d12f4cacd62988508fc9ca06c5e2082ba",
+  "submission": "https://github.com/sarveshkapre/discoveries/pull/201",
+  "review": "Archived. Independent review pending.",
+  "site_pending": true,
+  "verification": "Lean 4.33.1 compiled the proof and leanchecker replayed the module. The listed targets use only standard axioms. The companion program passed its default checks. See the README for the scope of the formalization.",
+  "lean": "leanprover/lean4:v4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "targets": [
+    "MixedPairs.gray_twice",
+    "MixedPairs.mixed",
+    "MixedPairs.admissible",
+    "MixedPairs.least",
+    "MixedPairs.formula",
+    "MixedPairs.occurs"
+  ],
+  "git_blobs": {
+    "A276273.lean": "69b00aace2fbc1198d589b88d48d40af356117d7",
+    "Check.lean": "1c0105b1ae675cd94ebd6c2d2aa7a9087e258c3a"
+  },
+  "sha256": {
+    "A276273.lean": "931304ba0870ec9858af6b3139c05c62663db673b34f83ceca9a32aaf4e08d0b",
+    "Check.lean": "85bdc014d81b2cfee262ef145d1b631335637051f8267c1ef35c7af5f8281077",
+    "README.md": "e6daeeceeab59489f8a72fc939819970fbc741a1fcd4f905d6242736c5908273",
+    "check_pairs.py": "34c79e8aada8ac22755bd9c1d804f1f861a955a97ac6ff66deb4ee5c57017c40",
+    "lake-manifest.json": "20cb9c4d7b29e2c189ae175de892652ce18daf07f8382d936f2b0f2002cf6055",
+    "lakefile.toml": "4239ee1fec6a10f6e87491cde1c0cf0636f1a02204ee19958ae1d68236ae322f",
+    "lean-toolchain": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71",
+    "reproduce.sh": "89e7c17d1cca8addee4faaca12bc3daf2e6454346b202ed05aebce6a62aa4067"
+  },
+  "submitted_via": "sunidhiashtekar"
+}

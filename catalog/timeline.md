@@ -4,6 +4,7 @@ Dates follow the public contribution records. Pull-request opening and merge dat
 
 ## 2026-12-28
 
+- [Munn’s double Gray formula for mixed pairs (A276273)](<records/oeis-a276273.md>) · Lean-checked targets. Independent review pending
 - [Least maximum seed and Fibonacci regression (A286326)](<records/oeis-a286326.md>) · Lean-checked targets. Independent review pending
 - [A linear bound for Orr’s Fibonacci squares (A248033)](<records/oeis-a248033.md>) · Lean-checked targets. Independent review pending
 - [Odd multipliers preserving binary weight (A295827)](<records/oeis-a295827.md>) · Lean-checked targets. Independent review pending

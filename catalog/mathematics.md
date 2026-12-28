@@ -1,6 +1,6 @@
 # Mathematics
 
-389 public records. Each title opens the statement, evidence and review history.
+390 public records. Each title opens the statement, evidence and review history.
 
 ## Accounting
 
@@ -634,6 +634,7 @@
 - [Two limits for the Recamán stopping time (A308419)](<records/oeis-a308419.md>) · Lean-checked targets. Independent review pending · 2026-12-28
 - [Odd multipliers preserving binary weight (A295827)](<records/oeis-a295827.md>) · Lean-checked targets. Independent review pending · 2026-12-28
 - [Least maximum seed and Fibonacci regression (A286326)](<records/oeis-a286326.md>) · Lean-checked targets. Independent review pending · 2026-12-28
+- [Munn’s double Gray formula for mixed pairs (A276273)](<records/oeis-a276273.md>) · Lean-checked targets. Independent review pending · 2026-12-28
 - [When the last digits of products of nines stabilize (A275106 and A275107)](<records/oeis-a275106.md>) · Lean-checked targets. Independent review pending · 2026-12-28
 - [The first decimal prefix missed by triangular numbers (A254313)](<records/oeis-a254313.md>) · Lean-checked targets. Independent review pending · 2026-12-28
 - [Four-letter words with signed cubic steps (A250230)](<records/oeis-a250230.md>) · Lean-checked targets. Independent review pending · 2026-12-28
