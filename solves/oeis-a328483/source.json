@@ -1,0 +1,53 @@
+{
+  "slug": "oeis-a328483",
+  "title": "Greedy multiplicities of primorial products (A328483)",
+  "records": [
+    "oeis-a328483"
+  ],
+  "category": "Proof submission",
+  "source": "https://oeis.org/A328483",
+  "references": [
+    {
+      "label": "OEIS question",
+      "url": "https://oeis.org/A328483"
+    },
+    {
+      "label": "OEIS source snapshot",
+      "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A328/A328483.seq"
+    },
+    {
+      "label": "McEachen’s underlying products",
+      "url": "https://oeis.org/A129912"
+    }
+  ],
+  "proposed_by": "Sunidhi Ashtekar",
+  "revision": "884d98fc6bf4283f876c4ac6efed597ff1c03332",
+  "submission": "https://github.com/sarveshkapre/discoveries/pull/196",
+  "review": "Under review",
+  "site_pending": true,
+  "verification": "Lean kernel replay and axiom check. Independent review pending.",
+  "lean": "leanprover/lean4:v4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "targets": [
+    "GreedyPrimorial.cover",
+    "GreedyPrimorial.greatest",
+    "GreedyPrimorial.sum_greedy",
+    "GreedyPrimorial.multiplicity",
+    "GreedyPrimorial.maxDigit_le_two",
+    "GreedyPrimorial.sharp"
+  ],
+  "git_blobs": {
+    "A328483.lean": "55ae0cd8409b006aff95eb9b879ccf1bed971b69",
+    "Check.lean": "430fc0e07d7afafe12124464e065196fc0007dc5"
+  },
+  "sha256": {
+    "A328483.lean": "829964c11cccc90f96d3665711f4c5571692733c88d6437d333950b36a5d0e0d",
+    "Check.lean": "9dc1238b026e66678ac49dfacc5fe04e93d170a56e06049aa464bbb0b05b0cbe",
+    "README.md": "84110e53fb00b56aac709b9a48101f79b706a7630f5b3f8c44abe1c1787b6793",
+    "check_greedy.py": "8a1ef5023bc75dafa64d85418786644ffd17aa6db2a1c561757371ee17449ec8",
+    "lake-manifest.json": "3c371d71064d25d60370983ddc0a85e62c0daf0cdac2587e02ffd22559ef20a9",
+    "lakefile.toml": "9e93ee964bdeab31fa66acda9187b822a0aac3f021ab127c1ff018855ebfa0b0",
+    "lean-toolchain": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71",
+    "reproduce.sh": "8feb1d3c026e0b7879453bc5f3d33dfbb5f28309bed603181c31c31120465a07"
+  }
+}

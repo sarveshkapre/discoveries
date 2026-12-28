@@ -1,7 +1,7 @@
 {
-  "asOf": "2026-12-27",
+  "asOf": "2026-12-28",
   "catalogRevision": "56cb002aa1524042dfd073cb30937e3ded5a7d60",
-  "scope": "This review covers the 48 results originally highlighted in Discoveries, grouped by problem. Each comparison covers the stated claim. Separate theorems in the same paper may have different histories.",
+  "scope": "The review starts with the 48 results originally highlighted in Discoveries and includes subsequent comparisons of submitted work. Each comparison covers the stated claim. Separate theorems in the same paper may have different histories.",
   "method": [
     "For each case, the search started from the original question, relevant names and statement, with separate Crossref and DataCite searches. Follow-up searches used arXiv, public proofs and repository histories, OEIS entries, preprints and citations where relevant.",
     "The comparison uses publicly dated arguments, including AI-assisted work and formal proofs. A statement alone does not establish a solution. A matching abstract without an accessible proof leaves priority unresolved. Catalog dates identify entries and may differ from the first public proof. Commit dates and preprint dates help establish chronology, but may not identify the first public disclosure. Dates without a year refer to 2026.",
@@ -2155,6 +2155,49 @@
       "search": {
         "crossref": "Rossman two-block riffle rank lower bounds identity matrix",
         "datacite": "\"riffle rank\""
+      }
+    },
+    {
+      "problem": "oeis-a328483",
+      "ids": [
+        "oeis-a328483"
+      ],
+      "title": "Greedy multiplicities of primorial products (A328483)",
+      "category": "answer",
+      "claim": "In the A129912 greedy expansion, every summand occurs at most twice and the bound is attained at four.",
+      "comparison": "McEachen defined the products in 2007 and Karttunen recorded the empirical maximum in October 2019. The prime distance question about A129912 has a different conclusion. Searches for A328483, greedy primorial sums and product ratios on GitHub, the web and in publication metadata found no earlier proof of this digit bound. Independent review is pending.",
+      "work": "https://github.com/sarveshkapre/discoveries/pull/196",
+      "links": [
+        {
+          "label": "OEIS source snapshot",
+          "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A328/A328483.seq"
+        },
+        {
+          "label": "McEachen’s underlying products",
+          "url": "https://oeis.org/A129912"
+        },
+        {
+          "label": "Karttunen’s term table",
+          "url": "https://oeis.org/A328483/b328483.txt"
+        },
+        {
+          "label": "Separate prime distance question",
+          "url": "https://lefttosolve.com/p/oeis-a129912"
+        }
+      ],
+      "catalogDate": "2026-12-28",
+      "outcomes": [
+        {
+          "id": "oeis-a328483",
+          "title": "Greedy products of primorials",
+          "type": "proofs",
+          "description": "In the A129912 greedy expansion, every summand occurs at most twice and the bound is attained at four.",
+          "source": "https://oeis.org/A328483"
+        }
+      ],
+      "search": {
+        "crossref": "A328483 Karttunen maximum digit greedy sum distinct primorials products A129912",
+        "datacite": "\"A328483\" OR \"A129912\" OR \"primorial greedy\""
       }
     }
   ]
