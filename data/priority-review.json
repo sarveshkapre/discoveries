@@ -3906,6 +3906,49 @@
         "crossref": "Kimberling Kotesovec A248359 least integer cosine threshold consecutive differences pi squared",
         "datacite": "\"A248359\" OR (\"Kimberling\" AND \"cosine\" AND \"threshold\")"
       }
+    },
+    {
+      "problem": "oeis-a213478",
+      "ids": [
+        "oeis-a213478"
+      ],
+      "title": "The Fibonacci endpoint distribution of complete ladder paths",
+      "category": "answer",
+      "claim": "A213478 holds with first case k=1, A214119 holds in full, and the joint choice of starting column and terminal boundary has a Fibonacci count.",
+      "comparison": "Gribble proposed both laws in 2012. A213106 treats total counts and the separate width-three transfer in #226 does not settle this ladder distribution. Searches by both identifiers, Gribble, terminal condition, induced ladder paths and Fibonacci numbers found no earlier proof of the endpoint laws. Independent review pending.",
+      "work": "https://github.com/sarveshkapre/discoveries/pull/227",
+      "links": [
+        {
+          "label": "OEIS source snapshot",
+          "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A213/A213478.seq"
+        },
+        {
+          "label": "Endpoint counts",
+          "url": "https://oeis.org/A214119"
+        },
+        {
+          "label": "Endpoint source snapshot",
+          "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A214/A214119.seq"
+        },
+        {
+          "label": "Gribble’s enumeration",
+          "url": "https://oeis.org/wiki/Complete_non-self-adjacent_paths%3AProgram"
+        }
+      ],
+      "catalogDate": "2026-12-28",
+      "outcomes": [
+        {
+          "id": "oeis-a213478",
+          "title": "Fibonacci distribution for complete ladder paths",
+          "type": "proofs",
+          "description": "A213478 holds with first case k=1, A214119 holds in full, and the joint choice of starting column and terminal boundary has a Fibonacci count.",
+          "source": "https://oeis.org/A213478"
+        }
+      ],
+      "search": {
+        "crossref": "Gribble complete non-self adjacent paths 2xn ladder graph number paths Fibonacci endpoints A213478 A214119",
+        "datacite": "A213478"
+      }
     }
   ]
 }

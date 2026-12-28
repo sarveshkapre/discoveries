@@ -1038,5 +1038,57 @@
     "prs": [
       "crypto-conjura/crypto-conjura.github.io#341"
     ]
+  },
+  {
+    "id": "oeis-a213478",
+    "title": "The Fibonacci endpoint distribution of complete ladder paths",
+    "problem": "How many non-self-adjacent paths on the two-row grid start or finish at each vertex, when extension is forbidden only at the final tip?",
+    "field": "Enumerative combinatorics",
+    "result": "From a fixed start, F(d+2) paths reach the boundary at distance d>0. Each corner receives F(n+3)−3 paths and no interior cell receives one. The exceptional A213478 index is 1.",
+    "method": "Induct on the distance remaining using the actual forbidden moves. Refine by vertical steps via binary strings with no consecutive ones. Submitted via the sunidhiashtekar account. OpenAI Codex developed the proof and formalization.",
+    "reviewNote": "Kernel replay verified the weighted search formula and endpoint laws. Independent enumeration through n=20 checked the length refinement and matched 180 displayed counts. Independent review pending.",
+    "links": [
+      {
+        "label": "OEIS question",
+        "url": "https://oeis.org/A213478"
+      },
+      {
+        "label": "OEIS source snapshot",
+        "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A213/A213478.seq"
+      },
+      {
+        "label": "Endpoint counts",
+        "url": "https://oeis.org/A214119"
+      },
+      {
+        "label": "Endpoint source snapshot",
+        "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A214/A214119.seq"
+      },
+      {
+        "label": "Gribble’s enumeration",
+        "url": "https://oeis.org/wiki/Complete_non-self-adjacent_paths%3AProgram"
+      },
+      {
+        "label": "GitHub submission",
+        "url": "https://github.com/sarveshkapre/discoveries/pull/227"
+      },
+      {
+        "label": "Proof and scope",
+        "url": "https://github.com/sunidhiashtekar/sarveshkapre-discoveries/blob/35102563b019e252388bd1ecd9b4e4c933a1f899/solves/oeis-a213478/README.md"
+      },
+      {
+        "label": "Lean proof",
+        "url": "https://github.com/sunidhiashtekar/sarveshkapre-discoveries/blob/35102563b019e252388bd1ecd9b4e4c933a1f899/solves/oeis-a213478/A213478.lean"
+      },
+      {
+        "label": "Axiom check",
+        "url": "https://github.com/sunidhiashtekar/sarveshkapre-discoveries/blob/35102563b019e252388bd1ecd9b4e4c933a1f899/solves/oeis-a213478/Check.lean"
+      }
+    ],
+    "date": "2026-12-28",
+    "domain": "Mathematics",
+    "kind": "Proof submission",
+    "status": "Under review",
+    "prs": []
   }
 ]
