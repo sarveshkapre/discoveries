@@ -4,6 +4,7 @@ Dates follow the public contribution records. Pull-request opening and merge dat
 
 ## 2026-12-28
 
+- [Subexponential growth of a divisor-delay sequence (A320357)](<records/oeis-a320357.md>) · Lean-checked targets. Independent review pending
 - [Ternary fixed points and balanced width (A373712)](<records/oeis-a373712.md>) · Lean-checked targets. Independent review pending
 - [The first correction to Quet’s quadratic growth (A094589)](<records/oeis-a094589.md>) · Lean-checked targets. Independent review pending
 - [Diagonal knight-distance sums and their diamond forms (A183050)](<records/oeis-a183050.md>) · Lean-checked targets. Independent review pending

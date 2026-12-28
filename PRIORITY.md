@@ -2,7 +2,7 @@
 
 As of 2026-12-28. The review starts with the 48 results originally highlighted in Discoveries and includes subsequent comparisons supplied with individual proof packages. These comparisons record the searches reported by contributors. Independent review of the additional claims remains pending.
 
-Of 65 cases, 52 had no earlier match in the sources checked. We found 8 earlier solutions and 2 direct consequences of earlier work. Priority remains unclear in 3 cases. The 52 include 25 conjectures proved and 6 disproved across 28 problems, plus 24 other findings.
+Of 66 cases, 53 had no earlier match in the sources checked. We found 8 earlier solutions and 2 direct consequences of earlier work. Priority remains unclear in 3 cases. The 53 include 25 conjectures proved and 7 disproved across 29 problems, plus 24 other findings.
 
 **No earlier match found** is a search result. Historical priority remains unproven.
 
@@ -11,7 +11,7 @@ Of 65 cases, 52 had no earlier match in the sources checked. We found 8 earlier 
 - [Earlier solutions (8)](#group-earlier)
 - [Direct consequences of earlier work (2)](#group-consequence)
 - [Unresolved priority (3)](#group-unclear)
-- [Conjecture resolutions with no earlier match found (28)](#group-answer)
+- [Conjecture resolutions with no earlier match found (29)](#group-answer)
 - [Other findings with no earlier match found (24)](#group-advance)
 
 ## How the comparisons work
@@ -212,7 +212,7 @@ Catalog · 2026-12-12 · [uz-c63-prefix](catalog/records/uz-c63-prefix.md)
 
 <a name="group-answer"></a>
 
-## Conjecture resolutions with no earlier match found (28)
+## Conjecture resolutions with no earlier match found (29)
 
 <a name="ulas-zmija-6-6"></a>
 
@@ -605,6 +605,20 @@ Proved — When a ternary digit relabeling is minimal
 [Work reviewed](<https://github.com/sarveshkapre/discoveries/pull/188>) · [OEIS source snapshot](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A373/A373712.seq>) · [Zumkeller’s equal-width set](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A134/A134025.seq>) · [Decimal analogue](<https://oeis.org/A373696>) · [Sigrist’s table](<https://oeis.org/A373712/b373712.txt>) · [Israel’s table](<https://oeis.org/A134025/b134025.txt>)
 
 Catalog · 2026-12-28 · [oeis-a373712](catalog/records/oeis-a373712.md)
+
+<a name="oeis-a320357"></a>
+
+### Subexponential growth of a divisor-delay sequence (A320357)
+
+For every s>0, A320357(n)/exp(sn) tends to zero. Its ratio to the proposed asymptotic therefore cannot tend to one.
+
+**No earlier solution found.** Zizka’s October 15, 2018 prediction follows Kotesovec’s pointwise ratio bounds. Turán’s classical second-moment method controls the number of distinct prime factors. The additional comparison charges only indices with short delay. Searches by sequence, formula and constants across the web, GitHub and publication metadata found no previous proof for this recurrence. Independent review is pending.
+
+Disproved — Divisor-delay exponential fit
+
+[Work reviewed](<https://github.com/sarveshkapre/discoveries/pull/189>) · [OEIS source snapshot](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A320/A320357.seq>) · [Kotesovec’s table](<https://oeis.org/A320357/b320357.txt>) · [Second moments for prime divisors](<https://cs.nyu.edu/~spencer/rg06/prime.pdf>)
+
+Catalog · 2026-12-28 · [oeis-a320357](catalog/records/oeis-a320357.md)
 
 <a name="group-advance"></a>
 

@@ -1,5 +1,57 @@
 [
   {
+    "id": "oeis-a320357",
+    "title": "Subexponential growth of a divisor-delay sequence (A320357)",
+    "problem": "Is Zizka’s recurrence a(n)=a(n−1)+a(n−τ(n)), with both initial terms one, asymptotic to 3.179662855437 exp(0.3175n)?",
+    "field": "Number theory",
+    "result": "The argument disproves the fit. The ratio tends to zero, even if the proposed exponential is replaced by any positive multiple of exp(sn) with s>0.",
+    "method": "A finite second-moment estimate shows that indices with fewer than k divisors have density zero. Charge an extra exponential factor only there. Sarvesh Kapre directed the project. OpenAI Codex developed and formalized the recurrence argument.",
+    "reviewNote": "Lean checks Zizka’s recursion, the exceptional-index estimate, the general limit and the refutation with the printed constants. A divisor sieve matched all 9,001 tabulated values. Independent review is pending.",
+    "links": [
+      {
+        "label": "OEIS question",
+        "url": "https://oeis.org/A320357"
+      },
+      {
+        "label": "OEIS source snapshot",
+        "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A320/A320357.seq"
+      },
+      {
+        "label": "Kotesovec’s table",
+        "url": "https://oeis.org/A320357/b320357.txt"
+      },
+      {
+        "label": "Second moments for prime divisors",
+        "url": "https://cs.nyu.edu/~spencer/rg06/prime.pdf"
+      },
+      {
+        "label": "GitHub submission",
+        "url": "https://github.com/sarveshkapre/discoveries/pull/189"
+      },
+      {
+        "label": "Proof and scope",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/main/solves/oeis-a320357/README.md"
+      },
+      {
+        "label": "Lean proof",
+        "url": "https://github.com/sunidhiashtekar/sarveshkapre-discoveries/blob/408327d87994f1fa49ccac1c0a5c0dd2a0fae44a/solves/oeis-a320357/A320357.lean"
+      },
+      {
+        "label": "Axiom check",
+        "url": "https://github.com/sunidhiashtekar/sarveshkapre-discoveries/blob/408327d87994f1fa49ccac1c0a5c0dd2a0fae44a/solves/oeis-a320357/Check.lean"
+      },
+      {
+        "label": "Verified package and attribution",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/main/solves/oeis-a320357"
+      }
+    ],
+    "date": "2026-12-28",
+    "domain": "Mathematics",
+    "kind": "Proof package",
+    "status": "Lean-checked targets. Independent review pending",
+    "prs": []
+  },
+  {
     "id": "oeis-a373712",
     "title": "Ternary fixed points and balanced width (A373712)",
     "problem": "Do the fixed points of Sigrist’s minimum over ternary digit permutations equal Zumkeller’s numbers of equal ordinary and balanced ternary length?",
