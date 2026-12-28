@@ -1,7 +1,7 @@
 {
-  "asOf": "2026-12-27",
+  "asOf": "2026-12-28",
   "catalogRevision": "56cb002aa1524042dfd073cb30937e3ded5a7d60",
-  "scope": "This review covers the 48 results originally highlighted in Discoveries, grouped by problem. Each comparison covers the stated claim. Separate theorems in the same paper may have different histories.",
+  "scope": "The review starts with the 48 results originally highlighted in Discoveries and includes subsequent comparisons of submitted work. Each comparison covers the stated claim. Separate theorems in the same paper may have different histories.",
   "method": [
     "For each case, the search started from the original question, relevant names and statement, with separate Crossref and DataCite searches. Follow-up searches used arXiv, public proofs and repository histories, OEIS entries, preprints and citations where relevant.",
     "The comparison uses publicly dated arguments, including AI-assisted work and formal proofs. A statement alone does not establish a solution. A matching abstract without an accessible proof leaves priority unresolved. Catalog dates identify entries and may differ from the first public proof. Commit dates and preprint dates help establish chronology, but may not identify the first public disclosure. Dates without a year refer to 2026.",
@@ -2155,6 +2155,53 @@
       "search": {
         "crossref": "Rossman two-block riffle rank lower bounds identity matrix",
         "datacite": "\"riffle rank\""
+      }
+    },
+    {
+      "problem": "oeis-a183050",
+      "ids": [
+        "oeis-a183050"
+      ],
+      "title": "Diagonal knight-distance sums and their diamond forms (A183050)",
+      "category": "answer",
+      "claim": "Barker’s diagonal series in A183050 holds at every degree. Rotation and summation give A183052 and A183053.",
+      "comparison": "Kimberling introduced the diagonal in December 2010. Barker’s May 4, 2014 formulas are empirical. David K gives individual distances. PR #185 shares the metric proof, but a square-side sum does not determine a diagonal sum. Web, code, commit, repository, Crossref and same-day DataCite OEIS index searches found no earlier proof. Direct DataCite queries timed out. Independent review is pending.",
+      "work": "https://github.com/sarveshkapre/discoveries/pull/186",
+      "links": [
+        {
+          "label": "OEIS source snapshot",
+          "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A183/A183050.seq"
+        },
+        {
+          "label": "Four sides of the diamond",
+          "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A183/A183052.seq"
+        },
+        {
+          "label": "Sum inside the diamond",
+          "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A183/A183053.seq"
+        },
+        {
+          "label": "Pointwise metric formula",
+          "url": "https://math.stackexchange.com/questions/3270282/chess-board-knight-distance"
+        },
+        {
+          "label": "Shared walk proof in the square package",
+          "url": "https://github.com/sarveshkapre/discoveries/pull/185"
+        }
+      ],
+      "catalogDate": "2026-12-28",
+      "outcomes": [
+        {
+          "id": "oeis-a183050",
+          "title": "Knight distances along a diagonal",
+          "type": "proofs",
+          "description": "Barker’s diagonal series in A183050 holds at every degree. Rotation and summation give A183052 and A183053.",
+          "source": "https://oeis.org/A183050"
+        }
+      ],
+      "search": {
+        "crossref": "A183050 A183052 A183053 diagonal knight distance sums Barker Kimberling",
+        "datacite": "titles.title:OEIS (snapshot 2026-12-28, scanned titles and descriptions for A183050, A183052, A183053, plus knight in titles after direct query timeout)"
       }
     }
   ]

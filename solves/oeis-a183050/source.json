@@ -1,0 +1,52 @@
+{
+  "slug": "oeis-a183050",
+  "title": "Diagonal knight-distance sums and their diamond forms (A183050)",
+  "records": [
+    "oeis-a183050"
+  ],
+  "category": "Proof submission",
+  "source": "https://oeis.org/A183050",
+  "references": [
+    {
+      "label": "OEIS question",
+      "url": "https://oeis.org/A183050"
+    },
+    {
+      "label": "OEIS source snapshot",
+      "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A183/A183050.seq"
+    },
+    {
+      "label": "Four sides of the diamond",
+      "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A183/A183052.seq"
+    }
+  ],
+  "proposed_by": "Sunidhi Ashtekar",
+  "revision": "369bc30b66d328b16ad37bc5035edda0175bf82c",
+  "submission": "https://github.com/sarveshkapre/discoveries/pull/186",
+  "review": "Under review",
+  "site_pending": true,
+  "verification": "Lean kernel replay and axiom check. Independent review pending.",
+  "lean": "leanprover/lean4:v4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "targets": [
+    "KnightDiagonal.shortest",
+    "KnightDiagonal.diagonal_gf",
+    "KnightDiagonal.four_sides",
+    "KnightDiagonal.perimeter_gf",
+    "KnightDiagonal.diamond_gf"
+  ],
+  "git_blobs": {
+    "A183050.lean": "e5937884c1b8aa275f0c3dd9c7984c1aa55d4770",
+    "Check.lean": "d7d20e9f5eba5b99b322f47d5b52bb5f67e25772"
+  },
+  "sha256": {
+    "A183050.lean": "c32e455937e847a32572635fc1c19c4f2a2e968c955e29770cb85300ae1d92ae",
+    "Check.lean": "6382c6acac8091d4dad924f79dbab5b7e5a99937b09f4076aaf8b9acf1867593",
+    "README.md": "6f8817021a4516bb397d2f649153db58ff1d95ed6123404a134c09cd9a81a836",
+    "check_diamond.py": "8422218f2ccce85bfae31705e336109d8dff5cefb099ad6da18893cc86d2a7a5",
+    "lake-manifest.json": "0a0217d1c5dc3df45bf52e78fb226cae79b80bf0263b30f6c6e313d537f4385d",
+    "lakefile.toml": "fc17b393403bc0983a39f6fccc37cc09f5c86293f917e55c573d2a3bcbbe8d24",
+    "lean-toolchain": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71",
+    "reproduce.sh": "0d11c95c30d210bc79417a3151d72d3df2547667714a0d1ef21420165b206615"
+  }
+}
