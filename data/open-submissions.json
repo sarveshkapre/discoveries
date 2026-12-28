@@ -1038,5 +1038,49 @@
     "prs": [
       "crypto-conjura/crypto-conjura.github.io#341"
     ]
+  },
+  {
+    "id": "oeis-a254313",
+    "title": "The first decimal prefix missed by triangular numbers (A254313)",
+    "problem": "For fixed n, what is the least positive integer that never starts an n-digit triangular number?",
+    "field": "Elementary number theory",
+    "result": "Sunidhi Ashtekar’s submission proves both formulas of Jon E. Schoenfield. At length 2m the answer is half of 10^m plus the nearest integer to its square root. At length 2m + 1 the answer lies between 10^m and 10^m + 3 with the precise fractional-part cutoff in A254313.",
+    "method": "Track crossings of half-open intervals. A linear approximation for the odd lengths becomes exact after residue checks modulo 5 and 9. Sunidhi Ashtekar directed the project. OpenAI Codex developed and checked the proof.",
+    "reviewNote": "Lean verifies the prefix condition and both minimum formulas. Separate enumeration covered lengths 1 through 10 and adjacent-interval checks reached length 1000. Independent review is pending.",
+    "links": [
+      {
+        "label": "OEIS question",
+        "url": "https://oeis.org/A254313"
+      },
+      {
+        "label": "OEIS source snapshot",
+        "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A254/A254313.seq"
+      },
+      {
+        "label": "Fixed-prefix comparison",
+        "url": "https://oeis.org/A018855"
+      },
+      {
+        "label": "GitHub submission",
+        "url": "https://github.com/sarveshkapre/discoveries/pull/179"
+      },
+      {
+        "label": "Proof and scope",
+        "url": "https://github.com/sunidhiashtekar/sarveshkapre-discoveries/blob/660ec82a446f3c3885319b76c2041b1cc7287a4f/solves/oeis-a254313/README.md"
+      },
+      {
+        "label": "Lean proof",
+        "url": "https://github.com/sunidhiashtekar/sarveshkapre-discoveries/blob/660ec82a446f3c3885319b76c2041b1cc7287a4f/solves/oeis-a254313/A254313.lean"
+      },
+      {
+        "label": "Axiom check",
+        "url": "https://github.com/sunidhiashtekar/sarveshkapre-discoveries/blob/660ec82a446f3c3885319b76c2041b1cc7287a4f/solves/oeis-a254313/Check.lean"
+      }
+    ],
+    "date": "2026-12-28",
+    "domain": "Mathematics",
+    "kind": "Proof submission",
+    "status": "Under review",
+    "prs": []
   }
 ]
