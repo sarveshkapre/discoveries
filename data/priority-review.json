@@ -3136,6 +3136,49 @@
         "crossref": "Cloitre Vandermast 2.481194304 OEIS A080704 Aronson self referential sequences",
         "datacite": "\"A080704\" OR \"A080717\" OR \"A365814\""
       }
+    },
+    {
+      "problem": "oeis-a295827",
+      "ids": [
+        "oeis-a295827"
+      ],
+      "title": "Odd multipliers preserving binary weight (A295827)",
+      "category": "answer",
+      "claim": "The only exceptional inputs are powers of two and the minimum for 2^e+1 is 4^e−2^e+1 for e≥1.",
+      "comparison": "Sigrist posed both observations in A295827 (2017). A020515 lists the polynomial values, A292849 fixes the other factor and OEIS-Python implements a numerical search. Searches for A295827, equal binary Hamming weight and odd multiples on the web, GitHub and in publication metadata located no earlier proof of the two observations. Independent review is pending.",
+      "work": "https://github.com/sarveshkapre/discoveries/pull/198",
+      "links": [
+        {
+          "label": "OEIS source snapshot",
+          "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A295/A295827.seq"
+        },
+        {
+          "label": "Plouffe’s formula sequence",
+          "url": "https://oeis.org/A020515"
+        },
+        {
+          "label": "Related inverse problem",
+          "url": "https://oeis.org/A292849"
+        },
+        {
+          "label": "Sigrist’s table",
+          "url": "https://oeis.org/A295827/b295827.txt"
+        }
+      ],
+      "catalogDate": "2026-12-28",
+      "outcomes": [
+        {
+          "id": "oeis-a295827",
+          "title": "Preserving binary weight with an odd multiplier",
+          "type": "proofs",
+          "description": "The only exceptional inputs are powers of two and the minimum for 2^e+1 is 4^e−2^e+1 for e≥1.",
+          "source": "https://oeis.org/A295827"
+        }
+      ],
+      "search": {
+        "crossref": "multiples of integers with equal Hamming weight of binary expansion Rémy Sigrist A295827",
+        "datacite": "\"A295827\" OR (\"Hamming weight\" AND \"multiple\" AND \"odd\")"
+      }
     }
   ]
 }

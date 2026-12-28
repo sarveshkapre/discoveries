@@ -1,0 +1,50 @@
+{
+  "slug": "oeis-a295827",
+  "title": "Odd multipliers preserving binary weight (A295827)",
+  "records": [
+    "oeis-a295827"
+  ],
+  "category": "Proof package",
+  "source": "https://oeis.org/A295827",
+  "references": [
+    {
+      "label": "OEIS question",
+      "url": "https://oeis.org/A295827"
+    },
+    {
+      "label": "OEIS source snapshot",
+      "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A295/A295827.seq"
+    },
+    {
+      "label": "Plouffe’s formula sequence",
+      "url": "https://oeis.org/A020515"
+    }
+  ],
+  "proposed_by": "Sarvesh Kapre",
+  "revision": "053a5ba4dee0e2c2eaac896b7a0b8f4f9abde94a",
+  "submission": "https://github.com/sarveshkapre/discoveries/pull/198",
+  "review": "Archived. Independent review pending.",
+  "site_pending": true,
+  "verification": "Lean 4.33.1 compiled the proof and leanchecker replayed the module. The listed targets use only standard axioms. The companion program passed its default checks. See the README for the scope of the formalization.",
+  "lean": "leanprover/lean4:v4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "targets": [
+    "OddMultiples.no_multiplier",
+    "OddMultiples.least"
+  ],
+  "git_blobs": {
+    "A295827.lean": "2f187070682384aafef407613748516bd732992d",
+    "Check.lean": "f5867f80a3f6f4da50d9dc3d8af1622862848386"
+  },
+  "sha256": {
+    "A295827.lean": "883f4524144eb7fa9b8da93fe882cedbc5d1e5ac9db7754216c12a950977acab",
+    "Check.lean": "46cfcd1d38cc36d0dd8a6a6acf7ced23e16c72deea9ad3d4fb5efaa4bb896dec",
+    "README.md": "ce01840af12c3d97468030c9e9f00987a7807024d71f39ef31f9f9bbbc212633",
+    "check_multiples.py": "584a785bcd5074cd4e61200587daac549b2b42c29a49ff2541692f0e299707d0",
+    "lake-manifest.json": "59411d4c59e8b5438eb23c3056a79b0af2b6feb3bd9d976c21a35b55b7d91466",
+    "lakefile.toml": "1e345bb90b8119861680922020fd022e59d570bf60a406e71c1f025385f424aa",
+    "lean-toolchain": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71",
+    "reproduce.sh": "1ddbd8eee03ee9e32366644b540b8e639879880b1c1c49e3b64647532e4df432"
+  },
+  "submitted_via": "sunidhiashtekar"
+}

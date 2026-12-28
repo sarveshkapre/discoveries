@@ -2,7 +2,7 @@
 
 As of 2026-12-28. The review starts with the 48 results originally highlighted in Discoveries and includes subsequent comparisons supplied with individual proof packages. These comparisons record the searches reported by contributors. Independent review of the additional claims remains pending.
 
-Of 72 cases, 59 had no earlier match in the sources checked. We found 8 earlier solutions and 2 direct consequences of earlier work. Priority remains unclear in 3 cases. The 59 include 29 conjectures proved and 9 disproved across 35 problems, plus 24 other findings.
+Of 73 cases, 60 had no earlier match in the sources checked. We found 8 earlier solutions and 2 direct consequences of earlier work. Priority remains unclear in 3 cases. The 60 include 30 conjectures proved and 9 disproved across 36 problems, plus 24 other findings.
 
 **No earlier match found** is a search result. Historical priority remains unproven.
 
@@ -11,7 +11,7 @@ Of 72 cases, 59 had no earlier match in the sources checked. We found 8 earlier 
 - [Earlier solutions (8)](#group-earlier)
 - [Direct consequences of earlier work (2)](#group-consequence)
 - [Unresolved priority (3)](#group-unclear)
-- [Conjecture resolutions with no earlier match found (35)](#group-answer)
+- [Conjecture resolutions with no earlier match found (36)](#group-answer)
 - [Other findings with no earlier match found (24)](#group-advance)
 
 ## How the comparisons work
@@ -212,7 +212,7 @@ Catalog · 2026-12-12 · [uz-c63-prefix](catalog/records/uz-c63-prefix.md)
 
 <a name="group-answer"></a>
 
-## Conjecture resolutions with no earlier match found (35)
+## Conjecture resolutions with no earlier match found (36)
 
 <a name="ulas-zmija-6-6"></a>
 
@@ -703,6 +703,20 @@ Disproved — The limiting slope of A080704
 [Work reviewed](<https://github.com/sarveshkapre/discoveries/pull/197>) · [OEIS source snapshot](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A080/A080704.seq>) · [Vandermast’s gap substitution](<https://oeis.org/A080717>) · [The same root in a different context](<https://oeis.org/A365814>) · [Eldar’s table](<https://oeis.org/A080704/b080704.txt>)
 
 Catalog · 2026-12-28 · [oeis-a080704](catalog/records/oeis-a080704.md)
+
+<a name="oeis-a295827"></a>
+
+### Odd multipliers preserving binary weight (A295827)
+
+The only exceptional inputs are powers of two and the minimum for 2^e+1 is 4^e−2^e+1 for e≥1.
+
+**No earlier solution found.** Sigrist posed both observations in A295827 (2017). A020515 lists the polynomial values, A292849 fixes the other factor and OEIS-Python implements a numerical search. Searches for A295827, equal binary Hamming weight and odd multiples on the web, GitHub and in publication metadata located no earlier proof of the two observations. Independent review is pending.
+
+Proved — Preserving binary weight with an odd multiplier
+
+[Work reviewed](<https://github.com/sarveshkapre/discoveries/pull/198>) · [OEIS source snapshot](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A295/A295827.seq>) · [Plouffe’s formula sequence](<https://oeis.org/A020515>) · [Related inverse problem](<https://oeis.org/A292849>) · [Sigrist’s table](<https://oeis.org/A295827/b295827.txt>)
+
+Catalog · 2026-12-28 · [oeis-a295827](catalog/records/oeis-a295827.md)
 
 <a name="group-advance"></a>
 
