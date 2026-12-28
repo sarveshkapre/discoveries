@@ -2316,6 +2316,45 @@
         "crossref": "Gus Wiseman A325413 maximum total omega sequence partitions iterated multisets of multiplicities",
         "datacite": "\"A325413\" OR (\"integer partition\" AND \"omega-sequence\") OR \"multiset of multiplicities\""
       }
+    },
+    {
+      "problem": "oeis-a361529",
+      "ids": [
+        "oeis-a361529"
+      ],
+      "title": "Least periods for noncrossing partitions with distinct block sizes (A361529)",
+      "category": "answer",
+      "claim": "The noncrossing partition count with pairwise distinct block sizes has least periods 4 mod 2 and 18 mod 3 for all indices starting at zero.",
+      "comparison": "Kildeager proposed both congruences in A361529 in 2023 and corrected terms in January 2024. Kreweras (1972, Theorem 4) and A306438 count a given profile. Searches by identifier and distinct block sizes located no earlier resolution of these period claims. Independent review is pending.",
+      "work": "https://github.com/sarveshkapre/discoveries/pull/176",
+      "links": [
+        {
+          "label": "OEIS source snapshot",
+          "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A361/A361529.seq"
+        },
+        {
+          "label": "Kreweras 1972",
+          "url": "https://doi.org/10.1016/0012-365X(72)90041-6"
+        },
+        {
+          "label": "Fixed block sizes",
+          "url": "https://oeis.org/A306438"
+        }
+      ],
+      "catalogDate": "2026-12-27",
+      "outcomes": [
+        {
+          "id": "oeis-a361529",
+          "title": "The two periods for noncrossing partitions",
+          "type": "proofs",
+          "description": "The noncrossing partition count with pairwise distinct block sizes has least periods 4 mod 2 and 18 mod 3 for all indices starting at zero.",
+          "source": "https://oeis.org/A361529"
+        }
+      ],
+      "search": {
+        "crossref": "Peter Kildeager A361529 congruences noncrossing partitions with distinct block sizes Kreweras",
+        "datacite": "\"A361529\" OR ((\"noncrossing partitions\" OR \"non-crossing partitions\") AND \"distinct block sizes\")"
+      }
     }
   ]
 }

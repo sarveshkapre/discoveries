@@ -4,6 +4,7 @@ Dates follow the public contribution records. Pull-request opening and merge dat
 
 ## 2026-12-27
 
+- [Least periods for noncrossing partitions with distinct block sizes (A361529)](<records/oeis-a361529.md>) · Lean-checked targets. Independent review pending
 - [Maximum omega-sequence sums of integer partitions (A325413)](<records/oeis-a325413.md>) · Lean-checked targets. Independent review pending
 - [Least multipliers for nonzero digits in long repunits (A277059)](<records/oeis-a277059.md>) · Lean-checked targets. Independent review pending
 - [Density one in the cubefree multiplier comparison (A277803)](<records/oeis-a277803.md>) · Lean-checked targets. Independent review pending

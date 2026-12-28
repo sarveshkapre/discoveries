@@ -2,7 +2,7 @@
 
 As of 2026-12-27. The review starts with the 48 results originally highlighted in Discoveries and includes subsequent comparisons supplied with individual proof packages. These comparisons record the searches reported by contributors. Independent review of the additional claims remains pending.
 
-Of 52 cases, 39 had no earlier match in the sources checked. We found 8 earlier solutions and 2 direct consequences of earlier work. Priority remains unclear in 3 cases. The 39 include 12 conjectures proved and 6 disproved across 15 problems, plus 24 other findings.
+Of 53 cases, 40 had no earlier match in the sources checked. We found 8 earlier solutions and 2 direct consequences of earlier work. Priority remains unclear in 3 cases. The 40 include 13 conjectures proved and 6 disproved across 16 problems, plus 24 other findings.
 
 **No earlier match found** is a search result. Historical priority remains unproven.
 
@@ -11,7 +11,7 @@ Of 52 cases, 39 had no earlier match in the sources checked. We found 8 earlier 
 - [Earlier solutions (8)](#group-earlier)
 - [Direct consequences of earlier work (2)](#group-consequence)
 - [Unresolved priority (3)](#group-unclear)
-- [Conjecture resolutions with no earlier match found (15)](#group-answer)
+- [Conjecture resolutions with no earlier match found (16)](#group-answer)
 - [Other findings with no earlier match found (24)](#group-advance)
 
 ## How the comparisons work
@@ -212,7 +212,7 @@ Catalog · 2026-12-12 · [uz-c63-prefix](catalog/records/uz-c63-prefix.md)
 
 <a name="group-answer"></a>
 
-## Conjecture resolutions with no earlier match found (15)
+## Conjecture resolutions with no earlier match found (16)
 
 <a name="ulas-zmija-6-6"></a>
 
@@ -423,6 +423,20 @@ Proved — Five omissions from the maximum omega-sequence sums
 [Work reviewed](<https://github.com/sarveshkapre/discoveries/pull/175>) · [OEIS source snapshot](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A325/A325413.seq>) · [Distribution of scores](<https://oeis.org/A325414>) · [Distinct scores](<https://oeis.org/A325415>)
 
 Catalog · 2026-12-27 · [oeis-a325413](catalog/records/oeis-a325413.md)
+
+<a name="oeis-a361529"></a>
+
+### Least periods for noncrossing partitions with distinct block sizes (A361529)
+
+The noncrossing partition count with pairwise distinct block sizes has least periods 4 mod 2 and 18 mod 3 for all indices starting at zero.
+
+**No earlier solution found.** Kildeager proposed both congruences in A361529 in 2023 and corrected terms in January 2024. Kreweras (1972, Theorem 4) and A306438 count a given profile. Searches by identifier and distinct block sizes located no earlier resolution of these period claims. Independent review is pending.
+
+Proved — The two periods for noncrossing partitions
+
+[Work reviewed](<https://github.com/sarveshkapre/discoveries/pull/176>) · [OEIS source snapshot](<https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A361/A361529.seq>) · [Kreweras 1972](<https://doi.org/10.1016/0012-365X(72)90041-6>) · [Fixed block sizes](<https://oeis.org/A306438>)
+
+Catalog · 2026-12-27 · [oeis-a361529](catalog/records/oeis-a361529.md)
 
 <a name="group-advance"></a>
 

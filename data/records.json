@@ -1,5 +1,57 @@
 [
   {
+    "id": "oeis-a361529",
+    "title": "Least periods for noncrossing partitions with distinct block sizes (A361529)",
+    "problem": "Do Kildeager’s noncrossing partition counts repeat modulo 2 after four steps and modulo 3 after eighteen steps?",
+    "field": "Enumerative combinatorics",
+    "result": "The argument proves that 4 and 18 are the least positive periods modulo 2 and 3 respectively, starting with the empty partition.",
+    "method": "Kreweras’s fixed-profile enumeration eliminates all terms with four or more blocks modulo six. The six-step increment for three distinct sizes repeats modulo three. Sarvesh Kapre directed the project. OpenAI Codex developed and checked the period proof.",
+    "reviewNote": "Lean verifies the size profiles and the minimal periods of the Kreweras sum. The classical counting argument is supplied in writing. Direct interval enumeration matched all 37 terms. Independent review is pending.",
+    "links": [
+      {
+        "label": "OEIS question",
+        "url": "https://oeis.org/A361529"
+      },
+      {
+        "label": "OEIS source snapshot",
+        "url": "https://github.com/oeis/oeisdata/blob/4f8efae55eb242bd19daf23c3c935f98e3160dcd/seq/A361/A361529.seq"
+      },
+      {
+        "label": "Kreweras 1972",
+        "url": "https://doi.org/10.1016/0012-365X(72)90041-6"
+      },
+      {
+        "label": "Fixed block sizes",
+        "url": "https://oeis.org/A306438"
+      },
+      {
+        "label": "GitHub submission",
+        "url": "https://github.com/sarveshkapre/discoveries/pull/176"
+      },
+      {
+        "label": "Proof and scope",
+        "url": "https://github.com/sarveshkapre/discoveries/blob/main/solves/oeis-a361529/README.md"
+      },
+      {
+        "label": "Lean proof",
+        "url": "https://github.com/sunidhiashtekar/sarveshkapre-discoveries/blob/e09e8071096c873fecb0edea47796e55f52d5808/solves/oeis-a361529/A361529.lean"
+      },
+      {
+        "label": "Axiom check",
+        "url": "https://github.com/sunidhiashtekar/sarveshkapre-discoveries/blob/e09e8071096c873fecb0edea47796e55f52d5808/solves/oeis-a361529/Check.lean"
+      },
+      {
+        "label": "Verified package and attribution",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/main/solves/oeis-a361529"
+      }
+    ],
+    "date": "2026-12-27",
+    "domain": "Mathematics",
+    "kind": "Proof package",
+    "status": "Lean-checked targets. Independent review pending",
+    "prs": []
+  },
+  {
     "id": "oeis-a325413",
     "title": "Maximum omega-sequence sums of integer partitions (A325413)",
     "problem": "Which nonnegative integers occur as the largest sum of successive multiplicity-multiset lengths among partitions of n?",
