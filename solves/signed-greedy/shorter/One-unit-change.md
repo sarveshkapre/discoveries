@@ -1,8 +1,8 @@
 # A five-coefficient rule with two different futures
 
-**This is a nearby theorem for a changed starting condition. It does not disprove
-Thanh's Conjecture 1.20 with five coefficients.** The six-coefficient example in
-`../checks/Counterexample.md` uses the prescribed starting condition.
+**This example depends on a changed starting condition.** A [different family
+with five coefficients](../examples/quint/README.md) and the [six-coefficient
+example](../checks/Counterexample.md) use the prescribed starting condition.
 
 Use the coefficients \((-9,9,5,-1,-3)\), which sum to one. Translate all terms
 and marks by minus one. With current position \(y\), gap \(d\) under consideration

@@ -1,5 +1,11 @@
 # Looking for a shorter sum-one counterexample
 
+**29 December 2026.** [Five coefficients suffice](../examples/quint/README.md)
+for unbounded gaps. This family uses much larger coefficients than the boxes
+below. The minimum for any such rule is between three and five.
+If we limit the absolute value of each coefficient to 16, [the larger
+calculation](height16/README.md) shows that six is the minimum.
+
 **28 December 2026.** The [larger tables](height14/README.md) now cover
 442,668 rules. They include the original boxes below. The [18-term
 argument](../Observations.md) also proves that the particular sequence
@@ -7,9 +13,8 @@ in the counterexample cannot come from any shorter sum-one rule.
 
 ## Original boxes
 
-**27 December 2026.** The search found no counterexample with the prescribed
-initial terms and fewer than six coefficients. Six is an upper bound on the
-smallest possible length. Minimality remains open beyond the ranges below.
+**27 December 2026.** In the original boxes, no rule with the prescribed
+initial terms and fewer than six coefficients gave a counterexample.
 The separate six-coefficient result is in `../checks/Counterexample.md`.
 
 ## What the finite computations rule out

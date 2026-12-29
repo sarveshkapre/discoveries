@@ -14,7 +14,7 @@
   "source_credit": "Hoàng Xuân Thanh, v2.1, Definition 1.1, Conjectures 1.17, 1.18, 1.20 and 6.11.",
   "source_pdf_md5": "ae38c27fabf6438beca5f4d184b12200",
   "contributions": "Sarvesh Kapre directed the investigation. OpenAI Codex developed the arguments, code and exposition.",
-  "verification": "Compiled 75 modules with warnings treated as errors and replayed them with leanchecker. The density interval, sharp prefix lengths, five-coefficient return law and superpolynomial delay are formalized. The general stopping test for final coefficient one, the automaticity consequence and the asymptotic counts by height have written proofs. The 442,668-rule calculation is separate. No claim of historical priority, global minimum length or independent peer review.",
+  "verification": "All 103 modules compiled with warnings treated as errors and passed leanchecker. The 75 axiom checks use only standard Lean axioms. Both unbounded-gap examples, both density intervals, the sharp prefix lengths, the separate long transient and the dyadic period formula are formalized. The general stopping test for final coefficient one, the automaticity consequence and the asymptotic counts by height have written proofs. The 714,057-rule calculation is separate. No claim of historical priority, global minimum length or independent peer review.",
   "lean": "4.33.1",
   "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
   "theorems": {
@@ -47,6 +47,16 @@
       "SignedGreedy.Five.unbounded_iff",
       "SignedGreedy.Five.superpolynomial",
       "example_71"
+    ],
+    "five_unbounded": [
+      "SignedGreedy.Quint.result",
+      "SignedGreedy.Quint.exact_jumps",
+      "SignedGreedy.Quint.unbounded",
+      "SignedGreedy.Quint.arbitrarily_high",
+      "SignedGreedy.Quint.density_interval",
+      "SignedGreedy.Quint.density_subsequence",
+      "SignedGreedy.Quint.no_density",
+      "SignedGreedy.Quint.concrete"
     ]
   },
   "lean_blobs": {
@@ -107,6 +117,34 @@
     "lean/Peak.lean": "6e25c0fc9a117d7fa5ea3934999ced164177c50f",
     "lean/Periodic.lean": "797a06afefb9c1548ebf0194d183e5779756db79",
     "lean/Quiet.lean": "320dcca0143efb8cd84e8dfbd3a7dfb17d4106f3",
+    "lean/QuintAudit.lean": "6f408336366b7e0bfd1fb7156546c1f399d5c450",
+    "lean/QuintBand.lean": "698d3725b59ee91f465ca2b1fce86bdbebec1a57",
+    "lean/QuintCount.lean": "3d015aa809eb65b77f9fd564a879321007194e49",
+    "lean/QuintCover.lean": "65133e4c18e10f1be5d279f1415df1b495aa2020",
+    "lean/QuintData.lean": "bd84d03370317db0fc208d014a7a5911354264a4",
+    "lean/QuintDensity.lean": "3ff37c0cd7ec58aa375323ad35dd28c5b041e7f3",
+    "lean/QuintFacts.lean": "ebf6cae814a34f8d290342d4f6cc0ad5f0e7ffb6",
+    "lean/QuintFilters.lean": "a2007e8cd26186272448eab95cec9a9f497b1389",
+    "lean/QuintFrame.lean": "93eb906ebf3690c9c44badaaf37b89cee72b1e1a",
+    "lean/QuintJump.lean": "5970e38dd856818dbafd36c57ffdbdb81ca66499",
+    "lean/QuintLedger.lean": "d94b955718731aa1c13801b4b075894abe58904b",
+    "lean/QuintLengths.lean": "78a3aae4be19d0864018923e977767f3b9dae42f",
+    "lean/QuintMain.lean": "e2006b34bdcbb0246df0159bfa51f757ce653019",
+    "lean/QuintMesh.lean": "d58048411442645c022597c612c3e809230bf067",
+    "lean/QuintPair.lean": "b8219c95b0b194d9d3a556c2e2f520f09904f988",
+    "lean/QuintParameters.lean": "c8bf86b30926c421c633aed4acd948fcecd44e9f",
+    "lean/QuintPoly.lean": "605d9334a5569a73ee4d8839184e208c5c111551",
+    "lean/QuintRatios.lean": "271401a44666a6bbfe275786154c88ec315190f8",
+    "lean/QuintRealize.lean": "4b449cb202c769c86e3f6c0b69623b9e3dfbef95",
+    "lean/QuintReject.lean": "b1bb6c764ba6b9e8a7643ceb49dcb3331c714189",
+    "lean/QuintRestart.lean": "08a6edaf14bb7e9cc2d501b347b88fcefcad5dcd",
+    "lean/QuintRun.lean": "4ac070f01b919630546289d073481dd2e378e036",
+    "lean/QuintSound.lean": "17898c5a7a385af7d4a3e9103b9e1ed04a9a2451",
+    "lean/QuintSpan.lean": "1186c0e7b364d615c6a030aa6dc08b9ccbdc53dd",
+    "lean/QuintStart.lean": "6d23c46e1ea4a73be25edc7a0949299b80f2c1e0",
+    "lean/QuintSymbol.lean": "1b3d9552a72251dc1c506fa8d55ef0a93f7a8878",
+    "lean/QuintTable.lean": "1d920aabb1b63fd54f7f6bc540dc7dd73d7bce9e",
+    "lean/QuintTally.lean": "d536e307b15a75060c97bb74df2a2c32f1abe987",
     "lean/Recognition.lean": "6be11d0006638c8af8eef091c6d1490365364b59",
     "lean/Residue.lean": "00b910c01410c17d4bdd01a53bd275feb35bfbc1",
     "lean/RowLaw.lean": "3fc4cdfe04e1c131094364a657f2ccafc0e75960",
@@ -126,5 +164,5 @@
     "lean/WordDefs.lean": "d6e7a5fea0486510b90f4587fdcbdafe1cf018b0",
     "lean/WordMin.lean": "8221f8842d9f0b9b4cf0e56aac5a48e583cb55c4"
   },
-  "updated": "2026-12-28"
+  "updated": "2026-12-29"
 }

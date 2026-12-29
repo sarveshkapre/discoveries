@@ -13,8 +13,8 @@ next step it takes 29. The mark made at 25 already blocks 27, and the
 mark made at 22 blocks 28. In contrast our six-coefficient rule skips
 27 because its proposed mark is the earlier choice 26, then takes 28.
 
-This is a minimum for *this sequence*. It leaves open whether another
-ordinary rule with fewer than six coefficients can have unbounded gaps.
+This minimum applies to *this sequence*. A [different family](examples/quint/README.md)
+has unbounded gaps with five coefficients and the prescribed start.
 
 ## Each skipped integer supplies an equation
 
