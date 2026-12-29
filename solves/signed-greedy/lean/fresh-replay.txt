@@ -376,6 +376,49 @@ SignedGreedy.Five.superpolynomial (d : ℕ) (N : ℤ) :
 'SignedGreedy.Five.unbounded_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
 'SignedGreedy.Five.superpolynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
 'example_71' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling QuintFrame
+Compiling QuintSpan
+Compiling QuintTable
+Compiling QuintFacts
+Compiling QuintReject
+Compiling QuintLedger
+Compiling QuintRealize
+Compiling QuintTally
+Compiling QuintPoly
+Compiling QuintCover
+Compiling QuintSymbol
+Compiling QuintData
+Compiling QuintRun
+Compiling QuintFilters
+Compiling QuintSound
+Compiling QuintLengths
+Compiling QuintPair
+Compiling QuintJump
+Compiling QuintParameters
+Compiling QuintStart
+Compiling QuintRestart
+Compiling QuintMain
+Compiling QuintCount
+Compiling QuintRatios
+Compiling QuintMesh
+Compiling QuintBand
+Compiling QuintDensity
+Compiling QuintAudit
+'SignedGreedy.Quint.start_verified' depends on axioms: [propext]
+'SignedGreedy.Quint.restart_verified' depends on axioms: [propext]
+'SignedGreedy.Quint.Plan.sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedGreedy.Quint.Table.realize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedGreedy.Quint.Table.count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedGreedy.Quint.base' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedGreedy.Quint.Launch.advance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedGreedy.Quint.exact_jumps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedGreedy.Quint.unbounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedGreedy.Quint.result' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedGreedy.Quint.arbitrarily_high' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedGreedy.Quint.density_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedGreedy.Quint.density_subsequence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedGreedy.Quint.no_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedGreedy.Quint.concrete' depends on axioms: [propext, Classical.choice, Quot.sound]
 Replaying Rule
 replaying Rule
 Replaying Locality
@@ -526,4 +569,60 @@ Replaying FiveGrowth
 replaying FiveGrowth
 Replaying AuditFive
 replaying AuditFive
+Replaying QuintFrame
+replaying QuintFrame
+Replaying QuintSpan
+replaying QuintSpan
+Replaying QuintTable
+replaying QuintTable
+Replaying QuintFacts
+replaying QuintFacts
+Replaying QuintReject
+replaying QuintReject
+Replaying QuintLedger
+replaying QuintLedger
+Replaying QuintRealize
+replaying QuintRealize
+Replaying QuintTally
+replaying QuintTally
+Replaying QuintPoly
+replaying QuintPoly
+Replaying QuintCover
+replaying QuintCover
+Replaying QuintSymbol
+replaying QuintSymbol
+Replaying QuintData
+replaying QuintData
+Replaying QuintRun
+replaying QuintRun
+Replaying QuintFilters
+replaying QuintFilters
+Replaying QuintSound
+replaying QuintSound
+Replaying QuintLengths
+replaying QuintLengths
+Replaying QuintPair
+replaying QuintPair
+Replaying QuintJump
+replaying QuintJump
+Replaying QuintParameters
+replaying QuintParameters
+Replaying QuintStart
+replaying QuintStart
+Replaying QuintRestart
+replaying QuintRestart
+Replaying QuintMain
+replaying QuintMain
+Replaying QuintCount
+replaying QuintCount
+Replaying QuintRatios
+replaying QuintRatios
+Replaying QuintMesh
+replaying QuintMesh
+Replaying QuintBand
+replaying QuintBand
+Replaying QuintDensity
+replaying QuintDensity
+Replaying QuintAudit
+replaying QuintAudit
 All modules compiled and replayed.

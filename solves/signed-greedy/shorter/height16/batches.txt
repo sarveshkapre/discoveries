@@ -1,0 +1,11 @@
+length-height   rows   terms including seeds   maximum period shown
+3-51   382   1839738412   223061700
+4-20   4010   1771933413   130554015
+5-14   55204   318834511652   5606954150
+5-15 only   19498   542702924935   45705551795
+5-16 only   25176   3669140806979   246632048701
+total   104270   4534289915391   246632048701
+
+All retained inputs match the independently replayed rows.
+Longest row checked against the original translated dot product.
+Gap period 246632048701, translation 433287043705, gcd 1.
