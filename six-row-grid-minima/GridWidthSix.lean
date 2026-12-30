@@ -1,6 +1,7 @@
 module
 
-public import Mathlib
+public import Mathlib.Algebra.BigOperators.Group.List.Basic
+public import Mathlib.Data.Int.Basic
 public import GridWidthSixData
 
 @[expose] public section

@@ -1,7 +1,7 @@
 name: Palomar full mechanical checks
 'on':
   push:
-    branches: ["palomar/grid-degree-check"]
+    branches: ["palomar/repair-six-row-grid-minima-fa128d"]
 permissions:
   contents: read
 jobs:
@@ -11,7 +11,7 @@ jobs:
       max-parallel: 2
       matrix:
         include:
-          - request_id: "48177cca1db7"
+          - request_id: "fa128d65bc27"
             options: "{\"project_path\":\"six-row-grid-minima\",\"comparator_config_path\":\"six-row-grid-minima/comparator.json\",\"authorization_relationship\":\"I am a responsible author or maintainer\"}"
     uses: PalomarRegistry/PalomarSubmission/.github/workflows/submission.yml@e6254aed82dfc3bace3b4a7109c2c29a1cca56e8
     with:

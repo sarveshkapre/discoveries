@@ -1,6 +1,7 @@
 module
 
-public import Mathlib
+public import Mathlib.Data.List.FinRange
+public import Mathlib.Data.Nat.Bitwise
 public import GridWidthSixData
 
 @[expose] public section
