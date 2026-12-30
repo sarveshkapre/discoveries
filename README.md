@@ -168,11 +168,19 @@ The archive contains 119 packages from this campaign. The [literature review](PR
 
 ### Joint manuscripts and research notes
 
+**[Powers and oscillations in Quet's recurrence](collaborations/three-proofs-2026/papers/quet-oscillations.pdf)** · Compare the two plots on page 1. The second plot samples just the left endpoints of the arcs in the first. The change of scale explains how small errors can add up.
+
+**[When five squares decide a packing](collaborations/three-proofs-2026/papers/square-lists.pdf)** · Start with the 22 squares on page 1. The ordinary shelf arrangement runs out of height. A quarter turn after the first shelf makes the same list fit.
+
+**[The cost of winning balanced districts](collaborations/three-proofs-2026/papers/balanced-districts.pdf)** · With 342 voters a party can win with 95 votes in either 36 or 37 districts. Add one voter. The cost stays at 95, but the even option disappears for good.
+
+[Lean proofs, prior work and citations](collaborations/three-proofs-2026/README.md) · Three joint preprints, 30 December 2026.
+
 **[Exact thresholds for common intersections in union-closed families](collaborations/panurge-union-thresholds/paper.pdf)** · Joint preprint, 20 December 2026. How many members of a union-closed family of sets must have size at least k before six share k points? The exact answer is (k² + 5k)/2 + 6. For k = 2, twelve sets can avoid six sharing a pair, but thirteen cannot. [Lean proof and citation](collaborations/panurge-union-thresholds/README.md)
 
 **[Universal maximizers of weighted divisor sums](collaborations/switkay-divisor-maxima/paper.pdf)** · Joint preprint, 20 December 2026. Exactly seven integers satisfy [Switkay’s condition](https://oeis.org/A328549). The list skips 120 and returns at 2520, disproving the proposed initial segment. [End-to-end Lean proof, replay and citation](collaborations/switkay-divisor-maxima/README.md) · [alphaXiv AI Track](https://www.alphaxiv.org/abs/2612.universal-maximizers-weighted-divisor-sums)
 
-The [joint manuscript index](collaborations/manuscripts.md) lists 43 coauthored papers and verification notes, with sources, prior work and editorial status for each.
+The [joint manuscript index](collaborations/manuscripts.md) lists 46 coauthored papers and verification notes, with sources, prior work and editorial status for each.
 
 **[Sums of squared totients](https://hexagonmath.org/2612.02248v1)** · At the second exception to the quadratic bound in [A248035](https://oeis.org/A248035), we established that a(482,254) = 249,278,581,071. Existence for every positive input remains open. [Verification package](collaborations/sunidhiashtekar/manuscripts/squared-totients/minimum/README.md) · [Cited by Wolfram MathWorld](https://mathworld.wolfram.com/TotientFunction.html)
 

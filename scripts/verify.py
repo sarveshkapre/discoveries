@@ -171,8 +171,21 @@ def verify():
         path = ROOT/name
         require(not path.is_symlink() and path.resolve().is_relative_to(ROOT), "Non-local artifact: "+name)
         require(hashlib.sha256(path.read_bytes()).hexdigest()==checksum,"SHA-256 mismatch: "+name)
+    bundle = ROOT/'collaborations/three-proofs-2026'
+    published = (bundle/'SHA256SUMS').read_text().splitlines()
+    files = {p.relative_to(bundle).as_posix() for p in bundle.rglob('*')
+             if p.is_file() and p.name != 'SHA256SUMS' and '.lake' not in p.parts
+             and '__pycache__' not in p.parts}
+    for entry in published:
+        checksum, name = entry.split('  ',1)
+        require(name in files and not (bundle/name).is_symlink(), 'Check bundle path '+name)
+        require(hashlib.sha256((bundle/name).read_bytes()).hexdigest() == checksum,
+                'Check bundled paper or proof '+name)
+        files.remove(name)
+    require(not files, 'Unlisted bundle artifacts: '+str(files))
     docs = [ROOT/"README.md", ROOT/"PRIORITY.md", ROOT/"CONTRIBUTING.md", ROOT/"community/README.md", *(ROOT/"catalog").rglob("*.md"), *(ROOT/"solves").glob("*/README.md"), *(ROOT/"solves").glob("*/verification.md")]
     docs.extend([ROOT/"collaborations/README.md", ROOT/"collaborations/manuscripts.md"])
+    docs.extend(bundle.glob('*.md'))
     for doc in docs:
         text = doc.read_text()
         targets = [m[1] or m[2] for m in re.finditer(r"\]\((?:<([^>]+)>|([^\s)]+))\)",text)]

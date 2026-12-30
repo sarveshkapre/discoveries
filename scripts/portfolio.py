@@ -27,6 +27,10 @@ def encode(obj):
     return json.dumps(obj, indent=2, ensure_ascii=False)+'\n'
 
 
+JOINT_BUNDLE = 'collaborations/three-proofs-2026'
+BUNDLE_PAPERS = {'quet-oscillations', 'square-lists', 'balanced-districts'}
+
+
 def joint_index():
     source = (ROOT/JOINT).read_text()
     rows = []
@@ -41,7 +45,8 @@ def joint_index():
             pdf = (ROOT/JOINT.parent/path).resolve()
             joint_supplements = {ROOT/'collaborations'/name/'paper.pdf' for name in (
                 'switkay-divisor-maxima', 'panurge-union-thresholds')}
-            if not (pdf.is_relative_to(ROOT/JOINT.parent/"sunidhiashtekar/manuscripts") or pdf in joint_supplements) or not pdf.is_file() or pdf.suffix != '.pdf':
+            joint_bundle = {ROOT/JOINT_BUNDLE/'papers'/(slug+'.pdf') for slug in BUNDLE_PAPERS}
+            if not (pdf in joint_bundle or pdf.is_relative_to(ROOT/JOINT.parent/"sunidhiashtekar/manuscripts") or pdf in joint_supplements) or not pdf.is_file() or pdf.suffix != '.pdf':
                 raise ValueError(path)
             url = f'{BASE}/blob/main/'+quote(pdf.relative_to(ROOT).as_posix())
         plain = lambda s: re.sub(r'\[([^]]+)\]\([^)]+\)',r'\1',s.strip()).replace('*','')
@@ -51,6 +56,11 @@ def joint_index():
                 proof = re.fullmatch(re.escape(BASE) + r'/tree/[a-f0-9]{40}/(collaborations/[a-z0-9-]+)', href)
                 if not proof or url != f'{BASE}/blob/main/{proof[1]}/paper.pdf':
                     raise ValueError('Check the proof package for '+title)
+                references.append(dict(label=label, url=href))
+            elif label == 'Lean proof package':
+                if (path.startswith('https:') or pdf not in joint_bundle
+                        or not re.fullmatch(re.escape(BASE) + r'/tree/[a-f0-9]{40}/' + JOINT_BUNDLE, href)):
+                    raise ValueError('Check the joint Lean package for '+title)
                 references.append(dict(label=label, url=href))
             elif label == 'Preprint DOI':
                 match = re.fullmatch(r'https://doi\.org/(10\.5281/zenodo\.\d+)', href)
@@ -505,9 +515,14 @@ def main():
             r=canonical[key]
             if entry['stage']=='candidates' and r['status'] in ('Closed without merge','Merged reduction','Merged proof'):
                 raise ValueError('Reassess discovery stage for '+key)
+        # Other collaborations can have their own pages and bylines on the website.
+        # Keep them out of this two-author bibliography and preserve them on the site.
+        joint_urls = {r['url'] for r in joint}
+        site_only = [r for r in read(site/'content/joint-manuscripts.json')
+                     if r.get('slug') and r.get('authors') and r['url'] not in joint_urls]
         outputs.update({site/'content/research-record.json':encode(snapshot),
                         site/'content/contribution-catalog.json':encode(rows),
-                        site/'content/joint-manuscripts.json':encode(joint),
+                        site/'content/joint-manuscripts.json':encode(site_only + joint),
                         site/'public/research-report.html':html})
     for p,content in outputs.items():
         if args.write:
