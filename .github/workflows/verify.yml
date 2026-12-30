@@ -1,7 +1,7 @@
 name: Palomar full mechanical checks
 'on':
   push:
-    branches: ["palomar/marked-gaps-check"]
+    branches: ["palomar/repair-orthogonal-array-count-7cbcfd"]
 permissions:
   contents: read
 jobs:
@@ -11,7 +11,7 @@ jobs:
       max-parallel: 2
       matrix:
         include:
-          - request_id: "9756247c283a"
+          - request_id: "7cbcfdae6174"
             options: "{\"project_path\":\"orthogonal-array-count\",\"comparator_config_path\":\"orthogonal-array-count/comparator.json\",\"authorization_relationship\":\"I am a responsible author or maintainer\"}"
     uses: PalomarRegistry/PalomarSubmission/.github/workflows/submission.yml@e6254aed82dfc3bace3b4a7109c2c29a1cca56e8
     with:

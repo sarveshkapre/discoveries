@@ -26,13 +26,22 @@ def signEquiv : ℕ × (ℕ ⊕ ℕ) ≃ ℕ × ℕ where
   invFun := compress
   left_inv := by
     rintro ⟨z, h|h⟩
-    · simp [compress, expand]
-    · simp [compress, expand, show ¬ z+h+1 ≤ z by omega]
-      omega
+    · change (if z ≤ z + h then (z, Sum.inl (z + h - z)) else _) = _
+      rw [if_pos (Nat.le_add_right z h), Nat.add_sub_cancel_left]
+    · change (if z + h + 1 ≤ z then _ else (z, Sum.inr (z + h + 1 - z - 1))) = _
+      rw [if_neg (Nat.not_le.mpr (Nat.lt_add_one_of_le (Nat.le_add_right z h))),
+        Nat.add_assoc, Nat.add_sub_cancel_left, Nat.add_sub_cancel]
   right_inv := by
-    rintro ⟨i,j⟩
-    simp only [compress]
-    split <;> simp [expand, Prod.ext_iff] <;> omega
+    rintro ⟨i, j⟩
+    change expand (if j ≤ i then (j, Sum.inl (i - j)) else (i, Sum.inr (j - i - 1))) = (i, j)
+    split
+    · next h =>
+        change (j + (i - j), j) = (i, j)
+        rw [Nat.add_sub_of_le h]
+    · next h =>
+        change (i, i + (j - i - 1) + 1) = (i, j)
+        rw [Nat.add_assoc, Nat.sub_add_cancel (Nat.sub_pos_of_lt (Nat.lt_of_not_ge h)),
+          Nat.add_sub_of_le (Nat.le_of_lt (Nat.lt_of_not_ge h))]
 
 def signedWeight (r : ℕ) : ℕ ⊕ ℕ → ℕ
   | .inl h => (r-1)*h
