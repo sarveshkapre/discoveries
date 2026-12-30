@@ -115,6 +115,9 @@ Each link opens the AI Track preprint. The original paper pages retain the proof
 
 ## Sunidhi Ashtekar and Sarvesh Kapre
 
+- [Powers and oscillations in Quet's recurrence](https://www.alphaxiv.org/abs/2612.quet-recurrence-powers-oscillations) · [Source PDF](https://github.com/sarveshkapre/discoveries/blob/main/collaborations/three-proofs-2026/papers/quet-oscillations.pdf)
+- [When five squares decide a packing](https://www.alphaxiv.org/abs/2612.five-squares-packing-criterion) · [Source PDF](https://github.com/sarveshkapre/discoveries/blob/main/collaborations/three-proofs-2026/papers/square-lists.pdf)
+- [The cost of winning balanced districts](https://www.alphaxiv.org/abs/2612.winning-balanced-districts-vote-minimization) · [Source PDF](https://github.com/sarveshkapre/discoveries/blob/main/collaborations/three-proofs-2026/papers/balanced-districts.pdf)
 - [Exact thresholds for common intersections in union-closed families](https://www.alphaxiv.org/abs/2612.union-closed-common-intersection-thresholds) · [Source PDF](https://github.com/sarveshkapre/discoveries/blob/main/collaborations/panurge-union-thresholds/paper.pdf)
 - [Universal maximizers of weighted divisor sums](https://www.alphaxiv.org/abs/2612.universal-maximizers-weighted-divisor-sums) · [Source PDF](https://github.com/sarveshkapre/discoveries/blob/main/collaborations/switkay-divisor-maxima/paper.pdf) · [Complete Lean proof](https://github.com/sarveshkapre/discoveries/tree/d60ef658185f995889748f25122e0e9419d37e95/collaborations/switkay-divisor-maxima)
 - [A sharp derived-length threshold for a question on large character degrees](https://www.alphaxiv.org/abs/2612.derived-length-character-degree-threshold) · [Source PDF](https://github.com/sarveshkapre/discoveries/blob/main/collaborations/sunidhiashtekar/manuscripts/solvable-sylow/threshold.pdf)
