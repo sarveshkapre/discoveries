@@ -1,5 +1,6 @@
 module
 
+public import AffineData
 public import ExactFormula
 public import SmallCertificate
 public import Mathlib.Tactic.ComputeDegree
@@ -98,17 +99,6 @@ theorem main : ∀ i ∈ ({1,2,3,5,6,10} : Finset ℕ),
       push_cast
       ring
     · interval_cases n <;> norm_num [fifthPositive, quartic, small_10]
-
-/-- The numerator in O'Bryant's published Conjecture 9. -/
-def sourceNumerator (h : ℕ) : ℕ :=
-  if h = 4 then 918 else
-  2*h^4 + match h % 6 with
-  | 0 => 5*h^3+8*h^2+7*h+6
-  | 1 => 5*h^3+7*h^2+7*h+9
-  | 2 => 4*h^3+10*h^2+6*h+4
-  | 3 => 7*h^3+5*h^2+9*h+3
-  | 4 => 6*h^3+6*h^2+8*h+8
-  | _ => 6*h^3+6*h^2+8*h+6
 
 /-- The exact six quasi-polynomials and their exceptional value, for every positive index. -/
 theorem source_formula (h : ℕ) (hh : 1 ≤ h) :

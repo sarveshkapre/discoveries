@@ -4,6 +4,21 @@ public import CoverBudget
 
 @[expose] public section
 
+namespace A369818
+
+/-- The numerator in O'Bryant's published Conjecture 9. -/
+def sourceNumerator (h : ℕ) : ℕ :=
+  if h = 4 then 918 else
+  2*h^4 + match h % 6 with
+  | 0 => 5*h^3+8*h^2+7*h+6
+  | 1 => 5*h^3+7*h^2+7*h+9
+  | 2 => 4*h^3+10*h^2+6*h+4
+  | 3 => 7*h^3+5*h^2+9*h+3
+  | 4 => 6*h^3+6*h^2+8*h+8
+  | _ => 6*h^3+6*h^2+8*h+6
+
+end A369818
+
 namespace A369819
 
 /-- Integer affine function of the quotient parameter. -/
