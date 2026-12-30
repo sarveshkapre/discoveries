@@ -573,12 +573,12 @@ def orIn (n : ℕ) (C : Circuit) (w : ℕ) : Finset (Fin n) :=
 /-- The inputs reached through OR gates from operand `b` of gate `a`. -/
 def side (a : ℕ) (b : Fin 2) : Finset (Fin n) := orIn n C (opnd C a b)
 
-/-- The tops with a side reaching no input. -/
-def centreless := (tops G C).filter fun a => side (n := n) C a 0 = ∅ ∨ side (n := n) C a 1 = ∅
-
 /-- The cross pairs of the tops. -/
 def starEdges : Finset (Sym2 (Fin n)) :=
   (tops G C).biUnion fun a => (side C a 0 ×ˢ side C a 1).image fun p => s(p.1, p.2)
+
+/-- The tops with a side reaching no input. -/
+def centreless := (tops G C).filter fun a => side (n := n) C a 0 = ∅ ∨ side (n := n) C a 1 = ∅
 
 /-- U*: the edges of `G` that are no top's cross pair. -/
 def Ustar := G.edgeFinset \ starEdges G C

@@ -1,7 +1,7 @@
 name: Palomar full mechanical checks
 'on':
   push:
-    branches: ["palomar/circuit-model-checks"]
+    branches: ["palomar/repair-plane-four-incidences-b4abe5"]
 permissions:
   contents: read
 jobs:
@@ -11,10 +11,8 @@ jobs:
       max-parallel: 2
       matrix:
         include:
-          - request_id: "bb3c654367e9"
+          - request_id: "b4abe549b007"
             options: "{\"project_path\":\"plane-four-incidences\",\"comparator_config_path\":\"plane-four-incidences/comparator.json\",\"authorization_relationship\":\"I am a responsible author or maintainer\"}"
-          - request_id: "2a8a7f83177d"
-            options: "{\"project_path\":\"table-circuits\",\"comparator_config_path\":\"table-circuits/comparator.json\",\"authorization_relationship\":\"I am a responsible author or maintainer\"}"
     uses: PalomarRegistry/PalomarSubmission/.github/workflows/submission.yml@e6254aed82dfc3bace3b4a7109c2c29a1cca56e8
     with:
       repository: ${{ github.repository }}

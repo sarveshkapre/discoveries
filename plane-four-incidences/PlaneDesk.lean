@@ -10,12 +10,6 @@ namespace PlaneDesk
 open ResidualDegree PEqualNP.CircuitLowerBounds PEqualNP.TopForm
 open PEqualNP.MetaComplexity PEqualNP.MetaComplexity.NestedCover
 
-/-- Incidence in precisely the coordinate convention of R_meta_6140_1. -/
-abbrev coordinates (u v : Fin 26) : Prop :=
-  ∃ p l : Fin 13, (p - l = 0 ∨ p - l = 1 ∨ p - l = 3 ∨ p - l = 9) ∧
-    ((u = Fin.castAdd 13 p ∧ v = Fin.natAdd 13 l) ∨
-     (v = Fin.castAdd 13 p ∧ u = Fin.natAdd 13 l))
-
 set_option maxRecDepth 10000 in
 set_option maxHeartbeats 8000000 in
 private theorem coordinates_match : ∀ u v, plane.Adj u v ↔ coordinates u v := by decide
