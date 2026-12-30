@@ -1,0 +1,20 @@
+Certificate: 1341 intervals, 343 through 131152.
+Enlargements (start, u, v): [(452, 11, 11), (588, 13, 12), (589, 13, 12), (590, 13, 12), (667, 22, 8), (800, 21, 10), (801, 21, 10), (802, 21, 10), (1073, 28, 10)]
+Invalid certificate tests passed (zero pair, missing last, missing first).
+n=341, votes=95, district counts=[25, 36, 37]
+n=342, votes=95, district counts=[36, 37]
+n=343, votes=95, district counts=[37]
+n=364, votes=98, district counts=[27]
+Compact row formula verified through 2500. All 43 electorates match EvenList.lean.
+Odd optimum, unrestricted product and unit steps checked for every n from 1 to 2500.
+Fixed-count costs through n=2500. All tie counts through 500. Score DP through 65.
+131071 verified vs all k: (32896, 257, 128, 131071)
+131072 verified vs all k: (32897, 257, 128, 131071)
+131073 verified vs all k: (32898, 257, 128, 131071)
+1000000 verified vs all k: (250356, 673, 372, 1000007)
+1000000000 short search (votes, u, v, capacity): (250011193, 23335, 10714, 999999997)
+1000000000000 short search (votes, u, v, capacity): (250000353560, 711190, 351524, 1000000000002)
+1000000000000000 short search (votes, u, v, capacity): (250000011180560, 22315753, 11202849, 999999999999737)
+1000000000000000000 short search (votes, u, v, capacity): (250000000353553684, 707510726, 353351534, 1000000000000000942)
+Contacts through 2500: [4, 24, 60, 112, 180, 264, 364, 480, 612, 760, 924, 1104, 1300, 1512, 1740, 1984, 2244]
+Last even optimum through 2500: 342

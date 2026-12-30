@@ -1,0 +1,5 @@
+'LastEven.Products.comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LastEven.Products.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying AlmostSquares
+replaying AlmostSquares with --fresh
+Fresh replay PASS

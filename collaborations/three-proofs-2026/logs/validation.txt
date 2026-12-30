@@ -1,0 +1,8 @@
+All four archived source prefixes agree with their recorded lengths and SHA-256 hashes.
+All 54 modules occur in the dependency closure of Audit in build order.
+Core transcript records 95 declarations, a fresh replay of Audit and 54 named replays.
+Downstream records 8 declarations and a named replay.
+AlmostSquares records 2 declarations and a named replay. Fresh replay also recorded.
+All 105 distinct declarations use only these axioms or a subset of them.
+Classical.choice, Quot.sound, propext
+PASS

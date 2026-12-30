@@ -1,0 +1,9 @@
+'Examples.neighboring_electorates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Examples.opening_example' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Examples.five_fit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Examples.five_fail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Examples.two_regimes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Examples.closed_start' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Examples.from_recurrence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Examples.lost_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Downstream

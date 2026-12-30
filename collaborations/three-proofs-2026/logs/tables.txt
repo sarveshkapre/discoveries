@@ -1,0 +1,27 @@
+A094589  10000 terms agree.  SHA-256 bc118ad065948c59adf5a703d7594793d77930ec3d085b71c27b7e4c74d2364e
+A380377  10000 terms agree.  SHA-256 fb0bdb0bf45b8b48f70428ab0489f27c72dc1c3657afbf7b8d8e6567567e95d3
+A380378   5050 terms agree.  SHA-256 d569c96351b27b7cfd4afc5e20e3496c01fbb70dfdc2bf076cd75a299bc86d78
+A380383     43 terms agree.  SHA-256 da7526422be5e47c6f3a5d6c4f0f0447ddaf4753de03f72a9b50c4b0c9fc5308
+Side  1       2 distinct skylines     1 distinct lists
+Side  2       5 distinct skylines     2 distinct lists
+Side  3      14 distinct skylines     3 distinct lists
+Side  4      36 distinct skylines     7 distinct lists
+Side  5      99 distinct skylines    11 distinct lists
+Side  6     268 distinct skylines    31 distinct lists
+Side  7     724 distinct skylines    57 distinct lists
+Side  8    1941 distinct skylines   148 distinct lists
+Side  9    5201 distinct skylines   312 distinct lists
+Side 10   13715 distinct skylines   754 distinct lists
+Side 11   35976 distinct skylines  1559 distinct lists
+Side 12   93189 distinct skylines  3844 distinct lists
+Side 13  239681 distinct skylines  7893 distinct lists
+A226912    819 terms agree.  SHA-256 9826a7bcaa04d1a1c8b6913481af6f6091ddaaeb7e356cbcef1de198c0f64903
+Side  7  first loss at deficit 23  jump 1
+Side  8  first loss at deficit 30  jump 2
+Side  9  first loss at deficit 39  jump 1
+Side 10  first loss at deficit 48  jump 1
+Side 11  first loss at deficit 59  jump 1
+Side 12  first loss at deficit 70  jump 1
+Side 13  first loss at deficit 83  jump 1
+All 25,912 table entries agree.
+PASS

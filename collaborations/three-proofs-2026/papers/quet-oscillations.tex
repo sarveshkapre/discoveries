@@ -1,0 +1,755 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[letterpaper,textwidth=5.92in,textheight=8.72in,top=1.08in,headheight=14pt,headsep=17pt,footskip=28pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,graphicx,xcolor}
+\usepackage{fancyhdr}
+\usepackage[bookmarksnumbered,colorlinks=true]{hyperref}
+\definecolor{ink}{HTML}{182D3C}
+\definecolor{link}{HTML}{135C71}
+\definecolor{sub}{HTML}{496371}
+\hypersetup{linkcolor=link,urlcolor=link,citecolor=link,pdfauthor={Sunidhi Ashtekar and Sarvesh Kapre}}
+\newcommand{\manuscript}[2]{%
+ \hypersetup{pdftitle={#2}}%
+ \pagestyle{fancy}\fancyhf{}
+ \fancyhead[L]{\small\itshape\color{sub}#1}
+ \fancyhead[R]{\small\color{sub}Ashtekar and Kapre}
+ \fancyfoot[C]{\small\thepage}
+ \renewcommand{\headrulewidth}{0.3pt}%
+ \thispagestyle{plain}
+ \begin{center}
+ {\fontsize{19}{22.6}\selectfont\bfseries\color{ink}#2\par}
+ \vspace{.95em}
+ {\large Sunidhi Ashtekar\hspace{2.2em}Sarvesh Kapre\par}
+ \vspace{.45em}
+ {\small\color{sub}Preprint\quad$\cdot$\quad 30 December 2026\quad$\cdot$\quad \href{https://github.com/sarveshkapre/discoveries/tree/main/collaborations/three-proofs-2026}{Lean proofs}\quad$\cdot$\quad \href{https://creativecommons.org/licenses/by/4.0/}{CC BY 4.0}\par}
+ \end{center}
+ \vspace{.35em}}
+\newenvironment{synopsis}{\begin{list}{}{\setlength{\leftmargin}{1.1em}\setlength{\rightmargin}{1.1em}}\item\small\noindent\textbf{Abstract.} }{\end{list}\vspace{.6em}}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{proposition}[theorem]{Proposition}
+\newcommand{\head}[1]{\par\addvspace{.8em}\noindent\textbf{#1.}\enspace\ignorespaces}
+\newcommand{\code}[1]{\texttt{\small #1}}
+\newcommand{\oeis}[1]{\href{https://oeis.org/#1}{#1}}
+\newcommand{\source}[2]{\href{https://github.com/sarveshkapre/discoveries/tree/872aa890079484a506c0b3960df2824ed872d70f/solves/oeis-#1}{#2}}
+\newcommand{\figtext}[2]{\par\smallskip\noindent\begin{minipage}{\linewidth}\small\textbf{Figure #1.} #2\end{minipage}\par}
+\newcommand{\proofnote}{\par\smallskip}
+\newcommand{\compactrefs}{\small\setlength{\itemsep}{.26em}\setlength{\parskip}{0pt}}
+\setlength{\parindent}{1.25em}
+\setlength{\parskip}{.14em plus .07em minus .05em}
+\setlength{\abovedisplayskip}{7pt plus 2pt minus 2pt}
+\setlength{\belowdisplayskip}{7pt plus 2pt minus 2pt}
+\setlength{\abovedisplayshortskip}{4pt plus 2pt minus 1pt}
+\setlength{\belowdisplayshortskip}{4pt plus 2pt minus 1pt}
+\interdisplaylinepenalty=10000
+\clubpenalty=10000\widowpenalty=10000\displaywidowpenalty=10000
+\raggedbottom
+\emergencystretch=1.5em
+\frenchspacing
+\newcommand{\R}{\mathbb R}
+\newcommand{\fl}[1]{\left\lfloor #1\right\rfloor}
+\newcommand{\poly}{\varphi}
+\newcommand{\av}{\mathcal A}
+\newcommand{\dif}{\mathcal B}
+\newcommand{\scl}{\mathcal P}
+\newcommand{\size}{\mathcal S}
+\newcommand{\err}{\mathcal E}
+\begin{document}
+\manuscript{Powers and oscillations in Quet's recurrence}{Powers and oscillations in Quet's recurrence}
+\begin{synopsis}
+Starting at one, add at step $n$ the largest sequence value at most $n$. We determine every term of the resulting asymptotic expansion above the linear scale. The exponents $3/2,5/4,9/8,\ldots$ accumulate at one. Even after their convergent series is removed, the error divided by $n$ is unbounded in both directions. Its positive and negative running maxima are each
+$(\log\log N-\log\log\log N)/(8\log 2)+O(1)$.
+An oscillatory correction and a finite sum give sublinear error. With one fewer power, the error divided by $n$ has every real number as a limit point, even along powers of two. We also give an exact algorithm for distant terms.
+\end{synopsis}
+
+\section{At the ends of the blocks}
+
+Start with $a_1=1$ and put
+\begin{equation}\label{rule}
+   d_n=\max\{a_j:j\ge1,\ a_j\le n\},\qquad a_{n+1}=a_n+d_n.
+\end{equation}
+The first values are $1,2,4,6,10,14,20,26,32,38,48,\ldots$. From $n=6$ through $n=9$, the number added is always six. In general, the increment is $a_p$ throughout $a_p\le n<a_{p+1}$. We call this block $p$.
+
+\medskip
+\noindent\makebox[\linewidth]{\includegraphics[width=.88\linewidth]{two-scales.pdf}}
+\figtext{1}{The error $e(n)$ defined in~\eqref{series} across three blocks, then $e(a_p)$ across 145 block starts. The four dots mark the same values in both plots. Keeping just the left endpoints reveals a second family of arcs, upside down.}
+
+\newpage
+\linespread{1.058}\selectfont
+Leroy Quet proposed~\eqref{rule} in 2004~\cite{quet}. In 2017, mick~\cite{mick} asked for an asymptotic formula with proof and suggested that it might be possible to evaluate distant terms quickly. In reply, achille hui~\cite{hui} predicted the first two corrections to $n^2/2$ by a differential approximation and drew attention to the persistent cusps in the numerical error. Bill McEachen later recorded an empirical estimate at scale $n^{3/2}$ in~\cite{quet}.
+
+Figure~1 raises a question about those cusps. How many times can one pass to the block starts before the arcs disappear? The answer determines the largest error. A block contributes an arc of height nearly $1/4$. The next arc has the opposite sign. We shall find the depth at which the averaging in the recurrence begins to suppress them.
+
+\section{The expansion}\label{expansion}
+Write $F(n)=n^2/2-a_n$. To keep the signs straight, all our coefficients refer to $F$. Define
+\begin{equation}\label{coeffs}
+  s_k=1+2^{-k-1},\qquad c_0=\frac{\sqrt2}{3},\qquad
+  c_{k+1}=2^{s_{k+1}}\left(\frac1{1+s_k}-\frac12\right)c_k .
+\end{equation}
+
+\begin{theorem}\label{main}
+For each fixed integer $r\ge0$, with all sums over $k$ starting at zero,
+\begin{equation}\label{fixed}
+ \lim_{n\to\infty}\frac{F(n)-\sum_{k<r}c_k n^{s_k}}{n^{s_r}}=c_r,
+ \qquad (-1)^rc_r>0 .
+\end{equation}
+The series below converges absolutely for every $n\ge1$. Put
+\begin{equation}\label{series}
+ H(n)=\sum_{k=0}^{\infty} c_k n^{s_k},\qquad
+ E(n)=F(n)-H(n),\qquad e(n)=E(n)/n.
+\end{equation}
+For each $\sigma\in\{-1,1\}$,
+\begin{equation}\label{extremes}
+ \max_{1\le n\le N}\sigma e(n)=
+ \frac{\log\log N-\log\log\log N}{8\log 2}+O(1).
+\end{equation}
+All logarithms are natural.
+\end{theorem}
+
+In particular, the beginning of the expansion is
+\begin{equation}\label{first}
+ a_n=\frac{n^2}{2}-\frac{\sqrt2}{3}n^{3/2}
+  +\frac{2^{3/4}}{15}n^{5/4}
+  -\frac{2^{15/8}}{270}n^{9/8}+O(n^{17/16}).
+\end{equation}
+The second approximation in~\cite{hui} has the first two corrections in~\eqref{first}, followed by $-n/6$. For any fixed linear term in that position the signed error, true value minus approximation, divided by $n$ tends to $-\infty$. The $9/8$ power explains the drift. The oscillations survive even the subtraction of all the powers.
+
+\newpage
+\subsection*{The term at the linear scale}
+
+On $0\le u\le1$ put $\poly(u)=u^2-u$. On each real interval $a_p\le y\le a_{p+1}$ define
+\[
+ Q(y)=\poly\left(\frac{y-a_p}{d_p}\right).
+\]
+The arcs agree at the endpoints. Each has mean $-1/6$. For $t\ge1$ put
+\begin{equation}\label{clock}
+ z(t)=2t+\tfrac23\sqrt t,\qquad R(t)=Q(z(t))+\tfrac16,\qquad
+ G(t)=R(t)-\tfrac1{18}.
+\end{equation}
+The shift in $z$ will align one block with the square root of its argument.
+
+For a continuous function $f$ on $[1,\infty)$ and $a>0$, set
+\begin{equation}\label{mean}
+ \av_a f(x)=\frac1{x^a}\int_1^x at^{a-1}f(t)\,dt,\qquad
+ \dif_a=I-\av_a,\qquad
+ \scl_k=\dif_{2^k}\cdots \dif_4\dif_2 .
+\end{equation}
+Here $\scl_0=I$ and $\scl_1=\dif_2$. The lower limit is part of the definition. In particular $(\dif_a 1)(x)=x^{-a}$.
+
+For $n\ge3$ take $x=z^{-1}(n)=((\sqrt{1+18n}-1)/6)^2$ and set
+\begin{equation}\label{scales}
+ x_0=x,\qquad x_{i+1}=\sqrt{x_i},\qquad
+ m=\min\{i\ge0:\sqrt{x_i}\le 2^i\},\qquad r=m-1.
+\end{equation}
+We only need $m\ge2$. Keep the means at the last two scales and put
+\begin{equation}\label{omega}
+ \begin{split}
+ \Omega(x)={}&-\frac1{18}+\sum_{i<r}(-1)^iR(x_i)\\
+ &+(-1)^r\bigl(\scl_r G(x_r)-\scl_{r+1}G(x_{r+1})\bigr).
+ \end{split}
+\end{equation}
+
+\begin{theorem}\label{fine}
+With the notation above,
+\begin{equation}\label{rate}
+ F(n)=H(n)+n\Omega(x)+O\left(n
+   \left(\frac{\log\log n}{\log n}\right)^{1/8}\right).
+\end{equation}
+Only the values $a_j$ with $1\le j\le 4\sqrt n$ are needed in~\eqref{omega}.
+\end{theorem}
+
+The coefficients in~\eqref{coeffs} are independent of the sequence values. The finer formula~\eqref{rate} uses earlier terms to locate the arcs. It makes a pointwise prediction, whereas~\eqref{extremes} describes how large the excursions can get.
+
+\newpage
+\section{What a block passes to the next scale}\label{blocks}
+
+The recurrence makes sense inductively. Each increment is at least one, so $a_j\ge j$, and the maximum at step $n$ can be taken over $j\le n$. Hence the positive-index sequence exists, is unique and is strictly increasing.
+
+Fix a block and write
+\[
+ n=a_p+j,\qquad 0\le j<d_p,\qquad u=\sqrt{2n}.
+\]
+Since $d_p\le p\le a_p$ and $d_n=a_p$, we have $n<2d_n$. Summing the bounds $i/2<d_i\le i$ gives
+\[
+ n^2/8\le a_n\le n^2.
+\]
+It follows that $p\le\sqrt{8n}$ and $0\le n-d_n=j<p$. In particular, for the lag $\ell_i=i-d_i$,
+\begin{equation}\label{crude}
+ \ell_i=O(\sqrt i),\quad F(i+1)-F(i)=\ell_i+\tfrac12,\quad
+ F(i)=O(i^{3/2}),\quad p-u=O(\sqrt p).
+\end{equation}
+The last estimate follows by dividing $p^2-u^2=2F(p)-2j$ by $p+u$. Thus $2n=p^2+O(p^{3/2})$ uniformly on the block.
+
+\head{An exact sum}
+Inside the block, $a_{a_p+j}=a_{a_p}+ja_p$. Consequently
+\begin{equation}\label{block}
+  2F(n)=2F(a_p)+j^2=-1+\sum_{i=1}^{p-1}d_i^2+j^2 .
+\end{equation}
+The same calculation at $j=d_p$ gives the next endpoint, and $2F(1)=-1$. Put
+\[
+ L(p)=\sum_{1\le i<p}\ell_i^2,\qquad
+ Tf(p)=\sum_{i=1}^{p}f(i)-\frac p2 f(p).
+\]
+Write $d_i^2=i^2+i-2i(F(i+1)-F(i))+\ell_i^2$ and sum by parts in~\eqref{block}. This gives
+\[
+ 2F(n)=-1+\frac{p^3-p}{3}-2pF(p)+2\sum_{i=1}^p F(i)+L(p)+j^2.
+\]
+Substituting $2F(p)=p^2-u^2+2j$ in half of the endpoint contribution yields
+\begin{equation}\label{identity}
+ \begin{split}
+ F(n)-\frac{u^3}{6}-TF(p)
+  ={}&\frac{-1-p/3-pj+L(p)+j^2}{2}\\
+     &-\frac{(p-u)^2(p+2u)}{12}.
+ \end{split}
+\end{equation}
+Every term on the right is $O(p^2)$. We will need its leading part later.
+
+\newpage
+\section{All the powers at once}\label{pows}
+
+For $1<s\le3/2$ let $f_s(i)=i^s$ and $\rho(s)=1/(s+1)-1/2$. Integral comparison gives
+\begin{equation}\label{transfer}
+ Tf_s(p)=\rho(s)p^{s+1}+O(p^s)
+        =\rho(s)u^{s+1}+O(p^2).
+\end{equation}
+Both estimates are uniform in $s$. The sum differs from $\int_0^p t^s\,dt$ by at most $p^s$. The change of endpoint costs $O(p^s|p-u|)$ by~\eqref{crude}. Now $u^3/6=c_0n^{s_0}$ and $\rho(s_k)c_k u^{s_k+1}=c_{k+1}n^{s_{k+1}}$. This explains the map $s\mapsto(s+1)/2$ in~\eqref{coeffs}.
+
+Write $E_r(n)=F(n)-\sum_{k<r}c_k n^{s_k}$. Equations~\eqref{identity} and~\eqref{transfer} give
+\[
+ E_{r+1}(n)=TE_r(p)+O(p^2).
+\]
+Since $E_0(n)=O(n^{3/2})$, induction gives $E_r(n)=O_r(n^{s_r})$. Indeed, a bound of order $p^{s_r}$ gives a bound of order $p^{1+s_r}$ after applying $T$. The identity $E_r(n)=c_r n^{s_r}+E_{r+1}(n)$ proves~\eqref{fixed}. The signs alternate because every $\rho(s_k)$ is negative.
+
+For example, at $s=3/2$ the sum in $T$ supplies $2/5$ and the endpoint takes away $1/2$, leaving $-1/10$. At $s=5/4$ the factor is $4/9-1/2=-1/18$. The two successive applications give exactly the second and third corrections in~\eqref{first}.
+
+\head{An infinite sum}
+Since $|\rho(s_k)|\le1/10$ and $2^{s_{k+1}}<3$, the coefficients are absolutely summable. In particular the implicit constant in the displayed recursion for $E_{r+1}$ is independent of $r$. For fixed $n$, pass to the limit there. The operator $T$ uses only finitely many values at $p$. We obtain
+\begin{equation}\label{coarse}
+ E(n)=TE(p)+O(n).
+\end{equation}
+
+\begin{lemma}\label{logbound}
+Uniformly for $n\ge1$, $|e(n)|\ll 1+\log n$.
+\end{lemma}
+\begin{proof}
+Put $B(i)=\max(1,\log i-10)$. For all large $p$ one has
+\[
+ (p^2+p/2)B(p)\le n(B(n)-1).
+\]
+Indeed, after division by $n$ the difference of right and left tends to $9-\log2$, since $2n=p^2+O(p^{3/2})$ and $\log p/\sqrt p\to0$. Choose $C$ to dominate the error constant in~\eqref{coarse} and to cover the finitely many initial blocks. For the remaining blocks $p<n$. Assuming $|E(i)|\le CiB(i)$ for $i\le p$ gives $|TE(p)|\le C(p^2+p/2)B(p)$. Adding $Cn$ closes the induction.
+\end{proof}
+
+\newpage
+\section{Where the arc comes from}\label{arc}
+
+Two effects that were harmless in~\eqref{transfer} now have the same size. Both have the same sign. Write $b=c_0$. From $2F(p)=p^2-u^2+2j$ and $F(p)=bp^{3/2}+O(p^{5/4})$ we get
+\begin{equation}\label{align}
+ p-u=b\sqrt p+O(p^{1/4}).
+\end{equation}
+The last term of~\eqref{identity} therefore contributes
+\[
+ -\frac{(p-u)^2(p+2u)}{12}=-\frac{b^2p^2}{4}+O(p^{7/4}).
+\]
+The second contribution comes from applying $T$ to $bf_{3/2}$. The endpoint change in~\eqref{transfer} is
+\[
+ -\frac{b}{10}(p^{5/2}-u^{5/2})
+ =-\frac{b^2p^2}{4}+O(p^{7/4}).
+\]
+Here the Taylor remainder is $O(p^{1/2}(p-u)^2)$. For $k\ge1$, we have $s_k\le5/4$. Equations~\eqref{crude} and~\eqref{transfer} then bound the sum of the remaining errors by $O(p^{7/4})\sum_{k\ge1}|c_k|$. Each of the two displayed main terms is $-p^2/18$.
+
+\begin{lemma}\label{phase}
+Let $W(p)=(2\sum_{i=1}^p E(i)+L(p))/p^2$. On block $p$,
+\begin{equation}\label{phaseeq}
+ e(n)=W(p)-e(p)-\frac29+\poly(j/p)+O(p^{-1/4}).
+\end{equation}
+Moreover $L(p)=p^2/3+O(p^{7/4})$.
+\end{lemma}
+\begin{proof}
+By~\eqref{identity} and the preceding calculation,
+\[
+ E(n)=TE(p)+\tfrac12(L(p)+j^2-pj)-p^2/9+O(p^{7/4}).
+\]
+Multiply by $2/p^2$. Replacing $2E(n)/p^2$ by $e(n)$ costs $O(p^{-1/2}(1+\log p))$ by Lemma~\ref{logbound}, proving~\eqref{phaseeq}.
+
+On a whole block $q$ the lags are $0,1,\ldots,d_q-1$. Their squares sum to $d_q^3/3+O(q^2)=q^3/3+O(q^{5/2})$. Also $a_{q+1}^2-a_q^2=2a_qd_q+d_q^2=q^3+O(q^{5/2})$. Sum over the complete blocks before $p$, all with $q\le\sqrt{8p}$. The final partial block contributes $O(q^3)$ to each quantity. This gives the estimate for $L$.
+\end{proof}
+
+Taking $j=0$ and $j=\fl{p/2}$ in~\eqref{phaseeq} shows that the vertical drop between these two indices tends to $1/4$. Both belong to the block since $p<2d_p$.
+
+\newpage
+\section{Making the drops add up}\label{spread}
+
+Call an index in block $p$ a child of $p$. The term $-e(p)$ in~\eqref{phaseeq} reverses the old error. To increase the difference between two values, take the first child of the smaller value and a middle child of the larger one. The roles are reversed at every step. We must keep the two values of $W$ close throughout this construction.
+
+\begin{lemma}\label{lower}
+There is an absolute constant $C$ such that, for each integer $k\ge1$, some positive $v,w$ satisfy
+\[
+ 1+\log\max(v,w)\le25k2^k,\qquad e(v)-e(w)\ge k/4-C.
+\]
+\end{lemma}
+\begin{proof}
+Write $\size(d)=1+\log d$. For $0<t\le1$ impose the following conditions on $p,q$, for both $d=p$ and $d=q$,
+\begin{equation}\label{close}
+  (|p-q|+1)\size(d)\le td,\qquad d^{-1/4}\le t.
+\end{equation}
+They imply $\max(p,q)\le2\min(p,q)$. If $p\le q$, the numerator of $W$ changes by $O((q-p)q\size(q))$ since $E(i)=O(i\size(i))$ and $\ell_i^2\le8i$. Its value at $p$ is $O(p^2\size(p))$. Subtracting the fractions gives
+\[
+ |W(p)-W(q)|\ll (q-p)\size(q)/q\le t.
+\]
+The same bound holds when the order is reversed.
+
+Take any $v$ in block $p$ and $w$ in block $q$. Summing $d_i\le i$ gives $|a_p-a_q|\le 2p|p-q|$. Including both offsets gives
+\[
+ |v-w|+1\le4p(|p-q|+1).
+\]
+Now $\size(v)\le2\size(p)$ since $v<a_p+p\le2p^2$, and $p^2\le8v$. Thus $(|v-w|+1)\size(v)\le64tv$. Also $v\ge p$, and the same argument applies to $w$. The children satisfy~\eqref{close} with $64t$ in place of $t$.
+
+Choose the ordered pair $(a_q,a_p+\fl{p/2})$. By~\eqref{phaseeq} its difference is at least
+\[
+  e(p)-e(q)+\tfrac14-O(t),
+\]
+since $\poly(\fl{p/2}/p)=-1/4+O(p^{-2})$. Start with $p=q=64^{4k}$, $t=64^{-k}$. Then $\size(p)\le25k\le64^{3k}$, so~\eqref{close} holds. Repeat the ordered choice $k$ times. The sum of the error bounds is $O(\sum_{j=1}^k64^{-j})$, while $\size$ at most doubles at each step.
+\end{proof}
+
+This gives the spread. To divide it equally between the two signs, we need an upper bound that loses no fixed fraction of $k$.
+
+\newpage
+\section{Aligning the blocks}\label{time}
+
+Let $U$ be the linear interpolation of $E$ on $[1,\infty)$ and define $f(x)=U(z(x))/z(x)$. We show that the clock in~\eqref{clock} converts the passage from $n$ to $p$ into a square root, with a summable error at the scales used below.
+
+\begin{lemma}\label{signal}
+For $x\ge1$,
+\begin{equation}\label{eqsignal}
+  f(x)+(\dif_2 f)(\sqrt x)=G(x)+\eta(x),
+  \qquad \eta(x)=O(x^{-1/8}).
+\end{equation}
+Moreover $|f(x)-f(t)|\ll|\sqrt x-\sqrt t|$ for $x,t\ge1$.
+\end{lemma}
+\begin{proof}
+The increment of $F$ is $O(\sqrt i)$ by~\eqref{crude}. The same follows for $H$ by the mean value theorem and absolute summability of the coefficients. Thus, away from integers, $|U'(y)|\ll\sqrt y$. Also $U(y)=O(y(1+\log y))$. The derivative of $U(y)/y$ is $O(y^{-1/2})$ on each linearity interval. Integrating across those intervals proves
+\begin{equation}\label{regular}
+ \left|\frac{U(y)}y-\frac{U(v)}v\right|\ll|\sqrt y-\sqrt v|.
+\end{equation}
+Since $2x\le z(x)\le3x$ and $z'$ is bounded, this proves the assertion about $f$.
+
+Put $n=\fl{z(x)}=a_p+j$ and $w=\sqrt x$. From~\eqref{align} and $n=2w^2+O(w)$,
+\[
+ \begin{split}
+ p&=2w+b\sqrt p+O(p^{1/4})\\
+  &=2w+\tfrac23\sqrt w+O(p^{1/4})=z(w)+O(p^{1/4}).
+ \end{split}
+\]
+Here $\sqrt p-\sqrt{2w}=O(1)$. This explains the coefficient $2/3$. Omitting the shift would leave an error of order $\sqrt p$, too large for~\eqref{regular} to yield a vanishing error at the parent. Instead we have
+\[
+  f(x)=e(n)+O(n^{-1/2}),\qquad f(w)=e(p)+O(p^{-1/4}).
+\]
+Also $Q(z(x))=\poly(j/p)+O(p^{-1/2})$, since $d_p=p+O(\sqrt p)$, the fractional part of $z(x)$ is less than one and $|\poly'|\le1$ on the unit interval.
+
+The remaining task is to recover the sum in $W(p)$. We claim
+\begin{equation}\label{eqav}
+  \av_2 f(w)=\frac{2}{p^2}\sum_{i=1}^p E(i)+O(p^{-1/4}).
+\end{equation}
+
+\newpage
+Indeed, compare the two integrals
+\[
+ 4w^2\av_2 f(w)=\int_1^w 8t f(t)\,dt,\qquad
+ 2\int_{z(1)}^{z(w)}U(y)\,dy=\int_1^w 2z(t)z'(t)f(t)\,dt .
+\]
+The multipliers of $f(t)$ differ by $O(\sqrt t)$, and $|f(t)|\ll1+\log p$ on this interval. Hence the difference is $O(p^{3/2}(1+\log p))$. Moving the upper endpoint $z(w)$ to $p$ costs $O(p^{5/4}(1+\log p))$. The trapezoidal rule for $U$ is exact between integers, so passing from the integral to the sum costs $O(p(1+\log p))$. Finally $4w^2=p^2+O(p^{3/2})$, and $\av_2 f(w)=O(1+\log p)$. All these errors before division are $O(p^{7/4})$, which proves~\eqref{eqav}.
+
+Insert these estimates in~\eqref{phaseeq}. The lag term contributes $1/3$, so the right side after moving $\av_2 f(w)$ to the left is $Q(z(x))+1/3-2/9=G(x)$ up to $O(p^{-1/4})=O(x^{-1/8})$.
+\end{proof}
+
+\section{Repeated differences of means}\label{cascade}
+
+Put $Df(x)=f(\sqrt x)$. The substitution $t=v^2$ gives $\dif_aD=D\dif_{2a}$. For $a\ne b$, changing the order in the double integral gives
+\begin{equation}\label{mixed}
+ \av_b\av_a=\frac{b\av_a-a\av_b}{b-a},\qquad
+ \dif_b\av_a=\frac{a}{b-a}(\av_b-\av_a).
+\end{equation}
+Thus the differences commute. Applying $\scl_i$ to~\eqref{eqsignal} and evaluating at $x_i$ gives
+\[
+ \scl_i f(x_i)+\scl_{i+1}f(x_{i+1})
+   =\scl_i G(x_i)+\scl_i\eta(x_i).
+\]
+After alternating summation the interior values of $f$ cancel. We have to control the accumulated error and the last value of $f$. Bounding each factor $\dif_a$ separately would introduce an exponential loss.
+
+\begin{lemma}\label{uniform}
+On $[1,X]$, use the norm $\|g\|_s=\sup_{1\le t\le X} t^s|g(t)|$, where $0\le s\le1/2$. For $a\ge1$, the norm of the product of any number of consecutive differences of orders $a,2a,4a,\ldots$ is bounded by an absolute constant independent of $s$, $a$ and $X$.
+\end{lemma}
+\begin{proof}
+We have $\|\av_a\|\le a/(a-s)\le2$. Let $M_k$ be the supremum of the product norms for $k$ factors. We have $M_0=1$, $M_1\le3$. In a product with $k\ge2$ factors, expand the first factor as $I-\av_a$ and move the last difference, of order $b=2^{k-1}a$, next to $\av_a$. By~\eqref{mixed},
+\[
+ M_k\le M_{k-1}+\frac{4}{2^{k-1}-1} M_{k-2}.
+\]
+Taking successive maxima gives a bounded product since $\sum_{j\ge1}4/(2^j-1)$ converges.
+\end{proof}
+
+\newpage
+\subsection*{Three consequences of the uniform bound}
+
+First, for all $i\ge0$,
+\begin{equation}\label{noise}
+ |\scl_i\eta(y)|\ll y^{-1/8}\qquad(y\ge1),
+\end{equation}
+by Lemmas~\ref{signal} and~\ref{uniform}. For any constant $c$ and $i\ge1$, $\scl_i c=O(|c|y^{-1/2})$ at $y$, by first applying $\dif_2$ and using the norm with $s=1/2$ for the remaining factors.
+
+Second, the oscillation passes almost unchanged through the early differences. For $i\ge1$,
+\begin{equation}\label{transmit}
+ \scl_i G(y)=R(y)+O(2^i/\sqrt y).
+\end{equation}
+To see this, integrate $Q(v)+1/6$ from $z(1)$ to $z(y)$. Every complete block contributes zero. The last incomplete block has length $O(\sqrt y)$ by~\eqref{crude}. Hence $\int_1^y R(t)z'(t)\,dt=O(\sqrt y)$. As $z'(t)=2+1/(3\sqrt t)$ and $R$ is bounded, this gives $\av_1 R(y)=O(y^{-1/2})$. By~\eqref{mixed},
+\[
+ \av_b R=b\av_1R-(b-1)\av_b\av_1R\qquad(b>1).
+\]
+In the norm with $s=1/2$, the right side is $O(b)$. Now telescope
+\[
+  \scl_i R-R=-\sum_{j=0}^{i-1}\scl_j\av_{2^{j+1}}R.
+\]
+Lemma~\ref{uniform} and the estimate for constants give~\eqref{transmit}.
+
+Third, the highest order suppresses the last value. For $i\ge1$ we have
+\begin{equation}\label{concentrate}
+ |\scl_i f(y)|\ll \sqrt y/2^i+1/\sqrt y .
+\end{equation}
+Set $g=f-f(1)$. For some $C$, both $C(\sqrt y-1)+g(y)$ and $C(\sqrt y-1)-g(y)$ are increasing by Lemma~\ref{signal}, and they vanish at one. For such a function $h$, $\av_a h(y)\le h(y)$. Therefore
+\[
+ |\dif_a g(y)|\le C\dif_a(\sqrt y-1)
+ =C\,\frac{\sqrt y-y^{-a}}{2a+1}.
+\]
+Apply $\dif_{2^i}$ first. On the entire interval $[1,y]$ the result is $O(\sqrt y/2^i)$. Lemma~\ref{uniform} with $s=0$ handles the other factors. The estimate for constants handles $f(1)$.
+
+The last two bounds explain where to stop. The error in~\eqref{transmit} grows with the order, while the first term in~\eqref{concentrate} decreases. Their sizes cross when $2^i$ reaches $\sqrt{x_i}$.
+
+\newpage
+\section{The last two scales}\label{proofosc}
+\begin{proof}[Proof of Theorem~\ref{fine}]
+Since $\log x=2^i\log x_i$, the stopping rule~\eqref{scales} is equivalent to taking the first $i$ with $\log x\le2i2^i\log2$. In particular $m\to\infty$. Write $y=x_m$. Minimality gives
+\begin{equation}\label{window}
+ 2^{m-1}<y\le4^m,\qquad x_{m-1}=y^2 .
+\end{equation}
+Sum the identity preceding Lemma~\ref{uniform} with alternating signs through index $m$. Since $f(x)=e(n)$, this gives
+\[
+ e(n)=\sum_{i=0}^m(-1)^i\scl_iG(x_i)
+       +\sum_{i=0}^m(-1)^i\scl_i\eta(x_i)
+       +(-1)^{m+1}\scl_{m+1}f(x_{m+1}).
+\]
+The last term is $O(y^{1/4}/2^{m+1}+y^{-1/4})=O(y^{-1/4})$ by~\eqref{concentrate} and~\eqref{window}. The noise at $i=m$ is $O(y^{-1/8})$. Every earlier argument is at least $y^2$, so together the earlier noise terms cost $O(my^{-1/4})=O(y^{-1/8})$.
+
+It remains to simplify the first sum. The term at $i=0$ equals $R(x)-1/18$. For $1\le i<r=m-1$ replace $\scl_iG(x_i)$ by $R(x_i)$. Since $\sqrt{x_i}\ge x_r$, the total error by~\eqref{transmit} is
+\[
+ O\left(\sum_{1\le i<r}\frac{2^i}{x_r}\right)
+    =O(2^r/y^2)=O(1/y).
+\]
+The two remaining terms are precisely the last line of~\eqref{omega}. Thus $e(n)=\Omega(x)+O(y^{-1/8})$. By the stopping rule,
+\[
+ \log n\asymp\log x\asymp m2^m,\qquad
+ m\asymp\log\log n .
+\]
+Consequently $1/y<2^{1-m}\ll(\log\log n)/\log n$. This proves~\eqref{rate}.
+
+For the prefix assertion, every argument $t$ used in a mean or a point evaluation belongs to $[1,x]$. Thus $z(t)\le n$. To find $Q(z(t))$ take the bracket $a_p\le z(t)<a_{p+1}$. As $p^2\le8a_p$, we have $p+1\le4\sqrt n$. Changing the table after this prefix changes neither the brackets nor an integral whose integrand uses them.
+\end{proof}
+
+In fact, the two mean terms need brackets only up to $z(x_r)\le3y^2$. The early scales require just one bracket apiece. This distinction is useful for numerical evaluation.
+
+\newpage
+\section{The positive and negative extremes}\label{max}
+\begin{proof}[Completion of the proof of Theorem~\ref{main}]
+We have $-1/4\le Q\le0$. Thus the interval of values of $R$ has midpoint $1/24$ and half-length $1/8$. The constant $1/24$ contributes at most $1/24$ to an alternating sum. Consequently
+\[
+ \left|\sum_{i<r}(-1)^i R(x_i)\right|\le r/8+1/24.
+\]
+Lemma~\ref{uniform} bounds the two remaining terms of~\eqref{omega} by an absolute constant. By Theorem~\ref{fine}, $|e(n)|\le m/8+O(1)$.
+
+Let $N$ be large and choose $k\ge1$ with
+\begin{equation}\label{choose}
+  25k2^k\le 1+\log N<25(k+1)2^{k+1}.
+\end{equation}
+For $3\le n\le N$ we have $\log x\le\log N$ and hence $m\le k+6$, since
+\[
+  25(k+1)2^{k+1}\le2(k+6)2^{k+6}\log 2 .
+\]
+Absorbing finitely many initial values, we obtain $|e(n)|\le k/8+O(1)$ on the full range $1\le n\le N$.
+
+By Lemma~\ref{lower} there are $v,w\le N$ with $e(v)-e(w)\ge k/4-O(1)$. The bound just proved allows neither $e(v)$ nor $-e(w)$ to exceed $k/8+O(1)$. Both must therefore reach at least $k/8-O(1)$. Finally, taking logarithms twice in~\eqref{choose} gives
+\[
+ \log\log N=k\log 2+\log k+O(1),\qquad
+ \log\log\log N=\log k+O(1).
+\]
+Subtracting proves~\eqref{extremes}.
+\end{proof}
+
+The smaller logarithm has a concrete origin. The depth of the oscillation depends both on the frequency of an arc and on the order of the mean applied to it. Ignoring the latter would give a cutoff at $2^m$ of order $\log n$. The extra factor $m$ in~\eqref{choose} shifts the largest excursion by an unbounded amount.
+
+\head{Scope of the expansion}
+Equation~\eqref{fixed} resolves every fixed power above one, and~\eqref{extremes} rules out a remainder $O(n)$ after summing them. The pointwise approximation~\eqref{rate} leaves an error $o(n)$. It does not describe a typical value of $e(n)$ or a further hierarchy of powers below one.
+
+\newpage
+\section{How many powers are needed?}\label{cut}
+
+The depth $m$ counts the arcs that still matter. It is tempting to keep $m$ powers as well, but the coefficients decrease so rapidly that the two counts eventually differ by an unbounded amount. Put
+\[
+ H_h(n)=\sum_{k<h}c_k n^{s_k},\qquad
+ \lambda_h(n)=\frac{\log n}{2^{h+1}}-\frac{h(h+3)}{2}\log 2 .
+\]
+To test the cost of truncation, measure the signed error after the arcs have also been removed,
+\[
+ Z_h(n)=\frac{(-1)^h}{n}\bigl(F(n)-H_h(n)-n\Omega(x)\bigr),
+ \qquad x=z^{-1}(n).
+\]
+
+\begin{theorem}\label{moving}
+Along any sequence of pairs with $n,h\to\infty$,
+\[
+ Z_h(n)\longrightarrow 0\quad\Longleftrightarrow\quad
+ \lambda_h(n)\longrightarrow-\infty .
+\]
+If $\lambda_h(n)\to v\in\R$, then $Z_h(n)\to c_*e^v$, where
+\begin{equation}\label{star}
+ c_*=\frac{2}{3}\prod_{i=2}^{\infty}(1+2^{-i})^{-1}
+     =0.41942244\ldots .
+\end{equation}
+\end{theorem}
+\begin{proof}
+Put $q_k=2^{-k-2}$. From~\eqref{coeffs},
+\[
+ \frac{c_{k+1}}{c_k}=-q_k\frac{2^{q_k}}{1+q_k},\qquad
+ b_h:=(-1)^h c_h\,2^{h(h+3)/2}
+     =c_0\prod_{k<h}\frac{2^{q_k}}{1+q_k}.
+\]
+The logarithm of each factor has absolute value at most $q_k$. Since $\sum q_k=1/2$, we get $b_h\to c_*>0$. Convexity gives $2^q\le1+q$ on $[0,1]$, so $b_h\le c_0<1/2$.
+
+For $n\ge1$ the absolute ratio between successive powers with their coefficients is at most $q_k$. Thus the first omitted term has magnitude $nb_h e^{\lambda_h(n)}$ and the rest have total magnitude at most $2q_h$ times this. In particular,
+\[
+ \frac{(-1)^h(H(n)-H_h(n))}{ne^{\lambda_h(n)}}=b_h(1+O(2^{-h}))
+\]
+uniformly in $n$. By~\eqref{rate}, $Z_h(n)$ is the last display multiplied by $e^{\lambda_h(n)}$, plus $o(1)$. The positive limit of the displayed ratio proves both assertions.
+\end{proof}
+
+\newpage
+\begin{corollary}\label{budget}
+For $n\ge1$ let $J(n)$ be the least nonnegative integer $j$ such that
+\[
+ n\le 2^{j^2 2^j}.
+\]
+Replacing $H(n)$ by $H_{J(n)}(n)$ in~\eqref{rate} preserves the error estimate. Moreover,
+\begin{equation}\label{depthJ}
+ J(n)=\frac{\log\log n-2\log\log\log n}{\log 2}+O(1).
+\end{equation}
+For $n_h=2^{h(h+3)2^h}$ and $h\ge1$, we have $J(n_h)=h+1$ and $Z_h(n_h)\to c_*$. Hence using $J(n)-1$ powers need not give sublinear error.
+\end{corollary}
+
+\begin{proof}
+Write $j=J(n)$. Then $\lambda_j(n)\le-(3j/2)\log 2$. Summing from the first omitted term and using $2b_j\le1$ gives the finite bound
+\begin{equation}\label{budgetbound}
+ \frac{|H(n)-H_j(n)|}{n}\le2^{-3j/2}.
+\end{equation}
+Since $\log n\le j^2 2^j \le 2^{3j}$, the right side is at most $(\log n)^{-1/2}$ for $n>1$, which is sufficient in~\eqref{rate}.
+
+For $j\ge2$ the preceding threshold was crossed, so
+\[
+ 2^{j-4}j^2\le (j-1)^2 2^{j-1}\log 2 < \log n\le 2^j j^2 .
+\]
+Thus $\log\log n=j\log 2+2\log j+O(1)$ and $\log\log\log n=\log j+O(1)$. This proves~\eqref{depthJ}. For $n_h$ the inequalities $h^2<h(h+3)\le2(h+1)^2$ give the asserted budget. Now $\lambda_h(n_h)=0$, so Theorem~\ref{moving} gives the limit.
+\end{proof}
+
+\head{Two stopping rules}
+At $n=10^{100}$ the inequalities $2^{256}<n<2^{800}$ give $J(n)=5$. The oscillatory formula uses $m=6$. The two counts come from different balances. In the power sum the logarithm of the coefficient costs about $j^2\log 2/2$. In the oscillation the mean of order $2^m$ begins to smooth an arc when its width is comparable to the arc's period on the logarithmic scale. This puts $m$ at
+\[
+ \frac{\log\log n-\log\log\log n}{\log 2}+O(1)
+\]
+by~\eqref{window}. The difference between the two counts grows like $\log\log\log n/\log 2$.
+
+
+\newpage
+\subsection*{One power short}
+
+The example $n_h$ illustrates a more precise phenomenon. Keep the oscillatory correction throughout and write the error of the approximation, divided by $n$, as
+\[
+ B_h(n)=\frac{n^2/2-H_h(n)-n\Omega(x)-a_n}{n}=(-1)^h Z_h(n).
+\]
+Allowing $h$ to fall just one place short of $J(n)$ changes the set of possible limits completely.
+
+\begin{theorem}\label{onepower}
+As $n\to\infty$,
+\[
+ B_{J(n)}(n)\longrightarrow0,\qquad
+ \big|B_{J(n)-2}(n)\big|\longrightarrow\infty .
+\]
+Between these two cases, every real number is a subsequential limit of $B_{J(n)-1}(n)$, even with $n$ restricted to powers of two.
+\end{theorem}
+
+\begin{proof}
+The first limit follows from Corollary~\ref{budget}. Write $M_h=2^{h^2 2^h}$ and $L=\log 2$. Substituting in $\lambda_h$ gives
+\[
+ \lambda_h(M_h)=-\tfrac32 hL,\qquad
+ \lambda_h(M_{h+1})=\tfrac12(h^2+h+2)L\ge hL .
+\]
+For $h=J(n)-2$, we have $n>M_{h+1}$. Thus $\lambda_h(n)\to\infty$. In the last display of the proof of Theorem~\ref{moving}, the ratio tends to the positive number $c_*$. It follows that $Z_h(n)\to\infty$.
+
+Now fix $h\ge1$. The interval $M_h<n\le M_{h+1}$ consists exactly of the inputs with $J(n)=h+1$. Each doubling increases $\lambda_h(n)$ by $L/2^{h+1}$. For any $v$ with $-hL\le v\le hL$, the first power of two in this interval for which $\lambda_h(n)\ge v$ therefore satisfies
+\[
+ v\le\lambda_h(n)<v+\frac{L}{2^{h+1}} .
+\]
+
+Given $z\ne0$, take $v=\log(|z|/c_*)$ and use the construction for all sufficiently large $h$. Choose $h$ even for $z>0$ and odd for $z<0$. Then $Z_h(n)\to |z|$ by Theorem~\ref{moving}, so $B_h(n)\to z$. For zero take $v=-hL$ and use the first part of that theorem. The intervals are ordered, so the chosen indices increase strictly.
+\end{proof}
+
+The distinction is already present in the first omitted power. For large $h$ its size relative to $n$ changes very little when $n$ doubles. Across a whole interval with $J=h+1$, that same ratio runs from near zero to arbitrarily large values.
+
+At $n=2^{256}$ the computation gives $B_3(n)\approx-54.672$ and $B_4(n)\approx0.019$. Double $n$ and the two values become $-57.087$ and $0.025$. Neither changes much. But $J$ goes from four to five, so the error one power short jumps from $-54.672$ to $0.025$.
+\newpage
+\section{Computing a distant term}\label{jumps}
+
+The first differences of~\eqref{rule} are a Golomb-type sequence~\cite{runs}. Indeed $a_p$ occurs as an increment exactly $d_p$ times, so the sequence of run lengths is the increment sequence itself. Vardi~\cite[Section 4]{vardi} used iterated intervals to compute distant values of the classical Golomb sequence, whose runs have successive values $1,2,3,\ldots$. Here the values of successive runs are themselves the endpoints of the blocks. This allows a polynomial description of every iterated jump.
+
+Let $A_0(p)=p$, $A_{k+1}(p)=A_k(a_p)$. To move $t$ places into the block starting at $a_p$, keep $X_i=A_{i+1}(p)$ for indices $i$ starting at zero. Define functions on \emph{arbitrary} nonnegative integer inputs by
+\begin{equation}\label{jrec}
+ \begin{split}
+ J_0(t;X)&=t,\\
+ J_{k+1}(t;X)&=\sum_{i=0}^{t-1}J_k(X_0;Y(i)),\\
+ Y_j(i)&=X_{j+1}+J_{j+1}(i;X)\qquad(0\le j<k).
+ \end{split}
+\end{equation}
+Only the first $k$ coordinates enter $J_k$. In particular,
+\[
+ J_1(t;X)=tX_0,\qquad
+ J_2(t;X)=tX_0X_1+\binom{t}{2}X_0^2.
+\]
+
+\begin{theorem}\label{jump}
+For $X_i=A_{i+1}(p)$ and $0\le t\le d_p$,
+\begin{equation}\label{jid}
+ A_k(a_p+t)=A_{k+1}(p)+J_k(t;X).
+\end{equation}
+For arbitrary fixed $X$, $J_k(t;X)$ agrees on all nonnegative integers with a rational polynomial in $t$ of degree at most $2^{k-1}$ for $k\ge1$.
+\end{theorem}
+\begin{proof}
+The identity holds at $k=0$. Suppose it holds through $k$, and let $v=a_p+i$ with $0\le i<t$. By the order $k$ identity at the endpoint of block $v$,
+\[
+ A_{k+1}(v+1)-A_{k+1}(v)=J_k(d_v;(A_{j+1}(v))_{j<k}).
+\]
+But $d_v=a_p=X_0$, and the identities through order $k$ give $A_{j+1}(v)=Y_j(i)$. Summing the differences proves~\eqref{jid} at $k+1$. This argument includes the right endpoint $t=d_p$, even though the increment changes there.
+
+\newpage
+For the polynomial assertion, give $t$ weight one and $X_i$ weight $2^i$. Inductively each monomial in $J_k$ has weight at most $2^k$ and contains $t$. This holds for $J_0$. Give $i$ weight one in~\eqref{jrec}. Then $Y_j(i)$ has weight at most $2^{j+1}$ and degree at most $2^j$ in $i$. A monomial $t^h\prod X_j^{b_j}$ in $J_k$ has $h\ge1$ and $\sum 2^jb_j\le2^k-h$. After substitution its weight and degree in $i$ are at most
+\[
+ h+2(2^k-h)\le2^{k+1}-1,\qquad 2^k-h\le2^k-1,
+\]
+respectively. Summing a power of $i$ from $0$ to $t-1$ raises its degree by one and gives zero constant term. This proves both assertions by induction.
+\end{proof}
+
+\head{Interpolation}
+For $k\ge1$ set $D_k=2^{k-1}$. Compute $J_k(0;X),\ldots,J_k(D_k;X)$ by the successive partial sums in~\eqref{jrec}, calling lower orders recursively. For any nonnegative integer $t$ the answer is
+\begin{equation}\label{newton}
+ J_k(t;X)=\sum_{h=0}^{D_k}\binom{t}{h}\Delta^hJ_k(0;X),
+ \qquad \Delta g(i)=g(i+1)-g(i).
+\end{equation}
+This is Newton interpolation, or equivalently the binomial expansion of $(I+\Delta)^t$. All the differences are integral. Evaluating~\eqref{jrec} beyond the end of a short block is legitimate because the polynomial assertion holds independently of~\eqref{jid}.
+
+\head{Descent}
+Fix $k\ge1$. Starting at $p=1$ with $X_0=\cdots=X_k=1$, advance until
+\[
+ A_k(p)\le n<A_k(p+1).
+\]
+The update from $p$ to $p+1$ adds $J_i(d_p;X)$ to $X_i$, by~\eqref{jid}. Keep the prefix $a_1,\ldots,a_p$ to find $d_p$.
+
+For $j=k-1,k-2,\ldots,0$, the current bracket is
+$A_{j+1}(p)\le n<A_{j+1}(p+1)$. Find the unique $0\le t<d_p$ with
+\[
+ X_j+J_j(t;X)\le n<X_j+J_j(t+1;X).
+\]
+Use binary search, justified by~\eqref{jid} and strict increase. Set $p'=a_p+t$. Now $A_j(p')\le n<A_j(p'+1)$, the new increment is $a_p$ and the new coordinates are $X_{i+1}+J_{i+1}(t;X)$ for $0\le i\le j$. The last bracket gives $p'=n$, and the remaining coordinate is $a_n$.
+
+\head{Example}
+Take $n=95$ and $k=2$. The initial bracket is $A_2(6)=78\le95<A_2(7)=162$. From $a_6=14$, the first search tests $78+14t$ and gives $t=1$, so $p'=15$. The next bracket is $a_{15}=92\le95<a_{16}=106$. The final offset is three, giving $a_{95}=a_{92}+3\cdot92=3842+276=4118$.
+
+\newpage
+\begin{corollary}\label{complex}
+The value $a_n$ can be computed in $\exp(O((\log\log n)^2))$ bit operations.
+\end{corollary}
+\begin{proof}
+Take $n\ge4$, $k=\lceil\log_2\log_2 n\rceil$ and $L=2^k$. By induction using $a_p\ge p^2/8$, we have $A_k(p)\ge8(p/8)^L$. The starting bracket therefore has $p\le 8n^{1/L}\le16$. There are $O(k\log n)$ binary search steps in the descent.
+
+For a recursive evaluation at order $h\le k$, the table for~\eqref{newton} needs $O(h2^h)$ calls at strictly smaller orders. This counts the calls forming the vectors $Y$ as well. Differences and evaluation take $2^{O(h)}$ arithmetic operations outside the calls. Multiplication of these bounds through $k$ levels gives $2^{O(k^2)}$ operations, including the searches and the updates of at most $k+1$ coordinates.
+
+One can bound the bit lengths without estimating the sizes of the interpolation samples. Do the recursive polynomial arithmetic modulo
+\[
+  M=1+L!\,(n+1)^{2L}.
+\]
+Every factorial through $L!$ is invertible modulo $M$. Evaluate $\binom{t}{h}$ by the falling product divided by $h!$. Thus the result of any recursive call modulo $M$ depends only on the residues of its inputs. This follows inductively from~\eqref{jrec} at the fixed sample indices and then~\eqref{newton} at the requested argument.
+
+All values compared or stored in the descent are bounded by $(n+1)^{2L}$. Indeed, $p\le n$ at every bracket, $a_p\le p^2$, and by~\eqref{jid} even the right endpoint needed for an update is bounded by $A_{k+1}(p+1)$. All jumps are nonnegative. Hence reducing intermediate calculations loses no information at the search steps. The modulus has $O((\log n)^2)$ bits. The cost of modular arithmetic, including inversions, is polynomial in $L$ and is absorbed by $2^{O(k^2)}$.
+\end{proof}
+
+\head{A numerical check}
+The programs use exact integers directly and a smaller depth in practice. For $n=10^{100}$, depths five and six give the same 200-digit term. To see the effect of the third power, define
+\[
+ T_2(n)=\frac{F(n)-c_0 n^{3/2}-c_1 n^{5/4}}{n^{9/8}}.
+\]
+Its limit is $c_2=0.0135852450845\ldots$. Already at this exponent it is easy to misjudge the coefficient from values at accessible indices.
+
+\newpage
+\begin{center}
+\small
+\begin{tabular}{rrrrr}
+\toprule
+$\log_{10} n$ & $m$ & $T_2(n)$ & $e(n)$ & $\Omega(x)$\\
+\midrule
+ 6   &3&0.015794643& $0.014364$ & $0.028597$\\
+12   &3&0.009033591& $-0.139304$ & $-0.136706$\\
+24   &4&0.013755307& $0.196307$ & $0.222353$\\
+36   &4&0.013578710& $-0.058600$ & $-0.051392$\\
+45   &5&0.013583692& $-0.113500$ & $-0.124269$\\
+60   &5&0.013585102& $0.179488$ & $0.208435$\\
+70   &5&0.013585209& $-0.367267$ & $-0.333855$\\
+100  &6&0.013585245& $-0.235819$ & $-0.219387$\\
+\bottomrule
+\end{tabular}
+\end{center}
+\noindent\textbf{Table 1.} Selected powers of ten. The third coefficient becomes visible long before the stopping depth $m$ becomes large. The last two columns illustrate the pointwise correction. Their difference need not decrease at successive samples.
+
+\medskip
+For $e(n)$ we use the first 36 terms of $H(n)/n$. Indeed, $|c_{k+1}/c_k|\le 2^{-k-1}$ by~\eqref{coeffs}. This gives a truncation error below $10^{-150}$ for these inputs. We used 190 and 230 decimal digits for the table and 256 and 300 for the example after Theorem~\ref{onepower}. These are numerical checks, without interval certification.
+
+For the means, split at $z(t)=a_p$ and use $v=\sqrt t$. On each piece $G$ is a quartic in $v$. Applying $\av_a$ sends $v^j$ to $2av^j/(2a+j)$ plus a multiple of $v^{-2a}$ chosen for continuity and the initial value zero. No denominator vanishes if the orders increase. A second evaluation uses
+\[
+ \scl_k G=G-\sum_{a\in S_k}\left(
+ \prod_{\substack{b\in S_k\\ b\ne a}}\frac{a}{a-b}\right)\av_aG,
+ \qquad S_k=\{2,4,\ldots,2^k\}.
+\]
+This follows by induction from~\eqref{mixed}. The two evaluations agreed to within $10^{-80}$ in the tests.
+
+To check the finite formula separately, we computed each prediction before reading $a_n$. At $10^{100}$ the integrals used the first 147 values. Bisection for the other arcs made 336 further distinct queries. The largest index was below $3\cdot10^{50}$. The result for $\Omega(x)$ agreed to twelve places with the one from the descent. Keeping five powers gave $Z_5(n)=0.016447$ to six places.
+
+\head{Related work}
+There is a useful parallel with the approach of Vardi~\cite{vardi}. The classical Golomb sequence repeats each positive integer a number of times specified by the sequence itself. Here the run values $a_p$ and the run lengths $d_p$ grow at different rates. The identity $a_{p+1}-a_p=d_p$ places the starts of the runs exactly at their values. It is this extra identity that gives the quadratic term in~\eqref{block} and the child coordinates in~\eqref{jrec}.
+
+
+\newpage
+\section{Verification and sources}
+
+In Lean 4 we formalize~\eqref{rule} as \code{Quet.FollowsRule}. The value at index zero is arbitrary. The proof first derives $a_i\ge i$ and uniqueness at positive indices. Both the growth bound and the block decomposition follow from the rule.
+
+The module \code{A094589} contains the earlier proof of the first correction~\cite{formal}. The theorem \code{Quet.complete} combines~\eqref{fixed}, absolute convergence, global upper and subsequence lower bounds for $E$, the limit $e(n)-\Omega(x)\to0$, and the two assertions in~\eqref{extremes}. The sharper estimate~\eqref{rate} is \code{Quet.rate\_of\_rule}. The theorem \code{Quet.prefix\_expansion} permits an arbitrary table agreeing with the input on the stated prefix and proves the same bound uniformly in the rest of the table.
+
+In the namespace \code{Quet.Cut}, \code{criterion} and \code{transition} give Theorem~\ref{moving}. Theorem \code{amplitude\_product} identifies the constant in~\eqref{star}. Theorems \code{budget\_size}, \code{edge\_limit} and \code{budget\_error} give the cutoff and boundary behavior. Theorem \code{finite\_rate} combines the finite sum with a table computed by the algorithm of Section~\ref{jumps}. Its bound is uniform in the jump depths. Theorem \code{trichotomy} proves all three statements of Theorem~\ref{onepower}.
+
+Theorems \code{Quet.Fast.jump\_correct} and \code{Quet.Fast.jump\_polynomial} prove Theorem~\ref{jump}. The executable function \code{Quet.Fast.value} implements interpolation and descent. Its theorem \code{value\_of\_rule} proves that every positive input gives the specified value at every depth, including depth zero. Lean also checks $a_{95}=4118$ by kernel reduction. The complexity analysis, the Python implementation and Table~1 are separate from the formal proof. The Python program reproduces all 10,000 terms in De Vlieger's table~\cite{quet}. Other checks use direct iteration at 6,046 indices through one million and sums of squared increments at nested endpoints and interior points, the largest beyond $7\cdot10^{45}$. The Lean and Python evaluators agree on all eight inputs in Table~1.
+
+\head{Assistance}
+Sarvesh Kapre directed the research. OpenAI Codex developed the arguments, wrote the Lean proofs and numerical programs, and drafted the manuscript and figure.
+
+\begin{thebibliography}{9}
+\compactrefs
+\bibitem{quet} L. Quet, \oeis{A094589}, \emph{The On-Line Encyclopedia of Integer Sequences}, 2004. See also the empirical estimate by B. McEachen, 2026.
+\bibitem{mick} mick, \href{https://math.stackexchange.com/questions/2394482/asymptotics-for-the-sequence-a094589}{Asymptotics for the sequence A094589}, Mathematics Stack Exchange, question 2394482, 15 August 2017.
+\bibitem{hui} achille hui, \href{https://math.stackexchange.com/a/2397146}{answer to question 2394482}, Mathematics Stack Exchange, 17 August 2017.
+\bibitem{runs} I. Neretin, \oeis{A250983}, \emph{The On-Line Encyclopedia of Integer Sequences}, 2015. First differences and the interpretation by run lengths.
+\bibitem{vardi} I. Vardi, \href{https://doi.org/10.1016/0022-314X(92)90024-J}{The error term in Golomb's sequence}, \emph{J. Number Theory} \textbf{40} (1992), 1--11.
+\bibitem{formal} \emph{Discoveries}, \source{a094589}{the first correction for A094589}, Lean source and verification record, December 2026.
+\end{thebibliography}
+\end{document}

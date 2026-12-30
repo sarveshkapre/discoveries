@@ -1,0 +1,431 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Pinned mathlib4 0df444a360eaa60ab8c11dca51a86af692955474
+Checking A380377
+Checking A380383
+Checking BalancedElections
+Checking OddOptimum
+Checking ElectionSearch
+Checking ElectionRows
+Checking EvenList
+Checking A226912
+Checking SquareBand
+Checking SquareTiling
+Checking SquareShelves
+Checking SquareFive
+Checking SquareContinuum
+Checking SquareLoss
+Checking SquareThreshold
+Checking A094589
+Checking QuetBlock
+Checking QuetPowers
+Checking QuetExpansion
+Checking QuetSeries
+Checking QuetRule
+Checking QuetJump
+Checking QuetDegree
+Checking QuetNewton
+Checking QuetAccess
+Checking QuetMeans
+Checking QuetCascade
+Checking QuetInterpolation
+Checking QuetUpper
+Checking QuetRefine
+Checking QuetPhase
+Checking QuetNear
+Checking QuetLower
+Checking QuetEnergy
+Checking QuetWave
+Checking QuetClock
+Checking QuetGeometry
+Checking QuetModulus
+Checking QuetForcing
+Checking QuetWeights
+Checking QuetConcentration
+Checking QuetTransmission
+Checking QuetScales
+Checking QuetFine
+Checking QuetExtremes
+Checking QuetResult
+Checking QuetRate
+Checking QuetTable
+Checking QuetCutoff
+Checking QuetBudget
+Checking QuetWindow
+Checking QuetPrecision
+Checking Applications
+Checking Audit
+LastEven.feasible_iff (n V : ℕ) : LastEven.feasible n V ↔ BalancedVote.feasible n V
+'LastEven.feasible_iff' depends on axioms: [propext, Quot.sound]
+LastEven.same_minimum : LastEven.a = BalancedVote.a
+'LastEven.same_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+LastEven.envelope {n : ℕ} (hn : 0 < n) : 1 + √(2 * ↑n + 1) ≤ 4 * ↑(LastEven.a n) - ↑n
+'LastEven.envelope' depends on axioms: [propext, Classical.choice, Quot.sound]
+LastEven.equality_iff {n : ℕ} (hn : 0 < n) :
+  (4 * LastEven.a n - (n + 1)) ^ 2 = 2 * n + 1 ↔ ∃ v, 1 ≤ v ∧ n + 4 * v = 8 * v ^ 2
+'LastEven.equality_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+LastEven.upper {n : ℕ} (hn : 131072 ≤ n) : 4 * ↑(LastEven.a n) - ↑n ≤ √2 * √↑n + 11 + 16 * √√↑n
+'LastEven.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+LastEven.cost_limit : Filter.Tendsto (fun n => (↑(LastEven.a n) - ↑n / 4) / √↑n) Filter.atTop (nhds (√2 / 4))
+'LastEven.cost_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+LastEven.maximum : LastEven.evenOptimum 342 ∧ ∀ (n : ℕ), LastEven.evenOptimum n → n ≤ 342
+'LastEven.maximum' depends on axioms: [propext, Classical.choice, Quot.sound]
+LastEven.value_342 : LastEven.a 342 = 95
+'LastEven.value_342' depends on axioms: [propext, Classical.choice, Quot.sound]
+LastEven.value_343 : LastEven.a 343 = 95
+'LastEven.value_343' depends on axioms: [propext, Classical.choice, Quot.sound]
+LastEven.odd_optimum {n : ℕ} (hn : 1 ≤ n) : LastEven.oddWin n (LastEven.a n)
+'LastEven.odd_optimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+LastEven.all_product_minimum {n : ℕ} (hn : 1 ≤ n) :
+  IsLeast {w | ∃ u v, 0 < u ∧ 0 < v ∧ w = LastEven.offer n u v} (LastEven.a n)
+'LastEven.all_product_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+LastEven.step_cost {n : ℕ} (hn : 1 ≤ n) : LastEven.a n ≤ LastEven.a (n + 1) ∧ LastEven.a (n + 1) ≤ LastEven.a n + 1
+'LastEven.step_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+LastEven.price (n u v : ℕ) : 2 * (4 * ↑(LastEven.offer n u v) - ↑n - 1) = 2 * (↑u + 2 * ↑v - 1) + LastEven.penalty n u v
+'LastEven.price' depends on axioms: [propext, Classical.choice, Quot.sound]
+LastEven.search_window {n u v : ℕ} (hn : 343 ≤ n) (hu : 0 < u) (hv : 0 < v) (he : LastEven.a n = LastEven.offer n u v) :
+  (2 * n).sqrt + 1 ≤ u + 2 * v ∧
+    u + 2 * v ≤ LastEven.searchTop n + 1 ∧
+      ∀ (i j : ℕ), 0 < i → 0 < j → i + 2 * j = u + 2 * v → LastEven.penalty n u v ≤ LastEven.penalty n i j
+'LastEven.search_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+LastEven.count_near {z D : ℕ} (hz : 27 ≤ z) (hD : D ≤ z) (s : Finset ℕ)
+  (h : ∀ n ∈ s, z ^ 2 ≤ 2 * n ∧ 2 * n < (z + 1) ^ 2 ∧ 4 * LastEven.a n ≤ n + 1 + z + D) :
+  s.card ≤ ((3 * z * D).sqrt + 1) * (2 * D + 1)
+'LastEven.count_near' depends on axioms: [propext, Classical.choice, Quot.sound]
+LastEven.large_surplus (D : ℕ) (hd : 1 ≤ D) :
+  ∃ n,
+    (256 * D ^ 3) ^ 2 ≤ 2 * n ∧
+      2 * n < (256 * D ^ 3 + 1) ^ 2 ∧ 1 + √(2 * ↑n + 1) + ↑D ≤ 4 * ↑(LastEven.a n) - ↑n ∧ n ≤ (6 * D) ^ 6
+'LastEven.large_surplus' depends on axioms: [propext, Classical.choice, Quot.sound]
+LastEven.sixth_root (N : ℕ) : ∃ n, N < n ∧ ↑n ^ (1 / 6) / 6 ≤ 4 * ↑(LastEven.a n) - ↑n - 1 - √(2 * ↑n + 1)
+'LastEven.sixth_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+LastEven.Search.straddle {x : ℕ} (hx : 2 ≤ x) (r : ℕ) :
+  LastEven.Search.progression x (LastEven.Search.below x r) ∧
+    LastEven.Search.progression x (LastEven.Search.above x r) ∧
+      ∀ (t : ℕ),
+        LastEven.Search.progression x t →
+          t = LastEven.Search.below x r ∨
+            t = LastEven.Search.above x r ∨
+              t < LastEven.Search.below x r ∧ LastEven.Search.below x r ≤ r ∨
+                r < LastEven.Search.above x r ∧ LastEven.Search.above x r < t
+'LastEven.Search.straddle' depends on axioms: [propext, Classical.choice, Quot.sound]
+LastEven.Search.votes_eq {n : ℕ} (hn : 1 ≤ n) : LastEven.Search.votes n = LastEven.a n
+'LastEven.Search.votes_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+LastEven.Search.votes_optimal {n : ℕ} (hn : 1 ≤ n) :
+  LastEven.oddWin n (LastEven.Search.votes n) ∧ ∀ (V : ℕ), LastEven.feasible n V → LastEven.Search.votes n ≤ V
+'LastEven.Search.votes_optimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+LastEven.Search.cutoff_votes : LastEven.Search.votes 342 = 95 ∧ LastEven.Search.votes 343 = 95
+'LastEven.Search.cutoff_votes' depends on axioms: [propext, Classical.choice, Quot.sound]
+LastEven.Search.initial : LastEven.Search.votes 1 = 1
+'LastEven.Search.initial' depends on axioms: [propext]
+LastEven.Fixed.necessary {n k V : ℕ} (h : LastEven.Fixed.win n k V) : 1 ≤ k ∧ k ≤ n ∧ LastEven.Fixed.cost n k ≤ V
+'LastEven.Fixed.necessary' depends on axioms: [propext, Classical.choice, Quot.sound]
+LastEven.Fixed.minimum {n k : ℕ} (hk : 1 ≤ k) (hn : k ≤ n) :
+  LastEven.Fixed.win n k (LastEven.Fixed.cost n k) ∧ ∀ (V : ℕ), LastEven.Fixed.win n k V → LastEven.Fixed.cost n k ≤ V
+'LastEven.Fixed.minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+LastEven.Fixed.best_exists {n : ℕ} (hn : 1 ≤ n) : ∃ k, 1 ≤ k ∧ k ≤ n ∧ LastEven.Fixed.cost n k = LastEven.a n
+'LastEven.Fixed.best_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+LastEven.Fixed.computed : List.filter LastEven.Fixed.hasEven (List.range 343) = LastEven.Fixed.listed
+'LastEven.Fixed.computed' does not depend on any axioms
+LastEven.Fixed.hasEven_iff (n : ℕ) : LastEven.Fixed.hasEven n = true ↔ LastEven.evenOptimum n
+'LastEven.Fixed.hasEven_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+LastEven.Fixed.classification (n : ℕ) : LastEven.evenOptimum n ↔ n ∈ LastEven.Fixed.listed
+'LastEven.Fixed.classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+LastEven.Fixed.count_even :
+  {n | LastEven.evenOptimum n} = {n | n ∈ LastEven.Fixed.listed} ∧
+    LastEven.Fixed.listed.Nodup ∧ LastEven.Fixed.listed.length = 43
+'LastEven.Fixed.count_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+SquareLists.unrestricted {n k : ℕ} (hn : 7 ≤ n) (hk : n ^ 2 / 2 + 3 ≤ k) :
+  SquareLists.T n k = SquareLists.P (↑n ^ 2 - ↑k)
+'SquareLists.unrestricted' depends on axioms: [propext, Classical.choice, Quot.sound]
+SquareLists.sharp (n : ℕ) (hn : 7 ≤ n) : SquareLists.T (n - 1) (n ^ 2 / 2 + 3 - 2 * n) < SquareLists.T n (n ^ 2 / 2 + 2)
+'SquareLists.sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+SquareLists.triangle_edge {n : ℕ} (hn : 12 ≤ n) :
+  SquareLists.T n (n ^ 2 / 2 + 2) = SquareLists.T (n - 1) (n ^ 2 / 2 + 3 - 2 * n) + 1
+'SquareLists.triangle_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+SquareLists.edge_jump {n : ℕ} (hn : 12 ≤ n) :
+  SquareLists.count n (SquareLists.edge n) = SquareLists.count (n - 1) (SquareLists.edge n) + 1
+'SquareLists.edge_jump' depends on axioms: [propext, Classical.choice, Quot.sound]
+SquareLists.parity_profile {n r : ℕ} (h : SquareLists.band n (SquareLists.edge n + ↑r)) :
+  SquareLists.count n (SquareLists.edge n + ↑r) =
+    SquareLists.count (n - 1) (SquareLists.edge n + ↑r) + SquareLists.profile (n % 2) r
+'SquareLists.parity_profile' depends on axioms: [propext, Classical.choice, Quot.sound]
+SquareLists.five_test {n : ℕ} {xs : List ℕ} (hs : List.Pairwise (fun x1 x2 => x1 ≥ x2) xs) (hu : ∀ x ∈ xs, 2 ≤ x)
+  (hd : SquareLists.broad n (SquareLists.deficit xs)) :
+  SquareLists.fits (n - 1) (n - 1) xs ↔ SquareLists.shortPair n xs ∧ SquareLists.shortFive n xs
+'SquareLists.five_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+SquareLists.ContinuousPacking.criterion {l : ℕ} {s : Fin l → ℝ} (hs : Antitone s) (hp : ∀ (i : Fin l), 0 < s i)
+  (ha : 25 * ∑ i, s i ^ 2 ≤ 14) :
+  SquareLists.ContinuousPacking.fitsUnit s ↔ SquareLists.ContinuousPacking.test (List.ofFn s)
+'SquareLists.ContinuousPacking.criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+SquareLists.broad_row {n : ℕ} {D : ℤ} (h : SquareLists.broad n D) :
+  SquareLists.count n D =
+    SquareLists.count (n - 1) D + ∑ b ∈ Finset.Icc 2 (n / 2), SquareLists.P (D - SquareLists.cost n b) +
+      SquareLists.correction n D
+'SquareLists.broad_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+SquareLists.broad_profile {n r : ℕ} (h : SquareLists.broad n (SquareLists.edge n + ↑r)) :
+  SquareLists.count n (SquareLists.edge n + ↑r) =
+    SquareLists.count (n - 1) (SquareLists.edge n + ↑r) + SquareLists.profile (n % 2) r +
+      SquareLists.correction n (SquareLists.edge n + ↑r)
+'SquareLists.broad_profile' depends on axioms: [propext, Classical.choice, Quot.sound]
+SquareLists.second_jump {n r : ℕ} (hn : 360 ≤ n) (h : SquareLists.edge n + ↑r ≤ SquareLists.secondEdge n) :
+  SquareLists.count n (SquareLists.edge n + ↑r) =
+    SquareLists.count (n - 1) (SquareLists.edge n + ↑r) + SquareLists.profile (n % 2) r +
+      if SquareLists.edge n + ↑r = SquareLists.secondEdge n then 1 else 0
+'SquareLists.second_jump' depends on axioms: [propext, Classical.choice, Quot.sound]
+SquareLists.early_profile {n r : ℕ} (hn : 510 ≤ n)
+  (h : SquareLists.edge n + ↑r ≤ SquareLists.secondEdge n + 2 * ↑(SquareLists.peak n)) :
+  SquareLists.count n (SquareLists.edge n + ↑r) =
+    SquareLists.count (n - 1) (SquareLists.edge n + ↑r) + SquareLists.profile (n % 2) r +
+      (SquareLists.P (SquareLists.edge n + ↑r - SquareLists.secondEdge n) +
+        if n % 3 = 1 then SquareLists.P (SquareLists.edge n + ↑r - SquareLists.secondEdge n - 2) else 0)
+'SquareLists.early_profile' depends on axioms: [propext, Classical.choice, Quot.sound]
+SquareLists.Grid.count_full (n k : ℕ) : (SquareLists.Grid.full n k).ncard = SquareLists.T n k
+'SquareLists.Grid.count_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+SquareLists.Grid.tiling_stability {n k : ℕ} (hn : 7 ≤ n) (hk : n ^ 2 / 2 + 3 ≤ k) :
+  (SquareLists.Grid.full n k).ncard = (SquareLists.Grid.full (n - 1) (k + 1 - 2 * n)).ncard ∧
+    (SquareLists.Grid.full n k).ncard = SquareLists.P (↑n ^ 2 - ↑k)
+'SquareLists.Grid.tiling_stability' depends on axioms: [propext, Classical.choice, Quot.sound]
+SquareLists.Grid.tiling_sharp {n : ℕ} (hn : 7 ≤ n) :
+  (SquareLists.Grid.full (n - 1) (n ^ 2 / 2 + 3 - 2 * n)).ncard < (SquareLists.Grid.full n (n ^ 2 / 2 + 2)).ncard
+'SquareLists.Grid.tiling_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+SquareLists.Grid.tiling_jump {n : ℕ} (hn : 12 ≤ n) :
+  (SquareLists.Grid.full n (n ^ 2 / 2 + 2)).ncard = (SquareLists.Grid.full (n - 1) (n ^ 2 / 2 + 3 - 2 * n)).ncard + 1
+'SquareLists.Grid.tiling_jump' depends on axioms: [propext, Classical.choice, Quot.sound]
+Quet.satisfies_rule : Quet.FollowsRule Quet.a
+'Quet.satisfies_rule' depends on axioms: [propext, Classical.choice, Quot.sound]
+Quet.FollowsRule.unique {b : ℕ → ℕ} (hb : Quet.FollowsRule b) {n : ℕ} (hn : 1 ≤ n) : b n = Quet.a n
+'Quet.FollowsRule.unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+Quet.Block.transfer_identity {n p j : ℕ} (h : Quet.Block n p j) :
+  Quet.gap n - Quet.root n ^ 3 / 6 - Quet.transfer Quet.gap p =
+    (-1 - ↑p / 3 - ↑p * ↑j + Quet.lagEnergy p + ↑j ^ 2) / 2 - (↑p - Quet.root n) ^ 2 * (↑p + 2 * Quet.root n) / 12
+'Quet.Block.transfer_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+Quet.expansion_of_rule {b : ℕ → ℕ} (hb : Quet.FollowsRule b) (r : ℕ) :
+  ((fun n => ↑n ^ 2 / 2 - ↑(b n) - Quet.approx r n) =O[Filter.atTop] fun n => ↑n ^ Quet.exponent r) ∧
+    Filter.Tendsto (fun n => (↑n ^ 2 / 2 - ↑(b n) - Quet.approx r n) / ↑n ^ Quet.exponent r) Filter.atTop
+        (nhds (Quet.coeff r)) ∧
+      0 < (-1) ^ r * Quet.coeff r
+'Quet.expansion_of_rule' depends on axioms: [propext, Classical.choice, Quot.sound]
+Quet.linear_drift (c : ℝ) :
+  Filter.Tendsto (fun n => (↑(Quet.a n) - (Quet.secondApprox n + c * ↑n)) / ↑n) Filter.atTop Filter.atBot
+'Quet.linear_drift' depends on axioms: [propext, Classical.choice, Quot.sound]
+Quet.series_of_rule {b : ℕ → ℕ} (hb : Quet.FollowsRule b) :
+  (∀ (n : ℕ), Summable fun k => |Quet.term k n|) ∧
+    (fun n => ↑n ^ 2 / 2 - ↑(b n) - Quet.seriesPart n) =O[Filter.atTop] fun n => ↑n * Real.log ↑n
+'Quet.series_of_rule' depends on axioms: [propext, Classical.choice, Quot.sound]
+Quet.sharp_upper : Quet.remainder =O[Filter.atTop] fun n => ↑n * Real.log (Real.log ↑n)
+'Quet.sharp_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+Quet.sharp_lower (N : ℕ) : ∃ n, N ≤ n ∧ ↑n * Real.log (Real.log ↑n) / 112 ≤ |Quet.remainder n|
+'Quet.sharp_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+Quet.fine_of_rule {b : ℕ → ℕ} (hb : Quet.FollowsRule b) :
+  Filter.Tendsto (fun n => (↑n ^ 2 / 2 - ↑(b n) - Quet.seriesPart n - ↑n * Quet.oscillation (Quet.start n)) / ↑n)
+    Filter.atTop (nhds 0)
+'Quet.fine_of_rule' depends on axioms: [propext, Classical.choice, Quot.sound]
+Quet.extremes : Quet.BothExtremes Quet.e
+'Quet.extremes' depends on axioms: [propext, Classical.choice, Quot.sound]
+Quet.prefix_of_rule {b : ℕ → ℕ} (hb : Quet.FollowsRule b) {n : ℕ} (hn : 3 ≤ n) (i : ℕ) {t : ℝ} (ht : 1 ≤ t)
+  (ht' : t ≤ Quet.zoom (Quet.start n) i) :
+  ∃ p,
+    1 ≤ p ∧
+      ↑p + 1 ≤ 4 * √↑n ∧
+        ↑(b p) ≤ Quet.clock t ∧
+          Quet.clock t < ↑(b (p + 1)) ∧
+            Quet.ripple t = Quet.phase ((Quet.clock t - ↑(b p)) / (↑(b (p + 1)) - ↑(b p))) + 1 / 6
+'Quet.prefix_of_rule' depends on axioms: [propext, Classical.choice, Quot.sound]
+Quet.complete {b : ℕ → ℕ} (hb : Quet.FollowsRule b) :
+  (∀ (r : ℕ),
+      Filter.Tendsto (fun n => (↑n ^ 2 / 2 - ↑(b n) - Quet.approx r n) / ↑n ^ Quet.exponent r) Filter.atTop
+          (nhds (Quet.coeff r)) ∧
+        0 < (-1) ^ r * Quet.coeff r) ∧
+    (∀ (n : ℕ), Summable fun k => |Quet.term k n|) ∧
+      ((fun n => ↑n ^ 2 / 2 - ↑(b n) - Quet.seriesPart n) =O[Filter.atTop] fun n => ↑n * Real.log (Real.log ↑n)) ∧
+        (∀ (N : ℕ), ∃ n, N ≤ n ∧ ↑n * Real.log (Real.log ↑n) / 112 ≤ |↑n ^ 2 / 2 - ↑(b n) - Quet.seriesPart n|) ∧
+          Filter.Tendsto
+              (fun n => (↑n ^ 2 / 2 - ↑(b n) - Quet.seriesPart n - ↑n * Quet.oscillation (Quet.start n)) / ↑n)
+              Filter.atTop (nhds 0) ∧
+            Quet.BothExtremes (Quet.normalized b)
+'Quet.complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+Quet.rate_of_rule {b : ℕ → ℕ} (hb : Quet.FollowsRule b) :
+  (fun n => ↑n ^ 2 / 2 - ↑(b n) - Quet.seriesPart n - ↑n * Quet.oscillation (Quet.start n)) =O[Filter.atTop] fun n =>
+    ↑n * Quet.speed n
+'Quet.rate_of_rule' depends on axioms: [propext, Classical.choice, Quot.sound]
+Quet.table_correct {b v : ℕ → ℕ} (hb : Quet.FollowsRule b) {n : ℕ} (hn : 3 ≤ n) (hv : Quet.PrefixOf n v b) :
+  Quet.tableCorrection n v = Quet.oscillation (Quet.start n)
+'Quet.table_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+Quet.prefix_expansion {b : ℕ → ℕ} (hb : Quet.FollowsRule b) :
+  ∃ K,
+    ∀ᶠ (n : ℕ) in Filter.atTop,
+      ∀ (v : ℕ → ℕ),
+        Quet.PrefixOf n v b →
+          |↑n ^ 2 / 2 - ↑(b n) - Quet.seriesPart n - ↑n * Quet.tableCorrection n v| ≤ K * (↑n * Quet.speed n)
+'Quet.prefix_expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+Quet.Fast.jump_correct (k : ℕ) {n : ℕ} (hn : 1 ≤ n) {t : ℕ} (ht : t ≤ Quet.inc n) (x : ℕ → ℕ)
+  (hx : ∀ i < k, x i = Quet.Fast.tower (i + 1) n) :
+  Quet.Fast.tower k (Quet.a n + t) = Quet.Fast.tower (k + 1) n + Quet.Fast.jump k t x
+'Quet.Fast.jump_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+Quet.Fast.step_tower (j : ℕ) {n : ℕ} (hn : 1 ≤ n) :
+  Quet.Fast.tower (j + 1) (n + 1) =
+    Quet.Fast.tower (j + 1) n + Quet.Fast.jump j (Quet.inc n) fun i => Quet.Fast.tower (i + 1) n
+'Quet.Fast.step_tower' depends on axioms: [propext, Classical.choice, Quot.sound]
+Quet.Fast.jump_weight (k : ℕ) : Quet.Fast.Form (2 ^ k) 1 (2 ^ (k - 1)) fun t x => ↑(Quet.Fast.jump k t x)
+'Quet.Fast.jump_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+Quet.Fast.jump_polynomial (k : ℕ) (x : Quet.Fast.Inputs) :
+  ∃ p, p.natDegree ≤ 2 ^ (k - 1) ∧ ∀ (t : ℕ), Polynomial.eval (↑t) p = ↑(Quet.Fast.jump k t x)
+'Quet.Fast.jump_polynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+Quet.Fast.extrapolate_eq {f : Quet.Fast.Inputs} {P : Polynomial ℚ} {d : ℕ} (hd : P.natDegree ≤ d)
+  (hf : ∀ j ≤ d, Polynomial.eval (↑j) P = ↑(f j)) {t v : ℕ} (ht : Polynomial.eval (↑t) P = ↑v) :
+  Quet.Fast.extrapolate d t f = v
+'Quet.Fast.extrapolate_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+Quet.Fast.fastJump_eq (k t : ℕ) (x : Quet.Fast.Inputs) : Quet.Fast.fastJump k t x = Quet.Fast.jump k t x
+'Quet.Fast.fastJump_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+Quet.Fast.descend_eq {k n p : ℕ} {x : Quet.Fast.Inputs} (h : Quet.Fast.Frame k n p x)
+  (hu : n < Quet.Fast.tower k (p + 1)) : Quet.Fast.descend n k (Quet.inc p) x = Quet.a n
+'Quet.Fast.descend_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+Quet.Fast.seek_eq {k n r p : ℕ} {vs : List ℕ} {x : Quet.Fast.Inputs} (h : Quet.Fast.Frame k n p x)
+  (hv : Quet.Fast.History p vs) (hr : n < p + r) : Quet.Fast.seek k n r p vs x = Quet.a n
+'Quet.Fast.seek_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+Quet.Fast.value_eq (k : ℕ) {n : ℕ} (hn : 1 ≤ n) : Quet.Fast.value n k = Quet.a n
+'Quet.Fast.value_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+Quet.Fast.value_of_rule {b : ℕ → ℕ} (hb : Quet.FollowsRule b) (k : ℕ) {n : ℕ} (hn : 1 ≤ n) : Quet.Fast.value n k = b n
+'Quet.Fast.value_of_rule' depends on axioms: [propext, Classical.choice, Quot.sound]
+Quet.Fast.worked_example {b : ℕ → ℕ} (hb : Quet.FollowsRule b) : b 95 = 4118
+'Quet.Fast.worked_example' depends on axioms: [propext, Classical.choice, Quot.sound]
+Quet.Fast.first_term {b : ℕ → ℕ} (hb : Quet.FollowsRule b) (k : ℕ) : Quet.Fast.value 1 k = b 1
+'Quet.Fast.first_term' depends on axioms: [propext, Classical.choice, Quot.sound]
+Quet.Fast.depth_independent (k l : ℕ) {n : ℕ} (hn : 1 ≤ n) : Quet.Fast.value n k = Quet.Fast.value n l
+'Quet.Fast.depth_independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+Quet.Cut.amplitude_pos : 0 < Quet.Cut.amplitude
+'Quet.Cut.amplitude_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+Quet.Cut.D_limit : Filter.Tendsto Quet.Cut.D Filter.atTop (nhds Quet.Cut.amplitude)
+'Quet.Cut.D_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+Quet.Cut.uniform_tail {n : ℕ} (hn : 1 ≤ n) (k : ℕ) :
+  |Quet.Cut.relative n k - Quet.Cut.D k| ≤ 4 * Quet.Cut.q k * Quet.Cut.D k
+'Quet.Cut.uniform_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+Quet.Cut.uniform_limit {N R : ℕ → ℕ} (hn : Filter.Tendsto N Filter.atTop Filter.atTop)
+  (hr : Filter.Tendsto R Filter.atTop Filter.atTop) :
+  Filter.Tendsto (fun j => Quet.Cut.relative (N j) (R j)) Filter.atTop (nhds Quet.Cut.amplitude)
+'Quet.Cut.uniform_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+Quet.Cut.criterion {b : ℕ → ℕ} (hb : Quet.FollowsRule b) {N R : ℕ → ℕ} (hn : Filter.Tendsto N Filter.atTop Filter.atTop)
+  (hr : Filter.Tendsto R Filter.atTop Filter.atTop) :
+  Filter.Tendsto (fun j => Quet.Cut.after b (N j) (R j)) Filter.atTop (nhds 0) ↔
+    Filter.Tendsto (fun j => Quet.Cut.X (N j) (R j)) Filter.atTop Filter.atBot
+'Quet.Cut.criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+Quet.Cut.transition {b : ℕ → ℕ} (hb : Quet.FollowsRule b) {N R : ℕ → ℕ}
+  (hn : Filter.Tendsto N Filter.atTop Filter.atTop) (hr : Filter.Tendsto R Filter.atTop Filter.atTop) {v : ℝ}
+  (hx : Filter.Tendsto (fun j => Quet.Cut.X (N j) (R j)) Filter.atTop (nhds v)) :
+  Filter.Tendsto (fun j => Quet.Cut.after b (N j) (R j)) Filter.atTop (nhds (Quet.Cut.amplitude * Real.exp v))
+'Quet.Cut.transition' depends on axioms: [propext, Classical.choice, Quot.sound]
+Quet.Cut.budget_le_iff {n j : ℕ} : Quet.Cut.budget n ≤ j ↔ n ≤ Quet.Cut.ceiling j
+'Quet.Cut.budget_le_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+Quet.Cut.edge_budget {j : ℕ} (hj : 1 ≤ j) : Quet.Cut.budget (Quet.Cut.edge j) = j + 1
+'Quet.Cut.edge_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+Quet.Cut.edge_X (r : ℕ) : Quet.Cut.X (Quet.Cut.edge r) r = 0
+'Quet.Cut.edge_X' depends on axioms: [propext, Classical.choice, Quot.sound]
+Quet.Cut.edge_limit {b : ℕ → ℕ} (hb : Quet.FollowsRule b) :
+  Filter.Tendsto (fun r => Quet.Cut.after b (Quet.Cut.edge r) r) Filter.atTop (nhds Quet.Cut.amplitude)
+'Quet.Cut.edge_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+Quet.Cut.budget_error {n : ℕ} (hn : 1 ≤ n) :
+  |Quet.seriesPart n - Quet.approx (Quet.Cut.budget n) n| ≤ ↑n * Real.exp (-3 / 2 * ↑(Quet.Cut.budget n) * Real.log 2)
+'Quet.Cut.budget_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+Quet.Cut.budget_size {n : ℕ} (hn : 1 < n) (hj : 8 ≤ Quet.Cut.budget n) :
+  |(Real.log (Real.log ↑n) - 2 * Real.log (Real.log (Real.log ↑n))) / Real.log 2 - ↑(Quet.Cut.budget n)| ≤ 8
+'Quet.Cut.budget_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+Quet.Cut.finite_expansion {b : ℕ → ℕ} (hb : Quet.FollowsRule b) (K : ℕ → ℕ → ℕ) :
+  Filter.Tendsto (fun n => (Quet.Cut.estimate n (K n) - ↑(b n)) / ↑n) Filter.atTop (nhds 0)
+'Quet.Cut.finite_expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+Quet.Cut.finite_rate {b : ℕ → ℕ} (hb : Quet.FollowsRule b) :
+  ∃ C, ∀ᶠ (n : ℕ) in Filter.atTop, ∀ (k : ℕ → ℕ), |Quet.Cut.estimate n k - ↑(b n)| ≤ C * (↑n * Quet.speed n)
+'Quet.Cut.finite_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+Quet.Cut.five_terms : Quet.Cut.budget (10 ^ 100) = 5
+'Quet.Cut.five_terms' depends on axioms: [propext, Classical.choice, Quot.sound]
+Quet.Cut.locate (h : ℕ) (hh : 1 ≤ h) {v : ℝ} (hl : -↑h * Real.log 2 ≤ v) (hu : v ≤ ↑h * Real.log 2) :
+  ∃ k, Quet.Cut.budget (2 ^ k) = h + 1 ∧ v ≤ Quet.Cut.X (2 ^ k) h ∧ Quet.Cut.X (2 ^ k) h ≤ v + Quet.Cut.mesh h
+'Quet.Cut.locate' depends on axioms: [propext, Classical.choice, Quot.sound]
+Quet.Cut.tune {b : ℕ → ℕ} (hb : Quet.FollowsRule b) (z : ℝ) (hz : 0 ≤ z) :
+  ∃ k,
+    (∀ᶠ (h : ℕ) in Filter.atTop, Quet.Cut.budget (2 ^ k h) = h + 1) ∧
+      Filter.Tendsto (fun h => Quet.Cut.after b (2 ^ k h) h) Filter.atTop (nhds z)
+'Quet.Cut.tune' depends on axioms: [propext, Classical.choice, Quot.sound]
+Quet.Cut.one_fewer {b : ℕ → ℕ} (hb : Quet.FollowsRule b) (z : ℝ) :
+  ∃ l,
+    StrictMono l ∧
+      Filter.Tendsto (fun i => Quet.Cut.residual b (2 ^ l i) (Quet.Cut.budget (2 ^ l i) - 1)) Filter.atTop (nhds z)
+'Quet.Cut.one_fewer' depends on axioms: [propext, Classical.choice, Quot.sound]
+Quet.Cut.two_fewer {b : ℕ → ℕ} (hb : Quet.FollowsRule b) :
+  Filter.Tendsto (fun n => |Quet.Cut.residual b n (Quet.Cut.budget n - 2)|) Filter.atTop Filter.atTop
+'Quet.Cut.two_fewer' depends on axioms: [propext, Classical.choice, Quot.sound]
+Quet.Cut.product_limit :
+  HasProd (fun k => (1 + Quet.Cut.q k)⁻¹) (Real.exp (∑' (i : ℕ), Quet.Cut.change i - Real.log 2 / 2))
+'Quet.Cut.product_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+Quet.Cut.amplitude_product : Quet.Cut.amplitude = 2 / 3 * ∏' (k : ℕ), (1 + (1 / 2) ^ (k + 2))⁻¹
+'Quet.Cut.amplitude_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+Quet.Cut.residual_table {b : ℕ → ℕ} (hb : Quet.FollowsRule b) {n : ℕ} (hn : 3 ≤ n) (k : ℕ → ℕ) :
+  Quet.Cut.residual b n (Quet.Cut.budget n) = (Quet.Cut.estimate n k - ↑(b n)) / ↑n
+'Quet.Cut.residual_table' depends on axioms: [propext, Classical.choice, Quot.sound]
+Quet.Cut.trichotomy {b : ℕ → ℕ} (hb : Quet.FollowsRule b) :
+  Filter.Tendsto (fun n => Quet.Cut.residual b n (Quet.Cut.budget n)) Filter.atTop (nhds 0) ∧
+    (∀ (z : ℝ),
+        ∃ l,
+          StrictMono l ∧
+            Filter.Tendsto (fun i => Quet.Cut.residual b (2 ^ l i) (Quet.Cut.budget (2 ^ l i) - 1)) Filter.atTop
+              (nhds z)) ∧
+      Filter.Tendsto (fun n => |Quet.Cut.residual b n (Quet.Cut.budget n - 2)|) Filter.atTop Filter.atTop
+'Quet.Cut.trichotomy' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay starting from an empty environment, including imported constants
+replaying Audit with --fresh
+Fresh replay PASS
+Kernel replay of the individual project modules
+replaying A380377
+replaying A380383
+replaying BalancedElections
+replaying OddOptimum
+replaying ElectionSearch
+replaying ElectionRows
+replaying EvenList
+replaying A226912
+replaying SquareBand
+replaying SquareTiling
+replaying SquareShelves
+replaying SquareFive
+replaying SquareContinuum
+replaying SquareLoss
+replaying SquareThreshold
+replaying A094589
+replaying QuetBlock
+replaying QuetPowers
+replaying QuetExpansion
+replaying QuetSeries
+replaying QuetRule
+replaying QuetJump
+replaying QuetDegree
+replaying QuetNewton
+replaying QuetAccess
+replaying QuetMeans
+replaying QuetCascade
+replaying QuetInterpolation
+replaying QuetUpper
+replaying QuetRefine
+replaying QuetPhase
+replaying QuetNear
+replaying QuetLower
+replaying QuetEnergy
+replaying QuetWave
+replaying QuetClock
+replaying QuetGeometry
+replaying QuetModulus
+replaying QuetForcing
+replaying QuetWeights
+replaying QuetConcentration
+replaying QuetTransmission
+replaying QuetScales
+replaying QuetFine
+replaying QuetExtremes
+replaying QuetResult
+replaying QuetRate
+replaying QuetTable
+replaying QuetCutoff
+replaying QuetBudget
+replaying QuetWindow
+replaying QuetPrecision
+replaying Applications
+replaying Audit
+Individual replay PASS

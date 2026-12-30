@@ -1,0 +1,32 @@
+Quet n=1, depth=0, digits=1, PASS
+Quet n=2, depth=2, digits=1, PASS
+Quet n=95, depth=2, digits=4, PASS
+Quet n=1000000, depth=2, digits=12, PASS
+Quet n=1000000000000, depth=3, digits=24, PASS
+Quet n=1000000000000000000000000, depth=4, digits=48, PASS
+Quet n=1000000000000000000000000000000000000, depth=4, digits=72, PASS
+Quet n=1000000000000000000000000000000000000000000000, depth=5, digits=90, PASS
+Quet n=1000000000000000000000000000000000000000000000000000000000000, depth=5, digits=120, PASS
+Quet n=10000000000000000000000000000000000000000000000000000000000000000000000, depth=5, digits=140, PASS
+Quet n=10000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000, depth=5, digits=200, PASS
+Election n=1, cost=1, PASS
+Election n=2, cost=2, PASS
+Election n=3, cost=2, PASS
+Election n=4, cost=2, PASS
+Election n=5, cost=3, PASS
+Election n=24, cost=8, PASS
+Election n=42, cost=14, PASS
+Election n=341, cost=95, PASS
+Election n=342, cost=95, PASS
+Election n=343, cost=95, PASS
+Election n=344, cost=95, PASS
+Election n=364, cost=98, PASS
+Election n=452, cost=122, PASS
+Election n=2500, cost=644, PASS
+Election n=131071, cost=32896, PASS
+Election n=131072, cost=32897, PASS
+Election n=131073, cost=32898, PASS
+Election n=1000000, cost=250356, PASS
+Election n=1000000000, cost=250011193, PASS
+Election n=1000000000000, cost=250000353560, PASS
+All 11 recurrence and 20 election computations agree.

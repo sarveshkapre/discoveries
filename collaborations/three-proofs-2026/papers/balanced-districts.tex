@@ -1,0 +1,400 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[letterpaper,textwidth=5.92in,textheight=8.72in,top=1.08in,headheight=14pt,headsep=17pt,footskip=28pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,graphicx,xcolor}
+\usepackage{fancyhdr}
+\usepackage[bookmarksnumbered,colorlinks=true]{hyperref}
+\definecolor{ink}{HTML}{182D3C}
+\definecolor{link}{HTML}{135C71}
+\definecolor{sub}{HTML}{496371}
+\hypersetup{linkcolor=link,urlcolor=link,citecolor=link,pdfauthor={Sunidhi Ashtekar and Sarvesh Kapre}}
+\newcommand{\manuscript}[2]{%
+ \hypersetup{pdftitle={#2}}%
+ \pagestyle{fancy}\fancyhf{}
+ \fancyhead[L]{\small\itshape\color{sub}#1}
+ \fancyhead[R]{\small\color{sub}Ashtekar and Kapre}
+ \fancyfoot[C]{\small\thepage}
+ \renewcommand{\headrulewidth}{0.3pt}%
+ \thispagestyle{plain}
+ \begin{center}
+ {\fontsize{19}{22.6}\selectfont\bfseries\color{ink}#2\par}
+ \vspace{.95em}
+ {\large Sunidhi Ashtekar\hspace{2.2em}Sarvesh Kapre\par}
+ \vspace{.45em}
+ {\small\color{sub}Preprint\quad$\cdot$\quad 30 December 2026\quad$\cdot$\quad \href{https://github.com/sarveshkapre/discoveries/tree/main/collaborations/three-proofs-2026}{Lean proofs}\quad$\cdot$\quad \href{https://creativecommons.org/licenses/by/4.0/}{CC BY 4.0}\par}
+ \end{center}
+ \vspace{.35em}}
+\newenvironment{synopsis}{\begin{list}{}{\setlength{\leftmargin}{1.1em}\setlength{\rightmargin}{1.1em}}\item\small\noindent\textbf{Abstract.} }{\end{list}\vspace{.6em}}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{proposition}[theorem]{Proposition}
+\newcommand{\head}[1]{\par\addvspace{.8em}\noindent\textbf{#1.}\enspace\ignorespaces}
+\newcommand{\code}[1]{\texttt{\small #1}}
+\newcommand{\oeis}[1]{\href{https://oeis.org/#1}{#1}}
+\newcommand{\source}[2]{\href{https://github.com/sarveshkapre/discoveries/tree/872aa890079484a506c0b3960df2824ed872d70f/solves/oeis-#1}{#2}}
+\newcommand{\figtext}[2]{\par\smallskip\noindent\begin{minipage}{\linewidth}\small\textbf{Figure #1.} #2\end{minipage}\par}
+\newcommand{\proofnote}{\par\smallskip}
+\newcommand{\compactrefs}{\small\setlength{\itemsep}{.26em}\setlength{\parskip}{0pt}}
+\setlength{\parindent}{1.25em}
+\setlength{\parskip}{.14em plus .07em minus .05em}
+\setlength{\abovedisplayskip}{7pt plus 2pt minus 2pt}
+\setlength{\belowdisplayskip}{7pt plus 2pt minus 2pt}
+\setlength{\abovedisplayshortskip}{4pt plus 2pt minus 1pt}
+\setlength{\belowdisplayshortskip}{4pt plus 2pt minus 1pt}
+\interdisplaylinepenalty=10000
+\clubpenalty=10000\widowpenalty=10000\displaywidowpenalty=10000
+\raggedbottom
+\emergencystretch=1.5em
+\frenchspacing
+\newcommand{\cost}{A}
+\newcommand{\E}{\mathcal E}
+\begin{document}
+\manuscript{The cost of winning balanced districts}{The cost of winning balanced districts}
+
+\begin{synopsis}
+A party wins if it takes more districts than its opponent. We minimize its vote total $A(n)$ over all divisions of $n$ voters into districts whose sizes differ by at most one. We prove that $4A(n)-n$ lies between $1+\sqrt{2n+1}$ and $\sqrt{2n}+O(n^{1/4})$. Equality in the lower bound occurs precisely at $n=8v^2-4v$ for a positive integer $v$. The excess over that bound reaches at least $n^{1/6}/6$ infinitely often. An odd district count always attains the minimum. Exactly 43 electorate sizes admit an even optimum, the last at 342 voters. An exact product formula reduces the search to $O(n^{1/4})$ candidates.
+\end{synopsis}
+
+\section{One more voter}
+
+With 342 voters, a party can win on 95 votes. Take 36 districts. Win eighteen districts of size nine by five votes to four, split a district of size ten evenly, and lose the remaining seventeen districts of size ten without a vote. The score is $18$ to $17$. This example is due to von Brömssen~\cite{vb}.
+
+Add a voter. The minimum stays at 95, but now every optimal district count is odd. In fact, an even count never again attains the minimum. The reason appears in the two squares
+\[
+ (4\cdot95-342-1)^2=1369,\qquad (4\cdot95-343-1)^2=1296.
+\]
+The first exceeds $4\cdot342$ by just one. The second falls short of $4\cdot343$. We shall see why a winning election with an even number of districts must pass this test.
+
+There are two parties. Every voter votes, every district is nonempty and a tied district goes to neither party. The two parties may receive their votes in any districts. The number of districts is free. Write
+\[
+ L(n)=4A(n)-n-1,\qquad \E(n)=L(n)-\sqrt{2n+1}.
+\]
+
+\noindent\includegraphics[width=\linewidth]{votes-curve.pdf}
+\figtext{1}{The excess $\E(n)$ for $160\le n\le400$. Circles mark equality and the square marks 342. The plot uses the fixed-count rule of~\cite{vb}. Section~\ref{sec:contact} identifies all zeros.}
+
+\newpage
+\linespread{1.075}\selectfont
+\section{What a single district costs}\label{sec:local}
+
+Reble and Sloane~\cite{rs} require equal district sizes, so the number of districts divides $n$. Von Brömssen~\cite{vb} allowed the sizes to differ by one and estimated the limit of $(A(n)-n/4)/\sqrt n$ at $0.3538$. We obtain $\sqrt2/4$. Counting ties as possible wins would change the problem. We count the districts the party does not lose, then use the positive score to recover the extra cost of strict wins.
+
+\begin{lemma}\label{local}
+Suppose a party wins with $V$ votes in $k$ districts of sizes $d$ or $d+1$, where $d\ge1$. Put $v=\lfloor d/2\rfloor+1$ and $b=\lfloor k/2\rfloor+1$. Then
+\begin{align}
+d=2v-1:\quad &V\ge vb,\qquad n+1+k\le 2vk+V-(v-1)b, \label{oddlocal}\\
+d=2v-2:\quad &n\le(2v-1)k,\qquad V\ge(v-2)b+k+1. \label{evenlocal}
+\end{align}
+\end{lemma}
+
+\begin{proof}
+In a district of size $s$ let $x$ count the party's voters, let $\sigma$ be $1,0,-1$ for a win, tie or loss, and let $p$ be $1$ for a win or tie and $0$ for a loss. At most $(k-1)/2$ districts are lost, so $\sum p\ge b$. Also $\sum\sigma\ge1$.
+
+For $d=2v-1$ we have $x\ge vp$ and
+\[
+ s+\sigma+1\le 2v+x-(v-1)p .
+\]
+A loss uses $s\le 2v$. A tie forces $(s,x)=(2v,v)$. A win costs at least $v$ if $s=2v-1$ and at least $v+1$ if $s=2v$. These checks give the first line on summing.
+
+For $d=2v-2$ we have $v\ge2$. A tie costs $v-1$ and a win costs at least $v$, so $x\ge(v-2)p+1+\sigma$. Summing gives the second line.
+\end{proof}
+
+\begin{proposition}\label{even}
+If $k$ is even then $4V-n-1\ge2\sqrt n$.
+\end{proposition}
+\begin{proof}
+Write $k=2m$. In~\eqref{oddlocal}, put $e=V-v(m+1)\ge0$. Then
+\[
+ n\le m(4v-1)+e,\quad 4V-n-1\ge m+4v-1+3e.
+\]
+Squaring the second lower bound and subtracting $4n$ leaves at least
+\[
+ (m-4v+1)^2+\bigl(6(m+4v-1)-4\bigr)e+9e^2\ge0.
+\]
+In~\eqref{evenlocal}, $4V-n-1\ge 2m+4v-5>0$. Its squared lower bound exceeds or equals $4n$ since the difference is at least
+$(2m-3)^2+8(2v-1)(v-2)$.
+\end{proof}
+
+\newpage
+\section{The lower envelope}\label{sec:contact}
+
+\begin{theorem}\label{contact}
+For every $n\ge1$ we have $L(n)\ge\sqrt{2n+1}$. Equality holds exactly when $n=8v^2-4v$ for a positive integer $v$. Then $A(n)=2v^2$.
+\end{theorem}
+
+\begin{proof}
+One district suffices if all its voters back the party, so a minimum exists. Even counts give a strict inequality by Proposition~\ref{even}. Write an odd count as $k=2u-1$. Both lines of Lemma~\ref{local} give
+\[
+ V\ge uv,\qquad n\le 3uv-u-2v+V .
+\]
+For the second line use $(2v-1)(2u-1)\le4uv-u-2v$. Separate the extra votes and unused capacity by writing
+\begin{equation}\label{slack}
+ V=uv+e,\qquad n=4uv-u-2v+e-g,\qquad e,g\ge0.
+\end{equation}
+Set $x=u+2v-1$ and $t=u-2v$. The two identities
+\begin{equation}\label{two}
+ 4V-n-1=x+3e+g,\qquad 2n+1+t^2=x^2+2(e-g)
+\end{equation}
+are the useful part of the argument. Since $x\ge2$, they give
+\begin{align*}
+ (4V-n-1)^2-(2n+1)
+ &= t^2+(6x-2)e+(2x+2)g+(3e+g)^2\\
+ &\ge t^2+10e+6g .
+\end{align*}
+Equality forces $u=2v$ and $e=g=0$. Conversely, win $2v$ districts of size $2v-1$ by one vote each and lose $2v-1$ districts of size $2v$ without a vote. This uses $8v^2-4v$ voters and $2v^2$ votes, giving equality.
+\end{proof}
+
+\head{Adjusting the capacity}
+More generally, win $u$ districts of size $2v-1$ with $v$ supporters apiece and lose $u-1$ districts of size $2v$ with none. The cost is $uv$ and the electorate has size
+\[
+ C(u,v)=4uv-u-2v .
+\]
+For $C-u<n\le C$ remove a voter from each of $C-n$ different losses. For $C<n\le C+u$ add a supporter to each of $n-C$ different wins. The sizes still differ by at most one. In particular,
+\begin{equation}\label{adjust}
+ A(n)\le uv+\max(0,n-C) \quad(C-u<n\le C+u).
+\end{equation}
+For example, $(u,v)=(19,5)$ gives capacity 351. Removing nine or eight voters gives the promised 37-district elections at 342 and 343.
+
+\newpage
+\section{An odd count always suffices}\label{sec:product}
+
+The example at 342 admits both parities. A closer look at the cost of ties shows that whenever an even district count is optimal, there is also an odd optimum. The new election may have quite different district sizes.
+
+\begin{theorem}\label{prod}
+For every $n\ge1$ an odd count attains the minimum. In fact,
+\[
+ A(n)=\min_{u,v\ge1}\{uv+(n-C(u,v))_+\},\qquad y_+=\max(0,y),
+\]
+where $u,v$ range over the positive integers. Hence $A(n+1)-A(n)$ belongs to $\{0,1\}$.
+\end{theorem}
+
+\begin{proof}
+First take any winning election with $V$ votes. We seek $u,v$ with
+\begin{equation}\label{sec:budget}
+ uv\le V,\qquad n\le C(u,v)+V-uv .
+\end{equation}
+For odd counts this is~\eqref{slack}. For $k=2m$ take $d$ to be the actual minimum size, so $n<(d+1)k$. Write $w=\lfloor d/2\rfloor+1$. If $d=2w-1$, put $e=V-w(m+1)$. As in Proposition~\ref{even}, $e\ge0$ and
+\[
+ n\le m(4w-1)+e=C(m+1,w)-(2w-1)+e.
+\]
+Thus $(m+1,w)$ works. If $d=2w-2$, then $w\ge2$, $V\ge w(m+1)-1$ and $n\le 4mw-2m-1$. For $m\ge w$ use $(m,w)$, and for $m<w$ use $(m+1,w-1)$. The two products are at most $V$. The right side of the second inequality in~\eqref{sec:budget} exceeds or equals $4mw-2m-1$ by at least $m-w$ in the first case and $2(w-m-1)$ in the second.
+
+Conversely fix $u,v$. We can spend at most $uv+(n-C)_+$ with an odd count. When $n<2u-1$ a single district costs at most $u$. Otherwise put $k=2u-1$, write $n=dk+r$ with $0\le r<k$, and win the $u$ smallest districts. Of these, $h=(r+u-k)_+$ are large. A size $s$ win costs $\lfloor s/2\rfloor+1$.
+\begin{itemize}
+\setlength{\itemsep}{.12em}
+\item For $d\le 2v-2$ each win costs at most $v$.
+\item For $d=2v-1$ the bill is $uv+h$ and $h=(n-C)_+$.
+\item For $d=2v+\ell$ with $\ell\ge0$ the bill is at most $u(v+1+\ell)+h$. Since $u\le k$ and $h\le r$, this is at most $uv+u+\ell k+r=uv+n-C$.
+\end{itemize}
+Apply this construction to the pair extracted from an optimum. It gives the claimed equality and the odd count. Each function in the minimum is nondecreasing with steps at most one. Their minimum has the same property.
+\end{proof}
+
+\newpage
+\section{Rounding a difference}\label{sec:upper}
+
+\begin{theorem}\label{upper}
+If $n\ge 131072$, then
+\[
+  4A(n)-n\le\sqrt{2n}+11+16\,n^{1/4}.
+\]
+Consequently $\displaystyle\lim_{n\to\infty}\frac{A(n)-n/4}{\sqrt n}=\frac{\sqrt2}{4}$.
+\end{theorem}
+
+\begin{proof}
+Rounding $u$ and $v$ separately can cost a whole district. Instead fix $s=u+2v$ and alter $t=u-2v$. Then
+\[
+ 8uv=s^2-t^2,\qquad 2(C-n)=s^2-2s-2n-t^2.
+\]
+Let $z=\lfloor\sqrt{2n}\rfloor$, $s=z+3$, $D=s^2-2s-2n$ and $r=\lfloor\sqrt D\rfloor$. Since $z^2\le2n\le z^2+2z$, we have
+\[
+ 2z+3\le D\le 4z+3,\qquad z\ge512.
+\]
+Take the largest $t\le r$ with $t\equiv s\pmod 4$. This gives positive integers $u=(s+t)/2$ and $v=(s-t)/4$. Indeed $r\ge3$ and $r<s$. The gap to capacity satisfies
+\[
+ 0\le C-n=\tfrac12(D-t^2)<4t+8\le 4r+8\le z/2<u.
+\]
+For the penultimate inequality, $(r-40)^2\ge0$ gives $80r\le4z+1603$, and $z\ge512$ suffices. Apply~\eqref{adjust} to get
+\begin{equation}\label{round}
+ 4A(n)-n\le 4uv-n=s+C-n\le z+11+4r.
+\end{equation}
+Since $r^2\le4\sqrt{2n}+3\le16\sqrt n$, this proves the upper bound. Divide by $4\sqrt n$ and use Theorem~\ref{contact} for the limit.
+\end{proof}
+
+\head{The cost of an even count}
+The same arithmetic gives $5L(n)\le 5z+50+20r\le 7z$ for $z\ge512$. Hence
+\[
+ 25L(n)^2\le49z^2\le98n<100n .
+\]
+Proposition~\ref{even} rules out every even optimum throughout this range. At the cutoff $n=131072$, for example, we take $s=515$, $r=45$ and $t=43$. The construction uses $(u,v)=(279,118)$ and removes 101 voters. A cheaper plan is possible here. For the parity argument, any plan that beats the even lower bound suffices.
+
+\newpage
+\section{The final even optimum}
+
+\begin{theorem}\label{last}
+We have $A(342)=95$. An optimal election can have 36 districts at $n=342$. Every optimal election has an odd number of districts for $n>342$.
+\end{theorem}
+
+\begin{proof}
+At 342, Proposition~\ref{even} excludes even counts with $V\le94$. For odd counts,~\eqref{slack} would give $uv\le94$ and
+\[
+ 342\le 3uv-u-2v+94,\qquad u+2v\le34.
+\]
+For each $1\le v\le16$ the largest possible $u$ is at most $\min(\lfloor94/v\rfloor,34-2v)$. Substitution gives the following upper bounds for $3uv-u-2v+94$.
+\begin{center}\small
+\begin{tabular}{@{}r*{8}{r}@{}}
+\toprule
+$v$ &1&2&3&4&5&6&7&8\\
+Bound & 156&240&312&339&336&337&340&331\\
+\midrule
+$v$ &9&10&11&12&13&14&15&16\\
+Bound & 336&335&328&315&334&312&240&156\\
+\bottomrule
+\end{tabular}
+\end{center}
+This proves optimality of the opening example.
+
+For $343\le n<131072$ we use intervals. At a left endpoint $s$ take positive $u,v$ with $C=C(u,v)$ and $C-u<s\le C+u$. Put $M=uv+\max(0,s-C)$. If
+\begin{equation}\label{cert}
+ \max(0,4M-s-1)^2<4s,
+\end{equation}
+then the same upper bound $M$ works for every $s\le n\le\max(s,C)$ by~\eqref{adjust}. The left side of~\eqref{cert} decreases or stays fixed when $s$ is replaced by $n$, while the right side increases. No such $n$ admits an even optimum.
+
+Here is a reproducible specification of the interval calculation. Start at $s=343$ and repeat while $s<131072$.
+\begin{enumerate}
+\setlength{\itemsep}{.16em}
+\item For $1\le v\le\lfloor\sqrt s\rfloor$, try $u=q,q+1$, where $q=\lfloor(s+2v)/(4v-1)\rfloor$.
+\item Retain positive pairs with $C\ge0$, $C-u<s\le C+u$ and~\eqref{cert}. Choose the lexicographically largest triple $(C,u,v)$ among them.
+\item Replace $s$ by $\max(s,C)+1$.
+\end{enumerate}
+The two choices of $u$ straddle the real solution of $C(u,v)=s$. The calculation gives 1,341 consecutive intervals ending at 131,152. Nine use $s>C$. Only the witnesses and their inequalities are needed. Lean checks them by integer reduction. Section~\ref{sec:upper} covers the unbounded range.
+\end{proof}
+
+\newpage
+\section{All the even optima}\label{fixedcount}
+
+We can now check every remaining electorate. The rule in A380378~\cite{vb} has a short expression in terms of the remainder on division by $k$.
+
+\begin{proposition}\label{prescribed}
+For a prescribed count $1\le k\le n$, write $n=dk+r$ with $0\le r<k$. Put $m=\lfloor k/2\rfloor$, $v=\lfloor d/2\rfloor+1$ and $B=v(m+1)$. The minimum vote total is
+\[
+ A_k(n)=\begin{cases}
+ B+(r-m)_+,&d\ \text{odd},\\
+ B-1,&d\ \text{even and } k\ \text{even},\\
+ B,&d\ \text{even and } k\ \text{odd}.
+ \end{cases}
+\]
+\end{proposition}
+\begin{proof}
+There are $k-r$ districts of size $d$ and $r$ of size $d+1$. For odd $d$, substituting $n=(2v-1)k+r$ in~\eqref{oddlocal} gives $V\ge B$ and $V\ge B+r-m$. If $k$ is odd, win the $m+1$ smallest districts. Exactly $(r-m)_+$ of them cost an extra vote. If $k$ is even and $r>0$, tie one large district and win the $m$ smallest of the rest. The tie costs $v$. Again $(r-m)_+$ wins cost an extra vote. For even $k$ and $r=0$, win $m+1$ districts.
+
+For even $d$,~\eqref{evenlocal} gives $V\ge B+k-2m-1$. All wins cost $v$. If $k$ is odd, win $m+1$ districts. If $k$ is even, tie one small district for $v-1$ votes and win $m$ others. There is a small district because $r<k$. In each construction lose every other district without a vote.
+\end{proof}
+
+\begin{corollary}
+Exactly 43 electorates admit an even optimum. Their sizes are
+\[
+\begin{gathered}
+ 2,3,5,6,8,9,11,12,14,15,18,20,21,28,33,34,35,40,41,42,\\
+ 54,55,56,62,63,75,76,77,88,99,130,131,132,164,165,\\
+ 206,207,208,209,210,300,341,342.
+\end{gathered}
+\]
+\end{corollary}
+\begin{proof}
+By Theorem~\ref{last} only $1\le n\le342$ need be tested. For each $n$ minimize $2A_k(n)+(k\bmod 2)$ over $1\le k\le n$. The last bit favors an even count in a tie and cannot reverse a strict comparison. Retaining the even minima gives the displayed list. Lean checks the entire reduction, including the length and distinctness of the list.
+\end{proof}
+
+\newpage
+\section{Finding an optimum with a short search}\label{search}
+
+Theorem~\ref{prod} writes the answer as a minimum over two positive integers. Fixing $v$ already helps. The bill $V=uv+(n-C)_+$ decreases as $u$ approaches $(n+2v)/(4v-1)$ from the left and increases to its right. We can therefore test the two neighboring positive integers, or just one if the quotient is below one. The following change of variables gives a shorter search.
+
+\head{The price of missing the target}
+We have $2C+1=(2u-1)(4v-1)$. Let $X=2n+1$, $x=u+2v-1$, $t=u-2v$ and $\delta=x^2-t^2-X$. Twice the value of $4V-n-1$ at this pair is
+\[
+ 2x+\max(\delta,-3\delta).
+\]
+Overshooting $X$ by two costs one unit of surplus, while falling short by two costs three. For a minimizing pair with $n\ge343$, $x\le L(n)$. Also $x\ge z=\lfloor\sqrt{2n}\rfloor$. If $x<z$, then $X-x^2\ge2z$, forcing $L(n)\ge3z>2\sqrt n$. For $z<512$ use $x\le2z$. For larger $z$,~\eqref{round} gives the range
+\[
+ z\le x\le z+10+4\lfloor\sqrt{4z+3}\rfloor .
+\]
+Thus only $O(n^{1/4})$ values of $x$ need be tried.
+
+\head{Two candidates per sum}
+For fixed $x$, let $v$ run from $1$ to $\lfloor x/2\rfloor$. If $x$ is even, $|x+1-4v|$ runs through the odd numbers up to $x-1$. If $x$ is odd, the possible magnitudes run from $(x+1)\bmod 4$ to $x-3$ in steps of four. The penalty is monotone on either side of $\delta=0$. Test the neighbors of $\sqrt{\max(0,x^2-X)}$ in this progression, using the closest endpoint when needed. Counting an integer square root as a single operation, this takes $O(n^{1/4})$ candidate evaluations.
+
+At $n=10^6$ the search returns $(u,v)=(673,372)$. Here $x=1416$, $t=-71$ and $C=1000007$. Removing seven voters from different lost districts leaves a win with $250356$ votes. For comparison, the lower bound requires at least $250354$.
+
+\head{Distance to a product}
+The two factors $2u-1$ and $4v-1$ have mean $x$ and half-difference $t$. Write $R=\sqrt X$ and $P=4V-n-1-R$. Since $x-R=(\delta+t^2)/(x+R)$, the price identity gives
+\begin{equation}\label{bridge}
+ \tfrac12|\delta|+\frac{t^2}{x+R}\ \le P\le\
+ \tfrac32|\delta|+\frac{t^2}{x+R}.
+\end{equation}
+Indeed the coefficient of $|\delta|$ is $1/2+1/(x+R)$ for an overshoot and $3/2-1/(x+R)$ for a shortfall.
+
+For $0\le H\le R$, if $\E(n)\le H$, take a minimizing pair. Then $x\le R+H$, so~\eqref{bridge} gives $|\delta|\le2H$ and $t^2\le3RH$. Conversely, any pair satisfying those two inequalities gives $\E(n)\le6H$ by the upper bound.
+
+\newpage
+\section{How often can the lower bound be close?}
+
+Chan~\cite[Theorem 1.2]{chan} counts products with both factors near the square root of a target. Formula~\eqref{bridge} identifies the version of this problem that determines our error. A uniform bound $\E(n)=O(n^{1/6})$ is equivalent to finding, for every sufficiently large odd $X$, positive integers $u,v$ with
+\[
+  (2u-1)(4v-1)=X+O(X^{1/6}),\qquad |u-2v|=O(X^{1/3}).
+\]
+Indeed, take $H$ to be a suitable constant times $X^{1/6}$ in Section~\ref{search}. The residue restrictions are part of the problem. A count over a single interval between consecutive squares already forces the exponent $1/6$.
+
+\begin{theorem}\label{count}
+Let $z\ge27$ and $0\le D\le z$ be integers. Among the integers $n$ with
+$z^2\le2n<(z+1)^2$, at most
+\[
+ (\lfloor\sqrt{3zD}\rfloor+1)(2D+1)
+\]
+satisfy $L(n)\le z+D$.
+\end{theorem}
+
+\begin{proof}
+Each such $n$ exceeds 342. Take an odd optimum and the integers $x,t,e,g$ from~\eqref{two}. First, $x\ge z$. Otherwise $h=z-x\ge1$ and
+\[
+ zh\le z^2-x^2 < 2e \le \tfrac23(h+D)\le \tfrac23(h+z),
+\]
+which is impossible since $1/z+1/h\le1/27+1$. Thus $3e+g\le D$. The square estimate in Theorem~\ref{contact} also gives
+\[
+ t^2\le L(n)^2-2n-1\le(z+D)^2-z^2\le3zD.
+\]
+Encode $n$ by $(|t|,e-g)$. For a given code,~\eqref{two} fixes the difference $2n-x^2$. Two possible values of $2n$ differ by at most $2z$. Distinct squares of integers at least $z$ differ by at least $2z+1$. Hence the code determines $x$, and then $n$. Counting the two coordinates proves the assertion.
+\end{proof}
+
+\begin{corollary}
+Infinitely many $n$ satisfy $\E(n)\ge n^{1/6}/6$.
+\end{corollary}
+\begin{proof}
+For each integer $D\ge1$ take $z=256D^3$. The interval in Theorem~\ref{count} contains $z+1$ integers since $z$ is even. At most $(28D^2+1)(2D+1)\le87D^3$ have $L(n)\le z+D$. For every other one, $L(n)\ge z+D+1$ while $2n+1\le(z+1)^2$. Thus $\E(n)\ge D$ and $n\le(6D)^6$.
+\end{proof}
+
+More generally, if $D=o(z^{1/3})$ the exceptional proportion tends to zero. The uniform upper exponent $1/4$ and the lower exponent $1/6$ leave a specific question. What is the order of $\max_{n\le N}\E(n)$?
+
+\newpage
+\section*{Checking the proof}
+
+For a hand check of the certificate, the first pair $(19,5)$ covers $343$ through $351$. The next pair $(16,6)$ has capacity $356$ and costs $96$ at $352$, so $4M-s-1=31$. The inequality $31^2<4\cdot352$ covers the next five electorates. The first enlargement occurs at $s=452$, with $(11,11)$ and capacity 451. The check never assumes that these choices are optimal.
+
+\head{Formal proof}
+The Lean sources define an election as a list of district sizes and votes. The two original proofs~\cite{formal} used different records. In the namespace \code{LastEven}, \code{feasible\_iff} translates the lists in both directions and \code{same\_minimum} identifies the minima. Theorems \code{envelope}, \code{equality\_iff}, \code{upper}, \code{cost\_limit} and \code{maximum} give the bounds, contacts, limit and cutoff.
+
+Theorem \code{all\_product\_minimum} identifies the optimum with the least bill over pairs. The executable \code{Search.votes} tests two neighbors per sum. Theorem \code{Search.votes\_optimal} proves that the result is attainable with an odd count and minimal among all wins. In \code{AlmostSquares.lean}, \code{comparison} and \code{transfer} prove~\eqref{bridge} and its two consequences. For the cost at a fixed count and the list of 43 sizes, see \code{Fixed.minimum} and \code{Fixed.classification}. The counting argument and its corollary appear in \code{count\_near} and \code{sixth\_root}.
+
+\head{Independent arithmetic checks}
+The program \code{checks/elections.py} regenerates the interval witnesses and compares them with the Lean data. It checks the fixed-count rule by trying every possible number of ties for each $k$ through $n=500$. Through $n=65$ it also computes the minimum by retaining, after each district, the least cost at every possible score and trying every possible vote count in the next district. The short search agrees with the fixed-count calculation for $343\le n\le2500$, at $131071,131072,131073$, and at one million. The unrestricted formula and the existence of an odd optimum were also checked through $2500$. We also recover von Brömssen's tables~\cite{vb} for all $10000$ voter counts in A380377 and all $5050$ entries in A380378.
+
+\head{Assistance}
+Sarvesh Kapre directed the research. OpenAI Codex developed the arguments, wrote the Lean formalization and computational checks, and drafted the text and figure. Lean checks the stated model. Its assumptions are part of the question.
+
+\begin{thebibliography}{9}
+\compactrefs
+\bibitem{chan} T. H. Chan, \href{https://doi.org/10.4064/aa121-3-2}{Finding almost squares}, \emph{Acta Arith.} \textbf{121} (2006), 221--232.
+\bibitem{rs} D. Reble and N. J. A. Sloane, \oeis{A341721}, \emph{The On-Line Encyclopedia of Integer Sequences}, 2021. Equal-sized districts.
+\bibitem{vb} P. von Brömssen, \oeis{A380377}, \oeis{A380378} and \oeis{A380383}, \emph{The On-Line Encyclopedia of Integer Sequences}, 2025. The limit question, fixed-count strategy and even-count conjecture.
+\bibitem{formal} \emph{Discoveries}, \source{a380377}{the cost of winning balanced districts} and \source{a380383}{the final even optimum}, Lean source and verification records, December 2026.
+\end{thebibliography}
+\end{document}

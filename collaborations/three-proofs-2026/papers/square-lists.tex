@@ -1,0 +1,470 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[letterpaper,textwidth=5.92in,textheight=8.72in,top=1.08in,headheight=14pt,headsep=17pt,footskip=28pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,graphicx,xcolor}
+\usepackage{fancyhdr}
+\usepackage[bookmarksnumbered,colorlinks=true]{hyperref}
+\definecolor{ink}{HTML}{182D3C}
+\definecolor{link}{HTML}{135C71}
+\definecolor{sub}{HTML}{496371}
+\hypersetup{linkcolor=link,urlcolor=link,citecolor=link,pdfauthor={Sunidhi Ashtekar and Sarvesh Kapre}}
+\newcommand{\manuscript}[2]{%
+ \hypersetup{pdftitle={#2}}%
+ \pagestyle{fancy}\fancyhf{}
+ \fancyhead[L]{\small\itshape\color{sub}#1}
+ \fancyhead[R]{\small\color{sub}Ashtekar and Kapre}
+ \fancyfoot[C]{\small\thepage}
+ \renewcommand{\headrulewidth}{0.3pt}%
+ \thispagestyle{plain}
+ \begin{center}
+ {\fontsize{19}{22.6}\selectfont\bfseries\color{ink}#2\par}
+ \vspace{.95em}
+ {\large Sunidhi Ashtekar\hspace{2.2em}Sarvesh Kapre\par}
+ \vspace{.45em}
+ {\small\color{sub}Preprint\quad$\cdot$\quad 30 December 2026\quad$\cdot$\quad \href{https://github.com/sarveshkapre/discoveries/tree/main/collaborations/three-proofs-2026}{Lean proofs}\quad$\cdot$\quad \href{https://creativecommons.org/licenses/by/4.0/}{CC BY 4.0}\par}
+ \end{center}
+ \vspace{.35em}}
+\newenvironment{synopsis}{\begin{list}{}{\setlength{\leftmargin}{1.1em}\setlength{\rightmargin}{1.1em}}\item\small\noindent\textbf{Abstract.} }{\end{list}\vspace{.6em}}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{proposition}[theorem]{Proposition}
+\newcommand{\head}[1]{\par\addvspace{.8em}\noindent\textbf{#1.}\enspace\ignorespaces}
+\newcommand{\code}[1]{\texttt{\small #1}}
+\newcommand{\oeis}[1]{\href{https://oeis.org/#1}{#1}}
+\newcommand{\source}[2]{\href{https://github.com/sarveshkapre/discoveries/tree/872aa890079484a506c0b3960df2824ed872d70f/solves/oeis-#1}{#2}}
+\newcommand{\figtext}[2]{\par\smallskip\noindent\begin{minipage}{\linewidth}\small\textbf{Figure #1.} #2\end{minipage}\par}
+\newcommand{\proofnote}{\par\smallskip}
+\newcommand{\compactrefs}{\small\setlength{\itemsep}{.26em}\setlength{\parskip}{0pt}}
+\setlength{\parindent}{1.25em}
+\setlength{\parskip}{.14em plus .07em minus .05em}
+\setlength{\abovedisplayskip}{7pt plus 2pt minus 2pt}
+\setlength{\belowdisplayskip}{7pt plus 2pt minus 2pt}
+\setlength{\abovedisplayshortskip}{4pt plus 2pt minus 1pt}
+\setlength{\belowdisplayshortskip}{4pt plus 2pt minus 1pt}
+\interdisplaylinepenalty=10000
+\clubpenalty=10000\widowpenalty=10000\displaywidowpenalty=10000
+\raggedbottom
+\emergencystretch=1.5em
+\frenchspacing
+\newcommand{\Dc}{D_0}
+\newcommand{\fl}[1]{\left\lfloor #1\right\rfloor}
+\newcommand{\cl}[1]{\left\lceil #1\right\rceil}
+\newcommand{\Db}{D_1}
+\newcommand{\ind}{\chi}
+\begin{document}
+\manuscript{When five squares decide a packing}{When five squares decide a packing}
+\begin{synopsis}
+We prove that a finite list of axis-parallel squares of total area at most $14/25$ fits in the unit square precisely when its two largest sides sum to at most one and the next three sides sum to at most one. Groups are taken in decreasing order of side. Omit a test if its group is incomplete. The proof uses integer shelves and also counts tilings by their lists of sizes. It settles Gribble's conjecture on the stable end of a triangle of such counts, gives its sharp endpoint, and determines the first two changes in the formula for successive row differences.
+\end{synopsis}
+
+\section{Where the shelves turn}
+
+Try to pack the following squares into a square of side $419$.
+\[
+ 180,\quad 120,\ 120,\quad 100,\ 100,\ 100,\quad
+ \underbrace{20,\ldots,20}_{16}.
+\]
+Place the squares in decreasing order on horizontal shelves, starting a new shelf as soon as the next square would cross the right edge. The first three shelves have heights $180,120,100$. One square of side $20$ remains. The space left at the bottom is $19$ high.
+
+\medskip
+\noindent\makebox[\linewidth]{\includegraphics[width=.90\linewidth]{turn.pdf}}
+\figtext{1}{The first two squares stay in place. Turning the remaining shelves makes room for the last square. Dashed lines separate shelves.}
+
+\medskip
+The squares occupy $97600/419^2$ of the board. We shall see how their total area and the sizes of just five squares guarantee a packing.
+
+\newpage
+\linespread{1.065}\selectfont
+\section{Two tests}
+
+We allow squares to touch along their boundaries. Write their positive side lengths as $s_1\ge s_2\ge\cdots\ge s_\ell$. For a board of side $w$, the tests are
+\begin{equation}\label{tests}
+ s_1+s_2\le w,\qquad s_3+s_4+s_5\le w .
+\end{equation}
+Apply the first for $\ell\ge2$ and the second for $\ell\ge5$.
+
+\begin{theorem}\label{continuous}
+If $\sum_i s_i^2\le14/25$, the list fits in the unit square if and only if it passes~\eqref{tests} with $w=1$.
+\end{theorem}
+
+For exactly five squares this test is known from the work of Lan, Dósa, Han, Zhou and Benko~\cite{lan}. Badger~\cite[Theorem A]{badger} gives it explicitly, with criteria for six and seven squares. His later work~\cite{eight} treats eight squares. The point of Theorem~\ref{continuous} is that, within the area bound, every square after the fifth can be left out of the test, however many remain.
+
+\head{Why both tests are necessary}
+The two largest squares must separate along one coordinate. For the second test, suppose $s_3+s_4+s_5>w$ and consider the five largest squares. No three can form a horizontal chain, since the sum of their widths would exceed $w$. Nor can three form a vertical chain. Mark each square with two bits. The first bit records whether another of the five lies entirely to its left. The second does the same for the space below it. A horizontally separated pair must have different first bits. Otherwise the left member would have a predecessor, giving a chain of three. The vertical argument is identical. Five squares would require five distinct pairs of bits.
+
+\head{Comparison with the five-ninths bound}
+Buchwald and Scheithauer~\cite{buch} prove that total area at most $5/9$ suffices when no side exceeds $1/2$. In this case the first test is automatic. Failure of the second would give
+\[
+ \sum_{i=1}^5s_i^2\ \ge\ 3s_3^2+\tfrac12(s_4+s_5)^2>5/9.
+\]
+Indeed $s_3>1/3$, and $3t^2+(1-t)^2/2$ increases for $t\ge1/3$. Five squares of side just above $1/3$ explain why an extra test is needed beyond $5/9$. We make no claim of optimality for $14/25$.
+
+The area hypothesis cannot be removed. Badger's example $(14,13,10,9,8,7)$ passes both tests on side 27. His six-square formula requires side at least $13+8+7=28$~\cite[Figure 1.1]{badger}.
+
+\newpage
+\section{Counting lists on an integer board}\label{listssec}
+
+Tile an $n$ by $n$ board with axis-parallel squares having integer sides and lattice corners. Record just the side lengths, with repetition. Suppose we keep every square of side at least two and try to place them on a board of side $n-1$. We may rearrange the squares and fill the gaps with units. Which lists do we lose?
+
+A side $s\ge2$ replaces $s^2$ unit tiles by one tile. For a list $L$ of nonunit sides, define its \emph{deficit} by
+\[
+ D=\sum_{s\in L}(s^2-1).
+\]
+Let $B_n(D)$ count the lists of deficit $D$ that fit on side $n$. Every such list gives a tiling with exactly $n^2-D$ tiles. Write $\Dc(n)=\lceil n^2/2\rceil-2$. We prove that the first loss occurs at $\Dc(n)$ for $n\ge7$. Eight steps later, the answer can already depend on parity.
+
+Let $P(D)$ count unrestricted nonincreasing lists of integers $s\ge2$ with deficit $D$. Put $P(0)=1$ and $P(D)=0$ for negative $D$. Expanding one geometric series for each side gives
+\[
+ \sum_{D\ge0}P(D)q^D=\prod_{s\ge2}(1-q^{s^2-1})^{-1}.
+\]
+Only finitely many factors affect each coefficient.
+
+\begin{theorem}\label{stable}
+If $n\ge7$, then $B_n(D)=B_{n-1}(D)=P(D)$ for $D<\Dc(n)$. At $D=\Dc(n)$ we have $B_n(D)>B_{n-1}(D)$.
+\end{theorem}
+
+In Gribble's notation~\cite{gribble}, $T(n,k)=B_n(n^2-k)$ counts tilings by their size lists, as in~\cite{lists}. Thus
+\[
+ T(n,k)=T(n-1,k+1-2n),\qquad
+ \lfloor n^2/2\rfloor+3\le k\le n^2 .
+\]
+The strict inequality one column earlier proves sharpness.
+
+\medskip
+\noindent\includegraphics[width=\linewidth]{pairs.pdf}
+\figtext{2}{All lists lost at $D=\Dc(n)+8$ for $n=32,33$. The white space is filled with units. Each pair of large squares just fits across the original board. On the smaller board the pair cannot be separated along either axis.}
+
+\newpage
+\section{The two thresholds}
+
+Write $\varepsilon=n\bmod 2$ and
+\[
+ U_\varepsilon(r)=\sum_{j\ge0}P\bigl(r-2j(j+\varepsilon)\bigr).
+\]
+The terms count lists that start with an obstructing pair. The next obstruction uses five sides. Set $m=\lceil n/3\rceil$ and
+\[
+ \Db(n)=3m^2+\lceil(n-m)^2/2\rceil-5,\qquad
+ \Delta_n(D)=B_n(D)-B_{n-1}(D).
+\]
+\begin{theorem}\label{profile}
+For $n\ge360$ and $D=\Dc(n)+r$ with $r\ge0$,
+\begin{equation}\label{parity}
+ \Delta_n(D)=U_\varepsilon(r) \quad\text{if } D<\Db(n).
+\end{equation}
+At $D=\Db(n)$ the difference is $U_\varepsilon(r)+1$. For $n\ge510$ and $0\le t=D-\Db(n)\le2m$, we have
+\begin{equation}\label{third}
+ \Delta_n(D)=U_\varepsilon(r)+P(t)+\ind_{n\equiv1\bmod3} P(t-2).
+\end{equation}
+For smaller boards,~\eqref{parity} holds whenever $n\ge17$ and $100(D+2)<51n^2$, or $n\ge12$ and $r=0$.
+\end{theorem}
+
+Here $\chi$ denotes an indicator. Thus parity governs the first changes, and a residue modulo three appears at the second threshold. Here are the first values of $U_\varepsilon$.
+\begin{center}
+\small
+\begin{tabular}{@{}l*{13}{r}@{}}
+\toprule
+$r$ &0&1&2&3&4&5&6&7&8&9&10&11&12\\
+\midrule
+Even $n$ &1&0&1&1&0&1&1&0&3&1&1&3&1\\
+Odd $n$ &1&0&0&1&1&0&1&1&1&1&1&1&3\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+The $r=8$ column explains Figure~2. For $n=32$ the possible tail deficits are $8,6,0$. They give $(3)$, $(2,2)$ and the empty list. For $n=33$ the possible deficits are $8,4$. Only the first occurs, since four cannot be made from the positive weights $3,8,15,\ldots$.
+
+At the second threshold, the new list starts with three copies of $m$ and splits $n-m$ as evenly as possible. At $n=360,361,362$ the respective deficits are $71995,72718,72959$. When $n=361$, replacing the last two sides $120,120$ by $121,119$ costs just two more units of deficit. This is the source of the last term in~\eqref{third}.
+
+\newpage
+\section{The cost of a failed shelf}\label{shelves}
+
+Use shelves of width $n-1$. The first square on a shelf is its \emph{head}. The height of the shelf is the head's side. Place the longest remaining prefix that fits across the shelf, in nonincreasing order. Stack the shelves from the top. All coordinates are integral.
+
+\medskip
+\noindent\includegraphics[width=\linewidth]{shelves.pdf}
+\figtext{3}{The charge to the next head includes that head and all the pale squares on the preceding shelf. The groups are disjoint. The final charge includes the first head that fails to fit vertically.}
+
+\begin{lemma}\label{tail}
+Work in a rectangle of width $w-1$ and height $h$. Suppose horizontal shelves fail, starting with a head $c<w$, and all sides are at least two. Let $Z$ be the deficit of everything after $c$. Then
+\begin{align}
+ Z&\ge\tfrac34(w-c)(h+1-c),\label{weak}\\
+ Z&\ge k(h+1-c-\tfrac12)
+ \quad\text{if}\quad 0\le k\le\min\{\tfrac{24}{25}(w-c),\tfrac34(w-4)\}.\label{tail2}
+\end{align}
+\end{lemma}
+\begin{proof}
+Let $p$ and $q$ be successive heads. Charge to $q$ all squares after $p$ on its shelf, together with $q$. Their combined width is at least $w-p$, and each side $s\ge q$ costs $s^2-1\ge\tfrac34qs$. The sum of the head heights, including the first failed head, is at least $h+1$. Since $p\le c$, summing gives~\eqref{weak}.
+
+For~\eqref{tail2}, a head $q\ge5$ gets at least $\tfrac{24}{25}q(w-p)\ge kq$. At the first transition to $q<5$, use $s^2-1\ge(q-\tfrac12)s$. This pays $k(q-\tfrac12)$. Every later transition has $p\le4$ and pays at least $\tfrac34 q(w-4)\ge kq$. We lose half a unit of height only once. If the initial head fails, both inequalities follow from $Z\ge0$.
+\end{proof}
+
+\newpage
+\section{Turning the second shelf}\label{turnsec}
+
+\begin{theorem}\label{broad}
+A nonincreasing list of integers at least two with deficit $D$ satisfying
+\begin{equation}\label{scope}
+ n\ge240,\qquad D+6+\tfrac23 n < \tfrac{14}{25}n^2
+\end{equation}
+fits on side $n-1$ if and only if it passes~\eqref{tests} for $w=n-1$.
+\end{theorem}
+
+\begin{proof}
+Assume both tests hold. We can suppose the first shelf starts with side $a$ and leaves a next head $b$. Indeed $a<3n/4$, since one such square already costs $a^2-1$. Also $a+b<n$. There is at least one square after $a$ on the first shelf, since $a$ and the second largest square fit across. Put
+\[
+ w=n-a,\qquad S=w-b.
+\]
+The remaining rectangle is $(n-1)$ by $(w-1)$. The side $b$ fits in either direction. If there is no square after $b$, we are done. Otherwise denote its side by $y$.
+
+\head{Case 1. The next two sides fit across the short direction}
+If $b+y<w$, turn the shelves. Their new width is $w-1$ and the available height is $n-1$. Suppose they fail. The turned shelf starting at $b$ includes at least one further square. Call the next head $c$. The extra square on the preceding shelf and the new head each cost at least $c^2-1$.
+
+Let $A$ be the cost of the first shelf together with $b$. All its sides except $a$ have combined width at least $w$ and are at least $b$. Hence $A\ge a^2-1+(b-\tfrac12)w$. Use~\eqref{tail2} after $c$ with
+\[
+ k=\min\{0.70w,0.90(w-c)\}.
+\]
+This is allowed since $w>n/4\ge60$. The resulting inequality is
+\begin{align*}
+ D&\ge a^2+bw+2c^2+k(n-b-c)-\tfrac12(w+k)-3\\
+  &\ge a^2+cw+2c^2+k(n-2c)-0.85n-3.
+\end{align*}
+The second line uses $(b-c)(w-k)\ge0$. The quadratic terms there total at least $0.5645 n^2$. The two square completions on the next page verify this bound. It contradicts~\eqref{scope} for $n\ge240$.
+
+\head{Case 2. The short direction is blocked}
+If $b+y\ge w$, keep the shelves horizontal. Suppose they fail and let $c$ be the third head. The second shelf contains $y$ since $b+y\le a+b<n$. If $y$ were its only extra square, we would have $b+y+c\ge n$. But these three squares occur at positions at least $3,4,5$ in the list. The second test excludes this.
+
+\newpage
+Thus the first three shelves, counting $c$ even if it fails, account for at least six squares of side at least $c$. If $3c\ge n$ their deficit alone contradicts~\eqref{scope}. Assume $3c<n$. Write $B$ for the cost of the squares after $b$ on the second shelf, together with $c$. We have two estimates
+\begin{align*}
+ B&\ge S^2+2c^2-3,\\
+ B&\ge c(n-b)+S(S-c)-\tfrac12 n-2 .
+\end{align*}
+The first counts $y\ge S$, another square, and $c$. For the second, count $y$ and $c$ at full cost. Charge the remaining width of at least $n-b-y-c$ at the rate $c-\tfrac12$. The gain over charging $y$ at rate $c$ is $y(y-c)\ge S(S-c)$, since $y\ge c,S$.
+
+Take one third of the first estimate and two thirds of the second. The first shelf together with $b$ costs at least $a^2+2b^2-3$. Apply~\eqref{tail2} after $c$ at the rate $16n/25$. This gives $D\ge G-6-2n/3$, where
+\begin{align*}
+ G={}&a^2+2b^2+S^2+\tfrac23 c^2+\tfrac23 c(n-b-S)\\
+     &+\tfrac{16}{25}n(S-c).
+\end{align*}
+The identity
+\begin{align*}
+ 75G-42n^2={}&\tfrac1{150}(150a+75b+25c-99n)^2\\
+ &+\tfrac1{750}(375b-25c-99n)^2+\tfrac9{125}(25c-6n)^2
+\end{align*}
+contradicts~\eqref{scope}. Both possible failures have been excluded.
+\end{proof}
+
+\head{The two quadratics in Case 1}
+Put $F=100(a^2+cw+2c^2+k(n-2c))-56n^2$. At the two choices of $k$, direct expansion gives
+\begin{align*}
+ k=0.70w:\quad F={}&\tfrac14(20a+4c-7n)^2\\
+ &+\tfrac1{196}(196c-13n)^2+\tfrac{87}{98}n^2,\\
+ k=0.90(w-c):\quad F={}&\tfrac14(20a+8c-9n)^2\\
+ &+\tfrac1{364}(364c-67n)^2+\tfrac{129}{91}n^2 .
+\end{align*}
+Either expression is greater than $0.45n^2$, as required.
+
+\newpage
+\section{Passing to real sides}
+
+\begin{proof}[Proof of Theorem~\ref{continuous}]
+Necessity was proved in Section 2. For an integer $M$ replace each $s_i$ by $\lfloor Ms_i\rfloor$. All sides are at least two once $M$ is large enough, since the list is finite. The tests remain valid on side $M$. The deficit satisfies
+\[
+ D\le M^2\sum_i s_i^2\le\tfrac{14}{25}M^2 .
+\]
+This is within~\eqref{scope} for $n=M+1$ and $M\ge239$, since
+\[
+ \tfrac{14}{25}((M+1)^2-M^2)-\tfrac23(M+1)-6
+ =\tfrac{34M-458}{75}>0 .
+\]
+The integer theorem therefore packs the rounded squares. Rescale by $1/M$. A subsequence of the lists of lower-left corners converges in $[0,1]^{2\ell}$. The rescaled sides tend to $s_i$. Containment is closed, and the condition that a pair separates along at least one axis is a finite union of closed inequalities. The limiting placement works.
+\end{proof}
+
+\head{An area condition and a deficit condition}
+The distinction between area and deficit is important for small squares. For example, take a five and seven twos on a side-nine board. Their total area is 53. The sufficient condition of Meir and Moser~\cite{meir,hougardy} with largest side five has area cutoff $5^2+(9-5)^2=41$. Even the area bound of Theorem~\ref{continuous} would give only $45.36$. The deficit is 45. Since $\Dc(10)=48$, Theorem~\ref{stable} gives a lattice placement.
+
+\head{Two limitations}
+Theorem~\ref{continuous} concerns axis-parallel squares. The argument using chains need not hold if one may rotate individual squares. Also, the side bound in~\eqref{scope} is sufficient. For the first few changes in a row we shall use a separate estimate that works on much smaller boards.
+
+At $n=8$, ten squares of side two have deficit $30=\Dc(8)$. They fit on side eight. On side seven, each occupies exactly one of the nine cells whose lower-left coordinates are both odd, numbering from zero. At most nine fit. The pair $(4,4)$ gives a second lost list. Thus a unit jump at the first threshold would be false for some small boards.
+
+\newpage
+\section{Small boards}\label{smallboards}
+
+Here we always use horizontal shelves. The argument refines the integer estimate in~\cite{formal}. We give the details since the entry immediately before the stable range differs from the rest.
+
+\begin{lemma}\label{fail}
+Assume placement on side $n-1$ fails, all sides are less than $n$, and every two sides sum to less than $n$. There are at least three heads, counting the first one that exceeds the remaining height. Write the first three as $a\ge b\ge c$. Let $I(t)$ equal one for $t\ge3$ and zero otherwise. Put
+\begin{align*}
+ E(p,q)&=\max\left\{q^2-1,\ \cl{(q-\tfrac12)(n-p-q)},\
+                   6\,I(n-p-q)\right\},\\
+ H&=a^2+b^2+c^2-3+E(a,b)+E(b,c)\\
+   &\hspace{4.8em}+\max\left\{0,\cl{\tfrac34(n-c)(n-a-b-c)}\right\}.
+\end{align*}
+Then $D\ge H$.
+\end{lemma}
+
+\begin{proof}
+The first two shelves fit vertically. If a shelf has head $p$ and the next head is $q$, then the other squares on the first shelf have combined width at least $n-p-q$. This is positive by hypothesis. Each of those squares has side $s\ge q\ge2$ and satisfies
+\[
+ s^2-1\ge(q-\tfrac12)s .
+\]
+One such square costs at least $q^2-1$. Total width at least three costs at least six, since there are either two squares or one square of side at least three. This proves the two charges $E(a,b)$ and $E(b,c)$.
+
+The charge~\eqref{weak}, with $(w,h)=(n,n-1-a-b)$, bounds the cost after $c$. This cost is also nonnegative, giving the last term of $H$.
+\end{proof}
+\begin{lemma}\label{ineq}
+Under the hypotheses of Lemma~\ref{fail}, $2D+4\ge n^2$ for $n\ge7$. Moreover,
+\begin{align}
+ 2D+4&> n^2+1 &&(n\ge12),\label{edge}\\
+ 100(D+2)&\ge 51n^2 &&(n\ge17).\label{band}
+\end{align}
+\end{lemma}
+
+The first inequality gives stability. The strict improvement in the second is needed even to show that the first loss consists of a single list. The third explains how an interval of successive losses can follow the same rule.
+
+\newpage
+\begin{proof}
+For $7\le n\le13$ the following table checks the first two assertions where applicable. In each column take $2\le b\le\lfloor(n-1)/2\rfloor$, $b\le a\le n-b-1$ and $2\le c\le b$. Evaluate $H$ on those triples.
+\begin{center}\small
+\begin{tabular}{@{}lrrrrrrr@{}}
+\toprule
+$n$ &7&8&9&10&11&12&13\\
+Triples&5&8&14&20&30&40&55\\
+Minimum $H$&23&30&39&48&59&71&85\\
+$\Dc(n)$&23&30&39&48&59&70&83\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+For the general estimate write $S=n-a-b$. For $E(a,b)$ use one third of its first bound and two thirds of its second. For the next term use
+\[
+ c^2-1+E(b,c)\ge(c-\tfrac12)(n-b),
+\]
+which follows from $c/2\ge1$. Dropping the ceilings gives
+\begin{align*}
+ D+2-\tfrac12n^2 &\ge F,\\
+ F&=a^2+b^2+\frac{b^2-1+(2b-1)S}{3}\\
+ &\hspace{1em}+(c-\tfrac12)(n-b)+\tfrac34(n-c)(S-c)-\tfrac12n^2.
+\end{align*}
+Completing squares keeps an explicit gain beyond the half-area threshold. We obtain
+\begin{align*}
+9360 F={}&5(39a-13b-12n+8)^2+13(20b-6n+17)^2\\
+ &+195(6c-2n-b+3a)^2+372n^2-4188n-7197 .
+\end{align*}
+The final polynomial exceeds $4680$ for $n\ge14$ and exceeds $93.6n^2$ for $n\ge17$. Both comparisons follow by expansion about the respective endpoints. Apply Lemma~\ref{fail} to conclude.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{stable}]
+If $D<\Dc(n)$ then $2D+4<n^2$. A single side of length at least $n$ would cost at least $n^2-1$. A pair $a,b$ with $a+b\ge n$ would give
+\[
+ 2D+4\ge2(a^2+b^2)\ge(a+b)^2\ge n^2 .
+\]
+A failed placement would now contradict Lemma~\ref{ineq}. Hence every such list fits on the smaller board.
+
+At equality $D=\Dc(n)$ take the two sides $\lceil n/2\rceil$ and $\lfloor n/2\rfloor$. Their sum is $n$. They fit side by side on the larger board and cannot be separated on either axis of the smaller one. Every list on the smaller board fits on the larger, so the inequality of counts is strict.
+\end{proof}
+
+
+\newpage
+\section{Removing a pair or five squares}\label{remove}
+
+Consider either the range~\eqref{scope} or the smaller-board range in Theorem~\ref{profile}. Each hypothesis remains true at $n+1$ with $D$ fixed, using the inequality $2D+4\le n^2+1$ for the small-board edge. The estimates above give the same geometric test on successive boards. In the smaller-board range only the pair test is needed, by Lemma~\ref{ineq}. In both ranges
+\[
+ 3(D+6)<2n^2 .
+\]
+In particular, no single side reaches $n$.
+
+The lost lists start either with a pair of sum $n$ or with five sides $(a,x,b,y,c)$ in nonincreasing order with $b+y+c=n$. These alternatives are disjoint. If both sums were at least $n$, the first five squares alone would cost at least $n^2/2+n^2/3-5$. For the smaller-board statement we count just the first alternative.
+
+\head{Pairs}
+Fix $(n-b,b)$ with $2\le b\le\lfloor n/2\rfloor$. Its deficit is $d=(n-b)^2+b^2-2$. Every list of deficit $D-d$ has sides less than $b$. Indeed, a side at least $b$ would give
+\[
+ D+3\ge(n-b)^2+2b^2=\tfrac23 n^2+3(b-n/3)^2.
+\]
+Prepend the pair to any such list. The result fits side $n$ and fails on side $n-1$. In the large-board range the other test holds automatically by disjointness. Removing the pair recovers the unrestricted tail, and the second side determines $b$.
+
+Write $b=\lfloor n/2\rfloor-j$. Then $d=\Dc(n)+2j(j+\varepsilon)$. At $j\ge\lfloor n/2\rfloor-1$ we have $j\ge n/3$ for $n\ge12$, so the remaining deficit is negative. Summing over all $j\ge0$ gives exactly $U_\varepsilon(r)$.
+
+\head{Five squares}
+In~\eqref{scope} write $\mathcal F_n$ for the nonincreasing integer quintuples $f=(a,x,b,y,c)$ with $n>a$, $c\ge2$ and $b+y+c=n$. Set
+\[
+ D(f)=a^2+x^2+b^2+y^2+c^2-5 .
+\]
+The same removal argument applies. A further side of at least $c$ would give
+\[
+ D+6\ge 3b^2+y^2+2c^2\ge(b+y)^2+2c^2\ge\tfrac23 n^2 .
+\]
+Thus every tail of deficit $D-D(f)$ works, and $a+x<n$ whenever the tail exists. This proves the full formula
+\begin{equation}\label{full}
+ \Delta_n(D)=U_\varepsilon(r)+\sum_{f\in\mathcal F_n}P\bigl(D-D(f)\bigr).
+\end{equation}
+
+\newpage
+\section{The first five-square loss}
+
+\begin{proof}[Proof of Theorem~\ref{profile}]
+The smaller-board assertion was proved in Section~\ref{remove}. For~\eqref{scope}, let $d=\lceil(n-m)/2\rceil$, $e=\lfloor(n-m)/2\rfloor$. The quintuple $(m,m,m,d,e)$ belongs to $\mathcal F_n$ and costs $\Db(n)$. For every $f=(a,x,b,y,c)$ in that set, $b\ge m$. Subtract the two costs and double to obtain
+\begin{align*}
+ 2(D(f)-\Db(n))={}&2(a^2-b^2)+2(x^2-b^2)\\
+ &+(b-m)(7(b+m)-2n)\\
+ &+(y-c)^2-(d-e)^2 .
+\end{align*}
+If $b>m$ the product in the middle line is at least $8m$. The last line can save at most one. If $b=m$ but $a>m$, the first term is at least $4m+2$. Thus every quintuple costing at most $\Db(n)+2m$ has $a=x=b=m$.
+
+There are few ways left to split $n-m$ into the last two sides. Both are at most $m$. The following table gives them all, most balanced first.
+\begin{center}\small
+\begin{tabular}{@{}llll@{}}
+\toprule
+$n$ & $(y,c)$ & Further choice & Cost above $\Db(n)$\\
+\midrule
+$3m$   & $(m,m)$     & none & $0$\\
+$3m-1$ & $(m,m-1)$   & none & $0$\\
+$3m-2$ & $(m-1,m-1)$ & $(m,m-2)$ & $0,2$\\
+\bottomrule
+\end{tabular}
+\end{center}
+This proves uniqueness at $\Db(n)$. Since $P(0)=1$ and negative arguments contribute zero, the table gives both corrections in the theorem.
+
+It remains to check the range. Substituting the three residues gives
+\[
+ 5n^2\le9(\Db(n)+5)\le5n^2+8n+14.
+\]
+For $n\ge360$ we have $\Db(n)>\Dc(n)$ and
+\[
+ \Db(n)+6+\tfrac23 n\le \tfrac59 n^2+\tfrac{14}{9}n+\tfrac{23}{9}
+ <\tfrac{14}{25}n^2 .
+\]
+For $n\ge510$ the strict inequality remains true after adding $2m\le (2n+4)/3$ on the left. This proves all uses of~\eqref{full}.
+\end{proof}
+
+The area bound in Theorem~\ref{continuous} suggests a related extremal question. Among lists that pass both tests and fail to pack, how small can the total area be? Theorem~\ref{continuous} gives $14/25$ as a lower bound. Ten squares of side just above $1/4$ give an upper bound of $5/8$, since each square can be labeled by the longest horizontal and vertical chains ending at it. Neither length can exceed three, giving at most nine labels.
+
+\newpage
+\section*{Verification and sources}
+
+\head{Formal statements}
+In the Lean 4 sources, \code{SquareLists.fits} uses lattice corners, containment and pairwise disjoint interiors. Theorems \code{unrestricted}, \code{sharp} and \code{triangle\_edge} concern the original triangle. Theorem \code{five\_test} proves the lattice criterion. The proof of \code{ContinuousPacking.criterion} passes to real corners by compactness. For the reverse direction it rounds down both the sides and the coordinates of an actual placement. This preserves separation since $\lfloor x\rfloor+\lfloor s\rfloor\le\lfloor x+s\rfloor$.
+
+Theorems \code{parity\_profile}, \code{broad\_profile}, \code{second\_jump} and \code{early\_profile} give the row formulas. Theorem \code{Grid.count\_full} identifies the count with the number of complete tiling lists. Its two maps delete the unit tiles and fill each uncovered cell with one unit. The product for $P$ follows by series multiplication as in Section~\ref{listssec}.
+
+\head{Arithmetic checks}
+The companion program \code{checks/squares.py} checks placements cell by cell through $n=21$. It enumerates the possible first five sides at selected sizes from 360 to 1001, checks the first correction against explicit tails and verifies Figure~1. A largest-side recurrence checks 7,079 row differences through $n=128$.
+
+The program \code{checks/tables.py} fills the leftmost lowest empty cell in every possible way, keeping each size list once. It recovers all 819 entries of Heinz's table~\cite{gribble}. At $n=8$ the first loss is two lists. For the other rows from 7 through 13 it is one.
+
+\head{Assistance}
+Sarvesh Kapre directed the research. OpenAI Codex developed the proofs, wrote the formalization and tests, and drafted the paper and figures.
+
+\begin{thebibliography}{9}
+\compactrefs
+\bibitem{badger} M. Badger, \href{https://arxiv.org/abs/2610.22622}{Axis-parallel square packing with an exact formula for optimal packing of seven squares}, arXiv:2610.22622, 2026.
+\bibitem{eight} M. Badger, \href{https://arxiv.org/abs/2610.28504}{An exact formula for optimal axis-parallel packing of eight squares}, preprint, arXiv:2610.28504, 2026.
+\bibitem{buch} T. Buchwald and G. Scheithauer, \href{https://doi.org/10.1111/itor.70295}{A 5/9-theorem on packing squares into a square}, \emph{Int. Trans. Oper. Res.}, 2026. Earlier version, TU Dresden MATH-NM-04-2016.
+\bibitem{lan} Y. Lan, G. Dósa, X. Han, C. Zhou and A. Benko, \href{https://doi.org/10.1016/j.tcs.2012.07.035}{2D knapsack: Packing squares}, \emph{Theoret. Comput. Sci.} \textbf{508} (2013), 35--40.
+\bibitem{gribble} C. H. Gribble, \oeis{A226912}, \emph{The On-Line Encyclopedia of Integer Sequences}, 2013. Gribble's row conjecture and A. P. Heinz's table.
+\bibitem{lists} E. Friedman, \oeis{A034295}, \emph{The On-Line Encyclopedia of Integer Sequences}, 1999. Square partitions counted by lists of parts.
+\bibitem{meir} A. Meir and L. Moser, \href{https://doi.org/10.1016/S0021-9800(68)80047-X}{On packing of squares and cubes}, \emph{J. Combin. Theory} \textbf{5} (1968), 126--134.
+\bibitem{hougardy} S. Hougardy, \href{https://doi.org/10.1016/j.comgeo.2011.05.001}{On packing squares into a rectangle}, \emph{Comput. Geom.} \textbf{44} (2011), 456--463.
+\bibitem{formal} \emph{Discoveries}, \source{a226912}{the stable tail of the square tiling triangle}, Lean source and verification record, December 2026.
+\end{thebibliography}
+\end{document}

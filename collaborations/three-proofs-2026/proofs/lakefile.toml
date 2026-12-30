@@ -1,0 +1,71 @@
+name = "three_papers"
+version = "0.1.0"
+defaultTargets = ["ThreePapers"]
+
+[leanOptions]
+autoImplicit = false
+relaxedAutoImplicit = false
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "0df444a360eaa60ab8c11dca51a86af692955474"
+
+[[lean_lib]]
+name = "ThreePapers"
+roots = [
+  "A380377",
+  "A380383",
+  "BalancedElections",
+  "OddOptimum",
+  "ElectionSearch",
+  "ElectionRows",
+  "EvenList",
+  "A226912",
+  "SquareBand",
+  "SquareTiling",
+  "SquareShelves",
+  "SquareFive",
+  "SquareContinuum",
+  "SquareLoss",
+  "SquareThreshold",
+  "A094589",
+  "QuetBlock",
+  "QuetPowers",
+  "QuetExpansion",
+  "QuetSeries",
+  "QuetRule",
+  "QuetJump",
+  "QuetDegree",
+  "QuetNewton",
+  "QuetAccess",
+  "QuetMeans",
+  "QuetCascade",
+  "QuetInterpolation",
+  "QuetUpper",
+  "QuetRefine",
+  "QuetPhase",
+  "QuetNear",
+  "QuetLower",
+  "QuetEnergy",
+  "QuetWave",
+  "QuetClock",
+  "QuetGeometry",
+  "QuetModulus",
+  "QuetForcing",
+  "QuetWeights",
+  "QuetConcentration",
+  "QuetTransmission",
+  "QuetScales",
+  "QuetFine",
+  "QuetExtremes",
+  "QuetResult",
+  "QuetRate",
+  "QuetTable",
+  "QuetCutoff",
+  "QuetBudget",
+  "QuetWindow",
+  "QuetPrecision",
+  "Applications",
+  "Audit",
+]

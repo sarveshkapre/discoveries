@@ -1,0 +1,28 @@
+7 5 23 23
+8 8 30 30
+9 14 39 39
+10 20 48 48
+11 30 59 59
+12 40 71 70
+13 55 85 83
+Complete enumeration n=7..21: {'lists': 189826, 'verified_placements': 379636, 'pair_obstructions': 16}
+n=32, r=8, lost lists: [(18, 14), (17, 15, 2, 2), (16, 16, 3)]
+n=33, r=8, lost lists: [(17, 16, 3)]
+Profile 0 [1, 0, 1, 1, 0, 1, 1, 0, 3, 1, 1, 3, 1]
+Profile 1 [1, 0, 0, 1, 1, 0, 1, 1, 1, 1, 1, 1, 3]
+Largest-side DP compared 7079 band entries through n=128.
+n=360, second=71995, first=(120, 120, 120, 120, 120), eligible fronts=2, corrections: [1, 0, 0, 1, 0, 0, 1, 0, 1, 1, 0]
+n=361, second=72718, first=(121, 121, 121, 120, 120), eligible fronts=2, corrections: [1, 0, 1, 1, 0, 1, 1, 0, 2, 1, 1]
+n=362, second=72959, first=(121, 121, 121, 121, 120), eligible fronts=1, corrections: [1, 0, 0, 1, 0, 0, 1, 0, 1, 1, 0]
+n=400, second=89241, first=(134, 134, 134, 133, 133), eligible fronts=2, corrections: [1, 0, 1, 1, 0, 1, 1, 0, 2, 1, 1]
+n=401, second=89508, first=(134, 134, 134, 134, 133), eligible fronts=1, corrections: [1, 0, 0, 1, 0, 0, 1, 0, 1, 1, 0]
+n=402, second=89775, first=(134, 134, 134, 134, 134), eligible fronts=2, corrections: [1, 0, 0, 1, 0, 0, 1, 0, 1, 1, 0]
+n=420, second=97995, first=(140, 140, 140, 140, 140), eligible fronts=2, corrections: [1, 0, 0, 1, 0, 0, 1, 0, 1, 1, 0]
+n=510, second=144495, first=(170, 170, 170, 170, 170), eligible fronts=6, corrections: [1, 0, 0, 1, 0, 0, 1, 0, 1, 1, 0]
+n=511, second=145518, first=(171, 171, 171, 170, 170), eligible fronts=4, corrections: [1, 0, 1, 1, 0, 1, 1, 0, 2, 1, 1]
+n=512, second=145859, first=(171, 171, 171, 171, 170), eligible fronts=2, corrections: [1, 0, 0, 1, 0, 0, 1, 0, 1, 1, 0]
+n=600, second=199995, first=(200, 200, 200, 200, 200), eligible fronts=6, corrections: [1, 0, 0, 1, 0, 0, 1, 0, 1, 1, 0]
+n=999, second=554440, first=(333, 333, 333, 333, 333), eligible fronts=32, corrections: [1, 0, 0, 1, 0, 0, 1, 0, 1, 1, 0]
+n=1000, second=556441, first=(334, 334, 334, 333, 333), eligible fronts=35, corrections: [1, 0, 1, 1, 0, 1, 1, 0, 2, 1, 1]
+n=1001, second=557108, first=(334, 334, 334, 334, 333), eligible fronts=25, corrections: [1, 0, 0, 1, 0, 0, 1, 0, 1, 1, 0]
+Side 419. Horizontal shelves failed. Verified rotated placement of all 22 squares.
