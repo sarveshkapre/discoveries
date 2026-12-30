@@ -49,6 +49,26 @@ abbrev RegistryClaim : Prop := ∀ {V : Type*} [Finite V] (G : SimpleGraph V),
 
 end OMA.S_mo_109489
 
+namespace OMA.R_mo_109489_R1
+
+open OMA.S_mo_109489
+
+/-- Complete a finite graph to a well-covered graph without increasing its
+independence number, using only vertices simplicial in the complement. -/
+def H1 : Prop := ∀ (n : ℕ) (G : SimpleGraph (Fin n)),
+    ∃ (m : ℕ) (K : SimpleGraph (Fin m)) (e : G ↪g K),
+      WellCovered K ∧ K.indepNum = G.indepNum ∧
+      ∀ v ∉ Set.range e, K.IsIndepSet (Kᶜ.neighborSet v)
+
+/-- Adding a single symbol with pairwise distinguishable zero-error neighbors,
+at unchanged independence number, does not increase repeated-use capacity. -/
+def H2 : Prop := ∀ (m : ℕ) (K : SimpleGraph (Fin m)) (s : Set (Fin m)) (v : Fin m),
+    v ∉ s → K.IsIndepSet (Kᶜ.neighborSet v ∩ s) →
+    (K.induce (insert v s)).indepNum = (K.induce s).indepNum →
+    shannonCapacity (K.induce (insert v s)) ≤ shannonCapacity (K.induce s)
+
+end OMA.R_mo_109489_R1
+
 /-
 Left to Solve (https://lefttosolve.com)
 Copyright 2026 Guillaume Baud and the Left to Solve contributors.
