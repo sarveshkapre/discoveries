@@ -1,0 +1,24 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "LastEven.attained",
+    "LastEven.all_product_minimum",
+    "LastEven.odd_optimum",
+    "LastEven.step_cost",
+    "LastEven.maximum",
+    "LastEven.value_342",
+    "LastEven.value_343",
+    "LastEven.envelope",
+    "LastEven.upper",
+    "LastEven.cost_limit",
+    "LastEven.sixth_root",
+    "LastEven.Fixed.count_even",
+    "LastEven.Products.transfer"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

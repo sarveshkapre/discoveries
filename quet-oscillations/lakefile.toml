@@ -1,0 +1,11 @@
+name = "RegistryQuetOscillations"
+defaultTargets = ["Proofs"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
+
+[[lean_lib]]
+name = "Proofs"
+roots = ["Challenge", "Solution", "A094589", "Examples", "QuetAccess", "QuetBlock", "QuetBridge", "QuetBudget", "QuetCascade", "QuetClock", "QuetConcentration", "QuetCutoff", "QuetDegree", "QuetEnergy", "QuetExpansion", "QuetExtremes", "QuetFine", "QuetForcing", "QuetGeometry", "QuetInterpolation", "QuetJump", "QuetLower", "QuetMeans", "QuetModulus", "QuetNear", "QuetNewton", "QuetPhase", "QuetPowers", "QuetPrecision", "QuetRate", "QuetRefine", "QuetResult", "QuetRule", "QuetScales", "QuetSeries", "QuetTable", "QuetTransmission", "QuetUpper", "QuetWave", "QuetWeights", "QuetWindow"]

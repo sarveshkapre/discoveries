@@ -1,0 +1,37 @@
+name: Verify three joint formalizations
+'on':
+  push:
+    branches: [palomar/three-1230]
+permissions:
+  contents: read
+jobs:
+  quet-oscillations:
+    uses: PalomarRegistry/PalomarSubmission/.github/workflows/submission.yml@e6254aed82dfc3bace3b4a7109c2c29a1cca56e8
+    with:
+      repository: ${{ github.repository }}
+      commit: ${{ github.sha }}
+      pipeline_commit: e6254aed82dfc3bace3b4a7109c2c29a1cca56e8
+      request_id: math1230q001
+      mode: full
+      execution_profile: palomar-standard-v1
+      options: '{"project_path":"quet-oscillations","comparator_config_path":"quet-oscillations/comparator.json","authorization_relationship":"I am a responsible author or maintainer"}'
+  square-lists:
+    uses: PalomarRegistry/PalomarSubmission/.github/workflows/submission.yml@e6254aed82dfc3bace3b4a7109c2c29a1cca56e8
+    with:
+      repository: ${{ github.repository }}
+      commit: ${{ github.sha }}
+      pipeline_commit: e6254aed82dfc3bace3b4a7109c2c29a1cca56e8
+      request_id: math1230s001
+      mode: full
+      execution_profile: palomar-standard-v1
+      options: '{"project_path":"square-lists","comparator_config_path":"square-lists/comparator.json","authorization_relationship":"I am a responsible author or maintainer"}'
+  balanced-districts:
+    uses: PalomarRegistry/PalomarSubmission/.github/workflows/submission.yml@e6254aed82dfc3bace3b4a7109c2c29a1cca56e8
+    with:
+      repository: ${{ github.repository }}
+      commit: ${{ github.sha }}
+      pipeline_commit: e6254aed82dfc3bace3b4a7109c2c29a1cca56e8
+      request_id: math1230b001
+      mode: full
+      execution_profile: palomar-standard-v1
+      options: '{"project_path":"balanced-districts","comparator_config_path":"balanced-districts/comparator.json","authorization_relationship":"I am a responsible author or maintainer"}'

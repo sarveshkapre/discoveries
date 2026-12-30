@@ -1,0 +1,16 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "SquareLists.ContinuousPacking.criterion",
+    "SquareLists.finite_parts",
+    "SquareLists.Grid.tiling_stability",
+    "SquareLists.Grid.tiling_sharp",
+    "SquareLists.Grid.tiling_jump"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

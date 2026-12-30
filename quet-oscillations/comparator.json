@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "QuetPaper.powers_and_records",
+    "QuetPaper.prefix_expansion",
+    "QuetPaper.Cut.prefix_trichotomy"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

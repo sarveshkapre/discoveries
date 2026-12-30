@@ -1,0 +1,143 @@
+version: "v0.4"
+project:
+  name: "The cost of winning balanced districts"
+  description: "With two parties and nonempty districts whose sizes differ by at most one, a party wins by taking more districts than its opponent. A tied district counts for neither party. We give an exact minimum over products for the winning vote total. An odd number of districts always attains the minimum. Exactly 43 electorate sizes also admit an even optimum, the last at 342. The minimum increases by at most one vote per new voter and is asymptotic to n/4 plus a square-root correction. We bound the remaining surplus, show that it reaches order at least n^(1/6) infinitely often, and relate small surplus to nearby products with two restricted factors."
+  authors:
+    - "Sunidhi Ashtekar"
+    - "Sarvesh Kapre"
+  responsible_maintainers:
+    - "Sarvesh Kapre"
+  license: "Apache-2.0"
+sources:
+  -
+    title: "The cost of winning balanced districts"
+    id: "https://github.com/sarveshkapre/discoveries/blob/0f05bba3df499b497d28c8c06f6abcafde542f40/collaborations/three-proofs-2026/papers/balanced-districts.pdf"
+    authors:
+      - "Sunidhi Ashtekar"
+      - "Sarvesh Kapre"
+    location: "Author preprint of 30 December 2026, version 1. The corresponding statements appear in the proof map linked in the README."
+    type: "paper"
+    relationship: "formalizes"
+  -
+    title: "OEIS A380377 — Minimum winning cost in balanced districts"
+    id: "https://oeis.org/A380377"
+    authors:
+      - "Pontus von Brömssen"
+    relationship: "background"
+    type: "other"
+    note: "Election model and numerical estimate of the limit."
+  -
+    title: "OEIS A380378 — Minimum for a prescribed district count"
+    id: "https://oeis.org/A380378"
+    authors:
+      - "Pontus von Brömssen"
+    relationship: "background"
+    type: "other"
+    note: "The fixed-count variant used in the finite part of the proof."
+  -
+    title: "OEIS A380383 — Electorates admitting an even optimum"
+    id: "https://oeis.org/A380383"
+    authors:
+      - "Pontus von Brömssen"
+    relationship: "background"
+    type: "other"
+    note: "The original list of 43 values and the proposed final value."
+  -
+    title: "Finding almost squares"
+    id: "https://doi.org/10.4064/aa121-3-2"
+    authors:
+      - "T. H. Chan"
+    relationship: "background"
+    type: "paper"
+    note: "Context for the nearby-product question. The restriction on the factors differs."
+related_formalizations:
+  -
+    id: "https://github.com/sarveshkapre/discoveries/tree/0f05bba3df499b497d28c8c06f6abcafde542f40/collaborations/three-proofs-2026"
+    relationship: "adapts"
+    note: "The authors' Lean 4.33.1 archive. This Lean 4.36.0 port separates the declarations from the proofs and preserves the mathematical scope indicated here."
+  -
+    id: "https://github.com/sarveshkapre/discoveries/tree/872aa890079484a506c0b3960df2824ed872d70f/solves/oeis-a380377"
+    relationship: "builds-on"
+    note: "Original limit proof, from PR 165."
+  -
+    id: "https://github.com/sarveshkapre/discoveries/tree/872aa890079484a506c0b3960df2824ed872d70f/solves/oeis-a380383"
+    relationship: "builds-on"
+    note: "Original proof that 342 is the final even case, from PR 166."
+classification:
+  arxiv:
+    - "math.CO"
+  msc2020:
+    - "05D99"
+automation:
+  methods:
+    -
+      method: "agent"
+      framework: "OpenAI Codex"
+      tool_setup: "Lean 4.36.0 with pinned Mathlib and offline checks of separately compiled statements and solutions."
+  notes: "Sunidhi Ashtekar and Sarvesh Kapre are the authors of the preprint. Sarvesh Kapre directed the research and maintains this package. OpenAI Codex developed the arguments, wrote the Lean proofs and checks, drafted the paper and prepared this port. Both authors approved the preprint and reported human review covering all parts of the paper. The new module interface was checked by Codex. These checks do not establish priority or constitute independent peer review."
+status:
+  scope: "The comparison includes attainment, the product and parity theorems, the full list, consecutive electorates, the limit and explicit bounds, and a two-way comparison with restricted nearby products. The implementation of the fast search, the individual fixed-count formulas and the sharper contact classification are not separate targets here."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+    - "propext"
+    - "Classical.choice"
+    - "Quot.sound"
+  main_results:
+    -
+      declaration: "LastEven.attained"
+      file: "A380383.lean"
+      sorry_count: 0
+    -
+      declaration: "LastEven.all_product_minimum"
+      file: "OddOptimum.lean"
+      sorry_count: 0
+    -
+      declaration: "LastEven.odd_optimum"
+      file: "OddOptimum.lean"
+      sorry_count: 0
+    -
+      declaration: "LastEven.step_cost"
+      file: "OddOptimum.lean"
+      sorry_count: 0
+    -
+      declaration: "LastEven.maximum"
+      file: "A380383.lean"
+      sorry_count: 0
+    -
+      declaration: "LastEven.value_342"
+      file: "A380383.lean"
+      sorry_count: 0
+    -
+      declaration: "LastEven.value_343"
+      file: "OddOptimum.lean"
+      sorry_count: 0
+    -
+      declaration: "LastEven.envelope"
+      file: "BalancedElections.lean"
+      sorry_count: 0
+    -
+      declaration: "LastEven.upper"
+      file: "BalancedElections.lean"
+      sorry_count: 0
+    -
+      declaration: "LastEven.cost_limit"
+      file: "BalancedElections.lean"
+      sorry_count: 0
+    -
+      declaration: "LastEven.sixth_root"
+      file: "Examples.lean"
+      sorry_count: 0
+    -
+      declaration: "LastEven.Fixed.count_even"
+      file: "EvenList.lean"
+      sorry_count: 0
+    -
+      declaration: "LastEven.Products.transfer"
+      file: "AlmostSquares.lean"
+      sorry_count: 0
+fidelity:
+  divergences: "The vote model uses integer counts with no abstentions. Conclusions about positive electorates require n ≥ 1, and the even list excludes zero. The upper bound has an explicit starting point. The comparison at scale H changes the tolerance by a factor of six in one direction. The precise order of the surplus remains open."
+review:
+  status: "agent-reviewed"
+  notes: "Codex checked statement alignment, supporting definitions, compilation and axiom dependencies. The review of the paper reported by the authors is distinct from checking this Lean port."

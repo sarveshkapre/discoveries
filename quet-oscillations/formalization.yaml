@@ -1,0 +1,83 @@
+version: "v0.4"
+project:
+  name: "Powers and oscillations in Quet's recurrence"
+  description: "Starting at one, add at step n the largest term of the sequence at most n. We determine the successive powers above order n in the difference between n²/2 and the nth term. Their exponents decrease to one. The series converges absolutely at each n, yet the remaining error divided by n has positive and negative records of order log log n. We give the next logarithmic term in each record and a correction computed from indices at most 4√n. With this correction the least J satisfying n ≤ 2^(J² 2^J) gives error o(n) after J powers. With one fewer power every real number occurs as a subsequential limit of the normalized error even on powers of two. With two fewer its absolute value tends to infinity."
+  authors:
+    - "Sunidhi Ashtekar"
+    - "Sarvesh Kapre"
+  responsible_maintainers:
+    - "Sarvesh Kapre"
+  license: "Apache-2.0"
+sources:
+  -
+    title: "Powers and oscillations in Quet's recurrence"
+    id: "https://github.com/sarveshkapre/discoveries/blob/0f05bba3df499b497d28c8c06f6abcafde542f40/collaborations/three-proofs-2026/papers/quet-oscillations.pdf"
+    authors:
+      - "Sunidhi Ashtekar"
+      - "Sarvesh Kapre"
+    location: "Author preprint of 30 December 2026, version 1. The corresponding statements appear in the proof map linked in the README."
+    type: "paper"
+    relationship: "formalizes"
+  -
+    title: "OEIS A094589 — A recurrence using the greatest sequence value at most n"
+    id: "https://oeis.org/A094589"
+    authors:
+      - "Leroy Quet"
+    relationship: "background"
+    type: "other"
+    note: "The recurrence and its numerical observations."
+  -
+    title: "Asymptotics for the sequence A094589, answer of 2017"
+    id: "https://math.stackexchange.com/a/2397146"
+    authors:
+      - "achille hui"
+    relationship: "background"
+    type: "web discussion"
+    note: "The heuristic predicts two powers and observes cusps in numerical data."
+related_formalizations:
+  -
+    id: "https://github.com/sarveshkapre/discoveries/tree/0f05bba3df499b497d28c8c06f6abcafde542f40/collaborations/three-proofs-2026"
+    relationship: "adapts"
+    note: "The authors' Lean 4.33.1 archive. This Lean 4.36.0 port separates the declarations from the proofs and preserves the mathematical scope indicated here."
+  -
+    id: "https://github.com/sarveshkapre/discoveries/tree/872aa890079484a506c0b3960df2824ed872d70f/solves/oeis-a094589"
+    relationship: "builds-on"
+    note: "Earlier first power correction with an error bound, from PR 187."
+classification:
+  arxiv:
+    - "math.NT"
+  msc2020:
+    - "11B37"
+automation:
+  methods:
+    -
+      method: "agent"
+      framework: "OpenAI Codex"
+      tool_setup: "Lean 4.36.0 with pinned Mathlib and offline checks of separately compiled statements and solutions."
+  notes: "Sunidhi Ashtekar and Sarvesh Kapre are the authors of the preprint. Sarvesh Kapre directed the research and maintains this package. OpenAI Codex developed the arguments, wrote the Lean proofs and checks, drafted the paper and prepared this port. Both authors approved the preprint and reported human review covering all parts of the paper. The new module interface was checked by Codex. These checks do not establish priority or constitute independent peer review."
+status:
+  scope: "The comparison covers all fixed orders and the signed record laws, the uniform prefix bound, and the three truncations using the same prefix correction. It does not separately compare the general transition law for arbitrary depths, its infinite-product constant, or the implementation costs of computing the prefix."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+    - "propext"
+    - "Classical.choice"
+    - "Quot.sound"
+  main_results:
+    -
+      declaration: "QuetPaper.powers_and_records"
+      file: "Solution.lean"
+      sorry_count: 0
+    -
+      declaration: "QuetPaper.prefix_expansion"
+      file: "Solution.lean"
+      sorry_count: 0
+    -
+      declaration: "QuetPaper.Cut.prefix_trichotomy"
+      file: "Solution.lean"
+      sorry_count: 0
+fidelity:
+  divergences: "The rule starts at index one and ignores the value at zero. The table may contain arbitrary entries beyond 4√n. Lower truncation depths use natural subtraction, immaterial in these limits. We make no claim of optimality over other kinds of approximants."
+review:
+  status: "agent-reviewed"
+  notes: "Codex checked statement alignment, supporting definitions, compilation and axiom dependencies. The review of the paper reported by the authors is distinct from checking this Lean port."

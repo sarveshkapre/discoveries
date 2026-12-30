@@ -1,0 +1,112 @@
+version: "v0.4"
+project:
+  name: "When five squares decide a packing"
+  description: "Take a finite list of axis-parallel squares in decreasing order of side length, allowing ties. If their total area is at most 14/25, they fit in a unit square exactly when the two largest sides sum to at most one and sides three through five sum to at most one. Each test applies only when its entire group is present. For integer tilings counted by sorted size list we prove that the first stable column for side n ≥ 7 is ⌊n²/2⌋ + 3. At the preceding column the two counts differ by exactly one for n ≥ 12."
+  authors:
+    - "Sunidhi Ashtekar"
+    - "Sarvesh Kapre"
+  responsible_maintainers:
+    - "Sarvesh Kapre"
+  license: "Apache-2.0"
+sources:
+  -
+    title: "When five squares decide a packing"
+    id: "https://github.com/sarveshkapre/discoveries/blob/0f05bba3df499b497d28c8c06f6abcafde542f40/collaborations/three-proofs-2026/papers/square-lists.pdf"
+    authors:
+      - "Sunidhi Ashtekar"
+      - "Sarvesh Kapre"
+    location: "Author preprint of 30 December 2026, version 1. The corresponding statements appear in the proof map linked in the README."
+    type: "paper"
+    relationship: "formalizes"
+  -
+    title: "OEIS A226912 — Integer square tilings counted by size list"
+    id: "https://oeis.org/A226912"
+    authors:
+      - "Christopher Hunt Gribble"
+    relationship: "background"
+    type: "other"
+    note: "The tiling triangle and its stability pattern."
+  -
+    title: "2D knapsack: Packing squares"
+    id: "https://doi.org/10.1016/j.tcs.2012.07.035"
+    authors:
+      - "Y. Lan"
+      - "G. Dósa"
+      - "X. Han"
+      - "C. Zhou"
+      - "A. Benko"
+    relationship: "background"
+    type: "paper"
+    note: "Earlier work on the five-square tests."
+  -
+    title: "An exact formula for optimal axis-parallel packing of eight squares"
+    id: "https://arxiv.org/abs/2610.28504"
+    authors:
+      - "M. Badger"
+    relationship: "background"
+    type: "paper"
+    note: "A different criterion for lists of length eight."
+  -
+    title: "A 5/9-theorem on packing squares into a square"
+    id: "https://doi.org/10.1111/itor.70295"
+    authors:
+      - "T. Buchwald"
+      - "G. Scheithauer"
+    relationship: "background"
+    type: "paper"
+    note: "The largest side is bounded by one half in the area guarantee."
+related_formalizations:
+  -
+    id: "https://github.com/sarveshkapre/discoveries/tree/0f05bba3df499b497d28c8c06f6abcafde542f40/collaborations/three-proofs-2026"
+    relationship: "adapts"
+    note: "The authors' Lean 4.33.1 archive. This Lean 4.36.0 port separates the declarations from the proofs and preserves the mathematical scope indicated here."
+  -
+    id: "https://github.com/sarveshkapre/discoveries/tree/872aa890079484a506c0b3960df2824ed872d70f/solves/oeis-a226912"
+    relationship: "builds-on"
+    note: "Earlier sharp stability result from PR 167 for the discrete lists."
+classification:
+  arxiv:
+    - "math.MG"
+  msc2020:
+    - "52C15"
+automation:
+  methods:
+    -
+      method: "agent"
+      framework: "OpenAI Codex"
+      tool_setup: "Lean 4.36.0 with pinned Mathlib and offline checks of separately compiled statements and solutions."
+  notes: "Sunidhi Ashtekar and Sarvesh Kapre are the authors of the preprint. Sarvesh Kapre directed the research and maintains this package. OpenAI Codex developed the arguments, wrote the Lean proofs and checks, drafted the paper and prepared this port. Both authors approved the preprint and reported human review covering all parts of the paper. The new module interface was checked by Codex. These checks do not establish priority or constitute independent peer review."
+status:
+  scope: "The compared claims are the finite real packing criterion and the sharp integer stability boundary including the unit jump for n ≥ 12. Later correction formulas in the paper are in the development but are outside this comparison. The generating-function explanation and numerical tables are outside it as well."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+    - "propext"
+    - "Classical.choice"
+    - "Quot.sound"
+  main_results:
+    -
+      declaration: "SquareLists.ContinuousPacking.criterion"
+      file: "SquareContinuum.lean"
+      sorry_count: 0
+    -
+      declaration: "SquareLists.finite_parts"
+      file: "A226912.lean"
+      sorry_count: 0
+    -
+      declaration: "SquareLists.Grid.tiling_stability"
+      file: "Examples.lean"
+      sorry_count: 0
+    -
+      declaration: "SquareLists.Grid.tiling_sharp"
+      file: "Examples.lean"
+      sorry_count: 0
+    -
+      declaration: "SquareLists.Grid.tiling_jump"
+      file: "Examples.lean"
+      sorry_count: 0
+fidelity:
+  divergences: "Positive side lengths, axis-parallel orientations and disjoint interiors are required. Boundary contact is allowed. We make no optimality claim for 14/25. The discrete count uses full tilings on the integer grid and counts each size list once across all its placements."
+review:
+  status: "agent-reviewed"
+  notes: "Codex checked statement alignment, supporting definitions, compilation and axiom dependencies. The review of the paper reported by the authors is distinct from checking this Lean port."
