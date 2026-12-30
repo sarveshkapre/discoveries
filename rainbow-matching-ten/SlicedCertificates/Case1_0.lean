@@ -459,10 +459,9 @@ theorem case1_0 (x : Edge → Value) : ¬ ResidualCounterexample case1_0Triple x
   apply root_sound case1_0Triple case1_0Origins ?_ case1_0Receipt ?_ x
   · rw [← Array.all_toList]
     decide +kernel
-  · have heq : (slice case1_0Triple case1_0Origins).clauses = case1_0Base.clauses := by
+  · have hb : slice case1_0Triple case1_0Origins = case1_0Base := by
+      apply slice_eq_of_list
       decide +kernel
-    have hb : slice case1_0Triple case1_0Origins = case1_0Base := by
-      exact RainbowTen.CNF.eq_of_clauses heq
     rw [hb]
     decide +kernel
 

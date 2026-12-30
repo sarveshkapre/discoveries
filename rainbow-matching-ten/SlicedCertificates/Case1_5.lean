@@ -1,6 +1,7 @@
 module
 
 public import Origin
+import SlicedCertificates.Case1_4
 
 @[expose] public section
 
@@ -590,10 +591,9 @@ theorem case1_5 (x : Edge → Value) : ¬ ResidualCounterexample case1_5Triple x
   apply root_sound case1_5Triple case1_5Origins ?_ case1_5Receipt ?_ x
   · rw [← Array.all_toList]
     decide +kernel
-  · have heq : (slice case1_5Triple case1_5Origins).clauses = case1_5Base.clauses := by
+  · have hb : slice case1_5Triple case1_5Origins = case1_5Base := by
+      apply slice_eq_of_list
       decide +kernel
-    have hb : slice case1_5Triple case1_5Origins = case1_5Base := by
-      exact RainbowTen.CNF.eq_of_clauses heq
     rw [hb]
     decide +kernel
 

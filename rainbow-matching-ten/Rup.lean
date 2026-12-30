@@ -1,7 +1,7 @@
 module
 
 public import ListCNF
-public import Mathlib.Tactic
+public import Mathlib.Data.Nat.Init
 
 @[expose] public section
 
@@ -31,29 +31,106 @@ theorem eval_iff (a : Nat → Bool) (c : Clause) :
     c.eval a = true ↔ ∃ l ∈ c, litTrue a l := by
   simp [CNF.Clause.eval, List.any_eq_true, litTrue]
 
-def remaining (units : Clause) (c : Clause) : Clause :=
-  c.filter (fun l => !(units.contains (opposite l)))
+/-- Each variable has two bits, one for each possible truth value. -/
+def bitIndex (l : Lit) : Nat := 2 * l.1 + l.2.toNat
 
-theorem remaining_true (a : Nat → Bool) {units c : Clause}
-    (hu : known a units) (hc : c.eval a = true) :
+theorem bitIndex_injective : Function.Injective bitIndex := by
+  rintro ⟨i, b⟩ ⟨j, c⟩ h
+  cases b <;> cases c <;> simp [bitIndex] at h ⊢ <;> omega
+
+/-- A unit clause adds one bit. This avoids scanning all previous units
+for every literal at every propagation step during kernel reduction. -/
+def addUnit (mask : Nat) (l : Lit) : Nat := mask ||| (1 <<< bitIndex l)
+
+def encodeUnits : Clause → Nat
+  | [] => 0
+  | l :: ls => addUnit (encodeUnits ls) l
+
+theorem test_addUnit (mask : Nat) (l x : Lit) :
+    (addUnit mask l).testBit (bitIndex x) = true ↔
+      mask.testBit (bitIndex x) = true ∨ l = x := by
+  unfold addUnit
+  rw [Nat.testBit_or, Bool.or_eq_true, Nat.shiftLeft_eq, Nat.one_mul, Nat.testBit_two_pow,
+    decide_eq_true_eq, bitIndex_injective.eq_iff]
+
+theorem test_encodeUnits (ls : Clause) (x : Lit) :
+    (encodeUnits ls).testBit (bitIndex x) = true ↔ x ∈ ls := by
+  induction ls with
+  | nil => simp [encodeUnits]
+  | cons l ls ih =>
+    rw [encodeUnits, test_addUnit, ih, List.mem_cons, or_comm, eq_comm (a := l)]
+
+def maskSound (a : Nat → Bool) (mask : Nat) : Prop :=
+  ∀ l, mask.testBit (bitIndex l) = true → litTrue a l
+
+def remaining (units : Nat) (c : Clause) : Clause :=
+  c.filter (fun l => !(units.testBit (bitIndex (opposite l))))
+
+theorem remaining_true (a : Nat → Bool) {units : Nat} {c : Clause}
+    (hu : maskSound a units) (hc : c.eval a = true) :
     (remaining units c).eval a = true := by
   obtain ⟨l,hl,hl'⟩ := (eval_iff a c).mp hc
-  have hn : opposite l ∉ units := fun h => true_of_opposite (hu _ h) hl'
+  have hn : units.testBit (bitIndex (opposite l)) ≠ true := fun h => true_of_opposite (hu _ h) hl'
   exact (eval_iff a _).mpr ⟨l, List.mem_filter.mpr ⟨hl,by simpa using hn⟩,hl'⟩
 
-def propagate (clauses : Array Clause) (current : Nat) : List Nat → Clause → Bool
+/-- The kernel reduces arrays through lists. Save the suffix at each block
+boundary so repeated literal lookups do not scan the entire prefix. -/
+def suffixes {α : Type} (xs : List α) : Nat → List (List α)
+  | 0 => []
+  | n + 1 => xs :: suffixes (xs.drop 32) n
+
+private theorem suffixes_get {α : Type} (xs : List α) (n q : Nat) (hq : q < n) :
+    (suffixes xs n)[q]? = some (xs.drop (32 * q)) := by
+  induction n generalizing xs q with
+  | zero => omega
+  | succ n ih =>
+    cases q with
+    | zero => simp [suffixes]
+    | succ q =>
+      simp only [suffixes, List.getElem?_cons_succ]
+      rw [ih _ _ (by omega), List.drop_drop, Nat.mul_succ, Nat.add_comm 32]
+
+def lookup {α : Type} [Inhabited α] (xs : Array α) (i : Nat) : α :=
+  let table := suffixes xs.toList (xs.size / 32 + 1)
+  (((table[i / 32]?).getD [])[i % 32]?).getD default
+
+theorem lookup_eq {α : Type} [Inhabited α] (xs : Array α) (i : Nat) :
+    lookup xs i = xs[i]! := by
+  dsimp only [lookup]
+  by_cases hi : i < xs.size
+  · rw [suffixes_get _ _ _ (by omega)]
+    simp only [Option.getD_some, List.getElem?_drop, Nat.div_add_mod, Array.getElem?_toList]
+    rw [getElem?_pos xs i hi, getElem!_pos xs i hi]
+    rfl
+  · rw [getElem!_neg xs i hi]
+    by_cases h : i / 32 < xs.size / 32 + 1
+    · rw [suffixes_get _ _ _ h]
+      simp only [Option.getD_some, List.getElem?_drop, Nat.div_add_mod, Array.getElem?_toList]
+      rw [getElem?_neg xs i hi]
+      rfl
+    · have len {β : Type} (ys : List β) (n : Nat) : (suffixes ys n).length = n := by
+        induction n generalizing ys with
+        | zero => rfl
+        | succ n ih => simp [suffixes, ih]
+      have he : (suffixes xs.toList (xs.size / 32 + 1))[i / 32]? = none :=
+        List.getElem?_eq_none (by rw [len]; omega)
+      rw [he]
+      simp
+
+
+def propagate (clauses : Array Clause) (current : Nat) : List Nat → Nat → Bool
   | [], _ => false
   | i :: rest, units =>
     if i < current then
-      match remaining units clauses[i]! with
+      match remaining units (lookup clauses i) with
       | [] => true
-      | [l] => propagate clauses current rest (l :: units)
+      | [l] => propagate clauses current rest (addUnit units l)
       | _ => false
     else false
 
 theorem propagate_sound (a : Nat → Bool) (clauses : Array Clause) (current : Nat)
     (hs : ∀ i < current, (clauses[i]!).eval a = true) (hints : List Nat)
-    (units : Clause) (hk : known a units) (h : propagate clauses current hints units = true) :
+    (units : Nat) (hk : maskSound a units) (h : propagate clauses current hints units = true) :
     False := by
   induction hints generalizing units with
   | nil => simp [propagate] at h
@@ -62,22 +139,23 @@ theorem propagate_sound (a : Nat → Bool) (clauses : Array Clause) (current : N
     split at h
     next hi =>
       have hh := remaining_true a hk (hs i hi)
+      rw [← lookup_eq] at hh
       split at h
       next he => simp [he] at hh
       next l he =>
         have hli : litTrue a l := by
           rw [he,eval_iff] at hh
           simpa using hh
-        apply ih (l :: units) _ h
+        apply ih (addUnit units l) _ h
         intro x hx
-        rcases List.mem_cons.mp hx with h' | h'
-        · rwa [h']
+        rcases (test_addUnit units l x).mp hx with h' | rfl
         · exact hk x h'
+        · exact hli
       next => simp at h
     next => simp at h
 
 def checkStep (cs : Array Clause) (i : Nat) (hints : List Nat) : Bool :=
-  propagate cs i hints ((cs[i]!).map opposite)
+  propagate cs i hints (encodeUnits ((lookup cs i).map opposite))
 
 theorem step_sound (a : Nat → Bool) (cs : Array Clause) (i : Nat)
     (hs : ∀ j < i, (cs[j]!).eval a = true)
@@ -90,7 +168,9 @@ theorem step_sound (a : Nat → Bool) (cs : Array Clause) (i : Nat)
     apply opposite_of_false
     intro hf
     exact hn ((eval_iff a _).mpr ⟨l',hl',hf⟩)
-  exact propagate_sound a _ _ hs hints _ hu hc
+  rw [checkStep, lookup_eq] at hc
+  apply propagate_sound a _ _ hs hints _ _ hc
+  exact fun l hl => hu l ((test_encodeUnits _ _).mp hl)
 
 structure Receipt where
   target : Clause
@@ -100,10 +180,16 @@ structure Receipt where
 def appended (base : CNF Nat) (steps : Array Receipt) : Array Clause :=
   base.clauses ++ steps.map (·.target)
 
+private theorem appended_asList (base : CNF Nat) (steps : Array Receipt) :
+    appended base steps = (base.clauses.toList ++ steps.toList.map Receipt.target).toArray := by
+  simp [appended]
+
+/-- Check the receipt against exactly the original clauses followed by the
+derived targets. Mapping lists avoids repeated array traversal in the kernel. -/
 def checked (base : CNF Nat) (steps : Array Receipt) : Bool :=
-  let cs := appended base steps
+  let cs := (base.clauses.toList ++ steps.toList.map Receipt.target).toArray
   decide (0 < steps.size) && (steps[steps.size - 1]!).target.isEmpty &&
-    (List.range steps.size).all (fun i => checkStep cs (base.clauses.size + i) (steps[i]!).hints)
+    (List.range steps.size).all (fun i => checkStep cs (base.clauses.size + i) (lookup steps i).hints)
 
 private theorem bang_pos {α : Type*} [Inhabited α] (cs : Array α)
     (i : Nat) (h : i < cs.size) : cs[i]! = cs[i] :=
@@ -118,7 +204,7 @@ theorem checked_sound (base : CNF Nat) (steps : Array Receipt) (hc : checked bas
     have hall := Array.all_eq_true.mp hs i hi
     simpa only [bang_pos base.clauses i hi] using hall
   have hpart := hc
-  simp only [checked, Bool.and_eq_true, decide_eq_true_eq, List.isEmpty_iff] at hpart
+  simp only [checked, ← appended_asList, lookup_eq, Bool.and_eq_true, decide_eq_true_eq, List.isEmpty_iff] at hpart
   obtain ⟨⟨hnonempty,hlast⟩,hsteps⟩ := hpart
   let cs := appended base steps
   have alls (i : Nat) (hi : i < cs.size) : (cs[i]!).eval a = true := by
@@ -137,7 +223,7 @@ theorem checked_sound (base : CNF Nat) (steps : Array Receipt) (hc : checked bas
         have hi' : base.clauses.size + k = i := by omega
         have hcheck := List.all_eq_true.mp hsteps k (List.mem_range.mpr hk)
         rw [hi'] at hcheck
-        exact step_sound a cs i (fun j hj => ih j hj (lt_trans hj hi)) _ hcheck
+        exact step_sound a cs i (fun j hj => ih j hj (Nat.lt_trans hj hi)) _ hcheck
   have hi : base.clauses.size + (steps.size - 1) < cs.size := by
     simp only [cs,appended,Array.size_append,Array.size_map]
     omega

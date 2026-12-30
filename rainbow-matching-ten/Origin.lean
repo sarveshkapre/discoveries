@@ -130,6 +130,16 @@ theorem origin_satisfied (t : Triple) (x : Edge → Value)
 def slice (t : Triple) (parts : Array Origin) : CNF ℕ :=
   (⟨parts.map (Origin.clause t)⟩ : CNF Var).relabel Var.id
 
+/-- List equality is sufficient for array equality. Comparing these lists
+avoids two large array maps during kernel reduction of each certificate. -/
+theorem slice_eq_of_list (t : Triple) (parts : Array Origin) (base : CNF ℕ)
+    (h : (parts.toList.map (Origin.clause t)).map
+      (fun cl => cl.map (fun l => (Var.id l.1, l.2))) = base.clauses.toList) :
+    slice t parts = base := by
+  apply CNF.eq_of_clauses
+  apply Array.toList_inj.mp
+  simpa only [slice, CNF.relabel, Array.toList_map] using h
+
 /-- Every candidate coloring satisfies the checked graph constraints represented by
 the selected origins, independently of the clause generator and SAT solver. -/
 theorem root_sound (t : Triple) (parts : Array Origin)

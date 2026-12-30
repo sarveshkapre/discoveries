@@ -3,7 +3,7 @@ module
 public import Mathlib.Combinatorics.SimpleGraph.Matching
 public import Mathlib.Data.Finset.Card
 public import Mathlib.Data.Fintype.EquivFin
-public import Mathlib.Tactic
+public import Mathlib.Algebra.Order.BigOperators.Group.Finset
 
 @[expose] public section
 

@@ -1,7 +1,7 @@
 name: Palomar full mechanical checks
 'on':
   push:
-    branches: ["palomar/rainbow-ten-check"]
+    branches: ["palomar/repair-rainbow-matching-ten-825a96"]
 permissions:
   contents: read
 jobs:
@@ -11,7 +11,7 @@ jobs:
       max-parallel: 2
       matrix:
         include:
-          - request_id: "5b0d34dbfb12"
+          - request_id: "825a96a975d3"
             options: "{\"project_path\":\"rainbow-matching-ten\",\"comparator_config_path\":\"rainbow-matching-ten/comparator.json\",\"authorization_relationship\":\"I am a responsible author or maintainer\"}"
     uses: PalomarRegistry/PalomarSubmission/.github/workflows/submission.yml@e6254aed82dfc3bace3b4a7109c2c29a1cca56e8
     with:
