@@ -44,7 +44,7 @@ instance (m : ℕ) (z : Point) : Decidable (inBoard m z) := by
   infer_instance
 
 def onBoard {t : ℕ} (m : ℕ) (word : Word t) : Prop :=
-  ∀ k : Fin (t+1), inBoard m (endpoint (takeWord word k.val (by omega)))
+  ∀ k : Fin (t+1), inBoard m (endpoint (takeWord word k.val (Nat.le_of_lt_succ k.isLt)))
 
 instance {t m : ℕ} (word : Word t) : Decidable (onBoard m word) := by
   unfold onBoard
