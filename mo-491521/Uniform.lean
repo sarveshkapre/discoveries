@@ -763,9 +763,6 @@ namespace UniformPins
 open OMA.S_mo_491521
 open scoped Classical
 
-def sameMarks {n : ℕ} (y x : Fin n → Fin 2) : Prop :=
-  ∀ i j, y i=0 → y j=0 → x i=x j
-
 theorem uniform_count {n k d : ℕ} (y : Fin n → Fin 2) (hd : 2*d < n) :
     let marked := Finset.univ.filter (fun x => jumps x ≤ k ∧ hammingDist x y ≤ d)
     let constant : Finset (Fin n → Fin 2) := Finset.univ.filter (fun x => jumps x ≤ k ∧ hammingDist x (fun _ => 1) ≤ d)
