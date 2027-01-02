@@ -92,8 +92,12 @@ All floor divisions use positive divisors. The program bounds every witness and 
 
 The discovery search varied the test denominator and used a separate table of minimum costs for base-five suffixes. The verifier needs neither optimization. It recomputes the interval covering from the denominators and tests every witness. The two computations share the mathematical reduction and were developed by the same AI assistant.
 
+## Lean verification
+
+A [separate Lean development](lean/) proves the block argument, the infinite tail and all greedy choices. The [reduction](lean/Reduction.lean) uses only the standard axioms and takes a finite Boolean equality as its hypothesis. The [full result](lean/Result.lean) discharges that hypothesis using [native evaluation](lean/FiniteCheck.lean), which trusts the compiler. The corresponding proof is ineligible under Left to Solve’s kernel-only rule. The C++ verifier above is independent of Lean.
+
 ## Attribution and priority
 
 R. J. Cano and Charles R. Greathouse IV created the OEIS entry. Cano stated the conjecture. The earlier [base-five certificate](https://github.com/lefttosolve2/open-math-agents/blob/774e403dca8351c9e2a857e7a828f9081b70b9e5/proofs/oeis-a218976.lean) motivated the blocking approach. The program and numerical witnesses here were generated for the strict recurrence.
 
-Sunidhi Ashtekar and Sarvesh Kapre jointly directed the research. OpenAI Codex derived the search and proof, generated the witnesses, wrote and ran the checks, and drafted the exposition. Submitted to Discoveries through the sunidhiashtekar account. The [priority comparison](../../PRIORITY.md#oeis-a218976) records what was checked on January 2, 2027. Historical priority remains subject to review.
+Sunidhi Ashtekar and Sarvesh Kapre jointly directed the research. OpenAI Codex derived the search and proof, generated the witnesses, wrote and ran the checks, developed the Lean proof using the credited earlier work, and drafted the exposition. Submitted to Discoveries through the sunidhiashtekar account. The [priority comparison](../../PRIORITY.md#oeis-a218976) records what was checked on January 2, 2027. Historical priority remains subject to review.

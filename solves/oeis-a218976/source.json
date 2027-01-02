@@ -36,16 +36,55 @@
   "statement_blob": "55090bb2f1caa589f88606f865ffadb56e58fbad",
   "review": "Computer-assisted disproof. Independent review pending",
   "site_pending": true,
-  "verification": "Clang 21, C++17. The release and undefined-behavior-sanitized builds checked all 58 choices, 758449822 block visits and the infinite tail from 5^24. Six malformed or altered inputs were rejected.",
+  "verification": "Clang 21, C++17. The release and undefined-behavior-sanitized builds checked all 58 choices, 758449822 block visits and the infinite tail from 5^24. Six malformed or altered inputs were rejected. The Lean reduction uses only the standard axioms. The final Boolean evaluation uses native_decide and trusts the compiler. No kernel-only upstream verification is claimed.",
   "submitted_via": "sunidhiashtekar",
   "research_direction": [
     "Sunidhi Ashtekar",
     "Sarvesh Kapre"
   ],
-  "ai_contribution": "OpenAI Codex derived the proof, searched for the witness, implemented the verification and drafted the text.",
+  "ai_contribution": "OpenAI Codex derived the proof, searched for the witness, implemented the verification and drafted the text. Codex also developed the Lean check, adapting the cited prior arithmetic.",
   "sha256": {
-    "README.md": "543eda5c5cadb9e558dfb30992f07dfa75bdf2692f1771e5cbfa50afcc7010e4",
+    "README.md": "347d63654c922f1f236801272825c0f220d6d9f23a25843ad7a680d19273d445",
     "check.cpp": "1185405884c41cd8fed27287205e55cd272cf433ce2756ede92c6a64d2195067",
+    "lean/Arithmetic.lean": "9fef06307d3ab72285f76f57cd6edf451ffc14bae71f82299690b7f4a648e5cc",
+    "lean/Blocks.lean": "3655befd791b3b97f68b894dc4181b481d7d5c5539f3d303db9fd4dfb0bd19cb",
+    "lean/FiniteCheck.lean": "48c21e35147dc81bfc1d6e3be590e74d1dffcb416173531d34e6f6b6e811d7a8",
+    "lean/Greedy.lean": "763910432ddd98e49bb2ee00e373a486a477bb17faef9bec5230f05d898caaa9",
+    "lean/LICENSE": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "lean/NOTICE": "138a1d7917ce7c1a1502fa7df352ca21a28a60e68d0159730684025a5be2bf2e",
+    "lean/OMAStatements/S_oeis_a218976_c2.lean": "f11530338ec9ba9f2edab08aaa8bed94df2cb8a5824474c1c6d1c5c7275afb29",
+    "lean/README.md": "8cea7c6ef8d3f30ef97570964ceec508ab65c756c8c6d818bfa9cadca5da6996",
+    "lean/Reduction.lean": "19fff75211dceb35f97ee419051b4bce97ca7ca85977c9624502b0c28c88fb8a",
+    "lean/Result.lean": "03888313af4f1517c1ee11fbbda155e0eb4a3e36ca3227abd69286685d4b9ba4",
+    "lean/Soundness.lean": "9a3a46c40deabcff0030b9747f0bda944b4591a42c1d6fe8b922ed325982261b",
+    "lean/lake-manifest.json": "e2060f93cad416d2662cdc3887b6d11ba96ecd970df4e1f98745c2ce68047fad",
+    "lean/lakefile.toml": "152d6ed6295d099fce6bf3e6459c80b1e158f5329644741ff399a00b635ab121",
+    "lean/lean-toolchain": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71",
+    "lean/replay-kernel.sh": "d0d939b2e3f890f4092d95f85471d4101e46d95fe2012d5d759af4219ddc63b1",
+    "lean/reproduce.sh": "fa2b1d1dcd5862622f94cbe7b9e65bea66e178f9cc591a6cdbae61417ac6579c",
     "witnesses.txt": "8436b25023b0ab8d60c8bb8a032a2d112d60018a0982f9060972f5d38fac277b"
+  },
+  "lean": "leanprover/lean4:v4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "targets": [
+    "StrictFactorial.disproof_of_cover",
+    "StrictFactorial.first_additional_exception",
+    "StrictFactorial.disproof"
+  ],
+  "git_blobs": {
+    "lean/Arithmetic.lean": "4364970e6dfb5c09ac6df7af4e9c3f83f83c07cb",
+    "lean/Blocks.lean": "f03dd9babc92d9d695e592ae798ce1785dd15cfe",
+    "lean/FiniteCheck.lean": "7658fee8849f26abbf6e28c1da1865838ceb12fd",
+    "lean/Greedy.lean": "b89962c35634a1aabc5ae09707e93c695daf193b",
+    "lean/OMAStatements/S_oeis_a218976_c2.lean": "7fbbb97ccb87f9061a8423ab2f1edf8645fe79a3",
+    "lean/Reduction.lean": "02ec41040af604942b0b2a8a601c2f499e8dd5a0",
+    "lean/Result.lean": "1f6f2838f68cb4baf879208732a95b1998f059dc",
+    "lean/Soundness.lean": "34faf0f317d7ccbcca68ef20cc4f7a0520d4c2f4"
+  },
+  "upstream_reuse": {
+    "repository": "lefttosolve2/open-math-agents",
+    "earlier_proof_commit": "774e403dca8351c9e2a857e7a828f9081b70b9e5",
+    "earlier_proof_blob": "c5217ffc0629dfc4a11f68a55b29f4aeb0dc8b6a",
+    "credit": "ryamauchi, earlier non-strict version. GuillaumeBAUD-coder, corrected statement."
   }
 }

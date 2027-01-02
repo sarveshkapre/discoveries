@@ -5,12 +5,16 @@
     "problem": "In the strictly increasing greedy lower bound for the number of trailing zeros of (k + 9)!, must every denominator except the fifth be 1 modulo 5?",
     "field": "Number theory",
     "result": "The first additional exception occurs at index 58. The exact value is 533,792,964,192,497, which is 2 modulo 5.",
-    "method": "A single witness at each nonadjacent choice rules out every smaller candidate. A base-five interval calculation and an infinite-tail inequality prove all 58 denominators admissible. Sunidhi Ashtekar and Sarvesh Kapre jointly directed the research. OpenAI Codex developed the proof, computed the witnesses, wrote the verifier and ran the checks.",
-    "reviewNote": "The earlier refutation at 31 allows repeated values. The corrected sequence has 242 at index 5. The C++ verifier checks the strict recurrence for every positive k. No Lean acceptance or external review is claimed.",
+    "method": "A single witness at each nonadjacent choice rules out every smaller candidate. A base-five interval calculation and an infinite-tail inequality prove all 58 denominators admissible. Sunidhi Ashtekar and Sarvesh Kapre jointly directed the research. OpenAI Codex developed the proof, computed the witnesses, wrote the verifier and formalization, and ran the checks. The Lean proof adapts arithmetic from ryamauchi’s earlier version.",
+    "reviewNote": "The earlier refutation at 31 allows repeated values. The corrected sequence has 242 at index 5. The C++ verifier checks the strict recurrence for every positive k. The Lean kernel checks the proof given one finite Boolean equality. Its evaluation trusts the compiler. No upstream acceptance or independent review is claimed.",
     "links": [
       {
         "label": "Proof and certificate",
         "url": "https://github.com/sarveshkapre/discoveries/tree/main/solves/oeis-a218976/"
+      },
+      {
+        "label": "Lean proof and compiler assumption",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/main/solves/oeis-a218976/lean/"
       },
       {
         "label": "Cano’s conjecture",
