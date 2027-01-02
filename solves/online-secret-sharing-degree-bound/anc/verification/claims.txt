@@ -1,0 +1,19 @@
+Expected.lean 7c2e9334b40922ea0ffa54d42483156101632b5c8ed13463ca7e942c97c71c29
+Accepted 15 exact callers.
+Altered.lean 191bda6a9b510344510f8331d77d1c49826fa1b202a6cd4e0ec987b99b1f9b5c
+Rejected common additive limit (type mismatch at line 4).
+Rejected informed additive limit (type mismatch at line 5).
+Rejected common fractional limit (type mismatch at line 6).
+Rejected informed fractional limit (type mismatch at line 7).
+Rejected common cap reduction (type mismatch at line 8).
+Rejected family quantifier (type mismatch at line 9).
+Rejected uniform saving (type mismatch at line 10).
+Rejected uniform ceiling (type mismatch at line 11).
+Rejected path ceiling (type mismatch at line 12).
+Rejected graph price (type mismatch at line 13).
+Rejected conditional redraw (type mismatch at line 14).
+Rejected one symbol (type mismatch at line 15).
+Rejected grid incidence (type mismatch at line 16).
+Rejected grid offline (type mismatch at line 17).
+Rejected simultaneous costs (type mismatch at line 18).
+PASS. Rejected all 15 altered callers.

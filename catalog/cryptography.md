@@ -1,6 +1,6 @@
 # Cryptography
 
-78 public records. Each title opens the statement, evidence and review history.
+79 public records. Each title opens the statement, evidence and review history.
 
 ## Conditional result
 
@@ -108,6 +108,7 @@
 
 ## Research result
 
+- [Online secret sharing below the degree bound](<records/online-secret-sharing-degree-bound.md>) · Lean checks the two leading terms and the reduction to cap two. The exact saving at each higher cap remains open here. The paper is a preprint · 2027-01-01
 - [Optimal Weak Privacy for Quadratic Zero-Sum Sharing over Square Alphabets](<records/square-privacy.md>) · Lean checks the uniform optimum and the fixed-rule criterion. The six-grid argument is a written proof with an independent enumeration. The optimum is restricted to the stated dealer family. · 2026-12-27
 - [Closing the path at no extra cost: Optimal online secret sharing on P6 and C7](<records/online-path-cycle.md>) · Lean checks the common dealer and both optima. The equality case has a written proof and separate rational certificates. Near equality is a written deduction. No formula for longer cycles is claimed. · 2026-12-26
 - [Csirmaz’s conjecture on perfect secret-sharing duality](<records/csirmaz-connected-perfect.md>) · Lean checked · 2026-12-05

@@ -1,0 +1,522 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+mathlib 0df444a360eaa60ab8c11dca51a86af692955474
+Lean sources SHA-256 042ee984d8ffffdee039833ca8e4d78faaf133e4cd5f6596e810f9c0cfd95709
+Compile Sharing.Linear.Dimension
+Compile Sharing.Model.FiniteEntropy
+Compile Sharing.Model.Families
+Compile Sharing.Model.Policy
+Compile Sharing.Linear.Policy
+Compile Sharing.Model.UniformDealer
+Compile Sharing.Model.Symbols
+Compile Sharing.Linear.Format
+Compile Sharing.Linear.Uniform
+Compile Sharing.Small.Forms
+Compile Sharing.Small.Check
+Compile Sharing.Small.Catalog
+Compile Sharing.Small.Evidence
+Compile Sharing.Copy.ConditionalDraw
+Compile Sharing.Copy.CopyProfile
+Compile Sharing.Copy.CopyBound
+Compile Sharing.Copy.AccessEntropy
+Compile Sharing.Small.Price
+Compile Sharing.Small.Sound
+Compile Sharing.Small.Two
+Compile Sharing.Small.Three
+Compile Sharing.Small.Four
+Compile Sharing.Small.Optimal
+Compile Sharing.Model.Arrival
+Compile Sharing.Model.Network
+Compile Sharing.Graph.LabelBook
+Compile Sharing.Graph.Footprints
+Compile Sharing.Graph.Withdraw
+Compile Sharing.Graph.Delivery
+Compile Sharing.Graph.PairDelivery
+Compile Sharing.Graph.MakeDelivery
+Compile Sharing.Graph.TopUp
+Compile Sharing.Graph.BookStep
+Compile Sharing.Graph.Maintain
+Compile Sharing.Graph.ExtendPath
+Compile Sharing.Graph.Invariant
+Compile Sharing.Graph.Strategy
+Compile Sharing.Graph.MaskedPoints
+Compile Sharing.Graph.GraphDealer
+Compile Sharing.Model.Reserves
+Compile Sharing.Scalar.Pairing
+Compile Sharing.Scalar.Events
+Compile Sharing.Scalar.CrossPairs
+Compile Sharing.Sharp.Dates
+Compile Sharing.Sharp.Plane
+Compile Sharing.Sharp.Targets
+Compile Sharing.Sharp.Interaction
+Compile Sharing.Sharp.Second
+Compile Sharing.Sharp.Independence
+Compile Sharing.Scalar.RowBalance
+Compile Sharing.Sharp.Grids
+Compile Sharing.Sharp.Repeated
+Compile Sharing.Sharp.Empty
+Compile Sharing.Sharp.Diagonal
+Compile Sharing.Sharp.Patch
+Compile Sharing.Sharp.Bills
+Compile Sharing.Sharp.Adjustment
+Compile Sharing.Sharp.Addresses
+Compile Sharing.Sharp.Padding
+Compile Sharing.Sharp.LinearPads
+Compile Sharing.Sharp.Tape
+Compile Sharing.Scalar.Calendar
+Compile Sharing.Scalar.CommonDates
+Compile Sharing.Scalar.HiddenRows
+Compile Sharing.Scalar.SameSupport
+Compile Sharing.Scalar.PayRows
+Compile Sharing.Scalar.Code
+Compile Sharing.Sharp.Dealer
+Compile Sharing.Sharp.LinearBase
+Compile Sharing.Lines.LineSplitting
+Compile Sharing.Lines.Projection
+Compile Sharing.Lines.Code
+Compile Sharing.Lines.Shift
+Compile Sharing.Lines.Privacy
+Compile Sharing.Lines.Recovery
+Compile Sharing.Sharp.LinearLines
+Compile Sharing.Sharp.Reports
+Compile Sharing.Sharp.History
+Compile Sharing.Sharp.LinearPacket
+Compile Sharing.Sharp.Consistency
+Compile Sharing.Sharp.Privacy
+Compile Sharing.Sharp.Read
+Compile Sharing.Sharp.Recovery
+Compile Sharing.Sharp.Signals
+Compile Sharing.General.Size
+Compile Sharing.Sharp.Budget
+Compile Sharing.Sharp.Policy
+Compile Sharing.Sharp.Fields
+Compile Sharing.Linear.Projection
+Compile Sharing.Separation.Prefix
+Compile Sharing.Separation.Reports
+Compile Sharing.Separation.Contact
+Compile Sharing.Middle.Dimension
+Compile Sharing.Separation.Table
+Compile Sharing.Separation.Single
+Compile Sharing.Separation.Charge
+Compile Sharing.Separation.Exact
+Compile Sharing.Sharp.Optimal
+Compile Sharing.Vector.Batch
+Compile Sharing.Vector.Dates
+Compile Sharing.Vector.Channels
+Compile Sharing.Vector.Slots
+Compile Sharing.Vector.Pairs
+Compile Sharing.Vector.Duality
+Compile Sharing.Vector.Rows
+Compile Sharing.Vector.Repeated
+Compile Sharing.Vector.Classification
+Compile Sharing.Vector.Simple
+Compile Sharing.Vector.Opposite
+Compile Sharing.Vector.Consistency
+Compile Sharing.Vector.Code
+Compile Sharing.Vector.Privacy
+Compile Sharing.Vector.Recovery
+Compile Sharing.Vector.History
+Compile Sharing.Vector.Packets
+Compile Sharing.Vector.Width
+Compile Sharing.General.VectorPolicy
+Compile Sharing.General.Relative
+Compile Sharing.Scalar.AnchorShift
+Compile Sharing.Scalar.Privacy
+Compile Sharing.Scalar.Recovery
+Compile Sharing.General.LinePolicy
+Compile Sharing.General.Price
+Compile Sharing.Path.PairModel
+Compile Sharing.Path.Entropy
+Compile Sharing.Path.Placements
+Compile Sharing.Path.Core
+Compile Sharing.Path.Telescope
+Compile Sharing.Path.Restriction
+Compile Sharing.Path.PathBounds
+Compile Sharing.Path.PairBridge
+Compile Sharing.Path.Uniform
+Compile Sharing.Path.Tailored
+Compile Sharing.Copy.FourRoles
+Compile Sharing.Copy.ThreeGroups
+Compile Sharing.Copy.PrefixPressure
+Compile Sharing.Copy.TripleBarrier
+Compile Sharing.Results.Saving
+Compile Sharing.Graph.Optimum
+Compile Sharing.Graph.Linear
+Compile Sharing.Results.Bounds
+Compile Sharing.Results.DegreeTwo
+Compile Sharing.Results.Fractions
+Compile Sharing.Results.Limits
+Compile Sharing.Three.Timing
+Compile Sharing.Three.Order
+Compile Sharing.Three.Late
+Compile Sharing.Three.Meeting
+Compile Sharing.Three.Roles
+Compile Sharing.Three.Choose
+Compile Sharing.Three.ShortRows
+Compile Sharing.Three.Assign
+Compile Sharing.Three.NoDoubles
+Compile Sharing.Three.Cross
+Compile Sharing.Three.Scalars
+Compile Sharing.Three.Planes
+Compile Sharing.Three.Terminal
+Compile Sharing.Three.Twins
+Compile Sharing.Three.Rays
+Compile Sharing.Three.Storage
+Compile Sharing.Three.Dealer
+Compile Sharing.Three.Report
+Compile Sharing.Three.TimingRules
+Compile Sharing.Three.History
+Compile Sharing.Three.Linear
+Compile Sharing.Three.Packet
+Compile Sharing.Three.Ordinary
+Compile Sharing.Three.Write
+Compile Sharing.Three.Read
+Compile Sharing.Three.ReadRows
+Compile Sharing.Three.ReadGrid
+Compile Sharing.Three.Match
+Compile Sharing.Three.Unchanged
+Compile Sharing.Three.Checked
+Compile Sharing.Three.Policy
+Compile Sharing.Middle.Orders
+Compile Sharing.Middle.Fork
+Compile Sharing.Middle.Variation
+Compile Sharing.Middle.Words
+Compile Sharing.Middle.Count
+Compile Sharing.Middle.Toll
+Compile Sharing.Middle.Limit
+Compile Sharing.Middle.Fourth
+Compile Sharing.Comparison.OfflineLines
+Compile Sharing.Comparison.OfflineLaw
+Compile Sharing.Comparison.Offline
+Compile Sharing.Middle.FourPrice
+Compile Sharing.Three.Optimal
+Compile Sharing.Comparison.RestrictionToPairs
+Compile Sharing.Comparison.FiveGroups
+Compile Sharing.Comparison.OfflineFive
+Compile Sharing.Grid.Lines
+Compile Sharing.Grid.Incidence
+Compile Sharing.Grid.Regular
+Compile Sharing.Grid.Connected
+Compile Sharing.Grid.Projection
+Compile Sharing.Grid.PairDrop
+Compile Sharing.Grid.Windows
+Compile Sharing.Grid.Step
+Compile Sharing.Grid.Drop
+Compile Sharing.Grid.Average
+Compile Sharing.Star.Relabel
+Compile Sharing.Star.Arms
+Compile Sharing.Star.Charge
+Compile Sharing.Star.Potential
+Compile Sharing.Star.Demand
+Compile Sharing.Star.Cost
+Compile Sharing.Star.Quiet
+Compile Sharing.Star.Online
+Compile Sharing.Grid.Neighbors
+Compile Sharing.Grid.Online
+Compile Sharing.Grid.Witness
+Compile Sharing.Grid.Extremal
+Compile OnlineSharing
+Compile Examples
+Compile Audit
+'OnlineSharing.guarantees' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OnlineSharing.benefit_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OnlineSharing.common_iff_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OnlineSharing.known_iff_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OnlineSharing.higher' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OnlineSharing.fractions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OnlineSharing.common_fraction_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OnlineSharing.additive_limits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OnlineSharing.relative_limits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OnlineSharing.length_needed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OnlineSharing.no_second' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OnlineSharing.graph_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OnlineSharing.graph_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OnlineSharing.separation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OnlineSharing.five_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lines.one_saved' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lines.half_saved' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lines.degree_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lines.inverse_linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Degree.proportional' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Degree.relative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreeGroups.barrier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CsirmazAudit.ObservationLaw.side_information' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OnlineSharing.split_affine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Slope.balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Extra.repair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Projected.compatible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VectorSharing.repair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Frontier.strategy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Frontier.perfect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Frontier.graph_symbols' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arrival.core' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arrival.telescope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arrival.price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OnlineSharing.restrict_graph' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OnlineSharing.Five.degree_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OnlineSharing.Five.valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OnlineSharing.Five.induces' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OnlineSharing.Five.online' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OnlineSharing.Five.offline' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Offline.local_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hyper.SymbolBound.entropy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Incidence.optimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OnlineLinear.linear_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OnlineLinear.samples' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OnlineLinear.ThreeRows.count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OnlineLinear.Samples.charge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Incidence.correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Incidence.one_saved' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Incidence.adjust' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Incidence.achievable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OnlineSharing.attainable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OnlineLinear.fixed_works' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Three.optimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Three.threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Middle.linear_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Middle.pattern_shape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Three.correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Three.history' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Three.Silent.recover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Three.private_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Three.scalar_solution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Three.plane_solution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Four.gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Four.needed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShortTable.optimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShortTable.first_saving' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShortTable.Four.result' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShortTable.valid_menu' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShortTable.complete_aux' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShortTable.vanishes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShortTable.price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Layered.extremal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Layered.geometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Layered.connected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Layered.pay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Layered.two_parts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Layered.offline' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Layered.online' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Layered.arms' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarPrefix.charge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarPrefix.Demand.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarPrefix.Arms.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+Axiom reports checked: 83
+replaying Sharing.Linear.Dimension
+replaying Sharing.Model.FiniteEntropy
+replaying Sharing.Model.Families
+replaying Sharing.Model.Policy
+replaying Sharing.Linear.Policy
+replaying Sharing.Model.UniformDealer
+replaying Sharing.Model.Symbols
+replaying Sharing.Linear.Format
+replaying Sharing.Linear.Uniform
+replaying Sharing.Small.Forms
+replaying Sharing.Small.Check
+replaying Sharing.Small.Catalog
+replaying Sharing.Small.Evidence
+replaying Sharing.Copy.ConditionalDraw
+replaying Sharing.Copy.CopyProfile
+replaying Sharing.Copy.CopyBound
+replaying Sharing.Copy.AccessEntropy
+replaying Sharing.Small.Price
+replaying Sharing.Small.Sound
+replaying Sharing.Small.Two
+replaying Sharing.Small.Three
+replaying Sharing.Small.Four
+replaying Sharing.Small.Optimal
+replaying Sharing.Model.Arrival
+replaying Sharing.Model.Network
+replaying Sharing.Graph.LabelBook
+replaying Sharing.Graph.Footprints
+replaying Sharing.Graph.Withdraw
+replaying Sharing.Graph.Delivery
+replaying Sharing.Graph.PairDelivery
+replaying Sharing.Graph.MakeDelivery
+replaying Sharing.Graph.TopUp
+replaying Sharing.Graph.BookStep
+replaying Sharing.Graph.Maintain
+replaying Sharing.Graph.ExtendPath
+replaying Sharing.Graph.Invariant
+replaying Sharing.Graph.Strategy
+replaying Sharing.Graph.MaskedPoints
+replaying Sharing.Graph.GraphDealer
+replaying Sharing.Model.Reserves
+replaying Sharing.Scalar.Pairing
+replaying Sharing.Scalar.Events
+replaying Sharing.Scalar.CrossPairs
+replaying Sharing.Sharp.Dates
+replaying Sharing.Sharp.Plane
+replaying Sharing.Sharp.Targets
+replaying Sharing.Sharp.Interaction
+replaying Sharing.Sharp.Second
+replaying Sharing.Sharp.Independence
+replaying Sharing.Scalar.RowBalance
+replaying Sharing.Sharp.Grids
+replaying Sharing.Sharp.Repeated
+replaying Sharing.Sharp.Empty
+replaying Sharing.Sharp.Diagonal
+replaying Sharing.Sharp.Patch
+replaying Sharing.Sharp.Bills
+replaying Sharing.Sharp.Adjustment
+replaying Sharing.Sharp.Addresses
+replaying Sharing.Sharp.Padding
+replaying Sharing.Sharp.LinearPads
+replaying Sharing.Sharp.Tape
+replaying Sharing.Scalar.Calendar
+replaying Sharing.Scalar.CommonDates
+replaying Sharing.Scalar.HiddenRows
+replaying Sharing.Scalar.SameSupport
+replaying Sharing.Scalar.PayRows
+replaying Sharing.Scalar.Code
+replaying Sharing.Sharp.Dealer
+replaying Sharing.Sharp.LinearBase
+replaying Sharing.Lines.LineSplitting
+replaying Sharing.Lines.Projection
+replaying Sharing.Lines.Code
+replaying Sharing.Lines.Shift
+replaying Sharing.Lines.Privacy
+replaying Sharing.Lines.Recovery
+replaying Sharing.Sharp.LinearLines
+replaying Sharing.Sharp.Reports
+replaying Sharing.Sharp.History
+replaying Sharing.Sharp.LinearPacket
+replaying Sharing.Sharp.Consistency
+replaying Sharing.Sharp.Privacy
+replaying Sharing.Sharp.Read
+replaying Sharing.Sharp.Recovery
+replaying Sharing.Sharp.Signals
+replaying Sharing.General.Size
+replaying Sharing.Sharp.Budget
+replaying Sharing.Sharp.Policy
+replaying Sharing.Sharp.Fields
+replaying Sharing.Linear.Projection
+replaying Sharing.Separation.Prefix
+replaying Sharing.Separation.Reports
+replaying Sharing.Separation.Contact
+replaying Sharing.Middle.Dimension
+replaying Sharing.Separation.Table
+replaying Sharing.Separation.Single
+replaying Sharing.Separation.Charge
+replaying Sharing.Separation.Exact
+replaying Sharing.Sharp.Optimal
+replaying Sharing.Vector.Batch
+replaying Sharing.Vector.Dates
+replaying Sharing.Vector.Channels
+replaying Sharing.Vector.Slots
+replaying Sharing.Vector.Pairs
+replaying Sharing.Vector.Duality
+replaying Sharing.Vector.Rows
+replaying Sharing.Vector.Repeated
+replaying Sharing.Vector.Classification
+replaying Sharing.Vector.Simple
+replaying Sharing.Vector.Opposite
+replaying Sharing.Vector.Consistency
+replaying Sharing.Vector.Code
+replaying Sharing.Vector.Privacy
+replaying Sharing.Vector.Recovery
+replaying Sharing.Vector.History
+replaying Sharing.Vector.Packets
+replaying Sharing.Vector.Width
+replaying Sharing.General.VectorPolicy
+replaying Sharing.General.Relative
+replaying Sharing.Scalar.AnchorShift
+replaying Sharing.Scalar.Privacy
+replaying Sharing.Scalar.Recovery
+replaying Sharing.General.LinePolicy
+replaying Sharing.General.Price
+replaying Sharing.Path.PairModel
+replaying Sharing.Path.Entropy
+replaying Sharing.Path.Placements
+replaying Sharing.Path.Core
+replaying Sharing.Path.Telescope
+replaying Sharing.Path.Restriction
+replaying Sharing.Path.PathBounds
+replaying Sharing.Path.PairBridge
+replaying Sharing.Path.Uniform
+replaying Sharing.Path.Tailored
+replaying Sharing.Copy.FourRoles
+replaying Sharing.Copy.ThreeGroups
+replaying Sharing.Copy.PrefixPressure
+replaying Sharing.Copy.TripleBarrier
+replaying Sharing.Results.Saving
+replaying Sharing.Graph.Optimum
+replaying Sharing.Graph.Linear
+replaying Sharing.Results.Bounds
+replaying Sharing.Results.DegreeTwo
+replaying Sharing.Results.Fractions
+replaying Sharing.Results.Limits
+replaying Sharing.Three.Timing
+replaying Sharing.Three.Order
+replaying Sharing.Three.Late
+replaying Sharing.Three.Meeting
+replaying Sharing.Three.Roles
+replaying Sharing.Three.Choose
+replaying Sharing.Three.ShortRows
+replaying Sharing.Three.Assign
+replaying Sharing.Three.NoDoubles
+replaying Sharing.Three.Cross
+replaying Sharing.Three.Scalars
+replaying Sharing.Three.Planes
+replaying Sharing.Three.Terminal
+replaying Sharing.Three.Twins
+replaying Sharing.Three.Rays
+replaying Sharing.Three.Storage
+replaying Sharing.Three.Dealer
+replaying Sharing.Three.Report
+replaying Sharing.Three.TimingRules
+replaying Sharing.Three.History
+replaying Sharing.Three.Linear
+replaying Sharing.Three.Packet
+replaying Sharing.Three.Ordinary
+replaying Sharing.Three.Write
+replaying Sharing.Three.Read
+replaying Sharing.Three.ReadRows
+replaying Sharing.Three.ReadGrid
+replaying Sharing.Three.Match
+replaying Sharing.Three.Unchanged
+replaying Sharing.Three.Checked
+replaying Sharing.Three.Policy
+replaying Sharing.Middle.Orders
+replaying Sharing.Middle.Fork
+replaying Sharing.Middle.Variation
+replaying Sharing.Middle.Words
+replaying Sharing.Middle.Count
+replaying Sharing.Middle.Toll
+replaying Sharing.Middle.Limit
+replaying Sharing.Middle.Fourth
+replaying Sharing.Comparison.OfflineLines
+replaying Sharing.Comparison.OfflineLaw
+replaying Sharing.Comparison.Offline
+replaying Sharing.Middle.FourPrice
+replaying Sharing.Three.Optimal
+replaying Sharing.Comparison.RestrictionToPairs
+replaying Sharing.Comparison.FiveGroups
+replaying Sharing.Comparison.OfflineFive
+replaying Sharing.Grid.Lines
+replaying Sharing.Grid.Incidence
+replaying Sharing.Grid.Regular
+replaying Sharing.Grid.Connected
+replaying Sharing.Grid.Projection
+replaying Sharing.Grid.PairDrop
+replaying Sharing.Grid.Windows
+replaying Sharing.Grid.Step
+replaying Sharing.Grid.Drop
+replaying Sharing.Grid.Average
+replaying Sharing.Star.Relabel
+replaying Sharing.Star.Arms
+replaying Sharing.Star.Charge
+replaying Sharing.Star.Potential
+replaying Sharing.Star.Demand
+replaying Sharing.Star.Cost
+replaying Sharing.Star.Quiet
+replaying Sharing.Star.Online
+replaying Sharing.Grid.Neighbors
+replaying Sharing.Grid.Online
+replaying Sharing.Grid.Witness
+replaying Sharing.Grid.Extremal
+replaying OnlineSharing
+replaying Examples
+replaying Audit
+Checking aggregate OnlineSharing in a fresh environment.
+Aggregate kernel replay passed.
+PASS. Built and replayed 216 project modules.

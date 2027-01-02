@@ -3453,6 +3453,43 @@
     "paperSlug": "square-privacy"
   },
   {
+    "id": "online-secret-sharing-degree-bound",
+    "title": "Online secret sharing below the degree bound",
+    "problem": "How much smaller can every share be if the dealer must hand it out before seeing who arrives next?",
+    "field": "Secret sharing",
+    "domain": "Cryptography",
+    "result": "For n people, the best saving guaranteed across all degree caps d ≥ 2 is 1/(2n) + O(1/n²) in secret units, or 1/(4n) + O(1/n²) as a fraction of the cap. The rule may depend on d.",
+    "kind": "Research result",
+    "status": "Lean checks the two leading terms and the reduction to cap two. The exact saving at each higher cap remains open here. The paper is a preprint",
+    "displayStatus": "Lean and written proof",
+    "date": "2027-01-01",
+    "method": "Sarvesh Kapre set the research direction. OpenAI Codex developed the constructions and proofs, wrote the formalization and checks, and prepared the manuscript and figures.",
+    "links": [
+      {
+        "label": "Problem source",
+        "url": "https://arxiv.org/abs/1402.1368"
+      },
+      {
+        "label": "Paper",
+        "url": "https://sarveshkapre.com/papers/online-secret-sharing-degree-bound/"
+      },
+      {
+        "label": "Lean sources",
+        "url": "https://github.com/sarveshkapre/discoveries/tree/main/solves/online-secret-sharing-degree-bound/anc/lean"
+      },
+      {
+        "label": "Source and Lean package",
+        "url": "https://raw.githubusercontent.com/sarveshkapre/discoveries/main/solves/online-secret-sharing-degree-bound/source-and-lean.zip"
+      },
+      {
+        "label": "alphaXiv AI Track",
+        "url": "https://www.alphaxiv.org/abs/2701.online-secret-sharing-degree-bound"
+      }
+    ],
+    "prs": [],
+    "paperSlug": "online-secret-sharing-degree-bound"
+  },
+  {
     "id": "online-path-cycle",
     "title": "Closing the path at no extra cost: Optimal online secret sharing on P6 and C7",
     "problem": "Can the last participant close a six-vertex path into a cycle without increasing the largest share?",

@@ -1,0 +1,12 @@
+Detected double fault ('privacy', 5, 4, (7, 9, 10), (2, 3), 2)
+Detected bridge fault ('recovery', 5, 4, (5, 11, 12), (2, 3), 2)
+Detected interior fault ('privacy', 5, 5, (7, 9, 18), (2, 3, 4), 1)
+Detected tall fault ('privacy', 5, 4, (3, 6, 13), (2, 3), 1)
+Detected ray fault ('privacy', 5, 4, (5, 6, 11), (2, 3), 2)
+4 5 Counter({'privacy': 48, 'recovery': 36, 'total': 12, 'plain': 7, 'bridge': 6, 'spare': 6, 'twice': 3}) 10 early reports
+5 5 Counter({'privacy': 720, 'recovery': 540, 'total': 180, 'spare': 113, 'plain': 103, 'bridge': 30, 'twice': 12}) 60 early reports
+6 7 Counter({'privacy': 5040, 'recovery': 3420, 'total': 1140, 'spare': 705, 'plain': 575, 'bridge': 90, 'twice': 30}) 376 early reports
+7 7 Counter({'privacy': 23100, 'recovery': 14175, 'total': 4725, 'spare': 2772, 'plain': 2110, 'bridge': 210, 'twice': 60}) 1897 early reports
+8 11 Counter({'privacy': 80640, 'recovery': 45360, 'total': 15120, 'spare': 8344, 'plain': 6055, 'bridge': 420, 'twice': 105}) 7519 early reports
+9 11 Counter({'privacy': 232848, 'recovery': 121716, 'total': 40572, 'spare': 21042, 'plain': 14742, 'bridge': 756, 'twice': 168}) 24502 early reports
+10 11 Counter({'privacy': 584640, 'recovery': 287280, 'total': 95760, 'spare': 46746, 'plain': 31878, 'bridge': 1260, 'twice': 252}) 68597 early reports

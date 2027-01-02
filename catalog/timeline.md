@@ -2,6 +2,10 @@
 
 Dates follow the public contribution records. Pull-request opening and merge dates are available in the [submission index](submissions.md).
 
+## 2027-01-01
+
+- [Online secret sharing below the degree bound](<records/online-secret-sharing-degree-bound.md>) · Lean checks the two leading terms and the reduction to cap two. The exact saving at each higher cap remains open here. The paper is a preprint
+
 ## 2026-12-28
 
 - [A product formula and a sign correction for Hardin’s grids (A207453)](<records/oeis-a207453.md>) · Lean-checked targets. Independent review pending

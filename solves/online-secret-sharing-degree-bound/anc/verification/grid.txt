@@ -1,0 +1,15 @@
+r=2, d=2, h=3   6 people, 6 groups, 6 charges
+r=2, d=3, h=3   18 people, 27 groups, 36 charges
+r=2, d=4, h=4   128 people, 256 groups, 384 charges
+r=3, d=2, h=5   15 people, 10 groups, 30 charges
+r=3, d=3, h=5   75 people, 75 groups, 300 charges
+r=3, d=4, h=5   375 people, 500 groups, 2250 charges
+r=3, d=5, h=5   1875 people, 3125 groups, 15000 charges
+r=4, d=3, h=7   196 people, 147 groups, 1176 charges
+r=4, d=4, h=8   2048 people, 2048 groups, 18432 charges
+r=5, d=3, h=9   405 people, 243 groups, 3240 charges
+r=6, d=3, h=11   726 people, 363 groups, 7260 charges
+48114 matched steps in all.
+Rejected short modulus external witness
+Rejected duplicate repeated pair
+Rejected no witness charge

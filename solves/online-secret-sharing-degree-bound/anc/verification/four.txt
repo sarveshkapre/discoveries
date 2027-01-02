@@ -1,0 +1,8 @@
+3 135 families, 161 prefixes Counter({'one side': 46, 'no final group': 38, 'free sides': 18, 'split third point': 9, 'extend path': 6, 'one pair across two sides': 6, 'old triple': 6, 'cycle': 3, 'triple at path ends': 3})
+5 135 families, 161 prefixes Counter({'one side': 46, 'no final group': 38, 'free sides': 18, 'split third point': 9, 'extend path': 6, 'one pair across two sides': 6, 'old triple': 6, 'cycle': 3, 'triple at path ends': 3})
+7 135 families, 161 prefixes Counter({'one side': 46, 'no final group': 38, 'free sides': 18, 'split third point': 9, 'extend path': 6, 'one pair across two sides': 6, 'old triple': 6, 'cycle': 3, 'triple at path ends': 3})
+13 135 families, 161 prefixes Counter({'one side': 46, 'no final group': 38, 'free sides': 18, 'split third point': 9, 'extend path': 6, 'one pair across two sides': 6, 'old triple': 6, 'cycle': 3, 'triple at path ends': 3})
+Rejected same (3, (3, 5, 10), 'extend path', 12, False, 1)
+Rejected missing (3, (3, 5, 14), 'triple at path ends', 9, False, 1)
+Rejected ray (3, (3, 9, 14), 'one pair across two sides', 12, False, 1)
+Rejected half (3, (7, 9, 10), 'old triple', 12, False, 2)

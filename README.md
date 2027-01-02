@@ -351,6 +351,18 @@ Author preprint · <a href="solves/square-privacy/README.md">Evidence and scope<
 </tr>
 <tr>
 <td width="50%" valign="top">
+<a href="solves/online-secret-sharing-degree-bound/paper.pdf"><img src="solves/online-secret-sharing-degree-bound/preview.png" alt="First page of Online secret sharing below the degree bound" width="480"></a>
+<p><strong><a href="solves/online-secret-sharing-degree-bound/paper.pdf">Online secret sharing below the degree bound</a></strong><br>
+Author preprint · <a href="solves/online-secret-sharing-degree-bound/README.md">Lean and replay instructions</a> · <a href="https://www.alphaxiv.org/abs/2701.online-secret-sharing-degree-bound">alphaXiv AI Track</a></p>
+</td>
+<td width="50%" valign="top">
+<p><strong><a href="catalog/records/online-secret-sharing-degree-bound.md">How much space can an online dealer save?</a></strong></p>
+<p>How much smaller can every share be if the dealer must hand it out before seeing who arrives next?</p>
+<p>For n people, the best saving guaranteed across all degree caps d ≥ 2 is 1/(2n) + O(1/n²) in secret units, or 1/(4n) + O(1/n²) as a fraction of the cap. The rule may depend on d. For n ≥ 7, the additive question reduces to cap two.</p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 <a href="solves/online-path-cycle/paper.pdf"><img src="solves/online-path-cycle/preview.png" alt="First page of Closing the path at no extra cost: Optimal online secret sharing on P6 and C7" width="480"></a>
 <p><strong><a href="solves/online-path-cycle/paper.pdf">Closing the path at no extra cost: Optimal online secret sharing on P6 and C7</a></strong><br>
 Author preprint · <a href="solves/online-path-cycle/README.md">Evidence and scope</a> · <a href="https://doi.org/10.5281/zenodo.25665218">Zenodo preprint</a> · <a href="https://www.alphaxiv.org/abs/2612.online-secret-sharing-path-cycle">alphaXiv AI Track</a></p>

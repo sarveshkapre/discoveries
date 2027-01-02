@@ -1,0 +1,2519 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[letterpaper,left=1.125in,right=1.125in,top=.91in,bottom=1.00in,
+  headheight=15pt,headsep=12pt,footskip=31pt]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,microtype,graphicx,xcolor,booktabs}
+\usepackage[unicode,bookmarksopen,bookmarksnumbered,linktocpage]{hyperref}
+\definecolor{ink}{HTML}{1B2D39}
+\definecolor{sea}{HTML}{006465}
+\definecolor{quiet}{HTML}{425962}
+\definecolor{hair}{HTML}{ABC2C3}
+\definecolor{rust}{HTML}{93401C}
+\hypersetup{pdftitle={Online secret sharing below the degree bound},
+ pdfsubject={Sharp uniform savings and three exact linear costs},
+ pdfauthor={Sarvesh Kapre},pdfkeywords={online secret sharing, information theory, hypergraphs, access structures},
+ colorlinks=true,linkcolor=sea,citecolor=sea,urlcolor=sea,pdfdisplaydoctitle=true}
+\setlength\parskip{5pt plus .3pt minus .2pt}
+\setlength\parindent{0pt}
+\setlength\emergencystretch{1.85em}
+\linespread{1.064}
+\raggedbottom
+\clubpenalty=10000\widowpenalty=10000\displaywidowpenalty=10000
+\hyphenpenalty=2400\exhyphenpenalty=1600
+\makeatletter
+\def\ps@edition{\def\@oddhead{}\def\@evenhead{}
+ \def\@oddfoot{\vbox{\hsize\textwidth\color{hair}\hrule height .42pt\vskip 5pt%
+ \hbox to\textwidth{\sffamily\small\color{quiet}Online secret sharing below the degree bound\hfil
+ \textcolor{sea}{\bfseries\thepage}}}}\let\@evenfoot\@oddfoot}
+\renewcommand{\section}{\@startsection{section}{1}{\z@}{-3pt}{6pt}
+ {\normalfont\color{ink}\bfseries\fontsize{19}{22}\selectfont\raggedright}}
+\renewcommand{\subsection}{\@startsection{subsection}{2}{\z@}{-4pt}{4pt}
+ {\normalfont\color{ink}\bfseries\fontsize{16}{19}\selectfont\raggedright}}
+\renewcommand{\@seccntformat}[1]{\textcolor{sea}{\csname the#1\endcsname}\enspace}
+\makeatother
+\pagestyle{edition}
+\setcounter{secnumdepth}{2}
+\newcommand{\paperinit}{\color{ink}\setlength\abovedisplayskip{6pt plus 2pt minus 2pt}
+ \setlength\belowdisplayskip{6pt plus 2pt minus 2pt}
+ \setlength\abovedisplayshortskip{2pt}\setlength\belowdisplayshortskip{4pt}}
+\newcommand{\subhead}[1]{\par\vspace{3pt}{\large\bfseries #1\par}\nopagebreak}
+\newcommand{\lead}[1]{\textbf{#1}\enspace}
+\newcommand{\seahead}[1]{\textcolor{sea}{\textbf{#1}}}
+\newcommand{\qed}{\unskip\nobreak\hspace{.35em}\hfill\textcolor{sea}{\(\square\)}}
+\newcommand{\fig}[1]{\par\noindent\hspace*{\fill}#1\hspace*{\fill}\par\nopagebreak}
+\newcommand{\figcap}[2]{\refstepcounter{figure}\label{#1}\par\nopagebreak%
+ {\small\color{quiet}\textbf{Figure \thefigure.}\enspace #2\par}}
+\newcounter{result}
+\newcommand{\claim}[3]{\par\vspace{3pt}\refstepcounter{result}\label{#2}%
+ {\color{sea}\bfseries #1~\theresult.}\enspace{\bfseries #3.}\enspace}
+\newcommand{\mainclaim}[3]{\par\vspace{8pt}{\color{sea}\hrule height .75pt}\vspace{4pt}
+ \claim{#1}{#2}{#3}}
+\newcommand{\claimrule}{\par\vspace{6pt}{\color{hair}\hrule height .6pt}\vspace{3pt}}
+\newcommand{\sect}[1]{Section~\ref{#1}}
+\newcommand{\figref}[1]{Figure~\ref{#1}}
+\newcommand{\lem}[1]{Lemma~\ref{#1}}
+\newcommand{\thm}[1]{Theorem~\ref{#1}}
+\newcommand{\cl}[1]{Corollary~\ref{#1}}
+\newcommand{\F}{\mathbb{F}}
+\newcommand{\hfamily}{\mathcal{A}}
+\newcommand{\card}[1]{\lvert #1\rvert}
+\newcommand{\HH}{H}
+\newcommand{\MI}{I}
+\newcommand{\dd}{\mathop{}\!\mathrm{d}}
+\newcommand{\pad}{\pi}
+\newcommand{\cost}{\operatorname{cost}}
+\newcommand{\mathtxt}[1]{\text{\normalfont #1}}
+\newcommand{\smalltable}[1]{\par\vspace{3pt}\noindent\begin{minipage}{\linewidth}\centering
+ \renewcommand{\arraystretch}{1.12}#1\end{minipage}\par\vspace{3pt}}
+\newcommand{\typecode}[1]{{\small\texttt{#1}}}
+\newcommand{\refitem}[1]{\par\vspace{3pt}\noindent\hangindent=2.4em
+ \hangafter=1\makebox[2.4em][l]{\textbf{[#1]}}}
+\newcommand{\ct}{Csirmaz and Tardos}
+\newcommand{\ctref}[1]{\href{https://arxiv.org/pdf/1402.1368\#page=#1}{[1]}}
+\newcommand{\stage}[1]{\par\vspace{2pt}{\color{sea}\sffamily\bfseries #1}\par\nobreak}
+\newcommand{\price}[1]{2-\frac{1}{#1}}
+\newcommand{\Gr}{\mathcal{G}}
+\newcommand{\Tr}{\mathcal{T}}
+\newcommand{\All}{\mathcal{H}}
+\newcommand{\cmax}{c_{\mathrm{lin}}}
+\newcommand{\lft}{\mathrm{L}}
+\newcommand{\rgt}{\mathrm{R}}
+\newcommand{\given}{\mid}
+\newcommand{\secret}{S}
+\newcommand{\tr}{\mathsf{T}}
+\newcommand{\para}[1]{\par\vspace{2pt}\textbf{#1.}\enspace}
+\newcommand{\addr}[1]{\hyperref[#1]{p.\,\pageref*{#1}}}
+\newcommand{\pageno}[1]{\hyperref[#1]{\pageref*{#1}}}
+\newcommand{\nav}[2]{\hyperref[#1]{#2}}
+\newcommand{\lemref}[1]{Lemma~\ref{#1}}
+\newcommand{\eq}[1]{\eqref{#1}}
+\newcommand{\app}[1]{Appendix~\ref{#1}}
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\ecost}{c}
+\newcommand{\knows}{c_{\mathrm{known}}}
+\newcommand{\minisep}{\par\vspace{3pt}{\color{hair}\hrule height .5pt}\vspace{3pt}}
+\newcommand{\stages}[1]{{\sffamily\small\color{quiet}#1\par}}
+\newcommand{\keyline}[1]{\par\vspace{3pt}\noindent\textcolor{sea}{\bfseries #1}\par\nobreak}
+\newcommand{\bl}[1]{\textcolor{sea}{#1}}
+\newcommand{\red}[1]{\textcolor{rust}{#1}}
+\newcommand{\tinyref}[1]{{\sffamily\footnotesize\color{quiet}#1}}
+\newcommand{\example}[1]{\par\vspace{2pt}{\bfseries\color{rust}#1.}\enspace}
+\newcommand{\supp}{\texorpdfstring{$\S$}{Section}}
+\newcommand{\den}[1]{2-1/(#1)}
+\newcommand{\ve}[1]{\boldsymbol{#1}}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\paren}[1]{\left(#1\right)}
+\newcommand{\PP}{\mathbb{P}}
+\newcommand{\rk}{\operatorname{rank}}
+\newcommand{\dir}[1]{(1,#1)}
+\newcommand{\secthead}[1]{\par\vspace{1pt}{\sffamily\color{sea}\small\bfseries #1}\par}
+\newcommand{\kref}{\hyperref[sec:proofguide]{proof guide}}
+\newcommand{\signature}{Sarvesh Kapre}
+\newcommand{\paperdate}{1 January 2027}
+\begin{document}
+\paperinit
+\pdfbookmark[1]{Online secret sharing below the degree bound}{opening}
+{\fontsize{19.5}{23.5}\selectfont\bfseries\raggedright
+Online secret sharing below the degree bound\par}
+\vspace{2pt}
+{\sffamily\small\color{quiet}\signature\hfill\paperdate\par}
+\minisep
+
+{\small\lead{Abstract.} In online secret sharing, a dealer gives each arriving person
+a permanent share and sees only which groups have just become complete.
+If each of $n$ people belongs to at most $d$ minimal qualified groups,
+first-fit uses at most $d$ units of secret entropy per share.
+Csirmaz and Tardos asked how far this bound can be lowered.
+For unrestricted group sizes their guaranteed saving can be exponentially small.
+Allow a different rule for each degree cap $d\ge2$ but require
+the same saving at every cap. We show that the supremum of such savings
+is $1/(2n)+O(n^{-2})$ in secret units and $1/(4n)+O(n^{-2})$
+as a fraction of the cap. Both terms persist if the dealer knows the family
+but cannot identify the arrivals. For $n\ge7$, an additive saving works
+at every cap exactly when it works at cap two. A path on four vertices plus
+isolates limits the saving. Sharing masked symbols across groups gives
+the matching leading term. The main results are formalized in Lean.\par}
+
+\section{One person left}\label{sec:intro}
+Four people have their shares. Together $A,B,C$ can read the secret.
+No group involving $D$ has formed. When the last person $X$ arrives,
+will $A$ and $X$ be able to read the secret together?
+
+\fig{\includegraphics[width=1\linewidth]{figures/fork.pdf}}
+\figcap{fig:fork}{Outlines mark minimal qualified groups. The first four
+shares are fixed. Only the share issued to $X$ can change.}
+
+In the top row $A$ and $X$ must recover the secret. In the bottom row
+they must learn nothing about it. Adding just one name, $D$, reverses
+the requirement. The dealer has to prepare for both possibilities.
+
+\subhead{How large a secret lets us save one symbol?}
+Keep five people and allow at most two groups per person. First-fit
+budgets $2K$ symbols per share for a secret of $K$ symbols.
+For each class below, find the least $K$ for which a single linear rule
+uses at most $2K-1$ symbols per share over a large enough prime field.
+
+\smalltable{\begin{tabular*}{.97\linewidth}{@{\extracolsep{\fill}}lrrr@{}}
+\toprule
+Class of allowed families & Least $K$ & Share limit & Cost\\
+\midrule
+Every group is a pair & $4$ & $7$ & $7/4$\\
+One triple and two pairs & $5$ & $9$ & $9/5$\\
+Any minimal groups & $6$ & $11$ & $11/6$\\
+\bottomrule
+\end{tabular*}}
+For $n\ge5$ the three lengths are $2n-6$, $2n-5$ and $2n-4$.
+For pairs the cost stays optimal even if we allow nonlinear shares.
+
+\clearpage
+\section{The results and their scope}\label{sec:model}
+A \emph{group} is a minimal qualified set. Its members can recover the
+secret together, but remove any one of them and the rest learn nothing.
+A \emph{family} lists these nonempty groups. None contains another.
+A team is \emph{qualified} if it contains a group and \emph{private} otherwise.
+A person's degree counts their groups. It can be zero.
+
+The dealer sees positions in the arrival order and learns which groups
+have just formed. Each share, also called a packet, is final.
+For fixed $n$ we may jointly sample the secret $S$ and a packet for
+every possible public history at the start. Two runs with the same
+history use the same packets up to that point. This is the finite
+menu model of \ct{}~\cite{ct}.
+
+On every allowed run, the packets of each qualified team determine $S$.
+The \emph{joint} view of each private team is independent of $S$. With
+finite alphabets and $H(S)>0$, the cost of a rule is
+\[
+  \max_{\text{allowed runs}}\ \max_i \frac{H(\text{packet of }i)}{H(S)}.
+\]
+Public history is fixed in each run. The maximum ranges over orders,
+without a distribution on those orders. We use two kinds of guarantee.
+
+\para{Common policy}
+One rule must work for the entire promised class. Write $c(\mathcal C)$
+for the infimum cost and $c_{\rm lin}(\mathcal C)$ for the linear version.
+A linear rule reads the key and packets by linear maps of a uniform finite
+vector over a finite field. The secret, also called the key, has full rank.
+
+\para{Known family}
+The dealer may first see the family up to isomorphism.
+The rule must still cover every ordering of its participants.
+Write $o(G)$ for the infimum on this one family, as in~\cite{ct}.
+For a class take the worst of these infima. A lower bound for a
+particular $G$ applies under either convention.
+
+\para{Why the baseline is $d$}
+In first-fit~\cite[Scheme~2]{ct} the secret is one bit. Suppose the
+new arrival completes $b$ groups. For each, take one unused random bit
+from every earlier member and give the newcomer the bit that makes the
+group's sum equal the secret modulo two. Add $d-b$ fresh independent
+bits for later groups. The degree cap ensures they last. A private team
+misses a separate bit in every group, so pooling its shares cannot help.
+
+\mainclaim{Theorem}{thm:prices}{Three exact linear costs}
+For $n\ge5$ let $\Gr_n,\Tr_n,\All_n$ denote, respectively, all graphs,
+all families of exactly one triple and two pairs, and all families,
+each on $n$ people of degree at most two. Then
+\[
+\begin{array}{r@{\quad}c@{\quad}c@{\quad}c}
+ \mathcal C & \Gr_n &\Tr_n&\All_n\\[2pt]
+ \cmax(\mathcal C) &\displaystyle\price{2n-6}&
+ \displaystyle\price{2n-5}&\displaystyle\price{2n-4}.
+\end{array}
+\]
+Each denominator $M$ is attained by a key of $M$ symbols and packets
+of at most $2M-1$. In the first two columns a single known family forces
+the cost. In the last, three groups of sizes two or three suffice for
+the lower bound on a common rule.
+\claimrule
+
+\clearpage
+\subsection{What survives without linearity?}\label{sec:nonlinear}
+Suppose the secret is uniform over $q^K$ possibilities and each packet
+has at most $q^{2K-1}$ possible values. Call this \emph{saving one symbol}.
+The field and the linearity assumptions have disappeared. The cost is
+at most $2-1/K$, but a bound on entropy alone need not control alphabet size.
+
+\mainclaim{Theorem}{thm:entropy}{Arbitrary finite shares}
+For $n\ge5$,
+\[
+ c(\Gr_n)=\price{2n-6}
+ \ <\ 2-\frac4{8n-23}\ \le\ c(\Tr_n)\ \le\ c(\All_n).
+\]
+\noindent
+The first length $K$ permitting a one-symbol saving, allowing a choice
+of $q\ge2$, is $2n-6$ on $\Gr_n$ and $2n-5$ on $\Tr_n$. On $\All_n$
+it belongs to $\{2n-5,2n-4\}$.
+\claimrule
+
+For example, at $n=5$ the graph optimum is $7/4$. A common rule for
+one triple and two pairs costs at least $30/17>7/4$, and $9/5$ suffices.
+A nonlinear improvement over $9/5$ would still need at least five
+symbols to save one. Thus the exact length and the exact entropy ratio
+are different questions.
+
+\para{The small cases}
+On $\All_n$ for $2\le n\le4$ the common cost is $2-1/(n-1)$, with or
+without linearity. For four people the class $\Tr_4$ consists of
+one pattern, $ABC,AX,BX$. Even with this pattern known, its online cost
+lies in $[14/9,5/3]$ and its linear cost is $5/3$. An offline cost of
+at most $3/2$ already follows from the three-group results
+of Mart\'i-Farr\'e and Padr\'o~\cite{threeold}. This gap needs no isolated people.
+
+\subsection{A uniform answer across degree caps}\label{sec:uniform}
+Let $U_n$ be the supremum of $\delta$ for which, at \emph{each}
+integer cap $d\ge2$, a common policy costs at most $d-\delta$ on all
+families of maximum degree at most $d$. The saving must stay the same when $d$ changes.
+The policy may change. Define $V_n$ in the known-family model.
+For fractional savings use $d(1-\delta)$ and write $U'_n,V'_n$.
+
+\mainclaim{Theorem}{thm:global}{Additive and fractional savings}
+For $n\ge5$,
+\[
+\begin{aligned}
+ \frac{1}{2n-4}&\le U_n\le V_n\le\frac{1}{2n-6},
+   & U_n&\le\frac4{8n-23},\\
+ \frac{1}{4n-4}&\le U'_n\le V'_n\le\frac{1}{4n-12},
+   & U'_n&\le\frac2{8n-23}.
+\end{aligned}
+\]
+For $n\ge7$ an additive saving works at every cap if and only if it
+works at cap two. This equivalence holds in both models.
+\claimrule
+
+\para{Why should two be the hardest cap?}
+With seven people, a four-person path and three isolates rule out any
+saving above $1/8$ at cap two. At every cap $d\ge3$ our construction
+already saves at least $d/24\ge1/8$. Whatever saving is possible at
+two therefore works everywhere. Page~\pageref{sec:count} gives the
+comparison for general $n$.
+
+\clearpage
+\subsection{How much does advance knowledge buy?}\label{sec:context}
+
+At $n=100$, a dealer with no advance knowledge beyond the cap can always
+save at least $1/196$ of a secret. Even if the whole family is given
+in advance, no saving above $1/194$ can be promised at every cap.
+The difference is less than $0.000053$ secret units. The comparison
+concerns worst cases. For a particular family the benefit can be larger.
+
+Taking limits in \thm{thm:global} gives
+\[
+ \lim nU_n=\lim nV_n=\tfrac12,\qquad
+ \lim nU'_n=\lim nV'_n=\tfrac14.
+\]
+So advance knowledge leaves the leading saving unchanged in the worst
+case. We measure share entropy. These bounds give no estimate of running
+time, network traffic or security against an active adversary.
+
+\para{A different question}
+What does it cost to commit before knowing who is who? In the example
+on page~\pageref{sec:blind}, each of 75 people belongs to three triples.
+Knowing the whole family and the order costs two units per person.
+Hiding the order alone forces a cost of at least $66/23$. More
+generally, for every fixed group size $r\ge3$ and degree $d\ge2$,
+\thm{thm:grid} gives regular families with offline cost $(d+1)/2$
+and online cost tending to $d$.
+
+\subhead{What was known}
+\ct{}~\cite{ct} introduced this model. Their Theorem~6.2 saves
+$1/(2dn)$ on graphs of maximum degree $d\ge2$. For arbitrary groups
+their Theorem~1.5 gives a saving that can be exponentially small.
+Their Section~7 asks how far the first-fit bound can be lowered.
+\thm{thm:global} answers this to leading order for a saving
+\emph{uniform over caps}. The leading constant for cap three alone
+remains open here.
+
+Two ideas in that work are especially close. A possible common neighbor
+forces dependence between two old packets~\cite[Lemma 4.4]{early}.
+And a symbol prepared in advance can help complete two groups at
+once~\cite[Section 6]{ct}. We charge the same old people in several
+possible futures, and reuse a single shared symbol across many candidate
+pairs of groups. The main difficulty in reuse is keeping an entire
+private team's view unchanged.
+
+For particular known graphs, \ct{} proved a strict online penalty on
+long paths and cycles. Kapre~\cite{pc} treats the six-vertex path and
+seven-cycle at cost $7/4$. The extremal graph here is a four-vertex
+path with isolated people. Its number of vertices is arbitrary, and
+one policy covers every graph of degree at most two.
+
+\subhead{A route through the proofs}
+\smalltable{\begin{tabular*}{.99\linewidth}{@{\extracolsep{\fill}}llr@{}}
+\toprule
+Question & Main idea & Page\\
+\midrule
+Why do isolated people cost anything? & Two futures of one edge & \pageno{sec:path}\\
+Why does a triple change the answer? & An independent redraw & \pageno{sec:copy}\\
+Why three consecutive lengths? & Vary the secret three ways & \pageno{sec:linear}\\
+How can a graph meet the bound? & Reuse masked evaluations & \pageno{sec:graph}\\
+How can a group be arbitrarily large? & Share two coordinates at once & \pageno{sec:line}\\
+Where does the uniform saving come from? & Reuse a pair across groups & \pageno{sec:degree}\\
+Can every person have the same degree? & Match two colors at a time & \pageno{sec:grid}\\ 
+\bottomrule
+\end{tabular*}}
+\clearpage
+\section{The cost of an apparent isolate}\label{sec:path}
+
+Let $B_m$ consist of a four-vertex path and $m\ge0$ isolated participants.
+The three path edges are the only groups. Even with $B_m$ known in advance,
+\begin{equation}\label{eq:block}
+ o(B_m)\ \ge\ 2-\frac{1}{2m+2}.
+\end{equation}
+Let $a_1,\ldots,a_m$ arrive with no group completed, followed by $C,D$
+with just the edge $CD$ visible. Write $Q$ for the first $m$ arrivals.
+The last two, $X,Y$, can make $CD$ the middle edge. For $m>0$ they could instead
+make any $a_i$ an end of the path. All earlier shares must stay fixed.
+
+\fig{\includegraphics[width=1\linewidth]{figures/histories.pdf}}
+\figcap{fig:orders}{For $m=2$, write $a,b$ for the first two arrivals.
+The top path needs three units on $CD$. The bottom one makes $C$ and $a$
+dependent if the policy saves anything.}
+
+\para{Why one history is enough}
+The two rows never occur together. But every inequality about just
+$a,b,C,D$ must hold for the same joint law in both rows. We will use
+the top row to put a floor under the uncertainty in $CD$ and the
+bottom row to put a ceiling on it.
+
+\subhead{Three units on the middle edge}
+Fix any perfect policy. In the rest of this section divide all entropies by
+$\HH(S)$, so $\HH(S)=1$ in these units. Use a participant's name for the
+share and juxtaposition for a tuple. Write
+$\MI(U;V\mid W)=\HH(U\mid W)-\HH(U\mid VW)$ for conditional mutual information.
+
+Suppose $W$ is unqualified but $WU$ recovers $S$. The uncertainty
+about $S$ drops by one when $U$ is revealed, so
+$\HH(U\mid W)\ge\MI(U;S\mid W)=1$. If $WV$ also recovers $S$, then given
+$W$ we can compute $S$ from $V$. Hence
+$\MI(U;V\mid W)\ge\MI(U;S\mid W)=1$.
+
+\claim{Lemma}{lem:core}{The middle edge}
+When the path is $X$--$C$--$D$--$Y$, $\HH(CD\mid Q)\ge3$.
+
+\emph{Proof.} Reveal $X$ and then $Y$. Each reveals at least one unit about
+$CD$, and at least one more unit remains.
+\begin{align*}
+ \MI(CD;X\mid Q)&\ge\MI(D;X\mid CQ)\ge1,\\
+ \MI(CD;Y\mid QX)&\ge\MI(C;Y\mid DQX)\ge1,\\
+ \HH(CD\mid QXY)&\ge1.
+\end{align*}
+Indeed $CQ$ can qualify with either $D$ or $X$, and $DQX$ can qualify
+with either $C$ or $Y$. The sets $CQ$, $DQX$ and $QXY$ are unqualified. By the chain rule
+the three left sides add up to $\HH(CD\mid Q)$.\qed
+
+\clearpage
+\subsection{What the other continuation forces}\label{sec:charge}
+
+Let $t$ bound the entropy of every share in every order. Suppose the dealer
+hopes to save $\delta=2-t$. Pick either endpoint $p$ of the visible edge
+and call the other one $q$. For $m>0$ and any $a=a_i$ let $W=a_1\cdots a_{i-1}$.
+Complete the path as
+\[
+                      q\ \text{---}\ p\ \text{---}\ X\ \text{---}\ a .
+\]
+Here $Y$ and the other $m-1$ early arrivals are isolated. This is the lower
+continuation in \figref{fig:orders} if $p=C$ and $a=a_1$.
+
+\claim{Lemma}{lem:charge}{A possible common neighbor}
+We have $\MI(p;a\mid W)\ge 2-t$.
+
+\emph{Proof.} Given $WX$, either $p$ or $a$ completes an edge. Thus
+$\MI(p;a\mid WX)\ge1$. But $Wpa$ is unqualified, so $\HH(X\mid Wpa)\ge1$.
+Of the at most $t$ units in $X$, at most $t-1$ can therefore contribute to
+its dependence with $p$ given $Wa$.
+\[
+ \MI(p;X\mid Wa)=\HH(X\mid Wa)-\HH(X\mid Wpa)\le t-1 .
+\]
+How much of the unit can have appeared only after seeing $X$?
+At most $t-1$. Expand $\MI(p;aX\mid W)$ in both orders to see this.
+\begin{align*}
+ \MI(p;a\mid W)
+   &= \MI(p;a\mid WX)+\MI(p;X\mid W)-\MI(p;X\mid Wa)\\
+   &\ge 1+0-(t-1)=2-t .
+\end{align*}
+Only shares issued before $X$ occur in the conclusion. It therefore holds
+in the middle-edge continuation as well.\qed
+
+\subhead{Why each isolate counts twice}
+The common-neighbor argument and a chain-rule sum appear in an earlier
+manuscript of \ct{} \cite[Lemma 4.4]{early}. Here we keep \emph{one visible edge}
+and apply the argument to both ends of that same edge. For $p=C$ and for
+$p=D$, in the same prefix,
+\[
+ \HH(p\mid Q)=\HH(p)-\sum_{i=1}^{m}\MI(p;a_i\mid a_1\cdots a_{i-1})
+ \ \le\ t-m(2-t)=2-(m+1)\delta .
+\]
+Conditioning on the earlier $a_j$'s makes this an exact sum, even when
+the $a_j$'s are dependent. For $m=0$ the sum is empty.
+By \lem{lem:core},
+\[
+ 3\le\HH(CD\mid Q)\le\HH(C\mid Q)+\HH(D\mid Q)
+                  \le4-2(m+1)\delta .
+\]
+This proves \eqref{eq:block}. With $m=n-4$ it gives
+$V_n\le1/(2n-6)$, since $B_m$ has degree two. The argument uses no
+linearity and takes no optimum for granted.
+
+\subhead{Try to save a fifth of a unit}
+In \figref{fig:orders}, this would cap every share at $1.8$. Conditioning on
+$a$ costs $C$ at least $0.2$. Conditioning on $b$ after $a$ costs it at least
+another $0.2$. Only $1.4$ units remain. Swap $C$ and $D$ in the bottom path to get the same bound for $D$. The pair
+has at most $2.8$ units left. The top continuation needs three. The largest
+saving this argument permits is $1/6$.
+\clearpage
+\section{Why a triple costs more}\label{sec:copy}
+
+Reveal $n-5$ people $Q$ and then $A,B,C$. Only the triple $ABC$ is
+complete. There are two arrivals left. If $X$ joins $A$ and $B$, we would
+like to charge $I(A;B\mid CQ)$ as in \lem{lem:charge}. One hypothesis
+has failed. The old team $ABCQ$ already knows the secret, so adding $X$
+need not supply it with another unit.
+
+Can we keep the statistics of $C$ without giving away the secret?
+Hold $A,B,Q$ fixed and sample a fresh copy $R$ from the conditional
+law of $C$. The joint law of $A,B,Q,R$ matches
+that of $A,B,Q,C$. Yet someone with $A,B,Q$ can generate $R$ without
+learning anything new about $S$.
+We use the copy method of Zhang and Yeung~\cite{zy,dfz,gr}.
+
+\fig{\includegraphics[width=.89\linewidth]{figures/redraw.pdf}}
+\figcap{fig:copy}{Fix the top box. On the right, draw $R$ from the distribution
+of $C$ with fresh randomness. The joint laws of $ABQC$ and $ABQR$ agree.}
+
+\mainclaim{Lemma}{lem:redraw}{One conditional redraw}
+Suppose $ABQ$ and $CXQ$ are private while $AXQ$ and $BXQ$ recover
+the secret. In units of secret entropy,
+\begin{equation}\label{eq:copy}
+ 2-H(X)\le
+ 2I(A;B\mid CQ)+I(A;C\mid BQ)+I(B;C\mid AQ).
+\end{equation}
+\claimrule
+
+\emph{Proof.} Work conditionally on $Q$, suppressing it throughout.
+All entropy expressions below average over $Q$. We may use the
+unconditional $H(X)$ as an upper bound at the end.
+
+Draw $R$ from the law of $C$ given $AB$, independently of $CXS$ given
+$AB$. Thus $ABR$ has the law of $ABC$. Yet $H(S\mid ABR)=1$, since
+$AB$ alone is private and the random draw uses only $AB$.
+What can $XR$ learn? Since $CX$ is private,
+\begin{align*}
+ 1-H(S\mid XR)
+ &\le I(S;R\mid CX)\\
+ &\le I(SX;R\mid C)\le I(AB;R\mid C).
+\end{align*}
+The last step uses $R$ independent of $SX$ given $ABC$.
+Conversely $A$ or $B$ together with $XR$ determines $S$, so
+\begin{align*}
+ H(S\mid XR)&\le I(A;B\mid XR)\\
+ &\le I(A;B\mid R)+H(X)-H(X\mid ABR)\\
+ &\le I(A;B\mid C)+H(X)-1 .
+\end{align*}
+For the last line use the equal laws and recovery from $ABRX$.
+It remains to bound the loss from redrawing.
+\[
+ I(AB;R\mid C)\le I(A;B\mid C)+I(A;R\mid BC)+I(B;R\mid AC).
+\]
+Indeed expand first in $A$, then enlarge $R$ to $BR$ in the first
+term. Also $I(A;R\mid BC)\le I(AC;R\mid B)=I(A;C\mid B)$ by the
+copy rule. Exchange $A,B$ for the last term. Adding gives \eq{eq:copy}.\qed
+
+\clearpage
+\subsection{Three possible middles}\label{sec:threeways}
+A single common policy for $\Tr_n$ must be ready for all three choices
+of a pair from $ABC$. Put $t=2-\delta$ and continue with $AX,BY$.
+With $C$ included in the side information, \lem{lem:core} applies.
+Every qualification and every privacy condition in its proof still
+holds. Thus
+\[
+                     H(AB\mid CQ)\ge3 .
+\]
+
+For $A$ the list of possible partners consists of $C$ and the people
+in $Q$. Pick them in any order. For each partner $i$, the continuation
+$AX,iX$ allows \lem{lem:charge} conditional on all preceding partners.
+Their union with $A$ omits $B$ and so remains private. There are
+$n-4$ partners. Repeating the argument for $B$ gives
+\[
+ H(A\mid CQ),\ H(B\mid CQ)\ \le\ 2-(n-3)\delta .
+\]
+Subtract the joint entropy from the sum. For \emph{each} choice of
+the two letters, with the third in the conditioning set,
+\begin{equation}\label{eq:ceiling}
+ I(A;B\mid CQ)\le 1-(2n-6)\delta .
+\end{equation}
+Now finish with $AX,BX$, leaving $Y$ isolated.
+All terms on the right of \eq{eq:copy} concern the same old packets.
+Combining \eq{eq:copy} and \eq{eq:ceiling} gives
+\[
+        \delta\le4\bigl(1-(2n-6)\delta\bigr),
+        \qquad \delta\le\frac4{8n-23}.
+\]
+This is strictly smaller than $1/(2n-6)$. The different endings
+can have different shapes. This is precisely where we use a common policy.
+
+\para{Four people and one known pattern}
+Take $ABC,AX,BX$. Once $ABC$ has appeared, the last person could be
+a neighbor of any two. All three choices are orders of this same family.
+Hence $I(A;C)\ge\delta$ by \lem{lem:charge}.
+Also $H(A\mid BC)\ge1$ since $BC$ is private. Therefore
+\[
+ I(A;B\mid C)=H(A)-I(A;C)-H(A\mid BC)\le1-2\delta .
+\]
+The other two terms have the same bound, so \lem{lem:redraw} gives
+$\delta\le4(1-2\delta)$, or $t\ge14/9$.
+
+\para{Rounding once}
+A one-symbol saving implies $\delta\ge1/K$. The graph bound requires
+$K\ge2n-6$. On $\Tr_n$ we need $K\ge(8n-23)/4$, hence $K\ge2n-5$
+by integrality. For $\Tr_4$ the inequality $1/K\le4/9$ gives $K\ge3$.
+These prove the necessary lengths in \thm{thm:entropy}. The matching
+constructions follow below.
+
+
+\subhead{A check on the role of the redraw}
+At five people we can see exactly what a weaker calculation misses.
+Allow each order its own monotone, submodular entropy table, with the
+correct access conditions and identical values on shared prefixes. The
+supplement gives integer tables of this kind with secret size $8$ and
+largest packet size $14$ for all $1\,625$ degree-two families. Thus
+that test allows $7/4$. The redraw proves that no actual common policy
+can achieve it. The tables are formal entropy values. They need not
+come from random variables. See \app{sec:proofguide} for the exact test.
+\clearpage
+\section{What a linear packet must remember}\label{sec:linear}
+Write $K$ for the number of secret symbols. Suppose each packet has
+rank at most $b=2K-p$, where $p>0$. The ratio of rank to $K$ equals
+the entropy cost. We will show that $K\ge(2n-4)p$ for $\All_n$ and
+$K\ge(2n-5)p$ for $\Tr_n$. Taking $p=1$ gives the lengths on page~1.
+
+\example{Why sharing a mask saves space}
+Suppose $A$ and $B$ will each need to recover a two-symbol secret
+$(s,t)$ with $X$. Give $A$ the pair $(r,u)$ and $B$ the pair $(r,v)$,
+where $r,u,v$ are independent uniform masks. Give $X$ just
+\[
+                         (s-r,\ t-u,\ t-v).
+\]
+Both groups use the first symbol. The packets of $A,B$ together tell
+them nothing about the secret, and $X$'s three symbols are uniform.
+The common mask $r$ saved a symbol at $X$. The next lemma says a
+linear rule must have prepared something like $r$.
+
+\fig{\includegraphics[width=.91\linewidth]{figures/contact.pdf}}
+\figcap{fig:contact}{The two readers use the same $s-r$ entry of $X$.
+The other entries need separate masks. Either earlier reader can
+supply $r$, and neither knows $s$.}
+
+\subhead{Change the key and watch which packets move}
+A \emph{variation} is a difference between two inputs to the linear
+encoder. A private team can be held fixed while the key changes by any
+$s\in\F^K$. Indeed each key value occurs with the same distribution of
+that team's view. Conversely, a qualified view determines the key
+linearly. The kernel of the view is contained in the kernel of the key
+map, so the latter factors through the former. We may extend the
+decoder linearly off the image.
+
+\mainclaim{Lemma}{lem:contact}{A common block}
+Suppose $X$ can arrive next and complete $AX,BX$. Suppose $AB$ is
+private, as is $X$ with all earlier people except $A,B$.
+There are linear maps $R_A,R_B$ with
+$R_A(A)=R_B(B)\in\F^p$ on every old word. The common value can be
+varied arbitrarily while fixing all other earlier packets.
+\claimrule
+
+\emph{Proof.} Write the decoders as
+$S=a(A)+f(X)=b'(B)+g(X)$.
+With $A,B$ fixed, the pair $(f(X),g(X))$ can change by $(s,s)$ for
+every $s$. Thus $f-g$ has a kernel of dimension at least $K$ on
+the possible $X$ packets. Its image has dimension at most $K-p$.
+Choose a surjection $\pi:\F^K\to\F^p$ killing that image.
+Then $\pi a(A)=\pi b'(B)$. Hold $X$ and the other old packets fixed.
+Changing $S$ by $s$ changes this value by $\pi s$.\qed
+
+\clearpage
+\subsection{One extra person forces the last symbol}\label{sec:general-linear}
+
+Take the history of \figref{fig:fork}, allowing $n-5$ further isolated
+people before $X$. Only $ABC$ is complete. For $i=A$ or $B$ and
+any other old $j$, a continuation by $iX,jX$ supplies a common block
+$R_{ij}$ as in \lem{lem:contact}. These identities all hold on the
+same old packets.
+
+Let $Z_i(j)$ be the changes in packet $i$ possible when only $i,j$
+among the old participants may move. A block shared with $k\ne i,j$
+is zero on these changes. Moreover the different blocks at $i$ can
+be varied independently. To change just $R_{ik}$, use a variation
+supported on $i,k$ among the old people. It follows that
+\[
+ \dim \underbrace{Z_A(B)}_{U}\le b-(n-3)p,\qquad
+ \dim \underbrace{(Z_B(A)+Z_B(D))}_{V}\le b-(n-4)p .
+\]
+Indeed, of the $n-2$ possible partners of each old participant,
+the two spaces allow one and two partners respectively.
+
+\para{The decisive completion}
+Let $X$ close $ADX$ and $BX$. Write the decoders as
+\[
+ S=g_A(A)+g_B(B)+g_C(C)=f_A(A)+f_D(D)+f_X(X)=l_B(B)+l_X(X).
+\]
+On the product $U\times V$ look at four linear outputs
+\[
+ G=g_A(u)+g_B(v),\quad F=f_A(u),\quad L=l_B(v),\quad
+ R=R_A(u)-R_B(v),
+\]
+using the two readings of $R_{AB}$ in the last output. On the product
+$R$ has full rank $p$ since $u$ can be varied with $v=0$.
+On an actual variation of old packets its value is zero.
+
+\smalltable{\begin{tabular*}{.96\linewidth}{@{\extracolsep{\fill}}llcccc@{}}
+\toprule
+Old packets allowed to move & $X$ & $G$ & $F$ & $L$ & $R$\\
+\midrule
+$A$ & free & $s$ & $*$ & $0$ & $0$\\
+$A,B$ & fixed & $s$ & $s$ & $s$ & $0$\\
+$B,D$ & fixed & $s$ & $0$ & $s$ & $0$\\
+\bottomrule
+\end{tabular*}}
+Every row is possible for every key change $s$. The fixed people
+contain no group. In the last row only $B$ can contribute to $ABC$
+and $BX$. This explains both copies of $s$ there.
+
+On $\ker R$, the columns $G-L,F,L$ can be set in that order. Each row
+sets the next column without disturbing the earlier ones. Thus
+\[
+ 3K+p\le\dim U+\dim V\le 2b-(2n-7)p .
+\]
+Substituting $b=2K-p$ gives $K\ge(2n-4)p$.\qed
+
+\example{Where a five-symbol key falls short}
+Take five people and try $K=5$, $p=1$. Each packet can hold nine
+symbols. In $U$ the blocks shared with $C,D$ cannot move, leaving
+at most seven dimensions. In $V$ only the block shared with $C$ is
+forced still, leaving at most eight. That makes fifteen in all.
+The four columns require $5+5+5+1=16$.
+
+\clearpage
+\subsection{A fixed family forces the middle length}\label{sec:middle-linear}
+
+Take $ABC,AX,BX$ with $n-4$ isolated participants, where $n\ge4$.
+This time every history will be an ordering of this one family.
+Let $n-2$ people arrive without completing a group. Pick one and call
+it $B$. Any other one could be $C$.
+
+First consider an order in which $B,C$ both form pairs with the
+penultimate arrival. The last person then completes a triple with
+$B,C$. This is our family with the roles permuted. By \lem{lem:contact}
+the packets of $B,C$ have a common block $P$ of rank $p$ even when
+all the other early people are fixed.
+
+Now let the penultimate arrival $X$ complete only $BX$, and let $A$
+complete $AX,ABC$ at the very end. Write $T=(B,X)$ for the two
+packets together. On $T$ we can read the key $S$ and two decoder contributions.
+Write $X'$ for the contribution of $X$ to the $AX$ decoder and $B'$
+for the contribution of $B$ to the $ABC$ decoder.
+
+\smalltable{\begin{tabular*}{.91\linewidth}{@{\extracolsep{\fill}}lcccc@{}}
+\toprule
+Hold fixed, along with all isolates & $S$ & $X'$ & $B'$ & $P$\\
+\midrule
+$A,C$ & $s$ & $s$ & $s$ & $0$\\
+$A,B$ & $s$ & $s$ & $0$ & $0$\\
+$X,C$ & $s$ & $0$ & $*$ & $0$\\
+\bottomrule
+\end{tabular*}}
+Each fixed team is private. Since $B$ or $C$ is held fixed, $P$ has
+zero change throughout the table. The columns $S-X',X'-B',B'$ can
+be set successively from the bottom up.
+
+\para{What must remain}
+Even after fixing all isolates the dimension of $T$ is at least
+$3K+p$. Indeed $P$ still has rank $p$, and the three key-sized
+outputs are free when $P$ is set to zero.
+
+\para{What each isolate costs}
+Fix the $n-4$ isolates one at a time. At each step the person to
+be fixed can still play $C$, since only $BX$ has formed. Fixing $C$
+first fixes $P$, at a cost of $p$ dimensions. With $P$ fixed, the
+table still gives $2K$ independent dimensions in $(S-X',S-B')$.
+But with $C$ fixed, both entries are determined by $A$ and so have
+rank at most $2K-p$. This costs at least $p$ more.
+
+Originally $T$ had dimension at most $2b$. We obtain
+\[
+                 3K+p+2(n-4)p\le2b,\qquad K\ge(2n-5)p .
+\]
+Both costs concern the same pair $T$ after $BX$ closes.\qed
+
+\example{Why the bound is one symbol shorter}
+For five people, try $K=4$ and $p=1$. The two packets have at most
+fourteen dimensions. One isolate costs two, so at most twelve remain.
+The table needs thirteen. In contrast to \sect{sec:general-linear},
+the proof only required different orders of one family. The matching
+rule for $\Tr_n$ can exploit the fact that there will be just one triple.
+\clearpage
+\section{Meeting the bound on every graph}\label{sec:graph}
+
+A graph of maximum degree two is a disjoint union of paths, cycles and
+isolated vertices. The dealer does not yet know which path will grow or
+whether its ends will meet. We will use one rule for all these choices.
+
+Put $h=n-3\ge2$, $K=2h$ and $b=4h-1$. The key consists of the
+coefficients of a polynomial $P$ of degree less than $K$. Work over a
+prime field of size at least $nb$. A \emph{label} is a field point $z$
+with an independent uniform mask $r_z$. A packet entry is a version
+of that label,
+\[
+                       r_z+vP(z),\qquad v\in\{0,1,2\}.
+\]
+Use versions $0,1$ as opposites. Save version $2$ for triangles.
+The public history determines labels and versions. A packet carries
+only the field values.
+
+\para{What makes this work}
+If the two ends of every edge have different versions at $K$ common
+labels, they recover $K$ evaluations by subtraction and division.
+Interpolation recovers $P$. If nonneighbors never have different
+versions at the same label, a private team sees at most one version
+per label. For any change $\Delta P$, translating each seen mask by
+$-v\Delta P(z)$ preserves the entire view. Repeated entries cause
+no difficulty.
+
+\fig{\includegraphics[width=1\linewidth]{figures/versions.pdf}}
+\figcap{fig:versions}{Read one label across a growing path. At the
+third arrival a copy of version $0$ at $C$ is opposite to $B$ and
+agrees with $A$. At the fourth, one entry at $D$ helps both edges.}
+
+\example{Two edges for the price of seven entries}
+For $n=5$ each new edge needs four evaluations. If $D$ joins both
+$A$ and $C$ in \figref{fig:versions}, the common label supplies one
+evaluation to each edge. Three more labels per edge give seven entries
+in total. Without a common label, the same method would need eight.
+The question is how to guarantee a suitable label for \emph{every}
+possible pair of future neighbors.
+
+\clearpage
+\subsection{Which labels to keep}\label{sec:inventory}
+After $k<n$ arrivals, call a person \emph{live} if their current degree
+is zero or one. Only live people can be neighbors of the next arrival.
+A \emph{private label} has one holder. An \emph{edge label} has just
+two holders, the two ends of an edge in opposite versions. These counts
+always refer to the current history.
+
+\smalltable{\begin{tabular*}{.98\linewidth}{@{\extracolsep{\fill}}lrr@{}}
+\toprule
+Live person & Private labels needed & Edge labels needed\\
+\midrule
+Isolate & $4h-k$ & 0\\
+End of a component of size two & $2h+1-k$ & $2h$\\
+End of a longer path & $2h+2-k$ & $h$\\
+\bottomrule
+\end{tabular*}}
+
+In addition, any two nonadjacent live people must have an equal
+version of a label held by nobody else, with one exception.
+If they have a common neighbor, that neighbor must also hold the
+label in the opposite version. This is exactly the third stage
+of \figref{fig:versions}. All labels used in these requirements
+have versions $0,1$ only.
+
+\subhead{Issue the next packet}
+Resolve all choices by public order. A \emph{reversal} gives the
+new person the version opposite to the old holder's.
+
+\para{No old neighbor}
+Go directly to the preparation step below.
+
+\para{One old neighbor}
+Reverse $2h$ labels there. At an isolate use private labels.
+At an endpoint take $h$ private and $h$ edge labels.
+On the very last arrival, if there are only $h-1$ private labels,
+take $h+1$ edge labels instead of $h$.
+
+\para{Two old neighbors}
+If adjacent, they form an isolated edge. Issue version $2$ on $2h$
+edge labels to close the triangle. Otherwise reverse one equal label
+they share by the extra requirement. For each neighbor reverse a
+further $2h-1$ labels, all private for an isolate and $h-1$ private
+plus $h$ edge labels for an endpoint. The count is $1+2(2h-1)=b$.
+
+\para{Preparation}
+Only a new live person with someone still to come needs this step.
+Copy one private label, unchanged, from each live nonneighbor with
+whom the newcomer has no common neighbor. Fill the remaining places
+up to $b$ with fresh version-zero labels. A fresh label has never
+been used. There are enough field points since at most $b$ new
+ones are requested per arrival.
+
+\clearpage
+\subsection{Why the supply lasts}\label{sec:stock}
+The empty history meets all requirements. Suppose the requirements
+hold after $k$ arrivals. We check the next choices and the updated
+counts. We need the updated counts only when $k+1<n$.
+
+\para{Every request can be filled}
+Since $k\le h+2$, an isolate has at least $3h-2\ge2h$ private labels.
+An endpoint has at least $h$ edge labels and $h-1$ private labels.
+Falling to $h-1$ is possible only on the last step at an isolated
+edge, where $2h$ edge labels are available. The shared label in the
+two-neighbor rule is outside these supplies. The two neighbors'
+edge supplies cannot overlap since they are nonadjacent.
+
+\para{No new conflict}
+On reversing an edge label, the newcomer agrees with the far end of
+the edge. On reversing the shared label, the newcomer agrees with
+the old common neighbor if there is one. A triangle has no outside
+holder of its edge labels. The unchanged copies from nonneighbors are
+private at the time they are taken. Thus every new disagreement lies
+on an edge, and every new edge gets $2h$ distinct disagreements.
+
+\para{The new person's supply}
+A new isolate takes at most $k$ copies, leaving at least
+$b-k=4h-(k+1)$ fresh labels. A person joining an isolate needs $2h$
+reversals and at most $k-1$ copies. The $2h$ reversals are all edge
+labels. The remaining private count is at least
+\[
+                    b-2h-(k-1)=2h+1-(k+1).
+\]
+A person extending a longer component skips two people in the
+copying step, the neighbor and that neighbor's previous neighbor.
+At most $k-2$ copies are needed. This leaves one extra private label,
+and the $h$ private reversals become edge labels.
+
+\para{The old people's supplies}
+An isolate gaining one neighbor gives up $2h$ private labels for a
+new isolated edge or $2h-1$ when the newcomer makes two edges.
+The same numbers become edge labels, enough in both cases.
+An old endpoint gaining a neighbor ceases to be live. Its previous
+neighbor, if still live, was the far end of an isolated edge.
+That end loses at most $h$ of its $2h$ edge labels and gives up
+no private label. Its new requirement is $2h+2-(k+1)=2h+1-k$,
+exactly its old private count guarantee.
+
+Every other old live person supplies at most one private copy.
+Old equal labels stay available between people who remain live,
+since reversing such a label uses both endpoints at once.
+New equal labels are either the explicit copies or the agreement
+across a two-edge path. This proves the invariant and the graph
+part of \thm{thm:prices} and \thm{thm:entropy}.\qed
+\clearpage
+\section{One value shared across many groups}\label{sec:line}
+
+To construct small shares, begin with two secret symbols $A,B$ over a finite
+field $\F$. Think of the secret as the line $L(t)=A+Bt$. Assign each
+participant $i$ a distinct public field element $z_i$. Throughout, a line is
+an affine function, possibly constant.
+
+Suppose members of a group hold lines whose sum is $L$. They can recover
+$A$ and $B$ by adding intercepts and slopes. We want participant $i$ to hold
+a different line for every group, yet store the value at $z_i$ only once.
+Call that common value $R_i$. The question is whether reusing it reveals
+anything when the same participants pool their shares across many groups.
+
+\subhead{Change the secret while keeping the observation fixed}
+If the secret line changes by $\ell(t)=1+t$, how could two missing members
+with labels $1$ and $3$ absorb the change? Ask the first to add $3-t$ and
+the other to add $2(t-1)$. Their sum is $\ell$. At each member's own label,
+that member adds exactly $\ell(z_i)$. This last fact lets the same $R_i$
+work in every group.
+
+\fig{\includegraphics[width=.94\linewidth]{figures/split.pdf}}
+\figcap{fig:split}{At $1$ and $3$, a different summand vanishes. The two
+lines add to the solid line. The picture uses real numbers, but the identities hold modulo seven too.}
+
+\claim{Lemma}{lem:split}{Splitting a line}
+For a nonempty set $M$ of participants and any affine function $\ell$,
+there are affine functions $g_i$ for $i\in M$ such that
+\begin{equation}\label{eq:split}
+ \sum_{i\in M}g_i=\ell,\qquad g_i(z_i)=\ell(z_i)\quad(i\in M).
+\end{equation}
+
+\emph{Proof.} Pick one member $r\in M$. Make every other member's line
+vanish at $z_r$ and pass through the prescribed point at its own label.
+Give $r$ the remainder.
+\[
+ g_i(t)=\ell(z_i)\frac{t-z_r}{z_i-z_r}\quad(i\ne r),\qquad
+ g_r(t)=\ell(t)-\sum_{i\in M\setminus\{r\}}g_i(t).
+\]
+At $z_r$ the sum being subtracted is zero. This is why the remainder also
+passes through its prescribed point. With one missing member, $g_r=\ell$.\qed
+
+\clearpage
+\subsection{An offline consequence}\label{sec:offline}
+
+\mainclaim{Theorem}{thm:offline}{A local degree bound}
+Over any finite field of size at least $n$, a uniform secret of two symbols
+admits a perfect offline scheme giving $i$ at most $d_i+1$ symbols.
+The entropy ratio at $i$ is at most $(d_i+1)/2$.
+\claimrule
+
+\emph{Proof.} Give $i$ the value $R_i$ and one slope $Y_{i,E}$ for each
+group $E$ containing $i$. These describe the lines
+\[
+                   f_{i,E}(t)=R_i+(t-z_i)Y_{i,E}.
+\]
+For the chosen secret line $L$, sample uniformly from the finite tables of
+values and slopes that satisfy
+\begin{equation}\label{eq:sumlines}
+                    \sum_{i\in E} f_{i,E}=L\qquad
+                    \text{for every group }E.
+\end{equation}
+\lead{How to sample a table.} A singleton $\{i\}$ forces $R_i=L(z_i)$
+and its slope to be $B$. Choose all other $R_i$ independently and uniformly.
+In each larger group choose all but two slopes independently and uniformly.
+If $i,j$ are the two remaining members, the intercept and slope equations
+have coefficient matrix
+\[
+          \begin{pmatrix}-z_i & -z_j\\ 1 & 1\end{pmatrix}
+          \qquad\text{with determinant } z_j-z_i\ne0 .
+\]
+Hence each choice of free entries gives a unique solution, and conversely.
+
+Each group recovers $L$ by addition. For any unqualified $I$, pair each
+table for $L$ with one for $L+\ell$ that leaves every share in $I$ unchanged.
+
+\lead{One change per participant.} Keep $R_i$ fixed on $I$ and add
+$\ell(z_i)$ to $R_i$ outside $I$. Use this change in every group containing $i$.
+
+\lead{One change per incidence.} In each group $E$ apply \lem{lem:split} to
+$M=E\setminus I$. This set is nonempty. For $i\in M$ add the slope of
+$g_i$ to $Y_{i,E}$. With the change already made to $R_i$, this adds
+exactly $g_i$ to $f_{i,E}$. All observed lines stay fixed.
+
+Equation~\eqref{eq:sumlines} now holds for $L+\ell$. Choose the changes
+using just $I$, the labels and $\ell$. Subtracting them reverses the map.
+Thus the two uniform distributions give the same probability to every
+joint observation of $I$.\qed
+
+\subhead{Where the bound comes from}
+Wang and Juan~\cite[Theorem~4]{wj} state rate $2/(d+1)$ for equal group
+sizes, with $d_i+1$ symbols at $i$. Their stated alphabet bound would
+also give the ratio here. Pad each group to a common size $r\ge2$ with
+fresh people. Fix their shares to a joint value of positive probability.
+Every unqualified team, even the empty team, stays unqualified with all
+the extra people. Conditioning thus preserves the uniform secret and
+privacy. Each original group can use the fixed shares to recover.
+Our direct proof needs only $n$ labels. Its line splitting also works
+online.
+
+For graphs this gives Stinson's bound~\cite{stinson,gl}. On an edge
+$\{i,j\}$, storing the slope with $R_i$ is equivalent to storing
+$L(z_j)-R_j$ with $R_i$, as in Sun and Shieh~\cite[\S2]{sun} over a prime
+field. For other decompositions see~\cite[after Lemma~6.3]{ct},
+\cite[Prop.~4.1]{mp} and~\cite[\S6]{dg}.
+\clearpage
+\section{Choosing a share before the group is known}\label{sec:online}
+
+Offline we could solve for all the slopes together. Online the dealer
+cannot even name the future groups of a new arrival $u$. What can $u$
+store now that will still be useful when a group ends at some later $v$?
+
+\lead{Store a second value before choosing its location.}
+Keep the point $(z_u,R_u)$ and a fresh random value $p$. When $v$ arrives,
+interpret $p$ as the value at $z_v$. The two points specify a line.
+The slope is $(p-R_u)/(z_v-z_u)$. This is why a single reserve per future
+group suffices, even for a two-symbol secret.
+
+\subhead{The ordinary rule for one secret pair}
+Take distinct public labels $z_1,\ldots,z_n$ in $\F$ indexed by arrival.
+For $L(t)=A+Bt$, let $b_v$ count the groups completed at $v$.
+Fix public rules to order simultaneous completions.
+All random reserves and fresh random values below are mutually independent
+and uniform, independent also of the secret.
+
+At arrival $v$ issue $d-b_v$ reserves for future groups. For each group $E$
+completed now, let $J=E\setminus\{v\}$. For each $u\in J$ take $u$'s next
+unused reserve $p_{u,E}$. This is possible since $u$ has at most $d-b_u$
+later groups. The dealer gives $v$ the two numbers
+\begin{equation}\label{eq:ordinary}
+  D_E=L(z_v)-\sum_{u\in J}p_{u,E},
+  \qquad
+  Z_E=B-\sum_{u\in J}\frac{p_{u,E}-R_u}{z_v-z_u}.
+\end{equation}
+If any groups finish at $v$, use the first $D_E$ as $R_v$ at no extra cost.
+Otherwise issue $R_v=L(z_v)-r_v$ for a fresh random $r_v$ kept by the dealer.
+Only the lines used in $v$'s \emph{future} groups have to share this value.
+
+\lead{Recovery.} The earlier members add their reserves back to $D_E$ and
+their slopes back to $Z_E$. The two totals give $L(z_v)$ and $B$, hence
+$A=L(z_v)-z_vB$. A singleton group simply gets both totals directly.
+
+\para{Packet length}
+There are $2b_v$ residual entries, $d-b_v$ reserves and a separate
+value only when $b_v=0$. The total is $d+\max(1,b_v)$.
+At degree two the respective costs for zero, one and two groups
+closing now are $3,3,4$.
+
+\subhead{Try it modulo seven}
+Take $L(t)=2+3t$ and a group with labels $1,2,3$, completed at $3$.
+Dividing by two means multiplying by four, since $2\cdot4=1$ modulo seven.
+Only the entries used by this group are shown.
+
+\smalltable{\begin{tabular*}{.96\linewidth}{@{\extracolsep{\fill}}lrrr@{}}
+\toprule
+Earlier label $z_u$ & Value $R_u$ & Reserve $p_{u,E}$ & Slope at completion\\
+\midrule
+$1$ & $5$ & $2$ & $(2-5)/(3-1)=2$\\
+$2$ & $4$ & $3$ & $(3-4)/(3-2)=6$\\
+\bottomrule
+\end{tabular*}}
+
+Since $L(3)=4$, the last member gets $D_E=6$ and $Z_E=2$. Together they
+recover $B=2+2+6=3$ and $L(3)=6+2+3=4$. Thus $A=4-3\cdot3=2$ modulo seven.
+
+\clearpage
+\subsection{One translation for the entire history}\label{sec:ordinary-privacy}
+
+Suppose the first member is missing in the example. Could the other two
+distinguish $(A,B)=(2,3)$ from $(3,4)$? The change in the secret line
+is $\ell(t)=1+t$, the same line as in \figref{fig:split}. Add $\ell(1)=2$
+to the first member's value and $\ell(3)=4$ to that member's reserve.
+
+\smalltable{\begin{tabular*}{.98\linewidth}{@{\extracolsep{\fill}}lccc@{}}
+\toprule
+Secret & Missing member 1 & Observed member 2 & Observed member 3\\
+ & $(R_1,p_{1,E})$ & $(R_2,p_{2,E})$ & $(D_E,Z_E)$\\
+\midrule
+$(2,3)$ & $(5,2)$ & $(4,3)$ & $(6,2)$\\
+$(3,4)$ & $(0,6)$ & $(4,3)$ & $(6,2)$\\
+\bottomrule
+\end{tabular*}}
+
+The first slope rises from $2$ to $3$. Both observed entries at the last
+member stay fixed. A match between two outcomes shows only that both are possible. Privacy requires matching their \emph{probabilities}, across
+all groups at once.
+
+\claim{Lemma}{lem:ordinary}{Joint privacy of the ordinary rule}
+Fix an order, an unqualified set $I$ and a change of secret from $L$ to $L+\ell$.
+There is a translation of the dealer's random choices that preserves every
+share in $I$.
+
+\emph{Proof.} Prescribe the same changes in $R_i$ as in the offline proof.
+Each observed $R_i$ stays fixed. Each unobserved one increases by
+$\ell(z_i)$. We must now realize these changes using just the dealer's random choices.
+
+\lead{When the last member $v$ is observed,} the earlier set $J$ of
+each group $E$ ending there contains a missing member. Split $\ell$ by
+\lem{lem:split} on $M=J\setminus I$. Change $p_{u,E}$ by $g_u(z_v)$ for
+$u\in M$. Leave the other reserves for $E$ alone. Since $R_u$ changes by
+$g_u(z_u)$, the entire line contributed by $u$ changes by $g_u$. The sum of
+these changes is $\ell$. Its value and slope cancel both changes in
+\eqref{eq:ordinary}. In particular, $R_v$ stays fixed when it is a $D_E$.
+
+\lead{When $v$ is unobserved,} leave the reserves used by the groups ending
+there alone. Each $D_E$ then increases by $\ell(z_v)$, exactly as required.
+
+\lead{When no group ends at $v$,} increase $r_v$ by $\ell(z_v)$ if $v\in I$,
+and leave it alone otherwise. This realizes the prescribed change in $R_v$.
+
+\lead{Why these choices agree.} A reserve is spent at most once. We keep unused reserves fixed. In arrival
+order the changes to the $D_E$'s establish each required change to $R_v$
+before any later group needs it. Every shift is independent of the original
+random choices. Translation is a bijection of their uniform sample space.\qed
+
+The translation may depend on the completed order. The dealer never needs to find it. Its purpose is to compare the probabilities of observations, long after the shares have been issued.
+
+\clearpage
+\section{Saving the last symbol at degree two}\label{sec:incidence}
+We now construct the common rule for \emph{all} families of degree
+at most two. Let $n\ge5$ and $h=n-3$. Use $h$ copies of the ordinary
+rule and add one more secret pair $s=(x,y)$. Our goal is
+\[
+ K=2h+2=2n-4,\qquad 2K-1=4h+3.
+\]
+A \emph{double} is an arrival at which two groups close. Such a person
+can never belong to another group. The ordinary rule leaves very
+different amounts of space depending on the number of groups closing.
+\smalltable{\begin{tabular*}{.93\linewidth}{@{\extracolsep{\fill}}lrr@{}}
+\toprule
+At this arrival & $h$ ordinary copies & Room for the last pair\\
+\midrule
+Zero or one group & $3h$ & $h+3=2+(n-2)$\\
+Two groups & $4h$ & $3$\\
+\bottomrule
+\end{tabular*}}
+
+\subhead{A common mask that neither side knew it would need}
+Suppose $X$ closes two groups with earlier members $L$ and $R$.
+Start with disjoint $L,R$. For every $i\in L$, $j\in R$, imagine that
+$i$ and $j$ already hold the same random symbol $p_{ij}$.
+Give $X$ one symbol
+\[
+                           x-\sum_{i\in L,\,j\in R}p_{ij}.
+\]
+Either group knows every summand. A private team containing $X$
+misses at least one member of each side. Hence one of the summands
+is held by two people it misses.
+
+\fig{\includegraphics[width=.96\linewidth]{figures/first-grid.pdf}}
+\figcap{fig:gridintro}{A row member knows its whole row. A column
+member knows its whole column. If $B$ and $D$ are missing, their
+shared entry can absorb a change in $x$.}
+
+That leaves one symbol per group to convey the other coordinate.
+Two questions remain. Can each person afford all those shared masks?
+Can we keep a view private when the same mask appears in two different
+sums? The two questions account for most of the construction.
+
+\clearpage
+\subsection{How to spend the spare space}\label{sec:slots}
+Take a field of size at least $n+2$ and distinct labels $z_i$ outside
+$\{0,1\}$. Use $r(c)=(1,c)$ and $\lambda_c(x,y)=y-cx$. The map
+$\lambda_c$ forgets exactly the direction $r(c)$. Given $x$ and
+$\lambda_c(x,y)$ we can recover $y$.
+
+Call a position \emph{early} if it is before the last arrival.
+Every early person $i$ who is not a double receives a vector $U_i$
+of two symbols and one scalar slot $p_i(j)$ for each of the $n-2$
+other early positions. The slots have two uses. A pair of people
+can share a mask, or a person can spend one slot privately to change
+their contribution to a second group.
+
+\para{The vector}
+At an empty arrival $U_i$ is fresh uniform. At a single completion
+$E$ ending at $i$, set
+\begin{equation}\label{eq:primary}
+     U_i=s-\sum_{j\in E\setminus\{i\}}V_{j,E}.
+\end{equation}
+Here $V_{j,E}$ is the contribution of an earlier member. It starts as
+$U_j$. A member who has already taken part in a group completed at a
+\emph{strictly earlier} arrival adds one correction as follows.
+
+\smalltable{\begin{tabular*}{.97\linewidth}{@{\extracolsep{\fill}}ll@{}}
+\toprule
+Where the second group closes & Add to $U_j$\\
+\midrule
+Early, at $i$ & $p_j(i)\,r(z_j)$\\
+Last, with an earlier double $w$ & $p_j(w)\,r(z_j)$\\
+Last, with no earlier double & Zero\\
+\bottomrule
+\end{tabular*}}
+Use the same publicly chosen earlier double $w$ throughout the second
+case. When two groups close at once and $j$ belongs to both, it has
+no earlier group. Its contribution is $U_j$ in both.
+
+\para{The slots}
+Start with a fresh scalar for each ordered pair of early positions.
+For $j<i$, copy $p_j(i)$ into $p_i(j)$ if $j$ received slots and
+did not just spend $p_j(i)$ at $i$. Otherwise keep the fresh scalar.
+Slots for later positions start fresh.
+
+Every spent slot is private. At an early second use the new holder
+skips the copy. A double $w$ has no slots, so a slot addressed to $w$
+is also private. Conversely, two old members of groups about to close
+at the same time share their mutual slot. If the earlier of the two
+had spent it when the later arrived, its degree would already have
+been exhausted. Write $p_{ij}$ for a slot known to both holders.
+
+\example{Two uses of the same space}
+In the five-person history on page~1, $A$ has three slots, addressed
+to $B,C,D$. The one for $D$ can end up doing different jobs. Suppose
+$ABC$ has formed by time three. If $D$ closes $AD$, then $A$ spends
+that slot as a private correction and $D$ gets a separate symbol.
+If $D$ arrives alone, $D$ copies the slot. The two people can later
+read the same mask if $X$ completes $AX$ and $DX$. The dealer made
+no prediction when it issued $A$'s packet.
+
+\clearpage
+\subsection{What the last member receives}\label{sec:finish}
+For a group $E$ with earlier side $J$ define its residual
+$W_E=s-\sum_{i\in J}V_{i,E}$. We first describe the double rule.
+A small adjustment also handles the very last person.
+
+\para{At a double}
+Let $L,R$ be the two earlier sides in public order. Write
+$L\times_* R$ for the set of \emph{unordered} pairs of distinct
+people with one in $L$ and one in $R$. Count a pair just once even
+if both people are in the intersection. Send
+\begin{equation}\label{eq:joint}
+ x-\sum_{i\in L\cap R}(U_i)_1-\sum_{\{i,j\}\in L\times_*R}p_{ij}
+\end{equation}
+and two projected residuals, $\lambda_0(W_L)$ and $\lambda_1(W_R)$.
+Here the subscript of $W$ names the earlier side. Each group can read
+$x$ from \eq{eq:joint} and its own projection of $s$ from the
+corresponding residual. This uses three symbols.
+
+\para{If the last person closes a single group}
+Send the full residual if there was an earlier double or no earlier
+group. Otherwise take any publicly chosen earlier group $G$ and
+write $J$ for the current earlier side. Send $\lambda_0(W_J)$ and
+\begin{equation}\label{eq:last}
+ x-\sum_{i\in J\cap G}(U_i)_1
+     -\sum_{i\in J,\,j\in G\setminus J}p_i(j).
+\end{equation}
+Only $J$ must read this sum. Use the slot held by $i\in J$ even
+if $j$ did not copy it. A last person completing no group needs
+nothing for this pair.
+
+\para{The final adjustment}
+Only at the last arrival, and only if there has been no earlier
+double, subtract one further sum from \emph{each projected} residual.
+For a double, subtract all internal pair masks on $L\setminus R$
+from the first projection and all those on $R\setminus L$ from the
+second. For \eq{eq:last}, use all pairs within $J$. A group sees all
+its internal terms. The three kinds of pairs are disjoint.
+
+\example{One repeated member}
+Let $L=\{a,b\}$ and $R=\{b,c\}$. The shared entry is
+$x-(U_b)_1-p_{ab}-p_{ac}-p_{bc}$. The exclusive parts each have size
+one, so neither projected residual needs an internal mask.
+If only $b$ is missing, no pair is hidden. Both projections together
+will force precisely the change we need in $(U_b)_1$.
+
+For instance, work modulo seven and change the key by $(3,5)$.
+Keeping the first projection fixed forces $\Delta(U_b)_2=5$.
+Keeping the second fixed forces
+$\Delta(U_b)_2-\Delta(U_b)_1=5-3=2$. Thus $\Delta(U_b)_1=3$,
+exactly the change needed to keep the shared entry fixed. Using the
+same projection twice would lose this argument.
+
+Every choice above uses the current report or an earlier one.
+The maximum length is the one budgeted on \addr{sec:incidence}.
+It remains to prove privacy of the entire history.
+
+\clearpage
+\subsection{Repair one equation at a time}\label{sec:plane}
+Fix a private team $I$ and a change $\beta$ in $s$. Call people
+outside $I$ missing. We want a translation of the random inputs
+that leaves every packet in $I$ unchanged. First handle the vectors
+and projections, then the shared entries \eq{eq:joint} and \eq{eq:last}.
+
+For each early single completion, keep \eq{eq:primary} true even if
+its last member is missing. Regard it as a full equation on all members,
+including that last member. For a double or a final completion,
+impose the residual equations only when the recipient is in $I$.
+Those equations use the earlier members only. Each equation
+has at least one missing contributor.
+
+Start by changing each missing $U_i$ by $\beta$, keeping the other
+vectors and all slots fixed. An equation with a single missing
+contributor is already right. For any other equation, the following
+moves let us correct it without changing any other vector or projection
+equation.
+
+\para{A full equation}
+Pick two missing contributors $i,j$. A person with no other imposed
+equation can move freely. A person with a private correction can
+move along $r(z_i)$ in this equation alone. To move just the second
+contribution change the correction. To move just the first change
+$U_i$ and compensate in the second with the correction.
+
+There is one remaining possibility. The other occurrence is at the
+last arrival with no previous double, so no private correction is
+available. The other equation is a projection. We can move in the
+direction $r(0)$ or $r(1)$ that this projection forgets. Two distinct
+directions span the plane. The only tie occurs when both people
+are in the same final projection. Its internal mask $p_{ij}$ lets
+us move either primary freely and cancel the resulting change in that
+projection. Neither person can be in both final groups since each is
+already in this full equation.
+
+\para{A projected equation}
+One free contributor or one private correction suffices, since
+$\lambda_c(r(z_i))=z_i-c\ne0$. A member common to both sides can
+move along the direction forgotten by the other projection.
+If none of these moves is available, two missing people on this
+exclusive side have an internal mask. Change it to correct the
+projected scalar directly.
+
+The internal masks occur in no other equation, including the shared
+entries. Adding the repairs gives consistent changes in the primaries
+and private slots. In arrival order, \eq{eq:primary} now gives the
+prescribed changes even at primaries defined by earlier packets.
+
+\example{Why two directions suffice}
+Suppose a full equation needs another $(1,0)$ modulo seven.
+Two missing people can move only along $r(2)$ and $r(3)$.
+The identity
+\[
+             3(1,2)-2(1,3)=(1,0)
+\]
+gives the repair. If one of them has already used their vector in
+a different equation, add the correction only to the private slot.
+If the other will use theirs later, apply the opposite change to
+their private slot. Both neighboring equations stay fixed.
+
+\clearpage
+\subsection{What if a mask is used twice?}\label{sec:joint}
+
+Only shared entries remain. For an observed double write $M,N$ for
+the missing members on the two sides. Each set is nonempty. The
+unobserved pair masks in \eq{eq:joint} have indices $M\times_* N$.
+Their changes must sum to
+\begin{equation}\label{eq:due}
+          \beta_1-\sum_{i\in M\cap N}(\Delta U_i)_1 .
+\end{equation}
+
+\para{An empty set of pairs}
+Both sides then miss just the same person $i$. There is no private
+correction at $i$. The two different projections already force
+$\Delta U_i=\beta$. The required sum in \eq{eq:due} is zero.
+
+\para{A mask that occurs only once}
+Leave each such equation for last. We can meet any remaining target
+there by changing one mask that occurs in no other required sum.
+
+\para{Every pair occurs twice}
+In a remaining nonempty equation no missing person can be common
+to both sides. Such a person would have used up both incidences
+here, making an incident pair unique. Thus the pairs form a complete
+bipartite graph on two disjoint nonempty sets and the target is
+$\beta_1$.
+
+Pick a pair. Its two members meet again at a second double. Every
+other pair incident to either member must repeat at that same double,
+since each member has only two incidences. This propagates through
+the whole connected graph. If the second equation is also among
+those still under consideration, the reverse inclusion holds too.
+The sets of pairs are identical, as are their targets.
+
+\fig{\includegraphics[width=.92\linewidth]{figures/repeat.pdf}}
+\figcap{fig:repeat}{If $ac$ repeats at a later double, then any repeated
+pair using $a$ or $c$ must repeat there too. In this example all four pairs
+repeat, so a single adjustment works for both equations.}
+
+We can therefore meet all remaining sums by choosing one mask on
+each distinct support and then treating the equations set aside earlier.
+
+\para{A last single group}
+Equation~\eq{eq:last} occurs only when there was no double.
+A hidden pair across $J$ and $G\setminus J$ can pay the entire remaining
+amount using the slot at its $J$ end. If there is none, every missing
+member of $G$ is in $J$. Each occurs in $G$ and the last group only.
+The full equation on $G$ already forces their primary changes to sum
+to $\beta$. Its first coordinate gives exactly the needed change.
+
+Each adjustment uses only the public history, $I$ and $\beta$.
+The changes translate independent uniform inputs bijectively while
+fixing the joint view of $I$. This completes the proof for $\All_n$.\qed
+\clearpage
+\section{One triple and two pairs}\label{sec:threeupper}
+
+Why does the middle column save a symbol one step sooner? After
+two groups have closed, there can be only one more. No new pair of
+people ever needs a shared mask from then on. We can spend the freed
+space on separate corrections.
+
+Use $h=n-4$ ordinary copies. The remaining secret is a scalar $s$
+and a plane vector $w\in\F^2$. Use an odd field of size at least $n$
+and distinct labels $z_i$. This gives $K=2h+3=2n-5$. The last three
+key symbols must cost at most
+\[
+           2K-1-3h=n+1\ \text{at a nondouble},\qquad
+           2K-1-4h=5\ \text{at a double}.
+\]
+
+\subhead{When does the second group appear?}
+Call that arrival $\tau$, counting a simultaneous completion as two.
+Someone is \emph{initial} if they arrive strictly before $\tau$.
+We recognize initial people as they arrive by counting how many groups
+have already closed, including the current report. If the first group
+closed alone and was a pair, call it the \emph{opening pair}.
+
+\fig{\includegraphics[width=1\linewidth]{figures/clock.pdf}}
+\figcap{fig:clock}{In this order $BX$ is the opening pair.
+$A$ closes $AX$ and $ABC$ together. At that point $\tau$ is known.
+$B$ and $X$ have kept their mutual slots separate.}
+
+Everyone except a double receives a primary scalar $u_i$ and a
+primary vector $V_i$. At an empty report both are fresh uniform.
+At a single completion they are residuals, specified on the next page.
+The remaining places in the packet are as follows.
+
+\para{Before $\tau$}
+Issue one scalar slot per other position before the last, hence $n-2$
+slots. For two initial people the later copies the earlier person's
+corresponding slot, except that members of the opening pair keep
+separate fresh values. Every other slot starts fresh.
+
+\para{From $\tau$ on}
+At a nondouble issue just two private scalars, one for a plane correction
+and one for a scalar correction. This fits since $n\ge4$. At a double
+issue two plane residuals and one joint scalar. Every earlier member
+of these two groups is initial because at most one other group could
+have closed. Thus all cross pairs already share masks except possibly
+the opening pair.
+
+\clearpage
+\subsection{Two coordinates and one exception}\label{sec:midplane}
+
+\para{What each person can spend}
+An initial member of the opening pair uses the private slot for its
+mate to correct the plane. If $\tau$ is before the last position,
+the slot for $\tau$ is private for every initial person, since
+$\tau$ never copies it. The opening pair can use this slot for a
+scalar correction. Other initial people use it for the plane.
+Later people have dedicated corrections. No decision about the role of
+a slot is needed until a second occurrence, by which time $\tau$ is known.
+
+\para{Plane rule}
+At the first occurrence of $i$, use $V_i$. On its second occurrence,
+use $V_i+a_i(-z_i,1)$ with the private plane correction $a_i$.
+At a single completion set the new primary to the residual that makes
+the group's contributions sum to $w$. At a double the two sides are
+disjoint. Otherwise the pair would lie inside another group.
+Send each side the residual of its earlier contributions.
+Each group recovers by addition.
+
+\para{Plane privacy}
+For each single group the sum must stay correct even if the finisher
+is missing. At an observed double each earlier side must supply the
+entire change $\beta$ in $w$. Every such equation has a missing member.
+
+Read $(a,b)$ as the line $a+bt$. The correction $a_i(-z_i,1)$
+leaves the value at $z_i$ unchanged. Split $\beta$ over each equation's
+missing members by \lem{lem:split}. Both changes requested of a repeated
+person have the same value at $z_i$. Set their primary change to the
+first request and use the private correction for the difference.
+Observed primary values and corrections stay fixed.
+
+\para{When the plane correction is unavailable}
+If $\tau$ is the final arrival, two groups close there. If the first
+group was a pair, every repeated old person belongs to that pair and
+has a plane correction. This leaves only an opening triple followed
+by two pairs at the last person.
+
+In this last case use no plane corrections. If both earlier partners
+of the last person belong to the triple, use $2V_i$ in the two pair
+residuals. Otherwise use $V_i$. Recovery still uses the stated
+multipliers. If the last person is observed, both partners must be
+missing. In the doubled case change each partner by $\beta/2$.
+Together they supply exactly $\beta$ to the old triple. In the other
+case give each partner $\beta$. At most one is in the triple, which
+can be satisfied by that one or by another missing member.
+If the last person is missing only the triple equation matters.
+
+\clearpage
+\subsection{The scalar that both groups can read}\label{sec:midscalar}
+
+At a single completion require the scalar contributions to sum to $s$.
+Each member contributes $u_i$ except on a repeated occurrence with
+a private scalar correction, where that correction \emph{replaces}
+$u_i$. The new person's primary is the residual. If the first group
+closes alone and is a triple, also include its three internal pair
+masks in this sum. The triple can read all three.
+
+\para{When all completions are single}
+Let the scalar change by $a$. Give each missing person whose primary
+must be used twice the change $a$. Every other missing contribution
+can be chosen separately. Except for an opening triple, no equation
+contains two of these repeated primaries. Here is why.
+
+A repeated primary belongs to an initial person outside the opening
+pair. A pair after the first has a new last member at or after $\tau$.
+A later triple has the two pairs as its other groups. One is the
+opening pair, and only one member of the other pair can have arrived
+before $\tau$ without being in the opening pair. Thus in either type
+of group at most one change is prescribed. Complete the sum on a
+remaining missing contributor if needed. In the opening triple, put
+$a$ on every missing primary. With two or more missing, adjust the mask
+on one missing pair to correct the total.
+
+\para{When there is a double}
+At most one group closes separately. Give the double
+$s$ minus all cross masks between the two earlier sides. If observed,
+it misses someone on each side, so change one hidden cross mask by
+$a$. Even if this mask also occurs in an opening triple, the single
+group can absorb the correction in any missing scalar contribution.
+These primaries have no other duty in this case.
+
+\para{The one cross mask that may be absent}
+Suppose the opening pair $AB$ spans the two sides. Name them
+$\{A\}$ and $\{B,D\}$. We have $u_A+u_B=s$ and a mask $p_{AD}$.
+Give the double
+\[
+                        s+u_A-p_{AD}.
+\]
+$A$ reads $s$ directly. Together $B,D$ add $u_B+p_{AD}$ to obtain
+$2s$ and divide by two. If the double is observed, $A$ is missing.
+If $B$ is missing too, change $(u_A,u_B)$ by $(-a,2a)$. Otherwise
+$D$ is missing, so use $(a,0)$ and change $p_{AD}$ by $2a$.
+Either choice leaves the new symbol fixed. With the double missing
+only the opening pair needs attention.
+
+These are translations of disjoint scalar and plane reserves.
+They preserve the entire private view, proving the middle column of
+\thm{thm:prices} and the claimed exact length in \thm{thm:entropy}.\qed
+\clearpage
+\section{Saving a fixed fraction of any degree}\label{sec:degree}
+
+For the remaining construction take $n\ge4$, $d\ge2$. What if three
+groups finish together? Sending two coordinates to each group would
+cost six symbols. Send three instead. Pair the groups in all three ways
+and let each pair read one of $x$, $y$, $x+y$. Now every group gets
+two different entries and can recover both coordinates.
+
+\fig{\includegraphics[width=.88\linewidth]{figures/triangle.pdf}}
+\figcap{fig:triangle}{Each corner is a group, not a participant.
+After removing the masks in its two incident entries, a group knows
+two independent linear forms of $(x,y)$.}
+
+\mainclaim{Theorem}{thm:prop}{A proportional saving}
+Over any finite field with at least $n$ elements one common policy
+uses $K=4n-4$ key symbols and at most $dK-d$ symbols per packet.
+\claimrule
+
+The triangle explains the saving. Privacy is harder. A private team
+that includes the finisher can compare all three masked entries.
+Even taken together with earlier shares, these entries must reveal
+nothing to the team. Pages~\pageref{sec:omission}--\pageref{sec:agreement}
+explain why.
+
+Use $h=2(n-2)+1$ ordinary lines and one additional vector $s=(x,y)$.
+This section describes the vector. Put $b=b_v$ at the current arrival
+$v$. We call a group with its last person removed a \emph{side}.
+
+\para{Partition the report}
+For $b=1$ make one single event. For $b\ge2$, divide the groups
+into pairs if $b$ is even. If odd, set three of them together and
+pair the rest. Call each part an \emph{event}. Order events first by
+arrival and then by a fixed public rule. The three outputs in
+\figref{fig:triangle} belong to the same event.
+
+\para{Which people belong to an event?}
+Use the union of its earlier sides. There is just one exception.
+For a single group closing before the last arrival include the
+finisher too. This lets that person retain the residual they receive
+now for use in future groups. A person who belongs to several sides of
+one event still counts just once in that event.
+
+Each participating person will have a vector $R_i$, and each pair will
+have a sequence of shared masks. We first specify which mask to read.
+We then give the formulas for $R_i$ and the packet.
+
+\clearpage
+\subsection{Index masks by people and events}\label{sec:cal}
+Give an early person $i$ the first
+\[
+                          m_i=\min(d-b_i,d-1)
+\]
+independent uniform vector masks for each of the $n-2$ other early
+positions. Masks are indexed by the \emph{unordered} pair and by
+a positive integer. Both holders use the same list up to the length
+they receive. The last person needs no list.
+
+In an event involving both $i$ and $j$, let $r$ count events so far
+involving both, including this one. Read their mask in position
+$\min(r,d-1)$. Count even events in which the formula happens to omit
+that pair. Within an event write $P_{ij}$ for this mask.
+
+\mainclaim{Lemma}{lem:dates}{The only way to reuse a mask}
+The chosen position is always available. A position can be used in
+two distinct events only if its endpoints have identical lists of
+exactly $d$ events. Those two events must be the last two on both
+lists. In particular neither endpoint belongs to two sides of
+one event.
+\claimrule
+
+\emph{Proof.} Each person has at most $d-b_i$ events after arrival.
+Only when $b_i=1$ and the person is early can they also belong to
+an event at arrival. In that case they have at most $d$ events
+altogether. Truncation at $d-1$ therefore fits both lists of masks.
+
+For one position to be used twice the pair must reach its $d$th
+common event. Both people have then spent all $d$ incidences on
+the very same events. Each had just one incidence per event.\qed
+
+\fig{\includegraphics[width=.97\linewidth]{figures/twodates.pdf}}
+\figcap{fig:dates}{At cap four the third slot can serve twice only
+if both people participate in all four events together. The bottom
+example has only three common events.}
+
+This indexing uses no information about the future. Its purpose is
+to make every repeated mask tell us something about the whole
+history of its two holders. Later, that will force the equations
+using it to agree.
+
+\clearpage
+\subsection{The packet formulas}\label{sec:formulas}
+
+\para{No group closes}
+An early person gets a fresh independent uniform vector $R_v$.
+
+\para{One group closes}
+For a group $E$ write $J=E\setminus\{v\}$. Use $D=E$ if $v$ is
+early and $D=J$ otherwise. Give the finisher
+\begin{equation}\label{eq:clique}
+ s+\sum_{\{i,j\}\subseteq D}P_{ij}-\sum_{i\in J}R_i ,
+\end{equation}
+where each summand in the first sum uses two distinct people.
+If $v$ is early this is its $R_v$. All masks incident to $v$ in this
+formula have just been issued. The group can subtract the masks
+and add the other vectors back.
+
+\para{Two or more groups close}
+For each paired event with sides $L,R$, send
+\begin{equation}\label{eq:grid}
+              s-\sum_{i\in L\cap R}R_i
+                -\sum_{\{i,j\}\in L\times_* R}P_{ij}.
+\end{equation}
+The cross pairs have the same convention as in \eq{eq:joint}.
+Both sides can undo the entire subtraction. If $v$ is early and $b<d$,
+also give $v$ a fresh independent $R_v$ for future uses.
+
+\para{Three groups in one event}
+For sides $L,M,N$, take the first coordinate of \eq{eq:grid} for
+$LM$, the second for $LN$ and the sum of the coordinates for $MN$.
+The following omission is essential. Call a person \emph{multiple}
+in this event if they belong to at least two sides.
+\begin{quote}
+In each cross sum, omit a pair when both people are multiple
+and exactly one of them lies in the intersection of the two sides
+of that sum.
+\end{quote}
+The intersection term itself is unchanged. Any two of the three
+projections determine the vector, so recovery follows as in
+\figref{fig:triangle}. The next page explains the omission.
+
+\para{Counting}
+There are at most $2(n-2)m_v$ mask symbols. Put $a=\max(1,b)$.
+In either case $m_v=d-a$. Apart from masks, there are at most
+$d+m_v$ vector-layer \emph{symbols}. For $b\le1$ there are at most
+two. For $b\ge2$ there are $b$ plus at most two when $b<d$.
+The ordinary lines cost $(d+a)h$. Thus the total is at most
+\[
+ (d+a)h+2(n-2)m_v+d+m_v=2dh+d=dK-d.
+\]
+\clearpage
+\subsection{Why leave out some pairs?}\label{sec:omission}
+Let $O,A,B,C,V$ arrive in that order. The groups are
+\[
+                        OA,\quad OB,\quad VAB,\quad VAC,\quad VBC.
+\]
+Use cap three. The team $O,C,V$ is private. See what would happen if
+we kept every cross pair in each of the three projections.
+
+For $i=A,B$ the early packet holds $R_i=s+P_{Oi}-R_O$.
+Thus $O$ knows $R_i-s$. At $V$ the first two sides are $AB,AC$.
+Their intersection is $A$. After accounting for $R_A-s$ and the
+two masks known to $C$, the first projection would give the first
+coordinate of $P_{AB}$, up to sign. The sides $AB,BC$ would give
+its second coordinate in just the same way, using $B$.
+
+But the sides $AC,BC$ have $C$ in common. Now the team could undo
+\emph{all} the subtractions in the third projection and read $x+y$.
+One linear form of the secret is already too much.
+
+\fig{\includegraphics[width=.98\linewidth]{figures/omission.pdf}}
+\figcap{fig:omit}{The actual three sums. For instance, $A$ is common
+to $AB,AC$ and $B$ is not. Both occur on two sides. Their pair is
+therefore omitted from this row. It stays in the last row.}
+
+Here the rule leaves each of the three masks in exactly one projection.
+In particular, $P_{AB}$ is available to hide the sum $x+y$. This example
+explains a local choice. We still need to keep every private view
+unchanged across the whole run.
+
+\subhead{The equations to solve}
+Fix a private team $I$. Call a person missing if outside $I$. On replacing
+$s$ by $s+\beta$, shift each missing person's $R_i$ by $\beta$. Keep
+observed $R_i$ fixed. Only masks with \emph{both} holders missing
+may change. For these masks we must choose vector shifts, one per
+address (the pair and the index in its list). The same shift has to
+work everywhere that address occurs.
+
+\clearpage
+\subsection{What could prevent a simultaneous change?}\label{sec:relation}
+For each early single event require its prescribed $R_v$ change, even
+when $v$ is missing. At all other events impose the packet equations
+only for observed finishers. Substitution in \eqref{eq:clique} and
+\eqref{eq:grid} gives the following rows. Each row asks that the sum of
+its allowed shifts equal the indicated target.
+\smalltable{\begin{tabular*}{.99\linewidth}{@{\extracolsep{\fill}}lll@{}}
+\toprule
+Row & Allowed addresses & Target \\
+\midrule
+Single & All pairs among the $m$ missing people in $D$ & $(m-1)\beta$\\
+Grid & Retained cross pairs with both people missing & $(1-c)\beta$\\
+\bottomrule
+\end{tabular*}}
+Here $c$ counts missing people in both sides. For a projected row
+apply its projection to both sides of the equation. A single row has
+$m\ge1$. Each grid has at least one missing person on each side,
+since its finisher is observed.
+
+\para{An empty row asks for zero}
+For a single row this is immediate. A grid with $c=0$ contains a pair
+across the two sides. With $c\ge2$ it contains a pair inside the
+intersection. Neither pair can be omitted. An empty grid has $c=1$.
+
+\para{The test for solvability}
+In a linear system, every relation among the left sides must also
+hold among the right sides. This condition suffices. Indeed, if the
+target vector were outside the image, some linear functional would
+vanish on the image but not on the target.
+
+Give each nonempty row $r$ a weight $w_r$, a linear functional on
+the plane. For a projected row this must be a multiple of its
+projection. The weights give a relation precisely when
+\begin{equation}\label{eq:relation}
+              \sum_{r\text{ using }a}w_r=0
+              \qquad\text{at every address }a.
+\end{equation}
+Ignore rows of weight zero. Write $D_r$ for the set of addresses
+used by row $r$ and $t_r$ for its target before projection.
+
+\mainclaim{Lemma}{lem:together}{Equal demands}
+If two remaining rows share an address, they have the same set
+of addresses and the same target.
+\claimrule
+
+Here is why this suffices. Group the rows by $D_r$. In each class
+pick a single address. By \eqref{eq:relation} the weights in the
+class sum to zero. They act on the same $t_r$, so their total
+contribution is zero. This is exactly the test above.
+
+\clearpage
+\subsection{Why demands agree}\label{sec:agreement}
+\emph{Proof of \lem{lem:together}.}
+Take a relation \eqref{eq:relation} and a nonempty row of nonzero
+weight. Call a person simple in this event if they occur in just one
+of its groups, and multiple otherwise.
+
+\para{An address touching a multiple person}
+By \lem{lem:dates} it cannot be used in another event. It must occur
+in all three projections here. Indeed, one or two nonzero weights on
+distinct projection lines cannot sum to zero. This also rules out an
+event with only one output.
+
+Both holders must therefore belong to all three sides. A simple holder
+would be absent from one grid. If one holder belongs to exactly two
+sides, a second holder on a different two sides gives an omission in
+the first holder's own grid. A second holder on
+the same two sides gives no cross pair in the other two grids.
+A holder on all three gives an omission in both.
+
+In fact, all missing people on this row are multiple. A simple and a
+multiple on opposite sides would give a retained pair, which we just
+ruled out. Since both sides have a missing person, this proves the
+assertion. Write $T$ for the missing people in all three sides. We
+have proved that all retained pairs lie in $T$, and all pairs of $T$
+are retained. Every missing person in the intersection is in $T$ too,
+by pairing with a different member of $T$. Thus the target is
+$(1-|T|)\beta$ throughout this case.
+
+\para{A row with only simple missing people}
+Its pairs form a clique or a complete bipartite graph on disjoint sides.
+Each pair appears in just one row of this event, so it must recur in
+another event. By \lem{lem:dates} its endpoints have identical lists of
+$d$ events. By connectedness the list is the same for every endpoint.
+Every address thus recurs at the \emph{same} other event, the other
+of the last two on this list.
+
+At that event each pair again has simple endpoints and occurs in only
+one row. That row must have weight $-w_r$. At most one row there can
+carry this nonzero weight, since the three projection lines are distinct.
+Thus all addresses return together. Reversing the argument gives equality
+of the address sets.
+
+Equal nonempty cliques have the same size. Disjoint grids all ask for
+$\beta$. A clique that is also a disjoint grid consists of one edge, and
+both formulas give $\beta$. This proves the lemma.\qed
+
+\para{Conclusion of \thm{thm:prop}}
+Choose the shifts given by the test. In arrival order \eqref{eq:clique}
+now gives precisely the prescribed $R_v$ changes. Translation on the
+independent masks and fresh vectors is a bijection preserving the entire
+view of $I$. Apply ordinary privacy separately on each line.\qed
+\clearpage
+\section{Which degree sets the price?}\label{sec:count}
+\emph{Proof of \thm{thm:global}.}
+A common policy also works when the family is known, by ignoring the
+extra information. For a bound in the other direction we need just
+the single known graph $B_{n-4}$. By \eqref{eq:block} no additive
+saving above $1/(2n-6)$ can work at all caps. For a common policy
+\thm{thm:entropy} gives the smaller ceiling $4/(8n-23)$.
+
+\para{Additive saving}
+At degree two use the last column of \thm{thm:prices}.
+For $d\ge3$ the construction in \thm{thm:prop} saves
+\[
+             \frac{d}{4n-4}\ \ge\ \frac{3}{4n-4}
+                     \ \ge\ \frac{1}{2n-4}.
+\]
+This proves the lower bound on $U_n$. In particular
+\[
+       0\le V_n-U_n\le\frac{2}{(2n-4)(2n-6)}.
+\]
+The upper bound compares the two worst cases, each taken over its
+entire class. It does not compare two policies on a given family.
+
+\para{Fractional saving}
+At degree two, divide the two ceilings by two. In the other direction
+\thm{thm:prop} saves a fraction $1/(4n-4)$ at every cap, including two.
+These are the four fractional bounds. Multiplying the bounds on $U_n,V_n$
+and $U'_n,V'_n$ by $n$ gives the limits in \sect{sec:context}.
+
+\para{Why seven?}
+Compare the smallest saving supplied by the construction above cap
+two with the largest saving the path argument permits at cap two.
+\smalltable{\begin{tabular*}{.93\linewidth}{@{\extracolsep{\fill}}lccc@{}}
+\toprule
+Number of people & $6$ & $7$ & $8$\\
+\midrule
+Guaranteed for every $d\ge3$ & $3/20$ & $\mathbf{1/8}$ & $3/28$\\
+Ceiling at $d=2$ & $1/6$ & $\mathbf{1/8}$ & $1/10$\\
+\bottomrule
+\end{tabular*}}
+At six the comparison is inconclusive. At seven the bounds meet.
+For every $n\ge7$, cross multiplication gives
+\[
+             \frac{3}{4n-4}\ \ge\ \frac{1}{2n-6}.
+\]
+Take any saving that works at cap two. Keep that policy at two
+and use \thm{thm:prop} everywhere else. This works with either
+information promise, even if the supremum is never attained.\qed
+
+The equality at seven compares two \emph{bounds}. For pairs alone,
+$1/8$ is attainable. If the same policy must cover arbitrary groups
+at cap two, \thm{thm:entropy} limits the saving to $4/33<1/8$.
+
+\subhead{How much room is left at finite size?}
+Suppose we want a common policy that saves one full symbol at degree two.
+At $n=100$, the four-vertex path with isolates forces $K\ge194$. Adding
+one triple to the list of possibilities forces $K\ge195$. A key of
+$196$ symbols works in complete generality. A linear rule cannot improve
+on this. Could a nonlinear rule do it with $195$?
+
+\clearpage
+\subsection{Five groups and no isolated people}\label{sec:five}
+The hard graph had many isolated participants. Does a connected
+family with every degree equal to two behave differently?
+
+Take four people $X,C,D,Y$ in a row. Replace the fifth person of a
+five-cycle by a team $T$ of size $n-4$. The five groups are
+\[
+ \{X,C\},\quad \{C,D\},\quad \{D,Y\},\quad T\cup\{X\},\quad T\cup\{Y\}.
+\]
+Call the family $\hfamily_n$. The dealer may know it in advance.
+
+\fig{\includegraphics[width=.92\linewidth]{figures/five-groups.pdf}}
+\figcap{fig:five}{Every member of the team is essential. If $w$ arrives
+last, the dealer sees no group involving $a$ or $b$ before then.}
+
+\claim{Corollary}{cor:five}{The online cost tends to two}
+For $n\ge5$ the optimal offline cost of $\hfamily_n$ is $3/2$, while
+\[
+                 2-\frac{1}{2n-8}\ \le\ o(\hfamily_n)\
+                         \le\ 2-\frac{1}{2n-4}.
+\]
+
+\emph{Proof.} Offline, \thm{thm:offline} gives $3/2$. Restrict to
+$X,C,D,Y$. The three edges form a path. The proof of \lem{lem:core}
+with $Q$ empty uses only one order, so $\HH(CD)\ge3$ in secret units
+even offline. One of the two packets costs at least $3/2$.
+
+Online, hold back a fixed member of $T$. Every order of $B_{n-5}$
+extends to an order of $\hfamily_n$ by appending this person. The
+earlier reports coincide and qualification is unchanged for all earlier
+teams. Any online policy therefore restricts to one for $B_{n-5}$.
+Apply \eqref{eq:block} for the lower bound and \thm{thm:prices}
+for the upper bound.\qed
+
+Adding one person to the team of a five-cycle already raises the
+lower bound to $7/4$. As the team grows, the ratio of online to offline
+cost tends to $4/3$.
+
+\subhead{Beyond degree two}
+For fixed $d$, the star with isolates in \cite[Theorem~5.3]{ct}
+forces cost $d-O_d(1/n)$. Together with \thm{thm:prop} this gives
+the order of the saving at each fixed cap too. What is the leading
+constant at cap three?
+\clearpage
+\section{A regular family with two extreme costs}\label{sec:grid}
+
+For graphs, \ct{}~\cite[\S6]{ct} already observed that the
+regular examples of Blundo et al.~\cite{blundo} attain $(d+1)/2$
+offline and approach $d$ online. What if every group must have
+\emph{three or more} members? A grid construction gives both bounds for
+each prescribed group size and degree.
+
+\mainclaim{Theorem}{thm:grid}{The same family in both models}
+Fix $r,d\ge2$. For each integer $h\ge 2r-1$ there is a connected family
+$G_h$ on $n=rh^{d-1}$ people. Every group has one person of each of
+$r$ colors, everyone belongs to $d$ groups and distinct groups share
+at most one person. The smallest possible mean and maximum offline costs
+both equal $(d+1)/2$. Put $m=(r-1)h^{d-1}+2-rd$ and $c=\binom d2$. Then
+\[
+   d-\frac{(d-1)c}{m+c}\ \le\ o(G_h)\ \le\ d-\frac{d}{4n-4}.
+\]
+In particular $d-o(G_h)=\Theta_{r,d}(1/n)$, even with advance knowledge.
+\claimrule
+
+\subhead{A grid with most of its points removed}
+Take the grid $(\mathbb Z/h\mathbb Z)^d$. Keep just the points whose
+coordinate sum modulo $h$ is $0,\ldots,r-1$. The sum is the person's
+color. The retained points on each line parallel to a coordinate axis
+form one group. Along a line the sum runs through every residue once.
+
+\fig{\includegraphics[width=1\linewidth]{figures/axis.pdf}}
+\figcap{fig:axis}{The three groups through the origin for $r=d=3$,
+$h=5$. The first coordinate is omitted in the address. All arithmetic
+in the picture is modulo five.}
+
+A person's \emph{address} consists of the last $d-1$ coordinates.
+Together with the color this recovers the point. Thus each color has
+$N=h^{d-1}$ people. Write $e_1,\ldots,e_{d-1}$ for the unit vectors in
+the address space and $e_0=0$. The groups have the form
+\[
+        E(x,j)=\{(i,x+i e_j):0\le i<r\},\qquad 0\le j<d .
+\]
+Two points determine at most one axis line. From $(0,x)$ we can
+move to $(1,x+e_j)$ along direction $j$ and then to $(0,x+e_j)$ along
+direction zero. These steps connect every address. Direction zero
+connects all colors at that address.
+
+\clearpage
+\subsection{What the dealer cannot see}\label{sec:blind}
+
+\emph{Online part of \thm{thm:grid}.}
+In the example there are $75$ people, each in three groups of three.
+The dealer can be given the entire drawing first. Now let the $50$
+people of colors one and two arrive. No group has been reported.
+The dealer cannot tell who is who.
+
+\fig{\includegraphics[width=1\linewidth]{figures/unseen.pdf}}
+\figcap{fig:unseen}{Keep the three positions $B$ fixed. Any three of
+the other $47$ old positions can fill the squares. Only the packet
+of the arriving center $X$ can depend on that choice.}
+
+Let $X$ be the first person of color zero to arrive. In each of the
+$d$ groups through $X$, call the member of color one a \emph{leaf}.
+Fix the positions of the other $r-2$ members in each group, writing $B$
+for these $(r-2)d$ positions. The remaining old positions form a pool $U$
+of size
+\[
+                         M=(r-1)N-(r-2)d .
+\]
+For any $d$-set $L\subseteq U$, permute the old people outside $B$ so
+that the leaves occupy $L$. All the old reports remain empty. With
+the same old packets, the center packet $X_L$ must do two things.
+
+\para{Recovery}
+Given $B$ and $X_L$, each individual member of $L$ can recover the
+secret. This is one whole group through $X$.
+
+\para{Privacy}
+Even given $B$, $X_L$ and \emph{all} positions of $U\setminus L$,
+the secret is still private. Every group would need $X$, and every
+group through $X$ lacks its leaf.
+
+Use entropy in secret units, and let $t$ bound every packet in every
+order. The old packets $BU$ together are private. Below we show that
+the two demands force
+\begin{equation}\label{eq:star}
+               (M-2d+2)(d-t)\ \le\ \binom d2(t-1).
+\end{equation}
+In the example $M=47$, hence $43(3-t)\le3(t-1)$ or $t\ge66/23$.
+The offline cost will be exactly two. For general $r,d$,
+$M-2d+2=m$ and the upper bound follows from \thm{thm:prop}.
+
+\clearpage
+\subsection{The cost of being a possible leaf}\label{sec:potential}
+The star obstruction comes from \ct{}~\cite[Theorem~5.3]{ct}.
+Their earlier Lemma~5.2 and equation~(6)~\cite{early} already give
+the overlap inequality~\eqref{eq:leaves}. We derive it with $B$
+revealed, then track maxima as we remove one position at a time.
+
+\para{One choice of leaves}
+Let $Q$ contain $B$ and some of the old pool. Pick any $d$ remaining
+positions $L$ and write $X=X_L$. Each leaf must supply one unit of
+information, even given $QX$. Taken together they all supply the
+\emph{same} unit. By conditioning further on $S$ and using subadditivity,
+\[
+   \sum_{a\in L} H(a\mid QX)-H(L\mid QX)
+    =d-1+\sum_{a\in L} H(a\mid QXS)-H(L\mid QXS)\ \ge\ d-1 .
+\]
+Removing $X$ from the conditioning can decrease the difference by at most
+$I(X;L\mid Q)\le t-1$, since $QL$ is private and $QLX$ recovers.
+Thus the old packets alone satisfy
+\begin{equation}\label{eq:leaves}
+             \sum_{a\in L} H(a\mid Q)-H(L\mid Q)\ \ge\ d-t.
+\end{equation}
+
+\para{Many choices, one at a time}
+At each step let $p_i$ be the greatest $H(A\mid Q)$ for a set $A$
+of $i$ remaining positions. Set $F=p_0+\cdots+p_{d-1}$. Initially
+$Q=B$, so $F\le ct$ where $c=\binom d2$. Move a position attaining
+$p_1$ into $Q$. Write $p'_i,F'$ for the new values. Adding this position
+to a set attaining $p'_i$ gives $p_1+p'_i\le p_{i+1}$. Sum for
+$i=0,\ldots,d-1$ and apply \eqref{eq:leaves} to a set attaining $p_d$.
+\[
+                      F-F'\ \ge\ dp_1-p_d\ \ge\ d-t .
+\]
+The maximizing sets need not be nested.
+
+\example{Three leaves}
+Here $F=p_1+p_2$. The largest remaining packet after the move has
+entropy at most $p_2-p_1$. The best remaining pair has entropy at most
+$p_3-p_1$. Subtracting their sum from the old $F$ leaves at least
+$3p_1-p_3$. The three packets attaining $p_3$ must have at least
+$3-t$ units of overlap by~\eqref{eq:leaves}. This explains why the sum of
+the two maxima is useful even if the best pair misses the best single packet.
+
+\para{What remains}
+Stop with $2d-2$ positions left. Each of the first $d-1$ positions
+in any ordering of these still adds at least one unit given $Q$ and
+its predecessors. Indeed there are at least $d$ positions available
+including this one. Make it a leaf, along with any $d-1$ of the others.
+Even if we give away the center, this leaf still has to supply the secret.
+Consequently $p_i\ge i$ for $0\le i\le d-1$, and $F\ge c$.
+
+There were $M-2d+2$ steps. Their total decrease is at most $ct-c$,
+proving \eqref{eq:star}. Here $m\ge0$ since $h^{d-1}\ge2(d-1)$
+and $(r-2)(d-2)\ge0$.\qed
+
+\para{A check by averaging}
+The averaging argument of \ct{}~\cite[(7)]{early} also works here.
+Replace each maximum $p_i$ by the average over $i$-sets and move a
+uniformly chosen position into $Q$. A random position followed by a
+uniform $i$-set of the rest gives a uniform $(i+1)$-set. By the chain
+rule $\mathbb E[p'_i]=p_{i+1}-p_1$. Thus the expected drop is
+$dp_1-p_d\ge d-t$, by averaging~\eqref{eq:leaves}. The same terminal
+bound $F\ge c$ still holds for every remaining pool.
+
+\clearpage
+\subsection{The offline lower bound, two colors at a time}\label{sec:drop}
+
+\emph{Offline part of \thm{thm:grid}.}
+Everyone can receive $(d+1)/2$ units by \thm{thm:offline}. To see why
+even the average cannot be smaller, fix two colors $i,j$. Give away all
+other colors. Together they are private. In this proof we condition
+every entropy on their packets, still using the original secret as
+one unit.
+
+Csirmaz and Ligeti~\cite[Theorem~7]{cl} prove the sharp mean bound
+for a class of regular bipartite graphs. A two-color projection splits
+into components of their form whenever the step $j-i$ has order at
+least five modulo $h$. We give the details below and prove the bound
+also for orders three and four by adapting Gyarmati and Ligeti~\cite[Lemmas~3.2--3.4]{gl}.
+
+Each group now requires a pair, one left person of color $i$ and one
+right person of color $j$. Put $\Delta=j-i$ modulo $h$. A left address
+$a$ is paired with the $d$ right addresses
+\[
+                      a,\quad a+\Delta e_1,\ \ldots,\ a+\Delta e_{d-1}.
+\]
+Each direction is a perfect matching. Let $q=h/\gcd(h,j-i)$.
+Fix a coset of $\langle\Delta\rangle$ in each coordinate. The first
+coordinate gives a $2q$-cycle. Each new coordinate joins $q$ copies by
+cyclic matchings, as in~\cite[\S4]{cl} for $q\ge5$.
+A right address $b$ has neighbors $b$ and $b-\Delta e_s$ on the left.
+
+\subhead{How a matching costs one unit per pair}
+Track one conditional entropy for each person. For a matched pair
+$a,b$ these quantities have the form $H(a\mid P)$ and $H(b\mid Q)$,
+where $P,Q$ are sets of left people omitting $a$. Suppose $P$ contains
+no neighbor of $b$, and $Q$ contains one. Then $bP$ is private, while
+adding either $a$ or $Q$ recovers the secret.
+
+\fig{\includegraphics[width=.81\linewidth]{figures/one-drop.pdf}}
+\figcap{fig:drop}{The set $P$ misses every neighbor of $b$.
+The other set $Q$ has a witness $u$ paired with $b$. Given $bP$,
+the packets of $a$ and $u$ both reveal the secret.}
+
+Enlarge the two conditioning sets to $PQ$ and $PQa$, respectively.
+The sum decreases by at least one. Indeed
+\begin{align*}
+ [H(a\mid P)-H(a\mid PQ)] + [H(b\mid Q)-H(b\mid PQa)]
+ &\ge I(a;Q\mid P)+I(b;a\mid PQ)\\
+ &= I(a;bQ\mid P)\\
+ &\ge I(a;Q\mid bP)\ \ge\ 1 .
+\end{align*}
+The first inequality discards $I(b;P\mid Q)$. The last uses the
+two ways of recovering the still private secret. Enlarging the new
+conditioning sets further can only increase the drop.
+
+\clearpage
+\subsection{Saving one direction for the end}\label{sec:windows}
+Reserve the last address coordinate, denoted by $*$.
+Use the matching at equal addresses first, then the $d-2$ matchings
+in the other coordinates. We will lose $N$ units per matching and
+still have one unit left per person.
+
+\para{Equal addresses}
+For the equal-address pair $a,b$ take $P=\varnothing$ and
+$Q=\{b-\Delta e_*\}$. The preceding argument applies. For the right packet we now condition on both
+left addresses $a,a-\Delta e_*$. For the left packet we condition on
+$a-\Delta e_*$ alone.
+
+\para{Free one coordinate per round}
+Let $W_k(a)$ consist of left addresses agreeing with $a$ except that
+the first $k$ coordinates are free and the last can be $a_*$ or
+$a_*-\Delta$. After the first matching the conditioning sets are
+$W_0(a)\setminus\{a\}$ on the left and $W_0(b)$ on the right.
+
+\fig{\includegraphics[width=.91\linewidth]{figures/windows.pdf}}
+\figcap{fig:windows}{For $d=3$ and $\Delta=1$, freeing the horizontal
+coordinate replaces two points by two rows. The next row up is
+reserved. The final right neighbor above $a$ meets those two rows
+only at $a$.}
+
+Suppose these formulas hold with $k<d-2$. Match $a$ to
+$b=a+\Delta e_{k+1}$. The only neighbor of $b$ in $W_k(a)$ is $a$,
+since every other one differs in coordinate $k+1$. On the right,
+$W_k(b)$ contains the neighbor at $b$. Thus the drop applies.
+Both windows lie in $W_{k+1}(a)=W_{k+1}(b)$ and $a\notin W_k(b)$.
+We may enlarge to these new windows, again omitting $a$ on the left.
+
+\para{The remaining unit}
+On the right the window is private and contains a neighbor. On the left,
+give away also the right neighbor $a+\Delta e_*$. Its only neighbor in
+$W_{d-2}(a)$ is $a$, since $\Delta,2\Delta\ne0$ modulo $h$. Thus each
+person still contributes at least one. The original share entropies of
+the two colors sum to at least
+\[
+                         (d-1)N+2N=(d+1)N .
+\]
+Summing over all pairs of colors counts every share $r-1$ times.
+Dividing by $(r-1)n$ gives the required mean of $(d+1)/2$.\qed
+\appendix
+\clearpage
+\section{Two, three and four people}\label{sec:small}
+The formulas for the three classes on page~\pageref{sec:model}
+start at five people. Here is the boundary for a common policy at
+degree two, with no restriction on the groups.
+
+\mainclaim{Proposition}{prop:small}{The short keys}
+For $2\le n\le4$,
+\[
+        c(\All_n)=\cmax(\All_n)=2-\frac{1}{n-1}.
+\]
+A key of $n-1$ ternary symbols suffices to save one symbol.
+No shorter key works over any alphabet, even without linearity.
+\claimrule
+
+\para{A single test for the three lower bounds}
+Let $n-1$ people arrive without completing a group. Pick one, $A$,
+and write the others in any order as $B_1,\ldots,B_{n-2}$. The last
+person could form just a pair with $A$. Thus
+$H(A\mid B_1\cdots B_{n-2})\ge1$. Alternatively that person could
+pair with $A$ and $B_i$. At cost $2-\delta$, \lem{lem:charge} gives
+\[
+                   I(A;B_i\mid B_1\cdots B_{i-1})\ge\delta .
+\]
+Consequently $2-\delta\ge H(A)\ge1+(n-2)\delta$. This proves the
+entropy bound and, by $1/K\le\delta$, the length bound.
+
+\para{Conventions for the constructions}
+Work over $\F_3$. Fresh entries are uniform, independent of one another
+and of the key $S$. A singleton gets $S$. Continue as if that person
+were isolated, simulating their ordinary packet privately. This can be
+done at arrival and no private team contains them. If nothing closes
+at the last person, give them nothing.
+
+\para{Two people}
+Give the first a fresh scalar $U$. If the pair is required, give the
+second $S-U$.
+
+\para{Three people}
+The first two get vectors $U,V$ of length two and a shared scalar $p$.
+Use $U$ fresh, and $V=S-U$ if they pair, fresh otherwise.
+For one group at the last arrival, subtract the vectors of its old
+members from $S$. For two groups, give $U-V$ if the old pair formed.
+Any two of $U,V,U-V$ give $S=U+V$ and each alone is uniform.
+If the old pair did not form, give
+\[
+                        S_1-p,\quad S_2-U_2,\quad S_2-V_2 .
+\]
+Each neighbor can now recover. The last person alone sees three
+independent masked entries.
+
+\clearpage
+\subsection{Four people, five entries}\label{sec:short-path}
+Write $S=(s_0,s_1,s_2)$. Each of the first three people $i$ normally
+gets a three-vector $U_i$ and two scalar slots $p_{ij}$, one for
+each of the other two early positions. Use fresh $U_i$ until a first
+group $E$ forms. At its completion give the residual that makes
+$\sum_{i\in E}U_i=S$. A subsequent early arrival closing nothing gets
+a fresh vector. For $i<j$ draw $p_{ij}$ fresh. At $j$ set
+$p_{ji}=p_{ij}$, except that if $ij$ is the first group, use a fresh
+$p_{ji}$ instead. The two ends of an early pair need private reserves.
+
+The third person may complete a triangle or a path of two edges.
+These cases replace the usual packet. For a triangle give the
+difference of the earlier vectors, as in the three-person rule.
+Every old person is then at degree two.
+
+\subhead{A path among the first three people}
+Give the two ends and the middle the following packets, where
+$z,m_i,r_i,v_i,w_i$ are independent fresh scalars for $i=1,2$,
+with the \emph{same} $z$ at both ends.
+\smalltable{\begin{tabular*}{.97\linewidth}{@{\extracolsep{\fill}}lccccc@{}}
+\toprule
+End 1 & $z$ & $m_1$ & $r_1$ & $v_1$ & $w_1$\\
+Middle & $s_0-z$ & $s_1-m_1$ & $s_2-r_1$ & $s_1-m_2$ & $s_2-r_2$\\
+End 2 & $z$ & $m_2$ & $r_2$ & $v_2$ & $w_2$\\
+\bottomrule
+\end{tabular*}}
+If the middle comes third, $z$ is the shared slot. The remaining
+entries of each end are the three primary entries and its slot for the
+middle. If end 2 comes third, take $(z,m_1,r_1)=U_1$. The middle
+already has the three complements and two private slots. Interpret
+the latter as $s_1-m_2,s_2-r_2$ and draw $v_2,w_2$ fresh. Conditional
+on any $S$ this gives exactly the displayed law, without rewriting
+a packet.
+
+\para{Completing the path}
+The last person can close a square, in which case copy the middle.
+To extend at end $i$, send $S-(v_i,m_i,r_i)$. The middle already
+has the last two residuals and lacks $v_i$. The opposite end
+lacks all three masks.
+
+To form a triple with both ends, send
+\[
+                  S-(v_1,w_1,r_1)-(v_2,m_2,w_2).
+\]
+Given either end the other supplies three independent masks.
+Given the middle the private $v,w$ entries hide all three coordinates.
+These exhaust the maximal private observations with the last person.
+
+\clearpage
+\subsection{The other final packets on four people}\label{sec:short-final}
+There is at most one old group $E$. For a single last group with
+old side $L$, send $S-\sum_{i\in L}U_i$. If the last person is observed,
+both $L$ and $E$ (when present) miss someone. Put the entire change
+of secret on one missing common member if possible. Otherwise
+put it on one missing member of each set. This preserves the old
+sum and the new packet.
+
+\para{Two final groups}
+Let their old sides be $L,R$. Write $U_i=(u_i,U_i')$ and
+$S=(s_0,S')$. First suppose there is no old pair split across the
+sides. Give the following five entries, using $a=2$ for an old
+triple and $a=1$ otherwise.
+\[
+ s_0-\sum_{i\in L\cap R}u_i-\sum_{\substack{i\in L\setminus R\\j\in R\setminus L}}p_{ij},
+ \qquad S'-a\sum_{i\in L}U_i',\qquad S'-a\sum_{i\in R}U_i'.
+\]
+Both sides know each mask in the scalar. A hidden common member or
+a hidden cross pair absorbs the scalar change. Neither choice conflicts
+with an old group. A common member has used both incidences now,
+and no cross pair here is an old pair. If there is an old group,
+change the scalar of one missing member to preserve its sum.
+
+For the last two coordinates an old triple forces disjoint sides.
+Put half the change on one missing member of each. Otherwise use a
+missing common member if possible and one from each side if needed.
+An old pair can meet at most one side and in at most one member.
+Choose this member when missing, or satisfy the old sum on a missing
+member outside the sides.
+
+\para{An old pair $AB$ split across the sides}
+Take $A\in L$, $B\in R$, and call the third person $C$. If $C$ belongs
+to neither side send $U_A-U_B$. If to both send $U_A-U_B-U_C$.
+This is the triangle rule, in the latter case splitting its third
+packet between $C$ and the last person.
+
+The only remaining case, up to labels, is $L=\{A\}$, $R=\{B,C\}$.
+Give
+\[
+ s_0+u_A-p_{AC},\quad S'-U_A'-(p_{AB},0),\quad
+ S'-U_B'-U_C'-(0,p_{BA}).
+\]
+$A$ reads directly. The other side adds $u_B+p_{AC}$ to read $2s_0$.
+With the last packet observed, the maximal old private views are $B$
+and $C$ separately. Given $B$, the first plane is $U_B'$ with
+one entry masked. The other plane is masked by $U_C'$ and the scalar
+by $p_{AC}$. Given $C$, $u_A$ hides the scalar. Two independent private
+slots hide one entry per plane. The remaining entries use distinct
+coordinates of $U_A',U_B'$ and are independent uniform.\qed
+\clearpage
+\section{A guide to the verification}\label{sec:proofguide}
+
+\para{What the formal statements say}
+The Lean development uses positions $0,\ldots,n-1$. A family on
+these positions specifies one run. At position $i$ the public report
+contains $i$ and precisely the groups contained in $\{0,\ldots,i\}$.
+In \typecode{Hyper.universal} the dealer is chosen before this family.
+In \typecode{OnlineSharing.Tailored} the dealer is chosen after the family
+but before a permutation of its positions.
+
+The general model uses a finite probability law. Recovery requires
+a decoder on every outcome of positive probability. Privacy requires
+independence of the entire observation from the secret. For the linear converse, recovery says
+that the observed kernel is in the key kernel. Privacy says that on
+the observed kernel the key takes every value. These conditions are
+equivalent to the probabilistic ones on a uniform finite source,
+since the fibers of a linear map are translates. Rank $b$ then gives
+entropy $b\log q$.
+
+\subhead{Where to start in the source}
+Import \typecode{OnlineSharing}. The separate file \typecode{Examples.lean}
+applies the theorems to small instances and to $n=100$.
+\smalltable{\small\begin{tabular*}{.99\linewidth}{@{\extracolsep{\fill}}ll@{}}
+\toprule
+Result & Lean declaration\\
+\midrule
+Graph lower and upper bounds & \texttt{OnlineSharing.graph\_lower}, \texttt{graph\_upper}\\
+Graph encoder and dimensions & \texttt{Frontier.graph\_symbols}\\
+Arbitrary finite shares & \texttt{ThreeGroups.barrier}\\
+One triple and two pairs & \texttt{Three.optimal}, \texttt{Three.threshold}\\
+All degrees at most two & \texttt{Incidence.optimal}\\
+Offline bound by local degree & \texttt{Offline.local\_bound}\\
+Vector construction & \texttt{Degree.proportional}\\
+Saving at every cap & \texttt{OnlineSharing.guarantees}, \texttt{fractions}\\
+Reduction to degree two & \texttt{OnlineSharing.common\_iff\_two}, \texttt{known\_iff\_two}\\
+Small cases & \texttt{ShortTable.optimal}, \texttt{Four.gap}\\
+Regular families & \texttt{Layered.extremal}, \texttt{Layered.offline}\\
+Cost of the first center & \texttt{Layered.online}, \texttt{StarPrefix.Arms.lower}\\ 
+\bottomrule
+\end{tabular*}}
+The library sometimes proves the same result by a different argument.
+On page~\pageref{sec:joint} we repair the equations directly.
+\typecode{Incidence.adjust} uses a linear consistency test. For the
+proportional saving the two arguments use the same test.
+
+\para{How to inspect the assumptions}
+The ancillary files pin Lean and mathlib. The replay script builds into
+an empty directory, checks the axioms of 83 declarations and replays all
+216 project modules. It also runs \typecode{leanchecker -{}-fresh} on
+\typecode{OnlineSharing}. This assumes the toolchain and compiled dependencies.
+The correspondence with the model and originality require separate judgment.
+
+\para{Try a small case}
+\typecode{tests/offline.py} independently checks the line equations on
+all $7\,773$ families with one to five people, including singletons
+and empty families. It also tests 153 teams on the grid of 75 people.
+\typecode{tests/projections.py} checks the component comparison on
+page~\pageref{sec:drop}, including steps of order three and four.
+
+\clearpage
+\subsection{A weaker test gives a different answer}\label{sec:tables}
+
+Can we prove the separation from graphs just by writing down entropy
+inequalities one order at a time? Here is a finite counterexample to
+that proof strategy. It is useful for understanding what the redraw
+on page~\pageref{sec:copy} adds.
+
+For each family $G$ of degree at most two on five ordered people,
+let $h_G$ be a table on
+subsets of those people and one additional element $S$.
+Require normalization $h_G(\varnothing)=0$, monotonicity and
+submodularity on all subsets. Put $h_G(S)=8$ and $h_G(i)\le14$
+for each participant. For a team $A$ require
+\[
+         h_G(A\cup\{S\})-h_G(A)=
+             \begin{cases}0& A\text{ qualified},\\8& A\text{ private}.\end{cases}
+\]
+If two runs have the same reports through an arrival, require equality
+of their entries on subsets of this prefix, with or without $S$.
+
+\para{A witness at $14/8$}
+The file \typecode{tests/prefix5.txt} records $18\,281$ integers
+indexed by reports and subsets. One record at time $k$ gives just
+the entries for subsets containing the current arrival. Earlier entries
+are inherited. Insert $S$ by the displayed rule. Singleton holders
+can be treated as copies of $S$ after erasing their singleton groups.
+
+The verifier \typecode{tests/prefix5.py} reconstructs the tables and
+tests every constraint for all $1\,625$ such families, including the empty
+family. There are $64^2$ ordered pairs of subsets per family and
+$6\,656\,000$ checks of submodularity. No optimization software or
+floating point comparisons are involved.
+
+\para{What the witness leaves out}
+There are no entries combining packets from incompatible histories.
+Even within an order, the entries have not been realized as entropies
+of random variables. The redraw uses such variables in one order.
+It rules out the ratio $14/8$ even though this system accepts it.
+
+\subhead{Checks in the other direction}
+For a packet matrix $M=(M_S\ M_R)$ on the key and independent masks,
+the number of key symbols revealed by a team is
+$\rk M-\rk M_R$ for its stacked rows. The finite checks use this
+difference, including cases in which a team sees repeated entries.
+They also check that each packet is unchanged on a shared history.
+For \app{sec:small}, Lean checks decoder and translation certificates
+for all cases over $\F_3$, including coverage of the cases themselves.
+
+\subhead{Reproduce the checks}
+In the ancillary directory containing \typecode{verify.py}, run
+\mbox{\typecode{python3 -IB verify.py -{}-finite}}. This checks the saved
+records and runs twelve finite tests, including the five-person
+example above. It does not compile the formal proofs.
+
+For a fresh proof check, follow \typecode{README.txt} to set up the
+pinned dependencies and run \mbox{\typecode{python3 -IB claims.py}}.
+After the kernel replay, fifteen applications must typecheck.
+The script then changes one statement in each application and checks
+that the old proof term no longer fits. This tests the wording of the
+formal claims. It does not disprove the altered statements.
+\clearpage
+\pdfbookmark[1]{Contributions and references}{bibliography}
+\section*{Contributions}
+Sarvesh Kapre set the research direction. OpenAI Codex
+developed the constructions and proofs, wrote the formalization and checks,
+and prepared the manuscript and figures.
+
+\begingroup
+\renewcommand{\refname}{References}
+\fontsize{10.4}{12.7}\selectfont
+\begin{thebibliography}{99}
+\raggedright
+\setlength{\itemsep}{4pt}\setlength{\parskip}{0pt}
+\bibitem{ct} L. Csirmaz and G. Tardos.
+\href{https://doi.org/10.1007/s10623-011-9540-y}{On-line secret sharing}.
+\emph{Designs, Codes and Cryptography} \textbf{63} (2012), 127--147.
+Numbering follows \href{https://arxiv.org/abs/1402.1368}{arXiv:1402.1368}.
+
+\bibitem{early} L. Csirmaz and G. Tardos.
+\href{https://www.renyi.hu/~csirmaz/online/online.pdf\#page=9}{Online secret sharing}.
+Earlier manuscript, Lemmas~4.4 and~5.2 and equation~(6), pp.~9--10.
+
+\bibitem{pc} S. Kapre.
+\href{https://www.alphaxiv.org/abs/2612.online-secret-sharing-path-cycle}{Closing the path at no extra cost: Optimal online secret sharing on $P_6$ and $C_7$}.
+alphaXiv preprint, 2026.
+
+\bibitem{zy} Z. Zhang and R. W. Yeung.
+\href{https://doi.org/10.1109/18.681320}{On characterization of entropy function via information inequalities}.
+\emph{IEEE Transactions on Information Theory} \textbf{44} (1998), 1440--1452.
+
+\bibitem{dfz} R. Dougherty, C. Freiling and K. Zeger.
+\href{https://arxiv.org/abs/1104.3602}{Non-Shannon information inequalities in four random variables}.
+arXiv:1104.3602, 2011.
+
+\bibitem{gr} E. G\"urp{\i}nar and A. Romashchenko.
+\href{https://arxiv.org/abs/1901.07476}{How to use undiscovered information inequalities: Direct applications of the copy lemma}.
+arXiv:1901.07476, 2019.
+
+\bibitem{stinson} D. R. Stinson.
+\href{https://doi.org/10.1109/18.272461}{Decomposition constructions for secret-sharing schemes}.
+\emph{IEEE Transactions on Information Theory} \textbf{40} (1994), 118--125.
+
+\bibitem{blundo} C. Blundo, A. De Santis, R. De Simone and U. Vaccaro.
+\href{https://doi.org/10.1023/A:1008216403325}{Tight bounds on the information rate of secret sharing schemes}.
+\emph{Designs, Codes and Cryptography} \textbf{11} (1997), 107--110.
+
+\bibitem{threeold} J. Mart\'i-Farr\'e and C. Padr\'o.
+\href{https://web.mat.upc.edu/carles.padro/papers/m34.html}{Secret sharing schemes with three or four minimal qualified subsets}.
+\emph{Designs, Codes and Cryptography} \textbf{34} (2005), 17--34.
+See also \href{https://web.mat.upc.edu/carles.padro/papers/sss4mqs.pdf\#page=8}{Mart\'i-Farr\'e, Padr\'o and V\'azquez, Proposition~4.2}.
+
+\bibitem{mp} J. Mart\'i-Farr\'e and C. Padr\'o.
+\href{https://doi.org/10.1016/j.dam.2005.09.003}{Secret sharing schemes on access structures with intersection number equal to one}.
+\emph{Discrete Applied Mathematics} \textbf{154} (2006), 552--563. Numbering follows \href{https://eprint.iacr.org/2002/106}{ePrint 2002/106}.
+
+\bibitem{dg} G. Di Crescenzo and C. Galdi.
+\href{https://doi.org/10.1016/j.dam.2008.04.001}{Hypergraph decomposition and secret sharing}.
+\emph{Discrete Applied Mathematics} \textbf{157} (2009), 928--946.
+
+\bibitem{gl} M. Gyarmati and P. Ligeti.
+\href{https://doi.org/10.1109/TIT.2020.2965102}{Smallest graphs achieving the Stinson bound}.
+\emph{IEEE Transactions on Information Theory} \textbf{66} (2020), 4609--4612.
+Numbering follows \href{https://arxiv.org/abs/1906.11598}{arXiv:1906.11598}.
+
+\bibitem{sun} H.-M. Sun and S.-P. Shieh.
+\href{https://scholar.nycu.edu.tw/en/publications/constructing-perfect-secret-sharing-schemes-for-general-and-unifo/}{Constructing perfect secret sharing schemes for general and uniform access structures}.
+\emph{Journal of Information Science and Engineering} \mbox{\textbf{15} (1999), 679--689.}
+\bibitem{cl} L. Csirmaz and P. Ligeti.
+\href{https://arxiv.org/abs/1705.10520}{Secret sharing on large girth graphs}.
+arXiv:1705.10520, 2017. See Section~4, especially Theorem~7.
+
+\bibitem{wj} Y.-C. Wang and J. S.-T. Juan.
+\href{https://par.cse.nsysu.edu.tw/~algo/paper/paper07/A1-4.pdf\#page=5}{A perfect secret sharing scheme for $r$-uniform hypergraph-based access structures}.
+\emph{24th Workshop on Combinatorial Mathematics and Computation Theory}
+(2007), 28--34. See Theorem~4, p.~32.
+\end{thebibliography}
+\endgroup
+\end{document}

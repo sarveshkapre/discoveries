@@ -1,0 +1,6 @@
+(5, 3, 2) Counter({'private': 23372, 'recover': 22281, 'total': 5342, 'omissions': 1740, 'triangles': 1669, 'reuse': 1476, 'threeway': 44})
+(5, 4, 3) Counter({'private': 32607, 'recover': 32416, 'total': 7114, 'omissions': 3486, 'triangles': 2648, 'reuse': 1782, 'threeway': 112})
+(5, 5, 5) Counter({'private': 35007, 'recover': 34966, 'total': 7509, 'omissions': 4638, 'triangles': 2966, 'reuse': 2106, 'threeway': 166})
+(5, 6, 7) Counter({'private': 35512, 'recover': 35511, 'total': 7580, 'omissions': 4896, 'triangles': 3024, 'reuse': 2151, 'threeway': 177})
+(6, 2, 2) Counter({'private': 141595, 'recover': 102393, 'total': 27191, 'reuse': 14876})
+random Counter({'private': 27524, 'recover': 13923, 'omissions': 5014, 'total': 2750, 'reuse': 2296, 'triangles': 615, 'threeway': 179})

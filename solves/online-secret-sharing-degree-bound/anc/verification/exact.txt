@@ -1,0 +1,9 @@
+PASS. Detected all five missing safeguards.
+3 5 Counter({'privacy': 32, 'recovery': 31, 'count': 19, 'patch': 8, 'last double': 2}) 7 early reports
+4 7 Counter({'privacy': 350, 'recovery': 325, 'count': 135, 'patch': 61, 'last double': 42, 'internal': 26, 'spent': 22, 'prior double': 8, 'common': 6}) 26 early reports
+5 7 Counter({'privacy': 6112, 'recovery': 5081, 'count': 1625, 'spent': 868, 'internal': 810, 'last double': 764, 'patch': 553, 'prior double': 269, 'common': 180}) 161 early reports
+6 11 Counter({'privacy': 141595, 'recovery': 102393, 'spent': 28857, 'count': 27191, 'internal': 21102, 'last double': 15280, 'prior double': 7685, 'patch': 6322, 'common': 4404}) 1786 early reports
+through 7 Counter({'privacy': 2613, 'recovery': 1658, 'internal': 897, 'spent': 555, 'count': 400, 'last double': 274, 'common': 170, 'prior double': 132, 'patch': 64})
+through 8 Counter({'privacy': 5955, 'recovery': 3512, 'internal': 1954, 'spent': 1337, 'count': 800, 'last double': 568, 'common': 353, 'prior double': 315, 'patch': 105})
+through 9 Counter({'privacy': 10359, 'recovery': 5577, 'internal': 3070, 'spent': 2338, 'count': 1200, 'last double': 871, 'common': 564, 'prior double': 529, 'patch': 145})
+through 10 Counter({'privacy': 16106, 'recovery': 7722, 'internal': 4685, 'spent': 3522, 'count': 1600, 'last double': 1162, 'prior double': 771, 'common': 757, 'patch': 188})

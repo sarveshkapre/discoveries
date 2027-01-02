@@ -1,0 +1,25 @@
+{
+  "slug": "online-secret-sharing-degree-bound",
+  "title": "Online secret sharing below the degree bound",
+  "records": [
+    "online-secret-sharing-degree-bound"
+  ],
+  "author": "Sarvesh Kapre",
+  "source": "https://arxiv.org/abs/1402.1368",
+  "verification": "Lean checks the two leading terms and the reduction to cap two. The exact saving at each higher cap remains open here. The paper is a preprint.",
+  "paper": {
+    "title": "Online secret sharing below the degree bound",
+    "version": "v1.0.0",
+    "date": "2027-01-01",
+    "pages": 45,
+    "sha256": "721a91ebbd0845d9d40eb68a43b112e47484877fac0068a4ae56a403a3888ccb",
+    "alphaxiv": "https://www.alphaxiv.org/abs/2701.online-secret-sharing-degree-bound"
+  },
+  "verificationPackage": {
+    "path": "source-and-lean.zip",
+    "sha256": "2b8f860b4ab94179db5ba91b7057d82d56943d17c0262ca4579da6acd573efea",
+    "instructions": "anc/README.txt",
+    "lean": "4.33.1",
+    "modules": 216
+  }
+}
