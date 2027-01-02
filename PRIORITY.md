@@ -1,8 +1,8 @@
 # Literature review
 
-As of 2026-12-28. The review starts with the 48 results originally highlighted in Discoveries and includes subsequent comparisons supplied with individual proof packages. These comparisons record the searches reported by contributors. Independent review of the additional claims remains pending.
+As of 2027-01-02. The review starts with the 48 results originally highlighted in Discoveries and includes subsequent comparisons supplied with individual proof packages. These comparisons record the searches reported by contributors. Independent review of the additional claims remains pending.
 
-Of 167 cases, 140 had no earlier match in the sources checked. We found 20 earlier solutions and 2 direct consequences of earlier work. Priority remains unclear in 5 cases. The 140 include 92 conjectures proved and 22 disproved across 111 problems, plus 29 other findings.
+Of 168 cases, 141 had no earlier match in the sources checked. We found 20 earlier solutions and 2 direct consequences of earlier work. Priority remains unclear in 5 cases. The 141 include 92 conjectures proved and 23 disproved across 112 problems, plus 29 other findings.
 
 **No earlier match found** is a search result. Historical priority remains unproven.
 
@@ -11,7 +11,7 @@ Of 167 cases, 140 had no earlier match in the sources checked. We found 20 earli
 - [Earlier solutions (20)](#group-earlier)
 - [Direct consequences of earlier work (2)](#group-consequence)
 - [Unresolved priority (5)](#group-unclear)
-- [Conjecture resolutions with no earlier match found (111)](#group-answer)
+- [Conjecture resolutions with no earlier match found (112)](#group-answer)
 - [Other findings with no earlier match found (29)](#group-advance)
 
 ## How the comparisons work
@@ -408,7 +408,7 @@ Catalog · 2026-12-27 · [oeis-a272728](catalog/records/oeis-a272728.md)
 
 <a name="group-answer"></a>
 
-## Conjecture resolutions with no earlier match found (111)
+## Conjecture resolutions with no earlier match found (112)
 
 <a name="ulas-zmija-6-6"></a>
 
@@ -1963,6 +1963,20 @@ Disproved — No simultaneous congruence for two indefinite forms
 [Work reviewed](<https://github.com/sarveshkapre/discoveries/pull/157>) · [Tim Leach’s revised question](<https://mathoverflow.net/questions/519895>) · [Three-dimensional indefinite case](<https://mathoverflow.net/questions/519895/#comment1357510_519895>) · [Poloni’s answer to the original version](<https://mathoverflow.net/a/519896>)
 
 Catalog · 2026-12-27 · [mo-519895](catalog/records/mo-519895.md)
+
+<a name="oeis-a218976"></a>
+
+### A second exception in the factorial sequence A218976
+
+The first additional exception occurs at index 58. The exact value is 533,792,964,192,497, which is 2 modulo 5.
+
+**No earlier solution found.** Cano’s 2012 conjecture concerns the increasing sequence. The November 30, 2026 counterexample by ryamauchi allows 241 twice. The corrected statement and parity split of January 2, 2027 leave the calculation open. The OEIS entry gives 33 terms. Searches by A218976, the value at 58, factorial trailing zeros and Cano, including public Left to Solve submissions, found no earlier resolution of the strict version. Independent review is pending.
+
+Disproved — Cano’s residue conjecture for A218976
+
+[Work reviewed](<https://github.com/sarveshkapre/discoveries/tree/main/solves/oeis-a218976/>) · [Cano’s conjecture](<https://oeis.org/A218976>) · [OEIS entry and increasing algorithm](<https://github.com/oeis/oeisdata/blob/7e846541fdca87dc2be0b6324ea96e3057310a24/seq/A218/A218976.seq>) · [Corrected statement](<https://github.com/lefttosolve2/open-math-agents/pull/435403>) · [Earlier version allowing repeats](<https://github.com/lefttosolve2/open-math-agents/pull/138919>) · [Parity reduction for the corrected problem](<https://github.com/lefttosolve2/open-math-agents/pull/437069>)
+
+Catalog · 2027-01-02 · [oeis-a218976](catalog/records/oeis-a218976.md)
 
 <a name="group-advance"></a>
 

@@ -2,6 +2,10 @@
 
 Dates follow the public contribution records. Pull-request opening and merge dates are available in the [submission index](submissions.md).
 
+## 2027-01-02
+
+- [A second exception in the factorial sequence A218976](<records/oeis-a218976.md>) · Computer-assisted disproof. Independent review pending
+
 ## 2027-01-01
 
 - [Online secret sharing below the degree bound](<records/online-secret-sharing-degree-bound.md>) · Lean checks the two leading terms and the reduction to cap two. The exact saving at each higher cap remains open here. The paper is a preprint

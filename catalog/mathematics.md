@@ -1,6 +1,6 @@
 # Mathematics
 
-479 public records. Each title opens the statement, evidence and review history.
+480 public records. Each title opens the statement, evidence and review history.
 
 ## Accounting
 
@@ -626,6 +626,7 @@
 
 ## Proof package
 
+- [A second exception in the factorial sequence A218976](<records/oeis-a218976.md>) · Computer-assisted disproof. Independent review pending · 2027-01-02
 - [The frequency of 1 in Untch’s isolation sequence oscillates](<records/oeis-a399927.md>) · Lean-checked targets. Independent review pending · 2026-12-28
 - [A corrected rank formula for the infinite Tower of Hanoi](<records/oeis-a391394.md>) · Lean-checked targets. Independent review pending · 2026-12-28
 - [The least universal multiplier for decimal halving is 68 (A389141)](<records/oeis-a389141.md>) · Lean-checked targets. Independent review pending · 2026-12-28

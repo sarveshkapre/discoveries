@@ -1,14 +1,14 @@
 # Contribution catalog
 
-699 deduplicated records from the public research portfolio. One problem can have several submissions and several distinct results. A status applies to the claim described in its record. Entries with source references alone describe author-reported checks. A formal proof, an experiment and independent review are distinct forms of evidence.
+700 deduplicated records from the public research portfolio. One problem can have several submissions and several distinct results. A status applies to the claim described in its record. Entries with source references alone describe author-reported checks. A formal proof, an experiment and independent review are distinct forms of evidence.
 
-[Complexity (126)](<complexity.md>) · [Cryptography (79)](<cryptography.md>) · [Engineering (15)](<engineering.md>) · [Mathematics (479)](<mathematics.md>)
+[Complexity (126)](<complexity.md>) · [Cryptography (79)](<cryptography.md>) · [Engineering (15)](<engineering.md>) · [Mathematics (480)](<mathematics.md>)
 
 [Literature review](<../PRIORITY.md>) · [Lean source index](<lean.md>) · [Chronological index](<timeline.md>) · [Community submissions](<submissions.md>) · [Software contribution history](<software-history.md>) · [Core records](<../data/records.json>) · [Open PR records](<../data/open-submissions.json>)
 
 | Contribution type | Records |
 | --- | ---: |
-| Proof package | 119 |
+| Proof package | 120 |
 | Research result | 75 |
 | Partial result | 72 |
 | Formalization | 45 |

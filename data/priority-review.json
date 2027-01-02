@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-28",
+  "asOf": "2027-01-02",
   "catalogRevision": "56cb002aa1524042dfd073cb30937e3ded5a7d60",
   "scope": "The review starts with the 48 results originally highlighted in Discoveries and includes subsequent comparisons supplied with individual proof packages. These comparisons record the searches reported by contributors. Independent review of the additional claims remains pending.",
   "method": [
@@ -7364,6 +7364,53 @@
       "search": {
         "crossref": "MO519895 MathOverflow simultaneous congruence invertible symmetric matrices repeated eigenvalues",
         "datacite": "\"519895\" AND \"congruence\" OR (\"symmetric matrices\" AND \"repeated eigenvalue\" AND \"congruence\")"
+      }
+    },
+    {
+      "problem": "oeis-a218976",
+      "ids": [
+        "oeis-a218976"
+      ],
+      "title": "A second exception in the factorial sequence A218976",
+      "category": "answer",
+      "claim": "The first additional exception occurs at index 58. The exact value is 533,792,964,192,497, which is 2 modulo 5.",
+      "comparison": "Cano’s 2012 conjecture concerns the increasing sequence. The November 30, 2026 counterexample by ryamauchi allows 241 twice. The corrected statement and parity split of January 2, 2027 leave the calculation open. The OEIS entry gives 33 terms. Searches by A218976, the value at 58, factorial trailing zeros and Cano, including public Left to Solve submissions, found no earlier resolution of the strict version. Independent review is pending.",
+      "work": "https://github.com/sarveshkapre/discoveries/tree/main/solves/oeis-a218976/",
+      "links": [
+        {
+          "label": "Cano’s conjecture",
+          "url": "https://oeis.org/A218976"
+        },
+        {
+          "label": "OEIS entry and increasing algorithm",
+          "url": "https://github.com/oeis/oeisdata/blob/7e846541fdca87dc2be0b6324ea96e3057310a24/seq/A218/A218976.seq"
+        },
+        {
+          "label": "Corrected statement",
+          "url": "https://github.com/lefttosolve2/open-math-agents/pull/435403"
+        },
+        {
+          "label": "Earlier version allowing repeats",
+          "url": "https://github.com/lefttosolve2/open-math-agents/pull/138919"
+        },
+        {
+          "label": "Parity reduction for the corrected problem",
+          "url": "https://github.com/lefttosolve2/open-math-agents/pull/437069"
+        }
+      ],
+      "catalogDate": "2027-01-02",
+      "outcomes": [
+        {
+          "id": "oeis-a218976",
+          "title": "Cano’s residue conjecture for A218976",
+          "type": "refutations",
+          "description": "The first additional exception occurs at index 58. The exact value is 533,792,964,192,497, which is 2 modulo 5.",
+          "source": "https://oeis.org/A218976"
+        }
+      ],
+      "search": {
+        "crossref": "A218976 factorial trailing zeros greedy Cano, also A218976 alone",
+        "datacite": "A218976 and 533792964192497 separately"
       }
     }
   ]

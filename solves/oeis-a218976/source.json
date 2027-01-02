@@ -1,0 +1,51 @@
+{
+  "slug": "oeis-a218976",
+  "title": "A second exception in the factorial sequence A218976",
+  "records": [
+    "oeis-a218976"
+  ],
+  "category": "Proof package",
+  "source": "https://oeis.org/A218976",
+  "references": [
+    {
+      "label": "Cano’s conjecture",
+      "url": "https://oeis.org/A218976"
+    },
+    {
+      "label": "OEIS entry and increasing algorithm",
+      "url": "https://github.com/oeis/oeisdata/blob/7e846541fdca87dc2be0b6324ea96e3057310a24/seq/A218/A218976.seq"
+    },
+    {
+      "label": "Corrected statement",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/435403"
+    },
+    {
+      "label": "Earlier version allowing repeats",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/138919"
+    },
+    {
+      "label": "Parity reduction for the corrected problem",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/437069"
+    }
+  ],
+  "proposed_by": "Sunidhi Ashtekar and Sarvesh Kapre",
+  "revision": "7e846541fdca87dc2be0b6324ea96e3057310a24",
+  "revision_repository": "oeis/oeisdata",
+  "upstream_id": "oeis-a218976-c2",
+  "statement_commit": "5b9a76484796978e6ec201a5390b40427b4f9b44",
+  "statement_blob": "55090bb2f1caa589f88606f865ffadb56e58fbad",
+  "review": "Computer-assisted disproof. Independent review pending",
+  "site_pending": true,
+  "verification": "Clang 21, C++17. The release and undefined-behavior-sanitized builds checked all 58 choices, 758449822 block visits and the infinite tail from 5^24. Six malformed or altered inputs were rejected.",
+  "submitted_via": "sunidhiashtekar",
+  "research_direction": [
+    "Sunidhi Ashtekar",
+    "Sarvesh Kapre"
+  ],
+  "ai_contribution": "OpenAI Codex derived the proof, searched for the witness, implemented the verification and drafted the text.",
+  "sha256": {
+    "README.md": "543eda5c5cadb9e558dfb30992f07dfa75bdf2692f1771e5cbfa50afcc7010e4",
+    "check.cpp": "1185405884c41cd8fed27287205e55cd272cf433ce2756ede92c6a64d2195067",
+    "witnesses.txt": "8436b25023b0ab8d60c8bb8a032a2d112d60018a0982f9060972f5d38fac277b"
+  }
+}

@@ -5,11 +5,12 @@ Mathematical proofs, counterexamples, exact bounds and cryptographic research by
 [Literature review](PRIORITY.md) · [Preprints on alphaXiv](ALPHAXIV.md) · [Research papers](https://sarveshkapre.com/papers/)
 
 <!-- literature-review -->
-Of 167 cases, 140 had no earlier match in the sources checked. We found 20 earlier solutions and 2 direct consequences of earlier work. Priority remains unclear in 5 cases. The 140 include 92 conjectures proved and 22 disproved across 111 problems, plus 29 other findings. A search cannot establish priority.
+Of 168 cases, 141 had no earlier match in the sources checked. We found 20 earlier solutions and 2 direct consequences of earlier work. Priority remains unclear in 5 cases. The 141 include 92 conjectures proved and 23 disproved across 112 problems, plus 29 other findings. A search cannot establish priority.
 <!-- /literature-review -->
 
 ## 1. Mathematical proofs and counterexamples
 
+- **Factorial trailing zeros.** The 58th term of [A218976](https://oeis.org/A218976) is 533,792,964,192,497. It leaves remainder two modulo five, the first exception after the fifth term. [Proof and 58 witnesses](solves/oeis-a218976/) · [Verifier](solves/oeis-a218976/check.cpp)
 - **Signed greedy sequences.** One rule with coefficient sum one produces gaps of 50, 250, 1,250 and every subsequent fivefold multiple. This disproves Thanh’s Conjecture 1.20. The [proofs and computations](solves/signed-greedy/README.md) also give the exact least period for the pairs in Conjecture 6.11.
 - **Uniform attachment.** [Fluctuations of the largest common subtree](solves/tree-fluctuations/paper.pdf) rules out convergence to a constant for the best match divided by its mean. [Lean proof](solves/tree-fluctuations/Variation.lean) · [A three-vertex example](solves/tree-fluctuations/README.md)
 - **Uniform attachment.** [Matching branches by size](solves/ranked-branches/paper.pdf) answers the question of Bäumler et al. A common rooted subtree reaches n^0.92 with high probability. [Lean proof](solves/ranked-branches/Ranked.lean) · [Where three swaps help](solves/ranked-branches/README.md)
